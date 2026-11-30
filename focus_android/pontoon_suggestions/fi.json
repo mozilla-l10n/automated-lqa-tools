@@ -1,0 +1,32 @@
+{
+ "project": "focus_android",
+ "locale": "fi",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+   "string_id": "about_content",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "focus-for-android",
+    "resource": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+    "key": [
+     "about_content"
+    ]
+   },
+   "fids": [
+    "d99045b11c52"
+   ],
+   "findings": [
+    "The full stop at the end of the mission sentence is missing before the line break."
+   ],
+   "source": "{ <p> }%1$s puts you in control.{ </p> }\n{ <p> }Use it as a private browser:\n{ <ul> }\n{ <li> }Search and browse right in the app{ </li> }\n{ <li> }Block trackers (or update settings to allow trackers){ </li> }\n{ <li> }Erase to delete cookies as well as search and browsing history{ </li> }\n{ </ul> } { </p> }\n{ <p> }%1$s is produced by Mozilla. Our mission is to foster a healthy, open Internet.{ <br/> }\n<a href=\"%2$s\">Learn more{ </a> }{ </p> }",
+   "original": "<p>%1$s asettaa sinut ohjaimiin.</p>\n<p>Käytä sitä yksityiseen selaamiseen:\n<ul>\n<li>Hae ja selaa suoraan sovelluksessa</li>\n<li>Estä seuranta (tai muokkaa asetuksia salliaksesi seuraimet)</li>\n<li>Poista evästeet ja haku- sekä selaushistoria</li>\n</ul> </p>\n<p>%1$s on Mozillan kehittämä. Tehtävämme on edesauttaa tervettä, avointa Internetiä<br/>\n<a href=\"%2$s\">Lue lisää</a></p>",
+   "text": "<p>%1$s asettaa sinut ohjaimiin.</p>\n<p>Käytä sitä yksityiseen selaamiseen:\n<ul>\n<li>Hae ja selaa suoraan sovelluksessa</li>\n<li>Estä seuranta (tai muokkaa asetuksia salliaksesi seuraimet)</li>\n<li>Poista evästeet ja haku- sekä selaushistoria</li>\n</ul> </p>\n<p>%1$s on Mozillan kehittämä. Tehtävämme on edesauttaa tervettä, avointa Internetiä.<br/>\n<a href=\"%2$s\">Lue lisää</a></p>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

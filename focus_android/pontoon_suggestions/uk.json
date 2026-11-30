@@ -1,0 +1,58 @@
+{
+ "project": "focus_android",
+ "locale": "uk",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+   "string_id": "errorpage_httpsonly_message2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "focus-for-android",
+    "resource": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+    "key": [
+     "errorpage_httpsonly_message2"
+    ]
+   },
+   "fids": [
+    "33ecee95ec99"
+   ],
+   "findings": [
+    "Missing comma before the participial phrase \"перейшовши до…\"."
+   ],
+   "source": "%1$s tries to use an HTTPS connection whenever possible for more security. <a href=\"%2$s\">Learn more{ </a> } { <br/> }{ <br/> } Change this setting in Settings > Privacy &amp; Security > Security.",
+   "original": "%1$s намагається використовувати HTTPS-з’єднання, коли це можливо для підвищення безпеки. <a href=\"%2$s\">Докладніше</a> <br/><br/> Змініть це налаштування перейшовши до Налаштування > Приватність і безпека > Безпека.",
+   "text": "%1$s намагається використовувати HTTPS-з’єднання, коли це можливо для підвищення безпеки. <a href=\"%2$s\">Докладніше</a> <br/><br/> Змініть це налаштування, перейшовши до Налаштування > Приватність і безпека > Безпека.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_security_bad_cert_techInfo",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "focus-for-android",
+    "resource": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_security_bad_cert_techInfo"
+    ]
+   },
+   "fids": [
+    "1da43dc168f6"
+   ],
+   "findings": [
+    "The final sentence has lost the full stop that ends the source sentence."
+   ],
+   "source": "{ <label> }Someone could be trying to impersonate the site and continuing could be risky.{ </label> } { <br> }{ <br> }\n{ <label> }%1$s does not trust { <b> }%2$s{ </b> } because its certificate issuer is unknown, the certificate is self-signed, or the server is not sending the correct intermediate certificates.{ </label> }",
+   "original": "<label>Хтось може намагатися видати себе за сайт. Подальший перехід може бути ризикованим.</label> <br><br>\n<label>%1$s не довіряє <b>%2$s</b>, тому що видавець його сертифіката невідомий, сертифікат самопідписаний, або сервер не надсилає правильні посередницькі сертифікати</label>",
+   "text": "<label>Хтось може намагатися видати себе за сайт. Подальший перехід може бути ризикованим.</label> <br><br>\n<label>%1$s не довіряє <b>%2$s</b>, тому що видавець його сертифіката невідомий, сертифікат самопідписаний, або сервер не надсилає правильні посередницькі сертифікати.</label>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}
