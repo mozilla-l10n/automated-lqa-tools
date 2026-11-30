@@ -1062,6 +1062,33 @@
    "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox-for-ios/firefox-ios.xliff/?string=220674",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "Shared/Supporting Files/en-US.lproj/VPN.strings",
+   "string_id": "VPN.LocationPicker.LocationUnavailableTitle.v162",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/VPN.strings",
+     "VPN.LocationPicker.LocationUnavailableTitle.v162"
+    ]
+   },
+   "fids": [
+    "1364cd3cdd53"
+   ],
+   "findings": [
+    "Title says location information could not be obtained, rather than that the chosen VPN server location is unavailable."
+   ],
+   "source": "Location Unavailable",
+   "original": "無法取得位置資訊",
+   "text": "位置無法使用",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
   }
  ]
 }

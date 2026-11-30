@@ -1806,6 +1806,33 @@
    "pontoon_url": "https://pontoon.mozilla.org/de/firefox-for-ios/firefox-ios.xliff/?string=223173",
    "outcome": "dismissed",
    "note": "rejected with the translation unchanged; dismissed"
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Sync.Title.v120",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Sync.Title.v120"
+    ]
+   },
+   "fids": [
+    "1d408f3a52c2"
+   ],
+   "findings": [
+    "Source says data stays encrypted when switching devices; German turns it into an instruction to encrypt your data."
+   ],
+   "source": "Stay encrypted when you hop between devices",
+   "original": "Verschlüsseln Sie Ihre Daten, wenn Sie geräteübergreifend arbeiten",
+   "text": "Ihre Daten bleiben verschlüsselt, wenn Sie geräteübergreifend arbeiten",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
   }
  ]
 }
