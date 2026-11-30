@@ -63,6 +63,60 @@
    "pontoon_url": "https://pontoon.mozilla.org/cs/firefox-for-ios/firefox-ios.xliff/?string=316173",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/ContextualHints.strings",
+   "string_id": "ContextualHints.FeltDeletion.Body.v122",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/ContextualHints.strings",
+     "ContextualHints.FeltDeletion.Body.v122"
+    ]
+   },
+   "fids": [
+    "1f08f8608a3d"
+   ],
+   "findings": [
+    "Em dash of the source replaced with a hyphen."
+   ],
+   "source": "Tap here to start a fresh private session. Delete your history, cookies — everything.",
+   "original": "Klepnutím sem zahájíte novou anonymní relaci. Vymaže historii, soubory cookie - všechno.",
+   "text": "Klepnutím sem zahájíte novou anonymní relaci. Vymaže historii, soubory cookie – všechno.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "TopSites.RemovePage.Button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "TopSites.RemovePage.Button"
+    ]
+   },
+   "fids": [
+    "52e44b970b24"
+   ],
+   "findings": [
+    "Em dash from the source replaced with a hyphen."
+   ],
+   "source": "Remove page — %@",
+   "original": "Odebrat stránku - %@",
+   "text": "Odebrat stránku – %@",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
   }
  ]
 }

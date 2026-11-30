@@ -1,0 +1,60 @@
+{
+ "project": "firefox_ios",
+ "locale": "en-CA",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.TabsSection.AccessibilityLabels.NewPrivateTab.v132",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.TabsSection.AccessibilityLabels.NewPrivateTab.v132"
+    ]
+   },
+   "fids": [
+    "59b10ed00f76"
+   ],
+   "findings": [
+    "Capitalization changed from source sentence case to title case in an accessibility label."
+   ],
+   "source": "New private tab",
+   "original": "New Private Tab",
+   "text": "New private tab",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.TabsSection.AccessibilityLabels.NewTab.v132",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.TabsSection.AccessibilityLabels.NewTab.v132"
+    ]
+   },
+   "fids": [
+    "a6fbf1a14dd8"
+   ],
+   "findings": [
+    "Capitalization changed from source sentence case to title case in an accessibility label."
+   ],
+   "source": "New tab",
+   "original": "New Tab",
+   "text": "New tab",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

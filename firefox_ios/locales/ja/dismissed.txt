@@ -15,3 +15,8 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+GoogleLens.Interstitial.LoadingLabel.v156 @ Shared/Supporting Files/en-US.lproj/GoogleLens.strings — auto-suggest (2026-11-30, string faa2849e): unreliable finding: Ellipsis usage in the ja tree is split (ASCII 20 vs char 12), so three ASCII dots are not a measurable defect.
+MainMenu.Submenus.Tools.ReportBrokenSite.Title.v133 @ Shared/Supporting Files/en-US.lproj/MainMenu.strings — auto-suggest (2026-11-30, string a35924d9): unreliable finding: Ellipsis usage in the ja tree is split (ASCII 20 vs char 12), so three ASCII dots are not a measurable defect.
+MainMenu.ToolsSection.FindInPage.Title.v131 @ Shared/Supporting Files/en-US.lproj/MainMenu.strings — auto-suggest (2026-11-30, string 577c0bfc): unreliable finding: Ellipsis usage in the ja tree is split (ASCII 20 vs char 12); no established convention to enforce.
+Menu.SharePageAction.Title @ Shared/en-US.lproj/Menu.strings — auto-suggest (2026-11-30, string 96c1d498): unreliable finding: Ellipsis usage in the ja tree is split (ASCII 20 vs char 12), so three ASCII dots are not a measurable defect.
+TodayWidget.MoreTabsLabel @ Shared/en-US.lproj/Today.strings — auto-suggest (2026-11-30, string 45eed66c): unreliable finding: Ellipsis usage in the ja tree is split (ASCII 20 vs char 12), so three ASCII dots are not a measurable defect.

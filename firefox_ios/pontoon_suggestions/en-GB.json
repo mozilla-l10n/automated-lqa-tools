@@ -1,0 +1,33 @@
+{
+ "project": "firefox_ios",
+ "locale": "en-GB",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+   "string_id": "QuickAnswers.Errors.OK.v158",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+     "QuickAnswers.Errors.OK.v158"
+    ]
+   },
+   "fids": [
+    "daf8445d2476"
+   ],
+   "findings": [
+    "\"OK\" has been changed to \"Ok\", which is not an en-GB adaptation and breaks the standard iOS button capitalisation."
+   ],
+   "source": "OK",
+   "original": "Ok",
+   "text": "OK",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

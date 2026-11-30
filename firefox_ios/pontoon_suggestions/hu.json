@@ -1,0 +1,87 @@
+{
+ "project": "firefox_ios",
+ "locale": "hu",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/TermsOfUse.strings",
+   "string_id": "TermsOfUse.Link.HereText.v147",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/TermsOfUse.strings",
+     "TermsOfUse.Link.HereText.v147"
+    ]
+   },
+   "fids": [
+    "4966099c3f05"
+   ],
+   "findings": [
+    "Link text \"here\" is capitalized mid-sentence."
+   ],
+   "source": "here",
+   "original": "Itt",
+   "text": "itt",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Default Browser.strings",
+   "string_id": "DefaultBrowserCard.Button.v2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Default Browser.strings",
+     "DefaultBrowserCard.Button.v2"
+    ]
+   },
+   "fids": [
+    "bfd4a52eecfc"
+   ],
+   "findings": [
+    "Missing comma before the subordinate clause in \"Tudja meg hogyan\"."
+   ],
+   "source": "Learn How",
+   "original": "Tudja meg hogyan",
+   "text": "Tudja meg, hogyan",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.SendUsage.Link",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.SendUsage.Link"
+    ]
+   },
+   "fids": [
+    "ff52b835f511"
+   ],
+   "findings": [
+    "Final period of \"Learn More.\" is missing, inconsistent with Settings.Studies.Toggle.Link which keeps it."
+   ],
+   "source": "Learn More.",
+   "original": "További tudnivalók",
+   "text": "További tudnivalók.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

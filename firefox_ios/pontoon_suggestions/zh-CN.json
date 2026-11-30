@@ -1,0 +1,141 @@
+{
+ "project": "firefox_ios",
+ "locale": "zh-CN",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "DefaultBrowserPopup.ThirdLabel.v114",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "DefaultBrowserPopup.ThirdLabel.v114"
+    ]
+   },
+   "fids": [
+    "a69759266349"
+   ],
+   "findings": [
+    "Missing space after the list number, inconsistent with the first and second labels."
+   ],
+   "source": "3. Select *%@*",
+   "original": "3.选择 *%@*",
+   "text": "3. 选择 *%@*",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/TabsTray.strings",
+   "string_id": "TabTrayCloseTabsOlderThanTitle.v140",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/TabsTray.strings",
+     "TabTrayCloseTabsOlderThanTitle.v140"
+    ]
+   },
+   "fids": [
+    "113523f147d4"
+   ],
+   "findings": [
+    "The trailing ellipsis of the source menu title is dropped."
+   ],
+   "source": "Close tabs older than…",
+   "original": "关闭早于特定时间的标签页",
+   "text": "关闭早于特定时间的标签页…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "FirefoxHomepage.ContextualMenu.SponsoredContent.v101",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "FirefoxHomepage.ContextualMenu.SponsoredContent.v101"
+    ]
+   },
+   "fids": [
+    "e8835b6cb3cd"
+   ],
+   "findings": [
+    "Uses fullwidth ampersand \"＆\" instead of the Chinese conjunction/standard punctuation."
+   ],
+   "source": "Our Sponsors & Your Privacy",
+   "original": "我们的赞助商＆您的隐私",
+   "text": "我们的赞助商与您的隐私",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "OpenURL.Error.Message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "OpenURL.Error.Message"
+    ]
+   },
+   "fids": [
+    "f01fbcb42f85"
+   ],
+   "findings": [
+    "Missing space between the Chinese text and the Latin brand name \"Firefox\"."
+   ],
+   "source": "Firefox cannot open the page because it has an invalid address.",
+   "original": "地址无效，因此Firefox 无法打开该页面。",
+   "text": "地址无效，因此 Firefox 无法打开该页面。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.Passwords.OnboardingMessage.v103",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.Passwords.OnboardingMessage.v103"
+    ]
+   },
+   "fids": [
+    "90018d511201"
+   ],
+   "findings": [
+    "Missing space/separator between \"触控 ID\" and \"或设备密码\"."
+   ],
+   "source": "Your passwords are now protected by Face ID, Touch ID or a device passcode.",
+   "original": "您的密码受到面容 ID、触控 ID或设备密码保护。",
+   "text": "您的密码受到面容 ID、触控 ID 或设备密码保护。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

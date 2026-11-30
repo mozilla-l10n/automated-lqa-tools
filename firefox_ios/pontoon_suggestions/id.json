@@ -1,0 +1,276 @@
+{
+ "project": "firefox_ios",
+ "locale": "id",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "ScanQRCode.PermissionError.Message.v100",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "ScanQRCode.PermissionError.Message.v100"
+    ]
+   },
+   "fids": [
+    "86c8f01b03a4"
+   ],
+   "findings": [
+    "Closing single quotes are rendered as opening quotes (‘Pengaturan‘, ‘Firefox‘)."
+   ],
+   "source": "Go to device ‘Settings’ > ‘Firefox’. Allow Firefox to access camera.",
+   "original": "Buka ‘Pengaturan‘ perangkat > ‘Firefox‘. Izinkan Firefox untuk mengakses kamera.",
+   "text": "Buka ‘Pengaturan’ perangkat > ‘Firefox’. Izinkan Firefox untuk mengakses kamera.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.ShowLinkPreviews.StatusV2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.ShowLinkPreviews.StatusV2"
+    ]
+   },
+   "fids": [
+    "ad5e128299b4"
+   ],
+   "findings": [
+    "Sentence-case source \"When long-pressing links\" is rendered in title case, unlike the v2 source which deliberately lowercased it."
+   ],
+   "source": "When long-pressing links",
+   "original": "Ketika Menekan-lama Tautan",
+   "text": "Ketika menekan-lama tautan",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "TopSites.RemovePage.Button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "TopSites.RemovePage.Button"
+    ]
+   },
+   "fids": [
+    "2f8fbfb60f10"
+   ],
+   "findings": [
+    "Em dash from the source replaced with a hyphen."
+   ],
+   "source": "Remove page — %@",
+   "original": "Hapus halaman - %@",
+   "text": "Hapus halaman — %@",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "PzSrmZ-2GqvPe",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "PzSrmZ-2GqvPe"
+    ]
+   },
+   "fids": [
+    "e95d6684e2eb"
+   ],
+   "findings": [
+    "Closing quotation mark is a left single quote instead of a right single quote."
+   ],
+   "source": "Just to confirm, you wanted ‘Go to Copied Link’?",
+   "original": "Hanya untuk mengonfirmasi, Anda ingin melakukan ‘Buka Tautan Tersalin‘?",
+   "text": "Hanya untuk mengonfirmasi, Anda ingin melakukan ‘Buka Tautan Tersalin’?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "PzSrmZ-eHmH1H",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "PzSrmZ-eHmH1H"
+    ]
+   },
+   "fids": [
+    "7d11765e830a"
+   ],
+   "findings": [
+    "Closing quotation mark is a left single quote instead of a right single quote."
+   ],
+   "source": "Just to confirm, you wanted ‘Clear Private Tabs’?",
+   "original": "Hanya untuk mengonfirmasi, Anda ingin melakukan ‘Bersihkan Tab Pribadi‘?",
+   "text": "Hanya untuk mengonfirmasi, Anda ingin melakukan ‘Bersihkan Tab Pribadi’?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "PzSrmZ-scEmjs",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "PzSrmZ-scEmjs"
+    ]
+   },
+   "fids": [
+    "e061a0454c16"
+   ],
+   "findings": [
+    "Closing quotation mark is a left single quote instead of a right single quote."
+   ],
+   "source": "Just to confirm, you wanted ‘New Private Search’?",
+   "original": "Hanya untuk mengonfirmasi, Anda ingin melakukan ‘Pencarian Pribadi Baru‘?",
+   "text": "Hanya untuk mengonfirmasi, Anda ingin melakukan ‘Pencarian Pribadi Baru’?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "PzSrmZ-xRJbBP",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "PzSrmZ-xRJbBP"
+    ]
+   },
+   "fids": [
+    "b7592ad44ca2"
+   ],
+   "findings": [
+    "Closing quotation mark is a left single quote instead of a right single quote."
+   ],
+   "source": "Just to confirm, you wanted ‘New Search’?",
+   "original": "Hanya untuk mengonfirmasi, Anda ingin melakukan ‘Pencarian Baru‘?",
+   "text": "Hanya untuk mengonfirmasi, Anda ingin melakukan ‘Pencarian Baru’?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "fi3W24-2GqvPe",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "fi3W24-2GqvPe"
+    ]
+   },
+   "fids": [
+    "b2e7a67ac42f"
+   ],
+   "findings": [
+    "Closing quotation mark is a left single quote (‘) instead of the right single quote (’) used in the source."
+   ],
+   "source": "There are ${count} options matching ‘Go to Copied Link’.",
+   "original": "Ada ${count} opsi yang cocok dengan ‘Buka Tautan Tersalin‘.",
+   "text": "Ada ${count} opsi yang cocok dengan ‘Buka Tautan Tersalin’.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "fi3W24-eHmH1H",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "fi3W24-eHmH1H"
+    ]
+   },
+   "fids": [
+    "59ba424375d4"
+   ],
+   "findings": [
+    "Closing quotation mark is a left single quote (‘) instead of the right single quote (’) used in the source."
+   ],
+   "source": "There are ${count} options matching ‘Clear Private Tabs’.",
+   "original": "Ada ${count} opsi yang cocok dengan ‘Bersihkan Tab Pribadi‘.",
+   "text": "Ada ${count} opsi yang cocok dengan ‘Bersihkan Tab Pribadi’.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "fi3W24-scEmjs",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "fi3W24-scEmjs"
+    ]
+   },
+   "fids": [
+    "d67ac9282398"
+   ],
+   "findings": [
+    "Closing quotation mark is a left single quote (‘) instead of the right single quote (’) used in the source."
+   ],
+   "source": "There are ${count} options matching ‘New Private Search’.",
+   "original": "Ada ${count} opsi yang cocok dengan ‘Pencarian Pribadi Baru‘.",
+   "text": "Ada ${count} opsi yang cocok dengan ‘Pencarian Pribadi Baru’.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}
