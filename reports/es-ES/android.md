@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 212 of 2,625 |
+| **Strings reviewed this run** | 0 of 2,625 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,20 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (3)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_all_urls_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rES/strings.xml` — Uses formal "sus" while the sibling string and locale convention use informal "tus".
-    - Current: `Acceder a sus datos de todos los sitios web.`
-    - Suggest: `Acceder a tus datos de todos los sitios web.`
-    - es-ES uses the informal register, and the parallel string mozac_feature_addons_permissions_all_urls_description translates the same source as "Acceder a tus datos de todos los sitios web".
-- `mozac_feature_addons_permissions_geolocation_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rES/strings.xml` — Formal "su" used instead of the informal "tu" that the locale and the sibling string use.
-    - Current: `Acceder a su ubicación.`
-    - Suggest: `Acceder a tu ubicación.`
-    - es-ES uses the informal register, and the non-update variant (mozac_feature_addons_permissions_geolocation_description) reads "Acceder a tu ubicación".
-- `mozac_feature_addons_updater_notification_short_intro` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rES/strings.xml` — Formal address "su" used where the locale convention is informal.
-    - Current: `conservar su versión y configuración actuales`
-    - Suggest: `conservar tu versión y configuración actuales`
-    - es-ES convention is informal (tú); the source "your current version and settings" should use "tu".
+_Nothing retired._
 
 ---
 
@@ -57,7 +46,7 @@ _Nothing to re-read._
 |---|---|
 | Files | 44 |
 | Strings | 2,625 |
-| Missing strings | 0 |
+| Missing strings | 15 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -73,7 +62,12 @@ _Nothing to re-read._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**15 strings** are not translated yet, concentrated in:
+
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-es-rES/strings.xml` — 8
+- `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — 7
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 

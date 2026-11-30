@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 53 of 2,625 |
+| **Strings reviewed this run** | 15 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,16 +18,9 @@ Also for en-GB: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `mozac_feature_prompts_edit_credit_card_expiry_month` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-en-rGB/strings.xml` — The en-US term "Expiration Date" is kept where British English uses "Expiry Date" for payment cards.
-    - Current: `Expiration Date Month`
-    - Suggest: `Expiry Date Month`
-    - In British English the standard term for a card's validity end date is "expiry date"; "expiration date" reads as American.
-- `mozac_feature_prompts_edit_credit_card_expiry_year` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-en-rGB/strings.xml` — The en-US term "Expiration Date" is kept where British English uses "Expiry Date" for payment cards.
-    - Current: `Expiration Date Year`
-    - Suggest: `Expiry Date Year`
-    - In British English the standard term for a card's validity end date is "expiry date"; "expiration date" reads as American.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -52,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,625 |
+| Strings | 2,640 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -80,7 +73,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-double` 19, `curly-single` 1 | **curly-double** |
-| apostrophe | `typographic` 175 | **typographic** |
+| apostrophe | `typographic` 176 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 3 | **em** |
 

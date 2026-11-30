@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 23 of 2,595 |
+| **Strings reviewed this run** | 45 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,11 +20,11 @@ Also for cs: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ### 🆕 New findings (1)
 
-- `mozac_feature_prompts_edit_credit_card_security_code_error` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-cs/strings.xml` — The compound "3 nebo 4 číselný" is malformed Czech: the numeral and adjective must be joined and "-místný" used for digit count.
-    - Current: `3 nebo 4 číselný`
-    - Source: `Enter a 3 or 4 digit security code`
-    - Suggest: `3- nebo 4místný`
-    - Czech writes a numeral plus an adjective as one word with a hyphen after the first numeral (e.g. "3- nebo 4místný"). "číselný" means "numeric", not "having N digits", so "4 číselný" is wrong in both spelling and meaning.
+- `browser_toolbar_picture_in_picture_close` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — Action label uses the 3rd-person indicative "Zavře" instead of the infinitive used for action labels.
+    - Current: `Zavře režim obraz v obraze`
+    - Source: `Close picture-in-picture`
+    - Suggest: `Zavřít režim obraz v obraze`
+    - The source "Close picture-in-picture" names the button's action. Czech action labels use the infinitive (compare "Posunout výše" and "Skrýt sekci"). "Zavře" means "closes", which does not work as a control name.
 
 ### ✅ Fixed since the last run (0)
 
@@ -38,28 +38,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (5)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_one_extra_domain_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-cs/strings.xml` — Wrong preposition: "z další domény" instead of "na další doméně".
-    - Current: `Přistupovat k vašim datům z další domény.`
-    - Suggest: `Přistupovat k vašim datům na další doméně.`
-    - The source is "Access your data on another domain."; the sibling domain string uses "na doméně %1$s".
-- `mozac_feature_addons_permissions_proxy_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-cs/strings.xml` — "Control browser proxy settings." is rendered as "Změnit nastavení proxy.", dropping "browser" and altering the meaning.
-    - Current: `Změnit nastavení proxy.`
-    - Suggest: `Ovládat nastavení proxy prohlížeče.`
-    - The source refers to controlling the browser's proxy settings; the translation omits "prohlížeče" and uses a perfective one-off verb inconsistent with the rest of the permission list.
-- `mozac_feature_addons_updater_notification_heading_data_collection_permissions` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-cs/strings.xml` — Tense mismatch: "The developer says" rendered in past tense "Vývojář řekl".
-    - Current: `Vývojář řekl, že rozšíření bude shromažďovat %1$s.`
-    - Suggest: `Vývojář uvádí, že rozšíření bude shromažďovat %1$s.`
-    - The source uses the present tense "says"; the Czech past tense changes the statement's timeframe.
-- `mozac_feature_addons_updater_notification_title_2` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-cs/strings.xml` — "%1$s has an update" is rendered as the add-on requiring an update rather than an update being available for it.
-    - Current: `Doplněk %1$s vyžaduje aktualizaci`
-    - Suggest: `Pro doplněk %1$s je dostupná aktualizace`
-    - The source says an update is available for the add-on; the Czech says the add-on requires/demands an update, which reverses who needs what.
-- `shortcut_max_limit_content` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — Wrong form "na ní" instead of accusative "na ni", and the instruction to select "remove" is dropped.
-    - Current: `Stačí na ní podržet prst.`
-    - Suggest: `Podržte na ní prst a zvolte Odebrat.`
-    - The preposition "na" with a verb of location here requires "na ni" (accusative) — "na ní podržet prst" is incorrect; also the source's "select remove" step is missing.
+_Nothing retired._
 
 ---
 
@@ -68,8 +49,8 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,595 |
-| Missing strings | 30 |
+| Strings | 2,640 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -85,12 +66,7 @@ _Nothing to re-read._
 
 ### Completeness
 
-**30 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — 23
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-cs/strings.xml` — 7
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -100,7 +76,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `german-double` 22 | **german-double** |
+| quotes | `german-double` 24 | **german-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 1, `en` 4 | **en** |
 
@@ -112,14 +88,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (98)
+## 3. Open findings (99)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 63 |
-| 3 | Degraded language (grammar, spelling, terminology) | 35 |
+| 3 | Degraded language (grammar, spelling, terminology) | 36 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -472,6 +448,11 @@ _Nothing in this category._
     - Source: `This removes the extension and its settings from this device.`
     - Suggest: `budou z tohoto zařízení odstraněna`
     - The subject is "Rozšíření i jeho nastavení". Both nouns are neuter, and two neuter subjects take the neuter plural ending -a. The ending -y is for masculine inanimate or feminine plurals.
+- `browser_toolbar_picture_in_picture_close` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — Action label uses the 3rd-person indicative "Zavře" instead of the infinitive used for action labels.
+    - Current: `Zavře režim obraz v obraze`
+    - Source: `Close picture-in-picture`
+    - Suggest: `Zavřít režim obraz v obraze`
+    - The source "Close picture-in-picture" names the button's action. Czech action labels use the infinitive (compare "Posunout výše" and "Skrýt sekci"). "Zavře" means "closes", which does not work as a control name.
 - `connection_security_panel_qualified_certificate` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — "EÚ" is the Slovak abbreviation; Czech uses "EU".
     - Current: `(EÚ) 2024/1183`
     - Source: `Qualified as specified in Regulation (EU) 2024/1183.`

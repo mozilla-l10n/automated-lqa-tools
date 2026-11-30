@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,460 |
+| **Strings reviewed this run** | 164 of 2,623 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -45,8 +45,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,460 |
-| Missing strings | 165 |
+| Strings | 2,623 |
+| Missing strings | 17 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,14 +62,10 @@ _Nothing retired._
 
 ### Completeness
 
-**165 strings** are not translated yet, concentrated in:
+**17 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-hi-rIN/strings.xml` — 107
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-hi-rIN/strings.xml` — 18
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-hi-rIN/strings.xml` — 17
-- `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-hi-rIN/strings.xml` — 15
-- `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-hi-rIN/strings.xml` — 7
-- `mozilla-mobile/android-components/components/feature/importer/src/main/res/values-hi-rIN/strings.xml` — 1
+- `mozilla-mobile/fenix/app/src/main/res/values-hi-rIN/strings.xml` — 9
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-hi-rIN/strings.xml` — 8
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -81,10 +77,10 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 13 | **curly-double** |
+| quotes | `curly-double` 18 | **curly-double** |
 | apostrophe | `straight` 5 | **straight** |
 | ellipsis | `char` 21 | **char** |
-| dash | `em` 1 | **em** |
+| dash | `em` 3 | **em** |
 
 ---
 

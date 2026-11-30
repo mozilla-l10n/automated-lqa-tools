@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 54 of 2,625 |
+| **Strings reviewed this run** | 15 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,18 +18,9 @@ Also for de: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `browser_toolbar_picture_in_picture_close` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — Picture-in-picture is rendered "Bild-in-Bild" here but "Bild-im-Bild" in the companion toolbar string browser_toolbar_picture_in_picture.
-    - Current: `Bild-in-Bild-Fenster schließen`
-    - Source: `Close picture-in-picture`
-    - Suggest: `Bild-im-Bild-Fenster schließen`
-    - Both strings describe the same toolbar button, which opens or closes the same feature. German Firefox uses "Bild-im-Bild", as the open-PiP string in this batch does. The close string uses a different form, so screen readers announce two different names for the feature.
-- `wrex_widget_match_canceled` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — "Abgebrochen" means a match that was started and stopped (abandoned), not one that was canceled.
-    - Current: `Abgebrochen`
-    - Source: `Canceled`
-    - Suggest: `Abgesagt`
-    - The comment says the badge shows that a match has been canceled. In German sports usage a canceled match is "abgesagt". "Abgebrochen" is a different status (a match stopped while in progress), and sports widgets often show both.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -54,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,625 |
+| Strings | 2,640 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -84,7 +75,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | quotes | `german-double` 27, `curly-double` 1 | **german-double** |
 | ellipsis | `char` 22 | **char** |
 | dash | `en` 7 | **en** |
-| register | `formal` 653 | **formal** |
+| register | `formal` 657 | **formal** |
 
 ---
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,554 |
+| **Strings reviewed this run** | 1 of 2,554 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,24 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (4)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_browsing_data_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-in/strings.xml` — "recent" is attached to the wrong noun, changing the meaning from "recent browsing history" to "recent related data".
-    - Current: `Bersihkan riwayat penjelajahan, kuki, dan data terkait terkini.`
-    - Suggest: `Bersihkan riwayat penjelajahan terkini, kuki, dan data terkait.`
-    - The source is "Clear recent browsing history, cookies, and related data." — "recent" modifies "browsing history". The sibling string mozac_feature_addons_permissions_browser_data_description correctly renders it as "riwayat penjelajahan terbaru, kuki, dan data terkait".
-- `mozac_feature_addons_permissions_notifications_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-in/strings.xml` — "Display notifications to you" is rendered as "Tampilkan notifikasi untuk Anda", but the phrasing loses the sense of showing notifications to the user; more importantly it reads as "show notifications for you".
-    - Current: `Tampilkan notifikasi untuk Anda.`
-    - Suggest: `Tampilkan notifikasi kepada Anda.`
-    - "to you" is the recipient of the notifications; Indonesian "kepada Anda" conveys the recipient, while "untuk Anda" means "on your behalf/for your benefit".
-- `mozac_feature_addons_permissions_pkcs11_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-in/strings.xml` — Uses "otentikasi kriptografis" while the sibling string uses "autentikasi kriptografi" for the same source text.
-    - Current: `Menyediakan layanan otentikasi kriptografis.`
-    - Suggest: `Menyediakan layanan autentikasi kriptografi.`
-    - Same source phrase "Provide cryptographic authentication services" is rendered inconsistently; "autentikasi" is the standard KBBI form used in mozac_feature_addons_permissions_pkcs11_description.
-- `top_sites_max_limit_confirmation_button` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — Added exclamation mark not present in the source button label.
-    - Current: `Oke, Paham!`
-    - Suggest: `Oke, Paham`
-    - The source "OK, Got It" has no exclamation mark; punctuation should mirror the source.
+_Nothing retired._
 
 ---
 
@@ -61,7 +46,7 @@ _Nothing to re-read._
 |---|---|
 | Files | 44 |
 | Strings | 2,554 |
-| Missing strings | 71 |
+| Missing strings | 86 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -77,11 +62,11 @@ _Nothing to re-read._
 
 ### Completeness
 
-**71 strings** are not translated yet, concentrated in:
+**86 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — 40
+- `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — 47
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-in/strings.xml` — 19
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-in/strings.xml` — 18
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-in/strings.xml` — 11
 - `mozilla-mobile/android-components/components/feature/importer/src/main/res/values-in/strings.xml` — 1
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-in/strings.xml` — 1
 

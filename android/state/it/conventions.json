@@ -1,12 +1,12 @@
 {
  "_meta": {
   "locale": "it",
-  "prose_chunks": 2876,
-  "strings": 2876
+  "prose_chunks": 2891,
+  "strings": 2891
  },
  "apostrophe": {
   "straight": 0,
-  "typographic": 173
+  "typographic": 174
  },
  "dash": {
   "em": 2,
@@ -30,11 +30,10 @@
   "total": 0
  },
  "quotes": {
-  "curly-double": 25,
-  "guillemet": 2
+  "curly-double": 27
  },
  "register": {
   "formal": 4,
-  "informal": 87
+  "informal": 88
  }
 }

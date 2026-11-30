@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,559 |
+| **Strings reviewed this run** | 1 of 2,559 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,16 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (2)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_downloads_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-vi/strings.xml` — The translation drops "read" from "read and modify the browser's download history".
-    - Current: `Tải về các tập tin và chỉnh sửa lịch sử tải về của trình duyệt.`
-    - Suggest: `Tải về các tập tin, đọc và chỉnh sửa lịch sử tải về của trình duyệt.`
-    - The source says the permission lets the add-on both read and modify the download history. The Vietnamese only mentions modifying, so the permission description is incomplete.
-- `mozac_feature_addons_permissions_tab_hide_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-vi/strings.xml` — "hiển thị" is misspelled as "hiển thỉ" (wrong tone mark).
-    - Current: `hiển thỉ`
-    - Suggest: `hiển thị`
-    - The correct Vietnamese word for "show/display" is "hiển thị". "thỉ" is a misspelling, and the version of this string without the period uses a different, correctly spelled word.
+_Nothing retired._
 
 ---
 
@@ -53,7 +46,7 @@ _Nothing to re-read._
 |---|---|
 | Files | 44 |
 | Strings | 2,559 |
-| Missing strings | 66 |
+| Missing strings | 81 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -69,11 +62,11 @@ _Nothing to re-read._
 
 ### Completeness
 
-**66 strings** are not translated yet, concentrated in:
+**81 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — 36
+- `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — 43
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-vi/strings.xml` — 19
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-vi/strings.xml` — 18
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-vi/strings.xml` — 11
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-vi/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._

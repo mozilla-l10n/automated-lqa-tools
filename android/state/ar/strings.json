@@ -132,6 +132,16 @@
  "mozilla-mobile/android-components/components/compose/cfr/src/main/res/values/strings.xml": {
   "mozac_cfr_dismiss_button_content_description": "a8d90c76 b21634a9 c180d284"
  },
+ "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml": {
+  "mozac_menu_customize_drag_items_to_hide": "45594e00 bcaf3b8c c44672ad",
+  "mozac_menu_customize_drag_items_to_reorder": "fb5db1cf 0d1c84a9 05beff38",
+  "mozac_menu_customize_edit_items": "a0ecf6c9 6a83984b 589d4a90",
+  "mozac_menu_customize_hidden_items": "3b0b4c83 78311387 c22bc9c8",
+  "mozac_menu_customize_reset_dialog_cancel": "48dcf685 871d661d a840242a",
+  "mozac_menu_customize_reset_dialog_message": "4d482e8d 7bba7407 7c332bd9",
+  "mozac_menu_customize_reset_dialog_reset": "74aa5659 64dba04b 9585d511",
+  "mozac_menu_customize_reset_dialog_title": "e13258b1 ce9dfa76 bebb3606"
+ },
  "mozilla-mobile/android-components/components/compose/tabstray/src/main/res/values/strings.xml": {
   "mozac_tab_counter_open_tab_tray_plural": "fa6261c8 40912d29 c8e9a343",
   "mozac_tab_counter_open_tab_tray_single": "5efaa4a2 b0f55722 e39f6512"
@@ -1282,6 +1292,7 @@
   "edit_bookmark_snackbar_action": "677dc317 0a7daa2d 5139ba49",
   "edit_login_button_content_description": "b63e0713 784dcc8b 6da7c453",
   "edit_login_navigate_back_button_content_description": "eda0972b b5da6784 44319af0",
+  "edit_menu_items": "a0ecf6c9 6a83984b 7be6ef2b",
   "edit_tab_group_bottom_sheet_grabber_content_description": "d0537872 d72ba1b2 253ed5f4",
   "edit_tab_group_title": "7f2ad1d7 d0498e44 79ba1ef4",
   "email_masks_error_retrieving_masks": "67c177a7 977ef4be ba697ae7",
@@ -2145,7 +2156,7 @@
   "startup_crash_title": "a67ee2d8 ef4fbc5e 1a189138",
   "stories_back_button_content_description": "eda0972b b5da6784 0988a719",
   "stories_discover_more_content_description": "7ec3af24 a244ccb2 c088faa5",
-  "stories_screen_text_news": "e22d9642 e7dcae2d 493238c6",
+  "stories_screen_text_news": "e22d9642 e7dcae2d 27be3c40",
   "studies_active": "3ae87881 27fb5964 206942ca",
   "studies_data_category": "a6c33976 13fff472",
   "studies_description_4": "8feb5739 21c42017 f790948f",

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 53 of 2,625 |
+| **Strings reviewed this run** | 18 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,17 @@ Also for fr: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
+
+_No new findings._
+
+### ✅ Fixed since the last run (1)
 
 - `unsubmitted_crash_dialog_positive_button_3` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — The last word "Plantage" is in mixed case while the rest of the label is in capitals.
     - Current: `ENVOYER LE RAPPORT DE Plantage`
     - Source: `SEND CRASH REPORT`
     - Suggest: `ENVOYER LE RAPPORT DE PLANTAGE`
     - The button is meant to be in capitals, as the source and the developer comment show. The stray mixed-case word is inconsistent and looks like an editing slip.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -49,7 +49,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,625 |
+| Strings | 2,640 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -77,11 +77,11 @@ The count includes Focus for Android's strings for this locale, which the same t
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `guillemet` 28 | **guillemet** |
-| apostrophe | `typographic` 690 | **typographic** |
+| apostrophe | `typographic` 691 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
-| nbsp | `total` 231, `before-punctuation` 156, `space-before-punctuation` 62 | _mixed_ |
-| register | `formal` 443 | **formal** |
+| nbsp | `total` 235, `before-punctuation` 158, `space-before-punctuation` 62 | _mixed_ |
+| register | `formal` 445 | **formal** |
 
 ---
 
@@ -91,7 +91,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (2)
+## 3. Open findings (1)
 
 
 | Impact | Meaning | Count |
@@ -99,7 +99,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 1 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -123,11 +123,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `unsubmitted_crash_dialog_positive_button_3` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — The last word "Plantage" is in mixed case while the rest of the label is in capitals.
-    - Current: `ENVOYER LE RAPPORT DE Plantage`
-    - Source: `SEND CRASH REPORT`
-    - Suggest: `ENVOYER LE RAPPORT DE PLANTAGE`
-    - The button is meant to be in capitals, as the source and the developer comment show. The stray mixed-case word is inconsistent and looks like an editing slip.
+_Nothing in this category._
 
 ---
 
@@ -192,8 +188,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (41)
+### Fixed to date (42)
 
+- `unsubmitted_crash_dialog_positive_button_3` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — fixed 2026-11-30
 - `mozac_browser_errorpages_redirect_loop_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-fr/strings.xml` — fixed 2026-11-16
 - `mozac_feature_addons_permissions_devtools_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-fr/strings.xml` — fixed 2026-11-16
 - `mozac_feature_addons_permissions_extra_domains_description_plural_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-fr/strings.xml` — fixed 2026-11-16
@@ -233,4 +230,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `mozac_feature_listentopage_notification_playback_speed_0_25` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-fr/strings.xml` — fixed 2026-10-05
 - `mozac_feature_listentopage_notification_playback_speed_0_75` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-fr/strings.xml` — fixed 2026-10-05
 - `mozac_feature_listentopage_notification_playback_speed_1_25` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-fr/strings.xml` — fixed 2026-10-05
-- `mozac_feature_listentopage_notification_playback_speed_1_5` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-fr/strings.xml` — fixed 2026-10-05

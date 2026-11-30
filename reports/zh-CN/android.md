@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,473 |
+| **Strings reviewed this run** | 1 of 2,473 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,24 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (4)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_extra_sites_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-zh-rCN/strings.xml` — "Access your data on other sites" is mistranslated as "data you use for other sites".
-    - Current: `访问您用于其他网站的数据。`
-    - Suggest: `访问您在其他网站的数据。`
-    - The source means data located on other sites, not data used for other sites; the parallel string mozac_feature_addons_permissions_extra_sites_description_2 correctly uses 访问您在其他网站的数据.
-- `mozac_feature_addons_permissions_pkcs11_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-zh-rCN/strings.xml` — The pkcs11 permission is translated as "密码认证服务" (password authentication) here while the non-update variant uses "密码学身份认证服务" (cryptographic authentication).
-    - Current: `提供密码认证服务。`
-    - Suggest: `提供密码学身份认证服务。`
-    - Source is "Provide cryptographic authentication services."; "密码认证" means password authentication, which is a different concept and inconsistent with mozac_feature_addons_permissions_pkcs11_description.
-- `mozac_feature_addons_updater_notification_heading_data_collection_permissions` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-zh-rCN/strings.xml` — "New required data collection" is translated as "新必要权限" (new required permissions), losing the data-collection meaning and duplicating the adjacent permissions string.
-    - Current: `新必要权限：开发者称此扩展将收集%1$s。`
-    - Suggest: `新增必要数据收集：开发者称此扩展将收集%1$s。`
-    - Source distinguishes data collection from permissions; the sibling string mozac_feature_addons_updater_notification_heading_permissions already uses 新必要权限, so this rendering is both wrong and ambiguous.
-- `shortcut_max_limit_title` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — "Shortcut limit reached" is rendered as "exceeded the shortcut limit".
-    - Current: `超出快捷方式限制`
-    - Suggest: `已达到快捷方式数量上限`
-    - The source states the limit has been reached, not exceeded.
+_Nothing retired._
 
 ---
 
@@ -61,7 +46,7 @@ _Nothing to re-read._
 |---|---|
 | Files | 44 |
 | Strings | 2,473 |
-| Missing strings | 152 |
+| Missing strings | 167 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -77,11 +62,11 @@ _Nothing to re-read._
 
 ### Completeness
 
-**152 strings** are not translated yet, concentrated in:
+**167 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — 100
+- `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — 107
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rCN/strings.xml` — 24
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-zh-rCN/strings.xml` — 18
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rCN/strings.xml` — 16
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-zh-rCN/strings.xml` — 10
 - `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-zh-rCN/strings.xml` — 7
 - `mozilla-mobile/android-components/components/feature/importer/src/main/res/values-zh-rCN/strings.xml` — 1

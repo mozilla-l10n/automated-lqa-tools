@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 54 of 2,625 |
+| **Strings reviewed this run** | 15 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,18 +18,9 @@ Also for es-AR: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `mozac_feature_prompts_save_payment_method_prompt_body_without_security_code` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rAR/strings.xml` — Typo: "rápidosmen" fuses "rápidos" and "en" with a stray "m".
-    - Current: `rápidosmen el futuro`
-    - Source: `%s encrypts your card number for faster payments later.`
-    - Suggest: `rápidos en el futuro`
-    - The source says "for faster payments later"; the matching string with the security code correctly reads "pagos más rápidos en el futuro". Here a stray "m" replaced the space, producing a non-word.
-- `nova_onboarding_sync_pairing_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses formal usted ("Vaya… su computadora") instead of the voseo that es-AR uses to address the user.
-    - Current: `Vaya a { <b> }firefox.com/pair{ </b> } en su computadora`
-    - Source: `No QR code? Go to { <b> }firefox.com/pair{ </b> } on your computer.`
-    - Suggest: `Andá a { <b> }firefox.com/pair{ </b> } en tu computadora`
-    - es-AR Firefox speaks to the user with voseo (Andá, tu). Using the formal usted imperative and possessive here breaks that form of address.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -43,20 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (3)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_all_urls_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rAR/strings.xml` — The update variant uses the noun "Acceso" while the base string uses the infinitive "Acceder" for the same source.
-    - Current: `Acceso a los datos para todos los sitios web.`
-    - Suggest: `Acceder a los datos para todos los sitios web.`
-    - mozac_feature_addons_permissions_all_urls_description renders the identical source "Access your data for all websites" as "Acceder a los datos para todos los sitios web"; inconsistent verb form on the same permission list.
-- `mozac_feature_addons_permissions_browser_settings_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rAR/strings.xml` — "browser settings" is rendered as "configuración" here but as "ajustes" in the equivalent base permission string.
-    - Current: `Leer y modificar la configuración del navegador.`
-    - Suggest: `Leer y modificar los ajustes del navegador.`
-    - mozac_feature_addons_permissions_browser_setting_description translates the same source as "Leer y modificar los ajustes del navegador"; the pair shown together must use the same term.
-- `mozac_feature_addons_permissions_clipboard_write_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rAR/strings.xml` — The update-notification variant uses a different verb than the base string for the same source text "Input data to the clipboard".
-    - Current: `Enviar datos al portapapeles.`
-    - Suggest: `Ingresar datos al portapapeles.`
-    - mozac_feature_addons_permissions_clipboard_write_description translates the identical source as "Ingresar datos al portapapeles"; the update variant should be consistent on the same surface.
+_Nothing retired._
 
 ---
 
@@ -65,7 +45,7 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,625 |
+| Strings | 2,640 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -94,7 +74,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 |---|---|---|
 | quotes | `curly-double` 20 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
-| inverted marks | `open-question` 111, `open-exclamation` 26 | **open-question** |
+| inverted marks | `open-question` 113, `open-exclamation` 26 | **open-question** |
 
 ---
 

@@ -504,6 +504,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "知道了！",
+  "dismissed_because": "",
+  "fid": "88c1ebc0eaec",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-11-30",
+  "impact": 3,
+  "last_seen": "2026-11-30",
+  "locale": "zh-TW",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "Per the developer comment this is a screen-reader description for a button that closes banners without triggering any effect; \"Dismiss\" should describe the control (close), not an acknowledgement phrase with an exclamation mark.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "58d69fa5",
+  "string_id": "ip_protection_settings_message_dismiss",
+  "suggest": "關閉",
+  "summary": "The accessibility description for the dismiss/close button is rendered as 知道了！(\"Got it!\") instead of describing the close action.",
+  "suppressed_by": ""
+ },
+ {
   "category": "C",
   "check": "llm",
   "current": "這張這張圖片",

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,440 |
+| **Strings reviewed this run** | 71 of 2,507 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,31 @@ Also for es-MX: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (3)
 
-_No new findings._
+- `mozac_feature_listentopage_voice_options_tts_settings` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — "Text-to-speech" is translated as "screen reading", which is a different Android feature.
+    - Current: `lectura de pantalla`
+    - Source: `Text-to-speech settings`
+    - Suggest: `texto a voz`
+    - The comment says the item opens the Android system text-to-speech settings. "Lectura de pantalla" means screen reader (e.g. TalkBack), which is a different setting, so users are told the wrong thing.
+- `mozac_feature_listentopage_playback_speed_option` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — The multiplication sign × is replaced with a capital letter X.
+    - Current: `%1$sX`
+    - Source: `%1$s×`
+    - Suggest: `%1$s×`
+    - The source uses the multiplication sign × for the speed multiplier. A capital X is a different character.
+- `mozac_feature_listentopage_playback_speed_option_default` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — The multiplication sign × is replaced with a capital letter X.
+    - Current: `1X`
+    - Source: `1× (Default)`
+    - Suggest: `1×`
+    - The source uses the multiplication sign × ("1×"). The translation uses a capital letter X instead.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `protection_panel_etp_toggle_label` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — "Enhanced Tracking Protection" rendered inconsistently with the established term used elsewhere in the same panel.
+    - Current: `Protección de seguimiento mejorada`
+    - Source: `Enhanced Tracking Protection`
+    - Suggest: `Protección contra el rastreo mejorada`
+    - Sibling strings in the same protection panel use "rastreo"/"rastreadores" (e.g. "protección contra el rastreo", "Los rastreadores no están bloqueados"); using "seguimiento" here is inconsistent.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -34,16 +52,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (2)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_extra_domains_description_plural_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rMX/strings.xml` — Plural "other domains" rendered as singular "otro dominio".
-    - Current: `Acceder a tus datos en otro dominio.`
-    - Suggest: `Acceder a tus datos en otros dominios.`
-    - The source says "Access your data on other domains." (plural, referring to the remaining collapsed domains); the translation says a single domain.
-- `mozac_feature_addons_permissions_management_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rMX/strings.xml` — "manage" translated as "gestionar" while the identical non-update string uses "administrar".
-    - Current: `Monitorear el uso de extensiones y gestionar temas.`
-    - Suggest: `Monitorear el uso de extensiones y administrar temas.`
-    - Same source sentence is translated with two different verbs on the same surface; keep consistent with mozac_feature_addons_permissions_management_description.
+_Nothing retired._
 
 ---
 
@@ -52,8 +63,8 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,440 |
-| Missing strings | 185 |
+| Strings | 2,507 |
+| Missing strings | 133 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -69,14 +80,12 @@ _Nothing to re-read._
 
 ### Completeness
 
-**185 strings** are not translated yet, concentrated in:
+**133 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — 118
-- `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — 25
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rMX/strings.xml` — 18
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-es-rMX/strings.xml` — 16
-- `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rMX/strings.xml` — 7
-- `mozilla-mobile/android-components/components/feature/importer/src/main/res/values-es-rMX/strings.xml` — 1
+- `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — 108
+- `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — 9
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-es-rMX/strings.xml` — 8
+- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rMX/strings.xml` — 8
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -88,11 +97,11 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 15 | **curly-double** |
+| quotes | `curly-double` 22 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
-| inverted marks | `open-question` 104, `open-exclamation` 29 | **open-question** |
-| register | `informal` 175, `formal` 12 | **informal** |
+| inverted marks | `open-question` 107, `open-exclamation` 29 | **open-question** |
+| register | `informal` 182, `formal` 12 | **informal** |
 
 ---
 
@@ -102,15 +111,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (128)
+## 3. Open findings (130)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 74 |
-| 3 | Degraded language (grammar, spelling, terminology) | 54 |
-| 4 | Cosmetic (typography, spacing) | 0 |
+| 2 | Wrong content (says something other than the English) | 75 |
+| 3 | Degraded language (grammar, spelling, terminology) | 53 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -173,6 +182,11 @@ _Nothing in this category._
     - Source: `VPN isn’t working right now so your location may be visible. Continue browsing without VPN, or choose tabs to close.`
     - Suggest: `tu ubicación podría ser visible`
     - The source says the location may be visible to others; "estar visible" is not idiomatic Spanish here.
+- `mozac_feature_listentopage_voice_options_tts_settings` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — "Text-to-speech" is translated as "screen reading", which is a different Android feature.
+    - Current: `lectura de pantalla`
+    - Source: `Text-to-speech settings`
+    - Suggest: `texto a voz`
+    - The comment says the item opens the Android system text-to-speech settings. "Lectura de pantalla" means screen reader (e.g. TalkBack), which is a different setting, so users are told the wrong thing.
 - `mozac_feature_prompt_before_unload_dialog_body` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rMX/strings.xml` — "may not be saved" is rendered as "podrían perderse" (could be lost), changing the meaning.
     - Current: `Los datos que has ingresado podrían perderse`
     - Source: `Do you want to leave this site? Data you have entered may not be saved`
@@ -413,12 +427,7 @@ _Nothing in this category._
     - Source: `Known Fingerprinters`
     - Suggest: `Detectores de huellas digitales conocidos`
     - Fingerprinters are scripts/entities that perform digital fingerprinting; "huellas dactilares" (physical fingerprints) names the wrong thing.
-- `preference_enhanced_tracking_protection_strict_description_4` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — "Stronger tracking protection" translated as "Protección contra rastreo mejorada", which duplicates the feature name "Enhanced Tracking Protection".
-    - Current: `Protección contra rastreo mejorada y mayor rendimiento`
-    - Source: `Stronger tracking protection and faster performance, but some sites may not work properly.`
-    - Suggest: `Protección contra rastreo más fuerte y mayor rendimiento`
-    - "Stronger" is a comparative describing the strict level; "mejorada" is the established rendering of "Enhanced" in preference_enhanced_tracking_protection, creating a confusing collision.
-- _…and 17 more; see `state/` for the full list._
+- _…and 18 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -650,11 +659,6 @@ _Nothing in this category._
     - Source: `Browsing data deleted`
     - Suggest: `Se han eliminado los datos de navegación`
     - Inconsistent with the other Delete browsing data strings in the same screen, which use "datos de navegación".
-- `protection_panel_etp_toggle_label` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — "Enhanced Tracking Protection" rendered inconsistently with the established term used elsewhere in the same panel.
-    - Current: `Protección de seguimiento mejorada`
-    - Source: `Enhanced Tracking Protection`
-    - Suggest: `Protección contra el rastreo mejorada`
-    - Sibling strings in the same protection panel use "rastreo"/"rastreadores" (e.g. "protección contra el rastreo", "Los rastreadores no están bloqueados"); using "seguimiento" here is inconsistent.
 - `saved_login_password_required_2` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — Imperative form inconsistent with sibling error strings using tú form ("Ingresa").
     - Current: `Ingresar una contraseña`
     - Source: `Enter a password`
@@ -683,7 +687,16 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `mozac_feature_listentopage_playback_speed_option` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — The multiplication sign × is replaced with a capital letter X.
+    - Current: `%1$sX`
+    - Source: `%1$s×`
+    - Suggest: `%1$s×`
+    - The source uses the multiplication sign × for the speed multiplier. A capital X is a different character.
+- `mozac_feature_listentopage_playback_speed_option_default` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — The multiplication sign × is replaced with a capital letter X.
+    - Current: `1X`
+    - Source: `1× (Default)`
+    - Suggest: `1×`
+    - The source uses the multiplication sign × ("1×"). The translation uses a capital letter X instead.
 
 ---
 
@@ -711,8 +724,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (12)
+### Fixed to date (13)
 
+- `protection_panel_etp_toggle_label` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — fixed 2026-11-30
 - `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rMX/strings.xml` — fixed 2026-10-18
 - `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rMX/strings.xml` — fixed 2026-10-18
 - `mozac_feature_prompts_identity_credentials_privacy_policy_description` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rMX/strings.xml` — fixed 2026-10-18

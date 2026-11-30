@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 17 of 2,572 |
+| **Strings reviewed this run** | 68 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,24 +20,15 @@ Also for fy-NL: [Firefox](firefox.md) · [Focus for Android](focus_android.md)
 
 ### 🆕 New findings (1)
 
-- `search_suggestions_onboarding_text` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — The compound noun is written as two words: "standert sykmasine" instead of "standertsykmasine".
-    - Current: `standert sykmasine`
-    - Source: `%s will share everything you type in the address bar with your default search engine.`
-    - Suggest: `standertsykmasine`
-    - Frisian writes compound nouns as one word. "Default search engine" is the compound "standertsykmasine", the usual Frisian form.
+- `preferences_credit_cards_save_security_codes_summary` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — The comparative adjective before a plural noun is missing its -e ending.
+    - Current: `flugger betellingen`
+    - Source: `%s encrypts your card number and security code for faster payments later`
+    - Suggest: `fluggere betellingen`
+    - In Frisian, a comparative adjective placed before a plural noun takes the -e ending, so it should be 'fluggere betellingen'.
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `mozac_feature_addons_permissions_browser_data_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-fy-rNL/strings.xml` — "browsing history" is rendered as "browserskiednis" here but as "sneupskiednis" in the parallel _for_update string.
-    - Current: `Resinte browserskiednis, cookies en relatearre gegevens wiskje`
-    - Source: `Clear recent browsing history, cookies, and related data`
-    - Suggest: `Resinte sneupskiednis, cookies en relatearre gegevens wiskje`
-    - The same source sentence ("Clear recent browsing history, cookies, and related data") is translated with two different terms on the same surface; fy-NL uses "sneup-" for browsing (cf. sneupaktiviteit for "browsing activity").
-- `browser_custom_tab_menu_handlebar_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — "Custom tab menu sheet" rendered as "Menublêd Ljepblêd oanpasse", turning the noun phrase into an imperative "customize tab".
-    - Current: `Menublêd Ljepblêd oanpasse slute`
-    - Source: `Close custom tab menu sheet`
-    - Suggest: `Menublêd fan oanpast ljepblêd slute`
-    - The source describes closing the menu sheet of a custom tab; the translation reads as "Customize tab menu sheet close", changing the meaning.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -58,8 +49,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,572 |
-| Missing strings | 53 |
+| Strings | 2,640 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -75,14 +66,7 @@ _Nothing retired._
 
 ### Completeness
 
-**53 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — 23
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-fy-rNL/strings.xml` — 18
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fy-rNL/strings.xml` — 11
-- `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-fy-rNL/strings.xml` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -92,8 +76,8 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 16 | **curly-single** |
-| apostrophe | `typographic` 103 | **typographic** |
+| quotes | `curly-single` 21 | **curly-single** |
+| apostrophe | `typographic` 108 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `en` 6 | **en** |
 
@@ -105,14 +89,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (1)
+## 3. Open findings (2)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 0 |
-| 3 | Degraded language (grammar, spelling, terminology) | 1 |
+| 3 | Degraded language (grammar, spelling, terminology) | 2 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -125,6 +109,11 @@ _Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
+- `preferences_credit_cards_save_security_codes_summary` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — The comparative adjective before a plural noun is missing its -e ending.
+    - Current: `flugger betellingen`
+    - Source: `%s encrypts your card number and security code for faster payments later`
+    - Suggest: `fluggere betellingen`
+    - In Frisian, a comparative adjective placed before a plural noun takes the -e ending, so it should be 'fluggere betellingen'.
 - `search_suggestions_onboarding_text` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — The compound noun is written as two words: "standert sykmasine" instead of "standertsykmasine".
     - Current: `standert sykmasine`
     - Source: `%s will share everything you type in the address bar with your default search engine.`

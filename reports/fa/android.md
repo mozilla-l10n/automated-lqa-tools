@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,561 |
+| **Strings reviewed this run** | 75 of 2,635 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,16 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (2)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_management_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-fa/strings.xml` — "themes" translated as "پوسته‌ها" here but as "زمینه‌ها" in the parallel non-update string.
-    - Current: `پایش بر استفاده از افزونه و مدیریت پوسته‌ها.`
-    - Suggest: `پایش استفادهٔ افزونه‌ها و مدیریت زمینه‌ها.`
-    - mozac_feature_addons_permissions_management_description renders the same source "manage themes" as "مدیریت زمینه‌ها"; the two variants of the same permission text should be consistent.
-- `mozac_feature_addons_permissions_sessions_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-fa/strings.xml` — Ungrammatical relative clause and missing ezafe: "زبانه‌های که اخیرا بسته‌شده".
-    - Current: `دسترسی به زبانه‌های که اخیرا بسته‌شده.`
-    - Suggest: `دسترسی به زبانه‌هایی که اخیراً بسته شده‌اند.`
-    - Persian requires the indefinite -yi marker (زبانه‌هایی) before the relative clause, and plural agreement; "اخیرا" also lacks the tanvin.
+_Nothing retired._
 
 ---
 
@@ -52,8 +45,8 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,561 |
-| Missing strings | 64 |
+| Strings | 2,635 |
+| Missing strings | 5 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -69,12 +62,10 @@ _Nothing to re-read._
 
 ### Completeness
 
-**64 strings** are not translated yet, concentrated in:
+**5 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-fa/strings.xml` — 34
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-fa/strings.xml` — 18
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fa/strings.xml` — 11
-- `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-fa/strings.xml` — 1
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fa/strings.xml` — 4
+- `mozilla-mobile/fenix/app/src/main/res/values-fa/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -86,7 +77,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 22 | **guillemet** |
+| quotes | `guillemet` 27 | **guillemet** |
 | ellipsis | `char` 21 | **char** |
 
 ---
