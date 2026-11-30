@@ -211,6 +211,32 @@
    "pontoon_url": "https://pontoon.mozilla.org/sl/focus-for-android/mozilla-mobile/focus-android/app/src/main/res/values/strings.xml/?string=233020",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+   "string_id": "certificate_details_issued_to_label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "focus-for-android",
+    "resource": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+    "key": [
+     "certificate_details_issued_to_label"
+    ]
+   },
+   "fids": [
+    "0876f7d20976"
+   ],
+   "findings": [
+    "The label drops \"to\", so it reads \"Certificate issued:\" and no longer says who the certificate was issued to."
+   ],
+   "source": "Certificate issued to:",
+   "original": "Potrdilo izdano:",
+   "text": "Potrdilo izdano za:",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
   }
  ]
 }
