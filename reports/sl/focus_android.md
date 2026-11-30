@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cdac82987f75` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 245 |
+| **Strings reviewed this run** | 6 of 251 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for sl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `certificate_details_issued_to_label` — `mozilla-mobile/focus-android/app/src/main/res/values-sl/strings.xml` — The label drops "to", so it reads "Certificate issued:" and no longer says who the certificate was issued to.
+    - Current: `Potrdilo izdano:`
+    - Source: `Certificate issued to:`
+    - Suggest: `Potrdilo izdano za:`
+    - The source label introduces the organization the certificate was issued to. Without "za", the Slovenian says only that the certificate was issued, and the organization name after it could be read as the issuer, not the owner.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,8 +49,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 1 |
-| Strings | 245 |
-| Missing strings | 6 |
+| Strings | 251 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -61,11 +65,7 @@ _Nothing retired._
 
 ### Completeness
 
-**6 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/focus-android/app/src/main/res/values-sl/strings.xml` — 6
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -88,13 +88,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (0)
+## 3. Open findings (1)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 0 |
+| 2 | Wrong content (says something other than the English) | 1 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -104,7 +104,11 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-_Nothing in this category._
+- `certificate_details_issued_to_label` — `mozilla-mobile/focus-android/app/src/main/res/values-sl/strings.xml` — The label drops "to", so it reads "Certificate issued:" and no longer says who the certificate was issued to.
+    - Current: `Potrdilo izdano:`
+    - Source: `Certificate issued to:`
+    - Suggest: `Potrdilo izdano za:`
+    - The source label introduces the organization the certificate was issued to. Without "za", the Slovenian says only that the certificate was issued, and the organization name after it could be read as the issuer, not the owner.
 
 ### C. Grammar, agreement & spelling
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cdac82987f75` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 7 of 251 |
+| **Strings reviewed this run** | 0 of 251 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for sk: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `certificate_details_verified_by_label` — `mozilla-mobile/focus-android/app/src/main/res/values-sk/strings.xml` — The feminine pronoun "ju" does not agree with the masculine "certifikát" it refers to.
-    - Current: `Overil ju:`
-    - Source: `Verified by:`
-    - Suggest: `Overil:`
-    - The label names the certificate authority that verified the certificate. "Certifikát" is masculine, so "ju" (feminine accusative) is the wrong form; it should be "ho". A bare "Overil:" also avoids the problem. The neighbouring nouns do not explain "ju" either: "pripojenie" is neuter.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 

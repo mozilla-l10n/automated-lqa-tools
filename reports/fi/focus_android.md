@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cdac82987f75` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 245 |
+| **Strings reviewed this run** | 0 of 245 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,21 +18,13 @@ Also for fi: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `qualified_text` — `mozilla-mobile/focus-android/app/src/main/res/values-fi/strings.xml` — "Qualified" in the eIDAS sense is translated as "kelvollinen" (valid/eligible) instead of the official Finnish eIDAS term "hyväksytty".
-    - Current: `kelvollinen`
-    - Source: `Qualified as specified in Regulation (EU) 2024/1183.`
-    - Suggest: `hyväksytty`
-    - The developer comment says this string marks a qualified website authentication certificate (QWAC) under the eIDAS Regulation. The Finnish version of eIDAS uses "hyväksytty" for "qualified" (e.g. "hyväksytty luottamuspalvelu", "hyväksytty varmenne verkkosivuston todentamista varten"). "Kelvollinen" means valid or eligible, which is a different idea and does not match the legal status the string i…
+_No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `qualified_text` — `mozilla-mobile/focus-android/app/src/main/res/values-fi/strings.xml` — eIDAS term 'qualified' rendered as 'kelvollinen' (valid) instead of the regulation's official Finnish term 'hyväksytty'.
-    - Current: `kelvollinen`
-    - Source: `Qualified as specified in Regulation (EU) 2024/1183.`
-    - Suggest: `hyväksytty`
-    - The comment explains this is the eIDAS 'qualified' certificate status; the Finnish version of the eIDAS regulation uses 'hyväksytty' (e.g. 'hyväksytty varmenne'), while 'kelvollinen' means valid/eligible.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
