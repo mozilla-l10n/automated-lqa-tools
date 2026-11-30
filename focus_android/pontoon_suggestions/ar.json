@@ -1,0 +1,88 @@
+{
+ "project": "focus_android",
+ "locale": "ar",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "BDE",
+   "file": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+   "string_id": "cfr_for_toolbar_delete_icon2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "focus-for-android",
+    "resource": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+    "key": [
+     "cfr_for_toolbar_delete_icon2"
+    ]
+   },
+   "fids": [
+    "dfd452f1e927",
+    "bd046d6858c5",
+    "151f8b105697"
+   ],
+   "findings": [
+    "\"start fresh\" is translated literally as \"start with a refreshment\".",
+    "\"history\" is rendered as \"التاريخ\" (usually \"date\"), unlike \"تأريخ\" in the other strings.",
+    "Hyphens are used where the source and the locale convention use em dashes."
+   ],
+   "source": "Tap here to trash it all — history, cookies, everything — and start fresh on a new tab.",
+   "original": "انقر هنا لحذف كل شيء - التاريخ وملفات تعريف الارتباط وكل شيء - وابدأ بانتعاشة في لسان جديد.",
+   "text": "انقر هنا لحذف كل شيء — التأريخ وملفات تعريف الارتباط وكل شيء — وابدأ من جديد في لسان جديد.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+   "string_id": "preference_mozilla_telemetry_summary2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "focus-for-android",
+    "resource": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_mozilla_telemetry_summary2"
+    ]
+   },
+   "fids": [
+    "ced600a85564"
+   ],
+   "findings": [
+    "Conjunction و is written apart from the next word."
+   ],
+   "source": "Mozilla strives to collect only what we need to provide and improve %1$s for everyone.",
+   "original": "تحاول موزيلا ألا تجمع أكثر مما تحتاجه لإتاحة %1$s و تحسينه للجميع.",
+   "text": "تحاول موزيلا ألا تجمع أكثر مما تحتاجه لإتاحة %1$s وتحسينه للجميع.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+   "string_id": "preference_privacy_and_security_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "focus-for-android",
+    "resource": "mozilla-mobile/focus-android/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_privacy_and_security_summary"
+    ]
+   },
+   "fids": [
+    "e39674fb0fdc"
+   ],
+   "findings": [
+    "Conjunction و is written apart from the following words."
+   ],
+   "source": "Tracking, cookies, data choices",
+   "original": "التّعقّب، و الكعكات، و اختيار البيانات",
+   "text": "التّعقّب، والكعكات، واختيار البيانات",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}
