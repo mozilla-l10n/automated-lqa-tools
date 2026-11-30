@@ -1507,6 +1507,32 @@
    "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=332724",
    "outcome": "dismissed",
    "note": "rejected with the translation unchanged; dismissed"
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "certificate_details_panel_issued_to_label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "certificate_details_panel_issued_to_label"
+    ]
+   },
+   "fids": [
+    "82d90f305751"
+   ],
+   "findings": [
+    "The preposition \"to\" is missing, so the label reads \"Certificate issued:\" instead of \"Certificate issued to:\"."
+   ],
+   "source": "Certificate issued to:",
+   "original": "Potrdilo izdano:",
+   "text": "Potrdilo izdano za:",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
   }
  ]
 }

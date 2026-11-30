@@ -1845,6 +1845,84 @@
    "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=335337",
    "outcome": "dismissed",
    "note": "rejected with the translation unchanged; dismissed"
+  },
+  {
+   "date": "2026-11-30",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+   "string_id": "mozac_menu_customize_hide",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_menu_customize_hide"
+    ]
+   },
+   "fids": [
+    "79d42f8fd384"
+   ],
+   "findings": [
+    "\"Section\" is rendered as 段落 (paragraph) here, while every other customize-menu string uses 區段."
+   ],
+   "source": "Hide section",
+   "original": "隱藏段落",
+   "text": "隱藏區段",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+   "string_id": "mozac_menu_customize_unhide",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_menu_customize_unhide"
+    ]
+   },
+   "fids": [
+    "8787edda1b02"
+   ],
+   "findings": [
+    "\"Section\" is rendered as 段落 (paragraph) instead of 區段, which the rest of the screen uses."
+   ],
+   "source": "Unhide section",
+   "original": "取消隱藏段落",
+   "text": "取消隱藏區段",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ip_protection_settings_message_dismiss",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ip_protection_settings_message_dismiss"
+    ]
+   },
+   "fids": [
+    "88c1ebc0eaec"
+   ],
+   "findings": [
+    "The accessibility description for the dismiss/close button is rendered as 知道了！(\"Got it!\") instead of describing the close action."
+   ],
+   "source": "Dismiss",
+   "original": "知道了！",
+   "text": "關閉",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
   }
  ]
 }
