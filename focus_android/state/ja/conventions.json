@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "ja",
-  "prose_chunks": 2817,
-  "strings": 2817
+  "prose_chunks": 2885,
+  "strings": 2885
  },
  "apostrophe": {
   "straight": 0,
@@ -17,7 +17,7 @@
   "char": 11
  },
  "fullwidth": {
-  "punctuation": 701
+  "punctuation": 717
  },
  "inverted_marks": {
   "open-exclamation": 0,
@@ -31,6 +31,6 @@
  },
  "quotes": {
   "corner": 2,
-  "curly-double": 10
+  "curly-double": 15
  }
 }

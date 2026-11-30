@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cdac82987f75` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 7 of 251 |
+| **Strings reviewed this run** | 0 of 251 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for vi: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `qualified_text` — `mozilla-mobile/focus-android/app/src/main/res/values-vi/strings.xml` — The translation leaves two alternative renderings joined by a slash ("chứng nhận/đủ điều kiện") instead of choosing one.
-    - Current: `Được chứng nhận/đủ điều kiện`
-    - Source: `Qualified as specified in Regulation (EU) 2024/1183.`
-    - Suggest: `Đủ điều kiện`
-    - The source says "Qualified" (as in a qualified website authentication certificate). Showing both options with a slash looks like an unfinished translation, and users see it in the security popup. One term should be chosen.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 

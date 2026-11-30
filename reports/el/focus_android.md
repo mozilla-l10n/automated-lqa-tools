@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cdac82987f75` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 7 of 251 |
+| **Strings reviewed this run** | 0 of 251 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,21 +18,13 @@ Also for el: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `qualified_text` — `mozilla-mobile/focus-android/app/src/main/res/values-el/strings.xml` — "Qualified" here is the eIDAS legal term, and the Greek text of the Regulation uses «εγκεκριμένο», not «πιστοποιημένο».
-    - Current: `Πιστοποιημένο όπως ορίζει`
-    - Source: `Qualified as specified in Regulation (EU) 2024/1183.`
-    - Suggest: `Εγκεκριμένο όπως ορίζει`
-    - The developer comment says the string marks a "qualified website authentication certificate" under Regulation (EU) 2024/1183. The official Greek version of eIDAS calls this «εγκεκριμένο πιστοποιητικό», while «πιστοποιημένο» means "certified". The text cites the Regulation by name, so it should use the Regulation's own term.
+_No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `qualified_text` — `mozilla-mobile/focus-android/app/src/main/res/values-el/strings.xml` — "Qualified" here is the eIDAS legal term, and the Greek text of the Regulation uses «εγκεκριμένο», not «πιστοποιημένο».
-    - Current: `Πιστοποιημένο όπως ορίζει`
-    - Source: `Qualified as specified in Regulation (EU) 2024/1183.`
-    - Suggest: `Εγκεκριμένο όπως ορίζει`
-    - The developer comment says the string marks a "qualified website authentication certificate" under Regulation (EU) 2024/1183. The official Greek version of eIDAS calls this «εγκεκριμένο πιστοποιητικό», while «πιστοποιημένο» means "certified". The text cites the Regulation by name, so it should use the Regulation's own term.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -79,7 +71,7 @@ The count includes Firefox for Android's strings for this locale, which the same
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 52 | **guillemet** |
+| quotes | `guillemet` 51 | **guillemet** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
 
