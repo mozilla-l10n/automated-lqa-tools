@@ -625,6 +625,60 @@
    "pontoon_url": "https://pontoon.mozilla.org/fr/firefox-for-ios/firefox-ios.xliff/?string=328565",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "Shared/Supporting Files/en-US.lproj/ScanQRCode.strings",
+   "string_id": "ScanQRCode.ConfirmOpenURL.Message.v129",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/ScanQRCode.strings",
+     "ScanQRCode.ConfirmOpenURL.Message.v129"
+    ]
+   },
+   "fids": [
+    "7368387c0660"
+   ],
+   "findings": [
+    "The French reverses the roles: it says \"allow opening Firefox\" instead of \"allow Firefox to open\" (the scanned URL)."
+   ],
+   "source": "Allow %@ to open?",
+   "original": "Autoriser l’ouverture de %@ ?",
+   "text": "Autoriser %@ à ouvrir ce lien ?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.Translation.AutoTranslate.Footer.v151",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.Translation.AutoTranslate.Footer.v151"
+    ]
+   },
+   "fids": [
+    "490460faa7ac"
+   ],
+   "findings": [
+    "\"your top preferred language\" is rendered as \"la langue de votre choix\", losing the notion of the highest-ranked preferred language."
+   ],
+   "source": "Translates pages to your top preferred language automatically.",
+   "original": "Traduit automatiquement les pages dans la langue de votre choix.",
+   "text": "Traduit automatiquement les pages dans votre première langue préférée.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
   }
  ]
 }
