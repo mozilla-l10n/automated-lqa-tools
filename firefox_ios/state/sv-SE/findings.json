@@ -504,6 +504,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "Synkronisera uppdatering",
+  "dismissed_because": "",
+  "fid": "bd738d47e88e",
+  "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+  "first_seen": "2026-11-30",
+  "impact": 2,
+  "last_seen": "2026-11-30",
+  "locale": "sv-SE",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The developer comment says this banner announces that sync choices now apply only to this device. So \"Sync Update\" is a noun phrase meaning \"an update about sync\". \"Synkronisera uppdatering\" reads in Swedish as the imperative \"Synchronize (the) update\", which says something different.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "f4bc5e05",
+  "string_id": "Settings.Sync.UpdateBanner.Title.v162",
+  "suggest": "Synkroniseringsuppdatering",
+  "summary": "The banner title \"Sync Update\" is translated as an instruction (\"Synchronize update\") instead of a noun phrase announcing a change to sync.",
+  "suppressed_by": ""
+ },
+ {
   "category": "C",
   "check": "llm",
   "current": "introducerat ett användarvillkor för %@",

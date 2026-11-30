@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **Previous run** | 2026-11-16 @ `3575a882abe1` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 9 of 1,988 |
+| **Strings reviewed this run** | 15 of 2,003 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,18 @@ Also for el: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `Settings.Disconnect.Alert.Title.v162` — `el/firefox-ios.xliff` — The word "Nα" appears to start with a Latin N instead of the Greek capital Nu (Ν).
+    - Current: `Nα`
+    - Source: `Disconnect?`
+    - Suggest: `Να`
+    - Mixing scripts inside a Greek word breaks spell-checking, search and screen-reader pronunciation. The word should be spelled entirely in Greek letters.
+- `Settings.Disconnect.Button.Title.v162` — `el/firefox-ios.xliff` — The word "Nα" appears to start with a Latin N instead of the Greek capital Nu (Ν).
+    - Current: `Nα`
+    - Source: `Disconnect?`
+    - Suggest: `Να`
+    - Mixing scripts inside a Greek word breaks spell-checking, search and screen-reader pronunciation. The word should be spelled entirely in Greek letters.
 
 ### ✅ Fixed since the last run (0)
 
@@ -44,11 +53,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 98 |
-| Strings | 1,988 |
-| Missing strings | 5 |
+| Files | 99 |
+| Strings | 2,003 |
+| Missing strings | 10 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,16 +68,18 @@ _Nothing retired._
 
 ### Completeness
 
-**5 strings** are not translated yet, concentrated in:
+**10 strings** are not translated yet, concentrated in:
 
-- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings` — 2
 - `el/firefox-ios.xliff` — 1
 - `el/firefox-ios.xliff` — 1
 - `el/firefox-ios.xliff` — 1
-
-**Files absent from the locale:**
-
-- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings`
+- `el/firefox-ios.xliff` — 1
+- `el/firefox-ios.xliff` — 1
+- `el/firefox-ios.xliff` — 1
+- `el/firefox-ios.xliff` — 1
+- `el/firefox-ios.xliff` — 1
+- `el/firefox-ios.xliff` — 1
+- `el/firefox-ios.xliff` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -80,7 +91,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `guillemet` 17, `curly-single` 3 | **guillemet** |
 | apostrophe | `typographic` 3 | **typographic** |
-| ellipsis | `char` 32 | **char** |
+| ellipsis | `char` 33 | **char** |
 | dash | `en` 1 | **en** |
 
 ---
@@ -91,7 +102,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (47)
+## 3. Open findings (49)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -108,7 +119,7 @@ _Also listed under their own category below._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 7 |
 | 3 | Degraded language (grammar, spelling, terminology) | 35 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 4 | Cosmetic (typography, spacing) | 7 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -204,6 +215,16 @@ _Nothing in this category._
     - Source: `Media`
     - Suggest: `Πολυμέσα`
     - Greek lowercase words require the tonos; sibling section titles are accented, so this is a spelling slip.
+- `Settings.Disconnect.Alert.Title.v162` — `el/firefox-ios.xliff` — The word "Nα" appears to start with a Latin N instead of the Greek capital Nu (Ν).
+    - Current: `Nα`
+    - Source: `Disconnect?`
+    - Suggest: `Να`
+    - Mixing scripts inside a Greek word breaks spell-checking, search and screen-reader pronunciation. The word should be spelled entirely in Greek letters.
+- `Settings.Disconnect.Button.Title.v162` — `el/firefox-ios.xliff` — The word "Nα" appears to start with a Latin N instead of the Greek capital Nu (Ν).
+    - Current: `Nα`
+    - Source: `Disconnect?`
+    - Suggest: `Να`
+    - Mixing scripts inside a Greek word breaks spell-checking, search and screen-reader pronunciation. The word should be spelled entirely in Greek letters.
 - `Translations.LanguagePicker.ShowOriginal.v151` — `el/firefox-ios.xliff` — The genitive «πρωτότυπου» differs from «πρωτοτύπου» used for the same 'Show Original' action in Translations.Sheet.ShowOriginalButton.v145.
     - Current: `Εμφάνιση πρωτότυπου`
     - Source: `Show Original`

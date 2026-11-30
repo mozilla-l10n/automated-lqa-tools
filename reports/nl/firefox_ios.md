@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **Previous run** | 2026-11-16 @ `3575a882abe1` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 4 of 1,986 |
+| **Strings reviewed this run** | 12 of 1,998 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for nl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `VPN.LocationPicker.LocationUnavailableTitle.v162` — `nl/firefox-ios.xliff` — The title uses the plural "Locaties", which says all locations are unavailable, but the source means the single location the user picked.
-    - Current: `Locaties niet beschikbaar`
-    - Source: `Location Unavailable`
-    - Suggest: `Locatie niet beschikbaar`
-    - The en-US "Location Unavailable" is singular. The developer comment says the popup appears when the one VPN server the user picked can't be used, and the body text says they were switched to the recommended location. The plural says something different.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -49,8 +45,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 1,986 |
-| Missing strings | 7 |
+| Strings | 1,998 |
+| Missing strings | 15 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -63,10 +59,11 @@ _Nothing retired._
 
 ### Completeness
 
-**7 strings** are not translated yet, concentrated in:
+**15 strings** are not translated yet, concentrated in:
 
-- `nl/firefox-ios.xliff` — 2
-- `nl/firefox-ios.xliff` — 2
+- `nl/firefox-ios.xliff` — 6
+- `nl/firefox-ios.xliff` — 3
+- `nl/firefox-ios.xliff` — 3
 - `nl/firefox-ios.xliff` — 2
 - `nl/firefox-ios.xliff` — 1
 
@@ -82,7 +79,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | apostrophe | `typographic` 29 | **typographic** |
 | ellipsis | `char` 31 | **char** |
 | dash | `en` 4 | **en** |
-| register | `formal` 310 | **formal** |
+| register | `formal` 316 | **formal** |
 
 ---
 

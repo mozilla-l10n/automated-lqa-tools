@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **Previous run** | 2026-11-16 @ `3575a882abe1` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 4 of 1,985 |
+| **Strings reviewed this run** | 28 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,12 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `ContextualHints.Translations.Title.v145` — `ja/firefox-ios.xliff` — Idiomatic "Speaks Your Language" rendered literally as "はあなたの言語で話します" (the app talks).
-    - Current: `%@ はあなたの言語で話します`
-    - Suggest: `%@ はあなたの言語に対応します`
-    - The en-US means the app supports/understands the user's language (translation feature), not that it literally speaks.
+_Nothing retired._
 
 ---
 
@@ -48,8 +45,8 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 1,985 |
-| Missing strings | 8 |
+| Strings | 2,013 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,15 +59,7 @@ _Nothing to re-read._
 
 ### Completeness
 
-**8 strings** are not translated yet, concentrated in:
-
-- `ja/firefox-ios.xliff` — 2
-- `ja/firefox-ios.xliff` — 2
-- `ja/firefox-ios.xliff` — 2
-- `ja/firefox-ios.xliff` — 1
-- `ja/firefox-ios.xliff` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -79,8 +68,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `corner` 11, `curly-double` 3 | **corner** |
-| ellipsis | `char` 12, `ascii` 19 | _mixed_ |
-| fullwidth | `punctuation` 438 | **punctuation** |
+| ellipsis | `char` 12, `ascii` 20 | _mixed_ |
+| fullwidth | `punctuation` 457 | **punctuation** |
 
 ---
 

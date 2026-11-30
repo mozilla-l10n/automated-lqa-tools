@@ -30,6 +30,7 @@
   "AddressToolbar.SearchEngine.A11y.Label.v128": "198ec2aa 20d25eb5 748f8905"
  },
  "Shared/Supporting Files/en-US.lproj/Alert.strings": {
+  "CreditCard.Alert.DeleteCard.Button.Title.v162": "5c9c2f1e d438d1ec 7629a536",
   "CreditCard.SnackBar.CancelRemoveCardButton.v112": "8849feb6 871d661d 112443ff",
   "CreditCard.SnackBar.RemoveCardSublabel.v112": "5502c7df 04c3883d 1c0ff987",
   "CreditCard.SnackBar.RemoveCardTitle.v122": "ff6d1f63 c6fd7239 14084de8",
@@ -458,6 +459,7 @@
   "MainMenu.SiteProtection.Protections.Title.v153": "5720f88e 4f5e721b a20472bf",
   "MainMenu.SiteProtection.ProtectionsOff.Title.v141": "843da6c4 54948b66 268a02d3",
   "MainMenu.SiteProtection.ProtectionsOn.Title.v141": "ebf6009b 0f76f2fd 29145267",
+  "MainMenu.SiteProtection.VPN.Title.v162": "ba165965 ba165965 6712916c",
   "MainMenu.Submenus.Save.AccessibilityLabels.AddToHomeScreen.Subtitle.v132": "cc9422ad 3d4475ff 8c207f52",
   "MainMenu.Submenus.Save.AccessibilityLabels.AddToHomeScreen.Title.v132": "bf711a2f ac0715f9 c7af67f2",
   "MainMenu.Submenus.Save.AccessibilityLabels.AddToShortcuts.Subtitle.v132": "5dbce535 de41b209 b0904a75",
@@ -804,7 +806,9 @@
   "VPN.Onboarding.LimitSubheading.v160": "2d6f28f0 9fddebc0 f3cdbd32",
   "VPN.Onboarding.LocationsBody.v160": "d4667a30 d1dbad46 958e7087",
   "VPN.Onboarding.LocationsSubheading.v160": "079d1f86 da3baa74 27db0145",
+  "VPN.Onboarding.Subheading.v162": "7bfef42c a801e272 f66727c6",
   "VPN.Onboarding.Title.v160": "4dcd4578 0996c1bd 414c90a4",
+  "VPN.Onboarding.TurnOnVPNButton.v162": "6f3f90a2 d0149e5d e16942a9",
   "VPN.Onboarding.WifiBody.v160": "9161baa3 f48475df 99388cdc",
   "VPN.Onboarding.WifiSubheading.v160": "fed877e0 b2ff4b77 d4af947c"
  },
@@ -1094,6 +1098,8 @@
   "Settings.Translation.ToggleFooter.v151": "ff9cb7d0 925a0171 a8fa2621",
   "Settings.Translation.ToggleTitle.v145": "8eb8ec80 c640ad8b 22fa395f",
   "VPN.LocationPicker.FindingLocationsText.v160": "d7201b44 43b0b6a7 ae6285e2",
+  "VPN.LocationPicker.NoLocationsSubtitle.v162": "e7d9ef5e 4dad2f2b e480d48f",
+  "VPN.LocationPicker.NoLocationsTitle.v162": "2a62c28b 75179b77 759e98e2",
   "VPN.LocationPicker.RecommendedMainText.v160": "c22af48f 40b5cb8f 1eb33093",
   "VPN.LocationPicker.RecommendedSubText.v160": "0393b242 cce40e95 4da8d9f0",
   "VPN.Settings.Connected.v161": "6ae3456f 34f0ad6f ae1c1244",
@@ -1194,6 +1200,8 @@
   "TabTrayOneMonthAgoTitle.v140": "9b0da6b3 5987010f a59cae53",
   "TabTrayOneWeekAgoTitle.v140": "a3b0faa0 453eedaf 833ba343",
   "TabTraySelectorAccessibilityHint.v139": "404dc8a8 1fe9192d e771ea46",
+  "TabsTray.Sync.RefreshButton.Title.v162": "b3061c3c 80a73a4c 2adabd80",
+  "TabsTray.Sync.SignIn.Description.v162": "dbe74278 67d397b1 00211787",
   "TabsTray.Sync.SyncTabsDisabled.v116": "34d7335c 59268edd 2162fbb7",
   "TabsTray.SyncTabs.SyncTabsButton.Title.v119": "e5768c69 71b176db 0e981ddf"
  },
@@ -1294,6 +1302,11 @@
   "VPN.ErrorConnectingPopup.CloseButtonText.v160": "f550e7c7 0e7c6115 70cb9732",
   "VPN.ErrorConnectingPopup.RetryButtonText.v160": "ae4f3067 67f53444 631d8583",
   "VPN.ErrorConnectingPopup.Title.v160": "2d44a756 dc30d148 ece5c8ec",
+  "VPN.LocationPicker.LocationUnavailableBody.v162": "8d4abfaf 451b6bc8 513f30ad",
+  "VPN.LocationPicker.LocationUnavailableButtonText.v162": "f3320ebc 322b41af c3ef37ac",
+  "VPN.LocationPicker.LocationUnavailableTitle.v162": "e2cacc2d 72e60a26 f4dfe9c5",
+  "VPN.ProxyLeakGuard.BlockedContentToast.v163": "4fab6d25 35dbf235 0777a7b4",
+  "VPN.ProxyLeakGuard.LearnMoreButton.v163": "aa4995a7 8ed49578 a0ffcf2a",
   "VPN.ReachedDataLimitPopup.AltPopupBody.v160": "bbd9cf48 42e50fea 4c89c492",
   "VPN.ReachedDataLimitPopup.Body.v160": "0ad1f8df 78f113bb e7e25f42",
   "VPN.ReachedDataLimitPopup.CloseAllTabs.v160": "ed0cb249 5f9d1590 4802c44c",
@@ -1388,6 +1401,7 @@
  "Shared/en-US.lproj/ClearHistoryConfirm.strings": {
   "Cancel": "8849feb6 871d661d 1f3be33e",
   "OK": "c6b8b6ba 322b41af e315af30",
+  "Settings.DataManagement.SyncedHistoryDeletion.Button.Title.v162": "5c9c2f1e d438d1ec fe5a4790",
   "This action will clear all of your private data, including history from your synced devices.": "d3ab738a c9c0bf26 e9fff003"
  },
  "Shared/en-US.lproj/ClearPrivateData.strings": {
@@ -1957,6 +1971,7 @@
   "Settings.TrackingProtection.ProtectionCellFooter": "e77785a2 41828a75 74b1ec2b",
   "Settings.TrackingProtection.ProtectionLevel.Footer": "65c67d5d 44557f5b 1cbf119c",
   "Settings.TrackingProtection.ProtectionLevel.Footer.Lock": "65c67d5d 44557f5b 1cbf119c",
+  "Settings.TrackingProtection.ProtectionLevel.Footer.Strict.v161": "c3583b91 3f835981 1cbf119c",
   "Settings.TrackingProtection.ProtectionLevelStandard.Description": "959f6774 f7865570 d3328cde",
   "Settings.TrackingProtection.ProtectionLevelStrict.Description": "7a78acac 108edbae 6a35d06a",
   "Settings.TrackingProtection.ProtectionLevelTitle": "38cea457 47824440 5d711e1f",
@@ -2063,8 +2078,11 @@
   "Delete": "5c9c2f1e d438d1ec fe7cd67a",
   "DeleteLoginAlert.DeleteButton.Cancel.v122": "8849feb6 871d661d 13a233fd",
   "DeleteLoginAlert.DeleteButton.Title.v122": "5c9c2f1e 31282eee fe7cd67a",
+  "DeleteLoginAlert.DeleteButton.Title.v162": "5c9c2f1e d438d1ec cd57ab4f",
   "DeleteLoginAlert.Message.Local.v122": "01eb5b03 13bc1363 b4c31041",
   "DeleteLoginAlert.Message.Synced.v122": "a1b4cfeb 355bc1f4 2ba3efec",
+  "DeleteLoginAlert.Message.Synced.v162": "8fcfb31e 44cad767 3f365b36",
+  "DeleteLoginAlert.Title.v162": "8b7e63a6 78987e5b a4c70b76",
   "DeleteLoginsAlert.Title.v122": "8b7e63a6 88d7be09 7dbc7a49",
   "Deselect All": "e8fbe772 f300343e 3c808496",
   "Enter Search Mode": "b094686b 22d25a9b ea09eed3",

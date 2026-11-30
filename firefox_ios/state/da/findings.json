@@ -746,6 +746,30 @@
  {
   "category": "C",
   "check": "llm",
+  "current": "åbn menuen og prøve at slå",
+  "dismissed_because": "",
+  "fid": "37fec436c5c8",
+  "file": "Shared/en-US.lproj/Localizable.strings",
+  "first_seen": "2026-11-30",
+  "impact": 3,
+  "last_seen": "2026-11-30",
+  "locale": "da",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "Both verbs are instructions to the user and need the imperative. \"prøve\" is the infinitive, which is ungrammatical here.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "15637ef3",
+  "string_id": "Settings.TrackingProtection.ProtectionLevel.Footer.Strict.v161",
+  "suggest": "åbn menuen og prøv at slå",
+  "summary": "The infinitive \"prøve\" is used where the imperative \"prøv\" is needed, so it doesn't match \"åbn\" earlier in the sentence.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
   "current": "sporings-mekanismer",
   "dismissed_because": "",
   "fid": "bc380ffd743b",

@@ -1,5 +1,53 @@
 [
  {
+  "category": "B",
+  "check": "llm",
+  "current": "Panel bude odstraněn",
+  "dismissed_because": "",
+  "fid": "bbbe9c8c9c95",
+  "file": "Shared/Supporting Files/en-US.lproj/Alert.strings",
+  "first_seen": "2026-11-30",
+  "impact": 2,
+  "last_seen": "2026-11-30",
+  "locale": "cs",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The source and the developer comment refer to a saved credit card. \"Panel\" means a browser tab, so the message names the wrong object.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "4f0cbeed",
+  "string_id": "CreditCard.Alert.DeleteCard.Message.v162",
+  "suggest": "Karta bude odstraněna",
+  "summary": "\"Card\" is translated as \"panel\" (tab) in the card deletion message.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Smazat panel?",
+  "dismissed_because": "",
+  "fid": "857306467f79",
+  "file": "Shared/Supporting Files/en-US.lproj/Alert.strings",
+  "first_seen": "2026-11-30",
+  "impact": 2,
+  "last_seen": "2026-11-30",
+  "locale": "cs",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The developer comment says the dialog deletes a saved credit card. \"Panel\" is the Czech Firefox term for a tab, so users would think they are deleting a tab.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "d8b35892",
+  "string_id": "CreditCard.Alert.DeleteCard.Title.v162",
+  "suggest": "Smazat kartu?",
+  "summary": "\"Card\" (credit card) is translated as \"panel\", which means a browser tab.",
+  "suppressed_by": ""
+ },
+ {
   "category": "E",
   "check": "llm",
   "current": "Smazáno “%@”",

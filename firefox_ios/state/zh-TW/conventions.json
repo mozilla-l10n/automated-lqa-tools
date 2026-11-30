@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "zh-TW",
-  "prose_chunks": 1993,
-  "strings": 1993
+  "prose_chunks": 2013,
+  "strings": 2013
  },
  "apostrophe": {
   "straight": 0,
@@ -14,10 +14,10 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 31
+  "char": 32
  },
  "fullwidth": {
-  "punctuation": 679
+  "punctuation": 700
  },
  "inverted_marks": {
   "open-exclamation": 0,

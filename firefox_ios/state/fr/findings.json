@@ -770,6 +770,30 @@
  {
   "category": "B",
   "check": "llm",
+  "current": "Mises à jour synchronisées",
+  "dismissed_because": "",
+  "fid": "7f8501ae7e28",
+  "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+  "first_seen": "2026-11-30",
+  "impact": 2,
+  "last_seen": "2026-11-30",
+  "locale": "fr",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The comment says this banner announces a change to sync behaviour (sync choices now apply only to this device). The French says \"updates that are synchronized\", which is a different meaning.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "f0317678",
+  "string_id": "Settings.Sync.UpdateBanner.Title.v162",
+  "suggest": "Mise à jour de la synchronisation",
+  "summary": "\"Sync Update\" is rendered as \"Mises à jour synchronisées\" (\"synced updates\") instead of an update about sync.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
   "current": "Traduit automatiquement les pages dans la langue de votre choix.",
   "dismissed_because": "",
   "fid": "490460faa7ac",

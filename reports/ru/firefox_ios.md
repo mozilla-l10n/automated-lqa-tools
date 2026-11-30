@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **Previous run** | 2026-11-16 @ `3575a882abe1` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 1,993 |
+| **Strings reviewed this run** | 20 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,11 +20,11 @@ Also for ru: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ### 🆕 New findings (1)
 
-- `VPN.Onboarding.Subheading.v162` — `ru/firefox-ios.xliff` — "Помогите скрыть" is a literal calque that asks the user to help hide the location, instead of describing what the VPN does.
-    - Current: `Помогите скрыть свое местоположение`
-    - Source: `Help hide your location from websites while you browse.`
-    - Suggest: `Скройте своё местоположение`
-    - The developer comment says the VPN helps hide the user's location from websites. In Russian, "Помогите…" is a request for help addressed to the reader, so the sentence reads as if the user is being asked to help, not offered a feature.
+- `Settings.DataManagement.SyncedHistoryDeletion.Message.v162` — `ru/firefox-ios.xliff` — The pronoun «Он» is masculine, but it refers back to the neuter noun «действие».
+    - Current: `Он не будет удалять данные на этих устройствах.`
+    - Source: `This deletes the selected data from this device, including browsing history synced from other devices. It won’t delete data on those devices.`
+    - Suggest: `Оно не удалит данные на этих устройствах.`
+    - The first sentence's subject is «Это действие», which is neuter, so the next sentence must use «Оно». «Он» is a gender agreement error.
 
 ### ✅ Fixed since the last run (0)
 
@@ -49,7 +49,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 1,993 |
+| Strings | 2,013 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -72,9 +72,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `guillemet` 23 | **guillemet** |
-| ellipsis | `char` 31 | **char** |
+| ellipsis | `char` 32 | **char** |
 | dash | `em` 6, `en` 1 | **em** |
-| register | `informal` 90, `formal` 298 | **formal** |
+| register | `informal` 90, `formal` 306 | **formal** |
 
 ---
 
@@ -84,14 +84,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (89)
+## 3. Open findings (90)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 39 |
-| 3 | Degraded language (grammar, spelling, terminology) | 47 |
+| 3 | Degraded language (grammar, spelling, terminology) | 48 |
 | 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
@@ -433,6 +433,11 @@ _Nothing in this category._
     - Source: `Use your fingerprint to access Logins now.`
     - Suggest: `Используйте отпечаток пальца для доступа к Логинам.`
     - The source "Use your fingerprint to access Logins now" prompts the user to authenticate now, not to state that fingerprints are now the method ("теперь").
+- `Settings.DataManagement.SyncedHistoryDeletion.Message.v162` — `ru/firefox-ios.xliff` — The pronoun «Он» is masculine, but it refers back to the neuter noun «действие».
+    - Current: `Он не будет удалять данные на этих устройствах.`
+    - Source: `This deletes the selected data from this device, including browsing history synced from other devices. It won’t delete data on those devices.`
+    - Suggest: `Оно не удалит данные на этих устройствах.`
+    - The first sentence's subject is «Это действие», which is neuter, so the next sentence must use «Оно». «Он» is a gender agreement error.
 - `Last month` — `ru/firefox-ios.xliff` — Section header uses "Последний месяц" where the standard Russian section label is "Прошлый месяц".
     - Current: `Последний месяц`
     - Source: `Last month`

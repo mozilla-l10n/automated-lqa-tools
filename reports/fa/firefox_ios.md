@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **Previous run** | 2026-11-16 @ `3575a882abe1` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 1,982 |
+| **Strings reviewed this run** | 18 of 2,000 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,16 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (2)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `ContextualHints.Translations.Title.v145` — `fa/firefox-ios.xliff` — Untranslated English word "Speaks" left in the string and word order is ungrammatical.
-    - Current: `%@ Speaks شما زبان`
-    - Suggest: `%@ به زبان شما صحبت می‌کند`
-    - The source "%@ Speaks Your Language" should be fully translated; "Speaks" remains in English and "شما زبان" is an incorrect possessive construction.
-- `WebCompatReporter.Fields.DetailsAccessibilityLabel.v154` — `fa/firefox-ios.xliff` — English words "Describe" and "detail" left untranslated.
-    - Current: `Describe مشکل در detail`
-    - Suggest: `مشکل را با جزئیات شرح دهید`
-    - Source "Describe the issue in detail" is partly untranslated.
+_Nothing retired._
 
 ---
 
@@ -52,8 +45,8 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 1,982 |
-| Missing strings | 11 |
+| Strings | 2,000 |
+| Missing strings | 13 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -66,11 +59,10 @@ _Nothing to re-read._
 
 ### Completeness
 
-**11 strings** are not translated yet, concentrated in:
+**13 strings** are not translated yet, concentrated in:
 
+- `fa/firefox-ios.xliff` — 6
 - `fa/firefox-ios.xliff` — 3
-- `fa/firefox-ios.xliff` — 2
-- `fa/firefox-ios.xliff` — 2
 - `fa/firefox-ios.xliff` — 2
 - `fa/firefox-ios.xliff` — 1
 - `fa/firefox-ios.xliff` — 1

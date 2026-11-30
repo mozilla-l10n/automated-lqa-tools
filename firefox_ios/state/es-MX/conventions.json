@@ -1,12 +1,12 @@
 {
  "_meta": {
   "locale": "es-MX",
-  "prose_chunks": 1912,
-  "strings": 1912
+  "prose_chunks": 2013,
+  "strings": 2013
  },
  "apostrophe": {
   "straight": 0,
-  "typographic": 8
+  "typographic": 10
  },
  "dash": {
   "em": 2,
@@ -14,14 +14,14 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 27
+  "char": 32
  },
  "fullwidth": {
   "punctuation": 0
  },
  "inverted_marks": {
   "open-exclamation": 8,
-  "open-question": 42
+  "open-question": 48
  },
  "nbsp": {
   "before-punctuation": 0,
@@ -31,11 +31,11 @@
  },
  "quotes": {
   "curly-double": 4,
-  "curly-single": 8,
-  "straight-double": 3
+  "curly-single": 10,
+  "straight-double": 1
  },
  "register": {
-  "formal": 5,
-  "informal": 175
+  "formal": 4,
+  "informal": 196
  }
 }
