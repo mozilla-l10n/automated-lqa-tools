@@ -52,6 +52,7 @@ ref does not, dismissals first, because those are what a person must read.
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import copy
 import datetime
 import glob
@@ -79,6 +80,10 @@ from moz.l10n.resource import serialize_resource  # noqa: E402
 
 PROJECTS = ("android", "firefox", "firefox_ios", "focus_android")
 BATCH_SIZE = 10
+# Model batches for one locale are asked concurrently. Only the Anthropic API
+# sees this: the answers are handled in batch order afterwards, and Pontoon is
+# read and written exactly as before, serially and paced. `_call` retries 429s.
+MODEL_WORKERS = 4
 DISMISS_TAG = dismiss.FIXER_TAG
 
 # Shown to the model as JSON escapes: raw, they are invisible in the prompt
@@ -376,13 +381,20 @@ def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
     errors = 0
     fixed, dismissals, skipped = [], [], []
     batch_size = args.batch_size
-    for start in range(0, len(items), batch_size):
-        batch = items[start:start + batch_size]
-        print(f"  asking about strings {start + 1}-{start + len(batch)} of {len(items)}")
+    batches = [items[start:start + batch_size]
+               for start in range(0, len(items), batch_size)]
+    print(f"  asking about {len(items)} strings in {len(batches)} batch(es)")
+    with concurrent.futures.ThreadPoolExecutor(
+            max_workers=max(1, min(args.model_workers, len(batches)))) as pool:
+        pending = [pool.submit(ask, client, project, system, b) for b in batches]
+    start = 0
+    for batch, future in zip(batches, pending):
+        start += len(batch)
         try:
-            answers = ask(client, project, system, batch)
+            answers = future.result()
         except Exception as exc:  # noqa: BLE001 - keep going with the next batch
-            print(f"  model call failed, batch left for next time: {exc}")
+            print(f"  model call failed for strings {start - len(batch) + 1}-{start}, "
+                  f"batch left for next time: {exc}")
             errors += 1
             continue
         for ref, item in enumerate(batch, 1):
@@ -708,6 +720,8 @@ def main() -> int:
     run.add_argument("--known", action="append",
                      help="another tracker file whose strings count as already suggested")
     run.add_argument("--batch-size", type=int, default=BATCH_SIZE)
+    run.add_argument("--model-workers", type=int, default=MODEL_WORKERS,
+                     help="model batches asked at once for a locale; Pontoon calls stay serial")
     run.add_argument("--server", default=suggest.DEFAULT_SERVER)
     run.add_argument("--submit", action="store_true",
                      help="really submit and record; without it, a dry run")

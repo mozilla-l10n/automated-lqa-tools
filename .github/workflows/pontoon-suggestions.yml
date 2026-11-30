@@ -190,6 +190,9 @@ jobs:
           PONTOON_TOKEN: ${{ secrets.PONTOON_TOKEN }}
           GROUP: ${{ needs.plan.outputs.groups }}
           SUBMIT: ${{ !inputs.dry_run && '--submit' || '' }}
+          # Log timestamps are when a line was printed, not when a buffer
+          # filled: what the step's time goes on stays readable.
+          PYTHONUNBUFFERED: '1'
         run: |
           python lib/autosuggest.py run --project "$PROJECT" --locales "$LOCALE" \
             --group "$GROUP" --l10n-dir work/l10n --source-dir work/source \
