@@ -15,3 +15,4 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+sign_in_promo_description @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — auto-suggest (2026-11-30, string 40cf93d1): unreliable finding: Both 'hóa' and 'hoá' are accepted ways to place the accent in Vietnamese, and the usage counts show no majority, so this is a style preference.

@@ -1,0 +1,190 @@
+{
+ "project": "android",
+ "locale": "zh-CN",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "app_name_private_4",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "app_name_private_4"
+    ]
+   },
+   "fids": [
+    "8bc504ed7a54"
+   ],
+   "findings": [
+    "Halfwidth parentheses used instead of the locale's fullwidth punctuation convention."
+   ],
+   "source": "%s (Private)",
+   "original": "%s (隐私模式)",
+   "text": "%s（隐私模式）",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "change_file_extension_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "change_file_extension_title"
+    ]
+   },
+   "fids": [
+    "542f91df0ab7"
+   ],
+   "findings": [
+    "Halfwidth question mark used instead of the fullwidth question mark required by zh-CN punctuation convention."
+   ],
+   "source": "Change file type to %s?",
+   "original": "将文件类型更改为 %s?",
+   "text": "将文件类型更改为 %s？",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "create_tab_group_form_default_name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "create_tab_group_form_default_name"
+    ]
+   },
+   "fids": [
+    "79ac190604ca"
+   ],
+   "findings": [
+    "Default tab group name adds quotation marks around the number placeholder that are not in the source."
+   ],
+   "source": "Group %d",
+   "original": "群组“%d”",
+   "text": "群组 %d",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_manage_account_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_manage_account_summary"
+    ]
+   },
+   "fids": [
+    "75f292615158"
+   ],
+   "findings": [
+    "Extra enumeration comma before the final coordinated item in a Chinese list."
+   ],
+   "source": "Change your password, manage data collection, or delete your account",
+   "original": "更改密码、管理数据收集、或删除账户",
+   "text": "更改密码、管理数据收集或删除账户",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "sync_last_synced_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "sync_last_synced_summary"
+    ]
+   },
+   "fids": [
+    "6350e5bbedab"
+   ],
+   "findings": [
+    "Halfwidth colon used instead of fullwidth colon, inconsistent with other sync summary strings."
+   ],
+   "source": "Last synced: %s",
+   "original": "上次同步: %s",
+   "text": "上次同步：%s",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "sync_never_synced_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "sync_never_synced_summary"
+    ]
+   },
+   "fids": [
+    "7b85a9dae3d1"
+   ],
+   "findings": [
+    "Halfwidth colon used instead of fullwidth colon."
+   ],
+   "source": "Last synced: never",
+   "original": "上次同步: 从未",
+   "text": "上次同步：从未",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "DE",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "synced_tabs_connect_another_device",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "synced_tabs_connect_another_device"
+    ]
+   },
+   "fids": [
+    "7e1f17af6965",
+    "5c20877c3cc7"
+   ],
+   "findings": [
+    "\"Connect another device\" rendered as 绑定 here but 连接 elsewhere (sync_connect_device).",
+    "Missing sentence-final period present in the source."
+   ],
+   "source": "Connect another device.",
+   "original": "绑定其他设备",
+   "text": "连接其他设备。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

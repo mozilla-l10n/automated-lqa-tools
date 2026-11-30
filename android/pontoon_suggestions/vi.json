@@ -1,0 +1,62 @@
+{
+ "project": "android",
+ "locale": "vi",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "add_login_hostname_invalid_text_3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "add_login_hostname_invalid_text_3"
+    ]
+   },
+   "fids": [
+    "2d537370d6f4",
+    "5c6bbd4668ec"
+   ],
+   "findings": [
+    "This string uses straight double quotes, but the locale convention (and the source) uses curly double quotes.",
+    "`add_login_hostname_invalid_text_3` uses straight double quotes"
+   ],
+   "source": "Web address must contain “https://” or “http://”",
+   "original": "Địa chỉ trang web phải chứa \"https://\" hoặc \"http://\"",
+   "text": "Địa chỉ trang web phải chứa “https://” hoặc “http://”",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_summary_delete_browsing_data_on_quit_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_summary_delete_browsing_data_on_quit_2"
+    ]
+   },
+   "fids": [
+    "d49eb18cb2b6",
+    "f721c01bedbb"
+   ],
+   "findings": [
+    "`preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes",
+    "Straight double quotes used around “Thoát” instead of the locale's curly double quotes."
+   ],
+   "source": "Automatically deletes browsing data when you select “Quit” from the main menu",
+   "original": "Tự động xóa dữ liệu duyệt khi bạn chọn \"Thoát\" từ menu chính",
+   "text": "Tự động xóa dữ liệu duyệt khi bạn chọn “Thoát” từ menu chính",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

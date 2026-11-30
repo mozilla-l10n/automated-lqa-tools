@@ -1,0 +1,136 @@
+{
+ "project": "android",
+ "locale": "ro",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_permissions_data_collection_locationInfo_short_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_permissions_data_collection_locationInfo_short_description"
+    ]
+   },
+   "fids": [
+    "07614ee6de23"
+   ],
+   "findings": [
+    "Uses the cedilla ţ instead of the comma-below ț."
+   ],
+   "source": "location",
+   "original": "locaţie",
+   "text": "locație",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/longfox/src/main/res/values/strings.xml",
+   "string_id": "my_longest_fox_is",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/longfox/src/main/res/values/strings.xml",
+    "key": [
+     "my_longest_fox_is"
+    ]
+   },
+   "fids": [
+    "06cb81633377"
+   ],
+   "findings": [
+    "There is a double space before the score placeholder."
+   ],
+   "source": "My longest fox is %1$d! #longfox %2$s",
+   "original": "Cea mai lungă vulpe a mea este de  %1$d! #longfox %2$s",
+   "text": "Cea mai lungă vulpe a mea este de %1$d! #longfox %2$s",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ai_controls_banner_headline",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ai_controls_banner_headline"
+    ]
+   },
+   "fids": [
+    "6917f19cdfed"
+   ],
+   "findings": [
+    "There are two spaces before the app name placeholder, where there should be one."
+   ],
+   "source": "You always have a choice in %s",
+   "original": "Întotdeauna alegerea e a ta în  %s",
+   "text": "Întotdeauna alegerea e a ta în %s",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "change_file_extension_confirm_button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "change_file_extension_confirm_button"
+    ]
+   },
+   "fids": [
+    "d7a4383c3ccc"
+   ],
+   "findings": [
+    "Button label has a trailing full stop not present in the source."
+   ],
+   "source": "Yes, change it",
+   "original": "Da, schimbă-l.",
+   "text": "Da, schimbă-l",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "change_file_extension_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "change_file_extension_description"
+    ]
+   },
+   "fids": [
+    "d640a3dc03b2"
+   ],
+   "findings": [
+    "A spaced hyphen is used as a dash instead of the locale's em dash."
+   ],
+   "source": "This might open the file in a different app and be risky for your device.",
+   "original": "Ar putea deschide fișierul într-o altă aplicație - ceea ce ar fi riscant pentru dispozitiv.",
+   "text": "Ar putea deschide fișierul într-o altă aplicație — ceea ce ar fi riscant pentru dispozitiv.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

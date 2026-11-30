@@ -1,0 +1,110 @@
+{
+ "project": "android",
+ "locale": "hu",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "certificate_warning_push_notification_pnw2_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "certificate_warning_push_notification_pnw2_title"
+    ]
+   },
+   "fids": [
+    "711aaa3fda9b"
+   ],
+   "findings": [
+    "Period added to a notification title that has no final punctuation in the source."
+   ],
+   "source": "You’re on an older version of Firefox",
+   "original": "A Firefox egy régebbi verzióját használja.",
+   "text": "A Firefox egy régebbi verzióját használja",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "micro_survey_feedback_confirmation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "micro_survey_feedback_confirmation"
+    ]
+   },
+   "fids": [
+    "b0b6d31d7112"
+   ],
+   "findings": [
+    "Exclamation mark of the source replaced with a period."
+   ],
+   "source": "Thanks for your feedback!",
+   "original": "Köszönjük visszajelzését.",
+   "text": "Köszönjük visszajelzését!",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "nova_onboarding_tou_body_line_3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "nova_onboarding_tou_body_line_3"
+    ]
+   },
+   "fids": [
+    "3518bced492c"
+   ],
+   "findings": [
+    "Superfluous comma between the adverbial phrase and the subject."
+   ],
+   "source": "To help improve the browser, Firefox sends diagnostic and interaction data to Mozilla. %1$s",
+   "original": "A böngésző fejlesztése érdekében, a Firefox diagnosztikai és interakciós adatokat küld a Mozillának. %1$s",
+   "text": "A böngésző fejlesztése érdekében a Firefox diagnosztikai és interakciós adatokat küld a Mozillának. %1$s",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "onboarding_redesign_tou_body_three",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "onboarding_redesign_tou_body_three"
+    ]
+   },
+   "fids": [
+    "f1bc3d986efe"
+   ],
+   "findings": [
+    "Superfluous comma between the adverbial clause and the subject."
+   ],
+   "source": "To help improve the browser, Firefox sends diagnostic and interaction data to Mozilla. %1$s",
+   "original": "A böngésző fejlesztése érdekében, a Firefox diagnosztikai és interakciós adatokat küld a Mozillának. %1$s",
+   "text": "A böngésző fejlesztése érdekében a Firefox diagnosztikai és interakciós adatokat küld a Mozillának. %1$s",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

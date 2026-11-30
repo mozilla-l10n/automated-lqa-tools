@@ -1,0 +1,248 @@
+{
+ "project": "android",
+ "locale": "uk",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_net_interrupt_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_net_interrupt_message"
+    ]
+   },
+   "fids": [
+    "44b67582d9bc"
+   ],
+   "findings": [
+    "Superfluous comma before the single conjunction «або» joining homogeneous predicates."
+   ],
+   "source": "{ <p> }The browser connected successfully, but the connection was interrupted while transferring information. Please try again.{ </p> }\n{ <ul> }\n{ <li> }The site could be temporarily unavailable or too busy. Try again in a few moments.{ </li> }\n{ <li> }If you are unable to load any pages, check your device’s data or Wi-Fi connection.{ </li> }\n{ </ul> }",
+   "original": "<p>Браузер успішно підключився, але при передачі інформації з’єднання було перервано. Будь ласка, спробуйте знову.</p>\n<ul>\n<li>Сайт може бути тимчасово недоступним, або перевантаженим запитами. Спробуйте знову через кілька хвилин.</li>\n<li>Якщо вам не вдається завантажити жодну сторінку, перевірте з’єднання з Інтернетом свого пристрою.</li>\n</ul>",
+   "text": "<p>Браузер успішно підключився, але при передачі інформації з’єднання було перервано. Будь ласка, спробуйте знову.</p>\n<ul>\n<li>Сайт може бути тимчасово недоступним або перевантаженим запитами. Спробуйте знову через кілька хвилин.</li>\n<li>Якщо вам не вдається завантажити жодну сторінку, перевірте з’єднання з Інтернетом свого пристрою.</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_net_reset_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_net_reset_message"
+    ]
+   },
+   "fids": [
+    "293c23c7508b"
+   ],
+   "findings": [
+    "Superfluous comma before the single conjunction «або» joining homogeneous predicates."
+   ],
+   "source": "{ <p> }The network link was interrupted while negotiating a connection. Please try again.{ </p> }\n{ <ul> }\n{ <li> }The site could be temporarily unavailable or too busy. Try again in a few moments.{ </li> }\n{ <li> }If you are unable to load any pages, check your device’s data or Wi-Fi connection.{ </li> }\n{ </ul> }",
+   "original": "<p>Зв’язок з сайтом був перерваний при встановленні з’єднання. Будь ласка, спробуйте знову.</p>\n<ul>\n<li>Сайт може бути тимчасово недоступним, або перевантаженим запитами. Спробуйте знову через кілька хвилин.</li>\n<li>Якщо вам не вдається завантажити жодну сторінку, перевірте з’єднання з Інтернетом свого пристрою.</li>\n</ul>",
+   "text": "<p>Зв’язок з сайтом був перерваний при встановленні з’єднання. Будь ласка, спробуйте знову.</p>\n<ul>\n<li>Сайт може бути тимчасово недоступним або перевантаженим запитами. Спробуйте знову через кілька хвилин.</li>\n<li>Якщо вам не вдається завантажити жодну сторінку, перевірте з’єднання з Інтернетом свого пристрою.</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_net_timeout_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_net_timeout_message"
+    ]
+   },
+   "fids": [
+    "99494339fbaf"
+   ],
+   "findings": [
+    "Superfluous comma before the single conjunction «або» joining homogeneous predicates."
+   ],
+   "source": "{ <p> }The requested site did not respond to a connection request and the browser has stopped waiting for a reply.{ </p> }\n{ <ul> }\n{ <li> }Could the server be experiencing high demand or a temporary outage? Try again later.{ </li> }\n{ <li> }Are you unable to browse other sites? Check the device’s network connection.{ </li> }\n{ <li> }Is your device or network protected by a firewall or proxy? Incorrect settings can interfere with Web browsing.{ </li> }\n{ <li> }Still having trouble? Consult your network administrator or Internet provider for assistance.{ </li> }\n{ </ul> }",
+   "original": "<p>Завершився час очікування відповіді під час спроби з’єднання з сайтом.</p>\n<ul>\n<li>Можливо, сайт тимчасово недоступний, або перевантажений запитами. Спробуйте знову пізніше.</li>\n<li>Якщо жодна сторінка не завантажується, перевірте з’єднання свого пристрою з Інтернетом.</li>\n<li>Якщо ваш комп’ютер чи мережа захищені мережевим екраном чи проксі-сервером, переконайтеся, що для браузера дозволено доступ до Інтернету.</li>\n<li>Якщо проблема не зникає, проконсультуйтесь зі своїм системним адміністратором чи інтернет-провайдером.</li>\n</ul>",
+   "text": "<p>Завершився час очікування відповіді під час спроби з’єднання з сайтом.</p>\n<ul>\n<li>Можливо, сайт тимчасово недоступний або перевантажений запитами. Спробуйте знову пізніше.</li>\n<li>Якщо жодна сторінка не завантажується, перевірте з’єднання свого пристрою з Інтернетом.</li>\n<li>Якщо ваш комп’ютер чи мережа захищені мережевим екраном чи проксі-сервером, переконайтеся, що для браузера дозволено доступ до Інтернету.</li>\n<li>Якщо проблема не зникає, проконсультуйтесь зі своїм системним адміністратором чи інтернет-провайдером.</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "CE",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_security_bad_cert_techInfo",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_security_bad_cert_techInfo"
+    ]
+   },
+   "fids": [
+    "4832037f5c58",
+    "a6830fcb7e65"
+   ],
+   "findings": [
+    "\"Не слід\" needs the dative \"вам\", but the translation uses the accusative \"вас\".",
+    "The second sentence has no full stop at the end, while the source has one."
+   ],
+   "source": "{ <label> }Someone could be trying to impersonate the site and you should not continue.{ </label> } { <br> }{ <br> }\n{ <label> }Websites prove their identity via certificates. %1$s does not trust { <b> }%2$s{ </b> } because its certificate issuer is unknown, the certificate is self-signed, or the server is not sending the correct intermediate certificates.{ </label> }",
+   "original": "<label>Хтось може намагатися видати себе за сайт, тому вас не слід продовжувати.</label> <br><br>\n<label>Вебсайти засвідчують свою справжність за допомогою сертифікатів. %1$s не довіряє <b>%2$s</b>, тому що видавець його сертифіката невідомий, сертифікат самопідписаний, або сервер не надсилає правильні посередницькі сертифікати</label>",
+   "text": "<label>Хтось може намагатися видати себе за сайт, тому вам не слід продовжувати.</label> <br><br>\n<label>Вебсайти засвідчують свою справжність за допомогою сертифікатів. %1$s не довіряє <b>%2$s</b>, тому що видавець його сертифіката невідомий, сертифікат самопідписаний, або сервер не надсилає правильні посередницькі сертифікати.</label>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "open_all_warning_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "open_all_warning_message"
+    ]
+   },
+   "fids": [
+    "d5b874b34ee9"
+   ],
+   "findings": [
+    "A comma is missing before the subordinate clause introduced by \"поки\"."
+   ],
+   "source": "Opening this many tabs may slow down %s while the pages are loading. Are you sure you want to continue?",
+   "original": "Відкриття такої кількості вкладок може сповільнити %s поки вони завантажуватимуться. Ви дійсно хочете продовжити?",
+   "text": "Відкриття такої кількості вкладок може сповільнити %s, поки вони завантажуватимуться. Ви дійсно хочете продовжити?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_sync_category",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_sync_category"
+    ]
+   },
+   "fids": [
+    "e672f70ec04f"
+   ],
+   "findings": [
+    "Missing comma before the subordinate clause introduced by «що»."
+   ],
+   "source": "Choose what to sync",
+   "original": "Оберіть що синхронізувати",
+   "text": "Оберіть, що синхронізувати",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "sync_send_tab_empty_state_link",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "sync_send_tab_empty_state_link"
+    ]
+   },
+   "fids": [
+    "a4e7edb77577",
+    "d95ba2e25fc8"
+   ],
+   "findings": [
+    "Straight apostrophe used instead of the locale's typographic apostrophe.",
+    "`sync_send_tab_empty_state_link` uses a straight apostrophe"
+   ],
+   "source": "Learn how to connect a device",
+   "original": "Дізнатися, як під'єднати пристрій",
+   "text": "Дізнатися, як під’єднати пристрій",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "sync_send_tab_empty_state_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "sync_send_tab_empty_state_title"
+    ]
+   },
+   "fids": [
+    "744b069e1c1a",
+    "b3c5baaa50a4"
+   ],
+   "findings": [
+    "`sync_send_tab_empty_state_title` uses a straight apostrophe",
+    "Straight apostrophe used instead of the locale's typographic apostrophe."
+   ],
+   "source": "No devices connected",
+   "original": "Немає під'єднаних пристроїв",
+   "text": "Немає під’єднаних пристроїв",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "sync_send_tab_error_connection_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "sync_send_tab_error_connection_title"
+    ]
+   },
+   "fids": [
+    "7e3e9dac68a7",
+    "e4c7357d86e0"
+   ],
+   "findings": [
+    "Straight apostrophe used instead of the locale's typographic apostrophe.",
+    "`sync_send_tab_error_connection_title` uses a straight apostrophe"
+   ],
+   "source": "Check your internet connection",
+   "original": "Перевірте своє з'єднання з інтернетом",
+   "text": "Перевірте своє з’єднання з інтернетом",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

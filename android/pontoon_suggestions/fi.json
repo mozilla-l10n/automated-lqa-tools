@@ -1,0 +1,136 @@
+{
+ "project": "android",
+ "locale": "fi",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_failed_to_uninstall",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_failed_to_uninstall"
+    ]
+   },
+   "fids": [
+    "6e531e072f15"
+   ],
+   "findings": [
+    "There is no space between \"Lisäosan\" and the add-on name placeholder."
+   ],
+   "source": "Failed to uninstall %1$s",
+   "original": "Lisäosan%1$s asennuksen poistaminen epäonnistui",
+   "text": "Lisäosan %1$s asennuksen poistaminen epäonnistui",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "nova_onboarding_sync_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "nova_onboarding_sync_title"
+    ]
+   },
+   "fids": [
+    "c6317d1cea21"
+   ],
+   "findings": [
+    "The comma before the relative clause \"mihin jäit\" is missing."
+   ],
+   "source": "Instantly pick up where you left off",
+   "original": "Jatka siitä mihin jäit",
+   "text": "Jatka siitä, mihin jäit",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_screenshots_in_private_mode_disclaimer",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_screenshots_in_private_mode_disclaimer"
+    ]
+   },
+   "fids": [
+    "cb8a149283c0"
+   ],
+   "findings": [
+    "There is no comma before the subordinate clause that starts with \"kun\"."
+   ],
+   "source": "If allowed, private tabs will also be visible when multiple apps are open",
+   "original": "Jos sallittu, yksityiset välilehdet ovat näkyvissä kun useita sovelluksia on avoinna",
+   "text": "Jos sallittu, yksityiset välilehdet ovat näkyvissä, kun useita sovelluksia on avoinna",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_sync_category",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_sync_category"
+    ]
+   },
+   "fids": [
+    "7de43e6abc3e"
+   ],
+   "findings": [
+    "Missing comma before the subordinate clause \"mitä synkronoidaan\"."
+   ],
+   "source": "Choose what to sync",
+   "original": "Valitse mitä synkronoidaan",
+   "text": "Valitse, mitä synkronoidaan",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_sync_category_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_sync_category_summary"
+    ]
+   },
+   "fids": [
+    "a0f0f0bda621"
+   ],
+   "findings": [
+    "Missing comma before the subordinate clause beginning with \"mitä\"."
+   ],
+   "source": "Manage what syncs on all your connected devices",
+   "original": "Hallitse mitä kaikille yhdistetyille laitteillesi synkronoidaan",
+   "text": "Hallitse, mitä kaikille yhdistetyille laitteillesi synkronoidaan",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}
