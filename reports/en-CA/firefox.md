@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 317 of 17,154 |
+| **Strings reviewed this run** | 236 of 17,353 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,11 +18,9 @@ Also for en-CA: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `main-context-menu-open-link-split-view-2` — `browser/browser/browserContext.ftl` — Access key `M` of `main-context-menu-open-link-split-view-2` is not present in its label
-    - Current: `M`
-    - The label is “Open in Split View”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -36,9 +34,12 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (1)
 
-_Nothing retired._
+- `main-context-menu-open-link-split-view-2` — `browser/browser/browserContext.ftl` — Access key `M` of `main-context-menu-open-link-split-view-2` is not present in its label
+    - Current: `M`
+    - Source: `accesskey: M label: Open in Split View`
+    - The label is “Open in Split View”. An access key not in the label cannot be underlined and is unreachable by keyboard.
 
 ---
 
@@ -46,12 +47,12 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 337 |
-| Strings | 17,154 |
-| Missing strings | 0 |
-| Obsolete strings | 26 |
+| Files | 347 |
+| Strings | 17,353 |
+| Missing strings | 138 |
+| Obsolete strings | 0 |
 | Files absent from the locale | 0 |
-| Files with no en-US counterpart | 1 |
+| Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
@@ -59,19 +60,28 @@ _Nothing retired._
 | Plural variants (dead or missing forms) | 0 |
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 1 |
-| Access keys not in their label | 1 |
+| Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 0 |
 | Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**138 strings** are not translated yet, concentrated in:
 
-### Files with no en-US counterpart
+- `browser/browser/browser.ftl` — 46
+- `browser/browser/aiWindow.ftl` — 34
+- `browser/browser/browserContext.ftl` — 10
+- `browser/browser/windowLock.ftl` — 8
+- `browser/browser/featureCallout.ftl` — 5
+- `browser/browser/reportBrokenSite.ftl` — 5
+- `toolkit/toolkit/neterror/netError.ftl` — 4
+- `browser/browser/ipProtection.ftl` — 3
+- `browser/browser/translations.ftl` — 3
+- `browser/browser/preferences/preferences.ftl` — 3
+- `browser/browser/miniWindow.ftl` — 2
+- `browser/browser/preferences/permissions.ftl` — 2
 
-- `browser/browser/windowLock.ftl`
-
-_8 strings. These files exist in the locale tree but not in the en-US reference — they are maintained elsewhere. The model review is a comparison against en-US, so it skips them entirely; only the checks that need no reference ran. Nothing reported from these files means nothing was looked for, not that they are clean._
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -79,9 +89,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 699, `curly-single` 64, `straight-double` 25 | **curly-double** |
-| apostrophe | `typographic` 1058, `straight` 4 | **typographic** |
-| ellipsis | `char` 411 | **char** |
+| quotes | `curly-double` 712, `curly-single` 64, `straight-double` 25 | **curly-double** |
+| apostrophe | `typographic` 1064, `straight` 4 | **typographic** |
+| ellipsis | `char` 410 | **char** |
 | dash | `em` 84, `en` 3 | **em** |
 | nbsp | `total` 5, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
@@ -93,21 +103,19 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (1)
+## 3. Open findings (0)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 1 |
+| 2 | Wrong content (says something other than the English) | 0 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
-- `main-context-menu-open-link-split-view-2` — `browser/browser/browserContext.ftl` — Access key `M` of `main-context-menu-open-link-split-view-2` is not present in its label
-    - Current: `M`
-    - The label is “Open in Split View”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+_Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 

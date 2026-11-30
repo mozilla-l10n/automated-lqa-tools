@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 337 of 17,120 |
+| **Strings reviewed this run** | 386 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,51 +18,106 @@ Also for sk: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (5)
+### 🆕 New findings (18)
 
-- `un-refresh-page-explanation` — `browser/installer/custom.ftl` — The final sentence "Start fresh for optimal performance." is missing from the Slovak text.
-    - Current: `Obnovené budú predvolené nastavenia a budú odstránené doplnky.`
-    - Source: `If you’re having problems with { $BrandShortName }, a refresh can help.  This will restore the default settings and remove add-ons. Start fresh for optimal performance.`
-    - Suggest: `Obnovené budú predvolené nastavenia a budú odstránené doplnky. Začnite odznova a získajte optimálny výkon.`
-    - The en-US explanation ends with "Start fresh for optimal performance." The Slovak has nothing that matches this sentence, so part of the source is not translated.
-- `mui-text-startmenu-title` — `browser/installer/mui.ftl` — The title says 'shortcut' (odkazu) where the source says 'folder'.
-    - Current: `Výber odkazu v ponuke Štart`
-    - Source: `Choose Start Menu Folder`
-    - Suggest: `Výber priečinka v ponuke Štart`
-    - en-US 'Choose Start Menu Folder' is about choosing a folder; the subtitle and body correctly use 'priečinok', but the title says 'choose a shortcut in the Start Menu'.
-- `nsis-invalid-opcode` — `browser/installer/override.ftl` — "Opcode" is translated as "kontrolný kód", which means a check code, not an operation code.
-    - Current: `nesprávny kontrolný kód`
-    - Source: `Installer corrupted: invalid opcode`
-    - Suggest: `neplatný operačný kód`
-    - en-US "invalid opcode" refers to an invalid instruction (operation code). "Kontrolný kód" suggests a checksum or control code, which is a different thing.
-- `nsis-file-error` — `browser/installer/override.ftl` — The line break comes before the comma, so the second instruction line starts with a comma.
-    - Current: `tlačidlo Prerušiť , alebo`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `tlačidlo Prerušiť, alebo`
-    - The user sees a line that begins with ", alebo". The comma should end the previous line, as in the en-US layout and in nsis-file-error-no-ignore.
-- `newtab-empty-section-topstories-generic` — `browser/browser/newtab/newtab.ftl` — "Už ste prečítali." is missing an object, so the sentence reads as cut off.
-    - Current: `Už ste prečítali.`
-    - Source: `You’ve caught up. Check back later for more stories. Can’t wait? Select a popular topic to find more great stories from around the web.`
-    - Suggest: `Už ste prečítali všetko.`
-    - The en-US "You've caught up" means the user has seen everything. The transitive verb "prečítať" ("to read") needs an object, so "Už ste prečítali." is incomplete Slovak.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Opraviť problém so stránkou” but the string it names, `trustpanel-fix-site-issue-button`, reads “Vyriešiť problém so stránkou”
+    - Current: `heading: Pozor! Niektoré stránky nemusia fungovať podľa očakávaní. message: Niektoré stránky zabudovávajú sledovacie prvky do svojich funkcií alebo obsahu. Keď ich { -brand-short-name } blokuje, stránka vyzerá nefunkčne…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Vyriešiť problém so stránkou`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `main-context-menu-open-link-new-smart-window-2` — `browser/browser/aiWindow.ftl` — The menu action "Open in New…" is translated with the past participle "Otvorené" ("Opened") instead of the imperative "Otvoriť".
+    - Current: `Otvorené v novom`
+    - Source: `accesskey: S label: Open in New { -smart-window-brand-name }`
+    - Suggest: `Otvoriť v novom`
+    - The en-US label is a command to open a link. "Otvorené" is a participle meaning "opened", so the label describes a state instead of naming the action, unlike other Slovak menu items such as "Otvoriť v novej karte".
+- `dom-performance-observer-no-valid-entry-types` — `dom/dom/dom.ftl` — The do-not-translate identifier "entryTypes" was translated as "typ vstupu".
+    - Current: `Žiadny platný typ vstupu;`
+    - Source: `No valid entryTypes; aborting registration.`
+    - Suggest: `Žiadne platné entryTypes;`
+    - The developer comment says not to translate "entryTypes", and the sibling string keeps it as "entryTypes".
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The comma that closes the relative clause before the main verb is missing.
+    - Current: `ktorý beží na tejto stránke spôsobil`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `ktorý beží na tejto stránke, spôsobil`
+    - In Slovak, an embedded relative clause has to be closed off with a comma before the main clause continues.
+- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — The comma that closes the relative clause before the main verb is missing.
+    - Current: `ktorý je príliš dlhý bol`
+    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
+    - Suggest: `ktorý je príliš dlhý, bol`
+    - In Slovak, an embedded relative clause has to be closed off with a comma before the main clause continues.
+- `dom-form-validation-date-time-range-overflow` — `dom/dom/form-validation.ftl` — "value" is translated as "dátum" (date), but the field can also be a time field.
+    - Current: `vyberte dátum, ktorý nie je neskorší než`
+    - Source: `Please select a value that is no later than { $maximum }.`
+    - Suggest: `vyberte hodnotu, ktorá nie je neskoršia než`
+    - The source says 'value', and the developer comment says $maximum can be a date or a time. Saying 'date' is wrong for time inputs.
+- `dom-form-validation-date-time-range-underflow` — `dom/dom/form-validation.ftl` — "value" is translated as "dátum" (date), but the field can also be a time field.
+    - Current: `vyberte dátum, ktorý nie je skorší než`
+    - Source: `Please select a value that is no earlier than { $minimum }.`
+    - Suggest: `vyberte hodnotu, ktorá nie je skoršia než`
+    - The source says 'value', and the developer comment says $minimum can be a date or a time. Saying 'date' is wrong for time inputs.
+- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" (the ancestor element used as the positioning reference) is translated as "offset of the parent", which names a different thing.
+    - Current: `Posunutie rodiča vybratého prvku`
+    - Source: `Offset parent of the selected element`
+    - Suggest: `Rodičovský prvok posunutia vybratého prvku`
+    - The developer comment says this tooltip goes with a label shown in front of the DOM node that is the offset parent. So the tooltip names an element, not an offset value. The Slovak reads as "the displacement of the selected element's parent", which misdescribes what the label refers to.
+- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — Infinitive "zapnúť" is used where an agreeing participle is required, making the phrase ungrammatical.
+    - Current: `z dôvodu zapnúť predvoľby`
+    - Source: `console.clear() was prevented due to “Persist Logs”`
+    - Suggest: `z dôvodu zapnutej predvoľby`
+    - "z dôvodu zapnúť predvoľby" is ungrammatical Slovak; the genitive noun needs an adjectival participle ("zapnutej predvoľby") to express 'due to the enabled “Persist Logs” setting'.
+- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — Two nominative noun phrases are juxtaposed without a case relation, so the title is ungrammatical.
+    - Current: `Nadradený proces Konzola prehliadača`
+    - Source: `Parent process Browser Console`
+    - Suggest: `Konzola prehliadača nadradeného procesu`
+    - The source means 'Browser Console of the parent process'; Slovak requires the genitive ("nadradeného procesu") rather than two stacked nominatives.
+- `webconsole-close-split-console-button-tooltip` — `devtools/shared/webconsole.ftl` — "Split" is dropped: the tooltip says "Close Console" instead of "Close Split Console".
+    - Current: `Zavrie konzolu`
+    - Source: `Close Split Console (Esc)`
+    - Suggest: `Zavrie rozdelenú konzolu`
+    - The en-US refers to the split console feature specifically, and the target loses that qualifier.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — "Scam Warning" is rendered as a generic "Warning", so the scam context is lost.
+    - Current: `Upozornenie:`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `Upozornenie na podvod:`
+    - The source tells the user explicitly that this is a scam warning. A generic "Upozornenie" drops that key information.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — Straight apostrophes are used as quotes around the text to type.
+    - Current: `'{ $okString }'`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `„{ $okString }“`
+    - The source uses typographic quotes, and this locale's convention is curly quotes. Straight ASCII apostrophes don't follow it.
+- `webconsole-result-title` — `devtools/shared/webconsole.ftl` — Code evaluation is rendered as "hodnotenie" (rating) instead of "vyhodnotenie".
+    - Current: `Výsledok hodnotenia`
+    - Source: `Evaluation result`
+    - Suggest: `Výsledok vyhodnotenia`
+    - "Hodnotenie" means rating or assessment. The same surface uses "Vyhodnotený kód" for "Evaluated code", which makes this inconsistent and wrong.
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — "Evaluation results" is rendered with "hodnotenia" (rating) instead of "vyhodnotenia".
+    - Current: `Výsledky hodnotenia`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `Výsledky vyhodnotenia`
+    - Here "evaluation" means evaluating code, which is "vyhodnotenie". That matches "Vyhodnotený kód" elsewhere in the same file.
+- `webconsole-confirm-dialog-getter-invoke-button` — `devtools/shared/webconsole.ftl` — The button label uses the past participle "Vyvolané" ("Invoked") instead of the command form "Vyvolať" ("Invoke").
+    - Current: `Vyvolané`
+    - Source: `Invoke ({ $shortcut })`
+    - Suggest: `Vyvolať`
+    - In en-US, "Invoke" is an action button, so it needs the infinitive or imperative form, as in the dialog question "Vyvolať getter …". "Vyvolané" means "invoked" and reads like a status, not an action.
+- `webconsole-input-selector-tooltip` — `devtools/shared/webconsole.ftl` — "Evaluation context" (where code runs) is translated as "kontext hodnotenia", which means rating or assessment context.
+    - Current: `kontext hodnotenia`
+    - Source: `Select evaluation context`
+    - Suggest: `kontext vyhodnocovania`
+    - In the console, "evaluation" means running an expression (vyhodnotenie/vyhodnocovanie). "hodnotenie" means rating or appraisal, which is the wrong sense.
+- `toolbar-button-mini-window` — `browser/browser/miniWindow.ftl` — "Miniatúrne" is wrongly capitalized mid-phrase, and every other Mini Window string uses lowercase.
+    - Current: `Použiť Miniatúrne okno`
+    - Source: `label: Mini Window tooltiptext: Use Mini Window`
+    - Suggest: `Použiť miniatúrne okno`
+    - Slovak doesn't capitalize common nouns or adjectives in the middle of a phrase. The rest of the file uses lowercase "miniatúrne okno".
 
-### ✅ Fixed since the last run (3)
+### ✅ Fixed since the last run (1)
 
-- `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — `backup-file-moz-browser-restore-step-2-1` quotes “Obnoviť údaje” but the string it names, `restore-from-backup-header`, reads “Obnovte svoje údaje”
-    - Current: `Kliknite na “Obnoviť údaje” a vyberte tento súbor`
-    - Source: `Click “Restore your data” and select this file`
-    - Suggest: `Obnovte svoje údaje`
-    - In the source this string quotes “Restore your data”, which is exactly the value of `restore-from-backup-header` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `backup-file-other-browser-restore-step-3-1` — `browser/browser/backupSettings.ftl` — `backup-file-other-browser-restore-step-3-1` quotes “Obnoviť údaje” but the string it names, `restore-from-backup-header`, reads “Obnovte svoje údaje”
-    - Current: `Kliknite na “Obnoviť údaje” a vyberte tento súbor`
-    - Source: `Click “Restore your data” and select this file`
-    - Suggest: `Obnovte svoje údaje`
-    - In the source this string quotes “Restore your data”, which is exactly the value of `restore-from-backup-header` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `colorway-removal-notice-message` — `toolkit/toolkit/about/aboutAddons.ftl` — `colorway-removal-notice-message` quotes “Uložené témy” but the string it names, `theme-disabled-heading2`, reads “Uložené témy vzhľadu”
-    - Current: `heading: Vaše farebné témy boli odstránené. message: { -brand-product-name } aktualizoval svoju kolekciu farebných tém. Starú verziu (verzie) sme odstránili zo zoznamu „Uložené témy“. Nové verzie nájdete na stránke s do…`
-    - Source: `heading: Your colorway theme(s) were removed. message: { -brand-product-name } updated its colorways collection. We removed the old version(s) from your “Saved Themes” list. Get new versions on the add-ons site.`
-    - Suggest: `Uložené témy vzhľadu`
-    - In the source this string quotes “Saved Themes”, which is exactly the value of `theme-disabled-heading2` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `forms-breach-alerts` — `browser/browser/preferences/preferences.ftl` — Incorrect collocation “prišlo k úniku” instead of “došlo k úniku”.
+    - Current: `na ktorých prišlo k úniku dát`
+    - Source: `accesskey: b label: Show alerts about passwords for breached websites`
+    - Suggest: `na ktorých došlo k úniku dát`
+    - Standard Slovak uses “dôjsť k niečomu” for an event occurring; “prísť k úniku” is a calque and is not correct here.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -72,16 +127,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (2)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `smart-window-model-personal` — `browser/browser/aiFeatures.ftl` — “Most tailored answers” rendered as “most accurate answers”.
-    - Current: `Osobný: najpresnejšie odpovede`
-    - Suggest: `Osobný: najprispôsobenejšie odpovede`
-    - “najpresnejšie” claims accuracy rather than personalization; the same en-US phrase is rendered “Najprispôsobenejšie odpovede” in aiWindow.ftl (aiwindow-firstrun-model-personal-body), so the surface is also inconsistent.
-- `payment-moz-box-item-security-code-only` — `browser/browser/preferences/preferences.ftl` — Gender disagreement: “CVV je uložené” vs “CVV je uložený” in the sibling string.
-    - Current: `CVV je uložené`
-    - Suggest: `CVV je uložený`
-    - payment-moz-box-item-with-security-code in the same list renders the same en-US phrase “CVV saved” as “CVV je uložený”; one of the two agreements must be wrong, and the neuter form does not match the masculine treatment used there.
+_Nothing retired._
 
 ---
 
@@ -89,8 +137,8 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,120 |
+| Files | 347 |
+| Strings | 17,491 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -99,8 +147,8 @@ _Nothing to re-read._
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
-| Plural variants (dead or missing forms) | 96 |
-| Text quoting a UI label that no longer matches | 1 |
+| Plural variants (dead or missing forms) | 0 |
+| Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 0 |
@@ -116,32 +164,30 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 524, `curly-single` 79, `straight-double` 78, `german-double` 10 | **curly-double** |
+| quotes | `curly-double` 539, `curly-single` 79, `straight-double` 78, `german-double` 10 | **curly-double** |
 | apostrophe | `typographic` 89, `straight` 54 | _mixed_ |
-| ellipsis | `char` 412 | **char** |
-| dash | `em` 29, `en` 70 | _mixed_ |
+| ellipsis | `char` 415 | **char** |
+| dash | `em` 29, `en` 71 | _mixed_ |
 | nbsp | `total` 117, `before-punctuation` 4, `space-before-punctuation` 7 | **total** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **plurals — 96 strings** — 96 strings. The locale's plural variants differ from what the rest of its tree does. At this scale it is a convention to settle once, not a defect per string.
-    - Affected: `about-logins-confirm-delete-all-sync-dialog-title`, `about-processes-active-threads`, `about-processes-bulk-selected-count`, `about-processes-inactive-threads`, `about-processes-profile-process`, `about-processes-site-tab-count`, `about-processes-tab-count`, `about-sync-log-clear-confirm-message`, `about-sync-log-count`, `about-telemetry-histogram-stats`, `about-webrtc-channels`, `about-webrtc-frames` …and 84 more
 - **typography — 42 strings** — 42 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
     - Affected: `CookieAttributeIgnored`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `LenientThisWarning`, `MediaLoadSourceMissingSrc`, `MediaLoadUnsupportedMimeType`, `MediaLoadUnsupportedTypeAttribute`, `MimeNotCss`, `MimeNotCssWarn` …and 30 more
 
 ---
 
-## 3. Open findings (228)
+## 3. Open findings (245)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 151 |
-| 2 | Wrong content (says something other than the English) | 69 |
-| 3 | Degraded language (grammar, spelling, terminology) | 3 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 150 |
+| 2 | Wrong content (says something other than the English) | 78 |
+| 3 | Degraded language (grammar, spelling, terminology) | 11 |
+| 4 | Cosmetic (typography, spacing) | 6 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -449,6 +495,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `main-context-menu-open-link-new-smart-window-2` — `browser/browser/aiWindow.ftl` — The menu action "Open in New…" is translated with the past participle "Otvorené" ("Opened") instead of the imperative "Otvoriť".
+    - Current: `Otvorené v novom`
+    - Source: `accesskey: S label: Open in New { -smart-window-brand-name }`
+    - Suggest: `Otvoriť v novom`
+    - The en-US label is a command to open a link. "Otvorené" is a participle meaning "opened", so the label describes a state instead of naming the action, unlike other Slovak menu items such as "Otvoriť v novej karte".
 - `decoder-doctor-no-pulse-audio-message` — `browser/browser/browser.ftl` — "audio" is translated as "hudby" (music), which narrows the meaning to music only.
     - Current: `Na prehrávanie hudby`
     - Source: `To play audio, you may need to install the required PulseAudio software.`
@@ -489,6 +540,41 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Installer corrupted: invalid opcode`
     - Suggest: `neplatný operačný kód`
     - en-US "invalid opcode" refers to an invalid instruction (operation code). "Kontrolný kód" suggests a checksum or control code, which is a different thing.
+- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" (the ancestor element used as the positioning reference) is translated as "offset of the parent", which names a different thing.
+    - Current: `Posunutie rodiča vybratého prvku`
+    - Source: `Offset parent of the selected element`
+    - Suggest: `Rodičovský prvok posunutia vybratého prvku`
+    - The developer comment says this tooltip goes with a label shown in front of the DOM node that is the offset parent. So the tooltip names an element, not an offset value. The Slovak reads as "the displacement of the selected element's parent", which misdescribes what the label refers to.
+- `webconsole-close-split-console-button-tooltip` — `devtools/shared/webconsole.ftl` — "Split" is dropped: the tooltip says "Close Console" instead of "Close Split Console".
+    - Current: `Zavrie konzolu`
+    - Source: `Close Split Console (Esc)`
+    - Suggest: `Zavrie rozdelenú konzolu`
+    - The en-US refers to the split console feature specifically, and the target loses that qualifier.
+- `webconsole-input-selector-tooltip` — `devtools/shared/webconsole.ftl` — "Evaluation context" (where code runs) is translated as "kontext hodnotenia", which means rating or assessment context.
+    - Current: `kontext hodnotenia`
+    - Source: `Select evaluation context`
+    - Suggest: `kontext vyhodnocovania`
+    - In the console, "evaluation" means running an expression (vyhodnotenie/vyhodnocovanie). "hodnotenie" means rating or appraisal, which is the wrong sense.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — "Scam Warning" is rendered as a generic "Warning", so the scam context is lost.
+    - Current: `Upozornenie:`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `Upozornenie na podvod:`
+    - The source tells the user explicitly that this is a scam warning. A generic "Upozornenie" drops that key information.
+- `dom-performance-observer-no-valid-entry-types` — `dom/dom/dom.ftl` — The do-not-translate identifier "entryTypes" was translated as "typ vstupu".
+    - Current: `Žiadny platný typ vstupu;`
+    - Source: `No valid entryTypes; aborting registration.`
+    - Suggest: `Žiadne platné entryTypes;`
+    - The developer comment says not to translate "entryTypes", and the sibling string keeps it as "entryTypes".
+- `dom-form-validation-date-time-range-overflow` — `dom/dom/form-validation.ftl` — "value" is translated as "dátum" (date), but the field can also be a time field.
+    - Current: `vyberte dátum, ktorý nie je neskorší než`
+    - Source: `Please select a value that is no later than { $maximum }.`
+    - Suggest: `vyberte hodnotu, ktorá nie je neskoršia než`
+    - The source says 'value', and the developer comment says $maximum can be a date or a time. Saying 'date' is wrong for time inputs.
+- `dom-form-validation-date-time-range-underflow` — `dom/dom/form-validation.ftl` — "value" is translated as "dátum" (date), but the field can also be a time field.
+    - Current: `vyberte dátum, ktorý nie je skorší než`
+    - Source: `Please select a value that is no earlier than { $minimum }.`
+    - Suggest: `vyberte hodnotu, ktorá nie je skoršia než`
+    - The source says 'value', and the developer comment says $minimum can be a date or a time. Saying 'date' is wrong for time inputs.
 - `dom-manifest-start-url-invalid` — `dom/dom/manifest.ftl` — "Start URL" is translated as "the beginning of the URL" instead of the start URL.
     - Current: `Začiatok URL adresy je neplatný.`
     - Source: `The start URL is invalid.`
@@ -582,6 +668,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Use your { $maxUsage } GB and 6 locations for extra privacy to make your browsing harder to trace back to you.`
     - Suggest: `aby vás bolo pri prehliadaní webu ťažšie vysledovať`
     - “pri” requires the locative “prehliadaní”; the same broken phrase also appears in ipprotection-summer-promo-offramp-generic-description-default-browser-users-no-upgrade.
+- `toolbar-button-mini-window` — `browser/browser/miniWindow.ftl` — "Miniatúrne" is wrongly capitalized mid-phrase, and every other Mini Window string uses lowercase.
+    - Current: `Použiť Miniatúrne okno`
+    - Source: `label: Mini Window tooltiptext: Use Mini Window`
+    - Suggest: `Použiť miniatúrne okno`
+    - Slovak doesn't capitalize common nouns or adjectives in the middle of a phrase. The rest of the file uses lowercase "miniatúrne okno".
 - `newtab-empty-section-topstories-generic` — `browser/browser/newtab/newtab.ftl` — "Už ste prečítali." is missing an object, so the sentence reads as cut off.
     - Current: `Už ste prečítali.`
     - Source: `You’ve caught up. Check back later for more stories. Can’t wait? Select a popular topic to find more great stories from around the web.`
@@ -612,6 +703,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `:block URL_STRING  Start blocking network requests    It accepts only one URL_STRING argument, an unquoted string which will be used to block all requests whose URL includes this string.   Use :unblock or the Network Mo…`
     - Suggest: `Prijíma iba jeden parameter URL_STRING`
     - The usage line above it and the command itself use the identifier URL_STRING; dropping the underscore misnames the argument in help output.
+- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — Two nominative noun phrases are juxtaposed without a case relation, so the title is ungrammatical.
+    - Current: `Nadradený proces Konzola prehliadača`
+    - Source: `Parent process Browser Console`
+    - Suggest: `Konzola prehliadača nadradeného procesu`
+    - The source means 'Browser Console of the parent process'; Slovak requires the genitive ("nadradeného procesu") rather than two stacked nominatives.
+- `webconsole-confirm-dialog-getter-invoke-button` — `devtools/shared/webconsole.ftl` — The button label uses the past participle "Vyvolané" ("Invoked") instead of the command form "Vyvolať" ("Invoke").
+    - Current: `Vyvolané`
+    - Source: `Invoke ({ $shortcut })`
+    - Suggest: `Vyvolať`
+    - In en-US, "Invoke" is an action button, so it needs the infinitive or imperative form, as in the dialog question "Vyvolať getter …". "Vyvolané" means "invoked" and reads like a status, not an action.
+- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — Infinitive "zapnúť" is used where an agreeing participle is required, making the phrase ungrammatical.
+    - Current: `z dôvodu zapnúť predvoľby`
+    - Source: `console.clear() was prevented due to “Persist Logs”`
+    - Suggest: `z dôvodu zapnutej predvoľby`
+    - "z dôvodu zapnúť predvoľby" is ungrammatical Slovak; the genitive noun needs an adjectival participle ("zapnutej predvoľby") to express 'due to the enabled “Persist Logs” setting'.
 - `EditorFileDropFailed` — `dom/chrome/dom/dom.properties` — Verb does not agree with the masculine subject "Prenos".
     - Current: `Prenos súboru do prvku s upraviteľným obsahom zlyhalo`
     - Source: `Dropping a file into a contenteditable element failed: %S.`
@@ -677,6 +783,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Strict-Transport-Security: An error occurred noting the site as a Strict-Transport-Security host.`
     - Suggest: `vyskytla sa chyba pri označovaní stránky ako hostiteľa`
     - "chyba" (feminine) cannot be modified by the neuter "označujúce"; en-US is "An error occurred noting the site as a … host".
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The comma that closes the relative clause before the main verb is missing.
+    - Current: `ktorý beží na tejto stránke spôsobil`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `ktorý beží na tejto stránke, spôsobil`
+    - In Slovak, an embedded relative clause has to be closed off with a comma before the main clause continues.
+- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — The comma that closes the relative clause before the main verb is missing.
+    - Current: `ktorý je príliš dlhý bol`
+    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
+    - Suggest: `ktorý je príliš dlhý, bol`
+    - In Slovak, an embedded relative clause has to be closed off with a comma before the main clause continues.
 - `xslt-aborted` — `dom/dom/xslt.ftl` — Acronym XSLT misspelled as XSTL.
     - Current: `<xsl:message> ukončil transformáciu XSTL.`
     - Source: `XSLT transformation was terminated by <xsl:message>.`
@@ -850,16 +966,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `To enable the extension go to <img data-l10n-name="addons-icon"/> Add-ons in the <img data-l10n-name="menu-icon"/> menu.`
     - Suggest: `Doplnky v ponuke`
     - The preposition “v” with a static location takes the locative (“v ponuke”); “v ponuku” is accusative and ungrammatical.
-- `forms-breach-alerts` — `browser/browser/preferences/preferences.ftl` — Incorrect collocation “prišlo k úniku” instead of “došlo k úniku”.
-    - Current: `na ktorých prišlo k úniku dát`
-    - Source: `accesskey: b label: Show alerts about passwords for breached websites`
-    - Suggest: `na ktorých došlo k úniku dát`
-    - Standard Slovak uses “dôjsť k niečomu” for an event occurring; “prísť k úniku” is a calque and is not correct here.
 - `preferences-copy-profile-header` — `browser/browser/preferences/preferences.ftl` — Case mismatch in the coordinated subject list: “históriu” among nominatives.
     - Current: `skopírujú vaše nastavenia, doplnky, históriu a uložené údaje`
     - Source: `description: The new profile will copy your settings, add-ons, history, and saved data like bookmarks and passwords — but not your account or sync info. label: Copy an existing profile`
     - Suggest: `skopírujú vaše nastavenia, doplnky, história a uložené údaje`
     - With the reflexive passive “sa skopírujú”, the listed items are the grammatical subject and must be nominative (nastavenia, doplnky, história, údaje); “históriu” is accusative and breaks agreement.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Opraviť problém so stránkou” but the string it names, `trustpanel-fix-site-issue-button`, reads “Vyriešiť problém so stránkou”
+    - Current: `heading: Pozor! Niektoré stránky nemusia fungovať podľa očakávaní. message: Niektoré stránky zabudovávajú sledovacie prvky do svojich funkcií alebo obsahu. Keď ich { -brand-short-name } blokuje, stránka vyzerá nefunkčne…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Vyriešiť problém so stránkou`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `security-privacy-status-pending-trackers-label` — `browser/browser/preferences/preferences.ftl` — Wrong case/number: “sledovacích prvok” instead of “sledovacích prvkov”.
     - Current: `koľko sledovacích prvok`
     - Source: `Looking up how many trackers { -brand-short-name } blocked over the last month`
@@ -930,6 +1046,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `<strong>{ $property }</strong> has no effect on this element since it’s not a table cell.`
     - Suggest: `pretože nejde o bunku tabuľky`
     - “tabuľky” must be genitive as the modifier of “bunku”; “tabuľku” repeats the accusative and is ungrammatical.
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — "Evaluation results" is rendered with "hodnotenia" (rating) instead of "vyhodnotenia".
+    - Current: `Výsledky hodnotenia`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `Výsledky vyhodnotenia`
+    - Here "evaluation" means evaluating code, which is "vyhodnotenie". That matches "Vyhodnotený kód" elsewhere in the same file.
+- `webconsole-result-title` — `devtools/shared/webconsole.ftl` — Code evaluation is rendered as "hodnotenie" (rating) instead of "vyhodnotenie".
+    - Current: `Výsledok hodnotenia`
+    - Source: `Evaluation result`
+    - Suggest: `Výsledok vyhodnotenia`
+    - "Hodnotenie" means rating or assessment. The same surface uses "Vyhodnotený kód" for "Evaluated code", which makes this inconsistent and wrong.
 - `preventedConsoleClear` — `devtools/shared/webconsole.properties` — Ungrammatical “z dôvodu zapnúť predvoľby” (infinitive instead of participle).
     - Current: `z dôvodu zapnúť predvoľby “Protokol natrvalo”`
     - Source: `console.clear() was prevented due to “Persist Logs”`
@@ -1053,6 +1179,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `<strong>{ $property }</strong> has no effect because it only applies to floated elements.`
     - Suggest: `pretože sa vzťahuje iba na plávajúce prvky`
     - inactive-css-not-display-block-on-floated-2 in the same file uses “plávajúci” for float; “pohyblivé” means movable and does not denote CSS float.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — Straight apostrophes are used as quotes around the text to type.
+    - Current: `'{ $okString }'`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `„{ $okString }“`
+    - The source uses typographic quotes, and this locale's convention is curly quotes. Straight ASCII apostrophes don't follow it.
 - `download-cert-trust-header` — `security/manager/security/pippki/pippki.ftl` — The question ends with a colon instead of a question mark.
     - Current: `pre nasledujúce účely:`
     - Source: `Do you want to trust “{ $caName }” for the following purposes?`
@@ -1140,8 +1271,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (6)
+### Fixed to date (7)
 
+- `forms-breach-alerts` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-30
 - `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
 - `backup-file-other-browser-restore-step-3-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
 - `colorway-removal-notice-message` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-11-23

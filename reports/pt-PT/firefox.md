@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 318 of 17,120 |
+| **Strings reviewed this run** | 376 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,111 +18,121 @@ Also for pt-PT: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (19)
+### 🆕 New findings (22)
 
-- `ai-window-memories-section-v2` — `browser/browser/aiFeatures.ftl` — Gender agreement error: "guardados" refers to the feminine "memórias".
-    - Current: `são guardados localmente`
-    - Source: `description: { -brand-short-name } can learn from your activity to create memories. They’re used to help tailor your experience and are stored locally on your device. label: Memories`
-    - Suggest: `são guardadas localmente`
-    - The subject is "memórias" (feminine plural), as the earlier "São utilizadas" in the same sentence shows. The participle must be "guardadas".
-- `smart-window-model-gemini` — `browser/browser/aiFeatures.ftl` — The idiom "when you're moving fast" is translated literally as physical movement instead of being in a hurry.
-    - Current: `quando está a mover-se rapidamente`
-    - Source: `description: Quick answers when you’re moving fast. Full name: { $model } by { $ownerName } label: { $shortName }`
-    - Suggest: `quando está com pressa`
-    - "Moving fast" here means being in a hurry. The same source text is rendered "quando está com pressa" / "quando tem pressa" elsewhere in this batch, but this literal version suggests the user is physically moving.
-- `ipprotection-locations-subview-set-default-promo` — `browser/browser/ipProtection.ftl` — Feminine article used before the brand name, inconsistent with the masculine "o { -brand-short-name }" used in the same file.
-    - Current: `Predefina a { -brand-short-name }`
-    - Source: `heading: More locations. More protection. message: {$count ->} [one] Make { -brand-short-name } your default and get { $count } more location. Your links open here, where VPN is built in. [other] Make { -brand-short-nam…`
-    - Suggest: `Predefina o { -brand-short-name }`
-    - pt-PT treats Firefox as masculine ("com o { -brand-short-name }" in the button string right next to this one); "a" is an agreement error.
-- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — Feminine article used before the brand name, inconsistent with the masculine form used elsewhere.
-    - Current: `Obrigado por predefinir a { -brand-short-name }`
-    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
-    - Suggest: `Obrigado por predefinir o { -brand-short-name }`
-    - The brand is masculine in pt-PT ("Abrir ligações com o { -brand-short-name }"); "a" is an agreement error.
-- `newsletter-settings-heading` — `browser/browser/preferences/preferences.ftl` — The label keeps English word order (brand + noun), which is ungrammatical in Portuguese.
-    - Current: `{ -brand-product-name } newsletter`
-    - Source: `description: Get how-tos, advice, and news to make your { -brand-product-name } experience work best for you. label: { -brand-product-name } newsletter`
-    - Suggest: `Newsletter do { -brand-product-name }`
-    - In Portuguese the noun has to come before the possessor, so "Firefox newsletter" should be "Newsletter do Firefox".
-- `newsletter-settings-heading` — `browser/browser/preferences/preferences.ftl` — A serial comma before "e" is not standard in Portuguese.
-    - Current: `tutoriais, dicas, e notícias`
-    - Source: `description: Get how-tos, advice, and news to make your { -brand-product-name } experience work best for you. label: { -brand-product-name } newsletter`
-    - Suggest: `tutoriais, dicas e notícias`
-    - Portuguese punctuation does not put a comma before the "e" that closes a simple list.
-- `payment-moz-box-item-with-security-code-3` — `browser/browser/preferences/preferences.ftl` — Plural participle used for a single security code.
-    - Current: `{ $securityCode } guardados`
-    - Source: `description: { $expDate } \| { $securityCode } saved label: { $cardNumber }`
-    - Suggest: `{ $securityCode } guardado`
-    - $securityCode is a single code name (e.g. CVV), so the participle must be singular; the sibling string already uses "guardado".
-- `reg-app-desc` — `browser/installer/custom.ftl` — "Interface" is feminine in Portuguese but has a masculine article here.
-    - Current: `Um interface familiar`
-    - Source: `{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.`
-    - Suggest: `Uma interface familiar`
-    - The standard pt-PT gender of "interface" is feminine.
-- `mui-text-welcome-info-text` — `browser/installer/mui.ftl` — "guiar" takes a direct object; "guiar-lhe" is ungrammatical.
-    - Current: `Este assistente irá guiar-lhe na instalação`
-    - Source: `This wizard will guide you through the installation of { $BrandFullNameDA }.  It is recommended that you close all other applications before starting Setup. This will make it possible to update relevant system files wit…`
-    - Suggest: `Este assistente irá guiá-lo na instalação`
-    - In pt-PT "guiar" takes a direct object (guiá-lo), not the indirect pronoun "lhe".
-- `mui-text-welcome-info-text` — `browser/installer/mui.ftl` — "fazer possível" is a calque of "make it possible"; Portuguese uses "tornar possível".
-    - Current: `Isto irá fazer possível atualizar`
-    - Source: `This wizard will guide you through the installation of { $BrandFullNameDA }.  It is recommended that you close all other applications before starting Setup. This will make it possible to update relevant system files wit…`
-    - Suggest: `Isto irá tornar possível atualizar`
-    - "fazer possível" is not idiomatic Portuguese; the standard phrasing is "tornar possível".
-- `mui-untext-welcome-info-text` — `browser/installer/mui.ftl` — "guiar" takes a direct object; "guiar-lhe" is ungrammatical.
-    - Current: `Este assistente irá guiar-lhe na desinstalação`
-    - Source: `This wizard will guide you through the uninstallation of { $BrandFullNameDA }.  Before starting the uninstallation, make sure { $BrandFullNameDA } is not running.  { $ClickInstructions }`
-    - Suggest: `Este assistente irá guiá-lo na desinstalação`
-    - In pt-PT "guiar" takes a direct object (guiá-lo), not the indirect pronoun "lhe".
-- `mui-text-finish-info-title` — `browser/installer/mui.ftl` — The gerund "Concluindo" is Brazilian; pt-PT uses "A concluir".
-    - Current: `Concluindo o assistente`
-    - Source: `Completing the { $BrandFullNameDA } Setup Wizard`
-    - Suggest: `A concluir o assistente`
-    - pt-PT writes progressive forms as "a + infinitive", as this locale already does in "A instalar" and "A desinstalar".
-- `warn-min-supported-cpu-msg2` — `browser/installer/nsisstrings.ftl` — Spurious comma after "Parece que" separates the verb from its complement clause.
-    - Current: `Parece que, o { $BrandShortName }`
-    - Source: `It looks like { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires a processor with { $MinSupportedCPU } support. Please click the OK button for additional information.`
-    - Suggest: `Parece que o { $BrandShortName }`
-    - A comma between "Parece que" and its subordinate clause is ungrammatical in Portuguese; the sibling strings correctly omit it.
-- `error-download-cont` — `browser/installer/nsisstrings.ftl` — Present "pode" used where the past "pôde" is needed for "couldn't be installed".
-    - Current: `não pode ser instalado`
-    - Source: `It looks like { $BrandShortName } couldn’t be installed. Choose OK to start over.`
-    - Suggest: `não pôde ser instalado`
-    - The en-US says the install failed ("couldn't be installed"), which takes the past tense "pôde" with an accent; "pode" means "can't".
-- `mui-untext-finish-info-title` — `browser/installer/mui.ftl` — Gerund "Concluindo" is Brazilian usage; pt-PT uses "a + infinitive".
-    - Current: `Concluindo o assistente`
-    - Source: `Completing the { $BrandFullNameDA } Uninstall Wizard`
-    - Suggest: `A concluir o assistente`
-    - European Portuguese uses the progressive "a concluir" rather than the gerund, as this locale does elsewhere (e.g. "A instalar agora…").
-- `nsis-click-install` — `browser/installer/override.ftl` — Missing preposition "em" after "Clique".
-    - Current: `Clique Instalar`
-    - Source: `Click Install to start the installation.`
-    - Suggest: `Clique em Instalar`
-    - In pt-PT "clicar" takes "em" here, and the other installer strings in this file say "Clique em Seguinte" and "Clique em Desinstalar".
-- `nsis-dir-text` — `browser/installer/override.ftl` — The text tells the user to click "Procurar", but the button is labelled "Explorar…".
-    - Current: `clique em Procurar`
-    - Source: `Setup will install { $BrandFullNameDA } in the following folder. To install in a different folder, click Browse and select another folder. { $ClickInstructions }`
-    - Suggest: `clique em Explorar`
-    - The en-US says "click Browse", which names the button in nsis-browse-btn. That button is translated "Explorar…", so the user is told to click a button that doesn't exist. The instruction and the button label should use the same word.
-- `errDisallowedProcessingInstructionTarget` — `dom/chrome/layout/htmlparser.properties` — "Processing instruction targets" is misread as "the processing of instruction targets", and the verb does not agree with the singular subject.
-    - Current: `O processamento dos destinos de instrução “xml” e “xml-stylesheet” não são permitidos.`
-    - Source: `Processing instruction targets “xml” and “xml-stylesheet” are not allowed. Treating the processing instruction as a comment.`
-    - Suggest: `Os destinos de instrução de processamento “xml” e “xml-stylesheet” não são permitidos.`
-    - The en-US refers to the targets of a processing instruction, and these targets are what is not allowed. The translation says the processing of the targets is not allowed, which changes the meaning. It also pairs the singular subject "O processamento" with the plural verb "são".
-- `credit-card-label-with-security-code-3` — `toolkit/toolkit/payments/payments.ftl` — The participle "guardados" is plural, but it refers to a single security code.
-    - Current: `{ $securityCode } guardados`
-    - Source: `(value): { $label } \| { $securityCode } saved aria-label: { $ariaLabel }, { $securityCode } saved`
-    - Suggest: `{ $securityCode } guardado`
-    - The developer comment says $securityCode is the name of the card's single security code (for example "CVV"). The participle should therefore be masculine singular "guardado". The same error appears in the aria-label.
+- `webconsole-menu-copy-all-messages` — `devtools/shared/webconsole.ftl` — Access key `X` of `webconsole-menu-copy-all-messages` is not present in its label
+    - Current: `X`
+    - Source: `accesskey: M label: Copy all Messages`
+    - The label is “Copiar todas as mensagens”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Corrigir problema no site” but the string it names, `trustpanel-fix-site-issue-button`, reads “Corrigir problema do site”
+    - Current: `heading: Atenção! Alguns sites podem não funcionar de acordo com o esperado. message: Alguns sites integram rastreadores nas suas funcionalidades ou conteúdos. Quando o { -brand-short-name } os bloqueia, o site pode não…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Corrigir problema do site`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `ai-smart-form-fill-no-changes-description` — `browser/browser/aiWindow.ftl` — The instruction refers to the "Fill from sources" button as "Preencher a partir das fontes", but the button's actual label is "Preencher a partir de fontes".
+    - Current: `escolha Preencher a partir das fontes`
+    - Source: `Some fields may have changed or were already filled in. To try again, clear a field, select it, and then choose Fill from sources.`
+    - Suggest: `escolha Preencher a partir de fontes`
+    - The en-US names a UI element ("Fill from sources"). Its pt-PT label in ai-smart-form-fill-autocomplete-sources-label is "Preencher a partir de fontes", so the instruction should quote that exact label.
+- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — The instruction refers to the "Fill from sources" button as "Preencher a partir das fontes", but the button's actual label is "Preencher a partir de fontes".
+    - Current: `escolha Preencher a partir das fontes`
+    - Source: `Something went wrong. To try again, select a form field and choose Fill from sources.`
+    - Suggest: `escolha Preencher a partir de fontes`
+    - The en-US names a UI element ("Fill from sources"). Its pt-PT label in ai-smart-form-fill-autocomplete-sources-label is "Preencher a partir de fontes", so the instruction should quote that exact label.
+- `trustpanel-connection-info-header` — `browser/browser/browser.ftl` — The title says "connection protections" but the source says "connection info".
+    - Current: `Proteções da ligação para`
+    - Source: `title: Connection info for { $host }`
+    - Suggest: `Informações da ligação para`
+    - The en-US title is "Connection info for { $host }", but "Proteções da ligação" means "Connection protections". It looks like the wording of an older version of this string was kept, so the title now names the wrong thing.
+- `window-lock-private-description-macos` — `browser/browser/windowLock.ftl` — The verbs in the list don't agree: subjunctive "for trancado" sits next to indicative "entra" and "inicia", and there is a comma before "ou".
+    - Current: `quando o seu computador for trancado, entra em modo de espera, ou inicia a proteção de ecrã`
+    - Source: `{ -brand-short-name } hides your private pages when your computer locks, goes to sleep, or starts the screen saver.`
+    - Suggest: `quando o seu computador for trancado, entrar em modo de espera ou iniciar a proteção de ecrã`
+    - The three conditions should share one verb form after "quando". Mixing moods is ungrammatical, and Portuguese doesn't use a serial comma before "ou".
+- `move-to-mini-window-alt` — `browser/browser/miniWindow.ftl` — Capitalisation differs between the plural variants of the same label ("Mini Janela" vs "Mini janela" and "Mini janelas").
+    - Current: `[one] Mini janela [other] Mini janelas`
+    - Source: `accesskey: M label: {$tabCount ->} [1] Mini Window [other] Mini Windows`
+    - Suggest: `[one] Mini Janela [other] Mini Janelas`
+    - The [1] variant and the related context-menu labels use title case ("Abrir numa Mini Janela"), so the other variants are inconsistent.
+- `trustpanel-blocker-description-redesign` — `browser/browser/browser.ftl` — "bloqueados de recolher" is a calque of the English and isn't idiomatic Portuguese.
+    - Current: `foram bloqueados de recolher`
+    - Source: `These trackers were blocked from collecting info about your browsing.`
+    - Suggest: `foram impedidos de recolher`
+    - In Portuguese, "bloquear" doesn't take "de" plus an infinitive. The related string trustpanel-etp-off-description-redesign already uses "impedir que … recolham".
+- `dom-form-validation-number-range-overflow` — `dom/dom/form-validation.ftl` — Incorrect comparative construction “maior a”; Portuguese requires “maior que” or “superior a”.
+    - Current: `não seja maior a { $maximum }`
+    - Source: `Please select a value that is no more than { $maximum }.`
+    - Suggest: `não seja superior a { $maximum }`
+    - “maior” takes “que” (or “do que”); “maior a” is ungrammatical. “superior a” matches the parallel “posterior a” and “anterior a” in the sibling strings.
+- `CSPReportOnlyMetaIgnored` — `dom/chrome/security/csp.properties` — Spurious space before the comma after “<meta>”.
+    - Current: `elemento <meta> , o que`
+    - Source: `The report-only Content Security Policy “%1$S” was delivered via a <meta> element, which is disallowed. The policy has been ignored.`
+    - Suggest: `elemento <meta>, o que`
+    - A space before a comma is a typographic error visible in the console message.
+- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" is rendered as an imperative verb plus "parente" (a family relative), so the tooltip reads "Shift relative of the selected element".
+    - Current: `Deslocar parente do elemento selecionado`
+    - Source: `Offset parent of the selected element`
+    - Suggest: `Elemento pai de deslocamento do elemento selecionado`
+    - The en-US names the offsetParent DOM node, the ancestor that positioning is measured from. "Deslocar" turns it into a command and "parente" means a family relative, not a DOM parent ("pai"/"ascendente").
+- `boxmodel-offset-parent` — `devtools/client/boxmodel.ftl` — The noun label "offset" is translated as the verb "deslocar" ("to shift").
+    - Current: `deslocar`
+    - Source: `offset`
+    - Suggest: `deslocamento`
+    - Per the comment, this is a short label in front of the offset-parent DOM node. It names something and is not an action, so an infinitive verb is wrong.
+- `font-inspector-no-fonts-used` — `devtools/client/font-inspector.ftl` — "Fonts" is rendered as "tipo de fonte", unlike "tipos de letra" everywhere else in the Font Inspector.
+    - Current: `Nenhum tipo de fonte utilizado`
+    - Source: `No fonts used on the current element.`
+    - Suggest: `Nenhum tipo de letra utilizado`
+    - Every other string in this panel translates "fonts" as "tipos de letra". "Tipo de fonte" is a non-standard mix of the two terms.
+- `webconsole-commands-unblocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $url }"`
+    - Source: `Removed blocking filter “{ $url }”`
+    - Suggest: `“{ $url }”`
+    - pt-PT convention is curly double quotes; the sibling string webconsole-commands-blocked-url uses “…”.
+- `browserconsole-multiprocess-title` — `devtools/shared/webconsole.ftl` — "multi-processo" is misspelled; under the 1990 Spelling Agreement the prefix joins directly: "multiprocesso".
+    - Current: `multi-processo`
+    - Source: `Multiprocess Browser Console`
+    - Suggest: `multiprocesso`
+    - The prefix "multi-" is written without a hyphen when the next word starts with a consonant other than h or i.
+- `webconsole-commands-start-tracing-to-debugger-sidebar` — `devtools/shared/webconsole-commands.ftl` — "tracing" is rendered as "Análise" (analysis), unlike the other tracing strings in this file.
+    - Current: `Análise iniciada`
+    - Source: `Started tracing to Debugger Sidebar`
+    - Suggest: `Rastreamento iniciado`
+    - The other tracing strings in the same file use "Rastreamento" or "Monitorização"; "Análise" means analysis, which is not what tracing is.
+- `webconsole-table-iteration-index` — `devtools/shared/webconsole.ftl` — "iteration" is mistranslated as "interação" (interaction) instead of "iteração".
+    - Current: `(índice da interação)`
+    - Source: `(iteration index)`
+    - Suggest: `(índice da iteração)`
+    - The en-US says "iteration index". "Interação" means "interaction", a different concept.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — The closing quote around the placeholder is an opening single quote (‘) instead of a closing one (’).
+    - Current: `‘{ $okString }‘`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `‘{ $okString }’`
+    - The source uses ‘…’. The translation uses ‘ on both sides, so the quotes don't match.
+- `webconsole-disabled-icon-title` — `devtools/shared/webconsole.ftl` — "não está mais ativa" is a Brazilian construction; European Portuguese uses "já não está ativa".
+    - Current: `não está mais ativa`
+    - Source: `This message is no longer active, message details are not available`
+    - Suggest: `já não está ativa`
+    - In pt-PT, "no longer" is normally "já não". "Não … mais" in this sense is Brazilian usage.
+- `webconsole-reverse-search-results` — `devtools/shared/webconsole.ftl` — The English word "of" was left untranslated in the plural variant.
+    - Current: `{ $index } of { $total } resultados`
+    - Source: `{$total ->} [one] { $total } result [other] { $index } of { $total } results`
+    - Suggest: `{ $index } de { $total } resultados`
+    - The rest of the string is translated, but the connector "of" is still in English. In Portuguese it is "de".
+- `webconsole-settings-autocomplete` — `devtools/shared/webconsole.ftl` — The tooltip uses the Brazilian "você digita" instead of standard pt-PT wording.
+    - Current: `à medida que você digita`
+    - Source: `label: Enable Autocompletion title: If you enable this option the input will display suggestions as you type in it`
+    - Suggest: `à medida que escreve`
+    - pt-PT UI strings leave out "você" and use "escrever", not "digitar". The neighbouring string here ("à medida que a introduz") already follows that pattern.
+- `browserconsole-settings-network-monitoring` — `devtools/shared/webconsole.ftl` — The label uses English title case, unlike the other labels, which use sentence case.
+    - Current: `Ativar Monitorização de Rede`
+    - Source: `label: Enable Network Monitoring title: Enable this to start listening to network requests`
+    - Suggest: `Ativar monitorização de rede`
+    - Portuguese does not capitalize every word in titles. All the other settings labels in this file use sentence case (e.g. "Agrupar mensagens semelhantes").
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `splitview-onboarding-callout-subtitle-1` — `browser/browser/featureCallout.ftl` — `splitview-onboarding-callout-subtitle-1` quotes “Adicionar vista dividida” but the string it names, `customkeys-view-add-split-view`, reads “Adicionar Vista Dividida”
-    - Current: `Clique com o botão direito do rato neste separador e escolha “Adicionar vista dividida” para ver dois separadores em simultâneo.`
-    - Source: `Right-click this tab and choose “Add Split View” to see two tabs at once.`
-    - Suggest: `Adicionar Vista Dividida`
-    - In the source this string quotes “Add Split View”, which is exactly the value of `customkeys-view-add-split-view` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -142,8 +152,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,120 |
+| Files | 347 |
+| Strings | 17,491 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -153,11 +163,11 @@ _Nothing retired._
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 1 |
+| Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 23 |
+| Access keys not in their label | 24 |
 | Markup & `data-l10n-name` defects | 3 |
-| Typography deviations from this locale's own norm | 41 |
+| Typography deviations from this locale's own norm | 42 |
 
 ### Completeness
 
@@ -169,9 +179,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 569, `curly-single` 114, `straight-double` 40 | **curly-double** |
+| quotes | `curly-double` 582, `curly-single` 114, `straight-double` 41 | **curly-double** |
 | apostrophe | `typographic` 124, `straight` 31 | **typographic** |
-| ellipsis | `char` 383, `ascii` 28 | **char** |
+| ellipsis | `char` 386, `ascii` 28 | **char** |
 | dash | `em` 66, `en` 8 | **em** |
 | nbsp | `total` 42, `before-punctuation` 2, `space-before-punctuation` 6 | **total** |
 
@@ -179,20 +189,20 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 41 strings** — 41 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `LenientThisWarning`, `PushMessageBadSenderKey`, `SSL_ERROR_SYM_KEY_UNWRAP_FAILURE`, `about-debugging-setup-usb-status-updating`, `about-debugging-sidebar-runtime-item-waiting-for-browser`, `about-logins-import-dialog-error-try-import-again`, `accessibility-text-label-issue-optgroup-label2`, `appmenu-fxa-setup-sync`, `browser-languages-downloading`, `browser-languages-search`, `browser-languages-searching`, `cfr-doorhanger-bookmark-fxa-link-text` …and 28 more
+- **typography — 42 strings** — 42 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `LenientThisWarning`, `PushMessageBadSenderKey`, `SSL_ERROR_SYM_KEY_UNWRAP_FAILURE`, `about-debugging-setup-usb-status-updating`, `about-debugging-sidebar-runtime-item-waiting-for-browser`, `about-logins-import-dialog-error-try-import-again`, `accessibility-text-label-issue-optgroup-label2`, `appmenu-fxa-setup-sync`, `browser-languages-downloading`, `browser-languages-search`, `browser-languages-searching`, `cfr-doorhanger-bookmark-fxa-link-text` …and 29 more
 
 ---
 
-## 3. Open findings (349)
+## 3. Open findings (371)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 183 |
-| 2 | Wrong content (says something other than the English) | 132 |
-| 3 | Degraded language (grammar, spelling, terminology) | 28 |
-| 4 | Cosmetic (typography, spacing) | 6 |
+| 2 | Wrong content (says something other than the English) | 139 |
+| 3 | Degraded language (grammar, spelling, terminology) | 38 |
+| 4 | Cosmetic (typography, spacing) | 11 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -474,7 +484,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `x y radius color`
     - Suggest: `x y raio cor`
     - The comment says this is the placeholder for drop-shadow's input, i.e. the list of expected values; as translated it no longer tells the user the order or number of values.
-- _…and 58 more; see `state/` for the full list._
+- _…and 59 more; see `state/` for the full list._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
@@ -483,6 +493,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `description: Quick answers when you’re moving fast. Full name: { $model } by { $ownerName } label: { $shortName }`
     - Suggest: `quando está com pressa`
     - "Moving fast" here means being in a hurry. The same source text is rendered "quando está com pressa" / "quando tem pressa" elsewhere in this batch, but this literal version suggests the user is physically moving.
+- `trustpanel-connection-info-header` — `browser/browser/browser.ftl` — The title says "connection protections" but the source says "connection info".
+    - Current: `Proteções da ligação para`
+    - Source: `title: Connection info for { $host }`
+    - Suggest: `Informações da ligação para`
+    - The en-US title is "Connection info for { $host }", but "Proteções da ligação" means "Connection protections". It looks like the wording of an older version of this string was kept, so the title now names the wrong thing.
 - `perplexity-callout-theme-2-title` — `browser/browser/featureCallout.ftl` — The brand name Perplexity is misspelled as “Perflexity” throughout the Perplexity callout strings.
     - Current: `Perflexity`
     - Source: `Try Perplexity: a new way to search`
@@ -533,6 +548,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: x label: Duplicate Tabs`
     - Suggest: `Separadores Duplicados`
     - The developer comment says this item under "Close Multiple" closes duplicate tabs. The translation reads as an action that duplicates tabs.
+- `boxmodel-offset-parent` — `devtools/client/boxmodel.ftl` — The noun label "offset" is translated as the verb "deslocar" ("to shift").
+    - Current: `deslocar`
+    - Source: `offset`
+    - Suggest: `deslocamento`
+    - Per the comment, this is a short label in front of the offset-parent DOM node. It names something and is not an action, so an infinitive verb is wrong.
+- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" is rendered as an imperative verb plus "parente" (a family relative), so the tooltip reads "Shift relative of the selected element".
+    - Current: `Deslocar parente do elemento selecionado`
+    - Source: `Offset parent of the selected element`
+    - Suggest: `Elemento pai de deslocamento do elemento selecionado`
+    - The en-US names the offsetParent DOM node, the ancestor that positioning is measured from. "Deslocar" turns it into a command and "parente" means a family relative, not a DOM parent ("pai"/"ascendente").
 - `netmonitor.security.usedOcsp` — `devtools/client/netmonitor.properties` — The OCSP acronym is misspelled as OSCSP.
     - Current: `(OSCSP)`
     - Source: `Used Online Certificate Status Protocol (OCSP):`
@@ -548,6 +573,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `:unblock URL_STRING  Stop blocking network requests    It accepts only one argument, the exact same string previously passed to :block.`
     - Suggest: `:unblock URL_STRING`
     - URL_STRING is a literal argument name in the usage help and must match the en-US token.
+- `webconsole-reverse-search-results` — `devtools/shared/webconsole.ftl` — The English word "of" was left untranslated in the plural variant.
+    - Current: `{ $index } of { $total } resultados`
+    - Source: `{$total ->} [one] { $total } result [other] { $index } of { $total } results`
+    - Suggest: `{ $index } de { $total } resultados`
+    - The rest of the string is translated, but the connector "of" is still in English. In Portuguese it is "de".
+- `webconsole-table-iteration-index` — `devtools/shared/webconsole.ftl` — "iteration" is mistranslated as "interação" (interaction) instead of "iteração".
+    - Current: `(índice da interação)`
+    - Source: `(iteration index)`
+    - Suggest: `(índice da iteração)`
+    - The en-US says "iteration index". "Interação" means "interaction", a different concept.
 - `MathML_DeprecatedMoverNonExplicitAccentWarning` — `dom/chrome/dom/dom.properties` — Attribute name “accent” translated to “acento” although the comment forbids it.
     - Current: `um atributo de acento explícito`
     - Source: `Inferring the accent property from the core operator is deprecated. Consider adding an explicit accent attribute to “%S”.`
@@ -731,6 +766,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `label: Edit controls title: Edit controls`
     - Suggest: `Controlos de edição`
     - The en-US "Edit controls" names a group of editing controls. In Portuguese, "de" followed by an infinitive does not work as a noun modifier here. The natural form is "Controlos de edição", which matches "Controlos de zoom" next to it.
+- `trustpanel-blocker-description-redesign` — `browser/browser/browser.ftl` — "bloqueados de recolher" is a calque of the English and isn't idiomatic Portuguese.
+    - Current: `foram bloqueados de recolher`
+    - Source: `These trackers were blocked from collecting info about your browsing.`
+    - Suggest: `foram impedidos de recolher`
+    - In Portuguese, "bloquear" doesn't take "de" plus an infinitive. The related string trustpanel-etp-off-description-redesign already uses "impedir que … recolham".
 - `trustpanel-list-label-fingerprinter` — `browser/browser/browser.ftl` — “Fingerprinters” rendered as “known identifiers”, inconsistent with “identificadores digitais” used for the same term elsewhere in the same panel.
     - Current: `{ $count } identificador conhecido`
     - Source: `{$count ->} [one] { $count } Fingerprinters [other] { $count } Fingerprinters`
@@ -841,6 +881,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `message: All extensions have been disabled by Troubleshoot Mode.`
     - Suggest: `O modo de diagnóstico desativou todas as extensões.`
     - menubar.ftl and safeMode.ftl consistently name the feature "Modo de diagnóstico", so this message points users at a mode they cannot find under that name.
+- `window-lock-private-description-macos` — `browser/browser/windowLock.ftl` — The verbs in the list don't agree: subjunctive "for trancado" sits next to indicative "entra" and "inicia", and there is a comma before "ou".
+    - Current: `quando o seu computador for trancado, entra em modo de espera, ou inicia a proteção de ecrã`
+    - Source: `{ -brand-short-name } hides your private pages when your computer locks, goes to sleep, or starts the screen saver.`
+    - Suggest: `quando o seu computador for trancado, entrar em modo de espera ou iniciar a proteção de ecrã`
+    - The three conditions should share one verb form after "quando". Mixing moods is ungrammatical, and Portuguese doesn't use a serial comma before "ou".
 - `newTabContainer.tooltip` — `browser/chrome/browser/browser.properties` — Same source phrase "Open a new tab (%S)" rendered as imperative here but infinitive in newTabButton.tooltip
     - Current: `Abra um novo separador (%S)`
     - Source: `Open a new tab (%S) Press and hold to open a new container tab`
@@ -921,6 +966,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Request Cookies`
     - Suggest: `Cookies do pedido`
     - requestHeaders, paramsNoPayloadText, netmonitor.tab.request and the rest of the panel all use “pedido” for request; this single label breaks the panel's terminology.
+- `browserconsole-multiprocess-title` — `devtools/shared/webconsole.ftl` — "multi-processo" is misspelled; under the 1990 Spelling Agreement the prefix joins directly: "multiprocesso".
+    - Current: `multi-processo`
+    - Source: `Multiprocess Browser Console`
+    - Suggest: `multiprocesso`
+    - The prefix "multi-" is written without a hyphen when the next word starts with a consonant other than h or i.
+- `webconsole-disabled-icon-title` — `devtools/shared/webconsole.ftl` — "não está mais ativa" is a Brazilian construction; European Portuguese uses "já não está ativa".
+    - Current: `não está mais ativa`
+    - Source: `This message is no longer active, message details are not available`
+    - Suggest: `já não está ativa`
+    - In pt-PT, "no longer" is normally "já não". "Não … mais" in this sense is Brazilian usage.
 - `netTimeout` — `dom/chrome/appstrings.properties` — Missing accent: “operaçao”.
     - Current: `A operaçao expirou ao tentar contactar %S.`
     - Source: `The operation timed out when attempting to contact %S.`
@@ -961,6 +1016,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Ignoring duplicate source %1$S`
     - Suggest: `A ignorar fonte duplicada %1$S`
     - “suplicada” is not a word; the source says “duplicate source”.
+- `dom-form-validation-number-range-overflow` — `dom/dom/form-validation.ftl` — Incorrect comparative construction “maior a”; Portuguese requires “maior que” or “superior a”.
+    - Current: `não seja maior a { $maximum }`
+    - Source: `Please select a value that is no more than { $maximum }.`
+    - Suggest: `não seja superior a { $maximum }`
+    - “maior” takes “que” (or “do que”); “maior a” is ungrammatical. “superior a” matches the parallel “posterior a” and “anterior a” in the sibling strings.
 - `dom-manifest-image-unsupported-purposes` — `dom/dom/manifest.ftl` — The [one] variant uses the plural 'finalidades não suportadas' for a single unsupported purpose.
     - Current: `inclui finalidades não suportadas`
     - Source: `{$count ->} [one] { $memberName } item at index { $index } includes an unsupported purpose: { $purposes }. [other] { $memberName } item at index { $index } includes unsupported purposes: { $purposes }.`
@@ -976,32 +1036,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `An X.509 version 1 certificate that is not a trust anchor was used to issue the server’s certificate. X.509 version 1 certificates are deprecated and should not be used to sign other certificates.`
     - Suggest: `Foi utilizado um certificado X.509 versão 1`
     - Missing “z” in “utilizado”.
-- `certErrorMitM2` — `security/manager/chrome/pipnss/pipnss.properties` — Missing infinitive ending: “ajuda a assegura”.
-    - Current: `O armazenamento CA ajuda a assegura que`
-    - Source: `%S is backed by the non-profit Mozilla, which administers a completely open certificate authority (CA) store. The CA store helps ensure that certificate authorities are following best practices for user security.`
-    - Suggest: `O armazenamento CA ajuda a assegurar que`
-    - “ajudar a” requires the infinitive “assegurar”.
-- `pageInfo_WeakCipher` — `security/manager/chrome/pippki/pippki.properties` — Unconjugated verb: “Outras pessoas poder ver”.
-    - Current: `Outras pessoas poder ver a sua informação`
-    - Source: `Your connection to this website uses weak encryption and is not private. Other people can view your information or modify the website’s behavior.`
-    - Suggest: `Outras pessoas podem ver a sua informação`
-    - The main clause has no finite verb; this text is shown in the Page Info security panel.
-- `pkcs12-info-no-smartcard-backup` — `security/manager/security/certificates/certManager.ftl` — Agreement error and mistranslated “hardware security device”.
-    - Current: `a partir de um dispositivos com segurança como, por exemplo, um smart card`
-    - Source: `It is not possible to back up certificates from a hardware security device such as a smart card.`
-    - Suggest: `a partir de um dispositivo de segurança de hardware como, por exemplo, um smart card`
-    - “um dispositivos” mixes singular article with plural noun, and “dispositivo com segurança” is not the established term (“dispositivo de segurança” is used throughout deviceManager.ftl and pipnss).
-- `pkcs12-unknown-err-restore` — `security/manager/security/certificates/certManager.ftl` — English “for” left in place of “por”.
-    - Current: `Falhou a restauração do ficheiro PKCS #12 for razões desconhecidas.`
-    - Source: `Failed to restore the PKCS #12 file for unknown reasons.`
-    - Suggest: `Falhou a restauração do ficheiro PKCS #12 por razões desconhecidas.`
-    - The adjacent strings pkcs12-unknown-err-backup and pkcs12-unknown-err correctly use “por razões desconhecidas”.
-- `mlmodel-description` — `toolkit/toolkit/about/aboutAddons.ftl` — Participle does not agree with the feminine plural subject.
-    - Current: `Algumas funcionalidades e extensões no { -brand-short-name } são suportados`
-    - Source: `Some features and extensions in { -brand-short-name } are powered by AI models that work locally on your device. This approach protects your privacy and, in many cases, speeds up performance. <a data-l10n-name="learn-mo…`
-    - Suggest: `Algumas funcionalidades e extensões no { -brand-short-name } são suportadas`
-    - “funcionalidades e extensões” are both feminine plural, so the participle must be “suportadas”.
-- _…and 16 more; see `state/` for the full list._
+- _…and 21 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1015,6 +1050,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `We have come to visit you in peace and with goodwill!`
     - Suggest: `Viemos visitar-vos em paz e de boa vontade!`
     - “visitar” takes a direct object, so the clitic must be -o/-vos, not -lhe; the surrounding page addresses humans in the plural (“Bem-vindos, humanos!”).
+- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — The instruction refers to the "Fill from sources" button as "Preencher a partir das fontes", but the button's actual label is "Preencher a partir de fontes".
+    - Current: `escolha Preencher a partir das fontes`
+    - Source: `Something went wrong. To try again, select a form field and choose Fill from sources.`
+    - Suggest: `escolha Preencher a partir de fontes`
+    - The en-US names a UI element ("Fill from sources"). Its pt-PT label in ai-smart-form-fill-autocomplete-sources-label is "Preencher a partir de fontes", so the instruction should quote that exact label.
+- `ai-smart-form-fill-no-changes-description` — `browser/browser/aiWindow.ftl` — The instruction refers to the "Fill from sources" button as "Preencher a partir das fontes", but the button's actual label is "Preencher a partir de fontes".
+    - Current: `escolha Preencher a partir das fontes`
+    - Source: `Some fields may have changed or were already filled in. To try again, clear a field, select it, and then choose Fill from sources.`
+    - Suggest: `escolha Preencher a partir de fontes`
+    - The en-US names a UI element ("Fill from sources"). Its pt-PT label in ai-smart-form-fill-autocomplete-sources-label is "Preencher a partir de fontes", so the instruction should quote that exact label.
 - `backup-service-error-unsupported-application` — `browser/browser/backupSettings.ftl` — Duplicated negation word “não não” in the backup error message.
     - Current: `não não foi criado pelo`
     - Source: `heading: This file isn’t working message: The file you chose was not created by { -brand-short-name }. Choose a different file and try again.`
@@ -1205,6 +1250,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Use a local provider, if possible`
     - Suggest: `Utilizar um fornecedor local, se possível`
     - Misspelling of “fornecedor”, which is spelled correctly in every neighbouring DoH string.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Corrigir problema no site” but the string it names, `trustpanel-fix-site-issue-button`, reads “Corrigir problema do site”
+    - Current: `heading: Atenção! Alguns sites podem não funcionar de acordo com o esperado. message: Alguns sites integram rastreadores nas suas funcionalidades ou conteúdos. Quando o { -brand-short-name } os bloqueia, o site pode não…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Corrigir problema do site`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `security-block-uncommon-software` — `browser/browser/preferences/preferences.ftl` — Wrong clitic: “Avisar-lhe” instead of “Avisá-lo”.
     - Current: `Avisar-lhe acerca de software não-solicitado e incomum`
     - Source: `accesskey: c label: Warn you about unwanted and uncommon software`
@@ -1290,22 +1340,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Setup will install { $BrandFullNameDA } in the following folder. To install in a different folder, click Browse and select another folder. { $ClickInstructions }`
     - Suggest: `clique em Explorar`
     - The en-US says "click Browse", which names the button in nsis-browse-btn. That button is translated "Explorar…", so the user is told to click a button that doesn't exist. The instruction and the button label should use the same word.
-- `accessibility.enable.enabledTitle` — `devtools/client/accessibility.properties` — Number agreement error: singular subject with plural verb and participle.
-    - Current: `O serviço de acessibilidade serão ligados`
-    - Source: `Accessibility service will be turned on for all tabs and windows.`
-    - Suggest: `O serviço de acessibilidade será ligado`
-    - “O serviço” is singular; the parallel string accessibility.disable.enabledTitle correctly uses “será desligado”.
-- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` quotes “Quebrar em…” but the string it names, `watchpoints.submenu`, reads “Interromper em…”
-    - Current: `Clique com o botão direito num elemento no Inspetor e selecione “Quebrar em…” para adicionar um ponto de quebra`
-    - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
-    - Suggest: `Interromper em…`
-    - In the source this string quotes “Break on…”, which is exactly the value of `watchpoints.submenu` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `individuals.state.error.full` — `devtools/client/memory.properties` — Ungrammatical “enquanto ao obter”.
-    - Current: `Ocorreu um erro enquanto ao obter indivíduos no grupo`
-    - Source: `There was an error while fetching individuals in the group`
-    - Suggest: `Ocorreu um erro ao obter indivíduos no grupo`
-    - “enquanto” and “ao” cannot be stacked; one of them must go.
-- _…and 27 more; see `state/` for the full list._
+- _…and 33 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
@@ -1334,6 +1369,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `label: Show More in Sidebar`
     - Suggest: `Mostrar mais na barra lateral`
     - pt-PT UI labels use sentence case. Capitalising each word copies English title case.
+- `move-to-mini-window-alt` — `browser/browser/miniWindow.ftl` — Capitalisation differs between the plural variants of the same label ("Mini Janela" vs "Mini janela" and "Mini janelas").
+    - Current: `[one] Mini janela [other] Mini janelas`
+    - Source: `accesskey: M label: {$tabCount ->} [1] Mini Window [other] Mini Windows`
+    - Suggest: `[one] Mini Janela [other] Mini Janelas`
+    - The [1] variant and the related context-menu labels use title case ("Abrir numa Mini Janela"), so the other variants are inconsistent.
 - `newtab-custom-widget-wrexhamafc` — `browser/browser/newtab/newtab.ftl` — There is a double space between "do" and "Wrexham" in the menu label.
     - Current: `Abrir menu do  Wrexham AFC`
     - Source: `label: Wrexham AFC menu-label: Open Wrexham AFC menu title: Wrexham AFC`
@@ -1409,6 +1449,26 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: t label: Settings…`
     - Suggest: `Definições…`
     - Every other truncated label in this partition uses "…"; the same deviation also occurs in translations-panel-translate-button-loading ("Por favor, aguarde...").
+- `webconsole-commands-unblocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $url }"`
+    - Source: `Removed blocking filter “{ $url }”`
+    - Suggest: `“{ $url }”`
+    - pt-PT convention is curly double quotes; the sibling string webconsole-commands-blocked-url uses “…”.
+- `browserconsole-settings-network-monitoring` — `devtools/shared/webconsole.ftl` — The label uses English title case, unlike the other labels, which use sentence case.
+    - Current: `Ativar Monitorização de Rede`
+    - Source: `label: Enable Network Monitoring title: Enable this to start listening to network requests`
+    - Suggest: `Ativar monitorização de rede`
+    - Portuguese does not capitalize every word in titles. All the other settings labels in this file use sentence case (e.g. "Agrupar mensagens semelhantes").
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — The closing quote around the placeholder is an opening single quote (‘) instead of a closing one (’).
+    - Current: `‘{ $okString }‘`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `‘{ $okString }’`
+    - The source uses ‘…’. The translation uses ‘ on both sides, so the quotes don't match.
+- `CSPReportOnlyMetaIgnored` — `dom/chrome/security/csp.properties` — Spurious space before the comma after “<meta>”.
+    - Current: `elemento <meta> , o que`
+    - Source: `The report-only Content Security Policy “%1$S” was delivered via a <meta> element, which is disallowed. The policy has been ignored.`
+    - Suggest: `elemento <meta>, o que`
+    - A space before a comma is a typographic error visible in the console message.
 - `clear-startup-cache-label` — `toolkit/toolkit/about/aboutSupport.ftl` — Three dots preceded by a space instead of the ellipsis character.
     - Current: `Limpar cache de arranque ...`
     - Source: `Clear startup cache…`

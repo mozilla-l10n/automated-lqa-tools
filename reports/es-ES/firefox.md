@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1,672 of 17,008 |
+| **Strings reviewed this run** | 230 of 17,235 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,86 +18,87 @@ Also for es-ES: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (12)
+### 🆕 New findings (15)
 
-- `safebrowsing-reported-attack-site-message` — `browser/browser/browser.ftl` — The translation drops "Reported" and states as fact that the site is an attack site.
-    - Current: `¡Este sitio es una web atacante!`
-    - Source: `Reported Attack Site!`
-    - Suggest: `¡Sitio atacante denunciado!`
-    - The en-US says the site has been reported as an attack site; the Spanish states as fact that it attacks. The sibling strings ("sospechoso de", "identificado como") keep the reported/identified hedge.
-- `reg-app-desc` — `browser/installer/custom.ftl` — Spelling error: "usario" instead of "usuario".
-    - Current: `interfaz de usario`
-    - Source: `{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.`
-    - Suggest: `interfaz de usuario`
-    - "User interface" is "interfaz de usuario" in Spanish; "usario" is a typo.
-- `context-safe-mode` — `browser/installer/custom.ftl` — The label keeps the English word order and capitalisation ("{ $BrandShortName } Modo Seguro").
-    - Current: `{ $BrandShortName } Modo Seguro`
-    - Source: `(value): { $BrandShortName } Safe Mode accesskey: S`
-    - Suggest: `Modo seguro de { $BrandShortName }`
-    - Spanish needs the possessive construction here, as in the sibling string "Opciones de { $BrandShortName }". Spanish also does not capitalise common nouns this way: the policy string uses "modo seguro".
-- `warn-min-supported-osver-msg` — `browser/installer/custom.ftl` — Button referred to as "OK" instead of the localized "Aceptar".
-    - Current: `Pulse el botón OK`
-    - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer. Please click the OK button for additional information.`
-    - Suggest: `Pulse el botón Aceptar`
-    - The Windows es-ES button is "Aceptar", and other installer strings (warn-write-access, warn-disk-space) already say "Pulse Aceptar".
-- `warn-min-supported-cpu-msg` — `browser/installer/custom.ftl` — Button referred to as "OK" instead of the localized "Aceptar".
-    - Current: `Pulse el botón OK`
-    - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires a processor with { $MinSupportedCPU } support. Please click the OK button for additional information.`
-    - Suggest: `Pulse el botón Aceptar`
-    - The Windows es-ES button is "Aceptar", and other installer strings already use it.
-- `warn-min-supported-osver-cpu-msg` — `browser/installer/custom.ftl` — Button referred to as "OK" instead of the localized "Aceptar".
-    - Current: `Pulse el botón OK`
-    - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for additional info…`
-    - Suggest: `Pulse el botón Aceptar`
-    - The Windows es-ES button is "Aceptar", and other installer strings already use it.
-- `un-refresh-page-explanation` — `browser/installer/custom.ftl` — "Refresh" rendered as "reparación" (repair), which doesn't match the "Restaurar" button on the same page.
-    - Current: `una reparación puede ayudar`
-    - Source: `If you’re having problems with { $BrandShortName }, a refresh can help.  This will restore the default settings and remove add-ons. Start fresh for optimal performance.`
-    - Suggest: `una restauración puede ayudar`
-    - The refresh feature resets settings and removes add-ons. It is not a repair. The button on the same page says "Restaurar { $BrandShortName }", so the explanation should use the same term.
-- `un-refresh-page-title` — `browser/installer/custom.ftl` — Title uses the calque "Refrescar" while the button on the same page says "Restaurar".
-    - Current: `¿Refrescar { $BrandShortName } en su lugar?`
-    - Source: `Refresh { $BrandShortName } Instead?`
-    - Suggest: `¿Restaurar { $BrandShortName } en su lugar?`
-    - The same feature has three names on one page (Refrescar / reparación / Restaurar). The title should match the action button.
-- `mui-text-startmenu-subtitle` — `browser/installer/mui.ftl` — Stray preposition: "accesos de directos" should be "accesos directos".
-    - Current: `accesos de directos`
-    - Source: `Choose a Start Menu folder for the { $BrandFullNameDA } shortcuts.`
-    - Suggest: `accesos directos`
-    - The Spanish term for 'shortcuts' is "accesos directos"; the extra "de" is ungrammatical, and the neighbouring string mui-innertext-startmenu-top correctly uses "accesos directos".
-- `nsis-unregistering` — `browser/installer/override.ftl` — "Deregistrando" is not a Spanish word; the reversal prefix in Spanish is "des-".
-    - Current: `Deregistrando:`
-    - Source: `Unregistering:{   }`
-    - Suggest: `Desregistrando:`
-    - en-US "Unregistering" is the reverse of "Registrando". Spanish forms that reverse with the prefix "des-" (desregistrar), not "de-". So "Deregistrando" is a misspelling.
-- `UseOfCaptureEventsWarning` — `dom/chrome/dom/dom.properties` — Double space between "visite" and the URL in the console message.
-    - Current: `visite  https`
-    - Source: `Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener`
-    - Suggest: `visite https`
-    - Users see this space when they read the message, and the en-US has a single space before the URL.
-- `UseOfReleaseEventsWarning` — `dom/chrome/dom/dom.properties` — Double space between "visite" and the URL in the console message.
-    - Current: `visite  https`
-    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/removeEventListener`
-    - Suggest: `visite https`
-    - Users see this space when they read the message, and the en-US has a single space before the URL.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — 'Unresponsive' is rendered as 'responds slowly' instead of 'stops responding'.
+    - Current: `responda con lentitud`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `deje de responder`
+    - The en-US says the script is making the browser unresponsive, which is a hang. 'Responda con lentitud' means it is only slow, which understates the problem. The dialog title correctly says 'sin respuesta'.
+- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — Wrong preposition: the chain is abandoned 'at' (en) the element, not 'al' (to the) element.
+    - Current: `ha sido abandonada al elemento`
+    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
+    - Suggest: `se ha abandonado en el elemento`
+    - 'Abandonada al elemento' is ungrammatical in Spanish when the meaning is the place where the chain was abandoned ('at the element').
+- `dom-deprecated-capture-events` — `dom/dom/deprecations.ftl` — There are two spaces between 'visite' and the URL.
+    - Current: `visite  { $url }`
+    - Source: `Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help { $url }`
+    - Suggest: `visite { $url }`
+    - The double space sits inside the text users read, so it shows in the console message.
+- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — There are two spaces between 'visite' and the URL.
+    - Current: `visite  { $url }`
+    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
+    - Suggest: `visite { $url }`
+    - The double space sits inside the text users read, so it shows in the console message.
+- `changes-copy-rule-button` — `devtools/client/changes.ftl` — Button label "Copy Rule" is rendered as a noun phrase meaning "Rule to copy" instead of an action.
+    - Current: `Regla para copiar`
+    - Source: `Copy Rule`
+    - Suggest: `Copiar regla`
+    - The en-US is an imperative command (copy the rule). "Regla para copiar" means "rule for copying" and does not describe the button's action. It is also inconsistent with "Copiar todos los cambios" and "Copiar declaración".
+- `changes-context-menu-copy-rule` — `devtools/client/changes.ftl` — Context menu item "Copy Rule" is rendered as "Regla para copiar" ("rule to copy") instead of the command "Copiar regla".
+    - Current: `Regla para copiar`
+    - Source: `label: Copy Rule`
+    - Suggest: `Copiar regla`
+    - The developer comment says this item copies the complete contents of the CSS rule, so it is an action. The sibling item reads "Copiar declaración", but this one reads as a noun phrase.
+- `font-inspector-font-instance-label` — `devtools/client/font-inspector.ftl` — "Instance" (a named font preset) is translated as "Ejemplo" (example).
+    - Current: `Ejemplo`
+    - Source: `Instance`
+    - Suggest: `Instancia`
+    - The developer comment says an instance is a named group of predefined font settings, similar to a preset. "Ejemplo" means "example", which is a different thing.
+- `webconsole-commands-start-tracing-to-profiler` — `devtools/shared/webconsole-commands.ftl` — The preposition "hacia" is wrongly written with an accent as "hacía", which is a form of the verb "hacer".
+    - Current: `hacía el analizador`
+    - Source: `Started tracing to the Profiler. The traces will be displayed in the profiler on stop.`
+    - Suggest: `hacia el analizador`
+    - "Hacía" is the imperfect of "hacer". The preposition meaning "towards" is "hacia", with no accent.
+- `webconsole-commands-start-tracing-to-debugger-sidebar` — `devtools/shared/webconsole-commands.ftl` — "Debugger Sidebar" is rendered as "the debugger of the sidebar", which reverses the relationship.
+    - Current: `en el depurador de la barra lateral`
+    - Source: `Started tracing to Debugger Sidebar`
+    - Suggest: `en la barra lateral del depurador`
+    - The source refers to the debugger's sidebar, not a debugger that belongs to the sidebar.
+- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — Title reads as 'parent process of the browser console' instead of 'browser console of the parent process'.
+    - Current: `Proceso padre de la consola del navegador`
+    - Source: `Parent process Browser Console`
+    - Suggest: `Consola del navegador del proceso padre`
+    - The en-US means the Browser Console running in parent-process mode (pref set to "parent-process"). The translation instead names the parent process that belongs to the browser console, which is a different thing.
+- `webconsole-timer-already-exists` — `devtools/shared/webconsole.ftl` — Straight double quotes where the locale uses curly double quotes.
+    - Current: `"{ $name }"`
+    - Source: `Timer “{ $name }” already exists.`
+    - Suggest: `“{ $name }”`
+    - The locale convention is curly double quotes, and the source and the sibling counter message use “ ”.
+- `webconsole-timer-doesnt-exist` — `devtools/shared/webconsole.ftl` — Straight double quotes where the locale uses curly double quotes.
+    - Current: `"{ $name }"`
+    - Source: `Timer “{ $name }” doesn’t exist.`
+    - Suggest: `“{ $name }”`
+    - The locale convention is curly double quotes, and the source and the sibling counter message use “ ”.
+- `webconsole-navigated` — `devtools/shared/webconsole.ftl` — "Navega a" is present tense (and reads like an informal command) where the source is a past-tense log line saying the page has moved to a new URL.
+    - Current: `Navega a { $url }`
+    - Source: `Navigated to { $url }`
+    - Suggest: `Navegado a { $url }`
+    - The developer comment says this is shown after the inspected page has moved to a new location. "Navega a" means "navigates to", or "navigate to" as an informal command, which doesn't match the past-tense "Navigated to".
+- `webconsole-confirm-dialog-getter-label` — `devtools/shared/webconsole.ftl` — "propriedades" is misspelled; Spanish uses "propiedades".
+    - Current: `propriedades`
+    - Source: `Invoke getter <span data-l10n-name="getter-name">{ $getterName }</span> to retrieve the property list?`
+    - Suggest: `propiedades`
+    - "Propriedades" is the Portuguese/Italian-like form; the correct Spanish word is "propiedades".
+- `webconsole-group-csp` — `devtools/shared/webconsole.ftl` — The HTTP header name Content-Security-Policy is translated, even though the developer comment says not to translate it.
+    - Current: `Advertencias de política de seguridad de contenido`
+    - Source: `Content-Security-Policy warnings`
+    - Suggest: `Advertencias de Content-Security-Policy`
+    - The developer comment says "Content-Security-Policy" is the name of an HTTP header and must not be translated.
 
-### ✅ Fixed since the last run (3)
+### ✅ Fixed since the last run (0)
 
-- `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — `policy-OverridePostUpdatePage` quotes “Qué hay de nuevo” but the string it names, `releaseNotes-link`, reads “Novedades”
-    - Current: `Anular la página "Qué hay de nuevo" posterior a la actualización. Deje esta política en blanco si quiere desactivar la página posterior a la actualización.`
-    - Source: `Override the post-update “What’s New” page. Set this policy to blank if you want to disable the post-update page.`
-    - Suggest: `Novedades`
-    - In the source this string quotes “What’s New”, which is exactly the value of `releaseNotes-link` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `UseOfCaptureEventsWarning` — `dom/chrome/dom/dom.properties` — Double space between "visite" and the URL in the console message.
-    - Current: `visite  https`
-    - Source: `Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener`
-    - Suggest: `visite https`
-    - Users see this space when they read the message, and the en-US has a single space before the URL.
-- `UseOfReleaseEventsWarning` — `dom/chrome/dom/dom.properties` — Double space between "visite" and the URL in the console message.
-    - Current: `visite  https`
-    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/removeEventListener`
-    - Suggest: `visite https`
-    - Users see this space when they read the message, and the en-US has a single space before the URL.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -117,11 +118,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,008 |
-| Missing strings | 112 |
+| Files | 346 |
+| Strings | 17,235 |
+| Missing strings | 256 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -132,24 +133,28 @@ _Nothing retired._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 13 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 93 |
+| Typography deviations from this locale's own norm | 99 |
 
 ### Completeness
 
-**112 strings** are not translated yet, concentrated in:
+**256 strings** are not translated yet, concentrated in:
 
+- `browser/browser/browser.ftl` — 46
+- `browser/browser/aiWindow.ftl` — 34
 - `devtools/client/toolbox-options.ftl` — 28
 - `dom/chrome/dom/dom.properties` — 15
 - `devtools/client/inspector.ftl` — 15
 - `devtools/client/debugger.properties` — 12
+- `browser/browser/browserContext.ftl` — 10
+- `browser/browser/windowLock.ftl` — 8
 - `dom/chrome/security/security.properties` — 8
+- `browser/browser/featureCallout.ftl` — 5
+- `browser/browser/reportBrokenSite.ftl` — 5
 - `devtools/client/toolbox.ftl` — 5
-- `dom/chrome/layout/htmlparser.properties` — 4
-- `devtools/client/aboutdebugging.ftl` — 4
-- `devtools/shared/webconsole.properties` — 4
-- `devtools/client/perftools.ftl` — 3
-- `dom/chrome/accessibility/AccessFu.properties` — 2
-- `dom/chrome/accessibility/win/accessible.properties` — 2
+
+**Files absent from the locale:**
+
+- `browser/browser/windowLock.ftl`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -159,32 +164,32 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 464, `straight-double` 136, `curly-single` 42, `guillemet` 1 | **curly-double** |
+| quotes | `curly-double` 471, `straight-double` 142, `curly-single` 42, `guillemet` 1 | **curly-double** |
 | apostrophe | `typographic` 57, `straight` 71 | _mixed_ |
 | ellipsis | `char` 405 | **char** |
 | dash | `em` 59, `en` 1 | **em** |
 | nbsp | `total` 8, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
-| inverted marks | `open-question` 361, `open-exclamation` 77 | **open-question** |
-| register | `informal` 6, `formal` 1387 | **formal** |
+| inverted marks | `open-question` 363, `open-exclamation` 78 | **open-question** |
+| register | `informal` 6, `formal` 1397 | **formal** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 93 strings** — 93 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `BlockTopLevelDataURINavigation`, `CORSPreflightDidNotSucceed3`, `CookieLaxForced2`, `CookieOversize`, `CookieRejectedByPermissionManager`, `CookieRejectedInvalidCharName`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords` …and 81 more
+- **typography — 99 strings** — 99 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `BlockTopLevelDataURINavigation`, `CORSPreflightDidNotSucceed3`, `CookieLaxForced2`, `CookieOversize`, `CookieRejectedByPermissionManager`, `CookieRejectedInvalidCharName`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords` …and 87 more
 
 ---
 
-## 3. Open findings (53)
+## 3. Open findings (68)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 24 |
-| 3 | Degraded language (grammar, spelling, terminology) | 28 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 2 | Wrong content (says something other than the English) | 30 |
+| 3 | Degraded language (grammar, spelling, terminology) | 33 |
+| 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -278,6 +283,41 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Clear all cookies and site data`
     - Suggest: `datos de sitios`
     - "Clear all cookies and site data" covers all sites; singular definite "del sitio" narrows it to one site.
+- `changes-context-menu-copy-rule` — `devtools/client/changes.ftl` — Context menu item "Copy Rule" is rendered as "Regla para copiar" ("rule to copy") instead of the command "Copiar regla".
+    - Current: `Regla para copiar`
+    - Source: `label: Copy Rule`
+    - Suggest: `Copiar regla`
+    - The developer comment says this item copies the complete contents of the CSS rule, so it is an action. The sibling item reads "Copiar declaración", but this one reads as a noun phrase.
+- `changes-copy-rule-button` — `devtools/client/changes.ftl` — Button label "Copy Rule" is rendered as a noun phrase meaning "Rule to copy" instead of an action.
+    - Current: `Regla para copiar`
+    - Source: `Copy Rule`
+    - Suggest: `Copiar regla`
+    - The en-US is an imperative command (copy the rule). "Regla para copiar" means "rule for copying" and does not describe the button's action. It is also inconsistent with "Copiar todos los cambios" and "Copiar declaración".
+- `font-inspector-font-instance-label` — `devtools/client/font-inspector.ftl` — "Instance" (a named font preset) is translated as "Ejemplo" (example).
+    - Current: `Ejemplo`
+    - Source: `Instance`
+    - Suggest: `Instancia`
+    - The developer comment says an instance is a named group of predefined font settings, similar to a preset. "Ejemplo" means "example", which is a different thing.
+- `webconsole-commands-start-tracing-to-debugger-sidebar` — `devtools/shared/webconsole-commands.ftl` — "Debugger Sidebar" is rendered as "the debugger of the sidebar", which reverses the relationship.
+    - Current: `en el depurador de la barra lateral`
+    - Source: `Started tracing to Debugger Sidebar`
+    - Suggest: `en la barra lateral del depurador`
+    - The source refers to the debugger's sidebar, not a debugger that belongs to the sidebar.
+- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — Title reads as 'parent process of the browser console' instead of 'browser console of the parent process'.
+    - Current: `Proceso padre de la consola del navegador`
+    - Source: `Parent process Browser Console`
+    - Suggest: `Consola del navegador del proceso padre`
+    - The en-US means the Browser Console running in parent-process mode (pref set to "parent-process"). The translation instead names the parent process that belongs to the browser console, which is a different thing.
+- `webconsole-group-csp` — `devtools/shared/webconsole.ftl` — The HTTP header name Content-Security-Policy is translated, even though the developer comment says not to translate it.
+    - Current: `Advertencias de política de seguridad de contenido`
+    - Source: `Content-Security-Policy warnings`
+    - Suggest: `Advertencias de Content-Security-Policy`
+    - The developer comment says "Content-Security-Policy" is the name of an HTTP header and must not be translated.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — 'Unresponsive' is rendered as 'responds slowly' instead of 'stops responding'.
+    - Current: `responda con lentitud`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `deje de responder`
+    - The en-US says the script is making the browser unresponsive, which is a hang. 'Responda con lentitud' means it is only slow, which understates the problem. The dialog title correctly says 'sin respuesta'.
 - `dom-manifest-id-is-invalid` — `dom/dom/manifest.ftl` — "The id member" is rendered as "the id of the member" instead of "the member called id".
     - Current: `El id del miembro`
     - Source: `The id member did not resolve to a valid URL.`
@@ -346,6 +386,26 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Unregistering:{   }`
     - Suggest: `Desregistrando:`
     - en-US "Unregistering" is the reverse of "Registrando". Spanish forms that reverse with the prefix "des-" (desregistrar), not "de-". So "Deregistrando" is a misspelling.
+- `webconsole-commands-start-tracing-to-profiler` — `devtools/shared/webconsole-commands.ftl` — The preposition "hacia" is wrongly written with an accent as "hacía", which is a form of the verb "hacer".
+    - Current: `hacía el analizador`
+    - Source: `Started tracing to the Profiler. The traces will be displayed in the profiler on stop.`
+    - Suggest: `hacia el analizador`
+    - "Hacía" is the imperfect of "hacer". The preposition meaning "towards" is "hacia", with no accent.
+- `webconsole-confirm-dialog-getter-label` — `devtools/shared/webconsole.ftl` — "propriedades" is misspelled; Spanish uses "propiedades".
+    - Current: `propriedades`
+    - Source: `Invoke getter <span data-l10n-name="getter-name">{ $getterName }</span> to retrieve the property list?`
+    - Suggest: `propiedades`
+    - "Propriedades" is the Portuguese/Italian-like form; the correct Spanish word is "propiedades".
+- `webconsole-navigated` — `devtools/shared/webconsole.ftl` — "Navega a" is present tense (and reads like an informal command) where the source is a past-tense log line saying the page has moved to a new URL.
+    - Current: `Navega a { $url }`
+    - Source: `Navigated to { $url }`
+    - Suggest: `Navegado a { $url }`
+    - The developer comment says this is shown after the inspected page has moved to a new location. "Navega a" means "navigates to", or "navigate to" as an informal command, which doesn't match the past-tense "Navigated to".
+- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — Wrong preposition: the chain is abandoned 'at' (en) the element, not 'al' (to the) element.
+    - Current: `ha sido abandonada al elemento`
+    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
+    - Suggest: `se ha abandonado en el elemento`
+    - 'Abandonada al elemento' is ungrammatical in Spanish when the meaning is the place where the chain was abandoned ('at the element').
 
 ### D. Terminology, register & consistency
 
@@ -429,6 +489,26 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Selecting ‘Clear Now’ will clear all cookies and site data stored by { -brand-short-name }. This may sign you out of websites and remove offline web content.`
     - Suggest: `“Limpiar ahora”`
     - The en-US uses typographic quotes and es-ES convention is curly double quotes; straight ASCII apostrophes deviate from it.
+- `webconsole-timer-already-exists` — `devtools/shared/webconsole.ftl` — Straight double quotes where the locale uses curly double quotes.
+    - Current: `"{ $name }"`
+    - Source: `Timer “{ $name }” already exists.`
+    - Suggest: `“{ $name }”`
+    - The locale convention is curly double quotes, and the source and the sibling counter message use “ ”.
+- `webconsole-timer-doesnt-exist` — `devtools/shared/webconsole.ftl` — Straight double quotes where the locale uses curly double quotes.
+    - Current: `"{ $name }"`
+    - Source: `Timer “{ $name }” doesn’t exist.`
+    - Suggest: `“{ $name }”`
+    - The locale convention is curly double quotes, and the source and the sibling counter message use “ ”.
+- `dom-deprecated-capture-events` — `dom/dom/deprecations.ftl` — There are two spaces between 'visite' and the URL.
+    - Current: `visite  { $url }`
+    - Source: `Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help { $url }`
+    - Suggest: `visite { $url }`
+    - The double space sits inside the text users read, so it shows in the console message.
+- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — There are two spaces between 'visite' and the URL.
+    - Current: `visite  { $url }`
+    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
+    - Suggest: `visite { $url }`
+    - The double space sits inside the text users read, so it shows in the console message.
 
 ---
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 313 of 17,081 |
+| **Strings reviewed this run** | 346 of 17,424 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,121 +18,142 @@ Also for es-AR: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (21)
+### 🆕 New findings (26)
 
-- `smartwindow-onboarding-default-window` — `browser/browser/aiWindow.ftl` — Misspelling "incie" instead of "inicie".
-    - Current: `se incie`
-    - Source: `description: Use it when { -brand-short-name } starts, restarts, or opens links from other apps. label: Start in { -smart-window-brand-name }`
-    - Suggest: `se inicie`
-    - Typo in the verb iniciar (subjunctive "inicie").
-- `smartwindow-onboarding-welcome-subtitle` — `browser/browser/aiWindow.ftl` — Uses formal usted forms where es-AR uses voseo.
-    - Current: `Trabaja a su lado para hacer las cosas. Planifique, compare, explore y mucho más.`
-    - Source: `It works alongside you to get stuff done. Plan, compare, explore, and more.`
-    - Suggest: `Trabaja a tu lado para hacer las cosas. Planificá, compará, explorá y mucho más.`
-    - es-AR addresses the user with vos/tu, as the other Smart Window strings here do ("chateás", "tu tarea"). These onboarding strings switch to usted.
-- `smartwindow-onboarding-subtitle` — `browser/browser/aiWindow.ftl` — Uses formal usted forms where es-AR uses voseo.
-    - Current: `Configure { -smart-window-brand-name } a su gusto. Puede hacer cambios`
-    - Source: `Set up { -smart-window-brand-name } the way you like. Make changes anytime in settings.`
-    - Suggest: `Configurá { -smart-window-brand-name } a tu gusto. Podés hacer cambios`
-    - Doesn't match the locale's voseo, which the other Smart Window strings use.
-- `smartwindow-onboarding-model-label` — `browser/browser/aiWindow.ftl` — Uses formal usted forms where es-AR uses voseo.
-    - Current: `Elija su modelo de IA`
-    - Source: `Pick your AI model`
-    - Suggest: `Elegí tu modelo de IA`
-    - Doesn't match the locale's voseo, which the other Smart Window strings use.
-- `smartwindow-onboarding-memories-label` — `browser/browser/aiWindow.ftl` — Uses formal "usted" where es-AR uses vos.
-    - Current: `aprende sobre usted`
-    - Source: `Choose how { -smart-window-brand-name } learns about you`
-    - Suggest: `aprende sobre vos`
-    - Doesn't match the locale's voseo, which the other Smart Window strings use.
-- `smartwindow-onboarding-memories-none-description` — `browser/browser/aiWindow.ftl` — Uses formal usted forms where es-AR uses voseo.
-    - Current: `Verá menos sugerencias personalizadas y es posible que tenga que repetir`
-    - Source: `You’ll see fewer tailored suggestions and may need to repeat details across chats.`
-    - Suggest: `Vas a ver menos sugerencias personalizadas y es posible que tengas que repetir`
-    - Doesn't match the locale's voseo, which the other Smart Window strings use.
-- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — Typo "TiTiene" in the plural heading variant.
-    - Current: `TiTiene`
-    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
-    - Suggest: `Tiene`
-    - Duplicated syllable; the word is "Tiene" as in the singular variant.
-- `keyword-uri-fixup-go-to-button` — `browser/browser/browser.ftl` — Affirmative "Sí" is missing its accent.
-    - Current: `Si, ir a`
-    - Source: `accesskey: Y label: Yes, take me to { $hostName }`
-    - Suggest: `Sí, ir a`
-    - en-US "Yes" is the adverb "sí", which needs an accent. Without it, "si" means "if".
-- `reg-app-desc` — `browser/installer/custom.ftl` — Spurious accent in "obtenér".
-    - Current: `obtenér`
-    - Source: `{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.`
-    - Suggest: `obtener`
-    - "obtener" is a word stressed on the last syllable and ending in r, so it takes no written accent.
-- `payment-moz-box-item-with-security-code-3` — `browser/browser/preferences/preferences.ftl` — Plural "guardados" does not agree with the singular security code name.
-    - Current: `{ $securityCode } guardados`
-    - Source: `description: { $expDate } \| { $securityCode } saved label: { $cardNumber }`
-    - Suggest: `{ $securityCode } guardado`
-    - $securityCode is one code name (e.g. CVV). The sibling string payment-moz-box-item-security-code-only-3 correctly uses "guardado".
-- `warn-write-access` — `browser/installer/custom.ftl` — Leftover English fragment duplicated after the translated instruction.
-    - Current: `un directorio diferente OK to select a different directory.`
-    - Source: `You don’t have access to write to the installation directory.  Click OK to select a different directory.`
-    - Suggest: `un directorio diferente.`
-    - The second sentence contains the untranslated English tail 'OK to select a different directory.' appended after the Spanish, producing garbled text.
-- `warn-write-access` — `browser/installer/custom.ftl` — Translation drops 'to write' and has a stray space before the period.
-    - Current: `No tiene acceso al directorio de instalación .`
-    - Source: `You don’t have access to write to the installation directory.  Click OK to select a different directory.`
-    - Suggest: `No tiene permiso para escribir en el directorio de instalación.`
-    - en-US says the user lacks write access to the installation directory; the es-AR says they have no access at all, and includes a space before the period.
-- `warn-restart-required-uninstall` — `browser/installer/custom.ftl` — 'previous uninstall' translated as 'previous installation'.
-    - Current: `una instalación previa`
-    - Source: `Your computer must be restarted to complete a previous uninstall of { $BrandShortName }. Do you want to reboot now?`
-    - Suggest: `una desinstalación previa`
-    - The source refers to completing a previous uninstall; 'instalación' states the opposite operation.
-- `mui-text-welcome-info-title` — `browser/installer/mui.ftl` — There's a double space between "de" and "instalación" in the welcome title.
-    - Current: `asistente de  instalación`
-    - Source: `Welcome to the { $BrandFullNameDA } Setup Wizard`
-    - Suggest: `asistente de instalación`
-    - Users see this extra space in the welcome screen title. The en-US has a single space there.
-- `nsis-file-error` — `browser/installer/override.ftl` — The English conjunction "or" was left in the Spanish sentence instead of "o".
-    - Current: `tratar nuevamente or en`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `tratar nuevamente o en`
-    - "or" is English, so the sentence is ungrammatical in Spanish. The sibling string nsis-file-error-no-ignore correctly uses "o en".
-- `nsis-click-uninstall` — `browser/installer/override.ftl` — The button name "Desinstalar" is lowercase, unlike the other button names in the installer instructions.
-    - Current: `Haga clic en desinstalar`
-    - Source: `Click Uninstall to start the uninstallation.`
-    - Suggest: `Haga clic en Desinstalar`
-    - The source refers to the Uninstall button by name. The other instructions capitalize button labels ("Siguiente", "Instalar", "Examinar"), so the lowercase form is inconsistent and does not read as a button label.
-- `nsis-invalid-opcode` — `browser/installer/override.ftl` — "invalid opcode" is still in English inside an otherwise translated sentence.
-    - Current: `invalid opcode`
-    - Source: `Installer corrupted: invalid opcode`
-    - Suggest: `código de operación no válido`
-    - The rest of the string is translated, so the English fragment is a partial translation slip that users will see in the middle of a Spanish message.
-- `errInvalidFirstCharacterOfProcessingInstructionTarget` — `dom/chrome/layout/htmlparser.properties` — "caracter" is missing its written accent; the standard spelling is "carácter".
-    - Current: `Primer caracter`
-    - Source: `Invalid first character of processing instruction target. Treating the processing instruction as a comment.`
-    - Suggest: `Primer carácter`
-    - Standard Spanish spelling (RAE) writes the singular as "carácter", with an accent.
-- `errInvalidProcessingInstructionTarget` — `dom/chrome/layout/htmlparser.properties` — "Caracter" is missing its written accent; the standard spelling is "Carácter".
-    - Current: `Caracter inválido`
-    - Source: `Invalid character in processing instruction target. Treating the processing instruction as a comment.`
-    - Suggest: `Carácter inválido`
-    - Standard Spanish spelling (RAE) writes the singular as "carácter", with an accent.
-- `credit-card-label-with-security-code-3` — `toolkit/toolkit/payments/payments.ftl` — The participle is plural, but it refers to one security code (such as "CVV"), so it should be singular.
-    - Current: `{ $securityCode } guardados`
-    - Source: `(value): { $label } \| { $securityCode } saved aria-label: { $ariaLabel }, { $securityCode } saved`
-    - Suggest: `{ $securityCode } guardado`
-    - $securityCode is one code name, for example "CVV" (el CVV), so the participle should be masculine singular. This applies to both the value and the aria-label.
-- `dialog-button-dont-save` — `toolkit/toolkit/global/dialog.ftl` — The label capitalizes the second word, which Spanish sentence case doesn't do.
-    - Current: `No Guardar`
-    - Source: `accesskey: n label: Don’t Save`
-    - Suggest: `No guardar`
-    - Spanish button labels use sentence case. The sibling labels follow it ("Más información", "Copiar detalles al portapapeles"), and the English title case should not be copied.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Corregir problemas del sitio” but the string it names, `trustpanel-fix-site-issue-button`, reads “Corregir problema del sitio”
+    - Current: `heading: ¡Atención! Algunos sitios pueden no funcionar como se esperaba. message: Algunos sitios incluyen a los rastreadores dentro de sus funcionalidades o contenido. Cuando { -brand-short-name } los bloquea, el sitio…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Corregir problema del sitio`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `appmenu-new-tab-controlled-message` — `browser/browser/appMenuNotifications.ftl` — This string speaks to the user informally as "ves", while the strings around it use the formal "usted" form.
+    - Current: `cambió la página que ves cuando se abre`
+    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, changed the page you see when you open a new tab.`
+    - Suggest: `cambió la página que ve cuando abre`
+    - The companion message appmenu-homepage-controlled-message says "la página que ve cuando abre su página de inicio", and other strings in this batch also use "usted" ("Revise", "Edite", "Aún puede acceder"). Here "ves" is the informal vos/tú form, which breaks the locale's form of address in the same notification surface.
+- `closed-browser-notifications-callout-body` — `browser/browser/featureCallout.ftl` — A comma wrongly separates the subject "Los sitios que lo tengan permitido" from its verb "pueden".
+    - Current: `Los sitios que lo tengan permitido, ahora pueden`
+    - Source: `Sites you allow can now send notifications even when { -brand-short-name } is closed. <a data-l10n-name="learn-more">Learn more</a>`
+    - Suggest: `Los sitios que lo tengan permitido ahora pueden`
+    - Spanish rules (RAE) do not allow a comma between a subject and its verb. The en-US has no pause there either.
+- `dom-document-write-ignored` — `dom/dom/dom.ftl` — Typo: "ingorada" instead of "ignorada".
+    - Current: `fue ingorada`
+    - Source: `A call to document.write() from an asynchronously-loaded external script was ignored.`
+    - Suggest: `fue ignorada`
+    - Misspelling of the Spanish participle "ignorada" (ignored).
+- `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — "until it next reloads" (page reload) is rendered as "hasta el próximo reinicio" (restart).
+    - Current: `hasta el próximo reinicio`
+    - Source: `Prevent the extension script from running on this page until it next reloads`
+    - Suggest: `hasta la próxima recarga`
+    - The en-US refers to the page being reloaded, not a restart of the browser or the extension; "reinicio" names the wrong event.
+- `window-lock-private-description-macos` — `browser/browser/windowLock.ftl` — Subjunctive used after "cuando" in a habitual present-tense statement; the verbs should be indicative.
+    - Current: `cuando la computadora se bloquee, entre en suspensión o inicie el protector de pantalla`
+    - Source: `{ -brand-short-name } hides your private pages when your computer locks, goes to sleep, or starts the screen saver.`
+    - Suggest: `cuando la computadora se bloquea, entra en suspensión o inicia el protector de pantalla`
+    - With the main verb "oculta" in the habitual present, Spanish requires the indicative in the "cuando" clause; the subjunctive is only for future reference.
+- `window-lock-private-description-windows` — `browser/browser/windowLock.ftl` — Subjunctive used after "cuando" in a habitual present-tense statement; it should be indicative.
+    - Current: `cuando la computadora se bloquee`
+    - Source: `{ -brand-short-name } hides your private pages when your computer locks.`
+    - Suggest: `cuando la computadora se bloquea`
+    - With the main verb "oculta" in the habitual present, Spanish requires the indicative in the "cuando" clause.
+- `dom-form-validation-date-time-range-underflow` — `dom/dom/form-validation.ftl` — Misspelling: "Seleccone" instead of "Seleccione".
+    - Current: `Seleccone un valor`
+    - Source: `Please select a value that is no earlier than { $minimum }.`
+    - Suggest: `Seleccione un valor`
+    - Typo in the imperative verb; every other validation message correctly uses "Seleccione".
+- `dom-form-validation-text-too-long` — `dom/dom/form-validation.ftl` — "caracter" is missing its accent; the standard singular is "carácter".
+    - Current: `{ $maxLengthText } caracter o menos`
+    - Source: `{$maxLength ->} [one] Please shorten this text to { $maxLengthText } character or less (current length: { $textLength }). [other] Please shorten this text to { $maxLengthText } characters or less (current length: { $tex…`
+    - Suggest: `{ $maxLengthText } carácter o menos`
+    - The standard Spanish singular is "carácter" (stress on the second syllable, so it needs the accent). Only the plural "caracteres" is written without one.
+- `dom-form-validation-text-too-short` — `dom/dom/form-validation.ftl` — "caracter" is missing its accent; the standard singular is "carácter".
+    - Current: `{ $minLengthText } caracter (longitud`
+    - Source: `{$minLength ->} [one] Please use at least { $minLengthText } character (current length: { $textLength }). [other] Please use at least { $minLengthText } characters (current length: { $textLength }).`
+    - Suggest: `{ $minLengthText } carácter (longitud`
+    - The standard Spanish singular is "carácter" (stress on the second syllable, so it needs the accent). Only the plural "caracteres" is written without one.
+- `changes-context-menu-copy-declaration` — `devtools/client/changes.ftl` — The word "Declaración" is wrongly capitalized in the middle of the label.
+    - Current: `Copiar la Declaración`
+    - Source: `label: Copy Declaration`
+    - Suggest: `Copiar la declaración`
+    - Spanish labels use sentence case, as in "Copiar la regla" and "Seleccionar todo" in the same menu. The capital D is a stray carry-over of English title case.
+- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — "Browser Console" is translated as "Caja de herramientas del navegador" (Browser Toolbox), which is a different tool.
+    - Current: `Caja de herramientas del navegador del proceso principal`
+    - Source: `Parent process Browser Console`
+    - Suggest: `Consola del navegador del proceso principal`
+    - The en-US says Browser Console, and the string next to it uses "Consola del navegador". "Caja de herramientas" is the Browser Toolbox.
+- `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — Misspelling: "covertir" should be "convertir".
+    - Current: `covertir`
+    - Source: `` `copy` command failed, object can’t be stringified: { $error } ``
+    - Suggest: `convertir`
+    - Spelling error. The Spanish verb is "convertir".
+- `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — There is no space between the colon and the error message.
+    - Current: `cadena:{ $error }`
+    - Source: `` `copy` command failed, object can’t be stringified: { $error } ``
+    - Suggest: `cadena: { $error }`
+    - The en-US has a space after the colon. Without it, the error text runs straight into the colon.
+- `webconsole-commands-start-tracing-to-profiler` — `devtools/shared/webconsole-commands.ftl` — The preposition "hacia" is wrongly written with an accent as "hacía", which is a form of the verb "hacer".
+    - Current: `hacía`
+    - Source: `Started tracing to the Profiler. The traces will be displayed in the profiler on stop.`
+    - Suggest: `hacia`
+    - "Hacía" is the imperfect of "hacer". The preposition meaning "toward" is "hacia", with no accent.
+- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — The setting name is misspelled: “presistentes” instead of “persistentes”.
+    - Current: `Registros presistentes`
+    - Source: `console.clear() was prevented due to “Persist Logs”`
+    - Suggest: `Registros persistentes`
+    - This is a spelling error in the name of the “Persist Logs” setting. The developer comment says this name must match the settings label, which a typo breaks.
+- `webconsole-no-counter-label` — `devtools/shared/webconsole.ftl` — Typo: “etiquetal” instead of “etiqueta”.
+    - Current: `<sin etiquetal>`
+    - Source: `<no label>`
+    - Suggest: `<sin etiqueta>`
+    - “etiquetal” is not a word. The en-US “<no label>” should read “<sin etiqueta>”, which is also how the matching group string renders it.
+- `webconsole-filter-input-placeholder` — `devtools/shared/webconsole.ftl` — Placeholder "Filter Output" (an action) is translated as the noun phrase "output of the filter".
+    - Current: `Salida del filtro`
+    - Source: `Filter Output`
+    - Suggest: `Filtrar salida`
+    - The en-US asks the user to filter the console output. "Salida del filtro" means the filter's output, which is a different meaning.
+- `webconsole-filtered-messages-by-text` — `devtools/shared/webconsole.ftl` — Plural variant uses the singular adjective "oculto".
+    - Current: `[other] { $count } oculto`
+    - Source: `{$count ->} [one] { $count } hidden [other] { $count } hidden`
+    - Suggest: `[other] { $count } ocultos`
+    - The [other] variant covers multiple messages, so the participle has to be plural ("ocultos").
+- `webconsole-settings-instant-evaluation` — `devtools/shared/webconsole.ftl` — Missing accent in "instantanea".
+    - Current: `Evaluación instantanea`
+    - Source: `label: Instant Evaluation title: If you enable this option the input will be instantly evaluated as you type in it`
+    - Suggest: `Evaluación instantánea`
+    - The correct spelling is "instantánea", and the tooltip of the same string already writes "instantáneamente" with the accent.
+- `webconsole-settings-autocomplete` — `devtools/shared/webconsole.ftl` — "the input" is translated as "el resultado" (the result/output).
+    - Current: `el resultado va a mostrar sugerencias`
+    - Source: `label: Enable Autocompletion title: If you enable this option the input will display suggestions as you type in it`
+    - Suggest: `el campo de entrada va a mostrar sugerencias`
+    - The suggestions appear in the field the user types in, not in the output. "Resultado" names the wrong element.
+- `webconsole-navigated` — `devtools/shared/webconsole.ftl` — Present tense "Navega a" is used for a past event.
+    - Current: `Navega a { $url }`
+    - Source: `Navigated to { $url }`
+    - Suggest: `Se navegó a { $url }`
+    - The message reports that the page has already navigated ("Navigated to"). "Navega a" reads as present tense, or even as an instruction.
+- `webconsole-confirm-dialog-getter-label` — `devtools/shared/webconsole.ftl` — "propriedades" is misspelled; the Spanish word is "propiedades".
+    - Current: `propriedades`
+    - Source: `Invoke getter <span data-l10n-name="getter-name">{ $getterName }</span> to retrieve the property list?`
+    - Suggest: `propiedades`
+    - "Propriedades" is the Portuguese spelling, not Spanish.
+- `webconsole-editor-toolbar-open-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — "Open" (a verb meaning open the search) was translated as the adjective "abierto" describing the history.
+    - Current: `Búsqueda inversa de historial abierto`
+    - Source: `Open History Reverse Search ({ $shortcut })`
+    - Suggest: `Abrir búsqueda inversa del historial`
+    - The tooltip is for a button that opens the history reverse search. The translation says "reverse search of the open history" instead.
+- `webconsole-editor-toolbar-close-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The word order changes what is closed: it reads as "close the history of reverse searches" instead of "close the history reverse search".
+    - Current: `Cerrar historial de búsqueda inversa`
+    - Source: `Close History Reverse Search ({ $shortcut })`
+    - Suggest: `Cerrar búsqueda inversa del historial`
+    - The thing being closed is the reverse search of the command history, not a history of reverse searches. It should also match the Open tooltip.
+- `webconsole-group-csp` — `devtools/shared/webconsole.ftl` — The HTTP header name "Content-Security-Policy" was translated, although the comment says not to translate it.
+    - Current: `Advertencias de política de seguridad de contenido`
+    - Source: `Content-Security-Policy warnings`
+    - Suggest: `Advertencias de Content-Security-Policy`
+    - The developer comment says "Content-Security-Policy" is the name of an HTTP header and should not be translated.
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — `policy-OverridePostUpdatePage` quotes “Novedades” but the string it names, `releaseNotes-link`, reads “Qué hay de nuevo”
-    - Current: `Anular la página "Novedades" posterior a la actualización. Establecer esta política en blanco si quiere deshabilitar la página posterior a la actualización.`
-    - Source: `Override the post-update “What’s New” page. Set this policy to blank if you want to disable the post-update page.`
-    - Suggest: `Qué hay de nuevo`
-    - In the source this string quotes “What’s New”, which is exactly the value of `releaseNotes-link` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -142,12 +163,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `credit-card-label-with-security-code` — `toolkit/toolkit/payments/payments.ftl` — The aria-label uses plural "guardados" while the parallel value and all other CVV strings use singular "guardado".
-    - Current: `aria-label: { $ariaLabel }, CVV guardados`
-    - Suggest: `aria-label: { $ariaLabel }, CVV guardado`
-    - "CVV saved" refers to a single security code; the visible value in the same message and the credit-card-doorhanger-details-* strings use "CVV guardado". The plural is an agreement error and an inconsistency.
+_Nothing retired._
 
 ---
 
@@ -155,9 +173,9 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,081 |
-| Missing strings | 39 |
+| Files | 347 |
+| Strings | 17,424 |
+| Missing strings | 67 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -166,28 +184,28 @@ _Nothing to re-read._
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 1 |
+| Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 2 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 84 |
+| Typography deviations from this locale's own norm | 86 |
 
 ### Completeness
 
-**39 strings** are not translated yet, concentrated in:
+**67 strings** are not translated yet, concentrated in:
 
+- `browser/browser/browser.ftl` — 21
 - `browser/browser/newtab/newtab.ftl` — 10
+- `browser/browser/aiWindow.ftl` — 6
 - `toolkit/toolkit/about/url-classifier.ftl` — 6
 - `browser/browser/newtab/onboarding.ftl` — 5
 - `browser/browser/preferences/preferences.ftl` — 4
 - `browser/browser/featureCallout.ftl` — 3
-- `browser/browser/aiWindow.ftl` — 2
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 2
+- `browser/browser/miniWindow.ftl` — 1
+- `browser/browser/reportBrokenSite.ftl` — 1
 - `browser/browser/newtab/asrouter.ftl` — 1
-- `dom/chrome/layout/htmlparser.properties` — 1
 - `dom/chrome/dom/dom.properties` — 1
-- `toolkit/toolkit/about/aboutAddons.ftl` — 1
-- `toolkit/toolkit/global/processTypes.ftl` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -197,31 +215,31 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 477, `straight-double` 140, `curly-single` 94 | **curly-double** |
+| quotes | `curly-double` 487, `straight-double` 142, `curly-single` 94 | **curly-double** |
 | apostrophe | `typographic` 106, `straight` 67 | _mixed_ |
-| ellipsis | `char` 410, `ascii` 1 | **char** |
+| ellipsis | `char` 413, `ascii` 1 | **char** |
 | dash | `em` 63, `en` 1 | **em** |
 | nbsp | `total` 5, `before-punctuation` 3, `space-before-punctuation` 7 | _mixed_ |
-| inverted marks | `open-question` 364, `open-exclamation` 74 | **open-question** |
+| inverted marks | `open-question` 366, `open-exclamation` 75 | **open-question** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 84 strings** — 84 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockExtensionScriptWithWrongExt`, `CORPBlocked`, `CompositorAnimationWarningHasCurrentColor`, `CookieAllowedForOriginByHeuristic`, `CookieAllowedForOriginByStorageAccessAPI`, `CookieLaxForcedForBeta2`, `CookieOversize`, `CookiePartitionedForeign2`, `CookieRejectedByPermissionManager`, `CookieRejectedForNonSameSiteness`, `CookieRejectedInvalidCharName`, `CookieRejectedInvalidDomain` …and 71 more
+- **typography — 86 strings** — 86 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockExtensionScriptWithWrongExt`, `CORPBlocked`, `CompositorAnimationWarningHasCurrentColor`, `CookieAllowedForOriginByHeuristic`, `CookieAllowedForOriginByStorageAccessAPI`, `CookieLaxForcedForBeta2`, `CookieOversize`, `CookiePartitionedForeign2`, `CookieRejectedByPermissionManager`, `CookieRejectedForNonSameSiteness`, `CookieRejectedInvalidCharName`, `CookieRejectedInvalidDomain` …and 73 more
 
 ---
 
-## 3. Open findings (318)
+## 3. Open findings (344)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 48 |
-| 2 | Wrong content (says something other than the English) | 115 |
-| 3 | Degraded language (grammar, spelling, terminology) | 117 |
-| 4 | Cosmetic (typography, spacing) | 33 |
+| 2 | Wrong content (says something other than the English) | 123 |
+| 3 | Degraded language (grammar, spelling, terminology) | 133 |
+| 4 | Cosmetic (typography, spacing) | 35 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -642,6 +660,36 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Installer corrupted: invalid opcode`
     - Suggest: `código de operación no válido`
     - The rest of the string is translated, so the English fragment is a partial translation slip that users will see in the middle of a Spanish message.
+- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — "Browser Console" is translated as "Caja de herramientas del navegador" (Browser Toolbox), which is a different tool.
+    - Current: `Caja de herramientas del navegador del proceso principal`
+    - Source: `Parent process Browser Console`
+    - Suggest: `Consola del navegador del proceso principal`
+    - The en-US says Browser Console, and the string next to it uses "Consola del navegador". "Caja de herramientas" is the Browser Toolbox.
+- `webconsole-editor-toolbar-close-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The word order changes what is closed: it reads as "close the history of reverse searches" instead of "close the history reverse search".
+    - Current: `Cerrar historial de búsqueda inversa`
+    - Source: `Close History Reverse Search ({ $shortcut })`
+    - Suggest: `Cerrar búsqueda inversa del historial`
+    - The thing being closed is the reverse search of the command history, not a history of reverse searches. It should also match the Open tooltip.
+- `webconsole-editor-toolbar-open-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — "Open" (a verb meaning open the search) was translated as the adjective "abierto" describing the history.
+    - Current: `Búsqueda inversa de historial abierto`
+    - Source: `Open History Reverse Search ({ $shortcut })`
+    - Suggest: `Abrir búsqueda inversa del historial`
+    - The tooltip is for a button that opens the history reverse search. The translation says "reverse search of the open history" instead.
+- `webconsole-filter-input-placeholder` — `devtools/shared/webconsole.ftl` — Placeholder "Filter Output" (an action) is translated as the noun phrase "output of the filter".
+    - Current: `Salida del filtro`
+    - Source: `Filter Output`
+    - Suggest: `Filtrar salida`
+    - The en-US asks the user to filter the console output. "Salida del filtro" means the filter's output, which is a different meaning.
+- `webconsole-group-csp` — `devtools/shared/webconsole.ftl` — The HTTP header name "Content-Security-Policy" was translated, although the comment says not to translate it.
+    - Current: `Advertencias de política de seguridad de contenido`
+    - Source: `Content-Security-Policy warnings`
+    - Suggest: `Advertencias de Content-Security-Policy`
+    - The developer comment says "Content-Security-Policy" is the name of an HTTP header and should not be translated.
+- `webconsole-settings-autocomplete` — `devtools/shared/webconsole.ftl` — "the input" is translated as "el resultado" (the result/output).
+    - Current: `el resultado va a mostrar sugerencias`
+    - Source: `label: Enable Autocompletion title: If you enable this option the input will display suggestions as you type in it`
+    - Suggest: `el campo de entrada va a mostrar sugerencias`
+    - The suggestions appear in the field the user types in, not in the output. "Resultado" names the wrong element.
 - `DrawWindowCanvasRenderingContext2DWarning` — `dom/chrome/dom/dom.properties` — The API name tabs.captureTab was translated to “pestañas.captureTab”.
     - Current: `Usar las pestañas.captureTab extensions API en lugar de`
     - Source: `Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/tabs/captureTab`
@@ -687,6 +735,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Permissions Policy: Skipping unsupported allow value “%S”.`
     - Suggest: `el valor permitido no soportado “%S”`
     - In en-US, %S is the unsupported allow value itself ("Skipping unsupported allow value “%S”"). The translation says "value ... for “%S”", so the placeholder now reads as the feature rather than the value that was rejected.
+- `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — "until it next reloads" (page reload) is rendered as "hasta el próximo reinicio" (restart).
+    - Current: `hasta el próximo reinicio`
+    - Source: `Prevent the extension script from running on this page until it next reloads`
+    - Suggest: `hasta la próxima recarga`
+    - The en-US refers to the page being reloaded, not a restart of the browser or the extension; "reinicio" names the wrong event.
 - `dom-manifest-image-repeated-purposes` — `dom/dom/manifest.ftl` — "repeated purpose(s)" translated as "unsupported purposes".
     - Current: `propósito/s no admitidos`
     - Source: `{ $memberName } item at index { $index } includes repeated purpose(s): { $purposes }.`
@@ -1000,6 +1053,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `You are sharing your entire screen.`
     - Suggest: `Está compartiendo toda su pantalla.`
     - "Estás" (vos/tú) clashes with "su"; the adjacent webrtc-sharing-window and webrtc-sharing-browser-window use "Está".
+- `window-lock-private-description-macos` — `browser/browser/windowLock.ftl` — Subjunctive used after "cuando" in a habitual present-tense statement; the verbs should be indicative.
+    - Current: `cuando la computadora se bloquee, entre en suspensión o inicie el protector de pantalla`
+    - Source: `{ -brand-short-name } hides your private pages when your computer locks, goes to sleep, or starts the screen saver.`
+    - Suggest: `cuando la computadora se bloquea, entra en suspensión o inicia el protector de pantalla`
+    - With the main verb "oculta" in the habitual present, Spanish requires the indicative in the "cuando" clause; the subjunctive is only for future reference.
+- `window-lock-private-description-windows` — `browser/browser/windowLock.ftl` — Subjunctive used after "cuando" in a habitual present-tense statement; it should be indicative.
+    - Current: `cuando la computadora se bloquee`
+    - Source: `{ -brand-short-name } hides your private pages when your computer locks.`
+    - Suggest: `cuando la computadora se bloquea`
+    - With the main verb "oculta" in the habitual present, Spanish requires the indicative in the "cuando" clause.
 - `decoder.noCodecs.button` — `browser/chrome/browser/browser.properties` — Interrogative "cómo" written without accent
     - Current: `Aprender como`
     - Source: `Learn how`
@@ -1070,22 +1133,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Open <a>about:debugging</a> for Service Workers from other domains`
     - Suggest: `de otros dominios`
     - en-US "from other domains"; the correct Spanish spelling has no accent: "dominios".
-- `perftools-intro-description` — `devtools/client/perftools.ftl` — Profiler URL misspelled as perfiler.firefox.com
-    - Current: `Las grabaciones inician el perfiler.firefox.com en una nueva pestaña.`
-    - Source: `Recordings launch profiler.firefox.com in a new tab. All data is stored locally, but you can choose to upload it for sharing.`
-    - Suggest: `Las grabaciones inician profiler.firefox.com en una nueva pestaña.`
-    - profiler.firefox.com is a domain name and must not be altered; the string points users to a non-existent host (perftools-description-intro in the same file has it right).
-- `clientSocketMisconfiguration` — `dom/chrome/appstrings.properties` — Missing accent on the interrogative “cómo”.
-    - Current: `no sabe como comunicarse con el servidor`
-    - Source: `The client is misconfigured and doesn’t know how to communicate with the server.`
-    - Suggest: `no sabe cómo comunicarse con el servidor`
-    - Indirect interrogative requires the accented form.
-- `unsafeContentType` — `dom/chrome/appstrings.properties` — Untranslated English fragment left inside the sentence.
-    - Current: `Contacte a los dueños del sitio web  contact the website owners para informarles`
-    - Source: `The page you are trying to view cannot be shown because it is contained in a file type that may not be safe to open. Please contact the website owners to inform them of this problem.`
-    - Suggest: `Contacte a los dueños del sitio web para informarles`
-    - The English source phrase was pasted into the middle of the Spanish sentence, producing visibly broken user-facing text.
-- _…and 40 more; see `state/` for the full list._
+- `changes-context-menu-copy-declaration` — `devtools/client/changes.ftl` — The word "Declaración" is wrongly capitalized in the middle of the label.
+    - Current: `Copiar la Declaración`
+    - Source: `label: Copy Declaration`
+    - Suggest: `Copiar la declaración`
+    - Spanish labels use sentence case, as in "Copiar la regla" and "Seleccionar todo" in the same menu. The capital D is a stray carry-over of English title case.
+- _…and 55 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1114,6 +1167,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `It works alongside you to get stuff done. Plan, compare, explore, and more.`
     - Suggest: `Trabaja a tu lado para hacer las cosas. Planificá, compará, explorá y mucho más.`
     - es-AR addresses the user with vos/tu, as the other Smart Window strings here do ("chateás", "tu tarea"). These onboarding strings switch to usted.
+- `appmenu-new-tab-controlled-message` — `browser/browser/appMenuNotifications.ftl` — This string speaks to the user informally as "ves", while the strings around it use the formal "usted" form.
+    - Current: `cambió la página que ves cuando se abre`
+    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, changed the page you see when you open a new tab.`
+    - Suggest: `cambió la página que ve cuando abre`
+    - The companion message appmenu-homepage-controlled-message says "la página que ve cuando abre su página de inicio", and other strings in this batch also use "usted" ("Revise", "Edite", "Aún puede acceder"). Here "ves" is the informal vos/tú form, which breaks the locale's form of address in the same notification surface.
 - `callout-pdfjs-draw-body-a` — `browser/browser/featureCallout.ftl` — Uses the peninsular "usted" imperative forms instead of the es-AR voseo/register used elsewhere.
     - Current: `Haga anotaciones en los archivos PDF y luego guarde los cambios.`
     - Source: `Mark up PDFs, then save your changes.`
@@ -1134,6 +1192,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `description: Keep a chatbot in view as you browse. Choose from multiple providers and switch anytime. label: AI chatbot providers in sidebar`
     - Suggest: `Mantené un chatbot a la vista mientras navegás.`
     - es-AR addresses the user with voseo ("Mantené"), not the "usted" form "Mantenga"; the rest of the string already switches to an impersonal construction, so the register is inconsistent.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Corregir problemas del sitio” but the string it names, `trustpanel-fix-site-issue-button`, reads “Corregir problema del sitio”
+    - Current: `heading: ¡Atención! Algunos sitios pueden no funcionar como se esperaba. message: Algunos sitios incluyen a los rastreadores dentro de sus funcionalidades o contenido. Cuando { -brand-short-name } los bloquea, el sitio…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Corregir problema del sitio`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `default-bookmarks-firefox-community` — `browser/browser/profile/default-bookmarks.ftl` — Tuteo imperative in a file that otherwise uses voseo
     - Current: `default-bookmarks-firefox-community = Participa`
     - Source: `Get Involved`
@@ -1262,6 +1325,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Key cannot be used`
     - Suggest: `La tecla no puede ser usada`
     - This dialog is about a keyboard key; customkeys-conflict-confirm and customkeys-key-invalid use «tecla», and «clave» reads as “password” in this product.
+- `closed-browser-notifications-callout-body` — `browser/browser/featureCallout.ftl` — A comma wrongly separates the subject "Los sitios que lo tengan permitido" from its verb "pueden".
+    - Current: `Los sitios que lo tengan permitido, ahora pueden`
+    - Source: `Sites you allow can now send notifications even when { -brand-short-name } is closed. <a data-l10n-name="learn-more">Learn more</a>`
+    - Suggest: `Los sitios que lo tengan permitido ahora pueden`
+    - Spanish rules (RAE) do not allow a comma between a subject and its verb. The en-US has no pause there either.
 - `sidebar-callout-survey-thank-you` — `browser/browser/featureCallout.ftl` — Tuteo «tu opinión» in a survey that otherwise uses usted.
     - Current: `¡Gracias por tu opinión!`
     - Source: `Thank you for your feedback!`
@@ -1357,6 +1425,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Welcome to the { $BrandFullNameDA } Setup Wizard`
     - Suggest: `asistente de instalación`
     - Users see this extra space in the welcome screen title. The en-US has a single space there.
+- `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — There is no space between the colon and the error message.
+    - Current: `cadena:{ $error }`
+    - Source: `` `copy` command failed, object can’t be stringified: { $error } ``
+    - Suggest: `cadena: { $error }`
+    - The en-US has a space after the colon. Without it, the error text runs straight into the colon.
 - `ImageMapPolyWrongNumberOfCoords` — `dom/chrome/layout/layout_errors.properties` — `ImageMapPolyWrongNumberOfCoords` uses three dots where this locale uses …
     - Current: `El atributo "coords" del tag <area shape="poly"> no tiene el formato "x1,y1,x2,y2 ...".`
     - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 318 of 17,120 |
+| **Strings reviewed this run** | 376 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,36 +18,98 @@ Also for sv-SE: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (4)
+### 🆕 New findings (15)
 
-- `smartwindow-onboarding-memories-browsing-description` — `browser/browser/aiWindow.ftl` — The noun "Browsing" is rendered as the verb "Surfa" instead of the noun "Surfning".
-    - Current: `Surfa i`
-    - Source: `Browsing across { -brand-short-name }`
-    - Suggest: `Surfning i`
-    - The en-US "Browsing across Firefox" is a noun phrase describing a data source. The matching string smartwindow-onboarding-memories-both-description correctly uses "surfning i". Using the verb "Surfa" here is grammatically inconsistent.
-- `safebrowsing-reported-attack-site-message` — `browser/browser/browser.ftl` — Participle does not agree in gender with the common-gender noun "plats".
-    - Current: `Rapporterat skadlig plats!`
-    - Source: `Reported Attack Site!`
-    - Suggest: `Rapporterad skadlig plats!`
-    - "plats" is a common-gender (n-word) noun, so the participle must be "Rapporterad", not the neuter "Rapporterat". The sibling strings also use "Rapporterad".
-- `ipprotection-unlimited-bandwidth-promo` — `browser/browser/ipProtection.ftl` — The conjunction "tills" is used before a noun phrase (a date) where the preposition "till" is required.
-    - Current: `Obegränsad bandbredd tills { $endDate }`
-    - Source: `Unlimited bandwidth until { $endDate }`
-    - Suggest: `Obegränsad bandbredd till { $endDate }`
-    - In standard Swedish "tills" joins a clause; before a date or other noun phrase the preposition "till" (or "fram till") is correct.
-- `errDisallowedProcessingInstructionTarget` — `dom/chrome/layout/htmlparser.properties` — Both sentences start with a lowercase letter instead of a capital.
-    - Current: `processinstruktioner med målen ”xml” och ”xml-stylesheet” är inte tillåtna. processinstruktionen behandlas som en kommentar.`
-    - Source: `Processing instruction targets “xml” and “xml-stylesheet” are not allowed. Treating the processing instruction as a comment.`
-    - Suggest: `Processinstruktioner med målen ”xml” och ”xml-stylesheet” är inte tillåtna. Processinstruktionen behandlas som en kommentar.`
-    - The en-US has two full sentences that each start with a capital letter, and so do the related Swedish parser messages next to it. Starting a sentence in lowercase, here at the start of the string and after a full stop, is a capitalization error in Swedish.
+- `trustpanel-delete-site-data-button` — `browser/browser/browser.ftl` — "Site data" is rendered as "platsdata" (location data) instead of "webbplatsdata", which the header in the same panel uses.
+    - Current: `Ta bort platsdata`
+    - Source: `Delete site data`
+    - Suggest: `Ta bort webbplatsdata`
+    - In Swedish, "platsdata" reads as location data, not website data. The dialog this button opens (trustpanel-clear-cookies-header-redesign) uses "webbplatsdata", so the same term appears in two forms in one panel and one of them is misleading.
+- `window-lock-private-description-macos` — `browser/browser/windowLock.ftl` — "din dator låser sig" means the computer freezes, not that it is locked.
+    - Current: `när din dator låser sig`
+    - Source: `{ -brand-short-name } hides your private pages when your computer locks, goes to sleep, or starts the screen saver.`
+    - Suggest: `när din dator låses`
+    - en-US "when your computer locks" means the screen or session is locked. In Swedish, "datorn låser sig" usually means the computer hangs or freezes, so the trigger it describes is wrong.
+- `window-lock-private-description-windows` — `browser/browser/windowLock.ftl` — "din dator låser sig" means the computer freezes, not that it is locked.
+    - Current: `när din dator låser sig`
+    - Source: `{ -brand-short-name } hides your private pages when your computer locks.`
+    - Suggest: `när din dator låses`
+    - en-US "when your computer locks" means the screen or session is locked. In Swedish, "datorn låser sig" usually means the computer hangs or freezes, so the trigger it describes is wrong.
+- `window-lock-private-os-auth-dialog-message-win` — `browser/browser/windowLock.ftl` — "Private Windows" (plural) is rendered with the singular possessive "ditt privata fönster".
+    - Current: `ditt privata fönster`
+    - Source: `To unlock your Private Windows, enter your Windows sign-in details to confirm it’s you.`
+    - Suggest: `dina privata fönster`
+    - The source says the Private Windows feature unlocks all your private windows. "ditt" makes it a single window, so it should be "dina".
+- `window-lock-private-os-auth-dialog-message-macosx` — `browser/browser/windowLock.ftl` — "Private Windows" (plural) is rendered with the singular possessive "ditt privata fönster".
+    - Current: `ditt privata fönster`
+    - Source: `unlock your Private Windows`
+    - Suggest: `dina privata fönster`
+    - The source is plural ("your Private Windows"), but "ditt" marks a single window.
+- `dom-slow-script-dialog-title` — `dom/dom/dialogs.ftl` — "Unresponsive" is translated as "Opåverkbart", which means "unaffectable".
+    - Current: `Opåverkbart skript`
+    - Source: `Warning: Unresponsive script`
+    - Suggest: `Skript svarar inte`
+    - "Unresponsive" means the script has stopped responding. The add-on version of the same dialog correctly says "svarar inte".
+- `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — The phrase "tills det nästa omladdning" is ungrammatical.
+    - Current: `tills det nästa omladdning`
+    - Source: `Prevent the extension script from running on this page until it next reloads`
+    - Suggest: `tills sidan laddas om nästa gång`
+    - The clause has no verb and "det" doesn't agree with anything. The source means "until the page next reloads".
+- `changes-no-changes-description` — `devtools/client/changes.ftl` — "i inspektör" has no article; the common noun needs the definite form.
+    - Current: `i inspektör`
+    - Source: `Changes to CSS in Inspector will appear here.`
+    - Suggest: `i inspektören`
+    - The en-US names the Inspector tool. In lowercase Swedish a bare singular count noun after "i" is ungrammatical, so it should read "i inspektören" (or "i Inspektör" if it is treated as a proper panel name).
+- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — The title reads "Parent process for the browser console" instead of "Browser Console for the parent process".
+    - Current: `Överordnad process för webbläsarkonsol`
+    - Source: `Parent process Browser Console`
+    - Suggest: `Webbläsarkonsol för överordnad process`
+    - The en-US title names a Browser Console limited to the parent process, which matches the multiprocess variant "Webbläsarkonsol för multiprocess". The Swedish makes the parent process the subject, so the title now names a process rather than the console.
+- `webconsole-message-toggle-details` — `devtools/shared/webconsole.ftl` — The compound "meddelandedetaljer" is split into two words (särskrivning).
+    - Current: `meddelande detaljer`
+    - Source: `Show/hide message details.`
+    - Suggest: `meddelandedetaljer`
+    - In Swedish, "message details" is written as one word, "meddelandedetaljer". The same file already spells it that way in webconsole-disabled-icon-title.
+- `webconsole-table-iteration-index` — `devtools/shared/webconsole.ftl` — "upprepning nummer" is an ungrammatical split compound.
+    - Current: `upprepning nummer`
+    - Source: `(iteration index)`
+    - Suggest: `upprepningsnummer`
+    - "iteration index" should be one compound in Swedish, such as "upprepningsnummer" (or "iterationsindex"). Two separate nouns side by side is a särskrivning error.
+- `webconsole-editor-toolbar-pretty-print-button-tooltip` — `devtools/shared/webconsole.ftl` — The button's action "Pretty print expression" is rendered as a compound noun meaning "code-formatting expression" instead of a command.
+    - Current: `Kodformateringsuttryck`
+    - Source: `Pretty print expression`
+    - Suggest: `Kodformatera uttryck`
+    - The en-US is an action on a button (pretty-print the expression). The Swedish compound names a kind of expression, not the action of formatting it.
+- `webconsole-reverse-search-previous-button-tooltip` — `devtools/shared/webconsole.ftl` — There is no space between "träff" and the opening bracket of the shortcut.
+    - Current: `träff({ $shortcut })`
+    - Source: `Previous result ({ $shortcut })`
+    - Suggest: `träff ({ $shortcut })`
+    - The en-US has a space before the bracket, and so does the matching "Nästa träff ({ $shortcut })" string. Without it the shortcut runs into the word.
+- `webconsole-group-csp` — `devtools/shared/webconsole.ftl` — The HTTP header name Content-Security-Policy was translated, but the developer comment says it must not be.
+    - Current: `innehåll-säkerhet-policy`
+    - Source: `Content-Security-Policy warnings`
+    - Suggest: `Content-Security-Policy`
+    - The developer comment says "Content-Security-Policy" is the name of an HTTP header and should not be translated. The literal calque also hides which header the warnings are about.
+- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Lines" of code is rendered as "linjer" (drawn lines) instead of "rader" (rows of text).
+    - Current: `lägga till nya linjer`
+    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
+    - Suggest: `lägga till nya rader`
+    - In the editor, pressing Enter adds new lines of text. Swedish calls these "rader"; "linjer" means geometric or drawn lines.
 
 ### ✅ Fixed since the last run (0)
 
 _Nothing was fixed._
 
-### ↩︎ Withdrawn — no longer considered a defect (0)
+### ↩︎ Withdrawn — no longer considered a defect (2)
 
-_Nothing withdrawn._
+- `error-long-desc2` — `browser/browser/aboutRobots.ftl` — `error-long-desc2` uses a straight apostrophe
+    - Current: `Robots have seen things you people wouldn't believe.`
+    - Source: `Robots have seen things you people wouldn’t believe.`
+    - The tree uses ’ 126 times against 42 straight.
+- `error-long-desc3` — `browser/browser/aboutRobots.ftl` — `error-long-desc3` uses a straight apostrophe
+    - Current: `Robots are Your Plastic Pal Who's Fun To Be With.`
+    - Source: `Robots are Your Plastic Pal Who’s Fun To Be With.`
+    - The tree uses ’ 126 times against 42 straight.
 
 ### 🔁 String changed, defect not verifiable — needs a re-read (0)
 
@@ -63,8 +125,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,120 |
+| Files | 347 |
+| Strings | 17,491 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -78,7 +140,7 @@ _Nothing retired._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 4 |
-| Typography deviations from this locale's own norm | 18 |
+| Typography deviations from this locale's own norm | 16 |
 
 ### Completeness
 
@@ -90,9 +152,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `straight-double` 304, `curly-double` 223, `curly-single` 122 | _mixed_ |
-| apostrophe | `typographic` 126, `straight` 42 | **typographic** |
-| ellipsis | `char` 397, `ascii` 16 | **char** |
+| quotes | `straight-double` 308, `curly-double` 233, `curly-single` 123 | _mixed_ |
+| apostrophe | `typographic` 127, `straight` 43 | _mixed_ |
+| ellipsis | `char` 400, `ascii` 16 | **char** |
 | dash | `em` 69, `en` 9 | **em** |
 | nbsp | `total` 9, `before-punctuation` 2, `space-before-punctuation` 7 | _mixed_ |
 
@@ -104,15 +166,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (348)
+## 3. Open findings (361)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 212 |
-| 2 | Wrong content (says something other than the English) | 101 |
-| 3 | Degraded language (grammar, spelling, terminology) | 16 |
-| 4 | Cosmetic (typography, spacing) | 19 |
+| 2 | Wrong content (says something other than the English) | 109 |
+| 3 | Degraded language (grammar, spelling, terminology) | 22 |
+| 4 | Cosmetic (typography, spacing) | 18 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -457,11 +519,51 @@ _Nothing reported._
     - Source: `label: Closed Groups`
     - Suggest: `Stängda grupper`
     - The groups have been closed (stängda); "slutna" means closed in the sense of exclusive or sealed.
+- `window-lock-private-description-macos` — `browser/browser/windowLock.ftl` — "din dator låser sig" means the computer freezes, not that it is locked.
+    - Current: `när din dator låser sig`
+    - Source: `{ -brand-short-name } hides your private pages when your computer locks, goes to sleep, or starts the screen saver.`
+    - Suggest: `när din dator låses`
+    - en-US "when your computer locks" means the screen or session is locked. In Swedish, "datorn låser sig" usually means the computer hangs or freezes, so the trigger it describes is wrong.
+- `window-lock-private-description-windows` — `browser/browser/windowLock.ftl` — "din dator låser sig" means the computer freezes, not that it is locked.
+    - Current: `när din dator låser sig`
+    - Source: `{ -brand-short-name } hides your private pages when your computer locks.`
+    - Suggest: `när din dator låses`
+    - en-US "when your computer locks" means the screen or session is locked. In Swedish, "datorn låser sig" usually means the computer hangs or freezes, so the trigger it describes is wrong.
+- `window-lock-private-os-auth-dialog-message-macosx` — `browser/browser/windowLock.ftl` — "Private Windows" (plural) is rendered with the singular possessive "ditt privata fönster".
+    - Current: `ditt privata fönster`
+    - Source: `unlock your Private Windows`
+    - Suggest: `dina privata fönster`
+    - The source is plural ("your Private Windows"), but "ditt" marks a single window.
+- `window-lock-private-os-auth-dialog-message-win` — `browser/browser/windowLock.ftl` — "Private Windows" (plural) is rendered with the singular possessive "ditt privata fönster".
+    - Current: `ditt privata fönster`
+    - Source: `To unlock your Private Windows, enter your Windows sign-in details to confirm it’s you.`
+    - Suggest: `dina privata fönster`
+    - The source says the Private Windows feature unlocks all your private windows. "ditt" makes it a single window, so it should be "dina".
 - `permission.register-protocol-handler.label` — `browser/chrome/browser/sitePermissions.properties` — "Fråga för att öppna" means "ask in order to open", not "ask to open" (the site may ask whether to open app links).
     - Current: `Fråga för att öppna applänkar`
     - Source: `Ask to open app links`
     - Suggest: `Fråga om att öppna applänkar`
     - The comment says this permission controls whether the site may ask to open app links. "för att" expresses purpose, which changes the meaning. It is also inconsistent with "fråga om att öppna applänkar" in preferences.ftl.
+- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — The title reads "Parent process for the browser console" instead of "Browser Console for the parent process".
+    - Current: `Överordnad process för webbläsarkonsol`
+    - Source: `Parent process Browser Console`
+    - Suggest: `Webbläsarkonsol för överordnad process`
+    - The en-US title names a Browser Console limited to the parent process, which matches the multiprocess variant "Webbläsarkonsol för multiprocess". The Swedish makes the parent process the subject, so the title now names a process rather than the console.
+- `webconsole-editor-toolbar-pretty-print-button-tooltip` — `devtools/shared/webconsole.ftl` — The button's action "Pretty print expression" is rendered as a compound noun meaning "code-formatting expression" instead of a command.
+    - Current: `Kodformateringsuttryck`
+    - Source: `Pretty print expression`
+    - Suggest: `Kodformatera uttryck`
+    - The en-US is an action on a button (pretty-print the expression). The Swedish compound names a kind of expression, not the action of formatting it.
+- `webconsole-group-csp` — `devtools/shared/webconsole.ftl` — The HTTP header name Content-Security-Policy was translated, but the developer comment says it must not be.
+    - Current: `innehåll-säkerhet-policy`
+    - Source: `Content-Security-Policy warnings`
+    - Suggest: `Content-Security-Policy`
+    - The developer comment says "Content-Security-Policy" is the name of an HTTP header and should not be translated. The literal calque also hides which header the warnings are about.
+- `dom-slow-script-dialog-title` — `dom/dom/dialogs.ftl` — "Unresponsive" is translated as "Opåverkbart", which means "unaffectable".
+    - Current: `Opåverkbart skript`
+    - Source: `Warning: Unresponsive script`
+    - Suggest: `Skript svarar inte`
+    - "Unresponsive" means the script has stopped responding. The add-on version of the same dialog correctly says "svarar inte".
 - `language-name-se` — `toolkit/toolkit/intl/languageNames.ftl` — "Northern Sami" rendered as the name of the whole Sami language group.
     - Current: `Samiska`
     - Source: `Northern Sami`
@@ -650,6 +752,11 @@ _Nothing reported._
     - Source: `Use a <code>label</code> attribute to label an <span>optgroup</span>. <a>Learn more</a>`
     - Suggest: `<span>optgroup</span>`
     - The element name inside the markup span is a code identifier (the shared string keeps "optgroup"); "optgrupp" is not a valid HTML element.
+- `changes-no-changes-description` — `devtools/client/changes.ftl` — "i inspektör" has no article; the common noun needs the definite form.
+    - Current: `i inspektör`
+    - Source: `Changes to CSS in Inspector will appear here.`
+    - Suggest: `i inspektören`
+    - The en-US names the Inspector tool. In lowercase Swedish a bare singular count noun after "i" is ungrammatical, so it should read "i inspektören" (or "i Inspektör" if it is treated as a proper panel name).
 - `screenshotFileManual` — `devtools/shared/screenshot.properties` — The literal parameter value "True" was translated to "Sant".
     - Current: `Sant om skärmdumpen ska spara filen`
     - Source: `True if the screenshot should save the file even when other options are enabled (eg. clipboard).`
@@ -660,6 +767,21 @@ _Nothing reported._
     - Source: `:block URL_STRING  Start blocking network requests    It accepts only one URL_STRING argument, an unquoted string which will be used to block all requests whose URL includes this string.   Use :unblock or the Network Mo…`
     - Suggest: `Den accepterar endast ett URL_STRING-argument`
     - The usage text names the command's literal argument, shown as URL_STRING on the line above; dropping the underscore mismatches the identifier.
+- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Lines" of code is rendered as "linjer" (drawn lines) instead of "rader" (rows of text).
+    - Current: `lägga till nya linjer`
+    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
+    - Suggest: `lägga till nya rader`
+    - In the editor, pressing Enter adds new lines of text. Swedish calls these "rader"; "linjer" means geometric or drawn lines.
+- `webconsole-message-toggle-details` — `devtools/shared/webconsole.ftl` — The compound "meddelandedetaljer" is split into two words (särskrivning).
+    - Current: `meddelande detaljer`
+    - Source: `Show/hide message details.`
+    - Suggest: `meddelandedetaljer`
+    - In Swedish, "message details" is written as one word, "meddelandedetaljer". The same file already spells it that way in webconsole-disabled-icon-title.
+- `webconsole-table-iteration-index` — `devtools/shared/webconsole.ftl` — "upprepning nummer" is an ungrammatical split compound.
+    - Current: `upprepning nummer`
+    - Source: `(iteration index)`
+    - Suggest: `upprepningsnummer`
+    - "iteration index" should be one compound in Swedish, such as "upprepningsnummer" (or "iterationsindex"). Two separate nouns side by side is a särskrivning error.
 - `webconsole.group.csp` — `devtools/shared/webconsole.properties` — The header name Content-Security-Policy was translated despite the do-not-translate comment.
     - Current: `Varningar för innehåll-säkerhet-policy`
     - Source: `Content-Security-Policy warnings`
@@ -695,6 +817,11 @@ _Nothing reported._
     - Source: `Loading script from file: URI (“%1$S”) was blocked because its MIME type (“%2$S”) is not a valid JavaScript MIME type.`
     - Suggest: `Laddar skript från file: URI`
     - The developer comment says do not translate "file: URI"; “fil:” is not a valid scheme.
+- `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — The phrase "tills det nästa omladdning" is ungrammatical.
+    - Current: `tills det nästa omladdning`
+    - Source: `Prevent the extension script from running on this page until it next reloads`
+    - Suggest: `tills sidan laddas om nästa gång`
+    - The clause has no verb and "det" doesn't agree with anything. The source means "until the page next reloads".
 - `dom-manifest-image-url-is-invalid` — `dom/dom/manifest.ftl` — Adjective doesn't agree with the neuter noun "Objektet".
     - Current: `vid index { $index } är ogiltig.`
     - Source: `{ $memberName } item at index { $index } is invalid. The { $member } member is an invalid URL { $value }`
@@ -750,20 +877,7 @@ _Nothing reported._
     - Source: `MDN Web Docs`
     - Suggest: `MDN Web Docs`
     - The file header states these feature names must be treated as brands and neither transliterated nor translated; sibling entries keep their English names.
-- `experimental-features-link-previews-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — The macOS key name Option is translated as "Alternativ" in one variant and kept as "Option" in the parallel string.
-    - Current: `tryck på Shift (⇧) plus Alternativ (⌥) eller Alt`
-    - Source: `{$sel_1 ->} [macos] To learn more about a webpage before you click, hover over a link and press Shift (⇧) plus Option (⌥) or Alt. Previews can include details like title and reading time. For some webpages, AI can also…`
-    - Suggest: `tryck på Shift (⇧) plus Option (⌥) eller Alt`
-    - Keyboard key names are shown as printed on the keyboard; experimental-features-link-previews-description-no-ai keeps "Option (⌥)".
-- `narrate-rate-slow` — `toolkit/toolkit/global/narrate.ftl` — "berättarröst" needs the definite form here and doesn't match the paired string, which says "berättarrösten".
-    - Current: `Sakta ner berättarröst`
-    - Source: `title: Slow down narration`
-    - Suggest: `Sakta ner berättarrösten`
-    - This phrase needs the definite form, and the matching "Speed up narration" string uses "Snabba upp berättarrösten".
-- `region-name-cc` — `toolkit/toolkit/intl/regionNames.ftl` — Territory name left in English although every neighbouring island group is translated.
-    - Current: `Cocos (Keeling) Islands`
-    - Suggest: `Kokosöarna`
-    - The file consistently translates island-group names (Caymanöarna, Cooköarna, Falklandsöarna); this entry is the lone English string.
+- _…and 3 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -772,6 +886,11 @@ _Nothing reported._
     - Source: `Your default changed. Come back to { -brand-short-name } for built-in privacy and protection.`
     - Suggest: `Din standardwebbläsare har ändrats.`
     - "Your default changed" needs a finite verb in Swedish; "Din standardwebbläsare ändrad" is not a sentence.
+- `trustpanel-delete-site-data-button` — `browser/browser/browser.ftl` — "Site data" is rendered as "platsdata" (location data) instead of "webbplatsdata", which the header in the same panel uses.
+    - Current: `Ta bort platsdata`
+    - Source: `Delete site data`
+    - Suggest: `Ta bort webbplatsdata`
+    - In Swedish, "platsdata" reads as location data, not website data. The dialog this button opens (trustpanel-clear-cookies-header-redesign) uses "webbplatsdata", so the same term appears in two forms in one panel and one of them is misleading.
 - `customkeys-conflict-confirm-body` — `browser/browser/customkeys.ftl` — A keyboard key is called "nyckel" (key for a lock) instead of "tangent".
     - Current: `Den här nyckeln används redan av`
     - Source: `This key is already used by “{ $conflict }”.`
@@ -1062,27 +1181,14 @@ _Nothing reported._
     - Source: `End tag seen without seeing a doctype first. Expected “<!DOCTYPE html>”.`
     - Suggest: `utan föregående doctype`
     - The parallel errStartTagWithoutDoctype spells it “föregående”.
-- `CompositorAnimationWarningContentTooLargeArea` — `dom/chrome/layout/layout_errors.properties` — Agreement error: “området … är för stor”.
-    - Current: `eftersom området för ramen (%1$S) är för stor`
-    - Source: `Animation cannot be run on the compositor because the area of the frame (%1$S) is too large relative to the viewport (larger than %2$S)`
-    - Suggest: `eftersom området för ramen (%1$S) är för stort`
-    - “område” is neuter and requires “stort”.
-- _…and 45 more; see `state/` for the full list._
+- _…and 46 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
-- `error-long-desc2` — `browser/browser/aboutRobots.ftl` — `error-long-desc2` uses a straight apostrophe
-    - Current: `Robots have seen things you people wouldn't believe.`
-    - Source: `Robots have seen things you people wouldn’t believe.`
-    - The tree uses ’ 126 times against 42 straight.
-- `error-long-desc3` — `browser/browser/aboutRobots.ftl` — `error-long-desc3` uses a straight apostrophe
-    - Current: `Robots are Your Plastic Pal Who's Fun To Be With.`
-    - Source: `Robots are Your Plastic Pal Who’s Fun To Be With.`
-    - The tree uses ’ 126 times against 42 straight.
 - `ai-window-delete-all-memories-message` — `browser/browser/aiFeatures.ftl` — `ai-window-delete-all-memories-message` uses three dots where this locale uses …
     - Current: `Befintliga minnen raderas. Om du inte vill skapa några nya minnen, avmarkera alternativen för "Lär dig av..." i inställningarna för { -smart-window-brand-name }.`
     - Source: `Existing memories will be deleted. If you don’t want any new memories created, uncheck the options to “Learn from…” in { -smart-window-brand-name } settings.`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `smart-window-grouped-tabs-summary` — `browser/browser/aiWindowContent.ftl` — Missing space between "till" and the count in the singular variant, producing e.g. "la till1 flik".
     - Current: `och la till{ $count } flik.`
     - Source: `{$count ->} [one] Created the group “{ $label }” and added { $count } tab. [other] Created the group “{ $label }” and added { $count } tabs.`
@@ -1091,15 +1197,15 @@ _Nothing reported._
 - `appmenu-help-share-ideas` — `browser/browser/appmenu.ftl` — `appmenu-help-share-ideas` uses three dots where this locale uses …
     - Current: `Dela idéer och feedback...`
     - Source: `accesskey: S label: Share Ideas and Feedback…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `edit-popup-settings2` — `browser/browser/browser.ftl` — `edit-popup-settings2` uses three dots where this locale uses …
     - Current: `Hantera popup-inställningar och omdirigeringsinställningar för tredje part...`
     - Source: `accesskey: M label: Manage pop-up and third-party redirect settings…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `menu-share-mac-picker-multiple` — `browser/browser/browser.ftl` — `menu-share-mac-picker-multiple` uses three dots where this locale uses …
     - Current: `Meddelanden, Mail och mer...`
     - Source: `accesskey: M label: Messages, Mail, and More…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `restore-session-startup-suggestion-message` — `browser/browser/browser.ftl` — Missing space after the bold question, so the two sentences run together in the visible text.
     - Current: `</strong>Du kan återställa`
     - Source: `<strong>Open previous tabs?</strong> You can restore your previous session from the { -brand-short-name } application menu <img data-l10n-name="icon"/>, under History.`
@@ -1108,7 +1214,7 @@ _Nothing reported._
 - `menu-help-share-ideas` — `browser/browser/menubar.ftl` — `menu-help-share-ideas` uses three dots where this locale uses …
     - Current: `Dela idéer och feedback...`
     - Source: `accesskey: S label: Share Ideas and Feedback…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `migration-chrome-windows-password-import-step1` — `browser/browser/migrationWizard.ftl` — Missing space before the ">" separator in the menu path.
     - Current: `Lösenord och autofyll> Googles lösenordshantering.`
     - Source: `Open the main menu <img data-l10n-name="chrome-icon-3dots"/> and go to Passwords and Autofill > Google Password Manager.`
@@ -1117,7 +1223,7 @@ _Nothing reported._
 - `cfr-doorhanger-bookmark-fxa-link-text` — `browser/browser/newtab/asrouter.ftl` — `cfr-doorhanger-bookmark-fxa-link-text` uses three dots where this locale uses …
     - Current: `Synkronisera bokmärken nu...`
     - Source: `Sync bookmarks now…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `restore-session-startup-suggestion-message` — `browser/browser/newtab/asrouter.ftl` — Missing space between the bold heading and the following sentence.
     - Current: `flikar?</strong>Du`
     - Source: `<strong>Open previous tabs?</strong> You can restore your previous session from the { -brand-short-name } application menu <img data-l10n-name="icon"/>, under History.`
@@ -1126,7 +1232,7 @@ _Nothing reported._
 - `home-mode-choice-custom-srd` — `browser/browser/newtab/newtab.ftl` — `home-mode-choice-custom-srd` uses three dots where this locale uses …
     - Current: `Anpassade webbadresser...`
     - Source: `label: Custom URLs…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `newtab-widget-section-minimize` — `browser/browser/newtab/newtab.ftl` — The English plural "widgets" is left untranslated in the tooltip while the rest of the surface uses "widgetar".
     - Current: `Minimera widgets`
     - Source: `aria-label: Collapse all widgets to compact size title: Minimize widgets`
@@ -1135,11 +1241,11 @@ _Nothing reported._
 - `places-edit-folder2` — `browser/browser/places.ftl` — `places-edit-folder2` uses three dots where this locale uses …
     - Current: `Redigera mapp...`
     - Source: `accesskey: E label: Edit Folder…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `browser-languages-search` — `browser/browser/preferences/languages.ftl` — `browser-languages-search` uses three dots where this locale uses …
     - Current: `Sök efter fler språk...'`
     - Source: `Search for more languages…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `browser-languages-search` — `browser/browser/preferences/languages.ftl` — Stray apostrophe at end of the string
     - Current: `Sök efter fler språk...'`
     - Source: `Search for more languages…`
@@ -1148,15 +1254,15 @@ _Nothing reported._
 - `browser-languages-searching` — `browser/browser/preferences/languages.ftl` — `browser-languages-searching` uses three dots where this locale uses …
     - Current: `Söker efter språk...`
     - Source: `label: Searching for languages…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `home-mode-choice-custom` — `browser/browser/preferences/preferences.ftl` — `home-mode-choice-custom` uses three dots where this locale uses …
     - Current: `Anpassade webbadresser...`
     - Source: `label: Custom URLs…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `sync-syncing-across-devices-empty-state2` — `browser/browser/preferences/preferences.ftl` — `sync-syncing-across-devices-empty-state2` uses three dots where this locale uses …
     - Current: `Du synkroniserar ingenting ... ännu. Börja synkronisera för att få all din data på alla dina enheter.`
     - Source: `description: You aren’t syncing anything… yet. Start syncing to get all of your data on all your devices. label: Manage synced data`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `safeb-blocked-malware-page-learn-more-sumo` — `browser/browser/safebrowsing/blockedSite.ftl` — English genitive apostrophe used on the brand term
     - Current: `{ -brand-short-name }’s skydd mot nätfiske och skadlig programvara`
     - Source: `Learn more about { -brand-short-name }’s Phishing and Malware Protection at <a data-l10n-name='firefox_support'>support.mozilla.org</a>.`
@@ -1195,11 +1301,11 @@ _Nothing reported._
 - `about-debugging-sidebar-runtime-item-waiting-for-browser` — `devtools/client/aboutdebugging.ftl` — `about-debugging-sidebar-runtime-item-waiting-for-browser` uses three dots where this locale uses …
     - Current: `Väntar på webbläsare...`
     - Source: `Waiting for browser…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `manifest-loading` — `devtools/client/application.ftl` — `manifest-loading` uses three dots where this locale uses …
     - Current: `Laddar manifest...`
     - Source: `Loading manifest…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `collapseSources` — `devtools/client/debugger.properties` — The Sources pane is called "resurs" here but "Källor" everywhere else in the debugger.
     - Current: `Fäll ihop resurs och konturpanel`
     - Source: `Collapse Sources and Outline panes`
@@ -1218,7 +1324,7 @@ _Nothing reported._
 - `sourceSearch.search` — `devtools/client/debugger.properties` — `sourceSearch.search` uses three dots where this locale uses …
     - Current: `Sök...`
     - Source: `Search sources…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `inspectorBreakpointSubmenu.label` — `devtools/client/inspector.properties` — "Break on…" rendered as "Avbryt vid…" (cancel at…), while the debugger uses "Bryt vid…".
     - Current: `Avbryt vid…`
     - Source: `Break on…`
@@ -1249,6 +1355,11 @@ _Nothing reported._
     - Source: `Click to open the color picker, Shift+click to change the color format`
     - Suggest: `färgväljaren, skift + klicka`
     - A space precedes the comma in text the user reads.
+- `webconsole-reverse-search-previous-button-tooltip` — `devtools/shared/webconsole.ftl` — There is no space between "träff" and the opening bracket of the shortcut.
+    - Current: `träff({ $shortcut })`
+    - Source: `Previous result ({ $shortcut })`
+    - Suggest: `träff ({ $shortcut })`
+    - The en-US has a space before the bracket, and so does the matching "Nästa träff ({ $shortcut })" string. Without it the shortcut runs into the word.
 - `pageTitle` — `toolkit/chrome/global/aboutStudies.properties` — Page title says "Undersökningar" (surveys) while every other string on the page says "studier".
     - Current: `Undersökningar`
     - Source: `Studies`
@@ -1267,7 +1378,7 @@ _Nothing reported._
 - `about-reader-loading` — `toolkit/toolkit/about/aboutReader.ftl` — `about-reader-loading` uses three dots where this locale uses …
     - Current: `Laddar...`
     - Source: `Loading…`
-    - The tree uses … 397 times against 16 ASCII runs.
+    - The tree uses … 400 times against 16 ASCII runs.
 - `about-reader-loading` — `toolkit/toolkit/about/aboutReader.ftl` — Three periods instead of an ellipsis character
     - Current: `Laddar...`
     - Source: `Loading…`
@@ -1304,9 +1415,10 @@ _The Pontoon suggestions workflow's model judged these wrong, or could not confi
 
 _No suppression rules have matched._
 
-### Withdrawn to date (0)
+### Withdrawn to date (2)
 
-_Nothing withdrawn._
+- `error-long-desc2` — `browser/browser/aboutRobots.ftl` — raised by `typography`, withdrawn 2026-11-30
+- `error-long-desc3` — `browser/browser/aboutRobots.ftl` — raised by `typography`, withdrawn 2026-11-30
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 

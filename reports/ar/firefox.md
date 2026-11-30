@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 240 of 13,776 |
+| **Strings reviewed this run** | 166 of 13,937 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,87 +18,83 @@ Also for ar: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (16)
+### 🆕 New findings (15)
 
-- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — `main-context-menu-pdfjs-save-page2` uses three dots where this locale uses …
-    - Current: `احفظ التحديد باسم...`
-    - Source: `accesskey: S label: Save selection as…`
-    - The tree uses … 381 times against 14 ASCII runs.
-- `reg-app-desc` — `browser/installer/custom.ftl` — The word for "easy" is misspelled: "سها" is missing its lām and should be "سهلا".
-    - Current: `تصفحا سها وآمنا`
-    - Source: `{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.`
-    - Suggest: `تصفحا سهلا وآمنا`
-    - en-US says "safe, easy web browsing". "سها" is a typo for "سهلا" (easy).
-- `summary-page-subtitle` — `browser/installer/custom.ftl` — The noun "start" is written with the wrong hamza: "لبدأ" should be "لبدء".
-    - Current: `لبدأ`
-    - Source: `Ready to start installing { $BrandShortName }`
-    - Suggest: `لبدء`
-    - "بدأ" is the verb. The noun (verbal noun) needed after the preposition is "بدء".
-- `safebrowsing-reported-unwanted-site-message` — `browser/browser/browser.ftl` — The translation drops "Software", so it calls the site itself unwanted instead of a site reported for unwanted software.
-    - Current: `موقع غير مرغوب فيه مبلّغ عنه!`
-    - Source: `Reported Unwanted Software Site!`
-    - Suggest: `موقع برمجيات غير مرغوب فيها مبلّغ عنه!`
-    - en-US "Reported Unwanted Software Site!" refers to a site that distributes unwanted software, not a site that is unwanted.
-- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — Three ASCII periods are used where the locale uses the single ellipsis character.
-    - Current: `احفظ التحديد باسم...`
-    - Source: `accesskey: S label: Save selection as…`
-    - Suggest: `احفظ التحديد باسم…`
-    - The locale's convention is the ellipsis character (…), used 366 times against 13 ASCII uses.
-- `warn-manually-close-app-install` — `browser/installer/custom.ftl` — The installation warning says "uninstall" (الإزالة) instead of "installation".
-    - Current: `لتواصِل الإزالة`
-    - Source: `{ $BrandShortName } must be closed to proceed with the installation.  Please close { $BrandShortName } to continue.`
-    - Suggest: `لتواصِل التثبيت`
-    - The en-US says "to proceed with the installation". The Arabic copies the uninstall string's wording, so it tells the user an uninstall is happening during an install.
-- `mui-text-welcome-info-text` — `browser/installer/mui.ftl` — Spelling error: the noun "start" should be written بدء, not بدأ.
-    - Current: `قبل بدأ التثبيت`
-    - Source: `This wizard will guide you through the installation of { $BrandFullNameDA }.  It is recommended that you close all other applications before starting Setup. This will make it possible to update relevant system files wit…`
-    - Suggest: `قبل بدء التثبيت`
-    - After قبل this needs to be the verbal noun بدء. بدأ is the past-tense verb ("he started"), which is wrong here.
-- `mui-buttontext-finish` — `browser/installer/mui.ftl` — The imperative "Finish" is missing its hamza (انهِ instead of أنهِ).
-    - Current: `انهِ`
-    - Source: `(value): Finish accesskey: F`
-    - Suggest: `أنهِ`
-    - The imperative of أنهى is أنهِ, spelled with a hamza. The finish-info texts tell users to click "أنهِ", so the button label also doesn't match the instruction.
-- `mui-untext-welcome-info-text` — `browser/installer/mui.ftl` — The verbal noun "start" is misspelled as بدأ (a past-tense verb) instead of بدء.
-    - Current: `قبل بدأ الإزالة`
-    - Source: `This wizard will guide you through the uninstallation of { $BrandFullNameDA }.  Before starting the uninstallation, make sure { $BrandFullNameDA } is not running.  { $ClickInstructions }`
-    - Suggest: `قبل بدء الإزالة`
-    - After قبل, the verbal noun بدء is required. بدأ is the past-tense verb "he started".
-- `stub-cleanup-checkbox-label` — `browser/installer/nsisstrings.ftl` — "Clean up and speed up" is rendered as cleaning and speeding up "the system", which is not what the option does.
-    - Current: `نظف النظام وسرعه`
-    - Source: `Clean up and speed up. Go back to default settings and delete old add-ons.`
-    - Suggest: `نظّف وسرّع`
-    - The source refers to cleaning up the Firefox install: resetting default settings and deleting old add-ons. The translation says it cleans the (operating) system, which overstates what the option does.
-- `stub-blurb-first-devedition` — `browser/installer/nsisstrings.ftl` — Ungrammatical phrase: "لبناء لشبكة" puts an extra لـ after the noun لبناء.
-    - Current: `استعد لبناء لشبكة مفتوحة`
-    - Source: `Get ready to build for the open web`
-    - Suggest: `استعد للبناء للوِب المفتوح`
-    - The verbal noun لبناء cannot be followed by the preposition لـ in this construction. As written, the sentence is broken Arabic for "Get ready to build for the open web".
-- `nsis-license-text-rb` — `browser/installer/override.ftl` — The two nouns are reversed: "رخصة الاتفاقية" means "the agreement's licence", not "licence agreement".
-    - Current: `بنود رخصة الاتفاقية`
-    - Source: `Please review the license agreement before installing { $BrandFullNameDA }. If you accept all terms of the agreement, select the first option below. { $ClickInstructions }`
-    - Suggest: `بنود اتفاقية الرخصة`
-    - The en-US says "license agreement". The other installer strings, such as nsis-accept-btn, correctly use اتفاقية الرخصة.
-- `nsis-components-text` — `browser/installer/override.ftl` — The conjunction و is written as a separate word.
-    - Current: `و لا تختر`
-    - Source: `Check the components you want to install and uncheck the components you don’t want to install. { $ClickInstructions }`
-    - Suggest: `ولا تختر`
-    - In Arabic spelling, the conjunction و attaches to the word that follows it.
-- `nsis-dir-text` — `browser/installer/override.ftl` — The conjunction و is written as a separate word.
-    - Current: `و اختر`
-    - Source: `Setup will install { $BrandFullNameDA } in the following folder. To install in a different folder, click Browse and select another folder. { $ClickInstructions }`
-    - Suggest: `واختر`
-    - In Arabic spelling, the conjunction و attaches to the word that follows it.
-- `nsis-byte` — `browser/installer/override.ftl` — The Arabic word for 'byte' is misspelled 'بابت' instead of 'بايت'.
-    - Current: `بابت`
-    - Source: `B`
-    - Suggest: `بايت`
-    - The en-US 'B' is the byte unit, and the standard Arabic spelling is 'بايت'. 'بابت' is a typo.
-- `nsis-error-decompressing` — `browser/installer/override.ftl` — The wrong preposition 'عن' is used where 'عند' ('when/while') is needed.
-    - Current: `خطأ عن فك ضغط البيانات`
-    - Source: `Error decompressing data! Corrupted installer?`
-    - Suggest: `خطأ عند فك ضغط البيانات`
-    - 'خطأ عن' is ungrammatical here. The source means 'error while decompressing', which is 'خطأ عند' or 'خطأ أثناء', the same wording other strings in this file use.
+- `dom-form-validation-invalid-time` — `dom/dom/form-validation.ftl` — The noun after the verbal noun إدخال is in the accusative case. It should be genitive (idafa).
+    - Current: `إدخال وقتًا سليمًا`
+    - Source: `Please enter a valid time.`
+    - Suggest: `إدخال وقت سليم`
+    - إدخال is a masdar here and takes its object in idafa, so the noun must be genitive.
+- `dom-form-validation-invalid-date-time` — `dom/dom/form-validation.ftl` — The noun after the verbal noun إدخال is in the accusative case. It should be genitive (idafa).
+    - Current: `إدخال تاريخًا ووقتًا سليمين`
+    - Source: `Please enter valid date and time.`
+    - Suggest: `إدخال تاريخ ووقت سليمين`
+    - إدخال is a masdar here and takes its object in idafa, so the nouns must be genitive.
+- `dom-form-validation-invalid-month` — `dom/dom/form-validation.ftl` — The noun after the verbal noun إدخال is in the accusative case. It should be genitive (idafa).
+    - Current: `إدخال شهرًا سليمًا`
+    - Source: `Please enter a valid month.`
+    - Suggest: `إدخال شهر سليم`
+    - إدخال is a masdar here and takes its object in idafa, so the noun must be genitive.
+- `dom-form-validation-invalid-week` — `dom/dom/form-validation.ftl` — The noun after the verbal noun إدخال is in the accusative case. It should be genitive (idafa).
+    - Current: `إدخال أسبوعًا سليمًا`
+    - Source: `Please enter a valid week.`
+    - Suggest: `إدخال أسبوع سليم`
+    - إدخال is a masdar here and takes its object in idafa, so the noun must be genitive.
+- `dom-form-validation-time-reversed-range` — `dom/dom/form-validation.ftl` — رجاءً is misspelled as رجاءا.
+    - Current: `رجاءا`
+    - Source: `Please select a value between { $minimum } and { $maximum }.`
+    - Suggest: `رجاءً`
+    - After a hamza on the line, the tanween fath is written without an alif. The other validation strings in this file spell it رجاءً.
+- `dom-slow-script-dialog-dont-ask-again` — `dom/dom/dialogs.ftl` — ثانيا means "secondly", not "again".
+    - Current: `لا تسألني ثانيا`
+    - Source: `&Don’t ask me again`
+    - Suggest: `لا تسألني ثانيةً`
+    - "Again" is ثانيةً or مجددًا. ثانيًا is the ordinal adverb "secondly".
+- `dom-get-element-by-id-empty-param` — `dom/dom/dom.ftl` — "Empty string" is translated as "empty line" (سطر فارغ).
+    - Current: `سطر فارغ`
+    - Source: `Empty string passed to getElementById().`
+    - Suggest: `سلسلة نصية فارغة`
+    - The message is about an empty string argument passed to getElementById(). سطر means a line of text.
+- `main-context-menu-open-link-new-smart-window-2` — `browser/browser/aiWindow.ftl` — "New" is dropped, so the label no longer says the link opens in a new Smart Window.
+    - Current: `افتح في { -smart-window-brand-name }`
+    - Source: `accesskey: S label: Open in New { -smart-window-brand-name }`
+    - Suggest: `افتح في { -smart-window-brand-name } جديدة`
+    - The source says "Open in New { -smart-window-brand-name }". The translation reads as opening in an existing window.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — "Permanently" is dropped from "may have stopped responding permanently".
+    - Current: `قد يكون مشغولا أو توقف عن الاستجابة.`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `قد يكون مشغولا أو توقف عن الاستجابة نهائيًا.`
+    - The source distinguishes a busy script from one that has permanently stopped responding. The translation loses that.
+- `webext-uninstall-confirmation-button-keep` — `toolkit/toolkit/global/extensions.ftl` — The verb after the negating لا is not in the jussive form: it should be تلغِ, not تلغي.
+    - Current: `لا تلغي التثبيت`
+    - Source: `Keep Installed`
+    - Suggest: `لا تلغِ التثبيت`
+    - After لا الناهية, a verb ending in a weak letter must drop that letter (jussive). تلغي is ungrammatical here.
+- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — The tooltip is translated as a command ("move the parent of the selected element") when the source is a noun phrase naming the element's offset parent.
+    - Current: `أزِح والد العنصر المُحدد`
+    - Source: `Offset parent of the selected element`
+    - Suggest: `الوالد المُزاح للعنصر المُحدد`
+    - The en-US "Offset parent of the selected element" is a descriptive label for the offset-parent DOM node, not an action telling the user to offset something.
+- `font-inspector-font-instance-label` — `devtools/client/font-inspector.ftl` — سيرورة means a process, not a font instance (a named preset of font settings).
+    - Current: `سيرورة`
+    - Source: `Instance`
+    - Suggest: `نسخة`
+    - The developer comment says the word means a named group of predefined font settings, similar to a preset. سيرورة is the term for an OS or software process.
+- `font-inspector-line-height-label` — `devtools/client/font-inspector.ftl` — "Line Height" is rendered as "font height" because الخط is used instead of السطر.
+    - Current: `ارتفاع الخط`
+    - Source: `Line Height`
+    - Suggest: `ارتفاع السطر`
+    - This label is for the CSS line-height property, the height of a line of text. In the Font Inspector, الخط means "font", so the label reads as font height rather than line height.
+- `webconsole-reverse-search-input-placeholder` — `devtools/shared/webconsole.ftl` — Placeholder rendered as the noun phrase "history of searches" instead of an instruction to search the (command) history.
+    - Current: `تأريخ البحث`
+    - Source: `Search history`
+    - Suggest: `ابحث في التأريخ`
+    - This is the placeholder of the reverse-search input, which searches through previously entered console commands (see the reverse-search tooltip comments). "Search history" here means "search the history"; the Arabic reads as "the search history", which names a different thing.
+- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "ذو" must be in the genitive case ("ذي") because it describes a noun in the genitive.
+    - Current: `المحرّر ذو الأسطر`
+    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
+    - Suggest: `المحرّر ذي الأسطر`
+    - In "مع وضع المحرّر ذو الأسطر المتعدّدة", the adjective phrase describes "المحرّر" (or "وضع"). Both are in the genitive (majrūr), so the five-nouns form must be "ذي", not the nominative "ذو".
 
 ### ✅ Fixed since the last run (0)
 
@@ -122,11 +118,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 331 |
-| Strings | 13,776 |
-| Missing strings | 3,344 |
+| Files | 340 |
+| Strings | 13,937 |
+| Missing strings | 3,554 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 5 |
+| Files absent from the locale | 7 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -141,25 +137,27 @@ _Nothing retired._
 
 ### Completeness
 
-**3,344 strings** are not translated yet, concentrated in:
+**3,554 strings** are not translated yet, concentrated in:
 
 - `browser/browser/newtab/newtab.ftl` — 357
 - `dom/chrome/dom/dom.properties` — 218
-- `browser/browser/aiWindow.ftl` — 176
+- `browser/browser/aiWindow.ftl` — 209
 - `dom/chrome/layout/htmlparser.properties` — 98
 - `devtools/client/tooltips.ftl` — 98
 - `devtools/client/netmonitor.properties` — 92
-- `browser/browser/ipProtection.ftl` — 87
+- `browser/browser/ipProtection.ftl` — 90
 - `dom/chrome/security/security.properties` — 85
 - `devtools/client/debugger.properties` — 83
+- `browser/browser/browser.ftl` — 74
 - `browser/browser/newtab/onboarding.ftl` — 69
 - `toolkit/toolkit/about/aboutWebauthn.ftl` — 69
-- `toolkit/toolkit/about/aboutGlean.ftl` — 67
 
 **Files absent from the locale:**
 
 - `browser/browser/autoTabGrouping.ftl`
+- `browser/browser/windowLock.ftl`
 - `dom/chrome/layout/xul.properties`
+- `dom/dom/deprecations.ftl`
 - `toolkit/services/aboutSyncLog.ftl`
 - `toolkit/toolkit/about/pdfFeaturesNotification.ftl`
 - `toolkit/toolkit/pdfviewer/embedFallback.ftl`
@@ -172,7 +170,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `straight-double` 96, `curly-double` 75, `curly-single` 9, `guillemet` 4 | _mixed_ |
+| quotes | `straight-double` 96, `curly-double` 76, `curly-single` 9, `guillemet` 4 | _mixed_ |
 | apostrophe | `typographic` 55 | **typographic** |
 | ellipsis | `char` 381, `ascii` 14 | **char** |
 | dash | `em` 37 | **em** |
@@ -186,14 +184,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (379)
+## 3. Open findings (394)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 200 |
-| 2 | Wrong content (says something other than the English) | 124 |
-| 3 | Degraded language (grammar, spelling, terminology) | 40 |
+| 2 | Wrong content (says something other than the English) | 131 |
+| 3 | Degraded language (grammar, spelling, terminology) | 48 |
 | 4 | Cosmetic (typography, spacing) | 15 |
 
 ### A. Functional, markup, variables & plurals
@@ -489,6 +487,11 @@ _Nothing reported._
     - Source: `Private Windows help keep your browsing private from others on this device. They don’t make you anonymous or clear all of your data.`
     - Suggest: `الحفاظ على خصوصية تصفحك عن الآخرين الذين يستخدمون هذا الجهاز`
     - The source limits the protection to other people using this device. Without that, the sentence no longer says who the browsing is hidden from.
+- `main-context-menu-open-link-new-smart-window-2` — `browser/browser/aiWindow.ftl` — "New" is dropped, so the label no longer says the link opens in a new Smart Window.
+    - Current: `افتح في { -smart-window-brand-name }`
+    - Source: `accesskey: S label: Open in New { -smart-window-brand-name }`
+    - Suggest: `افتح في { -smart-window-brand-name } جديدة`
+    - The source says "Open in New { -smart-window-brand-name }". The translation reads as opening in an existing window.
 - `safebrowsing-reported-unwanted-site-message` — `browser/browser/browser.ftl` — The translation drops "Software", so it calls the site itself unwanted instead of a site reported for unwanted software.
     - Current: `موقع غير مرغوب فيه مبلّغ عنه!`
     - Source: `Reported Unwanted Software Site!`
@@ -524,6 +527,26 @@ _Nothing reported._
     - Source: `Clean up and speed up. Go back to default settings and delete old add-ons.`
     - Suggest: `نظّف وسرّع`
     - The source refers to cleaning up the Firefox install: resetting default settings and deleting old add-ons. The translation says it cleans the (operating) system, which overstates what the option does.
+- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — The tooltip is translated as a command ("move the parent of the selected element") when the source is a noun phrase naming the element's offset parent.
+    - Current: `أزِح والد العنصر المُحدد`
+    - Source: `Offset parent of the selected element`
+    - Suggest: `الوالد المُزاح للعنصر المُحدد`
+    - The en-US "Offset parent of the selected element" is a descriptive label for the offset-parent DOM node, not an action telling the user to offset something.
+- `font-inspector-font-instance-label` — `devtools/client/font-inspector.ftl` — سيرورة means a process, not a font instance (a named preset of font settings).
+    - Current: `سيرورة`
+    - Source: `Instance`
+    - Suggest: `نسخة`
+    - The developer comment says the word means a named group of predefined font settings, similar to a preset. سيرورة is the term for an OS or software process.
+- `font-inspector-line-height-label` — `devtools/client/font-inspector.ftl` — "Line Height" is rendered as "font height" because الخط is used instead of السطر.
+    - Current: `ارتفاع الخط`
+    - Source: `Line Height`
+    - Suggest: `ارتفاع السطر`
+    - This label is for the CSS line-height property, the height of a line of text. In the Font Inspector, الخط means "font", so the label reads as font height rather than line height.
+- `webconsole-reverse-search-input-placeholder` — `devtools/shared/webconsole.ftl` — Placeholder rendered as the noun phrase "history of searches" instead of an instruction to search the (command) history.
+    - Current: `تأريخ البحث`
+    - Source: `Search history`
+    - Suggest: `ابحث في التأريخ`
+    - This is the placeholder of the reverse-search input, which searches through previously entered console commands (see the reverse-search tooltip comments). "Search history" here means "search the history"; the Arabic reads as "the search history", which names a different thing.
 - `ForgotFileEnctypeWarning` — `dom/chrome/layout/HtmlForm.properties` — Space inserted inside the code value “multipart/form-data”.
     - Current: `enctype=multipart /form-data`
     - Source: `Form contains a file input, but is missing method=POST and enctype=multipart/form-data on the form.  The file will not be sent.`
@@ -539,6 +562,16 @@ _Nothing reported._
     - Source: `reserved prefix (xmlns) must not be declared or undeclared`
     - Suggest: `السّابقة المحجوزة (xmlns) يجب ألّا يصرّح عنها أو يلغى تصريحها`
     - en-US error 39 is “reserved prefix (xmlns) must not be declared or undeclared”; error 38 is the (xml) one. Naming the wrong prefix points the author at the wrong code.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — "Permanently" is dropped from "may have stopped responding permanently".
+    - Current: `قد يكون مشغولا أو توقف عن الاستجابة.`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `قد يكون مشغولا أو توقف عن الاستجابة نهائيًا.`
+    - The source distinguishes a busy script from one that has permanently stopped responding. The translation loses that.
+- `dom-get-element-by-id-empty-param` — `dom/dom/dom.ftl` — "Empty string" is translated as "empty line" (سطر فارغ).
+    - Current: `سطر فارغ`
+    - Source: `Empty string passed to getElementById().`
+    - Suggest: `سلسلة نصية فارغة`
+    - The message is about an empty string argument passed to getElementById(). سطر means a line of text.
 - `dom-manifest-should-be-object` — `dom/dom/manifest.ftl` — "Manifest" is mistranslated as "الكيان" (entity).
     - Current: `يجب أن يكون الكيان كائنًا.`
     - Source: `Manifest should be an object.`
@@ -732,6 +765,11 @@ _Nothing reported._
     - Source: `"ExecShell: "`
     - Suggest: `ExecShell:`
     - “ExecShell” is the name of an NSIS instruction echoed in the installer log, like the neighbouring Exec/Extract entries; translating it as “قشرة التثبيت” both localizes a code identifier and states something the source does not.
+- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "ذو" must be in the genitive case ("ذي") because it describes a noun in the genitive.
+    - Current: `المحرّر ذو الأسطر`
+    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
+    - Suggest: `المحرّر ذي الأسطر`
+    - In "مع وضع المحرّر ذو الأسطر المتعدّدة", the adjective phrase describes "المحرّر" (or "وضع"). Both are in the genitive (majrūr), so the five-nouns form must be "ذي", not the nominative "ذو".
 - `htmlContent` — `dom/chrome/accessibility/mac/accessible.properties` — Misspelling “محتوي” for “محتوى”.
     - Current: `محتوي HTML`
     - Source: `HTML Content`
@@ -757,6 +795,36 @@ _Nothing reported._
     - Source: `Request for pointer lock was denied because the requesting element is not in a document.`
     - Suggest: `رُفض طلب قفل المؤشر`
     - Letters transposed; PointerLockDeniedDisabled spells it correctly as ”قفل المؤشر“. The same typo appears in PointerLockDeniedHidden, PointerLockDeniedNotFocused and PointerLockDeniedMovedDocument.
+- `dom-slow-script-dialog-dont-ask-again` — `dom/dom/dialogs.ftl` — ثانيا means "secondly", not "again".
+    - Current: `لا تسألني ثانيا`
+    - Source: `&Don’t ask me again`
+    - Suggest: `لا تسألني ثانيةً`
+    - "Again" is ثانيةً or مجددًا. ثانيًا is the ordinal adverb "secondly".
+- `dom-form-validation-invalid-date-time` — `dom/dom/form-validation.ftl` — The noun after the verbal noun إدخال is in the accusative case. It should be genitive (idafa).
+    - Current: `إدخال تاريخًا ووقتًا سليمين`
+    - Source: `Please enter valid date and time.`
+    - Suggest: `إدخال تاريخ ووقت سليمين`
+    - إدخال is a masdar here and takes its object in idafa, so the nouns must be genitive.
+- `dom-form-validation-invalid-month` — `dom/dom/form-validation.ftl` — The noun after the verbal noun إدخال is in the accusative case. It should be genitive (idafa).
+    - Current: `إدخال شهرًا سليمًا`
+    - Source: `Please enter a valid month.`
+    - Suggest: `إدخال شهر سليم`
+    - إدخال is a masdar here and takes its object in idafa, so the noun must be genitive.
+- `dom-form-validation-invalid-time` — `dom/dom/form-validation.ftl` — The noun after the verbal noun إدخال is in the accusative case. It should be genitive (idafa).
+    - Current: `إدخال وقتًا سليمًا`
+    - Source: `Please enter a valid time.`
+    - Suggest: `إدخال وقت سليم`
+    - إدخال is a masdar here and takes its object in idafa, so the noun must be genitive.
+- `dom-form-validation-invalid-week` — `dom/dom/form-validation.ftl` — The noun after the verbal noun إدخال is in the accusative case. It should be genitive (idafa).
+    - Current: `إدخال أسبوعًا سليمًا`
+    - Source: `Please enter a valid week.`
+    - Suggest: `إدخال أسبوع سليم`
+    - إدخال is a masdar here and takes its object in idafa, so the noun must be genitive.
+- `dom-form-validation-time-reversed-range` — `dom/dom/form-validation.ftl` — رجاءً is misspelled as رجاءا.
+    - Current: `رجاءا`
+    - Source: `Please select a value between { $minimum } and { $maximum }.`
+    - Suggest: `رجاءً`
+    - After a hamza on the line, the tanween fath is written without an alif. The other validation strings in this file spell it رجاءً.
 - `dom-manifest-invalid-css-color` — `dom/dom/manifest.ftl` — The adjective after "ليس" must be accusative (صالحًا).
     - Current: `ليس لون CSS صالح`
     - Source: `{ $property }: { $value } is not a valid CSS color.`
@@ -812,36 +880,7 @@ _Nothing reported._
     - Source: `About Service Workers`
     - Suggest: `عن Service Workers`
     - The file-level comment `### The term "Service Workers" and "Workers" should not be translated` is explicit; the term is translated in the title, main title, warnings and unregister-error.
-- `about-webauthn-auth-info-true` — `toolkit/toolkit/about/aboutWebauthn.ftl` — "True" is translated as "صحيح" against the developer comment, while the paired False stays in English.
-    - Current: `صحيح`
-    - Source: `True`
-    - Suggest: `True`
-    - The comment reads "True should not be translated"; about-webauthn-auth-info-false keeps "False".
-- `about-webauthn-auth-option-true` — `toolkit/toolkit/about/aboutWebauthn.ftl` — "True" is translated as "صحيح" although the developer comment says True should not be translated, while the paired False is left in English.
-    - Current: `صحيح`
-    - Source: `True`
-    - Suggest: `True`
-    - The comment above the string reads "True should not be translated"; the adjacent about-webauthn-auth-option-false correctly keeps "False", so the pair now mixes a translated and an untranslated boolean.
-- `-fakespot-brand-name` — `toolkit/toolkit/branding/brandings.ftl` — The brand name Fakespot is literally translated as "fake spot".
-    - Current: `بقعة وهمية`
-    - Source: `Fakespot`
-    - Suggest: `Fakespot`
-    - The file header states these feature names must be treated as a brand and cannot be translated or transliterated; every other entry in the file keeps the Latin brand, and -fakespot-website-name / -fakespot-brand-full-name keep "Fakespot".
-- `-firefox-suggest-brand-name` — `toolkit/toolkit/branding/brandings.ftl` — The product name "Firefox Suggest" is rendered as the sentence "Firefox suggests".
-    - Current: `يقترح Firefox`
-    - Source: `Firefox Suggest`
-    - Suggest: `اقتراحات Firefox`
-    - The comment allows localizing "Suggest" but it is a feature name; يقترح is a finite verb, so the term reads as a statement about what Firefox does rather than as the name of the feature.
-- `autofill-card-network-discover` — `toolkit/toolkit/formautofill/formAutofill.ftl` — The payment-card brand "Discover" is rendered as the verb "discover".
-    - Current: `اكتشف`
-    - Source: `Discover`
-    - Suggest: `Discover`
-    - The group comment says these are brand names, only to be translated when a locale-specific name is in common use; "اكتشف" is the imperative verb, not the card network, and neighbouring brands (JCB, MIR, Diners Club) are kept.
-- `process-type-utility-actor-mf-media-engine` — `toolkit/toolkit/global/processTypes.ftl` — The Windows API name "Media Foundation" is translated as "multimedia organization".
-    - Current: `محرك مؤسسة الوسائط المتعددة`
-    - Source: `Utility Media Foundation Engine`
-    - Suggest: `محرك Media Foundation`
-    - "Media Foundation" is a Microsoft component name, not a foundation/organization; the adjacent string process-type-utility-actor-audio-decoder-wmf keeps "Windows Media Foundation" in English.
+- _…and 7 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1166,15 +1205,15 @@ _Nothing reported._
     - Current: `احفظ التحديد باسم...`
     - Source: `label: Save selection as…`
     - The tree uses … 381 times against 14 ASCII runs.
-- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — `main-context-menu-pdfjs-save-page2` uses three dots where this locale uses …
-    - Current: `احفظ التحديد باسم...`
-    - Source: `accesskey: S label: Save selection as…`
-    - The tree uses … 381 times against 14 ASCII runs.
 - `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — Three ASCII periods are used where the locale uses the single ellipsis character.
     - Current: `احفظ التحديد باسم...`
     - Source: `accesskey: S label: Save selection as…`
     - Suggest: `احفظ التحديد باسم…`
     - The locale's convention is the ellipsis character (…), used 366 times against 13 ASCII uses.
+- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — `main-context-menu-pdfjs-save-page2` uses three dots where this locale uses …
+    - Current: `احفظ التحديد باسم...`
+    - Source: `accesskey: S label: Save selection as…`
+    - The tree uses … 381 times against 14 ASCII runs.
 - `content-sharing-modal-generating-page` — `browser/browser/contentSharing.ftl` — `content-sharing-modal-generating-page` uses three dots where this locale uses …
     - Current: `يولّد الصفحة...`
     - Source: `label: Generating page…`

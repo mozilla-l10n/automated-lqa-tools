@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 247 of 16,573 |
+| **Strings reviewed this run** | 235 of 16,803 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,41 +18,18 @@ Also for fi: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (7)
+### 🆕 New findings (2)
 
-- `mui-text-finish-info-reboot` — `browser/installer/mui.ftl` — `mui-text-finish-info-reboot` drops ['BrandFullNameDA'], which en-US passes
-    - Current: `Viimeistele asennus käynnistämällä tietokone uudelleen. Käynnistetäänkö järjestelmä heti uudelleen?`
-    - Source: `Your computer must be restarted in order to complete the installation of { $BrandFullNameDA }. Do you want to reboot now?`
-    - The string renders, but the value en-US shows the user -- a count, a name, a size -- never appears.
-- `mui-untext-finish-info-reboot` — `browser/installer/mui.ftl` — `mui-untext-finish-info-reboot` drops ['BrandFullNameDA'], which en-US passes
-    - Current: `Viimeistele asennuksen poisto käynnistämällä tietokone uudelleen. Käynnistetäänkö järjestelmä heti uudelleen?`
-    - Source: `Your computer must be restarted in order to complete the uninstallation of { $BrandFullNameDA }. Do you want to reboot now?`
-    - The string renders, but the value en-US shows the user -- a count, a name, a size -- never appears.
-- `urlbar-result-menu-trending-dont-show3` — `browser/browser/browser.ftl` — Misspelling: "suositujja" should be "suosittuja".
-    - Current: `suositujja`
-    - Source: `(value): Don’t show trending searches accesskey: n`
-    - Suggest: `suosittuja`
-    - The partitive plural of "suosittu" ("popular", used here for "trending") is "suosittuja"; "suositujja" is not a Finnish word.
-- `error-create-directory-prefix` — `browser/installer/custom.ftl` — The word "kansiota" is misspelled as "kans1iota", with a stray digit 1 in it.
-    - Current: `kans1iota`
-    - Source: `Error creating directory:`
-    - Suggest: `kansiota`
-    - The en-US says "Error creating directory". The Finnish word for directory is "kansio", and its partitive form is "kansiota". The stray "1" is a plain spelling error that users will see.
-- `mui-innertext-startmenu-top` — `browser/installer/mui.ftl` — Missing comma closing the relative clause before the coordinated main clause "tai kirjoita…".
-    - Current: `pikakuvakkeet tallennetaan tai kirjoita`
-    - Source: `Select the Start Menu folder in which you would like to create the program’s shortcuts. You can also enter a name to create a new folder.`
-    - Suggest: `pikakuvakkeet tallennetaan, tai kirjoita`
-    - In Finnish, a relative clause ("johon … tallennetaan") must be closed with a comma when the main clause continues with "tai kirjoita…". Without the comma, "tai kirjoita" reads as part of the relative clause.
-- `nsis-dir-text` — `browser/installer/override.ftl` — There is a stray comma before "ja" joining two commands in a row.
-    - Current: `valitse Selaa, ja valitse toinen kansio`
-    - Source: `Setup will install { $BrandFullNameDA } in the following folder. To install in a different folder, click Browse and select another folder. { $ClickInstructions }`
-    - Suggest: `valitse Selaa ja valitse toinen kansio`
-    - Finnish punctuation rules put no comma before "ja" when it simply joins two clauses, as it does here.
-- `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — The Cancel button is called "Hylkää" in the instructions, though Cancel is "Peruuta" elsewhere and "Hylkää" is already used for Abort.
-    - Current: `lopeta asennus valitsemalla Hylkää`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Retry to try again, or Cancel to stop the installation.`
-    - Suggest: `lopeta asennus valitsemalla Peruuta`
-    - The en-US tells the user to click Cancel. The Finnish UI translates Cancel as "Peruuta" (see dialog-button-cancel), and the system button will likely carry that label, so pointing to "Hylkää" (used for Abort in nsis-file-error) names a button that is not there.
+- `dom-form-validation-checkbox-missing` — `dom/dom/form-validation.ftl` — The comma before the subordinate clause starting with "jos" is missing.
+    - Current: `Valitse tämä kohta jos haluat jatkaa.`
+    - Source: `Please check this box if you want to proceed.`
+    - Suggest: `Valitse tämä kohta, jos haluat jatkaa.`
+    - Finnish punctuation rules require a comma before a subordinate clause introduced by a conjunction such as "jos".
+- `dom-form-validation-number-range-underflow` — `dom/dom/form-validation.ftl` — The relative clause has no verb because "on" is missing.
+    - Current: `joka vähintään`
+    - Source: `Please select a value that is no less than { $minimum }.`
+    - Suggest: `joka on vähintään`
+    - "Valitse arvo, joka vähintään { $minimum }" is ungrammatical Finnish. The relative clause needs the verb "on" ("a value that is at least …") to match the en-US "no less than".
 
 ### ✅ Fixed since the last run (0)
 
@@ -76,11 +53,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 16,573 |
-| Missing strings | 547 |
+| Files | 346 |
+| Strings | 16,803 |
+| Missing strings | 688 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -95,20 +72,24 @@ _Nothing retired._
 
 ### Completeness
 
-**547 strings** are not translated yet, concentrated in:
+**688 strings** are not translated yet, concentrated in:
 
 - `dom/chrome/dom/dom.properties` — 75
+- `browser/browser/aiWindow.ftl` — 63
 - `toolkit/toolkit/about/aboutGlean.ftl` — 63
-- `toolkit/toolkit/about/aboutLogging.ftl` — 40
-- `dom/chrome/security/csp.properties` — 34
+- `browser/browser/browser.ftl` — 59
+- `toolkit/toolkit/about/aboutLogging.ftl` — 42
+- `dom/chrome/security/csp.properties` — 35
 - `dom/chrome/security/security.properties` — 32
-- `browser/browser/aiWindow.ftl` — 29
 - `toolkit/toolkit/about/aboutWebauthn.ftl` — 28
 - `browser/browser/newtab/newtab.ftl` — 24
 - `toolkit/toolkit/about/url-classifier.ftl` — 21
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 15
 - `toolkit/toolkit/about/aboutSupport.ftl` — 15
-- `browser/browser/browser.ftl` — 13
+
+**Files absent from the locale:**
+
+- `browser/browser/windowLock.ftl`
 
 **Files present but identical to en-US:**
 
@@ -116,10 +97,13 @@ _Nothing retired._
 - `devtools/client/accessibility.ftl`
 - `devtools/client/accessibility.properties`
 - `devtools/client/animationinspector.properties`
+- `devtools/client/boxmodel.ftl`
 - `devtools/client/boxmodel.properties`
+- `devtools/client/changes.ftl`
 - `devtools/client/changes.properties`
 - `devtools/client/compatibility.ftl`
 - `devtools/client/components.properties`
+- `devtools/client/device.ftl`
 - `devtools/client/device.properties`
 - `devtools/client/inspector.ftl`
 - `devtools/client/jsonview.properties`
@@ -129,9 +113,6 @@ _Nothing retired._
 - `devtools/client/responsive.properties`
 - `devtools/client/shared.properties`
 - `devtools/client/sourceeditor.properties`
-- `devtools/client/startup.properties`
-- `devtools/client/tooltips.ftl`
-- `devtools/shared/debugger.properties`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -141,8 +122,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 309, `straight-double` 116, `curly-single` 70 | _mixed_ |
-| apostrophe | `typographic` 148, `straight` 33 | **typographic** |
+| quotes | `curly-double` 317, `straight-double` 116, `curly-single` 71 | _mixed_ |
+| apostrophe | `typographic` 157, `straight` 33 | **typographic** |
 | ellipsis | `char` 410, `ascii` 1 | **char** |
 | dash | `em` 44, `en` 29 | _mixed_ |
 | nbsp | `total` 11, `before-punctuation` 3, `space-before-punctuation` 6 | _mixed_ |
@@ -155,14 +136,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (168)
+## 3. Open findings (170)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 108 |
 | 2 | Wrong content (says something other than the English) | 43 |
-| 3 | Degraded language (grammar, spelling, terminology) | 6 |
+| 3 | Degraded language (grammar, spelling, terminology) | 8 |
 | 4 | Cosmetic (typography, spacing) | 11 |
 
 ### A. Functional, markup, variables & plurals
@@ -557,6 +538,16 @@ _Nothing reported._
     - Source: `Select the Start Menu folder in which you would like to create the program’s shortcuts. You can also enter a name to create a new folder.`
     - Suggest: `pikakuvakkeet tallennetaan, tai kirjoita`
     - In Finnish, a relative clause ("johon … tallennetaan") must be closed with a comma when the main clause continues with "tai kirjoita…". Without the comma, "tai kirjoita" reads as part of the relative clause.
+- `dom-form-validation-checkbox-missing` — `dom/dom/form-validation.ftl` — The comma before the subordinate clause starting with "jos" is missing.
+    - Current: `Valitse tämä kohta jos haluat jatkaa.`
+    - Source: `Please check this box if you want to proceed.`
+    - Suggest: `Valitse tämä kohta, jos haluat jatkaa.`
+    - Finnish punctuation rules require a comma before a subordinate clause introduced by a conjunction such as "jos".
+- `dom-form-validation-number-range-underflow` — `dom/dom/form-validation.ftl` — The relative clause has no verb because "on" is missing.
+    - Current: `joka vähintään`
+    - Source: `Please select a value that is no less than { $minimum }.`
+    - Suggest: `joka on vähintään`
+    - "Valitse arvo, joka vähintään { $minimum }" is ungrammatical Finnish. The relative clause needs the verb "on" ("a value that is at least …") to match the en-US "no less than".
 - `support-user-namespaces-unavailable` — `toolkit/toolkit/about/aboutSupport.ftl` — Brand name given the appositive “-palvelu” (service).
     - Current: `{ -brand-short-name } -palvelun suojausominaisuuksia`
     - Source: `{ $status } — This feature is not allowed by your system. This can restrict security features of { -brand-short-name }.`
@@ -937,31 +928,31 @@ _Nothing reported._
 - `styleeditor-no-stylesheet-tip` — `devtools/client/styleeditor.ftl` — `styleeditor-no-stylesheet-tip` uses a straight apostrophe
     - Current: `Perhaps you'd like to <a data-l10n-name="append-new-stylesheet">append a new style sheet</a>?`
     - Source: `Perhaps you’d like to <a data-l10n-name="append-new-stylesheet">append a new style sheet</a>?`
-    - The tree uses ’ 148 times against 33 straight.
+    - The tree uses ’ 157 times against 33 straight.
 - `FullscreenDeniedContainerNotAllowed` — `dom/chrome/dom/dom.properties` — `FullscreenDeniedContainerNotAllowed` uses a straight apostrophe
     - Current: `Request for fullscreen was denied because at least one of the document's containing elements is not an iframe or does not have an "allowfullscreen" attribute.`
     - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - The tree uses ’ 148 times against 33 straight.
+    - The tree uses ’ 157 times against 33 straight.
 - `ManifestInvalidType` — `dom/chrome/dom/dom.properties` — `ManifestInvalidType` uses a straight apostrophe
     - Current: `Expected the %1$S's %2$S member to be a %3$S.`
     - Source: `Expected the %1$S’s %2$S member to be a %3$S.`
-    - The tree uses ’ 148 times against 33 straight.
+    - The tree uses ’ 157 times against 33 straight.
 - `ResponseTypeSyncXHRWarning` — `dom/chrome/dom/dom.properties` — `ResponseTypeSyncXHRWarning` uses a straight apostrophe
     - Current: `Use of XMLHttpRequest's responseType attribute is no longer supported in the synchronous mode in window context.`
     - Source: `Use of XMLHttpRequest’s responseType attribute is no longer supported in the synchronous mode in window context.`
-    - The tree uses ’ 148 times against 33 straight.
+    - The tree uses ’ 157 times against 33 straight.
 - `TargetPrincipalDoesNotMatch` — `dom/chrome/dom/dom.properties` — `TargetPrincipalDoesNotMatch` uses a straight apostrophe
     - Current: `Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('%S') does not match the recipient window's origin ('%S').`
     - Source: `Failed to execute ‘postMessage’ on ‘DOMWindow’: The target origin provided (‘%S’) does not match the recipient window’s origin (‘%S’).`
-    - The tree uses ’ 148 times against 33 straight.
+    - The tree uses ’ 157 times against 33 straight.
 - `TimeoutSyncXHRWarning` — `dom/chrome/dom/dom.properties` — `TimeoutSyncXHRWarning` uses a straight apostrophe
     - Current: `Use of XMLHttpRequest's timeout attribute is not supported in the synchronous mode in window context.`
     - Source: `Use of XMLHttpRequest’s timeout attribute is not supported in the synchronous mode in window context.`
-    - The tree uses ’ 148 times against 33 straight.
+    - The tree uses ’ 157 times against 33 straight.
 - `IneligibleResource` — `dom/chrome/security/security.properties` — `IneligibleResource` uses a straight apostrophe
     - Current: `"%1$S" is not eligible for integrity checks since it's neither CORS-enabled nor same-origin.`
     - Source: `“%1$S” is not eligible for integrity checks since it’s neither CORS-enabled nor same-origin.`
-    - The tree uses ’ 148 times against 33 straight.
+    - The tree uses ’ 157 times against 33 straight.
 - `headerFooterCustom` — `toolkit/chrome/global/printdialog.properties` — `headerFooterCustom` uses three dots where this locale uses …
     - Current: `Oma...`
     - Source: `Custom…`
@@ -984,7 +975,7 @@ _Nothing reported._
 - `region-name-bv` — `toolkit/toolkit/intl/regionNames.ftl` — `region-name-bv` uses a straight apostrophe
     - Current: `Bouvet'nsaari`
     - Source: `Bouvet Island`
-    - The tree uses ’ 148 times against 33 straight.
+    - The tree uses ’ 157 times against 33 straight.
 - `cert-error-unknown-critical-extension` — `toolkit/toolkit/neterror/certError.ftl` — A certificate "extension" is rendered as "pääte" (suffix/file extension) instead of "laajennus".
     - Current: `ei-tuetun kriittisen päätteen`
     - Source: `{ -brand-short-name } blocked your visit to this site because the certificate provided for { $hostname } contains an unsupported critical extension.`

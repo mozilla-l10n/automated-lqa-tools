@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 317 of 17,120 |
+| **Strings reviewed this run** | 374 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for en-GB: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `dom-slow-script-dialog-dont-ask-again` — `dom/dom/dialogs.ftl` — Straight apostrophe used where the source and the locale convention use the typographic apostrophe.
+    - Current: `&Don't ask me again`
+    - Source: `&Don’t ask me again`
+    - Suggest: `&Don’t ask me again`
+    - The en-US source has ’, and en-GB uses the typographic apostrophe consistently (1121 vs 56). The straight one is a regression.
 
 ### ✅ Fixed since the last run (0)
 
@@ -44,8 +48,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,120 |
+| Files | 347 |
+| Strings | 17,491 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -59,7 +63,7 @@ _Nothing retired._
 | Source-language spellings left unchanged | 2 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 34 |
+| Typography deviations from this locale's own norm | 35 |
 
 ### Completeness
 
@@ -71,9 +75,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 549, `curly-single` 94, `straight-double` 55 | **curly-double** |
-| apostrophe | `typographic` 1068, `straight` 43 | **typographic** |
-| ellipsis | `char` 410, `ascii` 1 | **char** |
+| quotes | `curly-double` 563, `curly-single` 95, `straight-double` 55 | **curly-double** |
+| apostrophe | `typographic` 1092, `straight` 44 | **typographic** |
+| ellipsis | `char` 413, `ascii` 1 | **char** |
 | dash | `em` 83, `en` 4 | **em** |
 | nbsp | `total` 5, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
@@ -81,12 +85,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 34 strings** — 34 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `DontAskAgain`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `IneligibleResource`, `LenientThisWarning`, `LoadingMixedActiveContent2` …and 20 more
+- **typography — 35 strings** — 35 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `DontAskAgain`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `IneligibleResource`, `LenientThisWarning`, `LoadingMixedActiveContent2` …and 21 more
 
 ---
 
-## 3. Open findings (21)
+## 3. Open findings (22)
 
 
 | Impact | Meaning | Count |
@@ -94,7 +98,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | 1 | Broken output (blank value, broken markup, wrong variable) | 5 |
 | 2 | Wrong content (says something other than the English) | 7 |
 | 3 | Degraded language (grammar, spelling, terminology) | 6 |
-| 4 | Cosmetic (typography, spacing) | 3 |
+| 4 | Cosmetic (typography, spacing) | 4 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -209,6 +213,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `{ -brand-short-name } couldn’t find any programs that contain bookmark, history or password data.`
     - Suggest: `couldn’t find any programs that contain bookmark, history or password data`
     - British English retains the spelling "program" for computer software and reserves "programme" for broadcasts, events and plans. The locale itself follows this everywhere else, including the equivalent legacy string no-migration-sources in browser/browser/migration.ftl ("No programs that contain bookmarks, history or password data could be found.") and toolkit/toolkit/global/extensionPermissions.f…
+- `dom-slow-script-dialog-dont-ask-again` — `dom/dom/dialogs.ftl` — Straight apostrophe used where the source and the locale convention use the typographic apostrophe.
+    - Current: `&Don't ask me again`
+    - Source: `&Don’t ask me again`
+    - Suggest: `&Don’t ask me again`
+    - The en-US source has ’, and en-GB uses the typographic apostrophe consistently (1121 vs 56). The straight one is a regression.
 - `dom-manifest-invalid-type` — `dom/dom/manifest.ftl` — Straight apostrophe used where the source and locale convention use the typographic apostrophe.
     - Current: `{ $objectName }'s`
     - Source: `Expected the { $objectName }’s { $property } member to be a { $expectedType }.`

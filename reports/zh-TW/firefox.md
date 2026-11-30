@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 327 of 17,120 |
+| **Strings reviewed this run** | 355 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,51 +18,86 @@ Also for zh-TW: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (7)
+### 🆕 New findings (13)
 
-- `smartwindow-onboarding-model-label` — `browser/browser/aiWindow.ftl` — Uses informal 你 instead of the polite 您 used throughout the surrounding onboarding strings.
-    - Current: `挑選你的 AI 模型`
-    - Source: `Pick your AI model`
-    - Suggest: `挑選您的 AI 模型`
-    - All sibling strings in the Smart Window onboarding flow (e.g. 依照您的喜好設定, 選擇…要如何了解您) address the user with 您; this label breaks the established form of address.
-- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — The heading leaves out "more", so the additional locations read as the total number of locations.
-    - Current: `您已獲得 { $additionalLocationsCount } 個 VPN 連線位置`
-    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
-    - Suggest: `您已額外獲得 { $additionalLocationsCount } 個 VPN 連線位置`
-    - The en-US says "You've got N more VPN locations", and the developer comment describes the variable as the number of additional locations. The translation says the user has N locations, which gets the count wrong.
+- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — The tag name and ID variables are swapped, so the ID is shown as the tag and the tag as the ID.
+    - Current: `ID 為「{ $tagName }」的 SVG <{ $id }>`
+    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
+    - Suggest: `ID 為「{ $id }」的 SVG <{ $tagName }>`
+    - The source reads 'SVG <{ $tagName }> with ID “{ $id }”'. The translation puts each variable in the other's slot.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — 'it' (the extension script) is rendered as 外掛程式 (plugin).
+    - Current: `繼續等待外掛程式完成工作`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `繼續等待指令碼完成工作`
+    - The source says to continue to see if the script will complete. 外掛程式 means plugin, which is a different thing.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The subject 'It may be busy' is rendered as the browser instead of the script.
+    - Current: `瀏覽器可能還在忙碌中`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `該指令碼可能還在忙碌中`
+    - In the source, 'It' refers to the extension script, not the browser.
+- `dom-slow-script-dialog-stop-button` — `dom/dom/dialogs.ftl` — 'Script' is left in English, while the surrounding strings translate it as 指令碼.
+    - Current: `停止執行 Script`
+    - Source: `Stop script`
+    - Suggest: `停止執行指令碼`
+    - The same dialog uses 指令碼 for 'script' in its title, message and location strings.
+- `dom-document-write-ignored` — `dom/dom/dom.ftl` — 'asynchronously' uses the mainland term 異步 instead of the Taiwan term 非同步.
+    - Current: `異步讀取`
+    - Source: `A call to document.write() from an asynchronously-loaded external script was ignored.`
+    - Suggest: `非同步載入`
+    - zh-TW uses 非同步 for 'asynchronous'.
+- `policy-Authentication2` — `browser/browser/policies/policies-descriptions.ftl` — The phrase 進行設定相關功能 is ungrammatical.
+    - Current: `對支援整合式驗證的網站進行設定相關功能`
+    - Source: `Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.`
+    - Suggest: `為支援整合式驗證的網站設定該功能`
+    - 進行設定相關功能 is a garbled construction. The source means 'configure integrated authentication for websites that support it'.
+- `httpAuthSchemeDisabled` — `browser/chrome/overrides/appstrings.properties` — The agent construction is ungrammatical: 在您的連線設定已停用 lacks 中, or a passive 被.
+    - Current: `在您的連線設定已停用`
+    - Source: `The authentication method requested by the site has been disabled by your connection settings.`
+    - Suggest: `已被您的連線設定停用`
+    - The source says the method 'has been disabled by your connection settings'. The Chinese is missing the passive or locative marker.
+- `dom-slow-script-dialog-location` — `dom/dom/dialogs.ftl` — A half-width colon is used after Chinese text.
+    - Current: `指令碼:`
+    - Source: `Script: { $location }`
+    - Suggest: `指令碼：`
+    - The locale convention is full-width punctuation.
+- `dom-parser-speculation-failed` — `dom/dom/dom.ftl` — A half-width colon is used after Chinese text.
+    - Current: `請參考:`
+    - Source: `An unbalanced tree was written using document.write() causing data from the network to be reparsed. More information: { $url }`
+    - Suggest: `請參考：`
+    - The locale convention is full-width punctuation.
+- `dom-form-validation-pattern-mismatch-with-title` — `dom/dom/form-validation.ftl` — Half-width colon followed by a space is used instead of the full-width colon.
+    - Current: `輸入: { $title }`
+    - Source: `Please match the requested format: { $title }.`
+    - Suggest: `輸入：{ $title }`
+    - The zh-TW convention is full-width punctuation with no surrounding spaces, as in （目前長度：{ $textLength }） in the same file.
+- `httpAuthSchemeDisabled` — `dom/chrome/appstrings.properties` — The locative phrase 在…連線設定 is missing 中, so the sentence is ungrammatical.
+    - Current: `在您的連線設定已停用`
+    - Source: `The authentication method requested by the site has been disabled by your connection settings.`
+    - Suggest: `在您的連線設定中已停用`
+    - In Chinese, 在 + noun used as a location needs a locative such as 中. The related netError string correctly says 已在連線設定中停用.
+- `webconsole-css-warning-elements` — `devtools/shared/webconsole.ftl` — A half-width colon follows Chinese text, but this locale uses full-width punctuation.
+    - Current: `符合選擇器的元素:`
+    - Source: `Elements matching selector: { $selector }`
+    - Suggest: `符合選擇器的元素：`
+    - In the zh-TW tree, full-width punctuation after Chinese characters is the overwhelming norm (8324 counted). The full-width colon also replaces the space that follows the half-width one.
+- `ipprotection-summer-promo-offramp-subscription-upsell-description` — `browser/browser/ipProtection.ftl` — Date is missing 日 and "Keep … after August 31" is rendered as "from August 31 enjoy", losing the sense of continuing the benefit.
+    - Current: `於 8 月 31 起享有`
+    - Source: `Keep unlimited bandwidth after August 31, with 300+ locations on 5 devices to make your browsing harder to trace back to you.`
+    - Suggest: `8 月 31 日後仍可繼續享有`
+    - en-US says to keep unlimited bandwidth after August 31; 「於 8 月 31 起」 omits 日 (other promo strings use 8 月 31 日) and drops 'keep'.
+
+### ✅ Fixed since the last run (2)
+
+- `permission.register-protocol-handler.label` — `browser/chrome/browser/sitePermissions.properties` — The permission label says "ask me before opening app links" instead of "may the site ask to open app links".
+    - Current: `開啟應用程式鏈結前先問我`
+    - Source: `Ask to open app links`
+    - Suggest: `詢問是否可開啟應用程式鏈結`
+    - The developer comment says this permission controls whether the site may ask to open app links. The translation describes the browser asking the user before it opens app links, which is a different setting.
 - `ipprotection-unlimited-bandwidth-promo` — `browser/browser/ipProtection.ftl` — There is a space after the date placeholder, but the zh-TW date ends in a Chinese character.
     - Current: `{ $endDate } 前`
     - Source: `Unlimited bandwidth until { $endDate }`
     - Suggest: `{ $endDate }前`
     - $endDate is a month-day date, which renders as something like 1月31日 in zh-TW and ends in 日. The locale's convention is to space a placeholder by what it expands to, so no space should come before 前.
-- `mui-text-welcome-info-text` — `browser/installer/mui.ftl` — The translation says updating system files may require a reboot, but the source says closing other apps lets setup update them without rebooting.
-    - Current: `為了更新相關的系統檔案可能必須重新啟動電腦。`
-    - Source: `This wizard will guide you through the installation of { $BrandFullNameDA }.  It is recommended that you close all other applications before starting Setup. This will make it possible to update relevant system files wit…`
-    - Suggest: `如此一來，更新相關系統檔案時就不必重新啟動電腦。`
-    - The en-US gives the reason for closing other applications: it makes it possible to update system files without rebooting. The zh-TW drops that reason and says a reboot may be needed to update system files. That is the opposite of what the en-US says.
-- `stub-blurb-first` — `browser/installer/nsisstrings.ftl` — "open web" is left in English as "Open Web", while the matching Developer Edition string translates it as 開放的網路環境.
-    - Current: `準備好在 Open Web 中漫遊`
-    - Source: `Get ready to roam on the open web`
-    - Suggest: `準備好在開放的網路環境中漫遊`
-    - "open web" is an ordinary phrase, not a brand. The same installer surface translates it in stub-blurb-first-devedition (開放的網路環境), so leaving it in English here is inconsistent.
-- `nsis-dir-browse-text` — `browser/installer/override.ftl` — Sentence lacks the object 'folder', leaving 「選擇要將…安裝到：」 grammatically incomplete.
-    - Current: `選擇要將 { $BrandFullNameDA } 安裝到：`
-    - Source: `Select the folder to install { $BrandFullNameDA } in:`
-    - Suggest: `選擇要將 { $BrandFullNameDA } 安裝到的資料夾：`
-    - en-US 'Select the folder to install X in:' asks the user to select a folder; the translation reads 'Select to install X to:' with no object for 選擇.
-- `nsis-dir-text` — `browser/installer/override.ftl` — Extra space after the full-width period before the placeable.
-    - Current: `選擇其他資料夾。 { $ClickInstructions }`
-    - Source: `Setup will install { $BrandFullNameDA } in the following folder. To install in a different folder, click Browse and select another folder. { $ClickInstructions }`
-    - Suggest: `選擇其他資料夾。{ $ClickInstructions }`
-    - Locale convention forbids spaces adjacent to full-width punctuation; sibling strings (e.g. nsis-license-text-rb) have no space here.
-
-### ✅ Fixed since the last run (1)
-
-- `Revert` — `toolkit/chrome/global/commonDialogs.properties` — The 'Revert' dialog button is translated as 'invert selection'
-    - Current: `反向選擇(&R)`
-    - Source: `&Revert`
-    - Suggest: `還原(&R)`
-    - 反向選擇 means 'invert selection', a different command from 'revert' (go back to the previous state).
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -72,9 +107,12 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (1)
 
-_Nothing retired._
+- `stub-blurb-first` — `browser/installer/nsisstrings.ftl` — "open web" is left in English as "Open Web", while the matching Developer Edition string translates it as 開放的網路環境.
+    - Current: `準備好在 Open Web 中漫遊`
+    - Suggest: `準備好在開放的網路環境中漫遊`
+    - "open web" is an ordinary phrase, not a brand. The same installer surface translates it in stub-blurb-first-devedition (開放的網路環境), so leaving it in English here is inconsistent.
 
 ---
 
@@ -82,8 +120,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,120 |
+| Files | 347 |
+| Strings | 17,491 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -113,12 +151,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `corner` 931, `straight-double` 25, `curly-single` 9, `curly-double` 6 | **corner** |
+| quotes | `corner` 950, `straight-double` 25, `curly-single` 9, `curly-double` 6 | **corner** |
 | apostrophe | `typographic` 9, `straight` 9 | _mixed_ |
-| ellipsis | `char` 414 | **char** |
+| ellipsis | `char` 417 | **char** |
 | dash | `em` 54, `en` 1 | **em** |
 | nbsp | `total` 1, `space-before-punctuation` 5 | **space-before-punctuation** |
-| fullwidth | `punctuation` 8778 | **punctuation** |
+| fullwidth | `punctuation` 8968 | **punctuation** |
 
 ---
 
@@ -128,15 +166,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (39)
+## 3. Open findings (49)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 10 |
-| 2 | Wrong content (says something other than the English) | 15 |
-| 3 | Degraded language (grammar, spelling, terminology) | 4 |
-| 4 | Cosmetic (typography, spacing) | 10 |
+| 2 | Wrong content (says something other than the English) | 17 |
+| 3 | Degraded language (grammar, spelling, terminology) | 9 |
+| 4 | Cosmetic (typography, spacing) | 13 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -260,16 +298,26 @@ _Nothing reported._
     - Source: `tooltiptext: Tracker partially unblocked`
     - Suggest: `已部分解除封鎖追蹤器`
     - en-US "Tracker partially unblocked" means the blocking of this tracker was partly lifted. The zh-TW reads as "unblocked some of the trackers", which moves "partially" from the unblocking to the number of trackers.
-- `permission.register-protocol-handler.label` — `browser/chrome/browser/sitePermissions.properties` — The permission label says "ask me before opening app links" instead of "may the site ask to open app links".
-    - Current: `開啟應用程式鏈結前先問我`
-    - Source: `Ask to open app links`
-    - Suggest: `詢問是否可開啟應用程式鏈結`
-    - The developer comment says this permission controls whether the site may ask to open app links. The translation describes the browser asking the user before it opens app links, which is a different setting.
 - `mui-text-welcome-info-text` — `browser/installer/mui.ftl` — The translation says updating system files may require a reboot, but the source says closing other apps lets setup update them without rebooting.
     - Current: `為了更新相關的系統檔案可能必須重新啟動電腦。`
     - Source: `This wizard will guide you through the installation of { $BrandFullNameDA }.  It is recommended that you close all other applications before starting Setup. This will make it possible to update relevant system files wit…`
     - Suggest: `如此一來，更新相關系統檔案時就不必重新啟動電腦。`
     - The en-US gives the reason for closing other applications: it makes it possible to update system files without rebooting. The zh-TW drops that reason and says a reboot may be needed to update system files. That is the opposite of what the en-US says.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — 'it' (the extension script) is rendered as 外掛程式 (plugin).
+    - Current: `繼續等待外掛程式完成工作`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `繼續等待指令碼完成工作`
+    - The source says to continue to see if the script will complete. 外掛程式 means plugin, which is a different thing.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The subject 'It may be busy' is rendered as the browser instead of the script.
+    - Current: `瀏覽器可能還在忙碌中`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `該指令碼可能還在忙碌中`
+    - In the source, 'It' refers to the extension script, not the browser.
+- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — The tag name and ID variables are swapped, so the ID is shown as the tag and the tag as the ID.
+    - Current: `ID 為「{ $tagName }」的 SVG <{ $id }>`
+    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
+    - Suggest: `ID 為「{ $id }」的 SVG <{ $tagName }>`
+    - The source reads 'SVG <{ $tagName }> with ID “{ $id }”'. The translation puts each variable in the other's slot.
 - `download-ui-confirm-private-browsing-message` — `toolkit/toolkit/downloads/downloadUI.ftl` — The singular variant uses the plural 「這些檔案」 (these files) for a single download.
     - Current: `[1] 將無法繼續下載這些檔案。`
     - Source: `{$downloadsCount ->} [1] You won’t be able to resume this download. [other] You won’t be able to resume these downloads.`
@@ -283,16 +331,36 @@ _Nothing reported._
     - Source: `I don’t use multiple profiles or instances. Why is this happening?`
     - Suggest: `安裝多種 { -brand-short-name }`
     - en-US: 'I don't use multiple profiles or instances.' The locale adds a literal 'Firefox', which will show in Nightly, Developer Edition and other branded builds. The sibling question uses { -brand-short-name }.
+- `ipprotection-summer-promo-offramp-subscription-upsell-description` — `browser/browser/ipProtection.ftl` — Date is missing 日 and "Keep … after August 31" is rendered as "from August 31 enjoy", losing the sense of continuing the benefit.
+    - Current: `於 8 月 31 起享有`
+    - Source: `Keep unlimited bandwidth after August 31, with 300+ locations on 5 devices to make your browsing harder to trace back to you.`
+    - Suggest: `8 月 31 日後仍可繼續享有`
+    - en-US says to keep unlimited bandwidth after August 31; 「於 8 月 31 起」 omits 日 (other promo strings use 8 月 31 日) and drops 'keep'.
+- `policy-Authentication2` — `browser/browser/policies/policies-descriptions.ftl` — The phrase 進行設定相關功能 is ungrammatical.
+    - Current: `對支援整合式驗證的網站進行設定相關功能`
+    - Source: `Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.`
+    - Suggest: `為支援整合式驗證的網站設定該功能`
+    - 進行設定相關功能 is a garbled construction. The source means 'configure integrated authentication for websites that support it'.
 - `tab-context-add-tab-to-group` — `browser/browser/tabbrowser.ftl` — The plural variant uses the possessive 的 where it needs the measure word 個, so it reads 'add the tabs of N to group'.
     - Current: `將 { $tabCount } 的分頁加入至群組`
     - Source: `accesskey: G label: {$tabCount ->} [1] Add to Group [other] Add { $tabCount } Tabs to Group`
     - Suggest: `將 { $tabCount } 個分頁加入至群組`
     - The en-US is 'Add N Tabs to Group'. A number in Chinese needs the classifier 個, as in the sibling string 移動 { $tabCount } 個分頁到. With 的 the phrase is ungrammatical.
+- `httpAuthSchemeDisabled` — `browser/chrome/overrides/appstrings.properties` — The agent construction is ungrammatical: 在您的連線設定已停用 lacks 中, or a passive 被.
+    - Current: `在您的連線設定已停用`
+    - Source: `The authentication method requested by the site has been disabled by your connection settings.`
+    - Suggest: `已被您的連線設定停用`
+    - The source says the method 'has been disabled by your connection settings'. The Chinese is missing the passive or locative marker.
 - `nsis-dir-browse-text` — `browser/installer/override.ftl` — Sentence lacks the object 'folder', leaving 「選擇要將…安裝到：」 grammatically incomplete.
     - Current: `選擇要將 { $BrandFullNameDA } 安裝到：`
     - Source: `Select the folder to install { $BrandFullNameDA } in:`
     - Suggest: `選擇要將 { $BrandFullNameDA } 安裝到的資料夾：`
     - en-US 'Select the folder to install X in:' asks the user to select a folder; the translation reads 'Select to install X to:' with no object for 選擇.
+- `httpAuthSchemeDisabled` — `dom/chrome/appstrings.properties` — The locative phrase 在…連線設定 is missing 中, so the sentence is ungrammatical.
+    - Current: `在您的連線設定已停用`
+    - Source: `The authentication method requested by the site has been disabled by your connection settings.`
+    - Suggest: `在您的連線設定中已停用`
+    - In Chinese, 在 + noun used as a location needs a locative such as 中. The related netError string correctly says 已在連線設定中停用.
 
 ### D. Terminology, register & consistency
 
@@ -311,11 +379,16 @@ _Nothing reported._
     - Source: `If you still want to close tabs, choose <strong>Retry</strong> and make your selection in the card that opens.`
     - Suggest: `若您還是想要關閉分頁`
     - The complement 起來 does not combine with 關閉. It looks copied from the group-tabs sibling string (將分頁群組起來).
-- `stub-blurb-first` — `browser/installer/nsisstrings.ftl` — "open web" is left in English as "Open Web", while the matching Developer Edition string translates it as 開放的網路環境.
-    - Current: `準備好在 Open Web 中漫遊`
-    - Source: `Get ready to roam on the open web`
-    - Suggest: `準備好在開放的網路環境中漫遊`
-    - "open web" is an ordinary phrase, not a brand. The same installer surface translates it in stub-blurb-first-devedition (開放的網路環境), so leaving it in English here is inconsistent.
+- `dom-slow-script-dialog-stop-button` — `dom/dom/dialogs.ftl` — 'Script' is left in English, while the surrounding strings translate it as 指令碼.
+    - Current: `停止執行 Script`
+    - Source: `Stop script`
+    - Suggest: `停止執行指令碼`
+    - The same dialog uses 指令碼 for 'script' in its title, message and location strings.
+- `dom-document-write-ignored` — `dom/dom/dom.ftl` — 'asynchronously' uses the mainland term 異步 instead of the Taiwan term 非同步.
+    - Current: `異步讀取`
+    - Source: `A call to document.write() from an asynchronously-loaded external script was ignored.`
+    - Suggest: `非同步載入`
+    - zh-TW uses 非同步 for 'asynchronous'.
 
 ### E. Typography, punctuation & spacing
 
@@ -329,16 +402,31 @@ _Nothing reported._
     - Source: `label: Settings`
     - Suggest: `設定`
     - en-US now says 'Settings'. The appmenu comment says Settings is used on all platforms, and appmenuitem-settings in the same file is 設定.
-- `ipprotection-unlimited-bandwidth-promo` — `browser/browser/ipProtection.ftl` — There is a space after the date placeholder, but the zh-TW date ends in a Chinese character.
-    - Current: `{ $endDate } 前`
-    - Source: `Unlimited bandwidth until { $endDate }`
-    - Suggest: `{ $endDate }前`
-    - $endDate is a month-day date, which renders as something like 1月31日 in zh-TW and ends in 日. The locale's convention is to space a placeholder by what it expands to, so no space should come before 前.
 - `nsis-dir-text` — `browser/installer/override.ftl` — Extra space after the full-width period before the placeable.
     - Current: `選擇其他資料夾。 { $ClickInstructions }`
     - Source: `Setup will install { $BrandFullNameDA } in the following folder. To install in a different folder, click Browse and select another folder. { $ClickInstructions }`
     - Suggest: `選擇其他資料夾。{ $ClickInstructions }`
     - Locale convention forbids spaces adjacent to full-width punctuation; sibling strings (e.g. nsis-license-text-rb) have no space here.
+- `webconsole-css-warning-elements` — `devtools/shared/webconsole.ftl` — A half-width colon follows Chinese text, but this locale uses full-width punctuation.
+    - Current: `符合選擇器的元素:`
+    - Source: `Elements matching selector: { $selector }`
+    - Suggest: `符合選擇器的元素：`
+    - In the zh-TW tree, full-width punctuation after Chinese characters is the overwhelming norm (8324 counted). The full-width colon also replaces the space that follows the half-width one.
+- `dom-slow-script-dialog-location` — `dom/dom/dialogs.ftl` — A half-width colon is used after Chinese text.
+    - Current: `指令碼:`
+    - Source: `Script: { $location }`
+    - Suggest: `指令碼：`
+    - The locale convention is full-width punctuation.
+- `dom-parser-speculation-failed` — `dom/dom/dom.ftl` — A half-width colon is used after Chinese text.
+    - Current: `請參考:`
+    - Source: `An unbalanced tree was written using document.write() causing data from the network to be reparsed. More information: { $url }`
+    - Suggest: `請參考：`
+    - The locale convention is full-width punctuation.
+- `dom-form-validation-pattern-mismatch-with-title` — `dom/dom/form-validation.ftl` — Half-width colon followed by a space is used instead of the full-width colon.
+    - Current: `輸入: { $title }`
+    - Source: `Please match the requested format: { $title }.`
+    - Suggest: `輸入：{ $title }`
+    - The zh-TW convention is full-width punctuation with no surrounding spaces, as in （目前長度：{ $textLength }） in the same file.
 
 ---
 
@@ -391,8 +479,10 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (197)
+### Fixed to date (199)
 
+- `ipprotection-unlimited-bandwidth-promo` — `browser/browser/ipProtection.ftl` — fixed 2026-11-30
+- `permission.register-protocol-handler.label` — `browser/chrome/browser/sitePermissions.properties` — fixed 2026-11-30
 - `Revert` — `toolkit/chrome/global/commonDialogs.properties` — fixed 2026-11-23
 - `smartwindow-group-tabs-all-sorted` — `browser/browser/autoTabGrouping.ftl` — fixed 2026-11-16
 - `decoder-doctor-no-codecs-linux-message` — `browser/browser/browser.ftl` — fixed 2026-11-16
@@ -431,5 +521,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `multi-cta-fox-doodle-msix-privacy-focused-subtitle` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-11-09
 - `multi-cta-fox-doodle-pin-checkbox` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-11-09
 - `multi-cta-fox-doodle-privacy-focused-subtitle` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-11-09
-- `root-certificate-succession-infobar-january-message` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-11-09
-- `set-default-menu-message-row-layout-subtitle-variant` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-11-09
