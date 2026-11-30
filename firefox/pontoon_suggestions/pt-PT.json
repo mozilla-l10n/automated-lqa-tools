@@ -1,0 +1,736 @@
+{
+ "project": "firefox",
+ "locale": "pt-PT",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aboutLogins.ftl",
+   "string_id": "about-logins-menu-menuitem-import-from-a-file",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutLogins.ftl",
+    "key": [
+     "about-logins-menu-menuitem-import-from-a-file"
+    ]
+   },
+   "fids": [
+    "cbf0e3981152"
+   ],
+   "findings": [
+    "Menu item ends with a colon instead of the ellipsis used by the source and by the neighbouring items."
+   ],
+   "source": "Import from a File…",
+   "original": "Importar de um ficheiro:",
+   "text": "Importar de um ficheiro…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "fire-button-panel-choose-link",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "fire-button-panel-choose-link"
+    ]
+   },
+   "fids": [
+    "e0defd977b4a"
+   ],
+   "findings": [
+    "The label ends with three ASCII periods instead of the ellipsis character (…)."
+   ],
+   "source": "Choose…",
+   "original": "Escolher...",
+   "text": "Escolher…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-edit-bookmark-with-shortcut-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-edit-bookmark-with-shortcut-2"
+    ]
+   },
+   "fids": [
+    "d088b39bd460"
+   ],
+   "findings": [
+    "Missing space between the label and the shortcut in parentheses."
+   ],
+   "source": "aria-label: Edit Bookmark…\ntooltiptext: Edit bookmark ({ $shortcut })",
+   "original": "Editar marcador…",
+   "text": "Editar marcador…",
+   "full_original": ".aria-label = Editar marcador…\n.tooltiptext = Editar marcador…({ $shortcut })",
+   "full_text": ".aria-label = Editar marcador…\n.tooltiptext = Editar marcador ({ $shortcut })",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/contextual-manager.ftl",
+   "string_id": "contextual-manager-passwords-command-import",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/contextual-manager.ftl",
+    "key": [
+     "contextual-manager-passwords-command-import"
+    ]
+   },
+   "fids": [
+    "055a270ed00a"
+   ],
+   "findings": [
+    "Menu item ends with a colon instead of the ellipsis used by the source."
+   ],
+   "source": "Import from a file…",
+   "original": "Importar de um ficheiro:",
+   "text": "Importar de um ficheiro…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/menubar.ftl",
+   "string_id": "menu-places-show-more-in-sidebar",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/menubar.ftl",
+    "key": [
+     "menu-places-show-more-in-sidebar"
+    ]
+   },
+   "fids": [
+    "9b5c7acc91f6"
+   ],
+   "findings": [
+    "The label copies English title case, which pt-PT does not use."
+   ],
+   "source": "label: Show More in Sidebar",
+   "original": "Mostrar Mais na Barra Lateral",
+   "text": "Mostrar mais na barra lateral",
+   "full_original": ".label = Mostrar Mais na Barra Lateral",
+   "full_text": ".label = Mostrar mais na barra lateral",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/miniWindow.ftl",
+   "string_id": "move-to-mini-window-alt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/miniWindow.ftl",
+    "key": [
+     "move-to-mini-window-alt"
+    ]
+   },
+   "fids": [
+    "eef16ba750c1"
+   ],
+   "findings": [
+    "Capitalisation differs between the plural variants of the same label (\"Mini Janela\" vs \"Mini janela\" and \"Mini janelas\")."
+   ],
+   "source": "accesskey: M\nlabel: {$tabCount ->} [1] Mini Window [other] Mini Windows",
+   "original": "M",
+   "text": "M",
+   "full_original": ".accesskey = M\n.label = Mini janelas",
+   "full_text": ".accesskey = M\n.label = Mini janelas",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-custom-widget-wrexhamafc",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-custom-widget-wrexhamafc"
+    ]
+   },
+   "fids": [
+    "938077be95ff"
+   ],
+   "findings": [
+    "There is a double space between \"do\" and \"Wrexham\" in the menu label."
+   ],
+   "source": "label: Wrexham AFC\nmenu-label: Open Wrexham AFC menu\ntitle: Wrexham AFC",
+   "original": "Wrexham AFC",
+   "text": "Wrexham AFC",
+   "full_original": ".label = Wrexham AFC\n.menu-label = Abrir menu do  Wrexham AFC\n.title = Wrexham AFC",
+   "full_text": ".label = Wrexham AFC\n.menu-label = Abrir menu do Wrexham AFC\n.title = Wrexham AFC",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "hnt-card-import-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "hnt-card-import-body"
+    ]
+   },
+   "fids": [
+    "3f822f444a33"
+   ],
+   "findings": [
+    "There is a serial comma before \"e\", which Portuguese punctuation does not use."
+   ],
+   "source": "Bring in your bookmarks, passwords, and more from another browser.",
+   "original": "Traga os seus marcadores, palavras-passe, e muito mais de outro navegador.",
+   "text": "Traga os seus marcadores, palavras-passe e muito mais de outro navegador.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/connection.ftl",
+   "string_id": "connection-dns-over-https-url-custom",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/connection.ftl",
+    "key": [
+     "connection-dns-over-https-url-custom"
+    ]
+   },
+   "fids": [
+    "5eb0b5f1d27c"
+   ],
+   "findings": [
+    "“DNS over HTTPS” rendered as “DNS sob HTTPS”."
+   ],
+   "source": "accesskey: C\nlabel: Custom\ntooltiptext: Enter your preferred URL for resolving DNS over HTTPS",
+   "original": "P",
+   "text": "P",
+   "full_original": ".accesskey = P\n.label = Personalizar\n.tooltiptext = Introduza o endereço que pretende utilizar para resolver DNS sob HTTPS",
+   "full_text": ".accesskey = P\n.label = Personalizar\n.tooltiptext = Introduza o endereço que pretende utilizar para resolver DNS sobre HTTPS",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/connection.ftl",
+   "string_id": "connection-dns-over-https-url-item-default",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/connection.ftl",
+    "key": [
+     "connection-dns-over-https-url-item-default"
+    ]
+   },
+   "fids": [
+    "0c9a1021ac02"
+   ],
+   "findings": [
+    "“DNS over HTTPS” rendered as “DNS sob HTTPS” (DNS *under* HTTPS)."
+   ],
+   "source": "label: { $name } (Default)\ntooltiptext: Use the default URL for resolving DNS over HTTPS",
+   "original": "{ $name } (predefinição)",
+   "text": "{ $name } (predefinição)",
+   "full_original": ".label = { $name } (predefinição)\n.tooltiptext = Utilize o endereço predefinido para resolver DNS sob HTTPS",
+   "full_text": ".label = { $name } (predefinição)\n.tooltiptext = Utilize o endereço predefinido para resolver DNS sobre HTTPS",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/moreFromMozilla.ftl",
+   "string_id": "more-from-moz-new-products-card2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/moreFromMozilla.ftl",
+    "key": [
+     "more-from-moz-new-products-card2"
+    ]
+   },
+   "fids": [
+    "2a5a8db1b79d"
+   ],
+   "findings": [
+    "Stray space before the final period."
+   ],
+   "source": "description: Explore our latest ideas and experimental technologies.\nlabel: { -vendor-short-name } New Products",
+   "original": "Explore as nossas tecnologias experimentais e ideias mais recentes .",
+   "text": "Explore as nossas tecnologias experimentais e ideias mais recentes.",
+   "full_original": ".description = Explore as nossas tecnologias experimentais e ideias mais recentes .\n.label = Novos Produtos da { -vendor-short-name }",
+   "full_text": ".description = Explore as nossas tecnologias experimentais e ideias mais recentes.\n.label = Novos Produtos da { -vendor-short-name }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/permissions.ftl",
+   "string_id": "permissions-site-speaker-desc",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/permissions.ftl",
+    "key": [
+     "permissions-site-speaker-desc"
+    ]
+   },
+   "fids": [
+    "49ec77bc7af7"
+   ],
+   "findings": [
+    "Uses “Você pode” and drops the article, unlike every other permissions description."
+   ],
+   "source": "The following websites have requested to select an audio output device. You can specify which websites are allowed to select an audio output device.",
+   "original": "Os seguintes sites solicitaram a seleção de um dispositivo de saída de áudio. Você pode especificar quais sites que têm permissão para selecionar um dispositivo de saída de áudio.",
+   "text": "Os seguintes sites solicitaram a seleção de um dispositivo de saída de áudio. Pode especificar quais os sites que têm permissão para selecionar um dispositivo de saída de áudio.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "containers-settings-button2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "containers-settings-button2"
+    ]
+   },
+   "fids": [
+    "618466fe86f5"
+   ],
+   "findings": [
+    "“Settings” rendered as “Configurações” instead of “Definições”."
+   ],
+   "source": "title: Settings",
+   "original": "Configurações",
+   "text": "Definições",
+   "full_original": ".title = Configurações",
+   "full_text": ".title = Definições",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "forms-primary-pw-on-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "forms-primary-pw-on-2"
+    ]
+   },
+   "fids": [
+    "0582740fe7de"
+   ],
+   "findings": [
+    "“Primary password” rendered as “palavra-passe primária” where the pane otherwise uses “principal”."
+   ],
+   "source": "Primary password is <strong>ON</strong>",
+   "original": "A palavra-passe primária está <strong>ATIVADA</strong>",
+   "text": "A palavra-passe principal está <strong>ATIVADA</strong>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "newsletter-settings-heading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "newsletter-settings-heading"
+    ]
+   },
+   "fids": [
+    "a9fe91df58eb"
+   ],
+   "findings": [
+    "A serial comma before \"e\" is not standard in Portuguese."
+   ],
+   "source": "description: Get how-tos, advice, and news to make your { -brand-product-name } experience work best for you.\nlabel: { -brand-product-name } newsletter",
+   "original": "Receba tutoriais, dicas, e notícias para fazer com que a sua experiência com o { -brand-product-name } seja a melhor para si.",
+   "text": "Receba tutoriais, dicas e notícias para fazer com que a sua experiência com o { -brand-product-name } seja a melhor para si.",
+   "full_original": ".description = Receba tutoriais, dicas, e notícias para fazer com que a sua experiência com o { -brand-product-name } seja a melhor para si.\n.label = { -brand-product-name } newsletter",
+   "full_text": ".description = Receba tutoriais, dicas e notícias para fazer com que a sua experiência com o { -brand-product-name } seja a melhor para si.\n.label = { -brand-product-name } newsletter",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-ai-controls-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-ai-controls-description"
+    ]
+   },
+   "fids": [
+    "537a924525d9"
+   ],
+   "findings": [
+    "Explicit “Você” subject, against the locale's null-subject address."
+   ],
+   "source": "You always have a choice in { -brand-short-name }, including whether to use features enhanced with AI. More controls coming soon.",
+   "original": "Você tem sempre uma escolha no { -brand-short-name }, incluindo se pretende utilizar as funcionalidades melhoradas com a IA. Brevemente terá mais controlos.",
+   "text": "Tem sempre uma escolha no { -brand-short-name }, incluindo se pretende utilizar as funcionalidades melhoradas com a IA. Brevemente terá mais controlos.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-text-zoom-override-warning2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-text-zoom-override-warning2"
+    ]
+   },
+   "fids": [
+    "95519414147a"
+   ],
+   "findings": [
+    "Quotes an option name that does not match the actual checkbox label."
+   ],
+   "source": "message: If “Zoom text only” is on and your default zoom isn’t 100%, some sites might not display content correctly.",
+   "original": "Se “Aplicar zoom apenas em texto” estiver ativado e o zoom predefinido não for de 100%, alguns sites poderão não mostrar os conteúdos corretamente.",
+   "text": "Se “Ampliar apenas o texto” estiver ativado e o zoom predefinido não for de 100%, alguns sites poderão não mostrar os conteúdos corretamente.",
+   "full_original": ".message = Se “Aplicar zoom apenas em texto” estiver ativado e o zoom predefinido não for de 100%, alguns sites poderão não mostrar os conteúdos corretamente.",
+   "full_text": ".message = Se “Ampliar apenas o texto” estiver ativado e o zoom predefinido não for de 100%, alguns sites poderão não mostrar os conteúdos corretamente.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "security-privacy-issue-warning-ech",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "security-privacy-issue-warning-ech"
+    ]
+   },
+   "fids": [
+    "3ad75887fcbe"
+   ],
+   "findings": [
+    "“Encrypted Client Hello” rendered as “Cliente Encriptado do Hello”, different from the ech2 strings."
+   ],
+   "source": "description: Encrypted Client Hello hides what sites you visit from your network provider.\nlabel: Encrypted Client Hello is disabled",
+   "original": "O Cliente Encriptado do Hello impede que o seu fornecedor de rede saiba que sites visita.",
+   "text": "O Cliente Hello Encriptado impede que o seu fornecedor de rede saiba que sites visita.",
+   "full_original": ".description = O Cliente Encriptado do Hello impede que o seu fornecedor de rede saiba que sites visita.\n.label = O Cliente Encriptado do Hello está desativado",
+   "full_text": ".description = O Cliente Hello Encriptado impede que o seu fornecedor de rede saiba que sites visita.\n.label = O Cliente Hello Encriptado está desativado",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/protections.ftl",
+   "string_id": "monitor-no-breaches-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protections.ftl",
+    "key": [
+     "monitor-no-breaches-description"
+    ]
+   },
+   "fids": [
+    "9b7a8a7d628a"
+   ],
+   "findings": [
+    "Uses the explicit pronoun \"Você\", which the locale otherwise avoids."
+   ],
+   "source": "You have no known breaches. If that changes, we will let you know.",
+   "original": "Você não tem violações de dados conhecidas. Se isto se alterar, nós iremos avisá-lo.",
+   "text": "Não tem violações de dados conhecidas. Se isto se alterar, nós iremos avisá-lo.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/sanitize.ftl",
+   "string_id": "item-formdata-description2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sanitize.ftl",
+    "key": [
+     "item-formdata-description2"
+    ]
+   },
+   "fids": [
+    "3645ba224130"
+   ],
+   "findings": [
+    "The English serial comma before \"e\" was copied, which standard Portuguese punctuation doesn't use."
+   ],
+   "source": "Names, emails, and form entries",
+   "original": "Nomes, e-mails, e dados introduzidos em formulários",
+   "text": "Nomes, e-mails e dados introduzidos em formulários",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/translations.ftl",
+   "string_id": "translations-manage-settings-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/translations.ftl",
+    "key": [
+     "translations-manage-settings-button"
+    ]
+   },
+   "fids": [
+    "8569066f9dd4"
+   ],
+   "findings": [
+    "Three full stops used instead of the ellipsis character used throughout the tree."
+   ],
+   "source": "accesskey: t\nlabel: Settings…",
+   "original": "D",
+   "text": "D",
+   "full_original": ".accesskey = D\n.label = Definições...",
+   "full_text": ".accesskey = D\n.label = Definições…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/webconsole-commands.ftl",
+   "string_id": "webconsole-commands-unblocked-url",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole-commands.ftl",
+    "key": [
+     "webconsole-commands-unblocked-url"
+    ]
+   },
+   "fids": [
+    "253c89af55b4"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "Removed blocking filter “{ $url }”",
+   "original": "Filtro de bloqueio \"{ $url }\" removido",
+   "text": "Filtro de bloqueio “{ $url }” removido",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "browserconsole-settings-network-monitoring",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "browserconsole-settings-network-monitoring"
+    ]
+   },
+   "fids": [
+    "967b7c4e41b7"
+   ],
+   "findings": [
+    "The label uses English title case, unlike the other labels, which use sentence case."
+   ],
+   "source": "label: Enable Network Monitoring\ntitle: Enable this to start listening to network requests",
+   "original": "Ativar Monitorização de Rede",
+   "text": "Ativar monitorização de rede",
+   "full_original": ".label = Ativar Monitorização de Rede\n.title = Ative isto para começar a ouvir pedidos de rede",
+   "full_text": ".label = Ativar monitorização de rede\n.title = Ative isto para começar a ouvir pedidos de rede",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-selfxss-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-selfxss-message"
+    ]
+   },
+   "fids": [
+    "752bd01b95a0"
+   ],
+   "findings": [
+    "The closing quote around the placeholder is an opening single quote (‘) instead of a closing one (’)."
+   ],
+   "source": "Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow pasting.",
+   "original": "Aviso de fraude: tenha cuidado ao colar coisas que não entende. Isto poderia permitir o roubo de identidade ou tomar o controlo do seu computador. Por favor digite ‘{ $okString }‘ abaixo (não é necessário pressionar enter) para permitir a colagem.",
+   "text": "Aviso de fraude: tenha cuidado ao colar coisas que não entende. Isto poderia permitir o roubo de identidade ou tomar o controlo do seu computador. Por favor digite ‘{ $okString }’ abaixo (não é necessário pressionar enter) para permitir a colagem.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/security/csp.properties",
+   "string_id": "CSPReportOnlyMetaIgnored",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/csp.properties",
+    "key": [
+     "CSPReportOnlyMetaIgnored"
+    ]
+   },
+   "fids": [
+    "8e04ec141328"
+   ],
+   "findings": [
+    "Spurious space before the comma after “<meta>”."
+   ],
+   "source": "The report-only Content Security Policy “%1$S” was delivered via a <meta> element, which is disallowed. The policy has been ignored.",
+   "original": "A Política de Segurança de Conteúdo de apenas relatórios “%1$S” foi transmitida através de um elemento <meta> , o que não é permitido. A política foi ignorada.",
+   "text": "A Política de Segurança de Conteúdo de apenas relatórios “%1$S” foi transmitida através de um elemento <meta>, o que não é permitido. A política foi ignorada.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "clear-startup-cache-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "clear-startup-cache-label"
+    ]
+   },
+   "fids": [
+    "a3503d7a05d9"
+   ],
+   "findings": [
+    "Three dots preceded by a space instead of the ellipsis character."
+   ],
+   "source": "Clear startup cache…",
+   "original": "Limpar cache de arranque ...",
+   "text": "Limpar cache de arranque…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutThirdParty.ftl",
+   "string_id": "third-party-loading-data",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutThirdParty.ftl",
+    "key": [
+     "third-party-loading-data"
+    ]
+   },
+   "fids": [
+    "caa2fb9761e5"
+   ],
+   "findings": [
+    "Three dots instead of the ellipsis character used everywhere else."
+   ],
+   "source": "alt: Loading system information…\ntitle: Loading system information…",
+   "original": "A carregar a informação do sistema...",
+   "text": "A carregar a informação do sistema…",
+   "full_original": ".alt = A carregar a informação do sistema...\n.title = A carregar a informação do sistema...",
+   "full_text": ".alt = A carregar a informação do sistema…\n.title = A carregar a informação do sistema…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

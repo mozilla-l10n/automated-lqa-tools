@@ -15,3 +15,5 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+more-from-moz-mozilla-monitor-card @ browser/browser/preferences/moreFromMozilla.ftl — auto-suggest (2026-11-30, string d115b593): unreliable finding: Czech orthography permits both capitalized and lowercase "internet"; this is a stylistic choice.
+fxa-menu-signed-out-description @ browser/browser/sync.ftl — auto-suggest (2026-11-30, string bc58fe78): unreliable finding: A final period on a short status sentence is acceptable and not clearly a defect.

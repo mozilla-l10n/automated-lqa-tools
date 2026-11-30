@@ -1,0 +1,942 @@
+{
+ "project": "firefox",
+ "locale": "ru",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aboutDialog.ftl",
+   "string_id": "community-exp",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutDialog.ftl",
+    "key": [
+     "community-exp"
+    ]
+   },
+   "fids": [
+    "fdc2e07147a1"
+   ],
+   "findings": [
+    "Locale-only double spaces: community-exp (aboutDialog.ftl), inactive-css-no-size-containment-fix and -fix-1 (tooltips.ftl), rights-intro-point-1 (aboutRights.ftl), settings-pp-not-wanted (toolkit/preferences/preferences.ftl), perftools-onboarding-message (double space after the colon), genai-settings-chat-lechat-links (genai.ftl), languages-code-format (.label, languages.ftl), CSPROTrustedTypesPo…"
+   ],
+   "source": "<label data-l10n-name=\"community-exp-mozillaLink\">{ -vendor-short-name }</label> is a <label data-l10n-name=\"community-exp-creditsLink\">global community</label> working together to keep the Web open, public and accessible to all.",
+   "original": "<label data-l10n-name=\"community-exp-mozillaLink\">{ -vendor-short-name }</label> является <label data-l10n-name=\"community-exp-creditsLink\">глобальным сообществом</label>, работающим над тем, чтобы Интернет оставался открытым  и общедоступным для всех и каждого.",
+   "text": "<label data-l10n-name=\"community-exp-mozillaLink\">{ -vendor-short-name }</label> является <label data-l10n-name=\"community-exp-creditsLink\">глобальным сообществом</label>, работающим над тем, чтобы Интернет оставался открытым и общедоступным для всех и каждого.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aboutDialog.ftl",
+   "string_id": "helpus-referrals2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutDialog.ftl",
+    "key": [
+     "helpus-referrals2"
+    ]
+   },
+   "fids": [
+    "c009972a7146"
+   ],
+   "findings": [
+    "Superfluous comma before the coordinating conjunction «или» in a two-part enumeration."
+   ],
+   "source": "Want to help? <label data-l10n-name=\"helpus-donateLink\">Make a donation</label>, <label data-l10n-name=\"helpus-shareFirefoxLink\">share { -brand-product-name }</label>, or <label data-l10n-name=\"helpus-getInvolvedLink\">get involved!</label>",
+   "original": "Хотите помочь? <label data-l10n-name=\"helpus-donateLink\">Сделайте пожертвование</label>, <label data-l10n-name=\"helpus-shareFirefoxLink\">Поделитесь { -brand-product-name }</label>, или <label data-l10n-name=\"helpus-getInvolvedLink\">присоединяйтесь!</label>",
+   "text": "Хотите помочь? <label data-l10n-name=\"helpus-donateLink\">Сделайте пожертвование</label>, <label data-l10n-name=\"helpus-shareFirefoxLink\">Поделитесь { -brand-product-name }</label> или <label data-l10n-name=\"helpus-getInvolvedLink\">присоединяйтесь!</label>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "ai-smart-form-fill-error-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "ai-smart-form-fill-error-description"
+    ]
+   },
+   "fids": [
+    "165fde63dba7"
+   ],
+   "findings": [
+    "UI label is not in guillemets, unlike the same label in the sibling string."
+   ],
+   "source": "Something went wrong. To try again, select a form field and choose Fill from sources.",
+   "original": "Что-то пошло не так. Чтобы попробовать снова, выберите поле формы и выберите Заполнять из источников.",
+   "text": "Что-то пошло не так. Чтобы попробовать снова, выберите поле формы и выберите «Заполнять из источников».",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "ai-smart-form-fill-review-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "ai-smart-form-fill-review-description"
+    ]
+   },
+   "fids": [
+    "ab800d885210"
+   ],
+   "findings": [
+    "Stray space before the period in the singular variant."
+   ],
+   "source": "{$count ->} [one] We found suggestions for { $count } field. Edit or delete anything that’s not correct. [other] We found suggestions for { $count } fields. Edit or delete anything that’s not correct.",
+   "original": "Нашли предложения для { $count } полей. Отредактируйте или удалите всё, что не так.",
+   "text": "Нашли предложения для { $count } полей. Отредактируйте или удалите всё, что не так.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/backgroundtasks/defaultagent.ftl",
+   "string_id": "default-browser-agent-task-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backgroundtasks/defaultagent.ftl",
+    "key": [
+     "default-browser-agent-task-description"
+    ]
+   },
+   "fids": [
+    "6cbe4b3ab7ff"
+   ],
+   "findings": [
+    "“default-browser-agent.enabled” and “DisableDefaultBrowserAgent” → « »"
+   ],
+   "source": "The Default Browser Agent task checks when the default changes from { -brand-short-name } to another browser. If the change happens under suspicious circumstances, it will prompt users to change back to { -brand-short-name } no more than two times. This task is installed automatically by { -brand-short-name }, and is reinstalled when { -brand-short-name } updates. To disable this task, update the “default-browser-agent.enabled” preference on the about:config page or the { -brand-short-name } enterprise policy setting “DisableDefaultBrowserAgent”.",
+   "original": "Задача Агента браузера по умолчанию проверяет, не изменилось ли значение по умолчанию с { -brand-short-name } на другой браузер. Если изменение происходит при подозрительных обстоятельствах, пользователям будет предложено вернуться к { -brand-short-name } не более двух раз. Эта задача устанавливается { -brand-short-name } автоматически, и она переустанавливается при обновлении { -brand-short-name }. Чтобы отключить эту задачу, переключите настройку “default-browser-agent.enabled” на странице about:config или установите настройку корпоративной политики { -brand-short-name } “DisableDefaultBrowserAgent”.",
+   "text": "Задача Агента браузера по умолчанию проверяет, не изменилось ли значение по умолчанию с { -brand-short-name } на другой браузер. Если изменение происходит при подозрительных обстоятельствах, пользователям будет предложено вернуться к { -brand-short-name } не более двух раз. Эта задача устанавливается { -brand-short-name } автоматически, и она переустанавливается при обновлении { -brand-short-name }. Чтобы отключить эту задачу, переключите настройку «default-browser-agent.enabled» на странице about:config или установите настройку корпоративной политики { -brand-short-name } «DisableDefaultBrowserAgent».",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/backupSettings.ftl",
+   "string_id": "settings-data-backup-in-progress-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backupSettings.ftl",
+    "key": [
+     "settings-data-backup-in-progress-button"
+    ]
+   },
+   "fids": [
+    "0861908b3524"
+   ],
+   "findings": [
+    "`settings-data-backup-in-progress-button` uses three dots where this locale uses …"
+   ],
+   "source": "Backup in progress…",
+   "original": "Выполняется резервное копирование...",
+   "text": "Выполняется резервное копирование…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "content-analysis-panel-text-styled2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "content-analysis-panel-text-styled2"
+    ]
+   },
+   "fids": [
+    "e759befb80ae"
+   ],
+   "findings": [
+    "Missing comma before the subordinate clause introduced by \"чтобы\"."
+   ],
+   "source": "Your organization uses <b>{ $agentName }</b> to control how sensitive data may be shared. <a data-l10n-name=\"info\">Learn more</a>",
+   "original": "Ваша организация использует <b>{ $agentName }</b> чтобы контролировать передачу важных данных. <a data-l10n-name=\"info\">Подробнее</a>",
+   "text": "Ваша организация использует <b>{ $agentName }</b>, чтобы контролировать передачу важных данных. <a data-l10n-name=\"info\">Подробнее</a>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "multi-profile-spotlight-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "multi-profile-spotlight-body"
+    ]
+   },
+   "fids": [
+    "b27493822d4b"
+   ],
+   "findings": [
+    "Trailing period added or dropped vs en-US: dropped in policy-GenerativeAI, policy-LegacyProfiles, multi-profile-spotlight-body, set-default-menu-message-split-layout-subtitle ([macos]), security-privacy-issue-warning-ech2, blocked-mismatched-version, menu-help-share-ideas (.label, missing the source's ellipsis), permission-dialog-set-change-app-link; added in browsing-use-full-keyboard-navigation…"
+   ],
+   "source": "Easily switch between browsing for work and fun. Profiles keep your browsing info, including search history and passwords, totally separate so you can stay organized.",
+   "original": "Легко переключайтесь между веб-сёрфингом для работы и развлечений. Профили хранят вашу информацию в Интернете, включая историю поиска и пароли, полностью раздельно, что позволяет вам сохранять организованность",
+   "text": "Легко переключайтесь между веб-сёрфингом для работы и развлечений. Профили хранят вашу информацию в Интернете, включая историю поиска и пароли, полностью раздельно, что позволяет вам сохранять организованность.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/pageInfo.ftl",
+   "string_id": "security-technical-encrypted-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/pageInfo.ftl",
+    "key": [
+     "security-technical-encrypted-description"
+    ]
+   },
+   "fids": [
+    "cd20016f60a6"
+   ],
+   "findings": [
+    "There is a stray comma between the verb phrase and the adverbial «во время передачи»."
+   ],
+   "source": "Encryption makes it difficult for unauthorized people to view information traveling between computers. It is therefore unlikely that anyone read this page as it traveled across the network.",
+   "original": "Шифрование сильно затрудняет просмотр информации, переходящей от компьютера к компьютеру, посторонними лицами. Поэтому маловероятно, что кто-либо прочитает эту страницу, во время передачи её по сети.",
+   "text": "Шифрование сильно затрудняет просмотр информации, переходящей от компьютера к компьютеру, посторонними лицами. Поэтому маловероятно, что кто-либо прочитает эту страницу во время передачи её по сети.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-DisableFeedbackCommands",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-DisableFeedbackCommands"
+    ]
+   },
+   "fids": [
+    "b15acef1e7b5"
+   ],
+   "findings": [
+    "`policy-DisableFeedbackCommands` uses three dots where this locale uses …"
+   ],
+   "source": "Disable commands to send feedback from the Help menu (Submit Feedback and Report Deceptive Site).",
+   "original": "Отключает команды отправки отзывов в меню Справка («Отправить отзыв...» и «Сообщить о поддельном сайте...»).",
+   "text": "Отключает команды отправки отзывов в меню Справка («Отправить отзыв…» и «Сообщить о поддельном сайте…»).",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-LegacyProfiles",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-LegacyProfiles"
+    ]
+   },
+   "fids": [
+    "d43218a8715c"
+   ],
+   "findings": [
+    "Trailing period added or dropped vs en-US: dropped in policy-GenerativeAI, policy-LegacyProfiles, multi-profile-spotlight-body, set-default-menu-message-split-layout-subtitle ([macos]), security-privacy-issue-warning-ech2, blocked-mismatched-version, menu-help-share-ideas (.label, missing the source's ellipsis), permission-dialog-set-change-app-link; added in browsing-use-full-keyboard-navigation…"
+   ],
+   "source": "Disable the feature enforcing a separate profile for each installation.",
+   "original": "Отключает функцию для принудительного создания отдельного профиля для каждой установки",
+   "text": "Отключает функцию для принудительного создания отдельного профиля для каждой установки.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/languages.ftl",
+   "string_id": "languages-code-format",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/languages.ftl",
+    "key": [
+     "languages-code-format"
+    ]
+   },
+   "fids": [
+    "6ef967a5fbfe"
+   ],
+   "findings": [
+    "Locale-only double spaces: community-exp (aboutDialog.ftl), inactive-css-no-size-containment-fix and -fix-1 (tooltips.ftl), rights-intro-point-1 (aboutRights.ftl), settings-pp-not-wanted (toolkit/preferences/preferences.ftl), perftools-onboarding-message (double space after the colon), genai-settings-chat-lechat-links (genai.ftl), languages-code-format (.label, languages.ftl), CSPROTrustedTypesPo…"
+   ],
+   "source": "label: { $locale } [{ $code }]",
+   "original": "{ $locale }  [{ $code }]",
+   "text": "{ $locale } [{ $code }]",
+   "full_original": ".label = { $locale }  [{ $code }]",
+   "full_text": ".label = { $locale } [{ $code }]",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "browsing-use-full-keyboard-navigation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "browsing-use-full-keyboard-navigation"
+    ]
+   },
+   "fids": [
+    "3cc34c4d48d0"
+   ],
+   "findings": [
+    "Trailing period added or dropped vs en-US: dropped in policy-GenerativeAI, policy-LegacyProfiles, multi-profile-spotlight-body, set-default-menu-message-split-layout-subtitle ([macos]), security-privacy-issue-warning-ech2, blocked-mismatched-version, menu-help-share-ideas (.label, missing the source's ellipsis), permission-dialog-set-change-app-link; added in browsing-use-full-keyboard-navigation…"
+   ],
+   "source": "accesskey: t\nlabel: Use the tab key to move focus between form controls and links",
+   "original": "е",
+   "text": "е",
+   "full_original": ".accesskey = е\n.label = Использовать клавишу табуляции для перемещения фокуса между элементами управления формой и ссылками.",
+   "full_text": ".accesskey = е\n.label = Использовать клавишу табуляции для перемещения фокуса между элементами управления формой и ссылками",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "certs-thirdparty-toggle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "certs-thirdparty-toggle"
+    ]
+   },
+   "fids": [
+    "e3c31225d114"
+   ],
+   "findings": [
+    "Trailing period added or dropped vs en-US: dropped in policy-GenerativeAI, policy-LegacyProfiles, multi-profile-spotlight-body, set-default-menu-message-split-layout-subtitle ([macos]), security-privacy-issue-warning-ech2, blocked-mismatched-version, menu-help-share-ideas (.label, missing the source's ellipsis), permission-dialog-set-change-app-link; added in browsing-use-full-keyboard-navigation…"
+   ],
+   "source": "accesskey: t\nlabel: Allow { -brand-short-name } to automatically trust third-party root certificates you install",
+   "original": "е",
+   "text": "е",
+   "full_original": ".accesskey = е\n.label = Разрешить { -brand-short-name } автоматически доверять установленным вами сторонним корневым сертификатам.",
+   "full_text": ".accesskey = е\n.label = Разрешить { -brand-short-name } автоматически доверять установленным вами сторонним корневым сертификатам",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "content-blocking-etp-standard-tcp-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "content-blocking-etp-standard-tcp-title"
+    ]
+   },
+   "fids": [
+    "7713401ddd35"
+   ],
+   "findings": [
+    "Trailing period added or dropped vs en-US: dropped in policy-GenerativeAI, policy-LegacyProfiles, multi-profile-spotlight-body, set-default-menu-message-split-layout-subtitle ([macos]), security-privacy-issue-warning-ech2, blocked-mismatched-version, menu-help-share-ideas (.label, missing the source's ellipsis), permission-dialog-set-change-app-link; added in browsing-use-full-keyboard-navigation…"
+   ],
+   "source": "Includes Total Cookie Protection, our most powerful privacy feature ever",
+   "original": "Включает полную защиту от кук, нашу самую мощную функцию защиты приватности.",
+   "text": "Включает полную защиту от кук, нашу самую мощную функцию защиты приватности",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-etp-level-warning-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-etp-level-warning-message"
+    ]
+   },
+   "fids": [
+    "5254447720e1"
+   ],
+   "findings": [
+    "”Устранить проблему с сайтом\" — a closing curly quote used as an opener plus an ASCII straight quote as the closer. The only straight-\" deviation in translated values in the whole tree."
+   ],
+   "source": "heading: Heads up! Some sites may not work as expected.\nmessage: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or turning off tracking protection on that site.",
+   "original": "Внимание! Некоторые сайты могут работать не так, как ожидалось.",
+   "text": "Внимание! Некоторые сайты могут работать не так, как ожидалось.",
+   "full_original": ".heading = Внимание! Некоторые сайты могут работать не так, как ожидалось.\n.message = Некоторые сайты встраивают трекеры в свои функции или контент. Когда { -brand-short-name } блокирует их, сайт выглядит неработоспособным. Попробуйте воспользоваться функцией ”Устранить проблему с сайтом\" или отключить защиту от отслеживания на этом сайте.",
+   "full_text": ".heading = Внимание! Некоторые сайты могут работать не так, как ожидалось.\n.message = Некоторые сайты встраивают трекеры в свои функции или контент. Когда { -brand-short-name } блокирует их, сайт выглядит неработоспособным. Попробуйте воспользоваться функцией «Устранить проблему с сайтом» или отключить защиту от отслеживания на этом сайте.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "CE",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "security-privacy-issue-warning-ech2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "security-privacy-issue-warning-ech2"
+    ]
+   },
+   "fids": [
+    "7b88627c2a22",
+    "dc36ae52d955"
+   ],
+   "findings": [
+    "скрыть, как сайты вы собираетесь посетить → какие сайты вы собираетесь посетить (also missing the final period that en-US and the parallel -doh2 have)",
+    "Trailing period added or dropped vs en-US: dropped in policy-GenerativeAI, policy-LegacyProfiles, multi-profile-spotlight-body, set-default-menu-message-split-layout-subtitle ([macos]), security-privacy-issue-warning-ech2, blocked-mismatched-version, menu-help-share-ideas (.label, missing the source's ellipsis), permission-dialog-set-change-app-link; added in browsing-use-full-keyboard-navigation…"
+   ],
+   "source": "description: Encrypted Client Hello helps hide what sites you’re about to visit from your network provider.\nlabel: Encrypted Client Hello is disabled",
+   "original": "Encrypted Client Hello помогает скрыть, как сайты вы собираетесь посетить, от вашего интернет-провайдера",
+   "text": "Encrypted Client Hello помогает скрыть, какие сайты вы собираетесь посетить, от вашего интернет-провайдера.",
+   "full_original": ".description = Encrypted Client Hello помогает скрыть, как сайты вы собираетесь посетить, от вашего интернет-провайдера\n.label = Encrypted Client Hello отключён",
+   "full_text": ".description = Encrypted Client Hello помогает скрыть, какие сайты вы собираетесь посетить, от вашего интернет-провайдера.\n.label = Encrypted Client Hello отключён",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "sync-syncing-across-devices-empty-state2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "sync-syncing-across-devices-empty-state2"
+    ]
+   },
+   "fids": [
+    "68b33f88dcd7"
+   ],
+   "findings": [
+    "`sync-syncing-across-devices-empty-state2` uses three dots where this locale uses …"
+   ],
+   "source": "description: You aren’t syncing anything… yet. Start syncing to get all of your data on all your devices.\nlabel: Manage synced data",
+   "original": "Вы ничего не синхронизируете... пока. Запустите синхронизацию, чтобы получить все ваши данные на всех ваших устройствах.",
+   "text": "Вы ничего не синхронизируете… пока. Запустите синхронизацию, чтобы получить все ваши данные на всех ваших устройствах.",
+   "full_original": ".description = Вы ничего не синхронизируете... пока. Запустите синхронизацию, чтобы получить все ваши данные на всех ваших устройствах.\n.label = Управление синхронизированными данными",
+   "full_text": ".description = Вы ничего не синхронизируете… пока. Запустите синхронизацию, чтобы получить все ваши данные на всех ваших устройствах.\n.label = Управление синхронизированными данными",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "BE",
+   "file": "browser/browser/protections.ftl",
+   "string_id": "protections-vpn-header-content-subscribed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protections.ftl",
+    "key": [
+     "protections-vpn-header-content-subscribed"
+    ]
+   },
+   "fids": [
+    "3d5febebaa48",
+    "9d749fda6349"
+   ],
+   "findings": [
+    "lowercase google Play Store in all three plural variants",
+    "Stray space before punctuation: protections-vpn-header-content-subscribed (Apple App Store .), extension-controlled-enable and settings-translations-subpage-never-translate-sites-description (preferences.ftl), fp-certerror-not-yet-valid-why-dangerous-body (certError.ftl), PEAttSelNoBar and PEAttSelUnexpected (css.properties), networkMenu.ws.summary.framesCount2 and charts.totalSecondsNonBlocking…"
+   ],
+   "source": "{$count ->} [other] Using the { -mozilla-vpn-brand-name } encrypts all your traffic and hides your location — on up to { $count } devices. Get the most from your subscription — add it from the <a data-l10n-name=\"playstore-link\">Google Play Store</a> or <a data-l10n-name=\"appstore-link\">Apple App Store</a>.",
+   "original": "Использование { -mozilla-vpn-brand-name } шифрует весь ваш трафик и скрывает ваше местоположение на { $count } устройствах. Получите максимум от своей подписки — добавьте её из <a data-l10n-name=\"playstore-link\">google Play Store</a> или <a data-l10n-name=\"appstore-link\">Apple App Store </a>.",
+   "text": "Использование { -mozilla-vpn-brand-name } шифрует весь ваш трафик и скрывает ваше местоположение на { $count } устройствах. Получите максимум от своей подписки — добавьте её из <a data-l10n-name=\"playstore-link\">Google Play Store</a> или <a data-l10n-name=\"appstore-link\">Apple App Store</a>.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/safeMode.ftl",
+   "string_id": "auto-safe-mode-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/safeMode.ftl",
+    "key": [
+     "auto-safe-mode-description"
+    ]
+   },
+   "fids": [
+    "6f2271e6bb9e"
+   ],
+   "findings": [
+    "в Безопасном Режиме → в безопасном режиме"
+   ],
+   "source": "{ -brand-short-name } closed unexpectedly while starting. This might be caused by add-ons or other problems. You can try to resolve the problem by troubleshooting in Safe Mode.",
+   "original": "{ -brand-short-name } при запуске неожиданно закрылся. Это могло быть вызвано дополнениями или другими проблемами. Вы можете попытаться решить проблему, устранив её причину в Безопасном Режиме.",
+   "text": "{ -brand-short-name } при запуске неожиданно закрылся. Это могло быть вызвано дополнениями или другими проблемами. Вы можете попытаться решить проблему, устранив её причину в безопасном режиме.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/sidebar.ftl",
+   "string_id": "sidebar-history-date-today",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sidebar.ftl",
+    "key": [
+     "sidebar-history-date-today"
+    ]
+   },
+   "fids": [
+    "5e603c1d28b3"
+   ],
+   "findings": [
+    "sidebar-history-date-today, sidebar-history-date-yesterday (.heading) — sidebar.ftl — ASCII hyphen as the sentence dash"
+   ],
+   "source": "heading: Today - { $date }",
+   "original": "Сегодня - { DATETIME($date, dateStyle: \"full\") }",
+   "text": "Сегодня — { DATETIME($date, dateStyle: \"full\") }",
+   "full_original": ".heading = Сегодня - { DATETIME($date, dateStyle: \"full\") }",
+   "full_text": ".heading = Сегодня — { DATETIME($date, dateStyle: \"full\") }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/sidebar.ftl",
+   "string_id": "sidebar-history-date-yesterday",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sidebar.ftl",
+    "key": [
+     "sidebar-history-date-yesterday"
+    ]
+   },
+   "fids": [
+    "c9cb1534a682"
+   ],
+   "findings": [
+    "sidebar-history-date-today, sidebar-history-date-yesterday (.heading) — sidebar.ftl — ASCII hyphen as the sentence dash"
+   ],
+   "source": "heading: Yesterday - { $date }",
+   "original": "Вчера - { DATETIME($date, dateStyle: \"full\") }",
+   "text": "Вчера — { DATETIME($date, dateStyle: \"full\") }",
+   "full_original": ".heading = Вчера - { DATETIME($date, dateStyle: \"full\") }",
+   "full_text": ".heading = Вчера — { DATETIME($date, dateStyle: \"full\") }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/netmonitor.ftl",
+   "string_id": "network-menu-summary-tooltip-load",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.ftl",
+    "key": [
+     "network-menu-summary-tooltip-load"
+    ]
+   },
+   "fids": [
+    "4de31626ac37"
+   ],
+   "findings": [
+    "network-menu-summary-tooltip-domcontentloaded (.title) and network-menu-summary-tooltip-load (.title) — devtools/client/netmonitor.ftl — “DOMContentLoaded”, “load” → « »"
+   ],
+   "source": "title: Time when “load” event occurred",
+   "original": "Время, когда произошло событие “load”",
+   "text": "Время, когда произошло событие «load»",
+   "full_original": ".title = Время, когда произошло событие “load”",
+   "full_text": ".title = Время, когда произошло событие «load»",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/perftools.ftl",
+   "string_id": "perftools-onboarding-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/perftools.ftl",
+    "key": [
+     "perftools-onboarding-message"
+    ]
+   },
+   "fids": [
+    "15e647ebcfbb"
+   ],
+   "findings": [
+    "Locale-only double spaces: community-exp (aboutDialog.ftl), inactive-css-no-size-containment-fix and -fix-1 (tooltips.ftl), rights-intro-point-1 (aboutRights.ftl), settings-pp-not-wanted (toolkit/preferences/preferences.ftl), perftools-onboarding-message (double space after the colon), genai-settings-chat-lechat-links (genai.ftl), languages-code-format (.label, languages.ftl), CSPROTrustedTypesPo…"
+   ],
+   "source": "<b>New</b>: { -profiler-brand-name } is now integrated into Developer Tools. <a>Learn more</a> about this powerful new tool.",
+   "original": "<b>Новое</b>:  В инструменты разработчика теперь интегрирован «{ -profiler-brand-name }». <a>Узнайте больше</a> об этом новом, мощном инструменте.",
+   "text": "<b>Новое</b>: В инструменты разработчика теперь интегрирован «{ -profiler-brand-name }». <a>Узнайте больше</a> об этом новом, мощном инструменте.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/toolbox.ftl",
+   "string_id": "toolbox-mode-parent-process-sub-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/toolbox.ftl",
+    "key": [
+     "toolbox-mode-parent-process-sub-label"
+    ]
+   },
+   "fids": [
+    "20de05e049f8"
+   ],
+   "findings": [
+    "(быстро) vs (Медленнее) on the paired label"
+   ],
+   "source": "(Fast)",
+   "original": "(быстро)",
+   "text": "(Быстро)",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-no-size-containment-fix",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-no-size-containment-fix"
+    ]
+   },
+   "fids": [
+    "7e2719e926c0"
+   ],
+   "findings": [
+    "Locale-only double spaces: community-exp (aboutDialog.ftl), inactive-css-no-size-containment-fix and -fix-1 (tooltips.ftl), rights-intro-point-1 (aboutRights.ftl), settings-pp-not-wanted (toolkit/preferences/preferences.ftl), perftools-onboarding-message (double space after the colon), genai-settings-chat-lechat-links (genai.ftl), languages-code-format (.label, languages.ftl), CSPROTrustedTypesPo…"
+   ],
+   "source": "Try setting its <strong>display</strong> property to something else than <strong>none</strong>, <strong>contents</strong>, <strong>table</strong>, or <strong>inline-table</strong> and make sure it’s not within a table or ruby segment. { learn-more }",
+   "original": "Попробуйте установить для свойства <strong>display</strong> значение, отличное от <strong>none</strong>, <strong>contents</strong>, <strong>table</strong> или <strong>inline-table </strong> и убедитесь, что оно не находится в таблице или сегменте ruby. { learn-more }",
+   "text": "Попробуйте установить для свойства <strong>display</strong> значение, отличное от <strong>none</strong>, <strong>contents</strong>, <strong>table</strong> или <strong>inline-table</strong> и убедитесь, что оно не находится в таблице или сегменте ruby. { learn-more }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-time-end",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-time-end"
+    ]
+   },
+   "fids": [
+    "ebcbabfc5155"
+   ],
+   "findings": [
+    "A hyphen is used as a dash instead of the em dash the locale uses."
+   ],
+   "source": "{ $name }: { $duration }ms - timer ended",
+   "original": "{ $name }: { $duration }мс - таймер закончился",
+   "text": "{ $name }: { $duration }мс — таймер закончился",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "AE",
+   "file": "toolkit/toolkit/about/aboutGlean.ftl",
+   "string_id": "about-glean-profiler-explanation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutGlean.ftl",
+    "key": [
+     "about-glean-profiler-explanation"
+    ]
+   },
+   "fids": [
+    "04eef5500043",
+    "35b31bf3081d"
+   ],
+   "findings": [
+    "guillemets wrapped around <q>…</q>, which renders its own quotes → double-quoted text",
+    "see §3.A (guillemets plus <q>)"
+   ],
+   "source": "To see a full view of all recorded metrics, you can use the { -profiler-brand-name }.\nFirst you must <a data-l10n-name=\"firefox-profiler-link\">capture a performance profile</a>.\nOnce you capture the profile, select <q>Marker Chart</q> and look at the markers under <q>Telemetry</q>.",
+   "original": "Чтобы просмотреть все записанные метрики, вы можете использовать файл { -profiler-brand-name }.\nСначала вы должны <a data-l10n-name=\"firefox-profiler-link\">захватить профиль производительности</a>.\nЗаписав профиль, выберите «<q>Диаграмма маркеров</q>» и посмотрите на маркеры в разделе «<q>Телеметрия</q>».",
+   "text": "Чтобы просмотреть все записанные метрики, вы можете использовать файл { -profiler-brand-name }.\nСначала вы должны <a data-l10n-name=\"firefox-profiler-link\">захватить профиль производительности</a>.\nЗаписав профиль, выберите <q>Диаграмма маркеров</q> и посмотрите на маркеры в разделе <q>Телеметрия</q>.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "a11y-handler-used",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "a11y-handler-used"
+    ]
+   },
+   "fids": [
+    "ea473c7de422"
+   ],
+   "findings": [
+    "обработчик Доступности → lowercase"
+   ],
+   "source": "Accessible Handler Used",
+   "original": "Используемый обработчик Доступности",
+   "text": "Используемый обработчик доступности",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/firefoxlabs/features.ftl",
+   "string_id": "experimental-features-ime-search-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/firefoxlabs/features.ftl",
+    "key": [
+     "experimental-features-ime-search-description"
+    ]
+   },
+   "fids": [
+    "36294f9582e4"
+   ],
+   "findings": [
+    "An en dash is used as a punctuation dash where the locale convention is an em dash."
+   ],
+   "source": "An IME (Input Method Editor) is a tool that allows you to enter complex symbols, such as those used in East Asian or Indic written languages, using a standard keyboard. Enabling this experiment will keep the address bar panel open, showing search results and suggestions, while using IME to input text. Note that the IME might display a panel that covers the address bar results, therefore this preference is only suggested for IME not using this type of panel.",
+   "original": "IME (Input Method Editor – редактор методов ввода) — это инструмент, который позволяет вводить сложные символы (например, используемые в языках Восточной Азии или Индии) с помощью стандартной клавиатуры. Включение этого эксперимента оставит панель адресной строки открытой (с результатами поиска и подсказками) во время ввода текста с помощью IME. Обратите внимание, что IME может отображать панель, перекрывающую результаты в адресной строке, поэтому данная настройка рекомендуется только для тех IME, которые не используют такие панели.",
+   "text": "IME (Input Method Editor — редактор методов ввода) — это инструмент, который позволяет вводить сложные символы (например, используемые в языках Восточной Азии или Индии) с помощью стандартной клавиатуры. Включение этого эксперимента оставит панель адресной строки открытой (с результатами поиска и подсказками) во время ввода текста с помощью IME. Обратите внимание, что IME может отображать панель, перекрывающую результаты в адресной строке, поэтому данная настройка рекомендуется только для тех IME, которые не используют такие панели.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/certError.ftl",
+   "string_id": "fp-certerror-not-yet-valid-why-dangerous-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/certError.ftl",
+    "key": [
+     "fp-certerror-not-yet-valid-why-dangerous-body"
+    ]
+   },
+   "fids": [
+    "2fa7d8a2fc07"
+   ],
+   "findings": [
+    "Stray space before punctuation: protections-vpn-header-content-subscribed (Apple App Store .), extension-controlled-enable and settings-translations-subpage-never-translate-sites-description (preferences.ftl), fp-certerror-not-yet-valid-why-dangerous-body (certError.ftl), PEAttSelNoBar and PEAttSelUnexpected (css.properties), networkMenu.ws.summary.framesCount2 and charts.totalSecondsNonBlocking…"
+   ],
+   "source": "Sites use certificates issued by a certificate authority to prove they’re really who they say they are. { -brand-short-name } doesn’t trust this site because it looks like the certificate will not be valid until { $date }.",
+   "original": "Сайты используют сертификаты, выданные центром сертификации, чтобы подтвердить, что они действительно являются теми, за кого себя выдают. { -brand-short-name } не доверяет этому сайту, так как похоже, что сертификат не будет действителен до { DATETIME($date, day: \"numeric\", month: \"numeric\", year: \"numeric\") } .",
+   "text": "Сайты используют сертификаты, выданные центром сертификации, чтобы подтвердить, что они действительно являются теми, за кого себя выдают. { -brand-short-name } не доверяет этому сайту, так как похоже, что сертификат не будет действителен до { DATETIME($date, day: \"numeric\", month: \"numeric\", year: \"numeric\") }.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-load-error-connection",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-load-error-connection"
+    ]
+   },
+   "fids": [
+    "a109c6c2f644"
+   ],
+   "findings": [
+    "neterror-load-error-connection, neterror-load-error-firewall, neterror-proxy-resolve-failure-firewall — netError.ftl — – (en dash) used as the sentence dash where the tree uses — (163×)"
+   ],
+   "source": "If you are unable to load any pages, check your computer’s network connection.",
+   "original": "Если вы не можете загрузить ни одну страницу – проверьте настройки соединения с Интернетом.",
+   "text": "Если вы не можете загрузить ни одну страницу — проверьте настройки соединения с Интернетом.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-load-error-firewall",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-load-error-firewall"
+    ]
+   },
+   "fids": [
+    "0d92d7922ff3"
+   ],
+   "findings": [
+    "neterror-load-error-connection, neterror-load-error-firewall, neterror-proxy-resolve-failure-firewall — netError.ftl — – (en dash) used as the sentence dash where the tree uses — (163×)"
+   ],
+   "source": "If your computer or network is protected by a firewall or proxy, make sure that { -brand-short-name } is permitted to access the web.",
+   "original": "Если ваш компьютер или сеть защищены межсетевым экраном или прокси-сервером – убедитесь, что { -brand-short-name } разрешён выход в Интернет.",
+   "text": "Если ваш компьютер или сеть защищены межсетевым экраном или прокси-сервером — убедитесь, что { -brand-short-name } разрешён выход в Интернет.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-proxy-resolve-failure-firewall",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-proxy-resolve-failure-firewall"
+    ]
+   },
+   "fids": [
+    "3b17dd25c9dc"
+   ],
+   "findings": [
+    "neterror-load-error-connection, neterror-load-error-firewall, neterror-proxy-resolve-failure-firewall — netError.ftl — – (en dash) used as the sentence dash where the tree uses — (163×)"
+   ],
+   "source": "If your computer or network is protected by a firewall or proxy, make sure that { -brand-short-name } is permitted to access the web.",
+   "original": "Если ваш компьютер или сеть защищены межсетевым экраном или прокси-сервером – убедитесь, что { -brand-short-name } разрешён выход в Интернет.",
+   "text": "Если ваш компьютер или сеть защищены межсетевым экраном или прокси-сервером — убедитесь, что { -brand-short-name } разрешён выход в Интернет.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-free-text2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-free-text2"
+    ]
+   },
+   "fids": [
+    "1cc1572d0a01"
+   ],
+   "findings": [
+    "`pdfjs-free-text2` uses three dots where this locale uses …"
+   ],
+   "source": "aria-label: Text Editor\ndefault-content: Start typing…",
+   "original": "Текстовый редактор",
+   "text": "Текстовый редактор",
+   "full_original": ".aria-label = Текстовый редактор\n.default-content = Начните ввод...",
+   "full_text": ".aria-label = Текстовый редактор\n.default-content = Начните ввод…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

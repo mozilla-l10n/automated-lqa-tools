@@ -1,0 +1,1848 @@
+{
+ "project": "firefox",
+ "locale": "pt-BR",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aboutLogins.ftl",
+   "string_id": "about-logins-import-report-added2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutLogins.ftl",
+    "key": [
+     "about-logins-import-report-added2"
+    ]
+   },
+   "fids": [
+    "d8c545507778"
+   ],
+   "findings": [
+    "about-logins-import-report-added2, -modified2, -no-change2 — aboutLogins.ftl — the details spans start lowercase, unlike the identical non-2 variants and en-US"
+   ],
+   "source": "{$count ->} [other] <div data-l10n-name=\"count\">{ $count }</div> <div data-l10n-name=\"details\">New passwords added</div>",
+   "original": "<div data-l10n-name=\"count\">{ $count }</div> <div data-l10n-name=\"details\">novas senhas adicionadas</div>",
+   "text": "<div data-l10n-name=\"count\">{ $count }</div> <div data-l10n-name=\"details\">Novas senhas adicionadas</div>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aboutSessionRestore.ftl",
+   "string_id": "restore-page-problem-desc",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutSessionRestore.ftl",
+    "key": [
+     "restore-page-problem-desc"
+    ]
+   },
+   "fids": [
+    "544e7ad2b627"
+   ],
+   "findings": [
+    "restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…"
+   ],
+   "source": "We are having trouble restoring your last browsing session. Select Restore Session to try again.",
+   "original": "Houve um problema ao restaurar sua última sessão de navegação. Clique abaixo em 'Restaurar sessão' para tentar novamente.",
+   "text": "Houve um problema ao restaurar sua última sessão de navegação. Clique abaixo em “Restaurar sessão” para tentar novamente.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aboutTabCrashed.ftl",
+   "string_id": "crashed-multiple-offer-help-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutTabCrashed.ftl",
+    "key": [
+     "crashed-multiple-offer-help-message"
+    ]
+   },
+   "fids": [
+    "2ee32f490369"
+   ],
+   "findings": [
+    "restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…"
+   ],
+   "source": "Choose { crashed-restore-tab-button } or { crashed-restore-all-button } to reload the page/pages.",
+   "original": "Clique em '{ crashed-restore-tab-button }' ou '{ crashed-restore-all-button }' para recarregar as páginas.",
+   "text": "Clique em “{ crashed-restore-tab-button }” ou “{ crashed-restore-all-button }” para recarregar as páginas.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aboutTabCrashed.ftl",
+   "string_id": "crashed-single-offer-help-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutTabCrashed.ftl",
+    "key": [
+     "crashed-single-offer-help-message"
+    ]
+   },
+   "fids": [
+    "f14c835ecc18"
+   ],
+   "findings": [
+    "restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…"
+   ],
+   "source": "Choose { crashed-restore-tab-button } to reload the page.",
+   "original": "Clique em '{ crashed-restore-tab-button }' para recarregar a página.",
+   "text": "Clique em “{ crashed-restore-tab-button }” para recarregar a página.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/backgroundtasks/defaultagent.ftl",
+   "string_id": "default-browser-agent-task-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backgroundtasks/defaultagent.ftl",
+    "key": [
+     "default-browser-agent-task-description"
+    ]
+   },
+   "fids": [
+    "e11a95536a36"
+   ],
+   "findings": [
+    "restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…"
+   ],
+   "source": "The Default Browser Agent task checks when the default changes from { -brand-short-name } to another browser. If the change happens under suspicious circumstances, it will prompt users to change back to { -brand-short-name } no more than two times. This task is installed automatically by { -brand-short-name }, and is reinstalled when { -brand-short-name } updates. To disable this task, update the “default-browser-agent.enabled” preference on the about:config page or the { -brand-short-name } enterprise policy setting “DisableDefaultBrowserAgent”.",
+   "original": "A tarefa 'Default Browser Agent' verifica quando o padrão muda de { -brand-short-name } para outro navegador. Se a mudança ocorrer em circunstâncias suspeitas, a tarefa pergunta ao usuário se quer voltar para { -brand-short-name }, no máximo duas vezes. Esta tarefa é instalada automaticamente pelo { -brand-short-name } e é reinstalada quando o { -brand-short-name } é atualizado. Para desativar esta tarefa, altere a preferência “default-browser-agent.enabled” na página about:config, ou a configuração de diretiva corporativa “DisableDefaultBrowserAgent” do { -brand-short-name }.",
+   "text": "A tarefa “Default Browser Agent” verifica quando o padrão muda de { -brand-short-name } para outro navegador. Se a mudança ocorrer em circunstâncias suspeitas, a tarefa pergunta ao usuário se quer voltar para { -brand-short-name }, no máximo duas vezes. Esta tarefa é instalada automaticamente pelo { -brand-short-name } e é reinstalada quando o { -brand-short-name } é atualizado. Para desativar esta tarefa, altere a preferência “default-browser-agent.enabled” na página about:config, ou a configuração de diretiva corporativa “DisableDefaultBrowserAgent” do { -brand-short-name }.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "bookmarks-tools-toolbar-visibility-menuitem",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "bookmarks-tools-toolbar-visibility-menuitem"
+    ]
+   },
+   "fids": [
+    "0789abb0962f"
+   ],
+   "findings": [
+    "the [true] variant is Ocultar Barra de Favoritos while [other] is sentence case"
+   ],
+   "source": "label: {$isVisible ->} [true] Hide Bookmarks Toolbar [other] View Bookmarks Toolbar",
+   "original": "Ver barra de favoritos",
+   "text": "Ver barra de favoritos",
+   "full_original": ".label = Ver barra de favoritos",
+   "full_text": ".label = Ver barra de favoritos",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "urlbar-view-context-menu-search-in-window",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "urlbar-view-context-menu-search-in-window"
+    ]
+   },
+   "fids": [
+    "5d8708a4ed42"
+   ],
+   "findings": [
+    "The menu label has a double space between \"em\" and \"nova\"."
+   ],
+   "source": "(value): Search in New Window\naccesskey: N",
+   "original": "Pesquisar em  nova janela",
+   "text": "Pesquisar em nova janela",
+   "full_original": "Pesquisar em  nova janela\n.accesskey = n",
+   "full_text": "Pesquisar em nova janela\n.accesskey = n",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-pdfjs-save-page",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-pdfjs-save-page"
+    ]
+   },
+   "fids": [
+    "9a6b391bb3aa",
+    "b037c0065d2c"
+   ],
+   "findings": [
+    "main-context-menu-pdfjs-save-page (.label, browserContext.ftl), home-homepage-custom-url (.placeholder, preferences.ftl), newtab-discovery-empty-section-topstories-loading (newtab.ftl).",
+    "`main-context-menu-pdfjs-save-page` uses three dots where this locale uses …"
+   ],
+   "source": "label: Save selection as…",
+   "original": "Salvar seleção como...",
+   "text": "Salvar seleção como…",
+   "full_original": ".label = Salvar seleção como...",
+   "full_text": ".label = Salvar seleção como…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-pdfjs-save-page2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-pdfjs-save-page2"
+    ]
+   },
+   "fids": [
+    "4eea2e672ea6",
+    "7dfe044edf12"
+   ],
+   "findings": [
+    "The label uses three periods instead of the ellipsis character the locale uses.",
+    "`main-context-menu-pdfjs-save-page2` uses three dots where this locale uses …"
+   ],
+   "source": "accesskey: S\nlabel: Save selection as…",
+   "original": "S",
+   "text": "S",
+   "full_original": ".accesskey = S\n.label = Salvar seleção como...",
+   "full_text": ".accesskey = S\n.label = Salvar seleção como…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/contextual-manager.ftl",
+   "string_id": "contextual-manager-passwords-no-passwords-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/contextual-manager.ftl",
+    "key": [
+     "contextual-manager-passwords-no-passwords-message"
+    ]
+   },
+   "fids": [
+    "ade03be23474"
+   ],
+   "findings": [
+    "Comma where a period belongs: contextual-manager-passwords-no-passwords-message (contextual-manager.ftl) — são criptografadas, Estamos atentos → criptografadas. Estamos atentos"
+   ],
+   "source": "All passwords are encrypted and we’ll watch out for breaches and alerts if you’re affected.",
+   "original": "Todas as senhas são criptografadas, Estamos atentos a vazamentos e alertas se você for afetado.",
+   "text": "Todas as senhas são criptografadas. Estamos atentos a vazamentos e alertas se você for afetado.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "pin-tabs-callout-1-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "pin-tabs-callout-1-subtitle"
+    ]
+   },
+   "fids": [
+    "1d3fcf92e55c"
+   ],
+   "findings": [
+    "restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…"
+   ],
+   "source": "Drag a tab to the start of the tab strip to pin it. Or right-click and choose Pin Tab.",
+   "original": "Arraste uma aba para o início da barra de abas para fixar. Ou clique com o botão direito e escolha 'Fixar aba'.",
+   "text": "Arraste uma aba para o início da barra de abas para fixar. Ou clique com o botão direito e escolha “Fixar aba”.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "pin-tabs-callout-2-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "pin-tabs-callout-2-subtitle"
+    ]
+   },
+   "fids": [
+    "52b090d4b7a5",
+    "db97a3865eb2"
+   ],
+   "findings": [
+    "restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…",
+    "escolha 'Fixar aba'"
+   ],
+   "source": "To pin any tab, drag it to the start of the tab strip. Or right-click and choose Pin Tab.",
+   "original": "Para fixar qualquer aba, arraste para o início da barra de abas. Ou clique com o botão direito e escolha  'Fixar aba'.",
+   "text": "Para fixar qualquer aba, arraste para o início da barra de abas. Ou clique com o botão direito e escolha “Fixar aba”.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/genai.ftl",
+   "string_id": "genai-settings-chat-lechat-links",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/genai.ftl",
+    "key": [
+     "genai-settings-chat-lechat-links"
+    ]
+   },
+   "fids": [
+    "4a75d2bbc76a"
+   ],
+   "findings": [
+    "da Mistral AI . → da Mistral AI."
+   ],
+   "source": "By choosing Le Chat Mistral, you agree to the Mistral AI <a data-l10n-name=\"link1\">Terms of Service</a> and <a data-l10n-name=\"link2\">Privacy Policy</a>.",
+   "original": "Ao escolher o Le Chat Mistral, você declara que concorda com os <a data-l10n-name=\"link1\">termos do serviço</a> e a <a data-l10n-name=\"link2\">Política de privacidade</a> da Mistral AI .",
+   "text": "Ao escolher o Le Chat Mistral, você declara que concorda com os <a data-l10n-name=\"link1\">termos do serviço</a> e a <a data-l10n-name=\"link2\">Política de privacidade</a> da Mistral AI.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "ipprotection-connection-status-blocked-error-title-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "ipprotection-connection-status-blocked-error-title-1"
+    ]
+   },
+   "fids": [
+    "c8de777ada10"
+   ],
+   "findings": [
+    "Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…"
+   ],
+   "source": "(value): VPN is unavailable\naria-label: VPN is unavailable",
+   "original": "A VPN não está disponível.",
+   "text": "A VPN não está disponível",
+   "full_original": "A VPN não está disponível.\n.aria-label = A VPN não está disponível.",
+   "full_text": "A VPN não está disponível\n.aria-label = A VPN não está disponível",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "ipprotection-feature-introduction-link-text-captive-portal-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "ipprotection-feature-introduction-link-text-captive-portal-1"
+    ]
+   },
+   "fids": [
+    "fbbe6cbe3c78"
+   ],
+   "findings": [
+    "Final period dropped: ipprotection-feature-introduction-link-text-captive-portal-1 (ipProtection.ftl), policy-GenerativeAI (policies-descriptions.ftl)"
+   ],
+   "source": "Get <a data-l10n-name=\"learn-more-vpn\">extra privacy</a> by choosing from several locations to hide where you browse.",
+   "original": "Tenha <a data-l10n-name=\"learn-more-vpn\">privacidade extra</a> ao escolher entre vários locais, para ocultar onde você está ao navegar",
+   "text": "Tenha <a data-l10n-name=\"learn-more-vpn\">privacidade extra</a> ao escolher entre vários locais, para ocultar onde você está ao navegar.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "ipprotection-site-settings-callout-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "ipprotection-site-settings-callout-subtitle"
+    ]
+   },
+   "fids": [
+    "669715de05d5"
+   ],
+   "findings": [
+    "Comma splice: ipprotection-site-settings-callout-subtitle (ipProtection.ftl) — em um site específico, isso será lembrado → …e isso será lembrado; about-logins-confirm-export-dialog-message (aboutLogins.ftl) — also drops the consecutive \"so\" and the object pronoun → …, portanto qualquer pessoa … poderá vê-las."
+   ],
+   "source": "Turn VPN off for a specific site and we’ll remember it next time you visit.",
+   "original": "Desative a VPN em um site específico, isso será lembrado na próxima vez que você visitar.",
+   "text": "Desative a VPN em um site específico e isso será lembrado na próxima vez que você visitar.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/menubar.ftl",
+   "string_id": "menu-application-hide-other",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/menubar.ftl",
+    "key": [
+     "menu-application-hide-other"
+    ]
+   },
+   "fids": [
+    "eb883319140e"
+   ],
+   "findings": [
+    "Ocultar Outros → Ocultar outros"
+   ],
+   "source": "label: Hide Others",
+   "original": "Ocultar Outros",
+   "text": "Ocultar outros",
+   "full_original": ".label = Ocultar Outros",
+   "full_text": ".label = Ocultar outros",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "windows-10-eos-callout-addons-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "windows-10-eos-callout-addons-title"
+    ]
+   },
+   "fids": [
+    "960911aff031"
+   ],
+   "findings": [
+    "Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…"
+   ],
+   "source": "Try add-ons: simple upgrades, big impacts",
+   "original": "Experimente extensões: mudanças simples, grandes impactos.",
+   "text": "Experimente extensões: mudanças simples, grandes impactos",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-discovery-empty-section-topstories-loading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-discovery-empty-section-topstories-loading"
+    ]
+   },
+   "fids": [
+    "bbdb83aaecce",
+    "e11aba91646a"
+   ],
+   "findings": [
+    "`newtab-discovery-empty-section-topstories-loading` uses three dots where this locale uses …",
+    "main-context-menu-pdfjs-save-page (.label, browserContext.ftl), home-homepage-custom-url (.placeholder, preferences.ftl), newtab-discovery-empty-section-topstories-loading (newtab.ftl)."
+   ],
+   "source": "Loading…",
+   "original": "Carregando...",
+   "text": "Carregando…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-report-ads-reason-seen-it-too-many-times",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-report-ads-reason-seen-it-too-many-times"
+    ]
+   },
+   "fids": [
+    "417f42646c1d"
+   ],
+   "findings": [
+    "Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…"
+   ],
+   "source": "label: I’ve seen it too many times",
+   "original": "Já vi isso demais.",
+   "text": "Já vi isso demais",
+   "full_original": ".label = Já vi isso demais.",
+   "full_text": ".label = Já vi isso demais",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-shortcuts-highlight-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-shortcuts-highlight-title"
+    ]
+   },
+   "fids": [
+    "cd36078da7fb"
+   ],
+   "findings": [
+    "Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…"
+   ],
+   "source": "Your favorites at your fingertips",
+   "original": "Seus preferidos na ponta dos dedos.",
+   "text": "Seus preferidos na ponta dos dedos",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-wallpaper-sky-with-pink-clouds",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-wallpaper-sky-with-pink-clouds"
+    ]
+   },
+   "fids": [
+    "3f86ef431f7d"
+   ],
+   "findings": [
+    "Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…"
+   ],
+   "source": "Sky with pink clouds",
+   "original": "Céu com nuvens cor-de-rosa.",
+   "text": "Céu com nuvens cor-de-rosa",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "smartwindow-sidebar-auto-open-callout-accepted-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "smartwindow-sidebar-auto-open-callout-accepted-subtitle"
+    ]
+   },
+   "fids": [
+    "390ceefcea7b"
+   ],
+   "findings": [
+    "uses U+02DD (˝) instead of quotes: Use ˝Fazer uma pergunta˝ → Use “Fazer uma pergunta”"
+   ],
+   "source": "Use Ask to open it on any page. Change this anytime in <a data-l10n-name=\"settings\">Settings</a>.",
+   "original": "Use ˝Fazer uma pergunta˝ para abrir em qualquer página. Mude isso quando quiser nas <a data-l10n-name=\"settings\">configurações</a>.",
+   "text": "Use “Fazer uma pergunta” para abrir em qualquer página. Mude isso quando quiser nas <a data-l10n-name=\"settings\">configurações</a>.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "tab-groups-onboarding-feature-callout-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "tab-groups-onboarding-feature-callout-title"
+    ]
+   },
+   "fids": [
+    "fcdcfbd86fcc"
+   ],
+   "findings": [
+    "Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…"
+   ],
+   "source": "Try tab groups for less clutter, more focus",
+   "original": "Experimente grupos de abas para reduzir a desordem e aumentar a concentração.",
+   "text": "Experimente grupos de abas para reduzir a desordem e aumentar a concentração",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/pageInfo.ftl",
+   "string_id": "page-info-frame",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/pageInfo.ftl",
+    "key": [
+     "page-info-frame"
+    ]
+   },
+   "fids": [
+    "ed44aaa70825"
+   ],
+   "findings": [
+    "the separator was dropped entirely: Informações do frame { $website } → Informações do frame — { $website }"
+   ],
+   "source": "title: Frame Info — { $website }",
+   "original": "Informações do frame { $website }",
+   "text": "Informações do frame — { $website }",
+   "full_original": ".title = Informações do frame { $website }",
+   "full_text": ".title = Informações do frame — { $website }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/pageInfo.ftl",
+   "string_id": "page-info-page",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/pageInfo.ftl",
+    "key": [
+     "page-info-page"
+    ]
+   },
+   "fids": [
+    "105a5efc2fb5"
+   ],
+   "findings": [
+    "Informações da página - { $website } → —"
+   ],
+   "source": "title: Page Info — { $website }",
+   "original": "Informações da página - { $website }",
+   "text": "Informações da página — { $website }",
+   "full_original": ".title = Informações da página - { $website }",
+   "full_text": ".title = Informações da página — { $website }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-DisableForgetButton",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-DisableForgetButton"
+    ]
+   },
+   "fids": [
+    "bdbb70817f57"
+   ],
+   "findings": [
+    "`policy-DisableForgetButton` uses straight double quotes"
+   ],
+   "source": "Prevent access to the Forget button.",
+   "original": "Impedir acesso ao botão \"Esquecer\".",
+   "text": "Impedir acesso ao botão “Esquecer”.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-DisableProfileRefresh",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-DisableProfileRefresh"
+    ]
+   },
+   "fids": [
+    "acb497f2fb69"
+   ],
+   "findings": [
+    "`policy-DisableProfileRefresh` uses straight double quotes"
+   ],
+   "source": "Disable the Refresh { -brand-short-name } button in the about:support page.",
+   "original": "Desativar o botão \"Restaurar o { -brand-short-name }\" na página about:support.",
+   "text": "Desativar o botão “Restaurar o { -brand-short-name }” na página about:support.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-DisableProfileRefresh2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-DisableProfileRefresh2"
+    ]
+   },
+   "fids": [
+    "4b49e74d6504",
+    "eab2c03b0c4e"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of the locale's curly double quotes.",
+    "`policy-DisableProfileRefresh2` uses straight double quotes"
+   ],
+   "source": "Disable the Refresh { -brand-short-name } button in Troubleshooting Information (about:support) and on support.mozilla.org, as well as the prompt offering to refresh { -brand-short-name } when it hasn’t been used for a while.",
+   "original": "Desativar o botão \"Restaurar o { -brand-short-name }\" na página de informações para solução de problemas (about:support) e em support.mozilla.org, bem como o aviso que oferece restaurar o { -brand-short-name } quando não tiver sido usado por um tempo.",
+   "text": "Desativar o botão “Restaurar o { -brand-short-name }” na página de informações para solução de problemas (about:support) e em support.mozilla.org, bem como o aviso que oferece restaurar o { -brand-short-name } quando não tiver sido usado por um tempo.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-Extensions",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-Extensions"
+    ]
+   },
+   "fids": [
+    "6c91a3998d70"
+   ],
+   "findings": [
+    "`policy-Extensions` uses straight double quotes"
+   ],
+   "source": "Install, uninstall or lock extensions. The Install option takes URLs or paths as parameters. The Uninstall and Locked options take extension IDs.",
+   "original": "Instalar, desinstalar e bloquear extensões. A opção “Instalar” recebe URLs ou caminhos como parâmetros. As opções “Desinstalar” e \"Bloqueado\" usam IDs de extensões.",
+   "text": "Instalar, desinstalar e bloquear extensões. A opção “Instalar” recebe URLs ou caminhos como parâmetros. As opções “Desinstalar” e “Bloqueado” usam IDs de extensões.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-GenerativeAI",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-GenerativeAI"
+    ]
+   },
+   "fids": [
+    "5a4b1607ae73"
+   ],
+   "findings": [
+    "Final period dropped: ipprotection-feature-introduction-link-text-captive-portal-1 (ipProtection.ftl), policy-GenerativeAI (policies-descriptions.ftl)"
+   ],
+   "source": "Configure generative AI features.",
+   "original": "Configurar recursos de IA generativa",
+   "text": "Configurar recursos de IA generativa.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-HardwareAcceleration",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-HardwareAcceleration"
+    ]
+   },
+   "fids": [
+    "3524f70655af"
+   ],
+   "findings": [
+    "`policy-HardwareAcceleration` uses straight double quotes"
+   ],
+   "source": "If false, turn off hardware acceleration.",
+   "original": "Caso definido como \"false\", desativar a aceleração de hardware.",
+   "text": "Caso definido como “false”, desativar a aceleração de hardware.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-OfferToSaveLogins",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-OfferToSaveLogins"
+    ]
+   },
+   "fids": [
+    "c215abd8a349"
+   ],
+   "findings": [
+    "`policy-OfferToSaveLogins` uses straight double quotes"
+   ],
+   "source": "Enforce the setting to allow { -brand-short-name } to offer to remember saved logins and passwords. Both true and false values are accepted.",
+   "original": "Impor as configurações para permitir que o { -brand-short-name } ofereça memorizar contas de acesso e senhas salvas. Tanto \"true\" como \"false\" são valores aceitos.",
+   "text": "Impor as configurações para permitir que o { -brand-short-name } ofereça memorizar contas de acesso e senhas salvas. Tanto “true” como “false” são valores aceitos.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/connection.ftl",
+   "string_id": "connection-proxy-noproxy-localhost-desc-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/connection.ftl",
+    "key": [
+     "connection-proxy-noproxy-localhost-desc-2"
+    ]
+   },
+   "fids": [
+    "77fc170b95b7"
+   ],
+   "findings": [
+    "serial comma before \"e\" is not pt-BR usage: 127.0.0.1/8, e ::1 → 127.0.0.1/8 e ::1"
+   ],
+   "source": "Connections to localhost, 127.0.0.1/8, and ::1 are never proxied.",
+   "original": "Conexões para localhost, 127.0.0.1/8, e ::1 nunca passam por proxy.",
+   "text": "Conexões para localhost, 127.0.0.1/8 e ::1 nunca passam por proxy.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/formAutofill.ftl",
+   "string_id": "autofill-card-expires-year",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/formAutofill.ftl",
+    "key": [
+     "autofill-card-expires-year"
+    ]
+   },
+   "fids": [
+    "39f9529d2a0b"
+   ],
+   "findings": [
+    "autofill-card-expires-month, autofill-card-expires-year — preferences/formAutofill.ftl — Mês de Expiração / Ano de Expiração → sentence case (the -2 variants are correct)"
+   ],
+   "source": "Exp. Year",
+   "original": "Ano de Expiração",
+   "text": "Ano de expiração",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/languages.ftl",
+   "string_id": "languages-code-format",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/languages.ftl",
+    "key": [
+     "languages-code-format"
+    ]
+   },
+   "fids": [
+    "902497295feb"
+   ],
+   "findings": [
+    "{ $locale } [{ $code }] → single space"
+   ],
+   "source": "label: { $locale } [{ $code }]",
+   "original": "{ $locale }  [{ $code }]",
+   "text": "{ $locale } [{ $code }]",
+   "full_original": ".label = { $locale }  [{ $code }]",
+   "full_text": ".label = { $locale } [{ $code }]",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/permissions.ftl",
+   "string_id": "permissions-exceptions-manage-etp-desc",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/permissions.ftl",
+    "key": [
+     "permissions-exceptions-manage-etp-desc"
+    ]
+   },
+   "fids": [
+    "4f1d17f8aee0"
+   ],
+   "findings": [
+    "restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…"
+   ],
+   "source": "You can specify which websites have Enhanced Tracking Protection turned off. Type the exact address of the site you want to manage and then click Add Exception.",
+   "original": "Você pode especificar quais sites têm a proteção aprimorada contra rastreamento desativada. Digite o endereço exato do site que você quer gerenciar e clique em 'Adicionar exceção'.",
+   "text": "Você pode especificar quais sites têm a proteção aprimorada contra rastreamento desativada. Digite o endereço exato do site que você quer gerenciar e clique em “Adicionar exceção”.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "addons-button-label2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "addons-button-label2"
+    ]
+   },
+   "fids": [
+    "7fed1bd85180"
+   ],
+   "findings": [
+    "addons-button-label2 (.label, .title), addons-button-label — preferences.ftl — Extensões e Temas → Extensões e temas"
+   ],
+   "source": "(value): Extensions and themes\ntitle: Extensions and themes",
+   "original": "Extensões e Temas",
+   "text": "Extensões e temas",
+   "full_original": "Extensões e Temas\n.title = Extensões e Temas",
+   "full_text": "Extensões e temas\n.title = Extensões e temas",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "home-homepage-custom-url",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "home-homepage-custom-url"
+    ]
+   },
+   "fids": [
+    "3e0e7c85a844",
+    "bd29127e67f0"
+   ],
+   "findings": [
+    "main-context-menu-pdfjs-save-page (.label, browserContext.ftl), home-homepage-custom-url (.placeholder, preferences.ftl), newtab-discovery-empty-section-topstories-loading (newtab.ftl).",
+    "`home-homepage-custom-url` uses three dots where this locale uses …"
+   ],
+   "source": "placeholder: Paste a URL…",
+   "original": "Cole uma URL...",
+   "text": "Cole uma URL…",
+   "full_original": ".placeholder = Cole uma URL...",
+   "full_text": ".placeholder = Cole uma URL…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "security-privacy-issue-warning-third-party-cookies",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "security-privacy-issue-warning-third-party-cookies"
+    ]
+   },
+   "fids": [
+    "7e8c080f848b"
+   ],
+   "findings": [
+    "Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…"
+   ],
+   "source": "description: Third-party cookies are used to track you across websites.\nlabel: Third-party cookies are enabled",
+   "original": "Cookies de terceiros são usados para rastrear você de um site para outro.",
+   "text": "Cookies de terceiros são usados para rastrear você de um site para outro.",
+   "full_original": ".description = Cookies de terceiros são usados para rastrear você de um site para outro.\n.label = Cookies de terceiros estão habilitados.",
+   "full_text": ".description = Cookies de terceiros são usados para rastrear você de um site para outro.\n.label = Cookies de terceiros estão habilitados",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "sync-syncing-across-devices-empty-state3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "sync-syncing-across-devices-empty-state3"
+    ]
+   },
+   "fids": [
+    "2d8921a69c4c",
+    "62e1a20675b4"
+   ],
+   "findings": [
+    "ASCII three-dot ellipsis used instead of the house ellipsis character.",
+    "`sync-syncing-across-devices-empty-state3` uses three dots where this locale uses …"
+   ],
+   "source": "description: You aren’t syncing anything… yet. Choose what to sync on this device.\nlabel: Manage synced data",
+   "original": "Não está sincronizando nada... ainda. Escolha o que sincronizar neste dispositivo.",
+   "text": "Não está sincronizando nada… ainda. Escolha o que sincronizar neste dispositivo.",
+   "full_original": ".description = Não está sincronizando nada... ainda. Escolha o que sincronizar neste dispositivo.\n.label = Gerenciar dados sincronizados",
+   "full_text": ".description = Não está sincronizando nada… ainda. Escolha o que sincronizar neste dispositivo.\n.label = Gerenciar dados sincronizados",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/taskbartabs.ftl",
+   "string_id": "taskbar-tab-title-profile",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/taskbartabs.ftl",
+    "key": [
+     "taskbar-tab-title-profile"
+    ]
+   },
+   "fids": [
+    "7840641c0e5d"
+   ],
+   "findings": [
+    "- { -brand-full-name } → — { -brand-full-name }"
+   ],
+   "source": "{ $name } in { $profile } — { -brand-full-name }",
+   "original": "{ $name } em { $profile } - { -brand-full-name }",
+   "text": "{ $name } em { $profile } — { -brand-full-name }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/webrtcIndicator.ftl",
+   "string_id": "webrtc-allow-share-camera-and-microphone-with-file",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/webrtcIndicator.ftl",
+    "key": [
+     "webrtc-allow-share-camera-and-microphone-with-file"
+    ]
+   },
+   "fids": [
+    "c5164b9d0821"
+   ],
+   "findings": [
+    "sua câmera e microfone? (also missing the possessive: → sua câmera e seu microfone?)"
+   ],
+   "source": "Allow this local file to use your camera and microphone?",
+   "original": "Permitir que este arquivo local use sua câmera e  microfone?",
+   "text": "Permitir que este arquivo local use sua câmera e microfone?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/override.ftl",
+   "string_id": "nsis-file-error-no-ignore",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/override.ftl",
+    "key": [
+     "nsis-file-error-no-ignore"
+    ]
+   },
+   "fids": [
+    "37e838adc73f"
+   ],
+   "findings": [
+    "Straight double quotes are used where the locale convention is curly double quotes."
+   ],
+   "source": "Error opening file for writing:\n\n{ $FilePath }\n\nClick Retry to try again, or\nCancel to stop the installation.",
+   "original": "Erro ao abrir arquivo para escrita:\n\n{ $FilePath }\n\nClique em \"Tentar novamente\", ou\nem \"Cancelar\" para parar a instalação.",
+   "text": "Erro ao abrir arquivo para escrita:\n\n{ $FilePath }\n\nClique em “Tentar novamente”, ou\nem “Cancelar” para parar a instalação.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/storage.ftl",
+   "string_id": "storage-add-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/storage.ftl",
+    "key": [
+     "storage-add-button"
+    ]
+   },
+   "fids": [
+    "db1ecef97ee0"
+   ],
+   "findings": [
+    "storage-add-button (.title), storage-context-menu-add-item (.label) — devtools/client/storage.ftl — Adicionar Item → Adicionar item"
+   ],
+   "source": "title: Add Item",
+   "original": "Adicionar Item",
+   "text": "Adicionar item",
+   "full_original": ".title = Adicionar Item",
+   "full_text": ".title = Adicionar item",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/storage.ftl",
+   "string_id": "storage-context-menu-add-item",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/storage.ftl",
+    "key": [
+     "storage-context-menu-add-item"
+    ]
+   },
+   "fids": [
+    "7161d6a1b1cb"
+   ],
+   "findings": [
+    "storage-add-button (.title), storage-context-menu-add-item (.label) — devtools/client/storage.ftl — Adicionar Item → Adicionar item"
+   ],
+   "source": "label: Add Item",
+   "original": "Adicionar Item",
+   "text": "Adicionar item",
+   "full_original": ".label = Adicionar Item",
+   "full_text": ".label = Adicionar item",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-cue-pseudo-element-not-supported",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-cue-pseudo-element-not-supported"
+    ]
+   },
+   "fids": [
+    "5519cfb9fec4"
+   ],
+   "findings": [
+    "inactive-css-first-letter-pseudo-element-not-supported, inactive-css-placeholder-pseudo-element-not-supported, inactive-css-cue-pseudo-element-not-supported — devtools/client/tooltips.ftl — Não há suporte para<strong> → para <strong> (the first-line sibling has the space)"
+   ],
+   "source": "<strong>{ $property }</strong> is not supported on ::cue pseudo-elements.",
+   "original": "Não há suporte para<strong>{ $property }</strong> em pseudo-elementos ::cue.",
+   "text": "Não há suporte para <strong>{ $property }</strong> em pseudo-elementos ::cue.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-first-letter-pseudo-element-not-supported",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-first-letter-pseudo-element-not-supported"
+    ]
+   },
+   "fids": [
+    "92f05a6f3b10"
+   ],
+   "findings": [
+    "inactive-css-first-letter-pseudo-element-not-supported, inactive-css-placeholder-pseudo-element-not-supported, inactive-css-cue-pseudo-element-not-supported — devtools/client/tooltips.ftl — Não há suporte para<strong> → para <strong> (the first-line sibling has the space)"
+   ],
+   "source": "<strong>{ $property }</strong> is not supported on ::first-letter pseudo-elements.",
+   "original": "Não há suporte para<strong>{ $property }</strong> em pseudo-elementos ::first-letter.",
+   "text": "Não há suporte para <strong>{ $property }</strong> em pseudo-elementos ::first-letter.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-placeholder-pseudo-element-not-supported",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-placeholder-pseudo-element-not-supported"
+    ]
+   },
+   "fids": [
+    "2bf484b1efb2"
+   ],
+   "findings": [
+    "inactive-css-first-letter-pseudo-element-not-supported, inactive-css-placeholder-pseudo-element-not-supported, inactive-css-cue-pseudo-element-not-supported — devtools/client/tooltips.ftl — Não há suporte para<strong> → para <strong> (the first-line sibling has the space)"
+   ],
+   "source": "<strong>{ $property }</strong> is not supported on ::placeholder pseudo-elements.",
+   "original": "Não há suporte para<strong>{ $property }</strong> em pseudo-elementos ::placeholder.",
+   "text": "Não há suporte para <strong>{ $property }</strong> em pseudo-elementos ::placeholder.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/screenshot.properties",
+   "string_id": "screenshotFilenameManual",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/screenshot.properties",
+    "key": [
+     "screenshotFilenameManual"
+    ]
+   },
+   "fids": [
+    "4cb3bf879661"
+   ],
+   "findings": [
+    "`screenshotFilenameManual` uses straight double quotes"
+   ],
+   "source": "The name of the file (should have a ‘.png’ extension) to which we write the screenshot.",
+   "original": "O nome do arquivo (deve ter extensão \".png\") onde gravar a captura de tela.",
+   "text": "O nome do arquivo (deve ter extensão “.png”) onde gravar a captura de tela.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "FullscreenDeniedPermissionsPolicy",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "FullscreenDeniedPermissionsPolicy"
+    ]
+   },
+   "fids": [
+    "d3e39a8cb9b7"
+   ],
+   "findings": [
+    "Stray space before the final period."
+   ],
+   "source": "Request for fullscreen was denied because of Permissions Policy directives.",
+   "original": "A requisição de tela inteira foi negada por causa de diretivas Permissions Policy .",
+   "text": "A requisição de tela inteira foi negada por causa de diretivas Permissions Policy.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "MediaLoadUnsupportedMimeType",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "MediaLoadUnsupportedMimeType"
+    ]
+   },
+   "fids": [
+    "fa03b20aa1eb"
+   ],
+   "findings": [
+    "`MediaLoadUnsupportedMimeType` uses straight double quotes"
+   ],
+   "source": "HTTP “Content-Type” of “%1$S” is not supported. Load of media resource %2$S failed.",
+   "original": "O atributo HTTP \"Content-Type\" de \"%1$S\" não é suportado. Falha no carregamento do recurso de mídia %2$S.",
+   "text": "O atributo HTTP “Content-Type” de “%1$S” não é suportado. Falha no carregamento do recurso de mídia %2$S.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "MediaLoadUnsupportedTypeAttribute",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "MediaLoadUnsupportedTypeAttribute"
+    ]
+   },
+   "fids": [
+    "6467cbbe2677"
+   ],
+   "findings": [
+    "`MediaLoadUnsupportedTypeAttribute` uses straight double quotes"
+   ],
+   "source": "Specified “type” attribute of “%1$S” is not supported. Load of media resource %2$S failed.",
+   "original": "O atributo \"type\" especificado de \"%1$S\" não é suportado. Falha no carregamento do recurso de mídia %2$S.",
+   "text": "O atributo “type” especificado de “%1$S” não é suportado. Falha no carregamento do recurso de mídia %2$S.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/layout/layout_errors.properties",
+   "string_id": "PrincipalWritingModePropagationWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/layout_errors.properties",
+    "key": [
+     "PrincipalWritingModePropagationWarning"
+    ]
+   },
+   "fids": [
+    "254f385ead4e"
+   ],
+   "findings": [
+    "`PrincipalWritingModePropagationWarning` uses straight double quotes"
+   ],
+   "source": "When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html> element’s own values. Consider setting these properties on the :root CSS pseudo-class. For more information see “The Principal Writing Mode” in https://www.w3.org/TR/css-writing-modes-3/#principal-flow",
+   "original": "Ao renderizar o elemento <html>, os valores usados das propriedades CSS \"writing-mode\", \"direction\" e \"text-orientation\" no elemento <html> são obtidos dos valores calculados do elemento <body>, não dos próprios valores do elemento <html>. Considere definir essas propriedades na pseudo-classe CSS :root. Para mais informações, consulte \"The Principal Writing Mode\" em https://www.w3.org/TR/css-writing-modes-3/#principal-flow",
+   "text": "Ao renderizar o elemento <html>, os valores usados das propriedades CSS “writing-mode”, “direction” e “text-orientation” no elemento <html> são obtidos dos valores calculados do elemento <body>, não dos próprios valores do elemento <html>. Considere definir essas propriedades na pseudo-classe CSS :root. Para mais informações, consulte “The Principal Writing Mode” em https://www.w3.org/TR/css-writing-modes-3/#principal-flow",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "ConnectionAllowlistReportOnlyRedirectBlocked",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "ConnectionAllowlistReportOnlyRedirectBlocked"
+    ]
+   },
+   "fids": [
+    "1b22cc73587c"
+   ],
+   "findings": [
+    "There is a stray space before the closing parenthesis."
+   ],
+   "source": "Connection-Allowlist: (Report-Only policy) The page’s settings would block a redirect of %1$S.",
+   "original": "Connection-Allowlist: (diretiva Report-Only ) As configurações da página bloqueariam um redirecionamento de %1$S.",
+   "text": "Connection-Allowlist: (diretiva Report-Only) As configurações da página bloqueariam um redirecionamento de %1$S.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "MalformedIntegrityHash",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "MalformedIntegrityHash"
+    ]
+   },
+   "fids": [
+    "8065e929ae0c"
+   ],
+   "findings": [
+    "`MalformedIntegrityHash` uses straight double quotes"
+   ],
+   "source": "The script element has a malformed hash in its integrity attribute: “%1$S”. The correct format is “<hash algorithm>-<hash value>”.",
+   "original": "O elemento de script tem uma hash mal formada no atributo de integridade: \"%1$S\". O formato correto é \"<algorítmo do hash>-<valor do hash>\".",
+   "text": "O elemento de script tem uma hash mal formada no atributo de integridade: “%1$S”. O formato correto é “<algorítmo do hash>-<valor do hash>”.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "netwerk/necko.properties",
+   "string_id": "CookieLaxForcedForBeta2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "netwerk/necko.properties",
+    "key": [
+     "CookieLaxForcedForBeta2"
+    ]
+   },
+   "fids": [
+    "4e52c638bd8f"
+   ],
+   "findings": [
+    "`CookieLaxForcedForBeta2` uses straight double quotes"
+   ],
+   "source": "Cookie “%1$S” does not have a proper “SameSite” attribute value. Soon, cookies without the “SameSite” attribute or with an invalid value will be treated as “Lax”. This means that the cookie will no longer be sent in third-party contexts. If your application depends on this cookie being available in such contexts, please add the “SameSite=None“ attribute to it. To know more about the “SameSite“ attribute, read %2$S",
+   "original": "O cookie \"%1$S\" não tem o atributo \"SameSite\" com valor válido. Em breve, cookies sem o atributo \"SameSite\" ou com valor inválido serão tratados como \"Lax\". Significa que o cookie não será mais enviado em contextos de terceiros. Se sua aplicação depender da disponibilidade deste cookie em tais contextos, adicione o atributo \"SameSite=None\". Saiba mais sobre o atributo \"SameSite\" em %2$S",
+   "text": "O cookie “%1$S” não tem o atributo “SameSite” com valor válido. Em breve, cookies sem o atributo “SameSite” ou com valor inválido serão tratados como “Lax”. Significa que o cookie não será mais enviado em contextos de terceiros. Se sua aplicação depender da disponibilidade deste cookie em tais contextos, adicione o atributo “SameSite=None”. Saiba mais sobre o atributo “SameSite” em %2$S",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "netwerk/necko.properties",
+   "string_id": "CookieRejectedNonRequiresSecure2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "netwerk/necko.properties",
+    "key": [
+     "CookieRejectedNonRequiresSecure2"
+    ]
+   },
+   "fids": [
+    "491dc5d56602"
+   ],
+   "findings": [
+    "`CookieRejectedNonRequiresSecure2` uses straight double quotes"
+   ],
+   "source": "Cookie “%1$S” rejected because it has the “SameSite=None” attribute but is missing the “secure” attribute.",
+   "original": "O cookie \"%1$S\" foi rejeitado porque tem o atributo \"SameSite=None\", mas está faltando o atributo \"secure\".",
+   "text": "O cookie “%1$S” foi rejeitado porque tem o atributo “SameSite=None”, mas está faltando o atributo “secure”.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "netwerk/necko.properties",
+   "string_id": "CookieSameSiteValueInvalid2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "netwerk/necko.properties",
+    "key": [
+     "CookieSameSiteValueInvalid2"
+    ]
+   },
+   "fids": [
+    "bff20ac8d99d"
+   ],
+   "findings": [
+    "`CookieSameSiteValueInvalid2` uses straight double quotes"
+   ],
+   "source": "Invalid “SameSite“ value for cookie “%1$S”. The supported values are: “Lax“, “Strict“, “None“.",
+   "original": "Valor inválido de \"SameSite\" no cookie \"%1$S\". Os valores suportados são: \"Lax\", \"Strict\" e \"None\".",
+   "text": "Valor inválido de “SameSite” no cookie “%1$S”. Os valores suportados são: “Lax”, “Strict” e “None”.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "discopane-notice-recommendations2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "discopane-notice-recommendations2"
+    ]
+   },
+   "fids": [
+    "3c6de7e0469e"
+   ],
+   "findings": [
+    "discopane-notice-recommendations, discopane-notice-recommendations2 (.message) — aboutAddons.ftl — trailing space before the line wrap"
+   ],
+   "source": "message: Some of these recommendations are personalized. They are based on other\nextensions you’ve installed, profile preferences, and usage statistics.",
+   "original": "Algumas dessas recomendações são personalizadas. Elas são feitas com base \nem outras extensões que você instalou, preferências de perfil e estatísticas de uso.",
+   "text": "Algumas dessas recomendações são personalizadas. Elas são feitas com base\nem outras extensões que você instalou, preferências de perfil e estatísticas de uso.",
+   "full_original": ".message = Algumas dessas recomendações são personalizadas. Elas são feitas com base \nem outras extensões que você instalou, preferências de perfil e estatísticas de uso.",
+   "full_text": ".message = Algumas dessas recomendações são personalizadas. Elas são feitas com base\nem outras extensões que você instalou, preferências de perfil e estatísticas de uso.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "a11y-instantiator",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "a11y-instantiator"
+    ]
+   },
+   "fids": [
+    "50adc33c95b3"
+   ],
+   "findings": [
+    "audio-backend, max-audio-channels, a11y-instantiator (aboutSupport.ftl), about-telemetry-option-group-older (aboutTelemetry.ftl) — stray Title Case in otherwise sentence-case files"
+   ],
+   "source": "Accessibility Instantiator",
+   "original": "Instanciador de Acessibilidade",
+   "text": "Instanciador de acessibilidade",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "audio-backend",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "audio-backend"
+    ]
+   },
+   "fids": [
+    "207e0057f43e"
+   ],
+   "findings": [
+    "audio-backend, max-audio-channels, a11y-instantiator (aboutSupport.ftl), about-telemetry-option-group-older (aboutTelemetry.ftl) — stray Title Case in otherwise sentence-case files"
+   ],
+   "source": "Audio Backend",
+   "original": "Infraestrutura de Áudio",
+   "text": "Infraestrutura de áudio",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "max-audio-channels",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "max-audio-channels"
+    ]
+   },
+   "fids": [
+    "ff946fc8ba0b"
+   ],
+   "findings": [
+    "audio-backend, max-audio-channels, a11y-instantiator (aboutSupport.ftl), about-telemetry-option-group-older (aboutTelemetry.ftl) — stray Title Case in otherwise sentence-case files"
+   ],
+   "source": "Max Channels",
+   "original": "Máximo de Canais",
+   "text": "Máximo de canais",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutTelemetry.ftl",
+   "string_id": "about-telemetry-option-group-older",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutTelemetry.ftl",
+    "key": [
+     "about-telemetry-option-group-older"
+    ]
+   },
+   "fids": [
+    "71fcb73ea3dd"
+   ],
+   "findings": [
+    "audio-backend, max-audio-channels, a11y-instantiator (aboutSupport.ftl), about-telemetry-option-group-older (aboutTelemetry.ftl) — stray Title Case in otherwise sentence-case files"
+   ],
+   "source": "Older",
+   "original": "Mais Antigo",
+   "text": "Mais antigo",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/firefoxlabs/features.ftl",
+   "string_id": "experimental-features-fx-web-apps-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/firefoxlabs/features.ftl",
+    "key": [
+     "experimental-features-fx-web-apps-description"
+    ]
+   },
+   "fids": [
+    "8f9202f1884c"
+   ],
+   "findings": [
+    "`experimental-features-fx-web-apps-description` uses straight double quotes"
+   ],
+   "source": "Open sites you frequently visit as a web app from your taskbar. Look for the “Add tab to taskbar” icon to the right the address bar to launch that site in a streamlined window with all of { -brand-product-name }’s protections. <a data-l10n-name=\"connect\">Share feedback</a>",
+   "original": "Abra sites que você visita com frequência como aplicativos web a partir da barra de tarefas. Procure o ícone \"Adicionar aba à barra de tarefas\" à direita da barra de endereços para abrir o site em uma janela simplificada, com todas as proteções do { -brand-product-name }. <a data-l10n-name=\"connect\">Compartilhar opinião</a>",
+   "text": "Abra sites que você visita com frequência como aplicativos web a partir da barra de tarefas. Procure o ícone “Adicionar aba à barra de tarefas” à direita da barra de endereços para abrir o site em uma janela simplificada, com todas as proteções do { -brand-product-name }. <a data-l10n-name=\"connect\">Compartilhar opinião</a>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/global/cspErrors.ftl",
+   "string_id": "csp-error-missing-directive",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/cspErrors.ftl",
+    "key": [
+     "csp-error-missing-directive"
+    ]
+   },
+   "fids": [
+    "3af2c0e40a1e"
+   ],
+   "findings": [
+    "restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…"
+   ],
+   "source": "Policy is missing a required ‘{ $directive }’ directive",
+   "original": "Falta uma diretiva '{ $directive }' obrigatória",
+   "text": "Falta uma diretiva ‘{ $directive }’ obrigatória",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-has-selectable-profiles-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-has-selectable-profiles-message"
+    ]
+   },
+   "fids": [
+    "681d3520917e"
+   ],
+   "findings": [
+    "`profile-has-selectable-profiles-message` uses straight double quotes"
+   ],
+   "source": "To delete this profile, open it and select ”Manage profiles” from the profiles section of the { -brand-short-name } menu. After deleting any additional profiles you have created here, you can return to about:profiles and delete this profile.",
+   "original": "Para excluir este perfil, o abra e selecione \"Gerenciar perfis\" na seção de perfis do menu do { -brand-short-name }. Após excluir quaisquer perfis adicionais que você tenha criado aqui, pode voltar para about:profiles e excluir este perfil.",
+   "text": "Para excluir este perfil, o abra e selecione “Gerenciar perfis” na seção de perfis do menu do { -brand-short-name }. Após excluir quaisquer perfis adicionais que você tenha criado aqui, pode voltar para about:profiles e excluir este perfil.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-not-cached-try-again",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-not-cached-try-again"
+    ]
+   },
+   "fids": [
+    "475d55db1b74"
+   ],
+   "findings": [
+    "restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…"
+   ],
+   "source": "Click Try Again to re-request the document from the website.",
+   "original": "Clique em 'Tentar novamente' para solicitar novamente o documento do site.",
+   "text": "Clique em “Tentar novamente” para solicitar novamente o documento do site.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-print-progress-percent",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-print-progress-percent"
+    ]
+   },
+   "fids": [
+    "dc1e2046337d"
+   ],
+   "findings": [
+    "{ $progress } % → { $progress }% (cf. pdfjs-page-scale-percent)"
+   ],
+   "source": "{ $progress }%",
+   "original": "{ $progress } %",
+   "text": "{ $progress }%",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

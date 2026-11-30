@@ -1,0 +1,970 @@
+{
+ "project": "firefox",
+ "locale": "ar",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/appmenu.ftl",
+   "string_id": "appmenu-help-share-ideas",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appmenu.ftl",
+    "key": [
+     "appmenu-help-share-ideas"
+    ]
+   },
+   "fids": [
+    "d288d911c7bb"
+   ],
+   "findings": [
+    "`appmenu-help-share-ideas` uses three dots where this locale uses …"
+   ],
+   "source": "accesskey: S\nlabel: Share Ideas and Feedback…",
+   "original": "ك",
+   "text": "ك",
+   "full_original": ".accesskey = ك\n.label = شارك الأفكار والتعليقات...",
+   "full_text": ".accesskey = ك\n.label = شارك الأفكار والتعليقات…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "decoder-doctor-unsupported-libavcodec-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "decoder-doctor-unsupported-libavcodec-message"
+    ]
+   },
+   "fids": [
+    "30c24028ea3e"
+   ],
+   "findings": [
+    "Stray space after the conjunction و, which is written joined to the next word in Arabic."
+   ],
+   "source": "libavcodec may be vulnerable or is not supported, and should be updated to play video.",
+   "original": "برمجية libavcodec قد تكون ضعيفة أمنيًا أو غير مدعومة، و يجب تحديثها لتشغيل الڤديو.",
+   "text": "برمجية libavcodec قد تكون ضعيفة أمنيًا أو غير مدعومة، ويجب تحديثها لتشغيل الڤديو.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "menu-share-mac-picker-multiple",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "menu-share-mac-picker-multiple"
+    ]
+   },
+   "fids": [
+    "19a1d939c87e"
+   ],
+   "findings": [
+    "`menu-share-mac-picker-multiple` uses three dots where this locale uses …"
+   ],
+   "source": "accesskey: M\nlabel: Messages, Mail, and More…",
+   "original": "ل",
+   "text": "ل",
+   "full_original": ".accesskey = ل\n.label = الرسائل والبريد والمزيد...",
+   "full_text": ".accesskey = ل\n.label = الرسائل والبريد والمزيد…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-pdfjs-save-page",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-pdfjs-save-page"
+    ]
+   },
+   "fids": [
+    "efa4bf420b77"
+   ],
+   "findings": [
+    "`main-context-menu-pdfjs-save-page` uses three dots where this locale uses …"
+   ],
+   "source": "label: Save selection as…",
+   "original": "احفظ التحديد باسم...",
+   "text": "احفظ التحديد باسم…",
+   "full_original": ".label = احفظ التحديد باسم...",
+   "full_text": ".label = احفظ التحديد باسم…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-pdfjs-save-page2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-pdfjs-save-page2"
+    ]
+   },
+   "fids": [
+    "55752d87c913",
+    "6c596390893c"
+   ],
+   "findings": [
+    "Three ASCII periods are used where the locale uses the single ellipsis character.",
+    "`main-context-menu-pdfjs-save-page2` uses three dots where this locale uses …"
+   ],
+   "source": "accesskey: S\nlabel: Save selection as…",
+   "original": "ا",
+   "text": "ا",
+   "full_original": ".accesskey = ا\n.label = احفظ التحديد باسم...",
+   "full_text": ".accesskey = ا\n.label = احفظ التحديد باسم…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/contentSharing.ftl",
+   "string_id": "content-sharing-modal-generating-page",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/contentSharing.ftl",
+    "key": [
+     "content-sharing-modal-generating-page"
+    ]
+   },
+   "fids": [
+    "6fa694d47c66"
+   ],
+   "findings": [
+    "`content-sharing-modal-generating-page` uses three dots where this locale uses …"
+   ],
+   "source": "label: Generating page…",
+   "original": "يولّد الصفحة...",
+   "text": "يولّد الصفحة…",
+   "full_original": ".label = يولّد الصفحة...",
+   "full_text": ".label = يولّد الصفحة…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "continuous-onboarding-firefox-view-tab-pickup-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "continuous-onboarding-firefox-view-tab-pickup-subtitle"
+    ]
+   },
+   "fids": [
+    "48e5b84d33da"
+   ],
+   "findings": [
+    "“bookmarks” rendered with a term the rest of the tree never uses."
+   ],
+   "source": "Access your open tabs from any device. Plus sync your bookmarks, passwords, and more.",
+   "original": "يمكنك الوصول إلى الألسنة المفتوحة من أي جهاز. بالإضافة إلى مزامنة الإشارات المرجعية وكلمات السر والمزيد.",
+   "text": "يمكنك الوصول إلى الألسنة المفتوحة من أي جهاز. بالإضافة إلى مزامنة العلامات وكلمات السر والمزيد.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/fxviewTabList.ftl",
+   "string_id": "fxviewtabrow-mute-tab",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/fxviewTabList.ftl",
+    "key": [
+     "fxviewtabrow-mute-tab"
+    ]
+   },
+   "fids": [
+    "44ff48b8a251"
+   ],
+   "findings": [
+    "“Mute tab” uses two different verbs in the same surface."
+   ],
+   "source": "(value): Mute Tab\naccesskey: M",
+   "original": "أصمت اللسان",
+   "text": "اكتم اللسان",
+   "full_original": "أصمت اللسان\n.accesskey = م",
+   "full_text": "اكتم اللسان\n.accesskey = م",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/genai.ftl",
+   "string_id": "genai-chatbot-summarize-sidebar-generic-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/genai.ftl",
+    "key": [
+     "genai-chatbot-summarize-sidebar-generic-subtitle"
+    ]
+   },
+   "fids": [
+    "9a13809ed1b6"
+   ],
+   "findings": [
+    "A stray straight quotation mark after the closing curly quote."
+   ],
+   "source": "Right-click the sparkles button in the sidebar and choose “Summarize Page”. The first time, you’ll also choose an AI chatbot.",
+   "original": "انقر بزر الفأرة الأيمن على زر التألق في الشريط الجانبي واختر “لخص الصفحة”\". في المرة الأولى، ستختار أيضًا روبوت محادثة يعمل بالذكاء الاصطناعي.",
+   "text": "انقر بزر الفأرة الأيمن على زر التألق في الشريط الجانبي واختر “لخص الصفحة”. في المرة الأولى، ستختار أيضًا روبوت محادثة يعمل بالذكاء الاصطناعي.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "ipprotection-connection-status-connecting-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "ipprotection-connection-status-connecting-1"
+    ]
+   },
+   "fids": [
+    "a69c4d27dd30"
+   ],
+   "findings": [
+    "`ipprotection-connection-status-connecting-1` uses three dots where this locale uses …"
+   ],
+   "source": "(value): VPN is connecting…\naria-label: VPN is connecting…",
+   "original": "يتصل VPN...",
+   "text": "يتصل VPN…",
+   "full_original": "يتصل VPN...\n.aria-label = يتصل VPN...",
+   "full_text": "يتصل VPN…\n.aria-label = يتصل VPN…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/menubar.ftl",
+   "string_id": "menu-file-share-qrcode",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/menubar.ftl",
+    "key": [
+     "menu-file-share-qrcode"
+    ]
+   },
+   "fids": [
+    "cc23b63f9c51"
+   ],
+   "findings": [
+    "`menu-file-share-qrcode` uses three dots where this locale uses …"
+   ],
+   "source": "accesskey: Q\nlabel: Generate QR Code…",
+   "original": "ل",
+   "text": "ل",
+   "full_original": ".accesskey = ل\n.label = ولّد رمز QR...",
+   "full_text": ".accesskey = ل\n.label = ولّد رمز QR…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/menubar.ftl",
+   "string_id": "menu-help-share-ideas",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/menubar.ftl",
+    "key": [
+     "menu-help-share-ideas"
+    ]
+   },
+   "fids": [
+    "e5770e2eee60"
+   ],
+   "findings": [
+    "`menu-help-share-ideas` uses three dots where this locale uses …"
+   ],
+   "source": "accesskey: S\nlabel: Share Ideas and Feedback…",
+   "original": "ق",
+   "text": "ق",
+   "full_original": ".accesskey = ق\n.label = شارك الأفكار والانطباعات...",
+   "full_text": ".accesskey = ق\n.label = شارك الأفكار والانطباعات…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "welcome-back-spotlight-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "welcome-back-spotlight-subtitle"
+    ]
+   },
+   "fids": [
+    "c8be027b1123"
+   ],
+   "findings": [
+    "The string switches from singular to plural address mid-sentence."
+   ],
+   "source": "Welcome back to the only major browser backed by a non-profit. We take extra steps to protect your data wherever you roam.",
+   "original": "مرحبًا بك مجددًا في المتصفح الرئيسي الوحيد المدعوم من مؤسسة غير ربحية. نتخذ إجراءات إضافية لحماية بياناتكم أينما كنتم.",
+   "text": "مرحبًا بك مجددًا في المتصفح الرئيسي الوحيد المدعوم من مؤسسة غير ربحية. نتخذ إجراءات إضافية لحماية بياناتك أينما كنت.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "onboarding-live-language-installing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "onboarding-live-language-installing"
+    ]
+   },
+   "fids": [
+    "81cb8efcde17"
+   ],
+   "findings": [
+    "`onboarding-live-language-installing` uses three dots where this locale uses …"
+   ],
+   "source": "Installing the language pack for { $negotiatedLanguage }…",
+   "original": "جارٍ تثبيت حزمة اللغة لـ{ $negotiatedLanguage }...",
+   "text": "جارٍ تثبيت حزمة اللغة لـ{ $negotiatedLanguage }…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "onboarding-live-language-waiting-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "onboarding-live-language-waiting-button"
+    ]
+   },
+   "fids": [
+    "d2f872c052d6"
+   ],
+   "findings": [
+    "`onboarding-live-language-waiting-button` uses three dots where this locale uses …"
+   ],
+   "source": "Getting available languages…",
+   "original": "جارٍ الحصول على اللغات المتاحة...",
+   "text": "جارٍ الحصول على اللغات المتاحة…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/panicButton.ftl",
+   "string_id": "panic-button-delete-history",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/panicButton.ftl",
+    "key": [
+     "panic-button-delete-history"
+    ]
+   },
+   "fids": [
+    "1cba53d0a963"
+   ],
+   "findings": [
+    "“History” rendered as السجل where the locale uses التأريخ."
+   ],
+   "source": "Delete Recent <strong>History</strong>",
+   "original": "تحذف <strong>السجل</strong> الحديث",
+   "text": "تحذف <strong>التأريخ</strong> الحديث",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/permissions.ftl",
+   "string_id": "permissions-exceptions-manage-doh-desc",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/permissions.ftl",
+    "key": [
+     "permissions-exceptions-manage-doh-desc"
+    ]
+   },
+   "fids": [
+    "4bf39e747722"
+   ],
+   "findings": [
+    "“subdomains” uses “مجالات” while the same dialog uses “النطاق” for domain"
+   ],
+   "source": "{ -brand-short-name } won’t use secure DNS on these sites and their subdomains.",
+   "original": "لن يستخدم { -brand-short-name } DNS آمن في هذه المواقع و مجالاتها الفرعية.",
+   "text": "لن يستخدم { -brand-short-name } DNS آمن في هذه المواقع و نطاقاتها الفرعية.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "sync-syncing-across-devices-empty-state2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "sync-syncing-across-devices-empty-state2"
+    ]
+   },
+   "fids": [
+    "27b9a0cad1c4"
+   ],
+   "findings": [
+    "`sync-syncing-across-devices-empty-state2` uses three dots where this locale uses …"
+   ],
+   "source": "description: You aren’t syncing anything… yet. Start syncing to get all of your data on all your devices.\nlabel: Manage synced data",
+   "original": "أنت لا تُزامن أي شيء... حتى الآن. ابدأ المزامنة للحصول على جميع بياناتك على جميع أجهزتك.",
+   "text": "أنت لا تُزامن أي شيء… حتى الآن. ابدأ المزامنة للحصول على جميع بياناتك على جميع أجهزتك.",
+   "full_original": ".description = أنت لا تُزامن أي شيء... حتى الآن. ابدأ المزامنة للحصول على جميع بياناتك على جميع أجهزتك.\n.label = أدر البيانات المتزامنة",
+   "full_text": ".description = أنت لا تُزامن أي شيء… حتى الآن. ابدأ المزامنة للحصول على جميع بياناتك على جميع أجهزتك.\n.label = أدر البيانات المتزامنة",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "sync-syncing-across-devices-empty-state3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "sync-syncing-across-devices-empty-state3"
+    ]
+   },
+   "fids": [
+    "b8bb0ef2ad0f"
+   ],
+   "findings": [
+    "`sync-syncing-across-devices-empty-state3` uses three dots where this locale uses …"
+   ],
+   "source": "description: You aren’t syncing anything… yet. Choose what to sync on this device.\nlabel: Manage synced data",
+   "original": "لم تُزامِن أي شيء... حتى الآن. اختر ما تريد مُزامنته على هذا الجهاز.",
+   "text": "لم تُزامِن أي شيء… حتى الآن. اختر ما تريد مُزامنته على هذا الجهاز.",
+   "full_original": ".description = لم تُزامِن أي شيء... حتى الآن. اختر ما تريد مُزامنته على هذا الجهاز.\n.label = أدِر البيانات المتزامنة",
+   "full_text": ".description = لم تُزامِن أي شيء… حتى الآن. اختر ما تريد مُزامنته على هذا الجهاز.\n.label = أدِر البيانات المتزامنة",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preonboarding.ftl",
+   "string_id": "preonboarding-checklist-crash-reports-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preonboarding.ftl",
+    "key": [
+     "preonboarding-checklist-crash-reports-description"
+    ]
+   },
+   "fids": [
+    "05e6b5d59555"
+   ],
+   "findings": [
+    "“Crash reports” called تقارير الإنهيار in the description but تقارير الأعطال in its own label, and الإنهيار is misspelled."
+   ],
+   "source": "Crash reports allow us to diagnose and fix issues with the browser. Reports may include personal or sensitive data.",
+   "original": "تتيح لنا تقارير الإنهيار تشخيص مشكلات المتصفح وإصلاحها. وقد تتضمن التقارير بيانات شخصية أو حساسة.",
+   "text": "تتيح لنا تقارير الأعطال تشخيص مشكلات المتصفح وإصلاحها. وقد تتضمن التقارير بيانات شخصية أو حساسة.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "profiles-gray-theme-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "profiles-gray-theme-title"
+    ]
+   },
+   "fids": [
+    "3f07334a0cc8"
+   ],
+   "findings": [
+    "“theme” rendered as المظهر here while every sibling tooltip uses السمة."
+   ],
+   "source": "title: Apply gray theme",
+   "original": "طبّق المظهر الرمادي",
+   "text": "طبّق السمة الرمادية",
+   "full_original": ".title = طبّق المظهر الرمادي",
+   "full_text": ".title = طبّق السمة الرمادية",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/safebrowsing/blockedSite.ftl",
+   "string_id": "safeb-blocked-unwanted-page-error-desc-override",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/safebrowsing/blockedSite.ftl",
+    "key": [
+     "safeb-blocked-unwanted-page-error-desc-override"
+    ]
+   },
+   "fids": [
+    "dfb846f3759b"
+   ],
+   "findings": [
+    "“harmful software” rendered identically to the malware string"
+   ],
+   "source": "<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as containing harmful software</a>. You can <a data-l10n-name='ignore_warning_link'>ignore the risk</a> and go to this unsafe site.",
+   "original": "أُبلغ عن أن <span data-l10n-name='sitename'>{ $sitename }</span> <a data-l10n-name='error_desc_link'>يحتوي برمجيات خبيثة</a>. يمكنك <a data-l10n-name='ignore_warning_link'>تجاهل المخاطر</a> و زيارة هذا الموقع غير الآمن.",
+   "text": "أُبلغ عن أن <span data-l10n-name='sitename'>{ $sitename }</span> <a data-l10n-name='error_desc_link'>يحتوي برمجيات ضارة</a>. يمكنك <a data-l10n-name='ignore_warning_link'>تجاهل المخاطر</a> و زيارة هذا الموقع غير الآمن.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/sanitize.ftl",
+   "string_id": "sanitize-calculating-size",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sanitize.ftl",
+    "key": [
+     "sanitize-calculating-size"
+    ]
+   },
+   "fids": [
+    "1ad31b2563ff"
+   ],
+   "findings": [
+    "`sanitize-calculating-size` uses three dots where this locale uses …"
+   ],
+   "source": "Calculating…",
+   "original": "يحسب...",
+   "text": "يحسب…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/sidebar.ftl",
+   "string_id": "sidebar-menu-close-ai-chatbot-tooltip-generic",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sidebar.ftl",
+    "key": [
+     "sidebar-menu-close-ai-chatbot-tooltip-generic"
+    ]
+   },
+   "fids": [
+    "a55e632e137a"
+   ],
+   "findings": [
+    "“AI” left in Latin script where the paired open-tooltip translates it."
+   ],
+   "source": "Close AI chatbot ({ $shortcut })",
+   "original": "أغلق روبوت المحادثة AI ({ $shortcut })",
+   "text": "أغلق روبوت محادثة الذكاء الاصطناعي ({ $shortcut })",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/sidebar.ftl",
+   "string_id": "sidebar-menu-history-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sidebar.ftl",
+    "key": [
+     "sidebar-menu-history-header"
+    ]
+   },
+   "fids": [
+    "8b2947db82ac"
+   ],
+   "findings": [
+    "“History” rendered as the indefinite تاريخ (date) where the same panel uses التأريخ."
+   ],
+   "source": "heading: History",
+   "original": "تاريخ",
+   "text": "التأريخ",
+   "full_original": ".heading = تاريخ",
+   "full_text": ".heading = التأريخ",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/tabbrowser.ftl",
+   "string_id": "tab-group-editor-title-create",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/tabbrowser.ftl",
+    "key": [
+     "tab-group-editor-title-create"
+    ]
+   },
+   "fids": [
+    "fec879f9e57a"
+   ],
+   "findings": [
+    "“Tab group” rendered as مجموعة لسان (a group of one tab) in several strings while others use مجموعة ألسنة."
+   ],
+   "source": "Create tab group",
+   "original": "أنشئ مجموعة لسان",
+   "text": "أنشئ مجموعة ألسنة",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/termsofuse.ftl",
+   "string_id": "existing-user-tou-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/termsofuse.ftl",
+    "key": [
+     "existing-user-tou-message"
+    ]
+   },
+   "fids": [
+    "4c73a2585133"
+   ],
+   "findings": [
+    "“Privacy Notice” named “Privacy Policy” in the infobar but “Privacy Notice” in the sibling strings."
+   ],
+   "source": "<strong>Update</strong> We’ve introduced a { -brand-short-name } <a data-l10n-name=\"terms-of-use-link\">Terms of Use</a> and updated our <a data-l10n-name=\"privacy-notice-link\">Privacy Notice</a>. Please take a moment to review and accept.",
+   "original": "<strong>تحديث</strong>: لقد أضفنا { -brand-short-name } <a data-l10n-name=\"terms-of-use-link\"> شروط الاستخدام</a> الخاصة بنا وحدثنا <a data-l10n-name=\"privacy-notice-link\">سياسة الخصوصية</a> الخاصة بنا. يُرجى تخصيص بعض الوقت لمراجعتها والموافقة عليها.",
+   "text": "<strong>تحديث</strong>: لقد أضفنا { -brand-short-name } <a data-l10n-name=\"terms-of-use-link\"> شروط الاستخدام</a> الخاصة بنا وحدثنا <a data-l10n-name=\"privacy-notice-link\">إشعار الخصوصية</a> الخاصة بنا. يُرجى تخصيص بعض الوقت لمراجعتها والموافقة عليها.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "evaluateInConsole.label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "evaluateInConsole.label"
+    ]
+   },
+   "fids": [
+    "9941b6222829"
+   ],
+   "findings": [
+    "“console” rendered as الطرفية (terminal) where the tree consistently uses المِعراض."
+   ],
+   "source": "Evaluate in console",
+   "original": "نفّذ في الطرفية",
+   "text": "نفّذ في المِعراض",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/inspector.properties",
+   "string_id": "inspectorEditAttribute.label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.properties",
+    "key": [
+     "inspectorEditAttribute.label"
+    ]
+   },
+   "fids": [
+    "237146cf9be9"
+   ],
+   "findings": [
+    "“Attribute” rendered as الخاصية (property) inside the same submenu that calls attributes صفات."
+   ],
+   "source": "Edit Attribute “%S”",
+   "original": "حرر الخاصية ”%S“",
+   "text": "حرر الصفة ”%S“",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/responsive.properties",
+   "string_id": "responsive.deviceDetails.UA",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/responsive.properties",
+    "key": [
+     "responsive.deviceDetails.UA"
+    ]
+   },
+   "fids": [
+    "1153288cf9bd"
+   ],
+   "findings": [
+    "“User agent” rendered as عميل المستخدم in one tooltip and وكيل المستخدم elsewhere in the same panel."
+   ],
+   "source": "UA: %1$S",
+   "original": "عميل المستخدم: %1$S",
+   "text": "وكيل المستخدم: %1$S",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/storage.ftl",
+   "string_id": "storage-cookie-edit-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/storage.ftl",
+    "key": [
+     "storage-cookie-edit-error"
+    ]
+   },
+   "fids": [
+    "04cbc1fb7b96"
+   ],
+   "findings": [
+    "“Cookie” rendered as ملف تعريف الارتباط while the whole Storage panel uses كعكة."
+   ],
+   "source": "Cookie could not be updated: “{ $errorString }”.",
+   "original": "تعذر تحديث ملف تعريف الارتباط: \"{ $errorString }\".",
+   "text": "تعذر تحديث الكعكة: \"{ $errorString }\".",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/debugger.properties",
+   "string_id": "clientSendOOBHash",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/debugger.properties",
+    "key": [
+     "clientSendOOBHash"
+    ]
+   },
+   "fids": [
+    "f1f418f6b59f"
+   ],
+   "findings": [
+    "Space placed before the colon instead of after it."
+   ],
+   "source": "My Cert: %1$S",
+   "original": "شهادتي :%1$S",
+   "text": "شهادتي: %1$S",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/webconsole.properties",
+   "string_id": "ConsoleAPIDisabled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.properties",
+    "key": [
+     "ConsoleAPIDisabled"
+    ]
+   },
+   "fids": [
+    "b6070d9e0477"
+   ],
+   "findings": [
+    "“Web Console” rendered as مرقاب الوب (“web monitor”) instead of the established معراض الوِب."
+   ],
+   "source": "The Web Console logging API (console.log, console.info, console.warn, console.error) has been disabled by a script on this page.",
+   "original": "عطّل سكربت في هذه الصفحة API التابعة لسجل مرقاب الوب (console.log, console.info, console.warn, console.error).",
+   "text": "عطّل سكربت في هذه الصفحة API التابعة لسجل معراض الوِب (console.log, console.info, console.warn, console.error).",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutMozilla.ftl",
+   "string_id": "about-mozilla-from-6-27",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutMozilla.ftl",
+    "key": [
+     "about-mozilla-from-6-27"
+    ]
+   },
+   "fids": [
+    "9f413499c12c"
+   ],
+   "findings": [
+    "\"Mozilla\" is kept in Latin script in the page title but transliterated as \"موزيلا\" in the attribution line directly below it."
+   ],
+   "source": "from <strong>The Book of Mozilla,</strong> 6:27",
+   "original": "من <strong>كتاب موزيلا،</strong> ٦:‏٢٧",
+   "text": "من <strong>كتاب Mozilla،</strong> ٦:‏٢٧",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutWebauthn.ftl",
+   "string_id": "about-webauthn-auth-info-force-pin-change",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebauthn.ftl",
+    "key": [
+     "about-webauthn-auth-info-force-pin-change"
+    ]
+   },
+   "fids": [
+    "055548cd08cd"
+   ],
+   "findings": [
+    "PIN is left as \"رمز PIN\" here while every other field on the page says \"رقم التعريف الشخصي\"."
+   ],
+   "source": "Force PIN change",
+   "original": "أجبر تغيير رمز PIN",
+   "text": "أجبر تغيير رقم التعريف الشخصي",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/formautofill/formAutofill.ftl",
+   "string_id": "autofill-insecure-field-warning-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/formautofill/formAutofill.ftl",
+    "key": [
+     "autofill-insecure-field-warning-description"
+    ]
+   },
+   "fids": [
+    "cd07f9c0b3cd"
+   ],
+   "findings": [
+    "\"Form Autofill\" is rendered as \"secure form filling\" instead of the feature name used elsewhere."
+   ],
+   "source": "{ -brand-short-name } has detected an insecure site. Form Autofill is temporarily disabled.",
+   "original": "اكتشف { -brand-short-name } موقعا غير آمن. عُطّل الملء الآمن للاستمارات مؤقتا",
+   "text": "اكتشف { -brand-short-name } موقعا غير آمن. عُطّل الملء الآلي للاستمارات مؤقتا",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

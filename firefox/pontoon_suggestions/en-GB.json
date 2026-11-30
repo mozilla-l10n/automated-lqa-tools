@@ -1,0 +1,112 @@
+{
+ "project": "firefox",
+ "locale": "en-GB",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "ip-protection-site-rule-website-field",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "ip-protection-site-rule-website-field"
+    ]
+   },
+   "fids": [
+    "11db2bee74cc"
+   ],
+   "findings": [
+    "The placeholder puts a colon after \"e.g.\", which doubles the punctuation."
+   ],
+   "source": "label: Website\nplaceholder: ex: acme.com",
+   "original": "Web site",
+   "text": "Web site",
+   "full_original": ".label = Web site\n.placeholder = e.g.: acme.com",
+   "full_text": ".label = Web site\n.placeholder = e.g. acme.com",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/migrationWizard.ftl",
+   "string_id": "migration-wizard-import-browser-no-browsers",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/migrationWizard.ftl",
+    "key": [
+     "migration-wizard-import-browser-no-browsers"
+    ]
+   },
+   "fids": [
+    "f680222c988e"
+   ],
+   "findings": [
+    "\"programs\" over-corrected to \"programmes\", which in British English means broadcasts/schedules, not software."
+   ],
+   "source": "{ -brand-short-name } couldn’t find any programs that contain bookmark, history or password data.",
+   "original": "{ -brand-short-name } couldn’t find any programmes that contain bookmark, history or password data.",
+   "text": "{ -brand-short-name } couldn’t find any programs that contain bookmark, history or password data.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/dom/dialogs.ftl",
+   "string_id": "dom-slow-script-dialog-dont-ask-again",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dialogs.ftl",
+    "key": [
+     "dom-slow-script-dialog-dont-ask-again"
+    ]
+   },
+   "fids": [
+    "078d71b6ba70"
+   ],
+   "findings": [
+    "Straight apostrophe used where the source and the locale convention use the typographic apostrophe."
+   ],
+   "source": "&Don’t ask me again",
+   "original": "&Don't ask me again",
+   "text": "&Don’t ask me again",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/dom/manifest.ftl",
+   "string_id": "dom-manifest-invalid-type",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/manifest.ftl",
+    "key": [
+     "dom-manifest-invalid-type"
+    ]
+   },
+   "fids": [
+    "7103d0fb5701"
+   ],
+   "findings": [
+    "Straight apostrophe used where the source and locale convention use the typographic apostrophe."
+   ],
+   "source": "Expected the { $objectName }’s { $property } member to be a { $expectedType }.",
+   "original": "Expected the { $objectName }'s { $property } member to be a { $expectedType }.",
+   "text": "Expected the { $objectName }’s { $property } member to be a { $expectedType }.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

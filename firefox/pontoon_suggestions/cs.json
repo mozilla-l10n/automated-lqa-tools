@@ -1,0 +1,716 @@
+{
+ "project": "firefox",
+ "locale": "cs",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aiWindowContent.ftl",
+   "string_id": "smart-window-opened-tabs-summary-group",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindowContent.ftl",
+    "key": [
+     "smart-window-opened-tabs-summary-group"
+    ]
+   },
+   "fids": [
+    "a3c5d3464576"
+   ],
+   "findings": [
+    "English quotation marks around the group label, unlike the parallel string in the same file."
+   ],
+   "source": "{$count ->} [other] Created the group “{ $label }” and opened { $count } tabs.",
+   "original": "Byla vytvořena skupina “{ $label }” a otevřeno { $count } panelů.",
+   "text": "Byla vytvořena skupina „{ $label }“ a otevřeno { $count } panelů.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/backupSettings.ftl",
+   "string_id": "backup-file-moz-browser-restore-step-2-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backupSettings.ftl",
+    "key": [
+     "backup-file-moz-browser-restore-step-2-1"
+    ]
+   },
+   "fids": [
+    "698251dc4074"
+   ],
+   "findings": [
+    "English quotation marks around a UI label that is also quoted differently from the actual button text."
+   ],
+   "source": "Click “Restore your data” and select this file",
+   "original": "Klepněte na “Obnovit data” a vyberte tento soubor",
+   "text": "Klepněte na „Obnovit data“ a vyberte tento soubor",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "popup-trigger-redirect-menuitem",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "popup-trigger-redirect-menuitem"
+    ]
+   },
+   "fids": [
+    "a16a277993de"
+   ],
+   "findings": [
+    "English quotation marks used where the file otherwise uses Czech quotes."
+   ],
+   "source": "label: Show “{ $redirectURI }”",
+   "original": "Zobrazit “{ $redirectURI }”",
+   "text": "Zobrazit „{ $redirectURI }“",
+   "full_original": ".label = Zobrazit “{ $redirectURI }”",
+   "full_text": ".label = Zobrazit „{ $redirectURI }“",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "urlbar-result-explanation-last-visited-months",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "urlbar-result-explanation-last-visited-months"
+    ]
+   },
+   "fids": [
+    "2dcf65dbcd4d"
+   ],
+   "findings": [
+    "Missing space between the number placeholder and the noun in the [one] branch."
+   ],
+   "source": "{$monthsAgo ->} [one] You last visited { $monthsAgo } month ago [other] You last visited { $monthsAgo } months ago",
+   "original": "Naposledy navštívena před { $monthsAgo } měsíci",
+   "text": "Naposledy navštívena před { $monthsAgo } měsíci",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-audio-save-as",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-audio-save-as"
+    ]
+   },
+   "fids": [
+    "0a777e8545c3"
+   ],
+   "findings": [
+    "Doubled ellipsis at the end of the menu label."
+   ],
+   "source": "accesskey: v\nlabel: Save Audio As…",
+   "original": "l",
+   "text": "l",
+   "full_original": ".accesskey = l\n.label = Uložit audio jako……",
+   "full_text": ".accesskey = l\n.label = Uložit audio jako…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/customkeys.ftl",
+   "string_id": "customkeys-conflict-unusable-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/customkeys.ftl",
+    "key": [
+     "customkeys-conflict-unusable-body"
+    ]
+   },
+   "fids": [
+    "be35019c777d"
+   ],
+   "findings": [
+    "English quotation marks where the sibling dialog string uses Czech quotes."
+   ],
+   "source": "This key is already used by “{ $conflict }” and cannot be used.",
+   "original": "Tato klávesa je již použita pro akci “{ $conflict }” a není možné ji použít.",
+   "text": "Tato klávesa je již použita pro akci „{ $conflict }“ a není možné ji použít.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "launch-on-login-infobar-final-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "launch-on-login-infobar-final-message"
+    ]
+   },
+   "fids": [
+    "53a06e40b7c0"
+   ],
+   "findings": [
+    "Uses ASCII straight quotes where the file otherwise uses Czech quotation marks."
+   ],
+   "source": "<strong>Open { -brand-short-name } every time you restart your computer?</strong> To manage your Startup preferences, search “startup” in settings.",
+   "original": "<strong>Otevřít aplikaci { -brand-short-name } při každém spuštění počítače?</strong> Chcete-li spravovat předvolby pro spouštění, vyhledejte v nastavení položku \"spuštění\".",
+   "text": "<strong>Otevřít aplikaci { -brand-short-name } při každém spuštění počítače?</strong> Chcete-li spravovat předvolby pro spouštění, vyhledejte v nastavení položku „spuštění“.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "windows-10-eos-global-infobar-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "windows-10-eos-global-infobar-title"
+    ]
+   },
+   "fids": [
+    "ff9c18222dc1"
+   ],
+   "findings": [
+    "Missing space after the closing </strong> tag, so two sentences run together."
+   ],
+   "source": "<strong>Microsoft is no longer supporting Windows 10.</strong> Back up your info to get { -brand-product-name } ready for Windows 11.",
+   "original": "<strong>Společnost Microsoft již neposkytuje podporu pro systém Windows 10.</strong>Zálohujte si svá data a připravte si { -brand-product-name } na přechod na Windows 11.",
+   "text": "<strong>Společnost Microsoft již neposkytuje podporu pro systém Windows 10.</strong> Zálohujte si svá data a připravte si { -brand-product-name } na přechod na Windows 11.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-privacy-message-info-13",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-privacy-message-info-13"
+    ]
+   },
+   "fids": [
+    "7f21927b1fdb"
+   ],
+   "findings": [
+    "Trackers rendered as \"sledovací soubory\" (tracking files) instead of the established \"sledovací prvky\"."
+   ],
+   "source": "{ -brand-short-name } blocks trackers, freeing up bandwidth for smoother streaming.",
+   "original": "{ -brand-short-name } blokuje sledovací soubory, čímž uvolňuje šířku pásma pro plynulejší streamování.",
+   "text": "{ -brand-short-name } blokuje sledovací prvky, čímž uvolňuje šířku pásma pro plynulejší streamování.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-stocks-search-no-results",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-stocks-search-no-results"
+    ]
+   },
+   "fids": [
+    "fe82cea26458"
+   ],
+   "findings": [
+    "Wrong quotation marks: English opening curly quotes used instead of Czech quotes."
+   ],
+   "source": "No results for “{ $query }”",
+   "original": "Žádné výsledky pro “{ $query }”",
+   "text": "Žádné výsledky pro „{ $query }“",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-weather-sponsored",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-weather-sponsored"
+    ]
+   },
+   "fids": [
+    "2001521dc0a3"
+   ],
+   "findings": [
+    "Missing space after the separator character."
+   ],
+   "source": "{ $provider } ∙ Sponsored",
+   "original": "{ $provider } ∙Sponzorované",
+   "text": "{ $provider } ∙ Sponzorované",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/places.ftl",
+   "string_id": "places-add-bookmark",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/places.ftl",
+    "key": [
+     "places-add-bookmark"
+    ]
+   },
+   "fids": [
+    "737f1de885ec"
+   ],
+   "findings": [
+    "Missing ellipsis present in the source label \"Add Bookmark…\"."
+   ],
+   "source": "accesskey: k\nlabel: Add Bookmark…",
+   "original": "z",
+   "text": "z",
+   "full_original": ".accesskey = z\n.label = Nová záložka",
+   "full_text": ".accesskey = z\n.label = Nová záložka…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "content-blocking-rfp-incompatibility-warning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "content-blocking-rfp-incompatibility-warning"
+    ]
+   },
+   "fids": [
+    "98f12f7e49b4"
+   ],
+   "findings": [
+    "Stray space before the sentence-final period."
+   ],
+   "source": "You’re using Resist Fingerprinting (RFP), which replaces some of { -brand-short-name }’s fingerprinting protection settings. This might cause some sites to break.",
+   "original": "Používáte funkci Resist Fingerprinting (RFP), která nahrazuje některá nastavení ochrany v aplikaci { -brand-short-name } před vytvářením otisku prohlížeče . To může způsobit problémy s některými stránkami.",
+   "text": "Používáte funkci Resist Fingerprinting (RFP), která nahrazuje některá nastavení ochrany v aplikaci { -brand-short-name } před vytvářením otisku prohlížeče. To může způsobit problémy s některými stránkami.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/sync.ftl",
+   "string_id": "sync-button-switch-profile",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sync.ftl",
+    "key": [
+     "sync-button-switch-profile"
+    ]
+   },
+   "fids": [
+    "b03df9253d47"
+   ],
+   "findings": [
+    "Mismatched quotation marks: the closing mark is a left double quote."
+   ],
+   "source": "Switch to “{ $profileName }”",
+   "original": "Přepnout na profil “{ $profileName }“",
+   "text": "Přepnout na profil „{ $profileName }“",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/application.ftl",
+   "string_id": "serviceworker-empty-suggestions2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/application.ftl",
+    "key": [
+     "serviceworker-empty-suggestions2"
+    ]
+   },
+   "fids": [
+    "60fbdac4c144"
+   ],
+   "findings": [
+    "Missing space before the <a> link, rendering \"vKonzoli\""
+   ],
+   "source": "If the current page should have a service worker, you could look for errors in the <a>Console</a> or step through your service worker registration in the <span>Debugger</span>.",
+   "original": "Pokud by měla mít aktuální stránka skript typu worker, případné jeho chyby najdete v<a>Konzoli</a>, jeho registraci si můžete projít v <span>Debuggeru</span>.",
+   "text": "Pokud by měla mít aktuální stránka skript typu worker, případné jeho chyby najdete v <a>Konzoli</a>, jeho registraci si můžete projít v <span>Debuggeru</span>.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/netmonitor.properties",
+   "string_id": "netmonitor.context.perfTools",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.properties",
+    "key": [
+     "netmonitor.context.perfTools"
+    ]
+   },
+   "fids": [
+    "7f229354542e"
+   ],
+   "findings": [
+    "`netmonitor.context.perfTools` uses three dots where this locale uses …"
+   ],
+   "source": "Start Performance Analysis…",
+   "original": "Zahájit analýzu výkonu...",
+   "text": "Zahájit analýzu výkonu…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/styleeditor.ftl",
+   "string_id": "styleeditor-stylesheet-rule-count",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/styleeditor.ftl",
+    "key": [
+     "styleeditor-stylesheet-rule-count"
+    ]
+   },
+   "fids": [
+    "00bdec93b29e"
+   ],
+   "findings": [
+    "Doubled period in the [few] plural variant"
+   ],
+   "source": "{$ruleCount ->} [one] { $ruleCount } rule. [other] { $ruleCount } rules.",
+   "original": "{ $ruleCount } pravidel.",
+   "text": "{ $ruleCount } pravidel.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/crashreporter/crashreporter.ftl",
+   "string_id": "crashreporter-submit-waiting-hardware-tests",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/crashreporter/crashreporter.ftl",
+    "key": [
+     "crashreporter-submit-waiting-hardware-tests"
+    ]
+   },
+   "fids": [
+    "c21064c06e6d"
+   ],
+   "findings": [
+    "`crashreporter-submit-waiting-hardware-tests` uses three dots where this locale uses …"
+   ],
+   "source": "Checking for hardware and configuration problems…",
+   "original": "Probíhá kontrola problémů s hardwarem a konfigurací...",
+   "text": "Probíhá kontrola problémů s hardwarem a konfigurací…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "gpu-vendor-id",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "gpu-vendor-id"
+    ]
+   },
+   "fids": [
+    "b86df9225f59"
+   ],
+   "findings": [
+    "\"Vendor\" rendered as \"prodejce\" (seller), inconsistent with the rest of the page"
+   ],
+   "source": "Vendor ID",
+   "original": "ID prodejce",
+   "text": "ID výrobce",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "webgl2-renderer",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "webgl2-renderer"
+    ]
+   },
+   "fids": [
+    "2e686803b3b0"
+   ],
+   "findings": [
+    "WebGL 2 renderer row drops \"Driver\" and diverges from the WebGL 1 row"
+   ],
+   "source": "WebGL 2 Driver Renderer",
+   "original": "Zobrazování WebGL2",
+   "text": "Ovladač pro zobrazování WebGL 2",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutTelemetry.ftl",
+   "string_id": "about-telemetry-keyed-scalar-section",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutTelemetry.ftl",
+    "key": [
+     "about-telemetry-keyed-scalar-section"
+    ]
+   },
+   "fids": [
+    "b42dc8e38794"
+   ],
+   "findings": [
+    "\"Keyed\" rendered as \"key/important\" here but as \"s klíčem\" for histograms"
+   ],
+   "source": "Keyed Scalars",
+   "original": "Klíčové skaláry",
+   "text": "Skaláry s klíčem",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-ice-pair-bytes-received",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-ice-pair-bytes-received"
+    ]
+   },
+   "fids": [
+    "2f6044e2630a"
+   ],
+   "findings": [
+    "\"Bytes received\" rendered as \"bytes downloaded\", inconsistent with the paired sent label"
+   ],
+   "source": "Bytes received:",
+   "original": "Staženo bajtů:",
+   "text": "Přijato bajtů:",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+   "string_id": "contentanalysis-block-dialog-body-download-file",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+    "key": [
+     "contentanalysis-block-dialog-body-download-file"
+    ]
+   },
+   "fids": [
+    "01b439029e46"
+   ],
+   "findings": [
+    "Straight ASCII quotes around the filename while the parallel upload string uses „…“."
+   ],
+   "source": "Under your organization’s data protection policies, you’re not permitted to download the file “{ $filename }”. Contact your administrator for more info.",
+   "original": "Podle zásad ochrany dat vaší organizace nesmíte stáhnout soubor \"{ $filename }\". Další informace získáte od svého správce.",
+   "text": "Podle zásad ochrany dat vaší organizace nesmíte stáhnout soubor „{ $filename }“. Další informace získáte od svého správce.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+   "string_id": "contentanalysis-slow-agent-notification",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+    "key": [
+     "contentanalysis-slow-agent-notification"
+    ]
+   },
+   "fids": [
+    "c42cb1b0af9f"
+   ],
+   "findings": [
+    "Mismatched quotation marks: „ closed with ”."
+   ],
+   "source": "The Content Analysis tool is taking a long time to respond for resource “{ $content }”",
+   "original": "Odezva analýzy obsahu pro zdroj „{ $content }” trvá příliš dlouho",
+   "text": "Odezva analýzy obsahu pro zdroj „{ $content }“ trvá příliš dlouho",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/downloads/downloadUI.ftl",
+   "string_id": "download-ui-confirm-offline-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/downloads/downloadUI.ftl",
+    "key": [
+     "download-ui-confirm-offline-title"
+    ]
+   },
+   "fids": [
+    "909e228a600e"
+   ],
+   "findings": [
+    "Double space between words that users can see."
+   ],
+   "source": "{$downloadsCount ->} [1] Stop 1 download and go offline? [other] Stop { $downloadsCount } downloads and go offline?",
+   "original": "Zastavit { $downloadsCount } stahování  a přejít do režimu offline?",
+   "text": "Zastavit { $downloadsCount } stahování a přejít do režimu offline?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-search-cta-hint-search-query",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-search-cta-hint-search-query"
+    ]
+   },
+   "fids": [
+    "6777fcbb5b62"
+   ],
+   "findings": [
+    "Mismatched quotation marks: Czech opening quote closed with an ASCII double quote."
+   ],
+   "source": "Search the web for <strong>“{ $query }”</strong>",
+   "original": "Vyhledejte na webu <strong>„{ $query }\"</strong>",
+   "text": "Vyhledejte na webu <strong>„{ $query }“</strong>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-free-text2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-free-text2"
+    ]
+   },
+   "fids": [
+    "8b8fc302e270"
+   ],
+   "findings": [
+    "`pdfjs-free-text2` uses three dots where this locale uses …"
+   ],
+   "source": "aria-label: Text Editor\ndefault-content: Start typing…",
+   "original": "Textový editor",
+   "text": "Textový editor",
+   "full_original": ".aria-label = Textový editor\n.default-content = Začněte psát...",
+   "full_text": ".aria-label = Textový editor\n.default-content = Začněte psát…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

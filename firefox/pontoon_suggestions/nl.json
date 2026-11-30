@@ -1,0 +1,222 @@
+{
+ "project": "firefox",
+ "locale": "nl",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "urlbar-menuitem-paste-and-go",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "urlbar-menuitem-paste-and-go"
+    ]
+   },
+   "fids": [
+    "58fa393bb845"
+   ],
+   "findings": [
+    "Label capitalises 'Gaan' and uses '&', breaking sentence case and the 'en' used in the sibling 'Plakken en zoeken'."
+   ],
+   "source": "accesskey: G\nlabel: Paste and Go",
+   "original": "P",
+   "text": "P",
+   "full_original": ".accesskey = P\n.label = Plakken & Gaan",
+   "full_text": ".accesskey = P\n.label = Plakken en gaan",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "ipprotection-locations-subview-promo",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "ipprotection-locations-subview-promo"
+    ]
+   },
+   "fids": [
+    "9ec874824a36"
+   ],
+   "findings": [
+    "Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…"
+   ],
+   "source": "heading: Take protection further with { -mozilla-vpn-brand-name }\nmessage: Choose from 300+ locations and protect all your apps on up to 5 devices.",
+   "original": "Breng bescherming verder met { -mozilla-vpn-brand-name }",
+   "text": "Breng bescherming verder met { -mozilla-vpn-brand-name }",
+   "full_original": ".heading = Breng bescherming verder met { -mozilla-vpn-brand-name }\n.message = Kies uit meer dan 300 locaties en bescherm al uw apps op maximaal vijf apparaten",
+   "full_text": ".heading = Breng bescherming verder met { -mozilla-vpn-brand-name }\n.message = Kies uit meer dan 300 locaties en bescherm al uw apps op maximaal vijf apparaten.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "create-backup-screen-1-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "create-backup-screen-1-title"
+    ]
+   },
+   "fids": [
+    "0db1280bcfe6"
+   ],
+   "findings": [
+    "Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…"
+   ],
+   "source": "Upgrading to Windows 11?\nLet’s back up your { -brand-product-name } data.",
+   "original": "Upgraden naar Windows 11?\nLaten we een reservekopie van uw { -brand-product-name }-gegevens maken",
+   "text": "Upgraden naar Windows 11?\nLaten we een reservekopie van uw { -brand-product-name }-gegevens maken.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "mr2022-onboarding-no-mobile-download-cta-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "mr2022-onboarding-no-mobile-download-cta-text"
+    ]
+   },
+   "fids": [
+    "577644489430"
+   ],
+   "findings": [
+    "Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…"
+   ],
+   "source": "Scan the QR code to get { -brand-product-name } for mobile.",
+   "original": "Scan de QR-code om { -brand-product-name } voor mobiel te downloaden",
+   "text": "Scan de QR-code om { -brand-product-name } voor mobiel te downloaden.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-doh-radio-default",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-doh-radio-default"
+    ]
+   },
+   "fids": [
+    "ea3459f3daa8"
+   ],
+   "findings": [
+    "Superfluous sentence-final period (absent in en-US and in the sibling strings): home-prefs-weather-description (preferences/preferences.ftl; newtab-custom-weather-toggle.description has none), preferences-doh-radio-default (.description), preferences-doh-radio-off (.description), ip-protection-vpn-upgrade-link-1 (.description) vs ipprotection-locations-subview-promo."
+   ],
+   "source": "description: Use secure DNS in regions where it’s available\nlabel: Default",
+   "original": "Veilige DNS gebruiken in regio’s waar dit beschikbaar is.",
+   "text": "Veilige DNS gebruiken in regio’s waar dit beschikbaar is",
+   "full_original": ".description = Veilige DNS gebruiken in regio’s waar dit beschikbaar is.\n.label = Standaard",
+   "full_text": ".description = Veilige DNS gebruiken in regio’s waar dit beschikbaar is\n.label = Standaard",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-doh-radio-off",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-doh-radio-off"
+    ]
+   },
+   "fids": [
+    "73fcbc505e62"
+   ],
+   "findings": [
+    "Superfluous sentence-final period (absent in en-US and in the sibling strings): home-prefs-weather-description (preferences/preferences.ftl; newtab-custom-weather-toggle.description has none), preferences-doh-radio-default (.description), preferences-doh-radio-off (.description), ip-protection-vpn-upgrade-link-1 (.description) vs ipprotection-locations-subview-promo."
+   ],
+   "source": "description: Use your default DNS resolver\nlabel: Off",
+   "original": "Uw standaard DNS-resolver gebruiken.",
+   "text": "Uw standaard DNS-resolver gebruiken",
+   "full_original": ".description = Uw standaard DNS-resolver gebruiken.\n.label = Uit",
+   "full_text": ".description = Uw standaard DNS-resolver gebruiken\n.label = Uit",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/downloads/downloadUI.ftl",
+   "string_id": "download-ui-confirm-quit-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/downloads/downloadUI.ftl",
+    "key": [
+     "download-ui-confirm-quit-title"
+    ]
+   },
+   "fids": [
+    "2f9cbf3cfb2a"
+   ],
+   "findings": [
+    "There is a double space between 'en' and the brand name in the [other 1] variant."
+   ],
+   "source": "{$sel_1, downloadsCount ->} [windows 1] Stop 1 download and exit { -brand-short-name }? [windows other] Stop { $downloadsCount } downloads and exit { -brand-short-name }? [other 1] Stop 1 download and quit { -brand-short-name }? [other other] Stop { $downloadsCount } downloads and quit { -brand-short-name }?",
+   "original": "{ $downloadsCount } downloads stoppen en { -brand-short-name } afsluiten?",
+   "text": "{ $downloadsCount } downloads stoppen en { -brand-short-name } afsluiten?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/certError.ftl",
+   "string_id": "fp-certerror-not-yet-valid-why-dangerous-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/certError.ftl",
+    "key": [
+     "fp-certerror-not-yet-valid-why-dangerous-body"
+    ]
+   },
+   "fids": [
+    "673903f6ab96"
+   ],
+   "findings": [
+    "stray space before the final period."
+   ],
+   "source": "Sites use certificates issued by a certificate authority to prove they’re really who they say they are. { -brand-short-name } doesn’t trust this site because it looks like the certificate will not be valid until { $date }.",
+   "original": "Websites gebruiken certificaten die door een certificaatautoriteit zijn uitgegeven om te bewijzen dat ze echt zijn wie ze zeggen dat ze zijn. { -brand-short-name } vertrouwt deze website niet, omdat het erop lijkt dat het certificaat niet geldig is tot { DATETIME($date, day: \"numeric\", month: \"numeric\", year: \"numeric\") } .",
+   "text": "Websites gebruiken certificaten die door een certificaatautoriteit zijn uitgegeven om te bewijzen dat ze echt zijn wie ze zeggen dat ze zijn. { -brand-short-name } vertrouwt deze website niet, omdat het erop lijkt dat het certificaat niet geldig is tot { DATETIME($date, day: \"numeric\", month: \"numeric\", year: \"numeric\") }.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

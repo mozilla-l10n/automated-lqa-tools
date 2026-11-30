@@ -15,3 +15,6 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+jsonViewer.responseHeaders @ devtools/client/jsonview.properties — auto-suggest (2026-11-30, string c1789207): unreliable finding: "rubriker" is an accepted Swedish term for HTTP headers; sibling wording cannot be verified here.
+styleeditor-visibility-toggle-system @ devtools/client/styleeditor.ftl — auto-suggest (2026-11-30, string 1fce0626): unreliable finding: "formatmall" is a valid Swedish term for style sheet; consistency claim cannot be verified here.
+pageTitle @ toolkit/chrome/global/aboutStudies.properties — auto-suggest (2026-11-30, string a55cf0ee): unreliable finding: "Undersökningar" is a plausible rendering of Studies; the sibling terminology cannot be confirmed here.

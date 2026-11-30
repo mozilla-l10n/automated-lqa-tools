@@ -1,0 +1,594 @@
+{
+ "project": "firefox",
+ "locale": "id",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "aiwindow-feedback-disclaimer",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "aiwindow-feedback-disclaimer"
+    ]
+   },
+   "fids": [
+    "9fe426fc69dc"
+   ],
+   "findings": [
+    "Double space between \"Anda\" and \"tetap pribadi\"."
+   ],
+   "source": "Submitting shares your feedback and this chat to help { -brand-shorter-name } improve { -smart-window-brand-name }. Your other chats stay private. <a data-l10n-name=\"learn-more\">Learn more</a>",
+   "original": "Mengirim akan membagikan umpan balik Anda dan obrolan ini untuk membantu { -brand-shorter-name } meningkatkan { -smart-window-brand-name }. Obrolan lain Anda  tetap pribadi. <a data-l10n-name=\"learn-more\">Pelajari lebih lanjut</a>",
+   "text": "Mengirim akan membagikan umpan balik Anda dan obrolan ini untuk membantu { -brand-shorter-name } meningkatkan { -smart-window-brand-name }. Obrolan lain Anda tetap pribadi. <a data-l10n-name=\"learn-more\">Pelajari lebih lanjut</a>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-disclaimer",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-disclaimer"
+    ]
+   },
+   "fids": [
+    "ef6e39cffb99"
+   ],
+   "findings": [
+    "Final period from the source sentence is missing."
+   ],
+   "source": "AI can make mistakes.",
+   "original": "AI bisa membuat kesalahan",
+   "text": "AI bisa membuat kesalahan.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/appmenu.ftl",
+   "string_id": "appmenu-clear-history",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appmenu.ftl",
+    "key": [
+     "appmenu-clear-history"
+    ]
+   },
+   "fids": [
+    "46ff6e13931c"
+   ],
+   "findings": [
+    "The ellipsis that shows a dialog will open is missing."
+   ],
+   "source": "label: Clear Recent History…",
+   "original": "Bersihkan Riwayat Terakhir",
+   "text": "Bersihkan Riwayat Terakhir…",
+   "full_original": ".label = Bersihkan Riwayat Terakhir",
+   "full_text": ".label = Bersihkan Riwayat Terakhir…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "toolbar-button-history",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "toolbar-button-history"
+    ]
+   },
+   "fids": [
+    "442508499142"
+   ],
+   "findings": [
+    "There is no space before the parenthesised shortcut."
+   ],
+   "source": "label: History\ntooltiptext: Show your history ({ $shortcut })",
+   "original": "Riwayat",
+   "text": "Riwayat",
+   "full_original": ".label = Riwayat\n.tooltiptext = Tampilkan riwayat Anda({ $shortcut })",
+   "full_text": ".label = Riwayat\n.tooltiptext = Tampilkan riwayat Anda ({ $shortcut })",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "DE",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "desktop-to-mobile-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "desktop-to-mobile-subtitle"
+    ]
+   },
+   "fids": [
+    "2d928f2ef3d9",
+    "b70ada5d3004"
+   ],
+   "findings": [
+    "`desktop-to-mobile-subtitle` quotes “Sinkronkan ke seluler” but the string it names, `sync-to-mobile-button-label`, reads “Sinkronkan ke ponsel”",
+    "The quoted button name does not match the actual translated button label."
+   ],
+   "source": "Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.",
+   "original": "Pindai kode QR untuk mengunduh { -brand-product-name } untuk seluler. Setelah dipasang, pilih “Sinkronkan ke seluler” untuk mengakses kata sandi, markah, dan lainnya saat bepergian.",
+   "text": "Pindai kode QR untuk mengunduh { -brand-product-name } untuk seluler. Setelah dipasang, pilih “Sinkronkan ke ponsel” untuk mengakses kata sandi, markah, dan lainnya saat bepergian.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/permissions.ftl",
+   "string_id": "permissions-exceptions-https-only-window2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/permissions.ftl",
+    "key": [
+     "permissions-exceptions-https-only-window2"
+    ]
+   },
+   "fids": [
+    "6d8dcc6c77ba"
+   ],
+   "findings": [
+    "\"HTTPS-Only Mode\" left in English in the title while the dialog body translates it"
+   ],
+   "source": "style: { permissions-window2.style }\ntitle: Exceptions - HTTPS-Only Mode",
+   "original": "{ permissions-window2.style }",
+   "text": "{ permissions-window2.style }",
+   "full_original": ".style = { permissions-window2.style }\n.title = Pengecualian - Mode HTTPS-Only",
+   "full_text": ".style = { permissions-window2.style }\n.title = Pengecualian - Mode Hanya HTTPS",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preonboarding.ftl",
+   "string_id": "preonboarding-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preonboarding.ftl",
+    "key": [
+     "preonboarding-subtitle"
+    ]
+   },
+   "fids": [
+    "e1c033707d9c"
+   ],
+   "findings": [
+    "\"Terms of Use\" is rendered \"Persyaratan Penggunaan\" while the buttons on the very same screen say \"Ketentuan Penggunaan\"."
+   ],
+   "source": "By continuing, you agree to the { -brand-product-name } Terms of Use and our Privacy Notice. To help improve the browser, { -brand-product-name } sends diagnostic and interaction data to { -vendor-short-name }.",
+   "original": "Dengan melanjutkan, Anda menyetujui Persyaratan Penggunaan { -brand-product-name } dan Pemberitahuan Privasi kami. Untuk membantu meningkatkan peramban, { -brand-product-name } mengirimkan data diagnostik dan interaksi ke { -vendor-short-name }.",
+   "text": "Dengan melanjutkan, Anda menyetujui Ketentuan Penggunaan { -brand-product-name } dan Pemberitahuan Privasi kami. Untuk membantu meningkatkan peramban, { -brand-product-name } mengirimkan data diagnostik dan interaksi ke { -vendor-short-name }.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preonboarding.ftl",
+   "string_id": "preonboarding-terms-of-use-header-button-title-b",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preonboarding.ftl",
+    "key": [
+     "preonboarding-terms-of-use-header-button-title-b"
+    ]
+   },
+   "fids": [
+    "4debe8837b09"
+   ],
+   "findings": [
+    "A third rendering of \"Terms of Use\" (\"Syarat Penggunaan\") on the same screen."
+   ],
+   "source": "{ -brand-product-name } Terms of Use",
+   "original": "Syarat Penggunaan { -brand-product-name }",
+   "text": "Ketentuan Penggunaan { -brand-product-name }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/protections.ftl",
+   "string_id": "bar-tooltip-fingerprinter",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protections.ftl",
+    "key": [
+     "bar-tooltip-fingerprinter"
+    ]
+   },
+   "fids": [
+    "ca4a14ff449f"
+   ],
+   "findings": [
+    "The graph tooltip names the fingerprint (\"Sidik Jari\") rather than the fingerprinters, and differs from \"Pelacak Sidik\" used for the same category in the same dashboard."
+   ],
+   "source": "aria-label: {$count ->} [one] { $count } fingerprinter ({ $percentage }%) [other] { $count } fingerprinters ({ $percentage }%)\ntitle: Fingerprinters",
+   "original": "{ $count } Sidik Jari ({ $percentage }%)",
+   "text": "{ $count } Pelacak Sidik Jari ({ $percentage }%)",
+   "full_original": ".aria-label = { $count } Sidik Jari ({ $percentage }%)\n.title = Sidik Jari",
+   "full_text": ".aria-label = { $count } Pelacak Sidik Jari ({ $percentage }%)\n.title = Pelacak Sidik Jari",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/protectionsPanel.ftl",
+   "string_id": "protections-panel-content-blocking-tracking-protection",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protectionsPanel.ftl",
+    "key": [
+     "protections-panel-content-blocking-tracking-protection"
+    ]
+   },
+   "fids": [
+    "506bb4035b7d"
+   ],
+   "findings": [
+    "\"Tracking Content\" is inverted to \"content tracking\", conflicting with the same term elsewhere in the protections UI."
+   ],
+   "source": "Tracking Content",
+   "original": "Pelacakan Konten",
+   "text": "Konten Pelacakan",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/sidebar.ftl",
+   "string_id": "sidebar-context-menu-customize-sidebar",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sidebar.ftl",
+    "key": [
+     "sidebar-context-menu-customize-sidebar"
+    ]
+   },
+   "fids": [
+    "c815d6398b5d"
+   ],
+   "findings": [
+    "\"Sidebar\" is \"Bilah Sisi\" here but \"Bilah Samping\" in the adjacent item of the same context menu."
+   ],
+   "source": "label: Customize Sidebar",
+   "original": "Ubahsuai Bilah Sisi",
+   "text": "Ubahsuai Bilah Samping",
+   "full_original": ".label = Ubahsuai Bilah Sisi",
+   "full_text": ".label = Ubahsuai Bilah Samping",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/sidebar.ftl",
+   "string_id": "sidebar-menu-open-ai-chatbot-tooltip-generic",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sidebar.ftl",
+    "key": [
+     "sidebar-menu-open-ai-chatbot-tooltip-generic"
+    ]
+   },
+   "fids": [
+    "e8d9ba41c11f"
+   ],
+   "findings": [
+    "\"AI chatbot\" is left as \"chatbot AI\" in the tooltips while the matching menu labels translate it as \"Bot obrolan AI\"."
+   ],
+   "source": "Open AI chatbot ({ $shortcut })",
+   "original": "Buka chatbot AI ({ $shortcut })",
+   "text": "Buka bot obrolan AI ({ $shortcut })",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/chrome/browser/customizableui/customizableWidgets.properties",
+   "string_id": "history-panelmenu.tooltiptext2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/customizableui/customizableWidgets.properties",
+    "key": [
+     "history-panelmenu.tooltiptext2"
+    ]
+   },
+   "fids": [
+    "9a80b81150ca"
+   ],
+   "findings": [
+    "Missing space before the shortcut parenthesis."
+   ],
+   "source": "Show your history (%S)",
+   "original": "Tampilkan riwayat Anda(%S)",
+   "text": "Tampilkan riwayat Anda (%S)",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/chrome/browser/places/bookmarkProperties.properties",
+   "string_id": "dialogTitleEdit",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/places/bookmarkProperties.properties",
+    "key": [
+     "dialogTitleEdit"
+    ]
+   },
+   "fids": [
+    "4405f49363bb"
+   ],
+   "findings": [
+    "Straight ASCII quotes used where en-US and every other quoted string in this file use curly quotes."
+   ],
+   "source": "Properties for “%S”",
+   "original": "Properti untuk \"%S\"",
+   "text": "Properti untuk “%S”",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/webconsole-commands.ftl",
+   "string_id": "webconsole-commands-blocked-url",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole-commands.ftl",
+    "key": [
+     "webconsole-commands-blocked-url"
+    ]
+   },
+   "fids": [
+    "3545d783b424"
+   ],
+   "findings": [
+    "Straight double quotes used around the URL instead of the locale's curly double quotes."
+   ],
+   "source": "Requests to URL containing “{ $url }” are now blocked",
+   "original": "Permintaan ke URL yang mengandung \"{ $url }\" kini diblokir",
+   "text": "Permintaan ke URL yang mengandung “{ $url }” kini diblokir",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "CE",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-selfxss-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-selfxss-message"
+    ]
+   },
+   "fids": [
+    "06e3cfeba204",
+    "4ef6ee477e38"
+   ],
+   "findings": [
+    "Ungrammatical construction \"membuat penyerang untuk mencuri\".",
+    "Straight quotes are used around the text to type; the source and the locale convention use curly quotes."
+   ],
+   "source": "Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow pasting.",
+   "original": "Peringatan scam: Berhati-hati saat menempelkan sumber yang Anda tidak kenal. Ini dapat membuat penyerang untuk mencuri identitas atau mengambil alih komputer Anda. Ketikkan '{ $okString }' di bawah untuk mengizinkan penempelan (tidak perlu menekan tombol enter)",
+   "text": "Peringatan scam: Berhati-hati saat menempelkan sumber yang Anda tidak kenal. Ini dapat memungkinkan penyerang mencuri identitas atau mengambil alih komputer Anda. Ketikkan ‘{ $okString }’ di bawah untuk mengizinkan penempelan (tidak perlu menekan tombol enter)",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/dom/manifest.ftl",
+   "string_id": "dom-manifest-image-repeated-purposes",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/manifest.ftl",
+    "key": [
+     "dom-manifest-image-repeated-purposes"
+    ]
+   },
+   "fids": [
+    "678b95ab329b"
+   ],
+   "findings": [
+    "The colon before the list of repeated purposes is missing."
+   ],
+   "source": "{ $memberName } item at index { $index } includes repeated purpose(s): { $purposes }.",
+   "original": "Item { $memberName } pada indeks { $index } menyertakan tujuan yang berulang { $purposes }.",
+   "text": "Item { $memberName } pada indeks { $index } menyertakan tujuan yang berulang: { $purposes }.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "security/manager/security/pippki/pippki.ftl",
+   "string_id": "download-cert-trust-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/pippki/pippki.ftl",
+    "key": [
+     "download-cert-trust-header"
+    ]
+   },
+   "fids": [
+    "10fc23cc2306"
+   ],
+   "findings": [
+    "Straight double quotes are used where the house style uses curly quotes."
+   ],
+   "source": "Do you want to trust “{ $caName }” for the following purposes?",
+   "original": "Ingin mempercayai \"{ $caName }\" untuk penggunaan berikut?",
+   "text": "Ingin mempercayai “{ $caName }” untuk penggunaan berikut?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutNetworking.ftl",
+   "string_id": "about-networking-http-clear-cache-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutNetworking.ftl",
+    "key": [
+     "about-networking-http-clear-cache-button"
+    ]
+   },
+   "fids": [
+    "fd9245e1fcc5"
+   ],
+   "findings": [
+    "\"Cache\" rendered \"Singgahan\" here but \"Tembolok\" in the adjacent DNS button."
+   ],
+   "source": "Clear HTTP Cache",
+   "original": "Bersihkan Singgahan HTTP",
+   "text": "Bersihkan Tembolok HTTP",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "text-copied",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "text-copied"
+    ]
+   },
+   "fids": [
+    "c63dc13526be"
+   ],
+   "findings": [
+    "\"clipboard\" left in English where the same page uses \"papan klip\"."
+   ],
+   "source": "Text copied to clipboard",
+   "original": "Teks telah disalin ke clipboard",
+   "text": "Teks telah disalin ke papan klip",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/global/extensions.ftl",
+   "string_id": "webext-uninstall-confirmation-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/extensions.ftl",
+    "key": [
+     "webext-uninstall-confirmation-message"
+    ]
+   },
+   "fids": [
+    "8c21c1449a7a"
+   ],
+   "findings": [
+    "Straight double quotes are used where the locale convention and the source use curly quotes."
+   ],
+   "source": "The extension “{ $extension }” is requesting to be uninstalled. What would you like to do?",
+   "original": "Ekstensi \"{ $extension }\" meminta untuk dihapus instalasinya. Apa yang ingin Anda lakukan?",
+   "text": "Ekstensi “{ $extension }” meminta untuk dihapus instalasinya. Apa yang ingin Anda lakukan?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/main-window/findbar.ftl",
+   "string_id": "findbar-entire-word",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/main-window/findbar.ftl",
+    "key": [
+     "findbar-entire-word"
+    ]
+   },
+   "fids": [
+    "da0932732d06"
+   ],
+   "findings": [
+    "\"Whole Words\" is labelled \"Seluruh Teks\" while its own status string says \"seluruh kata\"."
+   ],
+   "source": "accesskey: W\nlabel: Whole Words\ntooltiptext: Search whole words only",
+   "original": "S",
+   "text": "S",
+   "full_original": ".accesskey = S\n.label = Seluruh Teks\n.tooltiptext = Cocok dengan seluruh teks saja",
+   "full_text": ".accesskey = S\n.label = Seluruh Kata\n.tooltiptext = Cocok dengan seluruh teks saja",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "project": "firefox",
+ "locale": "es-ES",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "BE",
+   "file": "browser/browser/preferences/siteDataSettings.ftl",
+   "string_id": "site-data-clear-all-prompt-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/siteDataSettings.ftl",
+    "key": [
+     "site-data-clear-all-prompt-text"
+    ]
+   },
+   "fids": [
+    "b176d0008536",
+    "0188c0f1525f"
+   ],
+   "findings": [
+    "\"datos del sitio\" (singular, one site) misrenders \"site data\" for all sites stored by the browser.",
+    "Straight single quotes used around the button name instead of the locale's curly quotes."
+   ],
+   "source": "Selecting ‘Clear Now’ will clear all cookies and site data stored by { -brand-short-name }. This may sign you out of websites and remove offline web content.",
+   "original": "Seleccionar 'Limpiar ahora' limpiará todas las cookies y datos del sitio guardados por { -brand-short-name }. Esto puede desconectarle de sitios web y eliminar el contenido web sin conexión.",
+   "text": "Seleccionar “Limpiar ahora” limpiará todas las cookies y datos de sitios guardados por { -brand-short-name }. Esto puede desconectarle de sitios web y eliminar el contenido web sin conexión.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-timer-already-exists",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-timer-already-exists"
+    ]
+   },
+   "fids": [
+    "8ec202d750e5"
+   ],
+   "findings": [
+    "Straight double quotes where the locale uses curly double quotes."
+   ],
+   "source": "Timer “{ $name }” already exists.",
+   "original": "El temporizador \"{ $name }\" ya existe.",
+   "text": "El temporizador “{ $name }” ya existe.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-timer-doesnt-exist",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-timer-doesnt-exist"
+    ]
+   },
+   "fids": [
+    "17f08c7306f7"
+   ],
+   "findings": [
+    "Straight double quotes where the locale uses curly double quotes."
+   ],
+   "source": "Timer “{ $name }” doesn’t exist.",
+   "original": "El temporizador \"{ $name }\" no existe.",
+   "text": "El temporizador “{ $name }” no existe.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-capture-events",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-capture-events"
+    ]
+   },
+   "fids": [
+    "ae8b0da26ee7"
+   ],
+   "findings": [
+    "There are two spaces between 'visite' and the URL."
+   ],
+   "source": "Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help { $url }",
+   "original": "El uso de captureEvents() está desaprobado. Para actualizar su código, use el método addEventListener() de DOM2. Para más información visite  { $url }",
+   "text": "El uso de captureEvents() está desaprobado. Para actualizar su código, use el método addEventListener() de DOM2. Para más información visite { $url }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-release-events",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-release-events"
+    ]
+   },
+   "fids": [
+    "157f3a8e8810"
+   ],
+   "findings": [
+    "There are two spaces between 'visite' and the URL."
+   ],
+   "source": "Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }",
+   "original": "El uso de releaseEvents() está desaprobado. Para actualizar su código, use el método removeEventListener() de DOM2. Para más información visite  { $url }",
+   "text": "El uso de releaseEvents() está desaprobado. Para actualizar su código, use el método removeEventListener() de DOM2. Para más información visite { $url }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

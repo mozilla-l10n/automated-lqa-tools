@@ -1,0 +1,804 @@
+{
+ "project": "firefox",
+ "locale": "zh-CN",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/appmenu.ftl",
+   "string_id": "appmenu-fxa-setup-sync",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appmenu.ftl",
+    "key": [
+     "appmenu-fxa-setup-sync"
+    ]
+   },
+   "fids": [
+    "32a59bba5f3b"
+   ],
+   "findings": [
+    "ASCII ... → …. appmenu-fxa-setup-sync (appmenu.ftl), main-context-menu-video-take-snapshot (browserContext.ftl), cfr-doorhanger-bookmark-fxa-link-text (asrouter.ftl), about-debugging-sidebar-item-connect-button-connecting / about-debugging-setup-usb-status-updating (aboutdebugging.ftl), printui-system-dialog-link / printui-print-progress-indicator (printUI.ftl)."
+   ],
+   "source": "label: Turn On Syncing…",
+   "original": "开启同步...",
+   "text": "开启同步…",
+   "full_original": ".label = 开启同步...",
+   "full_text": ".label = 开启同步…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-video-take-snapshot",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-video-take-snapshot"
+    ]
+   },
+   "fids": [
+    "f2c7e13285b9"
+   ],
+   "findings": [
+    "ASCII ... → …. appmenu-fxa-setup-sync (appmenu.ftl), main-context-menu-video-take-snapshot (browserContext.ftl), cfr-doorhanger-bookmark-fxa-link-text (asrouter.ftl), about-debugging-sidebar-item-connect-button-connecting / about-debugging-setup-usb-status-updating (aboutdebugging.ftl), printui-system-dialog-link / printui-print-progress-indicator (printUI.ftl)."
+   ],
+   "source": "accesskey: S\nlabel: Take Snapshot…",
+   "original": "S",
+   "text": "S",
+   "full_original": ".accesskey = S\n.label = 视频截图...",
+   "full_text": ".accesskey = S\n.label = 视频截图…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/clearDataForSite.ftl",
+   "string_id": "clear-data-for-site-cookies",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/clearDataForSite.ftl",
+    "key": [
+     "clear-data-for-site-cookies"
+    ]
+   },
+   "fids": [
+    "e666ba693599"
+   ],
+   "findings": [
+    "List-item terminal 。 — clear-data-for-site-cookies (clearDataForSite.ftl) carries a trailing 。 the sibling list items don't → drop for consistency. (minor)"
+   ],
+   "source": "Cookies and site data, which may sign you out of the site",
+   "original": "Cookie 和网站数据，清除后可能会退出网站登录。",
+   "text": "Cookie 和网站数据，清除后可能会退出网站登录",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/firefoxRelay.ftl",
+   "string_id": "firefox-relay-mask-generation-failed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/firefoxRelay.ftl",
+    "key": [
+     "firefox-relay-mask-generation-failed"
+    ]
+   },
+   "fids": [
+    "88074b0e99cb"
+   ],
+   "findings": [
+    "Stray space. options-enable-f12-tooltip (toolbox-options.ftl, space after 「，」); firefox-relay-mask-generation-failed (firefoxRelay.ftl, space after 「。」before HTTP)."
+   ],
+   "source": "{ -relay-brand-name } could not generate a new mask. HTTP error code: { $status }.",
+   "original": "{ -relay-brand-name } 无法生成新马甲。 HTTP 错误代码：{ $status }。",
+   "text": "{ -relay-brand-name } 无法生成新马甲。HTTP 错误代码：{ $status }。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "ipprotection-come-back-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "ipprotection-come-back-title"
+    ]
+   },
+   "fids": [
+    "e4e6bfc57c03"
+   ],
+   "findings": [
+    "CJK↔Latin spacing (missing space around Latin/acronyms, inconsistent with same file): devmgr-button-enable-fips/-disable-fips/load-device-modname-default + devinfo-hwversion/-fwversion (deviceManager.ftl, e.g. 启用FIPS → 启用 FIPS), xpath-bad-argument-count/-bad-extension-function (xslt.ftl), ipprotection-come-back-title (ipProtection.ftl, 内置VPN → 内置 VPN), about-webrtc-aec-logging-unavailable-sandbox…"
+   ],
+   "source": "Come back to try built-in VPN",
+   "original": "继续试用内置VPN",
+   "text": "继续试用内置 VPN",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "cfr-doorhanger-bookmark-fxa-link-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "cfr-doorhanger-bookmark-fxa-link-text"
+    ]
+   },
+   "fids": [
+    "46542c04e264"
+   ],
+   "findings": [
+    "ASCII ... → …. appmenu-fxa-setup-sync (appmenu.ftl), main-context-menu-video-take-snapshot (browserContext.ftl), cfr-doorhanger-bookmark-fxa-link-text (asrouter.ftl), about-debugging-sidebar-item-connect-button-connecting / about-debugging-setup-usb-status-updating (aboutdebugging.ftl), printui-system-dialog-link / printui-print-progress-indicator (printUI.ftl)."
+   ],
+   "source": "Sync bookmarks now…",
+   "original": "立即同步书签...",
+   "text": "立即同步书签…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "amo-picker-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "amo-picker-subtitle"
+    ]
+   },
+   "fids": [
+    "0d65ee23117f"
+   ],
+   "findings": [
+    "Reversed / mismatched curly quotes (opening/closing swapped or mixed): load-module-help-root-certs-module-name (deviceManager.ftl, ”Root Certs“), amo-picker-subtitle (onboarding.ftl, ”小程序“), unified-extensions-item-open-menu (unifiedExtensions.ftl, ”{ $extensionName }”), profiles-delete-profile-confirm (aboutProfiles.ftl, curly “ opened, straight \" closed) → use “…”."
+   ],
+   "source": "Extensions are like apps for your browser, and they let you protect passwords, download videos, find deals, block annoying ads, change how your browser looks, and much more.",
+   "original": "扩展就像浏览器中的”小程序“，可帮助您保管密码、下载视频、查找优惠信息、拦截恼人广告、改变浏览器外观等等。",
+   "text": "扩展就像浏览器中的“小程序”，可帮助您保管密码、下载视频、查找优惠信息、拦截恼人广告、改变浏览器外观等等。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "performance-default-content-process-count",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "performance-default-content-process-count"
+    ]
+   },
+   "fids": [
+    "0fbf3af94527"
+   ],
+   "findings": [
+    "Half-width parentheses / comma. performance-default-content-process-count \"(默认)\" → （默认）; about-mozilla-title-6-27/-from-6-27 \"书, 6:27\" → 书，."
+   ],
+   "source": "label: { $num } (default)",
+   "original": "{ $num } (默认)",
+   "text": "{ $num }（默认）",
+   "full_original": ".label = { $num } (默认)",
+   "full_text": ".label = { $num }（默认）",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/speechDispatcher.ftl",
+   "string_id": "speech-dispatcher-lib-too-old",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/speechDispatcher.ftl",
+    "key": [
+     "speech-dispatcher-lib-too-old"
+    ]
+   },
+   "fids": [
+    "8c00cf15eafd"
+   ],
+   "findings": [
+    "Wrong terminal punctuation. speech-dispatcher-lib-too-old (speechDispatcher.ftl) ends with 「，」→ 。."
+   ],
+   "source": "You can’t use speech synthesis because Speech Dispatcher needs to be updated.",
+   "original": "因为 Speech Dispatcher 需要更新，您无法使用语音合成，",
+   "text": "因为 Speech Dispatcher 需要更新，您无法使用语音合成。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/unifiedExtensions.ftl",
+   "string_id": "unified-extensions-item-open-menu",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/unifiedExtensions.ftl",
+    "key": [
+     "unified-extensions-item-open-menu"
+    ]
+   },
+   "fids": [
+    "cb17bbfe53aa"
+   ],
+   "findings": [
+    "Reversed / mismatched curly quotes (opening/closing swapped or mixed): load-module-help-root-certs-module-name (deviceManager.ftl, ”Root Certs“), amo-picker-subtitle (onboarding.ftl, ”小程序“), unified-extensions-item-open-menu (unifiedExtensions.ftl, ”{ $extensionName }”), profiles-delete-profile-confirm (aboutProfiles.ftl, curly “ opened, straight \" closed) → use “…”."
+   ],
+   "source": "aria-label: Open menu for { $extensionName }",
+   "original": "打开”{ $extensionName }”的菜单",
+   "text": "打开“{ $extensionName }”的菜单",
+   "full_original": ".aria-label = 打开”{ $extensionName }”的菜单",
+   "full_text": ".aria-label = 打开“{ $extensionName }”的菜单",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "options-summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "options-summary"
+    ]
+   },
+   "fids": [
+    "1c5cf17e77ce"
+   ],
+   "findings": [
+    "A stray space sits before the fullwidth full stop."
+   ],
+   "source": "Choose the type of setup you prefer, then click Next.",
+   "original": "选择您喜欢的安装方式，然后点击［下一步］ 。",
+   "text": "选择您喜欢的安装方式，然后点击［下一步］。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "un-refresh-page-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "un-refresh-page-title"
+    ]
+   },
+   "fids": [
+    "725fc3d785ee"
+   ],
+   "findings": [
+    "There is a stray space before the fullwidth question mark."
+   ],
+   "source": "Refresh { $BrandShortName } Instead?",
+   "original": "要改为翻新 { $BrandShortName } 吗 ？",
+   "text": "要改为翻新 { $BrandShortName } 吗？",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/override.ftl",
+   "string_id": "nsis-error-writing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/override.ftl",
+    "key": [
+     "nsis-error-writing"
+    ]
+   },
+   "fids": [
+    "89d8792a2e95"
+   ],
+   "findings": [
+    "Extra space after fullwidth colon."
+   ],
+   "source": "Extract: error writing to file{   }",
+   "original": "提取： 写文件错误{ \" \" }",
+   "text": "提取：写文件错误{ \" \" }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/override.ftl",
+   "string_id": "nsis-license-text-rb",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/override.ftl",
+    "key": [
+     "nsis-license-text-rb"
+    ]
+   },
+   "fids": [
+    "7cd2d8a8096e"
+   ],
+   "findings": [
+    "Stray half-width period follows the fullwidth period."
+   ],
+   "source": "Please review the license agreement before installing { $BrandFullNameDA }. If you accept all terms of the agreement, select the first option below. { $ClickInstructions }",
+   "original": "请在安装 { $BrandFullNameDA } 前仔细阅读协议条款。. 如果您接受该条款，请选择下面第一个选项。 { $ClickInstructions }",
+   "text": "请在安装 { $BrandFullNameDA } 前仔细阅读协议条款。 如果您接受该条款，请选择下面第一个选项。 { $ClickInstructions }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/aboutdebugging.ftl",
+   "string_id": "about-debugging-setup-usb-status-updating",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/aboutdebugging.ftl",
+    "key": [
+     "about-debugging-setup-usb-status-updating"
+    ]
+   },
+   "fids": [
+    "9e64250ec63f"
+   ],
+   "findings": [
+    "ASCII ... → …. appmenu-fxa-setup-sync (appmenu.ftl), main-context-menu-video-take-snapshot (browserContext.ftl), cfr-doorhanger-bookmark-fxa-link-text (asrouter.ftl), about-debugging-sidebar-item-connect-button-connecting / about-debugging-setup-usb-status-updating (aboutdebugging.ftl), printui-system-dialog-link / printui-print-progress-indicator (printUI.ftl)."
+   ],
+   "source": "Updating…",
+   "original": "正在更新...",
+   "text": "正在更新…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/aboutdebugging.ftl",
+   "string_id": "about-debugging-sidebar-item-connect-button-connecting",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/aboutdebugging.ftl",
+    "key": [
+     "about-debugging-sidebar-item-connect-button-connecting"
+    ]
+   },
+   "fids": [
+    "5c10e598f385"
+   ],
+   "findings": [
+    "ASCII ... → …. appmenu-fxa-setup-sync (appmenu.ftl), main-context-menu-video-take-snapshot (browserContext.ftl), cfr-doorhanger-bookmark-fxa-link-text (asrouter.ftl), about-debugging-sidebar-item-connect-button-connecting / about-debugging-setup-usb-status-updating (aboutdebugging.ftl), printui-system-dialog-link / printui-print-progress-indicator (printUI.ftl)."
+   ],
+   "source": "Connecting…",
+   "original": "正在连接...",
+   "text": "正在连接…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/toolbox-options.ftl",
+   "string_id": "options-enable-f12-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/toolbox-options.ftl",
+    "key": [
+     "options-enable-f12-tooltip"
+    ]
+   },
+   "fids": [
+    "b001ea8ad16f"
+   ],
+   "findings": [
+    "Stray space. options-enable-f12-tooltip (toolbox-options.ftl, space after 「，」); firefox-relay-mask-generation-failed (firefoxRelay.ftl, space after 「。」before HTTP)."
+   ],
+   "source": "title: Turning this option on will bind the F12 key to open or close the DevTools toolbox",
+   "original": "开启此选项后， 将绑定 F12 键用于打开或关闭开发者工具箱",
+   "text": "开启此选项后，将绑定 F12 键用于打开或关闭开发者工具箱",
+   "full_original": ".title = 开启此选项后， 将绑定 F12 键用于打开或关闭开发者工具箱",
+   "full_text": ".title = 开启此选项后，将绑定 F12 键用于打开或关闭开发者工具箱",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "IDBObjectStoreMozGetAllWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "IDBObjectStoreMozGetAllWarning"
+    ]
+   },
+   "fids": [
+    "639936f01539"
+   ],
+   "findings": [
+    "There is a stray space before the fullwidth full stop at the end of the message."
+   ],
+   "source": "IDBObjectStore.mozGetAll() is deprecated. Use IDBObjectStore.getAll() instead.",
+   "original": "IDBObjectStore.mozGetAll() 已弃用，请改用 IDBObjectStore.getAll() 。",
+   "text": "IDBObjectStore.mozGetAll() 已弃用，请改用 IDBObjectStore.getAll()。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-idb-object-store-moz-get-all",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-idb-object-store-moz-get-all"
+    ]
+   },
+   "fids": [
+    "8918f2f06c91"
+   ],
+   "findings": [
+    "Stray space before the fullwidth full stop."
+   ],
+   "source": "IDBObjectStore.mozGetAll() is deprecated. Use IDBObjectStore.getAll() instead.",
+   "original": "IDBObjectStore.mozGetAll() 已弃用，请改用 IDBObjectStore.getAll() 。",
+   "text": "IDBObjectStore.mozGetAll() 已弃用，请改用 IDBObjectStore.getAll()。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/dom/dialogs.ftl",
+   "string_id": "dom-slow-script-dialog-location",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dialogs.ftl",
+    "key": [
+     "dom-slow-script-dialog-location"
+    ]
+   },
+   "fids": [
+    "0e0f7e4f88d5"
+   ],
+   "findings": [
+    "Extra half-width space after the fullwidth colon."
+   ],
+   "source": "Script: { $location }",
+   "original": "脚本： { $location }",
+   "text": "脚本：{ $location }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-performance-observer-unsupported-entry-types",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-performance-observer-unsupported-entry-types"
+    ]
+   },
+   "fids": [
+    "66f5299654cb"
+   ],
+   "findings": [
+    "It uses a half-width colon instead of the locale's fullwidth colon."
+   ],
+   "source": "Ignoring unsupported entryTypes: { $entryTypes }.",
+   "original": "忽略不支持的 entryTypes: { $entryTypes }。",
+   "text": "忽略不支持的 entryTypes：{ $entryTypes }。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/dom/xslt.ftl",
+   "string_id": "xpath-bad-argument-count",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/xslt.ftl",
+    "key": [
+     "xpath-bad-argument-count"
+    ]
+   },
+   "fids": [
+    "ca2d6e09f0d5"
+   ],
+   "findings": [
+    "CJK↔Latin spacing (missing space around Latin/acronyms, inconsistent with same file): devmgr-button-enable-fips/-disable-fips/load-device-modname-default + devinfo-hwversion/-fwversion (deviceManager.ftl, e.g. 启用FIPS → 启用 FIPS), xpath-bad-argument-count/-bad-extension-function (xslt.ftl), ipprotection-come-back-title (ipProtection.ftl, 内置VPN → 内置 VPN), about-webrtc-aec-logging-unavailable-sandbox…"
+   ],
+   "source": "An XPath function was called with the wrong number of arguments.",
+   "original": "某个XPath 函数调用参数个数错误。",
+   "text": "某个 XPath 函数调用参数个数错误。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "security/manager/security/certificates/deviceManager.ftl",
+   "string_id": "devinfo-hwversion",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/deviceManager.ftl",
+    "key": [
+     "devinfo-hwversion"
+    ]
+   },
+   "fids": [
+    "d8b900435f8d"
+   ],
+   "findings": [
+    "CJK↔Latin spacing (missing space around Latin/acronyms, inconsistent with same file): devmgr-button-enable-fips/-disable-fips/load-device-modname-default + devinfo-hwversion/-fwversion (deviceManager.ftl, e.g. 启用FIPS → 启用 FIPS), xpath-bad-argument-count/-bad-extension-function (xslt.ftl), ipprotection-come-back-title (ipProtection.ftl, 内置VPN → 内置 VPN), about-webrtc-aec-logging-unavailable-sandbox…"
+   ],
+   "source": "label: HW Version",
+   "original": "HW版本",
+   "text": "HW 版本",
+   "full_original": ".label = HW版本",
+   "full_text": ".label = HW 版本",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "security/manager/security/certificates/deviceManager.ftl",
+   "string_id": "devmgr-button-enable-fips",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/deviceManager.ftl",
+    "key": [
+     "devmgr-button-enable-fips"
+    ]
+   },
+   "fids": [
+    "e11e2befcf40"
+   ],
+   "findings": [
+    "CJK↔Latin spacing (missing space around Latin/acronyms, inconsistent with same file): devmgr-button-enable-fips/-disable-fips/load-device-modname-default + devinfo-hwversion/-fwversion (deviceManager.ftl, e.g. 启用FIPS → 启用 FIPS), xpath-bad-argument-count/-bad-extension-function (xslt.ftl), ipprotection-come-back-title (ipProtection.ftl, 内置VPN → 内置 VPN), about-webrtc-aec-logging-unavailable-sandbox…"
+   ],
+   "source": "accesskey: F\nlabel: Enable FIPS",
+   "original": "F",
+   "text": "F",
+   "full_original": ".accesskey = F\n.label = 启用FIPS",
+   "full_text": ".accesskey = F\n.label = 启用 FIPS",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "security/manager/security/certificates/deviceManager.ftl",
+   "string_id": "load-device-modname-default",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/deviceManager.ftl",
+    "key": [
+     "load-device-modname-default"
+    ]
+   },
+   "fids": [
+    "4b95ec27d5bc"
+   ],
+   "findings": [
+    "CJK↔Latin spacing (missing space around Latin/acronyms, inconsistent with same file): devmgr-button-enable-fips/-disable-fips/load-device-modname-default + devinfo-hwversion/-fwversion (deviceManager.ftl, e.g. 启用FIPS → 启用 FIPS), xpath-bad-argument-count/-bad-extension-function (xslt.ftl), ipprotection-come-back-title (ipProtection.ftl, 内置VPN → 内置 VPN), about-webrtc-aec-logging-unavailable-sandbox…"
+   ],
+   "source": "value: New PKCS#11 Module",
+   "original": "新建PKCS#11模块",
+   "text": "新建 PKCS#11 模块",
+   "full_original": ".value = 新建PKCS#11模块",
+   "full_text": ".value = 新建 PKCS#11 模块",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "security/manager/security/certificates/deviceManager.ftl",
+   "string_id": "load-module-help-root-certs-module-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/deviceManager.ftl",
+    "key": [
+     "load-module-help-root-certs-module-name"
+    ]
+   },
+   "fids": [
+    "cc97f703e9d1"
+   ],
+   "findings": [
+    "Reversed / mismatched curly quotes (opening/closing swapped or mixed): load-module-help-root-certs-module-name (deviceManager.ftl, ”Root Certs“), amo-picker-subtitle (onboarding.ftl, ”小程序“), unified-extensions-item-open-menu (unifiedExtensions.ftl, ”{ $extensionName }”), profiles-delete-profile-confirm (aboutProfiles.ftl, curly “ opened, straight \" closed) → use “…”."
+   ],
+   "source": "value: ‘Root Certs‘ is reserved and cannot be used as the module name.",
+   "original": "”Root Certs“已被保留，不能用作模块名称。",
+   "text": "“Root Certs”已被保留，不能用作模块名称。",
+   "full_original": ".value = ”Root Certs“已被保留，不能用作模块名称。",
+   "full_text": ".value = “Root Certs”已被保留，不能用作模块名称。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutMozilla.ftl",
+   "string_id": "about-mozilla-title-6-27",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutMozilla.ftl",
+    "key": [
+     "about-mozilla-title-6-27"
+    ]
+   },
+   "fids": [
+    "4f187aec307e"
+   ],
+   "findings": [
+    "Half-width parentheses / comma. performance-default-content-process-count \"(默认)\" → （默认）; about-mozilla-title-6-27/-from-6-27 \"书, 6:27\" → 书，."
+   ],
+   "source": "The Book of Mozilla, 6:27",
+   "original": "Mozilla 之书, 6:27",
+   "text": "Mozilla 之书，6:27",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutProfiles.ftl",
+   "string_id": "profiles-delete-profile-confirm",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutProfiles.ftl",
+    "key": [
+     "profiles-delete-profile-confirm"
+    ]
+   },
+   "fids": [
+    "8be2e482bf59"
+   ],
+   "findings": [
+    "Reversed / mismatched curly quotes (opening/closing swapped or mixed): load-module-help-root-certs-module-name (deviceManager.ftl, ”Root Certs“), amo-picker-subtitle (onboarding.ftl, ”小程序“), unified-extensions-item-open-menu (unifiedExtensions.ftl, ”{ $extensionName }”), profiles-delete-profile-confirm (aboutProfiles.ftl, curly “ opened, straight \" closed) → use “…”."
+   ],
+   "source": "Deleting a profile will remove the profile from the list of available profiles and cannot be undone.\nYou may also choose to delete the profile data files, including your settings, certificates and other user-related data. This option will delete the folder “{ $dir }” and cannot be undone.\nWould you like to delete the profile data files?",
+   "original": "删除配置文件时可以只从可用配置文件列表中将这个配置除去，此操作无法撤销。\n您也可选择将这个配置的数据文件一并彻底删除，包括您的设置、证书和其他个人文件等。这将删除“{ $dir }\"文件夹，且无法撤销。\n您想彻底删除此配置文件吗？",
+   "text": "删除配置文件时可以只从可用配置文件列表中将这个配置除去，此操作无法撤销。\n您也可选择将这个配置的数据文件一并彻底删除，包括您的设置、证书和其他个人文件等。这将删除“{ $dir }”文件夹，且无法撤销。\n您想彻底删除此配置文件吗？",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/printing/printUI.ftl",
+   "string_id": "printui-print-progress-indicator",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/printing/printUI.ftl",
+    "key": [
+     "printui-print-progress-indicator"
+    ]
+   },
+   "fids": [
+    "a6816030f96c"
+   ],
+   "findings": [
+    "ASCII ... → …. appmenu-fxa-setup-sync (appmenu.ftl), main-context-menu-video-take-snapshot (browserContext.ftl), cfr-doorhanger-bookmark-fxa-link-text (asrouter.ftl), about-debugging-sidebar-item-connect-button-connecting / about-debugging-setup-usb-status-updating (aboutdebugging.ftl), printui-system-dialog-link / printui-print-progress-indicator (printUI.ftl)."
+   ],
+   "source": "Printing…",
+   "original": "正在打印...",
+   "text": "正在打印…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/printing/printUI.ftl",
+   "string_id": "printui-system-dialog-link",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/printing/printUI.ftl",
+    "key": [
+     "printui-system-dialog-link"
+    ]
+   },
+   "fids": [
+    "37626dd79cf8"
+   ],
+   "findings": [
+    "ASCII ... → …. appmenu-fxa-setup-sync (appmenu.ftl), main-context-menu-video-take-snapshot (browserContext.ftl), cfr-doorhanger-bookmark-fxa-link-text (asrouter.ftl), about-debugging-sidebar-item-connect-button-connecting / about-debugging-setup-usb-status-updating (aboutdebugging.ftl), printui-system-dialog-link / printui-print-progress-indicator (printUI.ftl)."
+   ],
+   "source": "Print using the system dialog…",
+   "original": "使用系统对话框打印...",
+   "text": "使用系统对话框打印…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

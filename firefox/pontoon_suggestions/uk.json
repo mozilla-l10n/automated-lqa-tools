@@ -1,0 +1,486 @@
+{
+ "project": "firefox",
+ "locale": "uk",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aiFeatures.ftl",
+   "string_id": "ai-window-learn-from-browsing-activity",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiFeatures.ftl",
+    "key": [
+     "ai-window-learn-from-browsing-activity"
+    ]
+   },
+   "fids": [
+    "22c8a7e96265"
+   ],
+   "findings": [
+    "The window mode name \"Classic\" is rendered as \"звичайних\" instead of the established \"класичне\"."
+   ],
+   "source": "label: Learn from browsing in Classic and { -smart-window-brand-name }",
+   "original": "Навчатися з історії перегляду в звичайних і { -smart-window-brand-name(case: \"loc\", form: \"lower-plural\") }",
+   "text": "Навчатися з історії перегляду в класичних і { -smart-window-brand-name(case: \"loc\", form: \"lower-plural\") }",
+   "full_original": ".label = Навчатися з історії перегляду в звичайних і { -smart-window-brand-name(case: \"loc\", form: \"lower-plural\") }",
+   "full_text": ".label = Навчатися з історії перегляду в класичних і { -smart-window-brand-name(case: \"loc\", form: \"lower-plural\") }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-media-show-controls",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-media-show-controls"
+    ]
+   },
+   "fids": [
+    "3422f47a158d"
+   ],
+   "findings": [
+    "\"Controls\" is rendered as the non-standard \"керувальники\" while the paired item uses \"елементи керування\"."
+   ],
+   "source": "accesskey: C\nlabel: Show Controls",
+   "original": "к",
+   "text": "к",
+   "full_original": ".accesskey = к\n.label = Показати керувальники",
+   "full_text": ".accesskey = к\n.label = Показати елементи керування",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/downloads.ftl",
+   "string_id": "downloads-unblock-type-potentially-unwanted",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/downloads.ftl",
+    "key": [
+     "downloads-unblock-type-potentially-unwanted"
+    ]
+   },
+   "fids": [
+    "3e3b01ed9b7a"
+   ],
+   "findings": [
+    "There is an extra comma before «як» where «як» means \"as\" or \"in the role of\"."
+   ],
+   "source": "This file is disguised as a helpful download, but it can make unexpected changes to your programs and settings.",
+   "original": "Цей файл замаскований, як корисний, але він може спричинити небажані зміни ваших програм та налаштувань.",
+   "text": "Цей файл замаскований як корисний, але він може спричинити небажані зміни ваших програм та налаштувань.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/genai.ftl",
+   "string_id": "link-preview-first-time-setup-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/genai.ftl",
+    "key": [
+     "link-preview-first-time-setup-message"
+    ]
+   },
+   "fids": [
+    "c872bb5a19ef"
+   ],
+   "findings": [
+    "\"key points\" is rendered as \"ключові пункти\" here but \"ключові тези\" everywhere else in the file."
+   ],
+   "source": "This may take a moment. You’ll see key points more quickly next time.",
+   "original": "Це може потребувати трохи часу. Наступного разу ви побачите ключові пункти швидше.",
+   "text": "Це може потребувати трохи часу. Наступного разу ви побачите ключові тези швидше.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/safebrowsing/blockedSite.ftl",
+   "string_id": "safeb-blocked-phishing-page-error-desc-no-override",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/safebrowsing/blockedSite.ftl",
+    "key": [
+     "safeb-blocked-phishing-page-error-desc-no-override"
+    ]
+   },
+   "fids": [
+    "c155d2883ecd"
+   ],
+   "findings": [
+    "Stray space at the end of the link text produces a visible space before the sentence-final period."
+   ],
+   "source": "<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as a deceptive site</a>. You can <a data-l10n-name='report_detection'>report a detection problem</a>.",
+   "original": "<span data-l10n-name='sitename'>{ $sitename }</span> відомий <a data-l10n-name='error_desc_link'>шахрайський сайт</a>. Ви можете <a data-l10n-name='report_detection'>повідомити про невідповідність цієї інформації </a>.",
+   "text": "<span data-l10n-name='sitename'>{ $sitename }</span> відомий <a data-l10n-name='error_desc_link'>шахрайський сайт</a>. Ви можете <a data-l10n-name='report_detection'>повідомити про невідповідність цієї інформації</a>.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/webrtcIndicator.ftl",
+   "string_id": "webrtc-stop-sharing-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/webrtcIndicator.ftl",
+    "key": [
+     "webrtc-stop-sharing-button"
+    ]
+   },
+   "fids": [
+    "3188192be1d2"
+   ],
+   "findings": [
+    "Button label ends with a full stop."
+   ],
+   "source": "Stop Sharing",
+   "original": "Припинити спільний доступ.",
+   "text": "Припинити спільний доступ",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/nsisstrings.ftl",
+   "string_id": "error-download-cont",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/nsisstrings.ftl",
+    "key": [
+     "error-download-cont"
+    ]
+   },
+   "fids": [
+    "738952189dad"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of the locale's curly double quotes."
+   ],
+   "source": "It looks like { $BrandShortName } couldn’t be installed. Choose OK to start over.",
+   "original": "Здається, { $BrandShortName } не вдалося встановити. Натисніть кнопку \"ОК\", щоб почати спочатку.",
+   "text": "Здається, { $BrandShortName } не вдалося встановити. Натисніть кнопку «ОК», щоб почати спочатку.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/accessibility.properties",
+   "string_id": "accessibility.badge.textLabel",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/accessibility.properties",
+    "key": [
+     "accessibility.badge.textLabel"
+    ]
+   },
+   "fids": [
+    "04a0130a0527"
+   ],
+   "findings": [
+    "“text label” on the badge uses “ярлик” while the matching filter and tooltips use “мітка”."
+   ],
+   "source": "text label",
+   "original": "текстовий ярлик",
+   "text": "текстова мітка",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/memory.properties",
+   "string_id": "heapview.noAllocationStacks",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.properties",
+    "key": [
+     "heapview.noAllocationStacks"
+    ]
+   },
+   "fids": [
+    "773a71cb773d"
+   ],
+   "findings": [
+    "“call stacks” is rendered as “алокації стеків” here but “стеки викликів” elsewhere, and the instruction becomes a noun phrase."
+   ],
+   "source": "No call stacks found. Record call stacks before taking a snapshot.",
+   "original": "Не знайдено алокації стеків. Запис алокації стеків перед створенням знімку купи.",
+   "text": "Не знайдено стеків викликів. Записуйте стеки викликів перед створенням знімку купи.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/responsive.properties",
+   "string_id": "responsive.changeDevicePixelRatio",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/responsive.properties",
+    "key": [
+     "responsive.changeDevicePixelRatio"
+    ]
+   },
+   "fids": [
+    "5bb12081be97"
+   ],
+   "findings": [
+    "“device pixel ratio” is rendered as “resolution”, unlike the DPR field label in the same panel."
+   ],
+   "source": "Change device pixel ratio of the viewport",
+   "original": "Змінити роздільну здатність точки огляду пристрою",
+   "text": "Змінити піксельне співвідношення точки огляду пристрою",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/toolbox-options.ftl",
+   "string_id": "options-context-inspector",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/toolbox-options.ftl",
+    "key": [
+     "options-context-inspector"
+    ]
+   },
+   "fids": [
+    "044a98df0928"
+   ],
+   "findings": [
+    "The Inspector panel is called “Ревізор” here, while the whole tree calls it “Інспектор”."
+   ],
+   "source": "Inspector",
+   "original": "Ревізор",
+   "text": "Інспектор",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/webconsole-commands.ftl",
+   "string_id": "webconsole-commands-blocked-url",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole-commands.ftl",
+    "key": [
+     "webconsole-commands-blocked-url"
+    ]
+   },
+   "fids": [
+    "5a3cad766231"
+   ],
+   "findings": [
+    "Missing comma closing the subordinate clause after the quoted URL."
+   ],
+   "source": "Requests to URL containing “{ $url }” are now blocked",
+   "original": "Запити до URL, що містять “{ $url }” тепер блокуються",
+   "text": "Запити до URL, що містять “{ $url }”, тепер блокуються",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/webconsole.properties",
+   "string_id": "evaluationNotifcation.noOriginalVariableMapping.msg",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.properties",
+    "key": [
+     "evaluationNotifcation.noOriginalVariableMapping.msg"
+    ]
+   },
+   "fids": [
+    "781c36896b9a"
+   ],
+   "findings": [
+    "The quoted checkbox name does not match the actual checkbox label in the Scopes panel."
+   ],
+   "source": "Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.",
+   "original": "Зіставлення назв оригінальних змінних у налагоджувачі вимкнено. Результати оцінювання можуть бути неточними. Щоб увімкнути, встановіть прапорець \"Показати вихідні змінні\" на панелі областей налагоджувача.",
+   "text": "Зіставлення назв оригінальних змінних у налагоджувачі вимкнено. Результати оцінювання можуть бути неточними. Щоб увімкнути, встановіть прапорець \"Показати оригінальні змінні\" на панелі областей налагоджувача.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "DE",
+   "file": "devtools/shared/webconsole.properties",
+   "string_id": "preventedConsoleClear",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.properties",
+    "key": [
+     "preventedConsoleClear"
+    ]
+   },
+   "fids": [
+    "b4754a57c1f5",
+    "53308b339765"
+   ],
+   "findings": [
+    "`preventedConsoleClear` quotes “Persist Logs” but the string it names, `webconsole.console.settings.menu.item.enablePersistentLogs.label`, reads “Постійне журналювання”",
+    "The quoted setting name is left in English while the setting itself is translated."
+   ],
+   "source": "console.clear() was prevented due to “Persist Logs”",
+   "original": "console.clear() було заблоковано через “Persist Logs”",
+   "text": "console.clear() було заблоковано через “Постійне журналювання”",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "shortcuts-remove-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "shortcuts-remove-button"
+    ]
+   },
+   "fids": [
+    "a0169c79281e"
+   ],
+   "findings": [
+    "Keyboard shortcut called \"ярлик\" (desktop shortcut icon) instead of \"комбінація клавіш\"."
+   ],
+   "source": "aria-label: Remove shortcut",
+   "original": "Видалити ярлик",
+   "text": "Видалити комбінацію клавіш",
+   "full_original": ".aria-label = Видалити ярлик",
+   "full_text": ".aria-label = Видалити комбінацію клавіш",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutGlean.ftl",
+   "string_id": "about-glean-feedback-settings-and-ping",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutGlean.ftl",
+    "key": [
+     "about-glean-feedback-settings-and-ping"
+    ]
+   },
+   "fids": [
+    "4bcf5c748326"
+   ],
+   "findings": [
+    "\"ping\" rendered as \"сигнал\" here while the rest of the page uses \"пінг\"."
+   ],
+   "source": "message: Settings applied and ping sent!",
+   "original": "Налаштування застосовано та сигнал відправлено!",
+   "text": "Налаштування застосовано та пінг відправлено!",
+   "full_original": ".message = Налаштування застосовано та сигнал відправлено!",
+   "full_text": ".message = Налаштування застосовано та пінг відправлено!",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/certviewer.ftl",
+   "string_id": "certificate-viewer-inc-country",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/certviewer.ftl",
+    "key": [
+     "certificate-viewer-inc-country"
+    ]
+   },
+   "fids": [
+    "8630daec2e07"
+   ],
+   "findings": [
+    "\"Inc. Country\" rendered identically to plain \"Country\", erasing the distinction."
+   ],
+   "source": "Inc. Country",
+   "original": "Країна",
+   "text": "Країна реєстрації",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/global/dialog.ftl",
+   "string_id": "dialog-button-accept",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/dialog.ftl",
+    "key": [
+     "dialog-button-accept"
+    ]
+   },
+   "fids": [
+    "b43623bbf5e2"
+   ],
+   "findings": [
+    "The OK button label seems to mix scripts: a Latin \"O\" followed by a Cyrillic \"К\"."
+   ],
+   "source": "label: OK",
+   "original": "OК",
+   "text": "OK",
+   "full_original": ".label = OК",
+   "full_text": ".label = OK",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

@@ -1,0 +1,750 @@
+{
+ "project": "firefox",
+ "locale": "tr",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "reader-view-enter-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "reader-view-enter-button"
+    ]
+   },
+   "fids": [
+    "a4f380e7c312",
+    "fb70ffa7a280"
+   ],
+   "findings": [
+    "`reader-view-enter-button` uses a straight apostrophe",
+    "reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…"
+   ],
+   "source": "aria-label: Enter Reader View",
+   "original": "Okuyucu Görünümü'ne geç",
+   "text": "Okuyucu Görünümü’ne geç",
+   "full_original": ".aria-label = Okuyucu Görünümü'ne geç",
+   "full_text": ".aria-label = Okuyucu Görünümü’ne geç",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/menubar.ftl",
+   "string_id": "menu-view-enter-readerview",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/menubar.ftl",
+    "key": [
+     "menu-view-enter-readerview"
+    ]
+   },
+   "fids": [
+    "42a794e9146f",
+    "aaf77c0c0d6a"
+   ],
+   "findings": [
+    "reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…",
+    "`menu-view-enter-readerview` uses a straight apostrophe"
+   ],
+   "source": "accesskey: R\nlabel: Enter Reader View",
+   "original": "O",
+   "text": "O",
+   "full_original": ".accesskey = O\n.label = Okuyucu Görünümü'ne geç",
+   "full_text": ".accesskey = O\n.label = Okuyucu Görünümü’ne geç",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "mr2022-onboarding-pin-primary-button-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "mr2022-onboarding-pin-primary-button-label"
+    ]
+   },
+   "fids": [
+    "2fe544031016"
+   ],
+   "findings": [
+    "set-password-reminder (security/…/pippki.ftl), protections-vpn-header-content-subscribed (browser/protections.ftl), permissions-block-popups-exceptions-button4.description (browser/preferences/preferences.ftl), mr2022-onboarding-pin-primary-button-label [macos variant] (browser/newtab/onboarding.ftl), profiles-delete-profile-confirm (toolkit/about/aboutProfiles.ftl), rights-webservices-term-3, ri…"
+   ],
+   "source": "{$sel_1 ->} [macos] Keep { -brand-short-name } in Dock [other] Pin { -brand-short-name } to taskbar",
+   "original": "{ -brand-short-name } tarayıcısını görev çubuğuna sabitle",
+   "text": "{ -brand-short-name } tarayıcısını görev çubuğuna sabitle",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-DisableSafeMode",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-DisableSafeMode"
+    ]
+   },
+   "fids": [
+    "7e0cb616b95f",
+    "ada4c66ff9f4"
+   ],
+   "findings": [
+    "`policy-DisableSafeMode` uses a straight apostrophe",
+    "reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…"
+   ],
+   "source": "Disable the feature to restart in Safe Mode. Note: the Shift key to enter Safe Mode can only be disabled on Windows using Group Policy.",
+   "original": "Güvenli kipte yeniden başlatma özelliğini devre dışı bırak. Not: Güvenli kipe girmek için kullanılan Shift tuşu, Windows'ta ancak Grup İlkesi ile devre dışı bırakılabilir.",
+   "text": "Güvenli kipte yeniden başlatma özelliğini devre dışı bırak. Not: Güvenli kipe girmek için kullanılan Shift tuşu, Windows’ta ancak Grup İlkesi ile devre dışı bırakılabilir.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/connection.ftl",
+   "string_id": "connection-dns-over-https-url-item-default",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/connection.ftl",
+    "key": [
+     "connection-dns-over-https-url-item-default"
+    ]
+   },
+   "fids": [
+    "952f392ad83c",
+    "d937de960a38"
+   ],
+   "findings": [
+    "reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…",
+    "`connection-dns-over-https-url-item-default` uses a straight apostrophe"
+   ],
+   "source": "label: { $name } (Default)\ntooltiptext: Use the default URL for resolving DNS over HTTPS",
+   "original": "{ $name } (Varsayılan)",
+   "text": "{ $name } (Varsayılan)",
+   "full_original": ".label = { $name } (Varsayılan)\n.tooltiptext = DNS'i HTTPS üzerinden çözümlemek için varsayılan URL'yi kullan",
+   "full_text": ".label = { $name } (Varsayılan)\n.tooltiptext = DNS’i HTTPS üzerinden çözümlemek için varsayılan URL’yi kullan",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "permissions-block-popups-exceptions-button4",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "permissions-block-popups-exceptions-button4"
+    ]
+   },
+   "fids": [
+    "72459d604b94"
+   ],
+   "findings": [
+    "set-password-reminder (security/…/pippki.ftl), protections-vpn-header-content-subscribed (browser/protections.ftl), permissions-block-popups-exceptions-button4.description (browser/preferences/preferences.ftl), mr2022-onboarding-pin-primary-button-label [macos variant] (browser/newtab/onboarding.ftl), profiles-delete-profile-confirm (toolkit/about/aboutProfiles.ftl), rights-webservices-term-3, ri…"
+   ],
+   "source": "accesskey: E\ndescription: Add websites that can open pop-ups and use third-party redirects.\nlabel: Manage exceptions\nsearchkeywords: popups",
+   "original": "s",
+   "text": "s",
+   "full_original": ".accesskey = s\n.description = Açılır pencere açabilecek ve üçüncü taraf  yönlendirmeleri kullanabilecek siteleri ekleyin.\n.label = İstisnaları yönet\n.searchkeywords = popups",
+   "full_text": ".accesskey = s\n.description = Açılır pencere açabilecek ve üçüncü taraf yönlendirmeleri kullanabilecek siteleri ekleyin.\n.label = İstisnaları yönet\n.searchkeywords = popups",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "BlockAutoplayWebAudioStartError",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "BlockAutoplayWebAudioStartError"
+    ]
+   },
+   "fids": [
+    "dca0333baef2"
+   ],
+   "findings": [
+    "`BlockAutoplayWebAudioStartError` uses a straight apostrophe"
+   ],
+   "source": "An AudioContext was prevented from starting automatically. It must be created or resumed after a user gesture on the page.",
+   "original": "Bir AudioContext'in otomatik başlaması engellendi. AudioContext, sayfadaki bir kullanıcı hareketinden sonra oluşturulmalı veya devam ettirilmelidir.",
+   "text": "Bir AudioContext’in otomatik başlaması engellendi. AudioContext, sayfadaki bir kullanıcı hareketinden sonra oluşturulmalı veya devam ettirilmelidir.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "LenientThisWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "LenientThisWarning"
+    ]
+   },
+   "fids": [
+    "72dcd10ba0fa"
+   ],
+   "findings": [
+    "`LenientThisWarning` uses a straight apostrophe"
+   ],
+   "source": "Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.",
+   "original": "“this” nesnesi yanlış olduğundan [LenientThis] içeren özelliğin get veya set'i yok sayılıyor.",
+   "text": "“this” nesnesi yanlış olduğundan [LenientThis] içeren özelliğin get veya set’i yok sayılıyor.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "ManifestIdIsInvalid",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "ManifestIdIsInvalid"
+    ]
+   },
+   "fids": [
+    "88b8b194f979"
+   ],
+   "findings": [
+    "`ManifestIdIsInvalid` uses a straight apostrophe"
+   ],
+   "source": "The id member did not resolve to a valid URL.",
+   "original": "id elemanı geçerli bir URL'ye işaret etmiyor.",
+   "text": "id elemanı geçerli bir URL’ye işaret etmiyor.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "MediaEMENoCodecsDeprecatedWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "MediaEMENoCodecsDeprecatedWarning"
+    ]
+   },
+   "fids": [
+    "96ed314d8955"
+   ],
+   "findings": [
+    "`MediaEMENoCodecsDeprecatedWarning` uses straight double quotes"
+   ],
+   "source": "Calling navigator.requestMediaKeySystemAccess() (at %S) passing a candidate MediaKeySystemConfiguration containing audioCapabilities or videoCapabilities without a contentType with a “codecs” string is deprecated and will soon become unsupported.",
+   "original": "contentType olmadan \"codecs\" ifadesine sahip audioCapabilities ve videoCapabilities içeren MediaKeySystemConfiguration adayını aktarmadan navigator.requestMediaKeySystemAccess() çağrısı gerçekleştirmek (%S adresinde) artık eskidi ve yakında desteklenmeyecek.",
+   "text": "contentType olmadan “codecs” ifadesine sahip audioCapabilities ve videoCapabilities içeren MediaKeySystemConfiguration adayını aktarmadan navigator.requestMediaKeySystemAccess() çağrısı gerçekleştirmek (%S adresinde) artık eskidi ve yakında desteklenmeyecek.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "NavigatorGetUserMediaWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "NavigatorGetUserMediaWarning"
+    ]
+   },
+   "fids": [
+    "6437f47144ff"
+   ],
+   "findings": [
+    "`NavigatorGetUserMediaWarning` uses a straight apostrophe"
+   ],
+   "source": "navigator.mozGetUserMedia has been replaced by navigator.mediaDevices.getUserMedia",
+   "original": "navigator.mozGetUserMedia'nın yerini navigator.mediaDevices.getUserMedia almıştır",
+   "text": "navigator.mozGetUserMedia’nın yerini navigator.mediaDevices.getUserMedia almıştır",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "PushMessageBadCryptoError",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "PushMessageBadCryptoError"
+    ]
+   },
+   "fids": [
+    "1b538a29e4e1"
+   ],
+   "findings": [
+    "`PushMessageBadCryptoError` uses a straight apostrophe"
+   ],
+   "source": "The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. For help with encryption, please see https://developer.mozilla.org/docs/Web/API/Push_API/Using_the_Push_API#Encryption",
+   "original": "'%1$S' kapsamının ServiceWorker'ı bir anında ilet mesajını çözemedi. Şifreleme ile ilgili yardım için lütfen https://developer.mozilla.org/docs/Web/API/Push_API/Using_the_Push_API#Encryption adresine bakın.",
+   "text": "'%1$S' kapsamının ServiceWorker’ı bir anında ilet mesajını çözemedi. Şifreleme ile ilgili yardım için lütfen https://developer.mozilla.org/docs/Web/API/Push_API/Using_the_Push_API#Encryption adresine bakın.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "PushMessageBadSalt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "PushMessageBadSalt"
+    ]
+   },
+   "fids": [
+    "bb2307124d6f"
+   ],
+   "findings": [
+    "`PushMessageBadSalt` uses straight double quotes"
+   ],
+   "source": "The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. The ‘salt‘ parameter in the ‘Encryption‘ header must be base64url-encoded (https://tools.ietf.org/html/rfc7515#appendix-C), and be at least 16 bytes before encoding. See https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-3.1 for more information.",
+   "original": "‘%1$S’ kapsamı için ServiceWorker bir push iletisini çözmeyi başaramadı. ‘Encryption‘ üst bilgisinde yer alan ‘salt‘ değişkeni base64url olarak kodlanmış (https://tools.ietf.org/html/rfc7515#appendix-C) ve kodlamadan önce en az 16 bayt olmalıdır. \"sıkıştırılmamış\" veya \"ham\" biçimde olmalıdır. (Kodlamadan önce 65 bayt.) Daha fazla bilgi için https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-3.1 sayfasına göz atın.",
+   "text": "‘%1$S’ kapsamı için ServiceWorker bir push iletisini çözmeyi başaramadı. ‘Encryption‘ üst bilgisinde yer alan ‘salt‘ değişkeni base64url olarak kodlanmış (https://tools.ietf.org/html/rfc7515#appendix-C) ve kodlamadan önce en az 16 bayt olmalıdır. “sıkıştırılmamış” veya “ham” biçimde olmalıdır. (Kodlamadan önce 65 bayt.) Daha fazla bilgi için https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-3.1 sayfasına göz atın.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "PushMessageBadSenderKey",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "PushMessageBadSenderKey"
+    ]
+   },
+   "fids": [
+    "b13ef6037b92"
+   ],
+   "findings": [
+    "The suffix apostrophe in “ServiceWorker‘ı” is a left single quote (U+2018) instead of the typographic apostrophe ’ (U+2019)."
+   ],
+   "source": "The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. The ‘dh‘ parameter in the ‘Crypto-Key‘ header must be the app server’s Diffie-Hellman public key, base64url-encoded (https://tools.ietf.org/html/rfc7515#appendix-C) and in “uncompressed” or “raw” form (65 bytes before encoding). See https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-4 for more information.",
+   "original": "‘%1$S’ kapsamının ServiceWorker‘ı bir push iletisini çözmeyi başaramadı. ‘Crypto-Key’ üst bilgisinde yer alan ‘dh’ değişkeni uygulama sunucusunun Diffie-Hellman ortak anahtarı olmalı, base64url olarak kodlanmış (https://tools.ietf.org/html/rfc7515#appendix-C) olmalı ve “sıkıştırılmamış” veya “ham” biçimde olmalıdır (kodlamadan önce 65 bayt). Daha fazla bilgi için https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-4 sayfasına göz atın.",
+   "text": "‘%1$S’ kapsamının ServiceWorker’ı bir push iletisini çözmeyi başaramadı. ‘Crypto-Key’ üst bilgisinde yer alan ‘dh’ değişkeni uygulama sunucusunun Diffie-Hellman ortak anahtarı olmalı, base64url olarak kodlanmış (https://tools.ietf.org/html/rfc7515#appendix-C) olmalı ve “sıkıştırılmamış” veya “ham” biçimde olmalıdır (kodlamadan önce 65 bayt). Daha fazla bilgi için https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-4 sayfasına göz atın.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "RewriteYouTubeEmbedPathParams",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "RewriteYouTubeEmbedPathParams"
+    ]
+   },
+   "fids": [
+    "a8c51a8cce9e"
+   ],
+   "findings": [
+    "`RewriteYouTubeEmbedPathParams` uses a straight apostrophe"
+   ],
+   "source": "Rewriting old-style YouTube Flash embed (%S) to iframe embed (%S). Params were unsupported by iframe embeds and converted. Please update page to use iframe instead of embed/object, if possible.",
+   "original": "Eski tarz YouTube Flash embed (%S) yerine iframe embed (%S) yazılıyor. iframe embed'lerindeki parametreler desteklenmediği için dönüştürüldüler. Mümkünse lütfen sayfayı güncelleyerek embed/object yerine iframe kullanın.",
+   "text": "Eski tarz YouTube Flash embed (%S) yerine iframe embed (%S) yazılıyor. iframe embed’lerindeki parametreler desteklenmediği için dönüştürüldüler. Mümkünse lütfen sayfayı güncelleyerek embed/object yerine iframe kullanın.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "SVGDeselectAllWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "SVGDeselectAllWarning"
+    ]
+   },
+   "fids": [
+    "a6e736874b42"
+   ],
+   "findings": [
+    "`SVGDeselectAllWarning` uses a straight apostrophe"
+   ],
+   "source": "SVGSVGElement.deselectAll is deprecated as it duplicates functionality from the Selection API.",
+   "original": "SVGSVGElement.deselectAll, Selection API'sindeki işlevle benzer olduğu için kullanımdan kaldırılmıştır.",
+   "text": "SVGSVGElement.deselectAll, Selection API’sindeki işlevle benzer olduğu için kullanımdan kaldırılmıştır.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "SVGRefLoopWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "SVGRefLoopWarning"
+    ]
+   },
+   "fids": [
+    "0a92d79c1c23"
+   ],
+   "findings": [
+    "`SVGRefLoopWarning` uses a straight apostrophe"
+   ],
+   "source": "The SVG <%S> with ID “%S” has a reference loop.",
+   "original": "%S SVG'si (“%S” kimliğine sahip) bir başvuru döngüsüne sahip.",
+   "text": "%S SVG’si (“%S” kimliğine sahip) bir başvuru döngüsüne sahip.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "ScriptSourceMalformed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "ScriptSourceMalformed"
+    ]
+   },
+   "fids": [
+    "9b34a2b00970"
+   ],
+   "findings": [
+    "`ScriptSourceMalformed` uses a straight apostrophe"
+   ],
+   "source": "<script> source URI is malformed: “%S”.",
+   "original": "<script> kaynak URI'sı kusurlu: “%S”.",
+   "text": "<script> kaynak URI’sı kusurlu: “%S”.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "TargetPrincipalDoesNotMatch",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "TargetPrincipalDoesNotMatch"
+    ]
+   },
+   "fids": [
+    "767f63b326ac"
+   ],
+   "findings": [
+    "`TargetPrincipalDoesNotMatch` uses a straight apostrophe"
+   ],
+   "source": "Failed to execute ‘postMessage’ on ‘DOMWindow’: The target origin provided (‘%S’) does not match the recipient window’s origin (‘%S’).",
+   "original": "'DOMWindow'da 'postMessage' çalıştırılamadı. Sağlanan hedef köken ('%S') alıcının pencere kökeniyle ('%S') eşleşmiyor.",
+   "text": "‘DOMWindow’da ‘postMessage’ çalıştırılamadı. Sağlanan hedef köken (‘%S’) alıcının pencere kökeniyle (‘%S’) eşleşmiyor.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/layout/css.properties",
+   "string_id": "PEDisallowedImportRule",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/css.properties",
+    "key": [
+     "PEDisallowedImportRule"
+    ]
+   },
+   "fids": [
+    "8a83cb9f68ae"
+   ],
+   "findings": [
+    "`PEDisallowedImportRule` uses straight double quotes"
+   ],
+   "source": "@import rules are not yet valid in constructed stylesheets.",
+   "original": "@import kuralları, \"constructed\" stil sayfalarında henüz geçerli değildir.",
+   "text": "@import kuralları, “constructed” stil sayfalarında henüz geçerli değildir.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/layout/htmlparser.properties",
+   "string_id": "errProcessingInstruction",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/htmlparser.properties",
+    "key": [
+     "errProcessingInstruction"
+    ]
+   },
+   "fids": [
+    "c45e5e521984"
+   ],
+   "findings": [
+    "`errProcessingInstruction` uses a straight apostrophe"
+   ],
+   "source": "Saw “<?”. Probable cause: Attempt to use an XML processing instruction in HTML. (XML processing instructions are not supported in HTML.)",
+   "original": "“<?” görüldü. Olası sebep: HTML içinde XML işleme talimatı girişimi. (XML işleme talimatları HTML'de desteklenmez.)",
+   "text": "“<?” görüldü. Olası sebep: HTML içinde XML işleme talimatı girişimi. (XML işleme talimatları HTML’de desteklenmez.)",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-svg-reference-loop",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-svg-reference-loop"
+    ]
+   },
+   "fids": [
+    "cf814b454d13"
+   ],
+   "findings": [
+    "A straight apostrophe is used instead of the typographic apostrophe."
+   ],
+   "source": "The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.",
+   "original": "{ $tagName } SVG'si (“{ $id }” kimliğine sahip) bir başvuru döngüsüne sahip.",
+   "text": "{ $tagName } SVG’si (“{ $id }” kimliğine sahip) bir başvuru döngüsüne sahip.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/dom/manifest.ftl",
+   "string_id": "dom-manifest-id-is-invalid",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/manifest.ftl",
+    "key": [
+     "dom-manifest-id-is-invalid"
+    ]
+   },
+   "fids": [
+    "9aa8eba5b6a3"
+   ],
+   "findings": [
+    "Straight apostrophe used instead of the typographic apostrophe required by the locale convention."
+   ],
+   "source": "The id member did not resolve to a valid URL.",
+   "original": "id elemanı geçerli bir URL'ye işaret etmiyor.",
+   "text": "id elemanı geçerli bir URL’ye işaret etmiyor.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutGlean.ftl",
+   "string_id": "about-glean-label-for-tag-pings-with-requirements",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutGlean.ftl",
+    "key": [
+     "about-glean-label-for-tag-pings-with-requirements"
+    ]
+   },
+   "fids": [
+    "e3dc5677a506"
+   ],
+   "findings": [
+    "`about-glean-label-for-tag-pings-with-requirements` uses a straight apostrophe"
+   ],
+   "source": "Set a memorable debug tag <span>(20 characters or fewer, alphanumerics and - only)</span> so you can recognize your pings later.",
+   "original": "Ping'lerinizi daha sonra tanıyabilmeniz için akılda kalıcı bir hata ayıklama etiketi <span>(en fazla 20 karakter; yalnızca harf, rakam ve “-”)</span> belirleyin.",
+   "text": "Ping’lerinizi daha sonra tanıyabilmeniz için akılda kalıcı bir hata ayıklama etiketi <span>(en fazla 20 karakter; yalnızca harf, rakam ve “-”)</span> belirleyin.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutProfiles.ftl",
+   "string_id": "profiles-opendir",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutProfiles.ftl",
+    "key": [
+     "profiles-opendir"
+    ]
+   },
+   "fids": [
+    "693bc4f2342c"
+   ],
+   "findings": [
+    "`profiles-opendir` uses a straight apostrophe"
+   ],
+   "source": "{$sel_1 ->} [macos] Show in Finder [windows] Open Folder [other] Open Directory",
+   "original": "Dizini aç",
+   "text": "Dizini aç",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "show-dir-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "show-dir-label"
+    ]
+   },
+   "fids": [
+    "a2b15f931bbe"
+   ],
+   "findings": [
+    "`show-dir-label` uses a straight apostrophe"
+   ],
+   "source": "{$sel_1 ->} [macos] Show in Finder [windows] Open Folder [other] Open Directory",
+   "original": "Dizini aç",
+   "text": "Dizini aç",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-save-page-dialog-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-save-page-dialog-title"
+    ]
+   },
+   "fids": [
+    "de6df8a2be50"
+   ],
+   "findings": [
+    "reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…"
+   ],
+   "source": "save about:webrtc as",
+   "original": "about:webrtc'yi farklı kaydet",
+   "text": "about:webrtc’yi farklı kaydet",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/firefoxlabs/features.ftl",
+   "string_id": "experimental-features-media-jxl-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/firefoxlabs/features.ftl",
+    "key": [
+     "experimental-features-media-jxl-description"
+    ]
+   },
+   "fids": [
+    "fa3ec26c80ea"
+   ],
+   "findings": [
+    "reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…"
+   ],
+   "source": "With this feature enabled, { -brand-short-name } supports the JPEG XL (JXL) format. This is an enhanced image file format that supports lossless transition from traditional JPEG files. See <a data-l10n-name=\"bugzilla\">bug 1539075</a> for more details.",
+   "original": "Bu özellik etkinleştirildiğinde { -brand-short-name } uygulaması JPEG XL (JXL) biçimini destekler. Bu, geleneksel JPEG dosyalarından kayıpsız çevirmeyi destekleyen gelişmiş bir resim dosyası biçimidir. Daha fazla bilgi için <a data-l10n-name=\"bugzilla\">bug 1539075</a>'e bakabilirsiniz.",
+   "text": "Bu özellik etkinleştirildiğinde { -brand-short-name } uygulaması JPEG XL (JXL) biçimini destekler. Bu, geleneksel JPEG dosyalarından kayıpsız çevirmeyi destekleyen gelişmiş bir resim dosyası biçimidir. Daha fazla bilgi için <a data-l10n-name=\"bugzilla\">bug 1539075</a>’e bakabilirsiniz.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}
