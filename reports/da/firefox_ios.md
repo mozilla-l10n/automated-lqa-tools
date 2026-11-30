@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **Previous run** | 2026-11-16 @ `3575a882abe1` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 1,923 |
+| **Strings reviewed this run** | 21 of 1,944 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Findings are keyed by string id, never by line number. The locale is assessed ag
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `Settings.TrackingProtection.ProtectionLevel.Footer.Strict.v161` — `da/firefox-ios.xliff` — The infinitive "prøve" is used where the imperative "prøv" is needed, so it doesn't match "åbn" earlier in the sentence.
+    - Current: `åbn menuen og prøve at slå`
+    - Source: `If a site isn’t working, open the menu and try turning Enhanced Tracking Protection off.`
+    - Suggest: `åbn menuen og prøv at slå`
+    - Both verbs are instructions to the user and need the imperative. "prøve" is the infinitive, which is ungrammatical here.
 
 ### ✅ Fixed since the last run (0)
 
@@ -44,11 +48,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 98 |
-| Strings | 1,923 |
-| Missing strings | 70 |
+| Files | 99 |
+| Strings | 1,944 |
+| Missing strings | 69 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,24 +63,19 @@ _Nothing retired._
 
 ### Completeness
 
-**70 strings** are not translated yet, concentrated in:
+**69 strings** are not translated yet, concentrated in:
 
 - `da/firefox-ios.xliff` — 34
-- `da/firefox-ios.xliff` — 13
-- `da/firefox-ios.xliff` — 8
+- `da/firefox-ios.xliff` — 14
+- `da/firefox-ios.xliff` — 6
+- `da/firefox-ios.xliff` — 3
 - `da/firefox-ios.xliff` — 3
 - `da/firefox-ios.xliff` — 2
 - `da/firefox-ios.xliff` — 2
 - `da/firefox-ios.xliff` — 2
-- `da/firefox-ios.xliff` — 2
 - `da/firefox-ios.xliff` — 1
 - `da/firefox-ios.xliff` — 1
-- `Shared/Supporting Files/en-US.lproj/Camera.strings` — 1
 - `da/firefox-ios.xliff` — 1
-
-**Files absent from the locale:**
-
-- `Shared/Supporting Files/en-US.lproj/Camera.strings`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -99,14 +98,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (36)
+## 3. Open findings (37)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 7 |
-| 3 | Degraded language (grammar, spelling, terminology) | 26 |
+| 3 | Degraded language (grammar, spelling, terminology) | 27 |
 | 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
@@ -253,6 +252,11 @@ _Nothing in this category._
     - Source: `Social networks place trackers on other websites to build a more complete and targeted profile of you. Blocking these trackers reduces how much social media companies can see what do you online.`
     - Suggest: `for at kunne danne`
     - In Danish, a purpose clause needs "for at" + infinitive. Without "at", "for kunne danne" is ungrammatical.
+- `Settings.TrackingProtection.ProtectionLevel.Footer.Strict.v161` — `da/firefox-ios.xliff` — The infinitive "prøve" is used where the imperative "prøv" is needed, so it doesn't match "åbn" earlier in the sentence.
+    - Current: `åbn menuen og prøve at slå`
+    - Source: `If a site isn’t working, open the menu and try turning Enhanced Tracking Protection off.`
+    - Suggest: `åbn menuen og prøv at slå`
+    - Both verbs are instructions to the user and need the imperative. "prøve" is the infinitive, which is ungrammatical here.
 - `Settings.TrackingProtection.ProtectionLevelStrict.Description` — `da/firefox-ios.xliff` — The compound noun is wrongly hyphenated as "sporings-mekanismer".
     - Current: `sporings-mekanismer`
     - Source: `Blocks more trackers, ads, and popups. Pages load faster, but some functionality may not work.`

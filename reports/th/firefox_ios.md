@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **Previous run** | 2026-11-16 @ `3575a882abe1` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 1,913 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 98 |
 | Strings | 1,913 |
-| Missing strings | 80 |
+| Missing strings | 100 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -59,20 +59,20 @@ _Nothing retired._
 
 ### Completeness
 
-**80 strings** are not translated yet, concentrated in:
+**100 strings** are not translated yet, concentrated in:
 
+- `th/firefox-ios.xliff` — 19
 - `th/firefox-ios.xliff` — 16
-- `th/firefox-ios.xliff` — 13
-- `th/firefox-ios.xliff` — 12
+- `th/firefox-ios.xliff` — 14
 - `th/firefox-ios.xliff` — 12
 - `th/firefox-ios.xliff` — 7
+- `th/firefox-ios.xliff` — 3
+- `th/firefox-ios.xliff` — 3
+- `th/firefox-ios.xliff` — 3
 - `th/firefox-ios.xliff` — 3
 - `th/firefox-ios.xliff` — 2
 - `th/firefox-ios.xliff` — 2
 - `th/firefox-ios.xliff` — 2
-- `th/firefox-ios.xliff` — 2
-- `th/firefox-ios.xliff` — 2
-- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings` — 2
 
 **Files absent from the locale:**
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **Previous run** | 2026-11-16 @ `3575a882abe1` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 20 of 1,912 |
+| **Strings reviewed this run** | 113 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,71 @@ Also for es-MX: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (3)
 
-_No new findings._
+- `NativeErrorPage.GenericError.Description.v158.withoutURL` — `es-MX/firefox-ios.xliff` — The verb is conjugated as "puedo" (first person, present) when it should be "pudo" (third person, past).
+    - Current: `no puedo acceder`
+    - Source: `%1$@ couldn’t reach the requested URL.`
+    - Suggest: `no pudo acceder`
+    - The subject is the app name, so the verb must be third-person past ("pudo"), as in the sibling withURL string. "Puedo" reads as "I can't".
+- `VPN.Settings.Title.v160` — `es-MX/firefox-ios.xliff` — English-style title case capitalizes the adjective "Integrada", which Spanish does not do.
+    - Current: `VPN Integrada`
+    - Source: `Built-In VPN`
+    - Suggest: `VPN integrada`
+    - Spanish titles use sentence case, and the same feature's onboarding title already writes "la VPN integrada" in lowercase.
+- `VPN.ErrorConnectingPopup.Title.v160` — `es-MX/firefox-ios.xliff` — Wrong verb form: "se puedo" should be "se pudo".
+    - Current: `No se puedo conectar`
+    - Source: `Couldn’t Connect to VPN`
+    - Suggest: `No se pudo conectar`
+    - With impersonal "se", the verb has to be third-person preterite ("pudo"). "Puedo" is the first-person present form, so the sentence is ungrammatical.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (9)
 
-_Nothing was fixed._
+- `NSFaceIDUsageDescription` — `es-MX/firefox-ios.xliff` — Parenthetical gloss uses hyphens without surrounding spaces, producing "facial-para" with no space.
+    - Current: `Firefox requiere Face ID - reconocimiento facial-para acceder`
+    - Source: `Firefox requires Face ID to access your saved passwords and payment methods.`
+    - Suggest: `Firefox requiere Face ID (reconocimiento facial) para acceder`
+    - The added explanatory aside is punctuated inconsistently and the closing hyphen is glued to the next word, leaving no space between "facial" and "para".
+- `AddressToolbar.PrivacyAndSecuriySettings.A11y.Label.v128` — `es-MX/firefox-ios.xliff` — Ampersand kept instead of Spanish conjunction "y".
+    - Current: `Ajustes de Privacidad & Seguridad`
+    - Source: `Privacy & Security Settings`
+    - Suggest: `Ajustes de privacidad y seguridad`
+    - In Spanish the English "&" should be rendered as "y"; the accessibility label would be read aloud incorrectly.
+- `Bookmarks.Menu.DeleteBookmark.v132` — `es-MX/firefox-ios.xliff` — Unnecessary capitalization of "Marcador", inconsistent with other bookmark strings in the same file.
+    - Current: `Eliminar Marcador`
+    - Source: `Delete Bookmark`
+    - Suggest: `Eliminar marcador`
+    - Spanish uses sentence case; sibling strings render "Editar marcador" and "Eliminar carpeta" in lowercase.
+- `This action will clear all of your private data. It cannot be undone.` — `es-MX/firefox-ios.xliff` — Uses formal "sus" while the locale convention and the parallel string in ClearHistoryConfirm use informal "tus".
+    - Current: `Esta acción borrará todos sus datos privados.`
+    - Source: `This action will clear all of your private data. It cannot be undone.`
+    - Suggest: `Esta acción borrará todos tus datos privados.`
+    - es-MX is established as informal; the equivalent string in ClearHistoryConfirm.strings uses "tus datos privados".
+- `ContextMenu.ButtonToast.NewPrivateTabOpened.LabelText` — `es-MX/firefox-ios.xliff` — Unnecessary title-case capitalization in Spanish.
+    - Current: `Nueva Pestaña Privada abierta`
+    - Source: `New Private Tab opened`
+    - Suggest: `Nueva pestaña privada abierta`
+    - Spanish does not use English title case; the parallel v113 string correctly uses "Nueva pestaña privada abierta", creating an inconsistency.
+- `PzSrmZ-eHmH1H` — `es-MX/firefox-ios.xliff` — Straight double quotes used instead of the single curly quotation marks of the source.
+    - Current: `"Limpiar Pestañas Privadas"`
+    - Source: `Just to confirm, you wanted ‘Clear Private Tabs’?`
+    - Suggest: `‘Limpiar Pestañas Privadas’`
+    - The en-US source uses ‘…’ and the sibling strings in the same file keep those marks; this one deviates.
+- `PzSrmZ-scEmjs` — `es-MX/firefox-ios.xliff` — Straight double quotes used instead of the single curly quotation marks of the source.
+    - Current: `"Nueva búsqueda privada"`
+    - Source: `Just to confirm, you wanted ‘New Private Search’?`
+    - Suggest: `‘Nueva Búsqueda Privada’`
+    - The en-US source uses ‘…’, and the item name elsewhere in the file is "Nueva Búsqueda Privada"; both the quote style and capitalization deviate here.
+- `fi3W24-eHmH1H` — `es-MX/firefox-ios.xliff` — ‘Clear Private Tabs’ is rendered as “Borrar Pestañas Privadas” here but as “Limpiar Pestañas Privadas” in the related strings eHmH1H and PzSrmZ-eHmH1H.
+    - Current: `‘Borrar Pestañas Privadas’`
+    - Source: `There are ${count} options matching ‘Clear Private Tabs’.`
+    - Suggest: `‘Limpiar Pestañas Privadas’`
+    - The same menu item name must match the label defined in eHmH1H ("Limpiar Pestañas Privadas") so Siri/voice matching and the UI stay consistent.
+- `Could not load page.` — `es-MX/firefox-ios.xliff` — Final period from the source sentence is missing.
+    - Current: `No se pudo cargar la página`
+    - Source: `Could not load page.`
+    - Suggest: `No se pudo cargar la página.`
+    - The en-US string ends with a period; the translation drops it.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -34,12 +92,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `ContextualHints.Translations.Body.v145` — `es-MX/firefox-ios.xliff` — Missing accent on the pronoun "tú".
-    - Current: `cuando tu lo estés`
-    - Suggest: `cuando tú lo estés`
-    - "tu" is the possessive adjective; the stressed subject pronoun requires the accent: "tú".
+_Nothing retired._
 
 ---
 
@@ -47,11 +102,11 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 98 |
-| Strings | 1,912 |
-| Missing strings | 81 |
+| Files | 99 |
+| Strings | 2,013 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -62,24 +117,7 @@ _Nothing to re-read._
 
 ### Completeness
 
-**81 strings** are not translated yet, concentrated in:
-
-- `Shared/Supporting Files/en-US.lproj/VPN.strings` — 23
-- `es-MX/firefox-ios.xliff` — 19
-- `es-MX/firefox-ios.xliff` — 18
-- `es-MX/firefox-ios.xliff` — 6
-- `es-MX/firefox-ios.xliff` — 6
-- `es-MX/firefox-ios.xliff` — 3
-- `es-MX/firefox-ios.xliff` — 2
-- `es-MX/firefox-ios.xliff` — 2
-- `es-MX/firefox-ios.xliff` — 1
-- `es-MX/firefox-ios.xliff` — 1
-
-**Files absent from the locale:**
-
-- `Shared/Supporting Files/en-US.lproj/VPN.strings`
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -87,12 +125,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 8, `curly-double` 4, `straight-double` 3 | _mixed_ |
-| apostrophe | `typographic` 8 | **typographic** |
-| ellipsis | `char` 27 | **char** |
+| quotes | `curly-single` 10, `curly-double` 4, `straight-double` 1 | _mixed_ |
+| apostrophe | `typographic` 10 | **typographic** |
+| ellipsis | `char` 32 | **char** |
 | dash | `em` 2 | **em** |
-| inverted marks | `open-question` 42, `open-exclamation` 8 | **open-question** |
-| register | `informal` 175, `formal` 5 | **informal** |
+| inverted marks | `open-question` 48, `open-exclamation` 8 | **open-question** |
+| register | `informal` 196, `formal` 4 | **informal** |
 
 ---
 
@@ -102,7 +140,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (124)
+## 3. Open findings (117)
 
 
 | Impact | Meaning | Count |
@@ -110,7 +148,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 65 |
 | 3 | Degraded language (grammar, spelling, terminology) | 50 |
-| 4 | Cosmetic (typography, spacing) | 9 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -451,6 +489,11 @@ _Nothing reported._
     - Source: `Your tabs are syncing! Pick up where you left off on your other device.`
     - Suggest: `Continúa donde te quedaste`
     - The imperative of "continuar" is "continúa" with an accent; "continua" is an adjective.
+- `NativeErrorPage.GenericError.Description.v158.withoutURL` — `es-MX/firefox-ios.xliff` — The verb is conjugated as "puedo" (first person, present) when it should be "pudo" (third person, past).
+    - Current: `no puedo acceder`
+    - Source: `%1$@ couldn’t reach the requested URL.`
+    - Suggest: `no pudo acceder`
+    - The subject is the app name, so the verb must be third-person past ("pudo"), as in the sibling withURL string. "Puedo" reads as "I can't".
 - `DefaultBrowserPopup.SecondLabel.v114` — `es-MX/firefox-ios.xliff` — Unnecessary capitalization of "Predeterminado" in "Navegador Predeterminado".
     - Current: `*Navegador Predeterminado*`
     - Source: `2. Tap *Default Browser App*`
@@ -491,11 +534,21 @@ _Nothing reported._
     - Source: `New and current AI enhancements are blocked by default. Unblock specific features below.`
     - Suggest: `funciones específicas`
     - The adjective is "específicas" with an accent on the antepenultimate syllable.
+- `VPN.Settings.Title.v160` — `es-MX/firefox-ios.xliff` — English-style title case capitalizes the adjective "Integrada", which Spanish does not do.
+    - Current: `VPN Integrada`
+    - Source: `Built-In VPN`
+    - Suggest: `VPN integrada`
+    - Spanish titles use sentence case, and the same feature's onboarding title already writes "la VPN integrada" in lowercase.
 - `CloseTabsToast.SingleTabTitle.v113` — `es-MX/firefox-ios.xliff` — Incorrect capitalization of "Cerrada" mid-sentence in Spanish.
     - Current: `Pestaña Cerrada`
     - Source: `Tab Closed`
     - Suggest: `Pestaña cerrada`
     - Spanish does not use English title case; the sibling string CloseTabsToast.Title.v113 correctly uses "Pestañas cerradas".
+- `VPN.ErrorConnectingPopup.Title.v160` — `es-MX/firefox-ios.xliff` — Wrong verb form: "se puedo" should be "se pudo".
+    - Current: `No se puedo conectar`
+    - Source: `Couldn’t Connect to VPN`
+    - Suggest: `No se pudo conectar`
+    - With impersonal "se", the verb has to be third-person preterite ("pudo"). "Puedo" is the first-person present form, so the sentence is ungrammatical.
 - `ContextMenu.ButtonToast.NewTabOpened.LabelText` — `es-MX/firefox-ios.xliff` — Unnecessary capitalization of "Pestaña" mid-sentence.
     - Current: `Nueva Pestaña abierta`
     - Source: `New Tab opened`
@@ -589,11 +642,6 @@ _Nothing reported._
     - Source: `Terms of Use sheet opened`
     - Suggest: `Se han abierto los Términos de uso`
     - Terminology inconsistency within the same screen/file; TitleValue1, Link.TermsOfUse and Description all use "Términos de uso".
-- `This action will clear all of your private data. It cannot be undone.` — `es-MX/firefox-ios.xliff` — Uses formal "sus" while the locale convention and the parallel string in ClearHistoryConfirm use informal "tus".
-    - Current: `Esta acción borrará todos sus datos privados.`
-    - Source: `This action will clear all of your private data. It cannot be undone.`
-    - Suggest: `Esta acción borrará todos tus datos privados.`
-    - es-MX is established as informal; the equivalent string in ClearHistoryConfirm.strings uses "tus datos privados".
 - `DefaultBrowserOnboarding.Description2` — `es-MX/firefox-ios.xliff` — "Default Browser App" is rendered as "navegador por defecto" here and in the screenshot string while other strings on the same feature use "navegador predeterminado".
     - Current: `2. Pulsar la Aplicación del navegador por defecto`
     - Source: `2. Tap Default Browser App`
@@ -614,62 +662,18 @@ _Nothing reported._
     - Source: `This allows you to save the image to your Camera Roll.`
     - Suggest: `Esto te permite guardar la imagen en tu carrete de fotos.`
     - es-MX convention is informal address; "te permite ... en su" mixes informal and formal in the same sentence.
-- `fi3W24-eHmH1H` — `es-MX/firefox-ios.xliff` — ‘Clear Private Tabs’ is rendered as “Borrar Pestañas Privadas” here but as “Limpiar Pestañas Privadas” in the related strings eHmH1H and PzSrmZ-eHmH1H.
-    - Current: `‘Borrar Pestañas Privadas’`
-    - Source: `There are ${count} options matching ‘Clear Private Tabs’.`
-    - Suggest: `‘Limpiar Pestañas Privadas’`
-    - The same menu item name must match the label defined in eHmH1H ("Limpiar Pestañas Privadas") so Siri/voice matching and the UI stay consistent.
 
 ### E. Typography, punctuation & spacing
 
-- `NSFaceIDUsageDescription` — `es-MX/firefox-ios.xliff` — Parenthetical gloss uses hyphens without surrounding spaces, producing "facial-para" with no space.
-    - Current: `Firefox requiere Face ID - reconocimiento facial-para acceder`
-    - Source: `Firefox requires Face ID to access your saved passwords and payment methods.`
-    - Suggest: `Firefox requiere Face ID (reconocimiento facial) para acceder`
-    - The added explanatory aside is punctuated inconsistently and the closing hyphen is glued to the next word, leaving no space between "facial" and "para".
-- `AddressToolbar.PrivacyAndSecuriySettings.A11y.Label.v128` — `es-MX/firefox-ios.xliff` — Ampersand kept instead of Spanish conjunction "y".
-    - Current: `Ajustes de Privacidad & Seguridad`
-    - Source: `Privacy & Security Settings`
-    - Suggest: `Ajustes de privacidad y seguridad`
-    - In Spanish the English "&" should be rendered as "y"; the accessibility label would be read aloud incorrectly.
-- `Bookmarks.Menu.DeleteBookmark.v132` — `es-MX/firefox-ios.xliff` — Unnecessary capitalization of "Marcador", inconsistent with other bookmark strings in the same file.
-    - Current: `Eliminar Marcador`
-    - Source: `Delete Bookmark`
-    - Suggest: `Eliminar marcador`
-    - Spanish uses sentence case; sibling strings render "Editar marcador" and "Eliminar carpeta" in lowercase.
-- `ContextMenu.ButtonToast.NewPrivateTabOpened.LabelText` — `es-MX/firefox-ios.xliff` — Unnecessary title-case capitalization in Spanish.
-    - Current: `Nueva Pestaña Privada abierta`
-    - Source: `New Private Tab opened`
-    - Suggest: `Nueva pestaña privada abierta`
-    - Spanish does not use English title case; the parallel v113 string correctly uses "Nueva pestaña privada abierta", creating an inconsistency.
-- `Could not load page.` — `es-MX/firefox-ios.xliff` — Final period from the source sentence is missing.
-    - Current: `No se pudo cargar la página`
-    - Source: `Could not load page.`
-    - Suggest: `No se pudo cargar la página.`
-    - The en-US string ends with a period; the translation drops it.
-- `TopSites.RemovePage.Button` — `es-MX/firefox-ios.xliff` — Em dash from the source replaced with a hyphen.
-    - Current: `Eliminar página - %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Eliminar página — %@`
-    - The source uses an em dash and the locale convention is the em dash; a plain hyphen deviates.
-- `PzSrmZ-eHmH1H` — `es-MX/firefox-ios.xliff` — Straight double quotes used instead of the single curly quotation marks of the source.
-    - Current: `"Limpiar Pestañas Privadas"`
-    - Source: `Just to confirm, you wanted ‘Clear Private Tabs’?`
-    - Suggest: `‘Limpiar Pestañas Privadas’`
-    - The en-US source uses ‘…’ and the sibling strings in the same file keep those marks; this one deviates.
-- `PzSrmZ-scEmjs` — `es-MX/firefox-ios.xliff` — Straight double quotes used instead of the single curly quotation marks of the source.
-    - Current: `"Nueva búsqueda privada"`
-    - Source: `Just to confirm, you wanted ‘New Private Search’?`
-    - Suggest: `‘Nueva Búsqueda Privada’`
-    - The en-US source uses ‘…’, and the item name elsewhere in the file is "Nueva Búsqueda Privada"; both the quote style and capitalization deviate here.
+_Nothing in this category._
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (1)
 
-_Nothing dismissed._
+- `TopSites.RemovePage.Button` — `es-MX/firefox-ios.xliff` — pontoon-rejected (2026-11-25): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/es-MX/dismissed.txt`. Delete the line and the finding returns._
 
@@ -689,6 +693,15 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (1)
+### Fixed to date (10)
 
+- `NSFaceIDUsageDescription` — `es-MX/firefox-ios.xliff` — fixed 2026-11-30
+- `AddressToolbar.PrivacyAndSecuriySettings.A11y.Label.v128` — `es-MX/firefox-ios.xliff` — fixed 2026-11-30
+- `Bookmarks.Menu.DeleteBookmark.v132` — `es-MX/firefox-ios.xliff` — fixed 2026-11-30
+- `This action will clear all of your private data. It cannot be undone.` — `es-MX/firefox-ios.xliff` — fixed 2026-11-30
+- `ContextMenu.ButtonToast.NewPrivateTabOpened.LabelText` — `es-MX/firefox-ios.xliff` — fixed 2026-11-30
+- `Could not load page.` — `es-MX/firefox-ios.xliff` — fixed 2026-11-30
+- `PzSrmZ-eHmH1H` — `es-MX/firefox-ios.xliff` — fixed 2026-11-30
+- `PzSrmZ-scEmjs` — `es-MX/firefox-ios.xliff` — fixed 2026-11-30
+- `fi3W24-eHmH1H` — `es-MX/firefox-ios.xliff` — fixed 2026-11-30
 - `Settings.Notifications.SystemNotificationsDisabledMessage.v112` — `Shared/Supporting Files/en.lproj/Settings.strings` — fixed 2026-08-24

@@ -384,6 +384,54 @@
   "suppressed_by": ""
  },
  {
+  "category": "C",
+  "check": "llm",
+  "current": "Nα",
+  "dismissed_because": "",
+  "fid": "c884ff036240",
+  "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+  "first_seen": "2026-11-30",
+  "impact": 4,
+  "last_seen": "2026-11-30",
+  "locale": "el",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "Mixing scripts inside a Greek word breaks spell-checking, search and screen-reader pronunciation. The word should be spelled entirely in Greek letters.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "3b7da347",
+  "string_id": "Settings.Disconnect.Alert.Title.v162",
+  "suggest": "Να",
+  "summary": "The word \"Nα\" appears to start with a Latin N instead of the Greek capital Nu (Ν).",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "Nα",
+  "dismissed_because": "",
+  "fid": "da6260ef384e",
+  "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+  "first_seen": "2026-11-30",
+  "impact": 4,
+  "last_seen": "2026-11-30",
+  "locale": "el",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "Mixing scripts inside a Greek word breaks spell-checking, search and screen-reader pronunciation. The word should be spelled entirely in Greek letters.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "3b7da347",
+  "string_id": "Settings.Disconnect.Button.Title.v162",
+  "suggest": "Να",
+  "summary": "The word \"Nα\" appears to start with a Latin N instead of the Greek capital Nu (Ν).",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "llm",
   "current": "θα βελτιώνονται με κάθε νέα ενημέρωση",

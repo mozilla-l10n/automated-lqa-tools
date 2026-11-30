@@ -2448,6 +2448,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "C",
+  "check": "llm",
+  "current": "Он не будет удалять данные на этих устройствах.",
+  "dismissed_because": "",
+  "fid": "eeaeaa02464d",
+  "file": "Shared/en-US.lproj/ClearHistoryConfirm.strings",
+  "first_seen": "2026-11-30",
+  "impact": 3,
+  "last_seen": "2026-11-30",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The first sentence's subject is «Это действие», which is neuter, so the next sentence must use «Оно». «Он» is a gender agreement error.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "9e667289",
+  "string_id": "Settings.DataManagement.SyncedHistoryDeletion.Message.v162",
+  "suggest": "Оно не удалит данные на этих устройствах.",
+  "summary": "The pronoun «Он» is masculine, but it refers back to the neuter noun «действие».",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "llm",
   "current": "включая историю со всех синхронизированных устройств",

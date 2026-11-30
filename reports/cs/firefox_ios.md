@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **Previous run** | 2026-11-16 @ `3575a882abe1` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 1,993 |
+| **Strings reviewed this run** | 20 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,18 @@ Also for cs: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `CreditCard.Alert.DeleteCard.Title.v162` — `cs/firefox-ios.xliff` — "Card" (credit card) is translated as "panel", which means a browser tab.
+    - Current: `Smazat panel?`
+    - Source: `Delete Card?`
+    - Suggest: `Smazat kartu?`
+    - The developer comment says the dialog deletes a saved credit card. "Panel" is the Czech Firefox term for a tab, so users would think they are deleting a tab.
+- `CreditCard.Alert.DeleteCard.Message.v162` — `cs/firefox-ios.xliff` — "Card" is translated as "panel" (tab) in the card deletion message.
+    - Current: `Panel bude odstraněn`
+    - Source: `This will delete the card from %@ on all of your synced devices.`
+    - Suggest: `Karta bude odstraněna`
+    - The source and the developer comment refer to a saved credit card. "Panel" means a browser tab, so the message names the wrong object.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +54,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 1,993 |
+| Strings | 2,013 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -68,7 +77,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `german-double` 15 | **german-double** |
-| ellipsis | `char` 31 | **char** |
+| ellipsis | `char` 32 | **char** |
 | dash | `em` 1, `en` 2 | _mixed_ |
 
 ---
@@ -79,7 +88,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (91)
+## 3. Open findings (93)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -99,7 +108,7 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 53 |
+| 2 | Wrong content (says something other than the English) | 55 |
 | 3 | Degraded language (grammar, spelling, terminology) | 35 |
 | 4 | Cosmetic (typography, spacing) | 3 |
 
@@ -109,6 +118,16 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `CreditCard.Alert.DeleteCard.Message.v162` — `cs/firefox-ios.xliff` — "Card" is translated as "panel" (tab) in the card deletion message.
+    - Current: `Panel bude odstraněn`
+    - Source: `This will delete the card from %@ on all of your synced devices.`
+    - Suggest: `Karta bude odstraněna`
+    - The source and the developer comment refer to a saved credit card. "Panel" means a browser tab, so the message names the wrong object.
+- `CreditCard.Alert.DeleteCard.Title.v162` — `cs/firefox-ios.xliff` — "Card" (credit card) is translated as "panel", which means a browser tab.
+    - Current: `Smazat panel?`
+    - Source: `Delete Card?`
+    - Suggest: `Smazat kartu?`
+    - The developer comment says the dialog deletes a saved credit card. "Panel" is the Czech Firefox term for a tab, so users would think they are deleting a tab.
 - `Logins.DevicePasscodeRequired.Message.v122` — `cs/firefox-ios.xliff` — "passwords" is rendered as "přihlašovacích údajů" (login credentials) instead of "hesel".
     - Current: `Pro ukládání a automatické vyplňování přihlašovacích údajů`
     - Source: `To save and automatically fill passwords, enable Face ID, Touch ID, or a device passcode.`
@@ -399,17 +418,7 @@ _Nothing in this category._
     - Source: `You don’t have any tabs open in Firefox on your other devices.`
     - Suggest: `Na vašich dalších zařízeních nemáte ve Firefoxu otevřené žádné panely.`
     - Source says "in Firefox on your other devices"; the Czech omits both "in Firefox" and "other".
-- `Created %@` — `cs/firefox-ios.xliff` — "Created" is translated as "Uloženo" (Saved).
-    - Current: `Uloženo %@`
-    - Source: `Created %@`
-    - Suggest: `Vytvořeno %@`
-    - The developer comment says the label describes when the login was created, not saved.
-- `Logins will be removed from all connected devices.` — `cs/firefox-ios.xliff` — "connected devices" translated as "synchronizovaných zařízení" (synced devices).
-    - Current: `Přihlašovací údaje budou odstraněny ze všech synchronizovaných zařízení.`
-    - Source: `Logins will be removed from all connected devices.`
-    - Suggest: `Přihlašovací údaje budou odstraněny ze všech připojených zařízení.`
-    - The source says "all connected devices", not "synced devices"; the sibling string that does say "synced devices" uses the same Czech wording, losing the distinction.
-- _…and 5 more; see `state/` for the full list._
+- _…and 7 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 

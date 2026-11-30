@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **Previous run** | 2026-11-16 @ `3575a882abe1` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 1,872 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 96 |
 | Strings | 1,872 |
-| Missing strings | 121 |
+| Missing strings | 141 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 3 |
 | Files with no en-US counterpart | 0 |
@@ -59,20 +59,20 @@ _Nothing retired._
 
 ### Completeness
 
-**121 strings** are not translated yet, concentrated in:
+**141 strings** are not translated yet, concentrated in:
 
-- `Shared/Supporting Files/en-US.lproj/VPN.strings` — 23
-- `hi-IN/firefox-ios.xliff` — 22
+- `hi-IN/firefox-ios.xliff` — 28
+- `Shared/Supporting Files/en-US.lproj/VPN.strings` — 25
 - `hi-IN/firefox-ios.xliff` — 22
 - `hi-IN/firefox-ios.xliff` — 20
 - `Shared/Supporting Files/en-US.lproj/BrowserDataTransfer.strings` — 11
 - `hi-IN/firefox-ios.xliff` — 6
 - `hi-IN/firefox-ios.xliff` — 5
+- `hi-IN/firefox-ios.xliff` — 3
+- `hi-IN/firefox-ios.xliff` — 3
+- `hi-IN/firefox-ios.xliff` — 3
 - `hi-IN/firefox-ios.xliff` — 2
 - `hi-IN/firefox-ios.xliff` — 2
-- `hi-IN/firefox-ios.xliff` — 2
-- `hi-IN/firefox-ios.xliff` — 2
-- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings` — 2
 
 **Files absent from the locale:**
 

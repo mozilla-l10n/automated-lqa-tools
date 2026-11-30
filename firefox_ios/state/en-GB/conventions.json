@@ -1,12 +1,12 @@
 {
  "_meta": {
   "locale": "en-GB",
-  "prose_chunks": 1993,
-  "strings": 1993
+  "prose_chunks": 2013,
+  "strings": 2013
  },
  "apostrophe": {
   "straight": 0,
-  "typographic": 109
+  "typographic": 110
  },
  "dash": {
   "em": 3,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 31
+  "char": 32
  },
  "fullwidth": {
   "punctuation": 0

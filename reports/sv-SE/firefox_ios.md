@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **Previous run** | 2026-11-16 @ `3575a882abe1` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 1,993 |
+| **Strings reviewed this run** | 20 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for sv-SE: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `Settings.Sync.UpdateBanner.Title.v162` — `sv-SE/firefox-ios.xliff` — The banner title "Sync Update" is translated as an instruction ("Synchronize update") instead of a noun phrase announcing a change to sync.
+    - Current: `Synkronisera uppdatering`
+    - Source: `Sync Update`
+    - Suggest: `Synkroniseringsuppdatering`
+    - The developer comment says this banner announces that sync choices now apply only to this device. So "Sync Update" is a noun phrase meaning "an update about sync". "Synkronisera uppdatering" reads in Swedish as the imperative "Synchronize (the) update", which says something different.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +49,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 1,993 |
+| Strings | 2,013 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -69,7 +73,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `straight-double` 10, `curly-double` 2, `curly-single` 2 | **straight-double** |
 | apostrophe | `typographic` 2 | **typographic** |
-| ellipsis | `char` 31 | **char** |
+| ellipsis | `char` 32 | **char** |
 | dash | `em` 3, `en` 3 | _mixed_ |
 
 ---
@@ -80,13 +84,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (49)
+## 3. Open findings (50)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 17 |
+| 2 | Wrong content (says something other than the English) | 18 |
 | 3 | Degraded language (grammar, spelling, terminology) | 31 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
@@ -146,6 +150,11 @@ _Nothing in this category._
     - Source: `Provides access to summarize pages.`
     - Suggest: `Ger tillgång till att sammanfatta sidor.`
     - The en-US says the setting gives access to summarizing pages, which is what the Summarize feature does. The Swedish compound "sammanfattningssidor" names a kind of page ("summary pages") and does not describe the action.
+- `Settings.Sync.UpdateBanner.Title.v162` — `sv-SE/firefox-ios.xliff` — The banner title "Sync Update" is translated as an instruction ("Synchronize update") instead of a noun phrase announcing a change to sync.
+    - Current: `Synkronisera uppdatering`
+    - Source: `Sync Update`
+    - Suggest: `Synkroniseringsuppdatering`
+    - The developer comment says this banner announces that sync choices now apply only to this device. So "Sync Update" is a noun phrase meaning "an update about sync". "Synkronisera uppdatering" reads in Swedish as the imperative "Synchronize (the) update", which says something different.
 - `WebCompatReporter.Preview.ScreenshotAccessibilityLabel.v154` — `sv-SE/firefox-ios.xliff` — 'Double tap' is translated as 'Dubbelklicka' (double-click) in a touch accessibility hint.
     - Current: `Dubbelklicka för att visa helskärm.`
     - Source: `Screenshot of the page you are reporting. Double tap to view full screen.`

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **Previous run** | 2026-11-16 @ `3575a882abe1` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 1,993 |
+| **Strings reviewed this run** | 20 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -45,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 1,993 |
+| Strings | 2,013 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -54,7 +54,7 @@ _Nothing retired._
 | Reference files that did not parse | 0 |
 | printf placeholder mismatches | 0 |
 | Text quoting a UI label that no longer matches | 0 |
-| Source-language spellings left unchanged | 0 |
+| Source-language spellings left unchanged | 2 |
 | Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
@@ -68,8 +68,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-single` 10, `curly-double` 4 | _mixed_ |
-| apostrophe | `typographic` 109 | **typographic** |
-| ellipsis | `char` 31 | **char** |
+| apostrophe | `typographic` 110 | **typographic** |
+| ellipsis | `char` 32 | **char** |
 | dash | `em` 3, `en` 2 | _mixed_ |
 
 ---
@@ -168,7 +168,7 @@ _Nothing closed by the fixer._
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/en-GB/dismissed.txt` brings the finding back now._
 
-### Suppressed as false positives (50)
+### Suppressed as false positives (52)
 
 - **`en-GB-backwards-forwards`** (3) — "Backwards" and "Forwards" are the en-GB house forms for the en-US "Back" and "Forward", in navigation labels and accessibility descriptions alike. See conventions.md.
     - `Back`, `Forward`, `Hotkeys.Forward.DiscoveryTitle`
@@ -176,6 +176,8 @@ _The Pontoon suggestions workflow's model judged these wrong, or could not confi
     - `Addresses.EditAddress.AutofillAddressPostalCode.v129`
 - **`en-GB-sync-expanded-form-accepted`** (21) — "synchronise" / "synchronised" / "synchronising" / "synchronisation" are accepted en-GB renderings of the en-US "sync" family, so a suggestion to shorten one back to "sync" must never be accepted -- including one arguing that "Sync" is a feature name. See conventions.md.
     - `CreditCard.SnackBar.RemoveCardSublabel.v112`, `Bookmarks.EmptyState.Root.Body.v135`, `Bookmarks.EmptyState.Root.BodySignedOut.v135`, `Bookmarks.EmptyState.Root.ButtonTitle.v136`, `LoginsList.NoLoginsFound.Description.v122`, `Addresses.EditAddress.Alert.Message.v129`, `ContextualHints.FirefoxHomepage.JumpBackIn.SyncedTab.v106`, `Onboarding.Modern.BrandRefresh.Sync.SignIn.Action.v148`, `Onboarding.Modern.Sync.Description.v145`, `Onboarding.Modern.Sync.SignIn.Action.v140` …and 11 more
+- **`en-GB-sync-variant-spelling`** (2) — `variant_spelling` counts the tree and reports the minority form, so it reads the strings that kept "syncing" as a missed substitution. Both forms are accepted here, so the split is not a defect. See conventions.md.
+    - `This action will clear all of your private data, including history from your synced devices.`, `Menu.OpenSyncedTabsAction.AccessibilityLabel.v2`
 - **`en-GB-web-site-two-words`** (25) — "web site" / "web sites" is the en-GB house form; a suggestion to close it up to the en-US "website" must never be accepted. See conventions.md.
     - `NSLocationWhenInUseUsageDescription`, `Menu.EnhancedTrackingProtection.ClearData.AlertText.v128`, `FirefoxHomepage.Shortcuts.AddShortcut.AlertDescription.v153.v2`, `FirefoxHomepage.Shortcuts.AddShortcut.URLTextFieldPlaceholder.v153`, `MainMenu.Submenus.Tools.WebsiteDarkMode.Title.v141`, `MainMenu.ToolsSection.AccessibilityLabels.WebsiteDarkMode.Title.v142`, `Settings.Summarize.LanguageSection.WebsiteLanguageLabel.v149`, `Summarizer.Error.UnsupportedContent.Message.v142`, `Offline Website Data`, `DefaultBrowserCard.Description` …and 15 more
 

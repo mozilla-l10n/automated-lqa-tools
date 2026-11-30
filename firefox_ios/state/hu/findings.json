@@ -2,6 +2,30 @@
  {
   "category": "B",
   "check": "llm",
+  "current": "Ez törli a jelszót",
+  "dismissed_because": "",
+  "fid": "6fbf5fefd209",
+  "file": "Shared/Supporting Files/en-US.lproj/Alert.strings",
+  "first_seen": "2026-11-30",
+  "impact": 2,
+  "last_seen": "2026-11-30",
+  "locale": "hu",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The source says 'This will delete the card…' and the comment confirms it is the card deletion dialog. 'jelszót' (password) was copied from the password deletion message.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "33021d6f",
+  "string_id": "CreditCard.Alert.DeleteCard.Message.v162",
+  "suggest": "Ez törli a kártyát",
+  "summary": "The card deletion message says it deletes the password instead of the card.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
   "current": "Mentés máshová…",
   "dismissed_because": "",
   "fid": "fc08833c0a20",

@@ -30,6 +30,8 @@
   "AddressToolbar.SearchEngine.A11y.Label.v128": "ea7ac055 20d25eb5 748f8905"
  },
  "Shared/Supporting Files/en-US.lproj/Alert.strings": {
+  "CreditCard.Alert.DeleteCard.Button.Title.v162": "c1ff40d3 d438d1ec 7629a536",
+  "CreditCard.Alert.DeleteCard.Title.v162": "7211943c fa985e86 994b36e3",
   "CreditCard.SnackBar.CancelRemoveCardButton.v112": "f29fc6f9 871d661d 112443ff",
   "CreditCard.SnackBar.RemoveCardSublabel.v112": "58e13658 04c3883d 1c0ff987",
   "CreditCard.SnackBar.RemoveCardTitle.v122": "12c36860 c6fd7239 14084de8",
@@ -200,6 +202,8 @@
  },
  "Shared/Supporting Files/en-US.lproj/EditAddress.strings": {
   "Addresses.EditAddress.Alert.CancelButton.v129": "f29fc6f9 871d661d 7a51e9d5",
+  "Addresses.EditAddress.Alert.DeleteButton.v162": "c1ff40d3 d438d1ec be6a753f",
+  "Addresses.EditAddress.Alert.DeleteTitle.v162": "615d2456 8eb8b882 e4e1234a",
   "Addresses.EditAddress.Alert.Message.v129": "2ccf565a be16377e 3156a97d",
   "Addresses.EditAddress.Alert.RemoveButton.v129": "acd6281e 31282eee b77963b3",
   "Addresses.EditAddress.Alert.Title.v129": "48bb9c09 f03aae38 b57407f1",
@@ -1024,6 +1028,8 @@
   "Settings.DailyUsagePing.Link.v136": "c5597dcd 8ed49578 499f17f6",
   "Settings.DailyUsagePing.Message.v135": "34474389 b9566ed2 393938ae",
   "Settings.DailyUsagePing.Title.v135": "5a13bf7d 6f077d8c 2c3df373",
+  "Settings.Disconnect.Alert.Title.v162": "3b7da347 1884f850 af7fc3cb",
+  "Settings.Disconnect.Button.Title.v162": "3b7da347 1884f850 85654947",
   "Settings.FxA.Title.v119": "9e271d95 f38ba9ee 52765c56",
   "Settings.Home.Option.Wallpaper.WrexhamBrandTitle.v155": "67eef2a3 67eef2a3 ef2597bc",
   "Settings.Notifications.SyncNotificationsStatus.v112": "7ffc0e4a 16de91cb 719ae307",
@@ -1075,6 +1081,9 @@
   "Settings.Summarize.LanguageSection.WebsiteLanguageLabel.v149": "cf7260d7 9cd013c5 0f289bc1",
   "Settings.Summarize.SummarizePagesTitle.v142": "a0bb67e0 3a353480 5aae76dd",
   "Settings.Summarize.Title.v142": "17117b65 fe1b3b61 b2647706",
+  "Settings.Sync.UpdateBanner.Body.v162": "be2c4561 2707bd26 1aac85f7",
+  "Settings.Sync.UpdateBanner.LearnMore.v162": "05de89db 8edf7739 0bd9ce98",
+  "Settings.Sync.UpdateBanner.Title.v162": "4a553cbf 66b849fc 23513aa1",
   "Settings.TechnicalData.Link.v136": "c5597dcd 8ed49578 4848f4af",
   "Settings.TechnicalData.Message.v136": "e16a9d84 c01eaa03 75ac98be",
   "Settings.TechnicalData.Title.v136": "d89cd6c2 826e6388 309b2489",
@@ -1098,6 +1107,7 @@
   "Settings.Translation.ToggleTitle.v145": "4f7d1f4e c640ad8b 22fa395f",
   "VPN.LocationPicker.FindingLocationsText.v160": "e0fa1db4 43b0b6a7 ae6285e2",
   "VPN.LocationPicker.NoLocationsSubtitle.v162": "0c6e6130 4dad2f2b e480d48f",
+  "VPN.LocationPicker.NoLocationsTitle.v162": "8e26fbb7 75179b77 759e98e2",
   "VPN.LocationPicker.RecommendedMainText.v160": "f11d0154 40b5cb8f 1eb33093",
   "VPN.LocationPicker.RecommendedSubText.v160": "97f1011f cce40e95 4da8d9f0",
   "VPN.Settings.Connected.v161": "40e5e208 34f0ad6f ae1c1244",
@@ -1302,6 +1312,7 @@
   "VPN.LocationPicker.LocationUnavailableBody.v162": "a8b77856 451b6bc8 513f30ad",
   "VPN.LocationPicker.LocationUnavailableButtonText.v162": "50a890ad 322b41af c3ef37ac",
   "VPN.LocationPicker.LocationUnavailableTitle.v162": "2549272c 72e60a26 f4dfe9c5",
+  "VPN.ProxyLeakGuard.LearnMoreButton.v163": "c5597dcd 8ed49578 a0ffcf2a",
   "VPN.ReachedDataLimitPopup.AltPopupBody.v160": "b80f931f 42e50fea 4c89c492",
   "VPN.ReachedDataLimitPopup.Body.v160": "9b767197 78f113bb e7e25f42",
   "VPN.ReachedDataLimitPopup.CloseAllTabs.v160": "15920376 5f9d1590 4802c44c",
@@ -1309,6 +1320,9 @@
   "VPN.ReachedDataLimitPopup.ClosedOneTab.v160": "b8c3b856 708e1251 886535ab",
   "VPN.ReachedDataLimitPopup.ClosedXTabs.v160": "96f64264 819cf749 db106b11",
   "VPN.ReachedDataLimitPopup.Title.v160": "fe5aff88 bdf76995 86c18226"
+ },
+ "Shared/Supporting Files/en-US.lproj/Wallpapers.strings": {
+  "Wallpapers.EngagementSheet.Title.v161": "88cd692e 2b7da448 4d9b8b51"
  },
  "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings": {
   "WebCompatReporter.AdditionalInfo.FooterText.v154": "e584927d 3076b2c4 d1b45d55",
@@ -1392,6 +1406,7 @@
  "Shared/en-US.lproj/ClearHistoryConfirm.strings": {
   "Cancel": "f29fc6f9 871d661d 1f3be33e",
   "OK": "322b41af 322b41af e315af30",
+  "Settings.DataManagement.SyncedHistoryDeletion.Button.Title.v162": "c1ff40d3 d438d1ec fe5a4790",
   "This action will clear all of your private data, including history from your synced devices.": "539f748c c9c0bf26 e9fff003"
  },
  "Shared/en-US.lproj/ClearPrivateData.strings": {
@@ -2067,8 +2082,10 @@
   "Delete": "c1ff40d3 d438d1ec fe7cd67a",
   "DeleteLoginAlert.DeleteButton.Cancel.v122": "f29fc6f9 871d661d 13a233fd",
   "DeleteLoginAlert.DeleteButton.Title.v122": "acd6281e 31282eee fe7cd67a",
+  "DeleteLoginAlert.DeleteButton.Title.v162": "c1ff40d3 d438d1ec cd57ab4f",
   "DeleteLoginAlert.Message.Local.v122": "d09dcc78 13bc1363 b4c31041",
   "DeleteLoginAlert.Message.Synced.v122": "909c78f1 355bc1f4 2ba3efec",
+  "DeleteLoginAlert.Title.v162": "fe3be950 78987e5b a4c70b76",
   "DeleteLoginsAlert.Title.v122": "ea6de57f 88d7be09 7dbc7a49",
   "Deselect All": "a9a38ab1 f300343e 3c808496",
   "Enter Search Mode": "c30dd653 22d25a9b ea09eed3",

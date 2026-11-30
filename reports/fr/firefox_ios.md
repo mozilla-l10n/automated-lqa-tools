@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `3a2fd7dbacf7` |
-| **Previous run** | 2026-11-16 @ `3575a882abe1` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
+| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 1,993 |
+| **Strings reviewed this run** | 20 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for fr: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `Settings.Sync.UpdateBanner.Title.v162` — `fr/firefox-ios.xliff` — "Sync Update" is rendered as "Mises à jour synchronisées" ("synced updates") instead of an update about sync.
+    - Current: `Mises à jour synchronisées`
+    - Source: `Sync Update`
+    - Suggest: `Mise à jour de la synchronisation`
+    - The comment says this banner announces a change to sync behaviour (sync choices now apply only to this device). The French says "updates that are synchronized", which is a different meaning.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +49,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 1,993 |
+| Strings | 2,013 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -68,11 +72,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `guillemet` 18 | **guillemet** |
-| apostrophe | `typographic` 380 | **typographic** |
-| ellipsis | `char` 31 | **char** |
+| apostrophe | `typographic` 388 | **typographic** |
+| ellipsis | `char` 32 | **char** |
 | dash | `em` 4, `en` 1 | **em** |
-| nbsp | `total` 167, `before-punctuation` 99 | _mixed_ |
-| register | `formal` 334 | **formal** |
+| nbsp | `total` 172, `before-punctuation` 104 | _mixed_ |
+| register | `formal` 341 | **formal** |
 
 ---
 
@@ -82,13 +86,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (10)
+## 3. Open findings (11)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 6 |
+| 2 | Wrong content (says something other than the English) | 7 |
 | 3 | Degraded language (grammar, spelling, terminology) | 4 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -128,6 +132,11 @@ _Nothing in this category._
     - Source: `Learn about useful features and how to get the most out of %@.`
     - Suggest: `Découvrez des fonctionnalités utiles et comment tirer le meilleur parti de %@.`
     - The source describes learning about features and how to get the most out of the app; "et des conseils" introduces content the source does not state.
+- `Settings.Sync.UpdateBanner.Title.v162` — `fr/firefox-ios.xliff` — "Sync Update" is rendered as "Mises à jour synchronisées" ("synced updates") instead of an update about sync.
+    - Current: `Mises à jour synchronisées`
+    - Source: `Sync Update`
+    - Suggest: `Mise à jour de la synchronisation`
+    - The comment says this banner announces a change to sync behaviour (sync choices now apply only to this device). The French says "updates that are synchronized", which is a different meaning.
 - `Settings.Translation.AutoTranslate.Footer.v151` — `fr/firefox-ios.xliff` — "your top preferred language" is rendered as "la langue de votre choix", losing the notion of the highest-ranked preferred language.
     - Current: `Traduit automatiquement les pages dans la langue de votre choix.`
     - Source: `Translates pages to your top preferred language automatically.`
