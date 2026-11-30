@@ -1,0 +1,640 @@
+{
+ "project": "firefox",
+ "locale": "fi",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aiWindowContent.ftl",
+   "string_id": "smartwindow-nl-retry-tool-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindowContent.ftl",
+    "key": [
+     "smartwindow-nl-retry-tool-button"
+    ]
+   },
+   "fids": [
+    "2d15569899a9"
+   ],
+   "findings": [
+    "Retry button label does not match the wording the instruction text tells the user to look for."
+   ],
+   "source": "label: Retry",
+   "original": "Yritä uudestaan",
+   "text": "Yritä uudelleen",
+   "full_original": ".label = Yritä uudestaan",
+   "full_text": ".label = Yritä uudelleen",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/migrationWizard.ftl",
+   "string_id": "migration-no-permissions-instructions-step2-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/migrationWizard.ftl",
+    "key": [
+     "migration-no-permissions-instructions-step2-2"
+    ]
+   },
+   "fids": [
+    "583ba32e18ba"
+   ],
+   "findings": [
+    "The macOS variant uses straight double quotes but the other variant of the same message uses curly quotes."
+   ],
+   "source": "{$sel_1 ->} [macos] In the file picker, choose “Open” [other] In the file picker, navigate to <code>{ $permissionsPath }</code> and choose “Select”",
+   "original": "Siirry tiedostovalitsimessa polkuun <code>{ $permissionsPath }</code> ja valitse “Valitse”",
+   "text": "Siirry tiedostovalitsimessa polkuun <code>{ $permissionsPath }</code> ja valitse “Valitse”",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "home-prefs-widgets-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "home-prefs-widgets-header"
+    ]
+   },
+   "fids": [
+    "61d80a3dbdc3"
+   ],
+   "findings": [
+    "\"Widgets\" is left as \"Widgetit\" here while the whole surface uses \"Pienoisohjelmat\"."
+   ],
+   "source": "label: Widgets",
+   "original": "Widgetit",
+   "text": "Pienoisohjelmat",
+   "full_original": ".label = Widgetit",
+   "full_text": ".label = Pienoisohjelmat",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-topsites-add-shortcut-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-topsites-add-shortcut-label"
+    ]
+   },
+   "fids": [
+    "4fd9e97e5c84"
+   ],
+   "findings": [
+    "\"Shortcut\" rendered as \"pikavalinta\" while the surrounding Top Sites strings use \"oikotie\"."
+   ],
+   "source": "Add Shortcut",
+   "original": "Lisää pikavalinta",
+   "text": "Lisää oikotie",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "DE",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "desktop-to-mobile-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "desktop-to-mobile-subtitle"
+    ]
+   },
+   "fids": [
+    "26c4b5ec8b7e",
+    "5ce3b17fb732"
+   ],
+   "findings": [
+    "`desktop-to-mobile-subtitle` quotes “Synkronoi matkapuhelimeen” but the string it names, `sync-to-mobile-button-label`, reads “Synkronoi mobiililaitteeseen”",
+    "The quoted UI label does not match the button it refers to (\"Synkronoi matkapuhelimeen\" vs \"Synkronoi mobiililaitteeseen\")."
+   ],
+   "source": "Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.",
+   "original": "Skannaa QR-koodi ladataksesi { -brand-product-name }in mobiililaitteelle. Kun olet asentanut sen, valitse \"Synkronoi matkapuhelimeen\" käyttääksesi salasanoja, kirjanmerkkejä ja muuta liikkeellä ollessasi.",
+   "text": "Skannaa QR-koodi ladataksesi { -brand-product-name }in mobiililaitteelle. Kun olet asentanut sen, valitse \"Synkronoi mobiililaitteeseen\" käyttääksesi salasanoja, kirjanmerkkejä ja muuta liikkeellä ollessasi.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/places.ftl",
+   "string_id": "places-open-all-in-tabs",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/places.ftl",
+    "key": [
+     "places-open-all-in-tabs"
+    ]
+   },
+   "fids": [
+    "057aaabbfc40"
+   ],
+   "findings": [
+    "\"Open All in Tabs\" drops \"all\", unlike the parallel Synced Tabs string."
+   ],
+   "source": "accesskey: O\nlabel: Open All in Tabs",
+   "original": "A",
+   "text": "A",
+   "full_original": ".accesskey = A\n.label = Avaa välilehtiin",
+   "full_text": ".accesskey = A\n.label = Avaa kaikki välilehtiin",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/safebrowsing/blockedSite.ftl",
+   "string_id": "safeb-blocked-unwanted-page-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/safebrowsing/blockedSite.ftl",
+    "key": [
+     "safeb-blocked-unwanted-page-title"
+    ]
+   },
+   "fids": [
+    "97fd7a4daa7d"
+   ],
+   "findings": [
+    "\"harmful programs\" rendered as \"haittaohjelmia\" (malware), duplicating the malware title and conflicting with the body strings."
+   ],
+   "source": "The site ahead may contain harmful programs",
+   "original": "Edessä olevalla sivustolla voi olla haittaohjelmia",
+   "text": "Edessä olevalla sivustolla voi olla haitallisia ohjelmia",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/sidebar.ftl",
+   "string_id": "sidebar-widget-expand-sidebar2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sidebar.ftl",
+    "key": [
+     "sidebar-widget-expand-sidebar2"
+    ]
+   },
+   "fids": [
+    "49328656a5aa"
+   ],
+   "findings": [
+    "\"sidebar\" rendered as \"sivupalkki\" in the toolbar widget tooltips while the whole surface otherwise uses \"sivupaneeli\"."
+   ],
+   "source": "label: Sidebars\ntooltiptext: Expand sidebar ({ $shortcut })",
+   "original": "Sivupaneelit",
+   "text": "Sivupaneelit",
+   "full_original": ".label = Sivupaneelit\n.tooltiptext = Laajenna sivupalkki ({ $shortcut })",
+   "full_text": ".label = Sivupaneelit\n.tooltiptext = Laajenna sivupaneeli ({ $shortcut })",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/chrome/browser/search.properties",
+   "string_id": "searchWithHeader",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/search.properties",
+    "key": [
+     "searchWithHeader"
+    ]
+   },
+   "fids": [
+    "84814e6cbfad"
+   ],
+   "findings": [
+    "\"Search with:\" uses \"palvelulla\" while the paired string uses \"hakukoneella\", against the developer comment."
+   ],
+   "source": "Search with:",
+   "original": "Hae palvelulla:",
+   "text": "Hae hakukoneella:",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/chrome/overrides/appstrings.properties",
+   "string_id": "cspBlocked",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/overrides/appstrings.properties",
+    "key": [
+     "cspBlocked"
+    ]
+   },
+   "fids": [
+    "7a061d78e8f5"
+   ],
+   "findings": [
+    "\"content security policy\" rendered as \"sisällön tietosuojakäytäntö\" (privacy policy) instead of a security policy."
+   ],
+   "source": "This page has a content security policy that prevents it from being loaded in this way.",
+   "original": "Tällä sivulla on sisällön tietosuojakäytäntö, joka estää sen sisällyttämisen toiseen sivuun tällä tavalla.",
+   "text": "Tällä sivulla on sisällön turvallisuuskäytäntö, joka estää sen sisällyttämisen toiseen sivuun tällä tavalla.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/override.ftl",
+   "string_id": "nsis-dir-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/override.ftl",
+    "key": [
+     "nsis-dir-text"
+    ]
+   },
+   "fids": [
+    "f25e1dd57f1f"
+   ],
+   "findings": [
+    "There is a stray comma before \"ja\" joining two commands in a row."
+   ],
+   "source": "Setup will install { $BrandFullNameDA } in the following folder. To install in a different folder, click Browse and select another folder. { $ClickInstructions }",
+   "original": "{ $BrandFullNameDA } asennetaan seuraavaan kansioon. Jos haluat asentaa sen johonkin toiseen kansioon, valitse Selaa, ja valitse toinen kansio. { $ClickInstructions }",
+   "text": "{ $BrandFullNameDA } asennetaan seuraavaan kansioon. Jos haluat asentaa sen johonkin toiseen kansioon, valitse Selaa ja valitse toinen kansio. { $ClickInstructions }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/styleeditor.ftl",
+   "string_id": "styleeditor-no-stylesheet-tip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/styleeditor.ftl",
+    "key": [
+     "styleeditor-no-stylesheet-tip"
+    ]
+   },
+   "fids": [
+    "58a088e2be6d"
+   ],
+   "findings": [
+    "`styleeditor-no-stylesheet-tip` uses a straight apostrophe"
+   ],
+   "source": "Perhaps you’d like to <a data-l10n-name=\"append-new-stylesheet\">append a new style sheet</a>?",
+   "original": "Perhaps you'd like to <a data-l10n-name=\"append-new-stylesheet\">append a new style sheet</a>?",
+   "text": "Perhaps you’d like to <a data-l10n-name=\"append-new-stylesheet\">append a new style sheet</a>?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "FullscreenDeniedContainerNotAllowed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "FullscreenDeniedContainerNotAllowed"
+    ]
+   },
+   "fids": [
+    "0bc9c83da6a6"
+   ],
+   "findings": [
+    "`FullscreenDeniedContainerNotAllowed` uses a straight apostrophe"
+   ],
+   "source": "Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.",
+   "original": "Request for fullscreen was denied because at least one of the document's containing elements is not an iframe or does not have an \"allowfullscreen\" attribute.",
+   "text": "Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an \"allowfullscreen\" attribute.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "ManifestInvalidType",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "ManifestInvalidType"
+    ]
+   },
+   "fids": [
+    "a1aeb746b10c"
+   ],
+   "findings": [
+    "`ManifestInvalidType` uses a straight apostrophe"
+   ],
+   "source": "Expected the %1$S’s %2$S member to be a %3$S.",
+   "original": "Expected the %1$S's %2$S member to be a %3$S.",
+   "text": "Expected the %1$S’s %2$S member to be a %3$S.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "ResponseTypeSyncXHRWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "ResponseTypeSyncXHRWarning"
+    ]
+   },
+   "fids": [
+    "d25da8c240cb"
+   ],
+   "findings": [
+    "`ResponseTypeSyncXHRWarning` uses a straight apostrophe"
+   ],
+   "source": "Use of XMLHttpRequest’s responseType attribute is no longer supported in the synchronous mode in window context.",
+   "original": "Use of XMLHttpRequest's responseType attribute is no longer supported in the synchronous mode in window context.",
+   "text": "Use of XMLHttpRequest’s responseType attribute is no longer supported in the synchronous mode in window context.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "TargetPrincipalDoesNotMatch",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "TargetPrincipalDoesNotMatch"
+    ]
+   },
+   "fids": [
+    "bd511ee6bd1f"
+   ],
+   "findings": [
+    "`TargetPrincipalDoesNotMatch` uses a straight apostrophe"
+   ],
+   "source": "Failed to execute ‘postMessage’ on ‘DOMWindow’: The target origin provided (‘%S’) does not match the recipient window’s origin (‘%S’).",
+   "original": "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('%S') does not match the recipient window's origin ('%S').",
+   "text": "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('%S') does not match the recipient window’s origin ('%S').",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "TimeoutSyncXHRWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "TimeoutSyncXHRWarning"
+    ]
+   },
+   "fids": [
+    "0553c7737deb"
+   ],
+   "findings": [
+    "`TimeoutSyncXHRWarning` uses a straight apostrophe"
+   ],
+   "source": "Use of XMLHttpRequest’s timeout attribute is not supported in the synchronous mode in window context.",
+   "original": "Use of XMLHttpRequest's timeout attribute is not supported in the synchronous mode in window context.",
+   "text": "Use of XMLHttpRequest’s timeout attribute is not supported in the synchronous mode in window context.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "IneligibleResource",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "IneligibleResource"
+    ]
+   },
+   "fids": [
+    "699425b10594"
+   ],
+   "findings": [
+    "`IneligibleResource` uses a straight apostrophe"
+   ],
+   "source": "“%1$S” is not eligible for integrity checks since it’s neither CORS-enabled nor same-origin.",
+   "original": "\"%1$S\" is not eligible for integrity checks since it's neither CORS-enabled nor same-origin.",
+   "text": "\"%1$S\" is not eligible for integrity checks since it’s neither CORS-enabled nor same-origin.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/chrome/global/printdialog.properties",
+   "string_id": "headerFooterCustom",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/chrome/global/printdialog.properties",
+    "key": [
+     "headerFooterCustom"
+    ]
+   },
+   "fids": [
+    "679b2f3c8634"
+   ],
+   "findings": [
+    "`headerFooterCustom` uses three dots where this locale uses …"
+   ],
+   "source": "Custom…",
+   "original": "Oma...",
+   "text": "Oma…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "addon-category-dictionary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "addon-category-dictionary"
+    ]
+   },
+   "fids": [
+    "7dce731e8cd9"
+   ],
+   "findings": [
+    "“Dictionaries” rendered as “Oikoluvut” while the rest of the page uses “sanastot”."
+   ],
+   "source": "Dictionaries",
+   "original": "Oikoluvut",
+   "text": "Sanastot",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-dropped-frames-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-dropped-frames-label"
+    ]
+   },
+   "fids": [
+    "cffacaf3c3e9"
+   ],
+   "findings": [
+    "Video frames called “kehykset” here but “ruudut” elsewhere on the same page."
+   ],
+   "source": "Dropped frames:",
+   "original": "Pudotetut kehykset:",
+   "text": "Pudotetut ruudut:",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/intl/regionNames.ftl",
+   "string_id": "region-name-bv",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/intl/regionNames.ftl",
+    "key": [
+     "region-name-bv"
+    ]
+   },
+   "fids": [
+    "a9840f2b54f6"
+   ],
+   "findings": [
+    "`region-name-bv` uses a straight apostrophe"
+   ],
+   "source": "Bouvet Island",
+   "original": "Bouvet'nsaari",
+   "text": "Bouvet’nsaari",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/certError.ftl",
+   "string_id": "cert-error-unknown-critical-extension",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/certError.ftl",
+    "key": [
+     "cert-error-unknown-critical-extension"
+    ]
+   },
+   "fids": [
+    "228593b5cfb3"
+   ],
+   "findings": [
+    "A certificate \"extension\" is rendered as \"pääte\" (suffix/file extension) instead of \"laajennus\"."
+   ],
+   "source": "{ -brand-short-name } blocked your visit to this site because the certificate provided for { $hostname } contains an unsupported critical extension.",
+   "original": "{ -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annettu varmenne sisältää ei-tuetun kriittisen päätteen.",
+   "text": "{ -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annettu varmenne sisältää ei-tuetun kriittisen laajennuksen.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "certerror-mitm-what-can-you-do-about-it-attack",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "certerror-mitm-what-can-you-do-about-it-attack"
+    ]
+   },
+   "fids": [
+    "ebb1c0c0a068"
+   ],
+   "findings": [
+    "\"attack\" is rendered as \"huijaus\" (a scam/hoax) here, while the parallel -sts string uses \"hyökkäys\"."
+   ],
+   "source": "If you are not familiar with <b>{ $mitm }</b>, then this could be an attack and you should not continue to the site.",
+   "original": "Jos et tunne <b>{ $mitm }</b>-ohjelmaa, kyseessä voi olla huijaus eikä sivustolle tulisi jatkaa.",
+   "text": "Jos et tunne <b>{ $mitm }</b>-ohjelmaa, kyseessä voi olla hyökkäys eikä sivustolle tulisi jatkaa.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

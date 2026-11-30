@@ -1,0 +1,408 @@
+{
+ "project": "firefox",
+ "locale": "el",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aboutLogins.ftl",
+   "string_id": "about-logins-menu-menuitem-export-logins2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutLogins.ftl",
+    "key": [
+     "about-logins-menu-menuitem-export-logins2"
+    ]
+   },
+   "fids": [
+    "827c3290eeb1"
+   ],
+   "findings": [
+    "`about-logins-menu-menuitem-export-logins2` uses three dots where this locale uses …"
+   ],
+   "source": "Export Passwords…",
+   "original": "Εξαγωγή κωδικών πρόσβασης...",
+   "text": "Εξαγωγή κωδικών πρόσβασης…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/protections.ftl",
+   "string_id": "bar-tooltip-social",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protections.ftl",
+    "key": [
+     "bar-tooltip-social"
+    ]
+   },
+   "fids": [
+    "7a8bafe493a1"
+   ],
+   "findings": [
+    "The plural variant of the aria-label is missing the opening parenthesis before the percentage."
+   ],
+   "source": "aria-label: {$count ->} [one] { $count } social media tracker ({ $percentage }%) [other] { $count } social media trackers ({ $percentage }%)\ntitle: Social Media Trackers",
+   "original": "{ $count } ιχνηλάτες κοινωνικών δικτύων { $percentage }%)",
+   "text": "{ $count } ιχνηλάτες κοινωνικών δικτύων ({ $percentage }%)",
+   "full_original": ".aria-label = { $count } ιχνηλάτες κοινωνικών δικτύων { $percentage }%)\n.title = Ιχνηλάτες κοινωνικών δικτύων",
+   "full_text": ".aria-label = { $count } ιχνηλάτες κοινωνικών δικτύων ({ $percentage }%)\n.title = Ιχνηλάτες κοινωνικών δικτύων",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/mui.ftl",
+   "string_id": "mui-untext-welcome-info-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/mui.ftl",
+    "key": [
+     "mui-untext-welcome-info-text"
+    ]
+   },
+   "fids": [
+    "f74283205498"
+   ],
+   "findings": [
+    "There is a stray space between the brand name and the period at the end of the sentence."
+   ],
+   "source": "This wizard will guide you through the uninstallation of { $BrandFullNameDA }.\n\nBefore starting the uninstallation, make sure { $BrandFullNameDA } is not running.\n\n{ $ClickInstructions }",
+   "original": "Αυτός ο βοηθός θα σας καθοδηγήσει στην αφαίρεση του { $BrandFullNameDA }.\n\nΠριν ξεκινήσετε, βεβαιωθείτε ότι δεν εκτελείται το { $BrandFullNameDA } .\n\n{ $ClickInstructions }",
+   "text": "Αυτός ο βοηθός θα σας καθοδηγήσει στην αφαίρεση του { $BrandFullNameDA }.\n\nΠριν ξεκινήσετε, βεβαιωθείτε ότι δεν εκτελείται το { $BrandFullNameDA }.\n\n{ $ClickInstructions }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/accessibility.ftl",
+   "string_id": "accessibility-text-label-issue-glyph",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/accessibility.ftl",
+    "key": [
+     "accessibility-text-label-issue-glyph"
+    ]
+   },
+   "fids": [
+    "d9cfe0367ca4"
+   ],
+   "findings": [
+    "Missing space between the word and the element name."
+   ],
+   "source": "Use <code>alt</code> attribute to label <span>mglyph</span> elements. <a>Learn more</a>",
+   "original": "Χρησιμοποιήστε την ιδιότητα <code>alt</code> για επισήμανση στοιχείων<span>mglyph</span>. <a>Μάθετε περισσότερα</a>",
+   "text": "Χρησιμοποιήστε την ιδιότητα <code>alt</code> για επισήμανση στοιχείων <span>mglyph</span>. <a>Μάθετε περισσότερα</a>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "MathML_DeprecatedMathVariantWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "MathML_DeprecatedMathVariantWarning"
+    ]
+   },
+   "fids": [
+    "cba767eb1bb1"
+   ],
+   "findings": [
+    "Closing single quote dropped from the code literal."
+   ],
+   "source": "“mathvariant='%S'” on MathML elements is deprecated and will be removed at a future date.",
+   "original": "Το «mathvariant='%S» σε στοιχεία MathML είναι παρωχημένο και θα αφαιρεθεί σε μελλοντική ημερομηνία.",
+   "text": "Το «mathvariant='%S'» σε στοιχεία MathML είναι παρωχημένο και θα αφαιρεθεί σε μελλοντική ημερομηνία.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/layout/layout_errors.properties",
+   "string_id": "CompositorAnimationWarningContentTooLarge2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/layout_errors.properties",
+    "key": [
+     "CompositorAnimationWarningContentTooLarge2"
+    ]
+   },
+   "fids": [
+    "6ef7349f433e"
+   ],
+   "findings": [
+    "Period instead of comma between the two frame-size values."
+   ],
+   "source": "Animation cannot be run on the compositor because the frame size (%1$S, %2$S) is too large relative to the viewport (larger than (%3$S, %4$S)) or larger than the maximum allowed value (%5$S, %6$S)",
+   "original": "Δεν είναι δυνατή η εκτέλεση του εφέ κίνησης στον συνθέτη επειδή το μέγεθος του καρέ (%1$S. %2$S) είναι πολύ μεγάλο σε σχέση με την περιοχή προβολής (μεγαλύτερο από (%3$S, %4$S)) ή μεγαλύτερο από τη μέγιστη επιτρεπόμενη τιμή (%5$S, %6$S)",
+   "text": "Δεν είναι δυνατή η εκτέλεση του εφέ κίνησης στον συνθέτη επειδή το μέγεθος του καρέ (%1$S, %2$S) είναι πολύ μεγάλο σε σχέση με την περιοχή προβολής (μεγαλύτερο από (%3$S, %4$S)) ή μεγαλύτερο από τη μέγιστη επιτρεπόμενη τιμή (%5$S, %6$S)",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutReader.ftl",
+   "string_id": "about-reader-character-spacing-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutReader.ftl",
+    "key": [
+     "about-reader-character-spacing-label"
+    ]
+   },
+   "fids": [
+    "1e919a84bd61"
+   ],
+   "findings": [
+    "“Character spacing” uses “διάστιχο”, which specifically means line spacing."
+   ],
+   "source": "label: Character spacing",
+   "original": "Διάστιχο χαρακτήρων",
+   "text": "Διάστημα χαρακτήρων",
+   "full_original": ".label = Διάστιχο χαρακτήρων",
+   "full_text": ".label = Διάστημα χαρακτήρων",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutReader.ftl",
+   "string_id": "about-reader-word-spacing-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutReader.ftl",
+    "key": [
+     "about-reader-word-spacing-label"
+    ]
+   },
+   "fids": [
+    "ffe82fe40375"
+   ],
+   "findings": [
+    "“Word spacing” uses “διάστιχο”, which specifically means line spacing."
+   ],
+   "source": "label: Word spacing",
+   "original": "Διάστιχο λέξεων",
+   "text": "Διάστημα λέξεων",
+   "full_original": ".label = Διάστιχο λέξεων",
+   "full_text": ".label = Διάστημα λέξεων",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "effective-content-sandbox-level",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "effective-content-sandbox-level"
+    ]
+   },
+   "fids": [
+    "b9e4202965ca"
+   ],
+   "findings": [
+    "“Content Process” becomes “content processing/editing” and the word order garbles the term."
+   ],
+   "source": "Effective Content Process Sandbox Level",
+   "original": "Αποτελεσματικό επίπεδο επεξεργασίας περιεχομένου sandbox",
+   "text": "Αποτελεσματικό επίπεδο διεργασίας περιεχομένου sandbox",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "media-codec-support-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "media-codec-support-error"
+    ]
+   },
+   "fids": [
+    "2377fb454906"
+   ],
+   "findings": [
+    "“Codec support information” becomes “encoding support information”, inconsistent with the heading on the same page."
+   ],
+   "source": "Codec support information unavailable. Try again after playing back a media file.",
+   "original": "Οι πληροφορίες υποστήριξης κωδικοποίησης δεν είναι διαθέσιμες. Δοκιμάστε ξανά μετά την αναπαραγωγή ενός αρχείου πολυμέσων.",
+   "text": "Οι πληροφορίες υποστήριξης codec δεν είναι διαθέσιμες. Δοκιμάστε ξανά μετά την αναπαραγωγή ενός αρχείου πολυμέσων.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutTelemetry.ftl",
+   "string_id": "about-telemetry-slow-sql-main",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutTelemetry.ftl",
+    "key": [
+     "about-telemetry-slow-sql-main"
+    ]
+   },
+   "fids": [
+    "a41ec8c4b3c7"
+   ],
+   "findings": [
+    "“Slow SQL statements” becomes “statements of slow SQL”, attaching “slow” to SQL instead of the statements."
+   ],
+   "source": "Slow SQL Statements on Main Thread",
+   "original": "Εντολές αργής SQL στο κύριο νήμα",
+   "text": "Αργές εντολές SQL στο κύριο νήμα",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutThirdParty.ftl",
+   "string_id": "third-party-detail-occurrences",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutThirdParty.ftl",
+    "key": [
+     "third-party-detail-occurrences"
+    ]
+   },
+   "fids": [
+    "c75ac640918c"
+   ],
+   "findings": [
+    "“Module” is rendered as “add-on” in the tooltip, naming a different Firefox concept."
+   ],
+   "source": "(value): Occurrences\ntitle: How many times this module was loaded.",
+   "original": "Επαναλήψεις",
+   "text": "Επαναλήψεις",
+   "full_original": "Επαναλήψεις\n.title = Αριθμός φορτώσεων αυτού του προσθέτου.",
+   "full_text": "Επαναλήψεις\n.title = Αριθμός φορτώσεων αυτής της μονάδας.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutThirdParty.ftl",
+   "string_id": "third-party-tag-background",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutThirdParty.ftl",
+    "key": [
+     "third-party-tag-background"
+    ]
+   },
+   "fids": [
+    "c3375169b7ba"
+   ],
+   "findings": [
+    "“This module” is rendered as “this add-on” in the tooltip."
+   ],
+   "source": "(value): Background\ntitle: This module did not block the application because it was loaded\nin the background.",
+   "original": "Παρασκήνιο",
+   "text": "Παρασκήνιο",
+   "full_original": "Παρασκήνιο\n.title = Αυτό το πρόσθετο δεν απέκλεισε την εφαρμογή επειδή φορτώθηκε στο παρασκήνιο.",
+   "full_text": "Παρασκήνιο\n.title = Αυτή η μονάδα δεν απέκλεισε την εφαρμογή επειδή φορτώθηκε στο παρασκήνιο.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/certviewer.ftl",
+   "string_id": "certificate-viewer-organization",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/certviewer.ftl",
+    "key": [
+     "certificate-viewer-organization"
+    ]
+   },
+   "fids": [
+    "116a966b0c4e"
+   ],
+   "findings": [
+    "The certificate field “Organization” is narrowed to “company”."
+   ],
+   "source": "Organization",
+   "original": "Εταιρεία",
+   "text": "Οργανισμός",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/global/unknownContentType.ftl",
+   "string_id": "unknowncontenttype-other",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/unknownContentType.ftl",
+    "key": [
+     "unknowncontenttype-other"
+    ]
+   },
+   "fids": [
+    "d8243f416524"
+   ],
+   "findings": [
+    "`unknowncontenttype-other` uses three dots where this locale uses …"
+   ],
+   "source": "label: Other…",
+   "original": "Άλλο...",
+   "text": "Άλλο…",
+   "full_original": ".label = Άλλο...",
+   "full_text": ".label = Άλλο…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

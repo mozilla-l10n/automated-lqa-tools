@@ -1,0 +1,1018 @@
+{
+ "project": "firefox",
+ "locale": "sv-SE",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aiFeatures.ftl",
+   "string_id": "ai-window-delete-all-memories-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiFeatures.ftl",
+    "key": [
+     "ai-window-delete-all-memories-message"
+    ]
+   },
+   "fids": [
+    "8224d75a9111"
+   ],
+   "findings": [
+    "`ai-window-delete-all-memories-message` uses three dots where this locale uses …"
+   ],
+   "source": "Existing memories will be deleted. If you don’t want any new memories created, uncheck the options to “Learn from…” in { -smart-window-brand-name } settings.",
+   "original": "Befintliga minnen raderas. Om du inte vill skapa några nya minnen, avmarkera alternativen för \"Lär dig av...\" i inställningarna för { -smart-window-brand-name }.",
+   "text": "Befintliga minnen raderas. Om du inte vill skapa några nya minnen, avmarkera alternativen för \"Lär dig av…\" i inställningarna för { -smart-window-brand-name }.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aiWindowContent.ftl",
+   "string_id": "smart-window-grouped-tabs-summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindowContent.ftl",
+    "key": [
+     "smart-window-grouped-tabs-summary"
+    ]
+   },
+   "fids": [
+    "cbb055da6abf"
+   ],
+   "findings": [
+    "Missing space between \"till\" and the count in the singular variant, producing e.g. \"la till1 flik\"."
+   ],
+   "source": "{$count ->} [one] Created the group “{ $label }” and added { $count } tab. [other] Created the group “{ $label }” and added { $count } tabs.",
+   "original": "Skapade gruppen \"{ $label }\" och lade till { $count } flikar.",
+   "text": "Skapade gruppen \"{ $label }\" och lade till { $count } flikar.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/appmenu.ftl",
+   "string_id": "appmenu-help-share-ideas",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appmenu.ftl",
+    "key": [
+     "appmenu-help-share-ideas"
+    ]
+   },
+   "fids": [
+    "2f8e41d69358"
+   ],
+   "findings": [
+    "`appmenu-help-share-ideas` uses three dots where this locale uses …"
+   ],
+   "source": "accesskey: S\nlabel: Share Ideas and Feedback…",
+   "original": "D",
+   "text": "D",
+   "full_original": ".accesskey = D\n.label = Dela idéer och feedback...",
+   "full_text": ".accesskey = D\n.label = Dela idéer och feedback…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "edit-popup-settings2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "edit-popup-settings2"
+    ]
+   },
+   "fids": [
+    "9c535ca6a0b1"
+   ],
+   "findings": [
+    "`edit-popup-settings2` uses three dots where this locale uses …"
+   ],
+   "source": "accesskey: M\nlabel: Manage pop-up and third-party redirect settings…",
+   "original": "H",
+   "text": "H",
+   "full_original": ".accesskey = H\n.label = Hantera popup-inställningar och omdirigeringsinställningar för tredje part...",
+   "full_text": ".accesskey = H\n.label = Hantera popup-inställningar och omdirigeringsinställningar för tredje part…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "menu-share-mac-picker-multiple",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "menu-share-mac-picker-multiple"
+    ]
+   },
+   "fids": [
+    "d41e4452718d"
+   ],
+   "findings": [
+    "`menu-share-mac-picker-multiple` uses three dots where this locale uses …"
+   ],
+   "source": "accesskey: M\nlabel: Messages, Mail, and More…",
+   "original": "M",
+   "text": "M",
+   "full_original": ".accesskey = M\n.label = Meddelanden, Mail och mer...",
+   "full_text": ".accesskey = M\n.label = Meddelanden, Mail och mer…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "restore-session-startup-suggestion-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "restore-session-startup-suggestion-message"
+    ]
+   },
+   "fids": [
+    "d8b1af2ee916"
+   ],
+   "findings": [
+    "Missing space after the bold question, so the two sentences run together in the visible text."
+   ],
+   "source": "<strong>Open previous tabs?</strong> You can restore your previous session from the { -brand-short-name } application menu <img data-l10n-name=\"icon\"/>, under History.",
+   "original": "<strong>Öppna tidigare flikar?</strong>Du kan återställa din tidigare session från programmenyn i { -brand-short-name } <img data-l10n-name=\"icon\"/>, under Historik.",
+   "text": "<strong>Öppna tidigare flikar?</strong> Du kan återställa din tidigare session från programmenyn i { -brand-short-name } <img data-l10n-name=\"icon\"/>, under Historik.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/menubar.ftl",
+   "string_id": "menu-help-share-ideas",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/menubar.ftl",
+    "key": [
+     "menu-help-share-ideas"
+    ]
+   },
+   "fids": [
+    "4981b4fe88a6"
+   ],
+   "findings": [
+    "`menu-help-share-ideas` uses three dots where this locale uses …"
+   ],
+   "source": "accesskey: S\nlabel: Share Ideas and Feedback…",
+   "original": "D",
+   "text": "D",
+   "full_original": ".accesskey = D\n.label = Dela idéer och feedback...",
+   "full_text": ".accesskey = D\n.label = Dela idéer och feedback…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/migrationWizard.ftl",
+   "string_id": "migration-chrome-windows-password-import-step1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/migrationWizard.ftl",
+    "key": [
+     "migration-chrome-windows-password-import-step1"
+    ]
+   },
+   "fids": [
+    "34add1741099"
+   ],
+   "findings": [
+    "Missing space before the \">\" separator in the menu path."
+   ],
+   "source": "Open the main menu <img data-l10n-name=\"chrome-icon-3dots\"/> and go to Passwords and Autofill > Google Password Manager.",
+   "original": "Öppna huvudmenyn <img data-l10n-name=\"chrome-icon-3dots\"/> och gå till Lösenord och autofyll> Googles lösenordshantering.",
+   "text": "Öppna huvudmenyn <img data-l10n-name=\"chrome-icon-3dots\"/> och gå till Lösenord och autofyll > Googles lösenordshantering.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "cfr-doorhanger-bookmark-fxa-link-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "cfr-doorhanger-bookmark-fxa-link-text"
+    ]
+   },
+   "fids": [
+    "36492b272b0f"
+   ],
+   "findings": [
+    "`cfr-doorhanger-bookmark-fxa-link-text` uses three dots where this locale uses …"
+   ],
+   "source": "Sync bookmarks now…",
+   "original": "Synkronisera bokmärken nu...",
+   "text": "Synkronisera bokmärken nu…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "restore-session-startup-suggestion-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "restore-session-startup-suggestion-message"
+    ]
+   },
+   "fids": [
+    "6007bb10b848"
+   ],
+   "findings": [
+    "Missing space between the bold heading and the following sentence."
+   ],
+   "source": "<strong>Open previous tabs?</strong> You can restore your previous session from the { -brand-short-name } application menu <img data-l10n-name=\"icon\"/>, under History.",
+   "original": "<strong>Öppna tidigare flikar?</strong>Du kan återställa din tidigare session från programmenyn i { -brand-short-name } <img data-l10n-name=\"icon\"/>, under Historik.",
+   "text": "<strong>Öppna tidigare flikar?</strong> Du kan återställa din tidigare session från programmenyn i { -brand-short-name } <img data-l10n-name=\"icon\"/>, under Historik.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "home-mode-choice-custom-srd",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "home-mode-choice-custom-srd"
+    ]
+   },
+   "fids": [
+    "3d022aec4b17"
+   ],
+   "findings": [
+    "`home-mode-choice-custom-srd` uses three dots where this locale uses …"
+   ],
+   "source": "label: Custom URLs…",
+   "original": "Anpassade webbadresser...",
+   "text": "Anpassade webbadresser…",
+   "full_original": ".label = Anpassade webbadresser...",
+   "full_text": ".label = Anpassade webbadresser…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-widget-section-minimize",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-widget-section-minimize"
+    ]
+   },
+   "fids": [
+    "2f8a33372784"
+   ],
+   "findings": [
+    "The English plural \"widgets\" is left untranslated in the tooltip while the rest of the surface uses \"widgetar\"."
+   ],
+   "source": "aria-label: Collapse all widgets to compact size\ntitle: Minimize widgets",
+   "original": "Komprimera alla widgetar till kompakt storlek",
+   "text": "Komprimera alla widgetar till kompakt storlek",
+   "full_original": ".aria-label = Komprimera alla widgetar till kompakt storlek\n.title = Minimera widgets",
+   "full_text": ".aria-label = Komprimera alla widgetar till kompakt storlek\n.title = Minimera widgetar",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/places.ftl",
+   "string_id": "places-edit-folder2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/places.ftl",
+    "key": [
+     "places-edit-folder2"
+    ]
+   },
+   "fids": [
+    "949ceb8ceb0d"
+   ],
+   "findings": [
+    "`places-edit-folder2` uses three dots where this locale uses …"
+   ],
+   "source": "accesskey: E\nlabel: Edit Folder…",
+   "original": "i",
+   "text": "i",
+   "full_original": ".accesskey = i\n.label = Redigera mapp...",
+   "full_text": ".accesskey = i\n.label = Redigera mapp…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/languages.ftl",
+   "string_id": "browser-languages-search",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/languages.ftl",
+    "key": [
+     "browser-languages-search"
+    ]
+   },
+   "fids": [
+    "2cb004684237",
+    "8748fc43c874"
+   ],
+   "findings": [
+    "`browser-languages-search` uses three dots where this locale uses …",
+    "Stray apostrophe at end of the string"
+   ],
+   "source": "Search for more languages…",
+   "original": "Sök efter fler språk...'",
+   "text": "Sök efter fler språk…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/languages.ftl",
+   "string_id": "browser-languages-searching",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/languages.ftl",
+    "key": [
+     "browser-languages-searching"
+    ]
+   },
+   "fids": [
+    "af11b9b5519a"
+   ],
+   "findings": [
+    "`browser-languages-searching` uses three dots where this locale uses …"
+   ],
+   "source": "label: Searching for languages…",
+   "original": "Söker efter språk...",
+   "text": "Söker efter språk…",
+   "full_original": ".label = Söker efter språk...",
+   "full_text": ".label = Söker efter språk…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "home-mode-choice-custom",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "home-mode-choice-custom"
+    ]
+   },
+   "fids": [
+    "aacd77dd0cb7"
+   ],
+   "findings": [
+    "`home-mode-choice-custom` uses three dots where this locale uses …"
+   ],
+   "source": "label: Custom URLs…",
+   "original": "Anpassade webbadresser...",
+   "text": "Anpassade webbadresser…",
+   "full_original": ".label = Anpassade webbadresser...",
+   "full_text": ".label = Anpassade webbadresser…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "sync-syncing-across-devices-empty-state2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "sync-syncing-across-devices-empty-state2"
+    ]
+   },
+   "fids": [
+    "70d2391ddfd0"
+   ],
+   "findings": [
+    "`sync-syncing-across-devices-empty-state2` uses three dots where this locale uses …"
+   ],
+   "source": "description: You aren’t syncing anything… yet. Start syncing to get all of your data on all your devices.\nlabel: Manage synced data",
+   "original": "Du synkroniserar ingenting ... ännu. Börja synkronisera för att få all din data på alla dina enheter.",
+   "text": "Du synkroniserar ingenting… ännu. Börja synkronisera för att få all din data på alla dina enheter.",
+   "full_original": ".description = Du synkroniserar ingenting ... ännu. Börja synkronisera för att få all din data på alla dina enheter.\n.label = Hantera synkroniserad data",
+   "full_text": ".description = Du synkroniserar ingenting… ännu. Börja synkronisera för att få all din data på alla dina enheter.\n.label = Hantera synkroniserad data",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/safebrowsing/blockedSite.ftl",
+   "string_id": "safeb-blocked-malware-page-learn-more-sumo",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/safebrowsing/blockedSite.ftl",
+    "key": [
+     "safeb-blocked-malware-page-learn-more-sumo"
+    ]
+   },
+   "fids": [
+    "4dc104aecad8"
+   ],
+   "findings": [
+    "English genitive apostrophe used on the brand term"
+   ],
+   "source": "Learn more about { -brand-short-name }’s Phishing and Malware Protection at <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
+   "original": "Läs mer om { -brand-short-name }’s skydd mot nätfiske och skadlig programvara på <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
+   "text": "Läs mer om { -brand-short-name }:s skydd mot nätfiske och skadlig programvara på <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/syncedTabs.ftl",
+   "string_id": "synced-tabs-sidebar-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/syncedTabs.ftl",
+    "key": [
+     "synced-tabs-sidebar-title"
+    ]
+   },
+   "fids": [
+    "03df6511baa4"
+   ],
+   "findings": [
+    "English title-casing of the second word (\"Flikar\")."
+   ],
+   "source": "Synced Tabs",
+   "original": "Synkade Flikar",
+   "text": "Synkade flikar",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/termsofuse.ftl",
+   "string_id": "tou-existing-user-spotlight-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/termsofuse.ftl",
+    "key": [
+     "tou-existing-user-spotlight-body"
+    ]
+   },
+   "fids": [
+    "0e217d717633"
+   ],
+   "findings": [
+    "Stray \">\" character after the privacy notice link."
+   ],
+   "source": "We’ve introduced a <a data-l10n-name=\"terms-of-use\">Terms of Use</a> and updated our <a data-l10n-name=\"privacy-notice\">Privacy Notice</a>.<br><br> Please take a moment to review and accept. <a data-l10n-name=\"learn-more\">Learn more</a>.",
+   "original": "Vi har introducerat <a data-l10n-name=\"terms-of-use\">användarvillkor</a> och uppdaterat vårt <a data-l10n-name=\"privacy-notice\">sekretessmeddelande</a> >.<br><br> Ta en stund att granska och acceptera. <a data-l10n-name=\"learn-more\">Läs mer</a>.",
+   "text": "Vi har introducerat <a data-l10n-name=\"terms-of-use\">användarvillkor</a> och uppdaterat vårt <a data-l10n-name=\"privacy-notice\">sekretessmeddelande</a>.<br><br> Ta en stund att granska och acceptera. <a data-l10n-name=\"learn-more\">Läs mer</a>.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/touchbar/touchbar.ftl",
+   "string_id": "open-sidebar",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/touchbar/touchbar.ftl",
+    "key": [
+     "open-sidebar"
+    ]
+   },
+   "fids": [
+    "74e8fff305dc"
+   ],
+   "findings": [
+    "\"Sidebars\" rendered as the obsolete \"Sidrad\" instead of the term used elsewhere in the product."
+   ],
+   "source": "Sidebars",
+   "original": "Sidrad",
+   "text": "Sidofält",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/chrome/overrides/appstrings.properties",
+   "string_id": "corruptedContentErrorv2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/overrides/appstrings.properties",
+    "key": [
+     "corruptedContentErrorv2"
+    ]
+   },
+   "fids": [
+    "dad6c968f478"
+   ],
+   "findings": [
+    "\"network protocol violation\" rendered as \"kränkning\", inconsistent with networkProtocolError"
+   ],
+   "source": "The site at %S has experienced a network protocol violation that cannot be repaired.",
+   "original": "Webbplatsen %S har upplevt en kränkning av nätverksprotokollet som inte kan repareras.",
+   "text": "Webbplatsen %S har upplevt en överträdelse av nätverksprotokollet som inte kan repareras.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/nsisstrings.properties",
+   "string_id": "STUB_BLURB_THIRD2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/nsisstrings.properties",
+    "key": [
+     "STUB_BLURB_THIRD2"
+    ]
+   },
+   "fids": [
+    "67df35a4762d"
+   ],
+   "findings": [
+    "Uses the plural/formal address \"ni\" where the locale consistently addresses the user with \"du\"."
+   ],
+   "source": "Thanks for building a better web with us",
+   "original": "Tack för att ni skapar en bättre webb tillsammans med oss",
+   "text": "Tack för att du skapar en bättre webb tillsammans med oss",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/aboutdebugging.ftl",
+   "string_id": "about-debugging-sidebar-runtime-item-waiting-for-browser",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/aboutdebugging.ftl",
+    "key": [
+     "about-debugging-sidebar-runtime-item-waiting-for-browser"
+    ]
+   },
+   "fids": [
+    "ad5b24ed86fc"
+   ],
+   "findings": [
+    "`about-debugging-sidebar-runtime-item-waiting-for-browser` uses three dots where this locale uses …"
+   ],
+   "source": "Waiting for browser…",
+   "original": "Väntar på webbläsare...",
+   "text": "Väntar på webbläsare…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/application.ftl",
+   "string_id": "manifest-loading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/application.ftl",
+    "key": [
+     "manifest-loading"
+    ]
+   },
+   "fids": [
+    "14a71c6e84b3"
+   ],
+   "findings": [
+    "`manifest-loading` uses three dots where this locale uses …"
+   ],
+   "source": "Loading manifest…",
+   "original": "Laddar manifest...",
+   "text": "Laddar manifest…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "ignoreContextItem.ignoreLines",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "ignoreContextItem.ignoreLines"
+    ]
+   },
+   "fids": [
+    "47ed1636be2a"
+   ],
+   "findings": [
+    "Editor lines called \"linjer\" here but \"rad\" in the adjacent singular item."
+   ],
+   "source": "Ignore lines",
+   "original": "Ignorera linjer",
+   "text": "Ignorera rader",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "settings.autoPrettyPrint.label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "settings.autoPrettyPrint.label"
+    ]
+   },
+   "fids": [
+    "529c341d7d9c"
+   ],
+   "findings": [
+    "\"pretty printing\" rendered as \"snygg utskrift\" (nice printout) instead of the file's own \"kodformatera\"."
+   ],
+   "source": "Automatic pretty printing",
+   "original": "Automatisk snygg utskrift",
+   "text": "Automatisk kodformatering",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "sourceSearch.search",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "sourceSearch.search"
+    ]
+   },
+   "fids": [
+    "d2187ca8825f"
+   ],
+   "findings": [
+    "`sourceSearch.search` uses three dots where this locale uses …"
+   ],
+   "source": "Search sources…",
+   "original": "Sök...",
+   "text": "Sök…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/inspector.properties",
+   "string_id": "inspectorBreakpointSubmenu.label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.properties",
+    "key": [
+     "inspectorBreakpointSubmenu.label"
+    ]
+   },
+   "fids": [
+    "bc5f9a39e40d"
+   ],
+   "findings": [
+    "\"Break on…\" rendered as \"Avbryt vid…\" (cancel at…), while the debugger uses \"Bryt vid…\"."
+   ],
+   "source": "Break on…",
+   "original": "Avbryt vid…",
+   "text": "Bryt vid…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/client/perftools.ftl",
+   "string_id": "perftools-presets-web-developer-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/perftools.ftl",
+    "key": [
+     "perftools-presets-web-developer-description"
+    ]
+   },
+   "fids": [
+    "a14ea433c8f5"
+   ],
+   "findings": [
+    "\"overhead\" rendered as \"pålägg\" (topping/markup) instead of the file's \"omkostnad\"."
+   ],
+   "source": "Recommended preset for most web app debugging, with low overhead.",
+   "original": "Rekommenderad förinställning för de flesta webbappfelsökningar, med lite pålägg.",
+   "text": "Rekommenderad förinställning för de flesta webbappfelsökningar, med låg omkostnad.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/highlighters.ftl",
+   "string_id": "gridtype-dual",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/highlighters.ftl",
+    "key": [
+     "gridtype-dual"
+    ]
+   },
+   "fids": [
+    "75088d4ec5ab"
+   ],
+   "findings": [
+    "Half-translated label: \"Rutnätsbehållare/Item\"."
+   ],
+   "source": "Grid Container/Item",
+   "original": "Rutnätsbehållare/Item",
+   "text": "Rutnätsbehållare/Rutnätsobjekt",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/styleinspector.properties",
+   "string_id": "rule.colorSwatch.tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/styleinspector.properties",
+    "key": [
+     "rule.colorSwatch.tooltip"
+    ]
+   },
+   "fids": [
+    "852c71a0479d"
+   ],
+   "findings": [
+    "Stray space before the comma in visible tooltip text."
+   ],
+   "source": "Click to open the color picker, Shift+click to change the color format",
+   "original": "Klicka för att öppna färgväljaren , skift + klicka för att ändra färgformatet",
+   "text": "Klicka för att öppna färgväljaren, skift + klicka för att ändra färgformatet",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-reverse-search-previous-button-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-reverse-search-previous-button-tooltip"
+    ]
+   },
+   "fids": [
+    "8a4b3e619c7d"
+   ],
+   "findings": [
+    "There is no space between \"träff\" and the opening bracket of the shortcut."
+   ],
+   "source": "Previous result ({ $shortcut })",
+   "original": "Föregående träff({ $shortcut })",
+   "text": "Föregående träff ({ $shortcut })",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/chrome/global/extensions.properties",
+   "string_id": "uninstall.confirmation.message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/chrome/global/extensions.properties",
+    "key": [
+     "uninstall.confirmation.message"
+    ]
+   },
+   "fids": [
+    "2fb1c5006812"
+   ],
+   "findings": [
+    "\"extension\" rendered \"Utökningen\" while the same file uses \"tillägg\" elsewhere."
+   ],
+   "source": "The extension “%S” is requesting to be uninstalled. What would you like to do?",
+   "original": "Utökningen “%S” begär att avinstalleras. Vad vill du göra?",
+   "text": "Tillägget “%S” begär att avinstalleras. Vad vill du göra?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/chrome/global/viewSource.properties",
+   "string_id": "context_goToLine_label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/chrome/global/viewSource.properties",
+    "key": [
+     "context_goToLine_label"
+    ]
+   },
+   "fids": [
+    "81e4321860d0"
+   ],
+   "findings": [
+    "A text line is called \"linje\" here but \"rad\" in every other string of the same dialog."
+   ],
+   "source": "Go to Line…",
+   "original": "Gå till linje…",
+   "text": "Gå till rad…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutReader.ftl",
+   "string_id": "about-reader-loading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutReader.ftl",
+    "key": [
+     "about-reader-loading"
+    ]
+   },
+   "fids": [
+    "42f250b216f7",
+    "7dab42037c23"
+   ],
+   "findings": [
+    "`about-reader-loading` uses three dots where this locale uses …",
+    "Three periods instead of an ellipsis character"
+   ],
+   "source": "Loading…",
+   "original": "Laddar...",
+   "text": "Laddar…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/global/processTypes.ftl",
+   "string_id": "process-type-extension",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/processTypes.ftl",
+    "key": [
+     "process-type-extension"
+    ]
+   },
+   "fids": [
+    "9d2eb2b36764"
+   ],
+   "findings": [
+    "\"Extension\" rendered \"Utökning\" where the tree uses \"Tillägg\"."
+   ],
+   "source": "Extension",
+   "original": "Utökning",
+   "text": "Tillägg",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-document-properties-page-size-orientation-landscape",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-document-properties-page-size-orientation-landscape"
+    ]
+   },
+   "fids": [
+    "fedaf43b9b37"
+   ],
+   "findings": [
+    "Page orientation called \"landskap\" instead of the term used throughout printing UI."
+   ],
+   "source": "landscape",
+   "original": "landskap",
+   "text": "liggande",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

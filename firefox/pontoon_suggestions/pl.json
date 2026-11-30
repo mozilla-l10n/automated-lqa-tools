@@ -1,0 +1,32 @@
+{
+ "project": "firefox",
+ "locale": "pl",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-error-fallback-refresh-link",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-error-fallback-refresh-link"
+    ]
+   },
+   "fids": [
+    "818a49248e8b"
+   ],
+   "findings": [
+    "Missing sentence-final period present in the source."
+   ],
+   "source": "Refresh page to try again.",
+   "original": "Odśwież stronę, aby spróbować ponownie",
+   "text": "Odśwież stronę, aby spróbować ponownie.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

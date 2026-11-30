@@ -15,3 +15,12 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+popup-trigger-redirect-menuitem @ browser/browser/browser.ftl — auto-suggest (2026-11-30, string 8acef860): Curly single quotes ‘…’ are the nl tree's majority quote convention (839 vs 9 curly-double), so this is not a defect.
+ip-protection-vpn-upgrade-link-1 @ browser/browser/ipProtection.ftl — auto-suggest (2026-11-30, string 1d66bc85): The en-US description also ends with a period, so the Dutch period mirrors the source.
+july-jam-body @ browser/browser/newtab/asrouter.ftl — auto-suggest (2026-11-30, string 85c07a1b): unreliable finding: Both '3.000' and '3000' are correct Dutch for four-digit numbers; harmonising is a stylistic choice.
+spotlight-peace-mind-body @ browser/browser/newtab/asrouter.ftl — auto-suggest (2026-11-30, string f8326fc6): unreliable finding: Both '3000' and '3.000' are correct Dutch for four-digit numbers; harmonising is a stylistic choice.
+newtab-custom-weather-toggle @ browser/browser/newtab/newtab.ftl — auto-suggest (2026-11-30, string 598d61ad): The Dutch description has no final period, matching en-US.
+fx100-thank-you-subtitle @ browser/browser/newtab/onboarding.ftl — auto-suggest (2026-11-30, string b38e1731): unreliable finding: '100ste' and '100e' are both standard Dutch ordinal spellings; choosing one is stylistic.
+fx100-upgrade-thank-you-body @ browser/browser/newtab/onboarding.ftl — auto-suggest (2026-11-30, string 0546ce59): unreliable finding: '100e' and '100ste' are both standard Dutch ordinal spellings; choosing one is stylistic.
+about-processes-total-memory-size-changed @ toolkit/toolkit/about/aboutProcesses.ftl — auto-suggest (2026-11-30, string 3afcab4c): This string already has the space between number and unit that the finding calls correct Dutch.
+download-utils-time-pair @ toolkit/toolkit/downloads/downloadUtils.ftl — auto-suggest (2026-11-30, string 1f101b9b): This string already has the space between number and unit that the finding calls correct Dutch.

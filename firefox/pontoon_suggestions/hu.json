@@ -1,0 +1,535 @@
+{
+ "project": "firefox",
+ "locale": "hu",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "content-analysis-panel-text-styled2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "content-analysis-panel-text-styled2"
+    ]
+   },
+   "fids": [
+    "fab42b6bffd2"
+   ],
+   "findings": [
+    "Missing space after the bold agent name and stray spaces inside the link text."
+   ],
+   "source": "Your organization uses <b>{ $agentName }</b> to control how sensitive data may be shared. <a data-l10n-name=\"info\">Learn more</a>",
+   "original": "Az Ön szervezete <b>{ $agentName }</b>segítségével szabályozza az érzékeny adatok megosztását. <a data-l10n-name=\"info\"> Tudjon meg többet </a>",
+   "text": "Az Ön szervezete <b>{ $agentName }</b> segítségével szabályozza az érzékeny adatok megosztását. <a data-l10n-name=\"info\">Tudjon meg többet</a>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "onboarding-refresh-terms-of-use-with-links",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "onboarding-refresh-terms-of-use-with-links"
+    ]
+   },
+   "fids": [
+    "68e1f89fe6e6"
+   ],
+   "findings": [
+    "Stray space before the closing anchor tag creates a space before the period in the rendered sentence."
+   ],
+   "source": "By continuing, you agree to the <a data-l10n-name=\"terms_of_use\">{ -brand-product-name } Terms of Use</a> and our <a data-l10n-name=\"privacy_notice\">Privacy Notice</a>. To help improve the browser, { -brand-product-name } sends diagnostic and interaction data to { -vendor-short-name }.",
+   "original": "A folytatással elfogadja a <a data-l10n-name=\"terms_of_use\">{ -brand-product-name } felhasználási feltételeit</a> és az <a data-l10n-name=\"privacy_notice\">Adatvédelmi nyilatkozatunkat </a>. A böngésző fejlesztése érdekében a { -brand-product-name } diagnosztikai és használati adatokat küld a { -vendor-short-name } részére.",
+   "text": "A folytatással elfogadja a <a data-l10n-name=\"terms_of_use\">{ -brand-product-name } felhasználási feltételeit</a> és az <a data-l10n-name=\"privacy_notice\">Adatvédelmi nyilatkozatunkat</a>. A böngésző fejlesztése érdekében a { -brand-product-name } diagnosztikai és használati adatokat küld a { -vendor-short-name } részére.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/fonts.ftl",
+   "string_id": "fonts-langgroup-latin",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/fonts.ftl",
+    "key": [
+     "fonts-langgroup-latin"
+    ]
+   },
+   "fids": [
+    "fbb0a3a95e57"
+   ],
+   "findings": [
+    "Script name lowercased while every other entry in the list is capitalized."
+   ],
+   "source": "label: Latin",
+   "original": "latin",
+   "text": "Latin",
+   "full_original": ".label = latin",
+   "full_text": ".label = Latin",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/permissions.ftl",
+   "string_id": "permissions-site-app-links-desc",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/permissions.ftl",
+    "key": [
+     "permissions-site-app-links-desc"
+    ]
+   },
+   "fids": [
+    "9da2c523abf7"
+   ],
+   "findings": [
+    "The aside opens with an en dash but closes with a comma, so the paired punctuation doesn't match."
+   ],
+   "source": "These sites are blocked from asking to open app links, like email (mailto:). Remove a site to allow it to ask again.",
+   "original": "Ezeknél a webhelyeknél blokkolva van, hogy alkalmazáshivatkozások – például az e-mailek (mailto:), megnyitását kérjék. Távolítson el egy webhelyet, hogy újra rákérdezzen.",
+   "text": "Ezeknél a webhelyeknél blokkolva van, hogy alkalmazáshivatkozások – például az e-mailek (mailto:) – megnyitását kérjék. Távolítson el egy webhelyet, hogy újra rákérdezzen.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/permissions.ftl",
+   "string_id": "permissions-site-local-network-window",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/permissions.ftl",
+    "key": [
+     "permissions-site-local-network-window"
+    ]
+   },
+   "fids": [
+    "82558d54682f"
+   ],
+   "findings": [
+    "Missing space after the en dash in the window title."
+   ],
+   "source": "style: { permissions-window2.style }\ntitle: Settings - Local Network Devices",
+   "original": "{ permissions-window2.style }",
+   "text": "{ permissions-window2.style }",
+   "full_original": ".style = { permissions-window2.style }\n.title = Beállítások –Helyi hálózati eszközök",
+   "full_text": ".style = { permissions-window2.style }\n.title = Beállítások – Helyi hálózati eszközök",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "privacy-segmentation-radio-off",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "privacy-segmentation-radio-off"
+    ]
+   },
+   "fids": [
+    "15d619310bc0"
+   ],
+   "findings": [
+    "Missing space between the article and the brand placeholder."
+   ],
+   "source": "label: Use { -brand-product-name } recommendations",
+   "original": "A{ -brand-product-name } javaslatainak használata",
+   "text": "A { -brand-product-name } javaslatainak használata",
+   "full_original": ".label = A{ -brand-product-name } javaslatainak használata",
+   "full_text": ".label = A { -brand-product-name } javaslatainak használata",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/sync.ftl",
+   "string_id": "fxa-menu-signed-out-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sync.ftl",
+    "key": [
+     "fxa-menu-signed-out-description"
+    ]
+   },
+   "fids": [
+    "e703a8d16cdd"
+   ],
+   "findings": [
+    "A sentence-final period was added where the en-US short status line has none."
+   ],
+   "source": "You’re signed out",
+   "original": "Ön kijelentkezett.",
+   "text": "Ön kijelentkezett",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/chrome/browser/browser.properties",
+   "string_id": "keywordURIFixup.goTo",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/browser.properties",
+    "key": [
+     "keywordURIFixup.goTo"
+    ]
+   },
+   "fids": [
+    "ec66932c1478"
+   ],
+   "findings": [
+    "Informal second-person address in a UI button, breaking the locale's formal register."
+   ],
+   "source": "Yes, take me to %S",
+   "original": "Igen, vigyél ide: %S",
+   "text": "Igen, vigyen ide: %S",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/updater/updater.ini",
+   "string_id": "Strings.InfoText",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/updater/updater.ini",
+    "key": [
+     "Strings",
+     "InfoText"
+    ]
+   },
+   "fids": [
+    "7e97d31673df"
+   ],
+   "findings": [
+    "`Strings.InfoText` uses three dots where this locale uses …"
+   ],
+   "source": "%MOZ_APP_DISPLAYNAME% is installing your updates and will start in a few moments…",
+   "original": "A %MOZ_APP_DISPLAYNAME% telepíti a frissítéseket, és pár pillanat múlva elindul...",
+   "text": "A %MOZ_APP_DISPLAYNAME% telepíti a frissítéseket, és pár pillanat múlva elindul…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "BE",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-input-editor-onboarding",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-input-editor-onboarding"
+    ]
+   },
+   "fids": [
+    "034756338718",
+    "2f0f6bd214a9"
+   ],
+   "findings": [
+    "\"Iterate on your code faster\" is rendered as \"step through the code faster\".",
+    "The space comes before the comma and is missing after it."
+   ],
+   "source": "Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name=\"enter-key\">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name=\"run-shortcut\">{ $runShortcut }</span> to run.",
+   "original": "Lépkedjen gyorsabban a kódban az új többsoros szerkesztőmóddal. Új sorok hozzáadásához használja a <span data-l10n-name=\"enter-key\">{ webconsole-enter-key }</span> ,a futtatáshoz pedig a <span data-l10n-name=\"run-shortcut\">{ $runShortcut }</span> billentyűkombinációt.",
+   "text": "Dolgozzon gyorsabban a kódján az új többsoros szerkesztőmóddal. Új sorok hozzáadásához használja a <span data-l10n-name=\"enter-key\">{ webconsole-enter-key }</span>, a futtatáshoz pedig a <span data-l10n-name=\"run-shortcut\">{ $runShortcut }</span> billentyűkombinációt.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/accessibility/AccessFu.properties",
+   "string_id": "heading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/accessibility/AccessFu.properties",
+    "key": [
+     "heading"
+    ]
+   },
+   "fids": [
+    "871cf69c7e32"
+   ],
+   "findings": [
+    "“heading” is translated as “fejléc”, the same word used for “header”, collapsing two distinct roles."
+   ],
+   "source": "heading",
+   "original": "fejléc",
+   "text": "címsor",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/layout/css.properties",
+   "string_id": "TooLargeDashedRadius",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/css.properties",
+    "key": [
+     "TooLargeDashedRadius"
+    ]
+   },
+   "fids": [
+    "485cfcf209f8"
+   ],
+   "findings": [
+    "`TooLargeDashedRadius` uses straight double quotes"
+   ],
+   "source": "Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.",
+   "original": "A szegélysugár túl nagy a \"dashed\" stílushoz (a korlát 100000px). Megjelenítés tömörként.",
+   "text": "A szegélysugár túl nagy a „dashed” stílushoz (a korlát 100000px). Megjelenítés tömörként.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/layout/css.properties",
+   "string_id": "TooLargeDottedRadius",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/css.properties",
+    "key": [
+     "TooLargeDottedRadius"
+    ]
+   },
+   "fids": [
+    "896a4b6fbe0e"
+   ],
+   "findings": [
+    "`TooLargeDottedRadius` uses straight double quotes"
+   ],
+   "source": "Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.",
+   "original": "A szegélysugár túl nagy a \"dotted\" stílushoz (a korlát 100000px). Megjelenítés tömörként.",
+   "text": "A szegélysugár túl nagy a „dotted” stílushoz (a korlát 100000px). Megjelenítés tömörként.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/crashreporter/crashreporter.ftl",
+   "string_id": "crashreporter-button-details",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/crashreporter/crashreporter.ftl",
+    "key": [
+     "crashreporter-button-details"
+    ]
+   },
+   "fids": [
+    "17e76cc63b8f"
+   ],
+   "findings": [
+    "`crashreporter-button-details` uses three dots where this locale uses …"
+   ],
+   "source": "Details…",
+   "original": "Részletek...",
+   "text": "Részletek…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/crashreporter/crashreporter.ftl",
+   "string_id": "crashreporter-resubmit-status",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/crashreporter/crashreporter.ftl",
+    "key": [
+     "crashreporter-resubmit-status"
+    ]
+   },
+   "fids": [
+    "232e4dc67035"
+   ],
+   "findings": [
+    "`crashreporter-resubmit-status` uses three dots where this locale uses …"
+   ],
+   "source": "Resending reports that previously failed to send…",
+   "original": "A korábban sikertelenül elküldött bejelentések újraküldése...",
+   "text": "A korábban sikertelenül elküldött bejelentések újraküldése…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/crashreporter/crashreporter.ftl",
+   "string_id": "crashreporter-submit-in-progress",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/crashreporter/crashreporter.ftl",
+    "key": [
+     "crashreporter-submit-in-progress"
+    ]
+   },
+   "fids": [
+    "f7d4520d5b07"
+   ],
+   "findings": [
+    "`crashreporter-submit-in-progress` uses three dots where this locale uses …"
+   ],
+   "source": "Submitting your report…",
+   "original": "Bejelentés elküldése...",
+   "text": "Bejelentés elküldése…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-consecutive-frames",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-consecutive-frames"
+    ]
+   },
+   "fids": [
+    "17dd3ae6d3c8"
+   ],
+   "findings": [
+    "Video \"frames\" rendered as \"keretek\" (borders) instead of \"képkockák\" used elsewhere in the file."
+   ],
+   "source": "Consecutive Frames",
+   "original": "Egymást követő keretek",
+   "text": "Egymást követő képkockák",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/downloads/downloadUI.ftl",
+   "string_id": "download-ui-confirm-quit-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/downloads/downloadUI.ftl",
+    "key": [
+     "download-ui-confirm-quit-button"
+    ]
+   },
+   "fids": [
+    "b21c04d7ff06"
+   ],
+   "findings": [
+    "The Windows variant of this button label ends in a question mark, but the en-US source and the other variant do not."
+   ],
+   "source": "{$sel_1 ->} [windows] Exit { -brand-short-name } [other] Quit { -brand-short-name }",
+   "original": "Kilép a { -brand-short-name }ból",
+   "text": "Kilép a { -brand-short-name }ból",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-dns-not-found-offline-hint-reconnect",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-dns-not-found-offline-hint-reconnect"
+    ]
+   },
+   "fids": [
+    "8f7ce3ba2ffe"
+   ],
+   "findings": [
+    "\"Wi-Fi\" written with an en dash instead of a hyphen."
+   ],
+   "source": "Disconnect and reconnect to Wi-Fi.",
+   "original": "Bontsa a kapcsolatot, majd kapcsolódjon újra a Wi–Fi-hez.",
+   "text": "Bontsa a kapcsolatot, majd kapcsolódjon újra a Wi-Fi-hez.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/updates/backgroundupdate.ftl",
+   "string_id": "backgroundupdate-task-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/updates/backgroundupdate.ftl",
+    "key": [
+     "backgroundupdate-task-description"
+    ]
+   },
+   "fids": [
+    "060d111213a3"
+   ],
+   "findings": [
+    "Stray space before a comma."
+   ],
+   "source": "The Background Update task checks for updates to { -brand-short-name } when { -brand-short-name } is not running. This task is installed automatically by { -brand-short-name }, and is reinstalled when { -brand-short-name } runs. To disable this task, update the browser settings or the { -brand-short-name } enterprise policy setting “BackgroundAppUpdate”.",
+   "original": "A háttérfrissítési feladat ellenőrzi a { -brand-short-name } frissítéseit , ha a { -brand-short-name } nem fut. A feladat automatikusan települ a { -brand-short-name }szal, a { -brand-short-name } futásakor pedig újratelepítésre kerül. A feladat letiltásához frissítse a böngészőbeállításokat, vagy a „BackgroundAppUpdate” { -brand-short-name } vállalati házirend-beállítást.",
+   "text": "A háttérfrissítési feladat ellenőrzi a { -brand-short-name } frissítéseit, ha a { -brand-short-name } nem fut. A feladat automatikusan települ a { -brand-short-name }szal, a { -brand-short-name } futásakor pedig újratelepítésre kerül. A feladat letiltásához frissítse a böngészőbeállításokat, vagy a „BackgroundAppUpdate” { -brand-short-name } vállalati házirend-beállítást.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

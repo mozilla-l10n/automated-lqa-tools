@@ -6596,6 +6596,34 @@
   },
   {
    "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/appmenu.ftl",
+   "string_id": "appmenu-remote-tabs-opensettings",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appmenu.ftl",
+    "key": [
+     "appmenu-remote-tabs-opensettings"
+    ]
+   },
+   "fids": [
+    "ef8a589eb91b"
+   ],
+   "findings": [
+    "'Settings' is rendered as 選項 (Options). The same menu uses 設定."
+   ],
+   "source": "label: Settings",
+   "original": "選項",
+   "text": "設定",
+   "full_original": ".label = 選項",
+   "full_text": ".label = 設定",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
    "group": "B",
    "file": "browser/browser/confirmationHints.ftl",
    "string_id": "confirmation-hint-tab-group-button-removed",

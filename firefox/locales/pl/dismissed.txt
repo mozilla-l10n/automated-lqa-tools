@@ -18,3 +18,5 @@
 
 aiwindow-feedback-disclaimer — acceptable: "pomoże ulepszyć" carries the submission and its purpose well enough in Polish
 aiwindow-firstrun-memories-privacy-title — acceptable: "Domyślnie prywatne" is the agreed Polish rendering of "Private by design"
+GTK2Conflict2 @ dom/chrome/dom/dom.properties — auto-suggest (2026-11-30, string 36933f09): unreliable finding: The quotes wrap values in code-like key="%S" attribute syntax in a developer console message, where straight quotes are a plausible, acceptable choice rather than a clear typographic error.
+WinConflict2 @ dom/chrome/dom/dom.properties — auto-suggest (2026-11-30, string 65d0d189): unreliable finding: The quotes wrap values in code-like key="%S" attribute syntax in a developer console message, where straight quotes are a plausible, acceptable choice rather than a clear typographic error.

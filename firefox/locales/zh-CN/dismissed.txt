@@ -15,3 +15,7 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+autofill-country-warning-message-2 @ browser/browser/preferences/formAutofill.ftl — auto-suggest (2026-11-30, string f6b221e8): unreliable finding: A full sentence ending in 。 is normal Chinese punctuation; not clearly a defect.
+webconsole-console-api-disabled @ devtools/shared/webconsole.ftl — auto-suggest (2026-11-30, string 77d030eb): unreliable finding: Half-width parentheses and commas around a list of Latin code identifiers are commonly accepted in zh-CN; the change is stylistic.
+xslt-parse-failure @ dom/dom/xslt.ftl — auto-suggest (2026-11-30, string 36f155d7): unreliable finding: 样式表单 is an established, if less common, rendering of 'stylesheet'; this is a terminology preference, not a typography defect.
+about-webrtc-aec-logging-unavailable-sandbox @ toolkit/toolkit/about/aboutWebrtc.ftl — auto-suggest (2026-11-30, string 6ee93ea0): unreliable finding: CJK–Latin spacing is not a recorded zh-CN convention and unspaced mixing is acceptable; adding spaces would be stylistic.

@@ -1,0 +1,432 @@
+{
+ "project": "firefox",
+ "locale": "ko",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aiFeatures.ftl",
+   "string_id": "ai-window-delete-all-memories-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiFeatures.ftl",
+    "key": [
+     "ai-window-delete-all-memories-message"
+    ]
+   },
+   "fids": [
+    "1f101d140bd1"
+   ],
+   "findings": [
+    "`ai-window-delete-all-memories-message` uses three dots where this locale uses …"
+   ],
+   "source": "Existing memories will be deleted. If you don’t want any new memories created, uncheck the options to “Learn from…” in { -smart-window-brand-name } settings.",
+   "original": "기존에 저장된 기억이 모두 삭제됩니다. 새로운 기억이 생성되는 것을 원치 않으시면 { -smart-window-brand-name } 설정에서 '...에서 학습' 옵션을 끄세요.",
+   "text": "기존에 저장된 기억이 모두 삭제됩니다. 새로운 기억이 생성되는 것을 원치 않으시면 { -smart-window-brand-name } 설정에서 '…에서 학습' 옵션을 끄세요.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "aiwindow-input-cta-menu-label-search-with",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "aiwindow-input-cta-menu-label-search-with"
+    ]
+   },
+   "fids": [
+    "61700d70ff0c"
+   ],
+   "findings": [
+    "`aiwindow-input-cta-menu-label-search-with` uses three dots where this locale uses …"
+   ],
+   "source": "Search with…",
+   "original": "다음으로 검색...",
+   "text": "다음으로 검색…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartbar-placeholder-hint-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartbar-placeholder-hint-1"
+    ]
+   },
+   "fids": [
+    "9facacd6e84e"
+   ],
+   "findings": [
+    "`smartbar-placeholder-hint-1` uses three dots where this locale uses …"
+   ],
+   "source": "Use @ to mention recent tabs…",
+   "original": "@로 최근 탭 지정...",
+   "text": "@로 최근 탭 지정…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/contentCrash.ftl",
+   "string_id": "crashed-subframe-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/contentCrash.ftl",
+    "key": [
+     "crashed-subframe-title"
+    ]
+   },
+   "fids": [
+    "4e7caca1bef1"
+   ],
+   "findings": [
+    "A space is missing between the two sentences."
+   ],
+   "source": "title: Part of this page crashed. To let { -brand-product-name } know about this issue and get it fixed faster, please submit a report.",
+   "original": "이 페이지의 일부가 손상되었습니다.{ -brand-product-name }에게 이 문제를 알리고 더 빨리 해결하려면 보고서를 제출하세요.",
+   "text": "이 페이지의 일부가 손상되었습니다. { -brand-product-name }에게 이 문제를 알리고 더 빨리 해결하려면 보고서를 제출하세요.",
+   "full_original": ".title = 이 페이지의 일부가 손상되었습니다.{ -brand-product-name }에게 이 문제를 알리고 더 빨리 해결하려면 보고서를 제출하세요.",
+   "full_text": ".title = 이 페이지의 일부가 손상되었습니다. { -brand-product-name }에게 이 문제를 알리고 더 빨리 해결하려면 보고서를 제출하세요.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "sidebar-button-callout-vertical-tabs",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "sidebar-button-callout-vertical-tabs"
+    ]
+   },
+   "fids": [
+    "e616ea301b9c"
+   ],
+   "findings": [
+    "A stray space separates the noun from its object particle."
+   ],
+   "source": "To show your tabs, select the sidebar button in the toolbar.",
+   "original": "탭을 표시하려면, 도구 모음에서 사이드바 버튼 을 선택하세요.",
+   "text": "탭을 표시하려면, 도구 모음에서 사이드바 버튼을 선택하세요.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/genai.ftl",
+   "string_id": "genai-input-ask-provider",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/genai.ftl",
+    "key": [
+     "genai-input-ask-provider"
+    ]
+   },
+   "fids": [
+    "b2cb357a77d5"
+   ],
+   "findings": [
+    "`genai-input-ask-provider` uses three dots where this locale uses …"
+   ],
+   "source": "placeholder: Ask { $provider }…",
+   "original": "{ $provider }에게 물어보기...",
+   "text": "{ $provider }에게 물어보기…",
+   "full_original": ".placeholder = { $provider }에게 물어보기...",
+   "full_text": ".placeholder = { $provider }에게 물어보기…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/browser/preferences/moreFromMozilla.ftl",
+   "string_id": "more-from-moz-firefox-relay-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/moreFromMozilla.ftl",
+    "key": [
+     "more-from-moz-firefox-relay-button"
+    ]
+   },
+   "fids": [
+    "e4bd7e7c3085"
+   ],
+   "findings": [
+    "The space between the brand name and 받기 is missing."
+   ],
+   "source": "Get { -relay-brand-short-name }",
+   "original": "{ -relay-brand-short-name }받기",
+   "text": "{ -relay-brand-short-name } 받기",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "DE",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "noDomMutationBreakpoints.notice",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "noDomMutationBreakpoints.notice"
+    ]
+   },
+   "fids": [
+    "6b1047c5a37f",
+    "538f0806ce76"
+   ],
+   "findings": [
+    "`noDomMutationBreakpoints.notice` quotes “중단...” but the string it names, `watchpoints.submenu`, reads “중단…”",
+    "`noDomMutationBreakpoints.notice` uses three dots where this locale uses …"
+   ],
+   "source": "Right click an element in the Inspector and select “Break on…” to add a breakpoint",
+   "original": "검사기에서 요소를 마우스 오른쪽 버튼으로 누르고 \"중단...\"을 선택하여 중단점 추가",
+   "text": "검사기에서 요소를 마우스 오른쪽 버튼으로 누르고 \"중단…\"을 선택하여 중단점 추가",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "UseOfCaptureEventsWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "UseOfCaptureEventsWarning"
+    ]
+   },
+   "fids": [
+    "ab7e64954471"
+   ],
+   "findings": [
+    "The space between the method name and 메소드 is missing."
+   ],
+   "source": "Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener",
+   "original": "captureEvents()는 더 이상 사용되지 않습니다. DOM 2의 addEventListener()메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener 를 참조하세요.",
+   "text": "captureEvents()는 더 이상 사용되지 않습니다. DOM 2의 addEventListener() 메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener 를 참조하세요.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "UseOfReleaseEventsWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "UseOfReleaseEventsWarning"
+    ]
+   },
+   "fids": [
+    "7ba3408d26a1"
+   ],
+   "findings": [
+    "The space between the method name and 메소드 is missing."
+   ],
+   "source": "Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/removeEventListener",
+   "original": "releaseEvents()는 더 이상 사용되지 않습니다. DOM 2의 removeEventListener()메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 https://developer.mozilla.org/docs/Web/API/EventTarget/removeEventListener 를 참조하세요.",
+   "text": "releaseEvents()는 더 이상 사용되지 않습니다. DOM 2의 removeEventListener() 메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 https://developer.mozilla.org/docs/Web/API/EventTarget/removeEventListener 를 참조하세요.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-capture-events",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-capture-events"
+    ]
+   },
+   "fids": [
+    "0e03841d84ae"
+   ],
+   "findings": [
+    "There is no space between the method name and \"메소드\"."
+   ],
+   "source": "Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help { $url }",
+   "original": "captureEvents()는 더 이상 사용되지 않습니다. DOM 2의 addEventListener()메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.",
+   "text": "captureEvents()는 더 이상 사용되지 않습니다. DOM 2의 addEventListener() 메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-release-events",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-release-events"
+    ]
+   },
+   "fids": [
+    "79b4d7331eac"
+   ],
+   "findings": [
+    "There is no space between the method name and \"메소드\"."
+   ],
+   "source": "Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }",
+   "original": "releaseEvents()는 더 이상 사용되지 않습니다. DOM 2의 removeEventListener()메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.",
+   "text": "releaseEvents()는 더 이상 사용되지 않습니다. DOM 2의 removeEventListener() 메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "shortcuts-remove-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "shortcuts-remove-button"
+    ]
+   },
+   "fids": [
+    "9fe9480ab648"
+   ],
+   "findings": [
+    "'Shortcut' is rendered as 바로 가기 here but as 단축키 in every other string in the shortcut-management UI."
+   ],
+   "source": "aria-label: Remove shortcut",
+   "original": "바로 가기 제거",
+   "text": "단축키 제거",
+   "full_original": ".aria-label = 바로 가기 제거",
+   "full_text": ".aria-label = 단축키 제거",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutGlean.ftl",
+   "string_id": "about-glean-ping-list-optgroup-built-in",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutGlean.ftl",
+    "key": [
+     "about-glean-ping-list-optgroup-built-in"
+    ]
+   },
+   "fids": [
+    "a392af02f6ab"
+   ],
+   "findings": [
+    "'Pings' is left in English here, but the rest of the page, including the sibling optgroup, translates it as 핑."
+   ],
+   "source": "label: Built-in Pings",
+   "original": "내장 Ping",
+   "text": "내장 핑",
+   "full_original": ".label = 내장 Ping",
+   "full_text": ".label = 내장 핑",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "can-sandbox-content",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "can-sandbox-content"
+    ]
+   },
+   "fids": [
+    "a1a2c472456e"
+   ],
+   "findings": [
+    "'Content' is spelled 콘텐트 here, while the rest of the file uses 콘텐츠."
+   ],
+   "source": "Content Process Sandboxing",
+   "original": "콘텐트 프로세스 샌드박싱",
+   "text": "콘텐츠 프로세스 샌드박싱",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-raw-local-candidate",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-raw-local-candidate"
+    ]
+   },
+   "fids": [
+    "cd65e00eec87"
+   ],
+   "findings": [
+    "'Local' is rendered as 지역 here but as 로컬 everywhere else on the page."
+   ],
+   "source": "Raw Local Candidate",
+   "original": "원시 지역 후보자",
+   "text": "원시 로컬 후보자",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}
