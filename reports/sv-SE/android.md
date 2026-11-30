@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 53 of 2,625 |
+| **Strings reviewed this run** | 16 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,28 +18,9 @@ Also for sv-SE: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (4)
+### 🆕 New findings (0)
 
-- `mozac_feature_prompts_save_payment_method_prompt_body_with_security_code` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-sv-rSE/strings.xml` — The neuter possessive "ditt" is shared with the common-gender noun "säkerhetskod", so the possessive doesn't agree.
-    - Current: `ditt kortnummer och säkerhetskod`
-    - Source: `%s encrypts your card number and security code for faster payments later.`
-    - Suggest: `ditt kortnummer och din säkerhetskod`
-    - "Kortnummer" is neuter (ditt) but "säkerhetskod" is common gender (din). When coordinated nouns have different genders, Swedish repeats the possessive with the correct form for each.
-- `mozac_feature_prompts_edit_credit_card_security_code_error` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-sv-rSE/strings.xml` — The first part of the compound needs a hyphen to mark the left-out second part: "3- eller 4-siffrig".
-    - Current: `3 eller 4-siffrig`
-    - Source: `Enter a 3 or 4 digit security code`
-    - Suggest: `3- eller 4-siffrig`
-    - Swedish uses a hyphen to show that part of a compound has been left out in coordination (3-siffrig eller 4-siffrig → 3- eller 4-siffrig).
-- `wrex_widget_match_canceled` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — "Avbruten" means a match that was abandoned or interrupted, not a canceled match, which is "Inställd".
-    - Current: `Avbruten`
-    - Source: `Canceled`
-    - Suggest: `Inställd`
-    - In Swedish sports terminology, a match that is called off before it starts is "inställd". "Avbruten" is the separate status for a match stopped partway through, so the badge shows the wrong status.
-- `credit_cards_cvv_amex_validation_error_message` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — The compound of brand name and noun is missing its hyphen (särskrivning).
-    - Current: `American Express säkerhetskoder`
-    - Source: `American Express security codes are 4 digits`
-    - Suggest: `American Express-säkerhetskoder`
-    - In Swedish, a multi-word proper name used as the first part of a compound is joined to the noun with a hyphen. Written as separate words, it is a grammar error.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -64,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,625 |
+| Strings | 2,640 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 20 of 2,572 |
+| **Strings reviewed this run** | 68 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,12 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_devtools_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ja/strings.xml` — "your data" is rendered as "ユーザーデータ" (user data) and "Extend" as "展開" (expand/unfold) instead of extending functionality.
-    - Current: `開いているタブのユーザーデータへアクセスするため、開発ツールを展開します。`
-    - Suggest: `開いているタブ内のあなたのデータにアクセスできるよう、開発ツールを拡張します。`
-    - The source says "Extend developer tools to access your data in open tabs." "展開" means to unfold/deploy, not to extend capabilities; "拡張" is the established term. Also "your data" refers to the user's own data, not generic "user data".
+_Nothing retired._
 
 ---
 
@@ -48,8 +45,8 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,572 |
-| Missing strings | 53 |
+| Strings | 2,640 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -65,14 +62,7 @@ _Nothing to re-read._
 
 ### Completeness
 
-**53 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — 23
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-ja/strings.xml` — 18
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ja/strings.xml` — 11
-- `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-ja/strings.xml` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -82,9 +72,9 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 10, `corner` 2 | **curly-double** |
+| quotes | `curly-double` 15, `corner` 2 | **curly-double** |
 | ellipsis | `char` 11, `ascii` 10 | _mixed_ |
-| fullwidth | `punctuation` 701 | **punctuation** |
+| fullwidth | `punctuation` 717 | **punctuation** |
 
 ---
 

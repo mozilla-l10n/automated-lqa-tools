@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 53 of 2,625 |
+| **Strings reviewed this run** | 15 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,18 @@ Also for hu: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (2)
 
-- `wrex_widget_match_canceled` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "Megszakítva" means the match was interrupted/abandoned mid-play, not that it was canceled.
-    - Current: `Megszakítva`
-    - Source: `Canceled`
-    - Suggest: `Elmaradt`
-    - The comment says this badge marks a match that has been canceled, i.e. one that will not take place. In Hungarian sports usage, "megszakítva" (interrupted) describes a match stopped after it started. "Elmaradt" (did not take place) or "Törölve" (cancelled) fits a canceled match.
+- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "more private" is rendered as "biztonságosabb" (more secure).
+    - Current: `hogy a böngészés biztonságosabb legyen`
+    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
+    - Suggest: `hogy a böngészés privátabb legyen`
+    - The source says the VPN makes browsing "more private", not "more secure". Privacy and security are different properties, so the Hungarian makes a different claim about what the feature does.
+- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "sign in" is translated as "regisztráljon" (register/sign up).
+    - Current: `vagy regisztráljon %2$d GB-ért`
+    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
+    - Suggest: `vagy jelentkezzen be %2$d GB-ért`
+    - The source and the developer comment both talk about signing in to a Mozilla account. "Regisztráljon" means creating an account, which is a different action and wrong for users who already have one.
 
 ### ✅ Fixed since the last run (0)
 
@@ -38,20 +43,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (3)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_devtools_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-hu/strings.xml` — "Extend developer tools" is mistranslated as "opening" the developer tools.
-    - Current: `Fejlesztőeszközök kinyitása, hogy elérje a nyitott lapokon lévő adatokat.`
-    - Suggest: `Fejlesztőeszközök kiterjesztése, hogy elérjék a nyitott lapokon lévő adatokat.`
-    - The source means extending (adding to) the developer tools, not opening them.
-- `mozac_feature_addons_permissions_management_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-hu/strings.xml` — "extension" is rendered as "Bővítmény" here but as "Kiegészítő" in the non-update variant of the same permission.
-    - Current: `Bővítményhasználat monitorozása és témák kezelése.`
-    - Suggest: `Kiegészítőhasználat monitorozása és témák kezelése.`
-    - mozac_feature_addons_permissions_management_description uses "Kiegészítőhasználat" for the identical source text; the two must be consistent.
-- `mozac_feature_addons_permissions_sites_in_domain_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-hu/strings.xml` — "sites" is translated as "lapokhoz" (tabs) instead of "oldalakhoz" (sites).
-    - Current: `Az adatai elérése a(z) %1$s tartományban lévő lapokhoz.`
-    - Suggest: `Az adatai elérése a(z) %1$s tartományban lévő oldalakhoz.`
-    - The source refers to web sites in a domain; "lap" is the Firefox term for tab, inconsistent with the other site strings that use "oldal".
+_Nothing retired._
 
 ---
 
@@ -60,7 +54,7 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,625 |
+| Strings | 2,640 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -99,13 +93,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (126)
+## 3. Open findings (128)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 66 |
+| 2 | Wrong content (says something other than the English) | 68 |
 | 3 | Degraded language (grammar, spelling, terminology) | 54 |
 | 4 | Cosmetic (typography, spacing) | 6 |
 
@@ -310,6 +304,16 @@ _Nothing in this category._
     - Source: `Get started`
     - Suggest: `Kezdés`
     - The developer comment says this is the label for the button that starts the VPN authentication flow; "Kezdő lépések" means "getting-started steps", not the call to action "Get started".
+- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "more private" is rendered as "biztonságosabb" (more secure).
+    - Current: `hogy a böngészés biztonságosabb legyen`
+    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
+    - Suggest: `hogy a böngészés privátabb legyen`
+    - The source says the VPN makes browsing "more private", not "more secure". Privacy and security are different properties, so the Hungarian makes a different claim about what the feature does.
+- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "sign in" is translated as "regisztráljon" (register/sign up).
+    - Current: `vagy regisztráljon %2$d GB-ért`
+    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
+    - Suggest: `vagy jelentkezzen be %2$d GB-ért`
+    - The source and the developer comment both talk about signing in to a Mozilla account. "Regisztráljon" means creating an account, which is a different action and wrong for users who already have one.
 - `ip_protection_onboarding_body_promo` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "more private" is translated as "biztonságosabb" (more secure) instead of "privátabb".
     - Current: `hogy a böngészés biztonságosabb legyen`
     - Source: `Turn it on to make your browsing more private and harder to trace. Try it now to get unlimited bandwidth through %1$s. %2$s`
@@ -405,17 +409,7 @@ _Nothing in this category._
     - Source: `Suggestions from sponsors`
     - Suggest: `Javaslatok szponzoroktól`
     - The source names the source of the suggestions (sponsors), parallel to "Suggestions from %1$s" which is correctly rendered as "Javaslatok a következőtől: %1$s".
-- `remote_improvements_description` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Source says Firefox will improve features, performance and stability; the target says it will install modifications affecting them.
-    - Current: `A Firefox funkciókat, teljesítményt és stabilitást érintő módosításokat fog telepíteni a frissítések között.`
-    - Source: `Firefox will improve features, performance, and stability between updates. Changes applied remotely.`
-    - Suggest: `A Firefox javítja a funkciókat, a teljesítményt és a stabilitást a frissítések között.`
-    - "improve features, performance, and stability" is not "install modifications affecting …"; the meaning is altered.
-- `restart_and_shortcuts_removal_warning_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "A %1$s bezárhatja" reverses the meaning: the app may close, not close something else.
-    - Current: `A %1$s bezárhatja.`
-    - Source: `Changing the icon will remove any sites and shortcuts you’ve saved to your Home screen.   %1$s may close. Tap your new icon to reopen.`
-    - Suggest: `A %1$s bezáródhat.`
-    - Source says "%1$s may close" (the app itself may be closed); the Hungarian transitive "bezárhatja" means "it may close [something]".
-- _…and 7 more; see `state/` for the full list._
+- _…and 9 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 

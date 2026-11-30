@@ -1,15 +1,15 @@
 {
  "_meta": {
   "locale": "hi-IN",
-  "prose_chunks": 2625,
-  "strings": 2625
+  "prose_chunks": 2874,
+  "strings": 2874
  },
  "apostrophe": {
   "straight": 5,
   "typographic": 0
  },
  "dash": {
-  "em": 1,
+  "em": 3,
   "en": 0
  },
  "ellipsis": {
@@ -30,6 +30,6 @@
   "total": 0
  },
  "quotes": {
-  "curly-double": 13
+  "curly-double": 18
  }
 }

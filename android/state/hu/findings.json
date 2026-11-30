@@ -152,7 +152,7 @@
   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
   "first_seen": "2026-08-20",
   "impact": 2,
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "locale": "hu",
   "origin": {},
   "rationale": "In the source this string quotes “Try Again”, which is exactly the value of `mozac_browser_errorpages_page_refresh` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.",
@@ -1747,6 +1747,54 @@
   "string_id": "ip_protection_get_started",
   "suggest": "Kezdés",
   "summary": "Button label \"Get started\" is rendered as a noun phrase \"Kezdő lépések\" (\"First steps\") instead of an action label.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "vagy regisztráljon %2$d GB-ért",
+  "dismissed_because": "",
+  "fid": "5c6c91ceee98",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-11-30",
+  "impact": 2,
+  "last_seen": "2026-11-30",
+  "locale": "hu",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The source and the developer comment both talk about signing in to a Mozilla account. \"Regisztráljon\" means creating an account, which is a different action and wrong for users who already have one.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "45b05bf6",
+  "string_id": "ip_protection_onboarding_body_no_fxa",
+  "suggest": "vagy jelentkezzen be %2$d GB-ért",
+  "summary": "\"sign in\" is translated as \"regisztráljon\" (register/sign up).",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "hogy a böngészés biztonságosabb legyen",
+  "dismissed_because": "",
+  "fid": "79beb486825b",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-11-30",
+  "impact": 2,
+  "last_seen": "2026-11-30",
+  "locale": "hu",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The source says the VPN makes browsing \"more private\", not \"more secure\". Privacy and security are different properties, so the Hungarian makes a different claim about what the feature does.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "45b05bf6",
+  "string_id": "ip_protection_onboarding_body_no_fxa",
+  "suggest": "hogy a böngészés privátabb legyen",
+  "summary": "\"more private\" is rendered as \"biztonságosabb\" (more secure).",
   "suppressed_by": ""
  },
  {

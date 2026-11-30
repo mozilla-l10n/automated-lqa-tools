@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 53 of 2,625 |
+| **Strings reviewed this run** | 15 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,56 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (12)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_declarative_net_request_feedback_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — Renders "your browsing history" differently from the non-update variant of the same source string.
-    - Current: `Чтение истории просмотра.`
-    - Suggest: `Чтение истории браузера.`
-    - mozac_feature_addons_permissions_declarative_net_request_feedback_description translates the identical source as "истории браузера"; the two variants must be consistent.
-- `mozac_feature_addons_permissions_devtools_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — Meaning shifted: source says extend developer tools so they can access your data, not "extend the access of developer tools".
-    - Current: `Расширение доступа инструментов разработчика к вашим данным в открытых вкладках.`
-    - Suggest: `Расширение инструментов разработчика для доступа к вашим данным в открытых вкладках.`
-    - "Extend developer tools to access your data" means extending the devtools themselves; the translation reverses the object of extension.
-- `mozac_feature_addons_permissions_extra_sites_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — Wrong case ending: "вашим данных" instead of "вашим данным".
-    - Current: `Доступ к вашим данных на других сайтах.`
-    - Suggest: `Доступ к вашим данным на других сайтах.`
-    - Dative plural after "к" requires "данным"; the parallel string mozac_feature_addons_permissions_extra_sites_description_2 uses the correct form.
-- `mozac_feature_addons_permissions_history_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — Renders "browsing history" differently from the non-update variant of the same source string.
-    - Current: `Доступ к истории просмотра.`
-    - Suggest: `Доступ к истории браузера.`
-    - mozac_feature_addons_permissions_history_description translates the identical source as "истории браузера"; the two variants of the same permission must match.
-- `mozac_feature_addons_permissions_management_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — Uses "Мониторинг" where the non-update variant of the same source uses "Отслеживание".
-    - Current: `Мониторинг использования расширений и управление темами.`
-    - Suggest: `Отслеживание использования расширений и управление темами.`
-    - The identical source "Monitor extension usage and manage themes" is translated inconsistently between the two variants of the same permission.
-- `mozac_feature_addons_permissions_native_messaging_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — Inconsistent with the non-update variant and drops "other than this one" nuance.
-    - Current: `Обмен сообщениями с другими приложениями.`
-    - Suggest: `Обмен сообщениями с приложениями, помимо этого.`
-    - The same source phrase "Exchange messages with apps other than this one" is rendered differently from mozac_feature_addons_permissions_native_messaging_description; the update variant loses the "other than this one" qualifier.
-- `mozac_feature_addons_permissions_one_site_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — Inconsistent rendering of the same source string compared with mozac_feature_addons_permissions_one_site_description ("на %1$s" vs "для %1$s").
-    - Current: `Доступ к вашим данным для %1$s.`
-    - Suggest: `Доступ к вашим данным на %1$s.`
-    - The identical source "Access your data for %1$s" is translated two different ways in the same permission list surface.
-- `mozac_feature_addons_permissions_privacy_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — "параметров приватности" is inconsistent with the non-update variant's "настроек приватности" for the same source term "privacy settings".
-    - Current: `Чтение и изменение параметров приватности.`
-    - Suggest: `Чтение и изменение настроек приватности.`
-    - Same permission, same source wording, translated with two different terms on the same surface.
-- `mozac_feature_addons_permissions_proxy_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — Wording diverges from the non-update variant of the same "proxy" permission ("Контроль настроек прокси в браузере").
-    - Current: `Управление настройками прокси браузера.`
-    - Suggest: `Контроль настроек прокси в браузере.`
-    - The identical source "Control browser proxy settings" is rendered two different ways for the same permission on the same surface.
-- `mozac_feature_addons_permissions_top_sites_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — "Доступ к истории просмотра" differs from the non-update variant of the same permission, which uses "Доступ к истории браузера".
-    - Current: `Доступ к истории просмотра.`
-    - Suggest: `Доступ к истории браузера.`
-    - Same source string "Access browsing history" is rendered two different ways on the same permission surface (mozac_feature_addons_permissions_top_sites_description).
-- `mozac_feature_addons_permissions_trial_ml_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — Imperative with mismatched aspect instead of the nominal permission-description form.
-    - Current: `Скачайте и запускайте ИИ-модели на вашем устройстве.`
-    - Suggest: `Скачивание и запуск ИИ-моделей на вашем устройстве.`
-    - Source "Download and run AI models on your device." is a permission description; other update descriptions in this file use nominal forms, and "Скачайте и запускайте" mixes perfective and imperfective imperatives.
-- `mozac_feature_addons_permissions_user_scripts_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — Word order and phrasing diverge from the non-update variant of the same permission.
-    - Current: `Разрешение на доступ непроверенным сторонним скриптам к вашим данным.`
-    - Suggest: `Разрешение непроверенным сторонним скриптам доступа к вашим данным.`
-    - The same source "Allow unverified third-party scripts to access your data" is rendered differently, and the current split of "доступ … к вашим данным" around the dative phrase is awkward/ungrammatical.
+_Nothing retired._
 
 ---
 
@@ -92,7 +45,7 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,625 |
+| Strings | 2,640 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -122,7 +75,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | quotes | `guillemet` 47, `straight-double` 2 | **guillemet** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 7 | **em** |
-| register | `informal` 157, `formal` 475 | **formal** |
+| register | `informal` 161, `formal` 476 | _mixed_ |
 
 ---
 

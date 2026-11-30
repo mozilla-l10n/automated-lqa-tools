@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 53 of 2,625 |
+| **Strings reviewed this run** | 17 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,7 +18,11 @@ Also for it: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
+
+_No new findings._
+
+### ✅ Fixed since the last run (2)
 
 - `mozac_menu_customize_named_section` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-it/strings.xml` — Uses guillemets instead of the locale's curly double quotes.
     - Current: `«%1$s»`
@@ -30,10 +34,6 @@ Also for it: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
     - Source: `Section “%1$s”`
     - Suggest: `“%1$s”`
     - Locale convention is curly-double quotes; sibling strings on the same screen use “%1$s”.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -54,7 +54,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,625 |
+| Strings | 2,640 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -81,11 +81,11 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 25, `guillemet` 2 | **curly-double** |
-| apostrophe | `typographic` 173 | **typographic** |
+| quotes | `curly-double` 27 | **curly-double** |
+| apostrophe | `typographic` 174 | **typographic** |
 | ellipsis | `char` 23 | **char** |
 | dash | `em` 2 | **em** |
-| register | `informal` 87, `formal` 4 | **informal** |
+| register | `informal` 88, `formal` 4 | **informal** |
 
 ---
 
@@ -95,7 +95,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (2)
+## 3. Open findings (0)
 
 
 | Impact | Meaning | Count |
@@ -103,7 +103,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 0 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
-| 4 | Cosmetic (typography, spacing) | 2 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -123,16 +123,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `mozac_menu_customize_named_section` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-it/strings.xml` — Uses guillemets instead of the locale's curly double quotes.
-    - Current: `«%1$s»`
-    - Source: `Section “%1$s”: %2$s`
-    - Suggest: `“%1$s”`
-    - Locale convention is curly-double quotes; sibling strings on the same screen use “%1$s”.
-- `mozac_menu_customize_unnamed_section` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-it/strings.xml` — Uses guillemets instead of the locale's curly double quotes.
-    - Current: `«%1$s»`
-    - Source: `Section “%1$s”`
-    - Suggest: `“%1$s”`
-    - Locale convention is curly-double quotes; sibling strings on the same screen use “%1$s”.
+_Nothing in this category._
 
 ---
 
@@ -178,8 +169,10 @@ _Suppressions live in `locales/it/suppressions.yaml`. Removing a rule brings its
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (43)
+### Fixed to date (45)
 
+- `mozac_menu_customize_named_section` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-it/strings.xml` — fixed 2026-11-30
+- `mozac_menu_customize_unnamed_section` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-it/strings.xml` — fixed 2026-11-30
 - `mozac_feature_listentopage_dropdown_voice_collapsed` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-it/strings.xml` — fixed 2026-11-05
 - `mozac_feature_listentopage_playback_speed_collapsed` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-it/strings.xml` — fixed 2026-11-05
 - `ai_controls_blocked_info_banner` — `mozilla-mobile/fenix/app/src/main/res/values-it/strings.xml` — fixed 2026-08-21
@@ -218,5 +211,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `preferences_inactive_tabs_title` — `mozilla-mobile/fenix/app/src/main/res/values-it/strings.xml` — fixed 2026-08-20
 - `radio_preference_info_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-it/strings.xml` — fixed 2026-08-20
 - `sync_connect_device_dialog` — `mozilla-mobile/fenix/app/src/main/res/values-it/strings.xml` — fixed 2026-08-20
-- `sync_offline` — `mozilla-mobile/fenix/app/src/main/res/values-it/strings.xml` — fixed 2026-08-20
-- `sync_sent_tabs_snackbar_2` — `mozilla-mobile/fenix/app/src/main/res/values-it/strings.xml` — fixed 2026-08-20

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 32 of 2,595 |
+| **Strings reviewed this run** | 23 of 2,617 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -45,8 +45,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,595 |
-| Missing strings | 30 |
+| Strings | 2,617 |
+| Missing strings | 23 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,11 +62,10 @@ _Nothing retired._
 
 ### Completeness
 
-**30 strings** are not translated yet, concentrated in:
+**23 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-fi/strings.xml` — 22
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fi/strings.xml` — 7
-- `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-fi/strings.xml` — 1
+- `mozilla-mobile/fenix/app/src/main/res/values-fi/strings.xml` — 15
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fi/strings.xml` — 8
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 

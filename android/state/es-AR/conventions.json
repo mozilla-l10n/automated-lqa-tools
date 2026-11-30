@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "es-AR",
-  "prose_chunks": 2876,
-  "strings": 2876
+  "prose_chunks": 2891,
+  "strings": 2891
  },
  "apostrophe": {
   "straight": 0,
@@ -21,7 +21,7 @@
  },
  "inverted_marks": {
   "open-exclamation": 26,
-  "open-question": 111
+  "open-question": 113
  },
  "nbsp": {
   "before-punctuation": 0,

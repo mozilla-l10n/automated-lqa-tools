@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 53 of 2,625 |
+| **Strings reviewed this run** | 16 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for pt-PT: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md)
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `mozac_menu_customize_unnamed_section` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-pt-rPT/strings.xml` — Uses the Brazilian spelling "Seção" instead of the pt-PT "Secção" used in all sibling strings.
-    - Current: `Seção`
-    - Source: `Section “%1$s”`
-    - Suggest: `Secção`
-    - pt-PT spells it "Secção", and every other section string on the same customize-menu screen uses "Secção". "Seção" is the pt-BR form.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -38,24 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (4)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_devtools_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-pt-rPT/strings.xml` — "developer tools" is translated as "ferramentas de programação" here but as "ferramentas de programador" in the install version of the same permission.
-    - Current: `ferramentas de programação`
-    - Suggest: `ferramentas de programador`
-    - The same source term should be translated the same way in both versions of this permission description. The install version uses "ferramentas de programador".
-- `mozac_feature_addons_permissions_downloads_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-pt-rPT/strings.xml` — A stray "e," makes the sentence ungrammatical.
-    - Current: `Transferir ficheiros e, ler e modificar`
-    - Suggest: `Transferir ficheiros, ler e modificar`
-    - "e, ler e modificar" has an extra conjunction and comma, which breaks the sentence. The install version of this string has the correct form: "Transferir ficheiros, ler e modificar…".
-- `mozac_feature_addons_permissions_extra_domains_description_plural_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-pt-rPT/strings.xml` — This uses "em outros" without the contraction, unlike the install version and the related sites strings, which all use "noutros".
-    - Current: `em outros domínios`
-    - Suggest: `noutros domínios`
-    - European Portuguese normally contracts "em outros" to "noutros". The install version of this string and both sites strings already say "noutros".
-- `mozac_feature_addons_permissions_management_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-pt-rPT/strings.xml` — "manage themes" is rendered as the noun "gestão de temas", so the sentence says the extension monitors theme management rather than manages themes.
-    - Current: `e gestão de temas`
-    - Suggest: `e gerir temas`
-    - The source has two separate abilities: monitor extension usage, and manage themes. Using the noun "gestão" makes it the object of "Monitorizar", so the permission changes from managing themes to monitoring theme management. The version without the period correctly says "gerir temas".
+_Nothing retired._
 
 ---
 
@@ -64,7 +45,7 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,625 |
+| Strings | 2,640 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |

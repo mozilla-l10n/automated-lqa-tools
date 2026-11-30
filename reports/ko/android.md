@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 53 of 2,625 |
+| **Strings reviewed this run** | 16 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,24 +18,13 @@ Also for ko: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (4)
+### 🆕 New findings (1)
 
-- `download_rename_error_exists_error` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `download_rename_error_exists_error` uses straight double quotes
-    - Current: `"%s" 파일이 이미 이 위치에 존재합니다`
-    - Source: `A file named “%s” already exists in this location`
-    - The locale's quote convention is `curly-double` (14 occurrences).
-- `download_rename_error_invalid_name_error` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `download_rename_error_invalid_name_error` uses straight double quotes
-    - Current: `파일 이름에 "/"를 사용할 수 없음`
-    - Source: `File names can’t use “/”`
-    - The locale's quote convention is `curly-double` (14 occurrences).
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
-    - Current: `주 메뉴에서 "종료"를 선택하면 탐색 데이터를 자동으로 삭제합니다`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - The locale's quote convention is `curly-double` (14 occurrences).
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
-    - Current: `웹 주소에는 "https://" 또는 "http://"가 포함되어야 합니다.`
-    - Source: `Web address must contain “https://” or “http://”`
-    - The locale's quote convention is `curly-double` (14 occurrences).
+- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "탐색을 보다 사생활 보호하고" is ungrammatical: the compound verb "사생활 보호하다" cannot take "탐색을" as its object to mean "make browsing more private".
+    - Current: `탐색을 보다 사생활 보호하고 추적하기 어렵게 하려면 켜세요.`
+    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
+    - Suggest: `탐색을 더 비공개로 하고 추적하기 어렵게 하려면 켜세요.`
+    - The source says "make your browsing more private and harder to trace". The Korean puts "탐색을" in front of "사생활 보호하다", and that construction is ungrammatical. A phrase like "더 비공개로 하고" fits the structure of the sentence.
 
 ### ✅ Fixed since the last run (0)
 
@@ -49,16 +38,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (2)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_web_navigation_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ko/strings.xml` — The dependent noun "중" should be spaced from the noun before it.
-    - Current: `탐색중에`
-    - Suggest: `탐색 중에`
-    - Under standard Korean spacing rules, the dependent noun 중 is written with a space before it.
-- `mozac_feature_addons_updater_notification_heading_data_collection_permissions` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ko/strings.xml` — The translation adds "권한" (permission) after the placeholder, so it says the extension will collect permissions rather than the listed data.
-    - Current: `%1$s 권한을 수집할`
-    - Suggest: `%1$s 데이터를 수집할`
-    - The source says the extension will collect %1$s, which is the list of data types being collected. Adding "권한" makes it "collect the %1$s permission", which is wrong and makes no sense.
+_Nothing retired._
 
 ---
 
@@ -67,7 +49,7 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,625 |
+| Strings | 2,640 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -106,7 +88,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (83)
+## 3. Open findings (84)
 
 > **Reads as a deliberate edit (6).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -147,7 +129,7 @@ _Also listed under their own category below._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 38 |
-| 3 | Degraded language (grammar, spelling, terminology) | 33 |
+| 3 | Degraded language (grammar, spelling, terminology) | 34 |
 | 4 | Cosmetic (typography, spacing) | 12 |
 
 ### A. Functional, markup, variables & plurals
@@ -454,6 +436,11 @@ _Nothing in this category._
     - Source: `Help catch trackers`
     - Suggest: `추적기 잡기를 도와주세요`
     - '잡기에 도와주세요' is ungrammatical. The correct form is '잡기를 도와주세요' or '잡는 데 도움을 주세요'.
+- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "탐색을 보다 사생활 보호하고" is ungrammatical: the compound verb "사생활 보호하다" cannot take "탐색을" as its object to mean "make browsing more private".
+    - Current: `탐색을 보다 사생활 보호하고 추적하기 어렵게 하려면 켜세요.`
+    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
+    - Suggest: `탐색을 더 비공개로 하고 추적하기 어렵게 하려면 켜세요.`
+    - The source says "make your browsing more private and harder to trace". The Korean puts "탐색을" in front of "사생활 보호하다", and that construction is ungrammatical. A phrase like "더 비공개로 하고" fits the structure of the sentence.
 - `ip_protection_onboarding_body_promo` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "탐색을 보다 사생활 보호하고" is ungrammatical because the noun-verb "사생활 보호하다" can't take "탐색을" as its object here.
     - Current: `탐색을 보다 사생활 보호하고`
     - Source: `Turn it on to make your browsing more private and harder to trace. Try it now to get unlimited bandwidth through %1$s. %2$s`

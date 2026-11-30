@@ -102,7 +102,7 @@
  "mozilla-mobile/android-components/components/browser/toolbar/src/main/res/values/strings.xml": {
   "mozac_browser_toolbar_content_description_autoplay_blocked": "f16a43c7 39ae667d",
   "mozac_browser_toolbar_content_description_site_info": "95f9f168 bf9b986d",
-  "mozac_browser_toolbar_content_description_tracking_protection_off_for_a_site1": "74ad2651 39a57086",
+  "mozac_browser_toolbar_content_description_tracking_protection_off_for_a_site1": "9aabb712 39a57086 4713511d",
   "mozac_browser_toolbar_content_description_tracking_protection_on_no_trackers_blocked": "57c203cb 216b3708",
   "mozac_browser_toolbar_content_description_tracking_protection_on_trackers_blocked1": "ec5b1389 7e5fe328",
   "mozac_browser_toolbar_menu_button": "f3c308a3 1403380f",

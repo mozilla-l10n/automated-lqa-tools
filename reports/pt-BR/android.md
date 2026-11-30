@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 42 of 2,601 |
+| **Strings reviewed this run** | 39 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,11 +20,11 @@ Also for pt-BR: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ### 🆕 New findings (1)
 
-- `menu_customize_reset_dialog_message` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — The two clauses are joined only by a comma, and the second has no subject, so the sentence is ungrammatical.
-    - Current: `As personalizações são removidas, não pode ser desfeito.`
-    - Source: `This removes customizations and can’t be undone.`
-    - Suggest: `Isso remove as personalizações e não pode ser desfeito.`
-    - The en-US "This removes customizations and can’t be undone" is one sentence with one subject. In the Portuguese, "não pode ser desfeito" has no subject, and its masculine singular form appears to clash with "personalizações" (feminine plural), so the sentence reads as broken Portuguese.
+- `preferences_credit_cards_save_security_codes_summary` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — The word "para" is duplicated.
+    - Current: `para para agilizar`
+    - Source: `%s encrypts your card number and security code for faster payments later`
+    - Suggest: `para agilizar`
+    - The preposition "para" is written twice in a row, which is a plain typo in user-visible text.
 
 ### ✅ Fixed since the last run (0)
 
@@ -38,12 +38,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_devtools_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-pt-rBR/strings.xml` — "developer tools" is rendered as "ferramentas de desenvolvimento" here but as "ferramentas do desenvolvedor" in the paired non-update string.
-    - Current: `Estender as ferramentas de desenvolvimento para acessar seus dados em abas abertas.`
-    - Suggest: `Estender as ferramentas do desenvolvedor para acessar seus dados nas abas abertas.`
-    - mozac_feature_addons_permissions_devtools_description translates the same source phrase as "ferramentas do desenvolvedor ... nas abas abertas"; the update variant must match for consistency on the same surface.
+_Nothing retired._
 
 ---
 
@@ -52,8 +49,8 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,601 |
-| Missing strings | 24 |
+| Strings | 2,640 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -69,12 +66,7 @@ _Nothing to re-read._
 
 ### Completeness
 
-**24 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — 23
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-pt-rBR/strings.xml` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -86,7 +78,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 |---|---|---|
 | quotes | `curly-double` 19 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
-| register | `informal` 224 | **informal** |
+| register | `informal` 225 | **informal** |
 
 ---
 
@@ -96,14 +88,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (94)
+## 3. Open findings (95)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 61 |
-| 3 | Degraded language (grammar, spelling, terminology) | 33 |
+| 3 | Degraded language (grammar, spelling, terminology) | 34 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -501,6 +493,11 @@ _Nothing in this category._
     - Source: `Help us reach more people by allowing Mozilla to inform the platform you came from that you use Firefox. %1$s`
     - Suggest: `ao permitir que a Mozilla`
     - "permitr" is a typo; the correct verb is "permitir", as in the parallel strings nova_onboarding_marketing_body_5 and _7.
+- `preferences_credit_cards_save_security_codes_summary` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — The word "para" is duplicated.
+    - Current: `para para agilizar`
+    - Source: `%s encrypts your card number and security code for faster payments later`
+    - Suggest: `para agilizar`
+    - The preposition "para" is written twice in a row, which is a plain typo in user-visible text.
 - `search_settings_google_lens_description` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — Descriptive third-person "Sends" rendered as infinitive "Enviar".
     - Current: `Enviar imagens e fotos ao Google para pesquisa visual.`
     - Source: `Sends images and photos to Google for visual search.`

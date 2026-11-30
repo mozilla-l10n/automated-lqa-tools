@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 95 of 2,572 |
+| **Strings reviewed this run** | 1 of 2,572 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,41 +18,13 @@ Also for ro: [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.
 
 ## Changes in this run
 
-### 🆕 New findings (3)
+### 🆕 New findings (0)
 
-- `menu_customize_reset_dialog_message` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — "Va muta personalizările" means "will move the customizations", but the source says the customizations are removed.
-    - Current: `Va muta personalizările`
-    - Source: `This removes customizations and can’t be undone.`
-    - Suggest: `Va elimina personalizările`
-    - The source says "This removes customizations", and the developer comment confirms that resetting removes all user customizations. "A muta" means "to move", which looks like a typo for "a elimina" (remove) or "a șterge" (delete).
-- `download_item_source_data` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — The data: URL scheme name was translated as the ordinary word "date".
-    - Current: `(date)`
-    - Source: `(data)`
-    - Suggest: `(data)`
-    - The developer comment says "data" refers to the data: URL scheme. That is a protocol name and should stay as "data", not be translated as the Romanian word for data.
-- `wrex_widget_match_full_time_short` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — The abbreviated full-time badge "FT" is rendered as "Durată integrală" ("full duration"), which doesn't say the match has ended and is far too long for a badge.
-    - Current: `Durată integrală`
-    - Source: `FT`
-    - Suggest: `Final`
-    - The comment says this abbreviated status means the match has ended. "Durată integrală" describes a duration rather than the end of the match, and it is much longer than an abbreviated status label should be.
+_No new findings._
 
-### ✅ Fixed since the last run (3)
+### ✅ Fixed since the last run (0)
 
-- `add_to_exiting_tab_group_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — The few variant makes the group and the color plural, but the count is the number of tabs.
-    - Current: `Adaugă la %1$s grupuri de file, %2$d file, culorile %3$s`
-    - Source: `{$quantity ->} [one] Add to %1$s tab group, %2$d tab, color %3$s [other] Add to %1$s tab group, %2$d tabs, color %3$s`
-    - Suggest: `Adaugă la grupul de file %1$s, %2$d file, culoarea %3$s`
-    - In the source, the quantity only controls "tab/tabs". There is still one group (%1$s) with one color (%3$s), so "grupuri" and "culorile" are wrong.
-- `add_to_exiting_tab_group_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — The other variant makes the group and the color plural, but the count is the number of tabs.
-    - Current: `Adaugă la %1$s de grupuri de file, %2$d de file, culorile %3$s`
-    - Source: `{$quantity ->} [one] Add to %1$s tab group, %2$d tab, color %3$s [other] Add to %1$s tab group, %2$d tabs, color %3$s`
-    - Suggest: `Adaugă la grupul de file %1$s, %2$d de file, culoarea %3$s`
-    - In the source, the quantity only controls "tabs". The group name and its color are singular, and "de" after the group name is wrong.
-- `add_to_exiting_tab_group_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — Misspelling "coloarea" instead of "culoarea".
-    - Current: `coloarea %3$s`
-    - Source: `{$quantity ->} [one] Add to %1$s tab group, %2$d tab, color %3$s [other] Add to %1$s tab group, %2$d tabs, color %3$s`
-    - Suggest: `culoarea %3$s`
-    - The Romanian word for "color" is "culoare", so with the article it is "culoarea". "coloarea" is not a word.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -62,20 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (3)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_management_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ro/strings.xml` — 'utilizarea extensiei' (use of the extension, singular) narrows 'extension usage', which refers to extensions generally.
-    - Current: `utilizarea extensiei`
-    - Suggest: `utilizarea extensiilor`
-    - The management permission covers monitoring the usage of all extensions, and the non-update string says 'utilizarea de extensii'. The singular suggests a single extension.
-- `mozac_feature_addons_permissions_tab_hide_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ro/strings.xml` — Uses cedilla 'ş' instead of the correct Romanian comma-below 'ș'.
-    - Current: `şi`
-    - Suggest: `și`
-    - Standard Romanian orthography uses ș (comma below); the rest of the batch uses ș, including the sibling string.
-- `mozac_feature_addons_permissions_trial_ml_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ro/strings.xml` — Breaks the 'Să ...' subjunctive pattern used by all other permission descriptions and reads as a command or a statement of fact.
-    - Current: `Descarcă și rulează modele de inteligență artificială`
-    - Suggest: `Să descarce și să ruleze modele de inteligență artificială`
-    - Every other permission description, including the non-update version of this one, uses 'Să ...' to describe what the add-on may do. 'Descarcă și rulează' is inconsistent when these descriptions are appended together.
+_Nothing retired._
 
 ---
 
@@ -85,7 +46,7 @@ _Nothing to re-read._
 |---|---|
 | Files | 44 |
 | Strings | 2,572 |
-| Missing strings | 53 |
+| Missing strings | 68 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -101,11 +62,11 @@ _Nothing to re-read._
 
 ### Completeness
 
-**53 strings** are not translated yet, concentrated in:
+**68 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — 23
+- `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — 30
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ro/strings.xml` — 19
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-ro/strings.xml` — 18
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ro/strings.xml` — 11
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-ro/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._

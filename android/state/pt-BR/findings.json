@@ -2156,6 +2156,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "C",
+  "check": "llm",
+  "current": "para para agilizar",
+  "dismissed_because": "",
+  "fid": "6e23b23410b4",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-11-30",
+  "impact": 3,
+  "last_seen": "2026-11-30",
+  "locale": "pt-BR",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The preposition \"para\" is written twice in a row, which is a plain typo in user-visible text.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "52feaf5a",
+  "string_id": "preferences_credit_cards_save_security_codes_summary",
+  "suggest": "para agilizar",
+  "summary": "The word \"para\" is duplicated.",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "llm",
   "current": "peça que capturem o código QR abaixo",

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 44 of 2,601 |
+| **Strings reviewed this run** | 39 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,19 +20,15 @@ Also for nl: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ### 🆕 New findings (1)
 
-- `nova_onboarding_sync_pairing_title` — `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — The verb used as a noun, 'koppelen', needs the article 'het' as the object of 'voltooien'.
-    - Current: `Scan om koppelen met uw computer te voltooien`
-    - Source: `Scan to finish pairing with your computer`
-    - Suggest: `Scan om het koppelen met uw computer te voltooien`
-    - In Dutch, a verb used as a noun as the object of 'om … te voltooien' needs the article 'het'. Without it the sentence is ungrammatical.
+- `preferences_enable_sync_summary_sync_disabled_2` — `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — The Dutch says saved data is used inside the account, not that the data saved in the account is being used.
+    - Current: `Opgeslagen gegevens worden in uw account gebruikt.`
+    - Source: `Using saved data in your account.`
+    - Suggest: `Opgeslagen gegevens in uw account worden gebruikt.`
+    - The source 'Using saved data in your account' and the developer comment (it explains where synced data comes from) mean data already stored in the account is used. The Dutch word order attaches 'in uw account' to 'gebruikt', which says the data is used in the account.
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `browser_custom_tab_menu_handlebar_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — "custom tab" is mistranslated as "Tabblad aanpassen" (customize tab) instead of the noun "aangepast tabblad".
-    - Current: `Menublad Tabblad aanpassen sluiten`
-    - Source: `Close custom tab menu sheet`
-    - Suggest: `Menublad van aangepast tabblad sluiten`
-    - The source refers to the menu sheet of a custom tab (aangepast tabblad), not to an action of customizing a tab.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -53,8 +49,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,601 |
-| Missing strings | 24 |
+| Strings | 2,640 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -70,12 +66,7 @@ _Nothing retired._
 
 ### Completeness
 
-**24 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — 23
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-nl/strings.xml` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -89,7 +80,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | apostrophe | `typographic` 50 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `en` 6 | **en** |
-| register | `formal` 429 | **formal** |
+| register | `formal` 433 | **formal** |
 
 ---
 
@@ -99,13 +90,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (1)
+## 3. Open findings (2)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 0 |
+| 2 | Wrong content (says something other than the English) | 1 |
 | 3 | Degraded language (grammar, spelling, terminology) | 1 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -115,7 +106,11 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-_Nothing in this category._
+- `preferences_enable_sync_summary_sync_disabled_2` — `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — The Dutch says saved data is used inside the account, not that the data saved in the account is being used.
+    - Current: `Opgeslagen gegevens worden in uw account gebruikt.`
+    - Source: `Using saved data in your account.`
+    - Suggest: `Opgeslagen gegevens in uw account worden gebruikt.`
+    - The source 'Using saved data in your account' and the developer comment (it explains where synced data comes from) mean data already stored in the account is used. The Dutch word order attaches 'in uw account' to 'gebruikt', which says the data is used in the account.
 
 ### C. Grammar, agreement & spelling
 

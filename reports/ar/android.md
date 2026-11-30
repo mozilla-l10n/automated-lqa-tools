@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `cfdda3ae820f` |
-| **Previous run** | 2026-11-16 @ `cde0e6bfbfd2` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
+| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 2,337 |
+| **Strings reviewed this run** | 10 of 2,346 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,16 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (2)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_addons_permissions_find_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ar/strings.xml` — "Read the text" is translated as "display the content".
-    - Current: `عرض محتوى جميع التبويبات المفتوحة.`
-    - Suggest: `قراءة نصوص جميع التبويبات المفتوحة.`
-    - The permission lets the add-on read the text of open tabs. عرض means display/view, which is not the same thing, and the non-update variant correctly uses قراءة.
-- `mozac_feature_addons_updater_notification_short_intro` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ar/strings.xml` — The first letter has a double damma (ٌ) where a single damma (ُ) belongs.
-    - Current: `يٌرجى`
-    - Suggest: `يُرجى`
-    - The passive verb يُرجى takes a single damma. The double damma is a misspelling.
+_Nothing retired._
 
 ---
 
@@ -51,11 +44,11 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 42 |
-| Strings | 2,337 |
-| Missing strings | 288 |
+| Files | 43 |
+| Strings | 2,346 |
+| Missing strings | 294 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 2 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -69,11 +62,11 @@ _Nothing to re-read._
 
 ### Completeness
 
-**288 strings** are not translated yet, concentrated in:
+**294 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — 190
+- `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — 196
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values/strings.xml` — 31
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml` — 18
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ar/strings.xml` — 18
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-ar/strings.xml` — 18
 - `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ar/strings.xml` — 9
 - `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-ar/strings.xml` — 9
@@ -84,7 +77,6 @@ _Nothing to re-read._
 
 **Files absent from the locale:**
 
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml`
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values/strings.xml`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._

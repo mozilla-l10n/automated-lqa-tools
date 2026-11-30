@@ -2080,6 +2080,30 @@
  {
   "category": "C",
   "check": "llm",
+  "current": "flugger betellingen",
+  "dismissed_because": "",
+  "fid": "a0d125eda545",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-11-30",
+  "impact": 3,
+  "last_seen": "2026-11-30",
+  "locale": "fy-NL",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "In Frisian, a comparative adjective placed before a plural noun takes the -e ending, so it should be 'fluggere betellingen'.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "8328b29a",
+  "string_id": "preferences_credit_cards_save_security_codes_summary",
+  "suggest": "fluggere betellingen",
+  "summary": "The comparative adjective before a plural noun is missing its -e ending.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
   "current": "downloadskeiednis",
   "dismissed_because": "",
   "fid": "2299f568a5a1",
