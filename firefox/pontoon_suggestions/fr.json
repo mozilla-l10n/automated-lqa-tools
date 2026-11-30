@@ -519,6 +519,244 @@
    "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/toolkit/toolkit/global/textActions.ftl/?string=342560",
    "outcome": "dismissed",
    "note": "rejected with the translation unchanged; dismissed"
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-onboarding-memories-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-onboarding-memories-description"
+    ]
+   },
+   "fids": [
+    "6dbe9ed7bd6c"
+   ],
+   "findings": [
+    "The indirect object pronoun \"leur\" is wrongly written \"leurs\"."
+   ],
+   "source": "{ -smart-window-brand-name } can learn from chats, browsing, or both to create memories. It uses them to personalize your experience over time.",
+   "original": "Les { -smart-window-brand-name(form: \"lower-plural\") } peuvent apprendre de vos discussions, de votre navigation, ou des deux, pour créer des souvenirs. Ces souvenirs leurs permettent de personnaliser progressivement votre expérience.",
+   "text": "Les { -smart-window-brand-name(form: \"lower-plural\") } peuvent apprendre de vos discussions, de votre navigation, ou des deux, pour créer des souvenirs. Ces souvenirs leur permettent de personnaliser progressivement votre expérience.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-bookmark-link-3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-bookmark-link-3"
+    ]
+   },
+   "fids": [
+    "f0f81a864f25"
+   ],
+   "findings": [
+    "The link context menu item for bookmarking the link says it bookmarks “this page”."
+   ],
+   "source": "accesskey: B\nlabel: Bookmark…",
+   "original": "M",
+   "text": "M",
+   "full_original": ".accesskey = M\n.label = Marquer cette page…",
+   "full_text": ".accesskey = M\n.label = Marquer ce lien…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-etp-level-warning-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-etp-level-warning-message"
+    ]
+   },
+   "fids": [
+    "c6c421dc6522"
+   ],
+   "findings": [
+    "`preferences-etp-level-warning-message` quotes “Résoudre les problèmes du site” but the string it names, `trustpanel-fix-site-issue-button`, reads “Résoudre un problème sur le site”"
+   ],
+   "source": "heading: Heads up! Some sites may not work as expected.\nmessage: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or turning off tracking protection on that site.",
+   "original": "Attention ! Certains sites peuvent ne pas fonctionner comme prévu.",
+   "text": "Attention ! Certains sites peuvent ne pas fonctionner comme prévu.",
+   "full_original": ".heading = Attention ! Certains sites peuvent ne pas fonctionner comme prévu.\n.message = Certains sites intègrent des traqueurs dans leurs fonctionnalités ou leur contenu. Quand { -brand-short-name } les bloque, le site semble cassé. Essayez d’utiliser « Résoudre les problèmes du site » ou de désactiver la protection contre le pistage sur ce site.",
+   "full_text": ".heading = Attention ! Certains sites peuvent ne pas fonctionner comme prévu.\n.message = Certains sites intègrent des traqueurs dans leurs fonctionnalités ou leur contenu. Quand { -brand-short-name } les bloque, le site semble cassé. Essayez d’utiliser « Résoudre un problème sur le site » ou de désactiver la protection contre le pistage sur ce site.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-filtered-messages-by-text-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-filtered-messages-by-text-tooltip"
+    ]
+   },
+   "fids": [
+    "3469e43cca94"
+   ],
+   "findings": [
+    "\"by text filter\" is rendered as \"par des filtres\", which drops \"text\" and makes the single filter plural."
+   ],
+   "source": "{$count ->} [one] { $count } item hidden by text filter [other] { $count } items hidden by text filter",
+   "original": "{ $count } éléments masqués par des filtres",
+   "text": "{ $count } éléments masqués par le filtre textuel",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-input-selector-top",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-input-selector-top"
+    ]
+   },
+   "fids": [
+    "2cc06ab33782"
+   ],
+   "findings": [
+    "\"Top\", the name of the page's main execution context, is translated as a position (\"En haut\")."
+   ],
+   "source": "Top",
+   "original": "En haut",
+   "text": "Principal",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-edit-context-character-bounds-warning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-edit-context-character-bounds-warning"
+    ]
+   },
+   "fids": [
+    "67db39a47b20"
+   ],
+   "findings": [
+    "The do-not-translate event name characterboundsupdate was altered to accountboundsupdate."
+   ],
+   "source": "EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }",
+   "original": "La méthode EditContext.updateCharacterBounds() n’a pas été appelée de façon synchrone dans l’écouteur d’évènement accountboundsupdate. L’interface IME peut se déplacer de manière inattendue pour quelques personnes. Pour plus d’informations : { $url }",
+   "text": "La méthode EditContext.updateCharacterBounds() n’a pas été appelée de façon synchrone dans l’écouteur d’évènement characterboundsupdate. L’interface IME peut se déplacer de manière inattendue pour quelques personnes. Pour plus d’informations : { $url }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-parser-speculation-failed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-parser-speculation-failed"
+    ]
+   },
+   "fids": [
+    "b0bb94996a9d"
+   ],
+   "findings": [
+    "The participle construction needs \"en\" before \"utilisant\"."
+   ],
+   "source": "An unbalanced tree was written using document.write() causing data from the network to be reparsed. More information: { $url }",
+   "original": "Un arbre non équilibré a été écrit utilisant document.write(), provoquant une nouvelle analyse des données provenant du réseau. Plus d’informations : { $url }",
+   "text": "Un arbre non équilibré a été écrit en utilisant document.write(), provoquant une nouvelle analyse des données provenant du réseau. Plus d’informations : { $url }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "dom/dom/form-validation.ftl",
+   "string_id": "dom-form-validation-invalid-time",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/form-validation.ftl",
+    "key": [
+     "dom-form-validation-invalid-time"
+    ]
+   },
+   "fids": [
+    "21bdb06bb7a8"
+   ],
+   "findings": [
+    "\"valid time\" is translated as \"date valide\" instead of \"heure valide\"."
+   ],
+   "source": "Please enter a valid time.",
+   "original": "Veuillez saisir une date valide.",
+   "text": "Veuillez saisir une heure valide.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "toolkit/toolkit/downloads/downloadUI.ftl",
+   "string_id": "download-ui-confirm-offline-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/downloads/downloadUI.ftl",
+    "key": [
+     "download-ui-confirm-offline-title"
+    ]
+   },
+   "fids": [
+    "d89b8e31da86"
+   ],
+   "findings": [
+    "The singular variant says \"le passer hors connexion\", which takes the download offline instead of the browser."
+   ],
+   "source": "{$downloadsCount ->} [1] Stop 1 download and go offline? [other] Stop { $downloadsCount } downloads and go offline?",
+   "original": "Arrêter { $downloadsCount } téléchargements et passer hors connexion ?",
+   "text": "Arrêter { $downloadsCount } téléchargements et passer hors connexion ?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
   }
  ]
 }

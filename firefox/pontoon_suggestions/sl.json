@@ -942,6 +942,454 @@
    "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/toolkit/toolkit/contentanalysis/contentanalysis.ftl/?string=316648",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-11-30",
+   "group": "D",
+   "file": "browser/browser/miniWindow.ftl",
+   "string_id": "mini-window-overlay-instructions",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/miniWindow.ftl",
+    "key": [
+     "mini-window-overlay-instructions"
+    ]
+   },
+   "fids": [
+    "0d63b09d4590"
+   ],
+   "findings": [
+    "\"Mini okno\" is capitalized here, but every other string writes it as \"mini okno\"."
+   ],
+   "source": "Drag or click to select an area to move to a Mini Window. It’ll stay on top while you browse.",
+   "original": "Povlecite ali kliknite, da izberete območje, ki ga želite premakniti v Mini okno. To bo med brskanjem ostalo v ospredju.",
+   "text": "Povlecite ali kliknite, da izberete območje, ki ga želite premakniti v mini okno. To bo med brskanjem ostalo v ospredju.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "browser/browser/permissions.ftl",
+   "string_id": "speech-recognition-model-download-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/permissions.ftl",
+    "key": [
+     "speech-recognition-model-download-message"
+    ]
+   },
+   "fids": [
+    "e746c1a689bd"
+   ],
+   "findings": [
+    "The Slovenian drops \"when you continue\" and mangles \"the audio never leaves your device\" into a relative clause saying the device never leaves the audio."
+   ],
+   "source": "{ -brand-short-name } runs speech recognition locally, so the audio never leaves your device. To set this up, a ~{ $sizeMB } MB download will start when you continue.",
+   "original": "V { -brand-short-name(sklon: \"mestnik\") } prepoznavanje govora poteka na napravi, ki je zvok v nobenem trenutku ne zapusti. V ta namen bo na napravo preneslo ~{ $sizeMB } MB podatkov.",
+   "text": "V { -brand-short-name(sklon: \"mestnik\") } prepoznavanje govora poteka na napravi, ki je zvok v nobenem trenutku ne zapusti. Ob nadaljevanju se bo v ta namen na napravo preneslo ~{ $sizeMB } MB podatkov.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "browser/browser/tabContextMenu.ftl",
+   "string_id": "tab-context-close-duplicate-tabs-alt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/tabContextMenu.ftl",
+    "key": [
+     "tab-context-close-duplicate-tabs-alt"
+    ]
+   },
+   "fids": [
+    "842390c602f7"
+   ],
+   "findings": [
+    "\"Podvoji zavihke\" is the command \"duplicate tabs\", but the item names the duplicate tabs that the Close Multiple submenu will close."
+   ],
+   "source": "accesskey: x\nlabel: Duplicate Tabs",
+   "original": "P",
+   "text": "P",
+   "full_original": ".accesskey = P\n.label = Podvoji zavihke",
+   "full_text": ".accesskey = P\n.label = Podvojene zavihke",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "banner-check-existing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "banner-check-existing"
+    ]
+   },
+   "fids": [
+    "804111d9643c"
+   ],
+   "findings": [
+    "Uses a space plus three ASCII dots instead of the ellipsis character."
+   ],
+   "source": "Checking existing installation…",
+   "original": "Preverjanje obstoječe namestitve ...",
+   "text": "Preverjanje obstoječe namestitve …",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "reg-app-desc",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "reg-app-desc"
+    ]
+   },
+   "fids": [
+    "4c0b060c07ae"
+   ],
+   "findings": [
+    "The aside is set off with hyphens; the locale uses the en dash for this."
+   ],
+   "source": "{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.",
+   "original": "{ $BrandShortName } prinaša varno, enostavno brskanje po spletu. Znan uporabniški vmesnik, okrepljene varnostne možnosti - vključno z zaščito pred spletno krajo identitete - in vgrajeno iskanje vam omogočajo, da odnesete kar največ od svetovnega spleta.",
+   "text": "{ $BrandShortName } prinaša varno, enostavno brskanje po spletu. Znan uporabniški vmesnik, okrepljene varnostne možnosti – vključno z zaščito pred spletno krajo identitete – in vgrajeno iskanje vam omogočajo, da odnesete kar največ od svetovnega spleta.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "status-cleanup",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "status-cleanup"
+    ]
+   },
+   "fids": [
+    "3bf2aa7768b6"
+   ],
+   "findings": [
+    "Uses a space plus three ASCII dots instead of the ellipsis character."
+   ],
+   "source": "A Little Housekeeping…",
+   "original": "Čiščenje in urejanje ...",
+   "text": "Čiščenje in urejanje …",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "status-install-app",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "status-install-app"
+    ]
+   },
+   "fids": [
+    "390e2000270d"
+   ],
+   "findings": [
+    "Uses a space plus three ASCII dots instead of the ellipsis character."
+   ],
+   "source": "Installing { $BrandShortName }…",
+   "original": "Nameščanje programa { $BrandShortName } ...",
+   "text": "Nameščanje programa { $BrandShortName } …",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "status-uninstall-main",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "status-uninstall-main"
+    ]
+   },
+   "fids": [
+    "40d6830e05d3"
+   ],
+   "findings": [
+    "Uses a space plus three ASCII dots instead of the ellipsis character."
+   ],
+   "source": "Uninstalling { $BrandShortName }…",
+   "original": "Odstranjevanje programa { $BrandShortName } ...",
+   "text": "Odstranjevanje programa { $BrandShortName } …",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "warn-min-supported-osver-cpu-msg",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "warn-min-supported-osver-cpu-msg"
+    ]
+   },
+   "fids": [
+    "42c289260387"
+   ],
+   "findings": [
+    "Brand name is not declined in the genitive after \"različica\"."
+   ],
+   "source": "Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for additional information.",
+   "original": "Oprostite, { $BrandShortName } je nemogoče namestiti. Ta različica { $BrandShortName } zahteva različico { $MinSupportedVer } ali novejšo in procesor s podporo { $MinSupportedCPU }. Za več informacij kliknite gumb V redu.",
+   "text": "Oprostite, { $BrandShortName } je nemogoče namestiti. Ta različica { $BrandShortName }a zahteva različico { $MinSupportedVer } ali novejšo in procesor s podporo { $MinSupportedCPU }. Za več informacij kliknite gumb V redu.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "warn-restart-required-upgrade",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "warn-restart-required-upgrade"
+    ]
+   },
+   "fids": [
+    "b1643fd245af"
+   ],
+   "findings": [
+    "Double space after the comma."
+   ],
+   "source": "Your computer must be restarted to complete a previous upgrade of { $BrandShortName }. Do you want to reboot now?",
+   "original": "Da dokončate predhodno nadgradnjo programa { $BrandShortName },  morate svoj računalnik ponovno zagnati. Ga želite ponovno zagnati zdaj?",
+   "text": "Da dokončate predhodno nadgradnjo programa { $BrandShortName }, morate svoj računalnik ponovno zagnati. Ga želite ponovno zagnati zdaj?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/installer/mui.ftl",
+   "string_id": "mui-untext-confirm-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/mui.ftl",
+    "key": [
+     "mui-untext-confirm-title"
+    ]
+   },
+   "fids": [
+    "7df84e5ae63d"
+   ],
+   "findings": [
+    "The brand name follows the noun \"Odstranjevanje\" without being declined and without a governing noun, which is ungrammatical."
+   ],
+   "source": "Uninstall { $BrandFullNameDA }",
+   "original": "Odstranjevanje { $BrandFullNameDA }",
+   "text": "Odstranjevanje programa { $BrandFullNameDA }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/override.ftl",
+   "string_id": "nsis-browse-btn",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/override.ftl",
+    "key": [
+     "nsis-browse-btn"
+    ]
+   },
+   "fids": [
+    "079d6f999d35"
+   ],
+   "findings": [
+    "The label uses three ASCII dots with a space before them instead of the ellipsis character the locale uses by convention."
+   ],
+   "source": "(value): Browse…\naccesskey: r",
+   "original": "Prebrskaj ...",
+   "text": "Prebrskaj …",
+   "full_original": "Prebrskaj ...\n.accesskey = b",
+   "full_text": "Prebrskaj …\n.accesskey = b",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "browser/installer/override.ftl",
+   "string_id": "nsis-file-error-no-ignore",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/override.ftl",
+    "key": [
+     "nsis-file-error-no-ignore"
+    ]
+   },
+   "fids": [
+    "a76d8a3da640"
+   ],
+   "findings": [
+    "There are two spaces between \"če\" and \"želite\" in text the user sees."
+   ],
+   "source": "Error opening file for writing:\n\n{ $FilePath }\n\nClick Retry to try again, or\nCancel to stop the installation.",
+   "original": "Napaka pri odpiranju datoteke za pisanje:\n\n{ $FilePath }\n\nKliknite gumb Poskusi ponovno, če  želite znova poskusiti, ali pa\ngumb Prekliči za izhod iz namestitve.",
+   "text": "Napaka pri odpiranju datoteke za pisanje:\n\n{ $FilePath }\n\nKliknite gumb Poskusi ponovno, če želite znova poskusiti, ali pa\ngumb Prekliči za izhod iz namestitve.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-editor-toolbar-close-reverse-search-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-editor-toolbar-close-reverse-search-tooltip"
+    ]
+   },
+   "fids": [
+    "712974e2d4a3"
+   ],
+   "findings": [
+    "The tooltip says \"close the history of reverse search\" instead of \"close the reverse search of the history\"."
+   ],
+   "source": "Close History Reverse Search ({ $shortcut })",
+   "original": "Zapri zgodovino obratnega iskanja ({ $shortcut })",
+   "text": "Zapri obratno iskanje po zgodovini ({ $shortcut })",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-editor-toolbar-open-reverse-search-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-editor-toolbar-open-reverse-search-tooltip"
+    ]
+   },
+   "fids": [
+    "bdae5f701f60"
+   ],
+   "findings": [
+    "The tooltip says \"open the history of reverse search\" instead of \"open a reverse search of the history\"."
+   ],
+   "source": "Open History Reverse Search ({ $shortcut })",
+   "original": "Odpri zgodovino obratnega iskanja ({ $shortcut })",
+   "text": "Odpri obratno iskanje po zgodovini ({ $shortcut })",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-selfxss-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-selfxss-message"
+    ]
+   },
+   "fids": [
+    "eb24027e1ab6"
+   ],
+   "findings": [
+    "\"Scam Warning\" is rendered only as \"Opozorilo\" (Warning), dropping the scam qualifier."
+   ],
+   "source": "Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow pasting.",
+   "original": "Opozorilo: bodite previdni pri lepljenju vsebine, ki je ne razumete. To lahko napadalcem omogoča krajo vaše identitete ali prevzem nadzora nad vašim računalnikom. Vnesite '{ $okString }' spodaj (ni potrebno pritisniti tipke Enter), da omogočite lepljenje.",
+   "text": "Opozorilo pred prevaro: bodite previdni pri lepljenju vsebine, ki je ne razumete. To lahko napadalcem omogoča krajo vaše identitete ali prevzem nadzora nad vašim računalnikom. Vnesite '{ $okString }' spodaj (ni potrebno pritisniti tipke Enter), da omogočite lepljenje.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "toolkit/toolkit/global/dialog.ftl",
+   "string_id": "dialog-button-revert",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/dialog.ftl",
+    "key": [
+     "dialog-button-revert"
+    ]
+   },
+   "fids": [
+    "ad27b3227a6a"
+   ],
+   "findings": [
+    "\"Revert\" is translated as \"Obrni\" (turn/flip over) instead of a word meaning restore to the previous state."
+   ],
+   "source": "accesskey: R\nlabel: Revert",
+   "original": "O",
+   "text": "O",
+   "full_original": ".accesskey = O\n.label = Obrni",
+   "full_text": ".accesskey = O\n.label = Povrni",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
   }
  ]
 }

@@ -11277,6 +11277,804 @@
    "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/toolkit/toolkit/neterror/nsserrors.ftl/?string=261901",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "browser/browser/aboutLogins.ftl",
+   "string_id": "about-logins-import-report-page-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutLogins.ftl",
+    "key": [
+     "about-logins-import-report-page-title"
+    ]
+   },
+   "fids": [
+    "8306680f8f1f"
+   ],
+   "findings": [
+    "Gearfettend rapport ymportearje → Rapport ymportgearfetting"
+   ],
+   "source": "Import Summary Report",
+   "original": "Gearfettend rapport ymportearje",
+   "text": "Rapport ymportgearfetting",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "A",
+   "file": "browser/browser/aboutRobots.ftl",
+   "string_id": "error-try-again",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutRobots.ftl",
+    "key": [
+     "error-try-again"
+    ]
+   },
+   "fids": [
+    "f7658373d6fa"
+   ],
+   "findings": [
+    ".label2 left in English while the value is translated"
+   ],
+   "source": "(value): Try Again\nlabel2: Please do not press this button again.",
+   "original": "Probearje it opnij",
+   "text": "Probearje it opnij",
+   "full_original": "Probearje it opnij\n.label2 = Please do not press this button again.",
+   "full_text": "Probearje it opnij\n.label2 = Druk asjebleaft net wer op dizze knop.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/browser/aboutUnloads.ftl",
+   "string_id": "about-unloads-column-sortweight",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutUnloads.ftl",
+    "key": [
+     "about-unloads-column-sortweight"
+    ]
+   },
+   "fids": [
+    "7ba3020aba81"
+   ],
+   "findings": [
+    "ôflaad → ôflaat"
+   ],
+   "source": "(value): Secondary Weight\ntitle: If available, tabs are sorted by this value after being sorted by the base weight. The value derives from tab’s memory usage and the count of processes.",
+   "original": "Sekundêr gewicht",
+   "text": "Sekundêr gewicht",
+   "full_original": "Sekundêr gewicht\n.title = Wannear beskikber wurde ljepblêden op dizze wearde sortearre, neidat se op it basisgewicht sortearre binne. De wearde wurdt ôflaad fan it ûnthâldgebrûk fan it ljepblêd en it oantal prosessen.",
+   "full_text": "Sekundêr gewicht\n.title = Wannear beskikber wurde ljepblêden op dizze wearde sortearre, neidat se op it basisgewicht sortearre binne. De wearde wurdt ôflaat fan it ûnthâldgebrûk fan it ljepblêd en it oantal prosessen.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/browser/aboutUnloads.ftl",
+   "string_id": "about-unloads-column-weight",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutUnloads.ftl",
+    "key": [
+     "about-unloads-column-weight"
+    ]
+   },
+   "fids": [
+    "867d8fcf792e"
+   ],
+   "findings": [
+    "alteart → allearst; ôflaad → ôflaat"
+   ],
+   "source": "(value): Base Weight\ntitle: Tabs are first sorted by this value, which derives from some special attributes such as playing a sound, WebRTC, etc.",
+   "original": "Basisgewicht",
+   "text": "Basisgewicht",
+   "full_original": "Basisgewicht\n.title = Ljepblêden wurde alteart op dizze wearde sortearre, dy wurdt ôflaad fan inkelde spesjale eigenskippen, lykas lûd ôfspylje, WebRTC, ensfh.",
+   "full_text": "Basisgewicht\n.title = Ljepblêden wurde allearst op dizze wearde sortearre, dy wurdt ôflaat fan inkelde spesjale eigenskippen, lykas lûd ôfspylje, WebRTC, ensfh.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/browser/aiWindowContent.ftl",
+   "string_id": "smartwindow-nl-retry-group-tabs-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindowContent.ftl",
+    "key": [
+     "smartwindow-nl-retry-group-tabs-message"
+    ]
+   },
+   "fids": [
+    "39145d29fc6d"
+   ],
+   "findings": [
+    "Dangling hokker ljepblêden at the end"
+   ],
+   "source": "If you still want to group tabs, choose <strong>Retry</strong> and select which ones in the card that opens.",
+   "original": "As jo dochs ljepblêden groepearje wolle, kies dan <strong>Opnij probearje</strong> en meitsje jo seleksje yn de kaart dy’t iepene wurdt hokker ljepblêden.",
+   "text": "As jo dochs ljepblêden groepearje wolle, kies dan <strong>Opnij probearje</strong> en selektearje yn de kaart dy’t iepene wurdt hokker ljepblêden.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/browser/appMenuNotifications.ftl",
+   "string_id": "appmenu-homepage-controlled-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appMenuNotifications.ftl",
+    "key": [
+     "appmenu-homepage-controlled-message"
+    ]
+   },
+   "fids": [
+    "6914b052619b"
+   ],
+   "findings": [
+    "The adjective before the plural noun 'finsters' is not inflected."
+   ],
+   "source": "An extension, <img data-l10n-name=\"addon-icon\"/> { $addonName }, changed what you see when you open your homepage and new windows.",
+   "original": "In útwreiding, <img data-l10n-name=\"addon-icon\"/> { $addonName }, hat de side dy’t jo sjogge by it iepenjen fan jo startside en nij finsters wizige.",
+   "text": "In útwreiding, <img data-l10n-name=\"addon-icon\"/> { $addonName }, hat de side dy’t jo sjogge by it iepenjen fan jo startside en nije finsters wizige.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "keyword-uri-fixup-go-to-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "keyword-uri-fixup-go-to-button"
+    ]
+   },
+   "fids": [
+    "9f5de98b0845"
+   ],
+   "findings": [
+    "Typo: 'mt' instead of the pronoun 'my'."
+   ],
+   "source": "accesskey: Y\nlabel: Yes, take me to { $hostName }",
+   "original": "J",
+   "text": "J",
+   "full_original": ".accesskey = J\n.label = Ja, bring mt nei { $hostName }",
+   "full_text": ".accesskey = J\n.label = Ja, bring my nei { $hostName }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-open-link-new-private-window-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-open-link-new-private-window-2"
+    ]
+   },
+   "fids": [
+    "d5ec243df8c2"
+   ],
+   "findings": [
+    "'Priveefinster' is capitalised in the middle of the label."
+   ],
+   "source": "accesskey: P\nlabel: Open in New Private Window",
+   "original": "p",
+   "text": "p",
+   "full_original": ".accesskey = p\n.label = Iepenje yn nij Priveefinster",
+   "full_text": ".accesskey = p\n.label = Iepenje yn nij priveefinster",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-pdfjs-save-page2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-pdfjs-save-page2"
+    ]
+   },
+   "fids": [
+    "352735da72dd"
+   ],
+   "findings": [
+    "Singular 'selection' is translated as plural 'Seleksjes'."
+   ],
+   "source": "accesskey: S\nlabel: Save selection as…",
+   "original": "S",
+   "text": "S",
+   "full_original": ".accesskey = S\n.label = Seleksjes bewarje as…",
+   "full_text": ".accesskey = S\n.label = Seleksje bewarje as…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "ipprotection-message-default-browser-confirmation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "ipprotection-message-default-browser-confirmation"
+    ]
+   },
+   "fids": [
+    "ef314ffc35b1"
+   ],
+   "findings": [
+    "Typo 'o' makes the sentence ungrammatical; the phrase should be 'ta jo standertbrowser'."
+   ],
+   "source": "heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations\nmessage: Thanks for making { -brand-short-name } your default. We’ve added more locations you can browse.",
+   "original": "Jo hawwe { $additionalLocationsCount } ekstra VPN-lokaasjes",
+   "text": "Jo hawwe { $additionalLocationsCount } ekstra VPN-lokaasjes",
+   "full_original": ".heading = Jo hawwe { $additionalLocationsCount } ekstra VPN-lokaasjes\n.message = Tanke dat jo { -brand-short-name } o standertbrowser makke hawwe. Wy hawwe mear lokaasjes tafoege dêr’t jo trochhinne blêdzje kinne.",
+   "full_text": ".heading = Jo hawwe { $additionalLocationsCount } ekstra VPN-lokaasjes\n.message = Tanke dat jo { -brand-short-name } ta jo standertbrowser makke hawwe. Wy hawwe mear lokaasjes tafoege dêr’t jo trochhinne blêdzje kinne.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-etp-advanced-settings-group",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-etp-advanced-settings-group"
+    ]
+   },
+   "fids": [
+    "16f768d7754b"
+   ],
+   "findings": [
+    "\"wylst it sneupen\" is ungrammatical; the clause needs a subject and finite verb."
+   ],
+   "source": "description: Sites use trackers to follow you online and show creepy ads. { -brand-short-name } shields you as you browse, blocking most trackers automatically so you’re in control of your digital trail.\nlabel: Advanced settings",
+   "original": "Websites brûke trackers om jo online te folgjen en aaklike advertinsjes te toanen. { -brand-short-name } skermet jo ôf wylst it sneupen, wêrby’t de measte trackers automatysk blokkearre wurde, sadat jo de kontrôle hawwe oer jo digitale spoar.",
+   "text": "Websites brûke trackers om jo online te folgjen en aaklike advertinsjes te toanen. { -brand-short-name } skermet jo ôf wylst jo sneupe, wêrby’t de measte trackers automatysk blokkearre wurde, sadat jo de kontrôle hawwe oer jo digitale spoar.",
+   "full_original": ".description = Websites brûke trackers om jo online te folgjen en aaklike advertinsjes te toanen. { -brand-short-name } skermet jo ôf wylst it sneupen, wêrby’t de measte trackers automatysk blokkearre wurde, sadat jo de kontrôle hawwe oer jo digitale spoar.\n.label = Avansearre ynstellingen",
+   "full_text": ".description = Websites brûke trackers om jo online te folgjen en aaklike advertinsjes te toanen. { -brand-short-name } skermet jo ôf wylst jo sneupe, wêrby’t de measte trackers automatysk blokkearre wurde, sadat jo de kontrôle hawwe oer jo digitale spoar.\n.label = Avansearre ynstellingen",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "un-refresh-page-explanation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "un-refresh-page-explanation"
+    ]
+   },
+   "fids": [
+    "61d4600645e2"
+   ],
+   "findings": [
+    "Typo: 'standetdynstellingen' should be 'standertynstellingen'."
+   ],
+   "source": "If you’re having problems with { $BrandShortName }, a refresh can help.\n\nThis will restore the default settings and remove add-ons. Start fresh for optimal performance.",
+   "original": "As jo problemen mei { $BrandShortName } ûnderfine, dan kin opfrisse helpe.\n\nHjirtroch wurde de standetdynstellingen weromset en add-ons fuortsmiten. Meitsje in farske start foar optimale prestaasjes.",
+   "text": "As jo problemen mei { $BrandShortName } ûnderfine, dan kin opfrisse helpe.\n\nHjirtroch wurde de standertynstellingen weromset en add-ons fuortsmiten. Meitsje in farske start foar optimale prestaasjes.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "un-survey-checkbox-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "un-survey-checkbox-label"
+    ]
+   },
+   "fids": [
+    "694424464706"
+   ],
+   "findings": [
+    "'deynstallearre' is missing the hyphen used everywhere else in the installer ('de-ynstallearre')."
+   ],
+   "source": "Tell Mozilla why you uninstalled { $BrandShortName }",
+   "original": "Fertel Mozilla wêrom jo { $BrandShortName } deynstallearre hawwe",
+   "text": "Fertel Mozilla wêrom jo { $BrandShortName } de-ynstallearre hawwe",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/installer/mui.ftl",
+   "string_id": "mui-untext-uninstalling-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/mui.ftl",
+    "key": [
+     "mui-untext-uninstalling-subtitle"
+    ]
+   },
+   "fids": [
+    "09c399b26c2c"
+   ],
+   "findings": [
+    "The verb 'wurd' doesn't agree with its third-person singular subject; it should be 'wurdt'."
+   ],
+   "source": "Please wait while { $BrandFullNameDA } is being uninstalled.",
+   "original": "Wachtsje asjobleaft wylst { $BrandFullNameDA } de-ynstallearre wurd.",
+   "text": "Wachtsje asjobleaft wylst { $BrandFullNameDA } de-ynstallearre wurdt.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "browser/installer/nsisstrings.ftl",
+   "string_id": "warn-disk-space-quit",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/nsisstrings.ftl",
+    "key": [
+     "warn-disk-space-quit"
+    ]
+   },
+   "fids": [
+    "1fb5d29fddec"
+   ],
+   "findings": [
+    "'storage' is rendered as 'ûnthâld' (memory) rather than storage space."
+   ],
+   "source": "It looks like you don’t have enough storage on your device to install { $BrandShortName }.",
+   "original": "It liket derop dat jo net genôch ûnthâld op jo apparaat hawwe om { $BrandShortName } te ynstallearjen.",
+   "text": "It liket derop dat jo net genôch opslachromte op jo apparaat hawwe om { $BrandShortName } te ynstallearjen.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/installer/override.ftl",
+   "string_id": "nsis-create-folder",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/override.ftl",
+    "key": [
+     "nsis-create-folder"
+    ]
+   },
+   "fids": [
+    "94635e3a81e2"
+   ],
+   "findings": [
+    "The common noun 'Map' is wrongly capitalised in the middle of the label."
+   ],
+   "source": "Create folder:{   }",
+   "original": "Meitsje Map:{ \" \" }",
+   "text": "Meitsje map:{ \" \" }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/installer/override.ftl",
+   "string_id": "nsis-file-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/override.ftl",
+    "key": [
+     "nsis-file-error"
+    ]
+   },
+   "fids": [
+    "0479a0ea2673"
+   ],
+   "findings": [
+    "'te stoppen' is the Dutch form; the Frisian infinitive of 'stopje' is 'te stopjen'."
+   ],
+   "source": "Error opening file for writing:\n\n{ $FilePath }\n\nClick Abort to stop the installation,\nRetry to try again, or\nIgnore to skip this file.",
+   "original": "Flater by it iepenjen fan bestân om te skriuwen:\n\n{ $FilePath }\n\nKlik Ofbrekke om de ynstallaasje te stoppen,\nProbearje it noch in kear opnij, of\nNegearje om dit bestân oer te slaan.",
+   "text": "Flater by it iepenjen fan bestân om te skriuwen:\n\n{ $FilePath }\n\nKlik Ofbrekke om de ynstallaasje te stopjen,\nProbearje it noch in kear opnij, of\nNegearje om dit bestân oer te slaan.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "browser/installer/override.ftl",
+   "string_id": "nsis-remove-folder",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/override.ftl",
+    "key": [
+     "nsis-remove-folder"
+    ]
+   },
+   "fids": [
+    "421b1b7e61b8"
+   ],
+   "findings": [
+    "'Remove folder' became the compound noun 'Fuortsmytmap', which names a kind of folder instead of the action of removing one."
+   ],
+   "source": "Remove folder:{   }",
+   "original": "Fuortsmytmap:{ \" \" }",
+   "text": "Map fuortsmite:{ \" \" }",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "devtools/client/changes.ftl",
+   "string_id": "changes-inline-stylesheet-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/changes.ftl",
+    "key": [
+     "changes-inline-stylesheet-label"
+    ]
+   },
+   "fids": [
+    "850d7f70146e"
+   ],
+   "findings": [
+    "'Inline' (inline stylesheet) is rendered as 'Yn it berjocht', meaning 'in the message'."
+   ],
+   "source": "Inline",
+   "original": "Yn it berjocht",
+   "text": "Ynline",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "devtools/client/dom.ftl",
+   "string_id": "dom-panel-refresh-button-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/dom.ftl",
+    "key": [
+     "dom-panel-refresh-button-title"
+    ]
+   },
+   "fids": [
+    "25515c64be70"
+   ],
+   "findings": [
+    "'Vernieuwen' is the Dutch word, not Frisian."
+   ],
+   "source": "Refresh",
+   "original": "Vernieuwen",
+   "text": "Fernije",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-evaluation-notification-no-original-variable-mapping",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-evaluation-notification-no-original-variable-mapping"
+    ]
+   },
+   "fids": [
+    "2355233e8a20",
+    "b9ade78f0217"
+   ],
+   "findings": [
+    "In a main clause, the finite verb is placed at the end as if it were a subordinate clause.",
+    "Typo: 'binn' instead of 'binne'."
+   ],
+   "source": "Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.",
+   "original": "Oarspronklike tawizing fan fariabelenammen yn de debugger útskeakele is. Evaluaasjeresultaten binn mooglik net sekuer. Klik op it oanfinkfjild ‘Oarspronklike fariabelen toane’ yn it debugger-scopepaniel om it yn te skeakeljen.",
+   "text": "Oarspronklike tawizing fan fariabelenammen yn de debugger is útskeakele. Evaluaasjeresultaten binne mooglik net sekuer. Klik op it oanfinkfjild ‘Oarspronklike fariabelen toane’ yn it debugger-scopepaniel om it yn te skeakeljen.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-filter-button-css-inactive-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-filter-button-css-inactive-tooltip"
+    ]
+   },
+   "fids": [
+    "960eeb4825a1"
+   ],
+   "findings": [
+    "'te sjen' appears twice, which leaves an ungrammatical ending to the second sentence."
+   ],
+   "source": "Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.",
+   "original": "Stylblêden wurde opnij ferwurke om te kontrolearjen op flaters. Ferfarskje de side om ek flaters te sjen fan stylblêden dy’t wizige binne fan Javascript út te sjen.",
+   "text": "Stylblêden wurde opnij ferwurke om te kontrolearjen op flaters. Ferfarskje de side om ek flaters te sjen fan stylblêden dy’t wizige binne fan Javascript út.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-input-editor-onboarding",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-input-editor-onboarding"
+    ]
+   },
+   "fids": [
+    "97d73d54afcd"
+   ],
+   "findings": [
+    "\"Iterate on your code faster\" is rendered as \"execute your code faster\"."
+   ],
+   "source": "Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name=\"enter-key\">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name=\"run-shortcut\">{ $runShortcut }</span> to run.",
+   "original": "Fier jo koade flugger út mei de nije mearrigelige bewurking. Brûk <span data-l10n-name=\"enter-key\">{ webconsole-enter-key }</span> om nije rigels ta te foegjen en <span data-l10n-name=\"run-shortcut\">{ $runShortcut }</span> om út te fieren.",
+   "text": "Wurkje flugger oan jo koade mei de nije mearrigelige bewurking. Brûk <span data-l10n-name=\"enter-key\">{ webconsole-enter-key }</span> om nije rigels ta te foegjen en <span data-l10n-name=\"run-shortcut\">{ $runShortcut }</span> om út te fieren.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-reverse-search-results",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-reverse-search-results"
+    ]
+   },
+   "fids": [
+    "bc6618a9325c"
+   ],
+   "findings": [
+    "English 'of' carried over literally; in Frisian 'of' means 'or', so the counter reads 'X or Y results'."
+   ],
+   "source": "{$total ->} [one] { $total } result [other] { $index } of { $total } results",
+   "original": "{ $index } of { $total } resultaten",
+   "text": "{ $index } fan { $total } resultaten",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-stacktrace-async-stack",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-stacktrace-async-stack"
+    ]
+   },
+   "fids": [
+    "9a81f4ded3bf"
+   ],
+   "findings": [
+    "'Async' is misspelled as 'Asyng'."
+   ],
+   "source": "(Async: { $cause })",
+   "original": "(Asyng: { $cause })",
+   "text": "(Async: { $cause })",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-mathml-mo-explicit-accent",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-mathml-mo-explicit-accent"
+    ]
+   },
+   "fids": [
+    "0cdc48fc5420"
+   ],
+   "findings": [
+    "'attribuut' is the Dutch spelling; the same string later uses the correct Frisian 'attribút'."
+   ],
+   "source": "Setting the accent attribute on mo elements is deprecated. Use the “{ $attribute }” attribute on “{ $element }” instead.",
+   "original": "It ynstellen fan it accent-attribuut op mo-eleminten wurdt net mear stipe. Brûk yn stee dêrfan it ‘{ $attribute }’-attribút op ‘{ $element }’.",
+   "text": "It ynstellen fan it accent-attribút op mo-eleminten wurdt net mear stipe. Brûk yn stee dêrfan it ‘{ $attribute }’-attribút op ‘{ $element }’.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "dom/dom/dialogs.ftl",
+   "string_id": "dom-slow-addon-script-dialog-checkbox",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dialogs.ftl",
+    "key": [
+     "dom-slow-addon-script-dialog-checkbox"
+    ]
+   },
+   "fids": [
+    "5237f8947e6f"
+   ],
+   "findings": [
+    "'útwreidingsscript' uses the Dutch 'script' instead of the Frisian 'skript'."
+   ],
+   "source": "Prevent the extension script from running on this page until it next reloads",
+   "original": "Opkeare dat it útwreidingsscript op dizze side útfierd wurdt oant it opnij laden wurdt",
+   "text": "Opkeare dat it útwreidingsskript op dizze side útfierd wurdt oant it opnij laden wurdt",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "C",
+   "file": "dom/dom/dialogs.ftl",
+   "string_id": "dom-slow-addon-script-dialog-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dialogs.ftl",
+    "key": [
+     "dom-slow-addon-script-dialog-message"
+    ]
+   },
+   "fids": [
+    "23bb52605f07"
+   ],
+   "findings": [
+    "'script' is Dutch spelling; the related dialog strings use the Frisian 'skript'."
+   ],
+   "source": "A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.\n\nIt may be busy, or it may have stopped responding permanently. You can stop the script now, or you can continue to see if it will complete.",
+   "original": "Der wurdt in script fan de útwreiding ‘{ $extensionName }’ op dizze side útfierd, wêrtroch { -brand-short-name } net mear reagearret.\n\nIt kin dwaande wêze, of it reagearret hielendal net mear. Jo kinne it script no stopje, of jo kinne trochgean om te sjen oft it foltôge wurde sil.",
+   "text": "Der wurdt in skript fan de útwreiding ‘{ $extensionName }’ op dizze side útfierd, wêrtroch { -brand-short-name } net mear reagearret.\n\nIt kin dwaande wêze, of it reagearret hielendal net mear. Jo kinne it skript no stopje, of jo kinne trochgean om te sjen oft it foltôge wurde sil.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutGlean.ftl",
+   "string_id": "about-glean-about-data-list-item-debug-ping-viewer",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutGlean.ftl",
+    "key": [
+     "about-glean-about-data-list-item-debug-ping-viewer"
+    ]
+   },
+   "fids": [
+    "596f8055a06d"
+   ],
+   "findings": [
+    "The compound \"statistykfisualisaasjes\" is split with a hyphen across a line break, so users see \"statistyk- fisualisaasjes\"."
+   ],
+   "source": "To browse debug tags, see full pings, see a live event stream, or view metric\nvisualizations, please consult the\n<a data-l10n-name=\"glean-debug-ping-viewer\">{ glean-debug-ping-viewer-brand-name }</a>.",
+   "original": "Besjoch om troch debuglabels te blêdzjen, folsleine pings te besjen, in live-barrensstream te besjen of statistyk-\nfisualisaasjes te besjen de\n<a data-l10n-name=\"glean-debug-ping-viewer\">{ glean-debug-ping-viewer-brand-name }</a>.",
+   "text": "Besjoch om troch debuglabels te blêdzjen, folsleine pings te besjen, in live-barrensstream te besjen of statistykfisualisaasjes te besjen de\n<a data-l10n-name=\"glean-debug-ping-viewer\">{ glean-debug-ping-viewer-brand-name }</a>.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "B",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "sample-rate",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "sample-rate"
+    ]
+   },
+   "fids": [
+    "2d9a0864f83a"
+   ],
+   "findings": [
+    "\"Preferred\" is translated as \"recommended\" (Oanrekommandearre)."
+   ],
+   "source": "Preferred Sample Rate",
+   "original": "Oanrekommandearre samplefrekwinsje",
+   "text": "Foarkar-samplefrekwinsje",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
   }
  ]
 }
