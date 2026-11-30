@@ -298,6 +298,25 @@ def select(open_findings: list, groups: list[str], records: list[dict],
     return candidates, held, added
 
 
+def workload(project, locale: str, groups: list[str], known: list[dict]):
+    """``(open findings, tracker path, tracker, select(...))`` for a locale.
+
+    Read from the repository alone -- no clone, no model, no Pontoon -- so
+    the workflow's plan job calls this too, and leaves out the locales with
+    nothing to do before a runner is started for them. One function, so the
+    plan and the run cannot disagree about what "nothing to do" means.
+    """
+    all_findings = findings_mod.load(project, locale)
+    open_findings = [f for f in all_findings if f.status in findings_mod.OPEN_STATUSES]
+    tpath, record_data = tracker.open_for(project, locale)
+    # A finding is asked about once, and a string waiting on a reviewer is
+    # left alone; a string suggested before for another finding is not
+    # (`tracker.blocked`). `upload` checks again, with the texts.
+    records = [s for t in (record_data, *known) for s in t["suggestions"]]
+    dismissed = dismiss.load(project, locale)
+    return open_findings, tpath, record_data, select(open_findings, groups, records, dismissed)
+
+
 def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
                source_dir: str, args, client, known: list[dict]) -> int:
     """Fix, verify and (with --submit) send one locale. Returns an error count."""
@@ -308,16 +327,8 @@ def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
         # would hide findings for a locale nobody can fix through Pontoon.
         print(f"  read-only in Pontoon ({project.name}/config.yaml); skipped")
         return 0
-    all_findings = findings_mod.load(project, locale)
-    open_findings = [f for f in all_findings if f.status in findings_mod.OPEN_STATUSES]
-    tpath, record_data = tracker.open_for(project, locale)
-    # A finding is asked about once, and a string waiting on a reviewer is
-    # left alone; a string suggested before for another finding is not
-    # (`tracker.blocked`). `upload` checks again, with the texts.
-    records = [s for t in (record_data, *known) for s in t["suggestions"]]
-    dismissed = dismiss.load(project, locale)
-
-    candidates, held, added = select(open_findings, groups, records, dismissed)
+    open_findings, tpath, record_data, (candidates, held, added) = workload(
+        project, locale, groups, known)
     if held:
         print(f"  {held} already suggested or dismissed")
     if added:

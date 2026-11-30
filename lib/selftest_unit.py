@@ -581,6 +581,61 @@ def run(suite) -> None:
     check(set(autosuggest.CLOSING) | {"fix", "skip"} == set(enum),
           "every verdict the model may give is handled, and nothing else")
 
+    suite.section("A throttled upload waits and is sent again; nothing else is")
+    # Pontoon allows 180 uploads an hour per user; a full run has sent 288
+    # in one. A refusal used to end as NOT STORED, the fix unpublished.
+    import email.message as _em
+    import io as _io
+    import urllib.error as _ue
+    import urllib.request as _ur
+
+    import suggest as _sg_post
+
+    def _http(code, retry_after=None):
+        headers = _em.Message()
+        if retry_after is not None:
+            headers["Retry-After"] = retry_after
+        return _ue.HTTPError("u", code, "x", headers, _io.BytesIO(b"detail"))
+
+    class _Resp(_io.BytesIO):
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    def _posting(answers):
+        sent, waits = [], []
+
+        def urlopen(req, timeout=None):
+            sent.append(req.data)
+            a = answers.pop(0)
+            if isinstance(a, Exception):
+                raise a
+            return _Resp(b'{"created": 1}')
+        real = _ur.urlopen
+        _ur.urlopen = urlopen
+        try:
+            result = _sg_post._post("https://pontoon.invalid/up", b"body", "t", "tok", log=lambda *_: None,
+                                    sleep=waits.append)
+        finally:
+            _ur.urlopen = real
+        return result, sent, waits
+
+    result, sent, waits = _posting([_http(429, "17"), {"ok": 1}])
+    check(result == {"created": 1} and sent == [b"body", b"body"] and waits == [17],
+          "a 429 waits for Retry-After and sends the same file again")
+    result, sent, waits = _posting([_http(429), _http(429, "99999"), {"ok": 1}])
+    check(waits == [60, _sg_post.UPLOAD_THROTTLE_MAX_WAIT],
+          "with no Retry-After it waits a minute, and never longer than the cap")
+    result, sent, _ = _posting([_http(429, "1") for _ in range(_sg_post.UPLOAD_THROTTLE_RETRIES + 1)])
+    check(result == {"error": 429, "detail": "detail"}
+          and len(sent) == _sg_post.UPLOAD_THROTTLE_RETRIES + 1,
+          "and gives up after the retries, reported as before")
+    result, sent, waits = _posting([_http(500), {"ok": 1}])
+    check(result["error"] == 500 and len(sent) == 1 and waits == [],
+          "any other failure is not sent again: Pontoon may have stored part of it")
+
     suite.section("A group picks the strings, and each string brings all its findings")
     # fy-NL `page-info-page`: a group-E run fixed its E finding and sent
     # that, and its C finding ('syd' for 'side') was never in front of the

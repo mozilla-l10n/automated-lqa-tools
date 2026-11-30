@@ -12,7 +12,14 @@ name: Pontoon suggestions
 #
 # Locales read-only in Pontoon (`pontoon.readonly_locales` in a project's
 # config.yaml) are skipped in the plan: nothing could be sent for them, and a
-# run that could only dismiss would hide findings nobody can fix there.
+# run that could only dismiss would hide findings nobody can fix there. So are
+# locales with nothing to do (`autosuggest.workload`, the same test the run
+# makes), so no runner is started just to find that out.
+#
+# If `propose` cannot push, the suggestions are already in Pontoon and their
+# records exist only in this run's artifacts: re-run the failed jobs
+# (`gh run rerun <id> --failed`) before starting another run, or the next one
+# will not know they were sent.
 #
 # Manual only. Never scheduled: every run publishes under a person's name.
 on:
@@ -51,6 +58,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
+      pull-requests: read
     outputs:
       jobs: ${{ steps.pick.outputs.jobs }}
       projects: ${{ steps.pick.outputs.projects }}
@@ -60,13 +68,26 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
-      - run: pip install PyYAML
+      - run: pip install -r requirements.txt
+      - name: Read what open pull requests already record
+        # As each job does: suggestions waiting in an open pull request are
+        # not on `main` yet, and count as already sent.
+        run: |
+          for project in firefox android focus_android firefox_ios; do
+            branch="l10n-suggestions/$project"
+            if gh pr view "$branch" --json state --jq .state 2>/dev/null | grep -qx OPEN; then
+              git fetch --depth 1 origin "$branch:refs/remotes/open/$project"
+            fi
+          done
+        env:
+          GH_TOKEN: ${{ github.token }}
       - id: pick
         name: Resolve the project, locale and group lists
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
-          import json, os, sys, yaml
+          import json, os, subprocess, sys, yaml
           sys.path.insert(0, "lib")
+          import autosuggest, config, tracker
           from findings import CATEGORIES
           # Checked here, once, so a typo fails before any job is started.
           asked = os.environ["GROUPS"].strip()
@@ -86,9 +107,13 @@ jobs:
                       if product == "all" else [product])
           wanted = (None if not requested or requested == "all"
                     else [x.strip() for x in requested.split(",") if x.strip()])
-          jobs, seen = [], set()
+          jobs, seen, idle = [], set(), []
           for project in projects:
               conf = yaml.safe_load(open(f"{project}/config.yaml"))
+              loaded = config.load(project)
+              ref = f"refs/remotes/open/{project}"
+              has_ref = subprocess.run(["git", "rev-parse", "--verify", "-q", ref],
+                                       capture_output=True).returncode == 0
               known = conf["locales"]
               readonly = (conf.get("pontoon") or {}).get("readonly_locales", [])
               for locale in (known if wanted is None else wanted):
@@ -99,15 +124,21 @@ jobs:
                       print(f"::notice::{project} {locale}: read-only in "
                             "Pontoon; skipped", file=sys.stderr)
                       continue
+                  pending_pr = [tracker.at(loaded, locale, ref)] if has_ref else []
+                  _, _, _, (candidates, _, _) = autosuggest.workload(
+                      loaded, locale, groups, pending_pr)
+                  if not candidates:
+                      idle.append(f"{project} {locale}")
+                      continue
                   jobs.append({"project": project, "locale": locale})
           unknown = [x for x in wanted or [] if x not in seen]
           if unknown:
               raise SystemExit(
                   f"not configured for {', '.join(projects)}: {', '.join(unknown)}"
               )
-          if not jobs:
-              raise SystemExit("nothing to do: every locale requested is "
-                               "read-only in Pontoon or has no project")
+          if idle:
+              print(f"::notice::nothing to do, no job started: {', '.join(idle)}",
+                    file=sys.stderr)
           print("jobs=" + json.dumps(jobs))
           print("projects=" + json.dumps(sorted({j["project"] for j in jobs})))
           PY
@@ -118,6 +149,7 @@ jobs:
 
   suggest:
     needs: plan
+    if: ${{ needs.plan.outputs.jobs != '[]' }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -216,11 +248,14 @@ jobs:
           name: suggestions-${{ matrix.project }}-${{ matrix.locale }}
           path: out/
           if-no-files-found: ignore
-          retention-days: 7
+          # The only copy of what was sent until `propose` lands it: long
+          # enough to notice a failed push and re-run it.
+          retention-days: 30
 
   propose:
     needs: [plan, suggest]
-    if: ${{ always() && !inputs.dry_run && needs.plan.result == 'success' }}
+    if: ${{ always() && !inputs.dry_run && needs.plan.result == 'success'
+            && needs.plan.outputs.projects != '[]' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -301,10 +336,22 @@ jobs:
             exit 0
           fi
           git commit -m "Pontoon suggestions for $PROJECT ($(date -u +%Y-%m-%d))"
-          git push --force-with-lease origin "$BRANCH"
+          # GitHub has refused a push with a bare "(failed)" and taken the
+          # same one on a re-run. A push reported as failed may still have
+          # landed, and a second lease would then be stale: compare first.
+          for attempt in 1 2 3; do
+            if git push --force-with-lease origin "$BRANCH"; then break; fi
+            if [ "$(git ls-remote origin "refs/heads/$BRANCH" | cut -f1)" = "$(git rev-parse HEAD)" ]; then
+              echo "the push was reported as failed but landed"
+              break
+            fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep $((attempt * 30))
+          done
           echo 'changed=true' >> "$GITHUB_OUTPUT"
 
       - name: Open or update the pull request
+        id: pr
         if: steps.apply.outputs.changed == 'true'
         run: |
           set -euo pipefail
@@ -312,12 +359,18 @@ jobs:
             --base "origin/$BASE" \
             --link-base "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/$BRANCH" \
             > /tmp/pr-body.md
-          if gh pr view "$BRANCH" --json state --jq .state 2>/dev/null | grep -qx OPEN; then
-            gh pr edit "$BRANCH" --body-file /tmp/pr-body.md
-          else
-            gh pr create --base "$BASE" --head "$BRANCH" \
-              --title "Pontoon suggestions: $PROJECT" --body-file /tmp/pr-body.md
-          fi
+          # Asked again on every attempt: a create reported as failed may
+          # have opened the pull request, and is then an edit.
+          for attempt in 1 2 3; do
+            if gh pr view "$BRANCH" --json state --jq .state 2>/dev/null | grep -qx OPEN; then
+              gh pr edit "$BRANCH" --body-file /tmp/pr-body.md && break
+            else
+              gh pr create --base "$BASE" --head "$BRANCH" \
+                --title "Pontoon suggestions: $PROJECT" --body-file /tmp/pr-body.md && break
+            fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep $((attempt * 30))
+          done
           gh pr view "$BRANCH" --json url --jq .url >> "$GITHUB_STEP_SUMMARY"
 
       - name: Merge it once its checks pass
@@ -329,3 +382,22 @@ jobs:
         if: steps.apply.outputs.changed == 'true'
         timeout-minutes: 30
         run: python lib/digest.py --wait-merge "$BRANCH" --head "$(git rev-parse HEAD)"
+
+      - name: Say how to recover
+        # Only while the records are on no open pull request: the next run
+        # reads `main` and that, and nothing else. A merge left waiting is
+        # not this case.
+        if: ${{ failure() && steps.apply.outputs.changed != 'false' && steps.pr.outcome != 'success' }}
+        run: |
+          {
+            echo "### $PROJECT: records not landed"
+            echo
+            echo "The suggestions are in Pontoon; what was sent is recorded only in this"
+            echo "run's \`suggestions-$PROJECT-*\` artifacts. Re-run the failed jobs before"
+            echo "starting another suggestions run, or it will not know they were sent:"
+            echo
+            echo '```'
+            echo "gh run rerun $GITHUB_RUN_ID --failed"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "::error::$PROJECT records not landed; re-run the failed jobs (gh run rerun $GITHUB_RUN_ID --failed)"

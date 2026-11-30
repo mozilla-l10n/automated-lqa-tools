@@ -82,9 +82,20 @@ from moz.l10n.model import (  # noqa: E402
 from moz.l10n.resource import parse_resource, serialize_resource  # noqa: E402
 
 DEFAULT_SERVER = "https://pontoon.mozilla.org"
-# The upload endpoint allows a burst of 30 calls a minute, and rejected
-# calls still count against the hourly quota, so stay well under it.
+# Pontoon throttles uploads per user: 30 a minute and 180 an hour
+# (`upload_burst` / `upload_sustained` in pontoon/settings/base.py, the
+# defaults production runs). The pause keeps well under the minute limit.
+# The hourly one is not paced for: a full run has gone past 180 in an hour
+# without a refusal, because Pontoon counts in a per-process cache. When it
+# does refuse, the answer is a 429 with Retry-After, and `_post` waits that
+# long and sends the same file again: a 429 means nothing was stored, so a
+# second send cannot duplicate anything. A call refused by the hourly limit
+# still uses one of the minute's, which is why the pause stays.
 UPLOAD_PAUSE_SECONDS = 2.5
+# Throttled sends of one file before it is given up as `NOT STORED`, and the
+# longest single wait honoured: four of these fit inside the job's timeout.
+UPLOAD_THROTTLE_RETRIES = 4
+UPLOAD_THROTTLE_MAX_WAIT = 900
 # Pontoon lists at most 100 failed and 100 undefined keys per response, so a
 # larger upload could reject strings it never names. Kept at that size, every
 # refusal is listed and `refused` can answer for each string.
@@ -595,6 +606,44 @@ def _partial_file(edit_path: str, keys: set[tuple]) -> str:
     return "".join(serialize_resource(res))
 
 
+def _retry_after(value) -> int:
+    """Seconds to wait for a 429's ``Retry-After``; a minute if it gives none."""
+    try:
+        wait = int(float(value))
+    except (TypeError, ValueError):
+        wait = 60
+    return max(1, min(wait, UPLOAD_THROTTLE_MAX_WAIT))
+
+
+def _post(url: str, body: bytes, ctype: str, token: str | None, *, log=print,
+          sleep=time.sleep) -> dict:
+    """Pontoon's answer to one upload, or ``{"error": ..., "detail": ...}``.
+
+    Only a 429 is sent again. Any other failure may have come after Pontoon
+    stored some of the file, and is reported as it is.
+    """
+    for attempt in range(UPLOAD_THROTTLE_RETRIES + 1):
+        req = urllib.request.Request(
+            url, data=body, method="POST",
+            headers={"Authorization": f"Bearer {token}", "Content-Type": ctype,
+                     "Accept": "application/json"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode("utf-8", "replace")
+            if exc.code != 429 or attempt == UPLOAD_THROTTLE_RETRIES:
+                return {"error": exc.code, "detail": detail}
+            wait = _retry_after(exc.headers.get("Retry-After") if exc.headers else None)
+            log(f"  throttled by Pontoon; sending again in {wait}s "
+                f"({attempt + 1} of {UPLOAD_THROTTLE_RETRIES})")
+            sleep(wait)
+        except urllib.error.URLError as exc:
+            return {"error": "unreachable", "detail": str(exc.reason)}
+    raise AssertionError("unreachable")
+
+
 def upload(project, locale: str, wdir: str, found: list[dict], *, server: str,
            token: str | None, submit: bool, verify: bool = True,
            log=print, on_sent=None, known: tuple = ()) -> list[dict]:
@@ -674,18 +723,8 @@ def upload(project, locale: str, wdir: str, found: list[dict], *, server: str,
             {"project": slug, "locale": locale, "resource": resource},
             filename, content.encode("utf-8"),
         )
-        req = urllib.request.Request(
-            f"{server}/api/v2/upload/suggestions/", data=body, method="POST",
-            headers={"Authorization": f"Bearer {token}", "Content-Type": ctype,
-                     "Accept": "application/json"},
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=120) as resp:
-                result = json.load(resp)
-        except urllib.error.HTTPError as exc:
-            result = {"error": exc.code, "detail": exc.read().decode("utf-8", "replace")}
-        except urllib.error.URLError as exc:
-            result = {"error": "unreachable", "detail": str(exc.reason)}
+        result = _post(f"{server}/api/v2/upload/suggestions/", body, ctype, token,
+                       log=log)
         log(f"  {json.dumps(result, ensure_ascii=False)}")
         record["result"] = result
         if on_sent:
