@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 268 of 16,854 |
+| **Strings reviewed this run** | 390 of 17,236 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,65 +20,69 @@ Also for zh-CN: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ### 🆕 New findings (11)
 
-- `safebrowsing-reported-harmful-site-message` — `browser/browser/browser.ftl` — "Reported Harmful Site!" is translated as an imperative "Report a harmful site!" instead of saying the site has been reported.
-    - Current: `举报恶意网站！`
-    - Source: `Reported Harmful Site!`
-    - Suggest: `此网站被举报为恶意网站！`
-    - The en-US is a warning heading saying the site has been reported as harmful. "举报恶意网站" reads as an instruction to the user to report a harmful site.
-- `safebrowsing-not-an-attack-site-button` — `browser/browser/browser.ftl` — "attack site" is rendered as "有害网站" (harmful site), mixing it up with the separate harmful-site category.
-    - Current: `这不是一个有害网站…`
-    - Source: `accesskey: A label: This isn’t an attack site…`
-    - Suggest: `这不是攻击网站…`
-    - Safe Browsing tells attack sites and harmful sites apart, and the matching heading uses "攻击" (safebrowsing-reported-attack-site-message). Using "有害" here names the wrong warning type.
-- `smart-window-model-qwen` — `browser/browser/aiFeatures.ftl` — The English word "by" is left untranslated in the middle of the Chinese description.
-    - Current: `{ $model } by { $ownerName }`
-    - Source: `description: Ready for a variety of tasks. Full name: { $model } by { $ownerName } label: { $shortName }`
-    - Suggest: `{ $ownerName } 的 { $model }`
-    - Only the variables are untranslatable. "by" is ordinary English text and should be rendered in Chinese.
-- `smart-window-model-mistral` — `browser/browser/aiFeatures.ftl` — The English word "by" is left untranslated in the middle of the Chinese description.
-    - Current: `{ $model } by { $ownerName }`
-    - Source: `description: Good if you chat and browse in multiple languages. Full name: { $model } by { $ownerName } label: { $shortName }`
-    - Suggest: `{ $ownerName } 的 { $model }`
-    - Only the variables are untranslatable. "by" is ordinary English text and should be rendered in Chinese.
-- `smart-window-model-gemini` — `browser/browser/aiFeatures.ftl` — The English word "by" is left untranslated in the middle of the Chinese description.
-    - Current: `{ $model } by { $ownerName }`
-    - Source: `description: Quick answers when you’re moving fast. Full name: { $model } by { $ownerName } label: { $shortName }`
-    - Suggest: `{ $ownerName } 的 { $model }`
-    - Only the variables are untranslatable. "by" is ordinary English text and should be rendered in Chinese.
-- `un-refresh-page-title` — `browser/installer/custom.ftl` — There is a stray space before the fullwidth question mark.
-    - Current: `吗 ？`
-    - Source: `Refresh { $BrandShortName } Instead?`
-    - Suggest: `吗？`
-    - In zh-CN, fullwidth punctuation follows the preceding character with no space in between. This space shows up as a visible gap in the title.
-- `un-survey-checkbox-label` — `browser/installer/custom.ftl` — Informal 你 is used where the locale and the rest of the installer use the formal 您.
-    - Current: `告诉 Mozilla 你为什么卸载`
-    - Source: `Tell Mozilla why you uninstalled { $BrandShortName }`
-    - Suggest: `告诉 Mozilla 您为什么卸载`
-    - The zh-CN register is formal 您, and the neighbouring installer strings (options-summary, option-custom-desc and others) use 您. This string mixes in 你.
-- `options-summary` — `browser/installer/custom.ftl` — A stray space sits before the fullwidth full stop.
-    - Current: `［下一步］ 。`
-    - Source: `Choose the type of setup you prefer, then click Next.`
-    - Suggest: `［下一步］。`
-    - Fullwidth punctuation is never preceded by a space in zh-CN, so this space shows up as a visible gap in the text.
-- `nsis-license-text-rb` — `browser/installer/override.ftl` — Stray half-width period follows the fullwidth period.
-    - Current: `协议条款。.`
-    - Source: `Please review the license agreement before installing { $BrandFullNameDA }. If you accept all terms of the agreement, select the first option below. { $ClickInstructions }`
-    - Suggest: `协议条款。`
-    - Duplicated sentence-ending punctuation; zh-CN uses a single fullwidth 。.
-- `nsis-error-writing` — `browser/installer/override.ftl` — Extra space after fullwidth colon.
-    - Current: `提取： 写文件错误`
-    - Source: `Extract: error writing to file{   }`
-    - Suggest: `提取：写文件错误`
-    - Fullwidth punctuation already carries spacing; the added space is inconsistent with other strings such as 无法写入：.
-- `smart-window-model-flexible-v2` — `browser/browser/aiFeatures.ftl` — The English word "by" is left untranslated inside the Chinese description.
-    - Current: `{ $model } by { $ownerName }`
-    - Source: `description: Ready for a variety of tasks. Full name: { $model } by { $ownerName } label: { $shortName }: Flexible`
-    - Suggest: `{ $ownerName } 的 { $model }`
-    - The en-US "Full name: X by Y" names the model and its owner. The zh-CN keeps the English preposition "by" in the middle of a Chinese sentence. Elsewhere the locale translates such connectives, so this reads as untranslated text.
+- `dom-slow-script-dialog-location` — `dom/dom/dialogs.ftl` — Extra half-width space after the fullwidth colon.
+    - Current: `脚本： { $location }`
+    - Source: `Script: { $location }`
+    - Suggest: `脚本：{ $location }`
+    - A fullwidth colon already includes its own spacing, so a space after it is redundant under the locale's fullwidth punctuation convention.
+- `dom-deprecated-idb-object-store-moz-get-all` — `dom/dom/deprecations.ftl` — Stray space before the fullwidth full stop.
+    - Current: `IDBObjectStore.getAll() 。`
+    - Source: `IDBObjectStore.mozGetAll() is deprecated. Use IDBObjectStore.getAll() instead.`
+    - Suggest: `IDBObjectStore.getAll()。`
+    - Fullwidth punctuation should not have a space before it; the space shows up as an odd gap in the console message.
+- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — The $tagName and $id variables are swapped, so the ID appears as the tag name and the tag name as the ID.
+    - Current: `ID 为“{ $tagName }”的 SVG <{ $id }> 存在循环引用。`
+    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
+    - Suggest: `ID 为“{ $id }”的 SVG <{ $tagName }> 存在循环引用。`
+    - The developer comment says $tagName is the element's tag name, which belongs inside <…>, and $id is its ID, which belongs in the quotes. The translation puts each one in the other's place, so the message is wrong.
+- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — The $tagName and $id variables are swapped, and the string says the element was abandoned rather than the reference chain.
+    - Current: `已放弃 ID为“{ $tagName }”的元素上的 SVG <{ $id }>，引用链条太长。`
+    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
+    - Suggest: `过长的 SVG <{ $tagName }> 引用链已在 ID 为“{ $id }”的元素处被放弃。`
+    - The source says an over-long SVG <tagName> reference chain was abandoned at the element with ID “id”. The translation puts the tag name where the ID goes and the ID where the tag name goes.
+- `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — The words "on this page" were dropped, so the checkbox seems to block the script everywhere rather than only on the current page.
+    - Current: `在下次重新加载前阻止此附加组件脚本执行`
+    - Source: `Prevent the extension script from running on this page until it next reloads`
+    - Suggest: `在此网页下次重新加载前阻止此扩展脚本在此网页上执行`
+    - The source limits the block to this page, until the page next reloads. The translation has no reference to the page.
+- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — It uses a half-width colon instead of the locale's fullwidth colon.
+    - Current: `entryTypes:`
+    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
+    - Suggest: `entryTypes：`
+    - The zh-CN conventions require fullwidth punctuation such as ：.
+- `webconsole-commands-start-tracing-to-web-console` — `devtools/shared/webconsole-commands.ftl` — "Web Console" is rendered as 网络控制台 (Network console) instead of the established Web 控制台.
+    - Current: `网络控制台`
+    - Source: `Started tracing to Web Console`
+    - Suggest: `Web 控制台`
+    - Elsewhere the locale calls the Web Console "Web 控制台" (for example in webconsole-console-api-disabled). "网络控制台" means "network console", which users could confuse with the Network Monitor.
+- `webconsole-console-api-disabled` — `devtools/shared/webconsole.ftl` — The parentheses are half-width, and there is no space between Chinese text and "API". The locale uses full-width punctuation.
+    - Current: `日志记录API (console.log, console.info, console.warn, console.error) 已被`
+    - Source: `The Web Console logging API (console.log, console.info, console.warn, console.error) has been disabled by a script on this page.`
+    - Suggest: `日志记录 API（console.log、console.info、console.warn、console.error）已被`
+    - The zh-CN convention is full-width punctuation. Half-width parentheses and commas inside a Chinese sentence break that convention.
+- `webconsole-time-end` — `devtools/shared/webconsole.ftl` — “timer ended” is rendered as “倒计时结束” (countdown ended), but console.time() measures elapsed time and does not count down.
+    - Current: `倒计时结束`
+    - Source: `{ $name }: { $duration }ms - timer ended`
+    - Suggest: `计时结束`
+    - console.timeEnd() stops a stopwatch-style timer that measures duration. “倒计时” means countdown, which is a different concept. Elsewhere in this file the timer is “定时器” or timing in general.
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — “Evaluation results” is rendered as “估算结果” (estimation results), which is inconsistent with “评估结果” in webconsole-result-title and wrong for code evaluation.
+    - Current: `估算结果可能不准确`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `评估结果可能不准确`
+    - In the console, “evaluation” means running the code, not estimating. The same surface translates “Evaluation result” as “评估结果”.
+- `webconsole-input-selector-top` — `devtools/shared/webconsole.ftl` — "Top" (the top-level execution context) is rendered as "顶部", which means a top position or area.
+    - Current: `顶部`
+    - Source: `Top`
+    - Suggest: `顶层`
+    - The developer comment says this names the page's main thread of execution in the evaluation context selector, so it means the top-level context. "顶部" means a position on screen, not a level in a hierarchy.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `list-empty-get-extensions-promo` — `toolkit/toolkit/about/aboutAddons.ftl` — "improve focus, privacy and more" is rendered as "更专注、更隐私、更安全", inventing "security" in place of "and more".
+    - Current: `更专注、更隐私、更安全`
+    - Source: `heading: A few extensions go a long way message: We’ve got recommendations to help you improve focus, privacy and more.`
+    - Suggest: `更专注、更好保护隐私等`
+    - The en-US source lists focus, privacy and "more"; "更安全" (more secure) is content not present in the source.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -88,12 +92,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `newtab-widget-lists-change-list` — `browser/browser/newtab/newtab.ftl` — "Change list" (switch which list is shown) translated as "更换清单" which reads as replacing the list.
-    - Current: `更换清单`
-    - Suggest: `切换清单`
-    - The developer comment states "Change" is a verb meaning the button switches which list is displayed; "更换" implies replacing/substituting the list itself.
+_Nothing retired._
 
 ---
 
@@ -101,9 +102,9 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 16,854 |
-| Missing strings | 266 |
+| Files | 347 |
+| Strings | 17,236 |
+| Missing strings | 255 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -120,20 +121,20 @@ _Nothing to re-read._
 
 ### Completeness
 
-**266 strings** are not translated yet, concentrated in:
+**255 strings** are not translated yet, concentrated in:
 
-- `browser/browser/ipProtection.ftl` — 57
+- `browser/browser/aiWindow.ftl` — 62
+- `browser/browser/ipProtection.ftl` — 60
 - `browser/browser/newtab/onboarding.ftl` — 43
-- `browser/browser/aiWindow.ftl` — 28
 - `devtools/client/toolbox-options.ftl` — 18
 - `browser/browser/autoTabGrouping.ftl` — 13
 - `dom/chrome/dom/dom.properties` — 13
-- `toolkit/toolkit/neterror/netError.ftl` — 13
-- `browser/browser/preferences/preferences.ftl` — 7
-- `toolkit/toolkit/pdfviewer/viewer.ftl` — 7
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 6
 - `devtools/client/debugger.properties` — 6
-- `browser/browser/newtab/asrouter.ftl` — 5
+- `browser/browser/reportBrokenSite.ftl` — 5
+- `toolkit/toolkit/about/aboutGlean.ftl` — 5
+- `dom/chrome/layout/htmlparser.properties` — 3
+- `browser/browser/aboutLogins.ftl` — 2
+- `browser/browser/browser.ftl` — 2
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -143,12 +144,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 907, `straight-double` 46, `curly-single` 37 | **curly-double** |
+| quotes | `curly-double` 926, `straight-double` 46, `curly-single` 37 | **curly-double** |
 | apostrophe | `typographic` 42, `straight` 20 | _mixed_ |
-| ellipsis | `char` 390, `ascii` 12 | **char** |
-| dash | `em` 53, `en` 2 | **em** |
-| fullwidth | `punctuation` 8833 | **punctuation** |
-| register | `informal` 25, `formal` 1583 | **formal** |
+| ellipsis | `char` 391, `ascii` 12 | **char** |
+| dash | `em` 55, `en` 2 | **em** |
+| fullwidth | `punctuation` 9027 | **punctuation** |
+| register | `informal` 28, `formal` 1607 | **formal** |
 
 ---
 
@@ -159,15 +160,15 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (90)
+## 3. Open findings (100)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 4 |
-| 2 | Wrong content (says something other than the English) | 23 |
-| 3 | Degraded language (grammar, spelling, terminology) | 23 |
-| 4 | Cosmetic (typography, spacing) | 40 |
+| 2 | Wrong content (says something other than the English) | 27 |
+| 3 | Degraded language (grammar, spelling, terminology) | 25 |
+| 4 | Cosmetic (typography, spacing) | 44 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -322,11 +323,31 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `(value): No preference aria-label: Enable no preference for reduced motion emulation`
     - Suggest: `启用“无偏好”减弱动态效果模拟`
     - en-US "Enable no preference for reduced motion emulation" means this option turns on emulation of prefers-reduced-motion: no-preference. The translation reads as "do not enable the preference of reduced motion emulation". That inverts the action and makes this option sound like the "No emulation" option.
-- `list-empty-get-extensions-promo` — `toolkit/toolkit/about/aboutAddons.ftl` — "improve focus, privacy and more" is rendered as "更专注、更隐私、更安全", inventing "security" in place of "and more".
-    - Current: `更专注、更隐私、更安全`
-    - Source: `heading: A few extensions go a long way message: We’ve got recommendations to help you improve focus, privacy and more.`
-    - Suggest: `更专注、更好保护隐私等`
-    - The en-US source lists focus, privacy and "more"; "更安全" (more secure) is content not present in the source.
+- `webconsole-input-selector-top` — `devtools/shared/webconsole.ftl` — "Top" (the top-level execution context) is rendered as "顶部", which means a top position or area.
+    - Current: `顶部`
+    - Source: `Top`
+    - Suggest: `顶层`
+    - The developer comment says this names the page's main thread of execution in the evaluation context selector, so it means the top-level context. "顶部" means a position on screen, not a level in a hierarchy.
+- `webconsole-time-end` — `devtools/shared/webconsole.ftl` — “timer ended” is rendered as “倒计时结束” (countdown ended), but console.time() measures elapsed time and does not count down.
+    - Current: `倒计时结束`
+    - Source: `{ $name }: { $duration }ms - timer ended`
+    - Suggest: `计时结束`
+    - console.timeEnd() stops a stopwatch-style timer that measures duration. “倒计时” means countdown, which is a different concept. Elsewhere in this file the timer is “定时器” or timing in general.
+- `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — The words "on this page" were dropped, so the checkbox seems to block the script everywhere rather than only on the current page.
+    - Current: `在下次重新加载前阻止此附加组件脚本执行`
+    - Source: `Prevent the extension script from running on this page until it next reloads`
+    - Suggest: `在此网页下次重新加载前阻止此扩展脚本在此网页上执行`
+    - The source limits the block to this page, until the page next reloads. The translation has no reference to the page.
+- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — The $tagName and $id variables are swapped, and the string says the element was abandoned rather than the reference chain.
+    - Current: `已放弃 ID为“{ $tagName }”的元素上的 SVG <{ $id }>，引用链条太长。`
+    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
+    - Suggest: `过长的 SVG <{ $tagName }> 引用链已在 ID 为“{ $id }”的元素处被放弃。`
+    - The source says an over-long SVG <tagName> reference chain was abandoned at the element with ID “id”. The translation puts the tag name where the ID goes and the ID where the tag name goes.
+- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — The $tagName and $id variables are swapped, so the ID appears as the tag name and the tag name as the ID.
+    - Current: `ID 为“{ $tagName }”的 SVG <{ $id }> 存在循环引用。`
+    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
+    - Suggest: `ID 为“{ $id }”的 SVG <{ $tagName }> 存在循环引用。`
+    - The developer comment says $tagName is the element's tag name, which belongs inside <…>, and $id is its ID, which belongs in the quotes. The translation puts each one in the other's place, so the message is wrong.
 - `about-glean-label-for-ping-names` — `toolkit/toolkit/about/aboutGlean.ftl` — about-glean-label-for-ping-names (aboutGlean.ftl) — the <code> ping token was changed from events to event, the word "ping" dropped, and the sentence garbled. Restore: the default ping for <code>event</code> metrics is the <code>events</code> ping.
     - Source: `Select from the preceding list the ping your instrumentation is in. If it’s in a <a data-l10n-name="custom-ping-link">custom ping</a>, choose that one. Otherwise, the default for <code>event</code> metrics is the <code>…`
 - `certificate-viewer-modulus` — `toolkit/toolkit/about/certviewer.ftl` — certificate-viewer-modulus (certviewer.ftl) — RSA "Modulus" → "模块" (software module) → SUGGEST: "模数".
@@ -414,6 +435,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - The zh-CN register is formal 您, and the neighbouring installer strings (options-summary, option-custom-desc and others) use 您. This string mixes in 你.
 - `inactive-css-not-grid-or-flex-container-or-multicol-container` — `devtools/client/tooltips.ftl` — multicolumn / flex / grid (devtools): inactive-css-not-grid-or-flex-container-or-multicol-container uses 多栏 + English "Flex 容器、Grid 容器" vs siblings' 多列 + 弹性/网格 → align to 多列 / 弹性容器 / 网格容器.
     - Source: `<strong>{ $property }</strong> has no effect on this element since it’s not a flex container, a grid container, or a multi-column container.`
+- `webconsole-commands-start-tracing-to-web-console` — `devtools/shared/webconsole-commands.ftl` — "Web Console" is rendered as 网络控制台 (Network console) instead of the established Web 控制台.
+    - Current: `网络控制台`
+    - Source: `Started tracing to Web Console`
+    - Suggest: `Web 控制台`
+    - Elsewhere the locale calls the Web Console "Web 控制台" (for example in webconsole-console-api-disabled). "网络控制台" means "network console", which users could confuse with the Network Monitor.
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — “Evaluation results” is rendered as “估算结果” (estimation results), which is inconsistent with “评估结果” in webconsole-result-title and wrong for code evaluation.
+    - Current: `估算结果可能不准确`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `评估结果可能不准确`
+    - In the console, “evaluation” means running the code, not estimating. The same surface translates “Evaluation result” as “评估结果”.
 - `download-cert-message-desc` — `security/manager/security/pippki/pippki.ftl` — Certificate Authority: download-cert-message 认证机构 vs download-cert-message-desc/edit-trust-ca 颁发机构 → 颁发机构.
     - Source: `Before trusting this CA for any purpose, you should examine its certificate and its policy and procedures (if available).`
     - Suggest: `颁发机构.`
@@ -505,11 +536,31 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Suggest: `…`
 - `options-enable-f12-tooltip` — `devtools/client/toolbox-options.ftl` — Stray space. options-enable-f12-tooltip (toolbox-options.ftl, space after 「，」); firefox-relay-mask-generation-failed (firefoxRelay.ftl, space after 「。」before HTTP).
     - Source: `title: Turning this option on will bind the F12 key to open or close the DevTools toolbox`
+- `webconsole-console-api-disabled` — `devtools/shared/webconsole.ftl` — The parentheses are half-width, and there is no space between Chinese text and "API". The locale uses full-width punctuation.
+    - Current: `日志记录API (console.log, console.info, console.warn, console.error) 已被`
+    - Source: `The Web Console logging API (console.log, console.info, console.warn, console.error) has been disabled by a script on this page.`
+    - Suggest: `日志记录 API（console.log、console.info、console.warn、console.error）已被`
+    - The zh-CN convention is full-width punctuation. Half-width parentheses and commas inside a Chinese sentence break that convention.
 - `IDBObjectStoreMozGetAllWarning` — `dom/chrome/dom/dom.properties` — There is a stray space before the fullwidth full stop at the end of the message.
     - Current: `IDBObjectStore.getAll() 。`
     - Source: `IDBObjectStore.mozGetAll() is deprecated. Use IDBObjectStore.getAll() instead.`
     - Suggest: `IDBObjectStore.getAll()。`
     - In zh-CN, fullwidth punctuation follows the preceding text directly. The sibling strings (IDBIndexMozGetAllWarning, IDBIndexMozGetAllKeysWarning) have no space before 。.
+- `dom-deprecated-idb-object-store-moz-get-all` — `dom/dom/deprecations.ftl` — Stray space before the fullwidth full stop.
+    - Current: `IDBObjectStore.getAll() 。`
+    - Source: `IDBObjectStore.mozGetAll() is deprecated. Use IDBObjectStore.getAll() instead.`
+    - Suggest: `IDBObjectStore.getAll()。`
+    - Fullwidth punctuation should not have a space before it; the space shows up as an odd gap in the console message.
+- `dom-slow-script-dialog-location` — `dom/dom/dialogs.ftl` — Extra half-width space after the fullwidth colon.
+    - Current: `脚本： { $location }`
+    - Source: `Script: { $location }`
+    - Suggest: `脚本：{ $location }`
+    - A fullwidth colon already includes its own spacing, so a space after it is redundant under the locale's fullwidth punctuation convention.
+- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — It uses a half-width colon instead of the locale's fullwidth colon.
+    - Current: `entryTypes:`
+    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
+    - Suggest: `entryTypes：`
+    - The zh-CN conventions require fullwidth punctuation such as ：.
 - `xpath-bad-argument-count` — `dom/dom/xslt.ftl` — CJK↔Latin spacing (missing space around Latin/acronyms, inconsistent with same file): devmgr-button-enable-fips/-disable-fips/load-device-modname-default + devinfo-hwversion/-fwversion (deviceManager.ftl, e.g. 启用FIPS → 启用 FIPS), xpath-bad-argument-count/-bad-extension-function (xslt.ftl), ipprotection-come-back-title (ipProtection.ftl, 内置VPN → 内置 VPN), about-webrtc-aec-logging-unavailable-sandbox…
     - Source: `An XPath function was called with the wrong number of arguments.`
 - `xslt-parse-failure` — `dom/dom/xslt.ftl` — stylesheet term — 样式表单 (= 样式表+form) in xslt-parse-failure/-bad-recursion/-network-error/-load-recursion/-load-blocked-error/-loading-error (xslt.ftl) → 样式表 (6 strings).
@@ -566,8 +617,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (51)
+### Fixed to date (52)
 
+- `list-empty-get-extensions-promo` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-11-30
 - `url-classifier-content-classifier-loading-url` — `toolkit/toolkit/about/url-classifier.ftl` — fixed 2026-11-05
 - `restart-required-heading2` — `browser/browser/aboutRestartRequired.ftl` — fixed 2026-10-12
 - `newtab-privacy-across-sites` — `browser/browser/newtab/newtab.ftl` — fixed 2026-09-14
@@ -607,4 +659,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `delete-ca-cert-impact` — `security/manager/security/certificates/certManager.ftl` — fixed 2026-07-28
 - `exception-mgr-cert-location-url` — `security/manager/security/certificates/certManager.ftl` — fixed 2026-07-28
 - `change-password-token` — `security/manager/security/pippki/pippki.ftl` — fixed 2026-07-28
-- `about-logging-invalid-output` — `toolkit/toolkit/about/aboutLogging.ftl` — fixed 2026-07-28

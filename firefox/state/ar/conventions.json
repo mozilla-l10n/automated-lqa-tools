@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "ar",
-  "prose_chunks": 14384,
-  "strings": 13776
+  "prose_chunks": 14547,
+  "strings": 13937
  },
  "apostrophe": {
   "straight": 0,
@@ -30,7 +30,7 @@
   "total": 167
  },
  "quotes": {
-  "curly-double": 75,
+  "curly-double": 76,
   "curly-single": 9,
   "guillemet": 4,
   "straight-double": 96

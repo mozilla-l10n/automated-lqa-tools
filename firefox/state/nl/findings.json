@@ -396,7 +396,7 @@
   "file": "browser/browser/addonNotifications.ftl",
   "first_seen": "2026-08-20",
   "impact": 2,
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "locale": "nl",
   "origin": {},
   "rationale": "The label is “Verdachte website rapporteren”. An access key not in the label cannot be underlined and is unreachable by keyboard.",
@@ -1267,6 +1267,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "D",
+  "check": "llm",
+  "current": "nieuw Privévenster",
+  "dismissed_because": "",
+  "fid": "e8a7d3491ca0",
+  "file": "browser/browser/browserContext.ftl",
+  "first_seen": "2026-11-30",
+  "impact": 3,
+  "last_seen": "2026-11-30",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "Sentence-case label; the identical en-US label in places.ftl is rendered ‘Openen in nieuw privévenster’ in lowercase.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "a78e629f",
+  "string_id": "main-context-menu-open-link-new-private-window-2",
+  "suggest": "nieuw privévenster",
+  "summary": "‘Privévenster’ is capitalized mid-sentence, inconsistent with ‘privévenster’ used for the same command in places.ftl.",
+  "suppressed_by": ""
+ },
+ {
   "category": "C",
   "check": "legacy",
   "current": "",
@@ -1550,6 +1574,30 @@
   "string_id": "webext-quarantine-confirmation-line-2",
   "suggest": "",
   "summary": "missing second \"te\" in a coordinated infinitive. Suggest: \"…te lezen en te wijzigen.\"",
+  "suppressed_by": ""
+ },
+ {
+  "category": "D",
+  "check": "llm",
+  "current": "Webnotificaties",
+  "dismissed_because": "",
+  "fid": "b697b21195b0",
+  "file": "browser/browser/featureCallout.ftl",
+  "first_seen": "2026-11-30",
+  "impact": 3,
+  "last_seen": "2026-11-30",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The same callout's body translates notifications as ‘meldingen’, which is the standard nl term. The title's ‘notificaties’ is inconsistent with it.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "32722af9",
+  "string_id": "closed-browser-notifications-callout-title",
+  "suggest": "Webmeldingen",
+  "summary": "‘Webnotificaties’ differs from ‘meldingen’ used for notifications in the body of the same callout.",
   "suppressed_by": ""
  },
  {
@@ -2018,6 +2066,30 @@
   "string_id": "ipprotection-message-bandwidth-warning",
   "suggest": ".message",
   "summary": "Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "waar u doorheen kunt bladeren",
+  "dismissed_because": "",
+  "fid": "8e77f3a7b4b4",
+  "file": "browser/browser/ipProtection.ftl",
+  "first_seen": "2026-11-30",
+  "impact": 2,
+  "last_seen": "2026-11-30",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The en-US means extra VPN locations that you can browse the web from. ‘ergens doorheen bladeren’ means paging through something, which is a different meaning.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "49107c35",
+  "string_id": "ipprotection-message-default-browser-confirmation",
+  "suggest": "van waaruit u kunt surfen",
+  "summary": "‘locations you can browse’ is rendered as locations you can flip through, not as VPN locations to browse the web from.",
   "suppressed_by": ""
  },
  {
@@ -7750,6 +7822,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "In het bericht",
+  "dismissed_because": "",
+  "fid": "2b54a9cb0d86",
+  "file": "devtools/client/changes.ftl",
+  "first_seen": "2026-11-30",
+  "impact": 2,
+  "last_seen": "2026-11-30",
+  "locale": "nl",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The developer comment says this label replaces a stylesheet file name for changes made to an inline <style> element. ‘In het bericht’ means ‘in the message’, so it reads like an email or message context and doesn't mean an inline stylesheet. ‘Inline’ (or ‘Inline stijlblad’) gives the intended meaning.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "be833bed",
+  "string_id": "changes-inline-stylesheet-label",
+  "suggest": "Inline",
+  "summary": "‘Inline’ (meaning an inline stylesheet in a <style> element) is translated as ‘In het bericht’, which means ‘in the message’.",
+  "suppressed_by": ""
+ },
+ {
   "category": "D",
   "check": "legacy",
   "current": "inspector-color-scheme-emulation-",
@@ -9055,6 +9151,78 @@
   "string_id": "webconsole-commands-usage-block",
   "suggest": "",
   "summary": "Also in this bucket: the CSS keyword items already listed in section A (inactive-css-not-grid-or-flex-container-or-multicol-container-fix, inactive-css-ruby-element-fix, webconsole-commands-usage-block).",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Oorspronkelijke toewijzing van variabelennamen",
+  "dismissed_because": "",
+  "fid": "2200abb261d0",
+  "file": "devtools/shared/webconsole.ftl",
+  "first_seen": "2026-11-30",
+  "impact": 3,
+  "last_seen": "2026-11-30",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The en-US “Original variables name mapping” means the mapping of original variable names, which matches the ‘Oorspronkelijke variabelen tonen’ checkbox. The Dutch says “the original mapping of variable names”.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "440fa7d8",
+  "string_id": "webconsole-evaluation-notification-no-original-variable-mapping",
+  "suggest": "Toewijzing van oorspronkelijke variabelennamen",
+  "summary": "“Original” is attached to the mapping instead of to the variable names.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Bovenzijde",
+  "dismissed_because": "",
+  "fid": "5aae03c522a6",
+  "file": "devtools/shared/webconsole.ftl",
+  "first_seen": "2026-11-30",
+  "impact": 2,
+  "last_seen": "2026-11-30",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The developer comment says this is the name for the page’s main thread of execution in the evaluation context selector, meaning the top-level window context (window.top). ‘Bovenzijde’ means the upper side or surface of something. It describes a position and doesn't name the context.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "b384821c",
+  "string_id": "webconsole-input-selector-top",
+  "suggest": "Top",
+  "summary": "‘Top’ (the page’s top-level execution context) is translated as the spatial ‘Bovenzijde’ (upper side).",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "{ $index } of { $total } resultaten",
+  "dismissed_because": "",
+  "fid": "bf2728168770",
+  "file": "devtools/shared/webconsole.ftl",
+  "first_seen": "2026-11-30",
+  "impact": 2,
+  "last_seen": "2026-11-30",
+  "locale": "nl",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "en-US \"{ $index } of { $total } results\" means result X out of Y. Dutch uses \"van\" for that. \"of\" is the Dutch conjunction \"or\", which changes the meaning.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "3f93a0ee",
+  "string_id": "webconsole-reverse-search-results",
+  "suggest": "{ $index } van { $total } resultaten",
+  "summary": "The English preposition \"of\" was left in, and in Dutch it means \"or\", so the result counter reads \"X or Y results\".",
   "suppressed_by": ""
  },
  {

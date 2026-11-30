@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 246 of 17,085 |
+| **Strings reviewed this run** | 236 of 17,310 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,50 +18,76 @@ Also for ja: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (7)
+### 🆕 New findings (12)
 
-- `option-custom-desc` — `browser/installer/custom.ftl` — `option-custom-desc` references ['BrandShortName'], which en-US does not pass
-    - Current: `構成を選択して { $BrandShortName } をインストールします。(上級ユーザー向け)`
-    - Source: `You may choose individual options to be installed. Recommended for experienced users.`
-    - A variable the code does not pass renders as an empty string, so the sentence loses the value it was built around.
-- `mui-text-finish-subtitle` — `browser/installer/mui.ftl` — `mui-text-finish-subtitle` references ['BrandFullNameDA'], which en-US does not pass
-    - Current: `{ $BrandFullNameDA } が正常にインストールされました。`
-    - Source: `Setup was completed successfully.`
-    - A variable the code does not pass renders as an empty string, so the sentence loses the value it was built around.
-- `mui-text-abort-subtitle` — `browser/installer/mui.ftl` — `mui-text-abort-subtitle` references ['BrandFullNameDA'], which en-US does not pass
-    - Current: `{ $BrandFullNameDA } を正常にインストールできませんでした。`
-    - Source: `Setup was not completed successfully.`
-    - A variable the code does not pass renders as an empty string, so the sentence loses the value it was built around.
-- `reg-app-desc` — `browser/installer/custom.ftl` — The translation adds a whole sentence about countless customisation add-ons that is not in the en-US source.
-    - Current: `さらにデザインや機能を自由自在にカスタマイズする無数のアドオンにより、あなたの好みに応じたブラウザーにすることもできます。`
-    - Source: `{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.`
-    - The en-US description mentions only a familiar interface, security features and integrated search. It says nothing about add-ons or customisation, so the final sentence is added content, probably left over from an older source string, and should be removed.
-- `banner-check-existing` — `browser/installer/custom.ftl` — "Checking existing installation" is rendered as "checking current settings".
-    - Current: `現在の設定を確認しています...`
-    - Source: `Checking existing installation…`
-    - Suggest: `既存のインストールを確認しています...`
-    - The en-US refers to the existing installation, not settings; 設定 means settings/configuration.
-- `mui-text-welcome-info-text` — `browser/installer/mui.ftl` — There is a double space after the brand name placeable in user-visible text.
-    - Current: `{ $BrandFullNameDA }  のインストール`
-    - Source: `This wizard will guide you through the installation of { $BrandFullNameDA }.  It is recommended that you close all other applications before starting Setup. This will make it possible to update relevant system files wit…`
-    - Suggest: `{ $BrandFullNameDA } のインストール`
-    - A doubled space appears in the displayed text; the locale uses a single space around placeables.
-- `stub-cleanup-checkbox-label` — `browser/installer/nsisstrings.ftl` — The label translates "Clean up and speed up" as "Reinstall and speed up" (再インストールして高速化する).
-    - Current: `再インストールして高速化する`
-    - Source: `Clean up and speed up. Go back to default settings and delete old add-ons.`
-    - Suggest: `クリーンアップして高速化する`
-    - The en-US says "Clean up", meaning reset to default settings and remove old add-ons. It does not say reinstall. The cleanup screen offers both an Update (paveover) path and a Re-install path, so on the Update path a label saying "reinstall" misdescribes what the checkbox does.
+- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — The $tagName and $id variables are swapped, so the tag name is shown as the ID and the ID as the tag name.
+    - Current: `ID “{ $tagName }” を持つ SVG <{ $id }>`
+    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
+    - Suggest: `ID “{ $id }” を持つ SVG <{ $tagName }>`
+    - en-US puts $tagName inside the angle brackets and $id in the quotes. The developer comment defines $tagName as the tag name and $id as the ID.
+- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — The $tagName and $id variables are swapped, so the tag name is shown as the ID and the ID as the tag name.
+    - Current: `ID “{ $tagName }” を持つ要素で SVG <{ $id }>`
+    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
+    - Suggest: `ID “{ $id }” を持つ要素で SVG <{ $tagName }>`
+    - en-US has SVG <{ $tagName }> and the element with ID “{ $id }”. The translation puts each variable in the other's place.
+- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — "Not called synchronously in the event listener" is translated as "not called at the same time as the event listener".
+    - Current: `characterboundsupdate イベントリスナーと同時に呼び出されませんでした`
+    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
+    - Suggest: `characterboundsupdate イベントリスナー内で同期的に呼び出されませんでした`
+    - The source means the method must be called synchronously inside the listener. 「と同時に」 means "simultaneously with" the listener, which changes the technical meaning.
+- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — The identifier "entryTypes" is translated as 「エントリー種別」 even though the developer comment says not to translate it.
+    - Current: `エントリー種別 { $entryTypes } はサポートされていません。`
+    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
+    - Suggest: `サポートされていない entryTypes { $entryTypes } を無視します。`
+    - The developer comment says: Do not translate "entryTypes". The sibling string dom-performance-observer-no-valid-entry-types keeps it in English.
+- `webext-uninstall-confirmation-button-keep` — `toolkit/toolkit/global/extensions.ftl` — "Keep Installed" is rendered as "保留" (defer), which does not mean keeping the extension installed.
+    - Current: `保留`
+    - Source: `Keep Installed`
+    - Suggest: `インストールしたままにする`
+    - The en-US button cancels the uninstall and keeps the extension. "保留" means "put on hold" or "postpone", so the choice reads as a deferral, not as keeping the extension.
+- `webext-uninstall-confirmation-message` — `toolkit/toolkit/global/extensions.ftl` — The translation drops that the extension itself is asking to be uninstalled, and asks a generic "are you sure" question instead.
+    - Current: `拡張機能 “{ $extension }” をアンインストールしてもよろしいですか？`
+    - Source: `The extension “{ $extension }” is requesting to be uninstalled. What would you like to do?`
+    - Suggest: `拡張機能 “{ $extension }” が自身のアンインストールを要求しています。どうしますか？`
+    - The en-US tells the user that the extension started the uninstall request. That context matters, because the user did not start the action. The Japanese reads as if the user had asked to uninstall it.
+- `boxmodel-properties-hide-label` — `devtools/client/boxmodel.ftl` — This label uses the 〜ます verb form, but the locale convention is the noun or plain form for labels.
+    - Current: `隠します`
+    - Source: `Hide`
+    - Suggest: `非表示`
+    - Under the locale conventions, labels use the noun form and only titles use 〜します. This is a short toggle label for Hide.
+- `boxmodel-properties-show-label` — `devtools/client/boxmodel.ftl` — This label uses the 〜ます verb form, but the locale convention is the noun form for labels.
+    - Current: `表示します`
+    - Source: `Show`
+    - Suggest: `表示`
+    - Under the locale conventions, labels use the noun form and only titles use 〜します. This is a short toggle label for Show.
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — The sentence warning that evaluation results might not be accurate is missing from the translation.
+    - Current: `デバッガーでの元のソースの変数名マッピングは無効化されています。有効にするには`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `デバッガーでの元のソースの変数名マッピングは無効化されています。評価結果が正確でない可能性があります。有効にするには`
+    - The en-US says 'Evaluation results might not be accurate.' between the two remaining sentences. The Japanese drops it, so users are not warned that console evaluation results may be wrong.
+- `webconsole-filter-button-chrome-tooltip` — `devtools/shared/webconsole.ftl` — The particle "から" appears twice in a row.
+    - Current: `ブラウザー自身からから発信された`
+    - Source: `Show messages emitted by the browser itself`
+    - Suggest: `ブラウザー自身から発信された`
+    - The doubled particle "からから" is a typo. The en-US "emitted by the browser itself" needs only one "から", which matches the parallel content tooltip.
+- `webconsole-reverse-search-input-placeholder` — `devtools/shared/webconsole.ftl` — The placeholder "Search history" (an instruction to search the command history) became the noun "検索履歴", which means a history of past searches.
+    - Current: `検索履歴`
+    - Source: `Search history`
+    - Suggest: `履歴を検索`
+    - This is the input field for searching the console's command history in reverse. In en-US "Search" is the verb. "検索履歴" means a list of past searches, so it names the wrong thing.
+- `webconsole-input-editor-onboarding-dismiss` — `devtools/shared/webconsole.ftl` — The dismiss button "Got it!" became "試してみる" ("Try it"), which changes what the button says it does.
+    - Current: `試してみる`
+    - Source: `Got it!`
+    - Suggest: `了解`
+    - The developer comment says this message shows until dismissed. "Got it!" confirms the tip and closes it. "試してみる" invites the user to try the feature, which suggests the button does something else.
 
 ### ✅ Fixed since the last run (0)
 
 _Nothing was fixed._
 
-### ↩︎ Withdrawn — no longer considered a defect (1)
+### ↩︎ Withdrawn — no longer considered a defect (0)
 
-- `credit-card-doorhanger-save-security-codes-checkbox` — `toolkit/toolkit/formautofill/formAutofill.ftl` — "Always save security codes for payment methods" is rendered as saving security codes *to* payment methods, reversing the grammatical relation.
-    - Current: `常にセキュリティコードを支払い方法に保存する`
-    - Suggest: `支払い方法のセキュリティコードを常に保存する`
-    - The en-US means the security code belonging to a payment method is always saved; the Japanese says the security code is saved into the payment method, which states a different operation.
+_Nothing withdrawn._
 
 ### 🔁 String changed, defect not verifiable — needs a re-read (0)
 
@@ -77,11 +103,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,085 |
-| Missing strings | 71 |
-| Obsolete strings | 36 |
-| Files absent from the locale | 0 |
+| Files | 346 |
+| Strings | 17,310 |
+| Missing strings | 209 |
+| Obsolete strings | 28 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -96,20 +122,24 @@ _Nothing retired._
 
 ### Completeness
 
-**71 strings** are not translated yet, concentrated in:
+**209 strings** are not translated yet, concentrated in:
 
-- `browser/browser/aiWindow.ftl` — 28
+- `browser/browser/aiWindow.ftl` — 62
+- `browser/browser/browser.ftl` — 48
+- `browser/browser/browserContext.ftl` — 10
+- `browser/browser/ipProtection.ftl` — 8
+- `browser/browser/windowLock.ftl` — 8
+- `browser/browser/preferences/preferences.ftl` — 7
 - `browser/browser/aiFeatures.ftl` — 6
 - `toolkit/toolkit/about/aboutWebauthn.ftl` — 6
-- `browser/browser/ipProtection.ftl` — 5
-- `browser/browser/preferences/preferences.ftl` — 4
+- `browser/browser/featureCallout.ftl` — 5
+- `browser/browser/reportBrokenSite.ftl` — 5
+- `browser/browser/miniWindow.ftl` — 4
 - `dom/chrome/layout/htmlparser.properties` — 4
-- `browser/browser/aiWindowContent.ftl` — 3
-- `browser/browser/browser.ftl` — 2
-- `browser/browser/migrationWizard.ftl` — 2
-- `browser/browser/miniWindow.ftl` — 2
-- `dom/chrome/accessibility/win/accessible.properties` — 2
-- `dom/chrome/accessibility/mac/accessible.properties` — 2
+
+**Files absent from the locale:**
+
+- `browser/browser/windowLock.ftl`
 
 **Files present but identical to en-US:**
 
@@ -124,12 +154,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 448, `curly-single` 182, `straight-double` 120, `corner` 5 | _mixed_ |
+| quotes | `curly-double` 460, `curly-single` 182, `straight-double` 120, `corner` 5 | _mixed_ |
 | apostrophe | `typographic` 259, `straight` 11 | **typographic** |
 | ellipsis | `ascii` 408 | **ascii** |
 | dash | `em` 57, `en` 1 | **em** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 5 | _mixed_ |
-| fullwidth | `punctuation` 5288 | **punctuation** |
+| fullwidth | `punctuation` 5377 | **punctuation** |
 
 ---
 
@@ -139,7 +169,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (163)
+## 3. Open findings (175)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -159,8 +189,8 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 11 |
-| 2 | Wrong content (says something other than the English) | 79 |
-| 3 | Degraded language (grammar, spelling, terminology) | 41 |
+| 2 | Wrong content (says something other than the English) | 87 |
+| 3 | Degraded language (grammar, spelling, terminology) | 45 |
 | 4 | Cosmetic (typography, spacing) | 32 |
 
 ### A. Functional, markup, variables & plurals
@@ -260,6 +290,16 @@ _Also listed under their own category below._
     - Current: `{ $BrandFullNameDA } が正常にインストールされました。`
     - Source: `Setup was completed successfully.`
     - A variable the code does not pass renders as an empty string, so the sentence loses the value it was built around.
+- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — The $tagName and $id variables are swapped, so the tag name is shown as the ID and the ID as the tag name.
+    - Current: `ID “{ $tagName }” を持つ要素で SVG <{ $id }>`
+    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
+    - Suggest: `ID “{ $id }” を持つ要素で SVG <{ $tagName }>`
+    - en-US has SVG <{ $tagName }> and the element with ID “{ $id }”. The translation puts each variable in the other's place.
+- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — The $tagName and $id variables are swapped, so the tag name is shown as the ID and the ID as the tag name.
+    - Current: `ID “{ $tagName }” を持つ SVG <{ $id }>`
+    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
+    - Suggest: `ID “{ $id }” を持つ SVG <{ $tagName }>`
+    - en-US puts $tagName inside the angle brackets and $id in the quotes. The developer comment defines $tagName as the tag name and $id as the ID.
 - `xpath-binary-expected` — `dom/dom/xslt.ftl` — A6 — Fluent value-concatenation format broken (dom/dom/xslt.ftl). These strings are concatenated at runtime with the offending URL / character / expression, so en-US ends each with :. ja replaced the colon with 。, orphaning the appended detail. Affects xslt-load-recursion, xpath-illegal-char, xpath-binary-expected. Sibling xpath- strings in the same file correctly keep the colon, confirming these…
     - Source: `XPath parse failure: binary operator expected:`
     - Suggest: `:`
@@ -556,7 +596,7 @@ _Also listed under their own category below._
     - Source: `<strong>{ $property }</strong> has no effect on this element since it does not create a principal box.`
 - `inactive-css-no-size-containment` — `devtools/client/tooltips.ftl` — the topic { $property } is attached to the subordinate clause, so it says the property does not create a principal box rather than the element.
     - Source: `<strong>{ $property }</strong> has no effect on this element since it has no size containment.`
-- _…and 30 more; see `state/` for the full list._
+- _…and 37 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -597,6 +637,11 @@ _Also listed under their own category below._
     - Current: `開きなおす`
     - Source: `accesskey: o label: {$tabCount ->} [1] Reopen Closed Tab [other] Reopen Closed Tabs`
     - Suggest: `開き直す`
+- `webconsole-filter-button-chrome-tooltip` — `devtools/shared/webconsole.ftl` — The particle "から" appears twice in a row.
+    - Current: `ブラウザー自身からから発信された`
+    - Source: `Show messages emitted by the browser itself`
+    - Suggest: `ブラウザー自身から発信された`
+    - The doubled particle "からから" is a typo. The en-US "emitted by the browser itself" needs only one "から", which matches the parallel content tooltip.
 - `autofill-delete-payment-method-os-prompt-macos` — `toolkit/toolkit/formautofill/formAutofill.ftl` — Typo "支払い時方法" instead of "支払い方法", and the macOS fragment is phrased as a full sentence unlike the source fragment.
     - Current: `保存した支払い時方法情報を削除しようとしています`
     - Source: `delete stored payment method information`
@@ -660,6 +705,16 @@ _Also listed under their own category below._
 - `toolbar-context-menu-bookmark-selected-tab` — `browser/browser/toolbarContextMenu.ftl` — browser/browser/toolbarContextMenu.ftl — ブックマーク... as a verb vs ブックマークに追加... in tabContextMenu.ftl for the same action.
     - Source: `accesskey: T label: Bookmark Selected Tab…`
     - Suggest: `ブックマーク...`
+- `boxmodel-properties-hide-label` — `devtools/client/boxmodel.ftl` — This label uses the 〜ます verb form, but the locale convention is the noun or plain form for labels.
+    - Current: `隠します`
+    - Source: `Hide`
+    - Suggest: `非表示`
+    - Under the locale conventions, labels use the noun form and only titles use 〜します. This is a short toggle label for Hide.
+- `boxmodel-properties-show-label` — `devtools/client/boxmodel.ftl` — This label uses the 〜ます verb form, but the locale convention is the noun form for labels.
+    - Current: `表示します`
+    - Source: `Show`
+    - Suggest: `表示`
+    - Under the locale conventions, labels use the noun form and only titles use 〜します. This is a short toggle label for Show.
 - `options-context-inspector` — `devtools/client/toolbox-options.ftl` — the Inspector panel name rendered with the verb for the Inspect action (調査); the same file's tooltips say インスペクター.
     - Current: `調査`
     - Source: `Inspector`

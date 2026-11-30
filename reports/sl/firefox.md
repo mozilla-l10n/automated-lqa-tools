@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 245 of 16,251 |
+| **Strings reviewed this run** | 249 of 16,497 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,63 +18,28 @@ Also for sl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (11)
+### 🆕 New findings (4)
 
-- `reg-app-desc` — `browser/installer/custom.ftl` — The aside is set off with hyphens; the locale uses the en dash for this.
-    - Current: `okrepljene varnostne možnosti - vključno z zaščito pred spletno krajo identitete - in`
-    - Source: `{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.`
-    - Suggest: `okrepljene varnostne možnosti – vključno z zaščito pred spletno krajo identitete – in`
-    - The sl conventions use the en dash (150 vs 13 em) for dashes. A spaced hyphen marking off an aside breaks that convention.
-- `warn-min-supported-osver-cpu-msg` — `browser/installer/custom.ftl` — Brand name is not declined in the genitive after "različica".
-    - Current: `Ta različica { $BrandShortName } zahteva`
-    - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for additional info…`
-    - Suggest: `Ta različica { $BrandShortName }a zahteva`
-    - "Ta različica" needs the genitive form of the brand name. The sibling strings warn-min-supported-osver-msg and warn-min-supported-cpu-msg correctly use "{ $BrandShortName }a".
-- `warn-restart-required-upgrade` — `browser/installer/custom.ftl` — Double space after the comma.
-    - Current: `{ $BrandShortName },  morate`
-    - Source: `Your computer must be restarted to complete a previous upgrade of { $BrandShortName }. Do you want to reboot now?`
-    - Suggest: `{ $BrandShortName }, morate`
-    - There are two spaces between words in the text the user reads.
-- `banner-check-existing` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
-    - Current: `namestitve ...`
-    - Source: `Checking existing installation…`
-    - Suggest: `namestitve …`
-    - The locale convention is the single ellipsis character (420 vs 40), and en-US uses … with no space.
-- `status-install-app` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
-    - Current: `{ $BrandShortName } ...`
-    - Source: `Installing { $BrandShortName }…`
-    - Suggest: `{ $BrandShortName } …`
-    - The locale convention is the single ellipsis character.
-- `status-uninstall-main` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
-    - Current: `{ $BrandShortName } ...`
-    - Source: `Uninstalling { $BrandShortName }…`
-    - Suggest: `{ $BrandShortName } …`
-    - The locale convention is the single ellipsis character.
-- `status-cleanup` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
-    - Current: `urejanje ...`
-    - Source: `A Little Housekeeping…`
-    - Suggest: `urejanje …`
-    - The locale convention is the single ellipsis character.
-- `mui-untext-confirm-title` — `browser/installer/mui.ftl` — The brand name follows the noun "Odstranjevanje" without being declined and without a governing noun, which is ungrammatical.
-    - Current: `Odstranjevanje { $BrandFullNameDA }`
-    - Source: `Uninstall { $BrandFullNameDA }`
-    - Suggest: `Odstranjevanje programa { $BrandFullNameDA }`
-    - After a verbal noun, Slovenian needs the genitive. The name can't be declined here, so the sibling strings put "programa" before it (e.g. "Zaključevanje odstranjevanja programa { $BrandFullNameDA }"). This title leaves the name as a bare nominative with no governing noun.
-- `nsis-browse-btn` — `browser/installer/override.ftl` — The label uses three ASCII dots with a space before them instead of the ellipsis character the locale uses by convention.
-    - Current: `Prebrskaj ...`
-    - Source: `(value): Browse… accesskey: r`
-    - Suggest: `Prebrskaj …`
-    - The en-US uses the ellipsis character (…), and the sl convention is the ellipsis character (420 against 40 uses of three dots). The space before it is also non-standard.
-- `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — There are two spaces between "če" and "želite" in text the user sees.
-    - Current: `če  želite`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Retry to try again, or Cancel to stop the installation.`
-    - Suggest: `če želite`
-    - The extra space appears in the dialog text the user reads. The sister string nsis-file-error uses a single space in the same phrase.
-- `dialog-button-revert` — `toolkit/toolkit/global/dialog.ftl` — "Revert" is translated as "Obrni" (turn/flip over) instead of a word meaning restore to the previous state.
-    - Current: `Obrni`
-    - Source: `accesskey: R label: Revert`
-    - Suggest: `Povrni`
-    - en-US "Revert" means going back to the previous saved state. "Obrni" means turn, flip or reverse direction, so the button label says the wrong thing. "Povrni" is the usual Slovenian word for revert/restore. The access key will need updating to match.
+- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" (the element the selected element is positioned relative to) is rendered as "the offset of the parent element relative to the selected one".
+    - Current: `Odmik nadrejenega elementa izbranemu`
+    - Source: `Offset parent of the selected element`
+    - Suggest: `Nadrejeni element za odmik izbranega elementa`
+    - In the en-US, "offset parent" is a single DOM term for the ancestor element that serves as the positioning reference. The translation instead describes an offset (a distance) of the parent element relative to the selected element, so the tooltip names a measurement instead of the referenced element.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — "Scam Warning" is rendered only as "Opozorilo" (Warning), dropping the scam qualifier.
+    - Current: `Opozorilo: bodite`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `Opozorilo pred prevaro: bodite`
+    - The en-US heading says this is a scam warning. The Slovenian drops 'Scam', so the message no longer says what kind of threat it is warning about.
+- `webconsole-editor-toolbar-open-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip says "open the history of reverse search" instead of "open a reverse search of the history".
+    - Current: `Odpri zgodovino obratnega iskanja`
+    - Source: `Open History Reverse Search ({ $shortcut })`
+    - Suggest: `Odpri obratno iskanje po zgodovini`
+    - The developer comment says this feature runs a reverse search through the command history. The Slovenian makes "history" the object being opened, as if there were a history of reverse searches.
+- `webconsole-editor-toolbar-close-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip says "close the history of reverse search" instead of "close the reverse search of the history".
+    - Current: `Zapri zgodovino obratnega iskanja`
+    - Source: `Close History Reverse Search ({ $shortcut })`
+    - Suggest: `Zapri obratno iskanje po zgodovini`
+    - This is the same misreading as in the open tooltip: what gets closed is the reverse search through the command history, not a history of searches.
 
 ### ✅ Fixed since the last run (0)
 
@@ -98,11 +63,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 335 |
-| Strings | 16,251 |
-| Missing strings | 869 |
+| Files | 345 |
+| Strings | 16,497 |
+| Missing strings | 994 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 2 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -117,24 +82,25 @@ _Nothing retired._
 
 ### Completeness
 
-**869 strings** are not translated yet, concentrated in:
+**994 strings** are not translated yet, concentrated in:
 
-- `browser/browser/aiWindow.ftl` — 156
-- `browser/browser/ipProtection.ftl` — 91
+- `browser/browser/aiWindow.ftl` — 190
+- `browser/browser/ipProtection.ftl` — 94
 - `browser/browser/aiWindowContent.ftl` — 61
 - `toolkit/toolkit/about/aboutWebauthn.ftl` — 54
 - `dom/chrome/dom/dom.properties` — 53
-- `browser/browser/preferences/preferences.ftl` — 46
+- `browser/browser/preferences/preferences.ftl` — 49
+- `browser/browser/browser.ftl` — 48
 - `browser/browser/newtab/newtab.ftl` — 45
 - `browser/browser/aiFeatures.ftl` — 33
 - `dom/chrome/security/security.properties` — 30
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 30
 - `browser/browser/newtab/onboarding.ftl` — 25
-- `browser/browser/genai.ftl` — 20
 
 **Files absent from the locale:**
 
 - `browser/browser/autoTabGrouping.ftl`
+- `browser/browser/windowLock.ftl`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -144,12 +110,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 268, `straight-double` 264, `curly-single` 50, `guillemet` 5 | _mixed_ |
+| quotes | `curly-double` 275, `straight-double` 268, `curly-single` 50, `guillemet` 5 | _mixed_ |
 | apostrophe | `typographic` 50, `straight` 51 | _mixed_ |
-| ellipsis | `char` 369, `ascii` 38 | **char** |
-| dash | `em` 15, `en` 120 | **en** |
+| ellipsis | `char` 370, `ascii` 38 | **char** |
+| dash | `em` 15, `en` 121 | **en** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 8 | _mixed_ |
-| register | `informal` 8, `formal` 542 | **formal** |
+| register | `informal` 8, `formal` 545 | **formal** |
 
 ---
 
@@ -160,13 +126,13 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (21)
+## 3. Open findings (25)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 4 |
+| 2 | Wrong content (says something other than the English) | 8 |
 | 3 | Degraded language (grammar, spelling, terminology) | 7 |
 | 4 | Cosmetic (typography, spacing) | 10 |
 
@@ -191,11 +157,31 @@ _Nothing in this category._
     - Source: `accesskey: x label: Duplicate Tabs`
     - Suggest: `Podvojene zavihke`
     - The developer comment says this label sits under "Close Multiple" and closes all duplicate tabs. The Slovenian imperative tells the user it will create duplicates, so the menu says the opposite of what it does.
+- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" (the element the selected element is positioned relative to) is rendered as "the offset of the parent element relative to the selected one".
+    - Current: `Odmik nadrejenega elementa izbranemu`
+    - Source: `Offset parent of the selected element`
+    - Suggest: `Nadrejeni element za odmik izbranega elementa`
+    - In the en-US, "offset parent" is a single DOM term for the ancestor element that serves as the positioning reference. The translation instead describes an offset (a distance) of the parent element relative to the selected element, so the tooltip names a measurement instead of the referenced element.
 - `options-stylesheets-in-the-debugger-tooltip` — `devtools/client/toolbox-options.ftl` — Tooltip drops "and view" from "List and view stylesheets in the debugger".
     - Current: `Prikaži seznam slogovnih predlog v razhroščevalniku`
     - Source: `title: List and view stylesheets in the debugger`
     - Suggest: `Prikaži seznam slogovnih predlog in si jih oglej v razhroščevalniku`
     - The en-US says "List and view stylesheets"; the Slovenian only mentions listing them.
+- `webconsole-editor-toolbar-close-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip says "close the history of reverse search" instead of "close the reverse search of the history".
+    - Current: `Zapri zgodovino obratnega iskanja`
+    - Source: `Close History Reverse Search ({ $shortcut })`
+    - Suggest: `Zapri obratno iskanje po zgodovini`
+    - This is the same misreading as in the open tooltip: what gets closed is the reverse search through the command history, not a history of searches.
+- `webconsole-editor-toolbar-open-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip says "open the history of reverse search" instead of "open a reverse search of the history".
+    - Current: `Odpri zgodovino obratnega iskanja`
+    - Source: `Open History Reverse Search ({ $shortcut })`
+    - Suggest: `Odpri obratno iskanje po zgodovini`
+    - The developer comment says this feature runs a reverse search through the command history. The Slovenian makes "history" the object being opened, as if there were a history of reverse searches.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — "Scam Warning" is rendered only as "Opozorilo" (Warning), dropping the scam qualifier.
+    - Current: `Opozorilo: bodite`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `Opozorilo pred prevaro: bodite`
+    - The en-US heading says this is a scam warning. The Slovenian drops 'Scam', so the message no longer says what kind of threat it is warning about.
 - `dialog-button-revert` — `toolkit/toolkit/global/dialog.ftl` — "Revert" is translated as "Obrni" (turn/flip over) instead of a word meaning restore to the previous state.
     - Current: `Obrni`
     - Source: `accesskey: R label: Revert`

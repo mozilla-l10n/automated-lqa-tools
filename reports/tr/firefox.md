@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 307 of 17,085 |
+| **Strings reviewed this run** | 393 of 17,471 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,76 +18,62 @@ Also for tr: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (8)
+### 🆕 New findings (10)
 
-- `reg-app-desc` — `browser/installer/custom.ftl` — "safe, easy web browsing" is rendered as "safe and fast browsing" ("güvenli ve hızlı").
-    - Current: `güvenli ve hızlı gezinti`
-    - Source: `{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.`
-    - Suggest: `güvenli ve kolay gezinti`
-    - The en-US says "easy". "Hızlı" means "fast", which is a different quality from the one in the source.
-- `warn-min-supported-osver-cpu-msg` — `browser/installer/custom.ftl` — The OS version and CPU requirements are merged into one phrase that asks for a "{CPU}-supported {OS} or newer processor".
-    - Current: `{ $MinSupportedCPU } destekli { $MinSupportedVer } veya daha yeni bir işlemci gerekiyor`
-    - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for additional info…`
-    - Suggest: `{ $MinSupportedVer } veya daha yeni bir sürüm ve { $MinSupportedCPU } destekli bir işlemci gerekiyor`
-    - The en-US names two separate requirements: { $MinSupportedVer } or newer, plus a processor with { $MinSupportedCPU } support. The Turkish makes the OS version describe the processor, so the requirement it states is wrong.
-- `summary-upgrade-click` — `browser/installer/custom.ftl` — The instruction names a "Güncelle" button, but the button it refers to is labelled "Yükselt".
-    - Current: `Güncelle düğmesine`
-    - Source: `Click Upgrade to continue.`
-    - Suggest: `Yükselt düğmesine`
-    - upgrade-button, which replaces the Install button on the summary page, is translated "Yükselt". The instruction should use the button's actual label so the user can find it.
-- `mui-innertext-startmenu-top` — `browser/installer/mui.ftl` — The object of “oluşturmak” has the wrong case: it takes the dative “klasöre” when it should be the indefinite object “klasör”.
-    - Current: `Yeni bir klasöre oluşturmak`
-    - Source: `Select the Start Menu folder in which you would like to create the program’s shortcuts. You can also enter a name to create a new folder.`
-    - Suggest: `Yeni bir klasör oluşturmak`
-    - The source says “enter a name to create a new folder”. In Turkish, “oluşturmak” takes a direct object, so the correct form is “bir klasör oluşturmak”. The dative “klasöre oluşturmak” is ungrammatical.
-- `warn-min-supported-osver-cpu-msg2` — `browser/installer/nsisstrings.ftl` — The OS version requirement and the CPU requirement are merged into one wrong phrase, "a processor of version X or newer".
-    - Current: `{ $MinSupportedCPU } destekli { $MinSupportedVer } veya daha yeni bir işlemci gerekiyor`
-    - Source: `It looks like { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for addition…`
-    - Suggest: `{ $MinSupportedVer } veya daha yeni bir sürüm ve { $MinSupportedCPU } destekli bir işlemci gerekiyor`
-    - The en-US requires { $MinSupportedVer } or newer (an OS version) and, separately, a processor with { $MinSupportedCPU } support. The Turkish turns the OS version into a description of the processor, so the OS requirement is lost.
-- `nsis-click-install` — `browser/installer/override.ftl` — The instruction tells users to press a "Kur" button, but the Install button is labelled "Yükle".
-    - Current: `Kur düğmesine basın`
-    - Source: `Click Install to start the installation.`
-    - Suggest: `Yükle düğmesine basın`
-    - nsis-install-btn is translated "Yükle", so a button called "Kur" does not exist. The instruction points users at a button they cannot find.
-- `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — The Cancel button is called “Dur” (the Abort label), so the text names a button this dialog does not have.
-    - Current: `yüklemeyi durdurmak için Dur düğmesine tıklayın.`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Retry to try again, or Cancel to stop the installation.`
-    - Suggest: `yüklemeyi durdurmak için İptal düğmesine tıklayın.`
-    - en-US says 'Cancel to stop the installation'. This is a Retry/Cancel dialog. “Dur” is the label used for Abort in nsis-file-error, so the user is told to click a button that is not shown.
-- `nsis-symbol-not-found` — `browser/installer/override.ftl` — “symbol” (a DLL code symbol) is translated as “Simge”, which means icon.
-    - Current: `Simge bulunamadı:`
-    - Source: `Could not find symbol:{   }`
-    - Suggest: `Sembol bulunamadı:`
-    - In this installer error, 'symbol' is an exported function or symbol in a DLL. “Simge” means icon or graphic symbol, which is the wrong concept. The technical term is “sembol”.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Site sorununu düzelt” but the string it names, `trustpanel-fix-site-issue-button`, reads “Site sorununu gider”
+    - Current: `heading: Dikkat! Bazı siteler beklenildiği gibi çalışmayabilir. message: Bazı siteler özelliklerine veya içeriklerine takip kodları yerleştirir. { -brand-short-name } bunları engellediğinde site bozuk görünebilir. “Site…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Site sorununu gider`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The verb "durdurabilir" (can stop, transitive) is misspelled as "durabilir" (can stand still / come to a stop), so the sentence is ungrammatical.
+    - Current: `Betiği şimdi durabilir`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `Betiği şimdi durdurabilir`
+    - The en-US says "You can stop the script now". That needs the transitive verb "durdurmak". "Durmak" is intransitive and cannot take "Betiği" as its object. The same dialog uses "durdurabilir" correctly in dom-slow-script-dialog-message.
+- `dom-parser-speculation-failed` — `dom/dom/dom.ftl` — "Unbalanced tree" is rendered as "dengesiz bir araç" (an unbalanced tool).
+    - Current: `dengesiz bir araç`
+    - Source: `An unbalanced tree was written using document.write() causing data from the network to be reparsed. More information: { $url }`
+    - Suggest: `dengesiz bir ağaç`
+    - The source refers to a DOM tree (ağaç), not a tool (araç).
+- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The event name characterboundsupdate is replaced with "spacesupdate".
+    - Current: `spacesupdate olay dinleyicisinde`
+    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
+    - Suggest: `characterboundsupdate olay dinleyicisinde`
+    - The developer comment says not to translate "characterboundsupdate". It must stay unchanged because it is a code identifier.
+- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The verb is conjugated in the second person ("you may move") although the subject is the IME interface.
+    - Current: `yer değiştirebilirsiniz`
+    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
+    - Suggest: `yer değiştirebilir`
+    - The source says the IME interface may move around. The 2nd-person plural ending is a grammar error and changes who does the moving.
+- `dom-form-validation-number-range-underflow` — `dom/dom/form-validation.ftl` — "No less than" is rendered as "greater than", which excludes the minimum value itself.
+    - Current: `değerinden daha büyük bir değer`
+    - Source: `Please select a value that is no less than { $minimum }.`
+    - Suggest: `değerinden küçük olmayan bir değer`
+    - The source allows values equal to the minimum. "Daha büyük" (strictly greater) tells the user that the minimum itself is invalid.
+- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — A straight apostrophe is used instead of the typographic apostrophe.
+    - Current: `SVG'si`
+    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
+    - Suggest: `SVG’si`
+    - The locale's convention is the typographic apostrophe ’ (U+2019).
+- `webconsole-level-debug` — `devtools/shared/webconsole.ftl` — The Debug log-level label is rendered as the imperative verb "Hata ayıkla" instead of a noun.
+    - Current: `Hata ayıkla`
+    - Source: `Debug`
+    - Suggest: `Hata ayıklama`
+    - This label names a message level, alongside the nouns Hata, Uyarı, Bilgi and Kayıt. "Hata ayıkla" is a command ("debug!"), so it doesn't fit as a level name. The noun form "Hata ayıklama" does.
+- `webconsole-filter-button-css-inactive-tooltip` — `devtools/shared/webconsole.ftl` — The postposition “için” is missing after “kontrol etmek”, so the purpose clause doesn't parse.
+    - Current: `Hataları kontrol etmek stil dosyaları yeniden işlenecektir.`
+    - Source: `Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.`
+    - Suggest: `Hataları kontrol etmek için stil dosyaları yeniden işlenecektir.`
+    - The en-US says “Stylesheets will be reparsed to check for errors”. In Turkish, “to check” needs “kontrol etmek için”. Without “için”, the sentence is ungrammatical.
+- `webconsole-message-render-error` — `devtools/shared/webconsole.ftl` — The instruction to put the message metadata in the bug description comes out as "with the metadata that is in the description".
+    - Current: `Açıklamadaki meta verileriyle birlikte`
+    - Source: `[DEVTOOLS ERROR] We’re sorry, we couldn’t render the message. This shouldn’t have happened - please file a bug at { $url } with the message metadata in the description.`
+    - Suggest: `İleti meta verilerini açıklamaya ekleyerek`
+    - The en-US asks the user to file a bug and include the message metadata in the bug's description. The Turkish says to file a bug together with the metadata that is already in the description, so it no longer tells the user to add the metadata.
 
-### ✅ Fixed since the last run (5)
+### ✅ Fixed since the last run (0)
 
-- `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — `backup-file-moz-browser-restore-step-2-1` quotes “Verilerimi geri yükle” but the string it names, `restore-from-backup-header`, reads “Verilerinizi geri yükleyin”
-    - Current: `“Verilerimi geri yükle”ye tıklayıp bu dosyayı seçin`
-    - Source: `Click “Restore your data” and select this file`
-    - Suggest: `Verilerinizi geri yükleyin`
-    - In the source this string quotes “Restore your data”, which is exactly the value of `restore-from-backup-header` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `backup-file-other-browser-restore-step-3-1` — `browser/browser/backupSettings.ftl` — `backup-file-other-browser-restore-step-3-1` quotes “Verilerimi geri yükle” but the string it names, `restore-from-backup-header`, reads “Verilerinizi geri yükleyin”
-    - Current: `“Verilerimi geri yükle”ye tıklayıp bu dosyayı seçin`
-    - Source: `Click “Restore your data” and select this file`
-    - Suggest: `Verilerinizi geri yükleyin`
-    - In the source this string quotes “Restore your data”, which is exactly the value of `restore-from-backup-header` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `urlbar-result-menu-remove-top-site` — `browser/browser/browser.ftl` — "Remove this top site" is translated as "Remove from favorites", losing the object and changing the meaning.
-    - Current: `(value): Sık kullanılanlardan kaldır`
-    - Source: `(value): Remove this top site accesskey: T`
-    - Suggest: `(value): Bu sık kullanılan siteyi kaldır`
-    - The en-US removes a specific top site entry; the Turkish says "remove from favorites", which names a different concept (bookmarks/favorites) and omits that it is this site being removed.
-- `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — `policy-OverridePostUpdatePage` quotes “Yenilikler” but the string it names, `releaseNotes-link`, reads “Yeni neler var?”
-    - Current: `Güncelleme sonrası “Yenilikler” sayfasını değiştir. Güncelleme sonrası sayfasını devre dışı bırakmak istiyorsanız bu ilkeyi boş olarak ayarlayabilirsiniz.`
-    - Source: `Override the post-update “What’s New” page. Set this policy to blank if you want to disable the post-update page.`
-    - Suggest: `Yeni neler var?`
-    - In the source this string quotes “What’s New”, which is exactly the value of `releaseNotes-link` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `newtab-recent-searches-menu-learn-more` — `browser/browser/newtab/newtab.ftl` — "Learn more" rendered in informal imperative ("al") instead of the formal "Daha fazla bilgi alın".
-    - Current: `Daha fazla bilgi al`
-    - Source: `Learn More`
-    - Suggest: `Daha fazla bilgi alın`
-    - The locale convention is formal siz; informal singular imperative violates the established register.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -97,16 +83,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (2)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `fire-button-toolbar-button` — `browser/browser/browser.ftl` — The label uses first person ("verilerimin", my data) where the source has "your", which breaks the locale's formal siz register.
-    - Current: `Gezinti verilerimin bir kısmını veya tamamını sil`
-    - Suggest: `Gezinti verilerinizin bir kısmını veya tamamını silin`
-    - en-US says "your browsing data". The tr convention is formal siz, so the possessive should be -iniz rather than first-person -im. This applies to both the label and the tooltiptext.
-- `credit-card-label-with-security-code` — `toolkit/toolkit/payments/payments.ftl` — The aria-label variant drops the comma separating the card description from "CVV saved".
-    - Current: `aria-label: { $ariaLabel } CVV kaydedildi`
-    - Suggest: `aria-label: { $ariaLabel }, CVV kaydedildi`
-    - The developer comment states the accessibility label uses a comma so it is read as part of the same sentence; the source is "{ $ariaLabel }, CVV saved" but the Turkish omits the comma.
+_Nothing retired._
 
 ---
 
@@ -114,9 +93,9 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,085 |
-| Missing strings | 35 |
+| Files | 347 |
+| Strings | 17,471 |
+| Missing strings | 20 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -125,25 +104,20 @@ _Nothing to re-read._
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 3 |
+| Text quoting a UI label that no longer matches | 4 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 25 |
+| Typography deviations from this locale's own norm | 26 |
 
 ### Completeness
 
-**35 strings** are not translated yet, concentrated in:
+**20 strings** are not translated yet, concentrated in:
 
-- `browser/browser/aiWindow.ftl` — 16
+- `browser/browser/aiWindow.ftl` — 10
 - `browser/browser/aiFeatures.ftl` — 4
-- `dom/chrome/layout/htmlparser.properties` — 4
-- `browser/browser/ipProtection.ftl` — 3
+- `toolkit/toolkit/neterror/netError.ftl` — 3
 - `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
-- `browser/browser/preferences/preferences.ftl` — 2
-- `browser/browser/customkeys.ftl` — 1
-- `browser/browser/menubar.ftl` — 1
-- `toolkit/toolkit/about/aboutAddons.ftl` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -153,31 +127,31 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 621, `curly-single` 157, `straight-double` 29 | **curly-double** |
-| apostrophe | `typographic` 911, `straight` 47 | **typographic** |
-| ellipsis | `char` 408 | **char** |
+| quotes | `curly-double` 636, `curly-single` 158, `straight-double` 29 | **curly-double** |
+| apostrophe | `typographic` 922, `straight` 48 | **typographic** |
+| ellipsis | `char` 411 | **char** |
 | dash | `em` 46, `en` 2 | **em** |
 | nbsp | `total` 6, `before-punctuation` 2, `space-before-punctuation` 5 | _mixed_ |
-| register | `informal` 2, `formal` 47 | **formal** |
+| register | `informal` 2, `formal` 48 | **formal** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 25 strings** — 25 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BadOpaqueRedirectInterceptionWithURL`, `BlockAutoplayWebAudioStartError`, `InterceptedErrorResponseWithURL`, `InterceptedUsedResponseWithURL`, `LenientThisWarning`, `ManifestIdIsInvalid`, `MediaEMENoCodecsDeprecatedWarning`, `NavigatorGetUserMediaWarning`, `PEDisallowedImportRule`, `PushMessageBadCryptoError`, `PushMessageBadSalt`, `RewriteYouTubeEmbedPathParams` …and 13 more
+- **typography — 26 strings** — 26 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BadOpaqueRedirectInterceptionWithURL`, `BlockAutoplayWebAudioStartError`, `InterceptedErrorResponseWithURL`, `InterceptedUsedResponseWithURL`, `LenientThisWarning`, `ManifestIdIsInvalid`, `MediaEMENoCodecsDeprecatedWarning`, `NavigatorGetUserMediaWarning`, `PEDisallowedImportRule`, `PushMessageBadCryptoError`, `PushMessageBadSalt`, `RewriteYouTubeEmbedPathParams` …and 14 more
 
 ---
 
-## 3. Open findings (172)
+## 3. Open findings (182)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 3 |
-| 2 | Wrong content (says something other than the English) | 63 |
-| 3 | Degraded language (grammar, spelling, terminology) | 70 |
-| 4 | Cosmetic (typography, spacing) | 36 |
+| 2 | Wrong content (says something other than the English) | 68 |
+| 3 | Degraded language (grammar, spelling, terminology) | 74 |
+| 4 | Cosmetic (typography, spacing) | 37 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -188,6 +162,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 - `autofill-address-name` — `browser/browser/preferences/formAutofill.ftl` — "Ad", identical to autofill-address-given-name (First Name) → "Ad soyad".
     - Source: `Name`
     - Suggest: `"Ad soyad".`
+- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The event name characterboundsupdate is replaced with "spacesupdate".
+    - Current: `spacesupdate olay dinleyicisinde`
+    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
+    - Suggest: `characterboundsupdate olay dinleyicisinde`
+    - The developer comment says not to translate "characterboundsupdate". It must stay unchanged because it is a code identifier.
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
@@ -348,6 +327,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `(value): No preference aria-label: Enable no preference for reduced motion emulation`
     - Suggest: `Azaltılmış hareket öykünümü için “tercih yok” seçeneğini etkinleştir`
     - en-US is "Enable no preference for reduced motion emulation"; the Turkish renders it as a negative imperative ("do not specify a preference") and omits "Enable". It also uses "Daha az hareket" whereas the sibling strings consistently use "Azaltılmış hareket".
+- `webconsole-message-render-error` — `devtools/shared/webconsole.ftl` — The instruction to put the message metadata in the bug description comes out as "with the metadata that is in the description".
+    - Current: `Açıklamadaki meta verileriyle birlikte`
+    - Source: `[DEVTOOLS ERROR] We’re sorry, we couldn’t render the message. This shouldn’t have happened - please file a bug at { $url } with the message metadata in the description.`
+    - Suggest: `İleti meta verilerini açıklamaya ekleyerek`
+    - The en-US asks the user to file a bug and include the message metadata in the bug's description. The Turkish says to file a bug together with the metadata that is already in the description, so it no longer tells the user to add the metadata.
 - `NavigationChangeFloodingPrevented` — `dom/chrome/dom/dom.properties` — The Turkish drops "navigate" as a separate action and attaches "gezinme" to "history", changing the meaning.
     - Current: `Kısa süre içinde history üzerinde çok fazla gezinme veya değişiklik yapma girişiminde bulunuldu.`
     - Source: `Too many attempts to navigate or modify history within a short timeframe.`
@@ -368,6 +352,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Connection-Allowlist: (Report-Only policy) The page’s settings would block a redirect of %1$S.`
     - Suggest: `Connection-Allowlist:`
     - The localization note says not to translate Connection-Allowlist; the sibling string keeps it in English.
+- `dom-parser-speculation-failed` — `dom/dom/dom.ftl` — "Unbalanced tree" is rendered as "dengesiz bir araç" (an unbalanced tool).
+    - Current: `dengesiz bir araç`
+    - Source: `An unbalanced tree was written using document.write() causing data from the network to be reparsed. More information: { $url }`
+    - Suggest: `dengesiz bir ağaç`
+    - The source refers to a DOM tree (ağaç), not a tool (araç).
+- `dom-form-validation-number-range-underflow` — `dom/dom/form-validation.ftl` — "No less than" is rendered as "greater than", which excludes the minimum value itself.
+    - Current: `değerinden daha büyük bir değer`
+    - Source: `Please select a value that is no less than { $minimum }.`
+    - Suggest: `değerinden küçük olmayan bir değer`
+    - The source allows values equal to the minimum. "Daha büyük" (strictly greater) tells the user that the minimum itself is invalid.
 - `exception-mgr-supplemental-warning` — `security/manager/security/certificates/certManager.ftl` — "Legitimate" dropped; the whole point of the warning is that legitimate sites never ask this.
     - Source: `Legitimate banks, stores, and other public sites will not ask you to do this.`
 - `devmgr-button-unload` — `security/manager/security/certificates/deviceManager.ftl` — "Boşalt" (empty/pour out) → "Kaldır" (en "Unload" a PKCS#11 module).
@@ -437,16 +431,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 - `sec-error-ocsp-bad-http-response` — `toolkit/toolkit/neterror/nsserrors.ftl` — sec-error-ocsp-bad-http-response, sec-error-ocsp-unknown-response-status — "aldı"/"karşılaştı" → "döndürdü" (en "returned").
     - Source: `The OCSP server returned unexpected/invalid HTTP data.`
     - Suggest: `"döndürdü"`
-- `sec-error-ocsp-unknown-response-status` — `toolkit/toolkit/neterror/nsserrors.ftl` — sec-error-ocsp-bad-http-response, sec-error-ocsp-unknown-response-status — "aldı"/"karşılaştı" → "döndürdü" (en "returned").
-    - Source: `The OCSP server returned an unrecognizable status.`
-    - Suggest: `"döndürdü"`
-- `sec-error-unsupported-ec-point-form` — `toolkit/toolkit/neterror/nsserrors.ftl` — sec-error-unsupported-elliptic-curve, sec-error-unsupported-ec-point-form — "oval eğri" → "eliptik eğri".
-    - Source: `Unsupported elliptic curve point form.`
-    - Suggest: `"eliptik eğri".`
-- `sec-error-unsupported-elliptic-curve` — `toolkit/toolkit/neterror/nsserrors.ftl` — sec-error-unsupported-elliptic-curve, sec-error-unsupported-ec-point-form — "oval eğri" → "eliptik eğri".
-    - Source: `Unsupported elliptic curve.`
-    - Suggest: `"eliptik eğri".`
-- _…and 6 more; see `state/` for the full list._
+- _…and 9 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -491,6 +476,26 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Paused on event breakpoint`
 - `whypaused-promise-rejection` — `devtools/shared/debugger-paused-reasons.ftl` — the identical en pattern "Paused on X" takes three different verb forms in one file.
     - Source: `Paused on promise rejection`
+- `webconsole-filter-button-css-inactive-tooltip` — `devtools/shared/webconsole.ftl` — The postposition “için” is missing after “kontrol etmek”, so the purpose clause doesn't parse.
+    - Current: `Hataları kontrol etmek stil dosyaları yeniden işlenecektir.`
+    - Source: `Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.`
+    - Suggest: `Hataları kontrol etmek için stil dosyaları yeniden işlenecektir.`
+    - The en-US says “Stylesheets will be reparsed to check for errors”. In Turkish, “to check” needs “kontrol etmek için”. Without “için”, the sentence is ungrammatical.
+- `webconsole-level-debug` — `devtools/shared/webconsole.ftl` — The Debug log-level label is rendered as the imperative verb "Hata ayıkla" instead of a noun.
+    - Current: `Hata ayıkla`
+    - Source: `Debug`
+    - Suggest: `Hata ayıklama`
+    - This label names a message level, alongside the nouns Hata, Uyarı, Bilgi and Kayıt. "Hata ayıkla" is a command ("debug!"), so it doesn't fit as a level name. The noun form "Hata ayıklama" does.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The verb "durdurabilir" (can stop, transitive) is misspelled as "durabilir" (can stand still / come to a stop), so the sentence is ungrammatical.
+    - Current: `Betiği şimdi durabilir`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `Betiği şimdi durdurabilir`
+    - The en-US says "You can stop the script now". That needs the transitive verb "durdurmak". "Durmak" is intransitive and cannot take "Betiği" as its object. The same dialog uses "durdurabilir" correctly in dom-slow-script-dialog-message.
+- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The verb is conjugated in the second person ("you may move") although the subject is the IME interface.
+    - Current: `yer değiştirebilirsiniz`
+    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
+    - Suggest: `yer değiştirebilir`
+    - The source says the IME interface may move around. The 2nd-person plural ending is a grammar error and changes who does the moving.
 - `contentanalysis-slow-agent-dialog-body-clipboard-copy` — `toolkit/toolkit/contentanalysis/contentanalysis.ftl` — Ungrammatical phrase “kopyalarınız içeriği” instead of “kopyaladığınız içeriği”.
     - Current: `kopyalarınız içeriği`
     - Source: `{ $agent } is reviewing what you copied against your organization’s data policies. This may take a moment.`
@@ -562,6 +567,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Add new address`
 - `preferences-ai-controls-translations-control` — `browser/browser/preferences/preferences.ftl` — "Çeviri" vs "Çeviriler" everywhere else.
     - Source: `description: Seamlessly browse the web in your preferred language. label: Translations`
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Site sorununu düzelt” but the string it names, `trustpanel-fix-site-issue-button`, reads “Site sorununu gider”
+    - Current: `heading: Dikkat! Bazı siteler beklenildiği gibi çalışmayabilir. message: Bazı siteler özelliklerine veya içeriklerine takip kodları yerleştirir. { -brand-short-name } bunları engellediğinde site bozuk görünebilir. “Site…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Site sorununu gider`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `remove-engine-remove` — `browser/browser/preferences/preferences.ftl` — "Sil" vs the triggering control search-remove-engine "Kaldır".
     - Source: `Remove`
 - `security-privacy-issue-warning-safe-browsing` — `browser/browser/preferences/preferences.ftl` — "yanıltıcı" vs "aldatıcı" used for en "deceptive" in security-enable-safe-browsing, security-browsing-protection, browsing-protection-group2.
@@ -758,6 +768,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Current: `“<?” görüldü. Olası sebep: HTML içinde XML işleme talimatı girişimi. (XML işleme talimatları HTML'de desteklenmez.)`
     - Source: `Saw “<?”. Probable cause: Attempt to use an XML processing instruction in HTML. (XML processing instructions are not supported in HTML.)`
     - The tree uses ’ 899 times against 46 straight.
+- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — A straight apostrophe is used instead of the typographic apostrophe.
+    - Current: `SVG'si`
+    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
+    - Suggest: `SVG’si`
+    - The locale's convention is the typographic apostrophe ’ (U+2019).
 - `dom-manifest-id-is-invalid` — `dom/dom/manifest.ftl` — Straight apostrophe used instead of the typographic apostrophe required by the locale convention.
     - Current: `URL'ye`
     - Source: `The id member did not resolve to a valid URL.`

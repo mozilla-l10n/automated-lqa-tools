@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 318 of 17,120 |
+| **Strings reviewed this run** | 380 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,63 +18,108 @@ Also for ko: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (11)
+### 🆕 New findings (20)
 
-- `reg-app-desc` — `browser/installer/custom.ftl` — "protection from online identity theft" is mistranslated as defence against "online-specific attacks", losing identity theft.
-    - Current: `온라인 고유의 공격으로부터의 방어`
-    - Source: `{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.`
-    - Suggest: `온라인 신원 도용으로부터의 보호`
-    - en-US names protection from online identity theft; "온라인 고유의 공격" means "attacks specific to online" and does not convey identity theft (신원 도용).
-- `mui-untext-welcome-info-text` — `browser/installer/mui.ftl` — The negation is dropped: the Korean tells the user to check whether the app is running, not to make sure it is not running.
-    - Current: `{ $BrandFullNameDA }가 실행되고 있는지 먼저 확인하세요`
-    - Source: `This wizard will guide you through the uninstallation of { $BrandFullNameDA }.  Before starting the uninstallation, make sure { $BrandFullNameDA } is not running.  { $ClickInstructions }`
-    - Suggest: `{ $BrandFullNameDA }가 실행되고 있지 않은지 확인하세요`
-    - en-US says "make sure { $BrandFullNameDA } is not running". The Korean leaves out the "not", so the instruction no longer tells the user to close the app before uninstalling.
-- `mui-text-welcome-info-text` — `browser/installer/mui.ftl` — "업데이트 할" should be written as one word, "업데이트할".
-    - Current: `업데이트 할`
-    - Source: `This wizard will guide you through the installation of { $BrandFullNameDA }.  It is recommended that you close all other applications before starting Setup. This will make it possible to update relevant system files wit…`
-    - Suggest: `업데이트할`
-    - 업데이트하다 is a single verb, so Korean spelling rules write it without a space.
-- `mui-untext-finish-info-text` — `browser/installer/mui.ftl` — The uninstall wizard's finish text calls itself the installation wizard (설치 마법사).
-    - Current: `설치 마법사를 종료하려면`
-    - Source: `{ $BrandFullNameDA } has been uninstalled from your computer.  Click Finish to close this wizard.`
-    - Suggest: `제거 마법사를 종료하려면`
-    - This text appears when uninstalling finishes, and "this wizard" means the uninstall wizard. The title string mui-untext-finish-info-title also calls it '제거 마법사'. '설치 마법사' means installation wizard, which is the wrong thing.
-- `nsis-file-error` — `browser/installer/override.ftl` — The compound verb 건너뛰다 is wrongly split with a space.
-    - Current: `건너 뛰려면`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `건너뛰려면`
-    - Standard Korean spelling treats 건너뛰다 (to skip) as a single word, so it should have no space.
-- `errInvalidFirstCharacterOfProcessingInstructionTarget` — `dom/chrome/layout/htmlparser.properties` — "processing instruction" (XML PI) is rendered as "처리중인 명령어" (instruction being processed) and 중 is not spaced.
-    - Current: `처리중인 명령어를 주석으로 취급합니다.`
-    - Source: `Invalid first character of processing instruction target. Treating the processing instruction as a comment.`
-    - Suggest: `처리 명령어를 주석으로 취급합니다.`
-    - 'Processing instruction' is a technical term, rendered '처리 명령어' earlier in the same string. '처리중인 명령어' means 'the instruction currently being processed', and the dependent noun 중 must be spaced ('처리 중인').
-- `errInvalidProcessingInstructionTarget` — `dom/chrome/layout/htmlparser.properties` — "processing instruction" (XML PI) is rendered as "처리중인 명령어" (instruction being processed) and 중 is not spaced.
-    - Current: `처리중인 명령어를 주석으로 취급합니다.`
-    - Source: `Invalid character in processing instruction target. Treating the processing instruction as a comment.`
-    - Suggest: `처리 명령어를 주석으로 취급합니다.`
-    - 'Processing instruction' is an XML technical term, rendered '처리 명령어' elsewhere. '처리중인 명령어' means 'the instruction being processed', and 중 should be spaced.
-- `errDisallowedProcessingInstructionTarget` — `dom/chrome/layout/htmlparser.properties` — "processing instruction" (XML PI) is rendered as "처리중인 명령어" (instruction being processed) and 중 is not spaced.
-    - Current: `처리중인 명령어를 주석으로 취급합니다.`
-    - Source: `Processing instruction targets “xml” and “xml-stylesheet” are not allowed. Treating the processing instruction as a comment.`
-    - Suggest: `처리 명령어를 주석으로 취급합니다.`
-    - The same string first renders the term correctly as '처리 명령어 대상'. The later '처리중인 명령어' means 'the instruction being processed', which is a mistranslation of the technical term, and it also misses the space before 중.
-- `newtab-stocks-menu-search-stocks` — `browser/browser/newtab/newtab.ftl` — "Symbol" (stock ticker symbol) is rendered as 기호, which means a sign or character, not a ticker.
-    - Current: `이름 또는 기호로 검색`
-    - Source: `Search by Name or Symbol`
-    - Suggest: `이름 또는 티커로 검색`
-    - The developer comment says this searches stocks by company name or ticker symbol. 기호 is the literal word for a symbol or sign, which is the wrong sense in a stock context. 티커 or 종목 코드 is the expected term.
-- `UseOfCaptureEventsWarning` — `dom/chrome/dom/dom.properties` — The space between the method name and 메소드 is missing.
+- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — "form field" is rendered as "서식 필드" while the rest of the Smart Form Fill surface renders "form" as "양식".
+    - Current: `서식 필드를`
+    - Source: `Something went wrong. To try again, select a form field and choose Fill from sources.`
+    - Suggest: `양식 필드를`
+    - Every other string in this feature translates "form" as 양식, for example "양식 채우기" and "양식에 제안이 추가됨". 서식 usually means formatting or a template, so it doesn't match the feature's term for a web form.
+- `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — "Final" is a game status that means the game is over, but it was translated as 결승, which means a championship final match.
+    - Current: `결승`
+    - Source: `Final`
+    - Suggest: `경기 종료`
+    - This string sits next to the "Live" status for a sports suggestion, so "Final" means the game has finished and the score is final. 결승 tells the user the game is a final match in a tournament, which is a different fact.
+- `window-lock-private-description-windows` — `browser/browser/windowLock.ftl` — Missing space before the bound noun '때' in '잠길때'.
+    - Current: `잠길때`
+    - Source: `{ -brand-short-name } hides your private pages when your computer locks.`
+    - Suggest: `잠길 때`
+    - In standard Korean spelling, the bound noun '때' is written separately from the preceding adnominal form. It should be '잠길 때', as in other strings.
+- `policy-Authentication2` — `browser/browser/policies/policies-descriptions.ftl` — The translation says to configure websites that support integrated authentication and disable HTTP schemes, which merges the policy's two separate settings into one condition.
+    - Current: `통합 인증을 지원하고 HTTP 인증 체계를 비활성화하는 웹 사이트에 대해 구성합니다.`
+    - Source: `Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.`
+    - Suggest: `이를 지원하는 웹 사이트에 대한 통합 인증 및 비활성화할 HTTP 인증 체계를 구성합니다.`
+    - en-US: configure integrated authentication for supporting websites, and configure which HTTP authentication schemes are disabled. The Korean makes 'disabling HTTP schemes' a property of the websites.
+- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The code identifier EditContext was changed to AddContext.
+    - Current: `AddContext.updateCharacterBounds()`
+    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
+    - Suggest: `EditContext.updateCharacterBounds()`
+    - The developer comment says not to translate "EditContext.updateCharacterBounds()". The API name is now wrong.
+- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The event name "characterboundsupdate" was translated, which the developer comment forbids.
+    - Current: `캐릭터 바운드 업데이트 이벤트 리스너에서`
+    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
+    - Suggest: `characterboundsupdate 이벤트 리스너에서`
+    - The developer comment says not to translate "characterboundsupdate". It is a literal event name.
+- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — The tag name and ID placeholders are swapped, so the tag name is shown as the ID and the ID inside the tag brackets.
+    - Current: `“{ $tagName }” ID인 SVG <{ $id }>에`
+    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
+    - Suggest: `ID가 “{ $id }”인 SVG <{ $tagName }>에`
+    - $tagName is the element's tag name and $id is its ID, per the comment. The Korean reverses their roles.
+- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — The tag name and ID placeholders are swapped.
+    - Current: `ID가 “{ $tagName }”인 요소에서 너무 긴 SVG <{ $id }> 참조 사슬이`
+    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
+    - Suggest: `ID가 “{ $id }”인 요소에서 너무 긴 SVG <{ $tagName }> 참조 사슬이`
+    - $tagName is the tag name and $id is the element ID, per the comment. The Korean uses each one where the other belongs.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The translation says the script runs on the extension's page, not that the extension's script runs on this page.
+    - Current: `“{ $extensionName }” 확장 기능의 페이지에서 작동 중인 스크립트가`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `“{ $extensionName }” 확장 기능의 스크립트가 이 페이지에서 작동 중이며`
+    - en-US: a script from the extension is running on this page. The Korean attaches the page to the extension.
+- `dom-deprecated-capture-events` — `dom/dom/deprecations.ftl` — There is no space between the method name and "메소드".
     - Current: `addEventListener()메소드`
-    - Source: `Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener`
+    - Source: `Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help { $url }`
     - Suggest: `addEventListener() 메소드`
-    - The identifier and the following Korean noun are separate words and need a space between them.
-- `UseOfReleaseEventsWarning` — `dom/chrome/dom/dom.properties` — The space between the method name and 메소드 is missing.
+    - The words run together in visible text, so a space is needed.
+- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — There is no space between the method name and "메소드".
     - Current: `removeEventListener()메소드`
-    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/removeEventListener`
+    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
     - Suggest: `removeEventListener() 메소드`
-    - The identifier and the following Korean noun are separate words and need a space between them.
+    - The words run together in visible text, so a space is needed.
+- `dom-form-validation-number-range-underflow` — `dom/dom/form-validation.ftl` — "No less than" is rendered as "greater than", which leaves out the minimum value itself.
+    - Current: `{ $minimum }보다 큰 값을 선택하세요.`
+    - Source: `Please select a value that is no less than { $minimum }.`
+    - Suggest: `{ $minimum } 이상의 값을 선택하세요.`
+    - en-US asks for a value ≥ minimum. "보다 큰" means strictly greater, so the Korean tells users that the minimum itself is not valid.
+- `dom-form-validation-step-mismatch` — `dom/dom/form-validation.ftl` — "The two nearest valid values" is rendered as "two values close to the most valid value".
+    - Current: `가장 유효한 값에 근사한 두 개의 값은`
+    - Source: `Please select a valid value. The two nearest valid values are { $lowValue } and { $highValue }.`
+    - Suggest: `가장 가까운 유효한 두 값은`
+    - The source says the two nearest valid values. The Korean instead talks about values that approximate a "most valid value", which is garbled and means something else.
+- `dom-form-validation-step-mismatch-one-value` — `dom/dom/form-validation.ftl` — "The nearest valid value" is rendered as "the value close to the most valid value".
+    - Current: `가장 유효한 값에 근사한 값은`
+    - Source: `Please select a valid value. The nearest valid value is { $value }.`
+    - Suggest: `가장 가까운 유효한 값은`
+    - The source names the nearest valid value. The Korean says a value that approximates the "most valid value", which is a different and confusing meaning.
+- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — The setting name "Persist Logs" is still in English, but the comment says it must match the Korean label of the Persist Logs setting.
+    - Current: `"Persist Logs"`
+    - Source: `console.clear() was prevented due to “Persist Logs”`
+    - Suggest: `"로그 유지"`
+    - The developer comment says “Persist Logs” should match webconsole-settings-persistent-logs.label. Korean settings labels are translated, so this English text doesn't match the setting name users see.
+- `webconsole-css-warning-elements` — `devtools/shared/webconsole.ftl` — The Korean label has scrambled word order and reads as "element-matching selector" instead of "elements that match the selector".
+    - Current: `요소 일치 선택자:`
+    - Source: `Elements matching selector: { $selector }`
+    - Suggest: `선택자와 일치하는 요소:`
+    - The comment says this labels a list of HTML elements matching the selector. "요소 일치 선택자" describes a selector, not the elements.
+- `webconsole-editor-toolbar-pretty-print-button-tooltip` — `devtools/shared/webconsole.ftl` — The action is rendered as a noun phrase ("pretty output expression"), and "expression" is translated 표현 instead of the 식 used by the neighbouring buttons.
+    - Current: `예쁜 출력 표현`
+    - Source: `Pretty print expression`
+    - Suggest: `식을 보기 좋게 출력`
+    - The sibling tooltips render "Expression" as 식 (이전 식, 다음 식, 식을 실행합니다). The en-US is an action (pretty-print the expression), not a noun phrase.
+- `webconsole-settings-instant-evaluation` — `devtools/shared/webconsole.ftl` — Word spacing error: the verb 입력하다 is split as "입력 할".
+    - Current: `입력 할 때`
+    - Source: `label: Instant Evaluation title: If you enable this option the input will be instantly evaluated as you type in it`
+    - Suggest: `입력할 때`
+    - Standard Korean spelling attaches 하다 to the noun (입력할). The sibling string writes it correctly as 입력할 때.
+- `webconsole-input-selector-top` — `devtools/shared/webconsole.ftl` — "Top" (the page's main thread in the evaluation context selector) is translated as the direction/position word "위쪽".
+    - Current: `위쪽`
+    - Source: `Top`
+    - Suggest: `최상위`
+    - Per the developer comment, "Top" is the name for the top-level browsing context/main execution thread, not a spatial direction; "위쪽" means "upper side/upward" and misnames the context.
+- `screenshotFullPageDesc` — `devtools/shared/screenshot.properties` — "캡쳐" is a non-standard spelling of the loanword "캡처".
+    - Current: `캡쳐`
+    - Source: `Entire webpage? (true/false)`
+    - Suggest: `캡처`
+    - Under Korean foreign-word orthography the standard spelling of "capture" is "캡처".
 
 ### ✅ Fixed since the last run (0)
 
@@ -88,12 +133,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `aiwindow-input-model-select-menu-item-description` — `browser/browser/aiWindow.ftl` — The space between the owner name and the model name was dropped.
-    - Current: `{ $ownerName }{ $model }`
-    - Suggest: `{ $ownerName } { $model }`
-    - en-US has '{ $ownerName } { $model }'. Without the space, the provider and model names merge into one word on screen.
+_Nothing retired._
 
 ---
 
@@ -101,8 +143,8 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,120 |
+| Files | 347 |
+| Strings | 17,491 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -128,9 +170,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 405, `straight-double` 207, `curly-single` 89 | _mixed_ |
-| apostrophe | `typographic` 89, `straight` 91 | _mixed_ |
-| ellipsis | `char` 403, `ascii` 5 | **char** |
+| quotes | `curly-double` 418, `straight-double` 208, `curly-single` 89 | _mixed_ |
+| apostrophe | `typographic` 89, `straight` 92 | _mixed_ |
+| ellipsis | `char` 406, `ascii` 5 | **char** |
 | dash | `em` 44, `en` 1 | **em** |
 | nbsp | `space-before-punctuation` 5 | **space-before-punctuation** |
 
@@ -142,15 +184,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (305)
+## 3. Open findings (325)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 158 |
-| 2 | Wrong content (says something other than the English) | 128 |
-| 3 | Degraded language (grammar, spelling, terminology) | 8 |
-| 4 | Cosmetic (typography, spacing) | 11 |
+| 2 | Wrong content (says something other than the English) | 140 |
+| 3 | Degraded language (grammar, spelling, terminology) | 14 |
+| 4 | Cosmetic (typography, spacing) | 13 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -456,6 +498,11 @@ _Nothing reported._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — "Final" is a game status that means the game is over, but it was translated as 결승, which means a championship final match.
+    - Current: `결승`
+    - Source: `Final`
+    - Suggest: `경기 종료`
+    - This string sits next to the "Live" status for a sports suggestion, so "Final" means the game has finished and the score is final. 결승 tells the user the game is a final match in a tournament, which is a different fact.
 - `newtab-stocks-menu-search-stocks` — `browser/browser/newtab/newtab.ftl` — "Symbol" (stock ticker symbol) is rendered as 기호, which means a sign or character, not a ticker.
     - Current: `이름 또는 기호로 검색`
     - Source: `Search by Name or Symbol`
@@ -466,6 +513,11 @@ _Nothing reported._
     - Source: `Matches`
     - Suggest: `경기`
     - In the Wrexham AFC widget, "Matches" is a view that lists games, next to Table and Fixtures. "일치" means things matching or corresponding, which is the wrong sense of the word here.
+- `policy-Authentication2` — `browser/browser/policies/policies-descriptions.ftl` — The translation says to configure websites that support integrated authentication and disable HTTP schemes, which merges the policy's two separate settings into one condition.
+    - Current: `통합 인증을 지원하고 HTTP 인증 체계를 비활성화하는 웹 사이트에 대해 구성합니다.`
+    - Source: `Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.`
+    - Suggest: `이를 지원하는 웹 사이트에 대한 통합 인증 및 비활성화할 HTTP 인증 체계를 구성합니다.`
+    - en-US: configure integrated authentication for supporting websites, and configure which HTTP authentication schemes are disabled. The Korean makes 'disabling HTTP schemes' a property of the websites.
 - `tab-context-close-duplicate-tabs-alt` — `browser/browser/tabContextMenu.ftl` — "Duplicate Tabs" (tabs that are duplicates, to be closed) is rendered as "탭 복제", meaning the action of duplicating a tab.
     - Current: `탭 복제`
     - Source: `accesskey: x label: Duplicate Tabs`
@@ -486,6 +538,16 @@ _Nothing reported._
     - Source: `This wizard will guide you through the uninstallation of { $BrandFullNameDA }.  Before starting the uninstallation, make sure { $BrandFullNameDA } is not running.  { $ClickInstructions }`
     - Suggest: `{ $BrandFullNameDA }가 실행되고 있지 않은지 확인하세요`
     - en-US says "make sure { $BrandFullNameDA } is not running". The Korean leaves out the "not", so the instruction no longer tells the user to close the app before uninstalling.
+- `webconsole-css-warning-elements` — `devtools/shared/webconsole.ftl` — The Korean label has scrambled word order and reads as "element-matching selector" instead of "elements that match the selector".
+    - Current: `요소 일치 선택자:`
+    - Source: `Elements matching selector: { $selector }`
+    - Suggest: `선택자와 일치하는 요소:`
+    - The comment says this labels a list of HTML elements matching the selector. "요소 일치 선택자" describes a selector, not the elements.
+- `webconsole-input-selector-top` — `devtools/shared/webconsole.ftl` — "Top" (the page's main thread in the evaluation context selector) is translated as the direction/position word "위쪽".
+    - Current: `위쪽`
+    - Source: `Top`
+    - Suggest: `최상위`
+    - Per the developer comment, "Top" is the name for the top-level browsing context/main execution thread, not a spatial direction; "위쪽" means "upper side/upward" and misnames the context.
 - `DocumentReleaseCaptureWarning` — `dom/chrome/dom/dom.properties` — The do-not-translate identifier "Element.releasePointerCapture()" has lost its "Element." prefix.
     - Current: `대신 releasePointerCapture()를 사용하세요`
     - Source: `Document.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help https://developer.mozilla.org/docs/Web/API/Element/releasePointerCapture`
@@ -516,6 +578,46 @@ _Nothing reported._
     - Source: `Connection-Allowlist: (Report-Only policy) The page’s settings would block a redirect of %1$S.`
     - Suggest: `페이지 설정에서 %1$S의 리디렉션을 차단했을 것입니다.`
     - Under a Report-Only policy nothing is actually blocked. The source says the settings 'would block' the redirect. The Korean says they block it, which misleads developers reading the console.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The translation says the script runs on the extension's page, not that the extension's script runs on this page.
+    - Current: `“{ $extensionName }” 확장 기능의 페이지에서 작동 중인 스크립트가`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `“{ $extensionName }” 확장 기능의 스크립트가 이 페이지에서 작동 중이며`
+    - en-US: a script from the extension is running on this page. The Korean attaches the page to the extension.
+- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The code identifier EditContext was changed to AddContext.
+    - Current: `AddContext.updateCharacterBounds()`
+    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
+    - Suggest: `EditContext.updateCharacterBounds()`
+    - The developer comment says not to translate "EditContext.updateCharacterBounds()". The API name is now wrong.
+- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The event name "characterboundsupdate" was translated, which the developer comment forbids.
+    - Current: `캐릭터 바운드 업데이트 이벤트 리스너에서`
+    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
+    - Suggest: `characterboundsupdate 이벤트 리스너에서`
+    - The developer comment says not to translate "characterboundsupdate". It is a literal event name.
+- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — The tag name and ID placeholders are swapped.
+    - Current: `ID가 “{ $tagName }”인 요소에서 너무 긴 SVG <{ $id }> 참조 사슬이`
+    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
+    - Suggest: `ID가 “{ $id }”인 요소에서 너무 긴 SVG <{ $tagName }> 참조 사슬이`
+    - $tagName is the tag name and $id is the element ID, per the comment. The Korean uses each one where the other belongs.
+- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — The tag name and ID placeholders are swapped, so the tag name is shown as the ID and the ID inside the tag brackets.
+    - Current: `“{ $tagName }” ID인 SVG <{ $id }>에`
+    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
+    - Suggest: `ID가 “{ $id }”인 SVG <{ $tagName }>에`
+    - $tagName is the element's tag name and $id is its ID, per the comment. The Korean reverses their roles.
+- `dom-form-validation-number-range-underflow` — `dom/dom/form-validation.ftl` — "No less than" is rendered as "greater than", which leaves out the minimum value itself.
+    - Current: `{ $minimum }보다 큰 값을 선택하세요.`
+    - Source: `Please select a value that is no less than { $minimum }.`
+    - Suggest: `{ $minimum } 이상의 값을 선택하세요.`
+    - en-US asks for a value ≥ minimum. "보다 큰" means strictly greater, so the Korean tells users that the minimum itself is not valid.
+- `dom-form-validation-step-mismatch` — `dom/dom/form-validation.ftl` — "The two nearest valid values" is rendered as "two values close to the most valid value".
+    - Current: `가장 유효한 값에 근사한 두 개의 값은`
+    - Source: `Please select a valid value. The two nearest valid values are { $lowValue } and { $highValue }.`
+    - Suggest: `가장 가까운 유효한 두 값은`
+    - The source says the two nearest valid values. The Korean instead talks about values that approximate a "most valid value", which is garbled and means something else.
+- `dom-form-validation-step-mismatch-one-value` — `dom/dom/form-validation.ftl` — "The nearest valid value" is rendered as "the value close to the most valid value".
+    - Current: `가장 유효한 값에 근사한 값은`
+    - Source: `Please select a valid value. The nearest valid value is { $value }.`
+    - Suggest: `가장 가까운 유효한 값은`
+    - The source names the nearest valid value. The Korean says a value that approximates the "most valid value", which is a different and confusing meaning.
 - `-mdn-brand-name` — `toolkit/toolkit/branding/brandings.ftl` — The brand 'MDN Web Docs' is partly translated as 'MDN 웹 문서'.
     - Current: `MDN 웹 문서`
     - Source: `MDN Web Docs`
@@ -609,6 +711,11 @@ _Nothing reported._
     - Source: `tooltiptext: Translate this page - Beta`
     - Suggest: `페이지 번역 - Beta`
     - The comment says "Beta" should not be translated because it mirrors the un-localized BETA icon in the panel.
+- `window-lock-private-description-windows` — `browser/browser/windowLock.ftl` — Missing space before the bound noun '때' in '잠길때'.
+    - Current: `잠길때`
+    - Source: `{ -brand-short-name } hides your private pages when your computer locks.`
+    - Suggest: `잠길 때`
+    - In standard Korean spelling, the bound noun '때' is written separately from the preceding adnominal form. It should be '잠길 때', as in other strings.
 - `sslv3Used` — `browser/chrome/overrides/appstrings.properties` — The translation uses 안정성 ('stability') where the en-US says 'safety', which is 안전성.
     - Current: `데이터의 안정성을`
     - Source: `Firefox cannot guarantee the safety of your data on %S because it uses SSLv3, a broken security protocol.`
@@ -634,6 +741,16 @@ _Nothing reported._
     - Source: `Sibling selectors after <strong>:scope</strong> will never match anything`
     - Suggest: `<strong>:scope</strong>`
     - The developer comment says ':scope should not be translated'. It is a lowercase CSS pseudo-class, so changing its case changes the identifier.
+- `screenshotFullPageDesc` — `devtools/shared/screenshot.properties` — "캡쳐" is a non-standard spelling of the loanword "캡처".
+    - Current: `캡쳐`
+    - Source: `Entire webpage? (true/false)`
+    - Suggest: `캡처`
+    - Under Korean foreign-word orthography the standard spelling of "capture" is "캡처".
+- `webconsole-settings-instant-evaluation` — `devtools/shared/webconsole.ftl` — Word spacing error: the verb 입력하다 is split as "입력 할".
+    - Current: `입력 할 때`
+    - Source: `label: Instant Evaluation title: If you enable this option the input will be instantly evaluated as you type in it`
+    - Suggest: `입력할 때`
+    - Standard Korean spelling attaches 하다 to the noun (입력할). The sibling string writes it correctly as 입력할 때.
 - `preventedConsoleClear` — `devtools/shared/webconsole.properties` — 'Persist Logs' is left in English, but the comment says it must match the localized setting label '로그 유지'
     - Current: `"Persist Logs"로 인해`
     - Source: `console.clear() was prevented due to “Persist Logs”`
@@ -819,25 +936,15 @@ _Nothing reported._
     - Source: `Bosnia and Herzegovina`
     - Suggest: `보스니아 헤르체고비나`
     - Spelling error.
-- `region-name-cg` — `toolkit/toolkit/intl/regionNames.ftl` — Brazzaville is misspelled as 프라차빌.
-    - Current: `콩고-프라차빌`
-    - Source: `Congo (Brazzaville)`
-    - Suggest: `콩고-브라자빌`
-    - en-US: Congo (Brazzaville).
-- `region-name-et` — `toolkit/toolkit/intl/regionNames.ftl` — Ethiopia is misspelled as 에디오피아.
-    - Current: `에디오피아`
-    - Source: `Ethiopia`
-    - Suggest: `에티오피아`
-    - Spelling error.
-- `region-name-me` — `toolkit/toolkit/intl/regionNames.ftl` — Montenegro is misspelled as 몬테니그로.
-    - Current: `몬테니그로`
-    - Source: `Montenegro`
-    - Suggest: `몬테네그로`
-    - Spelling error.
-- _…and 5 more; see `state/` for the full list._
+- _…and 8 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
+- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — "form field" is rendered as "서식 필드" while the rest of the Smart Form Fill surface renders "form" as "양식".
+    - Current: `서식 필드를`
+    - Source: `Something went wrong. To try again, select a form field and choose Fill from sources.`
+    - Suggest: `양식 필드를`
+    - Every other string in this feature translates "form" as 양식, for example "양식 채우기" and "양식에 제안이 추가됨". 서식 usually means formatting or a template, so it doesn't match the feature's term for a web form.
 - `fxa-adoption-passwords-title` — `browser/browser/featureCallout.ftl` — 'Password' is rendered as 암호, but the locale consistently uses 비밀번호.
     - Current: `암호가 저장되었습니다.`
     - Source: `Password saved. Let’s back it up.`
@@ -933,6 +1040,16 @@ _Nothing reported._
     - Source: `True if the screenshot should save the file even when other options are enabled (eg. clipboard).`
     - Suggest: `true입니다`
     - The parameter takes the literal value true/false, as in the sibling strings '(true/false)'. 'ture' is a misspelling of the value the user must type.
+- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — The setting name "Persist Logs" is still in English, but the comment says it must match the Korean label of the Persist Logs setting.
+    - Current: `"Persist Logs"`
+    - Source: `console.clear() was prevented due to “Persist Logs”`
+    - Suggest: `"로그 유지"`
+    - The developer comment says “Persist Logs” should match webconsole-settings-persistent-logs.label. Korean settings labels are translated, so this English text doesn't match the setting name users see.
+- `webconsole-editor-toolbar-pretty-print-button-tooltip` — `devtools/shared/webconsole.ftl` — The action is rendered as a noun phrase ("pretty output expression"), and "expression" is translated 표현 instead of the 식 used by the neighbouring buttons.
+    - Current: `예쁜 출력 표현`
+    - Source: `Pretty print expression`
+    - Suggest: `식을 보기 좋게 출력`
+    - The sibling tooltips render "Expression" as 식 (이전 식, 다음 식, 식을 실행합니다). The en-US is an action (pretty-print the expression), not a noun phrase.
 - `preventedConsoleClear` — `devtools/shared/webconsole.properties` — `preventedConsoleClear` quotes “Persist Logs” but the string it names, `webconsole.console.settings.menu.item.enablePersistentLogs.label`, reads “로그 유지”
     - Current: `console.clear()는 "Persist Logs"로 인해 차단되었습니다.`
     - Source: `console.clear() was prevented due to “Persist Logs”`
@@ -1049,15 +1166,15 @@ _Nothing reported._
 - `ai-window-delete-all-memories-message` — `browser/browser/aiFeatures.ftl` — `ai-window-delete-all-memories-message` uses three dots where this locale uses …
     - Current: `기존에 저장된 기억이 모두 삭제됩니다. 새로운 기억이 생성되는 것을 원치 않으시면 { -smart-window-brand-name } 설정에서 '...에서 학습' 옵션을 끄세요.`
     - Source: `Existing memories will be deleted. If you don’t want any new memories created, uncheck the options to “Learn from…” in { -smart-window-brand-name } settings.`
-    - The tree uses … 403 times against 5 ASCII runs.
+    - The tree uses … 406 times against 5 ASCII runs.
 - `aiwindow-input-cta-menu-label-search-with` — `browser/browser/aiWindow.ftl` — `aiwindow-input-cta-menu-label-search-with` uses three dots where this locale uses …
     - Current: `다음으로 검색...`
     - Source: `Search with…`
-    - The tree uses … 403 times against 5 ASCII runs.
+    - The tree uses … 406 times against 5 ASCII runs.
 - `smartbar-placeholder-hint-1` — `browser/browser/aiWindow.ftl` — `smartbar-placeholder-hint-1` uses three dots where this locale uses …
     - Current: `@로 최근 탭 지정...`
     - Source: `Use @ to mention recent tabs…`
-    - The tree uses … 403 times against 5 ASCII runs.
+    - The tree uses … 406 times against 5 ASCII runs.
 - `crashed-subframe-title` — `browser/browser/contentCrash.ftl` — A space is missing between the two sentences.
     - Current: `손상되었습니다.{ -brand-product-name }`
     - Source: `title: Part of this page crashed. To let { -brand-product-name } know about this issue and get it fixed faster, please submit a report.`
@@ -1071,7 +1188,7 @@ _Nothing reported._
 - `genai-input-ask-provider` — `browser/browser/genai.ftl` — `genai-input-ask-provider` uses three dots where this locale uses …
     - Current: `{ $provider }에게 물어보기...`
     - Source: `placeholder: Ask { $provider }…`
-    - The tree uses … 403 times against 5 ASCII runs.
+    - The tree uses … 406 times against 5 ASCII runs.
 - `more-from-moz-firefox-relay-button` — `browser/browser/preferences/moreFromMozilla.ftl` — The space between the brand name and 받기 is missing.
     - Current: `{ -relay-brand-short-name }받기`
     - Source: `Get { -relay-brand-short-name }`
@@ -1080,7 +1197,7 @@ _Nothing reported._
 - `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` uses three dots where this locale uses …
     - Current: `검사기에서 요소를 마우스 오른쪽 버튼으로 누르고 "중단..."을 선택하여 중단점 추가`
     - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
-    - The tree uses … 403 times against 5 ASCII runs.
+    - The tree uses … 406 times against 5 ASCII runs.
 - `netmonitor.status.tooltip.cached` — `devtools/client/netmonitor.properties` — The space between status code and status text is missing
     - Current: `%1$S%2$S (캐시)`
     - Source: `%1$S %2$S (cached)`
@@ -1101,6 +1218,16 @@ _Nothing reported._
     - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/removeEventListener`
     - Suggest: `removeEventListener() 메소드`
     - The identifier and the following Korean noun are separate words and need a space between them.
+- `dom-deprecated-capture-events` — `dom/dom/deprecations.ftl` — There is no space between the method name and "메소드".
+    - Current: `addEventListener()메소드`
+    - Source: `Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help { $url }`
+    - Suggest: `addEventListener() 메소드`
+    - The words run together in visible text, so a space is needed.
+- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — There is no space between the method name and "메소드".
+    - Current: `removeEventListener()메소드`
+    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
+    - Suggest: `removeEventListener() 메소드`
+    - The words run together in visible text, so a space is needed.
 - `shortcuts-remove-button` — `toolkit/toolkit/about/aboutAddons.ftl` — 'Shortcut' is rendered as 바로 가기 here but as 단축키 in every other string in the shortcut-management UI.
     - Current: `바로 가기 제거`
     - Source: `aria-label: Remove shortcut`

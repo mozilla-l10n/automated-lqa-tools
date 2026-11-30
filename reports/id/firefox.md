@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 210 of 14,096 |
+| **Strings reviewed this run** | 224 of 14,319 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,41 +18,82 @@ Also for id: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (5)
+### 🆕 New findings (14)
 
-- `safebrowsing-reported-harmful-site-message` — `browser/browser/browser.ftl` — The warning title is translated as an instruction ("Report Harmful Site!") instead of the statement "Reported Harmful Site!".
-    - Current: `Laporkan Situs Berbahaya!`
-    - Source: `Reported Harmful Site!`
-    - Suggest: `Telah Dilaporkan Sebagai Situs Berbahaya!`
-    - The en-US "Reported Harmful Site!" is a warning that the site has already been reported as harmful. "Laporkan" is an imperative telling the user to report it. The sibling strings use "Telah Dilaporkan Sebagai…".
-- `option-custom-radio` — `browser/installer/custom.ftl` — "Custom" setup type is translated as "Kesukaan" (favourite/liking).
-    - Current: `Kesukaan`
-    - Source: `(value): Custom accesskey: C`
-    - Suggest: `Khusus`
-    - The en-US "Custom" names the custom installation type, where the user picks the options. "Kesukaan" means "favourite" or "preference", so it doesn't name that option. "Khusus" (or "Ubahsuai") would be correct.
-- `options-summary` — `browser/installer/custom.ftl` — The translation asks the user to choose additional components instead of the setup type.
-    - Current: `Pilih komponen tambahan yang ingin Anda pasang`
-    - Source: `Choose the type of setup you prefer, then click Next.`
-    - Suggest: `Pilih jenis pemasangan yang Anda inginkan`
-    - The en-US says "Choose the type of setup you prefer". The page offers a choice between Standard and Custom setup. The Indonesian says "choose additional components you want to install", which describes a different action.
-- `mui-text-finish-subtitle` — `browser/installer/mui.ftl` — The translation says Setup itself "has been successfully installed" instead of saying the setup process finished successfully.
-    - Current: `Setup telah berhasil dipasang.`
-    - Source: `Setup was completed successfully.`
-    - Suggest: `Setup telah berhasil diselesaikan.`
-    - en-US "Setup was completed successfully" means the setup process finished. "dipasang" (installed) makes Setup the thing that was installed, which is a different statement. It also doesn't match the paired string mui-text-abort-subtitle, which uses "diselesaikan".
-- `UseOfReleaseEventsWarning` — `dom/chrome/dom/dom.properties` — The word "usang" is misspelled as "usangi".
+- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — Typo: "usangi" instead of "usang".
     - Current: `sudah usangi`
-    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/removeEventListener`
+    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
     - Suggest: `sudah usang`
-    - "Usangi" is not a word. The correct word for "deprecated" is "usang", which is how the matching captureEvents string spells it.
+    - "usangi" is not an Indonesian word; the parallel captureEvents string correctly uses "sudah usang".
+- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — "Ignoring" (a status report) is translated as the imperative "Abaikan" ("Ignore").
+    - Current: `Abaikan entryTypes`
+    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
+    - Suggest: `Mengabaikan entryTypes`
+    - The en-US says the browser is ignoring the unsupported entry types. The imperative form tells the developer to ignore them.
+- `boxmodel-properties-label` — `devtools/client/boxmodel.ftl` — Word order is reversed: "Kotak Model" means "model box" rather than "box model".
+    - Current: `Properti Kotak Model`
+    - Source: `Box Model Properties`
+    - Suggest: `Properti Model Kotak`
+    - In Indonesian the head noun comes first, so "box model" is "Model Kotak", as in boxmodel-title. "Kotak Model" means a box of models, and it doesn't match the section title.
+- `changes-copy-rule-button-title` — `devtools/client/changes.ftl` — "rule" is left in English, while the same surface translates it as "Aturan".
+    - Current: `isi rule CSS ini`
+    - Source: `Copy contents of this CSS rule to clipboard.`
+    - Suggest: `isi aturan CSS ini`
+    - changes-copy-rule-button and changes-context-menu-copy-rule both translate "Rule" as "Aturan". Leaving the English word in this tooltip is inconsistent and mixes languages.
+- `webext-uninstall-confirmation-message` — `toolkit/toolkit/global/extensions.ftl` — Straight double quotes are used where the locale convention and the source use curly quotes.
+    - Current: `"{ $extension }"`
+    - Source: `The extension “{ $extension }” is requesting to be uninstalled. What would you like to do?`
+    - Suggest: `“{ $extension }”`
+    - The locale's inferred quote style is curly double quotes, and the en-US source uses “ ”.
+- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes used around the URL instead of the locale's curly double quotes.
+    - Current: `"{ $url }"`
+    - Source: `Requests to URL containing “{ $url }” are now blocked`
+    - Suggest: `“{ $url }”`
+    - Locale convention is curly double quotes (and en-US uses them); the sibling unblocked-url string uses “ ”.
+- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — Word order makes the title mean 'parent process of the Browser Console' instead of 'Browser Console (parent process)'.
+    - Current: `Proses induk Konsol Peramban`
+    - Source: `Parent process Browser Console`
+    - Suggest: `Konsol Peramban Proses Induk`
+    - The en-US names a Browser Console that logs the parent process. In Indonesian the head noun comes first, so the current text makes 'parent process' the head noun. It should mirror the sibling 'Konsol Peramban Multiproses'.
+- `webconsole-table-iteration-index` — `devtools/shared/webconsole.ftl` — Misspelling "iterarsi" instead of "iterasi".
+    - Current: `iterarsi`
+    - Source: `(iteration index)`
+    - Suggest: `iterasi`
+    - The Indonesian word for iteration is "iterasi"; "iterarsi" is a typo.
+- `webconsole-max-timers-exceeded` — `devtools/shared/webconsole.ftl` — "timer" is left in English, but the surrounding console strings translate it as "pewaktu".
+    - Current: `Jumlah maksimum timer`
+    - Source: `The maximum allowed number of timers in this page was exceeded.`
+    - Suggest: `Jumlah maksimum pewaktu`
+    - webconsole-timer-already-exists, webconsole-timer-doesnt-exist and webconsole-timer-js-error all render "timer" as "pewaktu". Leaving the English word here is inconsistent within the same surface.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — Straight quotes are used around the text to type; the source and the locale convention use curly quotes.
+    - Current: `'{ $okString }'`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `‘{ $okString }’`
+    - The en-US uses ‘…’ and the locale's convention is typographic quotes.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — Ungrammatical construction "membuat penyerang untuk mencuri".
+    - Current: `dapat membuat penyerang untuk mencuri`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `dapat memungkinkan penyerang mencuri`
+    - "membuat X untuk [verb]" is an anglicism and is ungrammatical in Indonesian. "memungkinkan" renders "allow" correctly.
+- `webconsole-filter-button-css-inactive-tooltip` — `devtools/shared/webconsole.ftl` — "Refresh the page" is rendered as "Segarkan aman" ("refresh safe"); "aman" should be "halaman".
+    - Current: `Segarkan aman`
+    - Source: `Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.`
+    - Suggest: `Segarkan halaman`
+    - In the en-US the user is told to refresh the page. "aman" means "safe", which makes the instruction meaningless. It looks like a typo for "halaman" (page).
+- `webconsole-close-split-console-button-tooltip` — `devtools/shared/webconsole.ftl` — "Split Console" is rendered as "Konsol Pemisah" ("separator console") rather than "split/separate console".
+    - Current: `Konsol Pemisah`
+    - Source: `Close Split Console (Esc)`
+    - Suggest: `Konsol Terpisah`
+    - "Split Console" is the console shown in a split pane. "Pemisah" means "separator/divider", so the name now describes a different thing. "Terpisah" (split/separate) says what the source means.
+- `webconsole-css-warning-elements` — `devtools/shared/webconsole.ftl` — "Element" uses the English spelling instead of the standard Indonesian "Elemen".
+    - Current: `Element yang cocok`
+    - Source: `Elements matching selector: { $selector }`
+    - Suggest: `Elemen yang cocok`
+    - The standard Indonesian (KBBI) word for 'element' is "elemen". "Element" is the English spelling, so here it reads as a misspelling.
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — `policy-OverridePostUpdatePage` quotes “Yang Baru” but the string it names, `releaseNotes-link`, reads “Yang baru”
-    - Current: `Ganti laman "Yang Baru" yang tampil setelah pembaruan. Setel kebijakan ini menjadi kosong jika ingin menonaktifkan laman setelah pembaruan.`
-    - Source: `Override the post-update “What’s New” page. Set this policy to blank if you want to disable the post-update page.`
-    - Suggest: `Yang baru`
-    - In the source this string quotes “What’s New”, which is exactly the value of `releaseNotes-link` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -72,11 +113,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 329 |
-| Strings | 14,096 |
-| Missing strings | 3,024 |
+| Files | 339 |
+| Strings | 14,319 |
+| Missing strings | 3,172 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 7 |
+| Files absent from the locale | 8 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -87,30 +128,31 @@ _Nothing retired._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 13 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 78 |
+| Typography deviations from this locale's own norm | 80 |
 
 ### Completeness
 
-**3,024 strings** are not translated yet, concentrated in:
+**3,172 strings** are not translated yet, concentrated in:
 
 - `browser/browser/newtab/newtab.ftl` — 498
-- `browser/browser/preferences/preferences.ftl` — 470
-- `browser/browser/ipProtection.ftl` — 165
+- `browser/browser/preferences/preferences.ftl` — 473
+- `browser/browser/ipProtection.ftl` — 168
 - `browser/browser/newtab/onboarding.ftl` — 153
+- `browser/browser/browser.ftl` — 89
 - `toolkit/toolkit/pdfviewer/viewer.ftl` — 89
 - `browser/browser/newtab/asrouter.ftl` — 87
+- `browser/browser/aiWindow.ftl` — 64
 - `toolkit/toolkit/about/aboutAddons.ftl` — 63
-- `browser/browser/featureCallout.ftl` — 57
+- `browser/browser/featureCallout.ftl` — 62
 - `browser/browser/profiles.ftl` — 57
-- `browser/browser/tabbrowser.ftl` — 45
-- `browser/browser/customkeys.ftl` — 44
-- `toolkit/toolkit/about/aboutGlean.ftl` — 44
+- `toolkit/toolkit/neterror/netError.ftl` — 46
 
 **Files absent from the locale:**
 
 - `browser/browser/autoTabGrouping.ftl`
 - `browser/browser/miniWindow.ftl`
 - `browser/browser/sharePanel.ftl`
+- `browser/browser/windowLock.ftl`
 - `toolkit/services/aboutSyncLog.ftl`
 - `toolkit/toolkit/about/pdfFeaturesNotification.ftl`
 - `toolkit/toolkit/global/mozPromo.ftl`
@@ -124,7 +166,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 413, `straight-double` 112, `curly-single` 79 | **curly-double** |
+| quotes | `curly-double` 423, `straight-double` 114, `curly-single` 79 | **curly-double** |
 | apostrophe | `typographic` 89, `straight` 41 | _mixed_ |
 | ellipsis | `char` 364, `ascii` 9 | **char** |
 | dash | `em` 52, `en` 1 | **em** |
@@ -134,20 +176,20 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 78 strings** — 78 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `CookieBlockedAll`, `CookieBlockedByPermission`, `CookieInvalidMaxAgeAttribute`, `CookiePartitionedForeign2`, `FeaturePolicyInvalidEmptyAllowValue`, `FullscreenDeniedContainerNotAllowed`, `HTTPSOnlyFailedDowngradeAgain`, `HTTPSOnlyNoUpgradeException`, `IframeSandboxBlockedDownload`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords` …and 63 more
+- **typography — 80 strings** — 80 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `CookieBlockedAll`, `CookieBlockedByPermission`, `CookieInvalidMaxAgeAttribute`, `CookiePartitionedForeign2`, `FeaturePolicyInvalidEmptyAllowValue`, `FullscreenDeniedContainerNotAllowed`, `HTTPSOnlyFailedDowngradeAgain`, `HTTPSOnlyNoUpgradeException`, `IframeSandboxBlockedDownload`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords` …and 65 more
 
 ---
 
-## 3. Open findings (294)
+## 3. Open findings (308)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 65 |
-| 2 | Wrong content (says something other than the English) | 158 |
-| 3 | Degraded language (grammar, spelling, terminology) | 51 |
-| 4 | Cosmetic (typography, spacing) | 19 |
+| 2 | Wrong content (says something other than the English) | 161 |
+| 3 | Degraded language (grammar, spelling, terminology) | 59 |
+| 4 | Cosmetic (typography, spacing) | 22 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -596,6 +638,26 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `:unblock URL_STRING  Stop blocking network requests    It accepts only one argument, the exact same string previously passed to :block.`
     - Suggest: `:unblock URL_STRING`
     - `:unblock` is a literal command name; ":buka blokir" is not a valid command and even contains a space, so it cannot be typed as shown.
+- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — Word order makes the title mean 'parent process of the Browser Console' instead of 'Browser Console (parent process)'.
+    - Current: `Proses induk Konsol Peramban`
+    - Source: `Parent process Browser Console`
+    - Suggest: `Konsol Peramban Proses Induk`
+    - The en-US names a Browser Console that logs the parent process. In Indonesian the head noun comes first, so the current text makes 'parent process' the head noun. It should mirror the sibling 'Konsol Peramban Multiproses'.
+- `webconsole-close-split-console-button-tooltip` — `devtools/shared/webconsole.ftl` — "Split Console" is rendered as "Konsol Pemisah" ("separator console") rather than "split/separate console".
+    - Current: `Konsol Pemisah`
+    - Source: `Close Split Console (Esc)`
+    - Suggest: `Konsol Terpisah`
+    - "Split Console" is the console shown in a split pane. "Pemisah" means "separator/divider", so the name now describes a different thing. "Terpisah" (split/separate) says what the source means.
+- `webconsole-filter-button-css-inactive-tooltip` — `devtools/shared/webconsole.ftl` — "Refresh the page" is rendered as "Segarkan aman" ("refresh safe"); "aman" should be "halaman".
+    - Current: `Segarkan aman`
+    - Source: `Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.`
+    - Suggest: `Segarkan halaman`
+    - In the en-US the user is told to refresh the page. "aman" means "safe", which makes the instruction meaningless. It looks like a typo for "halaman" (page).
+- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — "Ignoring" (a status report) is translated as the imperative "Abaikan" ("Ignore").
+    - Current: `Abaikan entryTypes`
+    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
+    - Suggest: `Mengabaikan entryTypes`
+    - The en-US says the browser is ignoring the unsupported entry types. The imperative form tells the developer to ignore them.
 - `dom-manifest-id-is-invalid` — `dom/dom/manifest.ftl` — “resolve” is translated as “memutuskan” (to decide), which makes no sense in this context.
     - Current: `tidak memutuskan ke URL yang valid`
     - Source: `The id member did not resolve to a valid URL.`
@@ -734,6 +796,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `No service workers found`
     - Suggest: `Tidak ada service worker ditemukan`
     - Typo in a top-level empty-state message.
+- `boxmodel-properties-label` — `devtools/client/boxmodel.ftl` — Word order is reversed: "Kotak Model" means "model box" rather than "box model".
+    - Current: `Properti Kotak Model`
+    - Source: `Box Model Properties`
+    - Suggest: `Properti Model Kotak`
+    - In Indonesian the head noun comes first, so "box model" is "Model Kotak", as in boxmodel-title. "Kotak Model" means a box of models, and it doesn't match the section title.
 - `pauseOnAnyXHR` — `devtools/client/debugger.properties` — Duplicated word makes the checkbox label ungrammatical.
     - Current: `Jeda di URL semua URL`
     - Source: `Pause on any URL`
@@ -769,6 +836,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `<strong>{ $property }</strong> has no effect on this element since it doesn’t scroll.`
     - Suggest: `tidak berpengaruh pada elemen ini karena tidak menggulir`
     - en-US is "…has no effect on this element since it doesn’t scroll"; the causal "karena" present in every sibling string is missing here.
+- `webconsole-css-warning-elements` — `devtools/shared/webconsole.ftl` — "Element" uses the English spelling instead of the standard Indonesian "Elemen".
+    - Current: `Element yang cocok`
+    - Source: `Elements matching selector: { $selector }`
+    - Suggest: `Elemen yang cocok`
+    - The standard Indonesian (KBBI) word for 'element' is "elemen". "Element" is the English spelling, so here it reads as a misspelling.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — Ungrammatical construction "membuat penyerang untuk mencuri".
+    - Current: `dapat membuat penyerang untuk mencuri`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `dapat memungkinkan penyerang mencuri`
+    - "membuat X untuk [verb]" is an anglicism and is ungrammatical in Indonesian. "memungkinkan" renders "allow" correctly.
+- `webconsole-table-iteration-index` — `devtools/shared/webconsole.ftl` — Misspelling "iterarsi" instead of "iterasi".
+    - Current: `iterarsi`
+    - Source: `(iteration index)`
+    - Suggest: `iterasi`
+    - The Indonesian word for iteration is "iterasi"; "iterarsi" is a typo.
 - `BadRedirectModeInterceptionWithURL` — `dom/chrome/dom/dom.properties` — "Response" and the RedirectMode value "follow" were translated despite the do-not-translate note.
     - Current: `mengirimkan Balasan pengalihan ke FetchEvent.respondWith() sementara RedirectMode tidak ‘mengikuti’`
     - Source: `Failed to load ‘%S’. A ServiceWorker passed a redirected Response to FetchEvent.respondWith() while RedirectMode is not ‘follow’.`
@@ -839,6 +921,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `The loading of “%2$S” in a frame is denied by “X-Frame-Options“ directive set to “%1$S“.`
     - Suggest: `direktif “X-Frame-Options“`
     - The comment says do not translate "X-Frame-Options"; the sibling string XFrameOptionsInvalid spells it correctly.
+- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — Typo: "usangi" instead of "usang".
+    - Current: `sudah usangi`
+    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
+    - Suggest: `sudah usang`
+    - "usangi" is not an Indonesian word; the parallel captureEvents string correctly uses "sudah usang".
 - `about-glean-label-for-ping-names` — `toolkit/toolkit/about/aboutGlean.ftl` — Code identifier inside <code> tags translated: <code>metrik</code>.
     - Current: `ping <code>metrik</code>.`
     - Source: `Select from the preceding list the ping your instrumentation is in. If it’s in a <a data-l10n-name="custom-ping-link">custom ping</a>, choose that one. Otherwise, the default for <code>event</code> metrics is the <code>…`
@@ -1037,6 +1124,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Box Model Properties`
     - Suggest: `Properti Model Kotak`
     - boxmodel.title in the same file uses "Model Kotak"; "Kotak Model" means "model box" and is inconsistent within the same panel.
+- `changes-copy-rule-button-title` — `devtools/client/changes.ftl` — "rule" is left in English, while the same surface translates it as "Aturan".
+    - Current: `isi rule CSS ini`
+    - Source: `Copy contents of this CSS rule to clipboard.`
+    - Suggest: `isi aturan CSS ini`
+    - changes-copy-rule-button and changes-context-menu-copy-rule both translate "Rule" as "Aturan". Leaving the English word in this tooltip is inconsistent and mixes languages.
 - `compatibility-issue-deprecated-prefixneeded` — `devtools/client/compatibility.ftl` — "deprecated" rendered two different ways in the same label group.
     - Current: `(tidak disarankan, prefiks dibutuhkan)`
     - Source: `(deprecated, prefix needed)`
@@ -1057,6 +1149,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `title: Turning this option on will disable the HTTP cache for all tabs that have the toolbox open. Service Workers are not affected by this option.`
     - Suggest: `Service Worker tidak terpengaruh oleh opsi ini.`
     - options-enable-service-workers-http-label in the same file keeps "Service Worker"; "Layanan Pekerja" ("worker service") is not recognisable as the API name.
+- `webconsole-max-timers-exceeded` — `devtools/shared/webconsole.ftl` — "timer" is left in English, but the surrounding console strings translate it as "pewaktu".
+    - Current: `Jumlah maksimum timer`
+    - Source: `The maximum allowed number of timers in this page was exceeded.`
+    - Suggest: `Jumlah maksimum pewaktu`
+    - webconsole-timer-already-exists, webconsole-timer-doesnt-exist and webconsole-timer-js-error all render "timer" as "pewaktu". Leaving the English word here is inconsistent within the same surface.
 - `preventedConsoleClear` — `devtools/shared/webconsole.properties` — `preventedConsoleClear` quotes “Persist Logs” but the string it names, `webconsole.console.settings.menu.item.enablePersistentLogs.label`, reads “Simpan Log”
     - Current: `console.clear() tidak dijalankan karena “Persist Logs” aktif`
     - Source: `console.clear() was prevented due to “Persist Logs”`
@@ -1157,17 +1254,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Video format or MIME type is not supported.`
     - Suggest: `Format atau jenis MIME video tidak didukung.`
     - The next string in the same file correctly uses "didukung".
-- `language-name-af` — `toolkit/toolkit/intl/languageNames.ftl` — Afrikaans is missing its final -s.
-    - Current: `Afrikaan`
-    - Source: `Afrikaans`
-    - Suggest: `Afrikaans`
-    - The language name is "Afrikaans" in Indonesian as in English; "Afrikaan" is not a language name.
-- `language-name-ce` — `toolkit/toolkit/intl/languageNames.ftl` — Chechen is spelled "Checnya" (misspelled, and names the region rather than the language).
-    - Current: `Checnya`
-    - Source: `Chechen`
-    - Suggest: `Chechen`
-    - en-US `language-name-ce = Chechen`; the localized form is a misspelling of the place name Chechnya.
-- _…and 4 more; see `state/` for the full list._
+- _…and 6 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
@@ -1251,6 +1338,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Properties for “%S”`
     - Suggest: `Properti untuk “%S”`
     - dialogTitleEditBookmark in the same file uses “%S”; en-US uses curly quotes throughout.
+- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes used around the URL instead of the locale's curly double quotes.
+    - Current: `"{ $url }"`
+    - Source: `Requests to URL containing “{ $url }” are now blocked`
+    - Suggest: `“{ $url }”`
+    - Locale convention is curly double quotes (and en-US uses them); the sibling unblocked-url string uses “ ”.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — Straight quotes are used around the text to type; the source and the locale convention use curly quotes.
+    - Current: `'{ $okString }'`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `‘{ $okString }’`
+    - The en-US uses ‘…’ and the locale's convention is typographic quotes.
 - `dom-manifest-image-repeated-purposes` — `dom/dom/manifest.ftl` — The colon before the list of repeated purposes is missing.
     - Current: `tujuan yang berulang { $purposes }`
     - Source: `{ $memberName } item at index { $index } includes repeated purpose(s): { $purposes }.`
@@ -1271,6 +1368,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Text copied to clipboard`
     - Suggest: `text-copied = Teks telah disalin ke papan klip`
     - The adjacent raw-data-copied string and the copy buttons in the same file all use "papan klip".
+- `webext-uninstall-confirmation-message` — `toolkit/toolkit/global/extensions.ftl` — Straight double quotes are used where the locale convention and the source use curly quotes.
+    - Current: `"{ $extension }"`
+    - Source: `The extension “{ $extension }” is requesting to be uninstalled. What would you like to do?`
+    - Suggest: `“{ $extension }”`
+    - The locale's inferred quote style is curly double quotes, and the en-US source uses “ ”.
 - `findbar-entire-word` — `toolkit/toolkit/main-window/findbar.ftl` — "Whole Words" is labelled "Seluruh Teks" while its own status string says "seluruh kata".
     - Current: `Seluruh Teks`
     - Source: `accesskey: W label: Whole Words tooltiptext: Search whole words only`

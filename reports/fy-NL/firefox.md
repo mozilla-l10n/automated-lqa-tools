@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 356 of 17,096 |
+| **Strings reviewed this run** | 265 of 17,398 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,310 +20,80 @@ Also for fy-NL: [Firefox for Android](android.md) · [Focus for Android](focus_a
 
 ### 🆕 New findings (14)
 
-- `smartwindow-onboarding-memories-description` — `browser/browser/aiWindow.ftl` — The second sentence says the memories make answers more useful, not that they personalize the user's experience.
-    - Current: `Se meitsje antwurden yn de rin fan de tiid nuttiger.`
-    - Source: `{ -smart-window-brand-name } can learn from chats, browsing, or both to create memories. It uses them to personalize your experience over time.`
-    - Suggest: `It brûkt se om jo ûnderfining yn de rin fan de tiid oan te passen.`
-    - en-US: 'It uses them to personalize your experience over time.' The Frisian means 'They make answers more useful over time', which drops the personalization and narrows 'your experience' to answers.
-- `keyword-uri-fixup-go-to-button` — `browser/browser/browser.ftl` — Typo: 'mt' instead of the pronoun 'my'.
-    - Current: `bring mt nei`
-    - Source: `accesskey: Y label: Yes, take me to { $hostName }`
-    - Suggest: `bring my nei`
-    - The source 'take me to' needs the Frisian object pronoun 'my'. 'mt' is not a word.
-- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — Singular 'selection' is translated as plural 'Seleksjes'.
-    - Current: `Seleksjes bewarje as…`
-    - Source: `accesskey: S label: Save selection as…`
-    - Suggest: `Seleksje bewarje as…`
-    - The en-US says 'Save selection as…', which refers to one selection. The plural 'Seleksjes' means 'selections'. Elsewhere the locale uses the singular 'Seleksje', as in 'Seleksje brûke foar sykjen'.
-- `un-refresh-page-explanation` — `browser/installer/custom.ftl` — Typo: 'standetdynstellingen' should be 'standertynstellingen'.
-    - Current: `standetdynstellingen`
-    - Source: `If you’re having problems with { $BrandShortName }, a refresh can help.  This will restore the default settings and remove add-ons. Start fresh for optimal performance.`
-    - Suggest: `standertynstellingen`
-    - 'Default settings' is 'standertynstellingen' in Frisian (cf. 'Standert' in option-standard-radio); 'standetd' is a misspelling.
-- `un-survey-checkbox-label` — `browser/installer/custom.ftl` — 'deynstallearre' is missing the hyphen used everywhere else in the installer ('de-ynstallearre').
-    - Current: `deynstallearre`
-    - Source: `Tell Mozilla why you uninstalled { $BrandShortName }`
-    - Suggest: `de-ynstallearre`
-    - The surrounding installer strings consistently spell the word with a hyphen ('de-ynstallearje', 'de-ynstallearre', 'de-ynstallaasje'), so this form is a spelling inconsistency.
-- `mui-untext-uninstalling-subtitle` — `browser/installer/mui.ftl` — The verb 'wurd' doesn't agree with its third-person singular subject; it should be 'wurdt'.
-    - Current: `de-ynstallearre wurd.`
-    - Source: `Please wait while { $BrandFullNameDA } is being uninstalled.`
-    - Suggest: `de-ynstallearre wurdt.`
-    - With the singular subject { $BrandFullNameDA }, the passive auxiliary takes the form 'wurdt'. The installing counterpart, mui-text-installing-subtitle, correctly reads 'ynstallearre wurdt'.
-- `nsis-file-error` — `browser/installer/override.ftl` — The Retry line no longer names the Retry button and just reads as a general 'try it once more'.
-    - Current: `Probearje it noch in kear opnij, of`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `Opnij probearje om it opnij te probearjen, of`
-    - In en-US, 'Retry to try again' continues 'Click …' and names the Retry button. The Frisian drops the button name, so the user isn't told which button to click.
-- `nsis-file-error` — `browser/installer/override.ftl` — 'te stoppen' is the Dutch form; the Frisian infinitive of 'stopje' is 'te stopjen'.
-    - Current: `om de ynstallaasje te stoppen`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `om de ynstallaasje te stopjen`
-    - The Frisian verb is 'stopje', which takes 'te stopjen'. 'stoppen' is Dutch.
-- `warn-disk-space-quit` — `browser/installer/nsisstrings.ftl` — 'storage' is rendered as 'ûnthâld' (memory) rather than storage space.
-    - Current: `net genôch ûnthâld`
-    - Source: `It looks like you don’t have enough storage on your device to install { $BrandShortName }.`
-    - Suggest: `net genôch opslachromte`
-    - The en-US means disk storage space on the device. 'ûnthâld' means memory (RAM), which points the user at the wrong resource.
-- `nsis-create-folder` — `browser/installer/override.ftl` — The common noun 'Map' is wrongly capitalised in the middle of the label.
-    - Current: `Meitsje Map:`
-    - Source: `Create folder:{   }`
-    - Suggest: `Map meitsje:`
-    - Frisian does not capitalise common nouns in running text. The suggested word order also matches the sibling 'Fluchkeppeling meitsje:'.
-- `nsis-remove-folder` — `browser/installer/override.ftl` — 'Remove folder' became the compound noun 'Fuortsmytmap', which names a kind of folder instead of the action of removing one.
-    - Current: `Fuortsmytmap:`
-    - Source: `Remove folder:{   }`
-    - Suggest: `Map fuortsmite:`
-    - The en-US is an action label in the installer log ('Remove folder: X'). 'Fuortsmytmap' is a malformed compound that reads like 'remove-folder' as a noun. Sibling strings use verb phrases such as 'Smyt bestân fuort:'.
-- `preferences-etp-advanced-settings-group` — `browser/browser/preferences/preferences.ftl` — "wylst it sneupen" is ungrammatical; the clause needs a subject and finite verb.
-    - Current: `wylst it sneupen`
-    - Source: `description: Sites use trackers to follow you online and show creepy ads. { -brand-short-name } shields you as you browse, blocking most trackers automatically so you’re in control of your digital trail. label: Advanced…`
-    - Suggest: `wylst jo sneupe`
-    - en-US 'as you browse'; the sibling string preferences-etp-status-header correctly has 'wylst jo sneupe'. 'wylst' is a conjunction requiring a clause, not a nominalised verb.
-- `sample-rate` — `toolkit/toolkit/about/aboutSupport.ftl` — "Preferred" is translated as "recommended" (Oanrekommandearre).
-    - Current: `Oanrekommandearre samplefrekwinsje`
-    - Source: `Preferred Sample Rate`
-    - Suggest: `Foarkar-samplefrekwinsje`
-    - The en-US label means the device's preferred sample rate, not a recommended one; 'oanrekommandearre' means recommended.
-- `about-glean-about-data-list-item-debug-ping-viewer` — `toolkit/toolkit/about/aboutGlean.ftl` — The compound "statistykfisualisaasjes" is split with a hyphen across a line break, so users see "statistyk- fisualisaasjes".
-    - Current: `statistyk- fisualisaasjes`
-    - Source: `To browse debug tags, see full pings, see a live event stream, or view metric visualizations, please consult the <a data-l10n-name="glean-debug-ping-viewer">{ glean-debug-ping-viewer-brand-name }</a>.`
-    - Suggest: `statistykfisualisaasjes`
-    - A line break in the message is shown as a space, so the hyphenated compound appears broken in the displayed text.
+- `appmenu-homepage-controlled-message` — `browser/browser/appMenuNotifications.ftl` — The adjective before the plural noun 'finsters' is not inflected.
+    - Current: `nij finsters`
+    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, changed what you see when you open your homepage and new windows.`
+    - Suggest: `nije finsters`
+    - In Frisian, an attributive adjective before a plural noun takes -e. 'New windows' is therefore 'nije finsters', not 'nij finsters'.
+- `main-context-menu-open-link-new-private-window-2` — `browser/browser/browserContext.ftl` — 'Priveefinster' is capitalised in the middle of the label.
+    - Current: `Iepenje yn nij Priveefinster`
+    - Source: `accesskey: P label: Open in New Private Window`
+    - Suggest: `Iepenje yn nij priveefinster`
+    - Frisian doesn't capitalise common nouns, and the sibling labels use lowercase ('nij finster', 'nij ljepblêd'). The capital P is an error.
+- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — Typo 'o' makes the sentence ungrammatical; the phrase should be 'ta jo standertbrowser'.
+    - Current: `o standertbrowser`
+    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
+    - Suggest: `ta jo standertbrowser`
+    - 'Thanks for making Firefox your default' needs 'ta jo standertbrowser meitsje'. 'o' isn't a word here and is clearly a typo.
+- `dom-deprecated-mathml-mo-explicit-accent` — `dom/dom/deprecations.ftl` — 'attribuut' is the Dutch spelling; the same string later uses the correct Frisian 'attribút'.
+    - Current: `accent-attribuut`
+    - Source: `Setting the accent attribute on mo elements is deprecated. Use the “{ $attribute }” attribute on “{ $element }” instead.`
+    - Suggest: `accent-attribút`
+    - The Frisian spelling is 'attribút', and the second half of the same sentence uses it.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — 'script' is Dutch spelling; the related dialog strings use the Frisian 'skript'.
+    - Current: `Der wurdt in script fan de útwreiding`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `Der wurdt in skript fan de útwreiding`
+    - The neighbouring strings (dom-slow-script-dialog-*, add-onskript) all use 'skript'. This one also has 'Jo kinne it script no stopje', which needs the same fix.
+- `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — 'útwreidingsscript' uses the Dutch 'script' instead of the Frisian 'skript'.
+    - Current: `útwreidingsscript`
+    - Source: `Prevent the extension script from running on this page until it next reloads`
+    - Suggest: `útwreidingsskript`
+    - The related dialog strings use the Frisian 'skript' (e.g. 'add-onskript').
+- `changes-inline-stylesheet-label` — `devtools/client/changes.ftl` — 'Inline' (inline stylesheet) is rendered as 'Yn it berjocht', meaning 'in the message'.
+    - Current: `Yn it berjocht`
+    - Source: `Inline`
+    - Suggest: `Ynline`
+    - The comment says this label stands in for a file name above changes made to an inline <style> element. 'Yn it berjocht' ('in the message') has nothing to do with that.
+- `dom-panel-refresh-button-title` — `devtools/client/dom.ftl` — 'Vernieuwen' is the Dutch word, not Frisian.
+    - Current: `Vernieuwen`
+    - Source: `Refresh`
+    - Suggest: `Fernije`
+    - The Frisian verb for refresh/renew is 'fernije'. 'Vernieuwen' uses Dutch spelling and morphology.
+- `webconsole-stacktrace-async-stack` — `devtools/shared/webconsole.ftl` — 'Async' is misspelled as 'Asyng'.
+    - Current: `Asyng:`
+    - Source: `(Async: { $cause })`
+    - Suggest: `Async:`
+    - 'Async' is a technical abbreviation for asynchronous. 'Asyng' is not a Frisian word and not a valid form of the term, so it is very likely a typo.
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — Typo: 'binn' instead of 'binne'.
+    - Current: `binn mooglik`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `binne mooglik`
+    - The plural form of the verb 'wêze' is 'binne'; 'binn' is a misspelling.
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — In a main clause, the finite verb is placed at the end as if it were a subordinate clause.
+    - Current: `yn de debugger útskeakele is.`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `yn de debugger is útskeakele.`
+    - In a Frisian main clause the finite verb must come in second position ('… is útskeakele'). Verb-final order is only correct in a subordinate clause.
+- `webconsole-reverse-search-results` — `devtools/shared/webconsole.ftl` — English 'of' carried over literally; in Frisian 'of' means 'or', so the counter reads 'X or Y results'.
+    - Current: `{ $index } of { $total } resultaten`
+    - Source: `{$total ->} [one] { $total } result [other] { $index } of { $total } results`
+    - Suggest: `{ $index } fan { $total } resultaten`
+    - en-US 'X of Y results' means result X out of Y. Frisian 'of' is the conjunction 'or', and the right preposition is 'fan'.
+- `webconsole-filter-button-css-inactive-tooltip` — `devtools/shared/webconsole.ftl` — 'te sjen' appears twice, which leaves an ungrammatical ending to the second sentence.
+    - Current: `wizige binne fan Javascript út te sjen.`
+    - Source: `Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.`
+    - Suggest: `wizige binne fan Javascript út.`
+    - The sentence already has 'om ek flaters te sjen', so the 'te sjen' at the end repeats the verb and breaks the sentence.
+- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Iterate on your code faster" is rendered as "execute your code faster".
+    - Current: `Fier jo koade flugger út`
+    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
+    - Suggest: `Wurkje flugger oan jo koade`
+    - The en-US means you can edit and re-run code more quickly with the multi-line editor. "Fier jo koade flugger út" says the code itself runs faster, which is a different meaning.
 
-### ✅ Fixed since the last run (64)
+### ✅ Fixed since the last run (0)
 
-- `urlbar-searchmode-no-keyword2` — `browser/browser/browser.ftl` — Sykje nei trefwurden → Sykjen mei trefwurden
-    - Current: `Sykje nei trefwurden`
-    - Source: `title: Keyword search is disabled`
-    - Suggest: `Sykjen mei trefwurden`
-- `contextual-manager-passwords-remove-all-message` — `browser/browser/contextual-manager.ftl` — wachtwurd dy’t → wachtwurd dat (neuter) in the [one] variants
-    - Current: `wachtwurd dy’t`
-    - Source: `{$total ->} [1] This will remove your password saved to { -brand-short-name } and any breach alerts. You cannot undo this action. [other] This will remove the passwords saved to { -brand-short-name } and any breach aler…`
-    - Suggest: `wachtwurd dat`
-- `downloads-unblock-insecure` — `browser/browser/downloads.ftl` — 'wylst' is a conjunction and can't come before a noun phrase; a preposition such as 'tidens' is needed here.
-    - Current: `wylst it downloadproses`
-    - Source: `The download is offered over HTTP even though the current document was delivered over a secure HTTPS connection. If you proceed, the download may be corrupted or tampered with during the download process.`
-    - Suggest: `tidens it downloadproses`
-    - The en-US says 'during the download process'. That needs a preposition in Frisian, but 'wylst' ('while') has to introduce a clause, so this is ungrammatical.
-- `vertical-tabs-callout-2-subtitle` — `browser/browser/featureCallout.ftl` — list mei ljeppers → list mei ljepblêden
-    - Current: `list mei ljeppers`
-    - Source: `This layout makes it easy to quickly scan your list of tabs. Plus, you can adjust the width to see more or less of your tab titles.`
-    - Suggest: `list mei ljepblêden`
-- `genai-menu-ask-smart-window` — `browser/browser/genai.ftl` — Fragen… → Freegje…
-    - Current: `Fragen…`
-    - Source: `accesskey: z label: Ask…`
-    - Suggest: `Freegje…`
-- `genai-page-warning` — `browser/browser/genai.ftl` — is dit foar in part de gearfetting → is dit in dielgearfetting
-    - Current: `is dit foar in part de gearfetting`
-    - Source: `message: Since the page is long, this is a partial summary.`
-    - Suggest: `is dit in dielgearfetting`
-- `migration-list-autofill-label` — `browser/browser/migrationWizard.ftl` — gegevens automatysk ynfolje → gegevens foar automatysk ynfoljen
-    - Current: `gegevens automatysk ynfolje`
-    - Source: `autofill data`
-    - Suggest: `gegevens foar automatysk ynfoljen`
-- `newtab-stocks-watchlist-full` — `browser/browser/newtab/newtab.ftl` — "Remove" is translated as "Ferwiderje" here while the sibling watchlist strings use "fuortsmite".
-    - Current: `Ferwiderje ien om in oare ta te foegjen.`
-    - Source: `{$limit ->} [one] You can add up to { $limit } stock. Remove one to add another. [other] You can add up to { $limit } stocks. Remove one to add another.`
-    - Suggest: `Smyt ien fuort om in oare ta te foegjen.`
-    - Same surface (stocks watchlist) uses "fuortsmite" for Remove in newtab-stocks-remove-from-watchlist and -removed-from-watchlist; "Ferwiderje" is inconsistent and not the Frisian standard term.
-- `onboarding-refresh-gratitude-subtitle` — `browser/browser/newtab/onboarding.ftl` — The word “major” is missing, so the Frisian says Firefox is the only browser of any kind backed by a non-profit.
-    - Current: `de iennige browser dy’t stipe wurdt`
-    - Source: `Thank you for using { -brand-short-name }, the only major browser backed by a non-profit. With your support, we’re working to make the internet safer and more accessible for everyone.`
-    - Suggest: `de iennige grutte browser dy’t stipe wurdt`
-    - The en-US says “the only major browser backed by a non-profit”. Without “major” (grutte), the Frisian makes a broader factual claim than the source.
-- `page-info-page` — `browser/browser/pageInfo.ftl` — 'Sydeynfo' uses 'syd' (side) instead of 'side' (page) for Page Info.
-    - Current: `Sydeynfo`
-    - Source: `title: Page Info — { $website }`
-    - Suggest: `Side-ynfo`
-    - In Frisian, 'page' is 'side', while 'syd' means side, as in 'sydbalke' (sidebar). 'Sydeynfo' is a misspelling of Page Info.
-- `connection-proxy-autologin-checkbox` — `browser/browser/preferences/connection.ftl` — automatisysk → automatysk; derfaor → derfoar
-    - Current: `automatisysk`
-    - Source: `accesskey: i label: Do not prompt for authentication if password is saved tooltiptext: This option silently authenticates you to proxies when you have saved credentials for them. You will be prompted if authentication f…`
-    - Suggest: `automatysk`
-- `browsing-use-full-keyboard-navigation` — `browser/browser/preferences/preferences.ftl` — formulierbesjoeringseleminten → formulierbestjoeringseleminten
-    - Current: `formulierbesjoeringseleminten`
-    - Source: `accesskey: t label: Use the tab key to move focus between form controls and links`
-    - Suggest: `formulierbestjoeringseleminten`
-- `data-collection-usage-ping` — `browser/browser/preferences/preferences.ftl` — ferstjoerd → ferstjoere
-    - Current: `ferstjoerd`
-    - Source: `accesskey: u description: This helps { -vendor-short-name } to estimate active users. label: Send daily usage ping to { -vendor-short-name }`
-    - Suggest: `ferstjoere`
-- `preferences-etp-advanced-settings-group` — `browser/browser/preferences/preferences.ftl` — The quantifier "most" is missing, so the text claims trackers are blocked without the source's limit.
-    - Current: `wêrby’t trackers automatysk blokkearre wurde`
-    - Source: `description: Sites use trackers to follow you online and show creepy ads. { -brand-short-name } shields you as you browse, blocking most trackers automatically so you’re in control of your digital trail. label: Advanced…`
-    - Suggest: `wêrby’t de measte trackers automatysk blokkearre wurde`
-    - The en-US says "blocking most trackers automatically". The Frisian is copied from the ETP status header, which has no "most", so this text no longer says the protection is partial.
-- `preferences-etp-status-header` — `browser/browser/preferences/preferences.ftl` — Translation says 'most trackers' are blocked, where the source just says trackers are blocked automatically.
-    - Current: `wêrby’t de measte trackers automatysk blokkearre wurde`
-    - Source: `description: Sites use trackers to follow you online and show creepy ads. { -brand-short-name } shields you as you browse, blocking trackers automatically so you’re in control of your digital trail. label: Enhanced Trac…`
-    - Suggest: `wêrby’t trackers automatysk blokkearre wurde`
-    - en-US 'blocking trackers automatically' has no quantifier, but the Frisian adds 'de measte' (most).
-- `preferences-etp-status-header` — `browser/browser/preferences/preferences.ftl` — 'wylst it sneupen' is ungrammatical because the conjunction 'wylst' needs a clause.
-    - Current: `wylst it sneupen`
-    - Source: `description: Sites use trackers to follow you online and show creepy ads. { -brand-short-name } shields you as you browse, blocking trackers automatically so you’re in control of your digital trail. label: Enhanced Trac…`
-    - Suggest: `wylst jo sneupe`
-    - 'wylst' (while) introduces a subordinate clause with a finite verb. It can't be followed by a nominalised infinitive.
-- `search-suggestions-cant-show-2` — `browser/browser/preferences/preferences.ftl` — lokaasjebalkresultaten → lokaasjebalkeresultaten
-    - Current: `lokaasjebalkresultaten`
-    - Source: `message: Search suggestions will not be shown in location bar results because you have configured { -brand-short-name } to never remember history.`
-    - Suggest: `lokaasjebalkeresultaten`
-- `security-privacy-issue-warning-doh` — `browser/browser/preferences/preferences.ftl` — Network provider — netwurkbehearder (administrator) vs ynternetoanbieder: security-privacy-issue-warning-doh, security-privacy-issue-warning-ech (vs their -doh2/-ech2 variants).
-    - Current: `netwurkbehearder`
-    - Source: `description: DNS over HTTPS hides what sites you visit from your network provider. label: DNS over HTTPS is disabled`
-    - Suggest: `ynternetoanbieder`
-- `security-privacy-issue-warning-ech` — `browser/browser/preferences/preferences.ftl` — Network provider — netwurkbehearder (administrator) vs ynternetoanbieder: security-privacy-issue-warning-doh, security-privacy-issue-warning-ech (vs their -doh2/-ech2 variants).
-    - Current: `netwurkbehearder`
-    - Source: `description: Encrypted Client Hello hides what sites you visit from your network provider. label: Encrypted Client Hello is disabled`
-    - Suggest: `ynternetoanbieder`
-- `spellcheck-promo` — `browser/browser/preferences/preferences.ftl` — staveringhifkjen → staveringshifkjen
-    - Current: `staveringhifkjen`
-    - Source: `heading: How to use spell checking message: Right-click a text field to turn spell check on or off or to change the language. Not all fields support spell check.`
-    - Suggest: `staveringshifkjen`
-- `tab-context-close-n-tabs` — `browser/browser/tabContextMenu.ftl` — sluten (participle) → slute
-    - Current: `sluten`
-    - Source: `accesskey: C label: {$tabCount ->} [1] Close Tab [other] Close { $tabCount } Tabs`
-    - Suggest: `slute`
-- `tabbrowser-tab-audio-playing-description` — `browser/browser/tabbrowser.ftl` — Lûd ôfspylje (imperative) → Lûd wurdt ôfspile
-    - Current: `Lûd ôfspylje`
-    - Source: `Playing audio`
-    - Suggest: `Lûd wurdt ôfspile`
-- `styleeditor-new-button` — `devtools/client/styleeditor.ftl` — in nije stylblêd → in nij stylblêd
-    - Current: `in nije stylblêd`
-    - Source: `accesskey: N tooltiptext: Create and append a new style sheet to the document`
-    - Suggest: `in nij stylblêd`
-- `inactive-css-at-position-try-not-supported` — `devtools/client/tooltips.ftl` — Translation inserts 'yn de folgjende browsers' (in the following browsers), which the source does not contain.
-    - Current: `wurdt net stipe yn de folgjende browsers <strong>@position-try</strong>-regels.`
-    - Source: `<strong>{ $property }</strong> is not supported in <strong>@position-try</strong> rules.`
-    - Suggest: `wurdt net stipe yn <strong>@position-try</strong>-regels.`
-    - The source says the property is not supported in @position-try rules. The Frisian says 'not supported in the following browsers @position-try rules', which is wrong and garbled.
-- `webconsole-commands-usage-block` — `devtools/shared/webconsole-commands.ftl` — Argument name written 'URLSTRING' in the explanation, which doesn't match 'URL_STRING' in the usage line.
-    - Current: `argumint URLSTRING`
-    - Source: `:block URL_STRING  Start blocking network requests    It accepts only one URL_STRING argument, an unquoted string which will be used to block all requests whose URL includes this string.   Use :unblock or the Network Mo…`
-    - Suggest: `argumint URL_STRING`
-    - The usage line and the source both name the argument URL_STRING. The explanation should refer to it the same way.
-- `dom-manifest-scope-not-same-origin` — `dom/dom/manifest.ftl` — 'deselfe' is misspelled; the Frisian form is 'deselde'.
-    - Current: `deselfe`
-    - Source: `The scope URL must be same origin as document.`
-    - Suggest: `deselde`
-    - 'Deselde' is the correct Frisian word. The neighbouring strings use it, so 'deselfe' reads as a mix of Dutch and Frisian.
-- `SEC_ERROR_CRL_INVALID_VERSION` — `security/manager/chrome/pipnss/nsserrors.properties` — Typo in 'Sertifikaateerroppingslist'.
-    - Current: `Sertifikaateerroppingslist`
-    - Source: `Issuer’s Certificate Revocation List has an unknown version number.`
-    - Suggest: `Sertifikaatwerroppingslist`
-    - The word should be 'werroppingslist'. The same string in nsserrors.ftl spells it correctly.
-- `set-password-message` — `security/manager/security/pippki/pippki.ftl` — Typo 'reserverkopybestân' instead of 'reservekopybestân'.
-    - Current: `reserverkopybestân`
-    - Source: `The certificate backup password you set here protects the backup file that you are about to create. You must set this password to proceed with the backup.`
-    - Suggest: `reservekopybestân`
-    - The word for backup is 'reservekopy', which is spelled correctly earlier in the same string. The extra 'r' is a spelling error.
-- `addon-badge-line4` — `toolkit/toolkit/about/aboutAddons.ftl` — 'Firefox' added after 'Mozilla', though the developer comment says only 'Mozilla' is fixed so that forks don't show a different maker.
-    - Current: `troch Mozilla Firefox boude`
-    - Source: `title: Official extension built by Mozilla. Meets security and performance standards`
-    - Suggest: `troch Mozilla boude`
-    - The source says 'built by Mozilla'. The developer comment explains that 'Mozilla' is fixed text so forks don't display their own name. Adding 'Firefox' brings in a product brand the source deliberately left out.
-- `detail-show-preferences` — `toolkit/toolkit/about/aboutAddons.ftl` — fan dizze add-ons → fan dizze add-on (plural for a single add-on; both platform variants)
-    - Current: `fan dizze add-ons`
-    - Source: `accesskey: {$sel_1 ->} [windows] O [other] P label: {$sel_1 ->} [windows] Options [other] Preferences tooltiptext: {$sel_1 ->} [windows] Change this add-on’s options [other] Change this add-on’s preferences`
-    - Suggest: `fan dizze add-on`
-- `about-glean-about-data-list-item-dictionary` — `toolkit/toolkit/about/aboutGlean.ftl` — { -glean-brand-name }-biblioteek → { -glean-brand-name } Dictionary
-    - Current: `{ -glean-brand-name }-biblioteek`
-    - Source: `To browse the list of data collected by { -glean-brand-name } per application, please consult the <a data-l10n-name="glean-dictionary-link">{ -glean-brand-name } Dictionary</a>.`
-    - Suggest: `{ -glean-brand-name } Dictionary`
-- `about-glean-metrics-table-settings-hide-empty-value-rows` — `toolkit/toolkit/about/aboutGlean.ftl` — Regels (rules) → Rigen (table rows)
-    - Current: `Regels`
-    - Source: `Hide empty value rows`
-    - Suggest: `Rigen`
-- `media-device-rate` — `toolkit/toolkit/about/aboutSupport.ftl` — Wurdearrring → Frekwinsje (device sample rate)
-    - Current: `Wurdearrring`
-    - Source: `Rate`
-    - Suggest: `Frekwinsje`
-- `place-database-stats-size-kib` — `toolkit/toolkit/about/aboutSupport.ftl` — Grutte (KB) → Grutte (KiB)
-    - Current: `Grutte (KB)`
-    - Source: `Size (KiB)`
-    - Suggest: `Grutte (KiB)`
-- `reset-on-next-restart` — `toolkit/toolkit/about/aboutSupport.ftl` — Opnij ynstelle nij werstart → … by de folgjende werstart
-    - Current: `Opnij ynstelle nij werstart`
-    - Source: `Reset on Next Restart`
-    - Suggest: `… by de folgjende werstart`
-- `roundtrip-latency` — `toolkit/toolkit/about/aboutSupport.ftl` — Retinsjelatinsje (retention) → Retoerlatinsje
-    - Current: `Retinsjelatinsje`
-    - Source: `Roundtrip latency (standard deviation)`
-    - Suggest: `Retoerlatinsje`
-- `sample-rate` — `toolkit/toolkit/about/aboutSupport.ftl` — foarbyldfrekwinsje → samplefrekwinsje
-    - Current: `foarbyldfrekwinsje`
-    - Source: `Preferred Sample Rate`
-    - Suggest: `samplefrekwinsje`
-- `about-telemetry-current-store` — `toolkit/toolkit/about/aboutTelemetry.ftl` — Aktuele winkel: → Aktuele opslach:
-    - Current: `Aktuele winkel:`
-    - Source: `Current Store:`
-    - Suggest: `Aktuele opslach:`
-- `about-telemetry-late-writes-section` — `toolkit/toolkit/about/aboutTelemetry.ftl` — Lêste add-ons → Lette skriuwaksjes
-    - Current: `Lêste add-ons`
-    - Source: `Late Writes`
-    - Suggest: `Lette skriuwaksjes`
-- `about-telemetry-memory-map-title` — `toolkit/toolkit/about/aboutTelemetry.ftl` — Unthâldtawizing: (allocation) → Unthâldkaart:
-    - Current: `Unthâldtawizing:`
-    - Source: `Memory map:`
-    - Suggest: `Unthâldkaart:`
-- `third-party-intro` — `toolkit/toolkit/about/aboutThirdParty.ftl` — ynboud → ynjektearre (contradicts the next sentence)
-    - Current: `ynboud`
-    - Source: `This page shows the third-party modules which were injected into your { -brand-short-name }. Any module that is not signed by Microsoft or { -vendor-short-name } is considered to be a third-party module.`
-    - Suggest: `ynjektearre`
-- `about-translations-feature-blocked-info-message` — `toolkit/toolkit/about/aboutTranslations.ftl` — om dizze brûken te gean → om dizze te brûken
-    - Current: `om dizze brûken te gean`
-    - Source: `heading: To translate text, unblock this feature message: It looks like you updated AI controls to block this feature. Unblock any time to start using it.`
-    - Suggest: `om dizze te brûken`
-- `sec-error-untrusted-issuer` — `toolkit/toolkit/neterror/nsserrors.ftl` — oanmerke → oanmerkt
-    - Current: `oanmerke`
-    - Source: `Peer’s certificate issuer has been marked as not trusted by the user.`
-    - Suggest: `oanmerkt`
-- `redirect-warning-with-popup-message` — `browser/browser/browser.ftl` — pippki-reset-password-confirmation-message · add-exception-invalid-header · monitor-header-content-signed-in · profiler-popup-presets-networking-with-logs-description · perftools-presets-networking-with-logs-description · spotlight-focus-promo-subtitle · firefoxview-tabpickup-description · redirect-warning-with-popup-message · ipprotection-locations-subview-promo.message · ipprotection-message-ba…
-    - Source: `{$popupCount ->} [0] { -brand-short-name } prevented this site from redirecting. [1] { -brand-short-name } prevented this site from opening a pop-up window and redirecting. [other] { -brand-short-name } prevented this s…`
-- `genai-prompts-proofread` — `browser/browser/genai.ftl` — krekten → krektens
-    - Current: `krekten`
-    - Source: `label: Proofread value: Please proofread the selection for spelling and grammar errors. Identify any mistakes and provide a corrected version of the text. Maintain the meaning and factual accuracy and output the list of…`
-    - Suggest: `krektens`
-- `ipprotection-locations-subview-promo` — `browser/browser/ipProtection.ftl` — ipprotection-locations-subview-promo.message (mear as300) · support-remote-experiments-see-about-studies (missing space before the placeable) · about-logging-unknown-error (bard :) · download-ui-confirm-quit-cancel-downloads-mac (stopje ,) · about-httpsonly-explanation-continue (útskeakele .) · experimental-features-custom-wallpaper-description (Nij-ljepblêdside .) · plus the 47 doubled-space str…
-    - Source: `heading: Take protection further with { -mozilla-vpn-brand-name } message: Choose from 300+ locations and protect all your apps on up to 5 devices.`
-    - Suggest: `mear as300`
-- `ipprotection-message-bandwidth-warning` — `browser/browser/ipProtection.ftl` — pippki-reset-password-confirmation-message · add-exception-invalid-header · monitor-header-content-signed-in · profiler-popup-presets-networking-with-logs-description · perftools-presets-networking-with-logs-description · spotlight-focus-promo-subtitle · firefoxview-tabpickup-description · redirect-warning-with-popup-message · ipprotection-locations-subview-promo.message · ipprotection-message-ba…
-    - Source: `heading: Getting close to your VPN limit message: You have { $usageLeft } GB of { $maxUsage } GB left this month.`
-- `menu-help-share-ideas` — `browser/browser/menubar.ftl` — Dropped where en-US has one: menu-help-share-ideas.label · home-mode-choice-custom.label · home-mode-choice-custom-srd.label · forms-master-pw-change.label.
-    - Source: `accesskey: S label: Share Ideas and Feedback…`
-- `policy-ManagedBookmarks` — `browser/browser/policies/policies-descriptions.ftl` — wizige wurde kin → wizige wurde kinne
-    - Current: `wizige wurde kin`
-    - Source: `Configures a list of bookmarks managed by an administrator that cannot be changed by the user.`
-    - Suggest: `wizige wurde kinne`
-- `choose-language-description` — `browser/browser/preferences/preferences.ftl` — appmenuitem-monitor-description2 · bookmark-overlay-tags-empty-description.placeholder · choose-language-description · confirm-browser-language-change-description · download-always-ask-where2.label · home-prefs-weather-description · forms-master-pw-fips-desc · preferences-doh-status-item-not-active.message · preferences-doh-status-item-not-active-local.message · onboarding-refresh-import-title ·…
-    - Source: `Choose your preferred language for displaying pages`
-- `download-always-ask-where2` — `browser/browser/preferences/preferences.ftl` — appmenuitem-monitor-description2 · bookmark-overlay-tags-empty-description.placeholder · choose-language-description · confirm-browser-language-change-description · download-always-ask-where2.label · home-prefs-weather-description · forms-master-pw-fips-desc · preferences-doh-status-item-not-active.message · preferences-doh-status-item-not-active-local.message · onboarding-refresh-import-title ·…
-    - Source: `accesskey: A label: Ask where to save files before downloading`
-- `forms-master-pw-change` — `browser/browser/preferences/preferences.ftl` — Dropped where en-US has one: menu-help-share-ideas.label · home-mode-choice-custom.label · home-mode-choice-custom-srd.label · forms-master-pw-change.label.
-    - Source: `accesskey: M label: Change Master Password…`
-- `preferences-doh-manage-exceptions` — `browser/browser/preferences/preferences.ftl` — Utsûndering → Utsûnderingen
-    - Current: `Utsûndering`
-    - Source: `accesskey: x label: Manage Exceptions…`
-    - Suggest: `Utsûnderingen`
-- `sitedata-cookies-exceptions3` — `browser/browser/preferences/preferences.ftl` — hoe → hoe’t
-    - Current: `hoe`
-    - Source: `accesskey: x description: Choose how specific sites handle cookies and site data. label: Manage exceptions`
-    - Suggest: `hoe’t`
-- `tracking-manage-exceptions` — `browser/browser/preferences/preferences.ftl` — Utsûndering → Utsûnderingen
-    - Current: `Utsûndering`
-    - Source: `accesskey: x label: Manage Exceptions…`
-    - Suggest: `Utsûnderingen`
-- `styleeditor-import-button` — `devtools/client/styleeditor.ftl` — Says "apply to an existing style sheet"; en-US: "Import and append an existing style sheet to the document"
-    - Source: `accesskey: I tooltiptext: Import and append an existing style sheet to the document`
-- `pippki-failed-pw-change` — `security/manager/security/pippki/pippki.ftl` — All five add "haad-" (Primary); these are the security-device password dialogs, not the Primary Password. pippki-incorrect-pw also drops "current".
-    - Source: `Unable to change password.`
-- `pippki-incorrect-pw` — `security/manager/security/pippki/pippki.ftl` — All five add "haad-" (Primary); these are the security-device password dialogs, not the Primary Password. pippki-incorrect-pw also drops "current".
-    - Source: `You did not enter the correct current password. Please try again.`
-- `pippki-pw-change2empty-in-fips-mode` — `security/manager/security/pippki/pippki.ftl` — All five add "haad-" (Primary); these are the security-device password dialogs, not the Primary Password. pippki-incorrect-pw also drops "current".
-    - Source: `You are currently in FIPS mode. FIPS requires a non-empty password.`
-- `pippki-pw-erased-ok` — `security/manager/security/pippki/pippki.ftl` — All five add "haad-" (Primary); these are the security-device password dialogs, not the Primary Password. pippki-incorrect-pw also drops "current".
-    - Source: `You have deleted your password. { pippki-pw-empty-warning }`
-- _…and 4 more._
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -343,9 +113,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,096 |
-| Missing strings | 24 |
+| Files | 347 |
+| Strings | 17,398 |
+| Missing strings | 93 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -362,19 +132,20 @@ _Nothing retired._
 
 ### Completeness
 
-**24 strings** are not translated yet, concentrated in:
+**93 strings** are not translated yet, concentrated in:
 
-- `browser/browser/aiWindow.ftl` — 6
-- `browser/browser/ipProtection.ftl` — 3
-- `browser/browser/aiWindowContent.ftl` — 2
-- `browser/browser/browser.ftl` — 2
-- `browser/browser/migrationWizard.ftl` — 2
-- `browser/browser/preferences/preferences.ftl` — 2
-- `dom/chrome/accessibility/win/accessible.properties` — 2
-- `dom/chrome/accessibility/mac/accessible.properties` — 2
-- `browser/browser/customkeys.ftl` — 1
-- `toolkit/toolkit/global/contextual-identity.ftl` — 1
-- `toolkit/toolkit/payments/payments.ftl` — 1
+- `browser/browser/browser.ftl` — 35
+- `browser/browser/aiWindow.ftl` — 33
+- `browser/browser/reportBrokenSite.ftl` — 5
+- `browser/browser/translations.ftl` — 3
+- `toolkit/toolkit/neterror/netError.ftl` — 3
+- `browser/browser/preferences/permissions.ftl` — 2
+- `dom/dom/form-validation.ftl` — 2
+- `toolkit/toolkit/about/aboutLogging.ftl` — 2
+- `browser/browser/miniWindow.ftl` — 1
+- `browser/browser/preferences/preferences.ftl` — 1
+- `browser/browser/policies/policies-descriptions.ftl` — 1
+- `browser/chrome/overrides/appstrings.properties` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -384,10 +155,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 814, `straight-double` 26, `curly-double` 16 | **curly-single** |
-| apostrophe | `typographic` 1545 | **typographic** |
-| ellipsis | `char` 414 | **char** |
-| dash | `em` 12, `en` 86 | **en** |
+| quotes | `curly-single` 829, `straight-double` 26, `curly-double` 16 | **curly-single** |
+| apostrophe | `typographic` 1574 | **typographic** |
+| ellipsis | `char` 417 | **char** |
+| dash | `em` 12, `en` 87 | **en** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
 ---
@@ -398,14 +169,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (37)
+## 3. Open findings (51)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 2 |
-| 2 | Wrong content (says something other than the English) | 10 |
-| 3 | Degraded language (grammar, spelling, terminology) | 16 |
+| 2 | Wrong content (says something other than the English) | 13 |
+| 3 | Degraded language (grammar, spelling, terminology) | 27 |
 | 4 | Cosmetic (typography, spacing) | 9 |
 
 ### A. Functional, markup, variables & plurals
@@ -455,6 +226,21 @@ _Nothing reported._
     - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
     - Suggest: `Opnij probearje om it opnij te probearjen, of`
     - In en-US, 'Retry to try again' continues 'Click …' and names the Retry button. The Frisian drops the button name, so the user isn't told which button to click.
+- `changes-inline-stylesheet-label` — `devtools/client/changes.ftl` — 'Inline' (inline stylesheet) is rendered as 'Yn it berjocht', meaning 'in the message'.
+    - Current: `Yn it berjocht`
+    - Source: `Inline`
+    - Suggest: `Ynline`
+    - The comment says this label stands in for a file name above changes made to an inline <style> element. 'Yn it berjocht' ('in the message') has nothing to do with that.
+- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Iterate on your code faster" is rendered as "execute your code faster".
+    - Current: `Fier jo koade flugger út`
+    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
+    - Suggest: `Wurkje flugger oan jo koade`
+    - The en-US means you can edit and re-run code more quickly with the multi-line editor. "Fier jo koade flugger út" says the code itself runs faster, which is a different meaning.
+- `webconsole-reverse-search-results` — `devtools/shared/webconsole.ftl` — English 'of' carried over literally; in Frisian 'of' means 'or', so the counter reads 'X or Y results'.
+    - Current: `{ $index } of { $total } resultaten`
+    - Source: `{$total ->} [one] { $total } result [other] { $index } of { $total } results`
+    - Suggest: `{ $index } fan { $total } resultaten`
+    - en-US 'X of Y results' means result X out of Y. Frisian 'of' is the conjunction 'or', and the right preposition is 'fan'.
 - `sample-rate` — `toolkit/toolkit/about/aboutSupport.ftl` — "Preferred" is translated as "recommended" (Oanrekommandearre).
     - Current: `Oanrekommandearre samplefrekwinsje`
     - Source: `Preferred Sample Rate`
@@ -478,6 +264,11 @@ _Nothing reported._
     - Suggest: `allearst`
 - `smartwindow-nl-retry-group-tabs-message` — `browser/browser/aiWindowContent.ftl` — Dangling hokker ljepblêden at the end
     - Source: `If you still want to group tabs, choose <strong>Retry</strong> and select which ones in the card that opens.`
+- `appmenu-homepage-controlled-message` — `browser/browser/appMenuNotifications.ftl` — The adjective before the plural noun 'finsters' is not inflected.
+    - Current: `nij finsters`
+    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, changed what you see when you open your homepage and new windows.`
+    - Suggest: `nije finsters`
+    - In Frisian, an attributive adjective before a plural noun takes -e. 'New windows' is therefore 'nije finsters', not 'nij finsters'.
 - `keyword-uri-fixup-go-to-button` — `browser/browser/browser.ftl` — Typo: 'mt' instead of the pronoun 'my'.
     - Current: `bring mt nei`
     - Source: `accesskey: Y label: Yes, take me to { $hostName }`
@@ -487,6 +278,16 @@ _Nothing reported._
     - Current: `Ynstellen { -brand-short-name }`
     - Source: `label: Finish setup tooltiptext: Finish setting up { -brand-short-name }`
     - Suggest: `Ynstellen fan { -brand-short-name }`
+- `main-context-menu-open-link-new-private-window-2` — `browser/browser/browserContext.ftl` — 'Priveefinster' is capitalised in the middle of the label.
+    - Current: `Iepenje yn nij Priveefinster`
+    - Source: `accesskey: P label: Open in New Private Window`
+    - Suggest: `Iepenje yn nij priveefinster`
+    - Frisian doesn't capitalise common nouns, and the sibling labels use lowercase ('nij finster', 'nij ljepblêd'). The capital P is an error.
+- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — Typo 'o' makes the sentence ungrammatical; the phrase should be 'ta jo standertbrowser'.
+    - Current: `o standertbrowser`
+    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
+    - Suggest: `ta jo standertbrowser`
+    - 'Thanks for making Firefox your default' needs 'ta jo standertbrowser meitsje'. 'o' isn't a word here and is clearly a typo.
 - `taskbar-tabs-spotlight-subtitle` — `browser/browser/newtab/asrouter.ftl` — The adjective has the wrong ending: 'finster' is a neuter noun, so after 'in' the adjective takes no -e.
     - Current: `in ferienfâldige finster`
     - Source: `One click launches your most used sites in a streamlined window with all of { -brand-short-name }’s protections.`
@@ -536,6 +337,46 @@ _Nothing reported._
     - Source: `Remove folder:{   }`
     - Suggest: `Map fuortsmite:`
     - The en-US is an action label in the installer log ('Remove folder: X'). 'Fuortsmytmap' is a malformed compound that reads like 'remove-folder' as a noun. Sibling strings use verb phrases such as 'Smyt bestân fuort:'.
+- `dom-panel-refresh-button-title` — `devtools/client/dom.ftl` — 'Vernieuwen' is the Dutch word, not Frisian.
+    - Current: `Vernieuwen`
+    - Source: `Refresh`
+    - Suggest: `Fernije`
+    - The Frisian verb for refresh/renew is 'fernije'. 'Vernieuwen' uses Dutch spelling and morphology.
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — Typo: 'binn' instead of 'binne'.
+    - Current: `binn mooglik`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `binne mooglik`
+    - The plural form of the verb 'wêze' is 'binne'; 'binn' is a misspelling.
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — In a main clause, the finite verb is placed at the end as if it were a subordinate clause.
+    - Current: `yn de debugger útskeakele is.`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `yn de debugger is útskeakele.`
+    - In a Frisian main clause the finite verb must come in second position ('… is útskeakele'). Verb-final order is only correct in a subordinate clause.
+- `webconsole-filter-button-css-inactive-tooltip` — `devtools/shared/webconsole.ftl` — 'te sjen' appears twice, which leaves an ungrammatical ending to the second sentence.
+    - Current: `wizige binne fan Javascript út te sjen.`
+    - Source: `Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.`
+    - Suggest: `wizige binne fan Javascript út.`
+    - The sentence already has 'om ek flaters te sjen', so the 'te sjen' at the end repeats the verb and breaks the sentence.
+- `webconsole-stacktrace-async-stack` — `devtools/shared/webconsole.ftl` — 'Async' is misspelled as 'Asyng'.
+    - Current: `Asyng:`
+    - Source: `(Async: { $cause })`
+    - Suggest: `Async:`
+    - 'Async' is a technical abbreviation for asynchronous. 'Asyng' is not a Frisian word and not a valid form of the term, so it is very likely a typo.
+- `dom-deprecated-mathml-mo-explicit-accent` — `dom/dom/deprecations.ftl` — 'attribuut' is the Dutch spelling; the same string later uses the correct Frisian 'attribút'.
+    - Current: `accent-attribuut`
+    - Source: `Setting the accent attribute on mo elements is deprecated. Use the “{ $attribute }” attribute on “{ $element }” instead.`
+    - Suggest: `accent-attribút`
+    - The Frisian spelling is 'attribút', and the second half of the same sentence uses it.
+- `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — 'útwreidingsscript' uses the Dutch 'script' instead of the Frisian 'skript'.
+    - Current: `útwreidingsscript`
+    - Source: `Prevent the extension script from running on this page until it next reloads`
+    - Suggest: `útwreidingsskript`
+    - The related dialog strings use the Frisian 'skript' (e.g. 'add-onskript').
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — 'script' is Dutch spelling; the related dialog strings use the Frisian 'skript'.
+    - Current: `Der wurdt in script fan de útwreiding`
+    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
+    - Suggest: `Der wurdt in skript fan de útwreiding`
+    - The neighbouring strings (dom-slow-script-dialog-*, add-onskript) all use 'skript'. This one also has 'Jo kinne it script no stopje', which needs the same fix.
 - `download-ui-confirm-quit-cancel-downloads` — `toolkit/toolkit/downloads/downloadUI.ftl` — Singular verb+noun in the plural branch
     - Source: `{$downloadsCount ->} [1] If you exit now, 1 download will be canceled. Are you sure you want to exit? [other] If you exit now, { $downloadsCount } downloads will be canceled. Are you sure you want to exit?`
 

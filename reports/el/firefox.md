@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 324 of 17,120 |
+| **Strings reviewed this run** | 361 of 17,476 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,23 +18,38 @@ Also for el: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (3)
+### 🆕 New findings (6)
 
-- `smart-window-model-section-v2` — `browser/browser/aiFeatures.ftl` — The label is the Italian word "Modello" instead of the Greek "Μοντέλο".
-    - Current: `Modello`
-    - Source: `description: Models are what power chats and actions. label: Model`
-    - Suggest: `Μοντέλο`
-    - en-US "Model" is rendered in Italian. Greek uses "μοντέλο", as the description of this same string and the other model strings do.
-- `newtab-clock-widget-input-nickname2` — `browser/browser/newtab/newtab.ftl` — "Nickname" for a saved location is rendered as "Ψευδώνυμο" (pseudonym/alias), which the developer comment explicitly rules out.
-    - Current: `Ψευδώνυμο (προαιρετικό)`
-    - Source: `aria-label: Nickname (optional) description: {$count ->} [one] { $count } character left [other] { $count } characters left label: Nickname (optional) placeholder: Add a nickname`
-    - Suggest: `Ετικέτα (προαιρετικό)`
-    - The comment says the nickname is a user-defined label for a saved location such as Home or Office, and must not be translated as an alias. Ψευδώνυμο means pseudonym or alias. A label term such as Ετικέτα fits the meaning; the placeholder would need the same change (Προσθήκη ετικέτας).
-- `mui-untext-welcome-info-text` — `browser/installer/mui.ftl` — There is a stray space between the brand name and the period at the end of the sentence.
-    - Current: `{ $BrandFullNameDA } .`
-    - Source: `This wizard will guide you through the uninstallation of { $BrandFullNameDA }.  Before starting the uninstallation, make sure { $BrandFullNameDA } is not running.  { $ClickInstructions }`
-    - Suggest: `{ $BrandFullNameDA }.`
-    - The en-US has no space before the period. In the Greek the space shows up in the text the user reads, so the period sits apart from the product name.
+- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — "synchronously in the event listener" is rendered as "synchronized with the event listener", which changes the meaning.
+    - Current: `συγχρονισμένα με τον ακροατή συμβάντων`
+    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
+    - Suggest: `συγχρονισμένα στον ακροατή συμβάντων`
+    - The en-US says the method must be called synchronously inside the characterboundsupdate listener. "συγχρονισμένα με" means "in sync with" the listener, which is a different condition.
+- `neterror-http-auth-scheme-disabled` — `toolkit/toolkit/neterror/netError.ftl` — Missing enclitic accent: «συστήματος σας» should be «συστήματός σας».
+    - Current: `του συστήματος σας`
+    - Source: `If you need to sign in to this site, contact your system administrator.`
+    - Suggest: `του συστήματός σας`
+    - Greek spelling adds a second accent to a word stressed on the third-last syllable when an unstressed pronoun such as «σας» follows it, so the correct form is «συστήματός σας».
+- `font-inspector-letter-spacing-label` — `devtools/client/font-inspector.ftl` — Letter spacing is translated as «Διάστιχο», which means line spacing (leading).
+    - Current: `Διάστιχο`
+    - Source: `Spacing`
+    - Suggest: `Απόσταση χαρακτήρων`
+    - The string id and its place among the font controls show that this label controls the spacing between letters. «Διάστιχο» means the space between lines, so it names a different setting and could be confused with the next label, «Ύψος γραμμής» (Line Height).
+- `webconsole-logpoint-title` — `devtools/shared/webconsole.ftl` — "Logpoints" is translated as «Σημεία σύνδεσης» (connection points) instead of logging points.
+    - Current: `Σημεία σύνδεσης`
+    - Source: `Logpoints from the debugger`
+    - Suggest: `Σημεία καταγραφής`
+    - A logpoint is a point where the debugger writes a log message. «σύνδεση» means connection or login, so the label names something else. «καταγραφή» is the term this file already uses for logging (API καταγραφής, αρχεία καταγραφής).
+- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Iterate on your code" is translated as "repeat your code", which is the wrong meaning.
+    - Current: `Επαναλάβετε τον κώδικά σας ταχύτερα`
+    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
+    - Suggest: `Βελτιώνετε τον κώδικά σας ταχύτερα`
+    - In en-US, "iterate on" means refining the code over repeated passes. «Επαναλάβετε τον κώδικά σας» says "repeat your code", which makes no sense here.
+- `webconsole-message-render-error` — `devtools/shared/webconsole.ftl` — The sentence "This shouldn't have happened" is missing from the translation.
+    - Current: `Υποβάλετε μια αναφορά σφάλματος`
+    - Source: `[DEVTOOLS ERROR] We’re sorry, we couldn’t render the message. This shouldn’t have happened - please file a bug at { $url } with the message metadata in the description.`
+    - Suggest: `Αυτό δεν θα έπρεπε να έχει συμβεί. Υποβάλετε μια αναφορά σφάλματος`
+    - The en-US says the failure is unexpected before asking for a bug report. The Greek leaves that sentence out.
 
 ### ✅ Fixed since the last run (0)
 
@@ -58,9 +73,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,120 |
-| Missing strings | 0 |
+| Files | 347 |
+| Strings | 17,476 |
+| Missing strings | 15 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -77,7 +92,13 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**15 strings** are not translated yet, concentrated in:
+
+- `browser/browser/browser.ftl` — 9
+- `browser/browser/aiWindow.ftl` — 5
+- `dom/chrome/security/csp.properties` — 1
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -85,9 +106,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 1047, `curly-single` 94, `straight-double` 25, `curly-double` 2 | **guillemet** |
+| quotes | `guillemet` 1064, `curly-single` 94, `straight-double` 25, `curly-double` 2 | **guillemet** |
 | apostrophe | `typographic` 98, `straight` 5 | **typographic** |
-| ellipsis | `char` 409, `ascii` 2 | **char** |
+| ellipsis | `char` 412, `ascii` 2 | **char** |
 | dash | `em` 65, `en` 2 | **em** |
 | nbsp | `total` 15, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
@@ -99,14 +120,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (224)
+## 3. Open findings (230)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 142 |
-| 2 | Wrong content (says something other than the English) | 70 |
-| 3 | Degraded language (grammar, spelling, terminology) | 9 |
+| 2 | Wrong content (says something other than the English) | 75 |
+| 3 | Degraded language (grammar, spelling, terminology) | 10 |
 | 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
@@ -439,11 +460,36 @@ _Nothing reported._
     - Source: `accesskey: x label: Duplicate Tabs`
     - Suggest: `Διπλότυπες καρτέλες`
     - The developer comment says this item, under "Close Multiple", closes all duplicates of the selected tab. «Αντιγραφή καρτελών» means "copying/duplicating tabs", which is the opposite kind of action.
+- `font-inspector-letter-spacing-label` — `devtools/client/font-inspector.ftl` — Letter spacing is translated as «Διάστιχο», which means line spacing (leading).
+    - Current: `Διάστιχο`
+    - Source: `Spacing`
+    - Suggest: `Απόσταση χαρακτήρων`
+    - The string id and its place among the font controls show that this label controls the spacing between letters. «Διάστιχο» means the space between lines, so it names a different setting and could be confused with the next label, «Ύψος γραμμής» (Line Height).
+- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Iterate on your code" is translated as "repeat your code", which is the wrong meaning.
+    - Current: `Επαναλάβετε τον κώδικά σας ταχύτερα`
+    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
+    - Suggest: `Βελτιώνετε τον κώδικά σας ταχύτερα`
+    - In en-US, "iterate on" means refining the code over repeated passes. «Επαναλάβετε τον κώδικά σας» says "repeat your code", which makes no sense here.
+- `webconsole-logpoint-title` — `devtools/shared/webconsole.ftl` — "Logpoints" is translated as «Σημεία σύνδεσης» (connection points) instead of logging points.
+    - Current: `Σημεία σύνδεσης`
+    - Source: `Logpoints from the debugger`
+    - Suggest: `Σημεία καταγραφής`
+    - A logpoint is a point where the debugger writes a log message. «σύνδεση» means connection or login, so the label names something else. «καταγραφή» is the term this file already uses for logging (API καταγραφής, αρχεία καταγραφής).
+- `webconsole-message-render-error` — `devtools/shared/webconsole.ftl` — The sentence "This shouldn't have happened" is missing from the translation.
+    - Current: `Υποβάλετε μια αναφορά σφάλματος`
+    - Source: `[DEVTOOLS ERROR] We’re sorry, we couldn’t render the message. This shouldn’t have happened - please file a bug at { $url } with the message metadata in the description.`
+    - Suggest: `Αυτό δεν θα έπρεπε να έχει συμβεί. Υποβάλετε μια αναφορά σφάλματος`
+    - The en-US says the failure is unexpected before asking for a bug report. The Greek leaves that sentence out.
 - `ConnectionAllowlistReportOnlyBlocked` — `dom/chrome/security/security.properties` — "Would block" is translated as a future ("will block") instead of a conditional.
     - Current: `θα αποκλείσουν`
     - Source: `Connection-Allowlist: (Report-Only policy) The page’s settings would block %1$S.`
     - Suggest: `θα απέκλειαν`
     - A report-only policy blocks nothing; the source uses the conditional "would block", which in Greek is «θα απέκλειαν», not the future «θα αποκλείσουν».
+- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — "synchronously in the event listener" is rendered as "synchronized with the event listener", which changes the meaning.
+    - Current: `συγχρονισμένα με τον ακροατή συμβάντων`
+    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
+    - Suggest: `συγχρονισμένα στον ακροατή συμβάντων`
+    - The en-US says the method must be called synchronously inside the characterboundsupdate listener. "συγχρονισμένα με" means "in sync with" the listener, which is a different condition.
 - `autocomplete-insecure-login-warning` — `toolkit/toolkit/main-window/autocomplete.ftl` — "Logins" (credentials) is translated as «Οι συνδέσεις» (connections), the same word used for "connection" earlier in the sentence.
     - Current: `Οι συνδέσεις που γίνονται εδώ`
     - Source: `This connection is not secure. Logins entered here could be compromised.`
@@ -677,6 +723,11 @@ _Nothing reported._
     - Source: `The owner of { $hostname } hasn’t set it up properly and a secure connection can’t be created.`
     - Suggest: `δεν το έχει ρυθμίσει σωστά`
     - “δεν έχει το έχει” repeats the auxiliary; the clause is unreadable as it stands.
+- `neterror-http-auth-scheme-disabled` — `toolkit/toolkit/neterror/netError.ftl` — Missing enclitic accent: «συστήματος σας» should be «συστήματός σας».
+    - Current: `του συστήματος σας`
+    - Source: `If you need to sign in to this site, contact your system administrator.`
+    - Suggest: `του συστήματός σας`
+    - Greek spelling adds a second accent to a word stressed on the third-last syllable when an unstressed pronoun such as «σας» follows it, so the correct form is «συστήματός σας».
 - `sec-error-pkcs11-device-error` — `toolkit/toolkit/neterror/nsserrors.ftl` — A stray accent character precedes “ότι”.
     - Current: `πράγμα που σημαίνει ΄ότι`
     - Source: `A PKCS #11 module returned CKR_DEVICE_ERROR, indicating that a problem has occurred with the token or slot.`
@@ -976,7 +1027,7 @@ _Nothing reported._
 - `about-logins-menu-menuitem-export-logins2` — `browser/browser/aboutLogins.ftl` — `about-logins-menu-menuitem-export-logins2` uses three dots where this locale uses …
     - Current: `Εξαγωγή κωδικών πρόσβασης...`
     - Source: `Export Passwords…`
-    - The tree uses … 409 times against 2 ASCII runs.
+    - The tree uses … 412 times against 2 ASCII runs.
 - `bar-tooltip-social` — `browser/browser/protections.ftl` — The plural variant of the aria-label is missing the opening parenthesis before the percentage.
     - Current: `ιχνηλάτες κοινωνικών δικτύων { $percentage }%)`
     - Source: `aria-label: {$count ->} [one] { $count } social media tracker ({ $percentage }%) [other] { $count } social media trackers ({ $percentage }%) title: Social Media Trackers`
@@ -1060,7 +1111,7 @@ _Nothing reported._
 - `unknowncontenttype-other` — `toolkit/toolkit/global/unknownContentType.ftl` — `unknowncontenttype-other` uses three dots where this locale uses …
     - Current: `Άλλο...`
     - Source: `label: Other…`
-    - The tree uses … 409 times against 2 ASCII runs.
+    - The tree uses … 412 times against 2 ASCII runs.
 
 ---
 

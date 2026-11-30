@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 310 of 17,112 |
+| **Strings reviewed this run** | 467 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,12 +18,31 @@ Also for pl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (3)
+### 🆕 New findings (4)
 
-- `stub-cancel-prompt-button-continue` — `browser/installer/nsisstrings.ftl` — `stub-cancel-prompt-button-continue` drops ['BrandShortName'], which en-US passes
-    - Current: `Zainstaluj`
-    - Source: `Install { $BrandShortName }`
-    - The string renders, but the value en-US shows the user -- a count, a name, a size -- never appears.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Naprawianie problemów ze stronami” but the string it names, `trustpanel-fix-site-issue-button`, reads “Napraw problem ze stroną”
+    - Current: `heading: Uwaga! Niektóre witryny mogą nie działać, jak powinny. message: Niektóre witryny wbudowują elementy śledzące w swoje funkcje lub treść. Kiedy { -brand-short-name } je blokuje, witryna wydaje się uszkodzona. Spr…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Napraw problem ze stroną`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `ai-smart-form-fill-no-changes-description` — `browser/browser/aiWindow.ftl` — The button name is misspelled "postawie" instead of "podstawie".
+    - Current: `„Wypełnij na postawie źródeł”`
+    - Source: `Some fields may have changed or were already filled in. To try again, clear a field, select it, and then choose Fill from sources.`
+    - Suggest: `„Wypełnij na podstawie źródeł”`
+    - This text should name the "Fill from sources" button, which is "Wypełnij na podstawie źródeł" everywhere else. "na postawie" is a typo and doesn't match the label the user actually sees.
+- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — The do-not-translate identifier "entryTypes" was changed to "entryType".
+    - Current: `„entryType”`
+    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
+    - Suggest: `„entryTypes”`
+    - The developer comment says "entryTypes" must not be translated. It is an API property name, so it has to appear exactly as written. The sibling string dom-performance-observer-no-valid-entry-types gets it right as „entryTypes”.
+- `font-inspector-font-weight-label` — `devtools/client/font-inspector.ftl` — The label "Weight" is rendered as "Waga i grubość" ("weight and thickness"), which adds a second term.
+    - Current: `Waga i grubość`
+    - Source: `Weight`
+    - Suggest: `Grubość`
+    - The en-US label is the single term "Weight" (font weight). The Polish adds "and thickness", so the label names two properties instead of one.
+
+### ✅ Fixed since the last run (2)
+
 - `nsis-file-error` — `browser/installer/override.ftl` — Button names are quoted with straight double quotes instead of the locale's Polish quotes „…”.
     - Current: `Naciśnij "Przerwij", by zakończyć instalację, "Ponów próbę", by spróbować ponownie, albo "Zignoruj", by pominąć ten plik.`
     - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
@@ -35,24 +54,6 @@ Also for pl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
     - Suggest: `Naciśnij „Ponów próbę”, by spróbować ponownie, lub „Anuluj”, by zakończyć instalację.`
     - The pl conventions set „…” (U+201E/U+201D) as the quote style. The straight quotes here go against that.
 
-### ✅ Fixed since the last run (3)
-
-- `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — `backup-file-moz-browser-restore-step-2-1` quotes “Przywróć dane” but the string it names, `restore-from-backup-header`, reads “Przywracanie danych”
-    - Current: `Kliknij „Przywróć dane” i wybierz ten plik`
-    - Source: `Click “Restore your data” and select this file`
-    - Suggest: `Przywracanie danych`
-    - In the source this string quotes “Restore your data”, which is exactly the value of `restore-from-backup-header` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `backup-file-other-browser-restore-step-3-1` — `browser/browser/backupSettings.ftl` — `backup-file-other-browser-restore-step-3-1` quotes “Przywróć dane” but the string it names, `restore-from-backup-header`, reads “Przywracanie danych”
-    - Current: `Kliknij „Przywróć dane” i wybierz ten plik`
-    - Source: `Click “Restore your data” and select this file`
-    - Suggest: `Przywracanie danych`
-    - In the source this string quotes “Restore your data”, which is exactly the value of `restore-from-backup-header` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — `policy-OverridePostUpdatePage` quotes “Co nowego” but the string it names, `releaseNotes-link`, reads “Informacje o wydaniu”
-    - Current: `Zastąpienie strony „Co nowego” wyświetlanej po aktualizacji. Ustawienie tej zasady na pustą wyłączy stronę wyświetlaną po aktualizacji.`
-    - Source: `Override the post-update “What’s New” page. Set this policy to blank if you want to disable the post-update page.`
-    - Suggest: `Informacje o wydaniu`
-    - In the source this string quotes “What’s New”, which is exactly the value of `releaseNotes-link` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
 _Nothing withdrawn._
@@ -61,12 +62,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `newtab-widget-lists-change-list` — `browser/browser/newtab/newtab.ftl` — "Change list" rendered as "Przełącz listę" (toggle/switch the list) rather than changing which list is shown.
-    - Current: `aria-label: Przełącz listę`
-    - Suggest: `aria-label: Zmień listę`
-    - The comment says the button switches which list is shown; „Przełącz listę” suggests toggling a list on/off rather than selecting a different one.
+_Nothing retired._
 
 ---
 
@@ -74,9 +72,9 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,112 |
-| Missing strings | 8 |
+| Files | 347 |
+| Strings | 17,491 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -85,7 +83,7 @@ _Nothing to re-read._
 | Variable & placeholder mismatches | 2 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 4 |
-| Text quoting a UI label that no longer matches | 1 |
+| Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 0 |
@@ -93,15 +91,7 @@ _Nothing to re-read._
 
 ### Completeness
 
-**8 strings** are not translated yet, concentrated in:
-
-- `browser/browser/preferences/preferences.ftl` — 2
-- `dom/chrome/accessibility/win/accessible.properties` — 2
-- `dom/chrome/accessibility/mac/accessible.properties` — 2
-- `browser/browser/ipProtection.ftl` — 1
-- `toolkit/toolkit/payments/payments.ftl` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -109,12 +99,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `polish-double` 1463, `straight-double` 41, `german-double` 7, `curly-double` 2 | **polish-double** |
+| quotes | `polish-double` 1490, `straight-double` 36, `german-double` 7, `curly-double` 2 | **polish-double** |
 | apostrophe | `straight` 1 | **straight** |
-| ellipsis | `char` 417 | **char** |
-| dash | `em` 128, `en` 14 | **em** |
-| nbsp | `total` 5071, `narrow` 3, `before-punctuation` 39, `space-before-punctuation` 14 | **total** |
-| register | `informal` 82 | **informal** |
+| ellipsis | `char` 420 | **char** |
+| dash | `em` 131, `en` 14 | **em** |
+| nbsp | `total` 5197, `narrow` 3, `before-punctuation` 38, `space-before-punctuation` 14 | **total** |
+| register | `informal` 84 | **informal** |
 
 ---
 
@@ -124,15 +114,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (83)
+## 3. Open findings (85)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 8 |
-| 2 | Wrong content (says something other than the English) | 48 |
-| 3 | Degraded language (grammar, spelling, terminology) | 22 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 2 | Wrong content (says something other than the English) | 50 |
+| 3 | Degraded language (grammar, spelling, terminology) | 24 |
+| 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -376,11 +366,21 @@ _Nothing reported._
     - Source: `Column breakpoint at line %1$S, column %2$S`
     - Suggest: `Kolumnowy punkt wstrzymania w wierszu %1$S, w kolumnie %2$S`
     - en-US is "Column breakpoint at line %1$S, column %2$S"; the type qualifier "Column" is missing in the Polish.
+- `font-inspector-font-weight-label` — `devtools/client/font-inspector.ftl` — The label "Weight" is rendered as "Waga i grubość" ("weight and thickness"), which adds a second term.
+    - Current: `Waga i grubość`
+    - Source: `Weight`
+    - Suggest: `Grubość`
+    - The en-US label is the single term "Weight" (font weight). The Polish adds "and thickness", so the label names two properties instead of one.
 - `SpeechRecognitionBlockedByAIControlsWarning` — `dom/chrome/dom/dom.properties` — "AI Controls" settings section name rendered as „Sterowanie SI”, dropping the user's ownership and using a non-standard rendering of the section name.
     - Current: `w panelu „Sterowanie SI” w ustawieniach`
     - Source: `On-device speech recognition is turned off in the user’s AI Controls settings, so SpeechRecognition reports itself as unavailable and refuses to start.`
     - Suggest: `w ustawieniach „Sterowanie sztuczną inteligencją” użytkownika`
     - The source says "in the user’s AI Controls settings"; the Polish drops "user’s" and abbreviates the section name as „SI”, which is not the name used elsewhere in Firefox pl for the AI Controls section.
+- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — The do-not-translate identifier "entryTypes" was changed to "entryType".
+    - Current: `„entryType”`
+    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
+    - Suggest: `„entryTypes”`
+    - The developer comment says "entryTypes" must not be translated. It is an API property name, so it has to appear exactly as written. The sibling string dom-performance-observer-no-valid-entry-types gets it right as „entryTypes”.
 - `config-new-pref-value-integer` — `mobile/android/mobile/android/aboutConfig.ftl` — "Liczba" for the specific Integer pref type; also collides with config-new-pref-number ("Wprowadź liczbę"). → "Liczba całkowita".
     - Source: `Integer`
     - Suggest: `"Liczba całkowita".`
@@ -452,6 +452,11 @@ _Nothing reported._
     - Source: `label: Learn from browsing in Classic and { -smart-window-brand-name }`
     - Suggest: `Ucz się z przeglądania w oknach klasycznych i { -smart-window-brand-name }`
     - "Classic" here names the Classic window mode; the Polish leaves a plural adjective with no noun, which is ungrammatical and unintelligible.
+- `ai-smart-form-fill-no-changes-description` — `browser/browser/aiWindow.ftl` — The button name is misspelled "postawie" instead of "podstawie".
+    - Current: `„Wypełnij na postawie źródeł”`
+    - Source: `Some fields may have changed or were already filled in. To try again, clear a field, select it, and then choose Fill from sources.`
+    - Suggest: `„Wypełnij na podstawie źródeł”`
+    - This text should name the "Fill from sources" button, which is "Wypełnij na podstawie źródeł" everywhere else. "na postawie" is a typo and doesn't match the label the user actually sees.
 - `genai-more-actions-all-off-notice` — `browser/browser/genai.ftl` — Misspelling "zaznaczenu" instead of "zaznaczeniu".
     - Current: `po zaznaczenu tekstu`
     - Source: `You won’t see this menu when you select text. Visit Settings <span data-l10n-name="chevron"></span> Tabs and browsing to show it again.`
@@ -466,6 +471,11 @@ _Nothing reported._
     - Source: `Round of 16`
 - `newtab-sports-widget-round-32` — `browser/browser/newtab/newtab.ftl` — "Pierwsza runda" / "Druga runda" for "Round of 32" / "Round of 16"; Polish football usage names these by fraction, and the current wording is ambiguous against the preceding group stage. → "1/16 finału" / "1/8 finału".
     - Source: `Round of 32`
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Naprawianie problemów ze stronami” but the string it names, `trustpanel-fix-site-issue-button`, reads “Napraw problem ze stroną”
+    - Current: `heading: Uwaga! Niektóre witryny mogą nie działać, jak powinny. message: Niektóre witryny wbudowują elementy śledzące w swoje funkcje lub treść. Kiedy { -brand-short-name } je blokuje, witryna wydaje się uszkodzona. Spr…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Napraw problem ze stroną`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — `toolbox-local-mode-notice` quotes “trybu lokalnego” but the string it names, `options-local-mode-label`, reads “Tryb lokalny”
     - Current: `Ten dokument można także wczytać z „{ $url }” za pomocą „trybu lokalnego” narzędzi dla programistów, który można włączyć w panelu ustawień.`
     - Source: `This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.`
@@ -486,24 +496,14 @@ _Nothing reported._
     - Source: `Refresh page to try again.`
     - Suggest: `Odśwież stronę, aby spróbować ponownie.`
     - The en-US string ends with a full stop ("Refresh page to try again."); the Polish drops it.
-- `nsis-file-error` — `browser/installer/override.ftl` — Button names are quoted with straight double quotes instead of the locale's Polish quotes „…”.
-    - Current: `Naciśnij "Przerwij", by zakończyć instalację, "Ponów próbę", by spróbować ponownie, albo "Zignoruj", by pominąć ten plik.`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `Naciśnij „Przerwij”, by zakończyć instalację, „Ponów próbę”, by spróbować ponownie, albo „Zignoruj”, by pominąć ten plik.`
-    - The pl conventions set „…” (U+201E/U+201D) as the quote style. The straight quotes here go against that.
-- `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — Button names are quoted with straight double quotes instead of the locale's Polish quotes „…”.
-    - Current: `Naciśnij "Ponów próbę", by spróbować ponownie, lub "Anuluj", by zakończyć instalację.`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Retry to try again, or Cancel to stop the installation.`
-    - Suggest: `Naciśnij „Ponów próbę”, by spróbować ponownie, lub „Anuluj”, by zakończyć instalację.`
-    - The pl conventions set „…” (U+201E/U+201D) as the quote style. The straight quotes here go against that.
 - `GTK2Conflict2` — `dom/chrome/dom/dom.properties` — `GTK2Conflict2` uses straight double quotes
     - Current: `Zdarzenie klawisza jest niedostępne dla GTK2: key="%S" modifiers="%S" id="%S"`
     - Source: `Key event not available on GTK2: key=“%S” modifiers=“%S” id=“%S”`
-    - The locale's quote convention is `polish-double` (1463 occurrences).
+    - The locale's quote convention is `polish-double` (1490 occurrences).
 - `WinConflict2` — `dom/chrome/dom/dom.properties` — `WinConflict2` uses straight double quotes
     - Current: `Zdarzenie klawisza jest niedostępne przy niektórych układach klawiatury: key="%S" modifiers="%S" id="%S"`
     - Source: `Key event not available on some keyboard layouts: key=“%S” modifiers=“%S” id=“%S”`
-    - The locale's quote convention is `polish-double` (1463 occurrences).
+    - The locale's quote convention is `polish-double` (1490 occurrences).
 
 ---
 
@@ -535,8 +535,10 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (173)
+### Fixed to date (175)
 
+- `nsis-file-error` — `browser/installer/override.ftl` — fixed 2026-11-30
+- `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — fixed 2026-11-30
 - `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
 - `backup-file-other-browser-restore-step-3-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
 - `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-11-23
@@ -575,5 +577,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `media-video-robustness` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-08-24
 - `about-telemetry-keyed-scalar-section` — `toolkit/toolkit/about/aboutTelemetry.ftl` — fixed 2026-08-24
 - `third-party-message-no-duration` — `toolkit/toolkit/about/aboutThirdParty.ftl` — fixed 2026-08-24
-- `about-webrtc-aec-logging-msg-label` — `toolkit/toolkit/about/aboutWebrtc.ftl` — fixed 2026-08-24
-- `experimental-features-cookie-samesite-none-requires-secure2` — `toolkit/toolkit/featuregates/features.ftl` — fixed 2026-08-24

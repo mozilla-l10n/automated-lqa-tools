@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-23 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4f181c236f19` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `aadbf7c9bb44` |
-| **Previous run** | 2026-11-16 @ `d1d139c060cf` |
+| **Generated** | 2026-11-30 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
+| **Previous run** | 2026-11-23 @ `4f181c236f19` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 320 of 17,112 |
+| **Strings reviewed this run** | 289 of 17,398 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,39 +18,47 @@ Also for nl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (7)
 
-- `options-page-subtitle` — `browser/installer/custom.ftl` — 'Choose setup options' is rendered as 'choose installation components'.
-    - Current: `Installatieonderdelen kiezen`
-    - Source: `Choose setup options`
-    - Suggest: `Installatieopties kiezen`
-    - The en-US subtitle is about choosing setup options on the Setup Type page (standard or custom). 'Installatieonderdelen' means installation components, which is a different thing.
-- `un-refresh-button` — `browser/installer/custom.ftl` — The Refresh button uses 'verversen' while the rest of the refresh dialog says 'opfrissen'.
-    - Current: `{ $BrandShortName } verversen`
-    - Source: `(value): Refresh { $BrandShortName } accesskey: R`
-    - Suggest: `{ $BrandShortName } opfrissen`
-    - The same feature (Refresh Firefox) is called 'opfrissen' in un-refresh-page-title, un-refresh-page-explanation and warn-manually-close-app-refresh. 'Verversen' normally means reloading a page, so the button does not match the action named on the same page.
+- `main-context-menu-open-link-new-private-window-2` — `browser/browser/browserContext.ftl` — ‘Privévenster’ is capitalized mid-sentence, inconsistent with ‘privévenster’ used for the same command in places.ftl.
+    - Current: `nieuw Privévenster`
+    - Source: `accesskey: P label: Open in New Private Window`
+    - Suggest: `nieuw privévenster`
+    - Sentence-case label; the identical en-US label in places.ftl is rendered ‘Openen in nieuw privévenster’ in lowercase.
+- `closed-browser-notifications-callout-title` — `browser/browser/featureCallout.ftl` — ‘Webnotificaties’ differs from ‘meldingen’ used for notifications in the body of the same callout.
+    - Current: `Webnotificaties`
+    - Source: `Get web notifications with { -brand-short-name } closed`
+    - Suggest: `Webmeldingen`
+    - The same callout's body translates notifications as ‘meldingen’, which is the standard nl term. The title's ‘notificaties’ is inconsistent with it.
+- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — ‘locations you can browse’ is rendered as locations you can flip through, not as VPN locations to browse the web from.
+    - Current: `waar u doorheen kunt bladeren`
+    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
+    - Suggest: `van waaruit u kunt surfen`
+    - The en-US means extra VPN locations that you can browse the web from. ‘ergens doorheen bladeren’ means paging through something, which is a different meaning.
+- `changes-inline-stylesheet-label` — `devtools/client/changes.ftl` — ‘Inline’ (meaning an inline stylesheet in a <style> element) is translated as ‘In het bericht’, which means ‘in the message’.
+    - Current: `In het bericht`
+    - Source: `Inline`
+    - Suggest: `Inline`
+    - The developer comment says this label replaces a stylesheet file name for changes made to an inline <style> element. ‘In het bericht’ means ‘in the message’, so it reads like an email or message context and doesn't mean an inline stylesheet. ‘Inline’ (or ‘Inline stijlblad’) gives the intended meaning.
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — “Original” is attached to the mapping instead of to the variable names.
+    - Current: `Oorspronkelijke toewijzing van variabelennamen`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `Toewijzing van oorspronkelijke variabelennamen`
+    - The en-US “Original variables name mapping” means the mapping of original variable names, which matches the ‘Oorspronkelijke variabelen tonen’ checkbox. The Dutch says “the original mapping of variable names”.
+- `webconsole-reverse-search-results` — `devtools/shared/webconsole.ftl` — The English preposition "of" was left in, and in Dutch it means "or", so the result counter reads "X or Y results".
+    - Current: `{ $index } of { $total } resultaten`
+    - Source: `{$total ->} [one] { $total } result [other] { $index } of { $total } results`
+    - Suggest: `{ $index } van { $total } resultaten`
+    - en-US "{ $index } of { $total } results" means result X out of Y. Dutch uses "van" for that. "of" is the Dutch conjunction "or", which changes the meaning.
+- `webconsole-input-selector-top` — `devtools/shared/webconsole.ftl` — ‘Top’ (the page’s top-level execution context) is translated as the spatial ‘Bovenzijde’ (upper side).
+    - Current: `Bovenzijde`
+    - Source: `Top`
+    - Suggest: `Top`
+    - The developer comment says this is the name for the page’s main thread of execution in the evaluation context selector, meaning the top-level window context (window.top). ‘Bovenzijde’ means the upper side or surface of something. It describes a position and doesn't name the context.
 
-### ✅ Fixed since the last run (7)
+### ✅ Fixed since the last run (0)
 
-- `addon-badge-line4` — `toolkit/toolkit/about/aboutAddons.ftl` — The builder is given as 'Mozilla Firefox' when the source and comment say 'Mozilla'.
-    - Current: `door Mozilla Firefox gebouwde`
-    - Source: `title: Official extension built by Mozilla. Meets security and performance standards`
-    - Suggest: `door Mozilla gebouwde`
-    - The source and developer comment say the extension is built by Mozilla, the organization, and 'Mozilla' is hard-coded on purpose. 'Mozilla Firefox' is a product name, so it names the wrong builder.
-- `ipprotection-message-bandwidth-warning` — `browser/browser/ipProtection.ftl` — Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…
-    - Source: `heading: Getting close to your VPN limit message: You have { $usageLeft } GB of { $maxUsage } GB left this month.`
-    - Suggest: `.message`
-- `pippki-failed-pw-change` — `security/manager/security/pippki/pippki.ftl` — pippki-failed-pw-change, pippki-incorrect-pw, pippki-pw-erased-ok, pippki-pw-not-wanted, pippki-pw-change2empty-in-fips-mode — security/.../pippki.ftl — these belong to the device password dialog (change-device-password-window); en-US says plain "password", but nl says "hoofdwachtwoord" (Primary Password). Suggest: use "wachtwoord" in these five; keep "hoofdwachtwoord" only in the reset-primary-p…
-    - Source: `Unable to change password.`
-- `pippki-incorrect-pw` — `security/manager/security/pippki/pippki.ftl` — pippki-failed-pw-change, pippki-incorrect-pw, pippki-pw-erased-ok, pippki-pw-not-wanted, pippki-pw-change2empty-in-fips-mode — security/.../pippki.ftl — these belong to the device password dialog (change-device-password-window); en-US says plain "password", but nl says "hoofdwachtwoord" (Primary Password). Suggest: use "wachtwoord" in these five; keep "hoofdwachtwoord" only in the reset-primary-p…
-    - Source: `You did not enter the correct current password. Please try again.`
-- `pippki-pw-change2empty-in-fips-mode` — `security/manager/security/pippki/pippki.ftl` — pippki-failed-pw-change, pippki-incorrect-pw, pippki-pw-erased-ok, pippki-pw-not-wanted, pippki-pw-change2empty-in-fips-mode — security/.../pippki.ftl — these belong to the device password dialog (change-device-password-window); en-US says plain "password", but nl says "hoofdwachtwoord" (Primary Password). Suggest: use "wachtwoord" in these five; keep "hoofdwachtwoord" only in the reset-primary-p…
-    - Source: `You are currently in FIPS mode. FIPS requires a non-empty password.`
-- `pippki-pw-erased-ok` — `security/manager/security/pippki/pippki.ftl` — pippki-failed-pw-change, pippki-incorrect-pw, pippki-pw-erased-ok, pippki-pw-not-wanted, pippki-pw-change2empty-in-fips-mode — security/.../pippki.ftl — these belong to the device password dialog (change-device-password-window); en-US says plain "password", but nl says "hoofdwachtwoord" (Primary Password). Suggest: use "wachtwoord" in these five; keep "hoofdwachtwoord" only in the reset-primary-p…
-    - Source: `You have deleted your password. { pippki-pw-empty-warning }`
-- `pippki-pw-not-wanted` — `security/manager/security/pippki/pippki.ftl` — pippki-failed-pw-change, pippki-incorrect-pw, pippki-pw-erased-ok, pippki-pw-not-wanted, pippki-pw-change2empty-in-fips-mode — security/.../pippki.ftl — these belong to the device password dialog (change-device-password-window); en-US says plain "password", but nl says "hoofdwachtwoord" (Primary Password). Suggest: use "wachtwoord" in these five; keep "hoofdwachtwoord" only in the reset-primary-p…
-    - Source: `Warning! You have decided not to use a password. { pippki-pw-empty-warning }`
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -70,9 +78,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 336 |
-| Strings | 17,112 |
-| Missing strings | 8 |
+| Files | 347 |
+| Strings | 17,398 |
+| Missing strings | 93 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -89,13 +97,20 @@ _Nothing retired._
 
 ### Completeness
 
-**8 strings** are not translated yet, concentrated in:
+**93 strings** are not translated yet, concentrated in:
 
-- `browser/browser/preferences/preferences.ftl` — 2
-- `dom/chrome/accessibility/win/accessible.properties` — 2
-- `dom/chrome/accessibility/mac/accessible.properties` — 2
-- `browser/browser/ipProtection.ftl` — 1
-- `toolkit/toolkit/payments/payments.ftl` — 1
+- `browser/browser/browser.ftl` — 35
+- `browser/browser/aiWindow.ftl` — 33
+- `browser/browser/reportBrokenSite.ftl` — 5
+- `browser/browser/translations.ftl` — 3
+- `toolkit/toolkit/neterror/netError.ftl` — 3
+- `browser/browser/preferences/permissions.ftl` — 2
+- `dom/dom/form-validation.ftl` — 2
+- `toolkit/toolkit/about/aboutLogging.ftl` — 2
+- `browser/browser/miniWindow.ftl` — 1
+- `browser/browser/preferences/preferences.ftl` — 1
+- `browser/browser/policies/policies-descriptions.ftl` — 1
+- `browser/chrome/overrides/appstrings.properties` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -105,12 +120,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 824, `straight-double` 25, `curly-double` 9 | **curly-single** |
-| apostrophe | `typographic` 1051 | **typographic** |
-| ellipsis | `char` 410 | **char** |
-| dash | `en` 113 | **en** |
+| quotes | `curly-single` 839, `straight-double` 25, `curly-double` 9 | **curly-single** |
+| apostrophe | `typographic` 1069 | **typographic** |
+| ellipsis | `char` 413 | **char** |
+| dash | `en` 114 | **en** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
-| register | `formal` 2880 | **formal** |
+| register | `formal` 2924 | **formal** |
 
 ---
 
@@ -120,14 +135,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (335)
+## 3. Open findings (342)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 9 |
-| 2 | Wrong content (says something other than the English) | 113 |
-| 3 | Degraded language (grammar, spelling, terminology) | 195 |
+| 2 | Wrong content (says something other than the English) | 117 |
+| 3 | Degraded language (grammar, spelling, terminology) | 198 |
 | 4 | Cosmetic (typography, spacing) | 18 |
 
 ### A. Functional, markup, variables & plurals
@@ -176,6 +191,11 @@ _Nothing reported._
 - `genai-prompts-summarize` — `browser/browser/genai.ftl` — "concise" became "descriptive", nearly reversing the instruction. Current: "…in exacte en beschrijvende woorden." → Suggest: "…in precieze en beknopte woorden."
     - Source: `label: Summarize value: Please summarize the selection using precise and concise language. Use headers and bulleted lists in the summary, to make it scannable. Maintain the meaning and factual accuracy.`
     - Suggest: `"…in precieze en beknopte woorden."`
+- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — ‘locations you can browse’ is rendered as locations you can flip through, not as VPN locations to browse the web from.
+    - Current: `waar u doorheen kunt bladeren`
+    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
+    - Suggest: `van waaruit u kunt surfen`
+    - The en-US means extra VPN locations that you can browse the web from. ‘ergens doorheen bladeren’ means paging through something, which is a different meaning.
 - `fxa-menu-message-sync-devices-secondary-text` — `browser/browser/newtab/asrouter.ftl` — firefoxview-cfr-body-v2, set-default-menu-message-row-layout-subtitle, set-default-menu-message-split-layout-subtitle ([other]), fxa-menu-message-sync-devices-secondary-text, fxa-menu-message-sync-devices-secondary-text2 — newtab/asrouter.ftl — "Get" rendered as "Ontvang" (= receive), not idiomatic for these objects. Suggest: "Haal … terug", "Geniet van …", "Surf sneller met …", "Beschik direct o…
     - Source: `Instantly get your info — like bookmarks and passwords — everywhere you use { -brand-short-name }.`
 - `fxa-menu-message-sync-devices-secondary-text2` — `browser/browser/newtab/asrouter.ftl` — firefoxview-cfr-body-v2, set-default-menu-message-row-layout-subtitle, set-default-menu-message-split-layout-subtitle ([other]), fxa-menu-message-sync-devices-secondary-text, fxa-menu-message-sync-devices-secondary-text2 — newtab/asrouter.ftl — "Get" rendered as "Ontvang" (= receive), not idiomatic for these objects. Suggest: "Haal … terug", "Geniet van …", "Surf sneller met …", "Beschik direct o…
@@ -290,6 +310,11 @@ _Nothing reported._
 - `session-history-entry-info-button-title` — `devtools/client/application.ftl` — "data" dropped. Suggest: "Sessiegeschiedenisgegevens tonen"
     - Source: `title: Show session history data`
     - Suggest: `.title`
+- `changes-inline-stylesheet-label` — `devtools/client/changes.ftl` — ‘Inline’ (meaning an inline stylesheet in a <style> element) is translated as ‘In het bericht’, which means ‘in the message’.
+    - Current: `In het bericht`
+    - Source: `Inline`
+    - Suggest: `Inline`
+    - The developer comment says this label replaces a stylesheet file name for changes made to an inline <style> element. ‘In het bericht’ means ‘in the message’, so it reads like an email or message context and doesn't mean an inline stylesheet. ‘Inline’ (or ‘Inline stijlblad’) gives the intended meaning.
 - `perftools-presets-ml-description2` — `devtools/client/perftools.ftl` — perftools-presets-ml-description2, profiler-popup-presets-ml-description — client/perftools.ftl, browser/browser/appmenu.ftl — "machine learning" became "machine translation". Suggest: "…bugs in machinaal leren…"
     - Source: `Preset for investigating machine learning bugs in { -brand-shorter-name }.`
 - `perftools-thread-compositor` — `devtools/client/perftools.ftl` — English word left mid-sentence. Current: "verschillende painted elementen" → Suggest: "verschillende getekende elementen"
@@ -327,13 +352,7 @@ _Nothing reported._
 - `inactive-css-no-principal-box` — `devtools/client/tooltips.ftl` — inactive-css-no-principal-box, -fix, -fix-1 — client/tooltips.ftl — CSS "box" as veld (field). Suggest: "primair vak"
     - Source: `<strong>{ $property }</strong> has no effect on this element since it does not create a principal box.`
     - Suggest: `-fix`
-- `config-new-pref-number` — `mobile/android/mobile/android/aboutConfig.ftl` — a numeric value is getal. Current: "Voer een nummer in" → Suggest: "Voer een getal in"
-    - Source: `placeholder: Enter a number`
-    - Suggest: `"Voer een getal in"`
-- `certmgr-tab-ca` — `security/manager/security/certificates/certManager.ftl` — the tab lists certificate authorities. Current: "Organisaties" → Suggest: "Autoriteiten"
-    - Source: `label: Authorities`
-    - Suggest: `"Autoriteiten"`
-- _…and 56 more; see `state/` for the full list._
+- _…and 61 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -520,8 +539,18 @@ _Nothing reported._
     - Source: `We couldn’t access your backup folder. Try picking a new location.`
 - `urlbar-result-action-switch-to-tabgroup` — `browser/browser/browser.ftl` — urlbar-result-action-switch-to-tabgroup, mr2022-onboarding-live-language-switch-to, firefoxview-opentabs-pinned-tab (.title) — "Switch to" rendered as "Omschakelen", "Overschakelen" and "Wisselen".
     - Source: `Switch to { $group }`
+- `main-context-menu-open-link-new-private-window-2` — `browser/browser/browserContext.ftl` — ‘Privévenster’ is capitalized mid-sentence, inconsistent with ‘privévenster’ used for the same command in places.ftl.
+    - Current: `nieuw Privévenster`
+    - Source: `accesskey: P label: Open in New Private Window`
+    - Suggest: `nieuw privévenster`
+    - Sentence-case label; the identical en-US label in places.ftl is rendered ‘Openen in nieuw privévenster’ in lowercase.
 - `customkeys-dev-inspector` — `browser/browser/customkeys.ftl` — "DOM- en stijlcontrole" loses the tool name; cf. customkeys-dev-storage "Opslag-inspector".
     - Source: `DOM and Style Inspector`
+- `closed-browser-notifications-callout-title` — `browser/browser/featureCallout.ftl` — ‘Webnotificaties’ differs from ‘meldingen’ used for notifications in the body of the same callout.
+    - Current: `Webnotificaties`
+    - Source: `Get web notifications with { -brand-short-name } closed`
+    - Suggest: `Webmeldingen`
+    - The same callout's body translates notifications as ‘meldingen’, which is the standard nl term. The title's ‘notificaties’ is inconsistent with it.
 - `firefoxview-opentabs-pinned-tab` — `browser/browser/firefoxView.ftl` — urlbar-result-action-switch-to-tabgroup, mr2022-onboarding-live-language-switch-to, firefoxview-opentabs-pinned-tab (.title) — "Switch to" rendered as "Omschakelen", "Overschakelen" and "Wisselen".
     - Source: `title: Switch to { $tabTitle }`
 - `link-preview-first-time-setup-message` — `browser/browser/genai.ftl` — "belangrijkste punten" while link-preview-key-points-header, link-preview-setup-faster-next-time, link-preview-settings-key-points use "hoofdpunten".
@@ -644,11 +673,7 @@ _Nothing reported._
 - `inspector-emulation-panel-reduced-motion-no-preference` — `devtools/client/inspector.ftl` — inspector-emulation-panel-reduced-motion-no-preference (.aria-label) — "verminderde bewegingsemulatie" vs "Beperkte-bewegingsemulatie" in -reduced-motion-reduce / -reduced-motion-none.
     - Source: `(value): No preference aria-label: Enable no preference for reduced motion emulation`
     - Suggest: `.aria-label`
-- `network-menu-summary-tooltip-transferred` — `devtools/client/netmonitor.ftl` — network-menu-summary-transferred vs network-menu-summary-tooltip-transferred — "overgebracht" vs "overgedragen".
-    - Source: `title: Size/transferred size of all requests`
-- `network-menu-summary-transferred` — `devtools/client/netmonitor.ftl` — network-menu-summary-transferred vs network-menu-summary-tooltip-transferred — "overgebracht" vs "overgedragen".
-    - Source: `{ $formattedContentSize } / { $formattedTransferredSize } transferred`
-- _…and 44 more; see `state/` for the full list._
+- _…and 46 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
