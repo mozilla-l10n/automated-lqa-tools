@@ -1,0 +1,357 @@
+{
+ "project": "firefox_ios",
+ "locale": "pt-PT",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/BrowserDataTransfer.strings",
+   "string_id": "BrowserDataTransfer.Settings.SupportedDataFooter.v160",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/BrowserDataTransfer.strings",
+     "BrowserDataTransfer.Settings.SupportedDataFooter.v160"
+    ]
+   },
+   "fids": [
+    "c0d1d68d9277"
+   ],
+   "findings": [
+    "Has a comma before \"e\" at the end of the list, copied from English."
+   ],
+   "source": "Bring bookmarks, history, and reading lists into %1$@, or send your %1$@ data to another browser.",
+   "original": "Traga os marcadores, histórico, e listas de leitura para o %1$@, ou envie os seus dados de %1$@ para outro navegador.",
+   "text": "Traga os marcadores, histórico e listas de leitura para o %1$@, ou envie os seus dados de %1$@ para outro navegador.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/EditCard.strings",
+   "string_id": "CreditCard.EditCard.ViewCreditCardTitle.v116",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/EditCard.strings",
+     "CreditCard.EditCard.ViewCreditCardTitle.v116"
+    ]
+   },
+   "fids": [
+    "e46ad70d1be2"
+   ],
+   "findings": [
+    "This title uses title case, unlike the sentence-case titles on the same screen."
+   ],
+   "source": "View Card",
+   "original": "Ver Cartão",
+   "text": "Ver cartão",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+   "string_id": "QuickAnswers.OptInRedesign.NothingGetsSavedDescription.v158",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+     "QuickAnswers.OptInRedesign.NothingGetsSavedDescription.v158"
+    ]
+   },
+   "fids": [
+    "26eb776e5b91"
+   ],
+   "findings": [
+    "Portuguese doesn't put a comma before 'ou' at the end of a list."
+   ],
+   "source": "We don’t store your voice, questions, or answers.",
+   "original": "Não armazenamos a sua voz, perguntas, ou respostas.",
+   "text": "Não armazenamos a sua voz, perguntas ou respostas.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "CreditCard.Settings.AddCard.AccessibilityLabel.v121",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "CreditCard.Settings.AddCard.AccessibilityLabel.v121"
+    ]
+   },
+   "fids": [
+    "2a05032cd417"
+   ],
+   "findings": [
+    "English title case was copied into the Portuguese label, so \"Cartão\" has a capital letter it shouldn't."
+   ],
+   "source": "Add Card",
+   "original": "Adicionar Cartão",
+   "text": "Adicionar cartão",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "QuickAnswers.Settings.Footer.v158",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "QuickAnswers.Settings.Footer.v158"
+    ]
+   },
+   "fids": [
+    "74d41e270c93"
+   ],
+   "findings": [
+    "The English serial comma was carried over before \"ou\", which isn't correct punctuation in Portuguese."
+   ],
+   "source": "Ask out loud and get short answers. We don’t store your voice, questions, or answers.",
+   "original": "Pergunte em voz alta e obtenha respostas curtas. Não armazenamos a sua voz, perguntas, ou respostas.",
+   "text": "Pergunte em voz alta e obtenha respostas curtas. Não armazenamos a sua voz, perguntas ou respostas.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.BoolSetting.LearnMoreAction.v157",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.BoolSetting.LearnMoreAction.v157"
+    ]
+   },
+   "fids": [
+    "aafec446c564"
+   ],
+   "findings": [
+    "English-style title case is used; pt-PT uses sentence case, as in the other \"Saber mais\" strings in this file."
+   ],
+   "source": "Learn More",
+   "original": "Saber Mais",
+   "text": "Saber mais",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.Browsing.AdBlocker.Title.v155",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.Browsing.AdBlocker.Title.v155"
+    ]
+   },
+   "fids": [
+    "60760a958bd0"
+   ],
+   "findings": [
+    "English-style title case is used in the setting title; pt-PT uses sentence case."
+   ],
+   "source": "Ad Blocker",
+   "original": "Bloqueador de Anúncios",
+   "text": "Bloqueador de anúncios",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.PrivacyNotice.Title.v137",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.PrivacyNotice.Title.v137"
+    ]
+   },
+   "fids": [
+    "bcc41a6085c6"
+   ],
+   "findings": [
+    "A settings menu title ends with a stray full stop."
+   ],
+   "source": "Privacy Notice",
+   "original": "Informação de privacidade.",
+   "text": "Informação de privacidade",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/3DTouchActions.strings",
+   "string_id": "QuickActions.CombineWindows.Title.v155",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/3DTouchActions.strings",
+     "QuickActions.CombineWindows.Title.v155"
+    ]
+   },
+   "fids": [
+    "cf9f41967729"
+   ],
+   "findings": [
+    "The label capitalises every word, while sibling quick-action labels use sentence case."
+   ],
+   "source": "Combine Windows",
+   "original": "Combinar Janelas",
+   "text": "Combinar janelas",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Bookmarks.NewFolder.Label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Bookmarks.NewFolder.Label"
+    ]
+   },
+   "fids": [
+    "50a259f225fa"
+   ],
+   "findings": [
+    "\"Pasta\" is capitalised, unlike the sentence-case bookmark labels around it."
+   ],
+   "source": "New Folder",
+   "original": "Nova Pasta",
+   "text": "Nova pasta",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Keyboard.Shortcuts.RefreshWithoutCache.v108",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Keyboard.Shortcuts.RefreshWithoutCache.v108"
+    ]
+   },
+   "fids": [
+    "dba19c95a8cd"
+   ],
+   "findings": [
+    "English-style title case, unlike the sentence case used by the other shortcut labels."
+   ],
+   "source": "Reload Ignoring Cache",
+   "original": "Recarregar Ignorando a Cache",
+   "text": "Recarregar ignorando a cache",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "ShareSheet.SendToDevice.Title.v108",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "ShareSheet.SendToDevice.Title.v108"
+    ]
+   },
+   "fids": [
+    "962e1261fc65"
+   ],
+   "findings": [
+    "English-style title case is used; pt-PT strings in this batch use sentence case."
+   ],
+   "source": "Send Link to Device",
+   "original": "Enviar Ligação para o Dispositivo",
+   "text": "Enviar ligação para o dispositivo",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "TopSites.RemovePage.Button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "TopSites.RemovePage.Button"
+    ]
+   },
+   "fids": [
+    "12751f459958"
+   ],
+   "findings": [
+    "A hyphen-minus is used where the source has a dash; the pt-PT house dash is the en dash."
+   ],
+   "source": "Remove page — %@",
+   "original": "Remover página - %@",
+   "text": "Remover página – %@",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

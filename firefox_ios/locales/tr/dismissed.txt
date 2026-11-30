@@ -15,3 +15,5 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+Settings.Summarize.LanguageSection.Title.v149 @ Shared/Supporting Files/en-US.lproj/Settings.strings — auto-suggest (2026-11-30, string 78ad36de): unreliable finding: All-caps may be a deliberate match to other Turkish section headers; I can't show it's a defect without seeing the sibling headers.
+FirefoxHome.Stories.Minutes.v140 @ Shared/en-US.lproj/Localizable.strings — auto-suggest (2026-11-30, string 0ce426c7): unreliable finding: "dk." with a period is the standard abbreviation for "dakika", so this is a consistency preference rather than an error.

@@ -1,0 +1,60 @@
+{
+ "project": "firefox_ios",
+ "locale": "fi",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.Home.Current.Description.v101",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.Home.Current.Description.v101"
+    ]
+   },
+   "fids": [
+    "406a7d83c983"
+   ],
+   "findings": [
+    "Missing comma before the subordinate clause introduced by \"mitä\"."
+   ],
+   "source": "Choose what displays as the homepage.",
+   "original": "Valitse mitä näytetään kotisivuna.",
+   "text": "Valitse, mitä näytetään kotisivuna.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.Home.Option.Description.v101",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.Home.Option.Description.v101"
+    ]
+   },
+   "fids": [
+    "64be52493faa"
+   ],
+   "findings": [
+    "Missing comma before the subordinate clause introduced by \"mitä\"."
+   ],
+   "source": "Choose what’s included on the Firefox homepage.",
+   "original": "Valitse mitä Firefoxin kotisivulla on.",
+   "text": "Valitse, mitä Firefoxin kotisivulla on.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "project": "firefox_ios",
+ "locale": "ru",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Could not add page to Reading List. Maybe it’s already there?",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Could not add page to Reading List. Maybe it’s already there?"
+    ]
+   },
+   "fids": [
+    "5c8057793f98"
+   ],
+   "findings": [
+    "Missing comma after the introductory phrase «Может быть»."
+   ],
+   "source": "Could not add page to Reading List. Maybe it’s already there?",
+   "original": "Не удалось добавить страницу в список для чтения. Может быть она уже там?",
+   "text": "Не удалось добавить страницу в список для чтения. Может быть, она уже там?",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "TopSites.RemovePage.Button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "TopSites.RemovePage.Button"
+    ]
+   },
+   "fids": [
+    "0bdfca85f892"
+   ],
+   "findings": [
+    "En dash/hyphen used where the source and locale convention use an em dash."
+   ],
+   "source": "Remove page — %@",
+   "original": "Удалить страницу – %@",
+   "text": "Удалить страницу — %@",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

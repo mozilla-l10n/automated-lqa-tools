@@ -1,0 +1,87 @@
+{
+ "project": "firefox_ios",
+ "locale": "da",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/VPN.strings",
+   "string_id": "VPN.ReachedDataLimitPopup.AltPopupBody.v160",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/VPN.strings",
+     "VPN.ReachedDataLimitPopup.AltPopupBody.v160"
+    ]
+   },
+   "fids": [
+    "adca2ad17c08"
+   ],
+   "findings": [
+    "Double space between \"GB\" and \"VPN-data\"."
+   ],
+   "source": "All %1$@ GB of VPN data used. Access resets next month.",
+   "original": "Alle %1$@ GB  VPN-data brugt. Mængden af tilgængelig data nulstilles næste måned.",
+   "text": "Alle %1$@ GB VPN-data brugt. Mængden af tilgængelig data nulstilles næste måned.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Search.ThirdPartyEngines.AddMessage",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Search.ThirdPartyEngines.AddMessage"
+    ]
+   },
+   "fids": [
+    "c6f2456c2c4f"
+   ],
+   "findings": [
+    "The final full stop is missing at the end of the sentence."
+   ],
+   "source": "The new search engine will appear in the quick search bar.",
+   "original": "Den nye søgetjeneste vil blive vist i linjen \"Hurtig søgning\"",
+   "text": "Den nye søgetjeneste vil blive vist i linjen \"Hurtig søgning\".",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "TopSites.RemovePage.Button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "TopSites.RemovePage.Button"
+    ]
+   },
+   "fids": [
+    "a6aa41df6992"
+   ],
+   "findings": [
+    "A hyphen is used where the source has a dash between the label and the site title."
+   ],
+   "source": "Remove page — %@",
+   "original": "Fjern siden - %@",
+   "text": "Fjern siden – %@",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

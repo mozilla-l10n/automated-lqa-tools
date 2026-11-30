@@ -1,0 +1,143 @@
+{
+ "project": "firefox_ios",
+ "locale": "fa",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.AutofillAndPassword.Title.v137",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.AutofillAndPassword.Title.v137"
+    ]
+   },
+   "fids": [
+    "7fcb3f26615c"
+   ],
+   "findings": [
+    "The ampersand is kept instead of the Persian conjunction \"و\"."
+   ],
+   "source": "Autofills & Passwords",
+   "original": "پرکردن‌های خودکار & گذرواژه‌ها",
+   "text": "پرکردن‌های خودکار و گذرواژه‌ها",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "ScanQRCode.Instructions.Label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "ScanQRCode.Instructions.Label"
+    ]
+   },
+   "fids": [
+    "9da84d4f9934"
+   ],
+   "findings": [
+    "Missing space between \"کد\" and \"QR\"."
+   ],
+   "source": "Align QR code within frame to scan",
+   "original": "برای اسکن کدQR را با قاب تنظیم کنید",
+   "text": "برای اسکن کد QR را با قاب تنظیم کنید",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "SendTo.Error.Message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "SendTo.Error.Message"
+    ]
+   },
+   "fids": [
+    "17aa234cdd19"
+   ],
+   "findings": [
+    "Missing spaces around the conjunction between HTTP and HTTPS."
+   ],
+   "source": "Only HTTP and HTTPS links can be shared.",
+   "original": "تنها پیوند‌های HTTPوHTTPS قادر به اشتراک گذاشتن هستند.",
+   "text": "تنها پیوند‌های HTTP و HTTPS قادر به اشتراک گذاشتن هستند.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "BE",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Welcome to your Reading List",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Welcome to your Reading List"
+    ]
+   },
+   "fids": [
+    "875626ab7902",
+    "f7e71b15cc9a"
+   ],
+   "findings": [
+    "\"Reading List\" is rendered as \"reader view\" instead of the reading list feature.",
+    "Stray space after the ZWNJ in \"خوش‌ آمدید\"."
+   ],
+   "source": "Welcome to your Reading List",
+   "original": "به نمای خواندن خوش‌ آمدید",
+   "text": "به فهرست خواندنی خوش آمدید",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Today.strings",
+   "string_id": "TodayWidget.QuickActionGalleryDescription",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Today.strings",
+     "TodayWidget.QuickActionGalleryDescription"
+    ]
+   },
+   "fids": [
+    "462c39e5da82"
+   ],
+   "findings": [
+    "Space before the comma (\"ابزارک ،\") violates Persian punctuation spacing."
+   ],
+   "source": "Add a Firefox shortcut to your Home screen. After adding the widget, touch and hold to edit it and select a different shortcut.",
+   "original": "یک میانبر Firefox به صفحه اصلی خود اضافه کنید. پس از افزودن ابزارک ، آن را لمس کنید و نگه دارید تا ویرایش شود و یک میانبر دیگر انتخاب کنید.",
+   "text": "یک میانبر Firefox به صفحه اصلی خود اضافه کنید. پس از افزودن ابزارک، آن را لمس کنید و نگه دارید تا ویرایش شود و یک میانبر دیگر انتخاب کنید.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

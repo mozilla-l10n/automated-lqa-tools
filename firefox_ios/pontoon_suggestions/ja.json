@@ -1,0 +1,33 @@
+{
+ "project": "firefox_ios",
+ "locale": "ja",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+   "string_id": "WebCompatReporter.Preview.Data.PrivateBrowsingStatus.v155",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+     "WebCompatReporter.Preview.Data.PrivateBrowsingStatus.v155"
+    ]
+   },
+   "fids": [
+    "9a0ef14d8502"
+   ],
+   "findings": [
+    "Stray space after the fullwidth colon."
+   ],
+   "source": "Private browsing status: on or off",
+   "original": "プライベートブラウジングの状態： オンまたはオフ",
+   "text": "プライベートブラウジングの状態：オンまたはオフ",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "project": "firefox_ios",
+ "locale": "ar",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/Bookmarks.strings",
+   "string_id": "Bookmarks.Menu.DeletedBookmark.v131",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Bookmarks.strings",
+     "Bookmarks.Menu.DeletedBookmark.v131"
+    ]
+   },
+   "fids": [
+    "8b279d57adff"
+   ],
+   "findings": [
+    "This string uses curly double quotes instead of the locale's guillemets."
+   ],
+   "source": "Deleted “%@”",
+   "original": "تم حذف “%@”",
+   "text": "تم حذف «%@»",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/Bookmarks.strings",
+   "string_id": "Bookmarks.Menu.SavedBookmarkToastDefaultFolderLabel.v136",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Bookmarks.strings",
+     "Bookmarks.Menu.SavedBookmarkToastDefaultFolderLabel.v136"
+    ]
+   },
+   "fids": [
+    "5f42fde0d0c1"
+   ],
+   "findings": [
+    "This string uses curly double quotes instead of the locale's guillemets."
+   ],
+   "source": "Saved in “Bookmarks”",
+   "original": "حُفظ في “العلامات المرجعية”",
+   "text": "حُفظ في «العلامات المرجعية»",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/Bookmarks.strings",
+   "string_id": "Bookmarks.Menu.SavedBookmarkToastLabel.v136",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Bookmarks.strings",
+     "Bookmarks.Menu.SavedBookmarkToastLabel.v136"
+    ]
+   },
+   "fids": [
+    "d7e9679c111b"
+   ],
+   "findings": [
+    "This string uses curly double quotes instead of the locale's guillemets."
+   ],
+   "source": "Saved in “%@”",
+   "original": "حُفظ في “%@”",
+   "text": "حُفظ في «%@»",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Default Browser.strings",
+   "string_id": "DefaultBrowserOnboarding.Description2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Default Browser.strings",
+     "DefaultBrowserOnboarding.Description2"
+    ]
+   },
+   "fids": [
+    "f51b613fefc0"
+   ],
+   "findings": [
+    "Curly double quotes are used instead of the locale's guillemets."
+   ],
+   "source": "2. Tap Default Browser App",
+   "original": "2. انقر ”تطبيق المتصفح الافتراضي“",
+   "text": "2. انقر «تطبيق المتصفح الافتراضي»",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "ScanQRCode.PermissionError.Message.v100",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "ScanQRCode.PermissionError.Message.v100"
+    ]
+   },
+   "fids": [
+    "70ac35180bdd"
+   ],
+   "findings": [
+    "Quotation marks are mismatched: the first pair is ‘…’ but the second is reversed ’…‘."
+   ],
+   "source": "Go to device ‘Settings’ > ‘Firefox’. Allow Firefox to access camera.",
+   "original": "انتقل إلى ‘إعدادات الجهاز’ > ’Firefox‘. ثم اسمح لـ Firefox بالوصول إلى الكاميرا.",
+   "text": "انتقل إلى «إعدادات الجهاز» > «Firefox». ثم اسمح لـ Firefox بالوصول إلى الكاميرا.",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "TopSites.RemovePage.Button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "TopSites.RemovePage.Button"
+    ]
+   },
+   "fids": [
+    "605633b92e15"
+   ],
+   "findings": [
+    "A hyphen replaces the em dash that the source and the locale conventions both use."
+   ],
+   "source": "Remove page — %@",
+   "original": "أزل الصفحة - %@",
+   "text": "أزل الصفحة — %@",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "PzSrmZ-2GqvPe",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "PzSrmZ-2GqvPe"
+    ]
+   },
+   "fids": [
+    "a7b3aec5a3ca"
+   ],
+   "findings": [
+    "Uses curly double quotes instead of the locale's guillemets."
+   ],
+   "source": "Just to confirm, you wanted ‘Go to Copied Link’?",
+   "original": "هل أردت حقًا ”الانتقال إلى الرابط المنسوخ“؟",
+   "text": "هل أردت حقًا «الانتقال إلى الرابط المنسوخ»؟",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

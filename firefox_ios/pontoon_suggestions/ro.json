@@ -1,0 +1,60 @@
+{
+ "project": "firefox_ios",
+ "locale": "ro",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+   "string_id": "Menu.EnhancedTrackingProtection.Details.TrackersStrictModeFooterText.v150",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+     "Menu.EnhancedTrackingProtection.Details.TrackersStrictModeFooterText.v150"
+    ]
+   },
+   "fids": [
+    "73ef3f9270ad"
+   ],
+   "findings": [
+    "A full stop wrongly splits the sentence before a lower-case 'așa că'; it should be a comma."
+   ],
+   "source": "Strict blocks more trackers by stopping them before a page loads, so you may see a lower tracker count. %@",
+   "original": "Funcția strictă blochează mai multe elemente de urmărire oprindu-le înainte să se încarce pagina. așa că este posibil să vezi un număr mai mic de elemente de urmărire. %@",
+   "text": "Funcția strictă blochează mai multe elemente de urmărire oprindu-le înainte să se încarce pagina, așa că este posibil să vezi un număr mai mic de elemente de urmărire. %@",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "TopSites.RemovePage.Button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "TopSites.RemovePage.Button"
+    ]
+   },
+   "fids": [
+    "48d8bc2d3c68"
+   ],
+   "findings": [
+    "The em dash in the source was replaced with a plain hyphen."
+   ],
+   "source": "Remove page — %@",
+   "original": "Elimină pagina - %@",
+   "text": "Elimină pagina – %@",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

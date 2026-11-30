@@ -1,0 +1,33 @@
+{
+ "project": "firefox_ios",
+ "locale": "tr",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/EditCard.strings",
+   "string_id": "CreditCard.EditCard.ViewCreditCardTitle.v116",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/EditCard.strings",
+     "CreditCard.EditCard.ViewCreditCardTitle.v116"
+    ]
+   },
+   "fids": [
+    "031d80466061"
+   ],
+   "findings": [
+    "Inconsistent sentence casing: \"Kartı Görüntüle\" capitalizes the second word while all sibling strings in the same file use sentence case (e.g. \"Kart ekle\", \"Kartı kaldır\")."
+   ],
+   "source": "View Card",
+   "original": "Kartı Görüntüle",
+   "text": "Kartı görüntüle",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

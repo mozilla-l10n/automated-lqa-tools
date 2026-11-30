@@ -1,0 +1,141 @@
+{
+ "project": "firefox_ios",
+ "locale": "th",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "FxHomepage.Wallpaper.ButtonLabel.v99",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "FxHomepage.Wallpaper.ButtonLabel.v99"
+    ]
+   },
+   "fids": [
+    "330a80bac632"
+   ],
+   "findings": [
+    "Missing space between \"Firefox\" and \"เปลี่ยน\" runs the two parts of the label together."
+   ],
+   "source": "Firefox logo, change the wallpaper.",
+   "original": "โลโก้ Firefoxเปลี่ยนวอลเปเปอร์",
+   "text": "โลโก้ Firefox เปลี่ยนวอลเปเปอร์",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "fi3W24-2GqvPe",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "fi3W24-2GqvPe"
+    ]
+   },
+   "fids": [
+    "8948e122d758"
+   ],
+   "findings": [
+    "Closing quotation mark is a left single quote instead of a right single quote."
+   ],
+   "source": "There are ${count} options matching ‘Go to Copied Link’.",
+   "original": "มี ${count} ตัวเลือกที่ตรงกับ‘ไปยังลิงก์ที่คัดลอก‘",
+   "text": "มี ${count} ตัวเลือกที่ตรงกับ‘ไปยังลิงก์ที่คัดลอก’",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "fi3W24-eHmH1H",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "fi3W24-eHmH1H"
+    ]
+   },
+   "fids": [
+    "fff6a39f257e"
+   ],
+   "findings": [
+    "Closing quotation mark is a left single quote instead of a right single quote."
+   ],
+   "source": "There are ${count} options matching ‘Clear Private Tabs’.",
+   "original": "มี ${count} ตัวเลือกที่ตรงกับ‘ล้างแท็บส่วนตัว‘",
+   "text": "มี ${count} ตัวเลือกที่ตรงกับ‘ล้างแท็บส่วนตัว’",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "fi3W24-scEmjs",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "fi3W24-scEmjs"
+    ]
+   },
+   "fids": [
+    "c49bb514f247"
+   ],
+   "findings": [
+    "Closing quotation mark is a left single quote instead of a right single quote."
+   ],
+   "source": "There are ${count} options matching ‘New Private Search’.",
+   "original": "มี ${count} ตัวเลือกที่ตรงกับ‘การค้นหาส่วนตัวใหม่‘",
+   "text": "มี ${count} ตัวเลือกที่ตรงกับ‘การค้นหาส่วนตัวใหม่’",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "fi3W24-xRJbBP",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "fi3W24-xRJbBP"
+    ]
+   },
+   "fids": [
+    "b1615173e1e3"
+   ],
+   "findings": [
+    "The closing quotation mark is an opening single quote (‘) instead of a closing one (’)."
+   ],
+   "source": "There are ${count} options matching ‘New Search’.",
+   "original": "มี ${count} ตัวเลือกที่ตรงกับ‘การค้นหาใหม่‘",
+   "text": "มี ${count} ตัวเลือกที่ตรงกับ‘การค้นหาใหม่’",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}
