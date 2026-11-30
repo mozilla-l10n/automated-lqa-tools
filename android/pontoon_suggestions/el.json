@@ -1,0 +1,58 @@
+{
+ "project": "android",
+ "locale": "el",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "browser_toolbar_summarize_cfr_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "browser_toolbar_summarize_cfr_description"
+    ]
+   },
+   "fids": [
+    "54c360265a50"
+   ],
+   "findings": [
+    "The space between the final period and the emoji is missing."
+   ],
+   "source": "Shake your device to summarize this page in seconds. ⚡️",
+   "original": "Ανακινήστε τη συσκευή σας για να συνοψίσετε αυτήν τη σελίδα σε δευτερόλεπτα.⚡️",
+   "text": "Ανακινήστε τη συσκευή σας για να συνοψίσετε αυτήν τη σελίδα σε δευτερόλεπτα. ⚡️",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "onboarding_redesign_tou_body_three",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "onboarding_redesign_tou_body_three"
+    ]
+   },
+   "fids": [
+    "9cbd75cf5567"
+   ],
+   "findings": [
+    "There is a double space between two words in the visible text."
+   ],
+   "source": "To help improve the browser, Firefox sends diagnostic and interaction data to Mozilla. %1$s",
+   "original": "Για τη βελτίωση του προγράμματος περιήγησης, το Firefox στέλνει δεδομένα διάγνωσης και  αλληλεπίδρασης στη Mozilla. %1$s",
+   "text": "Για τη βελτίωση του προγράμματος περιήγησης, το Firefox στέλνει δεδομένα διάγνωσης και αλληλεπίδρασης στη Mozilla. %1$s",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

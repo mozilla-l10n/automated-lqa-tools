@@ -1,0 +1,58 @@
+{
+ "project": "android",
+ "locale": "id",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_connection_failure_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_connection_failure_message"
+    ]
+   },
+   "fids": [
+    "7da168f4da16"
+   ],
+   "findings": [
+    "Stray space before the period after \"sibuk\"."
+   ],
+   "source": "{ <ul> }\n{ <li> }The site could be temporarily unavailable or too busy. Try again in a few moments.{ </li> }\n{ <li> }If you are unable to load any pages, check your device’s data or Wi-Fi connection.{ </li> }\n{ </ul> }",
+   "original": "<ul>\n<li>Situs mungkin tidak tersedia untuk sementara atau terlalu sibuk . Cobalah beberapa saat lagi.</li>\n<li>Jika Anda tidak dapat memuat halaman apa pun, periksa data peranti atau koneksi Wi-Fi Anda.</li>\n</ul>",
+   "text": "<ul>\n<li>Situs mungkin tidak tersedia untuk sementara atau terlalu sibuk. Cobalah beberapa saat lagi.</li>\n<li>Jika Anda tidak dapat memuat halaman apa pun, periksa data peranti atau koneksi Wi-Fi Anda.</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "browser_menu_open_app_link",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "browser_menu_open_app_link"
+    ]
+   },
+   "fids": [
+    "61007cfd9e7d"
+   ],
+   "findings": [
+    "Unnecessary capitalization of \"Aplikasi\" mid-sentence, inconsistent with other menu labels using sentence case."
+   ],
+   "source": "Open in app",
+   "original": "Buka di Aplikasi",
+   "text": "Buka di aplikasi",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

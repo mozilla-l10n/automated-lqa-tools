@@ -1,0 +1,120 @@
+{
+ "project": "android",
+ "locale": "pt-PT",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "BE",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_offline_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_offline_message"
+    ]
+   },
+   "fids": [
+    "cdecc49ca123",
+    "4a009d8b1040",
+    "dba5b640a356"
+   ],
+   "findings": [
+    "\"device\" is rendered as \"computador\" (computer) on a mobile error page.",
+    "`mozac_browser_errorpages_offline_message` uses straight double quotes",
+    "The quotes around the button name are straight, not the locale's curly double quotes."
+   ],
+   "source": "{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> }\n{ <ul> }\n{ <li> }Is the device connected to an active network?{ </li> }\n{ <li> }Press “Try Again” to switch to online mode and reload the page.{ </li> }\n{ </ul> }",
+   "original": "<p>O navegador está a operar no modo desligado e não consegue estabelecer ligação ao objeto solicitado.</p>\n<ul>\n<li>O computador está ligado a uma rede ativa?</li>\n<li>Pressione \"Tentar novamente\" para mudar para o modo ligado e recarregar a página.</li>\n</ul>",
+   "text": "<p>O navegador está a operar no modo desligado e não consegue estabelecer ligação ao objeto solicitado.</p>\n<ul>\n<li>O dispositivo está ligado a uma rede ativa?</li>\n<li>Pressione “Tentar novamente” para mudar para o modo ligado e recarregar a página.</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/android-components/components/support/ktx/src/main/res/values/strings.xml",
+   "string_id": "mozac_support_ktx_menu_call_with",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/support/ktx/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_support_ktx_menu_call_with"
+    ]
+   },
+   "fids": [
+    "d81bb23be0ff"
+   ],
+   "findings": [
+    "There is a stray space before the ellipsis."
+   ],
+   "source": "Call with…",
+   "original": "Chamar com …",
+   "text": "Chamar com…",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "add_login_hostname_invalid_text_3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "add_login_hostname_invalid_text_3"
+    ]
+   },
+   "fids": [
+    "7a0dfcb99425",
+    "dba2ef64616b"
+   ],
+   "findings": [
+    "`add_login_hostname_invalid_text_3` uses straight double quotes",
+    "This string uses straight double quotes, but the locale convention (and the source) uses curly double quotes."
+   ],
+   "source": "Web address must contain “https://” or “http://”",
+   "original": "O endereço web deve conter \"https://\" ou \"http://\"",
+   "text": "O endereço web deve conter “https://” ou “http://”",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "DE",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_summary_delete_browsing_data_on_quit_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_summary_delete_browsing_data_on_quit_2"
+    ]
+   },
+   "fids": [
+    "6918fc098ac4",
+    "2dbd06296e2f",
+    "3d2a44977059"
+   ],
+   "findings": [
+    "\"Exclui\" is the Brazilian Portuguese verb for delete; pt-PT uses \"Elimina\".",
+    "`preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes",
+    "Straight double quotes are used where the locale convention and the source use curly quotes."
+   ],
+   "source": "Automatically deletes browsing data when you select “Quit” from the main menu",
+   "original": "Exclui automaticamente os dados de navegação quando seleciona \"Sair\" no menu principal",
+   "text": "Elimina automaticamente os dados de navegação quando seleciona “Sair” no menu principal",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

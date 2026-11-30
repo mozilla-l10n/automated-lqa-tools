@@ -15,3 +15,5 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+ai_controls_block_dialog_what_will_be_blocked @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — auto-suggest (2026-11-30, string 184d296c): unreliable finding: A question-form heading above a list is natural and acceptable in Turkish; changing it would be a style choice.
+onboarding_marketing_redesign_learn_more @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — auto-suggest (2026-11-30, string 4e719f09): unreliable finding: A question-form link label is idiomatic in Turkish; dropping the question mark would also require rewording, so it's a preference.

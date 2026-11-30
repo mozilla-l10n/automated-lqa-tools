@@ -15,3 +15,5 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+other_default_search_engine_suggestion_header @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — auto-suggest (2026-11-30, string f46fbc92): unreliable finding: The interpunct separator is a plausible stylistic choice for a header and does not clearly constitute an error.
+top_sites_menu_sponsor_privacy @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — auto-suggest (2026-11-30, string 4b06011f): unreliable finding: The ampersand mirrors the source symbol; replacing it with 与 is a stylistic rewording rather than a clear defect.

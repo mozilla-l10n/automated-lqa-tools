@@ -1,0 +1,136 @@
+{
+ "project": "android",
+ "locale": "ar",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_permissions_content_description_item",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_permissions_content_description_item"
+    ]
+   },
+   "fids": [
+    "d8b9720e49c1"
+   ],
+   "findings": [
+    "There is an extra comma between the position number and \"of\" (من)."
+   ],
+   "source": "%1$s, %2$d of %3$d",
+   "original": "%1$s، %2$d، من %3$d",
+   "text": "%1$s، %2$d من %3$d",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/android-components/components/feature/downloads/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_downloads_time_remaining",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/downloads/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_downloads_time_remaining"
+    ]
+   },
+   "fids": [
+    "31c62ef0418c"
+   ],
+   "findings": [
+    "There is no space between the preposition \"في\" and the time-remaining value."
+   ],
+   "source": "in %1$s",
+   "original": "في%1$s",
+   "text": "في %1$s",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "close_tab_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "close_tab_title"
+    ]
+   },
+   "fids": [
+    "654f45ac95a2"
+   ],
+   "findings": [
+    "Uses curly quotes around the tab title where the locale convention is straight double quotes."
+   ],
+   "source": "Close tab %s",
+   "original": "إغلاق التبويب ”%s“",
+   "text": "إغلاق التبويب \"%s\"",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "download_item_in_progress_description_pending",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "download_item_in_progress_description_pending"
+    ]
+   },
+   "fids": [
+    "8ce7031e36bb"
+   ],
+   "findings": [
+    "Missing space after the slash between downloaded size and total size."
+   ],
+   "source": "%1$s / %2$s • pending",
+   "original": "%1$s /%2$s • قيد الانتظار",
+   "text": "%1$s / %2$s • قيد الانتظار",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_enhanced_tracking_protection_allow_list_dialog_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_enhanced_tracking_protection_allow_list_dialog_title"
+    ]
+   },
+   "fids": [
+    "84a6e8102b37"
+   ],
+   "findings": [
+    "There is a doubled space between \"تريد\" and \"تعطيل\"."
+   ],
+   "source": "Are you sure you want to turn off fixes?",
+   "original": "هل أنت متأكد من أنك تريد  تعطيل الإصلاحات؟",
+   "text": "هل أنت متأكد من أنك تريد تعطيل الإصلاحات؟",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}

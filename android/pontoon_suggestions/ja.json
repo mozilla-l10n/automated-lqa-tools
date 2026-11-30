@@ -1,0 +1,136 @@
+{
+ "project": "android",
+ "locale": "ja",
+ "suggestions": [
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_net_reset_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_net_reset_message"
+    ]
+   },
+   "fids": [
+    "6ac9de7cf2eb"
+   ],
+   "findings": [
+    "Missing sentence-final period after 再度試してください in the first paragraph."
+   ],
+   "source": "{ <p> }The network link was interrupted while negotiating a connection. Please try again.{ </p> }\n{ <ul> }\n{ <li> }The site could be temporarily unavailable or too busy. Try again in a few moments.{ </li> }\n{ <li> }If you are unable to load any pages, check your device’s data or Wi-Fi connection.{ </li> }\n{ </ul> }",
+   "original": "<p>ネットワーク接続の確立中にリンクが切れました。再度試してください</p>\n<ul>\n<li>このサイトが一時的に利用できなくなっていたり、サーバーの負荷が高すぎて接続できなくなっている可能性があります。しばらくしてから再度試してください。</li>\n<li>他のサイトも表示できない場合、端末のデータ接続や Wi-Fi 接続を確認してください。</li>\n</ul>",
+   "text": "<p>ネットワーク接続の確立中にリンクが切れました。再度試してください。</p>\n<ul>\n<li>このサイトが一時的に利用できなくなっていたり、サーバーの負荷が高すぎて接続できなくなっている可能性があります。しばらくしてから再度試してください。</li>\n<li>他のサイトも表示できない場合、端末のデータ接続や Wi-Fi 接続を確認してください。</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "add_login_hostname_invalid_text_3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "add_login_hostname_invalid_text_3"
+    ]
+   },
+   "fids": [
+    "ff4b3c2a23ad"
+   ],
+   "findings": [
+    "Closing curly quotes are wrong: opening quote used as closing quote in both quoted URLs."
+   ],
+   "source": "Web address must contain “https://” or “http://”",
+   "original": "ウェブアドレスには “https://“ または “http://“ が含まれている必要があります",
+   "text": "ウェブアドレスには “https://” または “http://” が含まれている必要があります",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "setup_checklist_subtitle_3_steps_first_step",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "setup_checklist_subtitle_3_steps_first_step"
+    ]
+   },
+   "fids": [
+    "2c1851478160"
+   ],
+   "findings": [
+    "Stray space before the fullwidth comma in \"3 ステップ中 、1 ステップ\"."
+   ],
+   "source": "Great start! You’ve completed 1 out of 3 steps.",
+   "original": "素晴らしいスタートです！ 3 ステップ中 、1 ステップを完了しました。",
+   "text": "素晴らしいスタートです！ 3 ステップ中、1 ステップを完了しました。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "setup_checklist_subtitle_5_steps_first_step",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "setup_checklist_subtitle_5_steps_first_step"
+    ]
+   },
+   "fids": [
+    "73f31b94aecc"
+   ],
+   "findings": [
+    "Stray space before the fullwidth comma in \"5 ステップ中 、1 ステップ\"."
+   ],
+   "source": "Great start! You’ve completed 1 out of 5 steps.",
+   "original": "素晴らしいスタートです！ 5 ステップ中 、1 ステップを完了しました。",
+   "text": "素晴らしいスタートです！ 5 ステップ中、1 ステップを完了しました。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  },
+  {
+   "date": "2026-11-30",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "setup_checklist_subtitle_6_steps_first_step",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "setup_checklist_subtitle_6_steps_first_step"
+    ]
+   },
+   "fids": [
+    "8bf8348afab5"
+   ],
+   "findings": [
+    "Stray space before the fullwidth comma in \"6 ステップ中 、1 ステップ\"."
+   ],
+   "source": "Great start! You’ve completed 1 out of 6 steps.",
+   "original": "素晴らしいスタートです！ 6 ステップ中 、1 ステップを完了しました。",
+   "text": "素晴らしいスタートです！ 6 ステップ中、1 ステップを完了しました。",
+   "status": "pending",
+   "status_date": "2026-11-30",
+   "comment": ""
+  }
+ ]
+}
