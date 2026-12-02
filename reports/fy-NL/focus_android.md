@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 6 of 251 |
+| **Strings reviewed this run** | 0 of 251 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -71,8 +71,8 @@ The count includes Firefox for Android's strings for this locale, which the same
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 21 | **curly-single** |
-| apostrophe | `typographic` 108 | **typographic** |
+| quotes | `curly-single` 26 | **curly-single** |
+| apostrophe | `typographic` 113 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `en` 6 | **en** |
 
@@ -84,14 +84,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (5)
+## 3. Open findings (0)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 3 |
-| 3 | Degraded language (grammar, spelling, terminology) | 2 |
+| 2 | Wrong content (says something other than the English) | 0 |
+| 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -100,37 +100,15 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `content_description_dismiss_input` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — "Dismiss" is translated as "Fuortsmite" (delete/throw away) instead of dismissing/closing the overlay.
-    - Current: `Fuortsmite`
-    - Source: `Dismiss`
-    - Suggest: `Slute`
-    - Per the developer comment the action dismisses the overlay and returns to the browser; ‘Fuortsmite’ means to discard/delete, which suggests data removal.
-- `dismiss_no_suggestions_prompt_button` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — "Dismiss" (close/hide the message) is translated as "Fuortsmite" (delete).
-    - Current: `Fuortsmite`
-    - Source: `Dismiss`
-    - Suggest: `Slute`
-    - The developer comment says the button dismisses a message; "Fuortsmite" means delete/remove, which conveys a destructive action not present in the source.
-- `preference_privacy_stealth_summary` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — Coordination makes "apps" and "taking screenshots" both objects of switching, distorting the meaning.
-    - Current: `Websiden ferstopje by wikseljen fan apps en meitsjen fan skermôfdrukken blokkearje.`
-    - Source: `Hide webpages when switching apps and block taking screenshots.`
-    - Suggest: `Websiden ferstopje by it wikseljen fan apps en it meitsjen fan skermôfdrukken blokkearje.`
-    - Source: hide webpages when switching apps AND block taking screenshots; current wording reads as "switching apps and taking screenshots".
+_Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
-- `phone_feature_blocked_step_permissions` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — Dutch word "Machtigingen" used instead of Frisian "Machtigingen" spelling/term.
-    - Current: `2. Tik op { <b> }Machtigingen{ </b> }`
-    - Source: `2. Tap { <b> }Permissions{ </b> }`
-    - Suggest: `2. Tik op { <b> }Tastimmingen{ </b> }`
-    - "Machtigingen" is Dutch; the Frisian term for Android permissions is "Tastimmingen" (or "Machtigings"), consistent with other permission strings.
+_Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `search_add_error_format` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — "search string" rendered as "sykterm" here but "syksterm" in search_add_error_empty_search on the same screen.
-    - Current: `sykterm`
-    - Source: `Check that search string matches Example format`
-    - Suggest: `syksterm`
-    - The same source term "search string" is translated inconsistently within the same settings surface (search_add_error_empty_search uses "syksterm").
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -146,13 +124,18 @@ _Nothing dismissed._
 
 _One line each in `locales/fy-NL/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (6)
+### Closed by the fixer (11)
 
 - `about_content` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-06, string 417523ee): Frisian orthography customarily omits diacritics on capital letters (cf. 'Us Heit', 'Us Mem'), so 'Us' is the expected capitalized form of 'ús'.
+- `content_description_dismiss_input` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-30, string be4fa543): unreliable finding: 'Fuortsmite' is a plausible Frisian rendering of 'Dismiss' for overlays; the claim it implies data deletion is not clearly established and 'Slute' is a preference.
 - `crash_report_send_crash_label` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-06, string 3b5342fa): Frisian customarily drops the circumflex on a capital initial (as in 'Us Mem'), so 'Ungelok-' is the normal capitalized spelling.
+- `dismiss_no_suggestions_prompt_button` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-30, string be4fa543): unreliable finding: 'Fuortsmite' is a plausible Frisian rendering of 'Dismiss' for a message; replacing it is a stylistic choice.
+- `phone_feature_blocked_step_permissions` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-30, string 9b1fcd65): unreliable finding: The string names an Android system menu item, which on Frisian users' devices is shown in Dutch ('Machtigingen'), so matching that label is likely intentional; the finding itself is self-contradictory.
 - `preference_advanced_summary` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-05, string 2f9db6da): The fy-NL tree writes capital Û as U (e.g. 'Untskoattelje'), and 'Untwikkelersark' is a correct compound for 'developer tools'.
 - `preference_crashes` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-05, string 790b91f0): Mozilla fy-NL uses 'ûngelok' (e.g. ûngelokrapporten) as the term for software crashes, and capital Û is written U in this tree (cf. 'Untskoattelje').
+- `preference_privacy_stealth_summary` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-30, string 4e36a264): unreliable finding: The sentence structure 'X ferstopje by ... en ... blokkearje' is understandable as is; adding articles is a stylistic clarification, not a clear error.
 - `preference_state_off` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-06, string 1c0d693a): Frisian customarily omits diacritics on capital letters, so 'Ut' is the normal capitalized form of 'út'.
+- `search_add_error_format` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-30, string 5d8e8bfc): unreliable finding: 'sykterm' is the regular Frisian compound (cf. 'sykmasine'); if anything the other string's 'syksterm' is the outlier, so changing this one is not confirmed as correct.
 - `show_biometric_button_text` — `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-06, string 3a59d31b): Frisian customarily omits diacritics on capital letters, so 'Untskoattelje' is the normal capitalized spelling of 'ûntskoattelje'.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/fy-NL/dismissed.txt` brings the finding back now._

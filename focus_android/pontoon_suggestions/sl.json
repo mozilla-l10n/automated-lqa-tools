@@ -234,9 +234,13 @@
    "source": "Certificate issued to:",
    "original": "Potrdilo izdano:",
    "text": "Potrdilo izdano za:",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515699,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/focus-for-android/mozilla-mobile/focus-android/app/src/main/res/values/strings.xml/?string=344972",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }
