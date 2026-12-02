@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,640 |
+| **Strings reviewed this run** | 56 of 2,675 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,18 @@ Also for sk: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `mozac_browser_errorpages_net_reset_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — The first paragraph has no full stop at the end.
+    - Current: `Skúste to znova{ </p> }`
+    - Source: `{ <p> }The network link was interrupted while negotiating a connection. Please try again.{ </p> } { <ul> } { <li> }The site could be temporarily unavailable or too busy. Try again in a few moments.{ </li> } { <li> }If y…`
+    - Suggest: `Skúste to znova.{ </p> }`
+    - The source sentence "Please try again." ends with a full stop, and the translation leaves it out.
+- `addresses_post_town` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — A spaced hyphen is used as a dash where the locale's house style is the en dash.
+    - Current: `Pošta - mesto`
+    - Source: `Post town`
+    - Suggest: `Pošta – mesto`
+    - The sk conventions use the en dash. A hyphen with a space on each side is standing in for a dash here.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,7 +54,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,640 |
+| Strings | 2,675 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -72,10 +81,10 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 13, `german-double` 7, `straight-double` 4 | _mixed_ |
+| quotes | `curly-double` 18, `german-double` 7, `straight-double` 4 | _mixed_ |
 | apostrophe | `straight` 2 | **straight** |
 | ellipsis | `char` 21 | **char** |
-| dash | `en` 4 | **en** |
+| dash | `en` 6 | **en** |
 | nbsp | `total` 8, `space-before-punctuation` 1 | **total** |
 
 ---
@@ -86,7 +95,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (46)
+## 3. Open findings (43)
 
 
 | Impact | Meaning | Count |
@@ -94,7 +103,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 25 |
 | 3 | Degraded language (grammar, spelling, terminology) | 18 |
-| 4 | Cosmetic (typography, spacing) | 3 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -326,21 +335,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `mozac_browser_errorpages_net_reset_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — The first paragraph has no full stop at the end.
-    - Current: `Skúste to znova{ </p> }`
-    - Source: `{ <p> }The network link was interrupted while negotiating a connection. Please try again.{ </p> } { <ul> } { <li> }The site could be temporarily unavailable or too busy. Try again in a few moments.{ </li> } { <li> }If y…`
-    - Suggest: `Skúste to znova.{ </p> }`
-    - The source sentence "Please try again." ends with a full stop, and the translation leaves it out.
-- `addresses_post_town` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — A spaced hyphen is used as a dash where the locale's house style is the en dash.
-    - Current: `Pošta - mesto`
-    - Source: `Post town`
-    - Suggest: `Pošta – mesto`
-    - The sk conventions use the en dash. A hyphen with a space on each side is standing in for a dash here.
-- `search_add_custom_engine_suggest_string_example_2` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — Uses English-style curly quotes instead of the Slovak „“ used in the sibling string.
-    - Current: `“%s”`
-    - Source: `Replace query with “%s”. Example: https://suggestqueries.google.com/complete/search?client=firefox&q=%s`
-    - Suggest: `„%s“`
-    - Slovak uses low-high quotes, and the matching search-string example string already uses „%s“.
+_Nothing in this category._
 
 ---
 
@@ -352,9 +347,9 @@ _Nothing dismissed._
 
 _One line each in `locales/sk/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `search_add_custom_engine_suggest_string_example_2` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — auto-suggest (2026-11-30, string bc812c8f): unreliable finding: Quote usage in the sk tree is split (curly-double 13, german-double 7) and the source itself uses “”, so this is not a confirmed defect.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/sk/dismissed.txt` brings the finding back now._
 
@@ -368,7 +363,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (2)
+### Fixed to date (4)
 
+- `mozac_browser_errorpages_net_reset_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — fixed 2026-12-02
+- `addresses_post_town` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-02
 - `preferences_privacy_report` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-11-02
 - `search_settings_menu_item` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-10-26

@@ -1630,5 +1630,29 @@
   "suggest": "Browser is geblokkeerd of wordt niet ondersteund",
   "summary": "The order of \"blocked\" and \"unsupported\" is swapped relative to the source.",
   "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "Wedstrijden en Uitslagen",
+  "dismissed_because": "",
+  "fid": "0c0ff686df1c",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-02",
+  "impact": 3,
+  "last_seen": "2026-12-02",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "In Dutch only the first word of a label is capitalized. \"Uitslagen\" is a common noun and should be lowercase.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "ea0bff2c",
+  "string_id": "wrex_widget_matches_and_results",
+  "suggest": "Wedstrijden en uitslagen",
+  "summary": "English title case was copied into Dutch, which uses sentence case for labels.",
+  "suppressed_by": ""
  }
 ]

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 15 of 2,640 |
+| **Strings reviewed this run** | 42 of 2,675 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,22 +18,36 @@ Also for hu: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (1)
 
-- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "more private" is rendered as "biztonságosabb" (more secure).
-    - Current: `hogy a böngészés biztonságosabb legyen`
-    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
-    - Suggest: `hogy a böngészés privátabb legyen`
-    - The source says the VPN makes browsing "more private", not "more secure". Privacy and security are different properties, so the Hungarian makes a different claim about what the feature does.
-- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "sign in" is translated as "regisztráljon" (register/sign up).
-    - Current: `vagy regisztráljon %2$d GB-ért`
-    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
-    - Suggest: `vagy jelentkezzen be %2$d GB-ért`
-    - The source and the developer comment both talk about signing in to a Mozilla account. "Regisztráljon" means creating an account, which is a different action and wrong for users who already have one.
+- `mozac_menu_customize_move_out_of` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-hu/strings.xml` — The action label is translated as a past-tense statement ("Moved out of") instead of an action name ("Move out of").
+    - Current: `Áthelyezve innen:`
+    - Source: `Move out of “%1$s”`
+    - Suggest: `Áthelyezés innen:`
+    - Per the comment, this is the label for an action, so it should be phrased as an action. "Áthelyezve" is a past participle that announces a finished move, which is the wording of the separate announcement string mozac_menu_customize_item_moved_out_of. The paired action string mozac_menu_customize_move_into correctly uses "Áthelyezés ide:".
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (4)
 
-_Nothing was fixed._
+- `certificate_warning_push_notification_pnw2_title` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Period added to a notification title that has no final punctuation in the source.
+    - Current: `A Firefox egy régebbi verzióját használja.`
+    - Source: `You’re on an older version of Firefox`
+    - Suggest: `A Firefox egy régebbi verzióját használja`
+    - The source title "You’re on an older version of Firefox" has no terminal punctuation; titles in this set (e.g. "Frissítés javasolt") are unpunctuated.
+- `micro_survey_feedback_confirmation` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Exclamation mark of the source replaced with a period.
+    - Current: `Köszönjük visszajelzését.`
+    - Source: `Thanks for your feedback!`
+    - Suggest: `Köszönjük a visszajelzését!`
+    - Source "Thanks for your feedback!" ends with an exclamation mark.
+- `nova_onboarding_tou_body_line_3` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Superfluous comma between the adverbial phrase and the subject.
+    - Current: `A böngésző fejlesztése érdekében, a Firefox`
+    - Source: `To help improve the browser, Firefox sends diagnostic and interaction data to Mozilla. %1$s`
+    - Suggest: `A böngésző fejlesztése érdekében a Firefox`
+    - Hungarian punctuation does not place a comma after a sentence-initial adverbial phrase here; the comma is an anglicism.
+- `onboarding_redesign_tou_body_three` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Superfluous comma between the adverbial clause and the subject.
+    - Current: `A böngésző fejlesztése érdekében, a Firefox`
+    - Source: `To help improve the browser, Firefox sends diagnostic and interaction data to Mozilla. %1$s`
+    - Suggest: `A böngésző fejlesztése érdekében a Firefox`
+    - Hungarian punctuation does not place a comma after a fronted purpose adverbial like "…érdekében" before the main clause subject.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -54,7 +68,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,640 |
+| Strings | 2,675 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -81,9 +95,9 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `polish-double` 21 | **polish-double** |
+| quotes | `polish-double` 26 | **polish-double** |
 | ellipsis | `char` 23 | **char** |
-| dash | `en` 4 | **en** |
+| dash | `en` 5 | **en** |
 
 ---
 
@@ -93,15 +107,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (128)
+## 3. Open findings (123)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 68 |
+| 2 | Wrong content (says something other than the English) | 69 |
 | 3 | Degraded language (grammar, spelling, terminology) | 54 |
-| 4 | Cosmetic (typography, spacing) | 6 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -149,6 +163,11 @@ _Nothing in this category._
     - Source: `{ <p> }The site responded to the network request in an unexpected way and the browser cannot continue.{ </p> }`
     - Suggest: `a böngésző nem tudja folytatni`
     - Source is simply "the browser cannot continue"; the added object changes the meaning.
+- `mozac_menu_customize_move_out_of` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-hu/strings.xml` — The action label is translated as a past-tense statement ("Moved out of") instead of an action name ("Move out of").
+    - Current: `Áthelyezve innen:`
+    - Source: `Move out of “%1$s”`
+    - Suggest: `Áthelyezés innen:`
+    - Per the comment, this is the label for an action, so it should be phrased as an action. "Áthelyezve" is a past participle that announces a finished move, which is the wording of the separate announcement string mozac_menu_customize_item_moved_out_of. The paired action string mozac_menu_customize_move_into correctly uses "Áthelyezés ide:".
 - `mozac_feature_addons_permissions_data_collection_browsingActivity_long_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-hu/strings.xml` — "browsing activity" is translated as "Böngészési információk" (browsing information) instead of "böngészési tevékenység".
     - Current: `Böngészési információk megosztása a kiegészítő fejlesztőjével`
     - Source: `Share browsing activity with extension developer`
@@ -304,16 +323,16 @@ _Nothing in this category._
     - Source: `Get started`
     - Suggest: `Kezdés`
     - The developer comment says this is the label for the button that starts the VPN authentication flow; "Kezdő lépések" means "getting-started steps", not the call to action "Get started".
-- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "more private" is rendered as "biztonságosabb" (more secure).
-    - Current: `hogy a böngészés biztonságosabb legyen`
-    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
-    - Suggest: `hogy a böngészés privátabb legyen`
-    - The source says the VPN makes browsing "more private", not "more secure". Privacy and security are different properties, so the Hungarian makes a different claim about what the feature does.
 - `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "sign in" is translated as "regisztráljon" (register/sign up).
     - Current: `vagy regisztráljon %2$d GB-ért`
     - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
     - Suggest: `vagy jelentkezzen be %2$d GB-ért`
     - The source and the developer comment both talk about signing in to a Mozilla account. "Regisztráljon" means creating an account, which is a different action and wrong for users who already have one.
+- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "more private" is rendered as "biztonságosabb" (more secure).
+    - Current: `hogy a böngészés biztonságosabb legyen`
+    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
+    - Suggest: `hogy a böngészés privátabb legyen`
+    - The source says the VPN makes browsing "more private", not "more secure". Privacy and security are different properties, so the Hungarian makes a different claim about what the feature does.
 - `ip_protection_onboarding_body_promo` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "more private" is translated as "biztonságosabb" (more secure) instead of "privátabb".
     - Current: `hogy a böngészés biztonságosabb legyen`
     - Source: `Turn it on to make your browsing more private and harder to trace. Try it now to get unlimited bandwidth through %1$s. %2$s`
@@ -404,12 +423,7 @@ _Nothing in this category._
     - Source: `Show search suggestions`
     - Suggest: `Keresési javaslatok megjelenítése`
     - Source is "Show search suggestions"; sibling strings (Show clipboard suggestions, Show recent searches, Show trending suggestions, Show voice search) all keep "megjelenítése". Here the action word is missing.
-- `preferences_show_sponsored_suggestions` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "Suggestions from sponsors" is translated as "Szponzorált javaslatok" (sponsored suggestions), losing the "from sponsors" source meaning and duplicating the summary's wording.
-    - Current: `Szponzorált javaslatok`
-    - Source: `Suggestions from sponsors`
-    - Suggest: `Javaslatok szponzoroktól`
-    - The source names the source of the suggestions (sponsors), parallel to "Suggestions from %1$s" which is correctly rendered as "Javaslatok a következőtől: %1$s".
-- _…and 9 more; see `state/` for the full list._
+- _…and 10 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -684,36 +698,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `add_to_tab_group_title` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Ellipsis added that is not in the source title "Add to".
-    - Current: `Hozzáadás…`
-    - Source: `Add to`
-    - Suggest: `Hozzáadás`
-    - Source is a plain title "Add to" with no ellipsis; the added ellipsis suggests a further dialog.
-- `bookmark_sort_menu_a_to_z` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Hyphen used instead of en dash / incorrect Hungarian suffix hyphenation in "A-tól Z-ig".
-    - Current: `Rendezés A-tól Z-ig`
-    - Source: `Sort by A to Z`
-    - Suggest: `Rendezés A–Z szerint`
-    - Hungarian orthography attaches suffixes to letters with a hyphen, which is used here, but the range convention in the locale uses an en dash; the string as written mixes conventions.
-- `certificate_warning_push_notification_pnw2_title` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Period added to a notification title that has no final punctuation in the source.
-    - Current: `A Firefox egy régebbi verzióját használja.`
-    - Source: `You’re on an older version of Firefox`
-    - Suggest: `A Firefox egy régebbi verzióját használja`
-    - The source title "You’re on an older version of Firefox" has no terminal punctuation; titles in this set (e.g. "Frissítés javasolt") are unpunctuated.
-- `micro_survey_feedback_confirmation` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Exclamation mark of the source replaced with a period.
-    - Current: `Köszönjük visszajelzését.`
-    - Source: `Thanks for your feedback!`
-    - Suggest: `Köszönjük a visszajelzését!`
-    - Source "Thanks for your feedback!" ends with an exclamation mark.
-- `nova_onboarding_tou_body_line_3` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Superfluous comma between the adverbial phrase and the subject.
-    - Current: `A böngésző fejlesztése érdekében, a Firefox`
-    - Source: `To help improve the browser, Firefox sends diagnostic and interaction data to Mozilla. %1$s`
-    - Suggest: `A böngésző fejlesztése érdekében a Firefox`
-    - Hungarian punctuation does not place a comma after a sentence-initial adverbial phrase here; the comma is an anglicism.
-- `onboarding_redesign_tou_body_three` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Superfluous comma between the adverbial clause and the subject.
-    - Current: `A böngésző fejlesztése érdekében, a Firefox`
-    - Source: `To help improve the browser, Firefox sends diagnostic and interaction data to Mozilla. %1$s`
-    - Suggest: `A böngésző fejlesztése érdekében a Firefox`
-    - Hungarian punctuation does not place a comma after a fronted purpose adverbial like "…érdekében" before the main clause subject.
+_Nothing in this category._
 
 ---
 
@@ -725,9 +710,10 @@ _Nothing dismissed._
 
 _One line each in `locales/hu/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (2)
 
-_Nothing closed by the fixer._
+- `add_to_tab_group_title` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — auto-suggest (2026-11-30, string 05f888f5): unreliable finding: "Add to" is an incomplete phrase leading to a choice; marking it with an ellipsis in Hungarian is a plausible stylistic choice, not a clear error.
+- `bookmark_sort_menu_a_to_z` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — auto-suggest (2026-11-30, string 6d8726b9): Hungarian orthography requires a hyphen when attaching suffixes to letters (A-tól, Z-ig); this is not a range dash, so the en dash convention does not apply.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/hu/dismissed.txt` brings the finding back now._
 
@@ -741,6 +727,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (4)
 
-_Nothing fixed yet._
+- `certificate_warning_push_notification_pnw2_title` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — fixed 2026-12-02
+- `micro_survey_feedback_confirmation` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — fixed 2026-12-02
+- `nova_onboarding_tou_body_line_3` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — fixed 2026-12-02
+- `onboarding_redesign_tou_body_three` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — fixed 2026-12-02

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 2,393 |
+| **Strings reviewed this run** | 0 of 2,393 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,393 |
-| Missing strings | 247 |
+| Missing strings | 282 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,15 +62,16 @@ _Nothing retired._
 
 ### Completeness
 
-**247 strings** are not translated yet, concentrated in:
+**282 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — 165
+- `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — 184
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-th/strings.xml` — 37
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-th/strings.xml` — 27
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-th/strings.xml` — 22
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-th/strings.xml` — 18
 - `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-th/strings.xml` — 8
 - `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-th/strings.xml` — 5
 - `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-th/strings.xml` — 2
+- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-th/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 

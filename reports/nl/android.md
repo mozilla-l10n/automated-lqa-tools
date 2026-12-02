@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 39 of 2,640 |
+| **Strings reviewed this run** | 38 of 2,675 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,11 +20,11 @@ Also for nl: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ### 🆕 New findings (1)
 
-- `preferences_enable_sync_summary_sync_disabled_2` — `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — The Dutch says saved data is used inside the account, not that the data saved in the account is being used.
-    - Current: `Opgeslagen gegevens worden in uw account gebruikt.`
-    - Source: `Using saved data in your account.`
-    - Suggest: `Opgeslagen gegevens in uw account worden gebruikt.`
-    - The source 'Using saved data in your account' and the developer comment (it explains where synced data comes from) mean data already stored in the account is used. The Dutch word order attaches 'in uw account' to 'gebruikt', which says the data is used in the account.
+- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — English title case was copied into Dutch, which uses sentence case for labels.
+    - Current: `Wedstrijden en Uitslagen`
+    - Source: `Matches and Results`
+    - Suggest: `Wedstrijden en uitslagen`
+    - In Dutch only the first word of a label is capitalized. "Uitslagen" is a common noun and should be lowercase.
 
 ### ✅ Fixed since the last run (0)
 
@@ -49,7 +49,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,640 |
+| Strings | 2,675 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -76,11 +76,11 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 20 | **curly-single** |
-| apostrophe | `typographic` 50 | **typographic** |
+| quotes | `curly-single` 25 | **curly-single** |
+| apostrophe | `typographic` 55 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `en` 6 | **en** |
-| register | `formal` 433 | **formal** |
+| register | `formal` 438 | **formal** |
 
 ---
 
@@ -90,14 +90,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (2)
+## 3. Open findings (3)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 1 |
-| 3 | Degraded language (grammar, spelling, terminology) | 1 |
+| 3 | Degraded language (grammar, spelling, terminology) | 2 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -119,6 +119,11 @@ _Nothing in this category._
     - Source: `Scan to finish pairing with your computer`
     - Suggest: `Scan om het koppelen met uw computer te voltooien`
     - In Dutch, a verb used as a noun as the object of 'om … te voltooien' needs the article 'het'. Without it the sentence is ungrammatical.
+- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — English title case was copied into Dutch, which uses sentence case for labels.
+    - Current: `Wedstrijden en Uitslagen`
+    - Source: `Matches and Results`
+    - Suggest: `Wedstrijden en uitslagen`
+    - In Dutch only the first word of a label is capitalized. "Uitslagen" is a common noun and should be lowercase.
 
 ### D. Terminology, register & consistency
 

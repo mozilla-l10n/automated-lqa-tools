@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 15 of 2,640 |
+| **Strings reviewed this run** | 38 of 2,675 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,18 @@ Also for es-AR: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `ip_protection_settings_message_gpi_reset_upsell_message` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the formal usted imperative instead of es-AR voseo.
+    - Current: `Active la VPN`
+    - Source: `Turn on VPN for an extra privacy boost, free every month.`
+    - Suggest: `Activá la VPN`
+    - The es-AR locale addresses the user with voseo (e.g. "Cambiá", "Ingresá" in this same batch); "Active" is the usted form and breaks the established register.
+- `ip_protection_settings_message_gpi_upsell_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the formal usted imperative instead of es-AR voseo.
+    - Current: `Aumente el límite`
+    - Source: `Boost your VPN data limit to %1$s GB`
+    - Suggest: `Aumentá el límite`
+    - The es-AR locale addresses the user with voseo (e.g. "Cambiá", "Ingresá"); "Aumente" is the usted form and breaks the established register.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +54,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,640 |
+| Strings | 2,675 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -72,7 +81,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 20 | **curly-double** |
+| quotes | `curly-double` 25 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
 | inverted marks | `open-question` 113, `open-exclamation` 26 | **open-question** |
 
@@ -84,14 +93,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (101)
+## 3. Open findings (103)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 41 |
-| 3 | Degraded language (grammar, spelling, terminology) | 60 |
+| 3 | Degraded language (grammar, spelling, terminology) | 62 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -526,6 +535,16 @@ _Nothing in this category._
     - Source: `You’ve used all %1$d GB of your VPN data. Access resets next month.`
     - Suggest: `Usaste los %1$d GB de datos de tu VPN.`
     - The source "You’ve used all %1$d GB of your VPN data" addresses the user directly; the rest of the batch uses voseo/informal forms ("Probá de nuevo", "para vos"), so "su" breaks the locale's established form of address.
+- `ip_protection_settings_message_gpi_reset_upsell_message` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the formal usted imperative instead of es-AR voseo.
+    - Current: `Active la VPN`
+    - Source: `Turn on VPN for an extra privacy boost, free every month.`
+    - Suggest: `Activá la VPN`
+    - The es-AR locale addresses the user with voseo (e.g. "Cambiá", "Ingresá" in this same batch); "Active" is the usted form and breaks the established register.
+- `ip_protection_settings_message_gpi_upsell_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the formal usted imperative instead of es-AR voseo.
+    - Current: `Aumente el límite`
+    - Source: `Boost your VPN data limit to %1$s GB`
+    - Suggest: `Aumentá el límite`
+    - The es-AR locale addresses the user with voseo (e.g. "Cambiá", "Ingresá"); "Aumente" is the usted form and breaks the established register.
 - `nova_onboarding_sync_pairing_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses formal usted ("Vaya… su computadora") instead of the voseo that es-AR uses to address the user.
     - Current: `Vaya a { <b> }firefox.com/pair{ </b> } en su computadora`
     - Source: `No QR code? Go to { <b> }firefox.com/pair{ </b> } on your computer.`

@@ -1868,9 +1868,13 @@
    "source": "Hide section",
    "original": "隱藏段落",
    "text": "隱藏區段",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515691,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox-for-android/mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml/?string=344688",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1894,9 +1898,13 @@
    "source": "Unhide section",
    "original": "取消隱藏段落",
    "text": "取消隱藏區段",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515692,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox-for-android/mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml/?string=344689",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1920,9 +1928,14 @@
    "source": "Dismiss",
    "original": "知道了！",
    "text": "關閉",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "dismissal": "ip_protection_settings_message_dismiss @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; likely reason (inferred): The string ID points to a visible dismiss button on a settings message, not an accessibility description, and 知道了！ is a normal, valid acknowledgement label for that button, so the finding was likely wrong.",
+   "pontoon_pk": 12515693,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=345248",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   }
  ]
 }

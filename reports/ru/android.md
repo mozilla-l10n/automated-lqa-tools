@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 15 of 2,640 |
+| **Strings reviewed this run** | 42 of 2,675 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,40 @@ Also for ru: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Sports "Matches" is translated as «Совпадения» (coincidences/search matches) instead of «Матчи».
+    - Current: `Совпадения и результаты`
+    - Source: `Matches and Results`
+    - Suggest: `Матчи и результаты`
+    - The developer comment says this is a sports widget item that opens the team's matches and results page. «Совпадения» means coincidences or matches in a search, not sports games.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (5)
 
-_Nothing was fixed._
+- `mozac_feature_downloads_third_party_app_chooser_dialog_title` — `mozilla-mobile/android-components/components/feature/downloads/src/main/res/values-ru/strings.xml` — Missing comma before the adverbial participle «используя».
+    - Current: `Завершить действие используя`
+    - Source: `Complete action using`
+    - Suggest: `Завершить действие с помощью`
+    - In Russian a деепричастный оборот requires a comma («Завершить действие, используя»); the usual chooser-dialog wording is «Завершить действие с помощью».
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — The English conjunction "or" was left untranslated and the typographic quotes were replaced with straight double quotes.
+    - Current: `Сетевой адрес должен содержать "https://" or "http://"`
+    - Source: `Web address must contain “https://” or “http://”`
+    - Suggest: `Сетевой адрес должен содержать «https://» или «http://»`
+    - The source reads “https://” or “http://”; the Russian keeps the English word "or" and uses straight quotes instead of the locale's guillemets.
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
+    - Current: `Сетевой адрес должен содержать "https://" or "http://"`
+    - Source: `Web address must contain “https://” or “http://”`
+    - The locale's quote convention is `guillemet` (47 occurrences).
+- `preference_search_address_bar_fx_suggest` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Hyphen used instead of an em dash as separator.
+    - Current: `Адресная строка - Firefox Suggest`
+    - Source: `Address bar - Firefox Suggest`
+    - Suggest: `Адресная строка — Firefox Suggest`
+    - Russian typography uses an em dash as a separator; the locale's house dash is the em dash.
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
+    - Current: `Автоматически удаляет данные просмотра сети, когда вы выбираете "Выйти" в главном меню`
+    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
+    - Suggest: `«Выйти»`
+    - The locale's quote convention is `guillemet` (47 occurrences).
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,7 +72,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,640 |
+| Strings | 2,675 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -58,7 +85,7 @@ _Nothing retired._
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 2 |
+| Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
@@ -72,10 +99,10 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 47, `straight-double` 2 | **guillemet** |
+| quotes | `guillemet` 53 | **guillemet** |
 | ellipsis | `char` 21 | **char** |
-| dash | `em` 7 | **em** |
-| register | `informal` 161, `formal` 476 | _mixed_ |
+| dash | `em` 8 | **em** |
+| register | `informal` 165, `formal` 478 | _mixed_ |
 
 ---
 
@@ -85,7 +112,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (134)
+## 3. Open findings (130)
 
 
 | Impact | Meaning | Count |
@@ -93,7 +120,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 82 |
 | 3 | Degraded language (grammar, spelling, terminology) | 47 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -211,11 +238,6 @@ _Nothing in this category._
     - Source: `Selected language`
     - Suggest: `Выбранный язык`
     - The content description marks the tick on the selected language; "Текущий" means "current", not "selected".
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — The English conjunction "or" was left untranslated and the typographic quotes were replaced with straight double quotes.
-    - Current: `Сетевой адрес должен содержать "https://" or "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - Suggest: `Сетевой адрес должен содержать «https://» или «http://»`
-    - The source reads “https://” or “http://”; the Russian keeps the English word "or" and uses straight quotes instead of the locale's guillemets.
 - `add_tab` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "Add tab" is translated as "Open tab", inconsistent with add_private_tab which uses "Добавить".
     - Current: `Открыть вкладку`
     - Source: `Add tab`
@@ -401,6 +423,11 @@ _Nothing in this category._
     - Source: `DRM-controlled content`
     - Suggest: `Содержимое, защищённое DRM`
     - The source and developer comment refer to DRM/EME-controlled content, not copyright protection generally.
+- `preferences_category_delete_or_remove_downloads` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "Delete or remove downloads" is rendered as "Удаление или уничтожение загрузки", using "уничтожение" (destruction) and a singular noun.
+    - Current: `Удаление или уничтожение загрузки`
+    - Source: `Delete or remove downloads`
+    - Suggest: `Удаление или удаление загрузок с устройства`
+    - The source distinguishes deleting the download record from removing the file; "уничтожение" (destruction) is not the meaning, and "загрузки" singular contradicts the plural "downloads".
 - _…and 25 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
@@ -636,25 +663,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `mozac_feature_downloads_third_party_app_chooser_dialog_title` — `mozilla-mobile/android-components/components/feature/downloads/src/main/res/values-ru/strings.xml` — Missing comma before the adverbial participle «используя».
-    - Current: `Завершить действие используя`
-    - Source: `Complete action using`
-    - Suggest: `Завершить действие с помощью`
-    - In Russian a деепричастный оборот requires a comma («Завершить действие, используя»); the usual chooser-dialog wording is «Завершить действие с помощью».
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
-    - Current: `Сетевой адрес должен содержать "https://" or "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - The locale's quote convention is `guillemet` (47 occurrences).
-- `preference_search_address_bar_fx_suggest` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Hyphen used instead of an em dash as separator.
-    - Current: `Адресная строка - Firefox Suggest`
-    - Source: `Address bar - Firefox Suggest`
-    - Suggest: `Адресная строка — Firefox Suggest`
-    - Russian typography uses an em dash as a separator; the locale's house dash is the em dash.
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
-    - Current: `Автоматически удаляет данные просмотра сети, когда вы выбираете "Выйти" в главном меню`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - Suggest: `«Выйти»`
-    - The locale's quote convention is `guillemet` (47 occurrences).
+_Nothing in this category._
 
 ---
 
@@ -682,6 +691,11 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (1)
+### Fixed to date (6)
 
+- `mozac_feature_downloads_third_party_app_chooser_dialog_title` — `mozilla-mobile/android-components/components/feature/downloads/src/main/res/values-ru/strings.xml` — fixed 2026-12-02
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — fixed 2026-12-02
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — fixed 2026-12-02
+- `preference_search_address_bar_fx_suggest` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — fixed 2026-12-02
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — fixed 2026-12-02
 - `mozac_summarize_paywalled_content_error_title` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-ru/strings.xml` — fixed 2026-09-07

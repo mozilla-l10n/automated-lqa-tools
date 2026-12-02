@@ -144,6 +144,54 @@
   "suppressed_by": ""
  },
  {
+  "category": "E",
+  "check": "llm",
+  "current": "“%1$s”",
+  "dismissed_because": "",
+  "fid": "2fad46a3859b",
+  "file": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-02",
+  "impact": 4,
+  "last_seen": "2026-12-02",
+  "locale": "sv-SE",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "Swedish quotes are ”…”. The related announcement strings on this surface (mozac_menu_customize_item_moved_into/out_of) already use ”%2$s”.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "a421ba3a",
+  "string_id": "mozac_menu_customize_move_into",
+  "suggest": "”%1$s”",
+  "summary": "English-style opening quotation mark “ used instead of the Swedish ”.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "E",
+  "check": "llm",
+  "current": "“%1$s”",
+  "dismissed_because": "",
+  "fid": "395b3640353c",
+  "file": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-02",
+  "impact": 4,
+  "last_seen": "2026-12-02",
+  "locale": "sv-SE",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "Swedish quotes are ”…”. The related announcement strings on this surface already use ”%2$s”.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "278b4ba5",
+  "string_id": "mozac_menu_customize_move_out_of",
+  "suggest": "”%1$s”",
+  "summary": "English-style opening quotation mark “ used instead of the Swedish ”.",
+  "suppressed_by": ""
+ },
+ {
   "category": "D",
   "check": "llm",
   "current": "Visa meddelanden till dig",
@@ -1280,7 +1328,7 @@
   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
   "first_seen": "2026-10-16",
   "impact": 2,
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "locale": "sv-SE",
   "origin": {},
   "rationale": "In the source this string quotes “Never translate this site”, which is exactly the value of `translation_option_bottom_sheet_never_translate_site` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.",

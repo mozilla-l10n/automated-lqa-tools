@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "category": "E",
+  "check": "llm",
+  "current": "Remove Widget",
+  "dismissed_because": "",
+  "fid": "407c7caf3cad",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-02",
+  "impact": 4,
+  "last_seen": "2026-12-02",
+  "locale": "en-CA",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "en-CA follows en-US capitalization, and no en-CA convention calls for title case. Other menu items in this batch, such as \"Move up\" and \"Move down\", use sentence case, so this one is inconsistent.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "2e5547bc",
+  "string_id": "wrex_widget_remove_widget",
+  "suggest": "Remove widget",
+  "summary": "The menu item uses title case (\"Remove Widget\") where the en-US source and Android menu style use sentence case.",
+  "suppressed_by": ""
+ }
+]

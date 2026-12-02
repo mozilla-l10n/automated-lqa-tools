@@ -76,9 +76,13 @@
    "source": "Tap to copy the URL for this app",
    "original": "Toca para copiar la URL de esta aplicación.",
    "text": "Toca para copiar la URL de esta aplicación",
-   "status": "pending",
-   "status_date": "2026-10-12",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12281758,
+   "pontoon_url": "https://pontoon.mozilla.org/es-ES/firefox-for-android/mozilla-mobile/android-components/components/feature/pwa/src/main/res/values/strings.xml/?string=213822",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-10-12",
@@ -154,9 +158,13 @@
    "source": "Automatically deletes browsing data when you select “Quit” from the main menu",
    "original": "Eliminar automáticamente los datos de navegación cuando selecciones \"Salir\" en el menú principal",
    "text": "Eliminar automáticamente los datos de navegación cuando selecciones “Salir” en el menú principal",
-   "status": "pending",
-   "status_date": "2026-10-12",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12281759,
+   "pontoon_url": "https://pontoon.mozilla.org/es-ES/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=203369",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-10-12",

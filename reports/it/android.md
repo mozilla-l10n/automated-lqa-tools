@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 17 of 2,640 |
+| **Strings reviewed this run** | 38 of 2,675 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,18 +22,9 @@ Also for it: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 _No new findings._
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `mozac_menu_customize_named_section` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-it/strings.xml` — Uses guillemets instead of the locale's curly double quotes.
-    - Current: `«%1$s»`
-    - Source: `Section “%1$s”: %2$s`
-    - Suggest: `“%1$s”`
-    - Locale convention is curly-double quotes; sibling strings on the same screen use “%1$s”.
-- `mozac_menu_customize_unnamed_section` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-it/strings.xml` — Uses guillemets instead of the locale's curly double quotes.
-    - Current: `«%1$s»`
-    - Source: `Section “%1$s”`
-    - Suggest: `“%1$s”`
-    - Locale convention is curly-double quotes; sibling strings on the same screen use “%1$s”.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -54,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,640 |
+| Strings | 2,675 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -81,11 +72,11 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 27 | **curly-double** |
-| apostrophe | `typographic` 174 | **typographic** |
+| quotes | `curly-double` 32 | **curly-double** |
+| apostrophe | `typographic` 177 | **typographic** |
 | ellipsis | `char` 23 | **char** |
-| dash | `em` 2 | **em** |
-| register | `informal` 88, `formal` 4 | **informal** |
+| dash | `em` 2, `en` 1 | _mixed_ |
+| register | `informal` 89, `formal` 4 | **informal** |
 
 ---
 

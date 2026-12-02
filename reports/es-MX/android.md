@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 71 of 2,507 |
+| **Strings reviewed this run** | 23 of 2,528 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,31 +18,13 @@ Also for es-MX: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (3)
+### 🆕 New findings (0)
 
-- `mozac_feature_listentopage_voice_options_tts_settings` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — "Text-to-speech" is translated as "screen reading", which is a different Android feature.
-    - Current: `lectura de pantalla`
-    - Source: `Text-to-speech settings`
-    - Suggest: `texto a voz`
-    - The comment says the item opens the Android system text-to-speech settings. "Lectura de pantalla" means screen reader (e.g. TalkBack), which is a different setting, so users are told the wrong thing.
-- `mozac_feature_listentopage_playback_speed_option` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — The multiplication sign × is replaced with a capital letter X.
-    - Current: `%1$sX`
-    - Source: `%1$s×`
-    - Suggest: `%1$s×`
-    - The source uses the multiplication sign × for the speed multiplier. A capital X is a different character.
-- `mozac_feature_listentopage_playback_speed_option_default` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — The multiplication sign × is replaced with a capital letter X.
-    - Current: `1X`
-    - Source: `1× (Default)`
-    - Suggest: `1×`
-    - The source uses the multiplication sign × ("1×"). The translation uses a capital letter X instead.
+_No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `protection_panel_etp_toggle_label` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — "Enhanced Tracking Protection" rendered inconsistently with the established term used elsewhere in the same panel.
-    - Current: `Protección de seguimiento mejorada`
-    - Source: `Enhanced Tracking Protection`
-    - Suggest: `Protección contra el rastreo mejorada`
-    - Sibling strings in the same protection panel use "rastreo"/"rastreadores" (e.g. "protección contra el rastreo", "Los rastreadores no están bloqueados"); using "seguimiento" here is inconsistent.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -63,8 +45,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,507 |
-| Missing strings | 133 |
+| Strings | 2,528 |
+| Missing strings | 147 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -80,12 +62,12 @@ _Nothing retired._
 
 ### Completeness
 
-**133 strings** are not translated yet, concentrated in:
+**147 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — 108
+- `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — 114
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-es-rMX/strings.xml` — 23
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — 9
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-es-rMX/strings.xml` — 8
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rMX/strings.xml` — 8
+- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-es-rMX/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -100,8 +82,8 @@ The count includes Focus for Android's strings for this locale, which the same t
 | quotes | `curly-double` 22 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
-| inverted marks | `open-question` 107, `open-exclamation` 29 | **open-question** |
-| register | `informal` 182, `formal` 12 | **informal** |
+| inverted marks | `open-question` 109, `open-exclamation` 29 | **open-question** |
+| register | `informal` 184, `formal` 12 | **informal** |
 
 ---
 

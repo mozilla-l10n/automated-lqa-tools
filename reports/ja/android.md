@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 68 of 2,640 |
+| **Strings reviewed this run** | 3 of 2,640 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,640 |
-| Missing strings | 0 |
+| Missing strings | 35 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,7 +62,13 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**35 strings** are not translated yet, concentrated in:
+
+- `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — 19
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ja/strings.xml` — 15
+- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-ja/strings.xml` — 1
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -84,7 +90,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (141)
+## 3. Open findings (140)
 
 
 | Impact | Meaning | Count |
@@ -92,7 +98,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 110 |
 | 3 | Degraded language (grammar, spelling, terminology) | 25 |
-| 4 | Cosmetic (typography, spacing) | 6 |
+| 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -530,11 +536,6 @@ _Nothing in this category._
     - Source: `Web address must contain “https://” or “http://”`
     - Suggest: `“https://” または “http://”`
     - The source uses “https://” and “http://” with proper closing right double quotation marks; the target repeats the left quote as the closing mark.
-- `ip_protection_menu_limit_reached` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — Missing space between the GB unit and the following Japanese text, inconsistent with other VPN strings.
-    - Current: `%1$d GBの上限に達しました`
-    - Source: `%1$d GB limit reached`
-    - Suggest: `%1$d GB の上限に達しました`
-    - Other strings in the same feature (e.g. ip_protection_data_limit_reached_description) use a space after "GB" before Japanese text.
 - `setup_checklist_subtitle_3_steps_first_step` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — Stray space before the fullwidth comma in "3 ステップ中 、1 ステップ".
     - Current: `3 ステップ中 、1 ステップを完了しました。`
     - Source: `Great start! You’ve completed 1 out of 3 steps.`
@@ -561,9 +562,9 @@ _Nothing dismissed._
 
 _One line each in `locales/ja/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `ip_protection_menu_limit_reached` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — auto-suggest (2026-11-30, string f8fee61c): unreliable finding: Spacing between a Latin unit and Japanese particle is a stylistic choice with no measured locale convention; "GBの" is acceptable.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/ja/dismissed.txt` brings the finding back now._
 

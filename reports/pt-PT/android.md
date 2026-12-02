@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 16 of 2,640 |
+| **Strings reviewed this run** | 42 of 2,675 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,63 @@ Also for pt-PT: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md)
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `mozac_menu_customize_item_moved_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-pt-rPT/strings.xml` — Participle is plural although it refers to a single moved item.
+    - Current: `%1$s movidos para`
+    - Source: `%1$s moved into “%2$s”`
+    - Suggest: `%1$s movido para`
+    - %1$s is the name of one menu item (e.g. "Bookmarks"); the sibling string mozac_menu_customize_item_moved_out_of correctly uses the singular "movido".
+- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "Matches" in a sports context is translated as "correspondências" (correspondences) instead of games.
+    - Current: `Correspondências e resultados`
+    - Source: `Matches and Results`
+    - Suggest: `Jogos e resultados`
+    - The developer comment says this is a sports widget that opens the team's matches and results page, so "matches" means games, not things that correspond.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (9)
 
-_Nothing was fixed._
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-pt-rPT/strings.xml` — "device" is rendered as "computador" (computer) on a mobile error page.
+    - Current: `O computador está ligado a uma rede ativa?`
+    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
+    - Suggest: `O dispositivo está ligado a uma rede ativa?`
+    - The source says "Is the device connected…". This is an Android app, and other strings on the same surface use "dispositivo".
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-pt-rPT/strings.xml` — `mozac_browser_errorpages_offline_message` uses straight double quotes
+    - Current: `{ <p> }O navegador está a operar no modo desligado e não consegue estabelecer ligação ao objeto solicitado.{ </p> } { <ul> } { <li> }O computador está ligado a uma rede ativa?{ </li> } { <li> }Pressione "Tentar novament…`
+    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
+    - The locale's quote convention is `curly-double` (18 occurrences).
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-pt-rPT/strings.xml` — The quotes around the button name are straight, not the locale's curly double quotes.
+    - Current: `"Tentar novamente"`
+    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
+    - Suggest: `“Tentar novamente”`
+    - pt-PT uses curly double quotes, and the source uses curly quotes too.
+- `mozac_support_ktx_menu_call_with` — `mozilla-mobile/android-components/components/support/ktx/src/main/res/values-pt-rPT/strings.xml` — There is a stray space before the ellipsis.
+    - Current: `Chamar com …`
+    - Source: `Call with…`
+    - Suggest: `Chamar com…`
+    - The source and the sibling strings ("Enviar e-mail com…", "Partilhar com…") attach the ellipsis directly to the word.
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
+    - Current: `O endereço web deve conter "https://" ou "http://"`
+    - Source: `Web address must contain “https://” or “http://”`
+    - The locale's quote convention is `curly-double` (18 occurrences).
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — This string uses straight double quotes, but the locale convention (and the source) uses curly double quotes.
+    - Current: `"https://" ou "http://"`
+    - Source: `Web address must contain “https://” or “http://”`
+    - Suggest: `“https://” ou “http://”`
+    - The locale convention is curly double quotes, and the en-US source also uses “ ”.
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "Exclui" is the Brazilian Portuguese verb for delete; pt-PT uses "Elimina".
+    - Current: `Exclui automaticamente`
+    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
+    - Suggest: `Elimina automaticamente`
+    - In pt-PT, "excluir" means to exclude or leave something out, not to delete. pt-PT uses "eliminar" for deleting data.
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
+    - Current: `Exclui automaticamente os dados de navegação quando seleciona "Sair" no menu principal`
+    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
+    - The locale's quote convention is `curly-double` (18 occurrences).
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — Straight double quotes are used where the locale convention and the source use curly quotes.
+    - Current: `"Sair"`
+    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
+    - Suggest: `“Sair”`
+    - The pt-PT convention is curly double quotes, and the source also uses curly quotes.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,7 +95,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,640 |
+| Strings | 2,675 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -58,7 +108,7 @@ _Nothing retired._
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 3 |
+| Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
@@ -70,7 +120,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 18, `straight-double` 3 | **curly-double** |
+| quotes | `curly-double` 25 | **curly-double** |
 | apostrophe | `typographic` 1 | **typographic** |
 | ellipsis | `char` 19 | **char** |
 | dash | `em` 1, `en` 1 | _mixed_ |
@@ -84,7 +134,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (71)
+## 3. Open findings (63)
 
 
 | Impact | Meaning | Count |
@@ -92,7 +142,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 23 |
 | 3 | Degraded language (grammar, spelling, terminology) | 38 |
-| 4 | Cosmetic (typography, spacing) | 10 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -105,11 +155,6 @@ _Nothing in this category._
     - Source: `{ <p> }The requested site did not respond to a connection request and the browser has stopped waiting for a reply.{ </p> } { <ul> } { <li> }Could the server be experiencing high demand or a temporary outage? Try again l…`
     - Suggest: `Verifique a ligação do dispositivo à rede`
     - The source says “the device’s network connection” and “Is your device or network protected”. This is an Android app, so “computador” is wrong. The same error appears in “O seu computador ou rede estão protegidos”, which should be “O seu dispositivo ou rede estão protegidos”.
-- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-pt-rPT/strings.xml` — "device" is rendered as "computador" (computer) on a mobile error page.
-    - Current: `O computador está ligado a uma rede ativa?`
-    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
-    - Suggest: `O dispositivo está ligado a uma rede ativa?`
-    - The source says "Is the device connected…". This is an Android app, and other strings on the same surface use "dispositivo".
 - `mozac_browser_errorpages_redirect_loop_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-pt-rPT/strings.xml` — "your device" is rendered as "do seu computador".
     - Current: `e não do seu computador`
     - Source: `{ <p> }The browser has stopped trying to retrieve the requested item. The site is redirecting the request in a way that will never complete.{ </p> } { <ul> } { <li> }Have you disabled or blocked cookies required by this…`
@@ -215,6 +260,11 @@ _Nothing in this category._
     - Source: `Translating`
     - Suggest: `A traduzir`
     - The developer comment says this inactive button text indicates a translation is currently in progress; pt-PT expresses that with "A traduzir", whereas "Tradução" is just the noun.
+- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "Matches" in a sports context is translated as "correspondências" (correspondences) instead of games.
+    - Current: `Correspondências e resultados`
+    - Source: `Matches and Results`
+    - Suggest: `Jogos e resultados`
+    - The developer comment says this is a sports widget that opens the team's matches and results page, so "matches" means games, not things that correspond.
 
 ### C. Grammar, agreement & spelling
 
@@ -228,6 +278,11 @@ _Nothing in this category._
     - Source: `{ <p> }The browser has stopped trying to retrieve the requested item. The site is redirecting the request in a way that will never complete.{ </p> } { <ul> } { <li> }Have you disabled or blocked cookies required by this…`
     - Suggest: `cookies que são necessários`
     - The same string later uses "os cookies do site" (masculine), so the agreement in "necessárias" is wrong and inconsistent.
+- `mozac_menu_customize_item_moved_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-pt-rPT/strings.xml` — Participle is plural although it refers to a single moved item.
+    - Current: `%1$s movidos para`
+    - Source: `%1$s moved into “%2$s”`
+    - Suggest: `%1$s movido para`
+    - %1$s is the name of one menu item (e.g. "Bookmarks"); the sibling string mozac_menu_customize_item_moved_out_of correctly uses the singular "movido".
 - `mozac_menu_customize_unnamed_section` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-pt-rPT/strings.xml` — Uses the Brazilian spelling "Seção" instead of the pt-PT "Secção" used in all sibling strings.
     - Current: `Seção`
     - Source: `Section “%1$s”`
@@ -411,11 +466,6 @@ _Nothing in this category._
     - Source: `Use the provider you select`
     - Suggest: `que selecionar`
     - pt-PT UI text avoids "você" and uses the third person without a pronoun, as the other strings in this batch do ("Ative", "Toque", "Aceda").
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "Exclui" is the Brazilian Portuguese verb for delete; pt-PT uses "Elimina".
-    - Current: `Exclui automaticamente`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - Suggest: `Elimina automaticamente`
-    - In pt-PT, "excluir" means to exclude or leave something out, not to delete. pt-PT uses "eliminar" for deleting data.
 
 ### E. Typography, punctuation & spacing
 
@@ -424,43 +474,6 @@ _Nothing in this category._
     - Source: `You’ve enabled HTTPS-Only Mode for enhanced security, and a HTTPS version of { <em> }%1$s{ </em> } is not available.`
     - Suggest: `{ <em> }%1$s{ </em> }.`
     - The source has no spaces around %1$s inside <em>. The added space before </em> shows up as “example.com .” on the page.
-- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-pt-rPT/strings.xml` — `mozac_browser_errorpages_offline_message` uses straight double quotes
-    - Current: `{ <p> }O navegador está a operar no modo desligado e não consegue estabelecer ligação ao objeto solicitado.{ </p> } { <ul> } { <li> }O computador está ligado a uma rede ativa?{ </li> } { <li> }Pressione "Tentar novament…`
-    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
-    - The locale's quote convention is `curly-double` (18 occurrences).
-- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-pt-rPT/strings.xml` — The quotes around the button name are straight, not the locale's curly double quotes.
-    - Current: `"Tentar novamente"`
-    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
-    - Suggest: `“Tentar novamente”`
-    - pt-PT uses curly double quotes, and the source uses curly quotes too.
-- `mozac_feature_prompts_jan` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-pt-rPT/strings.xml` — January abbreviation is lowercase while the other months on the same month chooser are capitalised.
-    - Current: `jan`
-    - Source: `Jan`
-    - Suggest: `Jan`
-    - Other month abbreviations on the same dialog are rendered "Mai", "Set", "Out"; "jan" is inconsistent on the same surface.
-- `mozac_support_ktx_menu_call_with` — `mozilla-mobile/android-components/components/support/ktx/src/main/res/values-pt-rPT/strings.xml` — There is a stray space before the ellipsis.
-    - Current: `Chamar com …`
-    - Source: `Call with…`
-    - Suggest: `Chamar com…`
-    - The source and the sibling strings ("Enviar e-mail com…", "Partilhar com…") attach the ellipsis directly to the word.
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
-    - Current: `O endereço web deve conter "https://" ou "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - The locale's quote convention is `curly-double` (18 occurrences).
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — This string uses straight double quotes, but the locale convention (and the source) uses curly double quotes.
-    - Current: `"https://" ou "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - Suggest: `“https://” ou “http://”`
-    - The locale convention is curly double quotes, and the en-US source also uses “ ”.
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
-    - Current: `Exclui automaticamente os dados de navegação quando seleciona "Sair" no menu principal`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - The locale's quote convention is `curly-double` (18 occurrences).
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — Straight double quotes are used where the locale convention and the source use curly quotes.
-    - Current: `"Sair"`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - Suggest: `“Sair”`
-    - The pt-PT convention is curly double quotes, and the source also uses curly quotes.
 
 ---
 
@@ -472,9 +485,9 @@ _Nothing dismissed._
 
 _One line each in `locales/pt-PT/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `mozac_feature_prompts_jan` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-pt-rPT/strings.xml` — auto-suggest (2026-11-30, string 2751cbd9): unreliable finding: pt-PT orthography writes month abbreviations in lowercase, and I can't see the sibling strings to confirm they are capitalised.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/pt-PT/dismissed.txt` brings the finding back now._
 
@@ -488,7 +501,16 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (2)
+### Fixed to date (11)
 
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-02
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-02
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-02
+- `mozac_support_ktx_menu_call_with` — `mozilla-mobile/android-components/components/support/ktx/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-02
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-02
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-02
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-02
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-02
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-02
 - `wrex_widget_error_load_failed_title` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-11-05
 - `wrex_widget_live_score_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-11-05

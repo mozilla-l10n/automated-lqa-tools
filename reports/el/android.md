@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 12 of 2,630 |
+| **Strings reviewed this run** | 5 of 2,630 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,22 @@ Also for el: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `mozac_menu_customize_drag_items_to_reorder` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-el/strings.xml` — "Items" is rendered as "εικονίδια" (icons), unlike the "στοιχεία" used for menu items elsewhere on the same customize screen.
-    - Current: `Σύρετε τα εικονίδια`
-    - Source: `Drag items to reorder`
-    - Suggest: `Σύρετε τα στοιχεία`
-    - The source and comment refer to menu items. The sibling strings on this screen ("Κρυμμένα στοιχεία", "Επεξεργασία στοιχείων μενού") call them "στοιχεία". "Εικονίδια" means icons, which is narrower than a menu item and inconsistent with the rest of the screen.
+_No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `browser_toolbar_summarize_cfr_description` — `mozilla-mobile/fenix/app/src/main/res/values-el/strings.xml` — The space between the final period and the emoji is missing.
+    - Current: `δευτερόλεπτα.⚡️`
+    - Source: `Shake your device to summarize this page in seconds. ⚡️`
+    - Suggest: `δευτερόλεπτα. ⚡️`
+    - The source has a space before ⚡️. Without it the emoji sits directly against the sentence punctuation.
+- `onboarding_redesign_tou_body_three` — `mozilla-mobile/fenix/app/src/main/res/values-el/strings.xml` — There is a double space between two words in the visible text.
+    - Current: `και  αλληλεπίδρασης`
+    - Source: `To help improve the browser, Firefox sends diagnostic and interaction data to Mozilla. %1$s`
+    - Suggest: `και αλληλεπίδρασης`
+    - The extra space is shown to the user in the onboarding body text.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -50,7 +55,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,630 |
-| Missing strings | 10 |
+| Missing strings | 45 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -66,10 +71,11 @@ _Nothing retired._
 
 ### Completeness
 
-**10 strings** are not translated yet, concentrated in:
+**45 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-el/strings.xml` — 7
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-el/strings.xml` — 2
+- `mozilla-mobile/fenix/app/src/main/res/values-el/strings.xml` — 26
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-el/strings.xml` — 17
+- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-el/strings.xml` — 1
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-el/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
@@ -94,7 +100,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (31)
+## 3. Open findings (29)
 
 
 | Impact | Meaning | Count |
@@ -102,7 +108,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 13 |
 | 3 | Degraded language (grammar, spelling, terminology) | 16 |
-| 4 | Cosmetic (typography, spacing) | 2 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -264,16 +270,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `browser_toolbar_summarize_cfr_description` — `mozilla-mobile/fenix/app/src/main/res/values-el/strings.xml` — The space between the final period and the emoji is missing.
-    - Current: `δευτερόλεπτα.⚡️`
-    - Source: `Shake your device to summarize this page in seconds. ⚡️`
-    - Suggest: `δευτερόλεπτα. ⚡️`
-    - The source has a space before ⚡️. Without it the emoji sits directly against the sentence punctuation.
-- `onboarding_redesign_tou_body_three` — `mozilla-mobile/fenix/app/src/main/res/values-el/strings.xml` — There is a double space between two words in the visible text.
-    - Current: `και  αλληλεπίδρασης`
-    - Source: `To help improve the browser, Firefox sends diagnostic and interaction data to Mozilla. %1$s`
-    - Suggest: `και αλληλεπίδρασης`
-    - The extra space is shown to the user in the onboarding body text.
+_Nothing in this category._
 
 ---
 
@@ -301,6 +298,7 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (2)
 
-_Nothing fixed yet._
+- `browser_toolbar_summarize_cfr_description` — `mozilla-mobile/fenix/app/src/main/res/values-el/strings.xml` — fixed 2026-12-02
+- `onboarding_redesign_tou_body_three` — `mozilla-mobile/fenix/app/src/main/res/values-el/strings.xml` — fixed 2026-12-02

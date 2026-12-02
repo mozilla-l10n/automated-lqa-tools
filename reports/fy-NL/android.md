@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 68 of 2,640 |
+| **Strings reviewed this run** | 39 of 2,675 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,15 +20,19 @@ Also for fy-NL: [Firefox](firefox.md) · [Focus for Android](focus_android.md)
 
 ### 🆕 New findings (1)
 
+- `mozac_menu_customize_item_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fy-rNL/strings.xml` — 'ferburgen yn menu' says the item is hidden in the menu rather than hidden from (removed out of) the menu.
+    - Current: `ferburgen yn menu`
+    - Source: `%1$s hidden from menu`
+    - Suggest: `ferburgen út menu`
+    - The source and comment describe the item being removed from the menu into the 'Hidden items' area; 'yn' (in) implies it stays in the menu.
+
+### ✅ Fixed since the last run (1)
+
 - `preferences_credit_cards_save_security_codes_summary` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — The comparative adjective before a plural noun is missing its -e ending.
     - Current: `flugger betellingen`
     - Source: `%s encrypts your card number and security code for faster payments later`
     - Suggest: `fluggere betellingen`
     - In Frisian, a comparative adjective placed before a plural noun takes the -e ending, so it should be 'fluggere betellingen'.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -49,7 +53,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,640 |
+| Strings | 2,675 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -76,8 +80,8 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 21 | **curly-single** |
-| apostrophe | `typographic` 108 | **typographic** |
+| quotes | `curly-single` 26 | **curly-single** |
+| apostrophe | `typographic` 113 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `en` 6 | **en** |
 
@@ -89,14 +93,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (2)
+## 3. Open findings (1)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 0 |
-| 3 | Degraded language (grammar, spelling, terminology) | 2 |
+| 2 | Wrong content (says something other than the English) | 1 |
+| 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -105,20 +109,15 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-_Nothing in this category._
+- `mozac_menu_customize_item_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fy-rNL/strings.xml` — 'ferburgen yn menu' says the item is hidden in the menu rather than hidden from (removed out of) the menu.
+    - Current: `ferburgen yn menu`
+    - Source: `%1$s hidden from menu`
+    - Suggest: `ferburgen út menu`
+    - The source and comment describe the item being removed from the menu into the 'Hidden items' area; 'yn' (in) implies it stays in the menu.
 
 ### C. Grammar, agreement & spelling
 
-- `preferences_credit_cards_save_security_codes_summary` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — The comparative adjective before a plural noun is missing its -e ending.
-    - Current: `flugger betellingen`
-    - Source: `%s encrypts your card number and security code for faster payments later`
-    - Suggest: `fluggere betellingen`
-    - In Frisian, a comparative adjective placed before a plural noun takes the -e ending, so it should be 'fluggere betellingen'.
-- `search_suggestions_onboarding_text` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — The compound noun is written as two words: "standert sykmasine" instead of "standertsykmasine".
-    - Current: `standert sykmasine`
-    - Source: `%s will share everything you type in the address bar with your default search engine.`
-    - Suggest: `standertsykmasine`
-    - Frisian writes compound nouns as one word. "Default search engine" is the compound "standertsykmasine", the usual Frisian form.
+_Nothing in this category._
 
 ### D. Terminology, register & consistency
 
@@ -146,7 +145,7 @@ _Nothing in this category._
 
 _One line each in `locales/fy-NL/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (37)
+### Closed by the fixer (39)
 
 - `about_crashes` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-13, string 790b91f0): fy-NL Firefox uses 'ungelok' for crashes (e.g. Ungelokrapporten), and per locale rules a capitalised initial never carries a diacritic.
 - `ai_controls_block_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-13, string 31958d5b): unreliable finding: 'AI troch %1$s brûke' (use AI via Firefox) conveys essentially the same meaning as AI provided by Firefox.
@@ -171,6 +170,8 @@ _One line each in `locales/fy-NL/dismissed.txt`. Delete the line and the finding
 - `review_prompt_feedback_button` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-06, string e8f06056): 'efterlitte' is the standard Frisian verb; 'achterlitte' is Dutch.
 - `saved_logins_menu_dropdown_chevron_icon_content_description_2` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-13, string b4ccdd22): unreliable finding: The source is itself ambiguous, and "Wachtwurdmenu sortearje" is a plausible rendering for an icon content description.
 - `search_engine_suggestions_title` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-05, string f580ec2b): "%s trochsykje" follows the standard Dutch/Frisian Mozilla pattern (cf. nl "%s doorzoeken") for searching with a named engine.
+- `search_suggestions_onboarding_text` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-30, string da69b06e): unreliable finding: 'standert' is commonly used attributively as an adjective (cf. Dutch 'standaard zoekmachine'), so the two-word form is plausibly acceptable and the change is stylistic.
+- `search_suggestions_onboarding_text` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-30, string da69b06e): unreliable finding: 'standert' is commonly used attributively as an adjective (cf. Dutch 'standaard zoekmachine'), so the two-word form is plausibly acceptable and the change is stylistic.
 - `setup_checklist_group_essentials` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-13, string 18dc2611): unreliable finding: Keeping the feature label 'essentials' may be deliberate (as in Dutch builds), and the suggested 'essinsjes' is not an established Frisian word.
 - `setup_checklist_group_helpful_tools` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-06, string 855ddf29): 'ark' is a neuter mass noun; without an article the adjective stays uninflected ('nuttich ark'), like Dutch 'nuttig gereedschap'.
 - `setup_checklist_subtitle_5_steps_completed_state` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-13, string 96aced89): unreliable finding: "ynstallaasjestappen" mirrors the common Dutch "installatiestappen" for setup steps; the change is a terminology preference that can't be confirmed as an error.
@@ -192,14 +193,15 @@ _The Pontoon suggestions workflow's model judged these wrong, or could not confi
 
 _No suppression rules have matched._
 
-### Withdrawn to date (1)
+### Withdrawn to date (0)
 
-- `search_suggestions_onboarding_text` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — raised by `placeholders`, withdrawn 2026-08-24
+_Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (89)
+### Fixed to date (90)
 
+- `preferences_credit_cards_save_security_codes_summary` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-12-02
 - `mozac_feature_addons_permissions_browser_data_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-23
 - `browser_custom_tab_menu_handlebar_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-23
 - `mozac_feature_downloads_file_failure_no_connection` — `mozilla-mobile/android-components/components/feature/downloads/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-09
@@ -239,4 +241,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `confirm_clear_permission_site` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-08
 - `create_collection_default_name` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-08
 - `create_collection_deselect_all` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-08
-- `delete_language_all_languages_file_dialog_message` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-08

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 16 of 2,640 |
+| **Strings reviewed this run** | 38 of 2,675 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,18 @@ Also for sv-SE: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `mozac_menu_customize_move_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sv-rSE/strings.xml` — English-style opening quotation mark “ used instead of the Swedish ”.
+    - Current: `“%1$s”`
+    - Source: `Move into “%1$s”`
+    - Suggest: `”%1$s”`
+    - Swedish quotes are ”…”. The related announcement strings on this surface (mozac_menu_customize_item_moved_into/out_of) already use ”%2$s”.
+- `mozac_menu_customize_move_out_of` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sv-rSE/strings.xml` — English-style opening quotation mark “ used instead of the Swedish ”.
+    - Current: `“%1$s”`
+    - Source: `Move out of “%1$s”`
+    - Suggest: `”%1$s”`
+    - Swedish quotes are ”…”. The related announcement strings on this surface already use ”%2$s”.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +54,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,640 |
+| Strings | 2,675 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -72,7 +81,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 10, `straight-double` 9 | _mixed_ |
+| quotes | `curly-double` 12, `straight-double` 9 | _mixed_ |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 3 | **em** |
 
@@ -84,7 +93,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (76)
+## 3. Open findings (78)
 
 
 | Impact | Meaning | Count |
@@ -92,7 +101,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 30 |
 | 3 | Degraded language (grammar, spelling, terminology) | 46 |
-| 4 | Cosmetic (typography, spacing) | 0 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -489,7 +498,16 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `mozac_menu_customize_move_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sv-rSE/strings.xml` — English-style opening quotation mark “ used instead of the Swedish ”.
+    - Current: `“%1$s”`
+    - Source: `Move into “%1$s”`
+    - Suggest: `”%1$s”`
+    - Swedish quotes are ”…”. The related announcement strings on this surface (mozac_menu_customize_item_moved_into/out_of) already use ”%2$s”.
+- `mozac_menu_customize_move_out_of` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sv-rSE/strings.xml` — English-style opening quotation mark “ used instead of the Swedish ”.
+    - Current: `“%1$s”`
+    - Source: `Move out of “%1$s”`
+    - Suggest: `”%1$s”`
+    - Swedish quotes are ”…”. The related announcement strings on this surface already use ”%2$s”.
 
 ---
 
