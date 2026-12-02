@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 467 of 17,491 |
+| **Strings reviewed this run** | 31 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,41 +18,121 @@ Also for pl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (4)
+### 🆕 New findings (0)
 
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Naprawianie problemów ze stronami” but the string it names, `trustpanel-fix-site-issue-button`, reads “Napraw problem ze stroną”
-    - Current: `heading: Uwaga! Niektóre witryny mogą nie działać, jak powinny. message: Niektóre witryny wbudowują elementy śledzące w swoje funkcje lub treść. Kiedy { -brand-short-name } je blokuje, witryna wydaje się uszkodzona. Spr…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Napraw problem ze stroną`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+_No new findings._
+
+### ✅ Fixed since the last run (25)
+
+- `about-private-browsing-relay-promo-title` — `browser/browser/aboutPrivateBrowsing.ftl` — "when you sign up" mistranslated as "gdy się logujesz" (when you log in).
+    - Current: `gdy się logujesz`
+    - Source: `Hide your real address with an email mask when you sign up, shop, or share it online.`
+    - Suggest: `gdy się rejestrujesz`
+    - en-US "sign up" means creating an account (rejestracja), not signing in (logowanie).
+- `ai-window-is-default-window` — `browser/browser/aiFeatures.ftl` — The "restarts" case is dropped from the description.
+    - Current: `Otwieraj { -smart-window-brand-name } po uruchomieniu { -brand-short-name } i po kliknięciu odnośników w innych aplikacjach.`
+    - Source: `description: Open { -smart-window-brand-name } when { -brand-short-name } starts, restarts, or opens links from other apps. label: Use { -smart-window-brand-name } by default`
+    - Suggest: `Otwieraj { -smart-window-brand-name } po uruchomieniu lub ponownym uruchomieniu { -brand-short-name } oraz po otwarciu odnośników z innych aplikacji.`
+    - The en-US lists three triggers: when Firefox starts, restarts, or opens links from other apps; the Polish omits "restarts".
 - `ai-smart-form-fill-no-changes-description` — `browser/browser/aiWindow.ftl` — The button name is misspelled "postawie" instead of "podstawie".
     - Current: `„Wypełnij na postawie źródeł”`
     - Source: `Some fields may have changed or were already filled in. To try again, clear a field, select it, and then choose Fill from sources.`
     - Suggest: `„Wypełnij na podstawie źródeł”`
     - This text should name the "Fill from sources" button, which is "Wypełnij na podstawie źródeł" everywhere else. "na postawie" is a typo and doesn't match the label the user actually sees.
-- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — The do-not-translate identifier "entryTypes" was changed to "entryType".
-    - Current: `„entryType”`
-    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
-    - Suggest: `„entryTypes”`
-    - The developer comment says "entryTypes" must not be translated. It is an API property name, so it has to appear exactly as written. The sibling string dom-performance-observer-no-valid-entry-types gets it right as „entryTypes”.
+- `aiwindow-feedback-choose-any` — `browser/browser/aiWindow.ftl` — "Choose any that apply" is rendered as "Wybierz rodzaj" ("Choose a type"), losing the multiple-selection meaning.
+    - Current: `Wybierz rodzaj`
+    - Source: `Choose any that apply`
+    - Suggest: `Wybierz wszystkie pasujące odpowiedzi`
+    - The en-US invites selecting any/all applicable options; the Polish tells the user to pick a single "type".
+- `aiwindow-firstrun-default-title` — `browser/browser/aiWindow.ftl` — "Make { -smart-window-brand-name } your go-to" (an invitation to set it as the default choice) is rendered as "Use it all the time".
+    - Current: `Korzystaj z { -smart-window-brand-name } przez cały czas`
+    - Source: `Make { -smart-window-brand-name } your go-to`
+    - Suggest: `Uczyń { -smart-window-brand-name } swoim domyślnym wyborem`
+    - The en-US asks the user to make Smart Window their default/go-to option, matching the checkbox below it; "przez cały czas" changes the meaning to continuous usage.
+- `genai-more-actions-all-off-notice` — `browser/browser/genai.ftl` — Misspelling "zaznaczenu" instead of "zaznaczeniu".
+    - Current: `po zaznaczenu tekstu`
+    - Source: `You won’t see this menu when you select text. Visit Settings <span data-l10n-name="chevron"></span> Tabs and browsing to show it again.`
+    - Suggest: `po zaznaczeniu tekstu`
+    - The locative of "zaznaczenie" is "zaznaczeniu"; the letter "i" is missing.
+- `smartwindow-onboarding-title` — `browser/browser/newtab/onboarding.ftl` — Brand name used without required grammatical-case parameter, and meaning shifted.
+    - Current: `Korzystaj z { -smart-window-brand-name } przez cały czas`
+    - Source: `Make { -smart-window-brand-name } your go-to`
+    - Suggest: `Korzystaj z { -smart-window-brand-name(case: "gen") } przez cały czas`
+    - Polish „Korzystaj z…” requires the genitive form of the brand term; the locale convention is to pass grammatical-case parameters to brand terms.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — "Fix site issue" is rendered as a settings name "Naprawianie problemów ze stronami" with the added word "ustawień", though the source refers to a per-site action button.
+    - Current: `Spróbuj użyć ustawień „Naprawianie problemów ze stronami”`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Spróbuj użyć opcji „Napraw problem z witryną”`
+    - The en-US refers to the "Fix site issue" action for the current site, not to a preferences pane; adding "ustawień" and pluralizing to "stronami" changes the referenced UI element.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Naprawianie problemów ze stronami” but the string it names, `trustpanel-fix-site-issue-button`, reads “Napraw problem ze stroną”
+    - Current: `heading: Uwaga! Niektóre witryny mogą nie działać, jak powinny. message: Niektóre witryny wbudowują elementy śledzące w swoje funkcje lub treść. Kiedy { -brand-short-name } je blokuje, witryna wydaje się uszkodzona. Spr…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Napraw problem ze stroną`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `font-inspector-font-weight-label` — `devtools/client/font-inspector.ftl` — The label "Weight" is rendered as "Waga i grubość" ("weight and thickness"), which adds a second term.
     - Current: `Waga i grubość`
     - Source: `Weight`
     - Suggest: `Grubość`
     - The en-US label is the single term "Weight" (font weight). The Polish adds "and thickness", so the label names two properties instead of one.
-
-### ✅ Fixed since the last run (2)
-
-- `nsis-file-error` — `browser/installer/override.ftl` — Button names are quoted with straight double quotes instead of the locale's Polish quotes „…”.
-    - Current: `Naciśnij "Przerwij", by zakończyć instalację, "Ponów próbę", by spróbować ponownie, albo "Zignoruj", by pominąć ten plik.`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `Naciśnij „Przerwij”, by zakończyć instalację, „Ponów próbę”, by spróbować ponownie, albo „Zignoruj”, by pominąć ten plik.`
-    - The pl conventions set „…” (U+201E/U+201D) as the quote style. The straight quotes here go against that.
-- `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — Button names are quoted with straight double quotes instead of the locale's Polish quotes „…”.
-    - Current: `Naciśnij "Ponów próbę", by spróbować ponownie, lub "Anuluj", by zakończyć instalację.`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Retry to try again, or Cancel to stop the installation.`
-    - Suggest: `Naciśnij „Ponów próbę”, by spróbować ponownie, lub „Anuluj”, by zakończyć instalację.`
-    - The pl conventions set „…” (U+201E/U+201D) as the quote style. The straight quotes here go against that.
+- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — `toolbox-local-mode-notice` quotes “trybu lokalnego” but the string it names, `options-local-mode-label`, reads “Tryb lokalny”
+    - Current: `Ten dokument można także wczytać z „{ $url }” za pomocą „trybu lokalnego” narzędzi dla programistów, który można włączyć w panelu ustawień.`
+    - Source: `This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.`
+    - Suggest: `Tryb lokalny`
+    - In the source this string quotes “Local Mode”, which is exactly the value of `options-local-mode-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — The do-not-translate identifier "entryTypes" was changed to "entryType".
+    - Current: `„entryType”`
+    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
+    - Suggest: `„entryTypes”`
+    - The developer comment says "entryTypes" must not be translated. It is an API property name, so it has to appear exactly as written. The sibling string dom-performance-observer-no-valid-entry-types gets it right as „entryTypes”.
+- `MOZILLA_PKIX_ERROR_INVALID_INTEGER_ENCODING` — `security/manager/chrome/pipnss/nsserrors.properties` — "encodings that are longer than necessary" mistranslated as "niepotrzebne już kodowania" (encodings no longer needed).
+    - Current: `i niepotrzebne już kodowania`
+    - Source: `The server presented a certificate that contains an invalid encoding of an integer. Common causes include negative serial numbers, negative RSA moduli, and encodings that are longer than necessary.`
+    - Suggest: `i kodowania dłuższe niż to konieczne`
+    - The source describes encodings longer than necessary, not obsolete encodings.
+- `certificate-viewer-modulus` — `toolkit/toolkit/about/certviewer.ftl` — Mathematical term "Modulus" rendered as "Moduł" (module) instead of "Moduł" in the RSA sense; ambiguous with software module.
+    - Current: `Moduł`
+    - Source: `Modulus`
+    - Suggest: `Modulus`
+    - In the certificate viewer this is the RSA modulus; Polish cryptographic terminology uses "modulus", while "Moduł" reads as a software module.
+- `cert-error-invalid-integer-encoding` — `toolkit/toolkit/neterror/certError.ftl` — "encodings that are longer than necessary" mistranslated as "niepotrzebne już kodowania" (encodings that are no longer needed).
+    - Current: `i niepotrzebne już kodowania`
+    - Source: `{ -brand-short-name } blocked your visit to this site because the certificate provided for { $hostname } contains an invalid encoding of an integer. Common causes include negative serial numbers, negative RSA moduli, an…`
+    - Suggest: `i kodowania dłuższe niż to konieczne`
+    - The en-US says the encodings are longer than necessary, not that they are obsolete/no longer needed.
+- `mozilla-pkix-error-invalid-integer-encoding` — `toolkit/toolkit/neterror/nsserrors.ftl` — "encodings that are longer than necessary" mistranslated as "niepotrzebne już kodowania" (encodings no longer needed).
+    - Current: `i niepotrzebne już kodowania`
+    - Source: `The server presented a certificate that contains an invalid encoding of an integer. Common causes include negative serial numbers, negative RSA moduli, and encodings that are longer than necessary.`
+    - Suggest: `i kodowania dłuższe niż to konieczne`
+    - The source describes encodings longer than necessary, not obsolete encodings.
+- `elevation-more-elevated` — `toolkit/toolkit/updates/elevation.ftl` — The three options are mistranslated into a garbled instruction instead of offering restart now, continue working and restart later, or decline.
+    - Current: `Uruchom { -brand-short-name } ponownie teraz, kontynuuj pracę, uruchamiając ponownie później lub odrzuć tę aktualizację.`
+    - Source: `This update requires administrator privileges. The update will be installed the next time { -brand-short-name } starts. You can restart { -brand-short-name } now, continue working and restart later, or decline this upda…`
+    - Suggest: `Można uruchomić { -brand-short-name } ponownie teraz, kontynuować pracę i uruchomić ponownie później lub odrzucić tę aktualizację.`
+    - en-US says „You can restart … now, continue working and restart later, or decline this update” — a statement of three choices, not an imperative sequence; „kontynuuj pracę, uruchamiając ponownie później” changes the meaning.
+- `aiwindow-firstrun-memories-no-create` — `browser/browser/aiWindow.ftl` — The opening acknowledgement "Got it." is dropped from the Polish.
+    - Current: `{ -smart-window-brand-name } nie będzie tworzyć zapamiętanych treści.`
+    - Source: `Got it. { -smart-window-brand-name } won’t create memories. Update in settings anytime.`
+    - Suggest: `Rozumiemy. { -smart-window-brand-name } nie będzie tworzyć zapamiętanych treści.`
+    - en-US begins with "Got it." acknowledging the user's choice; this sentence is missing in the target.
+- `genai-settings-chat-lechat-links` — `browser/browser/genai.ftl` — "Mistral AI" is a company name and should not be translated. Current: "…zasady ochrony prywatności</a> sztucznej inteligencji Mistral." → Suggest: "…zasady ochrony prywatności</a> Mistral AI." (the sibling strings correctly keep OpenAI, Microsoft, Anthropic).
+    - Source: `By choosing Le Chat Mistral, you agree to the Mistral AI <a data-l10n-name="link1">Terms of Service</a> and <a data-l10n-name="link2">Privacy Policy</a>.`
+- `newtab-error-fallback-refresh-link` — `browser/browser/newtab/newtab.ftl` — Missing sentence-final period present in the source.
+    - Current: `Odśwież stronę, aby spróbować ponownie`
+    - Source: `Refresh page to try again.`
+    - Suggest: `Odśwież stronę, aby spróbować ponownie.`
+    - The en-US string ends with a full stop ("Refresh page to try again."); the Polish drops it.
+- `newtab-sports-widget-round-16` — `browser/browser/newtab/newtab.ftl` — "Pierwsza runda" / "Druga runda" for "Round of 32" / "Round of 16"; Polish football usage names these by fraction, and the current wording is ambiguous against the preceding group stage. → "1/16 finału" / "1/8 finału".
+    - Source: `Round of 16`
+- `newtab-sports-widget-round-32` — `browser/browser/newtab/newtab.ftl` — "Pierwsza runda" / "Druga runda" for "Round of 32" / "Round of 16"; Polish football usage names these by fraction, and the current wording is ambiguous against the preceding group stage. → "1/16 finału" / "1/8 finału".
+    - Source: `Round of 32`
+- `config-new-pref-value-integer` — `mobile/android/mobile/android/aboutConfig.ftl` — "Liczba" for the specific Integer pref type; also collides with config-new-pref-number ("Wprowadź liczbę"). → "Liczba całkowita".
+    - Source: `Integer`
+    - Suggest: `"Liczba całkowita".`
+- `pkcs12-info-no-smartcard-backup` — `security/manager/security/certificates/certManager.ftl` — "inteligentna karta"; the established Polish term is "karta inteligentna".
+    - Source: `It is not possible to back up certificates from a hardware security device such as a smart card.`
+- `user-context-color-purple` — `toolkit/toolkit/global/contextual-identity.ftl` — "Fioletowy", identical to user-context-color-violet; two container swatches become indistinguishable, notably for screen-reader users. → purple = "Purpurowy", keep violet = "Fioletowy".
+    - Source: `label: Purple`
+    - Suggest: `purple`
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -83,7 +163,7 @@ _Nothing retired._
 | Variable & placeholder mismatches | 2 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 4 |
-| Text quoting a UI label that no longer matches | 2 |
+| Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 0 |
@@ -103,7 +183,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | apostrophe | `straight` 1 | **straight** |
 | ellipsis | `char` 420 | **char** |
 | dash | `em` 131, `en` 14 | **em** |
-| nbsp | `total` 5197, `narrow` 3, `before-punctuation` 38, `space-before-punctuation` 14 | **total** |
+| nbsp | `total` 5194, `narrow` 3, `before-punctuation` 38, `space-before-punctuation` 14 | **total** |
 | register | `informal` 84 | **informal** |
 
 ---
@@ -114,15 +194,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (85)
+## 3. Open findings (58)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 8 |
-| 2 | Wrong content (says something other than the English) | 50 |
-| 3 | Degraded language (grammar, spelling, terminology) | 24 |
-| 4 | Cosmetic (typography, spacing) | 3 |
+| 2 | Wrong content (says something other than the English) | 35 |
+| 3 | Degraded language (grammar, spelling, terminology) | 15 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -184,36 +264,11 @@ _Nothing reported._
     - Source: `Not fully applied`
     - Suggest: `Nie w pełni zastosowana`
     - The comment states this is shown when at least one operation of the policy failed to apply; "Stosowana częściowo" reads as a neutral status rather than the source's "Not fully applied".
-- `about-private-browsing-relay-promo-title` — `browser/browser/aboutPrivateBrowsing.ftl` — "when you sign up" mistranslated as "gdy się logujesz" (when you log in).
-    - Current: `gdy się logujesz`
-    - Source: `Hide your real address with an email mask when you sign up, shop, or share it online.`
-    - Suggest: `gdy się rejestrujesz`
-    - en-US "sign up" means creating an account (rejestracja), not signing in (logowanie).
 - `crashed-auto-submit-checkbox-2` — `browser/browser/aboutTabCrashed.ftl` — The Polish drops the "Update preferences" part and turns the checkbox label into a command rather than a statement about changing settings.
     - Current: `Od teraz automatycznie wysyłaj zgłoszenia awarii { -brand-short-name }`
     - Source: `Update preferences to automatically submit reports when { -brand-short-name } crashes`
     - Suggest: `Zmień ustawienia, aby automatycznie wysyłać zgłoszenia awarii { -brand-short-name }`
     - en-US says "Update preferences to automatically submit reports when { -brand-short-name } crashes"; the Polish omits that preferences will be changed.
-- `ai-window-is-default-window` — `browser/browser/aiFeatures.ftl` — The "restarts" case is dropped from the description.
-    - Current: `Otwieraj { -smart-window-brand-name } po uruchomieniu { -brand-short-name } i po kliknięciu odnośników w innych aplikacjach.`
-    - Source: `description: Open { -smart-window-brand-name } when { -brand-short-name } starts, restarts, or opens links from other apps. label: Use { -smart-window-brand-name } by default`
-    - Suggest: `Otwieraj { -smart-window-brand-name } po uruchomieniu lub ponownym uruchomieniu { -brand-short-name } oraz po otwarciu odnośników z innych aplikacji.`
-    - The en-US lists three triggers: when Firefox starts, restarts, or opens links from other apps; the Polish omits "restarts".
-- `aiwindow-feedback-choose-any` — `browser/browser/aiWindow.ftl` — "Choose any that apply" is rendered as "Wybierz rodzaj" ("Choose a type"), losing the multiple-selection meaning.
-    - Current: `Wybierz rodzaj`
-    - Source: `Choose any that apply`
-    - Suggest: `Wybierz wszystkie pasujące odpowiedzi`
-    - The en-US invites selecting any/all applicable options; the Polish tells the user to pick a single "type".
-- `aiwindow-firstrun-default-title` — `browser/browser/aiWindow.ftl` — "Make { -smart-window-brand-name } your go-to" (an invitation to set it as the default choice) is rendered as "Use it all the time".
-    - Current: `Korzystaj z { -smart-window-brand-name } przez cały czas`
-    - Source: `Make { -smart-window-brand-name } your go-to`
-    - Suggest: `Uczyń { -smart-window-brand-name } swoim domyślnym wyborem`
-    - The en-US asks the user to make Smart Window their default/go-to option, matching the checkbox below it; "przez cały czas" changes the meaning to continuous usage.
-- `aiwindow-firstrun-memories-no-create` — `browser/browser/aiWindow.ftl` — The opening acknowledgement "Got it." is dropped from the Polish.
-    - Current: `{ -smart-window-brand-name } nie będzie tworzyć zapamiętanych treści.`
-    - Source: `Got it. { -smart-window-brand-name } won’t create memories. Update in settings anytime.`
-    - Suggest: `Rozumiemy. { -smart-window-brand-name } nie będzie tworzyć zapamiętanych treści.`
-    - en-US begins with "Got it." acknowledging the user's choice; this sentence is missing in the target.
 - `action-log-checked-memories` — `browser/browser/aiWindowContent.ftl` — "Checked memories" translated as "searched remembered content".
     - Current: `Przeszukano zapamiętane treści`
     - Source: `Checked memories`
@@ -271,8 +326,6 @@ _Nothing reported._
     - The en-US says the button is for searching and managing tabs. The Polish only says "Search in tabs", so the management function is missing from both the label and the tooltip.
 - `main-context-menu-link-send-to-device` — `browser/browser/browserContext.ftl` — dangling preposition: "Wyślij stronę do" / "Wyślij odnośnik do". → "Wyślij stronę na urządzenie" / "Wyślij odnośnik na urządzenie" (cf. main-context-menu-send-to-device-2).
     - Source: `accesskey: n label: Send Link to Device`
-- `genai-settings-chat-lechat-links` — `browser/browser/genai.ftl` — "Mistral AI" is a company name and should not be translated. Current: "…zasady ochrony prywatności</a> sztucznej inteligencji Mistral." → Suggest: "…zasady ochrony prywatności</a> Mistral AI." (the sibling strings correctly keep OpenAI, Microsoft, Anthropic).
-    - Source: `By choosing Le Chat Mistral, you agree to the Mistral AI <a data-l10n-name="link1">Terms of Service</a> and <a data-l10n-name="link2">Privacy Policy</a>.`
 - `site-rules-status-heading` — `browser/browser/ipProtection.ftl` — "Your rule" is rendered as "Reguła użytkownika" (the user's rule, third-person), losing the second-person address used elsewhere in the locale.
     - Current: `Reguła użytkownika`
     - Source: `Your rule`
@@ -303,11 +356,6 @@ _Nothing reported._
     - Source: `{$sel_1 ->} [macos] Keep { -brand-short-name } in Dock [other] Add { -brand-short-name } to your taskbar`
     - Suggest: `Pozostaw { -brand-short-name } w Docku`
     - In this checkbox "Keep … in Dock" means to leave the app pinned in the Dock; Polish "Zatrzymaj" primarily means "stop/halt", which changes the action described.
-- `smartwindow-onboarding-title` — `browser/browser/newtab/onboarding.ftl` — Brand name used without required grammatical-case parameter, and meaning shifted.
-    - Current: `Korzystaj z { -smart-window-brand-name } przez cały czas`
-    - Source: `Make { -smart-window-brand-name } your go-to`
-    - Suggest: `Korzystaj z { -smart-window-brand-name(case: "gen") } przez cały czas`
-    - Polish „Korzystaj z…” requires the genitive form of the brand term; the locale convention is to pass grammatical-case parameters to brand terms.
 - `smartwindow-sidebar-auto-open-callout-title` — `browser/browser/newtab/onboarding.ftl` — "Want to keep the assistant closed?" loses "keep", becoming "Do you want the assistant to be closed?"
     - Current: `Czy chcesz, aby asystent był zamknięty?`
     - Source: `Want to keep the assistant closed?`
@@ -341,11 +389,6 @@ _Nothing reported._
     - Source: `aria-label: Enable DNS over HTTPS using:`
     - Suggest: `Włącz DNS poprzez HTTPS, używając:`
     - The en-US label introduces a choice of provider ("using:"); the Polish drops that and speaks of enabling a DNS server instead of the DNS-over-HTTPS feature.
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — "Fix site issue" is rendered as a settings name "Naprawianie problemów ze stronami" with the added word "ustawień", though the source refers to a per-site action button.
-    - Current: `Spróbuj użyć ustawień „Naprawianie problemów ze stronami”`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Spróbuj użyć opcji „Napraw problem z witryną”`
-    - The en-US refers to the "Fix site issue" action for the current site, not to a preferences pane; adding "ustawień" and pluralizing to "stronami" changes the referenced UI element.
 - `sync-choose-what-to-sync-dialog4` — `browser/browser/preferences/preferences.ftl` — Dialog title "Manage what syncs…" translated as "Wybierz, co ma być synchronizowane…" (Choose what is synced).
     - Current: `Wybierz, co ma być synchronizowane na wszystkich połączonych urządzeniach`
     - Source: `buttonaccesskeyaccept: S buttonaccesskeyextra2: D buttonlabelaccept: Save buttonlabelextra2: Disconnect… style: min-width: 36em; title: Manage what syncs on all your connected devices`
@@ -366,29 +409,11 @@ _Nothing reported._
     - Source: `Column breakpoint at line %1$S, column %2$S`
     - Suggest: `Kolumnowy punkt wstrzymania w wierszu %1$S, w kolumnie %2$S`
     - en-US is "Column breakpoint at line %1$S, column %2$S"; the type qualifier "Column" is missing in the Polish.
-- `font-inspector-font-weight-label` — `devtools/client/font-inspector.ftl` — The label "Weight" is rendered as "Waga i grubość" ("weight and thickness"), which adds a second term.
-    - Current: `Waga i grubość`
-    - Source: `Weight`
-    - Suggest: `Grubość`
-    - The en-US label is the single term "Weight" (font weight). The Polish adds "and thickness", so the label names two properties instead of one.
 - `SpeechRecognitionBlockedByAIControlsWarning` — `dom/chrome/dom/dom.properties` — "AI Controls" settings section name rendered as „Sterowanie SI”, dropping the user's ownership and using a non-standard rendering of the section name.
     - Current: `w panelu „Sterowanie SI” w ustawieniach`
     - Source: `On-device speech recognition is turned off in the user’s AI Controls settings, so SpeechRecognition reports itself as unavailable and refuses to start.`
     - Suggest: `w ustawieniach „Sterowanie sztuczną inteligencją” użytkownika`
     - The source says "in the user’s AI Controls settings"; the Polish drops "user’s" and abbreviates the section name as „SI”, which is not the name used elsewhere in Firefox pl for the AI Controls section.
-- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — The do-not-translate identifier "entryTypes" was changed to "entryType".
-    - Current: `„entryType”`
-    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
-    - Suggest: `„entryTypes”`
-    - The developer comment says "entryTypes" must not be translated. It is an API property name, so it has to appear exactly as written. The sibling string dom-performance-observer-no-valid-entry-types gets it right as „entryTypes”.
-- `config-new-pref-value-integer` — `mobile/android/mobile/android/aboutConfig.ftl` — "Liczba" for the specific Integer pref type; also collides with config-new-pref-number ("Wprowadź liczbę"). → "Liczba całkowita".
-    - Source: `Integer`
-    - Suggest: `"Liczba całkowita".`
-- `MOZILLA_PKIX_ERROR_INVALID_INTEGER_ENCODING` — `security/manager/chrome/pipnss/nsserrors.properties` — "encodings that are longer than necessary" mistranslated as "niepotrzebne już kodowania" (encodings no longer needed).
-    - Current: `i niepotrzebne już kodowania`
-    - Source: `The server presented a certificate that contains an invalid encoding of an integer. Common causes include negative serial numbers, negative RSA moduli, and encodings that are longer than necessary.`
-    - Suggest: `i kodowania dłuższe niż to konieczne`
-    - The source describes encodings longer than necessary, not obsolete encodings.
 - `about-pdf-feature-annotate-description` — `toolkit/toolkit/about/aboutPDF.ftl` — "Add text" rendered as "Dodawaj napisy" (add captions) instead of adding text.
     - Current: `Dodawaj napisy, wyróżniaj tekst i rysuj po plikach PDF.`
     - Source: `Add text, highlights, and drawings.`
@@ -408,9 +433,6 @@ _Nothing reported._
     - Source: `label: Media: JPEG XL`
     - Suggest: `Media: JPEG XL`
     - The developer comment says the experiment title should be kept in English; "Media" was changed to "Multimedia".
-- `user-context-color-purple` — `toolkit/toolkit/global/contextual-identity.ftl` — "Fioletowy", identical to user-context-color-violet; two container swatches become indistinguishable, notably for screen-reader users. → purple = "Purpurowy", keep violet = "Fioletowy".
-    - Source: `label: Purple`
-    - Suggest: `purple`
 - `language-name-meh` — `toolkit/toolkit/intl/languageNames.ftl` — the same Mesoamerican family term is handled three ways ("Południowo-zachodni Tlaxiaco Mixtec" / "Mixtepec Mixtec" / "Zapotecki Miahuatlán"): Mixtec is left in English in two entries while Zapotec is polonised in the third, and English modifier-noun order is kept. → one pattern, e.g. "Mikstecki z południowo-zachodniego Tlaxiaco" / "Mikstecki z Mixtepec" / "Zapotecki z Miahuatlán".
     - Source: `Southwestern Tlaxiaco Mixtec`
 - `language-name-mix` — `toolkit/toolkit/intl/languageNames.ftl` — the same Mesoamerican family term is handled three ways ("Południowo-zachodni Tlaxiaco Mixtec" / "Mixtepec Mixtec" / "Zapotecki Miahuatlán"): Mixtec is left in English in two entries while Zapotec is polonised in the third, and English modifier-noun order is kept. → one pattern, e.g. "Mikstecki z południowo-zachodniego Tlaxiaco" / "Mikstecki z Mixtepec" / "Zapotecki z Miahuatlán".
@@ -421,16 +443,6 @@ _Nothing reported._
     - Source: `Caribbean Netherlands`
 - `region-name-nl` — `toolkit/toolkit/intl/regionNames.ftl` — judgment call. "Holandia" / "Holandia Karaibska"; the official Polish names per KSNG are "Niderlandy" / "Niderlandy Karaibskie". "Holandia" remains the dominant colloquial form, so this is a policy decision rather than an outright error.
     - Source: `Netherlands`
-- `cert-error-invalid-integer-encoding` — `toolkit/toolkit/neterror/certError.ftl` — "encodings that are longer than necessary" mistranslated as "niepotrzebne już kodowania" (encodings that are no longer needed).
-    - Current: `i niepotrzebne już kodowania`
-    - Source: `{ -brand-short-name } blocked your visit to this site because the certificate provided for { $hostname } contains an invalid encoding of an integer. Common causes include negative serial numbers, negative RSA moduli, an…`
-    - Suggest: `i kodowania dłuższe niż to konieczne`
-    - The en-US says the encodings are longer than necessary, not that they are obsolete/no longer needed.
-- `mozilla-pkix-error-invalid-integer-encoding` — `toolkit/toolkit/neterror/nsserrors.ftl` — "encodings that are longer than necessary" mistranslated as "niepotrzebne już kodowania" (encodings no longer needed).
-    - Current: `i niepotrzebne już kodowania`
-    - Source: `The server presented a certificate that contains an invalid encoding of an integer. Common causes include negative serial numbers, negative RSA moduli, and encodings that are longer than necessary.`
-    - Suggest: `i kodowania dłuższe niż to konieczne`
-    - The source describes encodings longer than necessary, not obsolete encodings.
 - `pdfjs-editor-add-signature-save-warning-message` — `toolkit/toolkit/pdfviewer/viewer.ftl` — "You've reached the limit" rendered as "limit exceeded".
     - Current: `Przekroczono ograniczenie wynoszące pięć`
     - Source: `You’ve reached the limit of 5 saved signatures. Remove one to save more.`
@@ -439,11 +451,6 @@ _Nothing reported._
 - `pictureinpicture-unpip-btn` — `toolkit/toolkit/pictureinpicture/pictureinpicture.ftl` — "Wyłącz „Obraz w obrazie”" for Send back to tab / Back to tab; the button returns the video to its tab, it does not turn the feature off. The two distinct source values are also collapsed. → .aria-label = Odeślij z powrotem do karty, .tooltip = Z powrotem do karty.
     - Source: `aria-label: Send back to tab tooltip: Back to tab`
     - Suggest: `.aria-label = Odeślij z powrotem do karty`
-- `elevation-more-elevated` — `toolkit/toolkit/updates/elevation.ftl` — The three options are mistranslated into a garbled instruction instead of offering restart now, continue working and restart later, or decline.
-    - Current: `Uruchom { -brand-short-name } ponownie teraz, kontynuuj pracę, uruchamiając ponownie później lub odrzuć tę aktualizację.`
-    - Source: `This update requires administrator privileges. The update will be installed the next time { -brand-short-name } starts. You can restart { -brand-short-name } now, continue working and restart later, or decline this upda…`
-    - Suggest: `Można uruchomić { -brand-short-name } ponownie teraz, kontynuować pracę i uruchomić ponownie później lub odrzucić tę aktualizację.`
-    - en-US says „You can restart … now, continue working and restart later, or decline this update” — a statement of three choices, not an imperative sequence; „kontynuuj pracę, uruchamiając ponownie później” changes the meaning.
 
 ### C. Grammar, agreement & spelling
 
@@ -452,58 +459,16 @@ _Nothing reported._
     - Source: `label: Learn from browsing in Classic and { -smart-window-brand-name }`
     - Suggest: `Ucz się z przeglądania w oknach klasycznych i { -smart-window-brand-name }`
     - "Classic" here names the Classic window mode; the Polish leaves a plural adjective with no noun, which is ungrammatical and unintelligible.
-- `ai-smart-form-fill-no-changes-description` — `browser/browser/aiWindow.ftl` — The button name is misspelled "postawie" instead of "podstawie".
-    - Current: `„Wypełnij na postawie źródeł”`
-    - Source: `Some fields may have changed or were already filled in. To try again, clear a field, select it, and then choose Fill from sources.`
-    - Suggest: `„Wypełnij na podstawie źródeł”`
-    - This text should name the "Fill from sources" button, which is "Wypełnij na podstawie źródeł" everywhere else. "na postawie" is a typo and doesn't match the label the user actually sees.
-- `genai-more-actions-all-off-notice` — `browser/browser/genai.ftl` — Misspelling "zaznaczenu" instead of "zaznaczeniu".
-    - Current: `po zaznaczenu tekstu`
-    - Source: `You won’t see this menu when you select text. Visit Settings <span data-l10n-name="chevron"></span> Tabs and browsing to show it again.`
-    - Suggest: `po zaznaczeniu tekstu`
-    - The locative of "zaznaczenie" is "zaznaczeniu"; the letter "i" is missing.
 - `temporary-override` — `security/manager/security/certificates/certManager.ftl` — the two values of one column mix an adverbial phrase and an adjective: "Na stałe" / "Tymczasowy". → "Stały" / "Tymczasowy" (both agreeing with wyjątek).
     - Source: `Temporary`
 
 ### D. Terminology, register & consistency
 
-- `newtab-sports-widget-round-16` — `browser/browser/newtab/newtab.ftl` — "Pierwsza runda" / "Druga runda" for "Round of 32" / "Round of 16"; Polish football usage names these by fraction, and the current wording is ambiguous against the preceding group stage. → "1/16 finału" / "1/8 finału".
-    - Source: `Round of 16`
-- `newtab-sports-widget-round-32` — `browser/browser/newtab/newtab.ftl` — "Pierwsza runda" / "Druga runda" for "Round of 32" / "Round of 16"; Polish football usage names these by fraction, and the current wording is ambiguous against the preceding group stage. → "1/16 finału" / "1/8 finału".
-    - Source: `Round of 32`
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Naprawianie problemów ze stronami” but the string it names, `trustpanel-fix-site-issue-button`, reads “Napraw problem ze stroną”
-    - Current: `heading: Uwaga! Niektóre witryny mogą nie działać, jak powinny. message: Niektóre witryny wbudowują elementy śledzące w swoje funkcje lub treść. Kiedy { -brand-short-name } je blokuje, witryna wydaje się uszkodzona. Spr…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Napraw problem ze stroną`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — `toolbox-local-mode-notice` quotes “trybu lokalnego” but the string it names, `options-local-mode-label`, reads “Tryb lokalny”
-    - Current: `Ten dokument można także wczytać z „{ $url }” za pomocą „trybu lokalnego” narzędzi dla programistów, który można włączyć w panelu ustawień.`
-    - Source: `This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.`
-    - Suggest: `Tryb lokalny`
-    - In the source this string quotes “Local Mode”, which is exactly the value of `options-local-mode-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `pkcs12-info-no-smartcard-backup` — `security/manager/security/certificates/certManager.ftl` — "inteligentna karta"; the established Polish term is "karta inteligentna".
-    - Source: `It is not possible to back up certificates from a hardware security device such as a smart card.`
-- `certificate-viewer-modulus` — `toolkit/toolkit/about/certviewer.ftl` — Mathematical term "Modulus" rendered as "Moduł" (module) instead of "Moduł" in the RSA sense; ambiguous with software module.
-    - Current: `Moduł`
-    - Source: `Modulus`
-    - Suggest: `Modulus`
-    - In the certificate viewer this is the RSA modulus; Polish cryptographic terminology uses "modulus", while "Moduł" reads as a software module.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `newtab-error-fallback-refresh-link` — `browser/browser/newtab/newtab.ftl` — Missing sentence-final period present in the source.
-    - Current: `Odśwież stronę, aby spróbować ponownie`
-    - Source: `Refresh page to try again.`
-    - Suggest: `Odśwież stronę, aby spróbować ponownie.`
-    - The en-US string ends with a full stop ("Refresh page to try again."); the Polish drops it.
-- `GTK2Conflict2` — `dom/chrome/dom/dom.properties` — `GTK2Conflict2` uses straight double quotes
-    - Current: `Zdarzenie klawisza jest niedostępne dla GTK2: key="%S" modifiers="%S" id="%S"`
-    - Source: `Key event not available on GTK2: key=“%S” modifiers=“%S” id=“%S”`
-    - The locale's quote convention is `polish-double` (1490 occurrences).
-- `WinConflict2` — `dom/chrome/dom/dom.properties` — `WinConflict2` uses straight double quotes
-    - Current: `Zdarzenie klawisza jest niedostępne przy niektórych układach klawiatury: key="%S" modifiers="%S" id="%S"`
-    - Source: `Key event not available on some keyboard layouts: key=“%S” modifiers=“%S” id=“%S”`
-    - The locale's quote convention is `polish-double` (1490 occurrences).
+_Nothing in this category._
 
 ---
 
@@ -516,9 +481,10 @@ _Nothing reported._
 
 _One line each in `locales/pl/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (2)
 
-_Nothing closed by the fixer._
+- `GTK2Conflict2` — `dom/chrome/dom/dom.properties` — auto-suggest (2026-11-30, string 36933f09): unreliable finding: The quotes wrap values in code-like key="%S" attribute syntax in a developer console message, where straight quotes are a plausible, acceptable choice rather than a clear typographic error.
+- `WinConflict2` — `dom/chrome/dom/dom.properties` — auto-suggest (2026-11-30, string 65d0d189): unreliable finding: The quotes wrap values in code-like key="%S" attribute syntax in a developer console message, where straight quotes are a plausible, acceptable choice rather than a clear typographic error.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/pl/dismissed.txt` brings the finding back now._
 
@@ -535,8 +501,33 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (175)
+### Fixed to date (200)
 
+- `about-private-browsing-relay-promo-title` — `browser/browser/aboutPrivateBrowsing.ftl` — fixed 2026-12-02
+- `ai-window-is-default-window` — `browser/browser/aiFeatures.ftl` — fixed 2026-12-02
+- `ai-smart-form-fill-no-changes-description` — `browser/browser/aiWindow.ftl` — fixed 2026-12-02
+- `aiwindow-feedback-choose-any` — `browser/browser/aiWindow.ftl` — fixed 2026-12-02
+- `aiwindow-firstrun-default-title` — `browser/browser/aiWindow.ftl` — fixed 2026-12-02
+- `aiwindow-firstrun-memories-no-create` — `browser/browser/aiWindow.ftl` — fixed 2026-12-02
+- `genai-more-actions-all-off-notice` — `browser/browser/genai.ftl` — fixed 2026-12-02
+- `genai-settings-chat-lechat-links` — `browser/browser/genai.ftl` — fixed 2026-12-02
+- `newtab-error-fallback-refresh-link` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
+- `newtab-sports-widget-round-16` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
+- `newtab-sports-widget-round-32` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
+- `smartwindow-onboarding-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-02
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
+- `font-inspector-font-weight-label` — `devtools/client/font-inspector.ftl` — fixed 2026-12-02
+- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — fixed 2026-12-02
+- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — fixed 2026-12-02
+- `config-new-pref-value-integer` — `mobile/android/mobile/android/aboutConfig.ftl` — fixed 2026-12-02
+- `MOZILLA_PKIX_ERROR_INVALID_INTEGER_ENCODING` — `security/manager/chrome/pipnss/nsserrors.properties` — fixed 2026-12-02
+- `pkcs12-info-no-smartcard-backup` — `security/manager/security/certificates/certManager.ftl` — fixed 2026-12-02
+- `certificate-viewer-modulus` — `toolkit/toolkit/about/certviewer.ftl` — fixed 2026-12-02
+- `user-context-color-purple` — `toolkit/toolkit/global/contextual-identity.ftl` — fixed 2026-12-02
+- `cert-error-invalid-integer-encoding` — `toolkit/toolkit/neterror/certError.ftl` — fixed 2026-12-02
+- `mozilla-pkix-error-invalid-integer-encoding` — `toolkit/toolkit/neterror/nsserrors.ftl` — fixed 2026-12-02
+- `elevation-more-elevated` — `toolkit/toolkit/updates/elevation.ftl` — fixed 2026-12-02
 - `nsis-file-error` — `browser/installer/override.ftl` — fixed 2026-11-30
 - `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — fixed 2026-11-30
 - `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
@@ -552,28 +543,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `network-connection-status-looked-up` — `netwerk/netwerk/necko.ftl` — fixed 2026-08-27
 - `backup-file-intro` — `browser/browser/backupSettings.ftl` — fixed 2026-08-24
 - `newtab-wallpaper-dark-green` — `browser/browser/newtab/newtab.ftl` — fixed 2026-08-24
-- `create-backup-screen-1-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-08-24
-- `policy-ShowHomeButton` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-08-24
-- `collection-usage-ping` — `browser/browser/preferences/preferences.ftl` — fixed 2026-08-24
-- `tab-group-label-tooltip-collapsed` — `browser/browser/tabbrowser.ftl` — fixed 2026-08-24
-- `tab-group-label-tooltip-expanded` — `browser/browser/tabbrowser.ftl` — fixed 2026-08-24
-- `tab-group-menu-closed-tab-group` — `browser/browser/tabbrowser.ftl` — fixed 2026-08-24
-- `storage-add-button` — `devtools/client/storage.ftl` — fixed 2026-08-24
-- `inactive-css-property-because-of-display` — `devtools/client/tooltips.ftl` — fixed 2026-08-24
-- `xslt-load-recursion` — `dom/dom/xslt.ftl` — fixed 2026-08-24
-- `certmgr-begins-label` — `security/manager/security/certificates/certManager.ftl` — fixed 2026-08-24
-- `permanent-override` — `security/manager/security/certificates/certManager.ftl` — fixed 2026-08-24
-- `pkcs12-unknown-err-backup` — `security/manager/security/certificates/certManager.ftl` — fixed 2026-08-24
-- `pkcs12-unknown-err-restore` — `security/manager/security/certificates/certManager.ftl` — fixed 2026-08-24
-- `unable-to-toggle-fips` — `security/manager/security/certificates/deviceManager.ftl` — fixed 2026-08-24
-- `protected-auth-alert` — `security/manager/security/pippki/pippki.ftl` — fixed 2026-08-24
-- `protected-auth-prompt` — `security/manager/security/pippki/pippki.ftl` — fixed 2026-08-24
-- `set-password-backup-pw` — `security/manager/security/pippki/pippki.ftl` — fixed 2026-08-24
-- `set-password-repeat-backup-pw` — `security/manager/security/pippki/pippki.ftl` — fixed 2026-08-24
-- `set-password-window` — `security/manager/security/pippki/pippki.ftl` — fixed 2026-08-24
-- `no-config-label` — `toolkit/crashreporter/aboutcrashes.ftl` — fixed 2026-08-24
-- `about-networking-networkid-status-known` — `toolkit/toolkit/about/aboutNetworking.ftl` — fixed 2026-08-24
-- `media-audio-robustness` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-08-24
-- `media-video-robustness` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-08-24
-- `about-telemetry-keyed-scalar-section` — `toolkit/toolkit/about/aboutTelemetry.ftl` — fixed 2026-08-24
-- `third-party-message-no-duration` — `toolkit/toolkit/about/aboutThirdParty.ftl` — fixed 2026-08-24

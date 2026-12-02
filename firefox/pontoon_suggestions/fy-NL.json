@@ -9946,13 +9946,13 @@
    "text": "Websites brûke trackers om jo online te folgjen en aaklike advertinsjes te toanen. { -brand-short-name } skermet jo ôf wylst it sneupen, wêrby’t de measte trackers automatysk blokkearre wurde, sadat jo de kontrôle hawwe oer jo digitale spoar.",
    "full_original": ".description = Websites brûke trackers om jo online te folgjen en aaklike advertinsjes te toanen. { -brand-short-name } skermet jo ôf wylst it sneupen, wêrby’t trackers automatysk blokkearre wurde, sadat jo de kontrôle hawwe oer jo digitale spoar.\n.label = Avansearre ynstellingen",
    "full_text": ".description = Websites brûke trackers om jo online te folgjen en aaklike advertinsjes te toanen. { -brand-short-name } skermet jo ôf wylst it sneupen, wêrby’t de measte trackers automatysk blokkearre wurde, sadat jo de kontrôle hawwe oer jo digitale spoar.\n.label = Avansearre ynstellingen",
-   "status": "approved",
-   "status_date": "2026-11-16",
+   "status": "rejected",
+   "status_date": "2026-11-30",
    "comment": "",
    "pontoon_pk": 12409102,
    "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/browser/preferences/preferences.ftl/?string=330918",
-   "outcome": "approved",
-   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-13",
@@ -10725,13 +10725,13 @@
    "source": "To browse debug tags, see full pings, see a live event stream, or view metric\nvisualizations, please consult the\n<a data-l10n-name=\"glean-debug-ping-viewer\">{ glean-debug-ping-viewer-brand-name }</a>.",
    "original": "Besjoch om troch debuglabels te blêdzjen, folsleine pings te besjen, in live-barresstream te besjen of statistyk-\nfisualisaasjes te besjen de\n<a data-l10n-name=\"glean-debug-ping-viewer\">{ glean-debug-ping-viewer-brand-name }</a>.",
    "text": "Besjoch om troch debuglabels te blêdzjen, folsleine pings te besjen, in live-barrensstream te besjen of statistyk-\nfisualisaasjes te besjen de\n<a data-l10n-name=\"glean-debug-ping-viewer\">{ glean-debug-ping-viewer-brand-name }</a>.",
-   "status": "approved",
-   "status_date": "2026-11-16",
+   "status": "rejected",
+   "status_date": "2026-11-30",
    "comment": "",
    "pontoon_pk": 12409125,
    "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/toolkit/toolkit/about/aboutGlean.ftl/?string=313849",
-   "outcome": "approved",
-   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-13",
@@ -10935,13 +10935,13 @@
    "source": "Preferred Sample Rate",
    "original": "Oanrekommandearre foarbyldfrekwinsje",
    "text": "Oanrekommandearre samplefrekwinsje",
-   "status": "approved",
-   "status_date": "2026-11-16",
+   "status": "rejected",
+   "status_date": "2026-11-30",
    "comment": "",
    "pontoon_pk": 12409128,
    "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=193951",
-   "outcome": "approved",
-   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-13",
@@ -11300,9 +11300,13 @@
    "source": "Import Summary Report",
    "original": "Gearfettend rapport ymportearje",
    "text": "Rapport ymportgearfetting",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515584,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/browser/aboutLogins.ftl/?string=219853",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -11328,9 +11332,13 @@
    "text": "Probearje it opnij",
    "full_original": "Probearje it opnij\n.label2 = Please do not press this button again.",
    "full_text": "Probearje it opnij\n.label2 = Druk asjebleaft net wer op dizze knop.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515586,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/browser/aboutRobots.ftl/?string=195090",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -11356,9 +11364,13 @@
    "text": "Sekundêr gewicht",
    "full_original": "Sekundêr gewicht\n.title = Wannear beskikber wurde ljepblêden op dizze wearde sortearre, neidat se op it basisgewicht sortearre binne. De wearde wurdt ôflaad fan it ûnthâldgebrûk fan it ljepblêd en it oantal prosessen.",
    "full_text": "Sekundêr gewicht\n.title = Wannear beskikber wurde ljepblêden op dizze wearde sortearre, neidat se op it basisgewicht sortearre binne. De wearde wurdt ôflaat fan it ûnthâldgebrûk fan it ljepblêd en it oantal prosessen.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515588,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/browser/aboutUnloads.ftl/?string=231470",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11384,9 +11396,13 @@
    "text": "Basisgewicht",
    "full_original": "Basisgewicht\n.title = Ljepblêden wurde alteart op dizze wearde sortearre, dy wurdt ôflaad fan inkelde spesjale eigenskippen, lykas lûd ôfspylje, WebRTC, ensfh.",
    "full_text": "Basisgewicht\n.title = Ljepblêden wurde allearst op dizze wearde sortearre, dy wurdt ôflaat fan inkelde spesjale eigenskippen, lykas lûd ôfspylje, WebRTC, ensfh.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515587,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/browser/aboutUnloads.ftl/?string=231475",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -11410,9 +11426,13 @@
    "source": "If you still want to group tabs, choose <strong>Retry</strong> and select which ones in the card that opens.",
    "original": "As jo dochs ljepblêden groepearje wolle, kies dan <strong>Opnij probearje</strong> en meitsje jo seleksje yn de kaart dy’t iepene wurdt hokker ljepblêden.",
    "text": "As jo dochs ljepblêden groepearje wolle, kies dan <strong>Opnij probearje</strong> en selektearje yn de kaart dy’t iepene wurdt hokker ljepblêden.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515590,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/browser/aiWindowContent.ftl/?string=336442",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -11436,9 +11456,13 @@
    "source": "An extension, <img data-l10n-name=\"addon-icon\"/> { $addonName }, changed what you see when you open your homepage and new windows.",
    "original": "In útwreiding, <img data-l10n-name=\"addon-icon\"/> { $addonName }, hat de side dy’t jo sjogge by it iepenjen fan jo startside en nij finsters wizige.",
    "text": "In útwreiding, <img data-l10n-name=\"addon-icon\"/> { $addonName }, hat de side dy’t jo sjogge by it iepenjen fan jo startside en nije finsters wizige.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515591,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/browser/appMenuNotifications.ftl/?string=345253",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11464,9 +11488,13 @@
    "text": "J",
    "full_original": ".accesskey = J\n.label = Ja, bring mt nei { $hostName }",
    "full_text": ".accesskey = J\n.label = Ja, bring my nei { $hostName }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515592,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/browser/browser.ftl/?string=344736",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11492,9 +11520,13 @@
    "text": "p",
    "full_original": ".accesskey = p\n.label = Iepenje yn nij Priveefinster",
    "full_text": ".accesskey = p\n.label = Iepenje yn nij priveefinster",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12477841,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/browser/browserContext.ftl/?string=345261",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-11-30",
@@ -11520,9 +11552,13 @@
    "text": "S",
    "full_original": ".accesskey = S\n.label = Seleksjes bewarje as…",
    "full_text": ".accesskey = S\n.label = Seleksje bewarje as…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515593,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/browser/browserContext.ftl/?string=344576",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11548,9 +11584,13 @@
    "text": "Jo hawwe { $additionalLocationsCount } ekstra VPN-lokaasjes",
    "full_original": ".heading = Jo hawwe { $additionalLocationsCount } ekstra VPN-lokaasjes\n.message = Tanke dat jo { -brand-short-name } o standertbrowser makke hawwe. Wy hawwe mear lokaasjes tafoege dêr’t jo trochhinne blêdzje kinne.",
    "full_text": ".heading = Jo hawwe { $additionalLocationsCount } ekstra VPN-lokaasjes\n.message = Tanke dat jo { -brand-short-name } ta jo standertbrowser makke hawwe. Wy hawwe mear lokaasjes tafoege dêr’t jo trochhinne blêdzje kinne.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515594,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/browser/ipProtection.ftl/?string=344760",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -11576,9 +11616,13 @@
    "text": "Websites brûke trackers om jo online te folgjen en aaklike advertinsjes te toanen. { -brand-short-name } skermet jo ôf wylst jo sneupe, wêrby’t de measte trackers automatysk blokkearre wurde, sadat jo de kontrôle hawwe oer jo digitale spoar.",
    "full_original": ".description = Websites brûke trackers om jo online te folgjen en aaklike advertinsjes te toanen. { -brand-short-name } skermet jo ôf wylst it sneupen, wêrby’t de measte trackers automatysk blokkearre wurde, sadat jo de kontrôle hawwe oer jo digitale spoar.\n.label = Avansearre ynstellingen",
    "full_text": ".description = Websites brûke trackers om jo online te folgjen en aaklike advertinsjes te toanen. { -brand-short-name } skermet jo ôf wylst jo sneupe, wêrby’t de measte trackers automatysk blokkearre wurde, sadat jo de kontrôle hawwe oer jo digitale spoar.\n.label = Avansearre ynstellingen",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515595,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/browser/preferences/preferences.ftl/?string=330918",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11602,9 +11646,13 @@
    "source": "If you’re having problems with { $BrandShortName }, a refresh can help.\n\nThis will restore the default settings and remove add-ons. Start fresh for optimal performance.",
    "original": "As jo problemen mei { $BrandShortName } ûnderfine, dan kin opfrisse helpe.\n\nHjirtroch wurde de standetdynstellingen weromset en add-ons fuortsmiten. Meitsje in farske start foar optimale prestaasjes.",
    "text": "As jo problemen mei { $BrandShortName } ûnderfine, dan kin opfrisse helpe.\n\nHjirtroch wurde de standertynstellingen weromset en add-ons fuortsmiten. Meitsje in farske start foar optimale prestaasjes.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515596,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/installer/custom.ftl/?string=344809",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11628,9 +11676,13 @@
    "source": "Tell Mozilla why you uninstalled { $BrandShortName }",
    "original": "Fertel Mozilla wêrom jo { $BrandShortName } deynstallearre hawwe",
    "text": "Fertel Mozilla wêrom jo { $BrandShortName } de-ynstallearre hawwe",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515597,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/installer/custom.ftl/?string=344816",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11654,9 +11706,13 @@
    "source": "Please wait while { $BrandFullNameDA } is being uninstalled.",
    "original": "Wachtsje asjobleaft wylst { $BrandFullNameDA } de-ynstallearre wurd.",
    "text": "Wachtsje asjobleaft wylst { $BrandFullNameDA } de-ynstallearre wurdt.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515599,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/installer/mui.ftl/?string=344852",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -11680,9 +11736,14 @@
    "source": "It looks like you don’t have enough storage on your device to install { $BrandShortName }.",
    "original": "It liket derop dat jo net genôch ûnthâld op jo apparaat hawwe om { $BrandShortName } te ynstallearjen.",
    "text": "It liket derop dat jo net genôch opslachromte op jo apparaat hawwe om { $BrandShortName } te ynstallearjen.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "warn-disk-space-quit @ browser/installer/nsisstrings.ftl — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12515601,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/installer/nsisstrings.ftl/?string=344878",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -11706,9 +11767,13 @@
    "source": "Create folder:{   }",
    "original": "Meitsje Map:{ \" \" }",
    "text": "Meitsje map:{ \" \" }",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515603,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/installer/override.ftl/?string=344919",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -11732,9 +11797,13 @@
    "source": "Error opening file for writing:\n\n{ $FilePath }\n\nClick Abort to stop the installation,\nRetry to try again, or\nIgnore to skip this file.",
    "original": "Flater by it iepenjen fan bestân om te skriuwen:\n\n{ $FilePath }\n\nKlik Ofbrekke om de ynstallaasje te stoppen,\nProbearje it noch in kear opnij, of\nNegearje om dit bestân oer te slaan.",
    "text": "Flater by it iepenjen fan bestân om te skriuwen:\n\n{ $FilePath }\n\nKlik Ofbrekke om de ynstallaasje te stopjen,\nProbearje it noch in kear opnij, of\nNegearje om dit bestân oer te slaan.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515602,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/installer/override.ftl/?string=344910",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11758,9 +11827,13 @@
    "source": "Remove folder:{   }",
    "original": "Fuortsmytmap:{ \" \" }",
    "text": "Map fuortsmite:{ \" \" }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515604,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/browser/installer/override.ftl/?string=344935",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11784,9 +11857,14 @@
    "source": "Inline",
    "original": "Yn it berjocht",
    "text": "Ynline",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "changes-inline-stylesheet-label @ devtools/client/changes.ftl — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12515605,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/devtools/client/changes.ftl/?string=345518",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -11810,9 +11888,13 @@
    "source": "Refresh",
    "original": "Vernieuwen",
    "text": "Fernije",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515607,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/devtools/client/dom.ftl/?string=345537",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11838,9 +11920,13 @@
    "source": "Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.",
    "original": "Oarspronklike tawizing fan fariabelenammen yn de debugger útskeakele is. Evaluaasjeresultaten binn mooglik net sekuer. Klik op it oanfinkfjild ‘Oarspronklike fariabelen toane’ yn it debugger-scopepaniel om it yn te skeakeljen.",
    "text": "Oarspronklike tawizing fan fariabelenammen yn de debugger is útskeakele. Evaluaasjeresultaten binne mooglik net sekuer. Klik op it oanfinkfjild ‘Oarspronklike fariabelen toane’ yn it debugger-scopepaniel om it yn te skeakeljen.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515609,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/devtools/shared/webconsole.ftl/?string=345583",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11864,9 +11950,13 @@
    "source": "Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.",
    "original": "Stylblêden wurde opnij ferwurke om te kontrolearjen op flaters. Ferfarskje de side om ek flaters te sjen fan stylblêden dy’t wizige binne fan Javascript út te sjen.",
    "text": "Stylblêden wurde opnij ferwurke om te kontrolearjen op flaters. Ferfarskje de side om ek flaters te sjen fan stylblêden dy’t wizige binne fan Javascript út.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515610,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/devtools/shared/webconsole.ftl/?string=345628",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11890,9 +11980,13 @@
    "source": "Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name=\"enter-key\">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name=\"run-shortcut\">{ $runShortcut }</span> to run.",
    "original": "Fier jo koade flugger út mei de nije mearrigelige bewurking. Brûk <span data-l10n-name=\"enter-key\">{ webconsole-enter-key }</span> om nije rigels ta te foegjen en <span data-l10n-name=\"run-shortcut\">{ $runShortcut }</span> om út te fieren.",
    "text": "Wurkje flugger oan jo koade mei de nije mearrigelige bewurking. Brûk <span data-l10n-name=\"enter-key\">{ webconsole-enter-key }</span> om nije rigels ta te foegjen en <span data-l10n-name=\"run-shortcut\">{ $runShortcut }</span> om út te fieren.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515612,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/devtools/shared/webconsole.ftl/?string=345666",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11916,9 +12010,13 @@
    "source": "{$total ->} [one] { $total } result [other] { $index } of { $total } results",
    "original": "{ $index } of { $total } resultaten",
    "text": "{ $index } fan { $total } resultaten",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515611,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/devtools/shared/webconsole.ftl/?string=345647",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11942,9 +12040,13 @@
    "source": "(Async: { $cause })",
    "original": "(Asyng: { $cause })",
    "text": "(Async: { $cause })",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515608,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/devtools/shared/webconsole.ftl/?string=345567",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11968,9 +12070,13 @@
    "source": "Setting the accent attribute on mo elements is deprecated. Use the “{ $attribute }” attribute on “{ $element }” instead.",
    "original": "It ynstellen fan it accent-attribuut op mo-eleminten wurdt net mear stipe. Brûk yn stee dêrfan it ‘{ $attribute }’-attribút op ‘{ $element }’.",
    "text": "It ynstellen fan it accent-attribút op mo-eleminten wurdt net mear stipe. Brûk yn stee dêrfan it ‘{ $attribute }’-attribút op ‘{ $element }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515614,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/dom/dom/deprecations.ftl/?string=345678",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -11994,9 +12100,14 @@
    "source": "Prevent the extension script from running on this page until it next reloads",
    "original": "Opkeare dat it útwreidingsscript op dizze side útfierd wurdt oant it opnij laden wurdt",
    "text": "Opkeare dat it útwreidingsskript op dizze side útfierd wurdt oant it opnij laden wurdt",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "dom-slow-addon-script-dialog-checkbox @ dom/dom/dialogs.ftl — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; likely reason (inferred): The original's 'script' spelling matches the companion dialog message (warn text for the same dialog), which also uses 'script', so the suggestion would have made the dialog inconsistent.",
+   "pontoon_pk": 12515616,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/dom/dom/dialogs.ftl/?string=345687",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -12020,9 +12131,14 @@
    "source": "A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.\n\nIt may be busy, or it may have stopped responding permanently. You can stop the script now, or you can continue to see if it will complete.",
    "original": "Der wurdt in script fan de útwreiding ‘{ $extensionName }’ op dizze side útfierd, wêrtroch { -brand-short-name } net mear reagearret.\n\nIt kin dwaande wêze, of it reagearret hielendal net mear. Jo kinne it script no stopje, of jo kinne trochgean om te sjen oft it foltôge wurde sil.",
    "text": "Der wurdt in skript fan de útwreiding ‘{ $extensionName }’ op dizze side útfierd, wêrtroch { -brand-short-name } net mear reagearret.\n\nIt kin dwaande wêze, of it reagearret hielendal net mear. Jo kinne it skript no stopje, of jo kinne trochgean om te sjen oft it foltôge wurde sil.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "dom-slow-addon-script-dialog-message @ dom/dom/dialogs.ftl — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; likely reason (inferred): The finding's premise is wrong: the related dialog string (the checkbox) uses 'útwreidingsscript', not 'skript', so the original's 'script' is already consistent.",
+   "pontoon_pk": 12515615,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/dom/dom/dialogs.ftl/?string=345686",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -12046,9 +12162,13 @@
    "source": "To browse debug tags, see full pings, see a live event stream, or view metric\nvisualizations, please consult the\n<a data-l10n-name=\"glean-debug-ping-viewer\">{ glean-debug-ping-viewer-brand-name }</a>.",
    "original": "Besjoch om troch debuglabels te blêdzjen, folsleine pings te besjen, in live-barrensstream te besjen of statistyk-\nfisualisaasjes te besjen de\n<a data-l10n-name=\"glean-debug-ping-viewer\">{ glean-debug-ping-viewer-brand-name }</a>.",
    "text": "Besjoch om troch debuglabels te blêdzjen, folsleine pings te besjen, in live-barrensstream te besjen of statistykfisualisaasjes te besjen de\n<a data-l10n-name=\"glean-debug-ping-viewer\">{ glean-debug-ping-viewer-brand-name }</a>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515617,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/toolkit/toolkit/about/aboutGlean.ftl/?string=313849",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -12072,9 +12192,13 @@
    "source": "Preferred Sample Rate",
    "original": "Oanrekommandearre samplefrekwinsje",
    "text": "Foarkar-samplefrekwinsje",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515618,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=193951",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   }
  ]
 }

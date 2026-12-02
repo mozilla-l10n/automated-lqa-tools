@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 314 of 16,593 |
+| **Strings reviewed this run** | 1 of 16,593 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,162 +18,17 @@ Also for es-MX: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (30)
+### 🆕 New findings (0)
 
-- `appmenu-tab-hide-controlled-message` — `browser/browser/appMenuNotifications.ftl` — Formal "sus pestañas" mixed with informal "tus pestañas" in the same string.
-    - Current: `algunas de sus pestañas`
-    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, is hiding some of your tabs. You can still access all of your tabs from <img data-l10n-name="all-tabs-icon"/>.`
-    - Suggest: `algunas de tus pestañas`
-    - The locale uses the informal register, and the second sentence already uses "tus" and "puedes". Mixing the two is inconsistent.
-- `ip-protection-delete-all-site-rules-message` — `browser/browser/ipProtection.ftl` — "todas las reglas del sitio web" reads as the rules of one website, not all website rules.
-    - Current: `¿Eliminar todas las reglas del sitio web?`
-    - Source: `Delete all website rules?`
-    - Suggest: `¿Eliminar todas las reglas de sitios web?`
-    - The source deletes every per-website rule, across all sites. The singular "del sitio web" points to a single site.
-- `dom-document-write-ignored` — `dom/dom/dom.ftl` — Ungrammatical "de forma asincrónicamente cargado" and "ignorado" doesn't agree with "llamada".
-    - Current: `desde un script externo de forma asincrónicamente cargado fue ignorado`
-    - Source: `A call to document.write() from an asynchronously-loaded external script was ignored.`
-    - Suggest: `desde un script externo cargado de forma asincrónica fue ignorada`
-    - "de forma" plus an adverb is redundant and ungrammatical. The subject "Una llamada" is feminine, so the participle must be "ignorada".
-- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — Singular "no soportado" doesn't agree with the plural entryTypes list.
-    - Current: `entryTypes no soportado`
-    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
-    - Suggest: `entryTypes no soportados`
-    - The source refers to several unsupported entry types (a comma-separated list), so the adjective must be plural.
-- `dom-slow-script-dialog-message` — `dom/dom/dialogs.ftl` — Common noun "script" wrongly capitalized mid-sentence.
-    - Current: `Algún Script`
-    - Source: `A script on this page may be busy, or it may have stopped responding. You can stop the script now, or you can continue to see if the script will complete.`
-    - Suggest: `Algún script`
-    - Spanish doesn't capitalize common nouns. Other strings, such as the add-on script dialog, use lowercase "script".
-- `dom-slow-script-dialog-stop-button` — `dom/dom/dialogs.ftl` — Common noun "script" wrongly capitalized in the button label.
-    - Current: `Detener Script`
-    - Source: `Stop script`
-    - Suggest: `Detener script`
-    - Spanish uses sentence case, so "script" should be lowercase, as in the related strings.
-- `menu-edit-find-selection` — `browser/browser/menubar.ftl` — Menu label uses an imperative ("Utiliza") instead of the infinitive used for menu commands.
-    - Current: `Utiliza la selección para buscar`
-    - Source: `accesskey: S label: Use Selection for Find`
-    - Suggest: `Usar la selección para buscar`
-    - Menu command labels in the locale use the infinitive (e.g. "Abrir en una nueva ventana privada"). An imperative reads as an instruction rather than a command.
-- `dom-form-validation-number-range-overflow` — `dom/dom/form-validation.ftl` — "no more than" rendered as strictly "less than", excluding the maximum itself.
-    - Current: `un valor menor que { $maximum }`
-    - Source: `Please select a value that is no more than { $maximum }.`
-    - Suggest: `un valor menor o igual que { $maximum }`
-    - The en-US allows the maximum value. "menor que" tells the user the maximum is invalid.
-- `dom-form-validation-number-range-underflow` — `dom/dom/form-validation.ftl` — "no less than" rendered as strictly "greater than", excluding the minimum itself.
-    - Current: `un valor mayor que { $minimum }`
-    - Source: `Please select a value that is no less than { $minimum }.`
-    - Suggest: `un valor mayor o igual que { $minimum }`
-    - The en-US allows the minimum value. "mayor que" tells the user the minimum is invalid.
-- `dom-form-validation-date-time-range-overflow` — `dom/dom/form-validation.ftl` — "no later than" rendered as strictly "before", and the article "el" is wrong.
-    - Current: `Selecciona el valor antes de { $maximum }.`
-    - Source: `Please select a value that is no later than { $maximum }.`
-    - Suggest: `Por favor, selecciona un valor que no sea posterior a { $maximum }.`
-    - The latest allowed value is valid per the en-US. "antes de" excludes it, and "el valor" should be "un valor".
-- `dom-form-validation-date-time-range-underflow` — `dom/dom/form-validation.ftl` — "no earlier than" rendered as strictly "after", excluding the minimum.
-    - Current: `Selecciona un valor después de { $minimum }.`
-    - Source: `Please select a value that is no earlier than { $minimum }.`
-    - Suggest: `Por favor, selecciona un valor que no sea anterior a { $minimum }.`
-    - The earliest allowed value is valid per the en-US. "después de" excludes it.
-- `changes-inline-stylesheet-label` — `devtools/client/changes.ftl` — "Inline" (inline stylesheet) translated as "in the message body".
-    - Current: `En el cuerpo del mensaje`
-    - Source: `Inline`
-    - Suggest: `En línea`
-    - The comment says this labels changes to an inline <style> element. "En el cuerpo del mensaje" comes from an email context and is meaningless here.
-- `boxmodel-offset-parent` — `devtools/client/boxmodel.ftl` — CSS "offset" (offset parent) translated as "ajuste" (adjustment).
-    - Current: `ajuste`
-    - Source: `offset`
-    - Suggest: `desplazamiento`
-    - The label marks the element's offset parent. "ajuste" means adjustment or setting and doesn't convey the term.
-- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" rendered as "offset of the parent", which inverts the noun relationship.
-    - Current: `Desplazamiento del padre del elemento seleccionado`
-    - Source: `Offset parent of the selected element`
-    - Suggest: `Padre de desplazamiento del elemento seleccionado`
-    - "Offset parent" is the ancestor the element is positioned against, not the parent's offset.
-- `font-inspector-custom-instance-name` — `devtools/client/font-inspector.ftl` — "Custom" as the name of a dropdown entry is translated as the verb "Personalizar" (Customize) instead of an adjective.
-    - Current: `Personalizar`
-    - Source: `Custom`
-    - Suggest: `Personalizada`
-    - The developer comment says this is the name of the instance entry that holds settings the user adjusted by hand. That calls for the adjective "Personalizada", agreeing with "instancia". The verb "Personalizar" reads as an action.
-- `device-type-custom` — `devtools/client/device.ftl` — The device category "Custom" is translated as the verb "Personalizar" instead of the adjective "Personalizado".
-    - Current: `Personalizar`
-    - Source: `Custom`
-    - Suggest: `Personalizado`
-    - This sits in a list of device types (Teléfonos, Tabletas, …), so "Custom" is a category label meaning custom-made, not the action "customize".
-- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes are used where the source and the locale convention use curly quotes.
-    - Current: `"{ $url }"`
-    - Source: `Requests to URL containing “{ $url }” are now blocked`
-    - Suggest: `“{ $url }”`
-    - The en-US uses curly quotes, and the locale convention is curly double quotes.
-- `webconsole-commands-unblocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes are used where the source and the locale convention use curly quotes.
-    - Current: `"{ $url }"`
-    - Source: `Removed blocking filter “{ $url }”`
-    - Suggest: `“{ $url }”`
-    - The en-US uses curly quotes, and the locale convention is curly double quotes.
-- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — The title is mistranslated with scrambled word order, so it names the parent process instead of the Browser Console.
-    - Current: `Proceso padre del Navegador Consola`
-    - Source: `Parent process Browser Console`
-    - Suggest: `Consola del navegador del proceso padre`
-    - The en-US means "the Browser Console for the parent process". The Spanish reads "parent process of the Browser Console", with a non-Spanish noun order ("Navegador Consola").
-- `webconsole-message-toggle-details` — `devtools/shared/webconsole.ftl` — The English word "hide" was left untranslated inside the Spanish tooltip.
-    - Current: `Mostrar/hide`
-    - Source: `Show/hide message details.`
-    - Suggest: `Mostrar/ocultar`
-    - The tooltip mixes Spanish and English. The sibling string webconsole-group-toggle uses "Mostrar/ocultar".
-- `webconsole-level-log` — `devtools/shared/webconsole.ftl` — "Log" (the console log level) was translated as "Iniciar sesión", which means "sign in".
-    - Current: `Iniciar sesión`
-    - Source: `Log`
-    - Suggest: `Registro`
-    - This is the name of a console message level, alongside Warning and Info. It is not the action of logging in.
-- `webconsole-commands-start-tracing-to-profiler` — `devtools/shared/webconsole-commands.ftl` — "hacía" is misspelled: the preposition "hacia" takes no accent.
-    - Current: `hacía el perfilador`
-    - Source: `Started tracing to the Profiler. The traces will be displayed in the profiler on stop.`
-    - Suggest: `hacia el perfilador`
-    - "hacía" is a form of the verb hacer. The preposition meaning "toward" is "hacia".
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — Straight single quotes are used around the text to type, where the source uses curly quotes and the locale prefers curly double quotes.
-    - Current: `'{ $okString }'`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `“{ $okString }”`
-    - The locale convention is curly double quotes, and the en-US uses typographic ‘ ’.
-- `webconsole-filter-input-placeholder` — `devtools/shared/webconsole.ftl` — The placeholder says "output of the filter" when the English tells the user to filter the output.
-    - Current: `Salida del filtro`
-    - Source: `Filter Output`
-    - Suggest: `Filtrar salida`
-    - In "Filter Output", "Filter" is a verb: the box filters the console output. "Salida del filtro" turns it into a noun phrase meaning the filter's output.
-- `webconsole-menu-open-in-network-panel` — `devtools/shared/webconsole.ftl` — The indefinite article makes it sound like some new panel, not the existing Network panel.
-    - Current: `Abrir en un panel de red`
-    - Source: `accesskey: N label: Open in Network Panel`
-    - Suggest: `Abrir en el panel de red`
-    - The command opens the request in the single Network panel of the DevTools. "un panel" wrongly suggests a new or arbitrary panel.
-- `webconsole-menu-save-all-messages-file` — `devtools/shared/webconsole.ftl` — "Guardar … al archivo" is unidiomatic and suggests a file that already exists.
-    - Current: `Guardar todos los mensajes al archivo`
-    - Source: `accesskey: F label: Save all Messages to File`
-    - Suggest: `Guardar todos los mensajes en un archivo`
-    - "Save to File" means saving into a new file the user picks. In Spanish that is "guardar en un archivo"; "al archivo" is the wrong preposition and article.
-- `webconsole-navigated` — `devtools/shared/webconsole.ftl` — Past-tense status message rendered as an infinitive command.
-    - Current: `Navegar a { $url }`
-    - Source: `Navigated to { $url }`
-    - Suggest: `Se navegó a { $url }`
-    - The comment says this is shown after the page has navigated; 'Navegar a' reads as an instruction ('Navigate to') rather than a report that navigation happened.
-- `webconsole-editor-toolbar-pretty-print-button-tooltip` — `devtools/shared/webconsole.ftl` — The action 'pretty print the expression' is rendered as a noun phrase meaning 'expression of pretty printing'.
-    - Current: `Expresión de impresión bonita`
-    - Source: `Pretty print expression`
-    - Suggest: `Formatear la expresión`
-    - In the source, 'Pretty print' is the verb and 'expression' is its object, describing the button's action. The Spanish names a kind of expression, and 'impresión bonita' is a literal rendering that doesn't say the code gets formatted.
-- `webconsole-settings-button-tooltip` — `devtools/shared/webconsole.ftl` — Singular 'Ajuste' used for the plural 'Settings'.
-    - Current: `Ajuste de la consola`
-    - Source: `Console Settings`
-    - Suggest: `Ajustes de la consola`
-    - 'Console Settings' refers to the settings menu. The singular 'Ajuste' reads as 'adjustment' rather than 'settings'.
-- `webconsole-group-csp` — `devtools/shared/webconsole.ftl` — The HTTP header name “Content-Security-Policy” was translated even though the developer comment says not to translate it.
-    - Current: `Advertencias de política de seguridad de contenido`
-    - Source: `Content-Security-Policy warnings`
-    - Suggest: `Advertencias de Content-Security-Policy`
-    - The developer comment says “Content-Security-Policy” is the name of an HTTP header and should not be translated. The translation renders it as “política de seguridad de contenido”, so developers can no longer see which header the warnings refer to.
+_No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `toolbar-switcher-customizable-label-v2` — `browser/browser/aiWindow.ftl` — "Windows" is left as the English word, which reads as Microsoft Windows instead of browser windows.
+    - Current: `Cambiar entre Windows inteligente y Windows clásico`
+    - Source: `label: { -smart-window-brand-name } switcher tooltiptext: Switch between Smart and Classic Windows`
+    - Suggest: `Cambiar entre ventanas inteligentes y ventanas clásicas`
+    - The source means Smart and Classic browser windows, not the operating system.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -261,7 +116,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (123)
+## 3. Open findings (121)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -276,9 +131,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 48 |
+| 2 | Wrong content (says something other than the English) | 47 |
 | 3 | Degraded language (grammar, spelling, terminology) | 59 |
-| 4 | Cosmetic (typography, spacing) | 16 |
+| 4 | Cosmetic (typography, spacing) | 15 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -301,11 +156,6 @@ _Nothing in this category._
     - Source: `aria-label: Scroll back tooltiptext: Scroll back`
     - Suggest: `Desplázate hacia atrás`
     - The control scrolls the list, and the paired string "Scroll forward" is rendered as "Desplázate hacia adelante".
-- `toolbar-switcher-customizable-label-v2` — `browser/browser/aiWindow.ftl` — "Windows" is left as the English word, which reads as Microsoft Windows instead of browser windows.
-    - Current: `Cambiar entre Windows inteligente y Windows clásico`
-    - Source: `label: { -smart-window-brand-name } switcher tooltiptext: Switch between Smart and Classic Windows`
-    - Suggest: `Cambiar entre ventanas inteligentes y ventanas clásicas`
-    - The source means Smart and Classic browser windows, not the operating system.
 - `smartwindow-group-tabs-loading` — `browser/browser/autoTabGrouping.ftl` — Translation says it is searching for tabs that have useful groups, rather than checking tabs to form groups.
     - Current: `Buscando pestañas con grupos útiles…`
     - Source: `Checking tabs for useful groups…`
@@ -861,8 +711,6 @@ _Nothing in this category._
     - Source: `Do you want to trust “{ $caName }” for the following purposes?`
     - Suggest: `“{ $caName }”`
     - The source uses curly quotes, and the es-MX convention is curly-double.
-- `about-glean-profiler-explanation` — `toolkit/toolkit/about/aboutGlean.ftl` — Missing/incorrect terminal punctuation: about-httpsonly-suggestion-box-www-text (missing "."), about-webauthn-text-not-available (comma instead of "."), about-webauthn-ctap2-enroll-feedback-too-right (missing "."), about-glean-profiler-explanation (missing "."), remote-debugging-title (space before ")").
-    - Source: `To see a full view of all recorded metrics, you can use the { -profiler-brand-name }. First you must <a data-l10n-name="firefox-profiler-link">capture a performance profile</a>. Once you capture the profile, select <q>M…`
 - `remote-debugging-title` — `toolkit/toolkit/about/aboutSupport.ftl` — Missing/incorrect terminal punctuation: about-httpsonly-suggestion-box-www-text (missing "."), about-webauthn-text-not-available (comma instead of "."), about-webauthn-ctap2-enroll-feedback-too-right (missing "."), about-glean-profiler-explanation (missing "."), remote-debugging-title (space before ")").
     - Source: `Remote Debugging (Chromium Protocol)`
 
@@ -876,9 +724,9 @@ _Nothing dismissed._
 
 _One line each in `locales/es-MX/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `about-glean-profiler-explanation` — `toolkit/toolkit/about/aboutGlean.ftl` — auto-suggest (2026-11-30, string 927d305d): The translation already ends with a period after <q>Telemetría</q>, the same as the source.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/es-MX/dismissed.txt` brings the finding back now._
 
@@ -892,8 +740,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (207)
+### Fixed to date (208)
 
+- `toolbar-switcher-customizable-label-v2` — `browser/browser/aiWindow.ftl` — fixed 2026-12-02
 - `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-11-23
 - `colorway-removal-notice-message` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-11-23
 - `about-logins-os-auth-dialog-message` — `browser/browser/aboutLogins.ftl` — fixed 2026-08-24
@@ -933,4 +782,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `onboarding-genai-sidebar-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-08-24
 - `media-count` — `browser/browser/pageInfo.ftl` — fixed 2026-08-24
 - `panic-button-delete-history` — `browser/browser/panicButton.ftl` — fixed 2026-08-24
-- `panic-button-open-new-window` — `browser/browser/panicButton.ftl` — fixed 2026-08-24

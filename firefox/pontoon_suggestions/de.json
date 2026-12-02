@@ -1065,9 +1065,13 @@
    "source": "Something went wrong. To try again, select a form field and choose Fill from sources.",
    "original": "Ein Fehler ist aufgetreten. Wählen Sie ein Formularfeld und dann Aus Quellen ausfüllen, um es erneut zu versuchen.",
    "text": "Ein Fehler ist aufgetreten. Wählen Sie ein Formularfeld und dann Aus Quellen einfügen, um es erneut zu versuchen.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515547,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/browser/browser/aiWindow.ftl/?string=345432",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1091,9 +1095,13 @@
    "source": "Some fields may have changed or were already filled in. To try again, clear a field, select it, and then choose Fill from sources.",
    "original": "Einige Felder haben sich möglicherweise geändert oder waren bereits ausgefüllt. Um es erneut zu versuchen, leeren Sie ein Feld, wählen Sie es aus und wählen Sie dann Aus Quellen ausfüllen.",
    "text": "Einige Felder haben sich möglicherweise geändert oder waren bereits ausgefüllt. Um es erneut zu versuchen, leeren Sie ein Feld, wählen Sie es aus und wählen Sie dann Aus Quellen einfügen.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515546,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/browser/browser/aiWindow.ftl/?string=345426",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1119,9 +1127,13 @@
    "text": "M",
    "full_original": ".accesskey = M\n.label = Link In Mini-Fenster öffnen",
    "full_text": ".accesskey = M\n.label = Link in Mini-Fenster öffnen",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515548,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/browser/browser/browserContext.ftl/?string=345260",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1147,9 +1159,13 @@
    "text": "Achtung! Einige Websites funktionieren möglicherweise nicht wie erwartet.",
    "full_original": ".heading = Achtung! Einige Websites funktionieren möglicherweise nicht wie erwartet.\n.message = Einige Websites integrieren Tracker in ihre Funktionen oder Inhalte. Wenn { -brand-short-name } diese blockiert, sieht die Website fehlerhaft aus. Versuchen Sie, \"Website-Problem beheben\" oder den Tracking-Schutz für diese Website zu deaktivieren.",
    "full_text": ".heading = Achtung! Einige Websites funktionieren möglicherweise nicht wie erwartet.\n.message = Einige Websites integrieren Tracker in ihre Funktionen oder Inhalte. Wenn { -brand-short-name } diese blockiert, sieht die Website fehlerhaft aus. Versuchen Sie, \"Problem mit der Website beheben\" oder den Tracking-Schutz für diese Website zu deaktivieren.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515549,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/browser/browser/preferences/preferences.ftl/?string=330923",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1173,9 +1189,14 @@
    "source": "unlock your Private Windows",
    "original": "Entsperren Sie Ihre privaten Fenster",
    "text": "Ihre privaten Fenster zu entsperren",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "window-lock-private-os-auth-dialog-message-macosx @ browser/browser/windowLock.ftl — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12515551,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/browser/browser/windowLock.ftl/?string=345304",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -1199,9 +1220,13 @@
    "source": "Click Cancel to stop the installation or\nRetry to try again.",
    "original": "Klicken Sie auf Abbrechen, um die Installation zu stoppen oder\nwiederholen, um es erneut zu versuchen.",
    "text": "Klicken Sie auf Abbrechen, um die Installation zu stoppen oder\nauf Wiederholen, um es erneut zu versuchen.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515552,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/browser/installer/custom.ftl/?string=344805",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1225,9 +1250,13 @@
    "source": "Check the components you want to install and uncheck the components you don’t want to install. { $ClickInstructions }",
    "original": "Wählen Sie die Komponenten aus, die Sie installieren möchten und wählen Sie diejenigen ab, die Sie nicht installieren wollen. { $ClickInstructions }",
    "text": "Wählen Sie die Komponenten aus, die Sie installieren möchten, und wählen Sie diejenigen ab, die Sie nicht installieren wollen. { $ClickInstructions }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515553,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/browser/installer/override.ftl/?string=344901",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1251,9 +1280,13 @@
    "source": "Parent process Browser Console",
    "original": "Browser-Konsole für übergeordneten Prozesses",
    "text": "Browser-Konsole für den übergeordneten Prozess",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515554,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/shared/webconsole.ftl/?string=345562",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1277,9 +1310,13 @@
    "source": "Switch back to inline mode ({ $shortcut })",
    "original": "Zu Einzeilenmodus zurück wechseln ({ $shortcut })",
    "text": "Zum Einzeilenmodus zurückwechseln ({ $shortcut })",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515557,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/shared/webconsole.ftl/?string=345664",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1303,9 +1340,13 @@
    "source": "{$count ->} [one] { $count } item hidden by text filter [other] { $count } items hidden by text filter",
    "original": "{ $count } Einträge durch Filter ausgeblendet",
    "text": "{ $count } Einträge durch Textfilter ausgeblendet",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515555,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/shared/webconsole.ftl/?string=345620",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1329,9 +1370,13 @@
    "source": "Console Settings",
    "original": "Konsole-Einstellungen",
    "text": "Konsolen-Einstellungen",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515556,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/shared/webconsole.ftl/?string=345635",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1355,9 +1400,13 @@
    "source": "Processing instruction targets “xml” and “xml-stylesheet” are not allowed. Treating the processing instruction as a comment.",
    "original": "\"xml\" und \"xml-stylesheet\" als Ziele für Verarbeitungsanweisungen sind nicht erlaubt. Verarbeitungsanleitung wird als Kommentar behandelt.",
    "text": "\"xml\" und \"xml-stylesheet\" als Ziele für Verarbeitungsanweisungen sind nicht erlaubt. Die Verarbeitungsanweisung wird als Kommentar behandelt.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515559,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/dom/chrome/layout/htmlparser.properties/?string=344587",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1381,9 +1430,13 @@
    "source": "Setting the accent attribute on mo elements is deprecated. Use the “{ $attribute }” attribute on “{ $element }” instead.",
    "original": "Das Setzen des Akzent-Attributs für mo-Elemente sollte nicht mehr verwendet werden. Stattdessen das \"{ $attribute }\"-Attribut auf \"{ $element }\" verwenden.",
    "text": "Das Setzen des accent-Attributs für mo-Elemente sollte nicht mehr verwendet werden. Stattdessen das \"{ $attribute }\"-Attribut auf \"{ $element }\" verwenden.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515561,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/dom/dom/deprecations.ftl/?string=345678",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1407,9 +1460,13 @@
    "source": "EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }",
    "original": "EditContext.updateCharacterBounds() wurde nicht synchron im characterboundsupdate-Ereignis-Listener aufgerufen. Die IME-Schnittstelle kann für einige Benutzer unerwartet wechseln. Weitere Informationen: { $url }",
    "text": "EditContext.updateCharacterBounds() wurde nicht synchron im characterboundsupdate-Ereignis-Listener aufgerufen. Die IME-Schnittstelle kann sich für einige Benutzer unerwartet verschieben. Weitere Informationen: { $url }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515563,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/dom/dom/dom.ftl/?string=345691",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1433,9 +1490,13 @@
    "source": "Please enter a number.",
    "original": "Bitte geben Sie eine Nummer ein.",
    "text": "Bitte geben Sie eine Zahl ein.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515564,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/dom/dom/form-validation.ftl/?string=345717",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

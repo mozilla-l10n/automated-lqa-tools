@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 289 of 17,398 |
+| **Strings reviewed this run** | 100 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,47 +18,45 @@ Also for nl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (7)
+### 🆕 New findings (2)
 
-- `main-context-menu-open-link-new-private-window-2` — `browser/browser/browserContext.ftl` — ‘Privévenster’ is capitalized mid-sentence, inconsistent with ‘privévenster’ used for the same command in places.ftl.
-    - Current: `nieuw Privévenster`
-    - Source: `accesskey: P label: Open in New Private Window`
-    - Suggest: `nieuw privévenster`
-    - Sentence-case label; the identical en-US label in places.ftl is rendered ‘Openen in nieuw privévenster’ in lowercase.
-- `closed-browser-notifications-callout-title` — `browser/browser/featureCallout.ftl` — ‘Webnotificaties’ differs from ‘meldingen’ used for notifications in the body of the same callout.
-    - Current: `Webnotificaties`
-    - Source: `Get web notifications with { -brand-short-name } closed`
-    - Suggest: `Webmeldingen`
-    - The same callout's body translates notifications as ‘meldingen’, which is the standard nl term. The title's ‘notificaties’ is inconsistent with it.
-- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — ‘locations you can browse’ is rendered as locations you can flip through, not as VPN locations to browse the web from.
-    - Current: `waar u doorheen kunt bladeren`
-    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
-    - Suggest: `van waaruit u kunt surfen`
-    - The en-US means extra VPN locations that you can browse the web from. ‘ergens doorheen bladeren’ means paging through something, which is a different meaning.
-- `changes-inline-stylesheet-label` — `devtools/client/changes.ftl` — ‘Inline’ (meaning an inline stylesheet in a <style> element) is translated as ‘In het bericht’, which means ‘in the message’.
-    - Current: `In het bericht`
-    - Source: `Inline`
-    - Suggest: `Inline`
-    - The developer comment says this label replaces a stylesheet file name for changes made to an inline <style> element. ‘In het bericht’ means ‘in the message’, so it reads like an email or message context and doesn't mean an inline stylesheet. ‘Inline’ (or ‘Inline stijlblad’) gives the intended meaning.
-- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — “Original” is attached to the mapping instead of to the variable names.
-    - Current: `Oorspronkelijke toewijzing van variabelennamen`
-    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
-    - Suggest: `Toewijzing van oorspronkelijke variabelennamen`
-    - The en-US “Original variables name mapping” means the mapping of original variable names, which matches the ‘Oorspronkelijke variabelen tonen’ checkbox. The Dutch says “the original mapping of variable names”.
-- `webconsole-reverse-search-results` — `devtools/shared/webconsole.ftl` — The English preposition "of" was left in, and in Dutch it means "or", so the result counter reads "X or Y results".
-    - Current: `{ $index } of { $total } resultaten`
-    - Source: `{$total ->} [one] { $total } result [other] { $index } of { $total } results`
-    - Suggest: `{ $index } van { $total } resultaten`
-    - en-US "{ $index } of { $total } results" means result X out of Y. Dutch uses "van" for that. "of" is the Dutch conjunction "or", which changes the meaning.
-- `webconsole-input-selector-top` — `devtools/shared/webconsole.ftl` — ‘Top’ (the page’s top-level execution context) is translated as the spatial ‘Bovenzijde’ (upper side).
-    - Current: `Bovenzijde`
-    - Source: `Top`
-    - Suggest: `Top`
-    - The developer comment says this is the name for the page’s main thread of execution in the evaluation context selector, meaning the top-level window context (window.top). ‘Bovenzijde’ means the upper side or surface of something. It describes a position and doesn't name the context.
+- `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — ‘Finale’ means a tournament final, not the status ‘game ended’.
+    - Current: `Finale`
+    - Source: `Final`
+    - Suggest: `Afgelopen`
+    - In this sports status string, en-US ‘Final’ means the game has finished (final score). Dutch ‘Finale’ names a championship final match, so users would read it as the match type, not that the game is over.
+- `dom-form-validation-text-too-long` — `dom/dom/form-validation.ftl` — The singular variant leaves out "or less" ("of minder"), even though the en-US and the Dutch plural variant both include it.
+    - Current: `Kort deze tekst in tot { $maxLengthText } teken (huidige`
+    - Source: `{$maxLength ->} [one] Please shorten this text to { $maxLengthText } character or less (current length: { $textLength }). [other] Please shorten this text to { $maxLengthText } characters or less (current length: { $tex…`
+    - Suggest: `Kort deze tekst in tot { $maxLengthText } teken of minder (huidige`
+    - The en-US [one] variant reads "character or less". The Dutch drops "of minder", so it now asks for exactly one character, and it no longer matches the [other] variant.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (9)
 
-_Nothing was fixed._
+- `ipprotection-locations-subview-promo` — `browser/browser/ipProtection.ftl` — Superfluous sentence-final period (absent in en-US and in the sibling strings): home-prefs-weather-description (preferences/preferences.ftl; newtab-custom-weather-toggle.description has none), preferences-doh-radio-default (.description), preferences-doh-radio-off (.description), ip-protection-vpn-upgrade-link-1 (.description) vs ipprotection-locations-subview-promo.
+    - Source: `heading: Take protection further with { -mozilla-vpn-brand-name } message: Choose from 300+ locations and protect all your apps on up to 5 devices.`
+- `ipprotection-locations-subview-promo` — `browser/browser/ipProtection.ftl` — Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…
+    - Source: `heading: Take protection further with { -mozilla-vpn-brand-name } message: Choose from 300+ locations and protect all your apps on up to 5 devices.`
+    - Suggest: `.message`
+- `create-backup-screen-1-title` — `browser/browser/newtab/onboarding.ftl` — Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…
+    - Source: `Upgrading to Windows 11? Let’s back up your { -brand-product-name } data.`
+    - Suggest: `.message`
+- `mr2022-onboarding-no-mobile-download-cta-text` — `browser/browser/newtab/onboarding.ftl` — Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…
+    - Source: `Scan the QR code to get { -brand-product-name } for mobile.`
+    - Suggest: `.message`
+- `preferences-doh-radio-default` — `browser/browser/preferences/preferences.ftl` — preferences-doh-overview-default, preferences-doh-overview-custom, preferences-doh-radio-default (.description), preferences-doh-radio-custom — preferences/preferences.ftl — "secure DNS" as "Veilige DNS" while preferences-doh-default-desc, -strict-desc, permissions-exceptions-manage-doh-desc, preferences-doh-fallback-label and preferences-doh-default-detailed-desc-1 use "Beveiligde DNS".
+    - Source: `description: Use secure DNS in regions where it’s available label: Default`
+- `preferences-doh-radio-default` — `browser/browser/preferences/preferences.ftl` — Superfluous sentence-final period (absent in en-US and in the sibling strings): home-prefs-weather-description (preferences/preferences.ftl; newtab-custom-weather-toggle.description has none), preferences-doh-radio-default (.description), preferences-doh-radio-off (.description), ip-protection-vpn-upgrade-link-1 (.description) vs ipprotection-locations-subview-promo.
+    - Source: `description: Use secure DNS in regions where it’s available label: Default`
+- `preferences-doh-radio-off` — `browser/browser/preferences/preferences.ftl` — Superfluous sentence-final period (absent in en-US and in the sibling strings): home-prefs-weather-description (preferences/preferences.ftl; newtab-custom-weather-toggle.description has none), preferences-doh-radio-default (.description), preferences-doh-radio-off (.description), ip-protection-vpn-upgrade-link-1 (.description) vs ipprotection-locations-subview-promo.
+    - Source: `description: Use your default DNS resolver label: Off`
+- `download-ui-confirm-quit-title` — `toolkit/toolkit/downloads/downloadUI.ftl` — There is a double space between 'en' and the brand name in the [other 1] variant.
+    - Current: `1 download stoppen en  { -brand-short-name } afsluiten?`
+    - Source: `{$sel_1, downloadsCount ->} [windows 1] Stop 1 download and exit { -brand-short-name }? [windows other] Stop { $downloadsCount } downloads and exit { -brand-short-name }? [other 1] Stop 1 download and quit { -brand-shor…`
+    - Suggest: `1 download stoppen en { -brand-short-name } afsluiten?`
+    - Users will see two spaces in the dialog title. The other variants use a single space.
+- `fp-certerror-not-yet-valid-why-dangerous-body` — `toolkit/toolkit/neterror/certError.ftl` — stray space before the final period.
+    - Source: `Sites use certificates issued by a certificate authority to prove they’re really who they say they are. { -brand-short-name } doesn’t trust this site because it looks like the certificate will not be valid until { $date…`
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -79,8 +77,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 347 |
-| Strings | 17,398 |
-| Missing strings | 93 |
+| Strings | 17,491 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -97,22 +95,7 @@ _Nothing retired._
 
 ### Completeness
 
-**93 strings** are not translated yet, concentrated in:
-
-- `browser/browser/browser.ftl` — 35
-- `browser/browser/aiWindow.ftl` — 33
-- `browser/browser/reportBrokenSite.ftl` — 5
-- `browser/browser/translations.ftl` — 3
-- `toolkit/toolkit/neterror/netError.ftl` — 3
-- `browser/browser/preferences/permissions.ftl` — 2
-- `dom/dom/form-validation.ftl` — 2
-- `toolkit/toolkit/about/aboutLogging.ftl` — 2
-- `browser/browser/miniWindow.ftl` — 1
-- `browser/browser/preferences/preferences.ftl` — 1
-- `browser/browser/policies/policies-descriptions.ftl` — 1
-- `browser/chrome/overrides/appstrings.properties` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -120,12 +103,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 839, `straight-double` 25, `curly-double` 9 | **curly-single** |
-| apostrophe | `typographic` 1069 | **typographic** |
+| quotes | `curly-single` 841, `straight-double` 25, `curly-double` 9 | **curly-single** |
+| apostrophe | `typographic` 1074 | **typographic** |
 | ellipsis | `char` 413 | **char** |
-| dash | `en` 114 | **en** |
+| dash | `en` 115 | **en** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
-| register | `formal` 2924 | **formal** |
+| register | `formal` 2942 | **formal** |
 
 ---
 
@@ -135,15 +118,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (342)
+## 3. Open findings (326)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 9 |
-| 2 | Wrong content (says something other than the English) | 117 |
+| 2 | Wrong content (says something other than the English) | 118 |
 | 3 | Degraded language (grammar, spelling, terminology) | 198 |
-| 4 | Cosmetic (typography, spacing) | 18 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -180,6 +163,11 @@ _Nothing reported._
 - `other-backup-files-founds` — `browser/browser/backupSettings.ftl` — en-US "Note:". Current: "<b>Noot:</b>" → Suggest: "<b>Opmerking:</b>"
     - Source: `{$numberOfOtherBackupsFound ->} [one] <b>Note:</b> { $numberOfOtherBackupsFound } other backup file found [other] <b>Note:</b> { $numberOfOtherBackupsFound } other backup files found`
     - Suggest: `<b>`
+- `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — ‘Finale’ means a tournament final, not the status ‘game ended’.
+    - Current: `Finale`
+    - Source: `Final`
+    - Suggest: `Afgelopen`
+    - In this sports status string, en-US ‘Final’ means the game has finished (final score). Dutch ‘Finale’ names a championship final match, so users would read it as the match type, not that the game is over.
 - `customkeys-conflict-unusable-body` — `browser/browser/customkeys.ftl` — customkeys-conflict-unusable-title, customkeys-conflict-unusable-body — customkeys.ftl — "key" is a keyboard key, not a cryptographic key. Current: "Sleutel kan niet worden gebruikt" / "Deze sleutel wordt al gebruikt door…" → Suggest: "Toets kan niet worden gebruikt" / "Deze toets wordt al gebruikt door…" (cf. customkeys-conflict-confirm, which correctly uses "toets")
     - Source: `This key is already used by “{ $conflict }” and cannot be used.`
 - `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — customkeys-conflict-unusable-title, customkeys-conflict-unusable-body — customkeys.ftl — "key" is a keyboard key, not a cryptographic key. Current: "Sleutel kan niet worden gebruikt" / "Deze sleutel wordt al gebruikt door…" → Suggest: "Toets kan niet worden gebruikt" / "Deze toets wordt al gebruikt door…" (cf. customkeys-conflict-confirm, which correctly uses "toets")
@@ -349,10 +337,7 @@ _Nothing reported._
     - Source: `Try adding <strong>column-count</strong> or <strong>column-width</strong> to one of its ancestor elements. { learn-more }`
 - `inactive-css-column-span-fix-1` — `devtools/client/tooltips.ftl` — inactive-css-column-span-fix, inactive-css-column-span-fix-1 — client/tooltips.ftl — "voorlopende" is not a Dutch word and "ancestor" ≠ "preceding". Suggest: "…aan een van de bovenliggende elementen…"
     - Source: `Try adding <strong>column-count</strong> or <strong>column-width</strong> to one of its ancestor elements.`
-- `inactive-css-no-principal-box` — `devtools/client/tooltips.ftl` — inactive-css-no-principal-box, -fix, -fix-1 — client/tooltips.ftl — CSS "box" as veld (field). Suggest: "primair vak"
-    - Source: `<strong>{ $property }</strong> has no effect on this element since it does not create a principal box.`
-    - Suggest: `-fix`
-- _…and 61 more; see `state/` for the full list._
+- _…and 63 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -632,8 +617,6 @@ _Nothing reported._
     - Source: `description: Use secure DNS in regions where it’s available. label: Default protection`
 - `preferences-doh-radio-custom` — `browser/browser/preferences/preferences.ftl` — preferences-doh-overview-default, preferences-doh-overview-custom, preferences-doh-radio-default (.description), preferences-doh-radio-custom — preferences/preferences.ftl — "secure DNS" as "Veilige DNS" while preferences-doh-default-desc, -strict-desc, permissions-exceptions-manage-doh-desc, preferences-doh-fallback-label and preferences-doh-default-detailed-desc-1 use "Beveiligde DNS".
     - Source: `description: Always use secure DNS with control over your provider and fallback behavior label: Custom`
-- `preferences-doh-radio-default` — `browser/browser/preferences/preferences.ftl` — preferences-doh-overview-default, preferences-doh-overview-custom, preferences-doh-radio-default (.description), preferences-doh-radio-custom — preferences/preferences.ftl — "secure DNS" as "Veilige DNS" while preferences-doh-default-desc, -strict-desc, permissions-exceptions-manage-doh-desc, preferences-doh-fallback-label and preferences-doh-default-detailed-desc-1 use "Beveiligde DNS".
-    - Source: `description: Use secure DNS in regions where it’s available label: Default`
 - `preferences-etp-custom-control-group` — `browser/browser/preferences/preferences.ftl` — preferences-etp-level-custom (.description) vs preferences-etp-custom-control-group (.description) — "beschermingsmaatregelen" vs "beschermingsinstellingen" for the same en-US string.
     - Source: `description: Choose which protections to turn on or off. label: Tracking protection`
     - Suggest: `.description`
@@ -673,58 +656,19 @@ _Nothing reported._
 - `inspector-emulation-panel-reduced-motion-no-preference` — `devtools/client/inspector.ftl` — inspector-emulation-panel-reduced-motion-no-preference (.aria-label) — "verminderde bewegingsemulatie" vs "Beperkte-bewegingsemulatie" in -reduced-motion-reduce / -reduced-motion-none.
     - Source: `(value): No preference aria-label: Enable no preference for reduced motion emulation`
     - Suggest: `.aria-label`
-- _…and 46 more; see `state/` for the full list._
+- `network-menu-summary-tooltip-transferred` — `devtools/client/netmonitor.ftl` — network-menu-summary-transferred vs network-menu-summary-tooltip-transferred — "overgebracht" vs "overgedragen".
+    - Source: `title: Size/transferred size of all requests`
+- _…and 45 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
-- `popup-trigger-redirect-menuitem` — `browser/browser/browser.ftl` — uses ‘…’ while its sibling popup-show-popup-menuitem and en-US both use “…”.
-    - Source: `label: Show “{ $redirectURI }”`
-    - Suggest: `.label`
 - `urlbar-menuitem-paste-and-go` — `browser/browser/browser.ftl` — Label capitalises 'Gaan' and uses '&', breaking sentence case and the 'en' used in the sibling 'Plakken en zoeken'.
     - Current: `Plakken & Gaan`
     - Source: `accesskey: G label: Paste and Go`
     - Suggest: `Plakken en gaan`
     - The nl conventions use sentence case for labels, and the parallel menu item 'Paste and Search' is rendered 'Plakken en zoeken'.
-- `ip-protection-vpn-upgrade-link-1` — `browser/browser/ipProtection.ftl` — Superfluous sentence-final period (absent in en-US and in the sibling strings): home-prefs-weather-description (preferences/preferences.ftl; newtab-custom-weather-toggle.description has none), preferences-doh-radio-default (.description), preferences-doh-radio-off (.description), ip-protection-vpn-upgrade-link-1 (.description) vs ipprotection-locations-subview-promo.
-    - Source: `description: Choose from 300+ locations and protect all your apps on up to 5 devices. label: Take protection further with { -mozilla-vpn-brand-name }`
-- `ipprotection-locations-subview-promo` — `browser/browser/ipProtection.ftl` — Superfluous sentence-final period (absent in en-US and in the sibling strings): home-prefs-weather-description (preferences/preferences.ftl; newtab-custom-weather-toggle.description has none), preferences-doh-radio-default (.description), preferences-doh-radio-off (.description), ip-protection-vpn-upgrade-link-1 (.description) vs ipprotection-locations-subview-promo.
-    - Source: `heading: Take protection further with { -mozilla-vpn-brand-name } message: Choose from 300+ locations and protect all your apps on up to 5 devices.`
-- `ipprotection-locations-subview-promo` — `browser/browser/ipProtection.ftl` — Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…
-    - Source: `heading: Take protection further with { -mozilla-vpn-brand-name } message: Choose from 300+ locations and protect all your apps on up to 5 devices.`
-    - Suggest: `.message`
-- `july-jam-body` — `browser/browser/newtab/asrouter.ftl` — july-jam-body vs spotlight-peace-mind-body — newtab/asrouter.ftl — the same figure written "3.000" and "3000".
-    - Source: `Every month, { -brand-short-name } blocks an average of 3,000+ trackers per user, giving you safe, speedy access to the good internet.`
-- `spotlight-peace-mind-body` — `browser/browser/newtab/asrouter.ftl` — july-jam-body vs spotlight-peace-mind-body — newtab/asrouter.ftl — the same figure written "3.000" and "3000".
-    - Source: `Every month, { -brand-short-name } blocks an average of over 3,000 trackers per user. Because nothing, especially privacy nuisances like trackers, should stand between you and the good internet.`
-- `newtab-custom-weather-toggle` — `browser/browser/newtab/newtab.ftl` — Superfluous sentence-final period (absent in en-US and in the sibling strings): home-prefs-weather-description (preferences/preferences.ftl; newtab-custom-weather-toggle.description has none), preferences-doh-radio-default (.description), preferences-doh-radio-off (.description), ip-protection-vpn-upgrade-link-1 (.description) vs ipprotection-locations-subview-promo.
-    - Source: `description: Today’s forecast at a glance label: Weather`
-- `create-backup-screen-1-title` — `browser/browser/newtab/onboarding.ftl` — Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…
-    - Source: `Upgrading to Windows 11? Let’s back up your { -brand-product-name } data.`
-    - Suggest: `.message`
-- `fx100-thank-you-subtitle` — `browser/browser/newtab/onboarding.ftl` — fx100-thank-you-subtitle vs fx100-upgrade-thank-you-body — newtab/onboarding.ftl — the same ordinal written "100ste" and "100e".
-    - Source: `It’s our 100th release! Thanks for helping us build a better, healthier internet.`
-- `fx100-upgrade-thank-you-body` — `browser/browser/newtab/onboarding.ftl` — fx100-thank-you-subtitle vs fx100-upgrade-thank-you-body — newtab/onboarding.ftl — the same ordinal written "100ste" and "100e".
-    - Source: `It’s our 100th release of { -brand-short-name }. Thank <em>you</em> for helping us build a better, healthier internet.`
-- `mr2022-onboarding-no-mobile-download-cta-text` — `browser/browser/newtab/onboarding.ftl` — Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…
-    - Source: `Scan the QR code to get { -brand-product-name } for mobile.`
-    - Suggest: `.message`
-- `preferences-doh-radio-default` — `browser/browser/preferences/preferences.ftl` — Superfluous sentence-final period (absent in en-US and in the sibling strings): home-prefs-weather-description (preferences/preferences.ftl; newtab-custom-weather-toggle.description has none), preferences-doh-radio-default (.description), preferences-doh-radio-off (.description), ip-protection-vpn-upgrade-link-1 (.description) vs ipprotection-locations-subview-promo.
-    - Source: `description: Use secure DNS in regions where it’s available label: Default`
-- `preferences-doh-radio-off` — `browser/browser/preferences/preferences.ftl` — Superfluous sentence-final period (absent in en-US and in the sibling strings): home-prefs-weather-description (preferences/preferences.ftl; newtab-custom-weather-toggle.description has none), preferences-doh-radio-default (.description), preferences-doh-radio-off (.description), ip-protection-vpn-upgrade-link-1 (.description) vs ipprotection-locations-subview-promo.
-    - Source: `description: Use your default DNS resolver label: Off`
-- `about-processes-total-memory-size-changed` — `toolkit/toolkit/about/aboutProcesses.ftl` — a space between the number and its unit in two of the three, none in the third. (The space is correct Dutch; the third should match.)
-    - Source: `(value): { $total }{ $totalUnit } title: Evolution: { $deltaSign }{ $delta }{ $deltaUnit }`
 - `about-processes-total-memory-size-no-change` — `toolkit/toolkit/about/aboutProcesses.ftl` — a space between the number and its unit in two of the three, none in the third. (The space is correct Dutch; the third should match.)
     - Source: `{ $total }{ $totalUnit }`
-- `download-ui-confirm-quit-title` — `toolkit/toolkit/downloads/downloadUI.ftl` — There is a double space between 'en' and the brand name in the [other 1] variant.
-    - Current: `1 download stoppen en  { -brand-short-name } afsluiten?`
-    - Source: `{$sel_1, downloadsCount ->} [windows 1] Stop 1 download and exit { -brand-short-name }? [windows other] Stop { $downloadsCount } downloads and exit { -brand-short-name }? [other 1] Stop 1 download and quit { -brand-shor…`
-    - Suggest: `1 download stoppen en { -brand-short-name } afsluiten?`
-    - Users will see two spaces in the dialog title. The other variants use a single space.
-- `download-utils-time-pair` — `toolkit/toolkit/downloads/downloadUtils.ftl` — a space between the number and its unit in two of the three, none in the third. (The space is correct Dutch; the third should match.)
-    - Source: `{ $time }{ $unit }`
-- `fp-certerror-not-yet-valid-why-dangerous-body` — `toolkit/toolkit/neterror/certError.ftl` — stray space before the final period.
-    - Source: `Sites use certificates issued by a certificate authority to prove they’re really who they say they are. { -brand-short-name } doesn’t trust this site because it looks like the certificate will not be valid until { $date…`
 
 ---
 
@@ -736,9 +680,17 @@ _Nothing dismissed._
 
 _One line each in `locales/nl/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (9)
 
-_Nothing closed by the fixer._
+- `about-processes-total-memory-size-changed` — `toolkit/toolkit/about/aboutProcesses.ftl` — auto-suggest (2026-11-30, string 3afcab4c): This string already has the space between number and unit that the finding calls correct Dutch.
+- `download-utils-time-pair` — `toolkit/toolkit/downloads/downloadUtils.ftl` — auto-suggest (2026-11-30, string 1f101b9b): This string already has the space between number and unit that the finding calls correct Dutch.
+- `fx100-thank-you-subtitle` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-11-30, string b38e1731): unreliable finding: '100ste' and '100e' are both standard Dutch ordinal spellings; choosing one is stylistic.
+- `fx100-upgrade-thank-you-body` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-11-30, string 0546ce59): unreliable finding: '100e' and '100ste' are both standard Dutch ordinal spellings; choosing one is stylistic.
+- `ip-protection-vpn-upgrade-link-1` — `browser/browser/ipProtection.ftl` — auto-suggest (2026-11-30, string 1d66bc85): The en-US description also ends with a period, so the Dutch period mirrors the source.
+- `july-jam-body` — `browser/browser/newtab/asrouter.ftl` — auto-suggest (2026-11-30, string 85c07a1b): unreliable finding: Both '3.000' and '3000' are correct Dutch for four-digit numbers; harmonising is a stylistic choice.
+- `newtab-custom-weather-toggle` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-11-30, string 598d61ad): The Dutch description has no final period, matching en-US.
+- `popup-trigger-redirect-menuitem` — `browser/browser/browser.ftl` — auto-suggest (2026-11-30, string 8acef860): Curly single quotes ‘…’ are the nl tree's majority quote convention (839 vs 9 curly-double), so this is not a defect.
+- `spotlight-peace-mind-body` — `browser/browser/newtab/asrouter.ftl` — auto-suggest (2026-11-30, string f8326fc6): unreliable finding: Both '3000' and '3.000' are correct Dutch for four-digit numbers; harmonising is a stylistic choice.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/nl/dismissed.txt` brings the finding back now._
 
@@ -771,8 +723,17 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (147)
+### Fixed to date (156)
 
+- `ipprotection-locations-subview-promo` — `browser/browser/ipProtection.ftl` — fixed 2026-12-02
+- `ipprotection-locations-subview-promo` — `browser/browser/ipProtection.ftl` — fixed 2026-12-02
+- `create-backup-screen-1-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-02
+- `mr2022-onboarding-no-mobile-download-cta-text` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-02
+- `preferences-doh-radio-default` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
+- `preferences-doh-radio-default` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
+- `preferences-doh-radio-off` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
+- `download-ui-confirm-quit-title` — `toolkit/toolkit/downloads/downloadUI.ftl` — fixed 2026-12-02
+- `fp-certerror-not-yet-valid-why-dangerous-body` — `toolkit/toolkit/neterror/certError.ftl` — fixed 2026-12-02
 - `ipprotection-message-bandwidth-warning` — `browser/browser/ipProtection.ftl` — fixed 2026-11-23
 - `pippki-failed-pw-change` — `security/manager/security/pippki/pippki.ftl` — fixed 2026-11-23
 - `pippki-incorrect-pw` — `security/manager/security/pippki/pippki.ftl` — fixed 2026-11-23
@@ -804,12 +765,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `devmgr-button-unload` — `security/manager/security/certificates/deviceManager.ftl` — fixed 2026-08-24
 - `shortcuts-duplicate` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-08-24
 - `shortcuts-duplicate-warning-message` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-08-24
-- `shortcuts-remove-button` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-08-24
-- `about-logins-import-dialog-error-title` — `browser/browser/aboutLogins.ftl` — fixed 2026-08-10
-- `about-logins-import-report-page-title` — `browser/browser/aboutLogins.ftl` — fixed 2026-08-10
-- `breach-alert-text` — `browser/browser/aboutLogins.ftl` — fixed 2026-08-10
-- `about-unloads-intro` — `browser/browser/aboutUnloads.ftl` — fixed 2026-08-10
-- `fxa-signout-dialog-body-aiwindow` — `browser/browser/aiWindow.ftl` — fixed 2026-08-10
-- `smart-window-switched-tab-label` — `browser/browser/aiWindowContent.ftl` — fixed 2026-08-10
-- `extension-firefox-alpenglow-description` — `browser/browser/appExtensionFields.ftl` — fixed 2026-08-10
-- `appmenu-update-other-instance` — `browser/browser/appMenuNotifications.ftl` — fixed 2026-08-10

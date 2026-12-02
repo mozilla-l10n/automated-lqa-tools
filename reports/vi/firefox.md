@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 335 of 17,111 |
+| **Strings reviewed this run** | 0 of 17,111 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,136 +18,13 @@ Also for vi: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (22)
+### 🆕 New findings (0)
 
-- `urlbar-result-flight-status-status-inflight` — `browser/browser/browser.ftl` — Flight status "In flight" is rendered as "Trên chuyến bay" (on board the flight) instead of a status meaning the plane is airborne.
-    - Current: `Trên chuyến bay`
-    - Source: `In flight`
-    - Suggest: `Đang bay`
-    - In the flight status suggestion, "In flight" is a status meaning the flight is currently airborne, like the other statuses (On time, Arrived, Delayed). "Trên chuyến bay" means "on the flight / on board" and doesn't work as a status label.
-- `trustpanel-no-trackers-header-redesign` — `browser/browser/browser.ftl` — The header says the site has no trackers instead of saying no trackers were found.
-    - Current: `Không có trình theo dõi cho trang web này`
-    - Source: `No trackers found on this site`
-    - Suggest: `Không tìm thấy trình theo dõi nào trên trang web này`
-    - The en-US "No trackers found on this site" means none were detected. The Vietnamese means "There are no trackers for this site". The tooltip with the identical en-US text (urlbar-trust-icon-no-trackers-found-tooltip) already uses the correct wording.
-- `trustpanel-etp-off-description-redesign` — `browser/browser/browser.ftl` — "trình chống" is a cut-off form of the locale's term "trình chống theo dõi" and is incomplete on its own.
-    - Current: `Bật trình chống và`
-    - Source: `Turn on protections and { -brand-short-name } will block known trackers from collecting info about your browsing.`
-    - Suggest: `Bật trình chống theo dõi và`
-    - Elsewhere the locale renders the protection as "Trình chống theo dõi". "Trình chống" alone means only "the anti-…" and leaves the phrase unfinished.
-- `ask-on-close-multiple-tabs-pbmode` — `browser/browser/preferences/preferences.ftl` — "Private windows" is rendered as "cửa sổ ẩn danh" instead of the term used everywhere else, "cửa sổ riêng tư".
-    - Current: `cửa sổ ẩn danh`
-    - Source: `accesskey: v label: Ask before closing multiple tabs in private windows`
-    - Suggest: `cửa sổ riêng tư`
-    - Every other Private Window string in this batch (window lock, preferences, places) uses "cửa sổ riêng tư". "Ẩn danh" (anonymous/incognito) is a different term and makes the feature name inconsistent in the same settings surface.
-- `ask-on-close-multiple-tabs-pbmode` — `browser/browser/preferences/preferences.ftl` — Invisible zero-width characters appear between "Hỏi" and "trước".
-    - Current: `Hỏi ​​trước`
-    - Source: `accesskey: v label: Ask before closing multiple tabs in private windows`
-    - Suggest: `Hỏi trước`
-    - The label contains stray zero-width spaces after "Hỏi ". They can affect search and text selection and should be removed.
-- `dom-form-validation-date-time-range-overflow` — `dom/dom/form-validation.ftl` — "value" is rendered as "ngày" (date), although the limit may be a time.
-    - Current: `Vui lòng chọn một ngày không muộn hơn`
-    - Source: `Please select a value that is no later than { $maximum }.`
-    - Suggest: `Vui lòng chọn một giá trị không muộn hơn`
-    - The developer comment says $maximum can be a date or a time. For a time field, asking the user to pick a date is wrong.
-- `dom-form-validation-date-time-range-underflow` — `dom/dom/form-validation.ftl` — "value" is rendered as "ngày" (date), although the limit may be a time.
-    - Current: `Vui lòng chọn một ngày không sớm hơn`
-    - Source: `Please select a value that is no earlier than { $minimum }.`
-    - Suggest: `Vui lòng chọn một giá trị không sớm hơn`
-    - The developer comment says $minimum can be a date or a time. For a time field, asking the user to pick a date is wrong.
-- `dom-parser-speculation-failed` — `dom/dom/dom.ftl` — The passive marker is missing, so the data reads as the thing doing the reparsing.
-    - Current: `làm cho dữ liệu từ mạng phân tích lại`
-    - Source: `An unbalanced tree was written using document.write() causing data from the network to be reparsed. More information: { $url }`
-    - Suggest: `làm cho dữ liệu từ mạng được phân tích lại`
-    - The source says the data is reparsed (passive). Without "được", the Vietnamese says the data reparses something.
-- `webext-uninstall-confirmation-button-keep` — `toolkit/toolkit/global/extensions.ftl` — "Keep Installed" is rendered as "Continue installing".
-    - Current: `Tiếp tục cài đặt`
-    - Source: `Keep Installed`
-    - Suggest: `Giữ lại`
-    - In the uninstall confirmation, this button keeps the extension installed. "Tiếp tục cài đặt" means "continue the installation", which is a different action.
-- `font-inspector-no-fonts-used` — `devtools/client/font-inspector.ftl` — "element" is translated as "các yếu tố" (plural "factors") instead of the DevTools term "phần tử".
-    - Current: `các yếu tố hiện tại`
-    - Source: `No fonts used on the current element.`
-    - Suggest: `phần tử hiện tại`
-    - Elsewhere in DevTools, a DOM element is "Phần tử" (e.g. changes-element-style-label). "Yếu tố" means factor, and the plural "các" does not fit the singular "current element".
-- `font-inspector-custom-instance-name` — `devtools/client/font-inspector.ftl` — "Custom" is translated as "Tùy chọn" (options) instead of "Tùy chỉnh" (custom).
-    - Current: `Tùy chọn`
-    - Source: `Custom`
-    - Suggest: `Tùy chỉnh`
-    - This entry holds settings the user adjusted by hand, which is "custom". "Tùy chọn" means "options". "Custom" is "Tùy chỉnh" elsewhere, e.g. device-type-custom.
-- `webconsole-max-timers-exceeded` — `devtools/shared/webconsole.ftl` — Translation says the maximum allowed time was exceeded instead of the maximum number of timers on the page.
-    - Current: `Vượt quá thời gian tối đa cho phép.`
-    - Source: `The maximum allowed number of timers in this page was exceeded.`
-    - Suggest: `Đã vượt quá số lượng bộ đếm giờ tối đa cho phép trên trang này.`
-    - en-US refers to the number of timers on this page, not a time limit; 'thời gian' means time and 'this page' is dropped.
-- `webconsole-no-group-label` — `devtools/shared/webconsole.ftl` — Word order is wrong: 'nhóm nhãn' means 'label group' rather than 'group label'.
-    - Current: `<không có nhóm nhãn>`
-    - Source: `<no group label>`
-    - Suggest: `<không có nhãn nhóm>`
-    - In Vietnamese the head noun comes first; 'group label' is 'nhãn nhóm'.
-- `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — The English past participle 'stringified' is left in a Vietnamese sentence, and the subject 'object' is dropped, so the sentence is ungrammatical.
-    - Current: `không thể stringified`
-    - Source: `` `copy` command failed, object can’t be stringified: { $error } ``
-    - Suggest: `không thể chuyển đối tượng thành chuỗi`
-    - en-US says the object can't be stringified. The translation leaves an English inflected verb without an object, and that is not valid Vietnamese.
-- `webconsole-commands-start-tracing-to-stdout` — `devtools/shared/webconsole-commands.ftl` — The translation drops 'started' and says stdout was traced, when tracing output is actually being sent to stdout.
-    - Current: `Đã theo dõi stdout`
-    - Source: `Started tracing to stdout`
-    - Suggest: `Đã bắt đầu theo dõi, xuất ra stdout`
-    - en-US means tracing has started with stdout as its output. 'Đã theo dõi stdout' means 'traced stdout'.
-- `webconsole-commands-start-tracing-to-profiler` — `devtools/shared/webconsole-commands.ftl` — The translation drops 'started' and says the Profiler was traced, when tracing output is actually being sent to the Profiler.
-    - Current: `Đã theo dõi Profiler.`
-    - Source: `Started tracing to the Profiler. The traces will be displayed in the profiler on stop.`
-    - Suggest: `Đã bắt đầu theo dõi, xuất ra Profiler.`
-    - en-US means tracing has started with the Profiler as its output. The translation means 'traced the Profiler'.
-- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — 'Blocked' is rendered as 'bị khóa' (locked), while the matching unblock message uses 'chặn'.
-    - Current: `hiện đã bị khóa`
-    - Source: `Requests to URL containing “{ $url }” are now blocked`
-    - Suggest: `hiện đã bị chặn`
-    - The :block and :unblock messages should use the same term. 'Chặn' is the correct word for blocking requests, and 'khóa' means lock.
-- `webconsole-filter-input-placeholder` — `devtools/shared/webconsole.ftl` — The placeholder "Filter Output" is translated as a noun phrase meaning "the filter's output" instead of an instruction to filter the output.
-    - Current: `Đầu ra của bộ lọc`
-    - Source: `Filter Output`
-    - Suggest: `Lọc đầu ra`
-    - In en-US, "Filter Output" is an imperative placeholder in the filter input: it tells the user to filter the console output. "Đầu ra của bộ lọc" means "output of the filter", which describes something else.
-- `webconsole-filter-button-css-inactive-tooltip` — `devtools/shared/webconsole.ftl` — "Reparsed" is translated as "sửa lại" (edited/fixed again) rather than "parsed again".
-    - Current: `sẽ được sửa lại`
-    - Source: `Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.`
-    - Suggest: `sẽ được phân tích lại`
-    - en-US says stylesheets will be reparsed to check for errors. "Sửa lại" means modified or fixed, which suggests DevTools changes the stylesheets.
-- `webconsole-editor-toolbar-prev-expression-button-tooltip` — `devtools/shared/webconsole.ftl` — The code term "Expression" is rendered as "Biểu hiện" (manifestation/symptom) rather than "biểu thức".
-    - Current: `Biểu hiện trước đó`
-    - Source: `Previous Expression`
-    - Suggest: `Biểu thức trước đó`
-    - A code expression is "biểu thức", which this same toolbar already uses in the execute button tooltip ("Chạy biểu thức"). "Biểu hiện" means symptom or manifestation.
-- `webconsole-editor-toolbar-next-expression-button-tooltip` — `devtools/shared/webconsole.ftl` — The code term "Expression" is rendered as "Biểu hiện" (manifestation/symptom) rather than "biểu thức".
-    - Current: `Biểu hiện tiếp theo`
-    - Source: `Next Expression`
-    - Suggest: `Biểu thức tiếp theo`
-    - A code expression is "biểu thức", which this same toolbar already uses in the execute button tooltip. "Biểu hiện" is the wrong term.
-- `webconsole-input-open-editor-button-tooltip` — `devtools/shared/webconsole.ftl` — "multi-line" is missing, so the tooltip says just "editor mode".
-    - Current: `Chuyển sang chế độ soạn thảo`
-    - Source: `Switch to multi-line editor mode ({ $shortcut })`
-    - Suggest: `Chuyển sang chế độ soạn thảo nhiều dòng`
-    - The comment says this button switches to the multi-line editor mode. That qualifier is what distinguishes this mode from inline mode, and the translation drops it.
+_No new findings._
 
-### ✅ Fixed since the last run (3)
+### ✅ Fixed since the last run (0)
 
-- `rule.warningName.title` — `devtools/shared/styleinspector.properties` — CSS 'property' is translated as 'tài sản' (asset/possession)
-    - Current: `Tên tài sản không hợp lệ`
-    - Source: `Invalid property name`
-    - Suggest: `Tên thuộc tính không hợp lệ`
-    - The previous string in the file uses 'thuộc tính' for property. 'tài sản' means wealth or asset.
-- `styleinspector.contextmenu.copyPropertyName` — `devtools/shared/styleinspector.properties` — CSS 'property' is translated as 'tài sản' (asset)
-    - Current: `Sao chép tên tài sản`
-    - Source: `Copy Property Name`
-    - Suggest: `Sao chép tên thuộc tính`
-    - Elsewhere the locale consistently uses 'thuộc tính' for CSS properties.
-- `styleinspector.contextmenu.copyPropertyValue` — `devtools/shared/styleinspector.properties` — CSS 'property' is translated as 'tài sản' (asset)
-    - Current: `Sao chép giá trị tài sản`
-    - Source: `Copy Property Value`
-    - Suggest: `Sao chép giá trị thuộc tính`
-    - This is the same mistranslation. Other strings use 'thuộc tính'.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 

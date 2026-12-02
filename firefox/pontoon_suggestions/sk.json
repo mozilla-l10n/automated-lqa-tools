@@ -24,9 +24,13 @@
    "source": "File not downloaded: Potential security risk.",
    "original": "Súbor nebol stiahnutý - predstavuje možné bezpečnostné riziko.",
    "text": "Súbor nebol stiahnutý – predstavuje možné bezpečnostné riziko.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516446,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/browser/browser/downloads.ftl/?string=343598",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -50,9 +54,13 @@
    "source": "Your break is over",
    "original": "Tvoja prestávka sa skončila",
    "text": "Vaša prestávka sa skončila",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516447,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/browser/browser/newtab/newtab.ftl/?string=333490",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -76,9 +84,13 @@
    "source": "{ -solo-ai-brand-name } AI Website Creator",
    "original": "{ -solo-ai-brand-name } - tvorca webových stránok s využitím umelej inteligencie",
    "text": "{ -solo-ai-brand-name } – tvorca webových stránok s využitím umelej inteligencie",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516448,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/browser/browser/preferences/moreFromMozilla.ftl/?string=324955",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -102,9 +114,13 @@
    "source": "<strong>{ -brand-short-name } is running out of disk space.</strong> Website contents may not display properly. You can clear stored data in Settings > Privacy & Security > Cookies and Site Data.",
    "original": "<strong>Aplikácii { -brand-short-name } dochádza miesto na disku.</strong> Obsah webovej stránky sa nemusí zobrazovať správne. Uložené údaje stránok môžete odstrániť v ponuke Možnosti > Súkromie a bezpečnosť > Cookies a údaje stránok.",
    "text": "<strong>Aplikácii { -brand-short-name } dochádza miesto na disku.</strong> Obsah webovej stránky sa nemusí zobrazovať správne. Uložené údaje stránok môžete odstrániť v ponuke Nastavenia > Súkromie a bezpečnosť > Cookies a údaje stránok.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516449,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/browser/browser/preferences/preferences.ftl/?string=222626",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -130,9 +146,13 @@
    "text": "Použiť trblietavý avatar",
    "full_original": ".tooltiptext = Použi trblietavý avatar",
    "full_text": ".tooltiptext = Použiť trblietavý avatar",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516450,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/browser/browser/profiles.ftl/?string=323220",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -156,9 +176,14 @@
    "source": "Search %1$S for “%2$S”",
    "original": "Vyhľadať \"%2$S\" na webe pomocou %1$S",
    "text": "Vyhľadať “%2$S” na webe pomocou %1$S",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "dismissal": "contextMenuSearch @ browser/chrome/browser/browser.properties — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12516451,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/browser/chrome/browser/browser.properties/?string=74433",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -182,9 +207,13 @@
    "source": "Allow %1$S to give %2$S permission to access your location?",
    "original": "Chcete stránke %1$S povoliť, aby umožnila  prístup k vašej polohe pre %2$S?",
    "text": "Chcete stránke %1$S povoliť, aby umožnila prístup k vašej polohe pre %2$S?",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516452,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/browser/chrome/browser/browser.properties/?string=220727",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -208,9 +237,13 @@
    "source": "Error opening file for writing:\n\n{ $FilePath }\n\nClick Abort to stop the installation,\nRetry to try again, or\nIgnore to skip this file.",
    "original": "Chyba otvárania súboru pre zápis:\n\n{ $FilePath }\n\nInštaláciu ukončíte kliknutím na tlačidlo Prerušiť\n, alebo ju zopakujete kliknutím na tlačidlo Znova.\nAk chcete vynechať tento súbor, kliknite na tlačidlo Ignorovať.",
    "text": "Chyba otvárania súboru pre zápis:\n\n{ $FilePath }\n\nInštaláciu ukončíte kliknutím na tlačidlo Prerušiť,\nalebo ju zopakujete kliknutím na tlačidlo Znova.\nAk chcete vynechať tento súbor, kliknite na tlačidlo Ignorovať.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516454,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/browser/installer/override.ftl/?string=344910",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -234,9 +267,13 @@
    "source": "<strong>{ $property }</strong> has no effect because it only applies to floated elements.",
    "original": "Vlastnosť <strong>{ $property }</strong> nemá žiadny vplyv, pretože sa vzťahuje iba na pohyblivé prvky.",
    "text": "Vlastnosť <strong>{ $property }</strong> nemá žiadny vplyv, pretože sa vzťahuje iba na plávajúce prvky.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516455,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/devtools/client/tooltips.ftl/?string=307522",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -262,9 +299,13 @@
    "source": "Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow pasting.",
    "original": "Upozornenie: dávajte si pozor, ak vkladáte veci, ktorým nerozumiete. Útočníci by takto mohli získať vašu identitu alebo prevziať kontrolu nad počítačom. Aby ste povolili vkladanie textu, zadajte text '{ $okString }' nižšie (nie je potrebné stláčať enter).",
    "text": "Upozornenie na podvod: dávajte si pozor, ak vkladáte veci, ktorým nerozumiete. Útočníci by takto mohli získať vašu identitu alebo prevziať kontrolu nad počítačom. Aby ste povolili vkladanie textu, zadajte text “{ $okString }” nižšie (nie je potrebné stláčať enter).",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516457,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/devtools/shared/webconsole.ftl/?string=345582",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -288,9 +329,13 @@
    "source": "Do you want to trust “{ $caName }” for the following purposes?",
    "original": "Chcete dôverovať “{ $caName }” pre nasledujúce účely:",
    "text": "Chcete dôverovať “{ $caName }” pre nasledujúce účely?",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516458,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/security/manager/security/pippki/pippki.ftl/?string=344065",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -314,9 +359,13 @@
    "source": "Examine CA certificate",
    "original": "Preskúmať certifikát certifikačnej agentúry",
    "text": "Preskúmať certifikát certifikačnej autority",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516459,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/security/manager/security/pippki/pippki.ftl/?string=207798",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -340,9 +389,13 @@
    "source": "Available Updates",
    "original": "K dispozícii je aktualizácia",
    "text": "Dostupné aktualizácie",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516461,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/toolkit/toolkit/about/aboutAddons.ftl/?string=198319",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -366,9 +419,13 @@
    "source": "Select from the preceding list the ping your instrumentation is in.\nIf it’s in a <a data-l10n-name=\"custom-ping-link\">custom ping</a>, choose that one.\nOtherwise, the default for <code>event</code> metrics is\nthe <code>events</code> ping\nand the default for all other metrics is\nthe <code>metrics</code> ping.",
    "original": "V tomto zozname vyberte príkaz ping, v ktorom sa nachádza vaša inštrumentácia. Ak sa nachádza vo <a data-l10n-name=\"custom-ping-link\">vlastnom príkaze ping</a>, vyberte ho. V opačnom prípade predvolená hodnota pingu pre metriku <code>event</code> je <code>events</code> a predvolená hodnota pingu pre všetky ostatné metriky je <code>metrics</code>.",
    "text": "V tomto zozname vyberte ping, v ktorom sa nachádza vaša inštrumentácia. Ak sa nachádza vo <a data-l10n-name=\"custom-ping-link\">vlastnom pingu</a>, vyberte ho. V opačnom prípade predvolená hodnota pingu pre metriku <code>event</code> je <code>events</code> a predvolená hodnota pingu pre všetky ostatné metriky je <code>metrics</code>.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516462,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/toolkit/toolkit/about/aboutGlean.ftl/?string=268514",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -394,9 +451,13 @@
    "text": "< 0,1 %",
    "full_original": "< 0.1%\n.title = Celkový čas CPU: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }",
    "full_text": "< 0,1 %\n.title = Celkový čas CPU: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516465,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/toolkit/toolkit/about/aboutProcesses.ftl/?string=233939",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -422,9 +483,13 @@
    "text": "Uvoľniť karty a ukončiť proces",
    "full_original": ".title = Zavrieť karty a zrušiť proces",
    "full_text": ".title = Uvoľniť karty a ukončiť proces",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516464,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/toolkit/toolkit/about/aboutProcesses.ftl/?string=216139",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -448,9 +513,13 @@
    "source": "{$reports ->} [one] All Crash Reports (including { $reports } pending crash in the given time range) [other] All Crash Reports (including { $reports } pending crashes in the given time range)",
    "original": "Všetky hlásenia  o zlyhaní (vrátane { $reports } čakajúcich hlásení za dané obdobie)",
    "text": "Všetky hlásenia o zlyhaní (vrátane { $reports } čakajúcich hlásení za dané obdobie)",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516466,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=194006",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -500,9 +569,13 @@
    "source": "Disable Safe Browsing JS Log",
    "original": "Zakázať denník JS služby Safe Browsing",
    "text": "Zakázať protokol JS služby Safe Browsing",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516470,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/toolkit/toolkit/about/url-classifier.ftl/?string=190860",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",

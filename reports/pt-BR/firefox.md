@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 282 of 17,398 |
+| **Strings reviewed this run** | 0 of 17,398 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,51 +18,9 @@ Also for pt-BR: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (9)
+### 🆕 New findings (0)
 
-- `webconsole-menu-open-url` — `devtools/shared/webconsole.ftl` — Access key `T` of `webconsole-menu-open-url` is not present in its label
-    - Current: `T`
-    - Source: `accesskey: T label: Open URL in New Tab`
-    - The label is “Abrir URL em nova aba”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `webconsole-menu-store-as-global-var` — `devtools/shared/webconsole.ftl` — Access key `S` of `webconsole-menu-store-as-global-var` is not present in its label
-    - Current: `S`
-    - Source: `accesskey: S label: Store as Global Variable`
-    - The label is “Armazenar como variável global”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Corrigir problemas em sites” but the string it names, `trustpanel-fix-site-issue-button`, reads “Corrigir problema do site”
-    - Current: `heading: Atenção! Alguns sites podem não funcionar como esperado. message: Alguns sites incorporam rastreadores em seus recursos ou conteúdo. Quando o { -brand-short-name } os bloqueia, um site pode não funcionar corret…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Corrigir problema do site`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `main-context-menu-open-link-mini-window` — `browser/browser/browserContext.ftl` — The prefix "mini" should be joined to the noun: "minijanela", not "mini janela".
-    - Current: `mini janela`
-    - Source: `accesskey: M label: Open in Mini Window`
-    - Suggest: `minijanela`
-    - Under the Acordo Ortográfico, the prefix mini- is written together with the following word (hyphenated only before h or i), so "mini janela" is misspelled.
-- `window-lock-private-description-windows` — `browser/browser/windowLock.ftl` — "Private pages" is rendered "páginas privadas" here, while the macOS version and the rest of the window-lock surface use "privativas".
-    - Current: `as páginas privadas`
-    - Source: `{ -brand-short-name } hides your private pages when your computer locks.`
-    - Suggest: `as páginas privativas`
-    - Firefox in pt-BR uses "privativa" for private browsing (janelas privativas). The sibling macOS string has "páginas privativas", so this one is inconsistent.
-- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — Wrong preposition ("em alguns usuários") and an awkward rendering of "was not called synchronously".
-    - Current: `foi chamado não sincronizado no listener de eventos characterboundsupdate. A interface IME pode mudar de lugar inesperadamente em alguns usuários.`
-    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
-    - Suggest: `não foi chamado de forma síncrona no listener de eventos characterboundsupdate. A interface IME pode mudar de lugar inesperadamente para alguns usuários.`
-    - "for some users" is "para alguns usuários" in Portuguese, not "em". "foi chamado não sincronizado" does not correctly say "was not called synchronously".
-- `font-inspector-all-fonts-on-page-header` — `devtools/client/font-inspector.ftl` — The masculine "Todos" does not agree with the feminine noun "fontes".
-    - Current: `Todos as fontes`
-    - Source: `All Fonts on Page`
-    - Suggest: `Todas as fontes`
-    - "Fontes" is a feminine plural noun, so the word before it must also be feminine: "Todas as fontes na página".
-- `webconsole-commands-start-tracing-to-debugger-sidebar` — `devtools/shared/webconsole-commands.ftl` — "Debugger" left in English while the same surface translates it as "depurador".
-    - Current: `painel lateral do debugger`
-    - Source: `Started tracing to Debugger Sidebar`
-    - Suggest: `painel lateral do depurador`
-    - The locale renders the Debugger tool as "depurador" (e.g. webconsole-evaluation-notification-no-original-variable-mapping: "no depurador", "painel de escopos do depurador"); leaving "debugger" here is inconsistent.
-- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Iterate" is translated as "Interaja" (interact), which is a different verb.
-    - Current: `Interaja mais rápido com seu código`
-    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
-    - Suggest: `Itere mais rápido no seu código`
-    - The en-US says "Iterate on your code faster", meaning to refine the code in repeated cycles. "Interagir" means to interact, so the Portuguese misreads the source verb.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -143,7 +101,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (573)
+## 3. Open findings (563)
 
 
 | Impact | Meaning | Count |
@@ -151,7 +109,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 11 |
 | 2 | Wrong content (says something other than the English) | 189 |
 | 3 | Degraded language (grammar, spelling, terminology) | 277 |
-| 4 | Cosmetic (typography, spacing) | 96 |
+| 4 | Cosmetic (typography, spacing) | 86 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -897,9 +855,6 @@ _Nothing reported._
 - `bookmarks-tools-toolbar-visibility-menuitem` — `browser/browser/browser.ftl` — the [true] variant is Ocultar Barra de Favoritos while [other] is sentence case
     - Source: `label: {$isVisible ->} [true] Hide Bookmarks Toolbar [other] View Bookmarks Toolbar`
     - Suggest: `.label`
-- `quickactions-cmd-private` — `browser/browser/browser.ftl` — Lowercase where the sibling is capitalized: about-webrtc-fold-hide-msg/-show-msg, about-webrtc-raw-cand-hide-msg/-show-msg, about-webrtc-log-hide-msg/-show-msg and the matching .title attributes (aboutWebrtc.ftl); about-webrtc-aec-logging-off-state-msg, about-webrtc-save-page-msg (aboutWebrtc.ftl); about-telemetry-current-data-sidebar (aboutTelemetry.ftl); quickactions-cmd-clearhistory, quickacti…
-    - Source: `private browsing`
-    - Suggest: `-show-msg`
 - `urlbar-view-context-menu-search-in-window` — `browser/browser/browser.ftl` — The menu label has a double space between "em" and "nova".
     - Current: `Pesquisar em  nova janela`
     - Source: `(value): Search in New Window accesskey: N`
@@ -948,9 +903,6 @@ _Nothing reported._
     - Current: `Ocultar Outros`
     - Source: `label: Hide Others`
     - Suggest: `Ocultar outros`
-- `migration-list-payment-methods-label` — `browser/browser/migrationWizard.ftl` — Lowercase where the sibling is capitalized: about-webrtc-fold-hide-msg/-show-msg, about-webrtc-raw-cand-hide-msg/-show-msg, about-webrtc-log-hide-msg/-show-msg and the matching .title attributes (aboutWebrtc.ftl); about-webrtc-aec-logging-off-state-msg, about-webrtc-save-page-msg (aboutWebrtc.ftl); about-telemetry-current-data-sidebar (aboutTelemetry.ftl); quickactions-cmd-clearhistory, quickacti…
-    - Source: `payment methods`
-    - Suggest: `-show-msg`
 - `windows-10-eos-callout-addons-title` — `browser/browser/newtab/asrouter.ftl` — Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…
     - Source: `Try add-ons: simple upgrades, big impacts`
     - Suggest: `.aria-label`
@@ -1051,12 +1003,6 @@ _Nothing reported._
     - Current: `Não está sincronizando nada... ainda. Escolha o que sincronizar neste dispositivo.`
     - Source: `description: You aren’t syncing anything… yet. Choose what to sync on this device. label: Manage synced data`
     - The tree uses … 406 times against 5 ASCII runs.
-- `update-setting-write-failure-message2` — `browser/browser/preferences/preferences.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
-    - Source: `{ -brand-short-name } encountered an error and didn’t save this change. Note that changing this update setting requires permission to write to the file below. You or a system administrator may be able to resolve the err…`
-- `tabbrowser-tab-label-tab-split-view-right` — `browser/browser/tabbrowser.ftl` — , Exibição dividida à direita → lowercase (the -left pair is lowercase)
-    - Current: `, Exibição dividida à direita`
-    - Source: `{ $label }, Split view right`
-    - Suggest: `-left`
 - `taskbar-tab-title-profile` — `browser/browser/taskbartabs.ftl` — - { -brand-full-name } → — { -brand-full-name }
     - Current: `- { -brand-full-name }`
     - Source: `{ $name } in { $profile } — { -brand-full-name }`
@@ -1082,13 +1028,32 @@ _Nothing reported._
     - Current: `Adicionar Item`
     - Source: `label: Add Item`
     - Suggest: `Adicionar item`
-- `toolbox-always-on-top-enabled2` — `devtools/client/toolbox.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
-    - Source: `(value): Disable always on top title: This will restart the Developer Tools`
 - `inactive-css-cue-pseudo-element-not-supported` — `devtools/client/tooltips.ftl` — inactive-css-first-letter-pseudo-element-not-supported, inactive-css-placeholder-pseudo-element-not-supported, inactive-css-cue-pseudo-element-not-supported — devtools/client/tooltips.ftl — Não há suporte para<strong> → para <strong> (the first-line sibling has the space)
     - Current: `Não há suporte para<strong>`
     - Source: `<strong>{ $property }</strong> is not supported on ::cue pseudo-elements.`
     - Suggest: `para <strong>`
-- _…and 30 more; see `state/` for the full list._
+- `inactive-css-first-letter-pseudo-element-not-supported` — `devtools/client/tooltips.ftl` — inactive-css-first-letter-pseudo-element-not-supported, inactive-css-placeholder-pseudo-element-not-supported, inactive-css-cue-pseudo-element-not-supported — devtools/client/tooltips.ftl — Não há suporte para<strong> → para <strong> (the first-line sibling has the space)
+    - Current: `Não há suporte para<strong>`
+    - Source: `<strong>{ $property }</strong> is not supported on ::first-letter pseudo-elements.`
+    - Suggest: `para <strong>`
+- `inactive-css-placeholder-pseudo-element-not-supported` — `devtools/client/tooltips.ftl` — inactive-css-first-letter-pseudo-element-not-supported, inactive-css-placeholder-pseudo-element-not-supported, inactive-css-cue-pseudo-element-not-supported — devtools/client/tooltips.ftl — Não há suporte para<strong> → para <strong> (the first-line sibling has the space)
+    - Current: `Não há suporte para<strong>`
+    - Source: `<strong>{ $property }</strong> is not supported on ::placeholder pseudo-elements.`
+    - Suggest: `para <strong>`
+- `screenshotFilenameManual` — `devtools/shared/screenshot.properties` — `screenshotFilenameManual` uses straight double quotes
+    - Current: `O nome do arquivo (deve ter extensão ".png") onde gravar a captura de tela.`
+    - Source: `The name of the file (should have a ‘.png’ extension) to which we write the screenshot.`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `FullscreenDeniedPermissionsPolicy` — `dom/chrome/dom/dom.properties` — Stray space before the final period.
+    - Current: `diretivas Permissions Policy .`
+    - Source: `Request for fullscreen was denied because of Permissions Policy directives.`
+    - Suggest: `diretivas Permissions Policy.`
+    - The en-US has no space before the period; the extra space is a typography defect in the user-visible text.
+- `MediaLoadUnsupportedMimeType` — `dom/chrome/dom/dom.properties` — `MediaLoadUnsupportedMimeType` uses straight double quotes
+    - Current: `O atributo HTTP "Content-Type" de "%1$S" não é suportado. Falha no carregamento do recurso de mídia %2$S.`
+    - Source: `HTTP “Content-Type” of “%1$S” is not supported. Load of media resource %2$S failed.`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- _…and 20 more; see `state/` for the full list._
 
 ---
 
@@ -1104,9 +1069,18 @@ _Nothing reported._
 
 _One line each in `locales/pt-BR/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (10)
 
-_Nothing closed by the fixer._
+- `about-telemetry-current-data-sidebar` — `toolkit/toolkit/about/aboutTelemetry.ftl` — auto-suggest (2026-11-30, string aa010387): The en-US source "current data" is lowercase as well.
+- `autofill-category-organization` — `toolkit/toolkit/formautofill/formAutofill.ftl` — auto-suggest (2026-11-30, string ca2acf21): The en-US source "organization" is lowercase as well.
+- `crashreporter-error-no-home-dir` — `toolkit/crashreporter/crashreporter.ftl` — auto-suggest (2026-11-30, string 1c1c4f60): unreliable finding: The finding's text is a truncated list of unrelated string IDs and names no identifiable defect in this translation.
+- `inactive-css-resize` — `devtools/client/tooltips.ftl` — auto-suggest (2026-11-30, string 6ce6a9cd): unreliable finding: The finding quotes nothing and gives no rationale; its summary lists unrelated strings, so no defect can be confirmed.
+- `migration-list-payment-methods-label` — `browser/browser/migrationWizard.ftl` — auto-suggest (2026-11-30, string f9e67926): The en-US source 'payment methods' is lowercase too, so the lowercase translation matches it.
+- `pdfjs-editor-alt-text-mark-decorative-description` — `toolkit/toolkit/pdfviewer/viewer.ftl` — auto-suggest (2026-11-30, string c90c1151): unreliable finding: Apostrophe usage in pt-BR is split (138 typographic vs 106 straight), so the straight apostrophe is not a confirmed defect.
+- `quickactions-cmd-private` — `browser/browser/browser.ftl` — auto-suggest (2026-11-30, string 8d20ae1e): en-US "private browsing" is lowercase too; quick-action commands are intentionally lowercase.
+- `tabbrowser-tab-label-tab-split-view-right` — `browser/browser/tabbrowser.ftl` — auto-suggest (2026-11-30, string 97711b6d): unreliable finding: The source capitalizes 'Split view right' and the sibling string can't be checked, so the claimed inconsistency can't be confirmed.
+- `toolbox-always-on-top-enabled2` — `devtools/client/toolbox.ftl` — auto-suggest (2026-11-30, string c9a09c81): unreliable finding: The finding quotes nothing and gives no rationale; its summary lists unrelated strings, so no defect can be confirmed.
+- `update-setting-write-failure-message2` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-11-30, string 2d6f8553): unreliable finding: The finding gives no defect description, and the quoting of 'Users' cannot be confirmed as wrong because the locale's apostrophe usage is mixed.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/pt-BR/dismissed.txt` brings the finding back now._
 

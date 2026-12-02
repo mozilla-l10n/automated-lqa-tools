@@ -13,8 +13,8 @@
   "en": 136
  },
  "ellipsis": {
-  "ascii": 4,
-  "char": 413
+  "ascii": 0,
+  "char": 417
  },
  "fullwidth": {
   "punctuation": 0
@@ -32,7 +32,7 @@
  "quotes": {
   "curly-single": 1,
   "german-double": 2,
-  "polish-double": 826,
-  "straight-double": 33
+  "polish-double": 828,
+  "straight-double": 31
  }
 }

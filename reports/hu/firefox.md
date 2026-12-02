@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 374 of 17,491 |
+| **Strings reviewed this run** | 19 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,87 +18,111 @@ Also for hu: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (15)
+### 🆕 New findings (0)
 
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Webhelyproblémák javítása” but the string it names, `trustpanel-fix-site-issue-button`, reads “Oldalhiba javítása”
-    - Current: `heading: Figyelem! Előfordulhat, hogy egyes webhelyek nem a várt módon működnek. message: Egyes webhelyek a funkcióikba vagy tartalmaikba építik a nyomkövetőket. Ha a { -brand-short-name } blokkolja ezeket, akkor az old…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Oldalhiba javítása`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `appmenu-homepage-controlled-message` — `browser/browser/appMenuNotifications.ftl` — The comma required before the subordinating conjunction "hogy" is missing.
-    - Current: `módosítja hogy mit lát`
-    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, changed what you see when you open your homepage and new windows.`
-    - Suggest: `módosítja, hogy mit lát`
-    - Hungarian punctuation rules require a comma before "hogy" when it introduces a subordinate clause.
-- `urlbar-result-menu-dont-show-flight-status` — `browser/browser/browser.ftl` — The verb lacks its required prefix "meg", so the phrase is ungrammatical.
-    - Current: `Ne jelenítsen járatállapot-javaslatokat`
-    - Source: `(value): Don’t show flight status suggestions accesskey: n`
-    - Suggest: `Ne jelenítsen meg járatállapot-javaslatokat`
-    - "jelenít" isn't used on its own in the sense of "show/display". The verb is "megjelenít", and in a negated imperative the prefix moves after the verb: "Ne jelenítsen meg …".
-- `move-to-mini-window-alt` — `browser/browser/miniWindow.ftl` — The [other] variant uses the singular "Mini ablak" where the source has the plural "Mini Windows".
-    - Current: `[other] Mini ablak`
-    - Source: `accesskey: M label: {$tabCount ->} [1] Mini Window [other] Mini Windows`
-    - Suggest: `[other] Mini ablakok`
-    - The label has no number in it. In Hungarian, a noun stays singular only after a number, so without one the plural is needed. The developer comment says several tabs move into one window each, giving several Mini Windows. The [other] variant should be plural, as in the en-US.
-- `policy-Authentication2` — `browser/browser/policies/policies-descriptions.ftl` — "and which HTTP authentication schemes are disabled" is rendered as "and where the HTTP authentication schemes are disabled", and there is a double space.
-    - Current: `és ahol a  HTTP-hitelesítési sémák le vannak tiltva`
-    - Source: `Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.`
-    - Suggest: `valamint annak beállítása, hogy mely HTTP-hitelesítési sémák legyenek letiltva`
-    - In the en-US, the policy configures which HTTP authentication schemes are disabled. The Hungarian makes it a condition on the websites ("where … are disabled"), so it describes a different thing. There is also a doubled space before "HTTP".
-- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — Comma missing in "Lehet hogy".
-    - Current: `Lehet hogy foglalt`
-    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
-    - Suggest: `Lehet, hogy foglalt`
-    - Hungarian spelling rules require a comma before the conjunction "hogy" when it introduces a subordinate clause.
-- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — The article before the variable { $id } is a fixed "Az" instead of "A(z)".
-    - Current: `Az „{ $id }” azonosítójú`
-    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
-    - Suggest: `A(z) „{ $id }” azonosítójú`
-    - The ID value is unknown and may start with a consonant, so the article has to be the variable form "a(z)". Other strings in this file do it that way, for example dom-svg-reference-chain-length-exceeded.
-- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — The tooltip names the offset of the element's parent, not the element's offset parent.
-    - Current: `A kiválasztott elem szülőjének eltolása`
-    - Source: `Offset parent of the selected element`
-    - Suggest: `A kiválasztott elem eltolási szülője`
-    - In en-US, "Offset parent" is a DOM node: the ancestor the element's offset is measured from. The Hungarian reads as "the offset of the selected element's parent", which is a different thing (a value belonging to the parent). The label next to it introduces the offset-parent node itself.
-- `webconsole-max-timers-exceeded` — `devtools/shared/webconsole.ftl` — "Timer" is rendered as "óra" (clock/hour) instead of the "időzítő" used in all the related timer strings.
-    - Current: `nem indítható el több óra`
-    - Source: `The maximum allowed number of timers in this page was exceeded.`
-    - Suggest: `nem indítható el több időzítő`
-    - In this file the console timer is consistently called "időzítő" (webconsole-timer-already-exists, webconsole-timer-doesnt-exist, webconsole-time-end). "Óra" means clock or hour, which is the wrong term for a console timer.
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — "Scam Warning" is rendered as "Becsapós levél figyelmeztetés" ("deceptive letter warning"), which brings in a letter or email that is not in the source.
-    - Current: `Becsapós levél figyelmeztetés`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `Átverés figyelmeztetés`
-    - The en-US "Scam Warning" is about scams that involve pasting code into the console. "levél" (letter/mail) is not in the source and misdescribes the threat.
-- `webconsole-filtered-messages-by-text-tooltip` — `devtools/shared/webconsole.ftl` — The definite article is missing before "szövegszűrő", so the sentence is ungrammatical.
-    - Current: `elemet rejt el szövegszűrő`
-    - Source: `{$count ->} [one] { $count } item hidden by text filter [other] { $count } items hidden by text filter`
-    - Suggest: `elemet rejt el a szövegszűrő`
-    - "szövegszűrő" is the subject of the sentence ("the text filter hides N items") and needs the article "a" in Hungarian. The same problem appears in both plural variants.
-- `webconsole-reverse-search-input-placeholder` — `devtools/shared/webconsole.ftl` — The placeholder reads as a noun phrase, "the history of the search", instead of the action "search the history".
-    - Current: `Keresés előzményei`
-    - Source: `Search history`
-    - Suggest: `Előzmények keresése`
-    - The en-US placeholder is an instruction to search the command history in the reverse-search field. "Keresés előzményei" means "the search's history", which names a different thing.
-- `webconsole-input-selector-top` — `devtools/shared/webconsole.ftl` — "Top" as the name of the page's main execution context is rendered as the direction "Fel" (up).
-    - Current: `Fel`
-    - Source: `Top`
-    - Suggest: `Legfelső`
-    - The developer comment says this is the name of the page's main thread in the evaluation context selector. "Fel" is an adverb meaning "up", not a name for the top-level context.
-- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — The space comes before the comma and is missing after it.
-    - Current: `</span> ,a futtatáshoz`
-    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
-    - Suggest: `</span>, a futtatáshoz`
-    - Hungarian puts no space before a comma and one space after it.
+_No new findings._
+
+### ✅ Fixed since the last run (21)
+
+- `content-analysis-panel-text-styled2` — `browser/browser/browser.ftl` — Missing space after the bold agent name and stray spaces inside the link text.
+    - Current: `<b>{ $agentName }</b>segítségével szabályozza az érzékeny adatok megosztását. <a data-l10n-name="info"> Tudjon meg többet </a>`
+    - Source: `Your organization uses <b>{ $agentName }</b> to control how sensitive data may be shared. <a data-l10n-name="info">Learn more</a>`
+    - Suggest: `<b>{ $agentName }</b> segítségével szabályozza az érzékeny adatok megosztását. <a data-l10n-name="info">Tudjon meg többet</a>`
+    - The en-US has a space between the agent name and the following word, and no padding spaces inside the link; the Hungarian runs the words together and adds spaces inside the anchor text.
+- `onboarding-refresh-terms-of-use-with-links` — `browser/browser/newtab/onboarding.ftl` — Stray space before the closing anchor tag creates a space before the period in the rendered sentence.
+    - Current: `Adatvédelmi nyilatkozatunkat </a>.`
+    - Source: `By continuing, you agree to the <a data-l10n-name="terms_of_use">{ -brand-product-name } Terms of Use</a> and our <a data-l10n-name="privacy_notice">Privacy Notice</a>. To help improve the browser, { -brand-product-name…`
+    - Suggest: `Adatvédelmi nyilatkozatunkat</a>.`
+    - The en-US has no space before </a>; the extra space produces "nyilatkozatunkat ." visually in the link text/punctuation boundary.
+- `fonts-langgroup-latin` — `browser/browser/preferences/fonts.ftl` — Script name lowercased while every other entry in the list is capitalized.
+    - Current: `latin`
+    - Source: `label: Latin`
+    - Suggest: `Latin`
+    - All sibling labels in the same dropdown (Arab, Örmény, Cirill, Görög…) start with a capital letter; only this one does not.
+- `permissions-site-app-links-desc` — `browser/browser/preferences/permissions.ftl` — The aside opens with an en dash but closes with a comma, so the paired punctuation doesn't match.
+    - Current: `alkalmazáshivatkozások – például az e-mailek (mailto:), megnyitását`
+    - Source: `These sites are blocked from asking to open app links, like email (mailto:). Remove a site to allow it to ask again.`
+    - Suggest: `alkalmazáshivatkozások – például az e-mailek (mailto:) – megnyitását`
+    - An aside that opens with a dash should close with a dash too. Mixing a dash and a comma breaks up the sentence structure.
+- `permissions-site-local-network-window` — `browser/browser/preferences/permissions.ftl` — Missing space after the en dash in the window title.
+    - Current: `Beállítások –Helyi hálózati eszközök`
+    - Source: `style: { permissions-window2.style } title: Settings - Local Network Devices`
+    - Suggest: `Beállítások – Helyi hálózati eszközök`
+    - Every other title in this file uses "Beállítások – X" with spaces on both sides of the dash.
+- `privacy-segmentation-radio-off` — `browser/browser/preferences/preferences.ftl` — Missing space between the article and the brand placeholder.
+    - Current: `A{ -brand-product-name } javaslatainak használata`
+    - Source: `label: Use { -brand-product-name } recommendations`
+    - Suggest: `A { -brand-product-name } javaslatainak használata`
+    - Renders as "AFirefox javaslatainak használata"; every other string in the file separates the article from the term with a space.
+- `fxa-menu-signed-out-description` — `browser/browser/sync.ftl` — A sentence-final period was added where the en-US short status line has none.
+    - Current: `Ön kijelentkezett.`
+    - Source: `You’re signed out`
+    - Suggest: `Ön kijelentkezett`
+    - The source "You’re signed out" has no terminal punctuation; this is a short card/menu status label.
+- `keywordURIFixup.goTo` — `browser/chrome/browser/browser.properties` — Informal second-person address in a UI button, breaking the locale's formal register.
+    - Current: `Igen, vigyél ide: %S`
+    - Source: `Yes, take me to %S`
+    - Suggest: `Igen, vigyen ide: %S`
+    - Everything else in this file and the tree addresses the user formally (Ön / “Engedélyezi…”, “Válasszon…”). “vigyél” is the informal imperative addressed to the browser/user in tegező form, inconsistent with the established formal address.
+- `Strings.InfoText` — `browser/updater/updater.ini` — `Strings.InfoText` uses three dots where this locale uses …
+    - Current: `A %MOZ_APP_DISPLAYNAME% telepíti a frissítéseket, és pár pillanat múlva elindul...`
+    - Source: `%MOZ_APP_DISPLAYNAME% is installing your updates and will start in a few moments…`
+    - The tree uses … 413 times against 4 ASCII runs.
 - `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Iterate on your code faster" is rendered as "step through the code faster".
     - Current: `Lépkedjen gyorsabban a kódban`
     - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
     - Suggest: `Dolgozzon gyorsabban a kódján`
     - "Iterate on your code" means repeatedly revising and running code. "Lépkedjen a kódban" suggests stepping through code, as in a debugger, which is a different activity.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
+- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — The space comes before the comma and is missing after it.
+    - Current: `</span> ,a futtatáshoz`
+    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
+    - Suggest: `</span>, a futtatáshoz`
+    - Hungarian puts no space before a comma and one space after it.
+- `heading` — `dom/chrome/accessibility/AccessFu.properties` — “heading” is translated as “fejléc”, the same word used for “header”, collapsing two distinct roles.
+    - Current: `heading = fejléc`
+    - Source: `heading`
+    - Suggest: `heading = címsor`
+    - The same file already has “header = fejléc”, and dom/chrome/accessibility/mac/accessible.properties translates the ARIA heading role as “címsor”; a screen reader would announce headers and headings identically.
+- `TooLargeDashedRadius` — `dom/chrome/layout/css.properties` — `TooLargeDashedRadius` uses straight double quotes
+    - Current: `A szegélysugár túl nagy a "dashed" stílushoz (a korlát 100000px). Megjelenítés tömörként.`
+    - Source: `Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.`
+    - The locale's quote convention is `polish-double` (826 occurrences).
+- `TooLargeDottedRadius` — `dom/chrome/layout/css.properties` — `TooLargeDottedRadius` uses straight double quotes
+    - Current: `A szegélysugár túl nagy a "dotted" stílushoz (a korlát 100000px). Megjelenítés tömörként.`
+    - Source: `Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.`
+    - The locale's quote convention is `polish-double` (826 occurrences).
+- `crashreporter-button-details` — `toolkit/crashreporter/crashreporter.ftl` — `crashreporter-button-details` uses three dots where this locale uses …
+    - Current: `Részletek...`
+    - Source: `Details…`
+    - The tree uses … 413 times against 4 ASCII runs.
+- `crashreporter-resubmit-status` — `toolkit/crashreporter/crashreporter.ftl` — `crashreporter-resubmit-status` uses three dots where this locale uses …
+    - Current: `A korábban sikertelenül elküldött bejelentések újraküldése...`
+    - Source: `Resending reports that previously failed to send…`
+    - The tree uses … 413 times against 4 ASCII runs.
+- `crashreporter-submit-in-progress` — `toolkit/crashreporter/crashreporter.ftl` — `crashreporter-submit-in-progress` uses three dots where this locale uses …
+    - Current: `Bejelentés elküldése...`
+    - Source: `Submitting your report…`
+    - The tree uses … 413 times against 4 ASCII runs.
+- `download-ui-confirm-quit-button` — `toolkit/toolkit/downloads/downloadUI.ftl` — The Windows variant of this button label ends in a question mark, but the en-US source and the other variant do not.
+    - Current: `[windows] Kilép a { -brand-short-name }ból?`
+    - Source: `{$sel_1 ->} [windows] Exit { -brand-short-name } [other] Quit { -brand-short-name }`
+    - Suggest: `[windows] Kilép a { -brand-short-name }ból`
+    - The en-US "Exit { -brand-short-name }" is a button label, not a question. The [other] variant correctly has no question mark, so the Windows variant is inconsistent and shows a question mark on a button.
+- `neterror-dns-not-found-offline-hint-reconnect` — `toolkit/toolkit/neterror/netError.ftl` — "Wi-Fi" written with an en dash instead of a hyphen.
+    - Current: `kapcsolódjon újra a Wi–Fi-hez`
+    - Source: `Disconnect and reconnect to Wi-Fi.`
+    - Suggest: `kapcsolódjon újra a Wi-Fi-hez`
+    - fp-neterror-offline-what-can-you-do-body in the same file writes "Wi-Fi" with a plain hyphen, as does the en-US source.
+- `backgroundupdate-task-description` — `toolkit/toolkit/updates/backgroundupdate.ftl` — Stray space before a comma.
+    - Current: `frissítéseit , ha`
+    - Source: `The Background Update task checks for updates to { -brand-short-name } when { -brand-short-name } is not running. This task is installed automatically by { -brand-short-name }, and is reinstalled when { -brand-short-nam…`
+    - Suggest: `frissítéseit, ha`
+    - A space must not precede a comma in Hungarian; the en-US source has no such gap.
+- `onboarding-refresh-terms-of-use-with-links` — `browser/browser/newtab/onboarding.ftl` — "interaction data" is rendered as "használati adatok" (usage data) instead of interaction data.
+    - Current: `diagnosztikai és használati adatokat`
+    - Source: `By continuing, you agree to the <a data-l10n-name="terms_of_use">{ -brand-product-name } Terms of Use</a> and our <a data-l10n-name="privacy_notice">Privacy Notice</a>. To help improve the browser, { -brand-product-name…`
+    - Suggest: `diagnosztikai és interakciós adatokat`
+    - en-US says "diagnostic and interaction data"; "használati" means usage, a different data category in Mozilla's privacy terminology.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -133,7 +157,7 @@ _Nothing retired._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 1 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 8 |
+| Typography deviations from this locale's own norm | 2 |
 
 ### Completeness
 
@@ -145,9 +169,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `polish-double` 826, `straight-double` 33, `german-double` 2, `curly-single` 1 | **polish-double** |
+| quotes | `polish-double` 828, `straight-double` 31, `german-double` 2, `curly-single` 1 | **polish-double** |
 | apostrophe | `typographic` 1, `straight` 1 | _mixed_ |
-| ellipsis | `char` 413, `ascii` 4 | **char** |
+| ellipsis | `char` 417 | **char** |
 | dash | `em` 2, `en` 136 | **en** |
 | nbsp | `total` 6, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
@@ -159,7 +183,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (300)
+## 3. Open findings (278)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -178,10 +202,10 @@ _Also listed under their own category below._
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 26 |
-| 2 | Wrong content (says something other than the English) | 144 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 21 |
+| 2 | Wrong content (says something other than the English) | 139 |
 | 3 | Degraded language (grammar, spelling, terminology) | 99 |
-| 4 | Cosmetic (typography, spacing) | 27 |
+| 4 | Cosmetic (typography, spacing) | 15 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -548,11 +572,6 @@ _Also listed under their own category below._
     - Source: `Manage data collection settings`
     - Suggest: `Adatgyűjtési beállítások kezelése`
     - en-US "Manage data collection settings"; the established Hungarian term for Manage is "kezelése".
-- `onboarding-refresh-terms-of-use-with-links` — `browser/browser/newtab/onboarding.ftl` — "interaction data" is rendered as "használati adatok" (usage data) instead of interaction data.
-    - Current: `diagnosztikai és használati adatokat`
-    - Source: `By continuing, you agree to the <a data-l10n-name="terms_of_use">{ -brand-product-name } Terms of Use</a> and our <a data-l10n-name="privacy_notice">Privacy Notice</a>. To help improve the browser, { -brand-product-name…`
-    - Suggest: `diagnosztikai és interakciós adatokat`
-    - en-US says "diagnostic and interaction data"; "használati" means usage, a different data category in Mozilla's privacy terminology.
 - `places-add-bookmark` — `browser/browser/places.ftl` — Singular "Add Bookmark…" is rendered as plural "Könyvjelzők hozzáadása…" (Add bookmarks).
     - Current: `Könyvjelzők hozzáadása…`
     - Source: `accesskey: k label: Add Bookmark…`
@@ -648,11 +667,6 @@ _Also listed under their own category below._
     - Source: `(value): No preference aria-label: Enable no preference for reduced motion emulation`
     - Suggest: `aria-label: A „nincs beállítva” mozgáscsökkentés-emuláció engedélyezése`
     - The en-US enables the "no preference" option of the reduced-motion emulation; the Hungarian says the setting is being disabled (kikapcsolása), which is the opposite action.
-- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Iterate on your code faster" is rendered as "step through the code faster".
-    - Current: `Lépkedjen gyorsabban a kódban`
-    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
-    - Suggest: `Dolgozzon gyorsabban a kódján`
-    - "Iterate on your code" means repeatedly revising and running code. "Lépkedjen a kódban" suggests stepping through code, as in a debugger, which is a different activity.
 - `webconsole-input-selector-top` — `devtools/shared/webconsole.ftl` — "Top" as the name of the page's main execution context is rendered as the direction "Fel" (up).
     - Current: `Fel`
     - Source: `Top`
@@ -1343,121 +1357,27 @@ _Also listed under their own category below._
 
 ### E. Typography, punctuation & spacing
 
-- `content-analysis-panel-text-styled2` — `browser/browser/browser.ftl` — Missing space after the bold agent name and stray spaces inside the link text.
-    - Current: `<b>{ $agentName }</b>segítségével szabályozza az érzékeny adatok megosztását. <a data-l10n-name="info"> Tudjon meg többet </a>`
-    - Source: `Your organization uses <b>{ $agentName }</b> to control how sensitive data may be shared. <a data-l10n-name="info">Learn more</a>`
-    - Suggest: `<b>{ $agentName }</b> segítségével szabályozza az érzékeny adatok megosztását. <a data-l10n-name="info">Tudjon meg többet</a>`
-    - The en-US has a space between the agent name and the following word, and no padding spaces inside the link; the Hungarian runs the words together and adds spaces inside the anchor text.
-- `onboarding-refresh-terms-of-use-with-links` — `browser/browser/newtab/onboarding.ftl` — Stray space before the closing anchor tag creates a space before the period in the rendered sentence.
-    - Current: `Adatvédelmi nyilatkozatunkat </a>.`
-    - Source: `By continuing, you agree to the <a data-l10n-name="terms_of_use">{ -brand-product-name } Terms of Use</a> and our <a data-l10n-name="privacy_notice">Privacy Notice</a>. To help improve the browser, { -brand-product-name…`
-    - Suggest: `Adatvédelmi nyilatkozatunkat</a>.`
-    - The en-US has no space before </a>; the extra space produces "nyilatkozatunkat ." visually in the link text/punctuation boundary.
-- `fonts-langgroup-latin` — `browser/browser/preferences/fonts.ftl` — Script name lowercased while every other entry in the list is capitalized.
-    - Current: `latin`
-    - Source: `label: Latin`
-    - Suggest: `Latin`
-    - All sibling labels in the same dropdown (Arab, Örmény, Cirill, Görög…) start with a capital letter; only this one does not.
-- `permissions-site-app-links-desc` — `browser/browser/preferences/permissions.ftl` — The aside opens with an en dash but closes with a comma, so the paired punctuation doesn't match.
-    - Current: `alkalmazáshivatkozások – például az e-mailek (mailto:), megnyitását`
-    - Source: `These sites are blocked from asking to open app links, like email (mailto:). Remove a site to allow it to ask again.`
-    - Suggest: `alkalmazáshivatkozások – például az e-mailek (mailto:) – megnyitását`
-    - An aside that opens with a dash should close with a dash too. Mixing a dash and a comma breaks up the sentence structure.
-- `permissions-site-local-network-window` — `browser/browser/preferences/permissions.ftl` — Missing space after the en dash in the window title.
-    - Current: `Beállítások –Helyi hálózati eszközök`
-    - Source: `style: { permissions-window2.style } title: Settings - Local Network Devices`
-    - Suggest: `Beállítások – Helyi hálózati eszközök`
-    - Every other title in this file uses "Beállítások – X" with spaces on both sides of the dash.
-- `privacy-segmentation-radio-off` — `browser/browser/preferences/preferences.ftl` — Missing space between the article and the brand placeholder.
-    - Current: `A{ -brand-product-name } javaslatainak használata`
-    - Source: `label: Use { -brand-product-name } recommendations`
-    - Suggest: `A { -brand-product-name } javaslatainak használata`
-    - Renders as "AFirefox javaslatainak használata"; every other string in the file separates the article from the term with a space.
-- `fxa-menu-signed-out-description` — `browser/browser/sync.ftl` — A sentence-final period was added where the en-US short status line has none.
-    - Current: `Ön kijelentkezett.`
-    - Source: `You’re signed out`
-    - Suggest: `Ön kijelentkezett`
-    - The source "You’re signed out" has no terminal punctuation; this is a short card/menu status label.
-- `keywordURIFixup.goTo` — `browser/chrome/browser/browser.properties` — Informal second-person address in a UI button, breaking the locale's formal register.
-    - Current: `Igen, vigyél ide: %S`
-    - Source: `Yes, take me to %S`
-    - Suggest: `Igen, vigyen ide: %S`
-    - Everything else in this file and the tree addresses the user formally (Ön / “Engedélyezi…”, “Válasszon…”). “vigyél” is the informal imperative addressed to the browser/user in tegező form, inconsistent with the established formal address.
-- `Strings.InfoText` — `browser/updater/updater.ini` — `Strings.InfoText` uses three dots where this locale uses …
-    - Current: `A %MOZ_APP_DISPLAYNAME% telepíti a frissítéseket, és pár pillanat múlva elindul...`
-    - Source: `%MOZ_APP_DISPLAYNAME% is installing your updates and will start in a few moments…`
-    - The tree uses … 413 times against 4 ASCII runs.
-- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — The space comes before the comma and is missing after it.
-    - Current: `</span> ,a futtatáshoz`
-    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
-    - Suggest: `</span>, a futtatáshoz`
-    - Hungarian puts no space before a comma and one space after it.
-- `heading` — `dom/chrome/accessibility/AccessFu.properties` — “heading” is translated as “fejléc”, the same word used for “header”, collapsing two distinct roles.
-    - Current: `heading = fejléc`
-    - Source: `heading`
-    - Suggest: `heading = címsor`
-    - The same file already has “header = fejléc”, and dom/chrome/accessibility/mac/accessible.properties translates the ARIA heading role as “címsor”; a screen reader would announce headers and headings identically.
 - `GTK2Conflict2` — `dom/chrome/dom/dom.properties` — `GTK2Conflict2` uses straight double quotes
     - Current: `A billentyűesemény nem érhető el GTK2 alatt: key="%S" modifiers="%S" id="%S"`
     - Source: `Key event not available on GTK2: key=“%S” modifiers=“%S” id=“%S”`
-    - The locale's quote convention is `polish-double` (826 occurrences).
+    - The locale's quote convention is `polish-double` (828 occurrences).
 - `WinConflict2` — `dom/chrome/dom/dom.properties` — `WinConflict2` uses straight double quotes
     - Current: `A billentyűesemény nem érhető el egyes billentyűzetkiosztások esetén: key="%S" modifiers="%S" id="%S"`
     - Source: `Key event not available on some keyboard layouts: key=“%S” modifiers=“%S” id=“%S”`
-    - The locale's quote convention is `polish-double` (826 occurrences).
-- `TooLargeDashedRadius` — `dom/chrome/layout/css.properties` — `TooLargeDashedRadius` uses straight double quotes
-    - Current: `A szegélysugár túl nagy a "dashed" stílushoz (a korlát 100000px). Megjelenítés tömörként.`
-    - Source: `Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.`
-    - The locale's quote convention is `polish-double` (826 occurrences).
-- `TooLargeDottedRadius` — `dom/chrome/layout/css.properties` — `TooLargeDottedRadius` uses straight double quotes
-    - Current: `A szegélysugár túl nagy a "dotted" stílushoz (a korlát 100000px). Megjelenítés tömörként.`
-    - Source: `Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.`
-    - The locale's quote convention is `polish-double` (826 occurrences).
+    - The locale's quote convention is `polish-double` (828 occurrences).
 - `dom-manifest-image-url-is-invalid` — `dom/dom/manifest.ftl` — A final period was added after the URL value, which the developer comment explicitly forbids.
     - Current: `érvénytelen: { $value }.`
     - Source: `{ $memberName } item at index { $index } is invalid. The { $member } member is an invalid URL { $value }`
     - Suggest: `érvénytelen: { $value }`
     - The comment says there is no final period so that it is not mistaken for part of the URL; the translation appends one directly after { $value }.
-- `crashreporter-button-details` — `toolkit/crashreporter/crashreporter.ftl` — `crashreporter-button-details` uses three dots where this locale uses …
-    - Current: `Részletek...`
-    - Source: `Details…`
-    - The tree uses … 413 times against 4 ASCII runs.
-- `crashreporter-resubmit-status` — `toolkit/crashreporter/crashreporter.ftl` — `crashreporter-resubmit-status` uses three dots where this locale uses …
-    - Current: `A korábban sikertelenül elküldött bejelentések újraküldése...`
-    - Source: `Resending reports that previously failed to send…`
-    - The tree uses … 413 times against 4 ASCII runs.
-- `crashreporter-submit-in-progress` — `toolkit/crashreporter/crashreporter.ftl` — `crashreporter-submit-in-progress` uses three dots where this locale uses …
-    - Current: `Bejelentés elküldése...`
-    - Source: `Submitting your report…`
-    - The tree uses … 413 times against 4 ASCII runs.
-- `about-webrtc-consecutive-frames` — `toolkit/toolkit/about/aboutWebrtc.ftl` — Video "frames" rendered as "keretek" (borders) instead of "képkockák" used elsewhere in the file.
-    - Current: `Egymást követő keretek`
-    - Source: `Consecutive Frames`
-    - Suggest: `Egymást követő képkockák`
-    - This is in the video frame statistics block, where the same file consistently uses "képkocka" (about-webrtc-dropped-frames-label, about-webrtc-frames, about-webrtc-first-frame-timestamp). "keret" means a frame/border, not a video frame.
-- `download-ui-confirm-quit-button` — `toolkit/toolkit/downloads/downloadUI.ftl` — The Windows variant of this button label ends in a question mark, but the en-US source and the other variant do not.
-    - Current: `[windows] Kilép a { -brand-short-name }ból?`
-    - Source: `{$sel_1 ->} [windows] Exit { -brand-short-name } [other] Quit { -brand-short-name }`
-    - Suggest: `[windows] Kilép a { -brand-short-name }ból`
-    - The en-US "Exit { -brand-short-name }" is a button label, not a question. The [other] variant correctly has no question mark, so the Windows variant is inconsistent and shows a question mark on a button.
-- `neterror-dns-not-found-offline-hint-reconnect` — `toolkit/toolkit/neterror/netError.ftl` — "Wi-Fi" written with an en dash instead of a hyphen.
-    - Current: `kapcsolódjon újra a Wi–Fi-hez`
-    - Source: `Disconnect and reconnect to Wi-Fi.`
-    - Suggest: `kapcsolódjon újra a Wi-Fi-hez`
-    - fp-neterror-offline-what-can-you-do-body in the same file writes "Wi-Fi" with a plain hyphen, as does the en-US source.
-- `backgroundupdate-task-description` — `toolkit/toolkit/updates/backgroundupdate.ftl` — Stray space before a comma.
-    - Current: `frissítéseit , ha`
-    - Source: `The Background Update task checks for updates to { -brand-short-name } when { -brand-short-name } is not running. This task is installed automatically by { -brand-short-name }, and is reinstalled when { -brand-short-nam…`
-    - Suggest: `frissítéseit, ha`
-    - A space must not precede a comma in Hungarian; the en-US source has no such gap.
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (1)
 
-_Nothing dismissed._
+- `about-webrtc-consecutive-frames` — `toolkit/toolkit/about/aboutWebrtc.ftl` — pontoon-rejected (2026-11-30): rejected in Pontoon: DNfnigf7oVvQ9Lxoi8ZOKJWZClM: <p>képkocka is used for image frames, but this is in the context of networking</p>
 
 _One line each in `locales/hu/dismissed.txt`. Delete the line and the finding returns._
 
@@ -1477,8 +1397,29 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (8)
+### Fixed to date (29)
 
+- `content-analysis-panel-text-styled2` — `browser/browser/browser.ftl` — fixed 2026-12-02
+- `onboarding-refresh-terms-of-use-with-links` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-02
+- `onboarding-refresh-terms-of-use-with-links` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-02
+- `fonts-langgroup-latin` — `browser/browser/preferences/fonts.ftl` — fixed 2026-12-02
+- `permissions-site-app-links-desc` — `browser/browser/preferences/permissions.ftl` — fixed 2026-12-02
+- `permissions-site-local-network-window` — `browser/browser/preferences/permissions.ftl` — fixed 2026-12-02
+- `privacy-segmentation-radio-off` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
+- `fxa-menu-signed-out-description` — `browser/browser/sync.ftl` — fixed 2026-12-02
+- `keywordURIFixup.goTo` — `browser/chrome/browser/browser.properties` — fixed 2026-12-02
+- `Strings.InfoText` — `browser/updater/updater.ini` — fixed 2026-12-02
+- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `heading` — `dom/chrome/accessibility/AccessFu.properties` — fixed 2026-12-02
+- `TooLargeDashedRadius` — `dom/chrome/layout/css.properties` — fixed 2026-12-02
+- `TooLargeDottedRadius` — `dom/chrome/layout/css.properties` — fixed 2026-12-02
+- `crashreporter-button-details` — `toolkit/crashreporter/crashreporter.ftl` — fixed 2026-12-02
+- `crashreporter-resubmit-status` — `toolkit/crashreporter/crashreporter.ftl` — fixed 2026-12-02
+- `crashreporter-submit-in-progress` — `toolkit/crashreporter/crashreporter.ftl` — fixed 2026-12-02
+- `download-ui-confirm-quit-button` — `toolkit/toolkit/downloads/downloadUI.ftl` — fixed 2026-12-02
+- `neterror-dns-not-found-offline-hint-reconnect` — `toolkit/toolkit/neterror/netError.ftl` — fixed 2026-12-02
+- `backgroundupdate-task-description` — `toolkit/toolkit/updates/backgroundupdate.ftl` — fixed 2026-12-02
 - `splitview-onboarding-callout-subtitle-1` — `browser/browser/featureCallout.ftl` — fixed 2026-11-23
 - `customkeys-shortcut-unassigned` — `browser/browser/customkeys.ftl` — fixed 2026-11-02
 - `appmenu-search-history` — `browser/browser/appmenu.ftl` — fixed 2026-10-19

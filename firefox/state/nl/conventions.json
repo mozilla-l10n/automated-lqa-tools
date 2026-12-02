@@ -1,16 +1,16 @@
 {
  "_meta": {
   "locale": "nl",
-  "prose_chunks": 18240,
-  "strings": 17398
+  "prose_chunks": 18335,
+  "strings": 17491
  },
  "apostrophe": {
   "straight": 0,
-  "typographic": 1069
+  "typographic": 1074
  },
  "dash": {
   "em": 0,
-  "en": 114
+  "en": 115
  },
  "ellipsis": {
   "ascii": 0,
@@ -31,11 +31,11 @@
  },
  "quotes": {
   "curly-double": 9,
-  "curly-single": 839,
+  "curly-single": 841,
   "straight-double": 25
  },
  "register": {
-  "formal": 2924,
+  "formal": 2942,
   "informal": 0
  }
 }

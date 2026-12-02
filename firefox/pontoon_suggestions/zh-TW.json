@@ -6484,9 +6484,14 @@
    "text": "向前捲動",
    "full_original": ".aria-label = 向上捲動\n.tooltiptext = 向上捲動",
    "full_text": ".aria-label = 向前捲動\n.tooltiptext = 向前捲動",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "dismissal": "aiwindow-starter-scroll-start @ browser/browser/aiWindow.ftl — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; likely reason (inferred): The finding says the paired \"Scroll forward\" string is rendered as \"scroll down\", so changing only this one to 向前捲動 would break the pair; the original 向上捲動 matches its sibling.",
+   "pontoon_pk": 12515652,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/aiWindow.ftl/?string=339476",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -6510,9 +6515,13 @@
    "source": "Pick your AI model",
    "original": "挑選你的 AI 模型",
    "text": "挑選您的 AI 模型",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515653,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/aiWindow.ftl/?string=344554",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -6538,9 +6547,13 @@
    "text": "{ -smart-window-brand-name } 切換器",
    "full_original": ".label = { -smart-window-brand-name } 切換器\n.tooltiptext = 切換智慧視窗與經典視窗",
    "full_text": ".label = { -smart-window-brand-name } 切換器\n.tooltiptext = 切換智慧視窗與傳統視窗",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515651,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/aiWindow.ftl/?string=341283",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -6564,9 +6577,13 @@
    "source": "If you still want to close tabs, choose <strong>Retry</strong> and make your selection in the card that opens.",
    "original": "若您還是想要關閉分頁起來，請選擇<strong>重試</strong>並從開啟的卡片中選擇要關閉的分頁。",
    "text": "若您還是想要關閉分頁，請選擇<strong>重試</strong>並從開啟的卡片中選擇要關閉的分頁。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515654,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/aiWindowContent.ftl/?string=336441",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -6590,9 +6607,13 @@
    "source": "Loaded search results in this tab. Analyzing…",
    "original": "已於此視窗載入搜尋結果。分析中…",
    "text": "已於此分頁載入搜尋結果。分析中…",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515655,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/aiWindowContent.ftl/?string=336478",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -6618,9 +6639,14 @@
    "text": "設定",
    "full_original": ".label = 選項",
    "full_text": ".label = 設定",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "dismissal": "appmenu-remote-tabs-opensettings @ browser/browser/appmenu.ftl — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12516706,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/appmenu.ftl/?string=231264",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -6644,9 +6670,13 @@
    "source": "Find tab groups in this menu",
    "original": "可在此選單搜尋分頁群組",
    "text": "可在此選單找到分頁群組",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515656,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/confirmationHints.ftl/?string=344167",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -6672,9 +6702,13 @@
    "text": "您已額外獲得 { $additionalLocationsCount } 個 VPN 連線位置",
    "full_original": ".heading = 您已獲得 { $additionalLocationsCount } 個 VPN 連線位置\n.message = 感謝您將 { -brand-short-name } 設為預設瀏覽器，我們已加入更多位置，讓您可從該處上網。",
    "full_text": ".heading = 您已額外獲得 { $additionalLocationsCount } 個 VPN 連線位置\n.message = 感謝您將 { -brand-short-name } 設為預設瀏覽器，我們已加入更多位置，讓您可從該處上網。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515658,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/ipProtection.ftl/?string=344760",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -6698,9 +6732,13 @@
    "source": "Keep unlimited bandwidth after August 31, with 300+ locations on 5 devices to make your browsing harder to trace back to you.",
    "original": "於 8 月 31 起享有無限流量，還有能在最多 5 台裝置透過超過 300 個位置連線，讓您上網更難被追蹤。",
    "text": "8 月 31 日後仍可繼續享有無限流量，還有能在最多 5 台裝置透過超過 300 個位置連線，讓您上網更難被追蹤。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515657,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/ipProtection.ftl/?string=337212",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -6724,9 +6762,13 @@
    "source": "Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.",
    "original": "對支援整合式驗證的網站進行設定相關功能，以及要停用哪些 HTTP 驗證機制。",
    "text": "對支援整合式驗證的網站設定相關功能，以及要停用哪些 HTTP 驗證機制。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515659,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/policies/policies-descriptions.ftl/?string=345472",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -6750,9 +6792,13 @@
    "source": "Prevent the user from using Third-party Module Information (about:third-party) to block third-party modules injected into the { -brand-short-name } process.",
    "original": "防止使用者開啟第三方模組資訊（about:third-party）頁面，以封鎖第三方模組注入 { -brand-short-name } 程序。",
    "text": "防止使用者透過第三方模組資訊（about:third-party）頁面封鎖注入 { -brand-short-name } 程序的第三方模組。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515660,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/policies/policies-descriptions.ftl/?string=341512",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -6778,9 +6824,14 @@
    "text": "當您新增圖片到 PDF 當中時，根據圖片內容加入描述，讓圖片更易於無障礙存取。",
    "full_original": ".description = 當您新增圖片到 PDF 當中時，根據圖片內容加入描述，讓圖片更有親和力。\n.label = { -brand-short-name } PDF 檢視器中的圖片替代文字",
    "full_text": ".description = 當您新增圖片到 PDF 當中時，根據圖片內容加入描述，讓圖片更易於無障礙存取。\n.label = { -brand-short-name } PDF 檢視器中的圖片替代文字",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "dismissal": "preferences-ai-controls-pdfjs-control @ browser/browser/preferences/preferences.ftl — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12515662,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/preferences/preferences.ftl/?string=328700",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -6806,9 +6857,14 @@
    "text": "t",
    "full_original": ".accesskey = t\n.label = 開啟的分頁\n.tooltiptext = 開啟您其他裝置上的分頁",
    "full_text": ".accesskey = t\n.label = 開啟的分頁\n.tooltiptext = 您其他裝置上開啟的分頁",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "dismissal": "sync-engine-tabs2 @ browser/browser/preferences/preferences.ftl — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; likely reason (inferred): The finding is about the tooltip, but the translation shown is the access key \"t\" and the suggestion is identical to it, so the fix changes nothing.",
+   "pontoon_pk": 12515661,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/preferences/preferences.ftl/?string=344040",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -6832,9 +6888,14 @@
    "source": "Try { -mozilla-vpn-brand-name } risk-free and see why TechRadar says, “its speed, simplicity and low monthly price make it worth a look.”",
    "original": "免費試用 { -mozilla-vpn-brand-name }，看看為什麼 TechRadar 說「它的速度、簡潔程度、每月低價格使其值得一試」。",
    "text": "零風險試用 { -mozilla-vpn-brand-name }，看看為什麼 TechRadar 說「它的速度、簡潔程度、每月低價格使其值得一試」。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "dismissal": "protections-vpn-banner-content @ browser/browser/protections.ftl — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12515663,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/protections.ftl/?string=334671",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -6860,9 +6921,14 @@
    "text": "已部分解除封鎖追蹤器",
    "full_original": ".tooltiptext = 已解除封鎖部分追蹤器",
    "full_text": ".tooltiptext = 已部分解除封鎖追蹤器",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "dismissal": "protections-panel-shim-allowed-indicator @ browser/browser/protectionsPanel.ftl — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12515664,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/protectionsPanel.ftl/?string=223257",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -6888,9 +6954,13 @@
    "text": "G",
    "full_original": ".accesskey = G\n.label = 將 { $tabCount } 的分頁加入至群組",
    "full_text": ".accesskey = G\n.label = 將 { $tabCount } 個分頁加入至群組",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515665,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/tabbrowser.ftl/?string=344046",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -6914,9 +6984,13 @@
    "source": "The authentication method requested by the site has been disabled by your connection settings.",
    "original": "此網站要求使用的驗證方式在您的連線設定已停用。",
    "text": "此網站要求使用的驗證方式在您的連線設定中已停用。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515667,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/chrome/overrides/appstrings.properties/?string=345484",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -6940,9 +7014,13 @@
    "source": "This wizard will guide you through the installation of { $BrandFullNameDA }.\n\nIt is recommended that you close all other applications before starting Setup. This will make it possible to update relevant system files without having to reboot your computer.\n\n{ $ClickInstructions }",
    "original": "本精靈會引導您一步步安裝 { $BrandFullNameDA }。\n\n安裝前建議您關閉其他的常駐程式，為了更新相關的系統檔案可能必須重新啟動電腦。\n\n{ $ClickInstructions }",
    "text": "本精靈會引導您一步步安裝 { $BrandFullNameDA }。\n\n安裝前建議您關閉其他的常駐程式，如此一來，更新相關系統檔案時就不必重新啟動電腦。\n\n{ $ClickInstructions }",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515668,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/installer/mui.ftl/?string=344824",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -6966,9 +7044,14 @@
    "source": "Select the folder to install { $BrandFullNameDA } in:",
    "original": "選擇要將 { $BrandFullNameDA } 安裝到：",
    "text": "選擇要將 { $BrandFullNameDA } 安裝到的資料夾：",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "dismissal": "nsis-dir-browse-text @ browser/installer/override.ftl — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12515671,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/installer/override.ftl/?string=344905",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -6992,9 +7075,13 @@
    "source": "Setup will install { $BrandFullNameDA } in the following folder. To install in a different folder, click Browse and select another folder. { $ClickInstructions }",
    "original": "安裝程式將會安裝 { $BrandFullNameDA } 到下列資料夾。若要安裝到其他資料夾，請按「瀏覽」後選擇其他資料夾。 { $ClickInstructions }",
    "text": "安裝程式將會安裝 { $BrandFullNameDA } 到下列資料夾。若要安裝到其他資料夾，請按「瀏覽」後選擇其他資料夾。{ $ClickInstructions }",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515670,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/installer/override.ftl/?string=344903",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -7018,9 +7105,13 @@
    "source": "Elements matching selector: { $selector }",
    "original": "符合選擇器的元素: { $selector }",
    "text": "符合選擇器的元素：{ $selector }",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515672,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/devtools/shared/webconsole.ftl/?string=345654",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -7044,9 +7135,13 @@
    "source": "The authentication method requested by the site has been disabled by your connection settings.",
    "original": "此網站要求使用的驗證方式在您的連線設定已停用。",
    "text": "此網站要求使用的驗證方式在您的連線設定中已停用。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515673,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/dom/chrome/appstrings.properties/?string=345497",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -7072,9 +7167,13 @@
    "source": "A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.\n\nIt may be busy, or it may have stopped responding permanently. You can stop the script now, or you can continue to see if it will complete.",
    "original": "來自擴充套件「{ $extensionName }」的指令碼在此網頁中執行，造成 { -brand-short-name } 停止回應。\n\n瀏覽器可能還在忙碌中，或是已經無法回應。您可以現在就中斷該指令碼，或是繼續等待外掛程式完成工作。",
    "text": "來自擴充套件「{ $extensionName }」的指令碼在此網頁中執行，造成 { -brand-short-name } 停止回應。\n\n該指令碼可能還在忙碌中，或是已經無法回應。您可以現在就中斷該指令碼，或是繼續等待指令碼完成工作。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515676,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/dom/dom/dialogs.ftl/?string=345686",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -7098,9 +7197,13 @@
    "source": "Script: { $location }",
    "original": "指令碼: { $location }",
    "text": "指令碼：{ $location }",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515674,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/dom/dom/dialogs.ftl/?string=345681",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -7124,9 +7227,13 @@
    "source": "Stop script",
    "original": "停止執行 Script",
    "text": "停止執行指令碼",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515675,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/dom/dom/dialogs.ftl/?string=345683",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -7150,9 +7257,14 @@
    "source": "A call to document.write() from an asynchronously-loaded external script was ignored.",
    "original": "一個異步讀取的外部程式碼所呼叫的 document.write() 被忽略。",
    "text": "一個非同步讀取的外部程式碼所呼叫的 document.write() 被忽略。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "dismissal": "dom-document-write-ignored @ dom/dom/dom.ftl — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12515677,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/dom/dom/dom.ftl/?string=345689",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -7176,9 +7288,13 @@
    "source": "An unbalanced tree was written using document.write() causing data from the network to be reparsed. More information: { $url }",
    "original": "一個使用 document.write() 寫成的不平衡樹造成網路資料被重新剖析。若需更多資訊，請參考: { $url }",
    "text": "一個使用 document.write() 寫成的不平衡樹造成網路資料被重新剖析。若需更多資訊，請參考：{ $url }",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515678,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/dom/dom/dom.ftl/?string=345690",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -7202,9 +7318,13 @@
    "source": "Please match the requested format: { $title }.",
    "original": "請依照所要求的格式輸入: { $title }。",
    "text": "請依照所要求的格式輸入：{ $title }。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12515679,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/dom/dom/form-validation.ftl/?string=345709",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

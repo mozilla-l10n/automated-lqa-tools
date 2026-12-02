@@ -6,15 +6,15 @@
  },
  "apostrophe": {
   "straight": 43,
-  "typographic": 127
+  "typographic": 126
  },
  "dash": {
   "em": 69,
   "en": 9
  },
  "ellipsis": {
-  "ascii": 16,
-  "char": 400
+  "ascii": 0,
+  "char": 416
  },
  "fullwidth": {
   "punctuation": 0

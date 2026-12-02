@@ -1,20 +1,20 @@
 {
  "_meta": {
   "locale": "it",
-  "prose_chunks": 18618,
-  "strings": 17744
+  "prose_chunks": 18889,
+  "strings": 17995
  },
  "apostrophe": {
   "straight": 6,
-  "typographic": 1860
+  "typographic": 1865
  },
  "dash": {
   "em": 57,
-  "en": 19
+  "en": 22
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 431
+  "char": 436
  },
  "fullwidth": {
   "punctuation": 0
@@ -34,7 +34,7 @@
   "straight-double": 25
  },
  "register": {
-  "formal": 50,
-  "informal": 756
+  "formal": 51,
+  "informal": 757
  }
 }

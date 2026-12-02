@@ -10,11 +10,11 @@
  },
  "dash": {
   "em": 15,
-  "en": 121
+  "en": 123
  },
  "ellipsis": {
-  "ascii": 38,
-  "char": 370
+  "ascii": 33,
+  "char": 375
  },
  "fullwidth": {
   "punctuation": 0

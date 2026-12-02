@@ -26,9 +26,13 @@
    "text": "Web site",
    "full_original": ".label = Web site\n.placeholder = e.g.: acme.com",
    "full_text": ".label = Web site\n.placeholder = e.g. acme.com",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516077,
+   "pontoon_url": "https://pontoon.mozilla.org/en-GB/firefox/browser/browser/ipProtection.ftl/?string=341489",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -52,9 +56,14 @@
    "source": "{ -brand-short-name } couldn’t find any programs that contain bookmark, history or password data.",
    "original": "{ -brand-short-name } couldn’t find any programmes that contain bookmark, history or password data.",
    "text": "{ -brand-short-name } couldn’t find any programs that contain bookmark, history or password data.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "migration-wizard-import-browser-no-browsers @ browser/browser/migrationWizard.ftl — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12516079,
+   "pontoon_url": "https://pontoon.mozilla.org/en-GB/firefox/browser/browser/migrationWizard.ftl/?string=278395",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -78,9 +87,13 @@
    "source": "&Don’t ask me again",
    "original": "&Don't ask me again",
    "text": "&Don’t ask me again",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516080,
+   "pontoon_url": "https://pontoon.mozilla.org/en-GB/firefox/dom/dom/dialogs.ftl/?string=345682",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -104,9 +117,13 @@
    "source": "Expected the { $objectName }’s { $property } member to be a { $expectedType }.",
    "original": "Expected the { $objectName }'s { $property } member to be a { $expectedType }.",
    "text": "Expected the { $objectName }’s { $property } member to be a { $expectedType }.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516082,
+   "pontoon_url": "https://pontoon.mozilla.org/en-GB/firefox/dom/dom/manifest.ftl/?string=344110",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

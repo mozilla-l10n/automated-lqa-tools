@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 249 of 16,497 |
+| **Strings reviewed this run** | 17 of 16,497 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,32 +18,97 @@ Also for sl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (4)
+### 🆕 New findings (0)
 
-- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" (the element the selected element is positioned relative to) is rendered as "the offset of the parent element relative to the selected one".
-    - Current: `Odmik nadrejenega elementa izbranemu`
-    - Source: `Offset parent of the selected element`
-    - Suggest: `Nadrejeni element za odmik izbranega elementa`
-    - In the en-US, "offset parent" is a single DOM term for the ancestor element that serves as the positioning reference. The translation instead describes an offset (a distance) of the parent element relative to the selected element, so the tooltip names a measurement instead of the referenced element.
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — "Scam Warning" is rendered only as "Opozorilo" (Warning), dropping the scam qualifier.
-    - Current: `Opozorilo: bodite`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `Opozorilo pred prevaro: bodite`
-    - The en-US heading says this is a scam warning. The Slovenian drops 'Scam', so the message no longer says what kind of threat it is warning about.
-- `webconsole-editor-toolbar-open-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip says "open the history of reverse search" instead of "open a reverse search of the history".
-    - Current: `Odpri zgodovino obratnega iskanja`
-    - Source: `Open History Reverse Search ({ $shortcut })`
-    - Suggest: `Odpri obratno iskanje po zgodovini`
-    - The developer comment says this feature runs a reverse search through the command history. The Slovenian makes "history" the object being opened, as if there were a history of reverse searches.
+_No new findings._
+
+### ✅ Fixed since the last run (17)
+
+- `mini-window-overlay-instructions` — `browser/browser/miniWindow.ftl` — "Mini okno" is capitalized here, but every other string writes it as "mini okno".
+    - Current: `v Mini okno`
+    - Source: `Drag or click to select an area to move to a Mini Window. It’ll stay on top while you browse.`
+    - Suggest: `v mini okno`
+    - The other miniWindow.ftl strings (e.g. "Premakni v mini okno", "Izberite, kaj premakniti v mini okno") write the feature name in lowercase.
+- `speech-recognition-model-download-message` — `browser/browser/permissions.ftl` — The Slovenian drops "when you continue" and mangles "the audio never leaves your device" into a relative clause saying the device never leaves the audio.
+    - Current: `V { -brand-short-name } prepoznavanje govora poteka na napravi, ki je zvok v nobenem trenutku ne zapusti. V ta namen bo na napravo preneslo ~{ $sizeMB } MB podatkov.`
+    - Source: `{ -brand-short-name } runs speech recognition locally, so the audio never leaves your device. To set this up, a ~{ $sizeMB } MB download will start when you continue.`
+    - Suggest: `V { -brand-short-name } prepoznavanje govora poteka krajevno, zato zvok nikoli ne zapusti vaše naprave. Za nastavitev se bo ob nadaljevanju začel prenos velikosti ~{ $sizeMB } MB.`
+    - The en-US says the download will start when you continue; the target states it will simply be downloaded, omitting the condition, and the second sentence also lacks a subject ("bo na napravo preneslo").
+- `tab-context-close-duplicate-tabs-alt` — `browser/browser/tabContextMenu.ftl` — "Podvoji zavihke" is the command "duplicate tabs", but the item names the duplicate tabs that the Close Multiple submenu will close.
+    - Current: `Podvoji zavihke`
+    - Source: `accesskey: x label: Duplicate Tabs`
+    - Suggest: `Podvojene zavihke`
+    - The developer comment says this label sits under "Close Multiple" and closes all duplicate tabs. The Slovenian imperative tells the user it will create duplicates, so the menu says the opposite of what it does.
+- `banner-check-existing` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
+    - Current: `namestitve ...`
+    - Source: `Checking existing installation…`
+    - Suggest: `namestitve …`
+    - The locale convention is the single ellipsis character (420 vs 40), and en-US uses … with no space.
+- `reg-app-desc` — `browser/installer/custom.ftl` — The aside is set off with hyphens; the locale uses the en dash for this.
+    - Current: `okrepljene varnostne možnosti - vključno z zaščito pred spletno krajo identitete - in`
+    - Source: `{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.`
+    - Suggest: `okrepljene varnostne možnosti – vključno z zaščito pred spletno krajo identitete – in`
+    - The sl conventions use the en dash (150 vs 13 em) for dashes. A spaced hyphen marking off an aside breaks that convention.
+- `status-cleanup` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
+    - Current: `urejanje ...`
+    - Source: `A Little Housekeeping…`
+    - Suggest: `urejanje …`
+    - The locale convention is the single ellipsis character.
+- `status-install-app` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
+    - Current: `{ $BrandShortName } ...`
+    - Source: `Installing { $BrandShortName }…`
+    - Suggest: `{ $BrandShortName } …`
+    - The locale convention is the single ellipsis character.
+- `status-uninstall-main` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
+    - Current: `{ $BrandShortName } ...`
+    - Source: `Uninstalling { $BrandShortName }…`
+    - Suggest: `{ $BrandShortName } …`
+    - The locale convention is the single ellipsis character.
+- `warn-min-supported-osver-cpu-msg` — `browser/installer/custom.ftl` — Brand name is not declined in the genitive after "različica".
+    - Current: `Ta različica { $BrandShortName } zahteva`
+    - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for additional info…`
+    - Suggest: `Ta različica { $BrandShortName }a zahteva`
+    - "Ta različica" needs the genitive form of the brand name. The sibling strings warn-min-supported-osver-msg and warn-min-supported-cpu-msg correctly use "{ $BrandShortName }a".
+- `mui-untext-confirm-title` — `browser/installer/mui.ftl` — The brand name follows the noun "Odstranjevanje" without being declined and without a governing noun, which is ungrammatical.
+    - Current: `Odstranjevanje { $BrandFullNameDA }`
+    - Source: `Uninstall { $BrandFullNameDA }`
+    - Suggest: `Odstranjevanje programa { $BrandFullNameDA }`
+    - After a verbal noun, Slovenian needs the genitive. The name can't be declined here, so the sibling strings put "programa" before it (e.g. "Zaključevanje odstranjevanja programa { $BrandFullNameDA }"). This title leaves the name as a bare nominative with no governing noun.
+- `nsis-browse-btn` — `browser/installer/override.ftl` — The label uses three ASCII dots with a space before them instead of the ellipsis character the locale uses by convention.
+    - Current: `Prebrskaj ...`
+    - Source: `(value): Browse… accesskey: r`
+    - Suggest: `Prebrskaj …`
+    - The en-US uses the ellipsis character (…), and the sl convention is the ellipsis character (420 against 40 uses of three dots). The space before it is also non-standard.
 - `webconsole-editor-toolbar-close-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip says "close the history of reverse search" instead of "close the reverse search of the history".
     - Current: `Zapri zgodovino obratnega iskanja`
     - Source: `Close History Reverse Search ({ $shortcut })`
     - Suggest: `Zapri obratno iskanje po zgodovini`
     - This is the same misreading as in the open tooltip: what gets closed is the reverse search through the command history, not a history of searches.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
+- `webconsole-editor-toolbar-open-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip says "open the history of reverse search" instead of "open a reverse search of the history".
+    - Current: `Odpri zgodovino obratnega iskanja`
+    - Source: `Open History Reverse Search ({ $shortcut })`
+    - Suggest: `Odpri obratno iskanje po zgodovini`
+    - The developer comment says this feature runs a reverse search through the command history. The Slovenian makes "history" the object being opened, as if there were a history of reverse searches.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — "Scam Warning" is rendered only as "Opozorilo" (Warning), dropping the scam qualifier.
+    - Current: `Opozorilo: bodite`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `Opozorilo pred prevaro: bodite`
+    - The en-US heading says this is a scam warning. The Slovenian drops 'Scam', so the message no longer says what kind of threat it is warning about.
+- `dialog-button-revert` — `toolkit/toolkit/global/dialog.ftl` — "Revert" is translated as "Obrni" (turn/flip over) instead of a word meaning restore to the previous state.
+    - Current: `Obrni`
+    - Source: `accesskey: R label: Revert`
+    - Suggest: `Povrni`
+    - en-US "Revert" means going back to the previous saved state. "Obrni" means turn, flip or reverse direction, so the button label says the wrong thing. "Povrni" is the usual Slovenian word for revert/restore. The access key will need updating to match.
+- `warn-restart-required-upgrade` — `browser/installer/custom.ftl` — Double space after the comma.
+    - Current: `{ $BrandShortName },  morate`
+    - Source: `Your computer must be restarted to complete a previous upgrade of { $BrandShortName }. Do you want to reboot now?`
+    - Suggest: `{ $BrandShortName }, morate`
+    - There are two spaces between words in the text the user reads.
+- `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — There are two spaces between "če" and "želite" in text the user sees.
+    - Current: `če  želite`
+    - Source: `Error opening file for writing:  { $FilePath }  Click Retry to try again, or Cancel to stop the installation.`
+    - Suggest: `če želite`
+    - The extra space appears in the dialog text the user reads. The sister string nsis-file-error uses a single space in the same phrase.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -112,8 +177,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `curly-double` 275, `straight-double` 268, `curly-single` 50, `guillemet` 5 | _mixed_ |
 | apostrophe | `typographic` 50, `straight` 51 | _mixed_ |
-| ellipsis | `char` 370, `ascii` 38 | **char** |
-| dash | `em` 15, `en` 121 | **en** |
+| ellipsis | `char` 375, `ascii` 33 | **char** |
+| dash | `em` 15, `en` 123 | **en** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 8 | _mixed_ |
 | register | `informal` 8, `formal` 545 | **formal** |
 
@@ -126,15 +191,15 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (25)
+## 3. Open findings (7)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 8 |
-| 3 | Degraded language (grammar, spelling, terminology) | 7 |
-| 4 | Cosmetic (typography, spacing) | 10 |
+| 2 | Wrong content (says something other than the English) | 2 |
+| 3 | Degraded language (grammar, spelling, terminology) | 4 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -147,67 +212,18 @@ _Nothing in this category._
     - Source: `By continuing, you agree to the <a data-l10n-name="terms_of_use">{ -brand-product-name } Terms of Use</a> and our <a data-l10n-name="privacy_notice">Privacy Notice</a>. To help improve the browser, { -brand-product-name…`
     - Suggest: `Za izboljšanje brskalnika { -brand-product-name } pošilja { -vendor-short-name } diagnostične podatke in podatke o uporabi.`
     - In en-US the subject is { -brand-product-name } which sends data to { -vendor-short-name }; the Slovenian makes { -vendor-short-name } the sender and attaches the brand name to "brskalnika", reversing the roles and dropping the recipient.
-- `speech-recognition-model-download-message` — `browser/browser/permissions.ftl` — The Slovenian drops "when you continue" and mangles "the audio never leaves your device" into a relative clause saying the device never leaves the audio.
-    - Current: `V { -brand-short-name } prepoznavanje govora poteka na napravi, ki je zvok v nobenem trenutku ne zapusti. V ta namen bo na napravo preneslo ~{ $sizeMB } MB podatkov.`
-    - Source: `{ -brand-short-name } runs speech recognition locally, so the audio never leaves your device. To set this up, a ~{ $sizeMB } MB download will start when you continue.`
-    - Suggest: `V { -brand-short-name } prepoznavanje govora poteka krajevno, zato zvok nikoli ne zapusti vaše naprave. Za nastavitev se bo ob nadaljevanju začel prenos velikosti ~{ $sizeMB } MB.`
-    - The en-US says the download will start when you continue; the target states it will simply be downloaded, omitting the condition, and the second sentence also lacks a subject ("bo na napravo preneslo").
-- `tab-context-close-duplicate-tabs-alt` — `browser/browser/tabContextMenu.ftl` — "Podvoji zavihke" is the command "duplicate tabs", but the item names the duplicate tabs that the Close Multiple submenu will close.
-    - Current: `Podvoji zavihke`
-    - Source: `accesskey: x label: Duplicate Tabs`
-    - Suggest: `Podvojene zavihke`
-    - The developer comment says this label sits under "Close Multiple" and closes all duplicate tabs. The Slovenian imperative tells the user it will create duplicates, so the menu says the opposite of what it does.
 - `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" (the element the selected element is positioned relative to) is rendered as "the offset of the parent element relative to the selected one".
     - Current: `Odmik nadrejenega elementa izbranemu`
     - Source: `Offset parent of the selected element`
     - Suggest: `Nadrejeni element za odmik izbranega elementa`
     - In the en-US, "offset parent" is a single DOM term for the ancestor element that serves as the positioning reference. The translation instead describes an offset (a distance) of the parent element relative to the selected element, so the tooltip names a measurement instead of the referenced element.
-- `options-stylesheets-in-the-debugger-tooltip` — `devtools/client/toolbox-options.ftl` — Tooltip drops "and view" from "List and view stylesheets in the debugger".
-    - Current: `Prikaži seznam slogovnih predlog v razhroščevalniku`
-    - Source: `title: List and view stylesheets in the debugger`
-    - Suggest: `Prikaži seznam slogovnih predlog in si jih oglej v razhroščevalniku`
-    - The en-US says "List and view stylesheets"; the Slovenian only mentions listing them.
-- `webconsole-editor-toolbar-close-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip says "close the history of reverse search" instead of "close the reverse search of the history".
-    - Current: `Zapri zgodovino obratnega iskanja`
-    - Source: `Close History Reverse Search ({ $shortcut })`
-    - Suggest: `Zapri obratno iskanje po zgodovini`
-    - This is the same misreading as in the open tooltip: what gets closed is the reverse search through the command history, not a history of searches.
-- `webconsole-editor-toolbar-open-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip says "open the history of reverse search" instead of "open a reverse search of the history".
-    - Current: `Odpri zgodovino obratnega iskanja`
-    - Source: `Open History Reverse Search ({ $shortcut })`
-    - Suggest: `Odpri obratno iskanje po zgodovini`
-    - The developer comment says this feature runs a reverse search through the command history. The Slovenian makes "history" the object being opened, as if there were a history of reverse searches.
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — "Scam Warning" is rendered only as "Opozorilo" (Warning), dropping the scam qualifier.
-    - Current: `Opozorilo: bodite`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `Opozorilo pred prevaro: bodite`
-    - The en-US heading says this is a scam warning. The Slovenian drops 'Scam', so the message no longer says what kind of threat it is warning about.
-- `dialog-button-revert` — `toolkit/toolkit/global/dialog.ftl` — "Revert" is translated as "Obrni" (turn/flip over) instead of a word meaning restore to the previous state.
-    - Current: `Obrni`
-    - Source: `accesskey: R label: Revert`
-    - Suggest: `Povrni`
-    - en-US "Revert" means going back to the previous saved state. "Obrni" means turn, flip or reverse direction, so the button label says the wrong thing. "Povrni" is the usual Slovenian word for revert/restore. The access key will need updating to match.
 
 ### C. Grammar, agreement & spelling
 
-- `warn-min-supported-osver-cpu-msg` — `browser/installer/custom.ftl` — Brand name is not declined in the genitive after "različica".
-    - Current: `Ta različica { $BrandShortName } zahteva`
-    - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for additional info…`
-    - Suggest: `Ta različica { $BrandShortName }a zahteva`
-    - "Ta različica" needs the genitive form of the brand name. The sibling strings warn-min-supported-osver-msg and warn-min-supported-cpu-msg correctly use "{ $BrandShortName }a".
-- `mui-untext-confirm-title` — `browser/installer/mui.ftl` — The brand name follows the noun "Odstranjevanje" without being declined and without a governing noun, which is ungrammatical.
-    - Current: `Odstranjevanje { $BrandFullNameDA }`
-    - Source: `Uninstall { $BrandFullNameDA }`
-    - Suggest: `Odstranjevanje programa { $BrandFullNameDA }`
-    - After a verbal noun, Slovenian needs the genitive. The name can't be declined here, so the sibling strings put "programa" before it (e.g. "Zaključevanje odstranjevanja programa { $BrandFullNameDA }"). This title leaves the name as a bare nominative with no governing noun.
+_Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `mini-window-overlay-instructions` — `browser/browser/miniWindow.ftl` — "Mini okno" is capitalized here, but every other string writes it as "mini okno".
-    - Current: `v Mini okno`
-    - Source: `Drag or click to select an area to move to a Mini Window. It’ll stay on top while you browse.`
-    - Suggest: `v mini okno`
-    - The other miniWindow.ftl strings (e.g. "Premakni v mini okno", "Izberite, kaj premakniti v mini okno") write the feature name in lowercase.
 - `newtab-section-block-button` — `browser/browser/newtab/newtab.ftl` — newtab "Block" verb — browser/browser/newtab/newtab.ftl — Inconsistent across the same feature: newtab-section-block-button etc. use "Prepovej/Prepovedano/Dovoli" while the topic strings (newtab-section-block-topic etc.) use "Blokiraj/Blokirano/Odblokiraj". → standardize on one verb.
     - Source: `Block`
     - Suggest: `standardize on one verb.`
@@ -223,46 +239,6 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `banner-check-existing` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
-    - Current: `namestitve ...`
-    - Source: `Checking existing installation…`
-    - Suggest: `namestitve …`
-    - The locale convention is the single ellipsis character (420 vs 40), and en-US uses … with no space.
-- `reg-app-desc` — `browser/installer/custom.ftl` — The aside is set off with hyphens; the locale uses the en dash for this.
-    - Current: `okrepljene varnostne možnosti - vključno z zaščito pred spletno krajo identitete - in`
-    - Source: `{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.`
-    - Suggest: `okrepljene varnostne možnosti – vključno z zaščito pred spletno krajo identitete – in`
-    - The sl conventions use the en dash (150 vs 13 em) for dashes. A spaced hyphen marking off an aside breaks that convention.
-- `status-cleanup` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
-    - Current: `urejanje ...`
-    - Source: `A Little Housekeeping…`
-    - Suggest: `urejanje …`
-    - The locale convention is the single ellipsis character.
-- `status-install-app` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
-    - Current: `{ $BrandShortName } ...`
-    - Source: `Installing { $BrandShortName }…`
-    - Suggest: `{ $BrandShortName } …`
-    - The locale convention is the single ellipsis character.
-- `status-uninstall-main` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
-    - Current: `{ $BrandShortName } ...`
-    - Source: `Uninstalling { $BrandShortName }…`
-    - Suggest: `{ $BrandShortName } …`
-    - The locale convention is the single ellipsis character.
-- `warn-restart-required-upgrade` — `browser/installer/custom.ftl` — Double space after the comma.
-    - Current: `{ $BrandShortName },  morate`
-    - Source: `Your computer must be restarted to complete a previous upgrade of { $BrandShortName }. Do you want to reboot now?`
-    - Suggest: `{ $BrandShortName }, morate`
-    - There are two spaces between words in the text the user reads.
-- `nsis-browse-btn` — `browser/installer/override.ftl` — The label uses three ASCII dots with a space before them instead of the ellipsis character the locale uses by convention.
-    - Current: `Prebrskaj ...`
-    - Source: `(value): Browse… accesskey: r`
-    - Suggest: `Prebrskaj …`
-    - The en-US uses the ellipsis character (…), and the sl convention is the ellipsis character (420 against 40 uses of three dots). The space before it is also non-standard.
-- `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — There are two spaces between "če" and "želite" in text the user sees.
-    - Current: `če  želite`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Retry to try again, or Cancel to stop the installation.`
-    - Suggest: `če želite`
-    - The extra space appears in the dialog text the user reads. The sister string nsis-file-error uses a single space in the same phrase.
 - `btp-warning-tracker-classified` — `toolkit/toolkit/global/antiTracking.ftl` — btp-warning-tracker-classified ([two]) — toolkit/toolkit/global/antiTracking.ftl — Missing space before the variable: "v naslednjih{ $gracePeriodSeconds } sekundah" → "v naslednjih { $gracePeriodSeconds } sekundah" (the [few]/[other] variants have the space).
     - Source: `{$gracePeriodSeconds ->} [other] “{ $siteHost }” has been classified as a bounce tracker. If it does not receive user activation within the next { $gracePeriodSeconds } seconds it will have its state purged.`
     - Suggest: `[few]`
@@ -281,13 +257,14 @@ _Nothing in this category._
 
 _One line each in `locales/sl/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (15)
+### Closed by the fixer (16)
 
 - `about-pdf-feature-comments-heading` — `toolkit/toolkit/about/aboutPDF.ftl` — auto-suggest (2026-11-09, string ee5fb1e1): unreliable finding: 'Pišite opombe' is a natural heading for the notes feature; 'Dodajte' would be a stylistic preference.
 - `about-pdf-feature-presentation-heading` — `toolkit/toolkit/about/aboutPDF.ftl` — auto-suggest (2026-11-09, string e8811c55): unreliable finding: In the about:pdf context 'dokumente' clearly means PDFs; omission is not clearly a defect.
 - `newtab-recent-searches-row-remove` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-11-03, string 2aea1636): The sl tree uses straight double quotes (259) and curly double quotes (268) about equally, so straight quotes are an accepted convention.
 - `newtab-stocks-search-loading` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-11-09, string 7b2ef640): Slovenian spelling rules put a space before an ellipsis that follows a whole word ('Nalaganje …'); this is the locale's standard.
 - `options-experimental-label` — `devtools/client/toolbox-options.ftl` — auto-suggest (2026-11-09, string fae16250): unreliable finding: "Zmogljivosti" is used for "features" in Slovenian software localization; changing it is a matter of preference.
+- `options-stylesheets-in-the-debugger-tooltip` — `devtools/client/toolbox-options.ftl` — auto-suggest (2026-11-30, string 62cd0512): unreliable finding: 'Prikaži seznam' already conveys showing the stylesheets, so the omission is minor and the change would be stylistic.
 - `password-rules-email-description2` — `browser/browser/backupSettings.ftl` — auto-suggest (2026-11-09, string b5b2e01d): A predicate noun after negated 'biti' stays in the nominative ('To ni e-poštni naslov'); the genitive is only used for negated existence. The lowercase start may be on purpose.
 - `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — auto-suggest (2026-11-09, string 2fa73412): unreliable finding: The policy describes the page that opens after an update, not necessarily the menu link label, so "Kaj je novega" is plausibly acceptable.
 - `refresh-reinstalled-profile-infobar-message` — `browser/browser/newtab/asrouter.ftl` — auto-suggest (2026-11-09, string 0b410d55): unreliable finding: 'nameščen na novo' still conveys a reinstall; leaving out the user as the one who did it is a style choice, not a mistranslation.
@@ -315,8 +292,25 @@ _Suppressions live in `locales/sl/suppressions.yaml`. Removing a rule brings its
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (70)
+### Fixed to date (87)
 
+- `mini-window-overlay-instructions` — `browser/browser/miniWindow.ftl` — fixed 2026-12-02
+- `speech-recognition-model-download-message` — `browser/browser/permissions.ftl` — fixed 2026-12-02
+- `tab-context-close-duplicate-tabs-alt` — `browser/browser/tabContextMenu.ftl` — fixed 2026-12-02
+- `banner-check-existing` — `browser/installer/custom.ftl` — fixed 2026-12-02
+- `reg-app-desc` — `browser/installer/custom.ftl` — fixed 2026-12-02
+- `status-cleanup` — `browser/installer/custom.ftl` — fixed 2026-12-02
+- `status-install-app` — `browser/installer/custom.ftl` — fixed 2026-12-02
+- `status-uninstall-main` — `browser/installer/custom.ftl` — fixed 2026-12-02
+- `warn-min-supported-osver-cpu-msg` — `browser/installer/custom.ftl` — fixed 2026-12-02
+- `warn-restart-required-upgrade` — `browser/installer/custom.ftl` — fixed 2026-12-02
+- `mui-untext-confirm-title` — `browser/installer/mui.ftl` — fixed 2026-12-02
+- `nsis-browse-btn` — `browser/installer/override.ftl` — fixed 2026-12-02
+- `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — fixed 2026-12-02
+- `webconsole-editor-toolbar-close-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `webconsole-editor-toolbar-open-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `dialog-button-revert` — `toolkit/toolkit/global/dialog.ftl` — fixed 2026-12-02
 - `content-sharing-modal-generic-error-2` — `browser/browser/contentSharing.ftl` — fixed 2026-11-16
 - `security-technical-weak-cipher` — `browser/browser/pageInfo.ftl` — fixed 2026-11-16
 - `policy-DisableThirdPartyModuleBlocking2` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-11-16
@@ -340,20 +334,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `inactive-css-not-display-block-on-floated-fix` — `devtools/client/tooltips.ftl` — fixed 2026-11-05
 - `network-connection-status-connecting` — `netwerk/netwerk/necko.ftl` — fixed 2026-11-05
 - `pk11-bad-password` — `security/manager/security/certificates/certManager.ftl` — fixed 2026-11-05
-- `about-networking-ssl-tokens-new` — `toolkit/toolkit/about/aboutNetworking.ftl` — fixed 2026-11-05
-- `about-pdf-feature-annotate-heading` — `toolkit/toolkit/about/aboutPDF.ftl` — fixed 2026-11-05
-- `language-name-ti` — `toolkit/toolkit/intl/languageNames.ftl` — fixed 2026-11-05
-- `main-context-menu-media-video-leave-fullscreen` — `browser/browser/browserContext.ftl` — fixed 2026-09-28
-- `pkcs12-decode-err` — `security/manager/security/certificates/certManager.ftl` — fixed 2026-08-24
-- `about-logins-confirm-export-dialog-message2` — `browser/browser/aboutLogins.ftl` — fixed 2026-07-29 (undated)
-- `restore-page-problem-desc` — `browser/browser/aboutSessionRestore.ftl` — fixed 2026-07-29 (undated)
-- `addon-mlmodel-removal-body` — `browser/browser/addonNotifications.ftl` — fixed 2026-07-29 (undated)
-- `crashed-subframe-message` — `browser/browser/contentCrash.ftl` — fixed 2026-07-29 (undated)
-- `contextual-manager-export-passwords-dialog-message` — `browser/browser/contextual-manager.ftl` — fixed 2026-07-29 (undated)
-- `genai-prompts-proofread` — `browser/browser/genai.ftl` — fixed 2026-07-29 (undated)
-- `vpn-error-alert-body` — `browser/browser/ipProtection.ftl` — fixed 2026-07-29 (undated)
-- `migration-wizard-migrator-display-name-file-password-csv` — `browser/browser/migrationWizard.ftl` — fixed 2026-07-29 (undated)
-- `newtab-widget-lists-button-add-item` — `browser/browser/newtab/newtab.ftl` — fixed 2026-07-29 (undated)
-- `policy-AIControls` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-07-29 (undated)
-- `policy-Handlers` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-07-29 (undated)
-- `policy-PopupBlocking2` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-07-29 (undated)

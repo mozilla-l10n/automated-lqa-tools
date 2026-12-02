@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 401 of 17,483 |
+| **Strings reviewed this run** | 38 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,102 +18,148 @@ Also for cs: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (18)
+### 🆕 New findings (1)
 
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Opravit problém s webem” but the string it names, `trustpanel-fix-site-issue-button`, reads “Opravit problém se stránkou”
-    - Current: `heading: Pozor! Některé stránky nemusí fungovat podle očekávání. message: Některé webové stránky zabudovávají sledovače do svých funkcí nebo obsahu. Když je { -brand-short-name } zablokuje, web vypadá nefunkčně. Zkuste…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Opravit problém se stránkou`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `appmenu-homepage-controlled-message` — `browser/browser/appMenuNotifications.ftl` — The translation says the extension changed content in new tabs and windows, but the source says homepage and new windows.
-    - Current: `změnilo obsah zobrazovaný v nově otevřených panelech a oknech`
-    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, changed what you see when you open your homepage and new windows.`
-    - Suggest: `změnilo obsah zobrazovaný při otevření domovské stránky a nových oken`
-    - The en-US says the extension changed what you see when you open your homepage and new windows. The Czech replaces the homepage with new tabs, which is a different setting. New tabs are covered by the separate appmenu-new-tab-controlled-message.
-- `preferences-window-lock-macos` — `browser/browser/preferences/preferences.ftl` — The reflexive "se" is missing, so the computer is said to lock something rather than to lock itself.
-    - Current: `poté, co počítač zamkne`
-    - Source: `description: { -brand-short-name } will ask for your device password or passkey after your computer locks, goes to sleep, or starts the screen saver. label: Lock Private Windows automatically`
-    - Suggest: `poté, co se počítač zamkne`
-    - en-US "after your computer locks" is intransitive; Czech needs the reflexive "se zamkne", as the Windows variant correctly has.
-- `move-to-mini-window-alt` — `browser/browser/miniWindow.ftl` — The [other] variant uses the genitive plural "oken", which only works after a numeral, but the label shows no number.
-    - Current: `[other] Mini oken`
-    - Source: `accesskey: M label: {$tabCount ->} [1] Mini Window [other] Mini Windows`
-    - Suggest: `[other] Mini okna`
-    - The menu label shows only "Mini Windows" with no count. A standalone plural label needs the nominative "okna"; "Mini oken" reads as broken without a preceding number.
-- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The do-not-translate event name "characterboundsupdate" was partly translated as "charakteruboundsupdate".
-    - Current: `charakteruboundsupdate`
-    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
-    - Suggest: `characterboundsupdate`
-    - The developer comment says explicitly that "characterboundsupdate" must not be translated. It is a code identifier, so the changed form no longer names the real event.
-- `dom-form-validation-date-time-range-overflow` — `dom/dom/form-validation.ftl` — "value" was rendered as "datum" (date), but the field can also be a time.
-    - Current: `Zvolte prosím datum, které není pozdější než`
-    - Source: `Please select a value that is no later than { $maximum }.`
-    - Suggest: `Zvolte prosím hodnotu, která není pozdější než`
-    - Per the developer comment, $maximum can be a date or a time. For time inputs, the Czech wrongly asks for a date.
-- `dom-form-validation-date-time-range-underflow` — `dom/dom/form-validation.ftl` — "value" was rendered as "čas" (time), but the field can also be a date.
-    - Current: `Zvolte prosím čas, který není dřívější než`
-    - Source: `Please select a value that is no earlier than { $minimum }.`
-    - Suggest: `Zvolte prosím hodnotu, která není dřívější než`
-    - Per the developer comment, $minimum can be a date or a time. For date inputs, the Czech wrongly asks for a time.
-- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — A comma is missing before "nebo" in the "buď … nebo" construction.
-    - Current: `buď zaneprázdněn nebo přestal`
-    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
-    - Suggest: `buď zaneprázdněn, nebo přestal`
-    - Czech punctuation rules require a comma before the second part of the paired conjunction "buď – nebo".
-- `dom-performance-observer-no-valid-entry-types` — `dom/dom/dom.ftl` — "No valid entryTypes" was rendered as "Neplatný entryTypes" (invalid entryTypes), and the singular adjective doesn't agree with the plural noun.
-    - Current: `Neplatný entryTypes; přerušení registrace.`
-    - Source: `No valid entryTypes; aborting registration.`
-    - Suggest: `Žádné platné entryTypes; registrace přerušena.`
-    - The source means that none of the given entry types is valid, not that the entryTypes value as a whole is invalid. The singular adjective also does not agree with the plural "entryTypes".
-- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" is rendered as just "Offset", so the tooltip describes the element's offset instead of its offset-parent element.
-    - Current: `Offset vybraného prvku`
-    - Source: `Offset parent of the selected element`
-    - Suggest: `Offset parent vybraného prvku`
-    - The en-US says 'Offset parent of the selected element', and the comment confirms the label sits in front of the DOM node that is the offset parent. The Czech drops 'parent' and so names a different concept.
-- `boxmodel-properties-label` — `devtools/client/boxmodel.ftl` — "Box Model" is rendered as "box modelu" here but as "Model boxu" in the section header of the same panel.
-    - Current: `Vlastnosti box modelu`
-    - Source: `Box Model Properties`
-    - Suggest: `Vlastnosti modelu boxu`
-    - boxmodel-title translates 'Box Model' as 'Model boxu'. The properties header directly below it uses a half-English 'box modelu', which is inconsistent within the same surface.
-- `dom-panel-filter-placeholder` — `devtools/client/dom.ftl` — Placeholder uses the noun "Filtr" plus English word order and capitalization, giving an ungrammatical Czech phrase.
-    - Current: `Filtr DOM Panel`
-    - Source: `Filter DOM Panel`
-    - Suggest: `Filtrovat panel DOM`
-    - In the en-US placeholder, "Filter" is a verb ("Filter DOM Panel"). "Filtr DOM Panel" puts a noun next to English-style "DOM Panel" with a capital P, which does not form a grammatical Czech phrase.
-- `font-inspector-font-vendor` — `devtools/client/font-inspector.ftl` — "Vendor" is translated as "Autor" (author) rather than vendor/supplier.
-    - Current: `Autor:`
-    - Source: `Vendor:`
-    - Suggest: `Dodavatel:`
-    - In font metadata, the vendor field is the supplier or foundry, not the author. The designer already has its own field ("Designér"), so "Autor" gives the wrong meaning and blurs the two fields.
-- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — Typo "natvralo" instead of "natrvalo".
-    - Current: `natvralo`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `natrvalo`
-    - The Czech word for "persistently" is "natrvalo". The letters are transposed.
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — "type" is rendered as "vložte" (paste), but the user has to type the text because pasting is blocked.
-    - Current: `vložte prosím`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `napište prosím`
-    - The source says to type the phrase to allow pasting. Telling the user to paste it contradicts the mechanism, since pasting is the thing being blocked.
-- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — The title reads as "the parent process of the Browser Console" instead of a Browser Console limited to the parent process.
-    - Current: `Nadřazený proces Konzole prohlížeče`
-    - Source: `Parent process Browser Console`
-    - Suggest: `Konzole prohlížeče pro nadřazený proces`
-    - The en-US and the comment mean the Browser Console in parent-process mode. The Czech makes "parent process" the head noun.
-- `webconsole-result-title` — `devtools/shared/webconsole.ftl` — "Evaluation" (of code) is rendered as "hodnocení", which means rating or assessment, instead of "vyhodnocení".
-    - Current: `Výsledek hodnocení`
-    - Source: `Evaluation result`
-    - Suggest: `Výsledek vyhodnocení`
-    - Here "evaluation" means running the code in the console, and the string next to it renders that correctly ("Vyhodnocený kód" for "Evaluated code"). "Hodnocení" means a rating or judgement, so the title reads as "result of the rating".
-- `webconsole-input-selector-tooltip` — `devtools/shared/webconsole.ftl` — "Evaluation" (code evaluation) is rendered as "hodnocení" (rating/assessment) instead of "vyhodnocování".
-    - Current: `Zvolte kontext hodnocení`
-    - Source: `Select evaluation context`
-    - Suggest: `Zvolte kontext vyhodnocování`
-    - The selector chooses the context in which console input is evaluated (executed). "Hodnocení" means rating or assessment, which is the wrong sense here. The same file translates evaluation as "vyhodnocování" (webconsole-settings-instant-evaluation).
+- `fp-neterror-denied-port-access` — `toolkit/toolkit/neterror/netError.ftl` — The browser name is called a company ("Společnost") instead of an application.
+    - Current: `Společnost { -brand-short-name } zrušila`
+    - Source: `This address uses a network port which is normally used for purposes other than Web browsing. { -brand-short-name } has canceled the request for your protection.`
+    - Suggest: `Aplikace { -brand-short-name } zrušila`
+    - In the en-US, the browser product cancels the request. "Společnost" means company, so it wrongly says a company did it. The locale elsewhere uses "Aplikace" with the brand name.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (27)
 
-_Nothing was fixed._
+- `smart-window-opened-tabs-summary-group` — `browser/browser/aiWindowContent.ftl` — English quotation marks around the group label, unlike the parallel string in the same file.
+    - Current: `Byla vytvořena skupina “{ $label }” a otevřen { $count } panel.`
+    - Source: `{$count ->} [other] Created the group “{ $label }” and opened { $count } tabs.`
+    - Suggest: `Byla vytvořena skupina „{ $label }“ a otevřen { $count } panel.`
+    - smart-window-grouped-tabs-summary in the same file uses „{ $label }“; smart-window-switched-tab-summary has the same problem.
+- `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — English quotation marks around a UI label that is also quoted differently from the actual button text.
+    - Current: `Klepněte na “Obnovit data” a vyberte tento soubor`
+    - Source: `Click “Restore your data” and select this file`
+    - Suggest: `Klepněte na „Obnovení vašich dat“ a vyberte tento soubor`
+    - Czech quotes are „…“ in this tree, and the quoted control is localized as “Obnovení vašich dat” (restore-from-backup-header), so the instruction does not match the UI. Same issue in backup-file-other-browser-restore-step-3-1.
+- `popup-trigger-redirect-menuitem` — `browser/browser/browser.ftl` — English quotation marks used where the file otherwise uses Czech quotes.
+    - Current: `Zobrazit “{ $redirectURI }”`
+    - Source: `label: Show “{ $redirectURI }”`
+    - Suggest: `Zobrazit „{ $redirectURI }“`
+    - The directly preceding, parallel string popup-show-popup-menuitem uses „{ $popupURI }“, as do other quoted strings in browser.ftl.
+- `urlbar-result-explanation-last-visited-months` — `browser/browser/browser.ftl` — Missing space between the number placeholder and the noun in the [one] branch.
+    - Current: `[one] Naposledy navštívena před { $monthsAgo }měsícem`
+    - Source: `{$monthsAgo ->} [one] You last visited { $monthsAgo } month ago [other] You last visited { $monthsAgo } months ago`
+    - Suggest: `[one] Naposledy navštívena před { $monthsAgo } měsícem`
+    - All sibling branches and the -2 variant of the same message include the space, so this renders as “před 1měsícem”.
+- `main-context-menu-audio-save-as` — `browser/browser/browserContext.ftl` — Doubled ellipsis at the end of the menu label.
+    - Current: `Uložit audio jako……`
+    - Source: `accesskey: v label: Save Audio As…`
+    - Suggest: `Uložit audio jako…`
+    - en-US has a single ellipsis, as do all neighbouring “Uložit … jako…” items in this file.
+- `customkeys-conflict-unusable-body` — `browser/browser/customkeys.ftl` — English quotation marks where the sibling dialog string uses Czech quotes.
+    - Current: `Tato klávesa je již použita pro akci “{ $conflict }” a není možné ji použít.`
+    - Source: `This key is already used by “{ $conflict }” and cannot be used.`
+    - Suggest: `Tato klávesa je již použita pro akci „{ $conflict }“ a není možné ji použít.`
+    - customkeys-conflict-confirm-body, shown in the same dialog family, uses „{ $conflict }“.
+- `launch-on-login-infobar-final-message` — `browser/browser/newtab/asrouter.ftl` — Uses ASCII straight quotes where the file otherwise uses Czech quotation marks.
+    - Current: `vyhledejte v nastavení položku "spuštění"`
+    - Source: `<strong>Open { -brand-short-name } every time you restart your computer?</strong> To manage your Startup preferences, search “startup” in settings.`
+    - Suggest: `vyhledejte v nastavení položku „spuštění“`
+    - set-default-pdf-handler-headline in the same file correctly uses „PDF“; straight ASCII quotes are not Czech typography.
+- `windows-10-eos-global-infobar-title` — `browser/browser/newtab/asrouter.ftl` — Missing space after the closing </strong> tag, so two sentences run together.
+    - Current: `systém Windows 10.</strong>Zálohujte si svá data`
+    - Source: `<strong>Microsoft is no longer supporting Windows 10.</strong> Back up your info to get { -brand-product-name } ready for Windows 11.`
+    - Suggest: `systém Windows 10.</strong> Zálohujte si svá data`
+    - en-US has a space after </strong>; without it the rendered text reads "…Windows 10.Zálohujte…".
+- `newtab-privacy-message-info-13` — `browser/browser/newtab/newtab.ftl` — Trackers rendered as "sledovací soubory" (tracking files) instead of the established "sledovací prvky".
+    - Current: `{ -brand-short-name } blokuje sledovací soubory, čímž uvolňuje šířku pásma pro plynulejší streamování.`
+    - Source: `{ -brand-short-name } blocks trackers, freeing up bandwidth for smoother streaming.`
+    - Suggest: `{ -brand-short-name } blokuje sledovací prvky, čímž uvolňuje šířku pásma pro plynulejší streamování.`
+    - Every other message in the Privacy widget group renders "trackers" as "sledovací prvky"; "sledovací soubory" additionally misstates what a tracker is (it is not a file).
+- `newtab-stocks-search-no-results` — `browser/browser/newtab/newtab.ftl` — Wrong quotation marks: English opening curly quotes used instead of Czech quotes.
+    - Current: `Žádné výsledky pro “{ $query }”`
+    - Source: `No results for “{ $query }”`
+    - Suggest: `Žádné výsledky pro „{ $query }“`
+    - Czech uses German-style double quotes („ “); the string copies the English “ ” pair, and the opening mark is a closing-style quote in Czech typography.
+- `newtab-weather-sponsored` — `browser/browser/newtab/newtab.ftl` — Missing space after the separator character.
+    - Current: `{ $provider } ∙Sponzorované`
+    - Source: `{ $provider } ∙ Sponsored`
+    - Suggest: `{ $provider } ∙ Sponzorované`
+    - en-US has spaces on both sides of "∙"; the same defect is repeated in newtab-weather-see-forecast-description.
+- `content-blocking-rfp-incompatibility-warning` — `browser/browser/preferences/preferences.ftl` — Stray space before the sentence-final period.
+    - Current: `otisku prohlížeče . To může`
+    - Source: `You’re using Resist Fingerprinting (RFP), which replaces some of { -brand-short-name }’s fingerprinting protection settings. This might cause some sites to break.`
+    - Suggest: `otisku prohlížeče. To může`
+    - A space separates the last word from the period. The identical defect appears in preferences-etp-rfp-warning-message.
+- `sync-button-switch-profile` — `browser/browser/sync.ftl` — Mismatched quotation marks: the closing mark is a left double quote.
+    - Current: `Přepnout na profil “{ $profileName }“`
+    - Source: `Switch to “{ $profileName }”`
+    - Suggest: `Přepnout na profil „{ $profileName }“`
+    - The pair opens with “ and closes with “ instead of a proper closing mark; the file's other strings use matched pairs.
+- `serviceworker-empty-suggestions2` — `devtools/client/application.ftl` — Missing space before the <a> link, rendering "vKonzoli"
+    - Current: `případné jeho chyby najdete v<a>Konzoli</a>`
+    - Source: `If the current page should have a service worker, you could look for errors in the <a>Console</a> or step through your service worker registration in the <span>Debugger</span>.`
+    - Suggest: `případné jeho chyby najdete v <a>Konzoli</a>`
+    - The preposition "v" is glued to the link text because there is no space before the markup, so the UI shows "vKonzoli".
+- `netmonitor.context.perfTools` — `devtools/client/netmonitor.properties` — `netmonitor.context.perfTools` uses three dots where this locale uses …
+    - Current: `Zahájit analýzu výkonu...`
+    - Source: `Start Performance Analysis…`
+    - The tree uses … 405 times against 3 ASCII runs.
+- `styleeditor-stylesheet-rule-count` — `devtools/client/styleeditor.ftl` — Doubled period in the [few] plural variant
+    - Current: `{ $ruleCount } pravidla..`
+    - Source: `{$ruleCount ->} [one] { $ruleCount } rule. [other] { $ruleCount } rules.`
+    - Suggest: `{ $ruleCount } pravidla.`
+    - The other variants end with a single period; the extra dot is a typo.
+- `crashreporter-submit-waiting-hardware-tests` — `toolkit/crashreporter/crashreporter.ftl` — `crashreporter-submit-waiting-hardware-tests` uses three dots where this locale uses …
+    - Current: `Probíhá kontrola problémů s hardwarem a konfigurací...`
+    - Source: `Checking for hardware and configuration problems…`
+    - The tree uses … 405 times against 3 ASCII runs.
+- `gpu-vendor-id` — `toolkit/toolkit/about/aboutSupport.ftl` — "Vendor" rendered as "prodejce" (seller), inconsistent with the rest of the page
+    - Current: `ID prodejce`
+    - Source: `Vendor ID`
+    - Suggest: `ID výrobce`
+    - The same page uses "Výrobce" for media-device-vendor and "Autor ovladače" for gpu-driver-vendor; a GPU vendor ID identifies the hardware manufacturer, not a seller.
+- `webgl2-renderer` — `toolkit/toolkit/about/aboutSupport.ftl` — WebGL 2 renderer row drops "Driver" and diverges from the WebGL 1 row
+    - Current: `Zobrazování WebGL2`
+    - Source: `WebGL 2 Driver Renderer`
+    - Suggest: `Ovladač pro zobrazování WebGL 2`
+    - en-US "WebGL 2 Driver Renderer" mirrors "WebGL 1 Driver Renderer", which is translated "Ovladač pro zobrazování WebGL 1"; the WebGL 2 row also drops the space in "WebGL 2" used by every other row in the block.
+- `about-telemetry-keyed-scalar-section` — `toolkit/toolkit/about/aboutTelemetry.ftl` — "Keyed" rendered as "key/important" here but as "s klíčem" for histograms
+    - Current: `Klíčové skaláry`
+    - Source: `Keyed Scalars`
+    - Suggest: `Skaláry s klíčem`
+    - "Klíčové" means "key/crucial", not "keyed"; the sibling section about-telemetry-keyed-histogram-section correctly uses "Histogramy s klíčem" on the same page.
+- `about-webrtc-ice-pair-bytes-received` — `toolkit/toolkit/about/aboutWebrtc.ftl` — "Bytes received" rendered as "bytes downloaded", inconsistent with the paired sent label
+    - Current: `Staženo bajtů:`
+    - Source: `Bytes received:`
+    - Suggest: `Přijato bajtů:`
+    - The paired label uses "Odesláno bajtů"; "staženo" (downloaded) is not the counterpart of "odesláno" and misdescribes ICE pair statistics, where the locale elsewhere uses "přijato".
+- `contentanalysis-block-dialog-body-download-file` — `toolkit/toolkit/contentanalysis/contentanalysis.ftl` — Straight ASCII quotes around the filename while the parallel upload string uses „…“.
+    - Current: `"{ $filename }"`
+    - Source: `Under your organization’s data protection policies, you’re not permitted to download the file “{ $filename }”. Contact your administrator for more info.`
+    - Suggest: `„{ $filename }“`
+    - contentanalysis-block-dialog-body-upload-file and contentanalysis-error-message-upload-file in the same file use „…“.
+- `contentanalysis-slow-agent-notification` — `toolkit/toolkit/contentanalysis/contentanalysis.ftl` — Mismatched quotation marks: „ closed with ”.
+    - Current: `„{ $content }”`
+    - Source: `The Content Analysis tool is taking a long time to respond for resource “{ $content }”`
+    - Suggest: `„{ $content }“`
+    - Czech pairs „…“; the closing mark here is the English right double quote.
+- `neterror-search-cta-hint-search-query` — `toolkit/toolkit/neterror/netError.ftl` — Mismatched quotation marks: Czech opening quote closed with an ASCII double quote.
+    - Current: `„{ $query }"`
+    - Source: `Search the web for <strong>“{ $query }”</strong>`
+    - Suggest: `„{ $query }“`
+    - The tree consistently uses the paired „…“ quotes; here the closing mark is a straight ASCII ".
+- `pdfjs-free-text2` — `toolkit/toolkit/pdfviewer/viewer.ftl` — `pdfjs-free-text2` uses three dots where this locale uses …
+    - Current: `Začněte psát...`
+    - Source: `aria-label: Text Editor default-content: Start typing…`
+    - The tree uses … 405 times against 3 ASCII runs.
+- `places-add-bookmark` — `browser/browser/places.ftl` — Missing ellipsis present in the source label "Add Bookmark…".
+    - Current: `Nová záložka`
+    - Source: `accesskey: k label: Add Bookmark…`
+    - Suggest: `Nová záložka…`
+    - The en-US label ends with an ellipsis indicating a dialog follows; the Czech drops it.
+- `download-ui-confirm-offline-title` — `toolkit/toolkit/downloads/downloadUI.ftl` — Double space between words that users can see.
+    - Current: `stahování  a přejít`
+    - Source: `{$downloadsCount ->} [1] Stop 1 download and go offline? [other] Stop { $downloadsCount } downloads and go offline?`
+    - Suggest: `stahování a přejít`
+    - The one, few and other variants contain two spaces between "stahování" and "a".
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -134,8 +180,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 347 |
-| Strings | 17,483 |
-| Missing strings | 8 |
+| Strings | 17,491 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -143,26 +189,16 @@ _Nothing retired._
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 3 |
-| Plural variants (dead or missing forms) | 87 |
+| Plural variants (dead or missing forms) | 91 |
 | Text quoting a UI label that no longer matches | 4 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 2 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 3 |
+| Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
-**8 strings** are not translated yet, concentrated in:
-
-- `dom/dom/form-validation.ftl` — 2
-- `browser/browser/browser.ftl` — 1
-- `browser/browser/browserContext.ftl` — 1
-- `browser/browser/ipProtection.ftl` — 1
-- `browser/browser/preferences/preferences.ftl` — 1
-- `dom/chrome/security/csp.properties` — 1
-- `toolkit/toolkit/about/aboutAddons.ftl` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -170,9 +206,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `german-double` 483, `curly-double` 221, `curly-single` 56, `straight-double` 43, `polish-double` 2 | _mixed_ |
+| quotes | `german-double` 498, `curly-double` 213, `curly-single` 56, `straight-double` 40, `polish-double` 1 | _mixed_ |
 | apostrophe | `typographic` 70, `straight` 9 | **typographic** |
-| ellipsis | `char` 405, `ascii` 3 | **char** |
+| ellipsis | `char` 408 | **char** |
 | dash | `em` 68, `en` 31 | _mixed_ |
 | nbsp | `total` 14, `before-punctuation` 4, `space-before-punctuation` 7 | _mixed_ |
 
@@ -180,20 +216,20 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ## 2. Systemic items (decisions, not line items)
 
-- **plurals — 87 strings** — 87 strings. The locale's plural variants differ from what the rest of its tree does. At this scale it is a convention to settle once, not a defect per string.
-    - Affected: `about-logins-confirm-delete-all-sync-dialog-title`, `about-processes-active-threads`, `about-processes-bulk-selected-count`, `about-processes-inactive-threads`, `about-processes-profile-process`, `about-processes-site-tab-count`, `about-processes-tab-count`, `about-telemetry-histogram-stats`, `about-webrtc-channels`, `about-webrtc-frames`, `about-webrtc-lost-label`, `about-webrtc-received-label` …and 75 more
+- **plurals — 91 strings** — 91 strings. The locale's plural variants differ from what the rest of its tree does. At this scale it is a convention to settle once, not a defect per string.
+    - Affected: `about-logins-confirm-delete-all-sync-dialog-title`, `about-processes-active-threads`, `about-processes-bulk-selected-count`, `about-processes-inactive-threads`, `about-processes-profile-process`, `about-processes-site-tab-count`, `about-processes-tab-count`, `about-telemetry-histogram-stats`, `about-webrtc-channels`, `about-webrtc-frames`, `about-webrtc-lost-label`, `about-webrtc-received-label` …and 79 more
 
 ---
 
-## 3. Open findings (283)
+## 3. Open findings (255)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 41 |
-| 2 | Wrong content (says something other than the English) | 141 |
-| 3 | Degraded language (grammar, spelling, terminology) | 76 |
-| 4 | Cosmetic (typography, spacing) | 20 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 23 |
+| 2 | Wrong content (says something other than the English) | 140 |
+| 3 | Degraded language (grammar, spelling, terminology) | 74 |
+| 4 | Cosmetic (typography, spacing) | 13 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -706,6 +742,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `The state of “{ $siteHost }” was recently purged because it was detected as a bounce tracker.`
     - Suggest: `protože byl rozpoznán jako bounce tracker`
     - The developer comment says do not translate "bounce tracker", and the sibling string btp-warning-tracker-classified keeps the English term, so the two messages use different names for the same classification.
+- `fp-neterror-denied-port-access` — `toolkit/toolkit/neterror/netError.ftl` — The browser name is called a company ("Společnost") instead of an application.
+    - Current: `Společnost { -brand-short-name } zrušila`
+    - Source: `This address uses a network port which is normally used for purposes other than Web browsing. { -brand-short-name } has canceled the request for your protection.`
+    - Suggest: `Aplikace { -brand-short-name } zrušila`
+    - In the en-US, the browser product cancels the request. "Společnost" means company, so it wrongly says a company did it. The locale elsewhere uses "Aplikace" with the brand name.
 - `ssl-error-missing-extended-master-secret` — `toolkit/toolkit/neterror/nsserrors.ftl` — English word left in place and the extension name is truncated.
     - Current: `bez correct extended_master_secre rozšíření`
     - Source: `The peer tried to resume without a correct extended_master_secret extension.`
@@ -1266,148 +1307,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ### E. Typography, punctuation & spacing
 
-- `smart-window-opened-tabs-summary-group` — `browser/browser/aiWindowContent.ftl` — English quotation marks around the group label, unlike the parallel string in the same file.
-    - Current: `Byla vytvořena skupina “{ $label }” a otevřen { $count } panel.`
-    - Source: `{$count ->} [other] Created the group “{ $label }” and opened { $count } tabs.`
-    - Suggest: `Byla vytvořena skupina „{ $label }“ a otevřen { $count } panel.`
-    - smart-window-grouped-tabs-summary in the same file uses „{ $label }“; smart-window-switched-tab-summary has the same problem.
-- `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — English quotation marks around a UI label that is also quoted differently from the actual button text.
-    - Current: `Klepněte na “Obnovit data” a vyberte tento soubor`
-    - Source: `Click “Restore your data” and select this file`
-    - Suggest: `Klepněte na „Obnovení vašich dat“ a vyberte tento soubor`
-    - Czech quotes are „…“ in this tree, and the quoted control is localized as “Obnovení vašich dat” (restore-from-backup-header), so the instruction does not match the UI. Same issue in backup-file-other-browser-restore-step-3-1.
-- `popup-trigger-redirect-menuitem` — `browser/browser/browser.ftl` — English quotation marks used where the file otherwise uses Czech quotes.
-    - Current: `Zobrazit “{ $redirectURI }”`
-    - Source: `label: Show “{ $redirectURI }”`
-    - Suggest: `Zobrazit „{ $redirectURI }“`
-    - The directly preceding, parallel string popup-show-popup-menuitem uses „{ $popupURI }“, as do other quoted strings in browser.ftl.
-- `urlbar-result-explanation-last-visited-months` — `browser/browser/browser.ftl` — Missing space between the number placeholder and the noun in the [one] branch.
-    - Current: `[one] Naposledy navštívena před { $monthsAgo }měsícem`
-    - Source: `{$monthsAgo ->} [one] You last visited { $monthsAgo } month ago [other] You last visited { $monthsAgo } months ago`
-    - Suggest: `[one] Naposledy navštívena před { $monthsAgo } měsícem`
-    - All sibling branches and the -2 variant of the same message include the space, so this renders as “před 1měsícem”.
-- `main-context-menu-audio-save-as` — `browser/browser/browserContext.ftl` — Doubled ellipsis at the end of the menu label.
-    - Current: `Uložit audio jako……`
-    - Source: `accesskey: v label: Save Audio As…`
-    - Suggest: `Uložit audio jako…`
-    - en-US has a single ellipsis, as do all neighbouring “Uložit … jako…” items in this file.
-- `customkeys-conflict-unusable-body` — `browser/browser/customkeys.ftl` — English quotation marks where the sibling dialog string uses Czech quotes.
-    - Current: `Tato klávesa je již použita pro akci “{ $conflict }” a není možné ji použít.`
-    - Source: `This key is already used by “{ $conflict }” and cannot be used.`
-    - Suggest: `Tato klávesa je již použita pro akci „{ $conflict }“ a není možné ji použít.`
-    - customkeys-conflict-confirm-body, shown in the same dialog family, uses „{ $conflict }“.
-- `launch-on-login-infobar-final-message` — `browser/browser/newtab/asrouter.ftl` — Uses ASCII straight quotes where the file otherwise uses Czech quotation marks.
-    - Current: `vyhledejte v nastavení položku "spuštění"`
-    - Source: `<strong>Open { -brand-short-name } every time you restart your computer?</strong> To manage your Startup preferences, search “startup” in settings.`
-    - Suggest: `vyhledejte v nastavení položku „spuštění“`
-    - set-default-pdf-handler-headline in the same file correctly uses „PDF“; straight ASCII quotes are not Czech typography.
-- `windows-10-eos-global-infobar-title` — `browser/browser/newtab/asrouter.ftl` — Missing space after the closing </strong> tag, so two sentences run together.
-    - Current: `systém Windows 10.</strong>Zálohujte si svá data`
-    - Source: `<strong>Microsoft is no longer supporting Windows 10.</strong> Back up your info to get { -brand-product-name } ready for Windows 11.`
-    - Suggest: `systém Windows 10.</strong> Zálohujte si svá data`
-    - en-US has a space after </strong>; without it the rendered text reads "…Windows 10.Zálohujte…".
-- `newtab-privacy-message-info-13` — `browser/browser/newtab/newtab.ftl` — Trackers rendered as "sledovací soubory" (tracking files) instead of the established "sledovací prvky".
-    - Current: `{ -brand-short-name } blokuje sledovací soubory, čímž uvolňuje šířku pásma pro plynulejší streamování.`
-    - Source: `{ -brand-short-name } blocks trackers, freeing up bandwidth for smoother streaming.`
-    - Suggest: `{ -brand-short-name } blokuje sledovací prvky, čímž uvolňuje šířku pásma pro plynulejší streamování.`
-    - Every other message in the Privacy widget group renders "trackers" as "sledovací prvky"; "sledovací soubory" additionally misstates what a tracker is (it is not a file).
-- `newtab-stocks-search-no-results` — `browser/browser/newtab/newtab.ftl` — Wrong quotation marks: English opening curly quotes used instead of Czech quotes.
-    - Current: `Žádné výsledky pro “{ $query }”`
-    - Source: `No results for “{ $query }”`
-    - Suggest: `Žádné výsledky pro „{ $query }“`
-    - Czech uses German-style double quotes („ “); the string copies the English “ ” pair, and the opening mark is a closing-style quote in Czech typography.
-- `newtab-weather-sponsored` — `browser/browser/newtab/newtab.ftl` — Missing space after the separator character.
-    - Current: `{ $provider } ∙Sponzorované`
-    - Source: `{ $provider } ∙ Sponsored`
-    - Suggest: `{ $provider } ∙ Sponzorované`
-    - en-US has spaces on both sides of "∙"; the same defect is repeated in newtab-weather-see-forecast-description.
-- `places-add-bookmark` — `browser/browser/places.ftl` — Missing ellipsis present in the source label "Add Bookmark…".
-    - Current: `Nová záložka`
-    - Source: `accesskey: k label: Add Bookmark…`
-    - Suggest: `Nová záložka…`
-    - The en-US label ends with an ellipsis indicating a dialog follows; the Czech drops it.
-- `more-from-moz-mozilla-monitor-card` — `browser/browser/preferences/moreFromMozilla.ftl` — "Internetu" is capitalized, contrary to the rest of the file.
-    - Current: `kde na Internetu došlo k úniku`
-    - Source: `description: Find out where your personal info has been exposed online with a free scan. label: { -mozmonitor-brand-name }`
-    - Suggest: `kde na internetu došlo k úniku`
-    - Czech orthography and the same file (more-from-moz-subtitle: "zdravý internet") write "internet" in lower case.
-- `content-blocking-rfp-incompatibility-warning` — `browser/browser/preferences/preferences.ftl` — Stray space before the sentence-final period.
-    - Current: `otisku prohlížeče . To může`
-    - Source: `You’re using Resist Fingerprinting (RFP), which replaces some of { -brand-short-name }’s fingerprinting protection settings. This might cause some sites to break.`
-    - Suggest: `otisku prohlížeče. To může`
-    - A space separates the last word from the period. The identical defect appears in preferences-etp-rfp-warning-message.
-- `fxa-menu-signed-out-description` — `browser/browser/sync.ftl` — Trailing period added that is not present in the en-US source.
-    - Current: `Jste odhlášený/á.`
-    - Source: `You’re signed out`
-    - Suggest: `Jste odhlášený/á`
-    - The source "You’re signed out" has no final punctuation; the Czech adds a period.
-- `sync-button-switch-profile` — `browser/browser/sync.ftl` — Mismatched quotation marks: the closing mark is a left double quote.
-    - Current: `Přepnout na profil “{ $profileName }“`
-    - Source: `Switch to “{ $profileName }”`
-    - Suggest: `Přepnout na profil „{ $profileName }“`
-    - The pair opens with “ and closes with “ instead of a proper closing mark; the file's other strings use matched pairs.
-- `serviceworker-empty-suggestions2` — `devtools/client/application.ftl` — Missing space before the <a> link, rendering "vKonzoli"
-    - Current: `případné jeho chyby najdete v<a>Konzoli</a>`
-    - Source: `If the current page should have a service worker, you could look for errors in the <a>Console</a> or step through your service worker registration in the <span>Debugger</span>.`
-    - Suggest: `případné jeho chyby najdete v <a>Konzoli</a>`
-    - The preposition "v" is glued to the link text because there is no space before the markup, so the UI shows "vKonzoli".
-- `netmonitor.context.perfTools` — `devtools/client/netmonitor.properties` — `netmonitor.context.perfTools` uses three dots where this locale uses …
-    - Current: `Zahájit analýzu výkonu...`
-    - Source: `Start Performance Analysis…`
-    - The tree uses … 405 times against 3 ASCII runs.
-- `styleeditor-stylesheet-rule-count` — `devtools/client/styleeditor.ftl` — Doubled period in the [few] plural variant
-    - Current: `{ $ruleCount } pravidla..`
-    - Source: `{$ruleCount ->} [one] { $ruleCount } rule. [other] { $ruleCount } rules.`
-    - Suggest: `{ $ruleCount } pravidla.`
-    - The other variants end with a single period; the extra dot is a typo.
-- `crashreporter-submit-waiting-hardware-tests` — `toolkit/crashreporter/crashreporter.ftl` — `crashreporter-submit-waiting-hardware-tests` uses three dots where this locale uses …
-    - Current: `Probíhá kontrola problémů s hardwarem a konfigurací...`
-    - Source: `Checking for hardware and configuration problems…`
-    - The tree uses … 405 times against 3 ASCII runs.
-- `gpu-vendor-id` — `toolkit/toolkit/about/aboutSupport.ftl` — "Vendor" rendered as "prodejce" (seller), inconsistent with the rest of the page
-    - Current: `ID prodejce`
-    - Source: `Vendor ID`
-    - Suggest: `ID výrobce`
-    - The same page uses "Výrobce" for media-device-vendor and "Autor ovladače" for gpu-driver-vendor; a GPU vendor ID identifies the hardware manufacturer, not a seller.
-- `webgl2-renderer` — `toolkit/toolkit/about/aboutSupport.ftl` — WebGL 2 renderer row drops "Driver" and diverges from the WebGL 1 row
-    - Current: `Zobrazování WebGL2`
-    - Source: `WebGL 2 Driver Renderer`
-    - Suggest: `Ovladač pro zobrazování WebGL 2`
-    - en-US "WebGL 2 Driver Renderer" mirrors "WebGL 1 Driver Renderer", which is translated "Ovladač pro zobrazování WebGL 1"; the WebGL 2 row also drops the space in "WebGL 2" used by every other row in the block.
-- `about-telemetry-keyed-scalar-section` — `toolkit/toolkit/about/aboutTelemetry.ftl` — "Keyed" rendered as "key/important" here but as "s klíčem" for histograms
-    - Current: `Klíčové skaláry`
-    - Source: `Keyed Scalars`
-    - Suggest: `Skaláry s klíčem`
-    - "Klíčové" means "key/crucial", not "keyed"; the sibling section about-telemetry-keyed-histogram-section correctly uses "Histogramy s klíčem" on the same page.
-- `about-webrtc-ice-pair-bytes-received` — `toolkit/toolkit/about/aboutWebrtc.ftl` — "Bytes received" rendered as "bytes downloaded", inconsistent with the paired sent label
-    - Current: `Staženo bajtů:`
-    - Source: `Bytes received:`
-    - Suggest: `Přijato bajtů:`
-    - The paired label uses "Odesláno bajtů"; "staženo" (downloaded) is not the counterpart of "odesláno" and misdescribes ICE pair statistics, where the locale elsewhere uses "přijato".
-- `contentanalysis-block-dialog-body-download-file` — `toolkit/toolkit/contentanalysis/contentanalysis.ftl` — Straight ASCII quotes around the filename while the parallel upload string uses „…“.
-    - Current: `"{ $filename }"`
-    - Source: `Under your organization’s data protection policies, you’re not permitted to download the file “{ $filename }”. Contact your administrator for more info.`
-    - Suggest: `„{ $filename }“`
-    - contentanalysis-block-dialog-body-upload-file and contentanalysis-error-message-upload-file in the same file use „…“.
-- `contentanalysis-slow-agent-notification` — `toolkit/toolkit/contentanalysis/contentanalysis.ftl` — Mismatched quotation marks: „ closed with ”.
-    - Current: `„{ $content }”`
-    - Source: `The Content Analysis tool is taking a long time to respond for resource “{ $content }”`
-    - Suggest: `„{ $content }“`
-    - Czech pairs „…“; the closing mark here is the English right double quote.
-- `download-ui-confirm-offline-title` — `toolkit/toolkit/downloads/downloadUI.ftl` — Double space between words that users can see.
-    - Current: `stahování  a přejít`
-    - Source: `{$downloadsCount ->} [1] Stop 1 download and go offline? [other] Stop { $downloadsCount } downloads and go offline?`
-    - Suggest: `stahování a přejít`
-    - The one, few and other variants contain two spaces between "stahování" and "a".
-- `neterror-search-cta-hint-search-query` — `toolkit/toolkit/neterror/netError.ftl` — Mismatched quotation marks: Czech opening quote closed with an ASCII double quote.
-    - Current: `„{ $query }"`
-    - Source: `Search the web for <strong>“{ $query }”</strong>`
-    - Suggest: `„{ $query }“`
-    - The tree consistently uses the paired „…“ quotes; here the closing mark is a straight ASCII ".
-- `pdfjs-free-text2` — `toolkit/toolkit/pdfviewer/viewer.ftl` — `pdfjs-free-text2` uses three dots where this locale uses …
-    - Current: `Začněte psát...`
-    - Source: `aria-label: Text Editor default-content: Start typing…`
-    - The tree uses … 405 times against 3 ASCII runs.
+_Nothing in this category._
 
 ---
 
@@ -1419,9 +1319,10 @@ _Nothing dismissed._
 
 _One line each in `locales/cs/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (2)
 
-_Nothing closed by the fixer._
+- `fxa-menu-signed-out-description` — `browser/browser/sync.ftl` — auto-suggest (2026-11-30, string bc58fe78): unreliable finding: A final period on a short status sentence is acceptable and not clearly a defect.
+- `more-from-moz-mozilla-monitor-card` — `browser/browser/preferences/moreFromMozilla.ftl` — auto-suggest (2026-11-30, string d115b593): unreliable finding: Czech orthography permits both capitalized and lowercase "internet"; this is a stylistic choice.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/cs/dismissed.txt` brings the finding back now._
 
@@ -1435,8 +1336,35 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (8)
+### Fixed to date (35)
 
+- `smart-window-opened-tabs-summary-group` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-02
+- `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — fixed 2026-12-02
+- `popup-trigger-redirect-menuitem` — `browser/browser/browser.ftl` — fixed 2026-12-02
+- `urlbar-result-explanation-last-visited-months` — `browser/browser/browser.ftl` — fixed 2026-12-02
+- `main-context-menu-audio-save-as` — `browser/browser/browserContext.ftl` — fixed 2026-12-02
+- `customkeys-conflict-unusable-body` — `browser/browser/customkeys.ftl` — fixed 2026-12-02
+- `launch-on-login-infobar-final-message` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-02
+- `windows-10-eos-global-infobar-title` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-02
+- `newtab-privacy-message-info-13` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
+- `newtab-stocks-search-no-results` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
+- `newtab-weather-sponsored` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
+- `places-add-bookmark` — `browser/browser/places.ftl` — fixed 2026-12-02
+- `content-blocking-rfp-incompatibility-warning` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
+- `sync-button-switch-profile` — `browser/browser/sync.ftl` — fixed 2026-12-02
+- `serviceworker-empty-suggestions2` — `devtools/client/application.ftl` — fixed 2026-12-02
+- `netmonitor.context.perfTools` — `devtools/client/netmonitor.properties` — fixed 2026-12-02
+- `styleeditor-stylesheet-rule-count` — `devtools/client/styleeditor.ftl` — fixed 2026-12-02
+- `crashreporter-submit-waiting-hardware-tests` — `toolkit/crashreporter/crashreporter.ftl` — fixed 2026-12-02
+- `gpu-vendor-id` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-02
+- `webgl2-renderer` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-02
+- `about-telemetry-keyed-scalar-section` — `toolkit/toolkit/about/aboutTelemetry.ftl` — fixed 2026-12-02
+- `about-webrtc-ice-pair-bytes-received` — `toolkit/toolkit/about/aboutWebrtc.ftl` — fixed 2026-12-02
+- `contentanalysis-block-dialog-body-download-file` — `toolkit/toolkit/contentanalysis/contentanalysis.ftl` — fixed 2026-12-02
+- `contentanalysis-slow-agent-notification` — `toolkit/toolkit/contentanalysis/contentanalysis.ftl` — fixed 2026-12-02
+- `download-ui-confirm-offline-title` — `toolkit/toolkit/downloads/downloadUI.ftl` — fixed 2026-12-02
+- `neterror-search-cta-hint-search-query` — `toolkit/toolkit/neterror/netError.ftl` — fixed 2026-12-02
+- `pdfjs-free-text2` — `toolkit/toolkit/pdfviewer/viewer.ftl` — fixed 2026-12-02
 - `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
 - `backup-file-other-browser-restore-step-3-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
 - `newtab-clock-widget-menu-switch-to-24h` — `browser/browser/newtab/newtab.ftl` — fixed 2026-11-23

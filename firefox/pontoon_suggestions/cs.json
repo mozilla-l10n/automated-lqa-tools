@@ -24,9 +24,13 @@
    "source": "{$count ->} [other] Created the group “{ $label }” and opened { $count } tabs.",
    "original": "Byla vytvořena skupina “{ $label }” a otevřeno { $count } panelů.",
    "text": "Byla vytvořena skupina „{ $label }“ a otevřeno { $count } panelů.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515994,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/aiWindowContent.ftl/?string=338531",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -50,9 +54,13 @@
    "source": "Click “Restore your data” and select this file",
    "original": "Klepněte na “Obnovit data” a vyberte tento soubor",
    "text": "Klepněte na „Obnovit data“ a vyberte tento soubor",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515996,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/backupSettings.ftl/?string=334464",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -78,9 +86,13 @@
    "text": "Zobrazit „{ $redirectURI }“",
    "full_original": ".label = Zobrazit “{ $redirectURI }”",
    "full_text": ".label = Zobrazit „{ $redirectURI }“",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515999,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/browser.ftl/?string=323375",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -104,9 +116,13 @@
    "source": "{$monthsAgo ->} [one] You last visited { $monthsAgo } month ago [other] You last visited { $monthsAgo } months ago",
    "original": "Naposledy navštívena před { $monthsAgo } měsíci",
    "text": "Naposledy navštívena před { $monthsAgo } měsíci",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515998,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/browser.ftl/?string=335547",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -132,9 +148,13 @@
    "text": "l",
    "full_original": ".accesskey = l\n.label = Uložit audio jako……",
    "full_text": ".accesskey = l\n.label = Uložit audio jako…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516001,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/browserContext.ftl/?string=206676",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -158,9 +178,13 @@
    "source": "This key is already used by “{ $conflict }” and cannot be used.",
    "original": "Tato klávesa je již použita pro akci “{ $conflict }” a není možné ji použít.",
    "text": "Tato klávesa je již použita pro akci „{ $conflict }“ a není možné ji použít.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516003,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/customkeys.ftl/?string=337251",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -184,9 +208,13 @@
    "source": "<strong>Open { -brand-short-name } every time you restart your computer?</strong> To manage your Startup preferences, search “startup” in settings.",
    "original": "<strong>Otevřít aplikaci { -brand-short-name } při každém spuštění počítače?</strong> Chcete-li spravovat předvolby pro spouštění, vyhledejte v nastavení položku \"spuštění\".",
    "text": "<strong>Otevřít aplikaci { -brand-short-name } při každém spuštění počítače?</strong> Chcete-li spravovat předvolby pro spouštění, vyhledejte v nastavení položku „spuštění“.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516006,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/newtab/asrouter.ftl/?string=285865",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -210,9 +238,13 @@
    "source": "<strong>Microsoft is no longer supporting Windows 10.</strong> Back up your info to get { -brand-product-name } ready for Windows 11.",
    "original": "<strong>Společnost Microsoft již neposkytuje podporu pro systém Windows 10.</strong>Zálohujte si svá data a připravte si { -brand-product-name } na přechod na Windows 11.",
    "text": "<strong>Společnost Microsoft již neposkytuje podporu pro systém Windows 10.</strong> Zálohujte si svá data a připravte si { -brand-product-name } na přechod na Windows 11.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516007,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/newtab/asrouter.ftl/?string=333525",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -236,9 +268,13 @@
    "source": "{ -brand-short-name } blocks trackers, freeing up bandwidth for smoother streaming.",
    "original": "{ -brand-short-name } blokuje sledovací soubory, čímž uvolňuje šířku pásma pro plynulejší streamování.",
    "text": "{ -brand-short-name } blokuje sledovací prvky, čímž uvolňuje šířku pásma pro plynulejší streamování.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516008,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/newtab/newtab.ftl/?string=336793",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -262,9 +298,13 @@
    "source": "No results for “{ $query }”",
    "original": "Žádné výsledky pro “{ $query }”",
    "text": "Žádné výsledky pro „{ $query }“",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516009,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/newtab/newtab.ftl/?string=339232",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -288,9 +328,13 @@
    "source": "{ $provider } ∙ Sponsored",
    "original": "{ $provider } ∙Sponzorované",
    "text": "{ $provider } ∙ Sponzorované",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516010,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/newtab/newtab.ftl/?string=305818",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -316,9 +360,13 @@
    "text": "z",
    "full_original": ".accesskey = z\n.label = Nová záložka",
    "full_text": ".accesskey = z\n.label = Nová záložka…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516013,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/places.ftl/?string=220718",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -342,9 +390,13 @@
    "source": "You’re using Resist Fingerprinting (RFP), which replaces some of { -brand-short-name }’s fingerprinting protection settings. This might cause some sites to break.",
    "original": "Používáte funkci Resist Fingerprinting (RFP), která nahrazuje některá nastavení ochrany v aplikaci { -brand-short-name } před vytvářením otisku prohlížeče . To může způsobit problémy s některými stránkami.",
    "text": "Používáte funkci Resist Fingerprinting (RFP), která nahrazuje některá nastavení ochrany v aplikaci { -brand-short-name } před vytvářením otisku prohlížeče. To může způsobit problémy s některými stránkami.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516016,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/preferences/preferences.ftl/?string=285455",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -368,9 +420,13 @@
    "source": "Switch to “{ $profileName }”",
    "original": "Přepnout na profil “{ $profileName }“",
    "text": "Přepnout na profil „{ $profileName }“",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516017,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/sync.ftl/?string=313979",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -394,9 +450,13 @@
    "source": "If the current page should have a service worker, you could look for errors in the <a>Console</a> or step through your service worker registration in the <span>Debugger</span>.",
    "original": "Pokud by měla mít aktuální stránka skript typu worker, případné jeho chyby najdete v<a>Konzoli</a>, jeho registraci si můžete projít v <span>Debuggeru</span>.",
    "text": "Pokud by měla mít aktuální stránka skript typu worker, případné jeho chyby najdete v <a>Konzoli</a>, jeho registraci si můžete projít v <span>Debuggeru</span>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516018,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/application.ftl/?string=213677",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -420,9 +480,13 @@
    "source": "Start Performance Analysis…",
    "original": "Zahájit analýzu výkonu...",
    "text": "Zahájit analýzu výkonu…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516021,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/netmonitor.properties/?string=159973",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -446,9 +510,13 @@
    "source": "{$ruleCount ->} [one] { $ruleCount } rule. [other] { $ruleCount } rules.",
    "original": "{ $ruleCount } pravidel.",
    "text": "{ $ruleCount } pravidel.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516023,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/styleeditor.ftl/?string=281366",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -472,9 +540,13 @@
    "source": "Checking for hardware and configuration problems…",
    "original": "Probíhá kontrola problémů s hardwarem a konfigurací...",
    "text": "Probíhá kontrola problémů s hardwarem a konfigurací…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516025,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/crashreporter/crashreporter.ftl/?string=315630",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -498,9 +570,13 @@
    "source": "Vendor ID",
    "original": "ID prodejce",
    "text": "ID výrobce",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516028,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=193992",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -524,9 +600,13 @@
    "source": "WebGL 2 Driver Renderer",
    "original": "Zobrazování WebGL2",
    "text": "Ovladač pro zobrazování WebGL 2",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516029,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=193824",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -550,9 +630,13 @@
    "source": "Keyed Scalars",
    "original": "Klíčové skaláry",
    "text": "Skaláry s klíčem",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516030,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/toolkit/about/aboutTelemetry.ftl/?string=197625",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -576,9 +660,13 @@
    "source": "Bytes received:",
    "original": "Staženo bajtů:",
    "text": "Přijato bajtů:",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516032,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/toolkit/about/aboutWebrtc.ftl/?string=219901",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -602,9 +690,13 @@
    "source": "Under your organization’s data protection policies, you’re not permitted to download the file “{ $filename }”. Contact your administrator for more info.",
    "original": "Podle zásad ochrany dat vaší organizace nesmíte stáhnout soubor \"{ $filename }\". Další informace získáte od svého správce.",
    "text": "Podle zásad ochrany dat vaší organizace nesmíte stáhnout soubor „{ $filename }“. Další informace získáte od svého správce.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516035,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/toolkit/contentanalysis/contentanalysis.ftl/?string=320726",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -628,9 +720,13 @@
    "source": "The Content Analysis tool is taking a long time to respond for resource “{ $content }”",
    "original": "Odezva analýzy obsahu pro zdroj „{ $content }” trvá příliš dlouho",
    "text": "Odezva analýzy obsahu pro zdroj „{ $content }“ trvá příliš dlouho",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516034,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/toolkit/contentanalysis/contentanalysis.ftl/?string=290952",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -654,9 +750,13 @@
    "source": "{$downloadsCount ->} [1] Stop 1 download and go offline? [other] Stop { $downloadsCount } downloads and go offline?",
    "original": "Zastavit { $downloadsCount } stahování  a přejít do režimu offline?",
    "text": "Zastavit { $downloadsCount } stahování a přejít do režimu offline?",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516036,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/toolkit/downloads/downloadUI.ftl/?string=344093",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -680,9 +780,13 @@
    "source": "Search the web for <strong>“{ $query }”</strong>",
    "original": "Vyhledejte na webu <strong>„{ $query }\"</strong>",
    "text": "Vyhledejte na webu <strong>„{ $query }“</strong>",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516037,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/toolkit/neterror/netError.ftl/?string=338921",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -708,9 +812,13 @@
    "text": "Textový editor",
    "full_original": ".aria-label = Textový editor\n.default-content = Začněte psát...",
    "full_text": ".aria-label = Textový editor\n.default-content = Začněte psát…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516038,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/toolkit/pdfviewer/viewer.ftl/?string=311533",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

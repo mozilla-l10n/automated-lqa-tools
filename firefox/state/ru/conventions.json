@@ -9,12 +9,12 @@
   "typographic": 9
  },
  "dash": {
-  "em": 136,
-  "en": 7
+  "em": 143,
+  "en": 3
  },
  "ellipsis": {
-  "ascii": 5,
-  "char": 419
+  "ascii": 0,
+  "char": 424
  },
  "fullwidth": {
   "punctuation": 0
@@ -30,13 +30,13 @@
   "total": 5
  },
  "quotes": {
-  "curly-double": 4,
+  "curly-double": 1,
   "curly-single": 5,
-  "guillemet": 1122,
+  "guillemet": 1125,
   "straight-double": 28
  },
  "register": {
-  "formal": 3442,
+  "formal": 3444,
   "informal": 1008
  }
 }

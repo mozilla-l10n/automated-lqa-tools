@@ -24,9 +24,13 @@
    "source": "Your organization uses <b>{ $agentName }</b> to control how sensitive data may be shared. <a data-l10n-name=\"info\">Learn more</a>",
    "original": "Az Ön szervezete <b>{ $agentName }</b>segítségével szabályozza az érzékeny adatok megosztását. <a data-l10n-name=\"info\"> Tudjon meg többet </a>",
    "text": "Az Ön szervezete <b>{ $agentName }</b> segítségével szabályozza az érzékeny adatok megosztását. <a data-l10n-name=\"info\">Tudjon meg többet</a>",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516198,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/browser.ftl/?string=341208",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -50,9 +54,13 @@
    "source": "By continuing, you agree to the <a data-l10n-name=\"terms_of_use\">{ -brand-product-name } Terms of Use</a> and our <a data-l10n-name=\"privacy_notice\">Privacy Notice</a>. To help improve the browser, { -brand-product-name } sends diagnostic and interaction data to { -vendor-short-name }.",
    "original": "A folytatással elfogadja a <a data-l10n-name=\"terms_of_use\">{ -brand-product-name } felhasználási feltételeit</a> és az <a data-l10n-name=\"privacy_notice\">Adatvédelmi nyilatkozatunkat </a>. A böngésző fejlesztése érdekében a { -brand-product-name } diagnosztikai és használati adatokat küld a { -vendor-short-name } részére.",
    "text": "A folytatással elfogadja a <a data-l10n-name=\"terms_of_use\">{ -brand-product-name } felhasználási feltételeit</a> és az <a data-l10n-name=\"privacy_notice\">Adatvédelmi nyilatkozatunkat</a>. A böngésző fejlesztése érdekében a { -brand-product-name } diagnosztikai és használati adatokat küld a { -vendor-short-name } részére.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516199,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/newtab/onboarding.ftl/?string=339673",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -78,9 +86,13 @@
    "text": "Latin",
    "full_original": ".label = latin",
    "full_text": ".label = Latin",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516200,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/fonts.ftl/?string=177941",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -104,9 +116,13 @@
    "source": "These sites are blocked from asking to open app links, like email (mailto:). Remove a site to allow it to ask again.",
    "original": "Ezeknél a webhelyeknél blokkolva van, hogy alkalmazáshivatkozások – például az e-mailek (mailto:), megnyitását kérjék. Távolítson el egy webhelyet, hogy újra rákérdezzen.",
    "text": "Ezeknél a webhelyeknél blokkolva van, hogy alkalmazáshivatkozások – például az e-mailek (mailto:) – megnyitását kérjék. Távolítson el egy webhelyet, hogy újra rákérdezzen.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516201,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/permissions.ftl/?string=341745",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -132,9 +148,13 @@
    "text": "{ permissions-window2.style }",
    "full_original": ".style = { permissions-window2.style }\n.title = Beállítások –Helyi hálózati eszközök",
    "full_text": ".style = { permissions-window2.style }\n.title = Beállítások – Helyi hálózati eszközök",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516202,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/permissions.ftl/?string=321841",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -160,9 +180,13 @@
    "text": "A { -brand-product-name } javaslatainak használata",
    "full_original": ".label = A{ -brand-product-name } javaslatainak használata",
    "full_text": ".label = A { -brand-product-name } javaslatainak használata",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516203,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/preferences.ftl/?string=247839",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -186,9 +210,13 @@
    "source": "You’re signed out",
    "original": "Ön kijelentkezett.",
    "text": "Ön kijelentkezett",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516204,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/sync.ftl/?string=339639",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -212,9 +240,13 @@
    "source": "Yes, take me to %S",
    "original": "Igen, vigyél ide: %S",
    "text": "Igen, vigyen ide: %S",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516205,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/chrome/browser/browser.properties/?string=74512",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -239,9 +271,13 @@
    "source": "%MOZ_APP_DISPLAYNAME% is installing your updates and will start in a few moments…",
    "original": "A %MOZ_APP_DISPLAYNAME% telepíti a frissítéseket, és pár pillanat múlva elindul...",
    "text": "A %MOZ_APP_DISPLAYNAME% telepíti a frissítéseket, és pár pillanat múlva elindul…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516206,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/updater/updater.ini/?string=79133",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -267,9 +303,13 @@
    "source": "Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name=\"enter-key\">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name=\"run-shortcut\">{ $runShortcut }</span> to run.",
    "original": "Lépkedjen gyorsabban a kódban az új többsoros szerkesztőmóddal. Új sorok hozzáadásához használja a <span data-l10n-name=\"enter-key\">{ webconsole-enter-key }</span> ,a futtatáshoz pedig a <span data-l10n-name=\"run-shortcut\">{ $runShortcut }</span> billentyűkombinációt.",
    "text": "Dolgozzon gyorsabban a kódján az új többsoros szerkesztőmóddal. Új sorok hozzáadásához használja a <span data-l10n-name=\"enter-key\">{ webconsole-enter-key }</span>, a futtatáshoz pedig a <span data-l10n-name=\"run-shortcut\">{ $runShortcut }</span> billentyűkombinációt.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516208,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/shared/webconsole.ftl/?string=345666",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -293,9 +333,13 @@
    "source": "heading",
    "original": "fejléc",
    "text": "címsor",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516210,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/dom/chrome/accessibility/AccessFu.properties/?string=69351",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -319,9 +363,13 @@
    "source": "Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.",
    "original": "A szegélysugár túl nagy a \"dashed\" stílushoz (a korlát 100000px). Megjelenítés tömörként.",
    "text": "A szegélysugár túl nagy a „dashed” stílushoz (a korlát 100000px). Megjelenítés tömörként.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516212,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/dom/chrome/layout/css.properties/?string=153890",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -345,9 +393,13 @@
    "source": "Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.",
    "original": "A szegélysugár túl nagy a \"dotted\" stílushoz (a korlát 100000px). Megjelenítés tömörként.",
    "text": "A szegélysugár túl nagy a „dotted” stílushoz (a korlát 100000px). Megjelenítés tömörként.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516213,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/dom/chrome/layout/css.properties/?string=153988",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -371,9 +423,13 @@
    "source": "Details…",
    "original": "Részletek...",
    "text": "Részletek…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516215,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/crashreporter/crashreporter.ftl/?string=302472",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -397,9 +453,13 @@
    "source": "Resending reports that previously failed to send…",
    "original": "A korábban sikertelenül elküldött bejelentések újraküldése...",
    "text": "A korábban sikertelenül elküldött bejelentések újraküldése…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516217,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/crashreporter/crashreporter.ftl/?string=302479",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -423,9 +483,13 @@
    "source": "Submitting your report…",
    "original": "Bejelentés elküldése...",
    "text": "Bejelentés elküldése…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516216,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/crashreporter/crashreporter.ftl/?string=302508",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -449,9 +513,14 @@
    "source": "Consecutive Frames",
    "original": "Egymást követő keretek",
    "text": "Egymást követő képkockák",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "DNfnigf7oVvQ9Lxoi8ZOKJWZClM: <p>képkocka is used for image frames, but this is in the context of networking</p>",
+   "dismissal": "about-webrtc-consecutive-frames @ toolkit/toolkit/about/aboutWebrtc.ftl — pontoon-rejected (2026-11-30): rejected in Pontoon: DNfnigf7oVvQ9Lxoi8ZOKJWZClM: <p>képkocka is used for image frames, but this is in the context of networking</p>",
+   "pontoon_pk": 12516218,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/about/aboutWebrtc.ftl/?string=219900",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -475,9 +544,13 @@
    "source": "{$sel_1 ->} [windows] Exit { -brand-short-name } [other] Quit { -brand-short-name }",
    "original": "Kilép a { -brand-short-name }ból",
    "text": "Kilép a { -brand-short-name }ból",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516219,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/downloads/downloadUI.ftl/?string=344092",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -501,9 +574,13 @@
    "source": "Disconnect and reconnect to Wi-Fi.",
    "original": "Bontsa a kapcsolatot, majd kapcsolódjon újra a Wi–Fi-hez.",
    "text": "Bontsa a kapcsolatot, majd kapcsolódjon újra a Wi-Fi-hez.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516221,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/neterror/netError.ftl/?string=317641",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -527,9 +604,13 @@
    "source": "The Background Update task checks for updates to { -brand-short-name } when { -brand-short-name } is not running. This task is installed automatically by { -brand-short-name }, and is reinstalled when { -brand-short-name } runs. To disable this task, update the browser settings or the { -brand-short-name } enterprise policy setting “BackgroundAppUpdate”.",
    "original": "A háttérfrissítési feladat ellenőrzi a { -brand-short-name } frissítéseit , ha a { -brand-short-name } nem fut. A feladat automatikusan települ a { -brand-short-name }szal, a { -brand-short-name } futásakor pedig újratelepítésre kerül. A feladat letiltásához frissítse a böngészőbeállításokat, vagy a „BackgroundAppUpdate” { -brand-short-name } vállalati házirend-beállítást.",
    "text": "A háttérfrissítési feladat ellenőrzi a { -brand-short-name } frissítéseit, ha a { -brand-short-name } nem fut. A feladat automatikusan települ a { -brand-short-name }szal, a { -brand-short-name } futásakor pedig újratelepítésre kerül. A feladat letiltásához frissítse a böngészőbeállításokat, vagy a „BackgroundAppUpdate” { -brand-short-name } vállalati házirend-beállítást.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516223,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/updates/backgroundupdate.ftl/?string=222982",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }
