@@ -30,6 +30,9 @@
   "AddressToolbar.SearchEngine.A11y.Label.v128": "6b890ceb 20d25eb5 748f8905"
  },
  "Shared/Supporting Files/en-US.lproj/Alert.strings": {
+  "CreditCard.Alert.DeleteCard.Button.Title.v162": "0e150093 d438d1ec 7629a536",
+  "CreditCard.Alert.DeleteCard.Message.v162": "13f32d4c c4779f87 ec56b81b",
+  "CreditCard.Alert.DeleteCard.Title.v162": "a0728d90 fa985e86 994b36e3",
   "CreditCard.SnackBar.CancelRemoveCardButton.v112": "cbd4540e 871d661d 112443ff",
   "CreditCard.SnackBar.RemoveCardSublabel.v112": "08d39f91 04c3883d 1c0ff987",
   "CreditCard.SnackBar.RemoveCardTitle.v122": "a0728d90 c6fd7239 14084de8",
@@ -200,6 +203,9 @@
  },
  "Shared/Supporting Files/en-US.lproj/EditAddress.strings": {
   "Addresses.EditAddress.Alert.CancelButton.v129": "cbd4540e 871d661d 7a51e9d5",
+  "Addresses.EditAddress.Alert.DeleteButton.v162": "0e150093 d438d1ec be6a753f",
+  "Addresses.EditAddress.Alert.DeleteMessage.v162": "a21e18fc 0095414f 752e8812",
+  "Addresses.EditAddress.Alert.DeleteTitle.v162": "c3f6f3a9 8eb8b882 e4e1234a",
   "Addresses.EditAddress.Alert.Message.v129": "8ca43c8a be16377e 3156a97d",
   "Addresses.EditAddress.Alert.RemoveButton.v129": "0e150093 31282eee b77963b3",
   "Addresses.EditAddress.Alert.Title.v129": "9b85cdea f03aae38 b57407f1",
@@ -712,7 +718,7 @@
   "Onboarding.Modern.Customization.Toolbar.Top.Action.v145": "53a3701a aa262dc8 a641e0ce",
   "Onboarding.Modern.General.Skip.v145": "04afa294 dfb31eca b3fc33c5",
   "Onboarding.Modern.Sync.Description.v140": "873d39f6 f02aad54 4831baf7",
-  "Onboarding.Modern.Sync.Description.v145": "957e5e05 7db7427e 4a62418b",
+  "Onboarding.Modern.Sync.Description.v145": "863720b4 7db7427e 4a62418b",
   "Onboarding.Modern.Sync.SignIn.Action.v140": "245d445e cc45669a 3d498bde",
   "Onboarding.Modern.Sync.SignIn.Action.v145": "245d445e cc45669a 83e08f36",
   "Onboarding.Modern.Sync.Skip.Action.v140": "d54d56f0 73101efc 3d498bde",
@@ -1024,6 +1030,9 @@
   "Settings.DailyUsagePing.Link.v136": "dcf37add 8ed49578 499f17f6",
   "Settings.DailyUsagePing.Message.v135": "595f740a b9566ed2 393938ae",
   "Settings.DailyUsagePing.Title.v135": "c88ff39e 6f077d8c 2c3df373",
+  "Settings.Disconnect.Alert.Body.v162": "622a8326 d1bd6346 95441efa",
+  "Settings.Disconnect.Alert.Title.v162": "2eee30d4 1884f850 af7fc3cb",
+  "Settings.Disconnect.Button.Title.v162": "2eee30d4 1884f850 85654947",
   "Settings.FxA.Title.v119": "f38ba9ee f38ba9ee 52765c56",
   "Settings.Home.Option.Wallpaper.WrexhamBrandTitle.v155": "67eef2a3 67eef2a3 ef2597bc",
   "Settings.Notifications.SyncNotificationsStatus.v112": "802d08bf 16de91cb 719ae307",
@@ -1075,6 +1084,9 @@
   "Settings.Summarize.LanguageSection.WebsiteLanguageLabel.v149": "321d4133 9cd013c5 0f289bc1",
   "Settings.Summarize.SummarizePagesTitle.v142": "7b6fe005 3a353480 5aae76dd",
   "Settings.Summarize.Title.v142": "d1e9ace3 fe1b3b61 b2647706",
+  "Settings.Sync.UpdateBanner.Body.v162": "9c44d5e4 2707bd26 1aac85f7",
+  "Settings.Sync.UpdateBanner.LearnMore.v162": "b175dc42 8edf7739 0bd9ce98",
+  "Settings.Sync.UpdateBanner.Title.v162": "1e30c158 66b849fc 23513aa1",
   "Settings.TechnicalData.Link.v136": "dcf37add 8ed49578 4848f4af",
   "Settings.TechnicalData.Message.v136": "36e93927 c01eaa03 75ac98be",
   "Settings.TechnicalData.Title.v136": "d4572e3f 826e6388 309b2489",
@@ -1400,6 +1412,8 @@
  "Shared/en-US.lproj/ClearHistoryConfirm.strings": {
   "Cancel": "cbd4540e 871d661d 1f3be33e",
   "OK": "322b41af 322b41af e315af30",
+  "Settings.DataManagement.SyncedHistoryDeletion.Button.Title.v162": "0e150093 d438d1ec fe5a4790",
+  "Settings.DataManagement.SyncedHistoryDeletion.Message.v162": "3c1be9ed dd78c166 278b18e1",
   "This action will clear all of your private data, including history from your synced devices.": "0d77afca c9c0bf26 e9fff003"
  },
  "Shared/en-US.lproj/ClearPrivateData.strings": {
@@ -1447,6 +1461,7 @@
  "Shared/en-US.lproj/HistoryPanel.strings": {
   "Delete": "0e150093 d438d1ec 0e3ee84c",
   "LibraryPanel.History.AllTimeOption.v138": "35ed00d2 4da4aff4 192cb0e2",
+  "LibraryPanel.History.ClearHistorySheet.Title.v162": "3745ac0c 7ed619fd 4c56b44d",
   "LibraryPanel.History.LastFourWeeksOption.v138": "69c297aa fc921400 93399734",
   "LibraryPanel.History.LastHourOption.v138": "9d73fa40 dcbc189d 3975c5eb",
   "LibraryPanel.History.LastSevenDaysOption.v138": "2cbc136d 77102e9b 868c0b37",

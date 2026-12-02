@@ -1086,9 +1086,14 @@
    "source": "Location Unavailable",
    "original": "無法取得位置資訊",
    "text": "位置無法使用",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "dismissal": "VPN.LocationPicker.LocationUnavailableTitle.v162 @ Shared/Supporting Files/en-US.lproj/VPN.strings — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12515713,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox-for-ios/firefox-ios.xliff/?string=344521",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   }
  ]
 }

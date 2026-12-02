@@ -6,10 +6,10 @@
  },
  "apostrophe": {
   "straight": 0,
-  "typographic": 3
+  "typographic": 0
  },
  "dash": {
-  "em": 0,
+  "em": 1,
   "en": 1
  },
  "ellipsis": {
@@ -30,7 +30,6 @@
   "total": 0
  },
  "quotes": {
-  "curly-single": 3,
-  "guillemet": 17
+  "guillemet": 20
  }
 }

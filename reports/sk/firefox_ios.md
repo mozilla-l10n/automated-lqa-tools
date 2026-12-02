@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 20 of 2,013 |
+| **Strings reviewed this run** | 3 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,23 @@ Also for sk: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (3)
 
-_Nothing was fixed._
+- `Addresses.EditAddress.AutofillAddressPostTown.v129` — `sk/firefox-ios.xliff` — A spaced hyphen is used as a dash where the locale convention is the en dash.
+    - Current: `Pošta - mesto`
+    - Source: `Post town`
+    - Suggest: `Pošta – mesto`
+    - The sk conventions set the en dash as the house dash; a hyphen with spaces around it is typographically wrong here.
+- `Settings.Siri.SectionName` — `sk/firefox-ios.xliff` — A hyphen is used as a separating dash; the sk convention is the en dash.
+    - Current: `Siri - skratky`
+    - Source: `Siri Shortcuts`
+    - Suggest: `Siri – skratky`
+    - The sk convention uses the en dash; a spaced hyphen used as a dash breaks it.
+- `TopSites.RemovePage.Button` — `sk/firefox-ios.xliff` — A spaced hyphen is used as the separator where the locale convention calls for an en dash.
+    - Current: `Odstrániť stránku - %@`
+    - Source: `Remove page — %@`
+    - Suggest: `Odstrániť stránku – %@`
+    - The source uses a dash as the separator, and the sk house dash is the en dash. A hyphen with spaces around it is not the correct dash here.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -70,7 +84,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | quotes | `curly-single` 10, `curly-double` 4 | _mixed_ |
 | apostrophe | `typographic` 10 | **typographic** |
 | ellipsis | `char` 32 | **char** |
-| dash | `en` 5 | **en** |
+| dash | `en` 7 | **en** |
 | nbsp | `total` 6 | **total** |
 
 ---
@@ -81,7 +95,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (36)
+## 3. Open findings (33)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -98,7 +112,7 @@ _Also listed under their own category below._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 14 |
 | 3 | Degraded language (grammar, spelling, terminology) | 19 |
-| 4 | Cosmetic (typography, spacing) | 3 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -280,21 +294,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `Addresses.EditAddress.AutofillAddressPostTown.v129` — `sk/firefox-ios.xliff` — A spaced hyphen is used as a dash where the locale convention is the en dash.
-    - Current: `Pošta - mesto`
-    - Source: `Post town`
-    - Suggest: `Pošta – mesto`
-    - The sk conventions set the en dash as the house dash; a hyphen with spaces around it is typographically wrong here.
-- `Settings.Siri.SectionName` — `sk/firefox-ios.xliff` — A hyphen is used as a separating dash; the sk convention is the en dash.
-    - Current: `Siri - skratky`
-    - Source: `Siri Shortcuts`
-    - Suggest: `Siri – skratky`
-    - The sk convention uses the en dash; a spaced hyphen used as a dash breaks it.
-- `TopSites.RemovePage.Button` — `sk/firefox-ios.xliff` — A spaced hyphen is used as the separator where the locale convention calls for an en dash.
-    - Current: `Odstrániť stránku - %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Odstrániť stránku – %@`
-    - The source uses a dash as the separator, and the sk house dash is the en dash. A hyphen with spaces around it is not the correct dash here.
+_Nothing in this category._
 
 ---
 
@@ -322,6 +322,8 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (3)
 
-_Nothing fixed yet._
+- `Addresses.EditAddress.AutofillAddressPostTown.v129` — `sk/firefox-ios.xliff` — fixed 2026-12-02
+- `Settings.Siri.SectionName` — `sk/firefox-ios.xliff` — fixed 2026-12-02
+- `TopSites.RemovePage.Button` — `sk/firefox-ios.xliff` — fixed 2026-12-02

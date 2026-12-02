@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 15 of 2,003 |
+| **Strings reviewed this run** | 5 of 2,003 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,22 +18,37 @@ Also for el: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `Settings.Disconnect.Alert.Title.v162` — `el/firefox-ios.xliff` — The word "Nα" appears to start with a Latin N instead of the Greek capital Nu (Ν).
-    - Current: `Nα`
-    - Source: `Disconnect?`
-    - Suggest: `Να`
-    - Mixing scripts inside a Greek word breaks spell-checking, search and screen-reader pronunciation. The word should be spelled entirely in Greek letters.
-- `Settings.Disconnect.Button.Title.v162` — `el/firefox-ios.xliff` — The word "Nα" appears to start with a Latin N instead of the Greek capital Nu (Ν).
-    - Current: `Nα`
-    - Source: `Disconnect?`
-    - Suggest: `Να`
-    - Mixing scripts inside a Greek word breaks spell-checking, search and screen-reader pronunciation. The word should be spelled entirely in Greek letters.
+_No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (5)
 
-_Nothing was fixed._
+- `MainMenu.ToolsSection.Translation.AccessibilityLabels.TranslatedPage.v145` — `el/firefox-ios.xliff` — English title case carried over: the second word is capitalized, which Greek sentence case does not do.
+    - Current: `Μεταφρασμένη Σελίδα`
+    - Source: `Page Translated`
+    - Suggest: `Μεταφρασμένη σελίδα`
+    - Greek UI uses sentence case, and the same menu has 'Μετάφραση σελίδας' and 'Σύνοψη σελίδας' with a lowercase 'σελίδα'.
+- `TopSites.RemovePage.Button` — `el/firefox-ios.xliff` — Hyphen-minus used as separator where the source has a dash and the locale convention is the en dash.
+    - Current: `Αφαίρεση σελίδας - %@`
+    - Source: `Remove page — %@`
+    - Suggest: `Αφαίρεση σελίδας – %@`
+    - The en-US uses a dash (—) as separator; the el convention for dashes is the en dash (–), not a hyphen-minus.
+- `fi3W24-2GqvPe` — `el/firefox-ios.xliff` — Uses curly single quotes instead of the locale's guillemets.
+    - Current: `‘Μετάβαση στον αντιγραμμένο σύνδεσμο’`
+    - Source: `There are ${count} options matching ‘Go to Copied Link’.`
+    - Suggest: `«Μετάβαση στον αντιγραμμένο σύνδεσμο»`
+    - The locale convention is guillemets, and the sibling string fi3W24-eHmH1H and the PzSrmZ strings already use «»; this one is inconsistent.
+- `fi3W24-scEmjs` — `el/firefox-ios.xliff` — Uses curly single quotes instead of the locale's guillemets.
+    - Current: `‘Νέα ιδιωτική αναζήτηση’`
+    - Source: `There are ${count} options matching ‘New Private Search’.`
+    - Suggest: `«Νέα ιδιωτική αναζήτηση»`
+    - The locale convention is guillemets, and the sibling strings use «»; this one is inconsistent.
+- `fi3W24-xRJbBP` — `el/firefox-ios.xliff` — Uses curly single quotes instead of the locale's guillemets.
+    - Current: `‘Νέα αναζήτηση’`
+    - Source: `There are ${count} options matching ‘New Search’.`
+    - Suggest: `«Νέα αναζήτηση»`
+    - The locale convention is guillemets, and the sibling strings use «»; this one is inconsistent.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -89,10 +104,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 17, `curly-single` 3 | **guillemet** |
-| apostrophe | `typographic` 3 | **typographic** |
+| quotes | `guillemet` 20 | **guillemet** |
 | ellipsis | `char` 33 | **char** |
-| dash | `en` 1 | **en** |
+| dash | `em` 1, `en` 1 | _mixed_ |
 
 ---
 
@@ -102,7 +116,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (49)
+## 3. Open findings (44)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -119,7 +133,7 @@ _Also listed under their own category below._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 7 |
 | 3 | Degraded language (grammar, spelling, terminology) | 35 |
-| 4 | Cosmetic (typography, spacing) | 7 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -356,31 +370,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `MainMenu.ToolsSection.Translation.AccessibilityLabels.TranslatedPage.v145` — `el/firefox-ios.xliff` — English title case carried over: the second word is capitalized, which Greek sentence case does not do.
-    - Current: `Μεταφρασμένη Σελίδα`
-    - Source: `Page Translated`
-    - Suggest: `Μεταφρασμένη σελίδα`
-    - Greek UI uses sentence case, and the same menu has 'Μετάφραση σελίδας' and 'Σύνοψη σελίδας' with a lowercase 'σελίδα'.
-- `TopSites.RemovePage.Button` — `el/firefox-ios.xliff` — Hyphen-minus used as separator where the source has a dash and the locale convention is the en dash.
-    - Current: `Αφαίρεση σελίδας - %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Αφαίρεση σελίδας – %@`
-    - The en-US uses a dash (—) as separator; the el convention for dashes is the en dash (–), not a hyphen-minus.
-- `fi3W24-2GqvPe` — `el/firefox-ios.xliff` — Uses curly single quotes instead of the locale's guillemets.
-    - Current: `‘Μετάβαση στον αντιγραμμένο σύνδεσμο’`
-    - Source: `There are ${count} options matching ‘Go to Copied Link’.`
-    - Suggest: `«Μετάβαση στον αντιγραμμένο σύνδεσμο»`
-    - The locale convention is guillemets, and the sibling string fi3W24-eHmH1H and the PzSrmZ strings already use «»; this one is inconsistent.
-- `fi3W24-scEmjs` — `el/firefox-ios.xliff` — Uses curly single quotes instead of the locale's guillemets.
-    - Current: `‘Νέα ιδιωτική αναζήτηση’`
-    - Source: `There are ${count} options matching ‘New Private Search’.`
-    - Suggest: `«Νέα ιδιωτική αναζήτηση»`
-    - The locale convention is guillemets, and the sibling strings use «»; this one is inconsistent.
-- `fi3W24-xRJbBP` — `el/firefox-ios.xliff` — Uses curly single quotes instead of the locale's guillemets.
-    - Current: `‘Νέα αναζήτηση’`
-    - Source: `There are ${count} options matching ‘New Search’.`
-    - Suggest: `«Νέα αναζήτηση»`
-    - The locale convention is guillemets, and the sibling strings use «»; this one is inconsistent.
+_Nothing in this category._
 
 ---
 
@@ -408,6 +398,11 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (1)
+### Fixed to date (6)
 
+- `MainMenu.ToolsSection.Translation.AccessibilityLabels.TranslatedPage.v145` — `el/firefox-ios.xliff` — fixed 2026-12-02
+- `TopSites.RemovePage.Button` — `el/firefox-ios.xliff` — fixed 2026-12-02
+- `fi3W24-2GqvPe` — `el/firefox-ios.xliff` — fixed 2026-12-02
+- `fi3W24-scEmjs` — `el/firefox-ios.xliff` — fixed 2026-12-02
+- `fi3W24-xRJbBP` — `el/firefox-ios.xliff` — fixed 2026-12-02
 - `Onboarding.Modern.Customization.Toolbar.Description.v145` — `el/firefox-ios.xliff` — fixed 2026-10-26

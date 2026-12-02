@@ -169,7 +169,7 @@
   "CameraAccess.DisabledAlertMessage.v153": "1833fa20 a6d5aa3e 22850307"
  },
  "Shared/Supporting Files/en-US.lproj/ContextualHints.strings": {
-  "ContextualHints.FeltDeletion.Body.v122": "fe1ea996 bc9b006c ad456a71",
+  "ContextualHints.FeltDeletion.Body.v122": "f938e2d3 bc9b006c ad456a71",
   "ContextualHints.Toolbar.GoogleLens.Description.v154": "029323f9 b34060de 9b20dd7d",
   "ContextualHints.Toolbar.GoogleLens.Title.v154": "e8499555 8f769d06 de7355f5"
  },
@@ -2045,7 +2045,7 @@
   "Today": "c51d04e2 63b9f2e5 fe112148",
   "Toolbar.Menu.AccessibilityLabel": "eb059028 1403380f e286e8eb",
   "Toolbar.Menu.CloseAllTabs": "492b9cc8 5f9d1590 67ec860f",
-  "TopSites.RemovePage.Button": "4a5a200f d6901d52 5db8c580",
+  "TopSites.RemovePage.Button": "31e1734e d6901d52 5db8c580",
   "TranslationToastHandler.PromptTranslate.Cancel": "3476cc68 f4959fa8 e45494a8",
   "TranslationToastHandler.PromptTranslate.OK": "ce6882a5 6a70a0d3 5feb1425",
   "TranslationToastHandler.PromptTranslate.Title": "895c1da1 fd89890e be14fdc5",

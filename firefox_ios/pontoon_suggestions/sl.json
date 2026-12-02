@@ -896,9 +896,14 @@
    "source": "Indie. Non-profit. For good.",
    "original": "Neodvisni. Neprofitni. Za vedno.",
    "text": "Neodvisni. Neprofitni. Za dobro.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "Onboarding.IntroDescriptionPart1.v114 @ Shared/Supporting Files/en-US.lproj/Onboarding.strings — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; likely reason (inferred): Inference: the original was probably already acceptable. \"For good\" in the English source is a deliberate double meaning, and its usual idiomatic sense is \"permanently\", so \"Za vedno\" is a valid reading and the finding was wrong to treat it as a mistranslation.",
+   "pontoon_pk": 12515709,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=279539",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -923,9 +928,13 @@
    "source": "Your bookmarks, passwords, and more sync on any device. Everything’s protected with encryption, so only you can access it.",
    "original": "Vaši zaznamki, gesla in drugi podatki se sinhronizirajo s katerokoli drugo napravo. Vse je zaščiteno s šifriranjem, tako da imate dostop do njih samo vi.",
    "text": "Vaši zaznamki, gesla in drugi podatki se sinhronizirajo na katerikoli napravi. Vse je zaščiteno s šifriranjem, tako da imate dostop do njih samo vi.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515710,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=324407",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

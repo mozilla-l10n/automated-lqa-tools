@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 20 of 2,013 |
+| **Strings reviewed this run** | 1 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for en-GB: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `QuickAnswers.Errors.OK.v158` — `en-GB/firefox-ios.xliff` — "OK" has been changed to "Ok", which is not an en-GB adaptation and breaks the standard iOS button capitalisation.
+    - Current: `Ok`
+    - Source: `OK`
+    - Suggest: `OK`
+    - The source is "OK"; en-GB uses the same form. "Ok" is an unnecessary and non-standard alteration of a platform button label.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -80,7 +84,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (9)
+## 3. Open findings (6)
 
 
 | Impact | Meaning | Count |
@@ -88,7 +92,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 4 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -136,21 +140,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `Onboarding.Modern.Sync.Description.v145` — `en-GB/firefox-ios.xliff` — Oxford comma retained here while it is removed in the parallel strings elsewhere in this file.
-    - Current: `Your bookmarks, passwords, and more synchronise`
-    - Source: `Your bookmarks, passwords, and more sync on any device. Everything’s protected with encryption, so only you can access it.`
-    - Suggest: `Your bookmarks, passwords and more synchronise`
-    - The locale consistently drops the serial comma (e.g. Onboarding.Modern.Sync.Description.v140 "bookmarks, history and passwords", TermsOfUse.Description.v148 "Speedy, safe and"); this string is inconsistent with that adaptation.
-- `Onboarding.Sync.Description.v123` — `en-GB/firefox-ios.xliff` — Serial (Oxford) comma retained here while the same batch removes it in the parallel list string, an inconsistent en-GB punctuation adaptation.
-    - Current: `your passwords, bookmarks, and more`
-    - Source: `%@ encrypts your passwords, bookmarks, and more when you’re synced.`
-    - Suggest: `your passwords, bookmarks and more`
-    - Onboarding.Modern.TermsOfService.PrivacyPreferences.SendTechnicalDataDescription.v140 deliberately drops the serial commas ('hardware configuration and how you use', 'performance and stability'); this string keeps the en-US serial comma, so the file is inconsistent.
-- `QuickAnswers.Errors.OK.v158` — `en-GB/firefox-ios.xliff` — "OK" has been changed to "Ok", which is not an en-GB adaptation and breaks the standard iOS button capitalisation.
-    - Current: `Ok`
-    - Source: `OK`
-    - Suggest: `OK`
-    - The source is "OK"; en-GB uses the same form. "Ok" is an unnecessary and non-standard alteration of a platform button label.
+_Nothing in this category._
 
 ---
 
@@ -162,9 +152,10 @@ _Nothing dismissed._
 
 _One line each in `locales/en-GB/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (2)
 
-_Nothing closed by the fixer._
+- `Onboarding.Modern.Sync.Description.v145` — `en-GB/firefox-ios.xliff` — auto-suggest (2026-11-30, string ab158e1b): unreliable finding: The serial comma is copied from the en-US source, and dropping it in en-GB is optional style. The recorded conventions don't set a rule for it.
+- `Onboarding.Sync.Description.v123` — `en-GB/firefox-ios.xliff` — auto-suggest (2026-11-30, string b2586aff): unreliable finding: The serial comma is copied from the en-US source, and dropping it in en-GB is optional style. The recorded conventions don't set a rule for it.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/en-GB/dismissed.txt` brings the finding back now._
 
@@ -189,8 +180,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (3)
+### Fixed to date (4)
 
+- `QuickAnswers.Errors.OK.v158` — `en-GB/firefox-ios.xliff` — fixed 2026-12-02
 - `MainMenu.Account.AccessibilityLabels.MainButton.v132` — `Shared/Supporting Files/en.lproj/MainMenu.strings` — fixed 2026-09-01
 - `TabLocation.Share.A11y.Label.v119` — `Shared/Supporting Files/en.lproj/TabLocation.strings` — fixed 2026-09-01
 - `HistoryPanel.RecentlyClosedTabsButton.Title` — `Shared/en.lproj/Localizable.strings` — fixed 2026-09-01

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 28 of 2,013 |
+| **Strings reviewed this run** | 0 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -79,7 +79,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (107)
+## 3. Open findings (102)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -101,7 +101,7 @@ _Also listed under their own category below._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 59 |
 | 3 | Degraded language (grammar, spelling, terminology) | 42 |
-| 4 | Cosmetic (typography, spacing) | 6 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -504,36 +504,11 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `GoogleLens.Interstitial.LoadingLabel.v156` — `ja/firefox-ios.xliff` — ASCII three-dot ellipsis used where the source has a single ellipsis character.
-    - Current: `画像の検索結果を取得中...`
-    - Source: `Finding Image Results…`
-    - Suggest: `画像の検索結果を取得中…`
-    - The en-US uses the ellipsis character “…”; the target uses three ASCII periods.
-- `MainMenu.Submenus.Tools.ReportBrokenSite.Title.v133` — `ja/firefox-ios.xliff` — Three ASCII periods used instead of the ellipsis character present in the source.
-    - Current: `動作しないサイトを報告...`
-    - Source: `Report Broken Site…`
-    - Suggest: `動作しないサイトを報告…`
-    - The source uses the single ellipsis character “…”; the Japanese uses three ASCII dots.
-- `MainMenu.ToolsSection.FindInPage.Title.v131` — `ja/firefox-ios.xliff` — ASCII three-dot sequence used instead of the ellipsis character used elsewhere in the file.
-    - Current: `ページ内を検索...`
-    - Source: `Find in Page…`
-    - Suggest: `ページ内を検索…`
-    - Other strings in the same file (Translate Page…, Translated…) use the ellipsis character 「…」; this one uses three ASCII periods, an inconsistency on the same menu screen.
 - `WebCompatReporter.Preview.Data.PrivateBrowsingStatus.v155` — `ja/firefox-ios.xliff` — Stray space after the fullwidth colon.
     - Current: `プライベートブラウジングの状態： オンまたはオフ`
     - Source: `Private browsing status: on or off`
     - Suggest: `プライベートブラウジングの状態：オンまたはオフ`
     - A fullwidth colon already includes trailing spacing; the extra halfwidth space is a typographic defect in Japanese text.
-- `Menu.SharePageAction.Title` — `ja/firefox-ios.xliff` — ASCII three-dot ellipsis used where the source has a single ellipsis character.
-    - Current: `ページを共有...`
-    - Source: `Share Page With…`
-    - Suggest: `ページを共有…`
-    - The source uses the ellipsis character "…"; the Japanese uses three ASCII periods.
-- `TodayWidget.MoreTabsLabel` — `ja/firefox-ios.xliff` — ASCII three-dot sequence used instead of the ellipsis character present in the source.
-    - Current: `その他 %d 個...`
-    - Source: `+%d More…`
-    - Suggest: `その他 %d 個…`
-    - The en-US string uses the ellipsis character "…"; the target substitutes three ASCII periods.
 
 ---
 
@@ -545,9 +520,13 @@ _Nothing dismissed._
 
 _One line each in `locales/ja/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (5)
 
-_Nothing closed by the fixer._
+- `GoogleLens.Interstitial.LoadingLabel.v156` — `ja/firefox-ios.xliff` — auto-suggest (2026-11-30, string faa2849e): unreliable finding: Ellipsis usage in the ja tree is split (ASCII 20 vs char 12), so three ASCII dots are not a measurable defect.
+- `MainMenu.Submenus.Tools.ReportBrokenSite.Title.v133` — `ja/firefox-ios.xliff` — auto-suggest (2026-11-30, string a35924d9): unreliable finding: Ellipsis usage in the ja tree is split (ASCII 20 vs char 12), so three ASCII dots are not a measurable defect.
+- `MainMenu.ToolsSection.FindInPage.Title.v131` — `ja/firefox-ios.xliff` — auto-suggest (2026-11-30, string 577c0bfc): unreliable finding: Ellipsis usage in the ja tree is split (ASCII 20 vs char 12); no established convention to enforce.
+- `Menu.SharePageAction.Title` — `ja/firefox-ios.xliff` — auto-suggest (2026-11-30, string 96c1d498): unreliable finding: Ellipsis usage in the ja tree is split (ASCII 20 vs char 12), so three ASCII dots are not a measurable defect.
+- `TodayWidget.MoreTabsLabel` — `ja/firefox-ios.xliff` — auto-suggest (2026-11-30, string 45eed66c): unreliable finding: Ellipsis usage in the ja tree is split (ASCII 20 vs char 12), so three ASCII dots are not a measurable defect.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/ja/dismissed.txt` brings the finding back now._
 

@@ -54,13 +54,13 @@
    "source": "Save pages to your Reading List by tapping the book plus icon in the Reader View controls.",
    "original": "Zachowuj strony w czytelni stukając ikonę książki w widoku poprawionej czytelności.",
    "text": "Zachowuj strony w czytelni, stukając ikonę książki w widoku poprawionej czytelności.",
-   "status": "approved",
-   "status_date": "2026-10-15",
+   "status": "rejected",
+   "status_date": "2026-11-30",
    "comment": "",
    "pontoon_pk": 12282702,
    "pontoon_url": "https://pontoon.mozilla.org/pl/firefox-for-ios/firefox-ios.xliff/?string=68482",
-   "outcome": "approved",
-   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   }
  ]
 }

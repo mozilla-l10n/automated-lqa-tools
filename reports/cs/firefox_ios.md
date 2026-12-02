@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 20 of 2,013 |
+| **Strings reviewed this run** | 2 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,22 +18,22 @@ Also for cs: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `CreditCard.Alert.DeleteCard.Title.v162` — `cs/firefox-ios.xliff` — "Card" (credit card) is translated as "panel", which means a browser tab.
-    - Current: `Smazat panel?`
-    - Source: `Delete Card?`
-    - Suggest: `Smazat kartu?`
-    - The developer comment says the dialog deletes a saved credit card. "Panel" is the Czech Firefox term for a tab, so users would think they are deleting a tab.
-- `CreditCard.Alert.DeleteCard.Message.v162` — `cs/firefox-ios.xliff` — "Card" is translated as "panel" (tab) in the card deletion message.
-    - Current: `Panel bude odstraněn`
-    - Source: `This will delete the card from %@ on all of your synced devices.`
-    - Suggest: `Karta bude odstraněna`
-    - The source and the developer comment refer to a saved credit card. "Panel" means a browser tab, so the message names the wrong object.
+_No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `ContextualHints.FeltDeletion.Body.v122` — `cs/firefox-ios.xliff` — Em dash of the source replaced with a hyphen.
+    - Current: `soubory cookie - všechno`
+    - Source: `Tap here to start a fresh private session. Delete your history, cookies — everything.`
+    - Suggest: `soubory cookie – všechno`
+    - The source uses a dash (—); a plain hyphen with spaces is not a valid dash in Czech typography.
+- `TopSites.RemovePage.Button` — `cs/firefox-ios.xliff` — Em dash from the source replaced with a hyphen.
+    - Current: `Odebrat stránku - %@`
+    - Source: `Remove page — %@`
+    - Suggest: `Odebrat stránku — %@`
+    - The en-US string uses an em dash "Remove page — %@"; a plain hyphen surrounded by spaces is not correct Czech typography.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -78,7 +78,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `german-double` 15 | **german-double** |
 | ellipsis | `char` 32 | **char** |
-| dash | `em` 1, `en` 2 | _mixed_ |
+| dash | `em` 1, `en` 4 | **en** |
 
 ---
 
@@ -88,7 +88,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (93)
+## 3. Open findings (91)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -110,7 +110,7 @@ _Also listed under their own category below._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 55 |
 | 3 | Degraded language (grammar, spelling, terminology) | 35 |
-| 4 | Cosmetic (typography, spacing) | 3 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -548,16 +548,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `ContextualHints.FeltDeletion.Body.v122` — `cs/firefox-ios.xliff` — Em dash of the source replaced with a hyphen.
-    - Current: `soubory cookie - všechno`
-    - Source: `Tap here to start a fresh private session. Delete your history, cookies — everything.`
-    - Suggest: `soubory cookie – všechno`
-    - The source uses a dash (—); a plain hyphen with spaces is not a valid dash in Czech typography.
-- `TopSites.RemovePage.Button` — `cs/firefox-ios.xliff` — Em dash from the source replaced with a hyphen.
-    - Current: `Odebrat stránku - %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Odebrat stránku — %@`
-    - The en-US string uses an em dash "Remove page — %@"; a plain hyphen surrounded by spaces is not correct Czech typography.
+_Nothing in this category._
 
 ---
 
@@ -585,7 +576,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (2)
+### Fixed to date (4)
 
+- `ContextualHints.FeltDeletion.Body.v122` — `cs/firefox-ios.xliff` — fixed 2026-12-02
+- `TopSites.RemovePage.Button` — `cs/firefox-ios.xliff` — fixed 2026-12-02
 - `Bookmarks.Menu.DeletedBookmark.v131` — `cs/firefox-ios.xliff` — fixed 2026-10-17
 - `LiveActivity.Downloads.FileNameText.v138` — `cs/firefox-ios.xliff` — fixed 2026-10-17

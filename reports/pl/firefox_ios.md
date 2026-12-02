@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 29 of 2,013 |
+| **Strings reviewed this run** | 22 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,98 @@ Also for pl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (18)
 
-_Nothing was fixed._
+- `Bookmarks.Menu.DeletedBookmark.v131` — `pl/firefox-ios.xliff` — Past-tense toast confirmation "Deleted" rendered as the imperative command "Usuń" (Delete).
+    - Current: `Usuń „%@”`
+    - Source: `Deleted “%@”`
+    - Suggest: `Usunięto „%@”`
+    - The source is a toast shown after a bookmark has been deleted; Polish uses the imperative "Usuń" (Delete), turning a confirmation into a command. Compare the parallel toast strings using "Zachowano".
+- `Logins.PaymentMethods.DevicePasscodeRequired.Message.v124.v2` — `pl/firefox-ios.xliff` — "device passcode" rendered as "hasło urządzenia" here but as "kod urządzenia" in the parallel string in the same file.
+    - Current: `hasło urządzenia`
+    - Source: `To save and autofill credit cards, enable Face ID, Touch ID, or a device passcode.`
+    - Suggest: `kod urządzenia`
+    - The sibling string Logins.DevicePasscodeRequired.Message.v122 translates the same source phrase "a device passcode" as "kod urządzenia"; inconsistent terminology within the same file/feature.
+- `MainMenu.HeaderBanner.Subtitle.v142` — `pl/firefox-ios.xliff` — "Change anytime" is rendered as "You can undo it at any time", changing the meaning.
+    - Current: `Możesz cofnąć w każdej chwili.`
+    - Source: `Takes seconds. Change anytime.`
+    - Suggest: `Możesz to zmienić w każdej chwili.`
+    - The source says the setting can be changed at any time, not that the action can be undone/reverted.
+- `MainMenu.ToolsSection.AccessibilityLabels.Save.v133` — `pl/firefox-ios.xliff` — "Save" is rendered as "Zachowaj" here but as "Zapisz" in the parallel Save accessibility label, an inconsistency on the same menu.
+    - Current: `Podmenu Zachowaj`
+    - Source: `Save submenu`
+    - Suggest: `Podmenu Zapisz`
+    - MainMenu.ToolsSection.AccessibilityLabels.Save.v132 translates the same "Save" submenu name as "Zapisz"; the submenu label must use the same term as the menu item it names.
+- `Microsurvey.Survey.RadioButton.Unselected.AccessibilityLabel.v129` — `pl/firefox-ios.xliff` — "Nie zaznaczone" should be written as one word in Polish.
+    - Current: `Nie zaznaczone`
+    - Source: `Unselected`
+    - Suggest: `Niezaznaczone`
+    - In Polish, "nie" with an adjectival participle used as an attribute is written together: "niezaznaczone".
+- `Onboarding.Modern.TermsOfService.PrivacyPreferences.SendTechnicalDataDescription.v140` — `pl/firefox-ios.xliff` — Case agreement error in the coordinated noun phrase: "sposobu" should be "sposobie".
+    - Current: `konfiguracji sprzętowej i sposobu korzystania`
+    - Source: `Data about your device, hardware configuration, and how you use %1$@ helps improve features, performance, and stability for everyone. %2$@`
+    - Suggest: `konfiguracji sprzętowej i sposobie korzystania`
+    - "Informacje o" requires the locative case for all coordinated nouns (urządzeniu, konfiguracji, sposobie), but "sposobu" is genitive.
+- `Onboarding.Modern.Welcome.Title.v145` — `pl/firefox-ios.xliff` — "creepy trackers" translated with an odd intensifier; "koszmarnymi" means "nightmarish" rather than "creepy".
+    - Current: `Pożegnaj się z koszmarnymi elementami śledzącymi`
+    - Source: `Say goodbye to creepy trackers`
+    - Suggest: `Pożegnaj się z niepokojącymi elementami śledzącymi`
+    - "Creepy" means unsettling/invasive, not "nightmarish"; the same wording is reused from the ads string.
+- `Onboarding.TermsOfService.PrivacyPreferences.SendTechnicalDataDescription.v135` — `pl/firefox-ios.xliff` — Case agreement error: "sposobu korzystania" should be "sposobie korzystania" in the coordinated locative list.
+    - Current: `Informacje o Twoim urządzeniu, konfiguracji sprzętowej i sposobu korzystania`
+    - Source: `Data about your device, hardware configuration, and how you use %1$@ helps improve features, performance, and stability for everyone. %2$@`
+    - Suggest: `Informacje o Twoim urządzeniu, konfiguracji sprzętowej i sposobie korzystania`
+    - The preposition "o" governs the locative for all coordinated items (urządzeniu, konfiguracji, sposobie); "sposobu" is genitive and ungrammatical here.
+- `Onboarding.Wallpaper.SelectorTitle.v114` — `pl/firefox-ios.xliff` — Incorrect case/number after "Wypróbuj" — should be "odrobinę koloru".
+    - Current: `Wypróbuj odrobiny koloru`
+    - Source: `Try a splash of color`
+    - Suggest: `Wypróbuj odrobinę koloru`
+    - "Try a splash of color" is singular; the Polish verb "wypróbuj" requires the accusative singular "odrobinę", not the genitive/plural "odrobiny".
+- `PasswordGenerator.Description.v132` — `pl/firefox-ios.xliff` — Singular "your account" rendered as plural "swoje konta", mismatching the singular context.
+    - Current: `Chroń swoje konta za pomocą silnego, losowo wygenerowanego hasła.`
+    - Source: `Protect your account by using a strong, randomly generated password.`
+    - Suggest: `Chroń swoje konto za pomocą silnego, losowo wygenerowanego hasła.`
+    - The en-US source says "Protect your account" (singular) — the popup refers to the single account being created.
+- `Use your fingerprint to access Logins now.` — `pl/firefox-ios.xliff` — "Use your fingerprint" is rendered as "Use Touch ID", naming a brand the source does not mention.
+    - Current: `Użyj Touch ID, by uzyskać dostęp do danych logowania.`
+    - Source: `Use your fingerprint to access Logins now.`
+    - Suggest: `Użyj odcisku palca, by uzyskać dostęp do danych logowania.`
+    - The en-US says "Use your fingerprint"; the Polish substitutes the Apple brand name Touch ID, which the source does not state.
+- `FxAPush_DeviceDisconnected_body` — `pl/firefox-ios.xliff` — Wrong preposition: "odłączone do synchronizacji" instead of "od synchronizacji".
+    - Current: `Urządzenie „%@” zostało odłączone do synchronizacji`
+    - Source: `%@ has been successfully disconnected.`
+    - Suggest: `Urządzenie „%@” zostało odłączone od synchronizacji`
+    - The source says the device has been disconnected; Polish requires "odłączone od", and the parallel string FxAPush_DeviceDisconnected_UnknownDevice_body uses "od synchronizacji".
+- `LoginsHelper.SaveLogin.Button` — `pl/firefox-ios.xliff` — "Save Login" is rendered as "Zachowaj hasło" (Save password) instead of the login/credentials term.
+    - Current: `Zachowaj hasło`
+    - Source: `Save Login`
+    - Suggest: `Zachowaj dane logowania`
+    - The source says "Save Login"; the pl file elsewhere renders "logins" as "dane logowania" (see LoginsList.Title). "hasło" is the translation of "password".
+- `Save pages to your Reading List by tapping the book plus icon in the Reader View controls.` — `pl/firefox-ios.xliff` — "Book plus icon" is rendered as just "book icon", which points to a different control.
+    - Current: `stukając ikonę książki w widoku`
+    - Source: `Save pages to your Reading List by tapping the book plus icon in the Reader View controls.`
+    - Suggest: `stukając ikonę książki z plusem w widoku`
+    - The source names a specific "book plus" icon, which is not the plain book icon that opens Reader View (mentioned in the companion tip). Dropping "plus" points the user to the wrong icon.
+- `SentTab_TabArrivingNotification_WithDevice_title` — `pl/firefox-ios.xliff` — %@ is a device name, but the Polish says "from the program %@".
+    - Current: `Przychodząca karta z programu %@`
+    - Source: `Tab received from %@`
+    - Suggest: `Przychodząca karta z urządzenia %@`
+    - The developer comment states %@ is the device name; "z programu" (from the app) names the wrong thing.
+- `Settings.Passwords.FingerPrintReason.v103` — `pl/firefox-ios.xliff` — "Use your fingerprint" rendered as "Użyj Touch ID", naming a brand feature the source does not mention.
+    - Current: `Użyj Touch ID, by uzyskać dostęp do haseł.`
+    - Source: `Use your fingerprint to access passwords now.`
+    - Suggest: `Użyj odcisku palca, by uzyskać teraz dostęp do haseł.`
+    - The source says "Use your fingerprint to access passwords now."; the Polish substitutes the Touch ID brand name and drops "now".
+- `Settings.ShowLinkPreviews.Title` — `pl/firefox-ios.xliff` — "Show Link Previews" translated as "Wyświetlanie podglądu strony" (page preview) instead of link previews.
+    - Current: `Wyświetlanie podglądu strony`
+    - Source: `Show Link Previews`
+    - Suggest: `Wyświetlanie podglądu odnośników`
+    - The source and the related status string refer to previews of links (odnośniki), not of a page; the other strings in the same group use "odnośnika".
+- `Settings.Tabs.CustomizeTabsSection.InactiveTabsDescription.v101` — `pl/firefox-ios.xliff` — Missing comma closing the relative clause before the predicate.
+    - Current: `Karty, których nie odwiedzono od dwóch tygodni są przenoszone`
+    - Source: `Tabs you haven’t viewed for two weeks get moved to the inactive section.`
+    - Suggest: `Karty, których nie odwiedzono od dwóch tygodni, są przenoszone`
+    - Polish punctuation requires the subordinate clause to be closed with a comma before "są przenoszone".
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -70,7 +159,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | quotes | `polish-double` 22 | **polish-double** |
 | ellipsis | `char` 32 | **char** |
 | dash | `em` 6, `en` 1 | **em** |
-| nbsp | `total` 487, `before-punctuation` 12 | **total** |
+| nbsp | `total` 486, `before-punctuation` 12 | **total** |
 | register | `informal` 16 | **informal** |
 
 ---
@@ -81,14 +170,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (61)
+## 3. Open findings (43)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 36 |
-| 3 | Degraded language (grammar, spelling, terminology) | 25 |
+| 2 | Wrong content (says something other than the English) | 28 |
+| 3 | Degraded language (grammar, spelling, terminology) | 15 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -102,11 +191,6 @@ _Nothing in this category._
     - Source: `This lets Firefox transcribe your audio.`
     - Suggest: `Pozwoli to Firefoksowi zamieniać głos na tekst.`
     - The source describes an enabling permission ("This lets Firefox…"), consistent with the other permission strings translated as "Pozwoli to…"; the Polish asserts that Firefox already does this.
-- `Bookmarks.Menu.DeletedBookmark.v131` — `pl/firefox-ios.xliff` — Past-tense toast confirmation "Deleted" rendered as the imperative command "Usuń" (Delete).
-    - Current: `Usuń „%@”`
-    - Source: `Deleted “%@”`
-    - Suggest: `Usunięto „%@”`
-    - The source is a toast shown after a bookmark has been deleted; Polish uses the imperative "Usuń" (Delete), turning a confirmation into a command. Compare the parallel toast strings using "Zachowano".
 - `Settings.CustomizeFirefoxHome.PrivacyReport.v153` — `pl/firefox-ios.xliff` — "Privacy Report" translated as "Informacja o prywatności" (privacy notice/information) instead of a report.
     - Current: `Informacja o prywatności`
     - Source: `Privacy Report`
@@ -127,11 +211,6 @@ _Nothing in this category._
     - Source: `Add a name`
     - Suggest: `Dodaj nazwę`
     - The source only asks for a name on the card; the Polish demands both a given name and surname.
-- `MainMenu.HeaderBanner.Subtitle.v142` — `pl/firefox-ios.xliff` — "Change anytime" is rendered as "You can undo it at any time", changing the meaning.
-    - Current: `Możesz cofnąć w każdej chwili.`
-    - Source: `Takes seconds. Change anytime.`
-    - Suggest: `Możesz to zmienić w każdej chwili.`
-    - The source says the setting can be changed at any time, not that the action can be undone/reverted.
 - `NativeErrorPage.Wayback.Error.Description.v154` — `pl/firefox-ios.xliff` — The order of Wi-Fi and data connection is swapped relative to the source.
     - Current: `sprawdź połączenie z siecią komórkową lub Wi-Fi`
     - Source: `The site may be busy or unavailable. Try again later. If other pages won’t load, check your Wi-Fi or data connection. %@ can also search the Wayback Machine for an earlier version of this page.`
@@ -152,11 +231,6 @@ _Nothing in this category._
     - Source: `Manage settings`
     - Suggest: `Zarządzaj ustawieniami`
     - The source is a link button "Manage settings"; the Polish only says "Settings", losing the "manage" action (the v140 equivalent correctly uses "Zarządzaj").
-- `Onboarding.Modern.Welcome.Title.v145` — `pl/firefox-ios.xliff` — "creepy trackers" translated with an odd intensifier; "koszmarnymi" means "nightmarish" rather than "creepy".
-    - Current: `Pożegnaj się z koszmarnymi elementami śledzącymi`
-    - Source: `Say goodbye to creepy trackers`
-    - Suggest: `Pożegnaj się z niepokojącymi elementami śledzącymi`
-    - "Creepy" means unsettling/invasive, not "nightmarish"; the same wording is reused from the ads string.
 - `Onboarding.MultiDay.NotificationCard.BodyText.v159` — `pl/firefox-ios.xliff` — "Your privacy report" is rendered as generic "information about privacy", so the specific privacy report feature is lost.
     - Current: `informacje o prywatności, ochronie i wskazówki`
     - Source: `Get %@ protection updates, tips, and your privacy report.`
@@ -242,11 +316,6 @@ _Nothing in this category._
     - Source: `Add to Bookmarks`
     - Suggest: `Dodaj do zakładek`
     - The source names the Bookmarks collection; the paired string "Remove Bookmark" is "Usuń zakładkę", so the distinction is lost.
-- `Use your fingerprint to access Logins now.` — `pl/firefox-ios.xliff` — "Use your fingerprint" is rendered as "Use Touch ID", naming a brand the source does not mention.
-    - Current: `Użyj Touch ID, by uzyskać dostęp do danych logowania.`
-    - Source: `Use your fingerprint to access Logins now.`
-    - Suggest: `Użyj odcisku palca, by uzyskać dostęp do danych logowania.`
-    - The en-US says "Use your fingerprint"; the Polish substitutes the Apple brand name Touch ID, which the source does not state.
 - `Authentication required` — `pl/firefox-ios.xliff` — Title "Authentication required" is rendered as an instruction to enter username and password.
     - Current: `Podaj nazwę użytkownika i hasło`
     - Source: `Authentication required`
@@ -287,11 +356,6 @@ _Nothing in this category._
     - Source: `To use the AutoFill feature for Firefox, you must have a device passcode enabled.`
     - Suggest: `musi być włączony kod dostępu do urządzenia`
     - The source refers to the device passcode (screen-lock code); "kod urządzenia" is ambiguous and not the established term.
-- `LoginsHelper.SaveLogin.Button` — `pl/firefox-ios.xliff` — "Save Login" is rendered as "Zachowaj hasło" (Save password) instead of the login/credentials term.
-    - Current: `Zachowaj hasło`
-    - Source: `Save Login`
-    - Suggest: `Zachowaj dane logowania`
-    - The source says "Save Login"; the pl file elsewhere renders "logins" as "dane logowania" (see LoginsList.Title). "hasło" is the translation of "password".
 - `LoginsList.LoginsListSearchPlaceholder` — `pl/firefox-ios.xliff` — "Filter" is translated as "Szukaj" (Search).
     - Current: `Szukaj`
     - Source: `Filter`
@@ -307,31 +371,11 @@ _Nothing in this category._
     - Source: `Okay`
     - Suggest: `OK`
     - The source is the generic affirmative "Okay"; the Polish substitutes a different verb ("Restore"), changing the button text from the source wording.
-- `Save pages to your Reading List by tapping the book plus icon in the Reader View controls.` — `pl/firefox-ios.xliff` — "Book plus icon" is rendered as just "book icon", which points to a different control.
-    - Current: `stukając ikonę książki w widoku`
-    - Source: `Save pages to your Reading List by tapping the book plus icon in the Reader View controls.`
-    - Suggest: `stukając ikonę książki z plusem w widoku`
-    - The source names a specific "book plus" icon, which is not the plain book icon that opens Reader View (mentioned in the companion tip). Dropping "plus" points the user to the wrong icon.
-- `SentTab_TabArrivingNotification_WithDevice_title` — `pl/firefox-ios.xliff` — %@ is a device name, but the Polish says "from the program %@".
-    - Current: `Przychodząca karta z programu %@`
-    - Source: `Tab received from %@`
-    - Suggest: `Przychodząca karta z urządzenia %@`
-    - The developer comment states %@ is the device name; "z programu" (from the app) names the wrong thing.
 - `Settings.AddCustomEngine.SaveButtonText` — `pl/firefox-ios.xliff` — "Save" translated as "Gotowe" (Done).
     - Current: `Gotowe`
     - Source: `Save`
     - Suggest: `Zapisz`
     - The source is "Save" for the Save button when saving a custom search engine; "Gotowe" means "Done".
-- `Settings.Passwords.FingerPrintReason.v103` — `pl/firefox-ios.xliff` — "Use your fingerprint" rendered as "Użyj Touch ID", naming a brand feature the source does not mention.
-    - Current: `Użyj Touch ID, by uzyskać dostęp do haseł.`
-    - Source: `Use your fingerprint to access passwords now.`
-    - Suggest: `Użyj odcisku palca, by uzyskać teraz dostęp do haseł.`
-    - The source says "Use your fingerprint to access passwords now."; the Polish substitutes the Touch ID brand name and drops "now".
-- `Settings.ShowLinkPreviews.Title` — `pl/firefox-ios.xliff` — "Show Link Previews" translated as "Wyświetlanie podglądu strony" (page preview) instead of link previews.
-    - Current: `Wyświetlanie podglądu strony`
-    - Source: `Show Link Previews`
-    - Suggest: `Wyświetlanie podglądu odnośników`
-    - The source and the related status string refer to previews of links (odnośniki), not of a page; the other strings in the same group use "odnośnika".
 - `Settings.TrackingProtection.ProtectionLevelStandard.Description` — `pl/firefox-ios.xliff` — "some ad tracking" rendered as "pewne reklamy śledzące" (some tracking ads) instead of ad tracking.
     - Current: `Dopuszcza pewne reklamy śledzące`
     - Source: `Allows some ad tracking so websites function properly.`
@@ -345,46 +389,11 @@ _Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
-- `Microsurvey.Survey.RadioButton.Unselected.AccessibilityLabel.v129` — `pl/firefox-ios.xliff` — "Nie zaznaczone" should be written as one word in Polish.
-    - Current: `Nie zaznaczone`
-    - Source: `Unselected`
-    - Suggest: `Niezaznaczone`
-    - In Polish, "nie" with an adjectival participle used as an attribute is written together: "niezaznaczone".
-- `Onboarding.Modern.TermsOfService.PrivacyPreferences.SendTechnicalDataDescription.v140` — `pl/firefox-ios.xliff` — Case agreement error in the coordinated noun phrase: "sposobu" should be "sposobie".
-    - Current: `konfiguracji sprzętowej i sposobu korzystania`
-    - Source: `Data about your device, hardware configuration, and how you use %1$@ helps improve features, performance, and stability for everyone. %2$@`
-    - Suggest: `konfiguracji sprzętowej i sposobie korzystania`
-    - "Informacje o" requires the locative case for all coordinated nouns (urządzeniu, konfiguracji, sposobie), but "sposobu" is genitive.
-- `Onboarding.TermsOfService.PrivacyPreferences.SendTechnicalDataDescription.v135` — `pl/firefox-ios.xliff` — Case agreement error: "sposobu korzystania" should be "sposobie korzystania" in the coordinated locative list.
-    - Current: `Informacje o Twoim urządzeniu, konfiguracji sprzętowej i sposobu korzystania`
-    - Source: `Data about your device, hardware configuration, and how you use %1$@ helps improve features, performance, and stability for everyone. %2$@`
-    - Suggest: `Informacje o Twoim urządzeniu, konfiguracji sprzętowej i sposobie korzystania`
-    - The preposition "o" governs the locative for all coordinated items (urządzeniu, konfiguracji, sposobie); "sposobu" is genitive and ungrammatical here.
-- `Onboarding.Wallpaper.SelectorTitle.v114` — `pl/firefox-ios.xliff` — Incorrect case/number after "Wypróbuj" — should be "odrobinę koloru".
-    - Current: `Wypróbuj odrobiny koloru`
-    - Source: `Try a splash of color`
-    - Suggest: `Wypróbuj odrobinę koloru`
-    - "Try a splash of color" is singular; the Polish verb "wypróbuj" requires the accusative singular "odrobinę", not the genitive/plural "odrobiny".
-- `PasswordGenerator.Description.v132` — `pl/firefox-ios.xliff` — Singular "your account" rendered as plural "swoje konta", mismatching the singular context.
-    - Current: `Chroń swoje konta za pomocą silnego, losowo wygenerowanego hasła.`
-    - Source: `Protect your account by using a strong, randomly generated password.`
-    - Suggest: `Chroń swoje konto za pomocą silnego, losowo wygenerowanego hasła.`
-    - The en-US source says "Protect your account" (singular) — the popup refers to the single account being created.
-- `FxAPush_DeviceDisconnected_body` — `pl/firefox-ios.xliff` — Wrong preposition: "odłączone do synchronizacji" instead of "od synchronizacji".
-    - Current: `Urządzenie „%@” zostało odłączone do synchronizacji`
-    - Source: `%@ has been successfully disconnected.`
-    - Suggest: `Urządzenie „%@” zostało odłączone od synchronizacji`
-    - The source says the device has been disconnected; Polish requires "odłączone od", and the parallel string FxAPush_DeviceDisconnected_UnknownDevice_body uses "od synchronizacji".
 - `LibraryPanel.History.NoHistoryFound.v99` — `pl/firefox-ios.xliff` — "Nie odnaleziono historii" – missing search-result sense; should be "Nie znaleziono historii".
     - Current: `Nie odnaleziono historii`
     - Source: `No history found`
     - Suggest: `Nie znaleziono historii`
     - Standard Firefox wording for "No … found" in search results is "Nie znaleziono".
-- `Settings.Tabs.CustomizeTabsSection.InactiveTabsDescription.v101` — `pl/firefox-ios.xliff` — Missing comma closing the relative clause before the predicate.
-    - Current: `Karty, których nie odwiedzono od dwóch tygodni są przenoszone`
-    - Source: `Tabs you haven’t viewed for two weeks get moved to the inactive section.`
-    - Suggest: `Karty, których nie odwiedzono od dwóch tygodni, są przenoszone`
-    - Polish punctuation requires the subordinate clause to be closed with a comma before "są przenoszone".
 - `Bookmarks Menu` — `pl/firefox-ios.xliff` — "Menu Zakładki" is ungrammatical for the folder name "Bookmarks Menu".
     - Current: `Menu Zakładki`
     - Source: `Bookmarks Menu`
@@ -393,16 +402,6 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `Logins.PaymentMethods.DevicePasscodeRequired.Message.v124.v2` — `pl/firefox-ios.xliff` — "device passcode" rendered as "hasło urządzenia" here but as "kod urządzenia" in the parallel string in the same file.
-    - Current: `hasło urządzenia`
-    - Source: `To save and autofill credit cards, enable Face ID, Touch ID, or a device passcode.`
-    - Suggest: `kod urządzenia`
-    - The sibling string Logins.DevicePasscodeRequired.Message.v122 translates the same source phrase "a device passcode" as "kod urządzenia"; inconsistent terminology within the same file/feature.
-- `MainMenu.ToolsSection.AccessibilityLabels.Save.v133` — `pl/firefox-ios.xliff` — "Save" is rendered as "Zachowaj" here but as "Zapisz" in the parallel Save accessibility label, an inconsistency on the same menu.
-    - Current: `Podmenu Zachowaj`
-    - Source: `Save submenu`
-    - Suggest: `Podmenu Zapisz`
-    - MainMenu.ToolsSection.AccessibilityLabels.Save.v132 translates the same "Save" submenu name as "Zapisz"; the submenu label must use the same term as the menu item it names.
 - `Settings.AIControls.BlockAIEnhancementsTitle.v151` — `pl/firefox-ios.xliff` — "AI" is abbreviated as "SI", which is inconsistent with the other strings on the same screen that use "sztuczna inteligencja".
     - Current: `Blokuj ulepszenia SI`
     - Source: `Block AI Enhancements`
@@ -442,7 +441,25 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (2)
+### Fixed to date (20)
 
+- `Bookmarks.Menu.DeletedBookmark.v131` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `Logins.PaymentMethods.DevicePasscodeRequired.Message.v124.v2` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `MainMenu.HeaderBanner.Subtitle.v142` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `MainMenu.ToolsSection.AccessibilityLabels.Save.v133` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `Microsurvey.Survey.RadioButton.Unselected.AccessibilityLabel.v129` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `Onboarding.Modern.TermsOfService.PrivacyPreferences.SendTechnicalDataDescription.v140` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `Onboarding.Modern.Welcome.Title.v145` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `Onboarding.TermsOfService.PrivacyPreferences.SendTechnicalDataDescription.v135` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `Onboarding.Wallpaper.SelectorTitle.v114` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `PasswordGenerator.Description.v132` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `Use your fingerprint to access Logins now.` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `FxAPush_DeviceDisconnected_body` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `LoginsHelper.SaveLogin.Button` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `Save pages to your Reading List by tapping the book plus icon in the Reader View controls.` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `SentTab_TabArrivingNotification_WithDevice_title` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `Settings.Passwords.FingerPrintReason.v103` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `Settings.ShowLinkPreviews.Title` — `pl/firefox-ios.xliff` — fixed 2026-12-02
+- `Settings.Tabs.CustomizeTabsSection.InactiveTabsDescription.v101` — `pl/firefox-ios.xliff` — fixed 2026-12-02
 - `Open articles in Reader View by tapping the book icon when it appears in the title bar.` — `pl/firefox-ios.xliff` — fixed 2026-10-17
 - `Save pages to your Reading List by tapping the book plus icon in the Reader View controls.` — `pl/firefox-ios.xliff` — fixed 2026-10-17

@@ -17,3 +17,4 @@
 # sentence in conventions.md so the reviewer never raises it.
 Settings.Notifications.TipsAndFeaturesNotificationsStatus.v112 @ Shared/Supporting Files/en-US.lproj/Settings.strings — auto-suggest (2026-11-30, string d9e9f14c): The placeholder is the brand name Firefox, which ends in a pronounced consonant, and Hungarian spelling attaches suffixes to such names directly ("Firefoxból"); a hyphen is only used after a silent final letter, abbreviations or numbers.
 Settings.Search.Suggest.ShowNonSponsoredSuggestions.Description.v124.v2 @ Shared/Supporting Files/en-US.lproj/Settings.strings — auto-suggest (2026-11-30, string fdf8a299): Firefox ends in a pronounced consonant, so the suffix attaches directly ("Firefoxtól"); Hungarian orthography does not require a hyphen here.
+DefaultBrowserCard.Button.v2 @ Shared/en-US.lproj/Default Browser.strings — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear

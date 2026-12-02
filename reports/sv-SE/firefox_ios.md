@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 20 of 2,013 |
+| **Strings reviewed this run** | 0 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for sv-SE: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `Settings.Sync.UpdateBanner.Title.v162` — `sv-SE/firefox-ios.xliff` — The banner title "Sync Update" is translated as an instruction ("Synchronize update") instead of a noun phrase announcing a change to sync.
-    - Current: `Synkronisera uppdatering`
-    - Source: `Sync Update`
-    - Suggest: `Synkroniseringsuppdatering`
-    - The developer comment says this banner announces that sync choices now apply only to this device. So "Sync Update" is a noun phrase meaning "an update about sync". "Synkronisera uppdatering" reads in Swedish as the imperative "Synchronize (the) update", which says something different.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -84,7 +80,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (50)
+## 3. Open findings (49)
 
 
 | Impact | Meaning | Count |
@@ -92,7 +88,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 18 |
 | 3 | Degraded language (grammar, spelling, terminology) | 31 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -354,11 +350,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `Bookmarks.Menu.DeletedBookmark.v131` — `sv-SE/firefox-ios.xliff` — Uses English-style curly quotes instead of the locale's straight double quotes.
-    - Current: `Tog bort “%@”`
-    - Source: `Deleted “%@”`
-    - Suggest: `Tog bort "%@"`
-    - The sv-SE convention is straight double quotes, and sibling toasts in the same file use "…". The “…” pairing is English style and inconsistent here.
+_Nothing in this category._
 
 ---
 
@@ -370,9 +362,9 @@ _Nothing dismissed._
 
 _One line each in `locales/sv-SE/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `Bookmarks.Menu.DeletedBookmark.v131` — `sv-SE/firefox-ios.xliff` — auto-suggest (2026-11-30, string 96d92e02): The en-US source itself uses the same curly quotes “%@”, so the translation faithfully mirrors its source; straight quotes are only a loose majority (10 vs 4) in the sv-SE tree.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/sv-SE/dismissed.txt` brings the finding back now._
 

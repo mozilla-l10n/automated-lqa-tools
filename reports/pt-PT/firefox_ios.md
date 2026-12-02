@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 20 of 2,013 |
+| **Strings reviewed this run** | 2 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,18 @@ Also for pt-PT: [Firefox for Android](android.md) · [Firefox](firefox.md)
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `Settings.PrivacyNotice.Title.v137` — `pt-PT/firefox-ios.xliff` — A settings menu title ends with a stray full stop.
+    - Current: `Informação de privacidade.`
+    - Source: `Privacy Notice`
+    - Suggest: `Informação de privacidade`
+    - The en-US title "Privacy Notice" has no ending punctuation, and none of the other settings titles have one.
+- `TopSites.RemovePage.Button` — `pt-PT/firefox-ios.xliff` — A hyphen-minus is used where the source has a dash; the pt-PT house dash is the en dash.
+    - Current: `Remover página - %@`
+    - Source: `Remove page — %@`
+    - Suggest: `Remover página – %@`
+    - The en-US uses an em dash as a separator. The pt-PT conventions use the en dash as the house dash, so a plain hyphen with spaces around it is the wrong character.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -70,7 +79,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | quotes | `curly-single` 10, `curly-double` 4 | _mixed_ |
 | apostrophe | `typographic` 10 | **typographic** |
 | ellipsis | `char` 32 | **char** |
-| dash | `em` 1, `en` 4 | **en** |
+| dash | `em` 2, `en` 4 | _mixed_ |
 
 ---
 
@@ -80,7 +89,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (65)
+## 3. Open findings (57)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -97,7 +106,7 @@ _Also listed under their own category below._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 17 |
 | 3 | Degraded language (grammar, spelling, terminology) | 35 |
-| 4 | Cosmetic (typography, spacing) | 13 |
+| 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -374,51 +383,16 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `BrowserDataTransfer.Settings.SupportedDataFooter.v160` — `pt-PT/firefox-ios.xliff` — Has a comma before "e" at the end of the list, copied from English.
-    - Current: `histórico, e listas de leitura`
-    - Source: `Bring bookmarks, history, and reading lists into %1$@, or send your %1$@ data to another browser.`
-    - Suggest: `histórico e listas de leitura`
-    - Portuguese does not put a comma before "e" closing a simple list.
 - `CreditCard.EditCard.ViewCreditCardTitle.v116` — `pt-PT/firefox-ios.xliff` — This title uses title case, unlike the sentence-case titles on the same screen.
     - Current: `Ver Cartão`
     - Source: `View Card`
     - Suggest: `Ver cartão`
     - Similar titles in the same file use sentence case ("Adicionar cartão", "Remover cartão", "Número do cartão"), and pt-PT normally does not capitalise common nouns like this.
-- `QuickAnswers.OptInRedesign.NothingGetsSavedDescription.v158` — `pt-PT/firefox-ios.xliff` — Portuguese doesn't put a comma before 'ou' at the end of a list.
-    - Current: `perguntas, ou respostas`
-    - Source: `We don’t store your voice, questions, or answers.`
-    - Suggest: `perguntas ou respostas`
-    - The serial comma comes from English and is wrong in Portuguese.
 - `CreditCard.Settings.AddCard.AccessibilityLabel.v121` — `pt-PT/firefox-ios.xliff` — English title case was copied into the Portuguese label, so "Cartão" has a capital letter it shouldn't.
     - Current: `Adicionar Cartão`
     - Source: `Add Card`
     - Suggest: `Adicionar cartão`
     - pt-PT uses lowercase here, and every other card and address label on this screen does too, e.g. "Guardar cartões no %@" and "Gerir cartões".
-- `QuickAnswers.Settings.Footer.v158` — `pt-PT/firefox-ios.xliff` — The English serial comma was carried over before "ou", which isn't correct punctuation in Portuguese.
-    - Current: `perguntas, ou respostas`
-    - Source: `Ask out loud and get short answers. We don’t store your voice, questions, or answers.`
-    - Suggest: `perguntas ou respostas`
-    - Portuguese doesn't put a comma before the "ou" that ends a simple list.
-- `Settings.BoolSetting.LearnMoreAction.v157` — `pt-PT/firefox-ios.xliff` — English-style title case is used; pt-PT uses sentence case, as in the other "Saber mais" strings in this file.
-    - Current: `Saber Mais`
-    - Source: `Learn More`
-    - Suggest: `Saber mais`
-    - Inconsistent with the other "Saber mais" strings in this file and with pt-PT capitalisation conventions.
-- `Settings.Browsing.AdBlocker.Title.v155` — `pt-PT/firefox-ios.xliff` — English-style title case is used in the setting title; pt-PT uses sentence case.
-    - Current: `Bloqueador de Anúncios`
-    - Source: `Ad Blocker`
-    - Suggest: `Bloqueador de anúncios`
-    - Other setting titles in this file use sentence case (e.g. "Bloquear melhorias da IA").
-- `Settings.PrivacyNotice.Title.v137` — `pt-PT/firefox-ios.xliff` — A settings menu title ends with a stray full stop.
-    - Current: `Informação de privacidade.`
-    - Source: `Privacy Notice`
-    - Suggest: `Informação de privacidade`
-    - The en-US title "Privacy Notice" has no ending punctuation, and none of the other settings titles have one.
-- `QuickActions.CombineWindows.Title.v155` — `pt-PT/firefox-ios.xliff` — The label capitalises every word, while sibling quick-action labels use sentence case.
-    - Current: `Combinar Janelas`
-    - Source: `Combine Windows`
-    - Suggest: `Combinar janelas`
-    - Other labels in this file use pt-PT sentence case ("Fechar separador", "Abrir último marcador").
 - `Bookmarks.NewFolder.Label` — `pt-PT/firefox-ios.xliff` — "Pasta" is capitalised, unlike the sentence-case bookmark labels around it.
     - Current: `Nova Pasta`
     - Source: `New Folder`
@@ -434,19 +408,19 @@ _Nothing in this category._
     - Source: `Send Link to Device`
     - Suggest: `Enviar ligação para o dispositivo`
     - Portuguese doesn't capitalise every word in a label. The other action labels here (e.g. "Adicionar à lista de leitura") use sentence case.
-- `TopSites.RemovePage.Button` — `pt-PT/firefox-ios.xliff` — A hyphen-minus is used where the source has a dash; the pt-PT house dash is the en dash.
-    - Current: `Remover página - %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Remover página – %@`
-    - The en-US uses an em dash as a separator. The pt-PT conventions use the en dash as the house dash, so a plain hyphen with spaces around it is the wrong character.
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (6)
 
-_Nothing dismissed._
+- `BrowserDataTransfer.Settings.SupportedDataFooter.v160` — `pt-PT/firefox-ios.xliff` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
+- `QuickActions.CombineWindows.Title.v155` — `pt-PT/firefox-ios.xliff` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
+- `QuickAnswers.OptInRedesign.NothingGetsSavedDescription.v158` — `pt-PT/firefox-ios.xliff` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
+- `QuickAnswers.Settings.Footer.v158` — `pt-PT/firefox-ios.xliff` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
+- `Settings.BoolSetting.LearnMoreAction.v157` — `pt-PT/firefox-ios.xliff` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
+- `Settings.Browsing.AdBlocker.Title.v155` — `pt-PT/firefox-ios.xliff` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/pt-PT/dismissed.txt`. Delete the line and the finding returns._
 
@@ -466,8 +440,10 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (3)
+### Fixed to date (5)
 
+- `Settings.PrivacyNotice.Title.v137` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-02
+- `TopSites.RemovePage.Button` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-02
 - `FirefoxHome.PrivacyNotice.Body.Markdown.v160` — `pt-PT/firefox-ios.xliff` — fixed 2026-11-08
 - `FirefoxHome.PrivacyNotice.Body.Markdown.v160` — `pt-PT/firefox-ios.xliff` — fixed 2026-11-08
 - `FirefoxHome.PrivacyNotice.Headline.v160` — `pt-PT/firefox-ios.xliff` — fixed 2026-11-08

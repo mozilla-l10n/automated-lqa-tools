@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 20 of 2,013 |
+| **Strings reviewed this run** | 2 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,22 @@ Also for ru: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `Settings.DataManagement.SyncedHistoryDeletion.Message.v162` — `ru/firefox-ios.xliff` — The pronoun «Он» is masculine, but it refers back to the neuter noun «действие».
-    - Current: `Он не будет удалять данные на этих устройствах.`
-    - Source: `This deletes the selected data from this device, including browsing history synced from other devices. It won’t delete data on those devices.`
-    - Suggest: `Оно не удалит данные на этих устройствах.`
-    - The first sentence's subject is «Это действие», which is neuter, so the next sentence must use «Оно». «Он» is a gender agreement error.
+_No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `Could not add page to Reading List. Maybe it’s already there?` — `ru/firefox-ios.xliff` — Missing comma after the introductory phrase «Может быть».
+    - Current: `Может быть она уже там?`
+    - Source: `Could not add page to Reading List. Maybe it’s already there?`
+    - Suggest: `Может быть, она уже там?`
+    - In Russian, «может быть» as a parenthetical requires a comma before the clause it introduces.
+- `TopSites.RemovePage.Button` — `ru/firefox-ios.xliff` — En dash/hyphen used where the source and locale convention use an em dash.
+    - Current: `Удалить страницу – %@`
+    - Source: `Remove page — %@`
+    - Suggest: `Удалить страницу — %@`
+    - Source uses an em dash (—) and the locale's house dash is the em dash.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -73,7 +78,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `guillemet` 23 | **guillemet** |
 | ellipsis | `char` 32 | **char** |
-| dash | `em` 6, `en` 1 | **em** |
+| dash | `em` 7 | **em** |
 | register | `informal` 90, `formal` 306 | **formal** |
 
 ---
@@ -84,7 +89,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (90)
+## 3. Open findings (88)
 
 
 | Impact | Meaning | Count |
@@ -92,7 +97,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 39 |
 | 3 | Degraded language (grammar, spelling, terminology) | 48 |
-| 4 | Cosmetic (typography, spacing) | 3 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -549,16 +554,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `Could not add page to Reading List. Maybe it’s already there?` — `ru/firefox-ios.xliff` — Missing comma after the introductory phrase «Может быть».
-    - Current: `Может быть она уже там?`
-    - Source: `Could not add page to Reading List. Maybe it’s already there?`
-    - Suggest: `Может быть, она уже там?`
-    - In Russian, «может быть» as a parenthetical requires a comma before the clause it introduces.
-- `TopSites.RemovePage.Button` — `ru/firefox-ios.xliff` — En dash/hyphen used where the source and locale convention use an em dash.
-    - Current: `Удалить страницу – %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Удалить страницу — %@`
-    - Source uses an em dash (—) and the locale's house dash is the em dash.
+_Nothing in this category._
 
 ---
 
@@ -586,6 +582,8 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (1)
+### Fixed to date (3)
 
+- `Could not add page to Reading List. Maybe it’s already there?` — `ru/firefox-ios.xliff` — fixed 2026-12-02
+- `TopSites.RemovePage.Button` — `ru/firefox-ios.xliff` — fixed 2026-12-02
 - `Open & Fill` — `ru/firefox-ios.xliff` — fixed 2026-09-21

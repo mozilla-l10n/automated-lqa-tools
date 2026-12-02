@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 20 of 2,013 |
+| **Strings reviewed this run** | 1 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for de: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `Onboarding.Sync.Title.v120` — `de/firefox-ios.xliff` — Source says data stays encrypted when switching devices; German turns it into an instruction to encrypt your data.
+    - Current: `Verschlüsseln Sie Ihre Daten, wenn Sie geräteübergreifend arbeiten`
+    - Source: `Stay encrypted when you hop between devices`
+    - Suggest: `Bleiben Sie verschlüsselt, wenn Sie zwischen Geräten wechseln`
+    - "Stay encrypted when you hop between devices" describes the app's behaviour; the German asks the user to encrypt their data themselves.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -70,7 +74,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | quotes | `german-double` 17 | **german-double** |
 | ellipsis | `char` 32 | **char** |
 | dash | `en` 8 | **en** |
-| register | `formal` 489 | **formal** |
+| register | `formal` 488 | **formal** |
 
 ---
 
@@ -80,13 +84,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (3)
+## 3. Open findings (2)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 2 |
+| 2 | Wrong content (says something other than the English) | 1 |
 | 3 | Degraded language (grammar, spelling, terminology) | 1 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -101,11 +105,6 @@ _Nothing in this category._
     - Source: `Firefox uses your microphone to record and upload audio.`
     - Suggest: `Firefox verwendet Ihr Mikrofon, um Audioaufnahmen aufzuzeichnen und hochzuladen.`
     - The source refers to audio generally, not specifically speech; "Sprachaufnahmen aufnehmen" is also tautological.
-- `Onboarding.Sync.Title.v120` — `de/firefox-ios.xliff` — Source says data stays encrypted when switching devices; German turns it into an instruction to encrypt your data.
-    - Current: `Verschlüsseln Sie Ihre Daten, wenn Sie geräteübergreifend arbeiten`
-    - Source: `Stay encrypted when you hop between devices`
-    - Suggest: `Bleiben Sie verschlüsselt, wenn Sie zwischen Geräten wechseln`
-    - "Stay encrypted when you hop between devices" describes the app's behaviour; the German asks the user to encrypt their data themselves.
 - `PrivacyDashboard.TotalTrackersBlockedSince.v155` — `de/firefox-ios.xliff` — The celebratory emoji present in the source is dropped from the translation.
     - Current: `%1$@ seit %2$@`
     - Source: `%1$@ since %2$@ 🎉`
@@ -181,8 +180,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (53)
+### Fixed to date (54)
 
+- `Onboarding.Sync.Title.v120` — `de/firefox-ios.xliff` — fixed 2026-12-02
 - `Addresses.EditAddress.AutofillAddressState.v129` — `de/firefox-ios.xliff` — fixed 2026-11-09
 - `Engagement.Notification.Treatment.B.Body.v114` — `de/firefox-ios.xliff` — fixed 2026-11-09
 - `Menu.EnhancedTrackingProtection.Details.TrackersStandardModeFooterText.v150` — `de/firefox-ios.xliff` — fixed 2026-11-09
@@ -222,4 +222,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `Upgrade.Welcome.Description.v114` — `de/firefox-ios.xliff` — fixed 2026-11-03
 - `WebCompatReporter.Preview.Data.PixelDensity.v155` — `de/firefox-ios.xliff` — fixed 2026-11-03
 - `WebCompatReporter.SubOption.CaptionsMissing.v154` — `de/firefox-ios.xliff` — fixed 2026-11-03
-- `Menu.ZoomPage.DecreaseZoom.AccessibilityLabel.v113` — `de/firefox-ios.xliff` — fixed 2026-11-03
