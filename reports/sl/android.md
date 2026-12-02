@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,534 |
+| **Strings reviewed this run** | 2 of 2,534 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for sl: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `certificate_details_panel_issued_to_label` — `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — The preposition "to" is missing, so the label reads "Certificate issued:" instead of "Certificate issued to:".
+    - Current: `Potrdilo izdano:`
+    - Source: `Certificate issued to:`
+    - Suggest: `Potrdilo izdano za:`
+    - The label introduces the organisation the certificate was issued to. Without "za", the Slovenian reads like an issue date or status. It no longer introduces the recipient.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -46,7 +50,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,534 |
-| Missing strings | 106 |
+| Missing strings | 141 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,14 +66,15 @@ _Nothing retired._
 
 ### Completeness
 
-**106 strings** are not translated yet, concentrated in:
+**141 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — 53
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sl/strings.xml` — 19
+- `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — 72
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sl/strings.xml` — 34
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-sl/strings.xml` — 18
 - `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-sl/strings.xml` — 5
 - `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sl/strings.xml` — 5
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-sl/strings.xml` — 5
+- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-sl/strings.xml` — 1
 - `mozilla-mobile/android-components/components/compose/awesomebar/src/main/res/values-sl/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
@@ -95,13 +100,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (1)
+## 3. Open findings (0)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 1 |
+| 2 | Wrong content (says something other than the English) | 0 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -111,11 +116,7 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `certificate_details_panel_issued_to_label` — `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — The preposition "to" is missing, so the label reads "Certificate issued:" instead of "Certificate issued to:".
-    - Current: `Potrdilo izdano:`
-    - Source: `Certificate issued to:`
-    - Suggest: `Potrdilo izdano za:`
-    - The label introduces the organisation the certificate was issued to. Without "za", the Slovenian reads like an issue date or status. It no longer introduces the recipient.
+_Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
@@ -199,8 +200,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (45)
+### Fixed to date (46)
 
+- `certificate_details_panel_issued_to_label` — `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — fixed 2026-12-02
 - `mozac_browser_errorpages_file_not_found_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sl/strings.xml` — fixed 2026-11-16
 - `mozac_feature_addons_permissions_data_collection_technicalAndInteraction_long_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sl/strings.xml` — fixed 2026-11-16
 - `mozac_feature_addons_permissions_trial_ml_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sl/strings.xml` — fixed 2026-11-16
@@ -240,4 +242,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `preferences_search_browsing_history` — `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — fixed 2026-11-05
 - `protection_panel_banner_not_protected_description` — `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — fixed 2026-11-05
 - `setup_checklist_subtitle_5_steps_third_step` — `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — fixed 2026-11-05
-- `setup_checklist_task_explore_extensions` — `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — fixed 2026-11-05

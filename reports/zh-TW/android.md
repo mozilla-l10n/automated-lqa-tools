@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 17 of 2,640 |
+| **Strings reviewed this run** | 41 of 2,675 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,31 @@ Also for zh-TW: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (2)
 
-- `ip_protection_settings_message_dismiss` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — The accessibility description for the dismiss/close button is rendered as 知道了！("Got it!") instead of describing the close action.
+- `mozac_compose_base_cfr_dismiss_button_content_description` — `mozilla-mobile/android-components/components/compose/base/src/main/res/values-zh-rTW/strings.xml` — Screen-reader description of the close button is rendered as "Got it!" instead of describing the dismiss/close action.
     - Current: `知道了！`
     - Source: `Dismiss`
     - Suggest: `關閉`
-    - Per the developer comment this is a screen-reader description for a button that closes banners without triggering any effect; "Dismiss" should describe the control (close), not an acknowledgement phrase with an exclamation mark.
+    - The comment says this is the content description for the close button of a CFR tooltip; "Dismiss" should describe the control (close/dismiss), not an acknowledgement phrase like "Got it!".
+- `ip_protection_data_limit_value_styled` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — The total monthly allowance is labelled 可用 (available), which clashes with the remaining amount shown next to it.
+    - Current: `可用 %2$.1f GB，`
+    - Source: `{ <b> }%1$.1f GB{ </b> } of %2$.1f GB left`
+    - Suggest: `共 %2$.1f GB，`
+    - %2$ is the total monthly allowance (e.g. 50.0) and %1$ is the remaining amount. 可用 reads as "available", so the text says 50 GB available and 8.3 GB left at the same time. Saying it as a total (共) keeps the source meaning.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `mozac_menu_customize_hide` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rTW/strings.xml` — "Section" is rendered as 段落 (paragraph) here, while every other customize-menu string uses 區段.
+    - Current: `隱藏段落`
+    - Source: `Hide section`
+    - Suggest: `隱藏區段`
+    - The other strings on this screen (named and unnamed section, moved, removed, added) all use 區段. 段落 means a text paragraph, which is wrong for a menu section.
+- `mozac_menu_customize_unhide` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rTW/strings.xml` — "Section" is rendered as 段落 (paragraph) instead of 區段, which the rest of the screen uses.
+    - Current: `取消隱藏段落`
+    - Source: `Unhide section`
+    - Suggest: `取消隱藏區段`
+    - This doesn't match the 區段 used by the other section strings on the same screen. 段落 means a text paragraph.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -49,7 +63,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,640 |
+| Strings | 2,675 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -76,9 +90,9 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `corner` 32 | **corner** |
+| quotes | `corner` 43 | **corner** |
 | ellipsis | `char` 21 | **char** |
-| fullwidth | `punctuation` 1102 | **punctuation** |
+| fullwidth | `punctuation` 1116 | **punctuation** |
 
 ---
 
@@ -86,16 +100,27 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 _Nothing reported._
 
+### Proposed conventions — not applied (1)
+
+Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `android/locales/zh-TW/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
+
+- 知道了！ is an accepted zh-TW rendering of a "Dismiss" button on prompts, dialogs and settings messages (for example on `mozac_feature_prompts_save_payment_method_dismiss`, `ip_protection_settings_message_dismiss` and `webcompat_reporter_edit_url_dialog_dismiss`). Do not flag it as wrong or as if it meant accepting the offer. Do not suggest 取消 instead: 取消 means "Cancel", which is a different action. Still flag a Dismiss label that has been translated as a different action, such as confirming or saving.
+    _Behind it: 3 dismissals, 2 of them rejected in Pontoon._
+
+    - `ip_protection_settings_message_dismiss` — _rejected, reason inferred_: The string ID points to a visible dismiss button on a settings message, not an accessibility description, and 知道了！ is a normal, valid acknowledgement label for that button, so the finding was likely wrong.
+    - `webcompat_reporter_edit_url_dialog_dismiss` — _rejected, reason inferred_: Likely rejected because 取消 means "Cancel", which is a different action from "Dismiss"; the original 知道了！ is an acceptable, natural wording for closing the dialog, so the finding is a wording preference, not an error.
+    - `mozac_feature_prompts_save_payment_method_dismiss` — _model_: unreliable finding: 知道了！ is a common zh-TW Mozilla rendering for Dismiss buttons on prompts, and nothing shows it would be read as accepting the save.
+
 ---
 
-## 3. Open findings (4)
+## 3. Open findings (2)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 1 |
-| 3 | Degraded language (grammar, spelling, terminology) | 3 |
+| 2 | Wrong content (says something other than the English) | 2 |
+| 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -104,16 +129,16 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `mozac_feature_prompts_save_payment_method_dismiss` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-zh-rTW/strings.xml` — "Dismiss" is translated as 知道了！ ("Got it!"), which reads as acknowledging the prompt, not closing it without saving.
+- `mozac_compose_base_cfr_dismiss_button_content_description` — `mozilla-mobile/android-components/components/compose/base/src/main/res/values-zh-rTW/strings.xml` — Screen-reader description of the close button is rendered as "Got it!" instead of describing the dismiss/close action.
     - Current: `知道了！`
     - Source: `Dismiss`
     - Suggest: `關閉`
-    - The comment says this button closes the save/update card dialog without saving. 知道了！ expresses acknowledgment, not declining.
-- `ip_protection_settings_message_dismiss` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — The accessibility description for the dismiss/close button is rendered as 知道了！("Got it!") instead of describing the close action.
-    - Current: `知道了！`
-    - Source: `Dismiss`
-    - Suggest: `關閉`
-    - Per the developer comment this is a screen-reader description for a button that closes banners without triggering any effect; "Dismiss" should describe the control (close), not an acknowledgement phrase with an exclamation mark.
+    - The comment says this is the content description for the close button of a CFR tooltip; "Dismiss" should describe the control (close/dismiss), not an acknowledgement phrase like "Got it!".
+- `ip_protection_data_limit_value_styled` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — The total monthly allowance is labelled 可用 (available), which clashes with the remaining amount shown next to it.
+    - Current: `可用 %2$.1f GB，`
+    - Source: `{ <b> }%1$.1f GB{ </b> } of %2$.1f GB left`
+    - Suggest: `共 %2$.1f GB，`
+    - %2$ is the total monthly allowance (e.g. 50.0) and %1$ is the remaining amount. 可用 reads as "available", so the text says 50 GB available and 8.3 GB left at the same time. Saying it as a total (共) keeps the source meaning.
 
 ### C. Grammar, agreement & spelling
 
@@ -121,16 +146,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `mozac_menu_customize_hide` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rTW/strings.xml` — "Section" is rendered as 段落 (paragraph) here, while every other customize-menu string uses 區段.
-    - Current: `隱藏段落`
-    - Source: `Hide section`
-    - Suggest: `隱藏區段`
-    - The other strings on this screen (named and unnamed section, moved, removed, added) all use 區段. 段落 means a text paragraph, which is wrong for a menu section.
-- `mozac_menu_customize_unhide` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rTW/strings.xml` — "Section" is rendered as 段落 (paragraph) instead of 區段, which the rest of the screen uses.
-    - Current: `取消隱藏段落`
-    - Source: `Unhide section`
-    - Suggest: `取消隱藏區段`
-    - This doesn't match the 區段 used by the other section strings on the same screen. 段落 means a text paragraph.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -140,11 +156,12 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (14)
+### Dismissed by hand (15)
 
 - `download_item_paused_description` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — pontoon-rejected (2026-11-04): rejected in Pontoon: 93Rx_ofmgBDhnz4QZD1aHlOg0uY: <p>correct but original approved translation provides more context</p>
 - `home_bookmarks_menu_item_remove` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — pontoon-rejected (2026-11-04): rejected in Pontoon: 93Rx_ofmgBDhnz4QZD1aHlOg0uY: <p>interchangable</p>
 - `ip_protection_location_recommended_label` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — pontoon-rejected (2026-11-04): rejected in Pontoon: 93Rx_ofmgBDhnz4QZD1aHlOg0uY: <p>interchangeable; not better from original translation</p>
+- `ip_protection_settings_message_dismiss` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; likely reason (inferred): The string ID points to a visible dismiss button on a settings message, not an accessibility description, and 知道了！ is a normal, valid acknowledgement label for that button, so the finding was likely wrong.
 - `mozac_browser_errorpages_no_internet_message_2` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-zh-rTW/strings.xml` — pontoon-rejected (2026-11-04): rejected in Pontoon: 93Rx_ofmgBDhnz4QZD1aHlOg0uY: <p>the suggested translation is less accurate from the original approved translation</p>
 - `mozac_feature_addons_enabled` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-zh-rTW/strings.xml` — pontoon-rejected (2026-11-04): rejected in Pontoon: 93Rx_ofmgBDhnz4QZD1aHlOg0uY: <p>chinese does not have a past perfect tense, simply use 啟用 for indicators</p>
 - `mozac_feature_addons_failed_to_load_extensions` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-zh-rTW/strings.xml` — pontoon-rejected (2026-11-04): rejected in Pontoon without comment; reason unclear
@@ -159,9 +176,9 @@ _Nothing in this category._
 
 _One line each in `locales/zh-TW/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `mozac_feature_prompts_save_payment_method_dismiss` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-zh-rTW/strings.xml` — auto-suggest (2026-11-30, string 58d69fa5): unreliable finding: 知道了！ is a common zh-TW Mozilla rendering for Dismiss buttons on prompts, and nothing shows it would be read as accepting the save.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/zh-TW/dismissed.txt` brings the finding back now._
 
@@ -175,8 +192,10 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (48)
+### Fixed to date (50)
 
+- `mozac_menu_customize_hide` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rTW/strings.xml` — fixed 2026-12-02
+- `mozac_menu_customize_unhide` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rTW/strings.xml` — fixed 2026-12-02
 - `mozac_browser_errorpages_malformed_uri_message_alternative` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-zh-rTW/strings.xml` — fixed 2026-11-05
 - `mozac_feature_addons_updater_dialog_last_attempt` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-zh-rTW/strings.xml` — fixed 2026-11-05
 - `mozac_feature_addons_updater_dialog_status` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-zh-rTW/strings.xml` — fixed 2026-11-05
@@ -215,5 +234,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `setup_checklist_subtitle_6_steps_initial_state` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — fixed 2026-11-05
 - `shortcut_url_hint` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — fixed 2026-11-05
 - `sync_failed_never_synced_summary` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — fixed 2026-11-05
-- `sync_failed_summary` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — fixed 2026-11-05
-- `sync_last_synced_summary` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — fixed 2026-11-05

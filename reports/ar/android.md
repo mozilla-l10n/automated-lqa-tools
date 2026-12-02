@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 10 of 2,346 |
+| **Strings reviewed this run** | 0 of 2,346 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,346 |
-| Missing strings | 294 |
+| Missing strings | 329 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -62,16 +62,17 @@ _Nothing retired._
 
 ### Completeness
 
-**294 strings** are not translated yet, concentrated in:
+**329 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — 196
+- `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — 215
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ar/strings.xml` — 33
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values/strings.xml` — 31
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ar/strings.xml` — 18
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-ar/strings.xml` — 18
 - `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ar/strings.xml` — 9
 - `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-ar/strings.xml` — 9
 - `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ar/strings.xml` — 7
 - `mozilla-mobile/android-components/components/compose/awesomebar/src/main/res/values-ar/strings.xml` — 4
+- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-ar/strings.xml` — 1
 - `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-ar/strings.xml` — 1
 - `mozilla-mobile/android-components/components/feature/ipprotection/src/main/res/values-ar/strings.xml` — 1
 

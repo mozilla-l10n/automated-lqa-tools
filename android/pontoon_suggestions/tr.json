@@ -24,9 +24,13 @@
    "source": "Sending crash report to %1$s",
    "original": "Çökme raporu %1$s'ya gönderiliyor",
    "text": "Çökme raporu %1$s’ya gönderiliyor",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516796,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-android/mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml/?string=201645",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -50,9 +54,13 @@
    "source": "Web address must contain “https://” or “http://”",
    "original": "Web adresi \"https://\" veya \"http://\" içermelidir",
    "text": "Web adresi “https://” veya “http://” içermelidir",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516798,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=232144",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -76,9 +84,13 @@
    "source": "Automatically deletes browsing data when you select “Quit” from the main menu",
    "original": "Ana menüden \"Çık\"ı seçtiğinizde gezinti verilerini otomatik olarak siler",
    "text": "Ana menüden “Çık”ı seçtiğinizde gezinti verilerini otomatik olarak siler",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516797,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=203369",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

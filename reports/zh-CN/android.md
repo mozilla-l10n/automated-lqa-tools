@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 2,473 |
+| **Strings reviewed this run** | 145 of 2,616 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,18 @@ Also for zh-CN: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `mozac_feature_prompts_save_payment_method_dismiss` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-zh-rCN/strings.xml` — "Dismiss" (close without saving) is rendered as "知道了" ("Got it"), which reads as acknowledging or accepting the save prompt.
+    - Current: `知道了`
+    - Source: `Dismiss`
+    - Suggest: `关闭`
+    - The comment says this button closes the save/update card dialog without saving. "知道了" is an acknowledgement, so users could take it as agreeing to save.
+- `mozac_feature_passwords_importer_dialog_title` — `mozilla-mobile/android-components/components/feature/importer/src/main/res/values-zh-rCN/strings.xml` — The loading-dialog title is rendered as the command "Import passwords" rather than the progress state "Importing passwords".
+    - Current: `导入密码`
+    - Source: `Importing passwords`
+    - Suggest: `正在导入密码`
+    - The comment says this is the title of a loading dialog, so it should read as an action in progress.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,8 +54,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,473 |
-| Missing strings | 167 |
+| Strings | 2,616 |
+| Missing strings | 59 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,14 +71,11 @@ _Nothing retired._
 
 ### Completeness
 
-**167 strings** are not translated yet, concentrated in:
+**59 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — 107
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rCN/strings.xml` — 24
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-zh-rCN/strings.xml` — 18
-- `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-zh-rCN/strings.xml` — 10
-- `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-zh-rCN/strings.xml` — 7
-- `mozilla-mobile/android-components/components/feature/importer/src/main/res/values-zh-rCN/strings.xml` — 1
+- `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — 43
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rCN/strings.xml` — 15
+- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-zh-rCN/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -81,10 +87,10 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 72 | **curly-double** |
+| quotes | `curly-double` 82 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
-| fullwidth | `punctuation` 977 | **punctuation** |
-| register | `informal` 1, `formal` 243 | **formal** |
+| fullwidth | `punctuation` 1028 | **punctuation** |
+| register | `informal` 1, `formal` 248 | **formal** |
 
 ---
 
@@ -100,9 +106,9 @@ _Nothing reported._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 84 |
-| 3 | Degraded language (grammar, spelling, terminology) | 31 |
-| 4 | Cosmetic (typography, spacing) | 8 |
+| 2 | Wrong content (says something other than the English) | 85 |
+| 3 | Degraded language (grammar, spelling, terminology) | 32 |
+| 4 | Cosmetic (typography, spacing) | 6 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -195,6 +201,11 @@ _Nothing in this category._
     - Source: `Search %1$s`
     - Suggest: `搜索 %1$s`
     - The source is simply "Search %1$s" where %1$s is the app name; the target adds "saved logins in" which is not in the source string.
+- `mozac_feature_passwords_importer_dialog_title` — `mozilla-mobile/android-components/components/feature/importer/src/main/res/values-zh-rCN/strings.xml` — The loading-dialog title is rendered as the command "Import passwords" rather than the progress state "Importing passwords".
+    - Current: `导入密码`
+    - Source: `Importing passwords`
+    - Suggest: `正在导入密码`
+    - The comment says this is the title of a loading dialog, so it should read as an action in progress.
 - `mozac_feature_ipprotection_unavaliable_dialog_body` — `mozilla-mobile/android-components/components/feature/ipprotection/src/main/res/values-zh-rCN/strings.xml` — "choose tabs to close" is mistranslated as "select tabs to close (them/the dialog)" with wrong structure.
     - Current: `或者选择标签页以关闭`
     - Source: `VPN isn’t working right now so your location may be visible. Continue browsing without VPN, or choose tabs to close.`
@@ -235,6 +246,11 @@ _Nothing in this category._
     - Source: `%s encrypts your card number. Your security code won’t be saved.`
     - Suggest: `%s 会加密您的卡号。`
     - Source: "%s encrypts your card number." — no mention of saving in that clause; the next sentence contrasts that the security code won't be saved.
+- `mozac_feature_prompts_save_payment_method_dismiss` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-zh-rCN/strings.xml` — "Dismiss" (close without saving) is rendered as "知道了" ("Got it"), which reads as acknowledging or accepting the save prompt.
+    - Current: `知道了`
+    - Source: `Dismiss`
+    - Suggest: `关闭`
+    - The comment says this button closes the save/update card dialog without saving. "知道了" is an acknowledgement, so users could take it as agreeing to save.
 - `mozac_feature_sitepermissions_do_not_ask_again_on_this_site4` — `mozilla-mobile/android-components/components/feature/sitepermissions/src/main/res/values-zh-rCN/strings.xml` — New shorter source "Remember for this site" is translated with the older, longer wording including "decision".
     - Current: `记住对此网站的决定`
     - Source: `Remember for this site`
@@ -400,17 +416,7 @@ _Nothing in this category._
     - Source: `%1$d GB of VPN data used. Access will reset next month.`
     - Suggest: `已用完 %1$d GB VPN 流量，使用权限将于下个月重置。`
     - The source reads "%1$d GB of VPN data used"; the Chinese word order makes "%1$d GB VPN 流量" the subject of "已用完" awkwardly and reads as a fragment. Reordering keeps the meaning and grammar.
-- `ip_protection_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — "Navigate back" is rendered as "浏览上一页" (browse the previous page), which describes page navigation rather than the back button of the settings screen.
-    - Current: `浏览上一页`
-    - Source: `Navigate back`
-    - Suggest: `返回`
-    - The developer comment says this is the content description for the settings screen top bar back button; "浏览上一页" wrongly implies browsing to a previous web page.
-- `lens_camera_permission_denied` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — "Permission denied" is translated as "拒绝访问" (access denied/refuse access) instead of indicating the permission was denied.
-    - Current: `拒绝访问`
-    - Source: `Permission denied`
-    - Suggest: `权限被拒绝`
-    - The toast appears when the user denies the camera permission; "拒绝访问" loses the notion of a permission and reads as an imperative/ambiguous phrase.
-- _…and 32 more; see `state/` for the full list._
+- _…and 34 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -545,11 +551,6 @@ _Nothing in this category._
     - Source: `Group %d`
     - Suggest: `群组 %d`
     - Source is "Group %d", a plain default name (compare create_collection_default_name "收藏集 %d"); the added curly quotes are spurious and inconsistent.
-- `other_default_search_engine_suggestion_header` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — An interpunct separator was added that does not exist in the source "%s search".
-    - Current: `%s · 搜索`
-    - Source: `%s search`
-    - Suggest: `%s 搜索`
-    - The source is a simple "<engine> search" header; inserting "·" changes the typography without basis in the source.
 - `preferences_manage_account_summary` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — Extra enumeration comma before the final coordinated item in a Chinese list.
     - Current: `更改密码、管理数据收集、或删除账户`
     - Source: `Change your password, manage data collection, or delete your account`
@@ -570,11 +571,6 @@ _Nothing in this category._
     - Source: `Connect another device.`
     - Suggest: `绑定其他设备。`
     - Source "Connect another device." ends with a period; parallel strings (synced_tabs_enable_tab_syncing, synced_tabs_reauth) keep the fullwidth period.
-- `top_sites_menu_sponsor_privacy` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — Uses a fullwidth ampersand "＆" without spacing where the source uses a regular ampersand.
-    - Current: `我们的赞助商＆您的隐私`
-    - Source: `Our sponsors & your privacy`
-    - Suggest: `我们的赞助商与您的隐私`
-    - The developer comment says '&' is the ampersand symbol; the fullwidth ＆ is not standard zh-CN typography, and the conjunction is normally rendered as 与/和 in Chinese.
 
 ---
 
@@ -586,9 +582,10 @@ _Nothing dismissed._
 
 _One line each in `locales/zh-CN/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (2)
 
-_Nothing closed by the fixer._
+- `other_default_search_engine_suggestion_header` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-11-30, string f46fbc92): unreliable finding: The interpunct separator is a plausible stylistic choice for a header and does not clearly constitute an error.
+- `top_sites_menu_sponsor_privacy` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-11-30, string 4b06011f): unreliable finding: The ampersand mirrors the source symbol; replacing it with 与 is a stylistic rewording rather than a clear defect.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/zh-CN/dismissed.txt` brings the finding back now._
 

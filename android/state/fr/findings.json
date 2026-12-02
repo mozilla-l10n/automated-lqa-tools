@@ -192,6 +192,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "C",
+  "check": "llm",
+  "current": "%1$s réduction",
+  "dismissed_because": "",
+  "fid": "f07b6c36c291",
+  "file": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-02",
+  "impact": 3,
+  "last_seen": "2026-12-02",
+  "locale": "fr",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The announcement means \"<item> collapsed\" and needs a participle, just as the expanded counterpart uses \"%1$s déplié\". \"%1$s réduction\" is ungrammatical.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "fbc54a93",
+  "string_id": "mozac_menu_customize_item_collapsed",
+  "suggest": "%1$s réduit",
+  "summary": "The noun \"réduction\" is used where the past participle \"réduit\" is needed.",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "llm",
   "current": "Ouvrir les outils de développement afin d’accéder à vos données dans les onglets ouverts",
@@ -995,6 +1019,30 @@
   "string_id": "bookmark_import_failure_snackbar",
   "suggest": "Veuillez réessayer.",
   "summary": "Wrong verb form: \"Veuillez réessayez\" should be the infinitive \"réessayer\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Augmentez l’ordre",
+  "dismissed_because": "",
+  "fid": "f0b055be596d",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-02",
+  "impact": 2,
+  "last_seen": "2026-12-02",
+  "locale": "fr",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The source means rearrange the order of menu items. \"Augmentez\" means increase, which makes no sense here.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "c6159829",
+  "string_id": "browser_menu_customize_banner_subtitle",
+  "suggest": "Modifiez l’ordre",
+  "summary": "\"Change up the order\" is mistranslated as \"Augmentez l’ordre\" (increase the order).",
   "suppressed_by": ""
  },
  {
@@ -2073,6 +2121,30 @@
   "string_id": "wrex_widget_error_results_load_failed_title",
   "suggest": "Impossible d’afficher les résultats pour l’instant",
   "summary": "Straight apostrophes are used instead of the locale's typographic apostrophe.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Concordances et résultats",
+  "dismissed_because": "",
+  "fid": "6136cac6acaa",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-02",
+  "impact": 2,
+  "last_seen": "2026-12-02",
+  "locale": "fr",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The developer comment says this is a sports widget that opens the team's matches and results page. The sports sense of \"matches\" is \"matchs\".",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "e05fcf27",
+  "string_id": "wrex_widget_matches_and_results",
+  "suggest": "Matchs et résultats",
+  "summary": "Sports \"Matches\" is translated as \"Concordances\" (matches in the sense of correspondences).",
   "suppressed_by": ""
  }
 ]

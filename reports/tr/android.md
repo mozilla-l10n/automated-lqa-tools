@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 20 of 2,640 |
+| **Strings reviewed this run** | 41 of 2,675 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,31 @@ Also for tr: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `mozac_menu_customize_item_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-tr/strings.xml` — The Turkish uses the wrong case ending: it says the item was hidden "in the menu" (locative) when it should say "from the menu" (ablative).
+    - Current: `%1$s menüde gizlendi`
+    - Source: `%1$s hidden from menu`
+    - Suggest: `%1$s menüden gizlendi`
+    - The source says "hidden from menu", meaning the item was taken out of the menu and moved to the Hidden items area. That takes the ablative "menüden". The locative "menüde" means "hidden in the menu", which is the wrong case and blurs what happened.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (3)
 
-_Nothing was fixed._
+- `mozac_lib_send_crash_report_in_progress` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-tr/strings.xml` — `mozac_lib_send_crash_report_in_progress` uses a straight apostrophe
+    - Current: `Çökme raporu %1$s'ya gönderiliyor`
+    - Source: `Sending crash report to %1$s`
+    - Suggest: `%1$s’ya`
+    - The tree uses ’ 147 times against 1 straight.
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
+    - Current: `Web adresi "https://" veya "http://" içermelidir`
+    - Source: `Web address must contain “https://” or “http://”`
+    - Suggest: `Web adresi “https://” veya “http://” içermelidir`
+    - The locale's quote convention is `curly-double` (19 occurrences).
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
+    - Current: `Ana menüden "Çık"ı seçtiğinizde gezinti verilerini otomatik olarak siler`
+    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
+    - Suggest: `“Çık”ı`
+    - The locale's quote convention is `curly-double` (19 occurrences).
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,7 +63,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,640 |
+| Strings | 2,675 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -58,7 +76,7 @@ _Nothing retired._
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 3 |
+| Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
@@ -72,8 +90,8 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 19, `straight-double` 2 | **curly-double** |
-| apostrophe | `typographic` 147, `straight` 1 | **typographic** |
+| quotes | `curly-double` 25 | **curly-double** |
+| apostrophe | `typographic` 150 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | register | `formal` 18 | **formal** |
 
@@ -85,15 +103,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (123)
+## 3. Open findings (119)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 68 |
-| 3 | Degraded language (grammar, spelling, terminology) | 49 |
-| 4 | Cosmetic (typography, spacing) | 6 |
+| 3 | Degraded language (grammar, spelling, terminology) | 50 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -420,6 +438,11 @@ _Nothing in this category._
     - Source: `{ <ul> } { <li> }The page you are trying to view cannot be shown because this website requires a secure connection.{ </li> } { <li> }The issue is most likely with the website, and there is nothing you can do to resolve…`
     - Suggest: `görüntülemeye çalıştığınız sayfa gösterilemiyor`
     - Accusative suffix on the relative clause is ungrammatical; should be "çalıştığınız sayfa" (the page you are trying to view).
+- `mozac_menu_customize_item_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-tr/strings.xml` — The Turkish uses the wrong case ending: it says the item was hidden "in the menu" (locative) when it should say "from the menu" (ablative).
+    - Current: `%1$s menüde gizlendi`
+    - Source: `%1$s hidden from menu`
+    - Suggest: `%1$s menüden gizlendi`
+    - The source says "hidden from menu", meaning the item was taken out of the menu and moved to the Hidden items area. That takes the ablative "menüden". The locative "menüde" means "hidden in the menu", which is the wrong case and blurs what happened.
 - `mozac_feature_prompts_no_more_dialogs` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-tr/strings.xml` — Wrong case suffix: "oluşturmasının önle" should be accusative "oluşturmasını önle".
     - Current: `Bu sayfanın ek iletişim kutuları oluşturmasının önle`
     - Source: `Prevent this page from creating additional dialogs`
@@ -621,31 +644,6 @@ _Nothing in this category._
     - Source: `{ <p> }This web page at %1$s has been reported as a deceptive site and has been blocked based on your security preferences.{ </p> }`
     - Suggest: `{ <p> }%1$s web sayfasının`
     - Extra space after the opening paragraph markup, inconsistent with the other error page strings.
-- `mozac_lib_send_crash_report_in_progress` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-tr/strings.xml` — `mozac_lib_send_crash_report_in_progress` uses a straight apostrophe
-    - Current: `Çökme raporu %1$s'ya gönderiliyor`
-    - Source: `Sending crash report to %1$s`
-    - Suggest: `%1$s’ya`
-    - The tree uses ’ 147 times against 1 straight.
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
-    - Current: `Web adresi "https://" veya "http://" içermelidir`
-    - Source: `Web address must contain “https://” or “http://”`
-    - Suggest: `Web adresi “https://” veya “http://” içermelidir`
-    - The locale's quote convention is `curly-double` (19 occurrences).
-- `ai_controls_block_dialog_what_will_be_blocked` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — Source is a statement label ending with a colon, but the translation turns it into a question with a question mark.
-    - Current: `Neler engellenecek?`
-    - Source: `What will be blocked:`
-    - Suggest: `Engellenecekler:`
-    - The developer comment says this is a label shown above the list of features; the en-US uses "What will be blocked:" with a colon, not a question.
-- `onboarding_marketing_redesign_learn_more` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — A question mark is added to a statement-form link text.
-    - Current: `Bu verileri nasıl kullanıyoruz?`
-    - Source: `How we use the data`
-    - Suggest: `Verileri nasıl kullanıyoruz`
-    - The source "How we use the data" is a declarative link label with no question mark; the translation turns it into a question.
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
-    - Current: `Ana menüden "Çık"ı seçtiğinizde gezinti verilerini otomatik olarak siler`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - Suggest: `“Çık”ı`
-    - The locale's quote convention is `curly-double` (19 occurrences).
 
 ---
 
@@ -657,9 +655,10 @@ _Nothing dismissed._
 
 _One line each in `locales/tr/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (2)
 
-_Nothing closed by the fixer._
+- `ai_controls_block_dialog_what_will_be_blocked` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-11-30, string 184d296c): unreliable finding: A question-form heading above a list is natural and acceptable in Turkish; changing it would be a style choice.
+- `onboarding_marketing_redesign_learn_more` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-11-30, string 4e719f09): unreliable finding: A question-form link label is idiomatic in Turkish; dropping the question mark would also require rewording, so it's a preference.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/tr/dismissed.txt` brings the finding back now._
 
@@ -673,8 +672,11 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (5)
+### Fixed to date (8)
 
+- `mozac_lib_send_crash_report_in_progress` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-tr/strings.xml` — fixed 2026-12-02
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — fixed 2026-12-02
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — fixed 2026-12-02
 - `recent_tabs_header_2` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — fixed 2026-09-28
 - `customize_toggle_continue` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — fixed 2026-09-21
 - `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-tr/strings.xml` — fixed 2026-08-22

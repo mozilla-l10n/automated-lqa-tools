@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 1 of 2,559 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,559 |
-| Missing strings | 81 |
+| Missing strings | 116 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,11 +62,12 @@ _Nothing retired._
 
 ### Completeness
 
-**81 strings** are not translated yet, concentrated in:
+**116 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — 43
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-vi/strings.xml` — 19
+- `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — 62
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-vi/strings.xml` — 34
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-vi/strings.xml` — 18
+- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-vi/strings.xml` — 1
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-vi/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
@@ -91,7 +92,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (51)
+## 3. Open findings (50)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -113,7 +114,7 @@ _Also listed under their own category below._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 27 |
 | 3 | Degraded language (grammar, spelling, terminology) | 17 |
-| 4 | Cosmetic (typography, spacing) | 7 |
+| 4 | Cosmetic (typography, spacing) | 6 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -378,11 +379,6 @@ _Nothing in this category._
     - Source: `Get suggestions from the web related to your search`
     - Suggest: `từ web`
     - The source has no zero-width characters. These look like stray characters left by copy-pasting, and they can affect searching and line breaking. Only a normal space should be there.
-- `sign_in_promo_description` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — "hóa" uses the old tone-mark placement, unlike the "hoá" style used elsewhere.
-    - Current: `đồng bộ hóa`
-    - Source: `Start syncing tabs, bookmarks, passwords, and more.`
-    - Suggest: `đồng bộ hoá`
-    - The surrounding strings consistently use the newer placement ("Đồng bộ hoá", "Huỷ", "Tuỳ", "Xoá").
 
 ---
 
@@ -394,9 +390,9 @@ _Nothing dismissed._
 
 _One line each in `locales/vi/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `sign_in_promo_description` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — auto-suggest (2026-11-30, string 40cf93d1): unreliable finding: Both 'hóa' and 'hoá' are accepted ways to place the accent in Vietnamese, and the usage counts show no majority, so this is a style preference.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/vi/dismissed.txt` brings the finding back now._
 

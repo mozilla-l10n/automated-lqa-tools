@@ -2463,9 +2463,13 @@
    "source": "%s encrypts your card number and security code for faster payments later",
    "original": "%s fersiferet jo kaartnûmer en befeiligingskoade foar flugger betellingen letter",
    "text": "%s fersiferet jo kaartnûmer en befeiligingskoade foar fluggere betellingen letter",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515687,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=344987",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

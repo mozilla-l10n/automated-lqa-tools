@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 15 of 2,640 |
+| **Strings reviewed this run** | 38 of 2,675 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for en-GB: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `wrex_widget_remove_widget` — `mozilla-mobile/fenix/app/src/main/res/values-en-rGB/strings.xml` — Capitalisation changed to title case ("Remove Widget") where the source and sibling menu labels use sentence case.
+    - Current: `Remove Widget`
+    - Source: `Remove widget`
+    - Suggest: `Remove widget`
+    - en-US has "Remove widget". British English does not call for a capital here, and the menu labels in this batch ("Hide item", "Move up", "Retry") use sentence case. The change is unmotivated and inconsistent.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +49,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,640 |
+| Strings | 2,675 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -72,8 +76,8 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 19, `curly-single` 1 | **curly-double** |
-| apostrophe | `typographic` 176 | **typographic** |
+| quotes | `curly-double` 24, `curly-single` 1 | **curly-double** |
+| apostrophe | `typographic` 180 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 3 | **em** |
 
@@ -85,7 +89,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (4)
+## 3. Open findings (5)
 
 
 | Impact | Meaning | Count |
@@ -93,7 +97,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 1 |
 | 3 | Degraded language (grammar, spelling, terminology) | 3 |
-| 4 | Cosmetic (typography, spacing) | 0 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -129,7 +133,11 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `wrex_widget_remove_widget` — `mozilla-mobile/fenix/app/src/main/res/values-en-rGB/strings.xml` — Capitalisation changed to title case ("Remove Widget") where the source and sibling menu labels use sentence case.
+    - Current: `Remove Widget`
+    - Source: `Remove widget`
+    - Suggest: `Remove widget`
+    - en-US has "Remove widget". British English does not call for a capital here, and the menu labels in this batch ("Hide item", "Move up", "Retry") use sentence case. The change is unmotivated and inconsistent.
 
 ---
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 16 of 2,640 |
+| **Strings reviewed this run** | 45 of 2,675 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,52 @@ Also for ko: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (2)
 
-- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "탐색을 보다 사생활 보호하고" is ungrammatical: the compound verb "사생활 보호하다" cannot take "탐색을" as its object to mean "make browsing more private".
-    - Current: `탐색을 보다 사생활 보호하고 추적하기 어렵게 하려면 켜세요.`
-    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
-    - Suggest: `탐색을 더 비공개로 하고 추적하기 어렵게 하려면 켜세요.`
-    - The source says "make your browsing more private and harder to trace". The Korean puts "탐색을" in front of "사생활 보호하다", and that construction is ungrammatical. A phrase like "더 비공개로 하고" fits the structure of the sentence.
+- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `edit_menu_items_extensions_cannot_be_moved_into_more` uses straight double quotes
+    - Current: `확장 기능을 "더보기"로 이동할 수 없음`
+    - Source: `Extensions can’t be moved into “More”`
+    - The locale's quote convention is `curly-double` (20 occurrences).
+- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "Matches" (sports games) is translated as "일치" (agreement/correspondence) instead of "경기".
+    - Current: `일치 및 결과`
+    - Source: `Matches and Results`
+    - Suggest: `경기 및 결과`
+    - The developer comment says this sports widget item opens the team's matches and results page. Here "Matches" means games, so "일치" (matching) is the wrong sense of the word.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (7)
 
-_Nothing was fixed._
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
+    - Current: `웹 주소에는 "https://" 또는 "http://"가 포함되어야 합니다.`
+    - Source: `Web address must contain “https://” or “http://”`
+    - The locale's quote convention is `curly-double` (14 occurrences).
+- `download_rename_error_invalid_name_error` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `download_rename_error_invalid_name_error` uses straight double quotes
+    - Current: `파일 이름에 "/"를 사용할 수 없음`
+    - Source: `File names can’t use “/”`
+    - The locale's quote convention is `curly-double` (14 occurrences).
+- `etp_known_fingerprinters_description` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — Missing space in "않도록합니다".
+    - Current: `않도록합니다`
+    - Source: `Stops uniquely identifiable data from being collected about your device that can be used for tracking purposes.`
+    - Suggest: `않도록 합니다`
+    - Standard Korean spacing separates the connective ending -도록 from the auxiliary verb 합니다.
+- `preference_doh_title` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — The protocol name is capitalized as "DNS Over HTTPS", unlike the source and the summary string on the same screen.
+    - Current: `DNS Over HTTPS`
+    - Source: `DNS over HTTPS`
+    - Suggest: `DNS over HTTPS`
+    - The protocol's proper name is "DNS over HTTPS" with a lowercase "over". The source uses that form, and so does the Korean summary string (preference_doh_summary), so the title is inconsistent with it.
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
+    - Current: `주 메뉴에서 "종료"를 선택하면 탐색 데이터를 자동으로 삭제합니다`
+    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
+    - The locale's quote convention is `curly-double` (14 occurrences).
+- `unsubmitted_crash_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "해결하는데" needs a space before 데, which is a separate word here.
+    - Current: `해결하는데 도움을`
+    - Source: `Crash reports help us to diagnose and fix issues with the browser. Reports may include personal or sensitive data. %s`
+    - Suggest: `해결하는 데 도움을`
+    - In '~하는 데 도움을 주다', 데 is a separate word meaning 'for doing' and is normally written with a space before it.
+- `protection_panel_banner_protected_blocked_trackers_description` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — Double space between "추적기" and the tracker count in the visible text.
+    - Current: `추적기  %1$d개`
+    - Source: `{$quantity ->} [one] %1$d tracker blocked on this site. [other] %1$d trackers blocked on this site.`
+    - Suggest: `추적기 %1$d개`
+    - The doubled space is part of the text users read on the banner; a single space is correct.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -49,7 +84,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,640 |
+| Strings | 2,675 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -62,7 +97,7 @@ _Nothing retired._
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 4 |
+| Typography deviations from this locale's own norm | 2 |
 
 ### Completeness
 
@@ -76,7 +111,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 14, `straight-double` 4, `curly-single` 1 | **curly-double** |
+| quotes | `curly-double` 20, `straight-double` 2, `curly-single` 1 | **curly-double** |
 | apostrophe | `typographic` 1, `straight` 1 | _mixed_ |
 | ellipsis | `char` 21 | **char** |
 
@@ -88,7 +123,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (84)
+## 3. Open findings (79)
 
 > **Reads as a deliberate edit (6).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -128,9 +163,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 38 |
+| 2 | Wrong content (says something other than the English) | 39 |
 | 3 | Degraded language (grammar, spelling, terminology) | 34 |
-| 4 | Cosmetic (typography, spacing) | 12 |
+| 4 | Cosmetic (typography, spacing) | 6 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -333,6 +368,11 @@ _Nothing in this category._
     - Source: `Penalties`
     - Suggest: `승부차기`
     - The developer comment says this is a match status shown during the penalties phase of a soccer match, i.e. the penalty shootout. In Korean that is "승부차기". "페널티" on its own does not name a match phase.
+- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "Matches" (sports games) is translated as "일치" (agreement/correspondence) instead of "경기".
+    - Current: `일치 및 결과`
+    - Source: `Matches and Results`
+    - Suggest: `경기 및 결과`
+    - The developer comment says this sports widget item opens the team's matches and results page. Here "Matches" means games, so "일치" (matching) is the wrong sense of the word.
 - `wrex_widget_team_to_be_determined` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "팀 결정" ("team decision/decide team") drops the 'to be determined' meaning, so it no longer says the team is not yet known.
     - Current: `팀 결정`
     - Source: `Team to be determined`
@@ -527,42 +567,14 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
-    - Current: `웹 주소에는 "https://" 또는 "http://"가 포함되어야 합니다.`
-    - Source: `Web address must contain “https://” or “http://”`
-    - The locale's quote convention is `curly-double` (14 occurrences).
 - `download_rename_error_exists_error` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `download_rename_error_exists_error` uses straight double quotes
     - Current: `"%s" 파일이 이미 이 위치에 존재합니다`
     - Source: `A file named “%s” already exists in this location`
-    - The locale's quote convention is `curly-double` (14 occurrences).
-- `download_rename_error_invalid_name_error` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `download_rename_error_invalid_name_error` uses straight double quotes
-    - Current: `파일 이름에 "/"를 사용할 수 없음`
-    - Source: `File names can’t use “/”`
-    - The locale's quote convention is `curly-double` (14 occurrences).
-- `etp_known_fingerprinters_description` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — Missing space in "않도록합니다".
-    - Current: `않도록합니다`
-    - Source: `Stops uniquely identifiable data from being collected about your device that can be used for tracking purposes.`
-    - Suggest: `않도록 합니다`
-    - Standard Korean spacing separates the connective ending -도록 from the auxiliary verb 합니다.
-- `preference_doh_title` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — The protocol name is capitalized as "DNS Over HTTPS", unlike the source and the summary string on the same screen.
-    - Current: `DNS Over HTTPS`
-    - Source: `DNS over HTTPS`
-    - Suggest: `DNS over HTTPS`
-    - The protocol's proper name is "DNS over HTTPS" with a lowercase "over". The source uses that form, and so does the Korean summary string (preference_doh_summary), so the title is inconsistent with it.
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
-    - Current: `주 메뉴에서 "종료"를 선택하면 탐색 데이터를 자동으로 삭제합니다`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - The locale's quote convention is `curly-double` (14 occurrences).
-- `protection_panel_banner_protected_blocked_trackers_description` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — Double space between "추적기" and the tracker count in the visible text.
-    - Current: `추적기  %1$d개`
-    - Source: `{$quantity ->} [one] %1$d tracker blocked on this site. [other] %1$d trackers blocked on this site.`
-    - Suggest: `추적기 %1$d개`
-    - The doubled space is part of the text users read on the banner; a single space is correct.
-- `unsubmitted_crash_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "해결하는데" needs a space before 데, which is a separate word here.
-    - Current: `해결하는데 도움을`
-    - Source: `Crash reports help us to diagnose and fix issues with the browser. Reports may include personal or sensitive data. %s`
-    - Suggest: `해결하는 데 도움을`
-    - In '~하는 데 도움을 주다', 데 is a separate word meaning 'for doing' and is normally written with a space before it.
+    - The locale's quote convention is `curly-double` (20 occurrences).
+- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `edit_menu_items_extensions_cannot_be_moved_into_more` uses straight double quotes
+    - Current: `확장 기능을 "더보기"로 이동할 수 없음`
+    - Source: `Extensions can’t be moved into “More”`
+    - The locale's quote convention is `curly-double` (20 occurrences).
 
 ---
 
@@ -590,6 +602,12 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (7)
 
-_Nothing fixed yet._
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — fixed 2026-12-02
+- `download_rename_error_invalid_name_error` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — fixed 2026-12-02
+- `etp_known_fingerprinters_description` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — fixed 2026-12-02
+- `preference_doh_title` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — fixed 2026-12-02
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — fixed 2026-12-02
+- `protection_panel_banner_protected_blocked_trackers_description` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — fixed 2026-12-02
+- `unsubmitted_crash_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — fixed 2026-12-02

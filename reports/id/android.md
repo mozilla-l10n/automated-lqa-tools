@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4cdfb7b1098d` |
-| **Previous run** | 2026-11-23 @ `cfdda3ae820f` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
+| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 1 of 2,554 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,554 |
-| Missing strings | 86 |
+| Missing strings | 121 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,11 +62,12 @@ _Nothing retired._
 
 ### Completeness
 
-**86 strings** are not translated yet, concentrated in:
+**121 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — 47
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-in/strings.xml` — 19
+- `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — 66
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-in/strings.xml` — 34
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-in/strings.xml` — 18
+- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-in/strings.xml` — 1
 - `mozilla-mobile/android-components/components/feature/importer/src/main/res/values-in/strings.xml` — 1
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-in/strings.xml` — 1
 
@@ -92,7 +93,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (147)
+## 3. Open findings (146)
 
 
 | Impact | Meaning | Count |
@@ -100,7 +101,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 84 |
 | 3 | Degraded language (grammar, spelling, terminology) | 60 |
-| 4 | Cosmetic (typography, spacing) | 3 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -718,11 +719,6 @@ _Nothing in this category._
     - Source: `Open in app`
     - Suggest: `Buka di aplikasi`
     - Source is "Open in app" (sentence case); other menu items in this batch use lowercase for common nouns (e.g. "Buka di %1$s", "Simpan ke koleksi").
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — Straight quotes used where the source has curly quotes and the locale convention is curly double quotes.
-    - Current: `"Keluar"`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - Suggest: `“Keluar”`
-    - Source uses “Quit” with curly quotes; the id tree's detected convention is curly-double.
 
 ---
 
@@ -734,9 +730,9 @@ _Nothing dismissed._
 
 _One line each in `locales/id/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-11-30, string c24731c4): unreliable finding: The id tree uses both styles (curly 11, straight 5–6), so straight quotes are not a clear violation of a convention.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/id/dismissed.txt` brings the finding back now._
 

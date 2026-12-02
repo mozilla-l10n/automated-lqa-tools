@@ -1462,5 +1462,29 @@
   "suggest": "live match",
   "summary": "The football widget uses the US term \"game\" where British English says \"match\".",
   "suppressed_by": ""
+ },
+ {
+  "category": "E",
+  "check": "llm",
+  "current": "Remove Widget",
+  "dismissed_because": "",
+  "fid": "da5628f322e5",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-02",
+  "impact": 4,
+  "last_seen": "2026-12-02",
+  "locale": "en-GB",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "en-US has \"Remove widget\". British English does not call for a capital here, and the menu labels in this batch (\"Hide item\", \"Move up\", \"Retry\") use sentence case. The change is unmotivated and inconsistent.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "2e5547bc",
+  "string_id": "wrex_widget_remove_widget",
+  "suggest": "Remove widget",
+  "summary": "Capitalisation changed to title case (\"Remove Widget\") where the source and sibling menu labels use sentence case.",
+  "suppressed_by": ""
  }
 ]
