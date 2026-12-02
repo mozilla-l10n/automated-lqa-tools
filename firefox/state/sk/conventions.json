@@ -10,7 +10,7 @@
  },
  "dash": {
   "em": 29,
-  "en": 71
+  "en": 73
  },
  "ellipsis": {
   "ascii": 0,
@@ -30,7 +30,7 @@
   "total": 117
  },
  "quotes": {
-  "curly-double": 539,
+  "curly-double": 540,
   "curly-single": 79,
   "german-double": 10,
   "straight-double": 78

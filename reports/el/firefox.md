@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 361 of 17,476 |
+| **Strings reviewed this run** | 30 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,42 +18,84 @@ Also for el: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (6)
+### 🆕 New findings (2)
 
-- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — "synchronously in the event listener" is rendered as "synchronized with the event listener", which changes the meaning.
-    - Current: `συγχρονισμένα με τον ακροατή συμβάντων`
-    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
-    - Suggest: `συγχρονισμένα στον ακροατή συμβάντων`
-    - The en-US says the method must be called synchronously inside the characterboundsupdate listener. "συγχρονισμένα με" means "in sync with" the listener, which is a different condition.
-- `neterror-http-auth-scheme-disabled` — `toolkit/toolkit/neterror/netError.ftl` — Missing enclitic accent: «συστήματος σας» should be «συστήματός σας».
-    - Current: `του συστήματος σας`
-    - Source: `If you need to sign in to this site, contact your system administrator.`
-    - Suggest: `του συστήματός σας`
-    - Greek spelling adds a second accent to a word stressed on the third-last syllable when an unstressed pronoun such as «σας» follows it, so the correct form is «συστήματός σας».
-- `font-inspector-letter-spacing-label` — `devtools/client/font-inspector.ftl` — Letter spacing is translated as «Διάστιχο», which means line spacing (leading).
-    - Current: `Διάστιχο`
-    - Source: `Spacing`
-    - Suggest: `Απόσταση χαρακτήρων`
-    - The string id and its place among the font controls show that this label controls the spacing between letters. «Διάστιχο» means the space between lines, so it names a different setting and could be confused with the next label, «Ύψος γραμμής» (Line Height).
-- `webconsole-logpoint-title` — `devtools/shared/webconsole.ftl` — "Logpoints" is translated as «Σημεία σύνδεσης» (connection points) instead of logging points.
-    - Current: `Σημεία σύνδεσης`
-    - Source: `Logpoints from the debugger`
-    - Suggest: `Σημεία καταγραφής`
-    - A logpoint is a point where the debugger writes a log message. «σύνδεση» means connection or login, so the label names something else. «καταγραφή» is the term this file already uses for logging (API καταγραφής, αρχεία καταγραφής).
-- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Iterate on your code" is translated as "repeat your code", which is the wrong meaning.
-    - Current: `Επαναλάβετε τον κώδικά σας ταχύτερα`
-    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
-    - Suggest: `Βελτιώνετε τον κώδικά σας ταχύτερα`
-    - In en-US, "iterate on" means refining the code over repeated passes. «Επαναλάβετε τον κώδικά σας» says "repeat your code", which makes no sense here.
-- `webconsole-message-render-error` — `devtools/shared/webconsole.ftl` — The sentence "This shouldn't have happened" is missing from the translation.
-    - Current: `Υποβάλετε μια αναφορά σφάλματος`
-    - Source: `[DEVTOOLS ERROR] We’re sorry, we couldn’t render the message. This shouldn’t have happened - please file a bug at { $url } with the message metadata in the description.`
-    - Suggest: `Αυτό δεν θα έπρεπε να έχει συμβεί. Υποβάλετε μια αναφορά σφάλματος`
-    - The en-US says the failure is unexpected before asking for a bug report. The Greek leaves that sentence out.
+- `trustpanel-connection-not-secure-description` — `browser/browser/browser.ftl` — Case disagreement: genitive adjective with nominative/accusative noun in «πιστωτικών κάρτες».
+    - Current: `πιστωτικών κάρτες`
+    - Source: `Avoid entering info like passwords or credit cards to help protect them from being stolen.`
+    - Suggest: `πιστωτικών καρτών`
+    - The phrase depends on «πληροφοριών» and is in the genitive plural, so the noun must be «καρτών» to agree with «πιστωτικών».
+- `effective-content-sandbox-level` — `toolkit/toolkit/about/aboutSupport.ftl` — "Effective" (actually applied) rendered as «Αποτελεσματικό» (efficacious).
+    - Current: `Αποτελεσματικό επίπεδο`
+    - Source: `Effective Content Process Sandbox Level`
+    - Suggest: `Ισχύον επίπεδο`
+    - In en-US "Effective Content Process Sandbox Level" means the level actually in force. «Αποτελεσματικό» means effective in the sense of working well, which is a different meaning.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (13)
 
-_Nothing was fixed._
+- `about-logins-menu-menuitem-export-logins2` — `browser/browser/aboutLogins.ftl` — `about-logins-menu-menuitem-export-logins2` uses three dots where this locale uses …
+    - Current: `Εξαγωγή κωδικών πρόσβασης...`
+    - Source: `Export Passwords…`
+    - The tree uses … 412 times against 2 ASCII runs.
+- `bar-tooltip-social` — `browser/browser/protections.ftl` — The plural variant of the aria-label is missing the opening parenthesis before the percentage.
+    - Current: `ιχνηλάτες κοινωνικών δικτύων { $percentage }%)`
+    - Source: `aria-label: {$count ->} [one] { $count } social media tracker ({ $percentage }%) [other] { $count } social media trackers ({ $percentage }%) title: Social Media Trackers`
+    - Suggest: `ιχνηλάτες κοινωνικών δικτύων ({ $percentage }%)`
+    - Every other variant and every other bar-tooltip-* message wraps the percentage in parentheses; here only the closing one is present, so the screen reader announces an unbalanced string.
+- `mui-untext-welcome-info-text` — `browser/installer/mui.ftl` — There is a stray space between the brand name and the period at the end of the sentence.
+    - Current: `{ $BrandFullNameDA } .`
+    - Source: `This wizard will guide you through the uninstallation of { $BrandFullNameDA }.  Before starting the uninstallation, make sure { $BrandFullNameDA } is not running.  { $ClickInstructions }`
+    - Suggest: `{ $BrandFullNameDA }.`
+    - The en-US has no space before the period. In the Greek the space shows up in the text the user reads, so the period sits apart from the product name.
+- `accessibility-text-label-issue-glyph` — `devtools/client/accessibility.ftl` — Missing space between the word and the element name.
+    - Current: `για επισήμανση στοιχείων<span>mglyph</span>`
+    - Source: `Use <code>alt</code> attribute to label <span>mglyph</span> elements. <a>Learn more</a>`
+    - Suggest: `για επισήμανση στοιχείων <span>mglyph</span>`
+    - The rendered sentence shows “στοιχείωνmglyph” with no space between two words.
+- `MathML_DeprecatedMathVariantWarning` — `dom/chrome/dom/dom.properties` — Closing single quote dropped from the code literal.
+    - Current: `Το «mathvariant='%S» σε στοιχεία MathML`
+    - Source: `“mathvariant='%S'” on MathML elements is deprecated and will be removed at a future date.`
+    - Suggest: `Το «mathvariant='%S'» σε στοιχεία MathML`
+    - The source literal is “mathvariant='%S'”; the trailing apostrophe is missing, so the quoted attribute value shown to developers is malformed.
+- `CompositorAnimationWarningContentTooLarge2` — `dom/chrome/layout/layout_errors.properties` — Period instead of comma between the two frame-size values.
+    - Current: `(%1$S. %2$S)`
+    - Source: `Animation cannot be run on the compositor because the frame size (%1$S, %2$S) is too large relative to the viewport (larger than (%3$S, %4$S)) or larger than the maximum allowed value (%5$S, %6$S)`
+    - Suggest: `(%1$S, %2$S)`
+    - The pair is a width/height tuple, printed as “(%1$S, %2$S)” in en-US and as “(%3$S, %4$S)” later in the same Greek string; the stray period makes the first pair read inconsistently.
+- `effective-content-sandbox-level` — `toolkit/toolkit/about/aboutSupport.ftl` — “Content Process” becomes “content processing/editing” and the word order garbles the term.
+    - Current: `Αποτελεσματικό επίπεδο επεξεργασίας περιεχομένου sandbox`
+    - Source: `Effective Content Process Sandbox Level`
+    - Suggest: `Ισχύον επίπεδο sandbox διεργασίας περιεχομένου`
+    - “επεξεργασία” means processing/editing, not “process” (“διεργασία”), which is how the adjacent content-sandbox-level renders the same term; the label as written does not name the content process.
+- `media-codec-support-error` — `toolkit/toolkit/about/aboutSupport.ftl` — “Codec support information” becomes “encoding support information”, inconsistent with the heading on the same page.
+    - Current: `Οι πληροφορίες υποστήριξης κωδικοποίησης δεν είναι διαθέσιμες.`
+    - Source: `Codec support information unavailable. Try again after playing back a media file.`
+    - Suggest: `Οι πληροφορίες υποστήριξης codec δεν είναι διαθέσιμες.`
+    - media-codec-support-info on the same page renders the same term as “Πληροφορίες υποστήριξης codec”; the table covers both decoding and encoding, so “κωδικοποίησης” is wrong here.
+- `about-telemetry-slow-sql-main` — `toolkit/toolkit/about/aboutTelemetry.ftl` — “Slow SQL statements” becomes “statements of slow SQL”, attaching “slow” to SQL instead of the statements.
+    - Current: `Εντολές αργής SQL στο κύριο νήμα`
+    - Source: `Slow SQL Statements on Main Thread`
+    - Suggest: `Αργές εντολές SQL στο κύριο νήμα`
+    - The section heading about-telemetry-slow-sql-section renders the same term correctly as “Αργές εντολές SQL”; here the adjective modifies the language rather than the statements.
+- `third-party-detail-occurrences` — `toolkit/toolkit/about/aboutThirdParty.ftl` — “Module” is rendered as “add-on” in the tooltip, naming a different Firefox concept.
+    - Current: `Αριθμός φορτώσεων αυτού του προσθέτου.`
+    - Source: `(value): Occurrences title: How many times this module was loaded.`
+    - Suggest: `Αριθμός φορτώσεων αυτής της μονάδας.`
+    - The page is about third-party Windows modules (“λειτουργικές μονάδες”), not add-ons; the same substitution occurs in third-party-detail-duration, third-party-tag-ime and third-party-tag-shellex.
+- `third-party-tag-background` — `toolkit/toolkit/about/aboutThirdParty.ftl` — “This module” is rendered as “this add-on” in the tooltip.
+    - Current: `Αυτό το πρόσθετο δεν απέκλεισε την εφαρμογή`
+    - Source: `(value): Background title: This module did not block the application because it was loaded in the background.`
+    - Suggest: `Αυτή η μονάδα δεν απέκλεισε την εφαρμογή`
+    - Same term error as third-party-detail-occurrences: “πρόσθετο” is Firefox's word for add-on, a different object from the injected module this row describes.
+- `certificate-viewer-organization` — `toolkit/toolkit/about/certviewer.ftl` — The certificate field “Organization” is narrowed to “company”.
+    - Current: `Εταιρεία`
+    - Source: `Organization`
+    - Suggest: `Οργανισμός`
+    - The O field can hold any organization, not only a company, and the adjacent “Organizational Unit” is rendered with “οργανισμού”, so the same source term appears two ways in one panel.
+- `unknowncontenttype-other` — `toolkit/toolkit/global/unknownContentType.ftl` — `unknowncontenttype-other` uses three dots where this locale uses …
+    - Current: `Άλλο...`
+    - Source: `label: Other…`
+    - The tree uses … 412 times against 2 ASCII runs.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -74,8 +116,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 347 |
-| Strings | 17,476 |
-| Missing strings | 15 |
+| Strings | 17,491 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -88,17 +130,11 @@ _Nothing retired._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 1 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 2 |
+| Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
-**15 strings** are not translated yet, concentrated in:
-
-- `browser/browser/browser.ftl` — 9
-- `browser/browser/aiWindow.ftl` — 5
-- `dom/chrome/security/csp.properties` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -106,9 +142,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 1064, `curly-single` 94, `straight-double` 25, `curly-double` 2 | **guillemet** |
+| quotes | `guillemet` 1069, `curly-single` 94, `straight-double` 25, `curly-double` 2 | **guillemet** |
 | apostrophe | `typographic` 98, `straight` 5 | **typographic** |
-| ellipsis | `char` 412, `ascii` 2 | **char** |
+| ellipsis | `char` 414 | **char** |
 | dash | `em` 65, `en` 2 | **em** |
 | nbsp | `total` 15, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
@@ -120,15 +156,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (230)
+## 3. Open findings (216)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 142 |
-| 2 | Wrong content (says something other than the English) | 75 |
-| 3 | Degraded language (grammar, spelling, terminology) | 10 |
-| 4 | Cosmetic (typography, spacing) | 3 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 129 |
+| 2 | Wrong content (says something other than the English) | 76 |
+| 3 | Degraded language (grammar, spelling, terminology) | 11 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -490,6 +526,11 @@ _Nothing reported._
     - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
     - Suggest: `συγχρονισμένα στον ακροατή συμβάντων`
     - The en-US says the method must be called synchronously inside the characterboundsupdate listener. "συγχρονισμένα με" means "in sync with" the listener, which is a different condition.
+- `effective-content-sandbox-level` — `toolkit/toolkit/about/aboutSupport.ftl` — "Effective" (actually applied) rendered as «Αποτελεσματικό» (efficacious).
+    - Current: `Αποτελεσματικό επίπεδο`
+    - Source: `Effective Content Process Sandbox Level`
+    - Suggest: `Ισχύον επίπεδο`
+    - In en-US "Effective Content Process Sandbox Level" means the level actually in force. «Αποτελεσματικό» means effective in the sense of working well, which is a different meaning.
 - `autocomplete-insecure-login-warning` — `toolkit/toolkit/main-window/autocomplete.ftl` — "Logins" (credentials) is translated as «Οι συνδέσεις» (connections), the same word used for "connection" earlier in the sentence.
     - Current: `Οι συνδέσεις που γίνονται εδώ`
     - Source: `This connection is not secure. Logins entered here could be compromised.`
@@ -508,6 +549,11 @@ _Nothing reported._
     - Source: `label: Turn on sync…`
     - Suggest: `Ενεργοποίηση συγχρονισμού…`
     - en-US “Turn on sync…” uses the common noun, not the brand. Every neighbouring string (appmenu-fxa-setup-sync, appmenu-sync-promo-turnonsync-cta, fxa-menu-sync-status-on) renders it as «συγχρονισμός».
+- `trustpanel-connection-not-secure-description` — `browser/browser/browser.ftl` — Case disagreement: genitive adjective with nominative/accusative noun in «πιστωτικών κάρτες».
+    - Current: `πιστωτικών κάρτες`
+    - Source: `Avoid entering info like passwords or credit cards to help protect them from being stolen.`
+    - Suggest: `πιστωτικών καρτών`
+    - The phrase depends on «πληροφοριών» and is in the genitive plural, so the noun must be «καρτών» to agree with «πιστωτικών».
 - `main-context-menu-frame-add-bookmark` — `browser/browser/browserContext.ftl` — “Frame” rendered as «καρέ» (film frame) instead of «πλαίσιο».
     - Current: `Προσθήκη καρέ σε σελιδοδείκτη…`
     - Source: `accesskey: m label: Bookmark Frame…`
@@ -1024,108 +1070,31 @@ _Nothing reported._
 
 ### E. Typography, punctuation & spacing
 
-- `about-logins-menu-menuitem-export-logins2` — `browser/browser/aboutLogins.ftl` — `about-logins-menu-menuitem-export-logins2` uses three dots where this locale uses …
-    - Current: `Εξαγωγή κωδικών πρόσβασης...`
-    - Source: `Export Passwords…`
-    - The tree uses … 412 times against 2 ASCII runs.
-- `bar-tooltip-social` — `browser/browser/protections.ftl` — The plural variant of the aria-label is missing the opening parenthesis before the percentage.
-    - Current: `ιχνηλάτες κοινωνικών δικτύων { $percentage }%)`
-    - Source: `aria-label: {$count ->} [one] { $count } social media tracker ({ $percentage }%) [other] { $count } social media trackers ({ $percentage }%) title: Social Media Trackers`
-    - Suggest: `ιχνηλάτες κοινωνικών δικτύων ({ $percentage }%)`
-    - Every other variant and every other bar-tooltip-* message wraps the percentage in parentheses; here only the closing one is present, so the screen reader announces an unbalanced string.
 - `monitor-partial-breaches-title` — `browser/browser/protections.ftl` — Missing space between the number placeholder and the following word in the plural variant.
     - Current: `{ $numBreachesResolved }από { $numBreaches } παραβιάσεις`
     - Source: `{$numBreaches ->} [other] { $numBreachesResolved } out of { $numBreaches } breaches marked as resolved`
     - Suggest: `{ $numBreachesResolved } από { $numBreaches } παραβιάσεις`
     - The rendered text runs the count into «από» (e.g. "3από 5 παραβιάσεις"); the singular variant in the same message has the space.
-- `mui-untext-welcome-info-text` — `browser/installer/mui.ftl` — There is a stray space between the brand name and the period at the end of the sentence.
-    - Current: `{ $BrandFullNameDA } .`
-    - Source: `This wizard will guide you through the uninstallation of { $BrandFullNameDA }.  Before starting the uninstallation, make sure { $BrandFullNameDA } is not running.  { $ClickInstructions }`
-    - Suggest: `{ $BrandFullNameDA }.`
-    - The en-US has no space before the period. In the Greek the space shows up in the text the user reads, so the period sits apart from the product name.
 - `MUI_UNTEXT_WELCOME_INFO_TEXT` — `browser/installer/mui.properties` — Stray space between the brand variable and the full stop.
     - Current: `δεν εκτελείται το $BrandFullNameDA .`
     - Source: `This wizard will guide you through the uninstallation of $BrandFullNameDA.  Before starting the uninstallation, make sure $BrandFullNameDA is not running.  $_CLICK`
     - Suggest: `δεν εκτελείται το $BrandFullNameDA.`
     - The space before the period is visible in the uninstaller wizard text; en-US has no space there.
-- `accessibility-text-label-issue-glyph` — `devtools/client/accessibility.ftl` — Missing space between the word and the element name.
-    - Current: `για επισήμανση στοιχείων<span>mglyph</span>`
-    - Source: `Use <code>alt</code> attribute to label <span>mglyph</span> elements. <a>Learn more</a>`
-    - Suggest: `για επισήμανση στοιχείων <span>mglyph</span>`
-    - The rendered sentence shows “στοιχείωνmglyph” with no space between two words.
-- `MathML_DeprecatedMathVariantWarning` — `dom/chrome/dom/dom.properties` — Closing single quote dropped from the code literal.
-    - Current: `Το «mathvariant='%S» σε στοιχεία MathML`
-    - Source: `“mathvariant='%S'” on MathML elements is deprecated and will be removed at a future date.`
-    - Suggest: `Το «mathvariant='%S'» σε στοιχεία MathML`
-    - The source literal is “mathvariant='%S'”; the trailing apostrophe is missing, so the quoted attribute value shown to developers is malformed.
-- `CompositorAnimationWarningContentTooLarge2` — `dom/chrome/layout/layout_errors.properties` — Period instead of comma between the two frame-size values.
-    - Current: `(%1$S. %2$S)`
-    - Source: `Animation cannot be run on the compositor because the frame size (%1$S, %2$S) is too large relative to the viewport (larger than (%3$S, %4$S)) or larger than the maximum allowed value (%5$S, %6$S)`
-    - Suggest: `(%1$S, %2$S)`
-    - The pair is a width/height tuple, printed as “(%1$S, %2$S)” in en-US and as “(%3$S, %4$S)” later in the same Greek string; the stray period makes the first pair read inconsistently.
-- `about-networking-http-clear-cache-button` — `toolkit/toolkit/about/aboutNetworking.ftl` — “Cache” is translated two different ways on the same page.
-    - Current: `Απαλοιφή προσωρινής μνήμης HTTP`
-    - Source: `Clear HTTP Cache`
-    - Suggest: `Απαλοιφή κρυφής μνήμης HTTP`
-    - The adjacent DNS button and the rest of the page use “κρυφή μνήμη” for cache; the two renderings sit side by side in the same UI.
-- `about-reader-character-spacing-label` — `toolkit/toolkit/about/aboutReader.ftl` — “Character spacing” uses “διάστιχο”, which specifically means line spacing.
-    - Current: `Διάστιχο χαρακτήρων`
-    - Source: `label: Character spacing`
-    - Suggest: `Διάστημα χαρακτήρων`
-    - “Διάστιχο” is the term for leading/line spacing and is correctly used for about-reader-line-spacing-label in the same menu; applying it to characters conflates two different controls.
-- `about-reader-word-spacing-label` — `toolkit/toolkit/about/aboutReader.ftl` — “Word spacing” uses “διάστιχο”, which specifically means line spacing.
-    - Current: `Διάστιχο λέξεων`
-    - Source: `label: Word spacing`
-    - Suggest: `Διάστημα λέξεων`
-    - Same conflation as character spacing: “διάστιχο” denotes line spacing, already used for the line-spacing control in the same menu.
-- `effective-content-sandbox-level` — `toolkit/toolkit/about/aboutSupport.ftl` — “Content Process” becomes “content processing/editing” and the word order garbles the term.
-    - Current: `Αποτελεσματικό επίπεδο επεξεργασίας περιεχομένου sandbox`
-    - Source: `Effective Content Process Sandbox Level`
-    - Suggest: `Ισχύον επίπεδο sandbox διεργασίας περιεχομένου`
-    - “επεξεργασία” means processing/editing, not “process” (“διεργασία”), which is how the adjacent content-sandbox-level renders the same term; the label as written does not name the content process.
-- `media-codec-support-error` — `toolkit/toolkit/about/aboutSupport.ftl` — “Codec support information” becomes “encoding support information”, inconsistent with the heading on the same page.
-    - Current: `Οι πληροφορίες υποστήριξης κωδικοποίησης δεν είναι διαθέσιμες.`
-    - Source: `Codec support information unavailable. Try again after playing back a media file.`
-    - Suggest: `Οι πληροφορίες υποστήριξης codec δεν είναι διαθέσιμες.`
-    - media-codec-support-info on the same page renders the same term as “Πληροφορίες υποστήριξης codec”; the table covers both decoding and encoding, so “κωδικοποίησης” is wrong here.
-- `about-telemetry-slow-sql-main` — `toolkit/toolkit/about/aboutTelemetry.ftl` — “Slow SQL statements” becomes “statements of slow SQL”, attaching “slow” to SQL instead of the statements.
-    - Current: `Εντολές αργής SQL στο κύριο νήμα`
-    - Source: `Slow SQL Statements on Main Thread`
-    - Suggest: `Αργές εντολές SQL στο κύριο νήμα`
-    - The section heading about-telemetry-slow-sql-section renders the same term correctly as “Αργές εντολές SQL”; here the adjective modifies the language rather than the statements.
-- `third-party-detail-occurrences` — `toolkit/toolkit/about/aboutThirdParty.ftl` — “Module” is rendered as “add-on” in the tooltip, naming a different Firefox concept.
-    - Current: `Αριθμός φορτώσεων αυτού του προσθέτου.`
-    - Source: `(value): Occurrences title: How many times this module was loaded.`
-    - Suggest: `Αριθμός φορτώσεων αυτής της μονάδας.`
-    - The page is about third-party Windows modules (“λειτουργικές μονάδες”), not add-ons; the same substitution occurs in third-party-detail-duration, third-party-tag-ime and third-party-tag-shellex.
-- `third-party-tag-background` — `toolkit/toolkit/about/aboutThirdParty.ftl` — “This module” is rendered as “this add-on” in the tooltip.
-    - Current: `Αυτό το πρόσθετο δεν απέκλεισε την εφαρμογή`
-    - Source: `(value): Background title: This module did not block the application because it was loaded in the background.`
-    - Suggest: `Αυτή η μονάδα δεν απέκλεισε την εφαρμογή`
-    - Same term error as third-party-detail-occurrences: “πρόσθετο” is Firefox's word for add-on, a different object from the injected module this row describes.
-- `certificate-viewer-organization` — `toolkit/toolkit/about/certviewer.ftl` — The certificate field “Organization” is narrowed to “company”.
-    - Current: `Εταιρεία`
-    - Source: `Organization`
-    - Suggest: `Οργανισμός`
-    - The O field can hold any organization, not only a company, and the adjacent “Organizational Unit” is rendered with “οργανισμού”, so the same source term appears two ways in one panel.
-- `unknowncontenttype-other` — `toolkit/toolkit/global/unknownContentType.ftl` — `unknowncontenttype-other` uses three dots where this locale uses …
-    - Current: `Άλλο...`
-    - Source: `label: Other…`
-    - The tree uses … 412 times against 2 ASCII runs.
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (2)
 
-_Nothing dismissed._
+- `about-reader-character-spacing-label` — `toolkit/toolkit/about/aboutReader.ftl` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
+- `about-reader-word-spacing-label` — `toolkit/toolkit/about/aboutReader.ftl` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/el/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `about-networking-http-clear-cache-button` — `toolkit/toolkit/about/aboutNetworking.ftl` — auto-suggest (2026-11-30, string 9e98b6f9): unreliable finding: The adjacent strings can't be checked, and «προσωρινή μνήμη» is an acceptable term for cache; this is a terminology preference.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/el/dismissed.txt` brings the finding back now._
 
@@ -1139,6 +1108,18 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (13)
 
-_Nothing fixed yet._
+- `about-logins-menu-menuitem-export-logins2` — `browser/browser/aboutLogins.ftl` — fixed 2026-12-02
+- `bar-tooltip-social` — `browser/browser/protections.ftl` — fixed 2026-12-02
+- `mui-untext-welcome-info-text` — `browser/installer/mui.ftl` — fixed 2026-12-02
+- `accessibility-text-label-issue-glyph` — `devtools/client/accessibility.ftl` — fixed 2026-12-02
+- `MathML_DeprecatedMathVariantWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
+- `CompositorAnimationWarningContentTooLarge2` — `dom/chrome/layout/layout_errors.properties` — fixed 2026-12-02
+- `effective-content-sandbox-level` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-02
+- `media-codec-support-error` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-02
+- `about-telemetry-slow-sql-main` — `toolkit/toolkit/about/aboutTelemetry.ftl` — fixed 2026-12-02
+- `third-party-detail-occurrences` — `toolkit/toolkit/about/aboutThirdParty.ftl` — fixed 2026-12-02
+- `third-party-tag-background` — `toolkit/toolkit/about/aboutThirdParty.ftl` — fixed 2026-12-02
+- `certificate-viewer-organization` — `toolkit/toolkit/about/certviewer.ftl` — fixed 2026-12-02
+- `unknowncontenttype-other` — `toolkit/toolkit/global/unknownContentType.ftl` — fixed 2026-12-02

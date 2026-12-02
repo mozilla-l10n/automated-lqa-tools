@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 380 of 17,491 |
+| **Strings reviewed this run** | 0 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,108 +18,9 @@ Also for ko: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (20)
+### 🆕 New findings (0)
 
-- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — "form field" is rendered as "서식 필드" while the rest of the Smart Form Fill surface renders "form" as "양식".
-    - Current: `서식 필드를`
-    - Source: `Something went wrong. To try again, select a form field and choose Fill from sources.`
-    - Suggest: `양식 필드를`
-    - Every other string in this feature translates "form" as 양식, for example "양식 채우기" and "양식에 제안이 추가됨". 서식 usually means formatting or a template, so it doesn't match the feature's term for a web form.
-- `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — "Final" is a game status that means the game is over, but it was translated as 결승, which means a championship final match.
-    - Current: `결승`
-    - Source: `Final`
-    - Suggest: `경기 종료`
-    - This string sits next to the "Live" status for a sports suggestion, so "Final" means the game has finished and the score is final. 결승 tells the user the game is a final match in a tournament, which is a different fact.
-- `window-lock-private-description-windows` — `browser/browser/windowLock.ftl` — Missing space before the bound noun '때' in '잠길때'.
-    - Current: `잠길때`
-    - Source: `{ -brand-short-name } hides your private pages when your computer locks.`
-    - Suggest: `잠길 때`
-    - In standard Korean spelling, the bound noun '때' is written separately from the preceding adnominal form. It should be '잠길 때', as in other strings.
-- `policy-Authentication2` — `browser/browser/policies/policies-descriptions.ftl` — The translation says to configure websites that support integrated authentication and disable HTTP schemes, which merges the policy's two separate settings into one condition.
-    - Current: `통합 인증을 지원하고 HTTP 인증 체계를 비활성화하는 웹 사이트에 대해 구성합니다.`
-    - Source: `Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.`
-    - Suggest: `이를 지원하는 웹 사이트에 대한 통합 인증 및 비활성화할 HTTP 인증 체계를 구성합니다.`
-    - en-US: configure integrated authentication for supporting websites, and configure which HTTP authentication schemes are disabled. The Korean makes 'disabling HTTP schemes' a property of the websites.
-- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The code identifier EditContext was changed to AddContext.
-    - Current: `AddContext.updateCharacterBounds()`
-    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
-    - Suggest: `EditContext.updateCharacterBounds()`
-    - The developer comment says not to translate "EditContext.updateCharacterBounds()". The API name is now wrong.
-- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The event name "characterboundsupdate" was translated, which the developer comment forbids.
-    - Current: `캐릭터 바운드 업데이트 이벤트 리스너에서`
-    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
-    - Suggest: `characterboundsupdate 이벤트 리스너에서`
-    - The developer comment says not to translate "characterboundsupdate". It is a literal event name.
-- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — The tag name and ID placeholders are swapped, so the tag name is shown as the ID and the ID inside the tag brackets.
-    - Current: `“{ $tagName }” ID인 SVG <{ $id }>에`
-    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
-    - Suggest: `ID가 “{ $id }”인 SVG <{ $tagName }>에`
-    - $tagName is the element's tag name and $id is its ID, per the comment. The Korean reverses their roles.
-- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — The tag name and ID placeholders are swapped.
-    - Current: `ID가 “{ $tagName }”인 요소에서 너무 긴 SVG <{ $id }> 참조 사슬이`
-    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
-    - Suggest: `ID가 “{ $id }”인 요소에서 너무 긴 SVG <{ $tagName }> 참조 사슬이`
-    - $tagName is the tag name and $id is the element ID, per the comment. The Korean uses each one where the other belongs.
-- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The translation says the script runs on the extension's page, not that the extension's script runs on this page.
-    - Current: `“{ $extensionName }” 확장 기능의 페이지에서 작동 중인 스크립트가`
-    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
-    - Suggest: `“{ $extensionName }” 확장 기능의 스크립트가 이 페이지에서 작동 중이며`
-    - en-US: a script from the extension is running on this page. The Korean attaches the page to the extension.
-- `dom-deprecated-capture-events` — `dom/dom/deprecations.ftl` — There is no space between the method name and "메소드".
-    - Current: `addEventListener()메소드`
-    - Source: `Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help { $url }`
-    - Suggest: `addEventListener() 메소드`
-    - The words run together in visible text, so a space is needed.
-- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — There is no space between the method name and "메소드".
-    - Current: `removeEventListener()메소드`
-    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
-    - Suggest: `removeEventListener() 메소드`
-    - The words run together in visible text, so a space is needed.
-- `dom-form-validation-number-range-underflow` — `dom/dom/form-validation.ftl` — "No less than" is rendered as "greater than", which leaves out the minimum value itself.
-    - Current: `{ $minimum }보다 큰 값을 선택하세요.`
-    - Source: `Please select a value that is no less than { $minimum }.`
-    - Suggest: `{ $minimum } 이상의 값을 선택하세요.`
-    - en-US asks for a value ≥ minimum. "보다 큰" means strictly greater, so the Korean tells users that the minimum itself is not valid.
-- `dom-form-validation-step-mismatch` — `dom/dom/form-validation.ftl` — "The two nearest valid values" is rendered as "two values close to the most valid value".
-    - Current: `가장 유효한 값에 근사한 두 개의 값은`
-    - Source: `Please select a valid value. The two nearest valid values are { $lowValue } and { $highValue }.`
-    - Suggest: `가장 가까운 유효한 두 값은`
-    - The source says the two nearest valid values. The Korean instead talks about values that approximate a "most valid value", which is garbled and means something else.
-- `dom-form-validation-step-mismatch-one-value` — `dom/dom/form-validation.ftl` — "The nearest valid value" is rendered as "the value close to the most valid value".
-    - Current: `가장 유효한 값에 근사한 값은`
-    - Source: `Please select a valid value. The nearest valid value is { $value }.`
-    - Suggest: `가장 가까운 유효한 값은`
-    - The source names the nearest valid value. The Korean says a value that approximates the "most valid value", which is a different and confusing meaning.
-- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — The setting name "Persist Logs" is still in English, but the comment says it must match the Korean label of the Persist Logs setting.
-    - Current: `"Persist Logs"`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `"로그 유지"`
-    - The developer comment says “Persist Logs” should match webconsole-settings-persistent-logs.label. Korean settings labels are translated, so this English text doesn't match the setting name users see.
-- `webconsole-css-warning-elements` — `devtools/shared/webconsole.ftl` — The Korean label has scrambled word order and reads as "element-matching selector" instead of "elements that match the selector".
-    - Current: `요소 일치 선택자:`
-    - Source: `Elements matching selector: { $selector }`
-    - Suggest: `선택자와 일치하는 요소:`
-    - The comment says this labels a list of HTML elements matching the selector. "요소 일치 선택자" describes a selector, not the elements.
-- `webconsole-editor-toolbar-pretty-print-button-tooltip` — `devtools/shared/webconsole.ftl` — The action is rendered as a noun phrase ("pretty output expression"), and "expression" is translated 표현 instead of the 식 used by the neighbouring buttons.
-    - Current: `예쁜 출력 표현`
-    - Source: `Pretty print expression`
-    - Suggest: `식을 보기 좋게 출력`
-    - The sibling tooltips render "Expression" as 식 (이전 식, 다음 식, 식을 실행합니다). The en-US is an action (pretty-print the expression), not a noun phrase.
-- `webconsole-settings-instant-evaluation` — `devtools/shared/webconsole.ftl` — Word spacing error: the verb 입력하다 is split as "입력 할".
-    - Current: `입력 할 때`
-    - Source: `label: Instant Evaluation title: If you enable this option the input will be instantly evaluated as you type in it`
-    - Suggest: `입력할 때`
-    - Standard Korean spelling attaches 하다 to the noun (입력할). The sibling string writes it correctly as 입력할 때.
-- `webconsole-input-selector-top` — `devtools/shared/webconsole.ftl` — "Top" (the page's main thread in the evaluation context selector) is translated as the direction/position word "위쪽".
-    - Current: `위쪽`
-    - Source: `Top`
-    - Suggest: `최상위`
-    - Per the developer comment, "Top" is the name for the top-level browsing context/main execution thread, not a spatial direction; "위쪽" means "upper side/upward" and misnames the context.
-- `screenshotFullPageDesc` — `devtools/shared/screenshot.properties` — "캡쳐" is a non-standard spelling of the loanword "캡처".
-    - Current: `캡쳐`
-    - Source: `Entire webpage? (true/false)`
-    - Suggest: `캡처`
-    - Under Korean foreign-word orthography the standard spelling of "capture" is "캡처".
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -184,12 +85,12 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (325)
+## 3. Open findings (324)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 158 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 157 |
 | 2 | Wrong content (says something other than the English) | 140 |
 | 3 | Degraded language (grammar, spelling, terminology) | 14 |
 | 4 | Cosmetic (typography, spacing) | 13 |
@@ -583,16 +484,16 @@ _Nothing reported._
     - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
     - Suggest: `“{ $extensionName }” 확장 기능의 스크립트가 이 페이지에서 작동 중이며`
     - en-US: a script from the extension is running on this page. The Korean attaches the page to the extension.
-- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The code identifier EditContext was changed to AddContext.
-    - Current: `AddContext.updateCharacterBounds()`
-    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
-    - Suggest: `EditContext.updateCharacterBounds()`
-    - The developer comment says not to translate "EditContext.updateCharacterBounds()". The API name is now wrong.
 - `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The event name "characterboundsupdate" was translated, which the developer comment forbids.
     - Current: `캐릭터 바운드 업데이트 이벤트 리스너에서`
     - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
     - Suggest: `characterboundsupdate 이벤트 리스너에서`
     - The developer comment says not to translate "characterboundsupdate". It is a literal event name.
+- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The code identifier EditContext was changed to AddContext.
+    - Current: `AddContext.updateCharacterBounds()`
+    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
+    - Suggest: `EditContext.updateCharacterBounds()`
+    - The developer comment says not to translate "EditContext.updateCharacterBounds()". The API name is now wrong.
 - `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — The tag name and ID placeholders are swapped.
     - Current: `ID가 “{ $tagName }”인 요소에서 너무 긴 SVG <{ $id }> 참조 사슬이`
     - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
@@ -1243,11 +1144,6 @@ _Nothing reported._
     - Source: `Content Process Sandboxing`
     - Suggest: `콘텐츠 프로세스 샌드박싱`
     - The neighbouring strings content-sandbox-level and content-win32k-lockdown-state use 콘텐츠.
-- `about-webauthn-info-subsection-title` — `toolkit/toolkit/about/aboutWebauthn.ftl` — 'Authenticator' is rendered as 인증기 here and in the options heading, but as 인증자 in the config strings on the same page.
-    - Current: `인증기 정보`
-    - Source: `Authenticator info`
-    - Suggest: `인증자 정보`
-    - about-webauthn-auth-option-authnrcfg and uvacfg use 인증자. The page should use one term.
 - `about-webrtc-raw-local-candidate` — `toolkit/toolkit/about/aboutWebrtc.ftl` — 'Local' is rendered as 지역 here but as 로컬 everywhere else on the page.
     - Current: `원시 지역 후보자`
     - Source: `Raw Local Candidate`
@@ -1264,9 +1160,9 @@ _Nothing dismissed._
 
 _One line each in `locales/ko/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `about-webauthn-info-subsection-title` — `toolkit/toolkit/about/aboutWebauthn.ftl` — auto-suggest (2026-11-30, string 131440f2): unreliable finding: The page is split, with 인증기 also in the options heading, so it is unclear which term to standardize on, and changing only this string would not settle it.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/ko/dismissed.txt` brings the finding back now._
 

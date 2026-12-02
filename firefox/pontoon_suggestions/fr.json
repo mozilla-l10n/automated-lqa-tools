@@ -542,9 +542,13 @@
    "source": "{ -smart-window-brand-name } can learn from chats, browsing, or both to create memories. It uses them to personalize your experience over time.",
    "original": "Les { -smart-window-brand-name(form: \"lower-plural\") } peuvent apprendre de vos discussions, de votre navigation, ou des deux, pour créer des souvenirs. Ces souvenirs leurs permettent de personnaliser progressivement votre expérience.",
    "text": "Les { -smart-window-brand-name(form: \"lower-plural\") } peuvent apprendre de vos discussions, de votre navigation, ou des deux, pour créer des souvenirs. Ces souvenirs leur permettent de personnaliser progressivement votre expérience.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515571,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/browser/browser/aiWindow.ftl/?string=344562",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -570,9 +574,14 @@
    "text": "M",
    "full_original": ".accesskey = M\n.label = Marquer cette page…",
    "full_text": ".accesskey = M\n.label = Marquer ce lien…",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "main-context-menu-bookmark-link-3 @ browser/browser/browserContext.ftl — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; likely reason (inferred): The suggestion is identical to the original accesskey “M”, so it fixes nothing, and the finding is about the label’s wording (“this page”), which this accesskey-only string doesn’t contain.",
+   "pontoon_pk": 12515572,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/browser/browser/browserContext.ftl/?string=345262",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -598,9 +607,13 @@
    "text": "Attention ! Certains sites peuvent ne pas fonctionner comme prévu.",
    "full_original": ".heading = Attention ! Certains sites peuvent ne pas fonctionner comme prévu.\n.message = Certains sites intègrent des traqueurs dans leurs fonctionnalités ou leur contenu. Quand { -brand-short-name } les bloque, le site semble cassé. Essayez d’utiliser « Résoudre les problèmes du site » ou de désactiver la protection contre le pistage sur ce site.",
    "full_text": ".heading = Attention ! Certains sites peuvent ne pas fonctionner comme prévu.\n.message = Certains sites intègrent des traqueurs dans leurs fonctionnalités ou leur contenu. Quand { -brand-short-name } les bloque, le site semble cassé. Essayez d’utiliser « Résoudre un problème sur le site » ou de désactiver la protection contre le pistage sur ce site.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515573,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/browser/browser/preferences/preferences.ftl/?string=330923",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -650,9 +663,13 @@
    "source": "Top",
    "original": "En haut",
    "text": "Principal",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515575,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/devtools/shared/webconsole.ftl/?string=345671",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -676,9 +693,13 @@
    "source": "EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }",
    "original": "La méthode EditContext.updateCharacterBounds() n’a pas été appelée de façon synchrone dans l’écouteur d’évènement accountboundsupdate. L’interface IME peut se déplacer de manière inattendue pour quelques personnes. Pour plus d’informations : { $url }",
    "text": "La méthode EditContext.updateCharacterBounds() n’a pas été appelée de façon synchrone dans l’écouteur d’évènement characterboundsupdate. L’interface IME peut se déplacer de manière inattendue pour quelques personnes. Pour plus d’informations : { $url }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515577,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/dom/dom/dom.ftl/?string=345691",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -702,9 +723,13 @@
    "source": "An unbalanced tree was written using document.write() causing data from the network to be reparsed. More information: { $url }",
    "original": "Un arbre non équilibré a été écrit utilisant document.write(), provoquant une nouvelle analyse des données provenant du réseau. Plus d’informations : { $url }",
    "text": "Un arbre non équilibré a été écrit en utilisant document.write(), provoquant une nouvelle analyse des données provenant du réseau. Plus d’informations : { $url }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515576,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/dom/dom/dom.ftl/?string=345690",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -754,9 +779,13 @@
    "source": "{$downloadsCount ->} [1] Stop 1 download and go offline? [other] Stop { $downloadsCount } downloads and go offline?",
    "original": "Arrêter { $downloadsCount } téléchargements et passer hors connexion ?",
    "text": "Arrêter { $downloadsCount } téléchargements et passer hors connexion ?",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515579,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/toolkit/toolkit/downloads/downloadUI.ftl/?string=344093",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

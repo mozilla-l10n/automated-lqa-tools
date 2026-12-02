@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 374 of 17,491 |
+| **Strings reviewed this run** | 3 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,27 @@ Also for en-GB: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
+_No new findings._
+
+### ✅ Fixed since the last run (3)
+
+- `ip-protection-site-rule-website-field` — `browser/browser/ipProtection.ftl` — The placeholder puts a colon after "e.g.", which doubles the punctuation.
+    - Current: `e.g.: acme.com`
+    - Source: `label: Website placeholder: ex: acme.com`
+    - Suggest: `e.g. acme.com`
+    - The en-US "ex:" is short for "example" (per the developer comment). Replacing it with "e.g." is a sensible en-GB change, but "e.g." already ends in a full stop and is normally followed directly by the example, so the extra colon is redundant.
 - `dom-slow-script-dialog-dont-ask-again` — `dom/dom/dialogs.ftl` — Straight apostrophe used where the source and the locale convention use the typographic apostrophe.
     - Current: `&Don't ask me again`
     - Source: `&Don’t ask me again`
     - Suggest: `&Don’t ask me again`
     - The en-US source has ’, and en-GB uses the typographic apostrophe consistently (1121 vs 56). The straight one is a regression.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
+- `dom-manifest-invalid-type` — `dom/dom/manifest.ftl` — Straight apostrophe used where the source and locale convention use the typographic apostrophe.
+    - Current: `{ $objectName }'s`
+    - Source: `Expected the { $objectName }’s { $property } member to be a { $expectedType }.`
+    - Suggest: `{ $objectName }’s`
+    - The en-US source uses ’ and the locale overwhelmingly uses typographic apostrophes (1121 vs 56).
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -63,7 +73,7 @@ _Nothing retired._
 | Source-language spellings left unchanged | 2 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 35 |
+| Typography deviations from this locale's own norm | 34 |
 
 ### Completeness
 
@@ -76,7 +86,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-double` 563, `curly-single` 95, `straight-double` 55 | **curly-double** |
-| apostrophe | `typographic` 1092, `straight` 44 | **typographic** |
+| apostrophe | `typographic` 1094, `straight` 43 | **typographic** |
 | ellipsis | `char` 413, `ascii` 1 | **char** |
 | dash | `em` 83, `en` 4 | **em** |
 | nbsp | `total` 5, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
@@ -85,20 +95,20 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 35 strings** — 35 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `DontAskAgain`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `IneligibleResource`, `LenientThisWarning`, `LoadingMixedActiveContent2` …and 21 more
+- **typography — 34 strings** — 34 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `DontAskAgain`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `IneligibleResource`, `LenientThisWarning`, `LoadingMixedActiveContent2` …and 20 more
 
 ---
 
-## 3. Open findings (22)
+## 3. Open findings (18)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 5 |
 | 2 | Wrong content (says something other than the English) | 7 |
-| 3 | Degraded language (grammar, spelling, terminology) | 6 |
-| 4 | Cosmetic (typography, spacing) | 4 |
+| 3 | Degraded language (grammar, spelling, terminology) | 5 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -203,34 +213,15 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ### E. Typography, punctuation & spacing
 
-- `ip-protection-site-rule-website-field` — `browser/browser/ipProtection.ftl` — The placeholder puts a colon after "e.g.", which doubles the punctuation.
-    - Current: `e.g.: acme.com`
-    - Source: `label: Website placeholder: ex: acme.com`
-    - Suggest: `e.g. acme.com`
-    - The en-US "ex:" is short for "example" (per the developer comment). Replacing it with "e.g." is a sensible en-GB change, but "e.g." already ends in a full stop and is normally followed directly by the example, so the extra colon is redundant.
-- `migration-wizard-import-browser-no-browsers` — `browser/browser/migrationWizard.ftl` — "programs" over-corrected to "programmes", which in British English means broadcasts/schedules, not software.
-    - Current: `couldn’t find any programmes that contain bookmark, history or password data`
-    - Source: `{ -brand-short-name } couldn’t find any programs that contain bookmark, history or password data.`
-    - Suggest: `couldn’t find any programs that contain bookmark, history or password data`
-    - British English retains the spelling "program" for computer software and reserves "programme" for broadcasts, events and plans. The locale itself follows this everywhere else, including the equivalent legacy string no-migration-sources in browser/browser/migration.ftl ("No programs that contain bookmarks, history or password data could be found.") and toolkit/toolkit/global/extensionPermissions.f…
-- `dom-slow-script-dialog-dont-ask-again` — `dom/dom/dialogs.ftl` — Straight apostrophe used where the source and the locale convention use the typographic apostrophe.
-    - Current: `&Don't ask me again`
-    - Source: `&Don’t ask me again`
-    - Suggest: `&Don’t ask me again`
-    - The en-US source has ’, and en-GB uses the typographic apostrophe consistently (1121 vs 56). The straight one is a regression.
-- `dom-manifest-invalid-type` — `dom/dom/manifest.ftl` — Straight apostrophe used where the source and locale convention use the typographic apostrophe.
-    - Current: `{ $objectName }'s`
-    - Source: `Expected the { $objectName }’s { $property } member to be a { $expectedType }.`
-    - Suggest: `{ $objectName }’s`
-    - The en-US source uses ’ and the locale overwhelmingly uses typographic apostrophes (1121 vs 56).
+_Nothing in this category._
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (1)
 
-_Nothing dismissed._
+- `migration-wizard-import-browser-no-browsers` — `browser/browser/migrationWizard.ftl` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/en-GB/dismissed.txt`. Delete the line and the finding returns._
 
@@ -261,8 +252,11 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (14)
+### Fixed to date (17)
 
+- `ip-protection-site-rule-website-field` — `browser/browser/ipProtection.ftl` — fixed 2026-12-02
+- `dom-slow-script-dialog-dont-ask-again` — `dom/dom/dialogs.ftl` — fixed 2026-12-02
+- `dom-manifest-invalid-type` — `dom/dom/manifest.ftl` — fixed 2026-12-02
 - `main-context-menu-inspect-a11y-properties2` — `browser/browser/browserContext.ftl` — fixed 2026-10-19
 - `urlbar-searchmode-dropmarker2` — `browser/browser/browser.ftl` — fixed 2026-09-14
 - `urlbar-popup-blocked2` — `browser/browser/browser.ftl` — fixed 2026-08-27

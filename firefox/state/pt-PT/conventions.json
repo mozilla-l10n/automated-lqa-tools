@@ -6,15 +6,15 @@
  },
  "apostrophe": {
   "straight": 31,
-  "typographic": 124
+  "typographic": 125
  },
  "dash": {
   "em": 66,
   "en": 8
  },
  "ellipsis": {
-  "ascii": 28,
-  "char": 386
+  "ascii": 26,
+  "char": 389
  },
  "fullwidth": {
   "punctuation": 0
@@ -30,8 +30,8 @@
   "total": 42
  },
  "quotes": {
-  "curly-double": 582,
-  "curly-single": 114,
-  "straight-double": 41
+  "curly-double": 583,
+  "curly-single": 115,
+  "straight-double": 40
  }
 }

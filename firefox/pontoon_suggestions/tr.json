@@ -28,9 +28,13 @@
    "text": "Okuyucu Görünümü’ne geç",
    "full_original": ".aria-label = Okuyucu Görünümü'ne geç",
    "full_text": ".aria-label = Okuyucu Görünümü’ne geç",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516527,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/browser/browser/browser.ftl/?string=262245",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -58,9 +62,13 @@
    "text": "O",
    "full_original": ".accesskey = O\n.label = Okuyucu Görünümü'ne geç",
    "full_text": ".accesskey = O\n.label = Okuyucu Görünümü’ne geç",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516528,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/browser/browser/menubar.ftl/?string=262259",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -84,9 +92,13 @@
    "source": "{$sel_1 ->} [macos] Keep { -brand-short-name } in Dock [other] Pin { -brand-short-name } to taskbar",
    "original": "{ -brand-short-name } tarayıcısını görev çubuğuna sabitle",
    "text": "{ -brand-short-name } tarayıcısını görev çubuğuna sabitle",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516529,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/browser/browser/newtab/onboarding.ftl/?string=247472",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -112,9 +124,13 @@
    "source": "Disable the feature to restart in Safe Mode. Note: the Shift key to enter Safe Mode can only be disabled on Windows using Group Policy.",
    "original": "Güvenli kipte yeniden başlatma özelliğini devre dışı bırak. Not: Güvenli kipe girmek için kullanılan Shift tuşu, Windows'ta ancak Grup İlkesi ile devre dışı bırakılabilir.",
    "text": "Güvenli kipte yeniden başlatma özelliğini devre dışı bırak. Not: Güvenli kipe girmek için kullanılan Shift tuşu, Windows’ta ancak Grup İlkesi ile devre dışı bırakılabilir.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516531,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/browser/browser/policies/policies-descriptions.ftl/?string=190050",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -142,9 +158,13 @@
    "text": "{ $name } (Varsayılan)",
    "full_original": ".label = { $name } (Varsayılan)\n.tooltiptext = DNS'i HTTPS üzerinden çözümlemek için varsayılan URL'yi kullan",
    "full_text": ".label = { $name } (Varsayılan)\n.tooltiptext = DNS’i HTTPS üzerinden çözümlemek için varsayılan URL’yi kullan",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516533,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/browser/browser/preferences/connection.ftl/?string=198314",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -170,9 +190,13 @@
    "text": "s",
    "full_original": ".accesskey = s\n.description = Açılır pencere açabilecek ve üçüncü taraf  yönlendirmeleri kullanabilecek siteleri ekleyin.\n.label = İstisnaları yönet\n.searchkeywords = popups",
    "full_text": ".accesskey = s\n.description = Açılır pencere açabilecek ve üçüncü taraf yönlendirmeleri kullanabilecek siteleri ekleyin.\n.label = İstisnaları yönet\n.searchkeywords = popups",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516534,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/browser/browser/preferences/preferences.ftl/?string=331667",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -196,9 +220,13 @@
    "source": "An AudioContext was prevented from starting automatically. It must be created or resumed after a user gesture on the page.",
    "original": "Bir AudioContext'in otomatik başlaması engellendi. AudioContext, sayfadaki bir kullanıcı hareketinden sonra oluşturulmalı veya devam ettirilmelidir.",
    "text": "Bir AudioContext’in otomatik başlaması engellendi. AudioContext, sayfadaki bir kullanıcı hareketinden sonra oluşturulmalı veya devam ettirilmelidir.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516536,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/dom/dom.properties/?string=194826",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -222,9 +250,13 @@
    "source": "Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.",
    "original": "“this” nesnesi yanlış olduğundan [LenientThis] içeren özelliğin get veya set'i yok sayılıyor.",
    "text": "“this” nesnesi yanlış olduğundan [LenientThis] içeren özelliğin get veya set’i yok sayılıyor.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516537,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/dom/dom.properties/?string=69691",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -248,9 +280,13 @@
    "source": "The id member did not resolve to a valid URL.",
    "original": "id elemanı geçerli bir URL'ye işaret etmiyor.",
    "text": "id elemanı geçerli bir URL’ye işaret etmiyor.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516539,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/dom/dom.properties/?string=233952",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -274,9 +310,13 @@
    "source": "Calling navigator.requestMediaKeySystemAccess() (at %S) passing a candidate MediaKeySystemConfiguration containing audioCapabilities or videoCapabilities without a contentType with a “codecs” string is deprecated and will soon become unsupported.",
    "original": "contentType olmadan \"codecs\" ifadesine sahip audioCapabilities ve videoCapabilities içeren MediaKeySystemConfiguration adayını aktarmadan navigator.requestMediaKeySystemAccess() çağrısı gerçekleştirmek (%S adresinde) artık eskidi ve yakında desteklenmeyecek.",
    "text": "contentType olmadan “codecs” ifadesine sahip audioCapabilities ve videoCapabilities içeren MediaKeySystemConfiguration adayını aktarmadan navigator.requestMediaKeySystemAccess() çağrısı gerçekleştirmek (%S adresinde) artık eskidi ve yakında desteklenmeyecek.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516535,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/dom/dom.properties/?string=166333",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -300,9 +340,13 @@
    "source": "navigator.mozGetUserMedia has been replaced by navigator.mediaDevices.getUserMedia",
    "original": "navigator.mozGetUserMedia'nın yerini navigator.mediaDevices.getUserMedia almıştır",
    "text": "navigator.mozGetUserMedia’nın yerini navigator.mediaDevices.getUserMedia almıştır",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516538,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/dom/dom.properties/?string=135705",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -326,9 +370,13 @@
    "source": "The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. For help with encryption, please see https://developer.mozilla.org/docs/Web/API/Push_API/Using_the_Push_API#Encryption",
    "original": "'%1$S' kapsamının ServiceWorker'ı bir anında ilet mesajını çözemedi. Şifreleme ile ilgili yardım için lütfen https://developer.mozilla.org/docs/Web/API/Push_API/Using_the_Push_API#Encryption adresine bakın.",
    "text": "'%1$S' kapsamının ServiceWorker’ı bir anında ilet mesajını çözemedi. Şifreleme ile ilgili yardım için lütfen https://developer.mozilla.org/docs/Web/API/Push_API/Using_the_Push_API#Encryption adresine bakın.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516544,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/dom/dom.properties/?string=159946",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -352,9 +400,13 @@
    "source": "The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. The ‘salt‘ parameter in the ‘Encryption‘ header must be base64url-encoded (https://tools.ietf.org/html/rfc7515#appendix-C), and be at least 16 bytes before encoding. See https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-3.1 for more information.",
    "original": "‘%1$S’ kapsamı için ServiceWorker bir push iletisini çözmeyi başaramadı. ‘Encryption‘ üst bilgisinde yer alan ‘salt‘ değişkeni base64url olarak kodlanmış (https://tools.ietf.org/html/rfc7515#appendix-C) ve kodlamadan önce en az 16 bayt olmalıdır. \"sıkıştırılmamış\" veya \"ham\" biçimde olmalıdır. (Kodlamadan önce 65 bayt.) Daha fazla bilgi için https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-3.1 sayfasına göz atın.",
    "text": "‘%1$S’ kapsamı için ServiceWorker bir push iletisini çözmeyi başaramadı. ‘Encryption‘ üst bilgisinde yer alan ‘salt‘ değişkeni base64url olarak kodlanmış (https://tools.ietf.org/html/rfc7515#appendix-C) ve kodlamadan önce en az 16 bayt olmalıdır. “sıkıştırılmamış” veya “ham” biçimde olmalıdır. (Kodlamadan önce 65 bayt.) Daha fazla bilgi için https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-3.1 sayfasına göz atın.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516543,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/dom/dom.properties/?string=159892",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -378,9 +430,13 @@
    "source": "The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. The ‘dh‘ parameter in the ‘Crypto-Key‘ header must be the app server’s Diffie-Hellman public key, base64url-encoded (https://tools.ietf.org/html/rfc7515#appendix-C) and in “uncompressed” or “raw” form (65 bytes before encoding). See https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-4 for more information.",
    "original": "‘%1$S’ kapsamının ServiceWorker‘ı bir push iletisini çözmeyi başaramadı. ‘Crypto-Key’ üst bilgisinde yer alan ‘dh’ değişkeni uygulama sunucusunun Diffie-Hellman ortak anahtarı olmalı, base64url olarak kodlanmış (https://tools.ietf.org/html/rfc7515#appendix-C) olmalı ve “sıkıştırılmamış” veya “ham” biçimde olmalıdır (kodlamadan önce 65 bayt). Daha fazla bilgi için https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-4 sayfasına göz atın.",
    "text": "‘%1$S’ kapsamının ServiceWorker’ı bir push iletisini çözmeyi başaramadı. ‘Crypto-Key’ üst bilgisinde yer alan ‘dh’ değişkeni uygulama sunucusunun Diffie-Hellman ortak anahtarı olmalı, base64url olarak kodlanmış (https://tools.ietf.org/html/rfc7515#appendix-C) olmalı ve “sıkıştırılmamış” veya “ham” biçimde olmalıdır (kodlamadan önce 65 bayt). Daha fazla bilgi için https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-4 sayfasına göz atın.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516542,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/dom/dom.properties/?string=159887",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -404,9 +460,13 @@
    "source": "Rewriting old-style YouTube Flash embed (%S) to iframe embed (%S). Params were unsupported by iframe embeds and converted. Please update page to use iframe instead of embed/object, if possible.",
    "original": "Eski tarz YouTube Flash embed (%S) yerine iframe embed (%S) yazılıyor. iframe embed'lerindeki parametreler desteklenmediği için dönüştürüldüler. Mümkünse lütfen sayfayı güncelleyerek embed/object yerine iframe kullanın.",
    "text": "Eski tarz YouTube Flash embed (%S) yerine iframe embed (%S) yazılıyor. iframe embed’lerindeki parametreler desteklenmediği için dönüştürüldüler. Mümkünse lütfen sayfayı güncelleyerek embed/object yerine iframe kullanın.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516541,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/dom/dom.properties/?string=154015",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -430,9 +490,13 @@
    "source": "SVGSVGElement.deselectAll is deprecated as it duplicates functionality from the Selection API.",
    "original": "SVGSVGElement.deselectAll, Selection API'sindeki işlevle benzer olduğu için kullanımdan kaldırılmıştır.",
    "text": "SVGSVGElement.deselectAll, Selection API’sindeki işlevle benzer olduğu için kullanımdan kaldırılmıştır.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516546,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/dom/dom.properties/?string=301111",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -456,9 +520,13 @@
    "source": "The SVG <%S> with ID “%S” has a reference loop.",
    "original": "%S SVG'si (“%S” kimliğine sahip) bir başvuru döngüsüne sahip.",
    "text": "%S SVG’si (“%S” kimliğine sahip) bir başvuru döngüsüne sahip.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516545,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/dom/dom.properties/?string=172435",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -482,9 +550,13 @@
    "source": "<script> source URI is malformed: “%S”.",
    "original": "<script> kaynak URI'sı kusurlu: “%S”.",
    "text": "<script> kaynak URI’sı kusurlu: “%S”.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516547,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/dom/dom.properties/?string=164575",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -508,9 +580,13 @@
    "source": "Failed to execute ‘postMessage’ on ‘DOMWindow’: The target origin provided (‘%S’) does not match the recipient window’s origin (‘%S’).",
    "original": "'DOMWindow'da 'postMessage' çalıştırılamadı. Sağlanan hedef köken ('%S') alıcının pencere kökeniyle ('%S') eşleşmiyor.",
    "text": "‘DOMWindow’da ‘postMessage’ çalıştırılamadı. Sağlanan hedef köken (‘%S’) alıcının pencere kökeniyle (‘%S’) eşleşmiyor.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516540,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/dom/dom.properties/?string=149817",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -534,9 +610,13 @@
    "source": "@import rules are not yet valid in constructed stylesheets.",
    "original": "@import kuralları, \"constructed\" stil sayfalarında henüz geçerli değildir.",
    "text": "@import kuralları, “constructed” stil sayfalarında henüz geçerli değildir.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516548,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/layout/css.properties/?string=209303",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -560,9 +640,13 @@
    "source": "Saw “<?”. Probable cause: Attempt to use an XML processing instruction in HTML. (XML processing instructions are not supported in HTML.)",
    "original": "“<?” görüldü. Olası sebep: HTML içinde XML işleme talimatı girişimi. (XML işleme talimatları HTML'de desteklenmez.)",
    "text": "“<?” görüldü. Olası sebep: HTML içinde XML işleme talimatı girişimi. (XML işleme talimatları HTML’de desteklenmez.)",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516550,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/chrome/layout/htmlparser.properties/?string=69924",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -586,9 +670,13 @@
    "source": "The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.",
    "original": "{ $tagName } SVG'si (“{ $id }” kimliğine sahip) bir başvuru döngüsüne sahip.",
    "text": "{ $tagName } SVG’si (“{ $id }” kimliğine sahip) bir başvuru döngüsüne sahip.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516551,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/dom/dom.ftl/?string=345694",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -612,9 +700,13 @@
    "source": "The id member did not resolve to a valid URL.",
    "original": "id elemanı geçerli bir URL'ye işaret etmiyor.",
    "text": "id elemanı geçerli bir URL’ye işaret etmiyor.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516552,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/dom/dom/manifest.ftl/?string=344102",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -638,9 +730,13 @@
    "source": "Set a memorable debug tag <span>(20 characters or fewer, alphanumerics and - only)</span> so you can recognize your pings later.",
    "original": "Ping'lerinizi daha sonra tanıyabilmeniz için akılda kalıcı bir hata ayıklama etiketi <span>(en fazla 20 karakter; yalnızca harf, rakam ve “-”)</span> belirleyin.",
    "text": "Ping’lerinizi daha sonra tanıyabilmeniz için akılda kalıcı bir hata ayıklama etiketi <span>(en fazla 20 karakter; yalnızca harf, rakam ve “-”)</span> belirleyin.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516553,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/toolkit/toolkit/about/aboutGlean.ftl/?string=291953",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -664,9 +760,13 @@
    "source": "{$sel_1 ->} [macos] Show in Finder [windows] Open Folder [other] Open Directory",
    "original": "Dizini aç",
    "text": "Dizini aç",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516554,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/toolkit/toolkit/about/aboutProfiles.ftl/?string=190939",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -690,9 +790,13 @@
    "source": "{$sel_1 ->} [macos] Show in Finder [windows] Open Folder [other] Open Directory",
    "original": "Dizini aç",
    "text": "Dizini aç",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516555,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=193975",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -716,9 +820,13 @@
    "source": "save about:webrtc as",
    "original": "about:webrtc'yi farklı kaydet",
    "text": "about:webrtc’yi farklı kaydet",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516557,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/toolkit/toolkit/about/aboutWebrtc.ftl/?string=219824",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -742,9 +850,13 @@
    "source": "With this feature enabled, { -brand-short-name } supports the JPEG XL (JXL) format. This is an enhanced image file format that supports lossless transition from traditional JPEG files. See <a data-l10n-name=\"bugzilla\">bug 1539075</a> for more details.",
    "original": "Bu özellik etkinleştirildiğinde { -brand-short-name } uygulaması JPEG XL (JXL) biçimini destekler. Bu, geleneksel JPEG dosyalarından kayıpsız çevirmeyi destekleyen gelişmiş bir resim dosyası biçimidir. Daha fazla bilgi için <a data-l10n-name=\"bugzilla\">bug 1539075</a>'e bakabilirsiniz.",
    "text": "Bu özellik etkinleştirildiğinde { -brand-short-name } uygulaması JPEG XL (JXL) biçimini destekler. Bu, geleneksel JPEG dosyalarından kayıpsız çevirmeyi destekleyen gelişmiş bir resim dosyası biçimidir. Daha fazla bilgi için <a data-l10n-name=\"bugzilla\">bug 1539075</a>’e bakabilirsiniz.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516558,
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/toolkit/toolkit/firefoxlabs/features.ftl/?string=316197",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

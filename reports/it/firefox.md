@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 375 of 17,744 |
+| **Strings reviewed this run** | 4 of 17,995 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,36 +18,32 @@ Also for it: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (4)
+### 🆕 New findings (0)
 
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Risolvi il problema con il sito” but the string it names, `trustpanel-fix-site-issue-button`, reads “Risolvi problemi con il sito”
-    - Current: `heading: Attenzione! Alcuni siti potrebbero non funzionare come previsto. message: Alcuni siti integrano elementi traccianti nelle proprie funzionalità o nei contenuti. Quando { -brand-short-name } li blocca, il sito po…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Risolvi problemi con il sito`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+_No new findings._
+
+### ✅ Fixed since the last run (4)
+
 - `trustpanel-connection-not-secure-description` — `browser/browser/browser.ftl` — The pronoun "li" is masculine, but the nouns it stands for ("password", "carte di credito") are feminine plural.
     - Current: `per proteggerli dal furto`
     - Source: `Avoid entering info like passwords or credit cards to help protect them from being stolen.`
     - Suggest: `per proteggerle dal furto`
     - The object pronoun stands for "password" and "carte di credito", which are both feminine in Italian, so it must be "le" and not "li".
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — The warning drops the identity-theft risk and mentions only taking control of the computer.
-    - Current: `Questo potrebbe consentire a malintenzionati di prendere il controllo del computer.`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `Questo potrebbe consentire a malintenzionati di rubare la tua identità o prendere il controllo del computer.`
-    - en-US: 'This could allow attackers to steal your identity or take control of your computer.' The Italian leaves out 'steal your identity', so it warns about only part of the risk.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Risolvi il problema con il sito” but the string it names, `trustpanel-fix-site-issue-button`, reads “Risolvi problemi con il sito”
+    - Current: `heading: Attenzione! Alcuni siti potrebbero non funzionare come previsto. message: Alcuni siti integrano elementi traccianti nelle proprie funzionalità o nei contenuti. Quando { -brand-short-name } li blocca, il sito po…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Risolvi problemi con il sito`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `webconsole-filtered-messages-by-text-tooltip` — `devtools/shared/webconsole.ftl` — 'by text filter' is rendered as the generic 'dai filtri', losing the reference to the text filter.
     - Current: `nascosto dai filtri`
     - Source: `{$count ->} [one] { $count } item hidden by text filter [other] { $count } items hidden by text filter`
     - Suggest: `nascosto dal filtro di testo`
     - The tooltip is specifically about messages hidden by the text filter (see the developer comment for webconsole-filtered-messages-by-text). The console also has level filters, so 'dai filtri' is inaccurate. The same applies to the [other] variant ('nascosti dai filtri' → 'nascosti dal filtro di testo').
-
-### ✅ Fixed since the last run (1)
-
-- `nsis-file-error` — `browser/installer/override.ftl` — The text tells users to click “Annulla” for Abort, but the Windows Abort/Retry/Ignore dialog labels that button “Interrompi”.
-    - Current: `Fare clic su Annulla per terminare l’installazione`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `Fare clic su Interrompi per terminare l’installazione`
-    - The en-US names the Abort button. The dialog is the standard Windows message box (Abort/Retry/Ignore), and on Italian Windows its buttons read “Interrompi”, “Riprova” and “Ignora”. “Annulla” is the label of the Cancel button, which this dialog doesn't have, so the instruction names a button the user won't see.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — The warning drops the identity-theft risk and mentions only taking control of the computer.
+    - Current: `Questo potrebbe consentire a malintenzionati di prendere il controllo del computer.`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `Questo potrebbe consentire a malintenzionati di rubare la tua identità o prendere il controllo del computer.`
+    - en-US: 'This could allow attackers to steal your identity or take control of your computer.' The Italian leaves out 'steal your identity', so it warns about only part of the risk.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -67,18 +63,18 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 357 |
-| Strings | 17,744 |
+| Files | 361 |
+| Strings | 17,995 |
 | Missing strings | 0 |
-| Obsolete strings | 24 |
+| Obsolete strings | 127 |
 | Files absent from the locale | 0 |
-| Files with no en-US counterpart | 10 |
+| Files with no en-US counterpart | 14 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 2 |
+| Text quoting a UI label that no longer matches | 1 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 0 |
@@ -95,13 +91,17 @@ The locale is complete against the en-US source.
 - `browser/browser/enterprise/enterprise-policies-descriptions.ftl`
 - `browser/browser/enterprise/enterprise.ftl`
 - `browser/browser/enterprise/felt.ftl`
+- `browser/browser/jumpLists.ftl`
 - `browser/chrome/overrides/enterprise.properties`
+- `devtools/client/animation-inspector.ftl`
+- `devtools/client/debugger.ftl`
 - `dom/chrome/enterprise.properties`
+- `dom/dom/accessible.ftl`
 - `toolkit/crashreporter/crashreporter-enterprise.ftl`
 - `toolkit/toolkit/enterprise/enterprise.ftl`
 - `toolkit/toolkit/enterprise/felt.ftl`
 
-_229 strings. These files exist in the locale tree but not in the en-US reference — they are maintained elsewhere. The model review is a comparison against en-US, so it skips them entirely; only the checks that need no reference ran. Nothing reported from these files means nothing was looked for, not that they are clean._
+_377 strings. These files exist in the locale tree but not in the en-US reference — they are maintained elsewhere. The model review is a comparison against en-US, so it skips them entirely; only the checks that need no reference ran. Nothing reported from these files means nothing was looked for, not that they are clean._
 
 ### Conventions detected in this locale
 
@@ -110,11 +110,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-double` 999, `straight-double` 25 | **curly-double** |
-| apostrophe | `typographic` 1860, `straight` 6 | **typographic** |
-| ellipsis | `char` 431 | **char** |
-| dash | `em` 57, `en` 19 | **em** |
+| apostrophe | `typographic` 1865, `straight` 6 | **typographic** |
+| ellipsis | `char` 436 | **char** |
+| dash | `em` 57, `en` 22 | _mixed_ |
 | nbsp | `total` 12, `before-punctuation` 4, `space-before-punctuation` 6 | _mixed_ |
-| register | `informal` 756, `formal` 50 | **informal** |
+| register | `informal` 757, `formal` 51 | **informal** |
 
 ---
 
@@ -124,14 +124,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (4)
+## 3. Open findings (0)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 3 |
-| 3 | Degraded language (grammar, spelling, terminology) | 1 |
+| 2 | Wrong content (says something other than the English) | 0 |
+| 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -140,32 +140,15 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `webconsole-filtered-messages-by-text-tooltip` — `devtools/shared/webconsole.ftl` — 'by text filter' is rendered as the generic 'dai filtri', losing the reference to the text filter.
-    - Current: `nascosto dai filtri`
-    - Source: `{$count ->} [one] { $count } item hidden by text filter [other] { $count } items hidden by text filter`
-    - Suggest: `nascosto dal filtro di testo`
-    - The tooltip is specifically about messages hidden by the text filter (see the developer comment for webconsole-filtered-messages-by-text). The console also has level filters, so 'dai filtri' is inaccurate. The same applies to the [other] variant ('nascosti dai filtri' → 'nascosti dal filtro di testo').
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — The warning drops the identity-theft risk and mentions only taking control of the computer.
-    - Current: `Questo potrebbe consentire a malintenzionati di prendere il controllo del computer.`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `Questo potrebbe consentire a malintenzionati di rubare la tua identità o prendere il controllo del computer.`
-    - en-US: 'This could allow attackers to steal your identity or take control of your computer.' The Italian leaves out 'steal your identity', so it warns about only part of the risk.
+_Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
-- `trustpanel-connection-not-secure-description` — `browser/browser/browser.ftl` — The pronoun "li" is masculine, but the nouns it stands for ("password", "carte di credito") are feminine plural.
-    - Current: `per proteggerli dal furto`
-    - Source: `Avoid entering info like passwords or credit cards to help protect them from being stolen.`
-    - Suggest: `per proteggerle dal furto`
-    - The object pronoun stands for "password" and "carte di credito", which are both feminine in Italian, so it must be "le" and not "li".
+_Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Risolvi il problema con il sito” but the string it names, `trustpanel-fix-site-issue-button`, reads “Risolvi problemi con il sito”
-    - Current: `heading: Attenzione! Alcuni siti potrebbero non funzionare come previsto. message: Alcuni siti integrano elementi traccianti nelle proprie funzionalità o nei contenuti. Quando { -brand-short-name } li blocca, il sito po…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Risolvi problemi con il sito`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -210,8 +193,12 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (80)
+### Fixed to date (84)
 
+- `trustpanel-connection-not-secure-description` — `browser/browser/browser.ftl` — fixed 2026-12-02
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
+- `webconsole-filtered-messages-by-text-tooltip` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
 - `nsis-file-error` — `browser/installer/override.ftl` — fixed 2026-11-30
 - `dom-manifest-id-is-invalid` — `dom/dom/manifest.ftl` — fixed 2026-11-09
 - `dom-manifest-id-not-same-origin` — `dom/dom/manifest.ftl` — fixed 2026-11-09
@@ -248,7 +235,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `confirmation-hint-pin-tab-description` — `browser/browser/confirmationHints.ftl` — fixed 2026-07-26
 - `customkeys-conflict-confirm-body` — `browser/browser/customkeys.ftl` — fixed 2026-07-26
 - `perplexity-callout-theme-1-subtitle-2` — `browser/browser/featureCallout.ftl` — fixed 2026-07-26
-- `launch-on-login-autostart-infobar-message` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-07-26
-- `newtab-weather-see-forecast` — `browser/browser/newtab/newtab.ftl` — fixed 2026-07-26
-- `newtab-widget-section-minimize` — `browser/browser/newtab/newtab.ftl` — fixed 2026-07-26
-- `newtab-widget-timer-start-aria` — `browser/browser/newtab/newtab.ftl` — fixed 2026-07-26

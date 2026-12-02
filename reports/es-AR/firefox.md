@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 346 of 17,424 |
+| **Strings reviewed this run** | 28 of 17,452 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,138 +18,9 @@ Also for es-AR: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (26)
+### 🆕 New findings (0)
 
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Corregir problemas del sitio” but the string it names, `trustpanel-fix-site-issue-button`, reads “Corregir problema del sitio”
-    - Current: `heading: ¡Atención! Algunos sitios pueden no funcionar como se esperaba. message: Algunos sitios incluyen a los rastreadores dentro de sus funcionalidades o contenido. Cuando { -brand-short-name } los bloquea, el sitio…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Corregir problema del sitio`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `appmenu-new-tab-controlled-message` — `browser/browser/appMenuNotifications.ftl` — This string speaks to the user informally as "ves", while the strings around it use the formal "usted" form.
-    - Current: `cambió la página que ves cuando se abre`
-    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, changed the page you see when you open a new tab.`
-    - Suggest: `cambió la página que ve cuando abre`
-    - The companion message appmenu-homepage-controlled-message says "la página que ve cuando abre su página de inicio", and other strings in this batch also use "usted" ("Revise", "Edite", "Aún puede acceder"). Here "ves" is the informal vos/tú form, which breaks the locale's form of address in the same notification surface.
-- `closed-browser-notifications-callout-body` — `browser/browser/featureCallout.ftl` — A comma wrongly separates the subject "Los sitios que lo tengan permitido" from its verb "pueden".
-    - Current: `Los sitios que lo tengan permitido, ahora pueden`
-    - Source: `Sites you allow can now send notifications even when { -brand-short-name } is closed. <a data-l10n-name="learn-more">Learn more</a>`
-    - Suggest: `Los sitios que lo tengan permitido ahora pueden`
-    - Spanish rules (RAE) do not allow a comma between a subject and its verb. The en-US has no pause there either.
-- `dom-document-write-ignored` — `dom/dom/dom.ftl` — Typo: "ingorada" instead of "ignorada".
-    - Current: `fue ingorada`
-    - Source: `A call to document.write() from an asynchronously-loaded external script was ignored.`
-    - Suggest: `fue ignorada`
-    - Misspelling of the Spanish participle "ignorada" (ignored).
-- `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — "until it next reloads" (page reload) is rendered as "hasta el próximo reinicio" (restart).
-    - Current: `hasta el próximo reinicio`
-    - Source: `Prevent the extension script from running on this page until it next reloads`
-    - Suggest: `hasta la próxima recarga`
-    - The en-US refers to the page being reloaded, not a restart of the browser or the extension; "reinicio" names the wrong event.
-- `window-lock-private-description-macos` — `browser/browser/windowLock.ftl` — Subjunctive used after "cuando" in a habitual present-tense statement; the verbs should be indicative.
-    - Current: `cuando la computadora se bloquee, entre en suspensión o inicie el protector de pantalla`
-    - Source: `{ -brand-short-name } hides your private pages when your computer locks, goes to sleep, or starts the screen saver.`
-    - Suggest: `cuando la computadora se bloquea, entra en suspensión o inicia el protector de pantalla`
-    - With the main verb "oculta" in the habitual present, Spanish requires the indicative in the "cuando" clause; the subjunctive is only for future reference.
-- `window-lock-private-description-windows` — `browser/browser/windowLock.ftl` — Subjunctive used after "cuando" in a habitual present-tense statement; it should be indicative.
-    - Current: `cuando la computadora se bloquee`
-    - Source: `{ -brand-short-name } hides your private pages when your computer locks.`
-    - Suggest: `cuando la computadora se bloquea`
-    - With the main verb "oculta" in the habitual present, Spanish requires the indicative in the "cuando" clause.
-- `dom-form-validation-date-time-range-underflow` — `dom/dom/form-validation.ftl` — Misspelling: "Seleccone" instead of "Seleccione".
-    - Current: `Seleccone un valor`
-    - Source: `Please select a value that is no earlier than { $minimum }.`
-    - Suggest: `Seleccione un valor`
-    - Typo in the imperative verb; every other validation message correctly uses "Seleccione".
-- `dom-form-validation-text-too-long` — `dom/dom/form-validation.ftl` — "caracter" is missing its accent; the standard singular is "carácter".
-    - Current: `{ $maxLengthText } caracter o menos`
-    - Source: `{$maxLength ->} [one] Please shorten this text to { $maxLengthText } character or less (current length: { $textLength }). [other] Please shorten this text to { $maxLengthText } characters or less (current length: { $tex…`
-    - Suggest: `{ $maxLengthText } carácter o menos`
-    - The standard Spanish singular is "carácter" (stress on the second syllable, so it needs the accent). Only the plural "caracteres" is written without one.
-- `dom-form-validation-text-too-short` — `dom/dom/form-validation.ftl` — "caracter" is missing its accent; the standard singular is "carácter".
-    - Current: `{ $minLengthText } caracter (longitud`
-    - Source: `{$minLength ->} [one] Please use at least { $minLengthText } character (current length: { $textLength }). [other] Please use at least { $minLengthText } characters (current length: { $textLength }).`
-    - Suggest: `{ $minLengthText } carácter (longitud`
-    - The standard Spanish singular is "carácter" (stress on the second syllable, so it needs the accent). Only the plural "caracteres" is written without one.
-- `changes-context-menu-copy-declaration` — `devtools/client/changes.ftl` — The word "Declaración" is wrongly capitalized in the middle of the label.
-    - Current: `Copiar la Declaración`
-    - Source: `label: Copy Declaration`
-    - Suggest: `Copiar la declaración`
-    - Spanish labels use sentence case, as in "Copiar la regla" and "Seleccionar todo" in the same menu. The capital D is a stray carry-over of English title case.
-- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — "Browser Console" is translated as "Caja de herramientas del navegador" (Browser Toolbox), which is a different tool.
-    - Current: `Caja de herramientas del navegador del proceso principal`
-    - Source: `Parent process Browser Console`
-    - Suggest: `Consola del navegador del proceso principal`
-    - The en-US says Browser Console, and the string next to it uses "Consola del navegador". "Caja de herramientas" is the Browser Toolbox.
-- `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — Misspelling: "covertir" should be "convertir".
-    - Current: `covertir`
-    - Source: `` `copy` command failed, object can’t be stringified: { $error } ``
-    - Suggest: `convertir`
-    - Spelling error. The Spanish verb is "convertir".
-- `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — There is no space between the colon and the error message.
-    - Current: `cadena:{ $error }`
-    - Source: `` `copy` command failed, object can’t be stringified: { $error } ``
-    - Suggest: `cadena: { $error }`
-    - The en-US has a space after the colon. Without it, the error text runs straight into the colon.
-- `webconsole-commands-start-tracing-to-profiler` — `devtools/shared/webconsole-commands.ftl` — The preposition "hacia" is wrongly written with an accent as "hacía", which is a form of the verb "hacer".
-    - Current: `hacía`
-    - Source: `Started tracing to the Profiler. The traces will be displayed in the profiler on stop.`
-    - Suggest: `hacia`
-    - "Hacía" is the imperfect of "hacer". The preposition meaning "toward" is "hacia", with no accent.
-- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — The setting name is misspelled: “presistentes” instead of “persistentes”.
-    - Current: `Registros presistentes`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `Registros persistentes`
-    - This is a spelling error in the name of the “Persist Logs” setting. The developer comment says this name must match the settings label, which a typo breaks.
-- `webconsole-no-counter-label` — `devtools/shared/webconsole.ftl` — Typo: “etiquetal” instead of “etiqueta”.
-    - Current: `<sin etiquetal>`
-    - Source: `<no label>`
-    - Suggest: `<sin etiqueta>`
-    - “etiquetal” is not a word. The en-US “<no label>” should read “<sin etiqueta>”, which is also how the matching group string renders it.
-- `webconsole-filter-input-placeholder` — `devtools/shared/webconsole.ftl` — Placeholder "Filter Output" (an action) is translated as the noun phrase "output of the filter".
-    - Current: `Salida del filtro`
-    - Source: `Filter Output`
-    - Suggest: `Filtrar salida`
-    - The en-US asks the user to filter the console output. "Salida del filtro" means the filter's output, which is a different meaning.
-- `webconsole-filtered-messages-by-text` — `devtools/shared/webconsole.ftl` — Plural variant uses the singular adjective "oculto".
-    - Current: `[other] { $count } oculto`
-    - Source: `{$count ->} [one] { $count } hidden [other] { $count } hidden`
-    - Suggest: `[other] { $count } ocultos`
-    - The [other] variant covers multiple messages, so the participle has to be plural ("ocultos").
-- `webconsole-settings-instant-evaluation` — `devtools/shared/webconsole.ftl` — Missing accent in "instantanea".
-    - Current: `Evaluación instantanea`
-    - Source: `label: Instant Evaluation title: If you enable this option the input will be instantly evaluated as you type in it`
-    - Suggest: `Evaluación instantánea`
-    - The correct spelling is "instantánea", and the tooltip of the same string already writes "instantáneamente" with the accent.
-- `webconsole-settings-autocomplete` — `devtools/shared/webconsole.ftl` — "the input" is translated as "el resultado" (the result/output).
-    - Current: `el resultado va a mostrar sugerencias`
-    - Source: `label: Enable Autocompletion title: If you enable this option the input will display suggestions as you type in it`
-    - Suggest: `el campo de entrada va a mostrar sugerencias`
-    - The suggestions appear in the field the user types in, not in the output. "Resultado" names the wrong element.
-- `webconsole-navigated` — `devtools/shared/webconsole.ftl` — Present tense "Navega a" is used for a past event.
-    - Current: `Navega a { $url }`
-    - Source: `Navigated to { $url }`
-    - Suggest: `Se navegó a { $url }`
-    - The message reports that the page has already navigated ("Navigated to"). "Navega a" reads as present tense, or even as an instruction.
-- `webconsole-confirm-dialog-getter-label` — `devtools/shared/webconsole.ftl` — "propriedades" is misspelled; the Spanish word is "propiedades".
-    - Current: `propriedades`
-    - Source: `Invoke getter <span data-l10n-name="getter-name">{ $getterName }</span> to retrieve the property list?`
-    - Suggest: `propiedades`
-    - "Propriedades" is the Portuguese spelling, not Spanish.
-- `webconsole-editor-toolbar-open-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — "Open" (a verb meaning open the search) was translated as the adjective "abierto" describing the history.
-    - Current: `Búsqueda inversa de historial abierto`
-    - Source: `Open History Reverse Search ({ $shortcut })`
-    - Suggest: `Abrir búsqueda inversa del historial`
-    - The tooltip is for a button that opens the history reverse search. The translation says "reverse search of the open history" instead.
-- `webconsole-editor-toolbar-close-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The word order changes what is closed: it reads as "close the history of reverse searches" instead of "close the history reverse search".
-    - Current: `Cerrar historial de búsqueda inversa`
-    - Source: `Close History Reverse Search ({ $shortcut })`
-    - Suggest: `Cerrar búsqueda inversa del historial`
-    - The thing being closed is the reverse search of the command history, not a history of reverse searches. It should also match the Open tooltip.
-- `webconsole-group-csp` — `devtools/shared/webconsole.ftl` — The HTTP header name "Content-Security-Policy" was translated, although the comment says not to translate it.
-    - Current: `Advertencias de política de seguridad de contenido`
-    - Source: `Content-Security-Policy warnings`
-    - Suggest: `Advertencias de Content-Security-Policy`
-    - The developer comment says "Content-Security-Policy" is the name of an HTTP header and should not be translated.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -174,8 +45,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 347 |
-| Strings | 17,424 |
-| Missing strings | 67 |
+| Strings | 17,452 |
+| Missing strings | 39 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -192,20 +63,20 @@ _Nothing retired._
 
 ### Completeness
 
-**67 strings** are not translated yet, concentrated in:
+**39 strings** are not translated yet, concentrated in:
 
-- `browser/browser/browser.ftl` — 21
 - `browser/browser/newtab/newtab.ftl` — 10
-- `browser/browser/aiWindow.ftl` — 6
 - `toolkit/toolkit/about/url-classifier.ftl` — 6
-- `browser/browser/newtab/onboarding.ftl` — 5
-- `browser/browser/preferences/preferences.ftl` — 4
+- `browser/browser/aiWindow.ftl` — 5
 - `browser/browser/featureCallout.ftl` — 3
+- `browser/browser/newtab/onboarding.ftl` — 3
+- `browser/browser/preferences/preferences.ftl` — 2
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 2
-- `browser/browser/miniWindow.ftl` — 1
-- `browser/browser/reportBrokenSite.ftl` — 1
+- `browser/browser/browser.ftl` — 1
 - `browser/browser/newtab/asrouter.ftl` — 1
 - `dom/chrome/dom/dom.properties` — 1
+- `toolkit/toolkit/about/aboutAddons.ftl` — 1
+- `toolkit/toolkit/about/aboutLogging.ftl` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -215,12 +86,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 487, `straight-double` 142, `curly-single` 94 | **curly-double** |
+| quotes | `curly-double` 488, `straight-double` 142, `curly-single` 94 | **curly-double** |
 | apostrophe | `typographic` 106, `straight` 67 | _mixed_ |
 | ellipsis | `char` 413, `ascii` 1 | **char** |
 | dash | `em` 63, `en` 1 | **em** |
 | nbsp | `total` 5, `before-punctuation` 3, `space-before-punctuation` 7 | _mixed_ |
-| inverted marks | `open-question` 366, `open-exclamation` 75 | **open-question** |
+| inverted marks | `open-question` 367, `open-exclamation` 75 | **open-question** |
 
 ---
 
@@ -231,14 +102,14 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (344)
+## 3. Open findings (326)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 48 |
-| 2 | Wrong content (says something other than the English) | 123 |
-| 3 | Degraded language (grammar, spelling, terminology) | 133 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 47 |
+| 2 | Wrong content (says something other than the English) | 107 |
+| 3 | Degraded language (grammar, spelling, terminology) | 132 |
 | 4 | Cosmetic (typography, spacing) | 35 |
 
 ### A. Functional, markup, variables & plurals
@@ -1255,71 +1126,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ### E. Typography, punctuation & spacing
 
-- `about-private-browsing-pin-promo-title` — `browser/browser/aboutPrivateBrowsing.ftl` — Voseo/tuteo («tu escritorio», «Navegá», «te») in a file that uses usted throughout.
-    - Current: `directamente desde tu escritorio. Navegá como si nadie te estuviera mirando.`
-    - Source: `No saved cookies or history, right from your desktop. Browse like no one’s watching.`
-    - Suggest: `directamente desde su escritorio. Navegue como si nadie lo estuviera mirando.`
-    - Every other string in about:privatebrowsing uses usted («Oculte», «Use», «su»).
-- `restart-required-intro` — `browser/browser/aboutRestartRequired.ftl` — Tuteo «Tendrás» in a file that elsewhere follows the tree's usted convention.
-    - Current: `Tendrás que reiniciar para finalizar la actualización.`
-    - Source: `An update to { -brand-short-name } started in the background. You’ll need to restart to finish the update.`
-    - Suggest: `Tendrá que reiniciar para finalizar la actualización.`
-    - The rest of the Firefox es-AR UI addresses the user with usted; the sibling string window-restoration-info also uses «Tus».
-- `restore-page-problem-desc` — `browser/browser/aboutSessionRestore.ftl` — Voseo imperative «Elegí» inside a section that otherwise addresses the user with usted.
-    - Current: `Elegí Restaurar sesión para volver a intentarlo.`
-    - Source: `We are having trouble restoring your last browsing session. Select Restore Session to try again.`
-    - Suggest: `Elija Restaurar sesión para volver a intentarlo.`
-    - Neighbouring strings in the same page use usted («Mire las pestañas», «vuelva a intentarlo»).
-- `aiwindow-firstrun-model-subtitle-v2` — `browser/browser/aiWindow.ftl` — Tuteo «tus pestañas» in a screen that otherwise uses usted.
-    - Current: `explorar todas tus pestañas`
-    - Source: `Each model can help you to summarize, compare, and explore across your tabs. Switch anytime.`
-    - Suggest: `explorar todas sus pestañas`
-    - The companion string aiwindow-firstrun-model-subtitle uses «Elija… Se puede cambiar», and the firstrun title uses «para usted».
-- `smartwindow-assistant-error-capacity-header` — `browser/browser/aiWindowContent.ftl` — Voseo «Probá» among sibling error messages that use usted.
-    - Current: `está en su máxima capacidad en este momento. Probá de nuevo más tarde.`
-    - Source: `{ -smart-window-brand-name } is at capacity right now. Please try again later.`
-    - Suggest: `está en su máxima capacidad en este momento. Pruebe de nuevo más tarde.`
-    - Adjacent error headers use «Intente de nuevo», «Espere un momento», «Pruebe una red diferente».
-- `appmenuitem-sign-in-account` — `browser/browser/appmenu.ftl` — Tuteo «tu cuenta» next to items that use «su».
-    - Current: `Ingresar a tu cuenta`
-    - Source: `Sign in to your account`
-    - Suggest: `Ingresar a su cuenta`
-    - The same panel uses «Proteja y acceda a sus marcadores» and «Administrar cuenta».
-- `profiler-popup-description` — `browser/browser/appmenu.ftl` — Voseo «Colaborá … tu equipo» inside the profiler panel.
-    - Current: `Colaborá en problemas de rendimiento publicando perfiles para compartir con tu equipo.`
-    - Source: `Collaborate on performance issues by publishing profiles to share with your team.`
-    - Suggest: `Colabore en problemas de rendimiento publicando perfiles para compartir con su equipo.`
-    - All other profiler strings in this file use usted or impersonal forms («no la use», «Editar Preferencias»).
-- `identity-permissions-storage-access-hint` — `browser/browser/browser.ftl` — Tuteo «mientras estás» in the identity panel, which uses usted.
-    - Current: `mientras estás en este sitio`
-    - Source: `These parties can use cross-site cookies and site data while you are on this site.`
-    - Suggest: `mientras está en este sitio`
-    - Neighbouring identity-panel strings use «Su conexión», «Está conectado».
-- `private-browsing-info-panel-title` — `browser/browser/browser.ftl` — Tuteo «Estás» where the equivalent about:privatebrowsing string uses «Está».
-    - Current: `Estás en una ventana privada`
-    - Source: `You’re in a Private Window`
-    - Suggest: `Está en una ventana privada`
-    - about-private-browsing-info-title translates the identical en-US sentence as «Está en una ventana privada»; the panel body below also uses usted.
-- `urlbar-trending-dismissal-acknowledgment` — `browser/browser/browser.ftl` — Tuteo in an acknowledgment whose siblings all use usted.
-    - Current: `Gracias por tu opinión. Ya no verás las búsquedas más populares.`
-    - Source: `Thanks for your feedback. You won’t see trending searches anymore.`
-    - Suggest: `Gracias por su opinión. Ya no verá las búsquedas más populares.`
-    - urlbar-dismissal-acknowledgment-weather and urlbar-result-dismissal-acknowledgment-all in the same file read «Gracias por su opinión. Ya no verá…».
-- `crashed-subframe-message` — `browser/browser/contentCrash.ftl` — Voseo «enviá» while the paired title string uses «envíe».
-    - Current: `se arregle más rápido, enviá un informe.`
-    - Source: `<strong>Part of this page crashed.</strong> To let { -brand-product-name } know about this issue and get it fixed faster, please submit a report.`
-    - Suggest: `se arregle más rápido, envíe un informe.`
-    - The developer comment requires crashed-subframe-title to match this message; the title uses the usted form, so the two now differ.
-- `contextual-manager-passwords-no-passwords-get-started-message` — `browser/browser/contextual-manager.ftl` — Voseo imperative «Agregalas» in the same usted-based screen.
-    - Current: `Agregalas acá para empezar.`
-    - Source: `Add them here to get started.`
-    - Suggest: `Agréguelas acá para empezar.`
-    - The heading right above is «Guarde las contraseñas en un lugar seguro»; the voseo form would also require an accent («Agregalas» → «Agregalas» is unaccented as written).
-- `contextual-manager-passwords-no-passwords-message` — `browser/browser/contextual-manager.ftl` — Tuteo «si te ves afectado» in the password manager, which uses usted.
-    - Current: `alertas si te ves afectado`
-    - Source: `All passwords are encrypted and we’ll watch out for breaches and alerts if you’re affected.`
-    - Suggest: `alertas si se ve afectado`
-    - Every other string in this file uses usted («Guarde las contraseñas», «Ingrese la contraseña»).
 - `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — “Key” rendered as «clave» (password/cipher key) instead of «tecla», inconsistent with the rest of the file.
     - Current: `La clave no puede ser usada`
     - Source: `Key cannot be used`
@@ -1330,21 +1136,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Sites you allow can now send notifications even when { -brand-short-name } is closed. <a data-l10n-name="learn-more">Learn more</a>`
     - Suggest: `Los sitios que lo tengan permitido ahora pueden`
     - Spanish rules (RAE) do not allow a comma between a subject and its verb. The en-US has no pause there either.
-- `sidebar-callout-survey-thank-you` — `browser/browser/featureCallout.ftl` — Tuteo «tu opinión» in a survey that otherwise uses usted.
-    - Current: `¡Gracias por tu opinión!`
-    - Source: `Thank you for your feedback!`
-    - Suggest: `¡Gracias por su opinión!`
-    - The other survey strings use «¿Qué tan satisfecho está…?» and «Ayude a mejorar».
-- `start-page-callout-subtitle` — `browser/browser/featureCallout.ftl` — Voseo «Probá» while the callout's own button says «Probar Startpage».
-    - Current: `Probá Startpage. Está diseñado para mantener las búsquedas más privadas desde el principio.`
-    - Source: `Try Startpage. It’s designed to keep your searches more private from the start.`
-    - Suggest: `Pruebe Startpage. Está diseñado para mantener las búsquedas más privadas desde el principio.`
-    - The Perplexity callouts immediately above use «Pruebe», as does the rest of the file.
-- `windows-10-eos-sync-tour-title-1` — `browser/browser/featureCallout.ftl` — Voseo «Ordenalas» while the matching subtitle uses usted.
-    - Current: `¿Demasiadas pestañas? Ordenalas con grupos de pestañas.`
-    - Source: `Too many tabs? Tidy up with tab groups.`
-    - Suggest: `¿Demasiadas pestañas? Ordénelas con grupos de pestañas.`
-    - windows-10-eos-sync-tour-subtitle-1 says «Arrastre una pestaña…»; the accent is also missing for the voseo form.
 - `firefoxview-history-empty-description-two` — `browser/browser/firefoxView.ftl` — Tuteo «puedes … tu» in a page that otherwise uses usted.
     - Current: `puedes controlar la actividad que { -brand-short-name } recuerda, en tu`
     - Source: `Protecting your privacy is at the heart of what we do. It’s why you can control the activity { -brand-short-name } remembers, in your <a data-l10n-name="history-settings-url">history settings</a>.`
@@ -1375,11 +1166,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Topics`
     - Suggest: `Temas`
     - The adjacent button newtab-section-manage-topics-button-v2 is “Administrar temas” and home-prefs-manage-topics-link2 is “Administrar temas”; “Tópicos” is an anglicism inconsistent with the same surface.
-- `newtab-wallpaper-category-title-celestial` — `browser/browser/newtab/newtab.ftl` — “Celestial” rendered as “Celeste”, which is also the name used for the light-blue wallpaper color.
-    - Current: `Celeste`
-    - Source: `Celestial`
-    - Suggest: `Celestial`
-    - The developer comment says the word refers to astronomy; “Celeste” is used in this same file as the color name (newtab-wallpaper-light-blue = Celeste), so as a category title it reads as a color, not as an astronomy category.
 - `security-technical-no-encryption` — `browser/browser/pageInfo.ftl` — Stray trailing period on a status label that has none in the source or in sibling labels.
     - Current: `Conexión no cifrada.`
     - Source: `value: Connection Not Encrypted`
@@ -1444,11 +1230,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `{ $memberName } item at index { $index } lacks a usable purpose. It will be ignored.`
     - Suggest: `El elemento { $memberName } en el índice { $index }`
     - The output reads e.g. "El elementoicons en el índice2".
-- `newTabControlled.message2` — `toolkit/chrome/global/extensions.properties` — Tuteo "ves" among usted forms
-    - Current: `cambió la página que ves cuando se abre una nueva pestaña`
-    - Source: `An extension, %S, changed the page you see when you open a new tab.`
-    - Suggest: `cambió la página que ve cuando se abre una nueva pestaña`
-    - The next string in the same file (homepageControlled.message) uses "ve" and "su página de inicio".
 - `content-uses-tiling` — `toolkit/toolkit/about/aboutSupport.ftl` — “Tiling” rendered as “baldosas” (floor tiles) here but as “mosaicos” in the adjacent uses-tiling row.
     - Current: `content-uses-tiling = Utiliza baldosas (contenido)`
     - Source: `Uses Tiling (Content)`
@@ -1505,9 +1286,26 @@ _Nothing dismissed._
 
 _One line each in `locales/es-AR/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (18)
 
-_Nothing closed by the fixer._
+- `about-private-browsing-pin-promo-title` — `browser/browser/aboutPrivateBrowsing.ftl` — auto-suggest (2026-11-30, string 9fe44ea5): unreliable finding: Register isn't in the measured es-AR conventions, and newer es-AR strings appear to use Argentine voseo; this string's voseo is internally consistent, so changing it to usted is a team policy decision, not a clear defect.
+- `aiwindow-firstrun-model-subtitle-v2` — `browser/browser/aiWindow.ftl` — auto-suggest (2026-11-30, string b0057521): unreliable finding: «tus» is the voseo possessive too; register isn't in the measured conventions and the tree mixes voseo and usted.
+- `appmenuitem-sign-in-account` — `browser/browser/appmenu.ftl` — auto-suggest (2026-11-30, string 52122575): unreliable finding: «tu cuenta» fits voseo; the tree mixes registers, so this can't be confirmed as an error.
+- `contextual-manager-passwords-no-passwords-get-started-message` — `browser/browser/contextual-manager.ftl` — auto-suggest (2026-11-30, string 4e7b65fd): unreliable finding: «Agregalas» is correct, unaccented voseo imperative in es-AR; the register mix across the locale makes this a preference, and the rationale's accent claim is wrong.
+- `contextual-manager-passwords-no-passwords-message` — `browser/browser/contextual-manager.ftl` — auto-suggest (2026-11-30, string d19b3f58): unreliable finding: «si te ves afectado» is also the valid voseo form (vos te ves), not tuteo; register choice is not a confirmed defect.
+- `crashed-subframe-message` — `browser/browser/contentCrash.ftl` — auto-suggest (2026-11-30, string 0b3367f1): unreliable finding: «enviá» is correct es-AR voseo; the locale mixes voseo and usted, so register alignment with the title is a style decision rather than a confirmed defect.
+- `identity-permissions-storage-access-hint` — `browser/browser/browser.ftl` — auto-suggest (2026-11-30, string c2c2791d): unreliable finding: «estás» is also the voseo form; the tree mixes voseo and usted, so this can't be confirmed as a defect.
+- `newTabControlled.message2` — `toolkit/chrome/global/extensions.properties` — auto-suggest (2026-11-30, string 0987b662): unreliable finding: “ves” is also the correct vos form (“vos ves”), which es-AR uses, so it isn't clearly tú-form; this is a register-consistency preference.
+- `newtab-wallpaper-category-title-celestial` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-11-30, string 14ba03c0): unreliable finding: “Celeste” is a valid Spanish adjective for celestial (cuerpos celestes); the overlap with the color name is a stylistic concern.
+- `private-browsing-info-panel-title` — `browser/browser/browser.ftl` — auto-suggest (2026-11-30, string 7d5225d2): unreliable finding: «Estás» is correct voseo; the tree mixes registers and newer es-AR strings appear to use voseo, so this is a policy matter, not a confirmed error.
+- `profiler-popup-description` — `browser/browser/appmenu.ftl` — auto-suggest (2026-11-30, string 5f653e20): unreliable finding: «Colaborá… tu equipo» is consistent Argentine voseo; register isn't in the measured conventions.
+- `restart-required-intro` — `browser/browser/aboutRestartRequired.ftl` — auto-suggest (2026-11-30, string 010be51d): unreliable finding: «Tendrás» is also the correct voseo future form; register isn't in the measured conventions and the tree mixes voseo and usted, so this can't be confirmed as a defect.
+- `restore-page-problem-desc` — `browser/browser/aboutSessionRestore.ftl` — auto-suggest (2026-11-30, string 56b659e0): unreliable finding: «Elegí» is correct Argentine voseo; the tree mixes registers and newer es-AR strings appear to use voseo, so this isn't a confirmable error.
+- `sidebar-callout-survey-thank-you` — `browser/browser/featureCallout.ftl` — auto-suggest (2026-11-30, string 3f9bafc1): unreliable finding: «tu» is the possessive used with voseo in es-AR, not tuteo; register choice is not a confirmed defect.
+- `smartwindow-assistant-error-capacity-header` — `browser/browser/aiWindowContent.ftl` — auto-suggest (2026-11-30, string 594291bd): unreliable finding: «Probá» is correct Argentine voseo; switching register is a team policy decision, not a clear defect.
+- `start-page-callout-subtitle` — `browser/browser/featureCallout.ftl` — auto-suggest (2026-11-30, string 51fc3ecc): unreliable finding: «Probá» is correct es-AR voseo, and the locale mixes registers; aligning it is a style decision.
+- `urlbar-trending-dismissal-acknowledgment` — `browser/browser/browser.ftl` — auto-suggest (2026-11-30, string 083f87a1): unreliable finding: «tu opinión… verás» is consistent voseo; register isn't in the measured conventions and the tree mixes registers.
+- `windows-10-eos-sync-tour-title-1` — `browser/browser/featureCallout.ftl` — auto-suggest (2026-11-30, string 1ee752a3): unreliable finding: «Ordenalas» is correct voseo and needs no accent; the register mix is a locale-wide preference.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/es-AR/dismissed.txt` brings the finding back now._
 

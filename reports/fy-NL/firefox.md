@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 265 of 17,398 |
+| **Strings reviewed this run** | 162 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,242 +18,45 @@ Also for fy-NL: [Firefox for Android](android.md) · [Focus for Android](focus_a
 
 ## Changes in this run
 
-### 🆕 New findings (14)
+### 🆕 New findings (6)
 
-- `appmenu-homepage-controlled-message` — `browser/browser/appMenuNotifications.ftl` — The adjective before the plural noun 'finsters' is not inflected.
-    - Current: `nij finsters`
-    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, changed what you see when you open your homepage and new windows.`
-    - Suggest: `nije finsters`
-    - In Frisian, an attributive adjective before a plural noun takes -e. 'New windows' is therefore 'nije finsters', not 'nij finsters'.
-- `main-context-menu-open-link-new-private-window-2` — `browser/browser/browserContext.ftl` — 'Priveefinster' is capitalised in the middle of the label.
-    - Current: `Iepenje yn nij Priveefinster`
-    - Source: `accesskey: P label: Open in New Private Window`
-    - Suggest: `Iepenje yn nij priveefinster`
-    - Frisian doesn't capitalise common nouns, and the sibling labels use lowercase ('nij finster', 'nij ljepblêd'). The capital P is an error.
-- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — Typo 'o' makes the sentence ungrammatical; the phrase should be 'ta jo standertbrowser'.
-    - Current: `o standertbrowser`
-    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
-    - Suggest: `ta jo standertbrowser`
-    - 'Thanks for making Firefox your default' needs 'ta jo standertbrowser meitsje'. 'o' isn't a word here and is clearly a typo.
-- `dom-deprecated-mathml-mo-explicit-accent` — `dom/dom/deprecations.ftl` — 'attribuut' is the Dutch spelling; the same string later uses the correct Frisian 'attribút'.
-    - Current: `accent-attribuut`
-    - Source: `Setting the accent attribute on mo elements is deprecated. Use the “{ $attribute }” attribute on “{ $element }” instead.`
-    - Suggest: `accent-attribút`
-    - The Frisian spelling is 'attribút', and the second half of the same sentence uses it.
-- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — 'script' is Dutch spelling; the related dialog strings use the Frisian 'skript'.
-    - Current: `Der wurdt in script fan de útwreiding`
-    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
-    - Suggest: `Der wurdt in skript fan de útwreiding`
-    - The neighbouring strings (dom-slow-script-dialog-*, add-onskript) all use 'skript'. This one also has 'Jo kinne it script no stopje', which needs the same fix.
-- `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — 'útwreidingsscript' uses the Dutch 'script' instead of the Frisian 'skript'.
-    - Current: `útwreidingsscript`
-    - Source: `Prevent the extension script from running on this page until it next reloads`
-    - Suggest: `útwreidingsskript`
-    - The related dialog strings use the Frisian 'skript' (e.g. 'add-onskript').
-- `changes-inline-stylesheet-label` — `devtools/client/changes.ftl` — 'Inline' (inline stylesheet) is rendered as 'Yn it berjocht', meaning 'in the message'.
-    - Current: `Yn it berjocht`
-    - Source: `Inline`
-    - Suggest: `Ynline`
-    - The comment says this label stands in for a file name above changes made to an inline <style> element. 'Yn it berjocht' ('in the message') has nothing to do with that.
-- `dom-panel-refresh-button-title` — `devtools/client/dom.ftl` — 'Vernieuwen' is the Dutch word, not Frisian.
-    - Current: `Vernieuwen`
-    - Source: `Refresh`
-    - Suggest: `Fernije`
-    - The Frisian verb for refresh/renew is 'fernije'. 'Vernieuwen' uses Dutch spelling and morphology.
-- `webconsole-stacktrace-async-stack` — `devtools/shared/webconsole.ftl` — 'Async' is misspelled as 'Asyng'.
-    - Current: `Asyng:`
-    - Source: `(Async: { $cause })`
-    - Suggest: `Async:`
-    - 'Async' is a technical abbreviation for asynchronous. 'Asyng' is not a Frisian word and not a valid form of the term, so it is very likely a typo.
-- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — Typo: 'binn' instead of 'binne'.
-    - Current: `binn mooglik`
-    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
-    - Suggest: `binne mooglik`
-    - The plural form of the verb 'wêze' is 'binne'; 'binn' is a misspelling.
-- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — In a main clause, the finite verb is placed at the end as if it were a subordinate clause.
-    - Current: `yn de debugger útskeakele is.`
-    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
-    - Suggest: `yn de debugger is útskeakele.`
-    - In a Frisian main clause the finite verb must come in second position ('… is útskeakele'). Verb-final order is only correct in a subordinate clause.
-- `webconsole-reverse-search-results` — `devtools/shared/webconsole.ftl` — English 'of' carried over literally; in Frisian 'of' means 'or', so the counter reads 'X or Y results'.
-    - Current: `{ $index } of { $total } resultaten`
-    - Source: `{$total ->} [one] { $total } result [other] { $index } of { $total } results`
-    - Suggest: `{ $index } fan { $total } resultaten`
-    - en-US 'X of Y results' means result X out of Y. Frisian 'of' is the conjunction 'or', and the right preposition is 'fan'.
-- `webconsole-filter-button-css-inactive-tooltip` — `devtools/shared/webconsole.ftl` — 'te sjen' appears twice, which leaves an ungrammatical ending to the second sentence.
-    - Current: `wizige binne fan Javascript út te sjen.`
-    - Source: `Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.`
-    - Suggest: `wizige binne fan Javascript út.`
-    - The sentence already has 'om ek flaters te sjen', so the 'te sjen' at the end repeats the verb and breaks the sentence.
-- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Iterate on your code faster" is rendered as "execute your code faster".
-    - Current: `Fier jo koade flugger út`
-    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
-    - Suggest: `Wurkje flugger oan jo koade`
-    - The en-US means you can edit and re-run code more quickly with the multi-line editor. "Fier jo koade flugger út" says the code itself runs faster, which is a different meaning.
+- `ai-smart-form-fill-other-tabs-heading` — `browser/browser/aiWindow.ftl` — The word for 'tabs' is misspelled as 'ljeplêden': the 'b' is missing.
+    - Current: `Oare ljeplêden`
+    - Source: `Other tabs`
+    - Suggest: `Oare ljepblêden`
+    - The Frisian word for tab is 'ljepblêd' (plural 'ljepblêden'). It is spelled that way in the sibling strings ai-smart-form-fill-suggested-tabs-heading and ai-smart-form-fill-autocomplete-tabs-count.
+- `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — Game status "Final" (game has ended) is rendered as "Finale", which means the final match of a tournament.
+    - Current: `Finale`
+    - Source: `Final`
+    - Suggest: `Ofrûn`
+    - In the sports suggestion UI, "Final" is a game status meaning the game has finished. Frisian "Finale" names a championship final, so users would read it as "this is the final" rather than "this game is over".
+- `dom-form-validation-text-too-long` — `dom/dom/form-validation.ftl` — The singular variant leaves out "or less", which the plural variant has.
+    - Current: `Koartsje dizze tekst yn oant { $maxLengthText } teken (aktuele`
+    - Source: `{$maxLength ->} [one] Please shorten this text to { $maxLengthText } character or less (current length: { $textLength }). [other] Please shorten this text to { $maxLengthText } characters or less (current length: { $tex…`
+    - Suggest: `Koartsje dizze tekst yn oant { $maxLengthText } teken of minder (aktuele`
+    - en-US says "character or less". The [one] variant omits "of minder", so it asks for exactly that length, which differs from the source and from the [other] variant.
+- `dom-form-validation-step-mismatch` — `dom/dom/form-validation.ftl` — "valid" is rendered as "falide", while the sibling validation messages use "jildige".
+    - Current: `Selektearje in falide wearde. De twa tichtstbykommende falide weardes`
+    - Source: `Please select a valid value. The two nearest valid values are { $lowValue } and { $highValue }.`
+    - Suggest: `Selektearje in jildige wearde. De twa tichtstbylizzende jildige weardes`
+    - The matching one-value message and all the other form-validation messages translate "valid" as "jildige". "falide" looks like a Dutch calque ("valide") and is out of line with this surface.
+- `about-unloads-column-weight` — `browser/browser/aboutUnloads.ftl` — In the tooltip, "first sorted" is translated as "alteast" (at least/always) instead of "earst" (first).
+    - Current: `Ljepblêden wurde alteast op dizze wearde sortearre`
+    - Source: `(value): Base Weight title: Tabs are first sorted by this value, which derives from some special attributes such as playing a sound, WebRTC, etc.`
+    - Suggest: `Ljepblêden wurde earst op dizze wearde sortearre`
+    - The en-US says tabs are first sorted by this value. The base weight is the primary sort key, and the secondary weight's tooltip relies on that order. 'alteast' means 'at least/always', so the ordering is lost.
+- `nsis-file-error` — `browser/installer/override.ftl` — The instruction for the Retry button no longer names the button, so the user can't tell which button to click.
+    - Current: `Probearje it noch in kear opnij, of`
+    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
+    - Suggest: `Opnij probearje om it nochris te probearjen, of`
+    - The en-US lists button labels (Abort, Retry, Ignore) and what each does. The translation names Ofbrekke and Negearje, but turns 'Retry' into a plain sentence ('try it once more') with no button label.
 
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
-
-### ↩︎ Withdrawn — no longer considered a defect (0)
-
-_Nothing withdrawn._
-
-### 🔁 String changed, defect not verifiable — needs a re-read (0)
-
-_Nothing to re-read._
-
-### 🗑 Retired — the string no longer exists upstream (0)
-
-_Nothing retired._
-
----
-
-## 1. Health check
-
-| Check | Result |
-|---|---|
-| Files | 347 |
-| Strings | 17,398 |
-| Missing strings | 93 |
-| Obsolete strings | 0 |
-| Files absent from the locale | 0 |
-| Files with no en-US counterpart | 0 |
-| Fluent / properties syntax errors | 0 |
-| Reference files that did not parse | 0 |
-| Variable & placeholder mismatches | 0 |
-| Term parameter mismatches | 0 |
-| Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 0 |
-| Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 1 |
-| Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 1 |
-
-### Completeness
-
-**93 strings** are not translated yet, concentrated in:
-
-- `browser/browser/browser.ftl` — 35
-- `browser/browser/aiWindow.ftl` — 33
-- `browser/browser/reportBrokenSite.ftl` — 5
-- `browser/browser/translations.ftl` — 3
-- `toolkit/toolkit/neterror/netError.ftl` — 3
-- `browser/browser/preferences/permissions.ftl` — 2
-- `dom/dom/form-validation.ftl` — 2
-- `toolkit/toolkit/about/aboutLogging.ftl` — 2
-- `browser/browser/miniWindow.ftl` — 1
-- `browser/browser/preferences/preferences.ftl` — 1
-- `browser/browser/policies/policies-descriptions.ftl` — 1
-- `browser/chrome/overrides/appstrings.properties` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
-
-### Conventions detected in this locale
-
-Counted over the whole tree. Checks flag deviations from the locale's **own** majority, so a convention that reads _mixed_ produces no findings at all.
-
-| Convention | Counts | Inferred |
-|---|---|---|
-| quotes | `curly-single` 829, `straight-double` 26, `curly-double` 16 | **curly-single** |
-| apostrophe | `typographic` 1574 | **typographic** |
-| ellipsis | `char` 417 | **char** |
-| dash | `em` 12, `en` 87 | **en** |
-| nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
-
----
-
-## 2. Systemic items (decisions, not line items)
-
-_Nothing reported._
-
----
-
-## 3. Open findings (51)
-
-
-| Impact | Meaning | Count |
-|---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 2 |
-| 2 | Wrong content (says something other than the English) | 13 |
-| 3 | Degraded language (grammar, spelling, terminology) | 27 |
-| 4 | Cosmetic (typography, spacing) | 9 |
-
-### A. Functional, markup, variables & plurals
-
-- `error-try-again` — `browser/browser/aboutRobots.ftl` — .label2 left in English while the value is translated
-    - Source: `(value): Try Again label2: Please do not press this button again.`
-- `styleeditor-pretty-print-button` — `devtools/client/styleeditor.ftl` — Left in English ("Stylesheet Pretty Print") while both siblings are translated
-    - Source: `title: Pretty print style sheet`
-- `styleeditor-save-button` — `devtools/client/styleeditor.ftl` — Access key `s` of `styleeditor-save-button` is not present in its label
-    - Current: `s`
-    - Source: `(value): Save accesskey: S tooltiptext: Save this style sheet to a file`
-    - The label is “Bewarje”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-
-### B. Mistranslation, reversed meaning, wrong names & brand
+### ✅ Fixed since the last run (28)
 
 - `about-logins-import-report-page-title` — `browser/browser/aboutLogins.ftl` — Gearfettend rapport ymportearje → Rapport ymportgearfetting
     - Current: `Gearfettend rapport ymportearje`
     - Source: `Import Summary Report`
     - Suggest: `Rapport ymportgearfetting`
-- `smartwindow-onboarding-memories-description` — `browser/browser/aiWindow.ftl` — The second sentence says the memories make answers more useful, not that they personalize the user's experience.
-    - Current: `Se meitsje antwurden yn de rin fan de tiid nuttiger.`
-    - Source: `{ -smart-window-brand-name } can learn from chats, browsing, or both to create memories. It uses them to personalize your experience over time.`
-    - Suggest: `It brûkt se om jo ûnderfining yn de rin fan de tiid oan te passen.`
-    - en-US: 'It uses them to personalize your experience over time.' The Frisian means 'They make answers more useful over time', which drops the personalization and narrows 'your experience' to answers.
-- `browser-window-restore-down-button` — `browser/browser/browser.ftl` — Omleech opnij ynstelle → Ferlytsje
-    - Current: `Omleech opnij ynstelle`
-    - Source: `tooltiptext: Restore Down`
-    - Suggest: `Ferlytsje`
-- `identity-https-only-info-no-upgrade` — `browser/browser/browser.ftl` — HTTP-ferbining net fernije → ferbining net opwurdearje fan HTTP
-    - Current: `HTTP-ferbining net fernije`
-    - Source: `Unable to upgrade connection from HTTP.`
-    - Suggest: `ferbining net opwurdearje fan HTTP`
-- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — Singular 'selection' is translated as plural 'Seleksjes'.
-    - Current: `Seleksjes bewarje as…`
-    - Source: `accesskey: S label: Save selection as…`
-    - Suggest: `Seleksje bewarje as…`
-    - The en-US says 'Save selection as…', which refers to one selection. The plural 'Seleksjes' means 'selections'. Elsewhere the locale uses the singular 'Seleksje', as in 'Seleksje brûke foar sykjen'.
-- `newtab-privacy-message-streak` — `browser/browser/newtab/newtab.ftl` — "op rige" dropped in the singular variant only
-    - Source: `{$count ->} [one] You’ve been protected { $count } day in a row. [other] You’ve been protected { $count } days in a row.`
-- `warn-disk-space-quit` — `browser/installer/nsisstrings.ftl` — 'storage' is rendered as 'ûnthâld' (memory) rather than storage space.
-    - Current: `net genôch ûnthâld`
-    - Source: `It looks like you don’t have enough storage on your device to install { $BrandShortName }.`
-    - Suggest: `net genôch opslachromte`
-    - The en-US means disk storage space on the device. 'ûnthâld' means memory (RAM), which points the user at the wrong resource.
-- `nsis-file-error` — `browser/installer/override.ftl` — The Retry line no longer names the Retry button and just reads as a general 'try it once more'.
-    - Current: `Probearje it noch in kear opnij, of`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `Opnij probearje om it opnij te probearjen, of`
-    - In en-US, 'Retry to try again' continues 'Click …' and names the Retry button. The Frisian drops the button name, so the user isn't told which button to click.
-- `changes-inline-stylesheet-label` — `devtools/client/changes.ftl` — 'Inline' (inline stylesheet) is rendered as 'Yn it berjocht', meaning 'in the message'.
-    - Current: `Yn it berjocht`
-    - Source: `Inline`
-    - Suggest: `Ynline`
-    - The comment says this label stands in for a file name above changes made to an inline <style> element. 'Yn it berjocht' ('in the message') has nothing to do with that.
-- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Iterate on your code faster" is rendered as "execute your code faster".
-    - Current: `Fier jo koade flugger út`
-    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
-    - Suggest: `Wurkje flugger oan jo koade`
-    - The en-US means you can edit and re-run code more quickly with the multi-line editor. "Fier jo koade flugger út" says the code itself runs faster, which is a different meaning.
-- `webconsole-reverse-search-results` — `devtools/shared/webconsole.ftl` — English 'of' carried over literally; in Frisian 'of' means 'or', so the counter reads 'X or Y results'.
-    - Current: `{ $index } of { $total } resultaten`
-    - Source: `{$total ->} [one] { $total } result [other] { $index } of { $total } results`
-    - Suggest: `{ $index } fan { $total } resultaten`
-    - en-US 'X of Y results' means result X out of Y. Frisian 'of' is the conjunction 'or', and the right preposition is 'fan'.
-- `sample-rate` — `toolkit/toolkit/about/aboutSupport.ftl` — "Preferred" is translated as "recommended" (Oanrekommandearre).
-    - Current: `Oanrekommandearre samplefrekwinsje`
-    - Source: `Preferred Sample Rate`
-    - Suggest: `Foarkar-samplefrekwinsje`
-    - The en-US label means the device's preferred sample rate, not a recommended one; 'oanrekommandearre' means recommended.
-
-### C. Grammar, agreement & spelling
-
-- `about-logins-confirm-delete-all-sync-dialog-message` — `browser/browser/aboutLogins.ftl` — The particle is missing from the separable verb, so "smyt it fan" does not mean "deletes it from".
-    - Current: `Dit smyt it fan`
-    - Source: `{$count ->} [1] This deletes it from { -brand-short-name } on every device that syncs your passwords. You can’t undo this. [other] This deletes them from { -brand-short-name } on every device that syncs your passwords.…`
-    - Suggest: `Dit smyt it út`
-    - Without "út" or "fuort", "smite" does not mean "delete". The parallel string about-logins-confirm-delete-dialog-message correctly uses "smyt it út". The same fix applies to the plural form ("smyt se út").
 - `about-unloads-column-sortweight` — `browser/browser/aboutUnloads.ftl` — ôflaad → ôflaat
     - Current: `ôflaad`
     - Source: `(value): Secondary Weight title: If available, tabs are sorted by this value after being sorted by the base weight. The value derives from tab’s memory usage and the count of processes.`
@@ -262,8 +65,6 @@ _Nothing reported._
     - Current: `alteart`
     - Source: `(value): Base Weight title: Tabs are first sorted by this value, which derives from some special attributes such as playing a sound, WebRTC, etc.`
     - Suggest: `allearst`
-- `smartwindow-nl-retry-group-tabs-message` — `browser/browser/aiWindowContent.ftl` — Dangling hokker ljepblêden at the end
-    - Source: `If you still want to group tabs, choose <strong>Retry</strong> and select which ones in the card that opens.`
 - `appmenu-homepage-controlled-message` — `browser/browser/appMenuNotifications.ftl` — The adjective before the plural noun 'finsters' is not inflected.
     - Current: `nij finsters`
     - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, changed what you see when you open your homepage and new windows.`
@@ -274,39 +75,21 @@ _Nothing reported._
     - Source: `accesskey: Y label: Yes, take me to { $hostName }`
     - Suggest: `bring my nei`
     - The source 'take me to' needs the Frisian object pronoun 'my'. 'mt' is not a word.
-- `onboarding-aw-finish-setup-button` — `browser/browser/browser.ftl` — Ynstellen { -brand-short-name } → Ynstellen fan { -brand-short-name }
-    - Current: `Ynstellen { -brand-short-name }`
-    - Source: `label: Finish setup tooltiptext: Finish setting up { -brand-short-name }`
-    - Suggest: `Ynstellen fan { -brand-short-name }`
 - `main-context-menu-open-link-new-private-window-2` — `browser/browser/browserContext.ftl` — 'Priveefinster' is capitalised in the middle of the label.
     - Current: `Iepenje yn nij Priveefinster`
     - Source: `accesskey: P label: Open in New Private Window`
     - Suggest: `Iepenje yn nij priveefinster`
     - Frisian doesn't capitalise common nouns, and the sibling labels use lowercase ('nij finster', 'nij ljepblêd'). The capital P is an error.
-- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — Typo 'o' makes the sentence ungrammatical; the phrase should be 'ta jo standertbrowser'.
-    - Current: `o standertbrowser`
-    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
-    - Suggest: `ta jo standertbrowser`
-    - 'Thanks for making Firefox your default' needs 'ta jo standertbrowser meitsje'. 'o' isn't a word here and is clearly a typo.
-- `taskbar-tabs-spotlight-subtitle` — `browser/browser/newtab/asrouter.ftl` — The adjective has the wrong ending: 'finster' is a neuter noun, so after 'in' the adjective takes no -e.
-    - Current: `in ferienfâldige finster`
-    - Source: `One click launches your most used sites in a streamlined window with all of { -brand-short-name }’s protections.`
-    - Suggest: `in ferienfâldich finster`
-    - In Frisian, 'finster' takes the article 'it', which makes it neuter. When a neuter noun follows the indefinite article 'in', the adjective before it has no -e ending (for example 'in grut finster'). So 'ferienfâldige' should be 'ferienfâldich'.
-- `newtab-picture-widget-open-menu-button` — `browser/browser/newtab/newtab.ftl` — Mistranslated/misparsed compound: "Ofbylding fan it dei-menu" means "the day menu's picture" instead of "picture of the day menu"; also missing diacritic on "Ôfbylding".
-    - Current: `aria-label: Ofbylding fan it dei-menu iepenje`
-    - Source: `aria-label: Open picture of the day menu title: Open picture of the day menu`
-    - Suggest: `aria-label: Menu Ôfbylding fan de dei iepenje`
-    - Source means the menu of the "picture of the day" widget; the Frisian attaches "menu" to "dei", and the Frisian word is spelled "Ôfbylding".
+- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — Singular 'selection' is translated as plural 'Seleksjes'.
+    - Current: `Seleksjes bewarje as…`
+    - Source: `accesskey: S label: Save selection as…`
+    - Suggest: `Seleksje bewarje as…`
+    - The en-US says 'Save selection as…', which refers to one selection. The plural 'Seleksjes' means 'selections'. Elsewhere the locale uses the singular 'Seleksje', as in 'Seleksje brûke foar sykjen'.
 - `preferences-etp-advanced-settings-group` — `browser/browser/preferences/preferences.ftl` — "wylst it sneupen" is ungrammatical; the clause needs a subject and finite verb.
     - Current: `wylst it sneupen`
     - Source: `description: Sites use trackers to follow you online and show creepy ads. { -brand-short-name } shields you as you browse, blocking most trackers automatically so you’re in control of your digital trail. label: Advanced…`
     - Suggest: `wylst jo sneupe`
     - en-US 'as you browse'; the sibling string preferences-etp-status-header correctly has 'wylst jo sneupe'. 'wylst' is a conjunction requiring a clause, not a nominalised verb.
-- `sync-signedin-login-failure` — `browser/browser/preferences/preferences.ftl` — om wer te ferbinen { $email } → om { $email } wer te ferbinen
-    - Current: `om wer te ferbinen { $email }`
-    - Source: `Please sign in to reconnect { $email }`
-    - Suggest: `om { $email } wer te ferbinen`
 - `un-refresh-page-explanation` — `browser/installer/custom.ftl` — Typo: 'standetdynstellingen' should be 'standertynstellingen'.
     - Current: `standetdynstellingen`
     - Source: `If you’re having problems with { $BrandShortName }, a refresh can help.  This will restore the default settings and remove add-ons. Start fresh for optimal performance.`
@@ -342,21 +125,31 @@ _Nothing reported._
     - Source: `Refresh`
     - Suggest: `Fernije`
     - The Frisian verb for refresh/renew is 'fernije'. 'Vernieuwen' uses Dutch spelling and morphology.
-- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — Typo: 'binn' instead of 'binne'.
-    - Current: `binn mooglik`
-    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
-    - Suggest: `binne mooglik`
-    - The plural form of the verb 'wêze' is 'binne'; 'binn' is a misspelling.
 - `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — In a main clause, the finite verb is placed at the end as if it were a subordinate clause.
     - Current: `yn de debugger útskeakele is.`
     - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
     - Suggest: `yn de debugger is útskeakele.`
     - In a Frisian main clause the finite verb must come in second position ('… is útskeakele'). Verb-final order is only correct in a subordinate clause.
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — Typo: 'binn' instead of 'binne'.
+    - Current: `binn mooglik`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `binne mooglik`
+    - The plural form of the verb 'wêze' is 'binne'; 'binn' is a misspelling.
 - `webconsole-filter-button-css-inactive-tooltip` — `devtools/shared/webconsole.ftl` — 'te sjen' appears twice, which leaves an ungrammatical ending to the second sentence.
     - Current: `wizige binne fan Javascript út te sjen.`
     - Source: `Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.`
     - Suggest: `wizige binne fan Javascript út.`
     - The sentence already has 'om ek flaters te sjen', so the 'te sjen' at the end repeats the verb and breaks the sentence.
+- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Iterate on your code faster" is rendered as "execute your code faster".
+    - Current: `Fier jo koade flugger út`
+    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
+    - Suggest: `Wurkje flugger oan jo koade`
+    - The en-US means you can edit and re-run code more quickly with the multi-line editor. "Fier jo koade flugger út" says the code itself runs faster, which is a different meaning.
+- `webconsole-reverse-search-results` — `devtools/shared/webconsole.ftl` — English 'of' carried over literally; in Frisian 'of' means 'or', so the counter reads 'X or Y results'.
+    - Current: `{ $index } of { $total } resultaten`
+    - Source: `{$total ->} [one] { $total } result [other] { $index } of { $total } results`
+    - Suggest: `{ $index } fan { $total } resultaten`
+    - en-US 'X of Y results' means result X out of Y. Frisian 'of' is the conjunction 'or', and the right preposition is 'fan'.
 - `webconsole-stacktrace-async-stack` — `devtools/shared/webconsole.ftl` — 'Async' is misspelled as 'Asyng'.
     - Current: `Asyng:`
     - Source: `(Async: { $cause })`
@@ -367,29 +160,174 @@ _Nothing reported._
     - Source: `Setting the accent attribute on mo elements is deprecated. Use the “{ $attribute }” attribute on “{ $element }” instead.`
     - Suggest: `accent-attribút`
     - The Frisian spelling is 'attribút', and the second half of the same sentence uses it.
-- `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — 'útwreidingsscript' uses the Dutch 'script' instead of the Frisian 'skript'.
-    - Current: `útwreidingsscript`
-    - Source: `Prevent the extension script from running on this page until it next reloads`
-    - Suggest: `útwreidingsskript`
-    - The related dialog strings use the Frisian 'skript' (e.g. 'add-onskript').
-- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — 'script' is Dutch spelling; the related dialog strings use the Frisian 'skript'.
-    - Current: `Der wurdt in script fan de útwreiding`
-    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
-    - Suggest: `Der wurdt in skript fan de útwreiding`
-    - The neighbouring strings (dom-slow-script-dialog-*, add-onskript) all use 'skript'. This one also has 'Jo kinne it script no stopje', which needs the same fix.
+- `about-glean-about-data-list-item-debug-ping-viewer` — `toolkit/toolkit/about/aboutGlean.ftl` — The compound "statistykfisualisaasjes" is split with a hyphen across a line break, so users see "statistyk- fisualisaasjes".
+    - Current: `statistyk- fisualisaasjes`
+    - Source: `To browse debug tags, see full pings, see a live event stream, or view metric visualizations, please consult the <a data-l10n-name="glean-debug-ping-viewer">{ glean-debug-ping-viewer-brand-name }</a>.`
+    - Suggest: `statistykfisualisaasjes`
+    - A line break in the message is shown as a space, so the hyphenated compound appears broken in the displayed text.
+- `sample-rate` — `toolkit/toolkit/about/aboutSupport.ftl` — "Preferred" is translated as "recommended" (Oanrekommandearre).
+    - Current: `Oanrekommandearre samplefrekwinsje`
+    - Source: `Preferred Sample Rate`
+    - Suggest: `Foarkar-samplefrekwinsje`
+    - The en-US label means the device's preferred sample rate, not a recommended one; 'oanrekommandearre' means recommended.
+- `error-try-again` — `browser/browser/aboutRobots.ftl` — .label2 left in English while the value is translated
+    - Source: `(value): Try Again label2: Please do not press this button again.`
+- `smartwindow-nl-retry-group-tabs-message` — `browser/browser/aiWindowContent.ftl` — Dangling hokker ljepblêden at the end
+    - Source: `If you still want to group tabs, choose <strong>Retry</strong> and select which ones in the card that opens.`
+- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — Typo 'o' makes the sentence ungrammatical; the phrase should be 'ta jo standertbrowser'.
+    - Current: `o standertbrowser`
+    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
+    - Suggest: `ta jo standertbrowser`
+    - 'Thanks for making Firefox your default' needs 'ta jo standertbrowser meitsje'. 'o' isn't a word here and is clearly a typo.
+- `nsis-file-error` — `browser/installer/override.ftl` — The instruction for the Retry button no longer names the button, so the user can't tell which button to click.
+    - Current: `Probearje it noch in kear opnij, of`
+    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
+    - Suggest: `Opnij probearje om it nochris te probearjen, of`
+    - The en-US lists button labels (Abort, Retry, Ignore) and what each does. The translation names Ofbrekke and Negearje, but turns 'Retry' into a plain sentence ('try it once more') with no button label.
+
+### ↩︎ Withdrawn — no longer considered a defect (0)
+
+_Nothing withdrawn._
+
+### 🔁 String changed, defect not verifiable — needs a re-read (0)
+
+_Nothing to re-read._
+
+### 🗑 Retired — the string no longer exists upstream (0)
+
+_Nothing retired._
+
+---
+
+## 1. Health check
+
+| Check | Result |
+|---|---|
+| Files | 347 |
+| Strings | 17,491 |
+| Missing strings | 0 |
+| Obsolete strings | 0 |
+| Files absent from the locale | 0 |
+| Files with no en-US counterpart | 0 |
+| Fluent / properties syntax errors | 0 |
+| Reference files that did not parse | 0 |
+| Variable & placeholder mismatches | 0 |
+| Term parameter mismatches | 0 |
+| Plural variants (dead or missing forms) | 0 |
+| Text quoting a UI label that no longer matches | 0 |
+| Source-language spellings left unchanged | 0 |
+| Access keys not in their label | 1 |
+| Markup & `data-l10n-name` defects | 0 |
+| Typography deviations from this locale's own norm | 1 |
+
+### Completeness
+
+The locale is complete against the en-US source.
+
+### Conventions detected in this locale
+
+Counted over the whole tree. Checks flag deviations from the locale's **own** majority, so a convention that reads _mixed_ produces no findings at all.
+
+| Convention | Counts | Inferred |
+|---|---|---|
+| quotes | `curly-single` 831, `straight-double` 26, `curly-double` 16 | **curly-single** |
+| apostrophe | `typographic` 1580 | **typographic** |
+| ellipsis | `char` 417 | **char** |
+| dash | `em` 12, `en` 88 | **en** |
+| nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
+
+---
+
+## 2. Systemic items (decisions, not line items)
+
+_Nothing reported._
+
+---
+
+## 3. Open findings (19)
+
+
+| Impact | Meaning | Count |
+|---|---|---|
+| 1 | Broken output (blank value, broken markup, wrong variable) | 1 |
+| 2 | Wrong content (says something other than the English) | 6 |
+| 3 | Degraded language (grammar, spelling, terminology) | 7 |
+| 4 | Cosmetic (typography, spacing) | 5 |
+
+### A. Functional, markup, variables & plurals
+
+- `styleeditor-pretty-print-button` — `devtools/client/styleeditor.ftl` — Left in English ("Stylesheet Pretty Print") while both siblings are translated
+    - Source: `title: Pretty print style sheet`
+- `styleeditor-save-button` — `devtools/client/styleeditor.ftl` — Access key `s` of `styleeditor-save-button` is not present in its label
+    - Current: `s`
+    - Source: `(value): Save accesskey: S tooltiptext: Save this style sheet to a file`
+    - The label is “Bewarje”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+
+### B. Mistranslation, reversed meaning, wrong names & brand
+
+- `about-unloads-column-weight` — `browser/browser/aboutUnloads.ftl` — In the tooltip, "first sorted" is translated as "alteast" (at least/always) instead of "earst" (first).
+    - Current: `Ljepblêden wurde alteast op dizze wearde sortearre`
+    - Source: `(value): Base Weight title: Tabs are first sorted by this value, which derives from some special attributes such as playing a sound, WebRTC, etc.`
+    - Suggest: `Ljepblêden wurde earst op dizze wearde sortearre`
+    - The en-US says tabs are first sorted by this value. The base weight is the primary sort key, and the secondary weight's tooltip relies on that order. 'alteast' means 'at least/always', so the ordering is lost.
+- `smartwindow-onboarding-memories-description` — `browser/browser/aiWindow.ftl` — The second sentence says the memories make answers more useful, not that they personalize the user's experience.
+    - Current: `Se meitsje antwurden yn de rin fan de tiid nuttiger.`
+    - Source: `{ -smart-window-brand-name } can learn from chats, browsing, or both to create memories. It uses them to personalize your experience over time.`
+    - Suggest: `It brûkt se om jo ûnderfining yn de rin fan de tiid oan te passen.`
+    - en-US: 'It uses them to personalize your experience over time.' The Frisian means 'They make answers more useful over time', which drops the personalization and narrows 'your experience' to answers.
+- `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — Game status "Final" (game has ended) is rendered as "Finale", which means the final match of a tournament.
+    - Current: `Finale`
+    - Source: `Final`
+    - Suggest: `Ofrûn`
+    - In the sports suggestion UI, "Final" is a game status meaning the game has finished. Frisian "Finale" names a championship final, so users would read it as "this is the final" rather than "this game is over".
+- `newtab-privacy-message-streak` — `browser/browser/newtab/newtab.ftl` — "op rige" dropped in the singular variant only
+    - Source: `{$count ->} [one] You’ve been protected { $count } day in a row. [other] You’ve been protected { $count } days in a row.`
+- `dom-form-validation-text-too-long` — `dom/dom/form-validation.ftl` — The singular variant leaves out "or less", which the plural variant has.
+    - Current: `Koartsje dizze tekst yn oant { $maxLengthText } teken (aktuele`
+    - Source: `{$maxLength ->} [one] Please shorten this text to { $maxLengthText } character or less (current length: { $textLength }). [other] Please shorten this text to { $maxLengthText } characters or less (current length: { $tex…`
+    - Suggest: `Koartsje dizze tekst yn oant { $maxLengthText } teken of minder (aktuele`
+    - en-US says "character or less". The [one] variant omits "of minder", so it asks for exactly that length, which differs from the source and from the [other] variant.
+
+### C. Grammar, agreement & spelling
+
+- `ai-smart-form-fill-other-tabs-heading` — `browser/browser/aiWindow.ftl` — The word for 'tabs' is misspelled as 'ljeplêden': the 'b' is missing.
+    - Current: `Oare ljeplêden`
+    - Source: `Other tabs`
+    - Suggest: `Oare ljepblêden`
+    - The Frisian word for tab is 'ljepblêd' (plural 'ljepblêden'). It is spelled that way in the sibling strings ai-smart-form-fill-suggested-tabs-heading and ai-smart-form-fill-autocomplete-tabs-count.
+- `onboarding-aw-finish-setup-button` — `browser/browser/browser.ftl` — Ynstellen { -brand-short-name } → Ynstellen fan { -brand-short-name }
+    - Current: `Ynstellen { -brand-short-name }`
+    - Source: `label: Finish setup tooltiptext: Finish setting up { -brand-short-name }`
+    - Suggest: `Ynstellen fan { -brand-short-name }`
+- `taskbar-tabs-spotlight-subtitle` — `browser/browser/newtab/asrouter.ftl` — The adjective has the wrong ending: 'finster' is a neuter noun, so after 'in' the adjective takes no -e.
+    - Current: `in ferienfâldige finster`
+    - Source: `One click launches your most used sites in a streamlined window with all of { -brand-short-name }’s protections.`
+    - Suggest: `in ferienfâldich finster`
+    - In Frisian, 'finster' takes the article 'it', which makes it neuter. When a neuter noun follows the indefinite article 'in', the adjective before it has no -e ending (for example 'in grut finster'). So 'ferienfâldige' should be 'ferienfâldich'.
+- `newtab-picture-widget-open-menu-button` — `browser/browser/newtab/newtab.ftl` — Mistranslated/misparsed compound: "Ofbylding fan it dei-menu" means "the day menu's picture" instead of "picture of the day menu"; also missing diacritic on "Ôfbylding".
+    - Current: `aria-label: Ofbylding fan it dei-menu iepenje`
+    - Source: `aria-label: Open picture of the day menu title: Open picture of the day menu`
+    - Suggest: `aria-label: Menu Ôfbylding fan de dei iepenje`
+    - Source means the menu of the "picture of the day" widget; the Frisian attaches "menu" to "dei", and the Frisian word is spelled "Ôfbylding".
+- `sync-signedin-login-failure` — `browser/browser/preferences/preferences.ftl` — om wer te ferbinen { $email } → om { $email } wer te ferbinen
+    - Current: `om wer te ferbinen { $email }`
+    - Source: `Please sign in to reconnect { $email }`
+    - Suggest: `om { $email } wer te ferbinen`
 - `download-ui-confirm-quit-cancel-downloads` — `toolkit/toolkit/downloads/downloadUI.ftl` — Singular verb+noun in the plural branch
     - Source: `{$downloadsCount ->} [1] If you exit now, 1 download will be canceled. Are you sure you want to exit? [other] If you exit now, { $downloadsCount } downloads will be canceled. Are you sure you want to exit?`
 
 ### D. Terminology, register & consistency
 
-_Nothing in this category._
+- `dom-form-validation-step-mismatch` — `dom/dom/form-validation.ftl` — "valid" is rendered as "falide", while the sibling validation messages use "jildige".
+    - Current: `Selektearje in falide wearde. De twa tichtstbykommende falide weardes`
+    - Source: `Please select a valid value. The two nearest valid values are { $lowValue } and { $highValue }.`
+    - Suggest: `Selektearje in jildige wearde. De twa tichtstbylizzende jildige weardes`
+    - The matching one-value message and all the other form-validation messages translate "valid" as "jildige". "falide" looks like a Dutch calque ("valide") and is out of line with this surface.
 
 ### E. Typography, punctuation & spacing
 
 - `about-logins-import-report-description2` — `browser/browser/aboutLogins.ftl` — pippki-reset-password-confirmation-message · add-exception-invalid-header · monitor-header-content-signed-in · profiler-popup-presets-networking-with-logs-description · perftools-presets-networking-with-logs-description · spotlight-focus-promo-subtitle · firefoxview-tabpickup-description · redirect-warning-with-popup-message · ipprotection-locations-subview-promo.message · ipprotection-message-ba…
     - Source: `Passwords imported to { -brand-short-name }.`
-- `about-logins-import-report-error` — `browser/browser/aboutLogins.ftl` — appmenuitem-monitor-description2 · bookmark-overlay-tags-empty-description.placeholder · choose-language-description · confirm-browser-language-change-description · download-always-ask-where2.label · home-prefs-weather-description · forms-master-pw-fips-desc · preferences-doh-status-item-not-active.message · preferences-doh-status-item-not-active-local.message · onboarding-refresh-import-title ·…
-    - Source: `{$count ->} [other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Errors</div> <div data-l10n-name="not-imported">(not imported)</div>`
 - `main-context-menu-bookmark-page` — `browser/browser/browserContext.ftl` — Added where en-US has none: add-engine-button (both search.ftl and preferences/addEngine.ftl) · quickactions-plugins · main-context-menu-bookmark-page.tooltiptext · main-context-menu-edit-bookmark.tooltiptext.
     - Source: `accesskey: m aria-label: Bookmark Page… tooltiptext: Bookmark page`
 - `main-context-menu-bookmark-page-2` — `browser/browser/browserContext.ftl` — Tooltip text has an ellipsis that the source does not have.
@@ -404,27 +342,23 @@ _Nothing in this category._
     - Source: `aria-label: Edit Bookmark… tooltiptext: Edit bookmark`
     - Suggest: `tooltiptext: Blêdwizer bewurkje`
     - The en-US tooltiptext is "Edit bookmark" without ellipsis (only the aria-label has one).
-- `about-glean-about-data-list-item-debug-ping-viewer` — `toolkit/toolkit/about/aboutGlean.ftl` — The compound "statistykfisualisaasjes" is split with a hyphen across a line break, so users see "statistyk- fisualisaasjes".
-    - Current: `statistyk- fisualisaasjes`
-    - Source: `To browse debug tags, see full pings, see a live event stream, or view metric visualizations, please consult the <a data-l10n-name="glean-debug-ping-viewer">{ glean-debug-ping-viewer-brand-name }</a>.`
-    - Suggest: `statistykfisualisaasjes`
-    - A line break in the message is shown as a space, so the hyphenated compound appears broken in the displayed text.
-- `fp-neterror-offline-intro-2` — `toolkit/toolkit/neterror/netError.ftl` — pippki-reset-password-confirmation-message · add-exception-invalid-header · monitor-header-content-signed-in · profiler-popup-presets-networking-with-logs-description · perftools-presets-networking-with-logs-description · spotlight-focus-promo-subtitle · firefoxview-tabpickup-description · redirect-warning-with-popup-message · ipprotection-locations-subview-promo.message · ipprotection-message-ba…
-    - Source: `{ -brand-short-name } can’t connect to the server at <strong>{ $hostname }</strong>.`
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (30)
+### Dismissed by hand (34)
 
 - `about-glean-metrics-table-settings-histograms-left-padding` — `toolkit/toolkit/about/aboutGlean.ftl` — pontoon-rejected (2026-11-05): rejected in Pontoon without comment; reason unclear
 - `about-networking-ssl-tokens-restored` — `toolkit/toolkit/about/aboutNetworking.ftl` — pontoon-rejected (2026-11-05): rejected in Pontoon without comment; likely reason (inferred): The finding was likely wrong: this tree uses "ûnthâld" for "storage" (e.g. "Lokale ûnthâld" for Local Storage), so the original was already acceptable.
 - `certificate-viewer-extended-key-usages` — `toolkit/toolkit/about/certviewer.ftl` — pontoon-rejected (2026-11-16): rejected in Pontoon without comment; reason unclear
 - `certificate-viewer-key-usages` — `toolkit/toolkit/about/certviewer.ftl` — pontoon-rejected (2026-11-16): rejected in Pontoon without comment; reason unclear
+- `changes-inline-stylesheet-label` — `devtools/client/changes.ftl` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
 - `data-collection-run-studies` — `browser/browser/preferences/preferences.ftl` — pontoon-rejected (2026-11-05): rejected in Pontoon without comment; reason unclear
 - `decoder-doctor-decode-error-message` — `browser/browser/browser.ftl` — pontoon-rejected (2026-11-08): rejected in Pontoon without comment; reason unclear
 - `decoder-doctor-decode-warning-message` — `browser/browser/browser.ftl` — pontoon-rejected (2026-11-08): rejected in Pontoon without comment; reason unclear
+- `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; likely reason (inferred): The original's 'script' spelling matches the companion dialog message (warn text for the same dialog), which also uses 'script', so the suggestion would have made the dialog inconsistent.
+- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; likely reason (inferred): The finding's premise is wrong: the related dialog string (the checkbox) uses 'útwreidingsscript', not 'skript', so the original's 'script' is already consistent.
 - `expand-sidebar-on-hover` — `browser/browser/sidebar.ftl` — Sidebar — sydbalke vs sidebalke: sidebar-resize-splitter, sidebar-open-tools-from-sidebar, expand-sidebar-on-hover, sidebar-context-menu-unpin-extension (sidebar.ftl); sidebar-customization-callout-callout-button, -dismiss-button, sidebar-callout-survey- (featureCallout.ftl); genai-onboarding-description (genai.ftl); pdfjs-views-manager-sidebar (viewer.ftl)
 - `fxa-menu-sync-status-off` — `browser/browser/appmenu.ftl` — pontoon-rejected (2026-11-05): rejected in Pontoon without comment; likely reason (inferred): The original was probably already fine: the capitalised "Ut" follows the title-case "Off" in the source, and this tree writes capital Ú without its accent elsewhere ("Utwreidingen"), so lowercasing it to "út" wasn't wanted.
 - `ipprotection-button-turn-vpn-off-1` — `browser/browser/ipProtection.ftl` — pontoon-rejected (2026-11-08): rejected in Pontoon without comment; likely reason (inferred): Likely deliberate: strings in this batch consistently leave the accent off a capital first letter (Utskeakelje, Ofbylding, Unbetroubere, Untdek), so adding Ú breaks that pattern.
@@ -448,13 +382,16 @@ _Nothing in this category._
 - `sidebar-resize-splitter` — `browser/browser/sidebar.ftl` — Sidebar — sydbalke vs sidebalke: sidebar-resize-splitter, sidebar-open-tools-from-sidebar, expand-sidebar-on-hover, sidebar-context-menu-unpin-extension (sidebar.ftl); sidebar-customization-callout-callout-button, -dismiss-button, sidebar-callout-survey- (featureCallout.ftl); genai-onboarding-description (genai.ftl); pdfjs-views-manager-sidebar (viewer.ftl)
 - `spotlight-public-wifi-vpn-body` — `browser/browser/newtab/asrouter.ftl` — pontoon-rejected (2026-11-08): rejected in Pontoon without comment; reason unclear
 - `storage-tree-labels-local-storage` — `devtools/client/storage.ftl` — pontoon-rejected (2026-11-08): rejected in Pontoon without comment; reason unclear
+- `warn-disk-space-quit` — `browser/installer/nsisstrings.ftl` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/fy-NL/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (97)
+### Closed by the fixer (102)
 
 - `PermissionsPolicyUnsupportedFeatureName` — `dom/chrome/security/security.properties` — auto-suggest (2026-11-13, string e4a3977e): unreliable finding: The inconsistency is with another file I can't see, and 'Machtigingenbelied' is a valid compound in itself.
 - `about-about-note` — `toolkit/toolkit/about/aboutAbout.ftl` — auto-suggest (2026-11-13, string a2d1b9ac): unreliable finding: 'se wearden nedich hawwe' (they need values) is a loose but acceptable rendering of requiring query strings; the change is stylistic.
+- `about-logins-confirm-delete-all-sync-dialog-message` — `browser/browser/aboutLogins.ftl` — auto-suggest (2026-11-30, string 0b304706): unreliable finding: 'smyt it fan { -brand-short-name }' can be read as 'throws it off/from', with 'fan' as a preposition rather than a missing particle. The parallel string can't be checked here, so I can't confirm a defect.
+- `about-logins-import-report-error` — `browser/browser/aboutLogins.ftl` — auto-suggest (2026-11-30, string 6f320b6d): unreliable finding: The finding has no readable summary or quote, so no specific defect can be confirmed.
 - `about-networking-dns-lookup-button` — `toolkit/toolkit/about/aboutNetworking.ftl` — auto-suggest (2026-11-13, string fda9ad3a): unreliable finding: 'Omsette' (convert) is a plausible rendering of resolving a host name to an address; the alternative is a terminology preference.
 - `about-pdf-dropzone-error-generic` — `toolkit/toolkit/about/aboutPDF.ftl` — auto-suggest (2026-11-13, string 29e2aa4c): unreliable finding: 'oplaad' may be used as a noun for 'upload'; an error cannot be confirmed.
 - `about-processes-inference-process` — `toolkit/toolkit/about/aboutProcesses.ftl` — auto-suggest (2026-11-13, string 3d31c74c): unreliable finding: 'Konklúzje' is a reasonable translation of 'inference'; keeping the English term would be a style choice.
@@ -471,6 +408,7 @@ _One line each in `locales/fy-NL/dismissed.txt`. Delete the line and the finding
 - `add-exception-valid-long` — `security/manager/security/certificates/certManager.ftl` — auto-suggest (2026-11-05, string 0a1083c4): The double space between sentences is also present in the en-US source.
 - `addon-detail-homepage-label` — `toolkit/toolkit/about/aboutAddons.ftl` — auto-suggest (2026-11-13, string 83a8899b): unreliable finding: Both Startside and Begjinside are used in the tree; nothing shows which one is the established term.
 - `autofill-delete-payment-method-os-prompt-windows` — `toolkit/toolkit/formautofill/formAutofill.ftl` — auto-suggest (2026-11-05, string 6c642735): "bewarre betellingsgegevens" is an adequate rendering of "stored payment method information"; no meaning is changed.
+- `browser-window-restore-down-button` — `browser/browser/browser.ftl` — auto-suggest (2026-11-30, string a4e16a4d): unreliable finding: The calque is an understandable rendering of 'Restore Down'; replacing it is a rewording/preference, not a confirmed error.
 - `cert-error-inadequate-cert-type` — `toolkit/toolkit/neterror/certError.ftl` — auto-suggest (2026-11-13, string e33246ee): unreliable finding: 'net brûkt wurde mei' is regular Frisian subordinate-clause verb order; the finding quotes nothing specific.
 - `cert-error-trust-expired-issuer` — `toolkit/toolkit/neterror/certError.ftl` — auto-suggest (2026-11-13, string 37e8a7b1): unreliable finding: 'útjousertifikaat' is a valid compound; the suggestion is a preference.
 - `cert-error-trust-untrusted-issuer` — `toolkit/toolkit/neterror/certError.ftl` — auto-suggest (2026-11-13, string b46b36ec): unreliable finding: 'útjousertifikaat' is a valid compound; the suggestion is a preference.
@@ -486,13 +424,10 @@ _One line each in `locales/fy-NL/dismissed.txt`. Delete the line and the finding
 - `delete-user-cert-impact` — `security/manager/security/certificates/certManager.ftl` — auto-suggest (2026-11-13, string 15833eb6): unreliable finding: Frisian spelling writes initial i-sounds with y (e.g. 'ynformaasje'), so 'ydentifisearjen' is plausibly correct.
 - `download-private-browsing-delete2` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-11-13, string db0c52e1): unreliable finding: 'fan priveefinsters út' is a normal Frisian circumposition (like Dutch 'vanuit'), so the 'út' is not clearly stray.
 - `extension-controlled-enable` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-11-13, string 4306db3f): unreliable finding: The finding only lists string IDs and names no defect, and I see no typography problem in this translation.
+- `fp-neterror-offline-intro-2` — `toolkit/toolkit/neterror/netError.ftl` — auto-suggest (2026-11-30, string a57a99fc): unreliable finding: The finding is only a garbled list of unrelated string IDs and states no checkable defect.
 - `home-homepage-title` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-11-13, string 34ef94bb): unreliable finding: The finding gives no evidence of which term the locale mostly uses, and 'Startside' is a valid term.
+- `identity-https-only-info-no-upgrade` — `browser/browser/browser.ftl` — auto-suggest (2026-11-30, string 419e98b7): unreliable finding: 'fernije' (renew/upgrade) plausibly conveys 'upgrade' here; the suggested change is stylistic.
 - `item-cached-content-with-size` — `browser/browser/sanitize.ftl` — auto-suggest (2026-11-13, string 340d1232): unreliable finding: Tydlik can be read as an adverb modifying buffere (temporarily cached), which is grammatical.
-- `item-offline-apps` — `browser/browser/sanitize.ftl` — auto-suggest (2026-11-13, string 74c956d0): unreliable finding: Bewarre (stored) websitegegevens is a plausible deliberate rendering of offline data.
-- `jsonlScopeName` — `devtools/client/netmonitor.properties` — auto-suggest (2026-11-13, string 6e6db337): unreliable finding: Translating the descriptive part of a format name ("JSON-regels") is a plausible localization choice; nothing shows it must stay in English.
-- `language-name-kg` — `toolkit/toolkit/intl/languageNames.ftl` — auto-suggest (2026-11-13, string c1971249): unreliable finding: Cannot confirm which spelling Frisian uses as standard for this language name.
-- `language-name-zu` — `toolkit/toolkit/intl/languageNames.ftl` — auto-suggest (2026-11-13, string 001f6546): unreliable finding: 'Zoeloe' is a plausible Frisian spelling; the suggested form cannot be confirmed as standard.
-- `main-context-menu-stop` — `browser/browser/browserContext.ftl` — auto-suggest (2026-11-13, string f0be4b70): unreliable finding: 'Beëinigje' is an acceptable rendering of stopping a page load; the change is a style preference.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/fy-NL/dismissed.txt` brings the finding back now._
 
@@ -525,8 +460,36 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (656)
+### Fixed to date (684)
 
+- `about-logins-import-report-page-title` — `browser/browser/aboutLogins.ftl` — fixed 2026-12-02
+- `error-try-again` — `browser/browser/aboutRobots.ftl` — fixed 2026-12-02
+- `about-unloads-column-sortweight` — `browser/browser/aboutUnloads.ftl` — fixed 2026-12-02
+- `about-unloads-column-weight` — `browser/browser/aboutUnloads.ftl` — fixed 2026-12-02
+- `smartwindow-nl-retry-group-tabs-message` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-02
+- `appmenu-homepage-controlled-message` — `browser/browser/appMenuNotifications.ftl` — fixed 2026-12-02
+- `keyword-uri-fixup-go-to-button` — `browser/browser/browser.ftl` — fixed 2026-12-02
+- `main-context-menu-open-link-new-private-window-2` — `browser/browser/browserContext.ftl` — fixed 2026-12-02
+- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — fixed 2026-12-02
+- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — fixed 2026-12-02
+- `preferences-etp-advanced-settings-group` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
+- `un-refresh-page-explanation` — `browser/installer/custom.ftl` — fixed 2026-12-02
+- `un-survey-checkbox-label` — `browser/installer/custom.ftl` — fixed 2026-12-02
+- `mui-untext-uninstalling-subtitle` — `browser/installer/mui.ftl` — fixed 2026-12-02
+- `nsis-create-folder` — `browser/installer/override.ftl` — fixed 2026-12-02
+- `nsis-file-error` — `browser/installer/override.ftl` — fixed 2026-12-02
+- `nsis-file-error` — `browser/installer/override.ftl` — fixed 2026-12-02
+- `nsis-remove-folder` — `browser/installer/override.ftl` — fixed 2026-12-02
+- `dom-panel-refresh-button-title` — `devtools/client/dom.ftl` — fixed 2026-12-02
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `webconsole-filter-button-css-inactive-tooltip` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `webconsole-reverse-search-results` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `webconsole-stacktrace-async-stack` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `dom-deprecated-mathml-mo-explicit-accent` — `dom/dom/deprecations.ftl` — fixed 2026-12-02
+- `about-glean-about-data-list-item-debug-ping-viewer` — `toolkit/toolkit/about/aboutGlean.ftl` — fixed 2026-12-02
+- `sample-rate` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-02
 - `redirect-warning-with-popup-message` — `browser/browser/browser.ftl` — fixed 2026-11-23
 - `urlbar-searchmode-no-keyword2` — `browser/browser/browser.ftl` — fixed 2026-11-23
 - `contextual-manager-passwords-remove-all-message` — `browser/browser/contextual-manager.ftl` — fixed 2026-11-23
@@ -539,31 +502,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `ipprotection-message-bandwidth-warning` — `browser/browser/ipProtection.ftl` — fixed 2026-11-23
 - `menu-help-share-ideas` — `browser/browser/menubar.ftl` — fixed 2026-11-23
 - `migration-list-autofill-label` — `browser/browser/migrationWizard.ftl` — fixed 2026-11-23
-- `newtab-stocks-watchlist-full` — `browser/browser/newtab/newtab.ftl` — fixed 2026-11-23
-- `onboarding-refresh-gratitude-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-11-23
-- `page-info-page` — `browser/browser/pageInfo.ftl` — fixed 2026-11-23
-- `policy-ManagedBookmarks` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-11-23
-- `connection-proxy-autologin-checkbox` — `browser/browser/preferences/connection.ftl` — fixed 2026-11-23
-- `browsing-use-full-keyboard-navigation` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `choose-language-description` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `data-collection-usage-ping` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `download-always-ask-where2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `forms-master-pw-change` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `preferences-doh-manage-exceptions` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `preferences-etp-advanced-settings-group` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `preferences-etp-status-header` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `preferences-etp-status-header` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `search-suggestions-cant-show-2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `security-privacy-issue-warning-doh` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `security-privacy-issue-warning-ech` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `sitedata-cookies-exceptions3` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `spellcheck-promo` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `tracking-manage-exceptions` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-23
-- `tab-context-close-n-tabs` — `browser/browser/tabContextMenu.ftl` — fixed 2026-11-23
-- `tabbrowser-tab-audio-playing-description` — `browser/browser/tabbrowser.ftl` — fixed 2026-11-23
-- `styleeditor-import-button` — `devtools/client/styleeditor.ftl` — fixed 2026-11-23
-- `styleeditor-new-button` — `devtools/client/styleeditor.ftl` — fixed 2026-11-23
-- `inactive-css-at-position-try-not-supported` — `devtools/client/tooltips.ftl` — fixed 2026-11-23
-- `webconsole-commands-usage-block` — `devtools/shared/webconsole-commands.ftl` — fixed 2026-11-23
-- `dom-manifest-scope-not-same-origin` — `dom/dom/manifest.ftl` — fixed 2026-11-23
-- `SEC_ERROR_CRL_INVALID_VERSION` — `security/manager/chrome/pipnss/nsserrors.properties` — fixed 2026-11-23

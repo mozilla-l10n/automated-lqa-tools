@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 236 of 17,310 |
+| **Strings reviewed this run** | 216 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,72 +18,66 @@ Also for ja: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (12)
+### 🆕 New findings (9)
 
-- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — The $tagName and $id variables are swapped, so the tag name is shown as the ID and the ID as the tag name.
-    - Current: `ID “{ $tagName }” を持つ SVG <{ $id }>`
-    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
-    - Suggest: `ID “{ $id }” を持つ SVG <{ $tagName }>`
-    - en-US puts $tagName inside the angle brackets and $id in the quotes. The developer comment defines $tagName as the tag name and $id as the ID.
-- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — The $tagName and $id variables are swapped, so the tag name is shown as the ID and the ID as the tag name.
-    - Current: `ID “{ $tagName }” を持つ要素で SVG <{ $id }>`
-    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
-    - Suggest: `ID “{ $id }” を持つ要素で SVG <{ $tagName }>`
-    - en-US has SVG <{ $tagName }> and the element with ID “{ $id }”. The translation puts each variable in the other's place.
-- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — "Not called synchronously in the event listener" is translated as "not called at the same time as the event listener".
-    - Current: `characterboundsupdate イベントリスナーと同時に呼び出されませんでした`
-    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
-    - Suggest: `characterboundsupdate イベントリスナー内で同期的に呼び出されませんでした`
-    - The source means the method must be called synchronously inside the listener. 「と同時に」 means "simultaneously with" the listener, which changes the technical meaning.
-- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — The identifier "entryTypes" is translated as 「エントリー種別」 even though the developer comment says not to translate it.
-    - Current: `エントリー種別 { $entryTypes } はサポートされていません。`
-    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
-    - Suggest: `サポートされていない entryTypes { $entryTypes } を無視します。`
-    - The developer comment says: Do not translate "entryTypes". The sibling string dom-performance-observer-no-valid-entry-types keeps it in English.
-- `webext-uninstall-confirmation-button-keep` — `toolkit/toolkit/global/extensions.ftl` — "Keep Installed" is rendered as "保留" (defer), which does not mean keeping the extension installed.
-    - Current: `保留`
-    - Source: `Keep Installed`
-    - Suggest: `インストールしたままにする`
-    - The en-US button cancels the uninstall and keeps the extension. "保留" means "put on hold" or "postpone", so the choice reads as a deferral, not as keeping the extension.
-- `webext-uninstall-confirmation-message` — `toolkit/toolkit/global/extensions.ftl` — The translation drops that the extension itself is asking to be uninstalled, and asks a generic "are you sure" question instead.
-    - Current: `拡張機能 “{ $extension }” をアンインストールしてもよろしいですか？`
-    - Source: `The extension “{ $extension }” is requesting to be uninstalled. What would you like to do?`
-    - Suggest: `拡張機能 “{ $extension }” が自身のアンインストールを要求しています。どうしますか？`
-    - The en-US tells the user that the extension started the uninstall request. That context matters, because the user did not start the action. The Japanese reads as if the user had asked to uninstall it.
-- `boxmodel-properties-hide-label` — `devtools/client/boxmodel.ftl` — This label uses the 〜ます verb form, but the locale convention is the noun or plain form for labels.
-    - Current: `隠します`
-    - Source: `Hide`
-    - Suggest: `非表示`
-    - Under the locale conventions, labels use the noun form and only titles use 〜します. This is a short toggle label for Hide.
-- `boxmodel-properties-show-label` — `devtools/client/boxmodel.ftl` — This label uses the 〜ます verb form, but the locale convention is the noun form for labels.
-    - Current: `表示します`
-    - Source: `Show`
-    - Suggest: `表示`
-    - Under the locale conventions, labels use the noun form and only titles use 〜します. This is a short toggle label for Show.
-- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — The sentence warning that evaluation results might not be accurate is missing from the translation.
+- `urlbar-result-flight-status-status-inflight` — `browser/browser/browser.ftl` — "In flight" is rendered with 航行中, a term mainly used for ships, instead of the standard aviation term 飛行中.
+    - Current: `航行中`
+    - Source: `In flight`
+    - Suggest: `飛行中`
+    - For an aircraft that is in the air, the standard Japanese flight status is 飛行中. 航行中 usually describes a ship underway, so it reads oddly in a flight status display.
+- `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — "Final" as a game status (game finished) is translated as 決勝戦 (championship final match).
+    - Current: `決勝戦`
+    - Source: `Final`
+    - Suggest: `試合終了`
+    - Here "Final" is a sports status label sitting next to "Live". It means the game is over. 決勝戦 means the final round of a tournament, so every finished game would be wrongly labelled as a championship final.
+- `trustpanel-connection-not-secure-description` — `browser/browser/browser.ftl` — The phrase 盗聴から保護に役立ちます is ungrammatical because it is missing the particle の, and 盗聴 (eavesdropping) does not match "stolen".
+    - Current: `盗聴から保護に役立ちます。`
+    - Source: `Avoid entering info like passwords or credit cards to help protect them from being stolen.`
+    - Suggest: `盗難からの保護に役立ちます。`
+    - から保護に is not grammatical Japanese. It needs からの保護に. Also, the source says "stolen", which is 盗難 or 盗まれる, not eavesdropping.
+- `stub-blurb-first2` — `browser/installer/nsisstrings.ftl` — The installer blurb is translated as an unrelated slogan ("Get ready to roam the open web") instead of "Built to protect you, not track you".
+    - Current: `オープンウェブを歩き回る準備を整えましょう`
+    - Source: `Built to protect you, not track you`
+    - Suggest: `追跡ではなく、あなたを守るために作られました`
+    - The en-US says the product is built to protect the user rather than track them. The Japanese says to get ready to roam the open web, which looks like a leftover from an older string.
+- `policy-Authentication2` — `browser/browser/policies/policies-descriptions.ftl` — The policy description wrongly says the HTTP authentication schemes are disabled, when the policy actually configures which schemes are disabled.
+    - Current: `ウェブサイトが対応する統合認証を設定します。その HTTP 認証スキームは無効化されます。`
+    - Source: `Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.`
+    - Suggest: `対応するウェブサイトの統合認証と、無効化する HTTP 認証スキームを設定します。`
+    - In en-US, "which HTTP authentication schemes are disabled" is a second thing the policy lets you configure. The Japanese turns it into a statement that those schemes are disabled.
+- `newsletter-sign-up-link` — `browser/browser/preferences/preferences.ftl` — "Sign up" for the newsletter is rendered as account registration instead of subscribing.
+    - Current: `アカウント登録`
+    - Source: `label: Sign up`
+    - Suggest: `購読登録`
+    - This link is in the newsletter settings section and signs the user up for the newsletter. It does not create an account.
+- `preferences-window-lock-macos` — `browser/browser/preferences/preferences.ftl` — The coordinated list has no verb for the sleep item, so the sentence is ungrammatical.
+    - Current: `ロック、スリープ状態、またはスクリーンセーバーが開始された後`
+    - Source: `description: { -brand-short-name } will ask for your device password or passkey after your computer locks, goes to sleep, or starts the screen saver. label: Lock Private Windows automatically`
+    - Suggest: `ロック、スリープ状態へ移行、またはスクリーンセーバーが開始された後`
+    - "スリープ状態" is a bare noun inside a list of events, so it doesn't fit the sentence. The matching lock-screen string (window-lock-private-description-macos) correctly uses "スリープ状態へ移行".
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — The sentence "Evaluation results might not be accurate." is missing from the translation.
     - Current: `デバッガーでの元のソースの変数名マッピングは無効化されています。有効にするには`
     - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
     - Suggest: `デバッガーでの元のソースの変数名マッピングは無効化されています。評価結果が正確でない可能性があります。有効にするには`
-    - The en-US says 'Evaluation results might not be accurate.' between the two remaining sentences. The Japanese drops it, so users are not warned that console evaluation results may be wrong.
+    - The en-US warns that evaluation results may be inaccurate. The Japanese drops this sentence, so the user is not told about the possible inaccuracy.
+- `about-webauthn-logging-scope-note` — `toolkit/toolkit/about/aboutWebauthn.ftl` — The subject 「これは」 does not agree with the passive 「〜のみが記録されます」.
+    - Current: `これは { -brand-short-name } ネイティブの CTAP 実装への要求のみが記録されます。`
+    - Source: `This only logs requests to the native CTAP implementation of { -brand-short-name }. It does not log requests to platform WebAuthn APIs or browser extensions.`
+    - Suggest: `これは { -brand-short-name } ネイティブの CTAP 実装への要求のみを記録します。`
+    - The topic 「これは」 needs an active verb such as 「〜のみを記録します」, matching the second sentence 「…は記録しません」. As written, the subject and predicate do not agree.
+
+### ✅ Fixed since the last run (2)
+
 - `webconsole-filter-button-chrome-tooltip` — `devtools/shared/webconsole.ftl` — The particle "から" appears twice in a row.
     - Current: `ブラウザー自身からから発信された`
     - Source: `Show messages emitted by the browser itself`
     - Suggest: `ブラウザー自身から発信された`
     - The doubled particle "からから" is a typo. The en-US "emitted by the browser itself" needs only one "から", which matches the parallel content tooltip.
-- `webconsole-reverse-search-input-placeholder` — `devtools/shared/webconsole.ftl` — The placeholder "Search history" (an instruction to search the command history) became the noun "検索履歴", which means a history of past searches.
-    - Current: `検索履歴`
-    - Source: `Search history`
-    - Suggest: `履歴を検索`
-    - This is the input field for searching the console's command history in reverse. In en-US "Search" is the verb. "検索履歴" means a list of past searches, so it names the wrong thing.
-- `webconsole-input-editor-onboarding-dismiss` — `devtools/shared/webconsole.ftl` — The dismiss button "Got it!" became "試してみる" ("Try it"), which changes what the button says it does.
-    - Current: `試してみる`
-    - Source: `Got it!`
-    - Suggest: `了解`
-    - The developer comment says this message shows until dismissed. "Got it!" confirms the tip and closes it. "試してみる" invites the user to try the feature, which suggests the button does something else.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — The sentence "Evaluation results might not be accurate." is missing from the translation.
+    - Current: `デバッガーでの元のソースの変数名マッピングは無効化されています。有効にするには`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `デバッガーでの元のソースの変数名マッピングは無効化されています。評価結果が正確でない可能性があります。有効にするには`
+    - The en-US warns that evaluation results may be inaccurate. The Japanese drops this sentence, so the user is not told about the possible inaccuracy.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -93,9 +87,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (1)
 
-_Nothing retired._
+- `aiwindow-firstrun-model-personal-label` — `browser/browser/aiWindow.ftl` — aiwindow-firstrun-model-personal-label, aiwindow-input-model-select-button-label-personal — browser/browser/aiWindow.ftl — the "Personal" model is パーソナル in aiFeatures.ftl but 私的 here.
 
 ---
 
@@ -103,11 +97,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 346 |
-| Strings | 17,310 |
-| Missing strings | 209 |
-| Obsolete strings | 28 |
-| Files absent from the locale | 1 |
+| Files | 347 |
+| Strings | 17,491 |
+| Missing strings | 0 |
+| Obsolete strings | 0 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -122,25 +116,6 @@ _Nothing retired._
 
 ### Completeness
 
-**209 strings** are not translated yet, concentrated in:
-
-- `browser/browser/aiWindow.ftl` — 62
-- `browser/browser/browser.ftl` — 48
-- `browser/browser/browserContext.ftl` — 10
-- `browser/browser/ipProtection.ftl` — 8
-- `browser/browser/windowLock.ftl` — 8
-- `browser/browser/preferences/preferences.ftl` — 7
-- `browser/browser/aiFeatures.ftl` — 6
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 6
-- `browser/browser/featureCallout.ftl` — 5
-- `browser/browser/reportBrokenSite.ftl` — 5
-- `browser/browser/miniWindow.ftl` — 4
-- `dom/chrome/layout/htmlparser.properties` — 4
-
-**Files absent from the locale:**
-
-- `browser/browser/windowLock.ftl`
-
 **Files present but identical to en-US:**
 
 - `security/manager/chrome/pipnss/nsserrors.properties`
@@ -154,12 +129,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 460, `curly-single` 182, `straight-double` 120, `corner` 5 | _mixed_ |
+| quotes | `curly-double` 464, `curly-single` 182, `straight-double` 120, `corner` 5 | _mixed_ |
 | apostrophe | `typographic` 259, `straight` 11 | **typographic** |
-| ellipsis | `ascii` 408 | **ascii** |
+| ellipsis | `ascii` 411 | **ascii** |
 | dash | `em` 57, `en` 1 | **em** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 5 | _mixed_ |
-| fullwidth | `punctuation` 5377 | **punctuation** |
+| fullwidth | `punctuation` 5451 | **punctuation** |
 
 ---
 
@@ -169,7 +144,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (175)
+## 3. Open findings (180)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -189,8 +164,8 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 11 |
-| 2 | Wrong content (says something other than the English) | 87 |
-| 3 | Degraded language (grammar, spelling, terminology) | 45 |
+| 2 | Wrong content (says something other than the English) | 90 |
+| 3 | Degraded language (grammar, spelling, terminology) | 47 |
 | 4 | Cosmetic (typography, spacing) | 32 |
 
 ### A. Functional, markup, variables & plurals
@@ -371,6 +346,11 @@ _Also listed under their own category below._
 - `trustpanel-blocker-description` — `browser/browser/browser.ftl` — trustpanel-blocker-description (browser.ftl) — text copied from trustpanel-etp-description-disabled, adding a condition absent from en-US. → …そのため、できるだけ多くのトラッカーをブロックします。
     - Source: `{ -brand-product-name } thinks companies should follow you less. So we block as many as we can.`
     - Suggest: `…そのため、できるだけ多くのトラッカーをブロックします。`
+- `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — "Final" as a game status (game finished) is translated as 決勝戦 (championship final match).
+    - Current: `決勝戦`
+    - Source: `Final`
+    - Suggest: `試合終了`
+    - Here "Final" is a sports status label sitting next to "Live". It means the game is over. 決勝戦 means the final round of a tournament, so every finished game would be wrongly labelled as a championship final.
 - `downloads-blocked-potentially-unwanted` — `browser/browser/downloads.ftl` — The hedge "may" is dropped, so the text says the file will definitely harm the computer.
     - Current: `このファイルはあなたのコンピューターに害を及ぼします。`
     - Source: `This file may harm your computer.`
@@ -519,11 +499,21 @@ _Also listed under their own category below._
     - Source: `{ -brand-short-name } runs speech recognition locally, so the audio never leaves your device. To set this up, a ~{ $sizeMB } MB download will start when you continue.`
     - Suggest: `音声が端末外に送信されることはありません。セットアップを続けると、音声認識モデル (約 { $sizeMB } MB) のデータがダウンロードされます。`
     - en-US says the audio never leaves the device (not that it is retained on it), and "~" means approximately, not "or less".
+- `policy-Authentication2` — `browser/browser/policies/policies-descriptions.ftl` — The policy description wrongly says the HTTP authentication schemes are disabled, when the policy actually configures which schemes are disabled.
+    - Current: `ウェブサイトが対応する統合認証を設定します。その HTTP 認証スキームは無効化されます。`
+    - Source: `Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.`
+    - Suggest: `対応するウェブサイトの統合認証と、無効化する HTTP 認証スキームを設定します。`
+    - In en-US, "which HTTP authentication schemes are disabled" is a second thing the policy lets you configure. The Japanese turns it into a statement that those schemes are disabled.
 - `containers-sites-card-header` — `browser/browser/preferences/preferences.ftl` — The description translates "a site"/"the site" as "このサイト" (this site), implying a specific site rather than any site in general.
     - Current: `専用コンテナーを選ぶと、{ -brand-short-name } でこのサイトを開く時に毎回このコンテナーが使用されます。`
     - Source: `description: Choose a container for a site and { -brand-short-name } will use it every time the site opens. label: Site-specific containers`
     - Suggest: `サイトごとにコンテナーを選ぶと、{ -brand-short-name } はそのサイトを開くたびに毎回そのコンテナーを使用します。`
     - en-US says "Choose a container for a site and { -brand-short-name } will use it every time the site opens" — generic; the Japanese uses deictic 「この」 referring to a particular site, changing the meaning of this settings card header description.
+- `newsletter-sign-up-link` — `browser/browser/preferences/preferences.ftl` — "Sign up" for the newsletter is rendered as account registration instead of subscribing.
+    - Current: `アカウント登録`
+    - Source: `label: Sign up`
+    - Suggest: `購読登録`
+    - This link is in the newsletter settings section and signs the user up for the newsletter. It does not create an account.
 - `pane-experimental-description4` — `browser/browser/preferences/preferences.ftl` — "could impact how { -brand-short-name } works" is rendered as an assertion that the features will affect Firefox's behavior, dropping the conditional and the "in development and evolving" nuance.
     - Current: `現在開発中ですが、{ -brand-short-name } の動作にインパクトを与えることでしょう。`
     - Source: `Give our experimental features a try! They’re in development and evolving, which could impact how { -brand-short-name } works. We only receive data about your use of these features if you have <a data-l10n-name="data-co…`
@@ -582,21 +572,12 @@ _Also listed under their own category below._
     - Current: `さらにデザインや機能を自由自在にカスタマイズする無数のアドオンにより、あなたの好みに応じたブラウザーにすることもできます。`
     - Source: `{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.`
     - The en-US description mentions only a familiar interface, security features and integrated search. It says nothing about add-ons or customisation, so the final sentence is added content, probably left over from an older source string, and should be removed.
-- `stub-cleanup-checkbox-label` — `browser/installer/nsisstrings.ftl` — The label translates "Clean up and speed up" as "Reinstall and speed up" (再インストールして高速化する).
-    - Current: `再インストールして高速化する`
-    - Source: `Clean up and speed up. Go back to default settings and delete old add-ons.`
-    - Suggest: `クリーンアップして高速化する`
-    - The en-US says "Clean up", meaning reset to default settings and remove old add-ons. It does not say reinstall. The cleanup screen offers both an Update (paveover) path and a Re-install path, so on the Update path a label saying "reinstall" misdescribes what the checkbox does.
-- `colorPickerTooltip.contrastAgainstBgTitle` — `devtools/client/inspector.properties` — "Calculated against background" is rendered as "背景に対応する色" (color corresponding to the background), losing the meaning of the contrast ratio being calculated against that background.
-    - Current: `背景に対応する色: %S`
-    - Source: `Calculated against background: %S`
-    - Suggest: `次の背景に対して計算: %S`
-    - The developer comment says this labels the background the contrast ratio is calculated against; the Japanese instead says "the color corresponding to the background".
-- `inactive-css-no-principal-box` — `devtools/client/tooltips.ftl` — the topic { $property } is attached to the subordinate clause, so it says the property does not create a principal box rather than the element.
-    - Source: `<strong>{ $property }</strong> has no effect on this element since it does not create a principal box.`
-- `inactive-css-no-size-containment` — `devtools/client/tooltips.ftl` — the topic { $property } is attached to the subordinate clause, so it says the property does not create a principal box rather than the element.
-    - Source: `<strong>{ $property }</strong> has no effect on this element since it has no size containment.`
-- _…and 37 more; see `state/` for the full list._
+- `stub-blurb-first2` — `browser/installer/nsisstrings.ftl` — The installer blurb is translated as an unrelated slogan ("Get ready to roam the open web") instead of "Built to protect you, not track you".
+    - Current: `オープンウェブを歩き回る準備を整えましょう`
+    - Source: `Built to protect you, not track you`
+    - Suggest: `追跡ではなく、あなたを守るために作られました`
+    - The en-US says the product is built to protect the user rather than track them. The Japanese says to get ready to roam the open web, which looks like a leftover from an older string.
+- _…and 40 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -608,6 +589,11 @@ _Also listed under their own category below._
     - Current: `{ -brand-short-name } に復元できませんでした`
     - Source: `heading: { -brand-short-name } couldn’t restore message: Restart { -brand-short-name } and try restoring your backup again.`
     - Suggest: `は復元できませんでした`
+- `trustpanel-connection-not-secure-description` — `browser/browser/browser.ftl` — The phrase 盗聴から保護に役立ちます is ungrammatical because it is missing the particle の, and 盗聴 (eavesdropping) does not match "stolen".
+    - Current: `盗聴から保護に役立ちます。`
+    - Source: `Avoid entering info like passwords or credit cards to help protect them from being stolen.`
+    - Suggest: `盗難からの保護に役立ちます。`
+    - から保護に is not grammatical Japanese. It needs からの保護に. Also, the source says "stolen", which is 盗難 or 盗まれる, not eavesdropping.
 - `contextual-manager-passwords-no-passwords-message` — `browser/browser/contextual-manager.ftl` — active subject 私たち with passive 通知されます → 通知します.
     - Current: `通知されます`
     - Source: `All passwords are encrypted and we’ll watch out for breaches and alerts if you’re affected.`
@@ -621,6 +607,11 @@ _Also listed under their own category below._
     - Current: `$maxUsage`
     - Source: `{ $usageLeft } GB of { $maxUsage } GB left`
     - Suggest: `{ $maxUsage } GB 中、残り { $usageLeft } GB`
+- `preferences-window-lock-macos` — `browser/browser/preferences/preferences.ftl` — The coordinated list has no verb for the sleep item, so the sentence is ungrammatical.
+    - Current: `ロック、スリープ状態、またはスクリーンセーバーが開始された後`
+    - Source: `description: { -brand-short-name } will ask for your device password or passkey after your computer locks, goes to sleep, or starts the screen saver. label: Lock Private Windows automatically`
+    - Suggest: `ロック、スリープ状態へ移行、またはスクリーンセーバーが開始された後`
+    - "スリープ状態" is a bare noun inside a list of events, so it doesn't fit the sentence. The matching lock-screen string (window-lock-private-description-macos) correctly uses "スリープ状態へ移行".
 - `protections-vpn-banner-content` — `browser/browser/protections.ftl` — two を: リスクフリーの環境を試してください → 環境で試してください.
     - Current: `リスクフリーの環境を試してください`
     - Source: `Try { -mozilla-vpn-brand-name } risk-free and see why TechRadar says, “its speed, simplicity and low monthly price make it worth a look.”`
@@ -637,11 +628,11 @@ _Also listed under their own category below._
     - Current: `開きなおす`
     - Source: `accesskey: o label: {$tabCount ->} [1] Reopen Closed Tab [other] Reopen Closed Tabs`
     - Suggest: `開き直す`
-- `webconsole-filter-button-chrome-tooltip` — `devtools/shared/webconsole.ftl` — The particle "から" appears twice in a row.
-    - Current: `ブラウザー自身からから発信された`
-    - Source: `Show messages emitted by the browser itself`
-    - Suggest: `ブラウザー自身から発信された`
-    - The doubled particle "からから" is a typo. The en-US "emitted by the browser itself" needs only one "から", which matches the parallel content tooltip.
+- `about-webauthn-logging-scope-note` — `toolkit/toolkit/about/aboutWebauthn.ftl` — The subject 「これは」 does not agree with the passive 「〜のみが記録されます」.
+    - Current: `これは { -brand-short-name } ネイティブの CTAP 実装への要求のみが記録されます。`
+    - Source: `This only logs requests to the native CTAP implementation of { -brand-short-name }. It does not log requests to platform WebAuthn APIs or browser extensions.`
+    - Suggest: `これは { -brand-short-name } ネイティブの CTAP 実装への要求のみを記録します。`
+    - The topic 「これは」 needs an active verb such as 「〜のみを記録します」, matching the second sentence 「…は記録しません」. As written, the subject and predicate do not agree.
 - `autofill-delete-payment-method-os-prompt-macos` — `toolkit/toolkit/formautofill/formAutofill.ftl` — Typo "支払い時方法" instead of "支払い方法", and the macOS fragment is phrased as a full sentence unlike the source fragment.
     - Current: `保存した支払い時方法情報を削除しようとしています`
     - Source: `delete stored payment method information`
@@ -659,7 +650,6 @@ _Also listed under their own category below._
     - Current: `(not imported)`
     - Source: `{$count ->} [other] <span>Duplicate entries found:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(not imported)</span>`
     - Suggest: `(インポートされませんでした)`
-- `aiwindow-firstrun-model-personal-label` — `browser/browser/aiWindow.ftl` — aiwindow-firstrun-model-personal-label, aiwindow-input-model-select-button-label-personal — browser/browser/aiWindow.ftl — the "Personal" model is パーソナル in aiFeatures.ftl but 私的 here.
 - `aiwindow-input-model-select-button-label-personal` — `browser/browser/aiWindow.ftl` — aiwindow-firstrun-model-personal-label, aiwindow-input-model-select-button-label-personal — browser/browser/aiWindow.ftl — the "Personal" model is パーソナル in aiFeatures.ftl but 私的 here.
     - Source: `Personal`
 - `settings-data-toggle-encryption-label2` — `browser/browser/backupSettings.ftl` — same en-US sentence as settings-sensitive-data-encryption-description, but "Back up" → 保護. → バックアップし
@@ -670,6 +660,11 @@ _Also listed under their own category below._
     - Source: `accesskey: M label: Messages, Mail, and More…`
     - Suggest: `メッセージ、メール、他...`
     - The developer comment says "Messages" and "Mail" should match the macOS translation of those app names. The Japanese macOS Mail app is named "メール". The same label already localizes Messages as "メッセージ", so leaving Mail in English is inconsistent.
+- `urlbar-result-flight-status-status-inflight` — `browser/browser/browser.ftl` — "In flight" is rendered with 航行中, a term mainly used for ships, instead of the standard aviation term 飛行中.
+    - Current: `航行中`
+    - Source: `In flight`
+    - Suggest: `飛行中`
+    - For an aircraft that is in the air, the standard Japanese flight status is 飛行中. 航行中 usually describes a ship underway, so it reads oddly in a flight status display.
 - `default-browser-guidance-notification-body-instruction-win10` — `browser/browser/defaultBrowserNotification.ftl` — `default-browser-guidance-notification-body-instruction-win10` quotes “Web ブラウザー” but the string it names, `desktop-entry-generic-name`, reads “ウェブブラウザー”
     - Current: `ステップ 1: Windows の [設定] > [アプリ] > [既定のアプリ] を開きます ステップ 2: “Web ブラウザー” まで下へスクロールします ステップ 3: アイコンをクリックし、{ -brand-short-name } を選んでください`
     - Source: `Step 1: Go to Settings > Default apps Step 2: Scroll down to “Web browser” Step 3: Select and choose { -brand-short-name }`
@@ -802,8 +797,10 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (275)
+### Fixed to date (277)
 
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `webconsole-filter-button-chrome-tooltip` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
 - `dom-manifest-image-repeated-purposes` — `dom/dom/manifest.ftl` — fixed 2026-11-16
 - `policy-BlockAboutSupport2` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-10-26
 - `newtab-stocks-search-button` — `browser/browser/newtab/newtab.ftl` — fixed 2026-10-05
@@ -842,5 +839,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `preferences-ai-controls-blocked-message` — `browser/browser/preferences/preferences.ftl` — fixed 2026-08-24
 - `preferences-web-appearance-footer` — `browser/browser/preferences/preferences.ftl` — fixed 2026-08-24
 - `preferences-web-appearance-link` — `browser/browser/preferences/preferences.ftl` — fixed 2026-08-24
-- `search-keyword-warning-engine` — `browser/browser/preferences/preferences.ftl` — fixed 2026-08-24
-- `security-enable-safe-browsing` — `browser/browser/preferences/preferences.ftl` — fixed 2026-08-24

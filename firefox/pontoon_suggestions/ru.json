@@ -24,9 +24,13 @@
    "source": "<label data-l10n-name=\"community-exp-mozillaLink\">{ -vendor-short-name }</label> is a <label data-l10n-name=\"community-exp-creditsLink\">global community</label> working together to keep the Web open, public and accessible to all.",
    "original": "<label data-l10n-name=\"community-exp-mozillaLink\">{ -vendor-short-name }</label> является <label data-l10n-name=\"community-exp-creditsLink\">глобальным сообществом</label>, работающим над тем, чтобы Интернет оставался открытым  и общедоступным для всех и каждого.",
    "text": "<label data-l10n-name=\"community-exp-mozillaLink\">{ -vendor-short-name }</label> является <label data-l10n-name=\"community-exp-creditsLink\">глобальным сообществом</label>, работающим над тем, чтобы Интернет оставался открытым и общедоступным для всех и каждого.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516407,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/aboutDialog.ftl/?string=192281",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -50,9 +54,13 @@
    "source": "Want to help? <label data-l10n-name=\"helpus-donateLink\">Make a donation</label>, <label data-l10n-name=\"helpus-shareFirefoxLink\">share { -brand-product-name }</label>, or <label data-l10n-name=\"helpus-getInvolvedLink\">get involved!</label>",
    "original": "Хотите помочь? <label data-l10n-name=\"helpus-donateLink\">Сделайте пожертвование</label>, <label data-l10n-name=\"helpus-shareFirefoxLink\">Поделитесь { -brand-product-name }</label>, или <label data-l10n-name=\"helpus-getInvolvedLink\">присоединяйтесь!</label>",
    "text": "Хотите помочь? <label data-l10n-name=\"helpus-donateLink\">Сделайте пожертвование</label>, <label data-l10n-name=\"helpus-shareFirefoxLink\">Поделитесь { -brand-product-name }</label> или <label data-l10n-name=\"helpus-getInvolvedLink\">присоединяйтесь!</label>",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516408,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/aboutDialog.ftl/?string=339273",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -76,9 +84,13 @@
    "source": "Something went wrong. To try again, select a form field and choose Fill from sources.",
    "original": "Что-то пошло не так. Чтобы попробовать снова, выберите поле формы и выберите Заполнять из источников.",
    "text": "Что-то пошло не так. Чтобы попробовать снова, выберите поле формы и выберите «Заполнять из источников».",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516410,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/aiWindow.ftl/?string=345432",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -102,9 +114,13 @@
    "source": "{$count ->} [one] We found suggestions for { $count } field. Edit or delete anything that’s not correct. [other] We found suggestions for { $count } fields. Edit or delete anything that’s not correct.",
    "original": "Нашли предложения для { $count } полей. Отредактируйте или удалите всё, что не так.",
    "text": "Нашли предложения для { $count } полей. Отредактируйте или удалите всё, что не так.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516409,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/aiWindow.ftl/?string=345417",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -128,9 +144,13 @@
    "source": "The Default Browser Agent task checks when the default changes from { -brand-short-name } to another browser. If the change happens under suspicious circumstances, it will prompt users to change back to { -brand-short-name } no more than two times. This task is installed automatically by { -brand-short-name }, and is reinstalled when { -brand-short-name } updates. To disable this task, update the “default-browser-agent.enabled” preference on the about:config page or the { -brand-short-name } enterprise policy setting “DisableDefaultBrowserAgent”.",
    "original": "Задача Агента браузера по умолчанию проверяет, не изменилось ли значение по умолчанию с { -brand-short-name } на другой браузер. Если изменение происходит при подозрительных обстоятельствах, пользователям будет предложено вернуться к { -brand-short-name } не более двух раз. Эта задача устанавливается { -brand-short-name } автоматически, и она переустанавливается при обновлении { -brand-short-name }. Чтобы отключить эту задачу, переключите настройку “default-browser-agent.enabled” на странице about:config или установите настройку корпоративной политики { -brand-short-name } “DisableDefaultBrowserAgent”.",
    "text": "Задача Агента браузера по умолчанию проверяет, не изменилось ли значение по умолчанию с { -brand-short-name } на другой браузер. Если изменение происходит при подозрительных обстоятельствах, пользователям будет предложено вернуться к { -brand-short-name } не более двух раз. Эта задача устанавливается { -brand-short-name } автоматически, и она переустанавливается при обновлении { -brand-short-name }. Чтобы отключить эту задачу, переключите настройку «default-browser-agent.enabled» на странице about:config или установите настройку корпоративной политики { -brand-short-name } «DisableDefaultBrowserAgent».",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516411,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/backgroundtasks/defaultagent.ftl/?string=286252",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -154,9 +174,13 @@
    "source": "Backup in progress…",
    "original": "Выполняется резервное копирование...",
    "text": "Выполняется резервное копирование…",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516413,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/backupSettings.ftl/?string=324823",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -180,9 +204,13 @@
    "source": "Your organization uses <b>{ $agentName }</b> to control how sensitive data may be shared. <a data-l10n-name=\"info\">Learn more</a>",
    "original": "Ваша организация использует <b>{ $agentName }</b> чтобы контролировать передачу важных данных. <a data-l10n-name=\"info\">Подробнее</a>",
    "text": "Ваша организация использует <b>{ $agentName }</b>, чтобы контролировать передачу важных данных. <a data-l10n-name=\"info\">Подробнее</a>",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516414,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/browser.ftl/?string=341208",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -206,9 +234,13 @@
    "source": "Easily switch between browsing for work and fun. Profiles keep your browsing info, including search history and passwords, totally separate so you can stay organized.",
    "original": "Легко переключайтесь между веб-сёрфингом для работы и развлечений. Профили хранят вашу информацию в Интернете, включая историю поиска и пароли, полностью раздельно, что позволяет вам сохранять организованность",
    "text": "Легко переключайтесь между веб-сёрфингом для работы и развлечений. Профили хранят вашу информацию в Интернете, включая историю поиска и пароли, полностью раздельно, что позволяет вам сохранять организованность.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516415,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/newtab/onboarding.ftl/?string=314053",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -232,9 +264,13 @@
    "source": "Encryption makes it difficult for unauthorized people to view information traveling between computers. It is therefore unlikely that anyone read this page as it traveled across the network.",
    "original": "Шифрование сильно затрудняет просмотр информации, переходящей от компьютера к компьютеру, посторонними лицами. Поэтому маловероятно, что кто-либо прочитает эту страницу, во время передачи её по сети.",
    "text": "Шифрование сильно затрудняет просмотр информации, переходящей от компьютера к компьютеру, посторонними лицами. Поэтому маловероятно, что кто-либо прочитает эту страницу во время передачи её по сети.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516416,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/pageInfo.ftl/?string=344032",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -258,9 +294,13 @@
    "source": "Disable commands to send feedback from the Help menu (Submit Feedback and Report Deceptive Site).",
    "original": "Отключает команды отправки отзывов в меню Справка («Отправить отзыв...» и «Сообщить о поддельном сайте...»).",
    "text": "Отключает команды отправки отзывов в меню Справка («Отправить отзыв…» и «Сообщить о поддельном сайте…»).",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516417,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/policies/policies-descriptions.ftl/?string=190074",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -284,9 +324,13 @@
    "source": "Disable the feature enforcing a separate profile for each installation.",
    "original": "Отключает функцию для принудительного создания отдельного профиля для каждой установки",
    "text": "Отключает функцию для принудительного создания отдельного профиля для каждой установки.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516418,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/policies/policies-descriptions.ftl/?string=204699",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -312,9 +356,13 @@
    "text": "{ $locale } [{ $code }]",
    "full_original": ".label = { $locale }  [{ $code }]",
    "full_text": ".label = { $locale } [{ $code }]",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516419,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/preferences/languages.ftl/?string=178953",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -340,9 +388,13 @@
    "text": "е",
    "full_original": ".accesskey = е\n.label = Использовать клавишу табуляции для перемещения фокуса между элементами управления формой и ссылками.",
    "full_text": ".accesskey = е\n.label = Использовать клавишу табуляции для перемещения фокуса между элементами управления формой и ссылками",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516420,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/preferences/preferences.ftl/?string=282148",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -368,9 +420,13 @@
    "text": "е",
    "full_original": ".accesskey = е\n.label = Разрешить { -brand-short-name } автоматически доверять установленным вами сторонним корневым сертификатам.",
    "full_text": ".accesskey = е\n.label = Разрешить { -brand-short-name } автоматически доверять установленным вами сторонним корневым сертификатам",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516423,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/preferences/preferences.ftl/?string=285757",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -394,9 +450,13 @@
    "source": "Includes Total Cookie Protection, our most powerful privacy feature ever",
    "original": "Включает полную защиту от кук, нашу самую мощную функцию защиты приватности.",
    "text": "Включает полную защиту от кук, нашу самую мощную функцию защиты приватности",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516422,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/preferences/preferences.ftl/?string=246214",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -422,9 +482,13 @@
    "text": "Внимание! Некоторые сайты могут работать не так, как ожидалось.",
    "full_original": ".heading = Внимание! Некоторые сайты могут работать не так, как ожидалось.\n.message = Некоторые сайты встраивают трекеры в свои функции или контент. Когда { -brand-short-name } блокирует их, сайт выглядит неработоспособным. Попробуйте воспользоваться функцией ”Устранить проблему с сайтом\" или отключить защиту от отслеживания на этом сайте.",
    "full_text": ".heading = Внимание! Некоторые сайты могут работать не так, как ожидалось.\n.message = Некоторые сайты встраивают трекеры в свои функции или контент. Когда { -brand-short-name } блокирует их, сайт выглядит неработоспособным. Попробуйте воспользоваться функцией «Устранить проблему с сайтом» или отключить защиту от отслеживания на этом сайте.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516424,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/preferences/preferences.ftl/?string=330923",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -452,9 +516,13 @@
    "text": "Encrypted Client Hello помогает скрыть, какие сайты вы собираетесь посетить, от вашего интернет-провайдера.",
    "full_original": ".description = Encrypted Client Hello помогает скрыть, как сайты вы собираетесь посетить, от вашего интернет-провайдера\n.label = Encrypted Client Hello отключён",
    "full_text": ".description = Encrypted Client Hello помогает скрыть, какие сайты вы собираетесь посетить, от вашего интернет-провайдера.\n.label = Encrypted Client Hello отключён",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516425,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/preferences/preferences.ftl/?string=337229",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -480,9 +548,13 @@
    "text": "Вы ничего не синхронизируете… пока. Запустите синхронизацию, чтобы получить все ваши данные на всех ваших устройствах.",
    "full_original": ".description = Вы ничего не синхронизируете... пока. Запустите синхронизацию, чтобы получить все ваши данные на всех ваших устройствах.\n.label = Управление синхронизированными данными",
    "full_text": ".description = Вы ничего не синхронизируете… пока. Запустите синхронизацию, чтобы получить все ваши данные на всех ваших устройствах.\n.label = Управление синхронизированными данными",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516421,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/preferences/preferences.ftl/?string=332108",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -508,9 +580,13 @@
    "source": "{$count ->} [other] Using the { -mozilla-vpn-brand-name } encrypts all your traffic and hides your location — on up to { $count } devices. Get the most from your subscription — add it from the <a data-l10n-name=\"playstore-link\">Google Play Store</a> or <a data-l10n-name=\"appstore-link\">Apple App Store</a>.",
    "original": "Использование { -mozilla-vpn-brand-name } шифрует весь ваш трафик и скрывает ваше местоположение на { $count } устройствах. Получите максимум от своей подписки — добавьте её из <a data-l10n-name=\"playstore-link\">google Play Store</a> или <a data-l10n-name=\"appstore-link\">Apple App Store </a>.",
    "text": "Использование { -mozilla-vpn-brand-name } шифрует весь ваш трафик и скрывает ваше местоположение на { $count } устройствах. Получите максимум от своей подписки — добавьте её из <a data-l10n-name=\"playstore-link\">Google Play Store</a> или <a data-l10n-name=\"appstore-link\">Apple App Store</a>.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516427,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/protections.ftl/?string=334669",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -534,9 +610,13 @@
    "source": "{ -brand-short-name } closed unexpectedly while starting. This might be caused by add-ons or other problems. You can try to resolve the problem by troubleshooting in Safe Mode.",
    "original": "{ -brand-short-name } при запуске неожиданно закрылся. Это могло быть вызвано дополнениями или другими проблемами. Вы можете попытаться решить проблему, устранив её причину в Безопасном Режиме.",
    "text": "{ -brand-short-name } при запуске неожиданно закрылся. Это могло быть вызвано дополнениями или другими проблемами. Вы можете попытаться решить проблему, устранив её причину в безопасном режиме.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516428,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/safeMode.ftl/?string=194974",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -562,9 +642,13 @@
    "text": "Сегодня — { DATETIME($date, dateStyle: \"full\") }",
    "full_original": ".heading = Сегодня - { DATETIME($date, dateStyle: \"full\") }",
    "full_text": ".heading = Сегодня — { DATETIME($date, dateStyle: \"full\") }",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516429,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/sidebar.ftl/?string=309323",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -590,9 +674,13 @@
    "text": "Вчера — { DATETIME($date, dateStyle: \"full\") }",
    "full_original": ".heading = Вчера - { DATETIME($date, dateStyle: \"full\") }",
    "full_text": ".heading = Вчера — { DATETIME($date, dateStyle: \"full\") }",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516430,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/sidebar.ftl/?string=309321",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -618,9 +706,13 @@
    "text": "Время, когда произошло событие «load»",
    "full_original": ".title = Время, когда произошло событие “load”",
    "full_text": ".title = Время, когда произошло событие «load»",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516431,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/client/netmonitor.ftl/?string=316307",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -644,9 +736,13 @@
    "source": "<b>New</b>: { -profiler-brand-name } is now integrated into Developer Tools. <a>Learn more</a> about this powerful new tool.",
    "original": "<b>Новое</b>:  В инструменты разработчика теперь интегрирован «{ -profiler-brand-name }». <a>Узнайте больше</a> об этом новом, мощном инструменте.",
    "text": "<b>Новое</b>: В инструменты разработчика теперь интегрирован «{ -profiler-brand-name }». <a>Узнайте больше</a> об этом новом, мощном инструменте.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516432,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/client/perftools.ftl/?string=220245",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -670,9 +766,13 @@
    "source": "(Fast)",
    "original": "(быстро)",
    "text": "(Быстро)",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 8998270,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/client/toolbox.ftl/?string=246956",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-11-30",
@@ -696,9 +796,13 @@
    "source": "Try setting its <strong>display</strong> property to something else than <strong>none</strong>, <strong>contents</strong>, <strong>table</strong>, or <strong>inline-table</strong> and make sure it’s not within a table or ruby segment. { learn-more }",
    "original": "Попробуйте установить для свойства <strong>display</strong> значение, отличное от <strong>none</strong>, <strong>contents</strong>, <strong>table</strong> или <strong>inline-table </strong> и убедитесь, что оно не находится в таблице или сегменте ruby. { learn-more }",
    "text": "Попробуйте установить для свойства <strong>display</strong> значение, отличное от <strong>none</strong>, <strong>contents</strong>, <strong>table</strong> или <strong>inline-table</strong> и убедитесь, что оно не находится в таблице или сегменте ruby. { learn-more }",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516433,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/client/tooltips.ftl/?string=313850",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -722,9 +826,13 @@
    "source": "{ $name }: { $duration }ms - timer ended",
    "original": "{ $name }: { $duration }мс - таймер закончился",
    "text": "{ $name }: { $duration }мс — таймер закончился",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516434,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/shared/webconsole.ftl/?string=345569",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -750,9 +858,13 @@
    "source": "To see a full view of all recorded metrics, you can use the { -profiler-brand-name }.\nFirst you must <a data-l10n-name=\"firefox-profiler-link\">capture a performance profile</a>.\nOnce you capture the profile, select <q>Marker Chart</q> and look at the markers under <q>Telemetry</q>.",
    "original": "Чтобы просмотреть все записанные метрики, вы можете использовать файл { -profiler-brand-name }.\nСначала вы должны <a data-l10n-name=\"firefox-profiler-link\">захватить профиль производительности</a>.\nЗаписав профиль, выберите «<q>Диаграмма маркеров</q>» и посмотрите на маркеры в разделе «<q>Телеметрия</q>».",
    "text": "Чтобы просмотреть все записанные метрики, вы можете использовать файл { -profiler-brand-name }.\nСначала вы должны <a data-l10n-name=\"firefox-profiler-link\">захватить профиль производительности</a>.\nЗаписав профиль, выберите <q>Диаграмма маркеров</q> и посмотрите на маркеры в разделе <q>Телеметрия</q>.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 10780852,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/about/aboutGlean.ftl/?string=313856",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-11-30",
@@ -776,9 +888,13 @@
    "source": "Accessible Handler Used",
    "original": "Используемый обработчик Доступности",
    "text": "Используемый обработчик доступности",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516435,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=193911",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -802,9 +918,13 @@
    "source": "An IME (Input Method Editor) is a tool that allows you to enter complex symbols, such as those used in East Asian or Indic written languages, using a standard keyboard. Enabling this experiment will keep the address bar panel open, showing search results and suggestions, while using IME to input text. Note that the IME might display a panel that covers the address bar results, therefore this preference is only suggested for IME not using this type of panel.",
    "original": "IME (Input Method Editor – редактор методов ввода) — это инструмент, который позволяет вводить сложные символы (например, используемые в языках Восточной Азии или Индии) с помощью стандартной клавиатуры. Включение этого эксперимента оставит панель адресной строки открытой (с результатами поиска и подсказками) во время ввода текста с помощью IME. Обратите внимание, что IME может отображать панель, перекрывающую результаты в адресной строке, поэтому данная настройка рекомендуется только для тех IME, которые не используют такие панели.",
    "text": "IME (Input Method Editor — редактор методов ввода) — это инструмент, который позволяет вводить сложные символы (например, используемые в языках Восточной Азии или Индии) с помощью стандартной клавиатуры. Включение этого эксперимента оставит панель адресной строки открытой (с результатами поиска и подсказками) во время ввода текста с помощью IME. Обратите внимание, что IME может отображать панель, перекрывающую результаты в адресной строке, поэтому данная настройка рекомендуется только для тех IME, которые не используют такие панели.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516436,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/firefoxlabs/features.ftl/?string=316201",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -828,9 +948,13 @@
    "source": "Sites use certificates issued by a certificate authority to prove they’re really who they say they are. { -brand-short-name } doesn’t trust this site because it looks like the certificate will not be valid until { $date }.",
    "original": "Сайты используют сертификаты, выданные центром сертификации, чтобы подтвердить, что они действительно являются теми, за кого себя выдают. { -brand-short-name } не доверяет этому сайту, так как похоже, что сертификат не будет действителен до { DATETIME($date, day: \"numeric\", month: \"numeric\", year: \"numeric\") } .",
    "text": "Сайты используют сертификаты, выданные центром сертификации, чтобы подтвердить, что они действительно являются теми, за кого себя выдают. { -brand-short-name } не доверяет этому сайту, так как похоже, что сертификат не будет действителен до { DATETIME($date, day: \"numeric\", month: \"numeric\", year: \"numeric\") }.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516437,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/neterror/certError.ftl/?string=311485",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -854,9 +978,13 @@
    "source": "If you are unable to load any pages, check your computer’s network connection.",
    "original": "Если вы не можете загрузить ни одну страницу – проверьте настройки соединения с Интернетом.",
    "text": "Если вы не можете загрузить ни одну страницу — проверьте настройки соединения с Интернетом.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516438,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/neterror/netError.ftl/?string=262070",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -880,9 +1008,13 @@
    "source": "If your computer or network is protected by a firewall or proxy, make sure that { -brand-short-name } is permitted to access the web.",
    "original": "Если ваш компьютер или сеть защищены межсетевым экраном или прокси-сервером – убедитесь, что { -brand-short-name } разрешён выход в Интернет.",
    "text": "Если ваш компьютер или сеть защищены межсетевым экраном или прокси-сервером — убедитесь, что { -brand-short-name } разрешён выход в Интернет.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516439,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/neterror/netError.ftl/?string=261933",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -906,9 +1038,13 @@
    "source": "If your computer or network is protected by a firewall or proxy, make sure that { -brand-short-name } is permitted to access the web.",
    "original": "Если ваш компьютер или сеть защищены межсетевым экраном или прокси-сервером – убедитесь, что { -brand-short-name } разрешён выход в Интернет.",
    "text": "Если ваш компьютер или сеть защищены межсетевым экраном или прокси-сервером — убедитесь, что { -brand-short-name } разрешён выход в Интернет.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516440,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/neterror/netError.ftl/?string=261812",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -934,9 +1070,13 @@
    "text": "Текстовый редактор",
    "full_original": ".aria-label = Текстовый редактор\n.default-content = Начните ввод...",
    "full_text": ".aria-label = Текстовый редактор\n.default-content = Начните ввод…",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516441,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/pdfviewer/viewer.ftl/?string=311533",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

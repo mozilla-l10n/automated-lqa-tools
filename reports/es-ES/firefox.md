@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 230 of 17,235 |
+| **Strings reviewed this run** | 73 of 17,255 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,83 +18,23 @@ Also for es-ES: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (15)
+### 🆕 New findings (3)
 
-- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — 'Unresponsive' is rendered as 'responds slowly' instead of 'stops responding'.
-    - Current: `responda con lentitud`
-    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
-    - Suggest: `deje de responder`
-    - The en-US says the script is making the browser unresponsive, which is a hang. 'Responda con lentitud' means it is only slow, which understates the problem. The dialog title correctly says 'sin respuesta'.
-- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — Wrong preposition: the chain is abandoned 'at' (en) the element, not 'al' (to the) element.
-    - Current: `ha sido abandonada al elemento`
-    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
-    - Suggest: `se ha abandonado en el elemento`
-    - 'Abandonada al elemento' is ungrammatical in Spanish when the meaning is the place where the chain was abandoned ('at the element').
-- `dom-deprecated-capture-events` — `dom/dom/deprecations.ftl` — There are two spaces between 'visite' and the URL.
-    - Current: `visite  { $url }`
-    - Source: `Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help { $url }`
-    - Suggest: `visite { $url }`
-    - The double space sits inside the text users read, so it shows in the console message.
-- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — There are two spaces between 'visite' and the URL.
-    - Current: `visite  { $url }`
-    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
-    - Suggest: `visite { $url }`
-    - The double space sits inside the text users read, so it shows in the console message.
-- `changes-copy-rule-button` — `devtools/client/changes.ftl` — Button label "Copy Rule" is rendered as a noun phrase meaning "Rule to copy" instead of an action.
-    - Current: `Regla para copiar`
-    - Source: `Copy Rule`
-    - Suggest: `Copiar regla`
-    - The en-US is an imperative command (copy the rule). "Regla para copiar" means "rule for copying" and does not describe the button's action. It is also inconsistent with "Copiar todos los cambios" and "Copiar declaración".
-- `changes-context-menu-copy-rule` — `devtools/client/changes.ftl` — Context menu item "Copy Rule" is rendered as "Regla para copiar" ("rule to copy") instead of the command "Copiar regla".
-    - Current: `Regla para copiar`
-    - Source: `label: Copy Rule`
-    - Suggest: `Copiar regla`
-    - The developer comment says this item copies the complete contents of the CSS rule, so it is an action. The sibling item reads "Copiar declaración", but this one reads as a noun phrase.
-- `font-inspector-font-instance-label` — `devtools/client/font-inspector.ftl` — "Instance" (a named font preset) is translated as "Ejemplo" (example).
-    - Current: `Ejemplo`
-    - Source: `Instance`
-    - Suggest: `Instancia`
-    - The developer comment says an instance is a named group of predefined font settings, similar to a preset. "Ejemplo" means "example", which is a different thing.
-- `webconsole-commands-start-tracing-to-profiler` — `devtools/shared/webconsole-commands.ftl` — The preposition "hacia" is wrongly written with an accent as "hacía", which is a form of the verb "hacer".
-    - Current: `hacía el analizador`
-    - Source: `Started tracing to the Profiler. The traces will be displayed in the profiler on stop.`
-    - Suggest: `hacia el analizador`
-    - "Hacía" is the imperfect of "hacer". The preposition meaning "towards" is "hacia", with no accent.
-- `webconsole-commands-start-tracing-to-debugger-sidebar` — `devtools/shared/webconsole-commands.ftl` — "Debugger Sidebar" is rendered as "the debugger of the sidebar", which reverses the relationship.
-    - Current: `en el depurador de la barra lateral`
-    - Source: `Started tracing to Debugger Sidebar`
-    - Suggest: `en la barra lateral del depurador`
-    - The source refers to the debugger's sidebar, not a debugger that belongs to the sidebar.
-- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — Title reads as 'parent process of the browser console' instead of 'browser console of the parent process'.
-    - Current: `Proceso padre de la consola del navegador`
-    - Source: `Parent process Browser Console`
-    - Suggest: `Consola del navegador del proceso padre`
-    - The en-US means the Browser Console running in parent-process mode (pref set to "parent-process"). The translation instead names the parent process that belongs to the browser console, which is a different thing.
-- `webconsole-timer-already-exists` — `devtools/shared/webconsole.ftl` — Straight double quotes where the locale uses curly double quotes.
-    - Current: `"{ $name }"`
-    - Source: `Timer “{ $name }” already exists.`
-    - Suggest: `“{ $name }”`
-    - The locale convention is curly double quotes, and the source and the sibling counter message use “ ”.
-- `webconsole-timer-doesnt-exist` — `devtools/shared/webconsole.ftl` — Straight double quotes where the locale uses curly double quotes.
-    - Current: `"{ $name }"`
-    - Source: `Timer “{ $name }” doesn’t exist.`
-    - Suggest: `“{ $name }”`
-    - The locale convention is curly double quotes, and the source and the sibling counter message use “ ”.
-- `webconsole-navigated` — `devtools/shared/webconsole.ftl` — "Navega a" is present tense (and reads like an informal command) where the source is a past-tense log line saying the page has moved to a new URL.
-    - Current: `Navega a { $url }`
-    - Source: `Navigated to { $url }`
-    - Suggest: `Navegado a { $url }`
-    - The developer comment says this is shown after the inspected page has moved to a new location. "Navega a" means "navigates to", or "navigate to" as an informal command, which doesn't match the past-tense "Navigated to".
-- `webconsole-confirm-dialog-getter-label` — `devtools/shared/webconsole.ftl` — "propriedades" is misspelled; Spanish uses "propiedades".
-    - Current: `propriedades`
-    - Source: `Invoke getter <span data-l10n-name="getter-name">{ $getterName }</span> to retrieve the property list?`
-    - Suggest: `propiedades`
-    - "Propriedades" is the Portuguese/Italian-like form; the correct Spanish word is "propiedades".
-- `webconsole-group-csp` — `devtools/shared/webconsole.ftl` — The HTTP header name Content-Security-Policy is translated, even though the developer comment says not to translate it.
-    - Current: `Advertencias de política de seguridad de contenido`
-    - Source: `Content-Security-Policy warnings`
-    - Suggest: `Advertencias de Content-Security-Policy`
-    - The developer comment says "Content-Security-Policy" is the name of an HTTP header and must not be translated.
+- `about-logins-confirm-delete-all-sync-dialog-title` — `browser/browser/aboutLogins.ftl` — The singular variant uses the plural noun "contraseñas".
+    - Current: `[one] ¿Eliminar { $count } contraseñas?`
+    - Source: `{$count ->} [one] Delete { $count } password? [other] Delete { $count } passwords?`
+    - Suggest: `[one] ¿Eliminar { $count } contraseña?`
+    - The en-US [one] variant says "password" (singular). The Spanish copies the plural, so the title reads "1 contraseñas".
+- `ai-smart-form-fill-review-description` — `browser/browser/aiWindow.ftl` — Uses informal tú ("Edita o elimina") where the locale uses formal usted.
+    - Current: `Edita o elimina las sugerencias incorrectas.`
+    - Source: `{$count ->} [one] We found suggestions for { $count } field. Edit or delete anything that’s not correct. [other] We found suggestions for { $count } fields. Edit or delete anything that’s not correct.`
+    - Suggest: `Edite o elimine las sugerencias incorrectas.`
+    - The locale convention is formal register, and the surrounding strings in the same feature use usted ("Abra o seleccione").
+- `smart-window-model-section-v2` — `browser/browser/aiFeatures.ftl` — The participle does not agree in gender with a mixed-gender subject.
+    - Current: `Los chats y las acciones son impulsadas por modelos.`
+    - Source: `description: Models are what power chats and actions. label: Model`
+    - Suggest: `Los chats y las acciones son impulsados por modelos.`
+    - A subject that coordinates a masculine noun (chats) and a feminine noun (acciones) takes masculine plural agreement in Spanish.
 
 ### ✅ Fixed since the last run (0)
 
@@ -119,8 +59,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 346 |
-| Strings | 17,235 |
-| Missing strings | 256 |
+| Strings | 17,255 |
+| Missing strings | 236 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -137,13 +77,13 @@ _Nothing retired._
 
 ### Completeness
 
-**256 strings** are not translated yet, concentrated in:
+**236 strings** are not translated yet, concentrated in:
 
 - `browser/browser/browser.ftl` — 46
-- `browser/browser/aiWindow.ftl` — 34
 - `devtools/client/toolbox-options.ftl` — 28
 - `dom/chrome/dom/dom.properties` — 15
 - `devtools/client/inspector.ftl` — 15
+- `browser/browser/aiWindow.ftl` — 14
 - `devtools/client/debugger.properties` — 12
 - `browser/browser/browserContext.ftl` — 10
 - `browser/browser/windowLock.ftl` — 8
@@ -169,8 +109,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | ellipsis | `char` 405 | **char** |
 | dash | `em` 59, `en` 1 | **em** |
 | nbsp | `total` 8, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
-| inverted marks | `open-question` 363, `open-exclamation` 78 | **open-question** |
-| register | `informal` 6, `formal` 1397 | **formal** |
+| inverted marks | `open-question` 363, `open-exclamation` 79 | **open-question** |
+| register | `informal` 6, `formal` 1398 | **formal** |
 
 ---
 
@@ -181,14 +121,14 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (68)
+## 3. Open findings (71)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 30 |
-| 3 | Degraded language (grammar, spelling, terminology) | 33 |
+| 3 | Degraded language (grammar, spelling, terminology) | 36 |
 | 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
@@ -336,6 +276,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ### C. Grammar, agreement & spelling
 
+- `about-logins-confirm-delete-all-sync-dialog-title` — `browser/browser/aboutLogins.ftl` — The singular variant uses the plural noun "contraseñas".
+    - Current: `[one] ¿Eliminar { $count } contraseñas?`
+    - Source: `{$count ->} [one] Delete { $count } password? [other] Delete { $count } passwords?`
+    - Suggest: `[one] ¿Eliminar { $count } contraseña?`
+    - The en-US [one] variant says "password" (singular). The Spanish copies the plural, so the title reads "1 contraseñas".
+- `smart-window-model-section-v2` — `browser/browser/aiFeatures.ftl` — The participle does not agree in gender with a mixed-gender subject.
+    - Current: `Los chats y las acciones son impulsadas por modelos.`
+    - Source: `description: Models are what power chats and actions. label: Model`
+    - Suggest: `Los chats y las acciones son impulsados por modelos.`
+    - A subject that coordinates a masculine noun (chats) and a feminine noun (acciones) takes masculine plural agreement in Spanish.
 - `downloads-state-completed` — `browser/browser/downloads.ftl` — The status 'Completada' is feminine, but the other download states shown in the same place are masculine.
     - Current: `Completada`
     - Source: `Completed`
@@ -409,6 +359,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ### D. Terminology, register & consistency
 
+- `ai-smart-form-fill-review-description` — `browser/browser/aiWindow.ftl` — Uses informal tú ("Edita o elimina") where the locale uses formal usted.
+    - Current: `Edita o elimina las sugerencias incorrectas.`
+    - Source: `{$count ->} [one] We found suggestions for { $count } field. Edit or delete anything that’s not correct. [other] We found suggestions for { $count } fields. Edit or delete anything that’s not correct.`
+    - Suggest: `Edite o elimine las sugerencias incorrectas.`
+    - The locale convention is formal register, and the surrounding strings in the same feature use usted ("Abra o seleccione").
 - `backup-service-error-corrupt-file` — `browser/browser/backupSettings.ftl` — backup — "respaldo" (backup-service-error-corrupt-file) vs "copia de seguridad" (rest of backupSettings.ftl).
     - Source: `heading: This file isn’t working message: There was a problem with your backup file. Choose a different file and try again.`
 - `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — `desktop-to-mobile-subtitle` quotes “Sincronizar con móvil” but the string it names, `sync-to-mobile-button-label`, reads “Sincronización con el móvil”

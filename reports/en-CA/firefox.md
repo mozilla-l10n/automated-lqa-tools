@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 236 of 17,353 |
+| **Strings reviewed this run** | 0 of 17,353 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,12 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `main-context-menu-open-link-split-view-2` — `browser/browser/browserContext.ftl` — Access key `M` of `main-context-menu-open-link-split-view-2` is not present in its label
-    - Current: `M`
-    - Source: `accesskey: M label: Open in Split View`
-    - The label is “Open in Split View”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+_Nothing retired._
 
 ---
 

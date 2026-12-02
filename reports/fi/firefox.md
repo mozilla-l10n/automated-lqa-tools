@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 235 of 16,803 |
+| **Strings reviewed this run** | 0 of 16,803 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,18 +18,9 @@ Also for fi: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `dom-form-validation-checkbox-missing` — `dom/dom/form-validation.ftl` — The comma before the subordinate clause starting with "jos" is missing.
-    - Current: `Valitse tämä kohta jos haluat jatkaa.`
-    - Source: `Please check this box if you want to proceed.`
-    - Suggest: `Valitse tämä kohta, jos haluat jatkaa.`
-    - Finnish punctuation rules require a comma before a subordinate clause introduced by a conjunction such as "jos".
-- `dom-form-validation-number-range-underflow` — `dom/dom/form-validation.ftl` — The relative clause has no verb because "on" is missing.
-    - Current: `joka vähintään`
-    - Source: `Please select a value that is no less than { $minimum }.`
-    - Suggest: `joka on vähintään`
-    - "Valitse arvo, joka vähintään { $minimum }" is ungrammatical Finnish. The relative clause needs the verb "on" ("a value that is at least …") to match the en-US "no less than".
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -136,12 +127,12 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (170)
+## 3. Open findings (169)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 108 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 107 |
 | 2 | Wrong content (says something other than the English) | 43 |
 | 3 | Degraded language (grammar, spelling, terminology) | 8 |
 | 4 | Cosmetic (typography, spacing) | 11 |
@@ -967,11 +958,6 @@ _Nothing reported._
     - Source: `Dropped frames:`
     - Suggest: `Pudotetut ruudut:`
     - The same page renders “frames” as “ruutu(a)” in about-webrtc-frames, about-webrtc-consecutive-frames and the frame-timestamp labels; “kehys” means a border/frame and is used for subframes elsewhere in the tree, so it is the wrong member of the pair here.
-- `user-context-color-purple` — `toolkit/toolkit/global/contextual-identity.ftl` — "Purple" and "Violet" are both labelled "Violetti", so two selectable colour swatches have identical names.
-    - Current: `Violetti`
-    - Source: `label: Purple`
-    - Suggest: `Purppura`
-    - user-context-color-purple and user-context-color-violet are distinct swatches in the container colour picker; giving both the label "Violetti" makes them indistinguishable to users and to screen readers.
 - `region-name-bv` — `toolkit/toolkit/intl/regionNames.ftl` — `region-name-bv` uses a straight apostrophe
     - Current: `Bouvet'nsaari`
     - Source: `Bouvet Island`
@@ -997,9 +983,9 @@ _Nothing dismissed._
 
 _One line each in `locales/fi/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `user-context-color-purple` — `toolkit/toolkit/global/contextual-identity.ftl` — auto-suggest (2026-11-30, string 7dd73be2): unreliable finding: Cannot confirm a separate 'violet' swatch exists with the same label; 'Violetti' is a valid rendering of Purple.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/fi/dismissed.txt` brings the finding back now._
 

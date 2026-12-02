@@ -24,9 +24,13 @@
    "source": "Export Passwords…",
    "original": "Εξαγωγή κωδικών πρόσβασης...",
    "text": "Εξαγωγή κωδικών πρόσβασης…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516050,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/browser/browser/aboutLogins.ftl/?string=292081",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -52,9 +56,13 @@
    "text": "{ $count } ιχνηλάτες κοινωνικών δικτύων ({ $percentage }%)",
    "full_original": ".aria-label = { $count } ιχνηλάτες κοινωνικών δικτύων { $percentage }%)\n.title = Ιχνηλάτες κοινωνικών δικτύων",
    "full_text": ".aria-label = { $count } ιχνηλάτες κοινωνικών δικτύων ({ $percentage }%)\n.title = Ιχνηλάτες κοινωνικών δικτύων",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516052,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/browser/browser/protections.ftl/?string=201536",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -78,9 +86,13 @@
    "source": "This wizard will guide you through the uninstallation of { $BrandFullNameDA }.\n\nBefore starting the uninstallation, make sure { $BrandFullNameDA } is not running.\n\n{ $ClickInstructions }",
    "original": "Αυτός ο βοηθός θα σας καθοδηγήσει στην αφαίρεση του { $BrandFullNameDA }.\n\nΠριν ξεκινήσετε, βεβαιωθείτε ότι δεν εκτελείται το { $BrandFullNameDA } .\n\n{ $ClickInstructions }",
    "text": "Αυτός ο βοηθός θα σας καθοδηγήσει στην αφαίρεση του { $BrandFullNameDA }.\n\nΠριν ξεκινήσετε, βεβαιωθείτε ότι δεν εκτελείται το { $BrandFullNameDA }.\n\n{ $ClickInstructions }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516053,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/browser/installer/mui.ftl/?string=344848",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -104,9 +116,13 @@
    "source": "Use <code>alt</code> attribute to label <span>mglyph</span> elements. <a>Learn more</a>",
    "original": "Χρησιμοποιήστε την ιδιότητα <code>alt</code> για επισήμανση στοιχείων<span>mglyph</span>. <a>Μάθετε περισσότερα</a>",
    "text": "Χρησιμοποιήστε την ιδιότητα <code>alt</code> για επισήμανση στοιχείων <span>mglyph</span>. <a>Μάθετε περισσότερα</a>",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516054,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/devtools/client/accessibility.ftl/?string=200230",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -130,9 +146,13 @@
    "source": "“mathvariant='%S'” on MathML elements is deprecated and will be removed at a future date.",
    "original": "Το «mathvariant='%S» σε στοιχεία MathML είναι παρωχημένο και θα αφαιρεθεί σε μελλοντική ημερομηνία.",
    "text": "Το «mathvariant='%S'» σε στοιχεία MathML είναι παρωχημένο και θα αφαιρεθεί σε μελλοντική ημερομηνία.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516056,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/dom/chrome/dom/dom.properties/?string=282298",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -156,9 +176,13 @@
    "source": "Animation cannot be run on the compositor because the frame size (%1$S, %2$S) is too large relative to the viewport (larger than (%3$S, %4$S)) or larger than the maximum allowed value (%5$S, %6$S)",
    "original": "Δεν είναι δυνατή η εκτέλεση του εφέ κίνησης στον συνθέτη επειδή το μέγεθος του καρέ (%1$S. %2$S) είναι πολύ μεγάλο σε σχέση με την περιοχή προβολής (μεγαλύτερο από (%3$S, %4$S)) ή μεγαλύτερο από τη μέγιστη επιτρεπόμενη τιμή (%5$S, %6$S)",
    "text": "Δεν είναι δυνατή η εκτέλεση του εφέ κίνησης στον συνθέτη επειδή το μέγεθος του καρέ (%1$S, %2$S) είναι πολύ μεγάλο σε σχέση με την περιοχή προβολής (μεγαλύτερο από (%3$S, %4$S)) ή μεγαλύτερο από τη μέγιστη επιτρεπόμενη τιμή (%5$S, %6$S)",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516058,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/dom/chrome/layout/layout_errors.properties/?string=161634",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -184,9 +208,14 @@
    "text": "Διάστημα χαρακτήρων",
    "full_original": ".label = Διάστιχο χαρακτήρων",
    "full_text": ".label = Διάστημα χαρακτήρων",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "about-reader-character-spacing-label @ toolkit/toolkit/about/aboutReader.ftl — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12516061,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/toolkit/toolkit/about/aboutReader.ftl/?string=304476",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -212,9 +241,14 @@
    "text": "Διάστημα λέξεων",
    "full_original": ".label = Διάστιχο λέξεων",
    "full_text": ".label = Διάστημα λέξεων",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "about-reader-word-spacing-label @ toolkit/toolkit/about/aboutReader.ftl — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12516062,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/toolkit/toolkit/about/aboutReader.ftl/?string=304460",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -238,9 +272,13 @@
    "source": "Effective Content Process Sandbox Level",
    "original": "Αποτελεσματικό επίπεδο επεξεργασίας περιεχομένου sandbox",
    "text": "Αποτελεσματικό επίπεδο διεργασίας περιεχομένου sandbox",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516065,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=194042",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -264,9 +302,13 @@
    "source": "Codec support information unavailable. Try again after playing back a media file.",
    "original": "Οι πληροφορίες υποστήριξης κωδικοποίησης δεν είναι διαθέσιμες. Δοκιμάστε ξανά μετά την αναπαραγωγή ενός αρχείου πολυμέσων.",
    "text": "Οι πληροφορίες υποστήριξης codec δεν είναι διαθέσιμες. Δοκιμάστε ξανά μετά την αναπαραγωγή ενός αρχείου πολυμέσων.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516064,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=281689",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -290,9 +332,13 @@
    "source": "Slow SQL Statements on Main Thread",
    "original": "Εντολές αργής SQL στο κύριο νήμα",
    "text": "Αργές εντολές SQL στο κύριο νήμα",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516066,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/toolkit/toolkit/about/aboutTelemetry.ftl/?string=197608",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -318,9 +364,13 @@
    "text": "Επαναλήψεις",
    "full_original": "Επαναλήψεις\n.title = Αριθμός φορτώσεων αυτού του προσθέτου.",
    "full_text": "Επαναλήψεις\n.title = Αριθμός φορτώσεων αυτής της μονάδας.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516068,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/toolkit/toolkit/about/aboutThirdParty.ftl/?string=224204",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -346,9 +396,13 @@
    "text": "Παρασκήνιο",
    "full_original": "Παρασκήνιο\n.title = Αυτό το πρόσθετο δεν απέκλεισε την εφαρμογή επειδή φορτώθηκε στο παρασκήνιο.",
    "full_text": "Παρασκήνιο\n.title = Αυτή η μονάδα δεν απέκλεισε την εφαρμογή επειδή φορτώθηκε στο παρασκήνιο.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516069,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/toolkit/toolkit/about/aboutThirdParty.ftl/?string=224200",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -372,9 +426,13 @@
    "source": "Organization",
    "original": "Εταιρεία",
    "text": "Οργανισμός",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516070,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/toolkit/toolkit/about/certviewer.ftl/?string=203222",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -400,9 +458,13 @@
    "text": "Άλλο…",
    "full_original": ".label = Άλλο...",
    "full_text": ".label = Άλλο…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516071,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox/toolkit/toolkit/global/unknownContentType.ftl/?string=234534",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

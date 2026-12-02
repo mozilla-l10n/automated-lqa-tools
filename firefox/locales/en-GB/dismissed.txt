@@ -15,3 +15,4 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+migration-wizard-import-browser-no-browsers @ browser/browser/migrationWizard.ftl — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear

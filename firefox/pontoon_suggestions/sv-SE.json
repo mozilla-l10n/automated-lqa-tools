@@ -24,9 +24,13 @@
    "source": "Existing memories will be deleted. If you don’t want any new memories created, uncheck the options to “Learn from…” in { -smart-window-brand-name } settings.",
    "original": "Befintliga minnen raderas. Om du inte vill skapa några nya minnen, avmarkera alternativen för \"Lär dig av...\" i inställningarna för { -smart-window-brand-name }.",
    "text": "Befintliga minnen raderas. Om du inte vill skapa några nya minnen, avmarkera alternativen för \"Lär dig av…\" i inställningarna för { -smart-window-brand-name }.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516476,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/aiFeatures.ftl/?string=336275",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -50,9 +54,13 @@
    "source": "{$count ->} [one] Created the group “{ $label }” and added { $count } tab. [other] Created the group “{ $label }” and added { $count } tabs.",
    "original": "Skapade gruppen \"{ $label }\" och lade till { $count } flikar.",
    "text": "Skapade gruppen \"{ $label }\" och lade till { $count } flikar.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12015903,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/aiWindowContent.ftl/?string=336456",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-11-30",
@@ -78,9 +86,13 @@
    "text": "D",
    "full_original": ".accesskey = D\n.label = Dela idéer och feedback...",
    "full_text": ".accesskey = D\n.label = Dela idéer och feedback…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516478,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/appmenu.ftl/?string=242899",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -106,9 +118,13 @@
    "text": "H",
    "full_original": ".accesskey = H\n.label = Hantera popup-inställningar och omdirigeringsinställningar för tredje part...",
    "full_text": ".accesskey = H\n.label = Hantera popup-inställningar och omdirigeringsinställningar för tredje part…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516479,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/browser.ftl/?string=323370",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -134,9 +150,13 @@
    "text": "M",
    "full_original": ".accesskey = M\n.label = Meddelanden, Mail och mer...",
    "full_text": ".accesskey = M\n.label = Meddelanden, Mail och mer…",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516480,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/browser.ftl/?string=341143",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -160,9 +180,13 @@
    "source": "<strong>Open previous tabs?</strong> You can restore your previous session from the { -brand-short-name } application menu <img data-l10n-name=\"icon\"/>, under History.",
    "original": "<strong>Öppna tidigare flikar?</strong>Du kan återställa din tidigare session från programmenyn i { -brand-short-name } <img data-l10n-name=\"icon\"/>, under Historik.",
    "text": "<strong>Öppna tidigare flikar?</strong> Du kan återställa din tidigare session från programmenyn i { -brand-short-name } <img data-l10n-name=\"icon\"/>, under Historik.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516481,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/browser.ftl/?string=232304",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -188,9 +212,13 @@
    "text": "D",
    "full_original": ".accesskey = D\n.label = Dela idéer och feedback...",
    "full_text": ".accesskey = D\n.label = Dela idéer och feedback…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516482,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/menubar.ftl/?string=242902",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -214,9 +242,13 @@
    "source": "Open the main menu <img data-l10n-name=\"chrome-icon-3dots\"/> and go to Passwords and Autofill > Google Password Manager.",
    "original": "Öppna huvudmenyn <img data-l10n-name=\"chrome-icon-3dots\"/> och gå till Lösenord och autofyll> Googles lösenordshantering.",
    "text": "Öppna huvudmenyn <img data-l10n-name=\"chrome-icon-3dots\"/> och gå till Lösenord och autofyll > Googles lösenordshantering.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516484,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/migrationWizard.ftl/?string=317849",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -240,9 +272,13 @@
    "source": "Sync bookmarks now…",
    "original": "Synkronisera bokmärken nu...",
    "text": "Synkronisera bokmärken nu…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516485,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/newtab/asrouter.ftl/?string=198318",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -266,9 +302,13 @@
    "source": "<strong>Open previous tabs?</strong> You can restore your previous session from the { -brand-short-name } application menu <img data-l10n-name=\"icon\"/>, under History.",
    "original": "<strong>Öppna tidigare flikar?</strong>Du kan återställa din tidigare session från programmenyn i { -brand-short-name } <img data-l10n-name=\"icon\"/>, under Historik.",
    "text": "<strong>Öppna tidigare flikar?</strong> Du kan återställa din tidigare session från programmenyn i { -brand-short-name } <img data-l10n-name=\"icon\"/>, under Historik.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516486,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/newtab/asrouter.ftl/?string=341732",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -294,9 +334,13 @@
    "text": "Anpassade webbadresser…",
    "full_original": ".label = Anpassade webbadresser...",
    "full_text": ".label = Anpassade webbadresser…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516487,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/newtab/newtab.ftl/?string=335457",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -322,9 +366,13 @@
    "text": "Komprimera alla widgetar till kompakt storlek",
    "full_original": ".aria-label = Komprimera alla widgetar till kompakt storlek\n.title = Minimera widgets",
    "full_text": ".aria-label = Komprimera alla widgetar till kompakt storlek\n.title = Minimera widgetar",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516488,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/newtab/newtab.ftl/?string=326792",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -350,9 +398,13 @@
    "text": "i",
    "full_original": ".accesskey = i\n.label = Redigera mapp...",
    "full_text": ".accesskey = i\n.label = Redigera mapp…",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516489,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/places.ftl/?string=231389",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -378,9 +430,13 @@
    "source": "Search for more languages…",
    "original": "Sök efter fler språk...'",
    "text": "Sök efter fler språk…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516492,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/preferences/languages.ftl/?string=191394",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -406,9 +462,13 @@
    "text": "Söker efter språk…",
    "full_original": ".label = Söker efter språk...",
    "full_text": ".label = Söker efter språk…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516493,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/preferences/languages.ftl/?string=191326",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -434,9 +494,13 @@
    "text": "Anpassade webbadresser…",
    "full_original": ".label = Anpassade webbadresser...",
    "full_text": ".label = Anpassade webbadresser…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516494,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/preferences/preferences.ftl/?string=177407",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -462,9 +526,13 @@
    "text": "Du synkroniserar ingenting… ännu. Börja synkronisera för att få all din data på alla dina enheter.",
    "full_original": ".description = Du synkroniserar ingenting ... ännu. Börja synkronisera för att få all din data på alla dina enheter.\n.label = Hantera synkroniserad data",
    "full_text": ".description = Du synkroniserar ingenting… ännu. Börja synkronisera för att få all din data på alla dina enheter.\n.label = Hantera synkroniserad data",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516495,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/preferences/preferences.ftl/?string=332108",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -488,9 +556,13 @@
    "source": "Learn more about { -brand-short-name }’s Phishing and Malware Protection at <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
    "original": "Läs mer om { -brand-short-name }’s skydd mot nätfiske och skadlig programvara på <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
    "text": "Läs mer om { -brand-short-name }:s skydd mot nätfiske och skadlig programvara på <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516497,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/safebrowsing/blockedSite.ftl/?string=214658",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -514,9 +586,13 @@
    "source": "Synced Tabs",
    "original": "Synkade Flikar",
    "text": "Synkade flikar",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516498,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/syncedTabs.ftl/?string=197247",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -540,9 +616,13 @@
    "source": "We’ve introduced a <a data-l10n-name=\"terms-of-use\">Terms of Use</a> and updated our <a data-l10n-name=\"privacy-notice\">Privacy Notice</a>.<br><br> Please take a moment to review and accept. <a data-l10n-name=\"learn-more\">Learn more</a>.",
    "original": "Vi har introducerat <a data-l10n-name=\"terms-of-use\">användarvillkor</a> och uppdaterat vårt <a data-l10n-name=\"privacy-notice\">sekretessmeddelande</a> >.<br><br> Ta en stund att granska och acceptera. <a data-l10n-name=\"learn-more\">Läs mer</a>.",
    "text": "Vi har introducerat <a data-l10n-name=\"terms-of-use\">användarvillkor</a> och uppdaterat vårt <a data-l10n-name=\"privacy-notice\">sekretessmeddelande</a>.<br><br> Ta en stund att granska och acceptera. <a data-l10n-name=\"learn-more\">Läs mer</a>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516500,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/termsofuse.ftl/?string=322009",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -566,9 +646,13 @@
    "source": "Sidebars",
    "original": "Sidrad",
    "text": "Sidofält",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516501,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/browser/touchbar/touchbar.ftl/?string=200399",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -592,9 +676,13 @@
    "source": "The site at %S has experienced a network protocol violation that cannot be repaired.",
    "original": "Webbplatsen %S har upplevt en kränkning av nätverksprotokollet som inte kan repareras.",
    "text": "Webbplatsen %S har upplevt en överträdelse av nätverksprotokollet som inte kan repareras.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516502,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/chrome/overrides/appstrings.properties/?string=153009",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -618,9 +706,13 @@
    "source": "Thanks for building a better web with us",
    "original": "Tack för att ni skapar en bättre webb tillsammans med oss",
    "text": "Tack för att du skapar en bättre webb tillsammans med oss",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516504,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/browser/installer/nsisstrings.properties/?string=327986",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -644,9 +736,13 @@
    "source": "Waiting for browser…",
    "original": "Väntar på webbläsare...",
    "text": "Väntar på webbläsare…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516505,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/devtools/client/aboutdebugging.ftl/?string=197153",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -670,9 +766,13 @@
    "source": "Loading manifest…",
    "original": "Laddar manifest...",
    "text": "Laddar manifest…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516507,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/devtools/client/application.ftl/?string=201784",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -696,9 +796,13 @@
    "source": "Ignore lines",
    "original": "Ignorera linjer",
    "text": "Ignorera rader",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516510,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/devtools/client/debugger.properties/?string=237197",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -722,9 +826,13 @@
    "source": "Automatic pretty printing",
    "original": "Automatisk snygg utskrift",
    "text": "Automatisk kodformatering",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516509,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/devtools/client/debugger.properties/?string=324961",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -748,9 +856,13 @@
    "source": "Search sources…",
    "original": "Sök...",
    "text": "Sök…",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516511,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/devtools/client/debugger.properties/?string=159701",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -774,9 +886,13 @@
    "source": "Break on…",
    "original": "Avbryt vid…",
    "text": "Bryt vid…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516513,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/devtools/client/inspector.properties/?string=200098",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -800,9 +916,13 @@
    "source": "Recommended preset for most web app debugging, with low overhead.",
    "original": "Rekommenderad förinställning för de flesta webbappfelsökningar, med lite pålägg.",
    "text": "Rekommenderad förinställning för de flesta webbappfelsökningar, med låg omkostnad.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516514,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/devtools/client/perftools.ftl/?string=232936",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -826,9 +946,13 @@
    "source": "Grid Container/Item",
    "original": "Rutnätsbehållare/Item",
    "text": "Rutnätsbehållare/Rutnätsobjekt",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516515,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/devtools/shared/highlighters.ftl/?string=237191",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -852,9 +976,13 @@
    "source": "Click to open the color picker, Shift+click to change the color format",
    "original": "Klicka för att öppna färgväljaren , skift + klicka för att ändra färgformatet",
    "text": "Klicka för att öppna färgväljaren, skift + klicka för att ändra färgformatet",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516516,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/devtools/shared/styleinspector.properties/?string=153096",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -878,9 +1006,13 @@
    "source": "Previous result ({ $shortcut })",
    "original": "Föregående träff({ $shortcut })",
    "text": "Föregående träff ({ $shortcut })",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516518,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/devtools/shared/webconsole.ftl/?string=345649",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -904,9 +1036,13 @@
    "source": "The extension “%S” is requesting to be uninstalled. What would you like to do?",
    "original": "Utökningen “%S” begär att avinstalleras. Vad vill du göra?",
    "text": "Tillägget “%S” begär att avinstalleras. Vad vill du göra?",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516519,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/toolkit/chrome/global/extensions.properties/?string=155044",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -930,9 +1066,13 @@
    "source": "Go to Line…",
    "original": "Gå till linje…",
    "text": "Gå till rad…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516521,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/toolkit/chrome/global/viewSource.properties/?string=80858",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -958,9 +1098,13 @@
    "source": "Loading…",
    "original": "Laddar...",
    "text": "Laddar…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516522,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/toolkit/toolkit/about/aboutReader.ftl/?string=262254",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -984,9 +1128,13 @@
    "source": "Extension",
    "original": "Utökning",
    "text": "Tillägg",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516523,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/toolkit/toolkit/global/processTypes.ftl/?string=197422",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1010,9 +1158,13 @@
    "source": "landscape",
    "original": "landskap",
    "text": "liggande",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516524,
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/toolkit/toolkit/pdfviewer/viewer.ftl/?string=286327",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

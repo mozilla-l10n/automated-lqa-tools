@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 166 of 13,937 |
+| **Strings reviewed this run** | 0 of 13,937 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,83 +18,9 @@ Also for ar: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (15)
+### 🆕 New findings (0)
 
-- `dom-form-validation-invalid-time` — `dom/dom/form-validation.ftl` — The noun after the verbal noun إدخال is in the accusative case. It should be genitive (idafa).
-    - Current: `إدخال وقتًا سليمًا`
-    - Source: `Please enter a valid time.`
-    - Suggest: `إدخال وقت سليم`
-    - إدخال is a masdar here and takes its object in idafa, so the noun must be genitive.
-- `dom-form-validation-invalid-date-time` — `dom/dom/form-validation.ftl` — The noun after the verbal noun إدخال is in the accusative case. It should be genitive (idafa).
-    - Current: `إدخال تاريخًا ووقتًا سليمين`
-    - Source: `Please enter valid date and time.`
-    - Suggest: `إدخال تاريخ ووقت سليمين`
-    - إدخال is a masdar here and takes its object in idafa, so the nouns must be genitive.
-- `dom-form-validation-invalid-month` — `dom/dom/form-validation.ftl` — The noun after the verbal noun إدخال is in the accusative case. It should be genitive (idafa).
-    - Current: `إدخال شهرًا سليمًا`
-    - Source: `Please enter a valid month.`
-    - Suggest: `إدخال شهر سليم`
-    - إدخال is a masdar here and takes its object in idafa, so the noun must be genitive.
-- `dom-form-validation-invalid-week` — `dom/dom/form-validation.ftl` — The noun after the verbal noun إدخال is in the accusative case. It should be genitive (idafa).
-    - Current: `إدخال أسبوعًا سليمًا`
-    - Source: `Please enter a valid week.`
-    - Suggest: `إدخال أسبوع سليم`
-    - إدخال is a masdar here and takes its object in idafa, so the noun must be genitive.
-- `dom-form-validation-time-reversed-range` — `dom/dom/form-validation.ftl` — رجاءً is misspelled as رجاءا.
-    - Current: `رجاءا`
-    - Source: `Please select a value between { $minimum } and { $maximum }.`
-    - Suggest: `رجاءً`
-    - After a hamza on the line, the tanween fath is written without an alif. The other validation strings in this file spell it رجاءً.
-- `dom-slow-script-dialog-dont-ask-again` — `dom/dom/dialogs.ftl` — ثانيا means "secondly", not "again".
-    - Current: `لا تسألني ثانيا`
-    - Source: `&Don’t ask me again`
-    - Suggest: `لا تسألني ثانيةً`
-    - "Again" is ثانيةً or مجددًا. ثانيًا is the ordinal adverb "secondly".
-- `dom-get-element-by-id-empty-param` — `dom/dom/dom.ftl` — "Empty string" is translated as "empty line" (سطر فارغ).
-    - Current: `سطر فارغ`
-    - Source: `Empty string passed to getElementById().`
-    - Suggest: `سلسلة نصية فارغة`
-    - The message is about an empty string argument passed to getElementById(). سطر means a line of text.
-- `main-context-menu-open-link-new-smart-window-2` — `browser/browser/aiWindow.ftl` — "New" is dropped, so the label no longer says the link opens in a new Smart Window.
-    - Current: `افتح في { -smart-window-brand-name }`
-    - Source: `accesskey: S label: Open in New { -smart-window-brand-name }`
-    - Suggest: `افتح في { -smart-window-brand-name } جديدة`
-    - The source says "Open in New { -smart-window-brand-name }". The translation reads as opening in an existing window.
-- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — "Permanently" is dropped from "may have stopped responding permanently".
-    - Current: `قد يكون مشغولا أو توقف عن الاستجابة.`
-    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
-    - Suggest: `قد يكون مشغولا أو توقف عن الاستجابة نهائيًا.`
-    - The source distinguishes a busy script from one that has permanently stopped responding. The translation loses that.
-- `webext-uninstall-confirmation-button-keep` — `toolkit/toolkit/global/extensions.ftl` — The verb after the negating لا is not in the jussive form: it should be تلغِ, not تلغي.
-    - Current: `لا تلغي التثبيت`
-    - Source: `Keep Installed`
-    - Suggest: `لا تلغِ التثبيت`
-    - After لا الناهية, a verb ending in a weak letter must drop that letter (jussive). تلغي is ungrammatical here.
-- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — The tooltip is translated as a command ("move the parent of the selected element") when the source is a noun phrase naming the element's offset parent.
-    - Current: `أزِح والد العنصر المُحدد`
-    - Source: `Offset parent of the selected element`
-    - Suggest: `الوالد المُزاح للعنصر المُحدد`
-    - The en-US "Offset parent of the selected element" is a descriptive label for the offset-parent DOM node, not an action telling the user to offset something.
-- `font-inspector-font-instance-label` — `devtools/client/font-inspector.ftl` — سيرورة means a process, not a font instance (a named preset of font settings).
-    - Current: `سيرورة`
-    - Source: `Instance`
-    - Suggest: `نسخة`
-    - The developer comment says the word means a named group of predefined font settings, similar to a preset. سيرورة is the term for an OS or software process.
-- `font-inspector-line-height-label` — `devtools/client/font-inspector.ftl` — "Line Height" is rendered as "font height" because الخط is used instead of السطر.
-    - Current: `ارتفاع الخط`
-    - Source: `Line Height`
-    - Suggest: `ارتفاع السطر`
-    - This label is for the CSS line-height property, the height of a line of text. In the Font Inspector, الخط means "font", so the label reads as font height rather than line height.
-- `webconsole-reverse-search-input-placeholder` — `devtools/shared/webconsole.ftl` — Placeholder rendered as the noun phrase "history of searches" instead of an instruction to search the (command) history.
-    - Current: `تأريخ البحث`
-    - Source: `Search history`
-    - Suggest: `ابحث في التأريخ`
-    - This is the placeholder of the reverse-search input, which searches through previously entered console commands (see the reverse-search tooltip comments). "Search history" here means "search the history"; the Arabic reads as "the search history", which names a different thing.
-- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "ذو" must be in the genitive case ("ذي") because it describes a noun in the genitive.
-    - Current: `المحرّر ذو الأسطر`
-    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
-    - Suggest: `المحرّر ذي الأسطر`
-    - In "مع وضع المحرّر ذو الأسطر المتعدّدة", the adjective phrase describes "المحرّر" (or "وضع"). Both are in the genitive (majrūr), so the five-nouns form must be "ذي", not the nominative "ذو".
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -184,12 +110,12 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (394)
+## 3. Open findings (387)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 200 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 193 |
 | 2 | Wrong content (says something other than the English) | 131 |
 | 3 | Degraded language (grammar, spelling, terminology) | 48 |
 | 4 | Cosmetic (typography, spacing) | 15 |
@@ -1245,26 +1171,11 @@ _Nothing reported._
     - Current: `شارك الأفكار والانطباعات...`
     - Source: `accesskey: S label: Share Ideas and Feedback…`
     - The tree uses … 381 times against 14 ASCII runs.
-- `menu-profiles-manage-profiles` — `browser/browser/menubar.ftl` — “Profiles” rendered as ملفات الإعدادات (settings files) in the same menu that uses ملفات شخصية.
-    - Current: `أدِر ملفات الإعدادات`
-    - Source: `label: Manage Profiles`
-    - Suggest: `أدِر الملفات الشخصية`
-    - menu-profiles-menu and all of profiles.ftl use الملف الشخصي/ملفات شخصية for Profiles; ملفات الإعدادات names configuration files instead.
-- `menu-view-full-zoom` — `browser/browser/menubar.ftl` — The “Zoom” submenu and its “Zoom In” item carry the identical label قرّب.
-    - Current: `قرّب`
-    - Source: `accesskey: Z label: Zoom`
-    - Suggest: `التقريب`
-    - menu-view-full-zoom is the parent submenu (noun) and menu-view-full-zoom-enlarge is “Zoom In”; giving both the same imperative label makes two items in one menu indistinguishable.
 - `welcome-back-spotlight-subtitle` — `browser/browser/newtab/asrouter.ftl` — The string switches from singular to plural address mid-sentence.
     - Current: `لحماية بياناتكم أينما كنتم`
     - Source: `Welcome back to the only major browser backed by a non-profit. We take extra steps to protect your data wherever you roam.`
     - Suggest: `لحماية بياناتك أينما كنت`
     - The same string opens with singular “مرحبًا بك مجددًا” and the rest of the file addresses the user in the singular; the plural forms here break the established form of address.
-- `mr2022-onboarding-pin-primary-button-label` — `browser/browser/newtab/onboarding.ftl` — “Dock” is rendered two different ways within the same file (التصريفة vs الإرساء).
-    - Current: `ثبّت { -brand-short-name } على التصريفة`
-    - Source: `{$sel_1 ->} [macos] Keep { -brand-short-name } in Dock [other] Pin { -brand-short-name } to taskbar`
-    - Suggest: `ثبّت { -brand-short-name } في الإرساء`
-    - mr2022-upgrade-onboarding-pin-private-window-primary-button-label in the same file uses “الإرساء” for macOS Dock, while this string and fx100-thank-you-pin-primary-button-label use “التصريفة”; one term should be used for the same UI element.
 - `onboarding-live-language-installing` — `browser/browser/newtab/onboarding.ftl` — `onboarding-live-language-installing` uses three dots where this locale uses …
     - Current: `جارٍ تثبيت حزمة اللغة لـ{ $negotiatedLanguage }...`
     - Source: `Installing the language pack for { $negotiatedLanguage }…`
@@ -1296,11 +1207,6 @@ _Nothing reported._
     - Current: `لم تُزامِن أي شيء... حتى الآن. اختر ما تريد مُزامنته على هذا الجهاز.`
     - Source: `description: You aren’t syncing anything… yet. Choose what to sync on this device. label: Manage synced data`
     - The tree uses … 381 times against 14 ASCII runs.
-- `site-data-removing-header` — `browser/browser/preferences/siteDataSettings.ftl` — “Cookies” rendered as “ملفات تعريف الارتباط” in the Removing section while the rest of the same dialog uses “الكعكات”
-    - Current: `إزالة ملفات تعريف الارتباط و بيانات المواقع`
-    - Source: `Removing Cookies and Site Data`
-    - Suggest: `إزالة الكعكات و بيانات المواقع`
-    - The same file (and clear-site-data / permissions) consistently uses “الكعكات”; three adjacent strings (removing-header, removing-desc, removing-single-desc) switch to a different term for the same thing in one dialog flow.
 - `preonboarding-checklist-crash-reports-description` — `browser/browser/preonboarding.ftl` — “Crash reports” called تقارير الإنهيار in the description but تقارير الأعطال in its own label, and الإنهيار is misspelled.
     - Current: `تقارير الإنهيار`
     - Source: `Crash reports allow us to diagnose and fix issues with the browser. Reports may include personal or sensitive data.`
@@ -1311,11 +1217,6 @@ _Nothing reported._
     - Source: `title: Apply gray theme`
     - Suggest: `طبّق السمة الرمادية`
     - All other profiles-*-theme-title strings in the same selector use السمة; the lone المظهر is inconsistent in one surface.
-- `protections-panel-cookie-banner-blocker-header` — `browser/browser/protectionsPanel.ftl` — “Cookie” rendered as ملفات تعريف الارتباط in the same panel that calls them الكعكات.
-    - Current: `مانع لافتة ملفات تعريف الارتباط`
-    - Source: `Cookie Banner Blocker`
-    - Suggest: `مانع لافتة الكعكات`
-    - protections-panel-cookie-banner-view-cookie-clear-warning and protections-panel-cross-site-tracking-cookies in this same panel use الكعكات; two names for one object in one surface.
 - `safeb-blocked-unwanted-page-error-desc-override` — `browser/browser/safebrowsing/blockedSite.ftl` — “harmful software” rendered identically to the malware string
     - Current: `يحتوي برمجيات خبيثة`
     - Source: `<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as containing harmful software</a>. You can <a data-l10n-name='ignore_warning_link'>ignore the risk</a> and go t…`
@@ -1325,11 +1226,6 @@ _Nothing reported._
     - Current: `يحسب...`
     - Source: `Calculating…`
     - The tree uses … 381 times against 14 ASCII runs.
-- `sanitize-dialog-title2` — `browser/browser/sanitize.ftl` — Dialog title calls cookies ملفات تعريف الارتباط while its own checkbox calls them الكعكات.
-    - Current: `امحُ بيانات التصفح وملفات تعريف الارتباط`
-    - Source: `style: min-width: 34em title: Clear browsing data and cookies`
-    - Suggest: `امحُ بيانات التصفح والكعكات`
-    - item-cookies and item-cookies-site-data in the same dialog use الكعكات; one surface should not name the same object two ways.
 - `sidebar-menu-close-ai-chatbot-tooltip-generic` — `browser/browser/sidebar.ftl` — “AI” left in Latin script where the paired open-tooltip translates it.
     - Current: `أغلق روبوت المحادثة AI`
     - Source: `Close AI chatbot ({ $shortcut })`
@@ -1390,11 +1286,6 @@ _Nothing reported._
     - Source: `from <strong>The Book of Mozilla,</strong> 6:27`
     - Suggest: `من <strong>كتاب Mozilla،</strong> ٦:‏٢٧`
     - Both strings render the same work title on the same page; about-mozilla-title-6-27 writes "كتاب Mozilla".
-- `profiles-title` — `toolkit/toolkit/about/aboutProfiles.ftl` — "Profile" is rendered three different ways on the same page: "لاحة", "الملف الشخصي" and "ملف الإعدادات".
-    - Current: `عن اللاحات`
-    - Source: `About Profiles`
-    - Suggest: `عن الملفات الشخصية`
-    - The page heading and create button say "لاحة" while every other row says "الملف الشخصي" and profiles-in-use-profile/profiles-delete-profile-failed-message say "ملف الإعدادات"; a user cannot tell these name the same object.
 - `about-webauthn-auth-info-force-pin-change` — `toolkit/toolkit/about/aboutWebauthn.ftl` — PIN is left as "رمز PIN" here while every other field on the page says "رقم التعريف الشخصي".
     - Current: `أجبر تغيير رمز PIN`
     - Source: `Force PIN change`
@@ -1416,9 +1307,15 @@ _Nothing dismissed._
 
 _One line each in `locales/ar/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (7)
 
-_Nothing closed by the fixer._
+- `menu-profiles-manage-profiles` — `browser/browser/menubar.ftl` — auto-suggest (2026-11-30, string 45f759a2): unreliable finding: The sibling strings cannot be seen to confirm the term conflict; ملفات الإعدادات is plausibly an established rendering.
+- `menu-view-full-zoom` — `browser/browser/menubar.ftl` — auto-suggest (2026-11-30, string 62220656): unreliable finding: The Zoom In string is not visible to confirm the duplication; the label is plausibly acceptable.
+- `mr2022-onboarding-pin-primary-button-label` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-11-30, string 3d512126): unreliable finding: The choice between التصريفة and الإرساء is terminological preference; التصريفة is also used elsewhere.
+- `profiles-title` — `toolkit/toolkit/about/aboutProfiles.ftl` — auto-suggest (2026-11-30, string 44f953b8): unreliable finding: لاحة is the long-standing ar Firefox term for profile, also used by the page's create button; changing only the title would not resolve the page-wide mix and the canonical choice is unclear.
+- `protections-panel-cookie-banner-blocker-header` — `browser/browser/protectionsPanel.ftl` — auto-suggest (2026-11-30, string 577df2d1): unreliable finding: The tree uses both terms for cookies, and the feature name may deliberately use the newer term.
+- `sanitize-dialog-title2` — `browser/browser/sanitize.ftl` — auto-suggest (2026-11-30, string b13be485): unreliable finding: The tree uses both terms for cookies, so which one this title should use is a terminology choice for the ar team.
+- `site-data-removing-header` — `browser/browser/preferences/siteDataSettings.ftl` — auto-suggest (2026-11-30, string eafd0e51): unreliable finding: The tree uses both terms for cookies, and this header matches the two strings next to it, so changing only this one would add inconsistency.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/ar/dismissed.txt` brings the finding back now._
 

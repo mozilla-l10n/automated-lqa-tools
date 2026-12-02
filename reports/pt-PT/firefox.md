@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 376 of 17,491 |
+| **Strings reviewed this run** | 20 of 17,491 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,121 +18,106 @@ Also for pt-PT: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (22)
+### 🆕 New findings (1)
 
-- `webconsole-menu-copy-all-messages` — `devtools/shared/webconsole.ftl` — Access key `X` of `webconsole-menu-copy-all-messages` is not present in its label
-    - Current: `X`
-    - Source: `accesskey: M label: Copy all Messages`
-    - The label is “Copiar todas as mensagens”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Corrigir problema no site” but the string it names, `trustpanel-fix-site-issue-button`, reads “Corrigir problema do site”
-    - Current: `heading: Atenção! Alguns sites podem não funcionar de acordo com o esperado. message: Alguns sites integram rastreadores nas suas funcionalidades ou conteúdos. Quando o { -brand-short-name } os bloqueia, o site pode não…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Corrigir problema do site`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `ai-smart-form-fill-no-changes-description` — `browser/browser/aiWindow.ftl` — The instruction refers to the "Fill from sources" button as "Preencher a partir das fontes", but the button's actual label is "Preencher a partir de fontes".
-    - Current: `escolha Preencher a partir das fontes`
-    - Source: `Some fields may have changed or were already filled in. To try again, clear a field, select it, and then choose Fill from sources.`
-    - Suggest: `escolha Preencher a partir de fontes`
-    - The en-US names a UI element ("Fill from sources"). Its pt-PT label in ai-smart-form-fill-autocomplete-sources-label is "Preencher a partir de fontes", so the instruction should quote that exact label.
-- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — The instruction refers to the "Fill from sources" button as "Preencher a partir das fontes", but the button's actual label is "Preencher a partir de fontes".
-    - Current: `escolha Preencher a partir das fontes`
-    - Source: `Something went wrong. To try again, select a form field and choose Fill from sources.`
-    - Suggest: `escolha Preencher a partir de fontes`
-    - The en-US names a UI element ("Fill from sources"). Its pt-PT label in ai-smart-form-fill-autocomplete-sources-label is "Preencher a partir de fontes", so the instruction should quote that exact label.
-- `trustpanel-connection-info-header` — `browser/browser/browser.ftl` — The title says "connection protections" but the source says "connection info".
-    - Current: `Proteções da ligação para`
-    - Source: `title: Connection info for { $host }`
-    - Suggest: `Informações da ligação para`
-    - The en-US title is "Connection info for { $host }", but "Proteções da ligação" means "Connection protections". It looks like the wording of an older version of this string was kept, so the title now names the wrong thing.
-- `window-lock-private-description-macos` — `browser/browser/windowLock.ftl` — The verbs in the list don't agree: subjunctive "for trancado" sits next to indicative "entra" and "inicia", and there is a comma before "ou".
-    - Current: `quando o seu computador for trancado, entra em modo de espera, ou inicia a proteção de ecrã`
-    - Source: `{ -brand-short-name } hides your private pages when your computer locks, goes to sleep, or starts the screen saver.`
-    - Suggest: `quando o seu computador for trancado, entrar em modo de espera ou iniciar a proteção de ecrã`
-    - The three conditions should share one verb form after "quando". Mixing moods is ungrammatical, and Portuguese doesn't use a serial comma before "ou".
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — Uses the Brazilian Portuguese verb "digite" instead of the pt-PT "escreva".
+    - Current: `Por favor digite`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `Por favor, escreva`
+    - In pt-PT the usual word for typing text is "escrever". "Digitar" is a Brazilian Portuguese usage and reads as foreign to pt-PT users.
+
+### ✅ Fixed since the last run (18)
+
+- `about-logins-menu-menuitem-import-from-a-file` — `browser/browser/aboutLogins.ftl` — Menu item ends with a colon instead of the ellipsis used by the source and by the neighbouring items.
+    - Current: `Importar de um ficheiro:`
+    - Source: `Import from a File…`
+    - Suggest: `Importar de um ficheiro…`
+    - en-US is “Import from a File…”; the adjacent items in the same menu correctly end with “…”, which signals that a dialog follows.
+- `fire-button-panel-choose-link` — `browser/browser/browser.ftl` — The label ends with three ASCII periods instead of the ellipsis character (…).
+    - Current: `Escolher...`
+    - Source: `Choose…`
+    - Suggest: `Escolher…`
+    - The locale convention is the single ellipsis character (char 371 vs ascii 27), and the en-US uses "…". The developer comment says the ellipsis tells the user that a dialog follows.
+- `main-context-menu-edit-bookmark-with-shortcut-2` — `browser/browser/browserContext.ftl` — Missing space between the label and the shortcut in parentheses.
+    - Current: `Editar marcador…({ $shortcut })`
+    - Source: `aria-label: Edit Bookmark… tooltiptext: Edit bookmark ({ $shortcut })`
+    - Suggest: `Editar marcador ({ $shortcut })`
+    - The tooltip renders as “Editar marcador…(Ctrl+D)”; the equivalent add-bookmark tooltips in the same file keep a space before the parenthesis. Same defect in main-context-menu-edit-bookmark-with-shortcut.
+- `contextual-manager-passwords-command-import` — `browser/browser/contextual-manager.ftl` — Menu item ends with a colon instead of the ellipsis used by the source.
+    - Current: `Importar de um ficheiro:`
+    - Source: `Import from a file…`
+    - Suggest: `Importar de um ficheiro…`
+    - en-US is “Import from a file…”; the sibling “Importar de outro navegador…” in the same menu uses the ellipsis.
 - `move-to-mini-window-alt` — `browser/browser/miniWindow.ftl` — Capitalisation differs between the plural variants of the same label ("Mini Janela" vs "Mini janela" and "Mini janelas").
     - Current: `[one] Mini janela [other] Mini janelas`
     - Source: `accesskey: M label: {$tabCount ->} [1] Mini Window [other] Mini Windows`
     - Suggest: `[one] Mini Janela [other] Mini Janelas`
     - The [1] variant and the related context-menu labels use title case ("Abrir numa Mini Janela"), so the other variants are inconsistent.
-- `trustpanel-blocker-description-redesign` — `browser/browser/browser.ftl` — "bloqueados de recolher" is a calque of the English and isn't idiomatic Portuguese.
-    - Current: `foram bloqueados de recolher`
-    - Source: `These trackers were blocked from collecting info about your browsing.`
-    - Suggest: `foram impedidos de recolher`
-    - In Portuguese, "bloquear" doesn't take "de" plus an infinitive. The related string trustpanel-etp-off-description-redesign already uses "impedir que … recolham".
-- `dom-form-validation-number-range-overflow` — `dom/dom/form-validation.ftl` — Incorrect comparative construction “maior a”; Portuguese requires “maior que” or “superior a”.
-    - Current: `não seja maior a { $maximum }`
-    - Source: `Please select a value that is no more than { $maximum }.`
-    - Suggest: `não seja superior a { $maximum }`
-    - “maior” takes “que” (or “do que”); “maior a” is ungrammatical. “superior a” matches the parallel “posterior a” and “anterior a” in the sibling strings.
-- `CSPReportOnlyMetaIgnored` — `dom/chrome/security/csp.properties` — Spurious space before the comma after “<meta>”.
-    - Current: `elemento <meta> , o que`
-    - Source: `The report-only Content Security Policy “%1$S” was delivered via a <meta> element, which is disallowed. The policy has been ignored.`
-    - Suggest: `elemento <meta>, o que`
-    - A space before a comma is a typographic error visible in the console message.
-- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" is rendered as an imperative verb plus "parente" (a family relative), so the tooltip reads "Shift relative of the selected element".
-    - Current: `Deslocar parente do elemento selecionado`
-    - Source: `Offset parent of the selected element`
-    - Suggest: `Elemento pai de deslocamento do elemento selecionado`
-    - The en-US names the offsetParent DOM node, the ancestor that positioning is measured from. "Deslocar" turns it into a command and "parente" means a family relative, not a DOM parent ("pai"/"ascendente").
-- `boxmodel-offset-parent` — `devtools/client/boxmodel.ftl` — The noun label "offset" is translated as the verb "deslocar" ("to shift").
-    - Current: `deslocar`
-    - Source: `offset`
-    - Suggest: `deslocamento`
-    - Per the comment, this is a short label in front of the offset-parent DOM node. It names something and is not an action, so an infinitive verb is wrong.
-- `font-inspector-no-fonts-used` — `devtools/client/font-inspector.ftl` — "Fonts" is rendered as "tipo de fonte", unlike "tipos de letra" everywhere else in the Font Inspector.
-    - Current: `Nenhum tipo de fonte utilizado`
-    - Source: `No fonts used on the current element.`
-    - Suggest: `Nenhum tipo de letra utilizado`
-    - Every other string in this panel translates "fonts" as "tipos de letra". "Tipo de fonte" is a non-standard mix of the two terms.
+- `connection-dns-over-https-url-custom` — `browser/browser/preferences/connection.ftl` — “DNS over HTTPS” rendered as “DNS sob HTTPS”.
+    - Current: `Introduza o endereço que pretende utilizar para resolver DNS sob HTTPS`
+    - Source: `accesskey: C label: Custom tooltiptext: Enter your preferred URL for resolving DNS over HTTPS`
+    - Suggest: `Introduza o endereço que pretende utilizar para resolver DNS sobre HTTPS`
+    - Same wrong preposition as the sibling tooltip; the established term is “DNS sobre HTTPS”.
+- `connection-dns-over-https-url-item-default` — `browser/browser/preferences/connection.ftl` — “DNS over HTTPS” rendered as “DNS sob HTTPS” (DNS *under* HTTPS).
+    - Current: `Utilize o endereço predefinido para resolver DNS sob HTTPS`
+    - Source: `label: { $name } (Default) tooltiptext: Use the default URL for resolving DNS over HTTPS`
+    - Suggest: `Utilize o endereço predefinido para resolver DNS sobre HTTPS`
+    - The whole tree uses “DNS sobre HTTPS” (preferences.ftl, permissions.ftl); “sob” means “under” and is the wrong preposition.
+- `more-from-moz-new-products-card2` — `browser/browser/preferences/moreFromMozilla.ftl` — Stray space before the final period.
+    - Current: `Explore as nossas tecnologias experimentais e ideias mais recentes .`
+    - Source: `description: Explore our latest ideas and experimental technologies. label: { -vendor-short-name } New Products`
+    - Suggest: `Explore as nossas tecnologias experimentais e ideias mais recentes.`
+    - A space separates the last word from the sentence-final period in text the user reads.
+- `permissions-site-speaker-desc` — `browser/browser/preferences/permissions.ftl` — Uses “Você pode” and drops the article, unlike every other permissions description.
+    - Current: `Você pode especificar quais sites que têm permissão`
+    - Source: `The following websites have requested to select an audio output device. You can specify which websites are allowed to select an audio output device.`
+    - Suggest: `Pode especificar quais os sites que têm permissão`
+    - All sibling strings in this file use “Pode especificar quais os sites…”; the explicit “Você” and the missing “os” break the file's established form of address and phrasing.
+- `containers-settings-button2` — `browser/browser/preferences/preferences.ftl` — “Settings” rendered as “Configurações” instead of “Definições”.
+    - Current: `Configurações`
+    - Source: `title: Settings`
+    - Suggest: `Definições`
+    - The whole preferences surface translates “Settings” as “Definições” (settings-page-title, preferences-profiles-settings-button); “Configurações” is the Brazilian term and is inconsistent here.
+- `preferences-ai-controls-description` — `browser/browser/preferences/preferences.ftl` — Explicit “Você” subject, against the locale's null-subject address.
+    - Current: `Você tem sempre uma escolha no { -brand-short-name }`
+    - Source: `You always have a choice in { -brand-short-name }, including whether to use features enhanced with AI. More controls coming soon.`
+    - Suggest: `Tem sempre uma escolha no { -brand-short-name }`
+    - The preferences tree addresses the user with implicit subject verbs (“Pode…”, “Tem…”); “Você” is a Brazilian-style deviation.
+- `preferences-text-zoom-override-warning2` — `browser/browser/preferences/preferences.ftl` — Quotes an option name that does not match the actual checkbox label.
+    - Current: `Se “Aplicar zoom apenas em texto” estiver ativado`
+    - Source: `message: If “Zoom text only” is on and your default zoom isn’t 100%, some sites might not display content correctly.`
+    - Suggest: `Se “Ampliar apenas o texto” estiver ativado`
+    - The referenced setting is preferences-zoom-text-only, labelled “Ampliar apenas o texto”; the warning quotes a different wording so users cannot find the option.
+- `monitor-no-breaches-description` — `browser/browser/protections.ftl` — Uses the explicit pronoun "Você", which the locale otherwise avoids.
+    - Current: `Você não tem violações de dados conhecidas.`
+    - Source: `You have no known breaches. If that changes, we will let you know.`
+    - Suggest: `Não tem violações de dados conhecidas.`
+    - Throughout this tree the third-person polite address is used with an implicit subject; "Você" is a Brazilian register marker and appears nowhere else in these files.
 - `webconsole-commands-unblocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes used instead of the locale's curly double quotes.
     - Current: `"{ $url }"`
     - Source: `Removed blocking filter “{ $url }”`
     - Suggest: `“{ $url }”`
     - pt-PT convention is curly double quotes; the sibling string webconsole-commands-blocked-url uses “…”.
-- `browserconsole-multiprocess-title` — `devtools/shared/webconsole.ftl` — "multi-processo" is misspelled; under the 1990 Spelling Agreement the prefix joins directly: "multiprocesso".
-    - Current: `multi-processo`
-    - Source: `Multiprocess Browser Console`
-    - Suggest: `multiprocesso`
-    - The prefix "multi-" is written without a hyphen when the next word starts with a consonant other than h or i.
-- `webconsole-commands-start-tracing-to-debugger-sidebar` — `devtools/shared/webconsole-commands.ftl` — "tracing" is rendered as "Análise" (analysis), unlike the other tracing strings in this file.
-    - Current: `Análise iniciada`
-    - Source: `Started tracing to Debugger Sidebar`
-    - Suggest: `Rastreamento iniciado`
-    - The other tracing strings in the same file use "Rastreamento" or "Monitorização"; "Análise" means analysis, which is not what tracing is.
-- `webconsole-table-iteration-index` — `devtools/shared/webconsole.ftl` — "iteration" is mistranslated as "interação" (interaction) instead of "iteração".
-    - Current: `(índice da interação)`
-    - Source: `(iteration index)`
-    - Suggest: `(índice da iteração)`
-    - The en-US says "iteration index". "Interação" means "interaction", a different concept.
 - `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — The closing quote around the placeholder is an opening single quote (‘) instead of a closing one (’).
     - Current: `‘{ $okString }‘`
     - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
     - Suggest: `‘{ $okString }’`
     - The source uses ‘…’. The translation uses ‘ on both sides, so the quotes don't match.
-- `webconsole-disabled-icon-title` — `devtools/shared/webconsole.ftl` — "não está mais ativa" is a Brazilian construction; European Portuguese uses "já não está ativa".
-    - Current: `não está mais ativa`
-    - Source: `This message is no longer active, message details are not available`
-    - Suggest: `já não está ativa`
-    - In pt-PT, "no longer" is normally "já não". "Não … mais" in this sense is Brazilian usage.
-- `webconsole-reverse-search-results` — `devtools/shared/webconsole.ftl` — The English word "of" was left untranslated in the plural variant.
-    - Current: `{ $index } of { $total } resultados`
-    - Source: `{$total ->} [one] { $total } result [other] { $index } of { $total } results`
-    - Suggest: `{ $index } de { $total } resultados`
-    - The rest of the string is translated, but the connector "of" is still in English. In Portuguese it is "de".
-- `webconsole-settings-autocomplete` — `devtools/shared/webconsole.ftl` — The tooltip uses the Brazilian "você digita" instead of standard pt-PT wording.
-    - Current: `à medida que você digita`
-    - Source: `label: Enable Autocompletion title: If you enable this option the input will display suggestions as you type in it`
-    - Suggest: `à medida que escreve`
-    - pt-PT UI strings leave out "você" and use "escrever", not "digitar". The neighbouring string here ("à medida que a introduz") already follows that pattern.
-- `browserconsole-settings-network-monitoring` — `devtools/shared/webconsole.ftl` — The label uses English title case, unlike the other labels, which use sentence case.
-    - Current: `Ativar Monitorização de Rede`
-    - Source: `label: Enable Network Monitoring title: Enable this to start listening to network requests`
-    - Suggest: `Ativar monitorização de rede`
-    - Portuguese does not capitalize every word in titles. All the other settings labels in this file use sentence case (e.g. "Agrupar mensagens semelhantes").
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
+- `CSPReportOnlyMetaIgnored` — `dom/chrome/security/csp.properties` — Spurious space before the comma after “<meta>”.
+    - Current: `elemento <meta> , o que`
+    - Source: `The report-only Content Security Policy “%1$S” was delivered via a <meta> element, which is disallowed. The policy has been ignored.`
+    - Suggest: `elemento <meta>, o que`
+    - A space before a comma is a typographic error visible in the console message.
+- `clear-startup-cache-label` — `toolkit/toolkit/about/aboutSupport.ftl` — Three dots preceded by a space instead of the ellipsis character.
+    - Current: `Limpar cache de arranque ...`
+    - Source: `Clear startup cache…`
+    - Suggest: `Limpar cache de arranque…`
+    - The rest of the file and tree use “…” with no preceding space (e.g. “Modo de diagnóstico…”).
+- `newtab-custom-widget-wrexhamafc` — `browser/browser/newtab/newtab.ftl` — There is a double space between "do" and "Wrexham" in the menu label.
+    - Current: `Abrir menu do  Wrexham AFC`
+    - Source: `label: Wrexham AFC menu-label: Open Wrexham AFC menu title: Wrexham AFC`
+    - Suggest: `Abrir menu do Wrexham AFC`
+    - The extra space is in text that users read, and screen readers announce this label.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -167,7 +152,7 @@ _Nothing retired._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 24 |
 | Markup & `data-l10n-name` defects | 3 |
-| Typography deviations from this locale's own norm | 42 |
+| Typography deviations from this locale's own norm | 39 |
 
 ### Completeness
 
@@ -179,9 +164,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 582, `curly-single` 114, `straight-double` 41 | **curly-double** |
-| apostrophe | `typographic` 124, `straight` 31 | **typographic** |
-| ellipsis | `char` 386, `ascii` 28 | **char** |
+| quotes | `curly-double` 583, `curly-single` 115, `straight-double` 40 | **curly-double** |
+| apostrophe | `typographic` 125, `straight` 31 | **typographic** |
+| ellipsis | `char` 389, `ascii` 26 | **char** |
 | dash | `em` 66, `en` 8 | **em** |
 | nbsp | `total` 42, `before-punctuation` 2, `space-before-punctuation` 6 | **total** |
 
@@ -189,20 +174,20 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 42 strings** — 42 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `LenientThisWarning`, `PushMessageBadSenderKey`, `SSL_ERROR_SYM_KEY_UNWRAP_FAILURE`, `about-debugging-setup-usb-status-updating`, `about-debugging-sidebar-runtime-item-waiting-for-browser`, `about-logins-import-dialog-error-try-import-again`, `accessibility-text-label-issue-optgroup-label2`, `appmenu-fxa-setup-sync`, `browser-languages-downloading`, `browser-languages-search`, `browser-languages-searching`, `cfr-doorhanger-bookmark-fxa-link-text` …and 29 more
+- **typography — 39 strings** — 39 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `LenientThisWarning`, `PushMessageBadSenderKey`, `SSL_ERROR_SYM_KEY_UNWRAP_FAILURE`, `about-debugging-setup-usb-status-updating`, `about-debugging-sidebar-runtime-item-waiting-for-browser`, `about-logins-import-dialog-error-try-import-again`, `accessibility-text-label-issue-optgroup-label2`, `appmenu-fxa-setup-sync`, `browser-languages-downloading`, `browser-languages-search`, `browser-languages-searching`, `cfr-doorhanger-bookmark-fxa-link-text` …and 26 more
 
 ---
 
-## 3. Open findings (371)
+## 3. Open findings (351)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 183 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 168 |
 | 2 | Wrong content (says something other than the English) | 139 |
-| 3 | Degraded language (grammar, spelling, terminology) | 38 |
-| 4 | Cosmetic (typography, spacing) | 11 |
+| 3 | Degraded language (grammar, spelling, terminology) | 39 |
+| 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -1340,75 +1325,20 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Setup will install { $BrandFullNameDA } in the following folder. To install in a different folder, click Browse and select another folder. { $ClickInstructions }`
     - Suggest: `clique em Explorar`
     - The en-US says "click Browse", which names the button in nsis-browse-btn. That button is translated "Explorar…", so the user is told to click a button that doesn't exist. The instruction and the button label should use the same word.
-- _…and 33 more; see `state/` for the full list._
+- _…and 34 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
-- `about-logins-menu-menuitem-import-from-a-file` — `browser/browser/aboutLogins.ftl` — Menu item ends with a colon instead of the ellipsis used by the source and by the neighbouring items.
-    - Current: `Importar de um ficheiro:`
-    - Source: `Import from a File…`
-    - Suggest: `Importar de um ficheiro…`
-    - en-US is “Import from a File…”; the adjacent items in the same menu correctly end with “…”, which signals that a dialog follows.
-- `fire-button-panel-choose-link` — `browser/browser/browser.ftl` — The label ends with three ASCII periods instead of the ellipsis character (…).
-    - Current: `Escolher...`
-    - Source: `Choose…`
-    - Suggest: `Escolher…`
-    - The locale convention is the single ellipsis character (char 371 vs ascii 27), and the en-US uses "…". The developer comment says the ellipsis tells the user that a dialog follows.
-- `main-context-menu-edit-bookmark-with-shortcut-2` — `browser/browser/browserContext.ftl` — Missing space between the label and the shortcut in parentheses.
-    - Current: `Editar marcador…({ $shortcut })`
-    - Source: `aria-label: Edit Bookmark… tooltiptext: Edit bookmark ({ $shortcut })`
-    - Suggest: `Editar marcador ({ $shortcut })`
-    - The tooltip renders as “Editar marcador…(Ctrl+D)”; the equivalent add-bookmark tooltips in the same file keep a space before the parenthesis. Same defect in main-context-menu-edit-bookmark-with-shortcut.
-- `contextual-manager-passwords-command-import` — `browser/browser/contextual-manager.ftl` — Menu item ends with a colon instead of the ellipsis used by the source.
-    - Current: `Importar de um ficheiro:`
-    - Source: `Import from a file…`
-    - Suggest: `Importar de um ficheiro…`
-    - en-US is “Import from a file…”; the sibling “Importar de outro navegador…” in the same menu uses the ellipsis.
 - `menu-places-show-more-in-sidebar` — `browser/browser/menubar.ftl` — The label copies English title case, which pt-PT does not use.
     - Current: `Mostrar Mais na Barra Lateral`
     - Source: `label: Show More in Sidebar`
     - Suggest: `Mostrar mais na barra lateral`
     - pt-PT UI labels use sentence case. Capitalising each word copies English title case.
-- `move-to-mini-window-alt` — `browser/browser/miniWindow.ftl` — Capitalisation differs between the plural variants of the same label ("Mini Janela" vs "Mini janela" and "Mini janelas").
-    - Current: `[one] Mini janela [other] Mini janelas`
-    - Source: `accesskey: M label: {$tabCount ->} [1] Mini Window [other] Mini Windows`
-    - Suggest: `[one] Mini Janela [other] Mini Janelas`
-    - The [1] variant and the related context-menu labels use title case ("Abrir numa Mini Janela"), so the other variants are inconsistent.
-- `newtab-custom-widget-wrexhamafc` — `browser/browser/newtab/newtab.ftl` — There is a double space between "do" and "Wrexham" in the menu label.
-    - Current: `Abrir menu do  Wrexham AFC`
-    - Source: `label: Wrexham AFC menu-label: Open Wrexham AFC menu title: Wrexham AFC`
-    - Suggest: `Abrir menu do Wrexham AFC`
-    - The extra space is in text that users read, and screen readers announce this label.
 - `hnt-card-import-body` — `browser/browser/newtab/onboarding.ftl` — There is a serial comma before "e", which Portuguese punctuation does not use.
     - Current: `palavras-passe, e muito mais`
     - Source: `Bring in your bookmarks, passwords, and more from another browser.`
     - Suggest: `palavras-passe e muito mais`
     - Portuguese does not put a comma before the final "e" in a list. This copies the English Oxford comma.
-- `connection-dns-over-https-url-custom` — `browser/browser/preferences/connection.ftl` — “DNS over HTTPS” rendered as “DNS sob HTTPS”.
-    - Current: `Introduza o endereço que pretende utilizar para resolver DNS sob HTTPS`
-    - Source: `accesskey: C label: Custom tooltiptext: Enter your preferred URL for resolving DNS over HTTPS`
-    - Suggest: `Introduza o endereço que pretende utilizar para resolver DNS sobre HTTPS`
-    - Same wrong preposition as the sibling tooltip; the established term is “DNS sobre HTTPS”.
-- `connection-dns-over-https-url-item-default` — `browser/browser/preferences/connection.ftl` — “DNS over HTTPS” rendered as “DNS sob HTTPS” (DNS *under* HTTPS).
-    - Current: `Utilize o endereço predefinido para resolver DNS sob HTTPS`
-    - Source: `label: { $name } (Default) tooltiptext: Use the default URL for resolving DNS over HTTPS`
-    - Suggest: `Utilize o endereço predefinido para resolver DNS sobre HTTPS`
-    - The whole tree uses “DNS sobre HTTPS” (preferences.ftl, permissions.ftl); “sob” means “under” and is the wrong preposition.
-- `more-from-moz-new-products-card2` — `browser/browser/preferences/moreFromMozilla.ftl` — Stray space before the final period.
-    - Current: `Explore as nossas tecnologias experimentais e ideias mais recentes .`
-    - Source: `description: Explore our latest ideas and experimental technologies. label: { -vendor-short-name } New Products`
-    - Suggest: `Explore as nossas tecnologias experimentais e ideias mais recentes.`
-    - A space separates the last word from the sentence-final period in text the user reads.
-- `permissions-site-speaker-desc` — `browser/browser/preferences/permissions.ftl` — Uses “Você pode” and drops the article, unlike every other permissions description.
-    - Current: `Você pode especificar quais sites que têm permissão`
-    - Source: `The following websites have requested to select an audio output device. You can specify which websites are allowed to select an audio output device.`
-    - Suggest: `Pode especificar quais os sites que têm permissão`
-    - All sibling strings in this file use “Pode especificar quais os sites…”; the explicit “Você” and the missing “os” break the file's established form of address and phrasing.
-- `containers-settings-button2` — `browser/browser/preferences/preferences.ftl` — “Settings” rendered as “Configurações” instead of “Definições”.
-    - Current: `Configurações`
-    - Source: `title: Settings`
-    - Suggest: `Definições`
-    - The whole preferences surface translates “Settings” as “Definições” (settings-page-title, preferences-profiles-settings-button); “Configurações” is the Brazilian term and is inconsistent here.
 - `forms-primary-pw-on-2` — `browser/browser/preferences/preferences.ftl` — “Primary password” rendered as “palavra-passe primária” where the pane otherwise uses “principal”.
     - Current: `A palavra-passe primária está <strong>ATIVADA</strong>`
     - Source: `Primary password is <strong>ON</strong>`
@@ -1419,26 +1349,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `description: Get how-tos, advice, and news to make your { -brand-product-name } experience work best for you. label: { -brand-product-name } newsletter`
     - Suggest: `tutoriais, dicas e notícias`
     - Portuguese punctuation does not put a comma before the "e" that closes a simple list.
-- `preferences-ai-controls-description` — `browser/browser/preferences/preferences.ftl` — Explicit “Você” subject, against the locale's null-subject address.
-    - Current: `Você tem sempre uma escolha no { -brand-short-name }`
-    - Source: `You always have a choice in { -brand-short-name }, including whether to use features enhanced with AI. More controls coming soon.`
-    - Suggest: `Tem sempre uma escolha no { -brand-short-name }`
-    - The preferences tree addresses the user with implicit subject verbs (“Pode…”, “Tem…”); “Você” is a Brazilian-style deviation.
-- `preferences-text-zoom-override-warning2` — `browser/browser/preferences/preferences.ftl` — Quotes an option name that does not match the actual checkbox label.
-    - Current: `Se “Aplicar zoom apenas em texto” estiver ativado`
-    - Source: `message: If “Zoom text only” is on and your default zoom isn’t 100%, some sites might not display content correctly.`
-    - Suggest: `Se “Ampliar apenas o texto” estiver ativado`
-    - The referenced setting is preferences-zoom-text-only, labelled “Ampliar apenas o texto”; the warning quotes a different wording so users cannot find the option.
-- `security-privacy-issue-warning-ech` — `browser/browser/preferences/preferences.ftl` — “Encrypted Client Hello” rendered as “Cliente Encriptado do Hello”, different from the ech2 strings.
-    - Current: `O Cliente Encriptado do Hello está desativado`
-    - Source: `description: Encrypted Client Hello hides what sites you visit from your network provider. label: Encrypted Client Hello is disabled`
-    - Suggest: `O Encrypted Client Hello está desativado`
-    - security-privacy-issue-warning-ech2 calls the same protocol “Cliente Hello Encriptado”; “Cliente Encriptado do Hello” mis-parses the protocol name as a client belonging to “Hello”.
-- `monitor-no-breaches-description` — `browser/browser/protections.ftl` — Uses the explicit pronoun "Você", which the locale otherwise avoids.
-    - Current: `Você não tem violações de dados conhecidas.`
-    - Source: `You have no known breaches. If that changes, we will let you know.`
-    - Suggest: `Não tem violações de dados conhecidas.`
-    - Throughout this tree the third-person polite address is used with an implicit subject; "Você" is a Brazilian register marker and appears nowhere else in these files.
 - `item-formdata-description2` — `browser/browser/sanitize.ftl` — The English serial comma before "e" was copied, which standard Portuguese punctuation doesn't use.
     - Current: `Nomes, e-mails, e dados`
     - Source: `Names, emails, and form entries`
@@ -1449,60 +1359,31 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: t label: Settings…`
     - Suggest: `Definições…`
     - Every other truncated label in this partition uses "…"; the same deviation also occurs in translations-panel-translate-button-loading ("Por favor, aguarde...").
-- `webconsole-commands-unblocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes used instead of the locale's curly double quotes.
-    - Current: `"{ $url }"`
-    - Source: `Removed blocking filter “{ $url }”`
-    - Suggest: `“{ $url }”`
-    - pt-PT convention is curly double quotes; the sibling string webconsole-commands-blocked-url uses “…”.
 - `browserconsole-settings-network-monitoring` — `devtools/shared/webconsole.ftl` — The label uses English title case, unlike the other labels, which use sentence case.
     - Current: `Ativar Monitorização de Rede`
     - Source: `label: Enable Network Monitoring title: Enable this to start listening to network requests`
     - Suggest: `Ativar monitorização de rede`
     - Portuguese does not capitalize every word in titles. All the other settings labels in this file use sentence case (e.g. "Agrupar mensagens semelhantes").
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — The closing quote around the placeholder is an opening single quote (‘) instead of a closing one (’).
-    - Current: `‘{ $okString }‘`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `‘{ $okString }’`
-    - The source uses ‘…’. The translation uses ‘ on both sides, so the quotes don't match.
-- `CSPReportOnlyMetaIgnored` — `dom/chrome/security/csp.properties` — Spurious space before the comma after “<meta>”.
-    - Current: `elemento <meta> , o que`
-    - Source: `The report-only Content Security Policy “%1$S” was delivered via a <meta> element, which is disallowed. The policy has been ignored.`
-    - Suggest: `elemento <meta>, o que`
-    - A space before a comma is a typographic error visible in the console message.
-- `clear-startup-cache-label` — `toolkit/toolkit/about/aboutSupport.ftl` — Three dots preceded by a space instead of the ellipsis character.
-    - Current: `Limpar cache de arranque ...`
-    - Source: `Clear startup cache…`
-    - Suggest: `Limpar cache de arranque…`
-    - The rest of the file and tree use “…” with no preceding space (e.g. “Modo de diagnóstico…”).
 - `third-party-loading-data` — `toolkit/toolkit/about/aboutThirdParty.ftl` — Three dots instead of the ellipsis character used everywhere else.
     - Current: `A carregar a informação do sistema...`
     - Source: `alt: Loading system information… title: Loading system information…`
     - Suggest: `A carregar a informação do sistema…`
     - en-US uses “…” and the rest of this file does too (e.g. “Abrir localização do ficheiro…”).
-- `theme-picker-default-aria-label` — `toolkit/toolkit/global/theme-picker.ftl` — The default theme is named “Padrão” in the accessible label but “Predefinição” in the visible label.
-    - Current: `Padrão`
-    - Source: `aria-label: Default`
-    - Suggest: `Predefinição`
-    - The aria-label set is meant to mirror the visible labels of the same picker; screen-reader users hear a different theme name from the one shown.
-- `webauthn-related-origin-create-header` — `toolkit/toolkit/webauthnDialog.ftl` — “passkey” is rendered as “chave-passe” here but “chave de acesso” in the other strings of the same dialog.
-    - Current: `chave-passe`
-    - Source: `{ $origin } wants to create a passkey for { $rpId }.`
-    - Suggest: `chave de acesso`
-    - webauthn-a-passkey-label, webauthn-another-passkey-label and webauthn-specific-passkey-label all use “chave de acesso”; two names for one object in one dialog.
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (1)
 
-_Nothing dismissed._
+- `security-privacy-issue-warning-ech` — `browser/browser/preferences/preferences.ftl` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/pt-PT/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (2)
 
-_Nothing closed by the fixer._
+- `theme-picker-default-aria-label` — `toolkit/toolkit/global/theme-picker.ftl` — auto-suggest (2026-11-30, string 5974ac52): unreliable finding: This is about word choice, not typography; I can't see the visible label, and 'Padrão' is a valid word for 'Default'.
+- `webauthn-related-origin-create-header` — `toolkit/toolkit/webauthnDialog.ftl` — auto-suggest (2026-11-30, string 3120ddb2): unreliable finding: This is about which term to use, not typography or grammar; I can't see the other strings, and 'chave-passe' is a plausible term.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/pt-PT/dismissed.txt` brings the finding back now._
 
@@ -1516,6 +1397,24 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (1)
+### Fixed to date (19)
 
+- `about-logins-menu-menuitem-import-from-a-file` — `browser/browser/aboutLogins.ftl` — fixed 2026-12-02
+- `fire-button-panel-choose-link` — `browser/browser/browser.ftl` — fixed 2026-12-02
+- `main-context-menu-edit-bookmark-with-shortcut-2` — `browser/browser/browserContext.ftl` — fixed 2026-12-02
+- `contextual-manager-passwords-command-import` — `browser/browser/contextual-manager.ftl` — fixed 2026-12-02
+- `move-to-mini-window-alt` — `browser/browser/miniWindow.ftl` — fixed 2026-12-02
+- `newtab-custom-widget-wrexhamafc` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
+- `connection-dns-over-https-url-custom` — `browser/browser/preferences/connection.ftl` — fixed 2026-12-02
+- `connection-dns-over-https-url-item-default` — `browser/browser/preferences/connection.ftl` — fixed 2026-12-02
+- `more-from-moz-new-products-card2` — `browser/browser/preferences/moreFromMozilla.ftl` — fixed 2026-12-02
+- `permissions-site-speaker-desc` — `browser/browser/preferences/permissions.ftl` — fixed 2026-12-02
+- `containers-settings-button2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
+- `preferences-ai-controls-description` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
+- `preferences-text-zoom-override-warning2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
+- `monitor-no-breaches-description` — `browser/browser/protections.ftl` — fixed 2026-12-02
+- `webconsole-commands-unblocked-url` — `devtools/shared/webconsole-commands.ftl` — fixed 2026-12-02
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
+- `CSPReportOnlyMetaIgnored` — `dom/chrome/security/csp.properties` — fixed 2026-12-02
+- `clear-startup-cache-label` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-02
 - `splitview-onboarding-callout-subtitle-1` — `browser/browser/featureCallout.ftl` — fixed 2026-11-23

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 386 of 15,936 |
+| **Strings reviewed this run** | 1 of 15,936 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,110 +18,16 @@ Also for uk: [Firefox for Android](android.md) · [Focus for Android](focus_andr
 
 ## Changes in this run
 
-### 🆕 New findings (19)
+### 🆕 New findings (0)
+
+_No new findings._
+
+### ✅ Fixed since the last run (1)
 
 - `action-log-searched-and-answered-with-exa` — `browser/browser/aiWindowContent.ftl` — `data-l10n-name` mismatch in `action-log-searched-and-answered-with-exa`: en-US has ['exa-link'], the locale has none
     - Current: `Виконано пошук і надано відповідь за допомогою <a data-l10n-name=«exa-link»>Exa</a>`
     - Source: `Searched and answered with <a data-l10n-name="exa-link">Exa</a>`
     - The element is matched by its data-l10n-name; a missing or renamed one drops the link, icon or button entirely.
-- `about-logins-confirm-delete-all-dialog-confirm-button-label` — `browser/browser/aboutLogins.ftl` — The few/many variants contain the literal text "$count" without braces, so users see "$count" on the button.
-    - Current: `[few] Видалити $count [many] Видалити $count`
-    - Source: `{$count ->} [1] Delete [other] Delete All`
-    - Suggest: `[few] Видалити всі [many] Видалити всі`
-    - Without braces Fluent doesn't substitute $count, so the button shows the raw text "Видалити $count". The source has no number in it: just "Delete All".
-- `about-logins-confirm-delete-all-dialog-checkbox-label` — `browser/browser/aboutLogins.ftl` — The few/many variants contain the literal text "$count" without braces, so it shows up in the checkbox label.
-    - Current: `Так, видалити $count паролі`
-    - Source: `{$count ->} [1] Yes, delete password [other] Yes, delete passwords`
-    - Suggest: `Так, видалити паролі`
-    - Without braces Fluent doesn't substitute $count, so the label shows "$count" as plain text. The source is just "Yes, delete passwords". The many variant has the same problem ("Так, видалити $count паролів").
-- `extension-classic-purple-name` — `browser/browser/appExtensionFields.ftl` — Theme name uses masculine gender while all sibling theme names are feminine (agreeing with «тема»).
-    - Current: `Пурпуровий`
-    - Source: `Purple`
-    - Suggest: `Пурпурова`
-    - All other theme names (Фіолетова, Зелена, Рожева, Жовта, Червона, Помаранчева, Чорна) are feminine to agree with «тема»; this one is masculine.
-- `appmenu-homepage-controlled-message` — `browser/browser/appMenuNotifications.ftl` — Translation says the extension changed the homepage for new tabs and windows, while the source says it changed what you see on your homepage and in new windows.
-    - Current: `змінило сторінку вашої домівки для нових вкладок та вікон`
-    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, changed what you see when you open your homepage and new windows.`
-    - Suggest: `змінило те, що ви бачите, відкриваючи домівку та нові вікна`
-    - The en-US refers to the homepage and new windows. The translation adds new tabs and changes what the sentence means.
-- `appmenu-new-tab-controlled-message` — `browser/browser/appMenuNotifications.ftl` — Translation says the extension changed the page at the moment you opened a new tab, not that it changed the page you see when opening new tabs.
-    - Current: `змінило сторінку, коли ви відкрили нову вкладку`
-    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, changed the page you see when you open a new tab.`
-    - Suggest: `змінило сторінку, яку ви бачите, відкриваючи нову вкладку`
-    - The en-US describes the page shown whenever a new tab is opened. The Ukrainian describes a one-time change that happened when you opened a tab.
-- `boxmodel-properties-label` — `devtools/client/boxmodel.ftl` — "Box Model" is left in English here, but the section heading in the same panel translates it as "Блокова модель".
-    - Current: `Властивості Box Model`
-    - Source: `Box Model Properties`
-    - Suggest: `Властивості блокової моделі`
-    - boxmodel-title renders "Box Model" as "Блокова модель". This header for the property list below the box model leaves the same term in English, so the panel is inconsistent.
-- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — Missing comma closing the subordinate clause after the quoted URL.
-    - Current: `що містять “{ $url }” тепер`
-    - Source: `Requests to URL containing “{ $url }” are now blocked`
-    - Suggest: `що містять “{ $url }”, тепер`
-    - Ukrainian punctuation requires the relative clause «що містять …» to be set off by commas on both sides before the main predicate «тепер блокуються».
-- `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — Non-standard calque «стрингувати» used for 'stringify'.
-    - Current: `Об'єкт не можна стрингувати`
-    - Source: `` `copy` command failed, object can’t be stringified: { $error } ``
-    - Suggest: `Об'єкт не можна перетворити на рядок`
-    - «стрингувати» is not a Ukrainian word; 'can't be stringified' means the object can't be converted to a string, which is normally rendered «перетворити на рядок».
-- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — The setting name “Persist Logs” is left in English instead of matching the translated settings label.
-    - Current: `через “Persist Logs”`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `через “Зберігати журнали”`
-    - The developer comment says “Persist Logs” should match webconsole-settings-persistent-logs.label. The locale translates that label, so English here doesn't match the option the user can see.
-- `webconsole-stacktrace-anonymous-function` — `devtools/shared/webconsole.ftl` — «анонімно» is an adverb, but the label describes an unnamed function and needs the adjective.
-    - Current: `<анонімно>`
-    - Source: `<anonymous>`
-    - Suggest: `<анонімна>`
-    - The comment says this label is used for JavaScript functions without a name. “anonymous” is an adjective describing the function (функція, feminine). «анонімно» means “anonymously”.
-- `webconsole-result-title` — `devtools/shared/webconsole.ftl` — "Evaluation result" is rendered as "the result being evaluated" instead of "the result of evaluation".
-    - Current: `Обчислюваний результат`
-    - Source: `Evaluation result`
-    - Suggest: `Результат обчислення`
-    - en-US means the result produced by evaluating code. "Обчислюваний результат" means a result that is itself being computed.
-- `webconsole-filter-input-placeholder` — `devtools/shared/webconsole.ftl` — The placeholder "Filter Output" (filter the output) is rendered as "the filter's output".
-    - Current: `Вивід фільтру`
-    - Source: `Filter Output`
-    - Suggest: `Фільтрувати вивід`
-    - The input is for filtering the console output. "Вивід фільтру" means "output of the filter", which is a different meaning.
-- `webconsole-settings-instant-evaluation` — `devtools/shared/webconsole.ftl` — Code "evaluation" is rendered as "оцінка" (assessment) instead of the "обчислення" used elsewhere in the console.
-    - Current: `Миттєва оцінка`
-    - Source: `label: Instant Evaluation title: If you enable this option the input will be instantly evaluated as you type in it`
-    - Suggest: `Миттєве обчислення`
-    - Here "evaluation" means executing or computing code. Other console strings use "обчислюваний/обчислення", while "оцінка" means rating or assessment.
-- `webconsole-navigated` — `devtools/shared/webconsole.ftl` — "Navigated to" is rendered as "Передано до" ("transferred/handed to").
-    - Current: `Передано до`
-    - Source: `Navigated to { $url }`
-    - Suggest: `Перехід до`
-    - The en-US and the comment say the inspected page went to a new location. "Передано" means something was passed or handed over, which is a different meaning.
-- `webconsole-editor-toolbar-pretty-print-button-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip reads "expression of pretty print" and does not describe the action of pretty-printing the expression.
-    - Current: `Вираз структурного друку`
-    - Source: `Pretty print expression`
-    - Suggest: `Структурний друк виразу`
-    - The button pretty-prints the expression. The Ukrainian noun phrase names some kind of expression instead of the action.
-- `webconsole-input-selector-top` — `devtools/shared/webconsole.ftl` — "Top" (the top-level context) is translated as the direction "Вгору" ("upwards").
-    - Current: `Вгору`
-    - Source: `Top`
-    - Suggest: `Верхній рівень`
-    - The developer comment says this is the name of the page's main thread of execution in the context selector. It is not a direction.
-- `webconsole-editor-toolbar-open-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — "зворотній" is a misspelling of the standard adjective "зворотний".
-    - Current: `зворотній`
-    - Source: `Open History Reverse Search ({ $shortcut })`
-    - Suggest: `зворотний`
-    - In standard Ukrainian the adjective takes the hard ending: "зворотний".
-- `webconsole-editor-toolbar-close-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — "зворотній" is a misspelling of the standard adjective "зворотний".
-    - Current: `зворотній`
-    - Source: `Close History Reverse Search ({ $shortcut })`
-    - Suggest: `зворотний`
-    - In standard Ukrainian the adjective takes the hard ending: "зворотний".
-
-### ✅ Fixed since the last run (1)
-
-- `profiles-purple-theme-title` — `browser/browser/profiles.ftl` — The purple theme tooltip says “violet”, duplicating the violet theme tooltip.
-    - Current: `Застосувати фіолетову тему`
-    - Source: `title: Apply purple theme`
-    - Suggest: `Застосувати бузкову тему`
-    - The purple theme is labelled “Бузкова” but its tooltip says “фіолетову”, which is the exact text of profiles-violet-theme-title, so the two adjacent swatches get identical tooltips.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -131,12 +37,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `stub-blurb-first` — `browser/installer/nsisstrings.ftl` — "Інтернетом" is capitalized, contrary to current Ukrainian spelling and the lowercase "інтернет" used in stub-blurb-third.
-    - Current: `відкритим Інтернетом`
-    - Suggest: `відкритим інтернетом`
-    - Under the 2019 Ukrainian orthography "інтернет" is a common noun written in lowercase; the same installer surface uses lowercase in stub-blurb-third, so this is inconsistent.
+_Nothing retired._
 
 ---
 
@@ -158,7 +61,7 @@ _Nothing to re-read._
 | Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 0 |
-| Markup & `data-l10n-name` defects | 2 |
+| Markup & `data-l10n-name` defects | 1 |
 | Typography deviations from this locale's own norm | 83 |
 
 ### Completeness
@@ -206,15 +109,15 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (225)
+## 3. Open findings (222)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 114 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 112 |
 | 2 | Wrong content (says something other than the English) | 87 |
 | 3 | Degraded language (grammar, spelling, terminology) | 18 |
-| 4 | Cosmetic (typography, spacing) | 6 |
+| 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -258,10 +161,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `description: Get quick access to summarize, explain, and more. label: Show shortcuts when selecting text`
     - Suggest: `Показувати ярлики під час вибору тексту`
     - The feature shows action shortcuts (summarize, explain, …) when text is selected, as its own description says; "комбінації клавіш" means key combinations, which is a different thing and is the term used in customkeys.ftl for real keyboard shortcuts.
-- `action-log-searched-and-answered-with-exa` — `browser/browser/aiWindowContent.ftl` — `data-l10n-name` mismatch in `action-log-searched-and-answered-with-exa`: en-US has ['exa-link'], the locale has none
-    - Current: `Виконано пошук і надано відповідь за допомогою <a data-l10n-name=«exa-link»>Exa</a>`
-    - Source: `Searched and answered with <a data-l10n-name="exa-link">Exa</a>`
-    - The element is matched by its data-l10n-name; a missing or renamed one drops the link, icon or button entirely.
 - `press-tab-label` — `browser/browser/browser.ftl` — "Press tab" (the Tab key) is translated as "press the [browser] tab".
     - Current: `Натисніть вкладку, щоб вибрати:`
     - Source: `Press tab to select:`
@@ -515,7 +414,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Top`
     - Suggest: `webconsole.input.selector.top = Верхній`
     - The developer comment states this is the term for the primary thread of execution; “Вгору” is a direction adverb ("upwards"), so the context selector reads as a movement command instead of naming the top-level context.
-- _…and 38 more; see `state/` for the full list._
+- `webconsole.navigated` — `devtools/shared/webconsole.properties` — “Navigated to %S” is rendered as “Transferred/handed over to %S”.
+    - Current: `webconsole.navigated = Передано до %S`
+    - Source: `Navigated to %S`
+    - Suggest: `webconsole.navigated = Перейдено до %S`
+    - “Передано” means "was handed over/transmitted"; the message reports that the inspected page navigated to a new URL, which is a different event from something being transferred.
+- _…and 37 more; see `state/` for the full list._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
@@ -1058,11 +962,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ### E. Typography, punctuation & spacing
 
-- `login-list-name-reverse-option` — `browser/browser/aboutLogins.ftl` — The same en-US term "Name" is rendered two different ways in one sort dropdown, and the A-Z variant collides with "Username".
-    - Current: `Назва (Я-А)`
-    - Source: `Name (Z-A)`
-    - Suggest: `Ім'я (Я-А)`
-    - login-list-name-option uses "Ім'я (А-Я)" and login-list-name-reverse-option uses "Назва (Я-А)" for the same label in the same menu; additionally "Ім'я" duplicates the first word of "Ім'я користувача" (Username), so the two sort options are hard to distinguish. One rendering should be used for both.
 - `ai-window-learn-from-browsing-activity` — `browser/browser/aiFeatures.ftl` — The window mode name "Classic" is rendered as "звичайних" instead of the established "класичне".
     - Current: `Навчатися з історії перегляду в звичайних і { -smart-window-brand-name }`
     - Source: `label: Learn from browsing in Classic and { -smart-window-brand-name }`
@@ -1153,11 +1052,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Inc. Country`
     - Suggest: `Країна реєстрації компанії`
     - The comment explains Inc. means Incorporated; certificate-viewer-country already uses "Країна", so the two different rows become indistinguishable, unlike certificate-viewer-inc-locality which is differentiated.
-- `pdf-features-notification-message` — `toolkit/toolkit/about/pdfFeaturesNotification.ftl` — This string uses the typographic apostrophe, but the locale's convention is the straight apostrophe.
-    - Current: `об’єднання`
-    - Source: `Split, merge, and more. <a data-l10n-name="features-link">See PDF features</a>`
-    - Suggest: `об'єднання`
-    - The uk tree uses the straight apostrophe as its convention (717 straight vs 126 typographic).
 - `dialog-button-accept` — `toolkit/toolkit/global/dialog.ftl` — The OK button label seems to mix scripts: a Latin "O" followed by a Cyrillic "К".
     - Current: `OК`
     - Source: `label: OK`
@@ -1174,9 +1068,10 @@ _Nothing dismissed._
 
 _One line each in `locales/uk/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (2)
 
-_Nothing closed by the fixer._
+- `login-list-name-reverse-option` — `browser/browser/aboutLogins.ftl` — auto-suggest (2026-11-30, string 02efecee): unreliable finding: "Назва" is the appropriate rendering for the site name here (and avoids colliding with "Ім'я користувача"); the inconsistency should be resolved in the paired A-Z string, not by changing this one to "Ім'я".
+- `pdf-features-notification-message` — `toolkit/toolkit/about/pdfFeaturesNotification.ftl` — auto-suggest (2026-11-30, string 3ffb6aca): unreliable finding: The typographic apostrophe is correct Ukrainian and appears 126 times in the tree; changing it is a stylistic preference.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/uk/dismissed.txt` brings the finding back now._
 
@@ -1190,8 +1085,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (3)
+### Fixed to date (4)
 
+- `action-log-searched-and-answered-with-exa` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-02
 - `profiles-purple-theme-title` — `browser/browser/profiles.ftl` — fixed 2026-11-30
 - `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
 - `backup-file-other-browser-restore-step-3-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23

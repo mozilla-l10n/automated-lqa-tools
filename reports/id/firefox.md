@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `86333dde1d6e` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
 | **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-23 @ `4f181c236f19` |
+| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 224 of 14,319 |
+| **Strings reviewed this run** | 0 of 14,319 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,78 +18,9 @@ Also for id: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (14)
+### 🆕 New findings (0)
 
-- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — Typo: "usangi" instead of "usang".
-    - Current: `sudah usangi`
-    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
-    - Suggest: `sudah usang`
-    - "usangi" is not an Indonesian word; the parallel captureEvents string correctly uses "sudah usang".
-- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — "Ignoring" (a status report) is translated as the imperative "Abaikan" ("Ignore").
-    - Current: `Abaikan entryTypes`
-    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
-    - Suggest: `Mengabaikan entryTypes`
-    - The en-US says the browser is ignoring the unsupported entry types. The imperative form tells the developer to ignore them.
-- `boxmodel-properties-label` — `devtools/client/boxmodel.ftl` — Word order is reversed: "Kotak Model" means "model box" rather than "box model".
-    - Current: `Properti Kotak Model`
-    - Source: `Box Model Properties`
-    - Suggest: `Properti Model Kotak`
-    - In Indonesian the head noun comes first, so "box model" is "Model Kotak", as in boxmodel-title. "Kotak Model" means a box of models, and it doesn't match the section title.
-- `changes-copy-rule-button-title` — `devtools/client/changes.ftl` — "rule" is left in English, while the same surface translates it as "Aturan".
-    - Current: `isi rule CSS ini`
-    - Source: `Copy contents of this CSS rule to clipboard.`
-    - Suggest: `isi aturan CSS ini`
-    - changes-copy-rule-button and changes-context-menu-copy-rule both translate "Rule" as "Aturan". Leaving the English word in this tooltip is inconsistent and mixes languages.
-- `webext-uninstall-confirmation-message` — `toolkit/toolkit/global/extensions.ftl` — Straight double quotes are used where the locale convention and the source use curly quotes.
-    - Current: `"{ $extension }"`
-    - Source: `The extension “{ $extension }” is requesting to be uninstalled. What would you like to do?`
-    - Suggest: `“{ $extension }”`
-    - The locale's inferred quote style is curly double quotes, and the en-US source uses “ ”.
-- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes used around the URL instead of the locale's curly double quotes.
-    - Current: `"{ $url }"`
-    - Source: `Requests to URL containing “{ $url }” are now blocked`
-    - Suggest: `“{ $url }”`
-    - Locale convention is curly double quotes (and en-US uses them); the sibling unblocked-url string uses “ ”.
-- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — Word order makes the title mean 'parent process of the Browser Console' instead of 'Browser Console (parent process)'.
-    - Current: `Proses induk Konsol Peramban`
-    - Source: `Parent process Browser Console`
-    - Suggest: `Konsol Peramban Proses Induk`
-    - The en-US names a Browser Console that logs the parent process. In Indonesian the head noun comes first, so the current text makes 'parent process' the head noun. It should mirror the sibling 'Konsol Peramban Multiproses'.
-- `webconsole-table-iteration-index` — `devtools/shared/webconsole.ftl` — Misspelling "iterarsi" instead of "iterasi".
-    - Current: `iterarsi`
-    - Source: `(iteration index)`
-    - Suggest: `iterasi`
-    - The Indonesian word for iteration is "iterasi"; "iterarsi" is a typo.
-- `webconsole-max-timers-exceeded` — `devtools/shared/webconsole.ftl` — "timer" is left in English, but the surrounding console strings translate it as "pewaktu".
-    - Current: `Jumlah maksimum timer`
-    - Source: `The maximum allowed number of timers in this page was exceeded.`
-    - Suggest: `Jumlah maksimum pewaktu`
-    - webconsole-timer-already-exists, webconsole-timer-doesnt-exist and webconsole-timer-js-error all render "timer" as "pewaktu". Leaving the English word here is inconsistent within the same surface.
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — Straight quotes are used around the text to type; the source and the locale convention use curly quotes.
-    - Current: `'{ $okString }'`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `‘{ $okString }’`
-    - The en-US uses ‘…’ and the locale's convention is typographic quotes.
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — Ungrammatical construction "membuat penyerang untuk mencuri".
-    - Current: `dapat membuat penyerang untuk mencuri`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `dapat memungkinkan penyerang mencuri`
-    - "membuat X untuk [verb]" is an anglicism and is ungrammatical in Indonesian. "memungkinkan" renders "allow" correctly.
-- `webconsole-filter-button-css-inactive-tooltip` — `devtools/shared/webconsole.ftl` — "Refresh the page" is rendered as "Segarkan aman" ("refresh safe"); "aman" should be "halaman".
-    - Current: `Segarkan aman`
-    - Source: `Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.`
-    - Suggest: `Segarkan halaman`
-    - In the en-US the user is told to refresh the page. "aman" means "safe", which makes the instruction meaningless. It looks like a typo for "halaman" (page).
-- `webconsole-close-split-console-button-tooltip` — `devtools/shared/webconsole.ftl` — "Split Console" is rendered as "Konsol Pemisah" ("separator console") rather than "split/separate console".
-    - Current: `Konsol Pemisah`
-    - Source: `Close Split Console (Esc)`
-    - Suggest: `Konsol Terpisah`
-    - "Split Console" is the console shown in a split pane. "Pemisah" means "separator/divider", so the name now describes a different thing. "Terpisah" (split/separate) says what the source means.
-- `webconsole-css-warning-elements` — `devtools/shared/webconsole.ftl` — "Element" uses the English spelling instead of the standard Indonesian "Elemen".
-    - Current: `Element yang cocok`
-    - Source: `Elements matching selector: { $selector }`
-    - Suggest: `Elemen yang cocok`
-    - The standard Indonesian (KBBI) word for 'element' is "elemen". "Element" is the English spelling, so here it reads as a misspelling.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 

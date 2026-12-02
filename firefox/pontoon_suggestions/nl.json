@@ -54,9 +54,13 @@
    "text": "Breng bescherming verder met { -mozilla-vpn-brand-name }",
    "full_original": ".heading = Breng bescherming verder met { -mozilla-vpn-brand-name }\n.message = Kies uit meer dan 300 locaties en bescherm al uw apps op maximaal vijf apparaten",
    "full_text": ".heading = Breng bescherming verder met { -mozilla-vpn-brand-name }\n.message = Kies uit meer dan 300 locaties en bescherm al uw apps op maximaal vijf apparaten.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516290,
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/ipProtection.ftl/?string=333093",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -80,9 +84,13 @@
    "source": "Upgrading to Windows 11?\nLet’s back up your { -brand-product-name } data.",
    "original": "Upgraden naar Windows 11?\nLaten we een reservekopie van uw { -brand-product-name }-gegevens maken",
    "text": "Upgraden naar Windows 11?\nLaten we een reservekopie van uw { -brand-product-name }-gegevens maken.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516293,
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/newtab/onboarding.ftl/?string=324106",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -106,9 +114,13 @@
    "source": "Scan the QR code to get { -brand-product-name } for mobile.",
    "original": "Scan de QR-code om { -brand-product-name } voor mobiel te downloaden",
    "text": "Scan de QR-code om { -brand-product-name } voor mobiel te downloaden.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516292,
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/newtab/onboarding.ftl/?string=247473",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -134,9 +146,13 @@
    "text": "Veilige DNS gebruiken in regio’s waar dit beschikbaar is",
    "full_original": ".description = Veilige DNS gebruiken in regio’s waar dit beschikbaar is.\n.label = Standaard",
    "full_text": ".description = Veilige DNS gebruiken in regio’s waar dit beschikbaar is\n.label = Standaard",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 11760399,
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/preferences/preferences.ftl/?string=331168",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-11-30",
@@ -162,9 +178,13 @@
    "text": "Uw standaard DNS-resolver gebruiken",
    "full_original": ".description = Uw standaard DNS-resolver gebruiken.\n.label = Uit",
    "full_text": ".description = Uw standaard DNS-resolver gebruiken\n.label = Uit",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 11760401,
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/preferences/preferences.ftl/?string=331170",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-11-30",
@@ -188,9 +208,13 @@
    "source": "{$sel_1, downloadsCount ->} [windows 1] Stop 1 download and exit { -brand-short-name }? [windows other] Stop { $downloadsCount } downloads and exit { -brand-short-name }? [other 1] Stop 1 download and quit { -brand-short-name }? [other other] Stop { $downloadsCount } downloads and quit { -brand-short-name }?",
    "original": "{ $downloadsCount } downloads stoppen en { -brand-short-name } afsluiten?",
    "text": "{ $downloadsCount } downloads stoppen en { -brand-short-name } afsluiten?",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516294,
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/toolkit/toolkit/downloads/downloadUI.ftl/?string=344090",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -214,9 +238,13 @@
    "source": "Sites use certificates issued by a certificate authority to prove they’re really who they say they are. { -brand-short-name } doesn’t trust this site because it looks like the certificate will not be valid until { $date }.",
    "original": "Websites gebruiken certificaten die door een certificaatautoriteit zijn uitgegeven om te bewijzen dat ze echt zijn wie ze zeggen dat ze zijn. { -brand-short-name } vertrouwt deze website niet, omdat het erop lijkt dat het certificaat niet geldig is tot { DATETIME($date, day: \"numeric\", month: \"numeric\", year: \"numeric\") } .",
    "text": "Websites gebruiken certificaten die door een certificaatautoriteit zijn uitgegeven om te bewijzen dat ze echt zijn wie ze zeggen dat ze zijn. { -brand-short-name } vertrouwt deze website niet, omdat het erop lijkt dat het certificaat niet geldig is tot { DATETIME($date, day: \"numeric\", month: \"numeric\", year: \"numeric\") }.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516295,
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/toolkit/toolkit/neterror/certError.ftl/?string=311485",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

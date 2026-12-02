@@ -965,9 +965,13 @@
    "source": "Drag or click to select an area to move to a Mini Window. It’ll stay on top while you browse.",
    "original": "Povlecite ali kliknite, da izberete območje, ki ga želite premakniti v Mini okno. To bo med brskanjem ostalo v ospredju.",
    "text": "Povlecite ali kliknite, da izberete območje, ki ga želite premakniti v mini okno. To bo med brskanjem ostalo v ospredju.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515627,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/browser/miniWindow.ftl/?string=341812",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -991,9 +995,13 @@
    "source": "{ -brand-short-name } runs speech recognition locally, so the audio never leaves your device. To set this up, a ~{ $sizeMB } MB download will start when you continue.",
    "original": "V { -brand-short-name(sklon: \"mestnik\") } prepoznavanje govora poteka na napravi, ki je zvok v nobenem trenutku ne zapusti. V ta namen bo na napravo preneslo ~{ $sizeMB } MB podatkov.",
    "text": "V { -brand-short-name(sklon: \"mestnik\") } prepoznavanje govora poteka na napravi, ki je zvok v nobenem trenutku ne zapusti. Ob nadaljevanju se bo v ta namen na napravo preneslo ~{ $sizeMB } MB podatkov.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515628,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/browser/permissions.ftl/?string=339560",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1019,9 +1027,13 @@
    "text": "P",
    "full_original": ".accesskey = P\n.label = Podvoji zavihke",
    "full_text": ".accesskey = P\n.label = Podvojene zavihke",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515630,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/browser/tabContextMenu.ftl/?string=344057",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1045,9 +1057,13 @@
    "source": "Checking existing installation…",
    "original": "Preverjanje obstoječe namestitve ...",
    "text": "Preverjanje obstoječe namestitve …",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515634,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/installer/custom.ftl/?string=344812",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1071,9 +1087,13 @@
    "source": "{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.",
    "original": "{ $BrandShortName } prinaša varno, enostavno brskanje po spletu. Znan uporabniški vmesnik, okrepljene varnostne možnosti - vključno z zaščito pred spletno krajo identitete - in vgrajeno iskanje vam omogočajo, da odnesete kar največ od svetovnega spleta.",
    "text": "{ $BrandShortName } prinaša varno, enostavno brskanje po spletu. Znan uporabniški vmesnik, okrepljene varnostne možnosti – vključno z zaščito pred spletno krajo identitete – in vgrajeno iskanje vam omogočajo, da odnesete kar največ od svetovnega spleta.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515631,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/installer/custom.ftl/?string=344769",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1097,9 +1117,13 @@
    "source": "A Little Housekeeping…",
    "original": "Čiščenje in urejanje ...",
    "text": "Čiščenje in urejanje …",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515637,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/installer/custom.ftl/?string=344815",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1123,9 +1147,13 @@
    "source": "Installing { $BrandShortName }…",
    "original": "Nameščanje programa { $BrandShortName } ...",
    "text": "Nameščanje programa { $BrandShortName } …",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515635,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/installer/custom.ftl/?string=344813",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1149,9 +1177,13 @@
    "source": "Uninstalling { $BrandShortName }…",
    "original": "Odstranjevanje programa { $BrandShortName } ...",
    "text": "Odstranjevanje programa { $BrandShortName } …",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515636,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/installer/custom.ftl/?string=344814",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1175,9 +1207,13 @@
    "source": "Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for additional information.",
    "original": "Oprostite, { $BrandShortName } je nemogoče namestiti. Ta različica { $BrandShortName } zahteva različico { $MinSupportedVer } ali novejšo in procesor s podporo { $MinSupportedCPU }. Za več informacij kliknite gumb V redu.",
    "text": "Oprostite, { $BrandShortName } je nemogoče namestiti. Ta različica { $BrandShortName }a zahteva različico { $MinSupportedVer } ali novejšo in procesor s podporo { $MinSupportedCPU }. Za več informacij kliknite gumb V redu.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515632,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/installer/custom.ftl/?string=344801",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1201,9 +1237,13 @@
    "source": "Your computer must be restarted to complete a previous upgrade of { $BrandShortName }. Do you want to reboot now?",
    "original": "Da dokončate predhodno nadgradnjo programa { $BrandShortName },  morate svoj računalnik ponovno zagnati. Ga želite ponovno zagnati zdaj?",
    "text": "Da dokončate predhodno nadgradnjo programa { $BrandShortName }, morate svoj računalnik ponovno zagnati. Ga želite ponovno zagnati zdaj?",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515633,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/installer/custom.ftl/?string=344803",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1227,9 +1267,13 @@
    "source": "Uninstall { $BrandFullNameDA }",
    "original": "Odstranjevanje { $BrandFullNameDA }",
    "text": "Odstranjevanje programa { $BrandFullNameDA }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515638,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/installer/mui.ftl/?string=344849",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1255,9 +1299,13 @@
    "text": "Prebrskaj …",
    "full_original": "Prebrskaj ...\n.accesskey = b",
    "full_text": "Prebrskaj …\n.accesskey = b",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515639,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/installer/override.ftl/?string=344894",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1281,9 +1329,13 @@
    "source": "Error opening file for writing:\n\n{ $FilePath }\n\nClick Retry to try again, or\nCancel to stop the installation.",
    "original": "Napaka pri odpiranju datoteke za pisanje:\n\n{ $FilePath }\n\nKliknite gumb Poskusi ponovno, če  želite znova poskusiti, ali pa\ngumb Prekliči za izhod iz namestitve.",
    "text": "Napaka pri odpiranju datoteke za pisanje:\n\n{ $FilePath }\n\nKliknite gumb Poskusi ponovno, če želite znova poskusiti, ali pa\ngumb Prekliči za izhod iz namestitve.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515640,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/installer/override.ftl/?string=344911",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1307,9 +1359,13 @@
    "source": "Close History Reverse Search ({ $shortcut })",
    "original": "Zapri zgodovino obratnega iskanja ({ $shortcut })",
    "text": "Zapri obratno iskanje po zgodovini ({ $shortcut })",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515643,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/shared/webconsole.ftl/?string=345663",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1333,9 +1389,13 @@
    "source": "Open History Reverse Search ({ $shortcut })",
    "original": "Odpri zgodovino obratnega iskanja ({ $shortcut })",
    "text": "Odpri obratno iskanje po zgodovini ({ $shortcut })",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515642,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/shared/webconsole.ftl/?string=345662",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1359,9 +1419,13 @@
    "source": "Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow pasting.",
    "original": "Opozorilo: bodite previdni pri lepljenju vsebine, ki je ne razumete. To lahko napadalcem omogoča krajo vaše identitete ali prevzem nadzora nad vašim računalnikom. Vnesite '{ $okString }' spodaj (ni potrebno pritisniti tipke Enter), da omogočite lepljenje.",
    "text": "Opozorilo pred prevaro: bodite previdni pri lepljenju vsebine, ki je ne razumete. To lahko napadalcem omogoča krajo vaše identitete ali prevzem nadzora nad vašim računalnikom. Vnesite '{ $okString }' spodaj (ni potrebno pritisniti tipke Enter), da omogočite lepljenje.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515641,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/shared/webconsole.ftl/?string=345582",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1387,9 +1451,13 @@
    "text": "O",
    "full_original": ".accesskey = O\n.label = Obrni",
    "full_text": ".accesskey = O\n.label = Povrni",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515644,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/toolkit/toolkit/global/dialog.ftl/?string=344952",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

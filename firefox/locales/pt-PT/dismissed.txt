@@ -17,3 +17,4 @@
 # sentence in conventions.md so the reviewer never raises it.
 theme-picker-default-aria-label @ toolkit/toolkit/global/theme-picker.ftl — auto-suggest (2026-11-30, string 5974ac52): unreliable finding: This is about word choice, not typography; I can't see the visible label, and 'Padrão' is a valid word for 'Default'.
 webauthn-related-origin-create-header @ toolkit/toolkit/webauthnDialog.ftl — auto-suggest (2026-11-30, string 3120ddb2): unreliable finding: This is about which term to use, not typography or grammar; I can't see the other strings, and 'chave-passe' is a plausible term.
+security-privacy-issue-warning-ech @ browser/browser/preferences/preferences.ftl — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
