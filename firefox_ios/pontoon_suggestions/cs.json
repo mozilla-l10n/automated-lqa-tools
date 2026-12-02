@@ -87,9 +87,13 @@
    "source": "Tap here to start a fresh private session. Delete your history, cookies — everything.",
    "original": "Klepnutím sem zahájíte novou anonymní relaci. Vymaže historii, soubory cookie - všechno.",
    "text": "Klepnutím sem zahájíte novou anonymní relaci. Vymaže historii, soubory cookie – všechno.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516853,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox-for-ios/firefox-ios.xliff/?string=292018",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -114,9 +118,13 @@
    "source": "Remove page — %@",
    "original": "Odebrat stránku - %@",
    "text": "Odebrat stránku – %@",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516852,
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox-for-ios/firefox-ios.xliff/?string=152655",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

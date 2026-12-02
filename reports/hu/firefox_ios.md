@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 27 of 2,013 |
+| **Strings reviewed this run** | 2 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,22 @@ Also for hu: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `CreditCard.Alert.DeleteCard.Message.v162` — `hu/firefox-ios.xliff` — The card deletion message says it deletes the password instead of the card.
-    - Current: `Ez törli a jelszót`
-    - Source: `This will delete the card from %@ on all of your synced devices.`
-    - Suggest: `Ez törli a kártyát`
-    - The source says 'This will delete the card…' and the comment confirms it is the card deletion dialog. 'jelszót' (password) was copied from the password deletion message.
+_No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `TermsOfUse.Link.HereText.v147` — `hu/firefox-ios.xliff` — Link text "here" is capitalized mid-sentence.
+    - Current: `Itt`
+    - Source: `here`
+    - Suggest: `itt`
+    - The link is inserted inside the sentence 'You can learn more here.', so Hungarian sentence-case rules require lowercase.
+- `Settings.SendUsage.Link` — `hu/firefox-ios.xliff` — Final period of "Learn More." is missing, inconsistent with Settings.Studies.Toggle.Link which keeps it.
+    - Current: `További tudnivalók`
+    - Source: `Learn More.`
+    - Suggest: `További tudnivalók.`
+    - Source is "Learn More." with a period; the parallel string Settings.Studies.Toggle.Link translates it as "További tudnivalók."
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -83,7 +88,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (89)
+## 3. Open findings (84)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -99,8 +104,8 @@ _Also listed under their own category below._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 38 |
-| 3 | Degraded language (grammar, spelling, terminology) | 48 |
-| 4 | Cosmetic (typography, spacing) | 3 |
+| 3 | Degraded language (grammar, spelling, terminology) | 46 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -537,45 +542,22 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `Settings.Notifications.TipsAndFeaturesNotificationsStatus.v112` — `hu/firefox-ios.xliff` — Suffix attached to the app-name placeholder without a hyphen.
-    - Current: `a legtöbbet a %@ból`
-    - Source: `Learn about useful features and how to get the most out of %@.`
-    - Suggest: `a legtöbbet a %@-ból`
-    - In Hungarian, case suffixes appended to a proper/brand name placeholder require a hyphen (e.g. Firefoxból is written Firefox-ból when attached to a placeholder token); without it the word is misspelled.
-- `Settings.Search.Suggest.ShowNonSponsoredSuggestions.Description.v124.v2` — `hu/firefox-ios.xliff` — Suffix attached to the app-name placeholder without a hyphen.
-    - Current: `javaslatokat a %@tól`
-    - Source: `Get suggestions from %@ related to your search`
-    - Suggest: `javaslatokat a %@-tól`
-    - A case suffix appended directly to a placeholder holding a brand name needs a hyphen in Hungarian orthography.
-- `TermsOfUse.Link.HereText.v147` — `hu/firefox-ios.xliff` — Link text "here" is capitalized mid-sentence.
-    - Current: `Itt`
-    - Source: `here`
-    - Suggest: `itt`
-    - The link is inserted inside the sentence 'You can learn more here.', so Hungarian sentence-case rules require lowercase.
-- `DefaultBrowserCard.Button.v2` — `hu/firefox-ios.xliff` — Missing comma before the subordinate clause in "Tudja meg hogyan".
-    - Current: `Tudja meg hogyan`
-    - Source: `Learn How`
-    - Suggest: `Tudja meg, hogyan`
-    - Hungarian orthography requires a comma before the clause-introducing "hogyan".
-- `Settings.SendUsage.Link` — `hu/firefox-ios.xliff` — Final period of "Learn More." is missing, inconsistent with Settings.Studies.Toggle.Link which keeps it.
-    - Current: `További tudnivalók`
-    - Source: `Learn More.`
-    - Suggest: `További tudnivalók.`
-    - Source is "Learn More." with a period; the parallel string Settings.Studies.Toggle.Link translates it as "További tudnivalók."
+_Nothing in this category._
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (1)
 
-_Nothing dismissed._
+- `DefaultBrowserCard.Button.v2` — `hu/firefox-ios.xliff` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/hu/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (2)
 
-_Nothing closed by the fixer._
+- `Settings.Notifications.TipsAndFeaturesNotificationsStatus.v112` — `hu/firefox-ios.xliff` — auto-suggest (2026-11-30, string d9e9f14c): The placeholder is the brand name Firefox, which ends in a pronounced consonant, and Hungarian spelling attaches suffixes to such names directly ("Firefoxból"); a hyphen is only used after a silent final letter, abbreviations or numbers.
+- `Settings.Search.Suggest.ShowNonSponsoredSuggestions.Description.v124.v2` — `hu/firefox-ios.xliff` — auto-suggest (2026-11-30, string fdf8a299): Firefox ends in a pronounced consonant, so the suffix attaches directly ("Firefoxtól"); Hungarian orthography does not require a hyphen here.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/hu/dismissed.txt` brings the finding back now._
 
@@ -589,6 +571,7 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (2)
 
-_Nothing fixed yet._
+- `TermsOfUse.Link.HereText.v147` — `hu/firefox-ios.xliff` — fixed 2026-12-02
+- `Settings.SendUsage.Link` — `hu/firefox-ios.xliff` — fixed 2026-12-02

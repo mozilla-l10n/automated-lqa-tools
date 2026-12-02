@@ -25,9 +25,14 @@
    "source": "Bring bookmarks, history, and reading lists into %1$@, or send your %1$@ data to another browser.",
    "original": "Traga os marcadores, histórico, e listas de leitura para o %1$@, ou envie os seus dados de %1$@ para outro navegador.",
    "text": "Traga os marcadores, histórico e listas de leitura para o %1$@, ou envie os seus dados de %1$@ para outro navegador.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "BrowserDataTransfer.Settings.SupportedDataFooter.v160 @ Shared/Supporting Files/en-US.lproj/BrowserDataTransfer.strings — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12287590,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=341675",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-11-30",
@@ -79,9 +84,14 @@
    "source": "We don’t store your voice, questions, or answers.",
    "original": "Não armazenamos a sua voz, perguntas, ou respostas.",
    "text": "Não armazenamos a sua voz, perguntas ou respostas.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "QuickAnswers.OptInRedesign.NothingGetsSavedDescription.v158 @ Shared/Supporting Files/en-US.lproj/QuickAnswers.strings — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12231900,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=340710",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-11-30",
@@ -133,9 +143,14 @@
    "source": "Ask out loud and get short answers. We don’t store your voice, questions, or answers.",
    "original": "Pergunte em voz alta e obtenha respostas curtas. Não armazenamos a sua voz, perguntas, ou respostas.",
    "text": "Pergunte em voz alta e obtenha respostas curtas. Não armazenamos a sua voz, perguntas ou respostas.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "QuickAnswers.Settings.Footer.v158 @ Shared/Supporting Files/en-US.lproj/Settings.strings — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12206703,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=340146",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-11-30",
@@ -160,9 +175,14 @@
    "source": "Learn More",
    "original": "Saber Mais",
    "text": "Saber mais",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "Settings.BoolSetting.LearnMoreAction.v157 @ Shared/Supporting Files/en-US.lproj/Settings.strings — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12217926,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=340595",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-11-30",
@@ -187,9 +207,14 @@
    "source": "Ad Blocker",
    "original": "Bloqueador de Anúncios",
    "text": "Bloqueador de anúncios",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "Settings.Browsing.AdBlocker.Title.v155 @ Shared/Supporting Files/en-US.lproj/Settings.strings — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12086707,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=338149",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-11-30",
@@ -241,9 +266,14 @@
    "source": "Combine Windows",
    "original": "Combinar Janelas",
    "text": "Combinar janelas",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "QuickActions.CombineWindows.Title.v155 @ Shared/en-US.lproj/3DTouchActions.strings — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12287579,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=341664",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-11-30",
@@ -349,9 +379,13 @@
    "source": "Remove page — %@",
    "original": "Remover página - %@",
    "text": "Remover página – %@",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516901,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=152655",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "nl",
-  "prose_chunks": 1998,
-  "strings": 1998
+  "prose_chunks": 2013,
+  "strings": 2013
  },
  "apostrophe": {
   "straight": 0,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 31
+  "char": 32
  },
  "fullwidth": {
   "punctuation": 0
@@ -33,7 +33,7 @@
   "curly-single": 14
  },
  "register": {
-  "formal": 316,
+  "formal": 321,
   "informal": 0
  }
 }

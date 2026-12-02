@@ -25,9 +25,13 @@
    "source": "Could not add page to Reading List. Maybe it’s already there?",
    "original": "Не удалось добавить страницу в список для чтения. Может быть она уже там?",
    "text": "Не удалось добавить страницу в список для чтения. Может быть, она уже там?",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516908,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox-for-ios/firefox-ios.xliff/?string=172616",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -52,9 +56,13 @@
    "source": "Remove page — %@",
    "original": "Удалить страницу – %@",
    "text": "Удалить страницу — %@",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516909,
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox-for-ios/firefox-ios.xliff/?string=152655",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

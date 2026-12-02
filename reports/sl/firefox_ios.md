@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 1,899 |
+| **Strings reviewed this run** | 1 of 1,899 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for sl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `Onboarding.Modern.Sync.Description.v145` — `sl/firefox-ios.xliff` — "sync on any device" mistranslated as syncing "with any other device".
+    - Current: `se sinhronizirajo s katerokoli drugo napravo`
+    - Source: `Your bookmarks, passwords, and more sync on any device. Everything’s protected with encryption, so only you can access it.`
+    - Suggest: `se sinhronizirajo na vseh vaših napravah`
+    - The source says bookmarks, passwords and more sync on any device, not that they sync with some other single device; the added "drugo" (other) is not in the source and changes the meaning.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -99,14 +103,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (21)
+## 3. Open findings (12)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 10 |
-| 3 | Degraded language (grammar, spelling, terminology) | 11 |
+| 2 | Wrong content (says something other than the English) | 4 |
+| 3 | Degraded language (grammar, spelling, terminology) | 8 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -140,46 +144,6 @@ _Nothing in this category._
     - Source: `Website URL`
     - Suggest: `Naslov URL spletnega mesta`
     - The related alert description uses "naslov URL spletnega mesta" for the same concept; this placeholder is inconsistent with it.
-- `NativeErrorPage.BadCertDomain.AdvancedWarning2.v149` — `sl/firefox-ios.xliff` — "your support team" is rendered as "IT-služba" (IT department), introducing a term the source does not use.
-    - Current: `vam morda lahko več informacij nudi IT-služba`
-    - Source: `If you’re on a corporate network, your support team might have more info.`
-    - Suggest: `ima morda več informacij vaša služba za podporo`
-    - The en-US refers generically to "your support team", not specifically an IT department.
-- `NativeErrorPage.Wayback.Error.Checking.v155` — `sl/firefox-ios.xliff` — "Checking the Archive…" is rendered as "Iskanje po arhivu …" ("Searching the archive"), a noun phrase rather than the source's progress label, though meaning is close.
-    - Current: `Iskanje po arhivu …`
-    - Source: `Checking the Archive…`
-    - Suggest: `Preverjanje arhiva …`
-    - The source says "Checking the Archive…"; the Slovenian says "searching the archive", which duplicates the wording of the separate search string.
-- `Onboarding.IntroDescriptionPart1.v114` — `sl/firefox-ios.xliff` — "For good" (meaning "for the benefit of all/for good causes") is rendered as "Za vedno" ("forever").
-    - Current: `Neodvisni. Neprofitni. Za vedno.`
-    - Source: `Indie. Non-profit. For good.`
-    - Suggest: `Neodvisni. Neprofitni. Za dobro vseh.`
-    - The source describes Firefox as being for good (a good cause); "Za vedno" means "forever", a different claim.
-- `Onboarding.Modern.Sync.Description.v145` — `sl/firefox-ios.xliff` — "sync on any device" mistranslated as syncing "with any other device".
-    - Current: `se sinhronizirajo s katerokoli drugo napravo`
-    - Source: `Your bookmarks, passwords, and more sync on any device. Everything’s protected with encryption, so only you can access it.`
-    - Suggest: `se sinhronizirajo na vseh vaših napravah`
-    - The source says bookmarks, passwords and more sync on any device, not that they sync with some other single device; the added "drugo" (other) is not in the source and changes the meaning.
-- `PrivacyDashboard.Fingerprinters.v155` — `sl/firefox-ios.xliff` — "Fingerprinters" is rendered as "Sledilci prstnih odtisov" (trackers of fingerprints) instead of the established Slovenian term for fingerprinters.
-    - Current: `Sledilci prstnih odtisov`
-    - Source: `Fingerprinters`
-    - Suggest: `Sledilci prstnih odtisov naprav`
-    - Firefox sl uses "Sledilci prstnih odtisov naprav"/"Jemalci prstnih odtisov" for fingerprinters; the literal phrase suggests trackers that follow fingerprints rather than scripts that fingerprint the device.
-- `Settings.AIControls.AIPoweredFeaturesSection.Title.v151` — `sl/firefox-ios.xliff` — "AI-POWERED FEATURES" translated as "MOŽNOSTI UMETNE INTELIGENCE" (features of AI) instead of features powered by AI.
-    - Current: `MOŽNOSTI UMETNE INTELIGENCE`
-    - Source: `AI-POWERED FEATURES`
-    - Suggest: `MOŽNOSTI Z UMETNO INTELIGENCO`
-    - The source describes features enhanced/powered by AI, not features belonging to AI.
-- `Settings.AIControls.BlockedInformation.v151` — `sl/firefox-ios.xliff` — "Unblock specific features below" is rendered as "Določene možnosti lahko posebej omogočite spodaj", adding "lahko ... posebej" and losing the imperative, but more importantly the sentence structure changes the instruction.
-    - Current: `Določene možnosti lahko posebej omogočite spodaj.`
-    - Source: `New and current AI enhancements are blocked by default. Unblock specific features below.`
-    - Suggest: `Spodaj odblokirajte posamezne možnosti.`
-    - The source is an imperative instruction "Unblock specific features below."; the translation turns it into a statement of possibility.
-- `Settings.Rollouts.Message.v148` — `sl/firefox-ios.xliff` — "features" is mistranslated and the list of items does not match the source.
-    - Current: `bo izboljševal zmogljivosti, zanesljivost in učinkovitost delovanja`
-    - Source: `%@ will improve features, performance, and stability between updates. Changes applied remotely.`
-    - Suggest: `bo izboljševal funkcije, učinkovitost delovanja in stabilnost`
-    - The source lists features, performance and stability; the translation drops "features" and renders the list as performance/reliability/performance.
 - `Offline Website Data` — `sl/firefox-ios.xliff` — "Offline Website Data" translated as "Podatke pri delu brez povezave", dropping "Website".
     - Current: `Podatke pri delu brez povezave`
     - Source: `Offline Website Data`
@@ -221,11 +185,6 @@ _Nothing in this category._
     - Source: `Tracking content: %@`
     - Suggest: `Sledilne vsebine: %@`
     - The other rows on the same screen (Piškotkov za sledenje..., Sledilcev prstnih odtisov..., Sledilcev družbenih omrežij...) use the genitive counting form; this row breaks the pattern on the same screen.
-- `Settings.AIControls.BlockAIEnhancementsTitle.v151` — `sl/firefox-ios.xliff` — Abbreviation "UI" for AI is used here and in BlockedInformation, while other strings on the same screen spell out "umetne inteligence"; inconsistent terminology within one screen.
-    - Current: `Prepovej izboljšave s pomočjo UI`
-    - Source: `Block AI Enhancements`
-    - Suggest: `Prepovej izboljšave z umetno inteligenco`
-    - The same source term "AI" is rendered as both "umetna inteligenca" and "UI" on the same settings screen.
 
 ### E. Typography, punctuation & spacing
 
@@ -235,15 +194,16 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (3)
+### Dismissed by hand (4)
 
 - `FxA.FirefoxAccount` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-11-03): rejected in Pontoon without comment; likely reason (inferred): The original capitalizes "Račun", so it likely treats "Firefox Račun" as a fixed product name, and the reviewer probably kept that brand form instead of reordering it into an ordinary noun phrase.
+- `Onboarding.IntroDescriptionPart1.v114` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; likely reason (inferred): Inference: the original was probably already acceptable. "For good" in the English source is a deliberate double meaning, and its usual idiomatic sense is "permanently", so "Za vedno" is a valid reading and the finding was wrong to treat it as a mistranslation.
 - `SendTo.NoDevicesFound.Message` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-11-15): rejected in Pontoon without comment; reason unclear
 - `Settings.Studies.Title.v148` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-11-04): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/sl/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (31)
+### Closed by the fixer (38)
 
 - `Alerts.RestoreTabs.Message.v109` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-03, string 2112de14): "Oprostite." is the standard formal Slovenian apology equivalent to "Sorry (about that)".
 - `CreditCard.Settings.Yes.v122` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-03, string ef6a551a): The quoted text "Posodobim kartico?" is not in this string; the translation "Posodobi" correctly renders "Update".
@@ -252,15 +212,22 @@ _One line each in `locales/sl/dismissed.txt`. Delete the line and the finding re
 - `MainMenu.Submenus.Tools.ReaderView.Off.Title.v131` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-03, string 48d8d948): The quoted text "Prijavi nedelujočo stran …" does not appear in this translation, which has no ellipsis.
 - `Menu.Share.v99` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string c33ddeac): "Deli" is the usual Slovenian Mozilla label for the Share command.
 - `NSLocationWhenInUseUsageDescription` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string 14bbba07): unreliable finding: Omitting 'you visit' does not change the practical meaning; the translation is plausibly acceptable.
+- `NativeErrorPage.BadCertDomain.AdvancedWarning2.v149` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-30, string 611e4e1a): unreliable finding: On a corporate network the support team is typically the IT department; "IT-služba" is a natural localization.
+- `NativeErrorPage.Wayback.Error.Checking.v155` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-30, string c04ec25c): unreliable finding: "Iskanje po arhivu …" is a valid progress label close in meaning to the source; the claimed duplication cannot be verified.
 - `Onboarding.Modern.BrandRefresh.TermsOfUse.AgreementButtonTitle.v148` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-03, string d3acda8b): Singular imperative is the standard Slovenian button form (cf. "Posodobi", "Dovoli"); the reviewer's own suggestion keeps "nadaljuj".
+- `PrivacyDashboard.Fingerprinters.v155` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-30, string ce7c27ce): unreliable finding: "Sledilci prstnih odtisov" is an established, understandable rendering of fingerprinters; the claimed alternative cannot be confirmed.
 - `PzSrmZ-2GqvPe` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-03, string 984e0ea4): The sl tree mostly uses straight double quotes (13 vs 2 curly), so they are the locale's convention.
 - `PzSrmZ-eHmH1H` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-03, string b8f37ed5): The sl tree mostly uses straight double quotes (13 vs 2 curly), so they are the locale's convention.
 - `PzSrmZ-scEmjs` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-03, string 9076ae3b): The sl tree mostly uses straight double quotes (13 vs 2 curly), so they are the locale's convention.
 - `PzSrmZ-xRJbBP` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-03, string a772c74b): The sl tree mostly uses straight double quotes (13 vs 2 curly), so they are the locale's convention.
 - `SentTab_TabArrivingNotification_WithDevice_title` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string 155dc453): unreliable finding: "z" + device name is a normal way to say a tab came from a device; "iz" would be a preference, not a correction.
+- `Settings.AIControls.AIPoweredFeaturesSection.Title.v151` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-30, string 1b703320): unreliable finding: The genitive "MOŽNOSTI UMETNE INTELIGENCE" is a natural Slovenian way to express AI features; the change is stylistic.
+- `Settings.AIControls.BlockAIEnhancementsTitle.v151` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-30, string 1bc451d1): unreliable finding: "UI" is the standard Slovenian abbreviation for AI; consistency across the screen cannot be verified here.
+- `Settings.AIControls.BlockedInformation.v151` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-30, string 01387bc8): unreliable finding: The phrasing conveys the same instruction; preferring an imperative is stylistic.
 - `Settings.BlockOpeningExternalApps.Title` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string 0c3b3d24): unreliable finding: Slovenian Mozilla localizations commonly render 'block' as 'zavrni/zavračanje', so this is plausibly established terminology rather than an error.
 - `Settings.FxA.Title` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string f7b01f8a): unreliable finding: 'Firefox Račun' may be a deliberate product-name rendering of 'Firefox Account'; the established sl form cannot be confirmed from here.
 - `Settings.NoImageModeBlockImages.Label.v99` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string 2088c97e): unreliable finding: 'Zavračaj/zavrni' is the commonly used sl Mozilla term for blocking content, so the claim that 'blokiraj' is established cannot be confirmed.
+- `Settings.Rollouts.Message.v148` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-30, string e87187aa): unreliable finding: "zmogljivosti" can mean features/capabilities, "zanesljivost" corresponds to stability and "učinkovitost delovanja" to performance, so the list matches.
 - `Settings.ScrollToHideTabAndAddressBar.Title.v138` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string b581f424): unreliable finding: The wording is understandable as a setting description, and in this app the tab and address bar can be a single combined bar, so changing it would be a matter of style.
 - `Settings.Siri.SectionDescription` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string 24c5d52f): unreliable finding: Siri is still named in the sentence ('s Siri'), so the meaning is conveyed; the change is stylistic.
 - `Settings.Studies.Message.v148` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string aa170d32): unreliable finding: Studies test new features, so "preizkušanje novosti" (testing new things) gets the meaning across; switching to "funkcij" would be a preference.
@@ -289,8 +256,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (25)
+### Fixed to date (26)
 
+- `Onboarding.Modern.Sync.Description.v145` — `sl/firefox-ios.xliff` — fixed 2026-12-02
 - `ErrorPages.CertWarning.Title` — `sl/firefox-ios.xliff` — fixed 2026-11-16
 - `ScanQRCode.PermissionError.Message.v100` — `sl/firefox-ios.xliff` — fixed 2026-11-16
 - `Bookmarks.Menu.SavedBookmarkToastDefaultFolderLabel.v136` — `sl/firefox-ios.xliff` — fixed 2026-11-05

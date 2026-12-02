@@ -25,9 +25,13 @@
    "source": "Post town",
    "original": "Pošta - mesto",
    "text": "Pošta – mesto",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516913,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox-for-ios/firefox-ios.xliff/?string=307365",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -52,9 +56,13 @@
    "source": "Siri Shortcuts",
    "original": "Siri - skratky",
    "text": "Siri – skratky",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516911,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox-for-ios/firefox-ios.xliff/?string=190710",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -79,9 +87,13 @@
    "source": "Remove page — %@",
    "original": "Odstrániť stránku - %@",
    "text": "Odstrániť stránku – %@",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-01",
+   "comment": "",
+   "pontoon_pk": 12516912,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox-for-ios/firefox-ios.xliff/?string=152655",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

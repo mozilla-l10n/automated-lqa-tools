@@ -25,9 +25,13 @@
    "source": "here",
    "original": "Itt",
    "text": "itt",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516880,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox-for-ios/firefox-ios.xliff/?string=328416",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -52,9 +56,14 @@
    "source": "Learn How",
    "original": "Tudja meg hogyan",
    "text": "Tudja meg, hogyan",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "dismissal": "DefaultBrowserCard.Button.v2 @ Shared/en-US.lproj/Default Browser.strings — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12516878,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox-for-ios/firefox-ios.xliff/?string=220667",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -79,9 +88,13 @@
    "source": "Learn More.",
    "original": "További tudnivalók",
    "text": "További tudnivalók.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516879,
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox-for-ios/firefox-ios.xliff/?string=172665",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 20 of 2,013 |
+| **Strings reviewed this run** | 0 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -80,7 +80,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (82)
+## 3. Open findings (80)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -97,7 +97,7 @@ _Also listed under their own category below._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 44 |
 | 3 | Degraded language (grammar, spelling, terminology) | 34 |
-| 4 | Cosmetic (typography, spacing) | 4 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -513,16 +513,6 @@ _Also listed under their own category below._
     - Source: `View Card`
     - Suggest: `Kartı görüntüle`
     - Turkish does not use title case; the rest of the EditCard strings consistently use sentence case.
-- `Settings.Summarize.LanguageSection.Title.v149` — `tr/firefox-ios.xliff` — Section title rendered in all caps while the source uses title case.
-    - Current: `DİL`
-    - Source: `Language`
-    - Suggest: `Dil`
-    - The en-US source is "Language"; the uppercase styling is applied by the OS, so the string itself should not be all caps.
-- `FirefoxHome.Stories.Minutes.v140` — `tr/firefox-ios.xliff` — Stray period in abbreviated minutes label, inconsistent with FirefoxHome.Pocket.Minutes.v99 ("%d dk").
-    - Current: `%d dk.`
-    - Source: `min: %d`
-    - Suggest: `%d dk`
-    - The comment says minutes must be abbreviated due to space constraints; the parallel string uses "%d dk" without a period, so the trailing period is inconsistent typography.
 
 ---
 
@@ -534,9 +524,10 @@ _Nothing dismissed._
 
 _One line each in `locales/tr/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (2)
 
-_Nothing closed by the fixer._
+- `FirefoxHome.Stories.Minutes.v140` — `tr/firefox-ios.xliff` — auto-suggest (2026-11-30, string 0ce426c7): unreliable finding: "dk." with a period is the standard abbreviation for "dakika", so this is a consistency preference rather than an error.
+- `Settings.Summarize.LanguageSection.Title.v149` — `tr/firefox-ios.xliff` — auto-suggest (2026-11-30, string 78ad36de): unreliable finding: All-caps may be a deliberate match to other Turkish section headers; I can't show it's a defect without seeing the sibling headers.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/tr/dismissed.txt` brings the finding back now._
 

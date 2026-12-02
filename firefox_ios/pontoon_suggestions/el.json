@@ -25,9 +25,13 @@
    "source": "Page Translated",
    "original": "Μεταφρασμένη Σελίδα",
    "text": "Μεταφρασμένη σελίδα",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516859,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox-for-ios/firefox-ios.xliff/?string=324392",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -52,9 +56,13 @@
    "source": "Remove page — %@",
    "original": "Αφαίρεση σελίδας - %@",
    "text": "Αφαίρεση σελίδας – %@",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516858,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox-for-ios/firefox-ios.xliff/?string=152655",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -79,9 +87,13 @@
    "source": "There are ${count} options matching ‘Go to Copied Link’.",
    "original": "Υπάρχουν ${count} επιλογές για το ‘Μετάβαση στον αντιγραμμένο σύνδεσμο’.",
    "text": "Υπάρχουν ${count} επιλογές για το «Μετάβαση στον αντιγραμμένο σύνδεσμο».",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516860,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox-for-ios/firefox-ios.xliff/?string=220665",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -106,9 +118,13 @@
    "source": "There are ${count} options matching ‘New Private Search’.",
    "original": "Υπάρχουν ${count} επιλογές για το ‘Νέα ιδιωτική αναζήτηση’.",
    "text": "Υπάρχουν ${count} επιλογές για το «Νέα ιδιωτική αναζήτηση».",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516861,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox-for-ios/firefox-ios.xliff/?string=220670",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -133,9 +149,13 @@
    "source": "There are ${count} options matching ‘New Search’.",
    "original": "Υπάρχουν ${count} επιλογές για το ‘Νέα αναζήτηση’.",
    "text": "Υπάρχουν ${count} επιλογές για το «Νέα αναζήτηση».",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516862,
+   "pontoon_url": "https://pontoon.mozilla.org/el/firefox-for-ios/firefox-ios.xliff/?string=220674",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

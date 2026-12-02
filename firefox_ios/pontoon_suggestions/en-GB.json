@@ -25,9 +25,13 @@
    "source": "OK",
    "original": "Ok",
    "text": "OK",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516866,
+   "pontoon_url": "https://pontoon.mozilla.org/en-GB/firefox-for-ios/firefox-ios.xliff/?string=340136",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

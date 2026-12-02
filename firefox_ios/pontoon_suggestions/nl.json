@@ -25,9 +25,13 @@
    "source": "Your bookmarks, passwords, and more sync on any device. Everything’s protected with encryption, so only you can access it.",
    "original": "Uw bladwijzers, wachtwoorden, en meer worden op elk apparaat gesynchroniseerd. Alles wordt beschermd met encryptie, zodat alleen u toegang hebt.",
    "text": "Uw bladwijzers, wachtwoorden en meer worden op elk apparaat gesynchroniseerd. Alles wordt beschermd met encryptie, zodat alleen u toegang hebt.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516895,
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox-for-ios/firefox-ios.xliff/?string=324407",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

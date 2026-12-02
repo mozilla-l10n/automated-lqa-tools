@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 21 of 1,944 |
+| **Strings reviewed this run** | 3 of 1,944 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,27 @@ Findings are keyed by string id, never by line number. The locale is assessed ag
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `Settings.TrackingProtection.ProtectionLevel.Footer.Strict.v161` — `da/firefox-ios.xliff` — The infinitive "prøve" is used where the imperative "prøv" is needed, so it doesn't match "åbn" earlier in the sentence.
-    - Current: `åbn menuen og prøve at slå`
-    - Source: `If a site isn’t working, open the menu and try turning Enhanced Tracking Protection off.`
-    - Suggest: `åbn menuen og prøv at slå`
-    - Both verbs are instructions to the user and need the imperative. "prøve" is the infinitive, which is ungrammatical here.
+_No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (3)
 
-_Nothing was fixed._
+- `TopSites.RemovePage.Button` — `da/firefox-ios.xliff` — A hyphen is used where the source has a dash between the label and the site title.
+    - Current: `Fjern siden - %@`
+    - Source: `Remove page — %@`
+    - Suggest: `Fjern siden – %@`
+    - The en-US uses an em dash as a separator. A spaced hyphen is not a dash in Danish typography, which uses a spaced en dash here. It also matches neither of the dashes the locale already uses.
+- `VPN.ReachedDataLimitPopup.AltPopupBody.v160` — `da/firefox-ios.xliff` — Double space between "GB" and "VPN-data".
+    - Current: `GB  VPN-data`
+    - Source: `All %1$@ GB of VPN data used. Access resets next month.`
+    - Suggest: `GB VPN-data`
+    - The extra space is visible in the popup text.
+- `Search.ThirdPartyEngines.AddMessage` — `da/firefox-ios.xliff` — The final full stop is missing at the end of the sentence.
+    - Current: `i linjen "Hurtig søgning"`
+    - Source: `The new search engine will appear in the quick search bar.`
+    - Suggest: `i linjen "Hurtig søgning".`
+    - The en-US source is a full sentence ending with a period; the Danish ends without one.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -88,7 +98,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | quotes | `straight-double` 17 | **straight-double** |
 | apostrophe | `straight` 3 | **straight** |
 | ellipsis | `char` 25 | **char** |
-| dash | `em` 1, `en` 1 | _mixed_ |
+| dash | `em` 1, `en` 2 | _mixed_ |
 
 ---
 
@@ -98,7 +108,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (37)
+## 3. Open findings (34)
 
 
 | Impact | Meaning | Count |
@@ -106,7 +116,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 7 |
 | 3 | Degraded language (grammar, spelling, terminology) | 27 |
-| 4 | Cosmetic (typography, spacing) | 3 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -293,21 +303,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `VPN.ReachedDataLimitPopup.AltPopupBody.v160` — `da/firefox-ios.xliff` — Double space between "GB" and "VPN-data".
-    - Current: `GB  VPN-data`
-    - Source: `All %1$@ GB of VPN data used. Access resets next month.`
-    - Suggest: `GB VPN-data`
-    - The extra space is visible in the popup text.
-- `Search.ThirdPartyEngines.AddMessage` — `da/firefox-ios.xliff` — The final full stop is missing at the end of the sentence.
-    - Current: `i linjen "Hurtig søgning"`
-    - Source: `The new search engine will appear in the quick search bar.`
-    - Suggest: `i linjen "Hurtig søgning".`
-    - The en-US source is a full sentence ending with a period; the Danish ends without one.
-- `TopSites.RemovePage.Button` — `da/firefox-ios.xliff` — A hyphen is used where the source has a dash between the label and the site title.
-    - Current: `Fjern siden - %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Fjern siden – %@`
-    - The en-US uses an em dash as a separator. A spaced hyphen is not a dash in Danish typography, which uses a spaced en dash here. It also matches neither of the dashes the locale already uses.
+_Nothing in this category._
 
 ---
 
@@ -335,6 +331,8 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (3)
 
-_Nothing fixed yet._
+- `VPN.ReachedDataLimitPopup.AltPopupBody.v160` — `da/firefox-ios.xliff` — fixed 2026-12-02
+- `Search.ThirdPartyEngines.AddMessage` — `da/firefox-ios.xliff` — fixed 2026-12-02
+- `TopSites.RemovePage.Button` — `da/firefox-ios.xliff` — fixed 2026-12-02

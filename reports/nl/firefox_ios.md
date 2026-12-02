@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 12 of 1,998 |
+| **Strings reviewed this run** | 16 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for nl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `Onboarding.Modern.Sync.Description.v145` — `nl/firefox-ios.xliff` — Superfluous comma before "en meer" in a Dutch enumeration.
+    - Current: `Uw bladwijzers, wachtwoorden, en meer`
+    - Source: `Your bookmarks, passwords, and more sync on any device. Everything’s protected with encryption, so only you can access it.`
+    - Suggest: `Uw bladwijzers, wachtwoorden en meer`
+    - Dutch does not use a serial comma before "en"; the source's Oxford comma should not be carried over.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,8 +49,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 1,998 |
-| Missing strings | 15 |
+| Strings | 2,013 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -59,15 +63,7 @@ _Nothing retired._
 
 ### Completeness
 
-**15 strings** are not translated yet, concentrated in:
-
-- `nl/firefox-ios.xliff` — 6
-- `nl/firefox-ios.xliff` — 3
-- `nl/firefox-ios.xliff` — 3
-- `nl/firefox-ios.xliff` — 2
-- `nl/firefox-ios.xliff` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -77,9 +73,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `curly-single` 14 | **curly-single** |
 | apostrophe | `typographic` 29 | **typographic** |
-| ellipsis | `char` 31 | **char** |
+| ellipsis | `char` 32 | **char** |
 | dash | `en` 4 | **en** |
-| register | `formal` 316 | **formal** |
+| register | `formal` 321 | **formal** |
 
 ---
 
@@ -89,7 +85,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (53)
+## 3. Open findings (52)
 
 
 | Impact | Meaning | Count |
@@ -97,7 +93,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 23 |
 | 3 | Degraded language (grammar, spelling, terminology) | 29 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -374,11 +370,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `Onboarding.Modern.Sync.Description.v145` — `nl/firefox-ios.xliff` — Superfluous comma before "en meer" in a Dutch enumeration.
-    - Current: `Uw bladwijzers, wachtwoorden, en meer`
-    - Source: `Your bookmarks, passwords, and more sync on any device. Everything’s protected with encryption, so only you can access it.`
-    - Suggest: `Uw bladwijzers, wachtwoorden en meer`
-    - Dutch does not use a serial comma before "en"; the source's Oxford comma should not be carried over.
+_Nothing in this category._
 
 ---
 
@@ -406,6 +398,6 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (1)
 
-_Nothing fixed yet._
+- `Onboarding.Modern.Sync.Description.v145` — `nl/firefox-ios.xliff` — fixed 2026-12-02

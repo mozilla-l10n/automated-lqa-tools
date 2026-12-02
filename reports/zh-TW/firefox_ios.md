@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 20 of 2,013 |
+| **Strings reviewed this run** | 0 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -80,13 +80,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (1)
+## 3. Open findings (0)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 1 |
+| 2 | Wrong content (says something other than the English) | 0 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -96,11 +96,7 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `VPN.LocationPicker.LocationUnavailableTitle.v162` — `zh-TW/firefox-ios.xliff` — Title says location information could not be obtained, rather than that the chosen VPN server location is unavailable.
-    - Current: `無法取得位置資訊`
-    - Source: `Location Unavailable`
-    - Suggest: `此位置目前無法使用`
-    - Per the developer comment, the popup means the VPN server location the user picked can't be used right now; 無法取得位置資訊 reads as a failure to obtain (the device's) location information.
+_Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
@@ -118,7 +114,7 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (7)
+### Dismissed by hand (8)
 
 - `FirefoxHomepage.TrackerBlocker.NoTrackersBlocked.v153` — `zh-TW/firefox-ios.xliff` — pontoon-rejected (2026-11-12): rejected in Pontoon without comment; reason unclear
 - `NativeErrorPage.NoInternetConnection.Description.v131` — `zh-TW/firefox-ios.xliff` — pontoon-rejected (2026-11-08): rejected in Pontoon without comment; reason unclear
@@ -126,6 +122,7 @@ _Nothing in this category._
 - `Onboarding.Modern.TermsOfService.PrivacyNoticeLink.v140` — `zh-TW/firefox-ios.xliff` — pontoon-rejected (2026-11-12): rejected in Pontoon without comment; likely reason (inferred): The English source ends with a full stop too, so the reviewer probably kept the original's 。 as matching the source, and nothing provided shows the sentence the finding says it sits in.
 - `Onboarding.Modern.TermsOfService.PrivacyNoticeLink.v145` — `zh-TW/firefox-ios.xliff` — pontoon-rejected (2026-11-12): rejected in Pontoon without comment; likely reason (inferred): The English source ends with a full stop too, so the reviewer probably kept the original's 。 as matching the source, and nothing provided shows the sentence the finding says it sits in.
 - `QuickAnswers.Errors.OpenSettings.v158` — `zh-TW/firefox-ios.xliff` — pontoon-rejected (2026-11-08): rejected in Pontoon without comment; reason unclear
+- `VPN.LocationPicker.LocationUnavailableTitle.v162` — `zh-TW/firefox-ios.xliff` — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear
 - `fi3W24-scEmjs` — `zh-TW/firefox-ios.xliff` — pontoon-rejected (2026-11-08): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/zh-TW/dismissed.txt`. Delete the line and the finding returns._

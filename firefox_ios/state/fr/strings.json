@@ -31,7 +31,7 @@
  },
  "Shared/Supporting Files/en-US.lproj/Alert.strings": {
   "CreditCard.Alert.DeleteCard.Button.Title.v162": "33020cd9 d438d1ec 7629a536",
-  "CreditCard.Alert.DeleteCard.Message.v162": "5cd29d70 c4779f87 ec56b81b",
+  "CreditCard.Alert.DeleteCard.Message.v162": "78b30c27 c4779f87 ec56b81b",
   "CreditCard.Alert.DeleteCard.Title.v162": "a176be75 fa985e86 994b36e3",
   "CreditCard.SnackBar.CancelRemoveCardButton.v112": "2754ef7a 871d661d 112443ff",
   "CreditCard.SnackBar.RemoveCardSublabel.v112": "2efd6a98 04c3883d 1c0ff987",
@@ -204,7 +204,7 @@
  "Shared/Supporting Files/en-US.lproj/EditAddress.strings": {
   "Addresses.EditAddress.Alert.CancelButton.v129": "2754ef7a 871d661d 7a51e9d5",
   "Addresses.EditAddress.Alert.DeleteButton.v162": "33020cd9 d438d1ec be6a753f",
-  "Addresses.EditAddress.Alert.DeleteMessage.v162": "9963b572 0095414f 752e8812",
+  "Addresses.EditAddress.Alert.DeleteMessage.v162": "8ef1160c 0095414f 752e8812",
   "Addresses.EditAddress.Alert.DeleteTitle.v162": "718414af 8eb8b882 e4e1234a",
   "Addresses.EditAddress.Alert.Message.v129": "046933fd be16377e 3156a97d",
   "Addresses.EditAddress.Alert.RemoveButton.v129": "33020cd9 31282eee b77963b3",
@@ -925,7 +925,7 @@
  "Shared/Supporting Files/en-US.lproj/ScanQRCode.strings": {
   "ScanQRCode.ConfirmOpenURL.AllowButton.v129": "4018d73e b13665d9 8de89944",
   "ScanQRCode.ConfirmOpenURL.DenyButton.v129": "378e6f56 0d648c94 48fc40e7",
-  "ScanQRCode.ConfirmOpenURL.Message.v129": "381bead0 d7d541e1 5910dd63"
+  "ScanQRCode.ConfirmOpenURL.Message.v129": "025aa248 d7d541e1 5910dd63"
  },
  "Shared/Supporting Files/en-US.lproj/SearchEngineSelection.strings": {
   "UnifiedSearch.SearchEngineSelection.AccessibilityLabels.CloseButton.Label.v133": "5a00f1df 0e7c6115 007aee28",
@@ -1030,7 +1030,7 @@
   "Settings.DailyUsagePing.Link.v136": "3cf96968 8ed49578 499f17f6",
   "Settings.DailyUsagePing.Message.v135": "c73321fb b9566ed2 393938ae",
   "Settings.DailyUsagePing.Title.v135": "18537274 6f077d8c 2c3df373",
-  "Settings.Disconnect.Alert.Body.v162": "5aa72795 d1bd6346 95441efa",
+  "Settings.Disconnect.Alert.Body.v162": "fe133f1e d1bd6346 95441efa",
   "Settings.Disconnect.Alert.Title.v162": "1e6b2662 1884f850 af7fc3cb",
   "Settings.Disconnect.Button.Title.v162": "1e6b2662 1884f850 85654947",
   "Settings.FxA.Title.v119": "4c6335bd f38ba9ee 52765c56",
@@ -1086,7 +1086,7 @@
   "Settings.Summarize.Title.v142": "460826ef fe1b3b61 b2647706",
   "Settings.Sync.UpdateBanner.Body.v162": "ca37be7d 2707bd26 1aac85f7",
   "Settings.Sync.UpdateBanner.LearnMore.v162": "d9eb84f5 8edf7739 0bd9ce98",
-  "Settings.Sync.UpdateBanner.Title.v162": "f0317678 66b849fc 23513aa1",
+  "Settings.Sync.UpdateBanner.Title.v162": "0153480b 66b849fc 23513aa1",
   "Settings.TechnicalData.Link.v136": "3cf96968 8ed49578 4848f4af",
   "Settings.TechnicalData.Message.v136": "fd25c766 c01eaa03 75ac98be",
   "Settings.TechnicalData.Title.v136": "42dd7a09 826e6388 309b2489",
@@ -1413,7 +1413,7 @@
   "Cancel": "2754ef7a 871d661d 1f3be33e",
   "OK": "322b41af 322b41af e315af30",
   "Settings.DataManagement.SyncedHistoryDeletion.Button.Title.v162": "33020cd9 d438d1ec fe5a4790",
-  "Settings.DataManagement.SyncedHistoryDeletion.Message.v162": "ad076713 dd78c166 278b18e1",
+  "Settings.DataManagement.SyncedHistoryDeletion.Message.v162": "c176d6c8 dd78c166 278b18e1",
   "This action will clear all of your private data, including history from your synced devices.": "fa87a7fe c9c0bf26 e9fff003"
  },
  "Shared/en-US.lproj/ClearPrivateData.strings": {

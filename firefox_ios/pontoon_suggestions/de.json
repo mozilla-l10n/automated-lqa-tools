@@ -1830,9 +1830,13 @@
    "source": "Stay encrypted when you hop between devices",
    "original": "Verschlüsseln Sie Ihre Daten, wenn Sie geräteübergreifend arbeiten",
    "text": "Ihre Daten bleiben verschlüsselt, wenn Sie geräteübergreifend arbeiten",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515700,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox-for-ios/firefox-ios.xliff/?string=286544",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

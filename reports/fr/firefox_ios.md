@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-11-30 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `faed52b5e5fc` |
-| **Previous run** | 2026-11-23 @ `3a2fd7dbacf7` |
+| **Generated** | 2026-12-02 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
+| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 20 of 2,013 |
+| **Strings reviewed this run** | 6 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,22 @@ Also for fr: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
+_No new findings._
+
+### ✅ Fixed since the last run (2)
+
+- `ScanQRCode.ConfirmOpenURL.Message.v129` — `fr/firefox-ios.xliff` — The French reverses the roles: it says "allow opening Firefox" instead of "allow Firefox to open" (the scanned URL).
+    - Current: `Autoriser l’ouverture de %@ ?`
+    - Source: `Allow %@ to open?`
+    - Suggest: `Autoriser %@ à ouvrir cette adresse ?`
+    - Source "Allow %@ to open?" asks permission for the app (%@ = Firefox) to open the scanned URL; the French makes Firefox the object being opened.
 - `Settings.Sync.UpdateBanner.Title.v162` — `fr/firefox-ios.xliff` — "Sync Update" is rendered as "Mises à jour synchronisées" ("synced updates") instead of an update about sync.
     - Current: `Mises à jour synchronisées`
     - Source: `Sync Update`
     - Suggest: `Mise à jour de la synchronisation`
     - The comment says this banner announces a change to sync behaviour (sync choices now apply only to this device). The French says "updates that are synchronized", which is a different meaning.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -72,7 +77,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `guillemet` 18 | **guillemet** |
-| apostrophe | `typographic` 388 | **typographic** |
+| apostrophe | `typographic` 387 | **typographic** |
 | ellipsis | `char` 32 | **char** |
 | dash | `em` 4, `en` 1 | **em** |
 | nbsp | `total` 172, `before-punctuation` 104 | _mixed_ |
@@ -86,14 +91,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (11)
+## 3. Open findings (0)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 7 |
-| 3 | Degraded language (grammar, spelling, terminology) | 4 |
+| 2 | Wrong content (says something other than the English) | 0 |
+| 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -102,67 +107,15 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `Onboarding.Modern.BrandRefresh.TermsOfUse.Description.v148` — `fr/firefox-ios.xliff` — "won’t sell you out" is rendered as "digne de confiance" (trustworthy), losing the meaning of not selling out/betraying the user.
-    - Current: `Rapide, sûr et digne de confiance.`
-    - Source: `Speedy, safe, and won’t sell you out. Browsing just got better.`
-    - Suggest: `Rapide, sûr, et qui ne vous trahira pas.`
-    - The en-US promises the browser will not sell the user out (i.e. not sell their data/betray them); "digne de confiance" is a vague generic claim that drops that specific commitment.
-- `Onboarding.Modern.Customization.Toolbar.Description.v145` — `fr/firefox-ios.xliff` — "your top sites" translated as "vos sites préférés" (favourite sites) instead of the Firefox term for Top Sites.
-    - Current: `vos sites préférés`
-    - Source: `Start typing to get search suggestions, your top sites, bookmarks, history and search engines – all in one place.`
-    - Suggest: `vos sites les plus visités`
-    - "Top sites" is a Firefox feature name rendered elsewhere in fr as "sites les plus visités"; "sites préférés" suggests favourites/bookmarks, a different concept especially next to "marque-pages" in the same sentence.
-- `Onboarding.Modern.TermsOfService.Description.v145` — `fr/firefox-ios.xliff` — "Brought to you by" rendered as "Conçu par" (designed by) and "non-profit" as "organisation" — acceptable, but "Conçu" asserts authorship rather than sponsorship.
-    - Current: `Conçu par l’organisation à but non lucratif %@`
-    - Source: `Automatic protection of your personal info Load sites fast and search smarter Brought to you by the non-profit %@, trusted for over 20 years`
-    - Suggest: `Proposé par l’organisation à but non lucratif %@`
-    - The en-US says the product is "brought to you by" the non-profit, not designed/engineered by it.
-- `QuickAnswers.ContentView.Answering.v158` — `fr/firefox-ios.xliff` — The loading label "Answering…" (an ongoing action) is rendered as the noun "Réponse…".
-    - Current: `Réponse…`
-    - Source: `Answering…`
-    - Suggest: `Réponse en cours…`
-    - The source is a progress indicator shown while the answer is being fetched; the bare noun "Réponse…" reads as a label for the answer itself rather than an in-progress state.
-- `ScanQRCode.ConfirmOpenURL.Message.v129` — `fr/firefox-ios.xliff` — The French reverses the roles: it says "allow opening Firefox" instead of "allow Firefox to open" (the scanned URL).
-    - Current: `Autoriser l’ouverture de %@ ?`
-    - Source: `Allow %@ to open?`
-    - Suggest: `Autoriser %@ à ouvrir cette adresse ?`
-    - Source "Allow %@ to open?" asks permission for the app (%@ = Firefox) to open the scanned URL; the French makes Firefox the object being opened.
-- `Settings.Notifications.TipsAndFeaturesNotificationsStatus.v112` — `fr/firefox-ios.xliff` — The French adds "des conseils" (tips), which is not in the source "Learn about useful features and how to get the most out of %@."
-    - Current: `Découvrez des fonctionnalités utiles et des conseils pour tirer le meilleur parti de %@.`
-    - Source: `Learn about useful features and how to get the most out of %@.`
-    - Suggest: `Découvrez des fonctionnalités utiles et comment tirer le meilleur parti de %@.`
-    - The source describes learning about features and how to get the most out of the app; "et des conseils" introduces content the source does not state.
-- `Settings.Sync.UpdateBanner.Title.v162` — `fr/firefox-ios.xliff` — "Sync Update" is rendered as "Mises à jour synchronisées" ("synced updates") instead of an update about sync.
-    - Current: `Mises à jour synchronisées`
-    - Source: `Sync Update`
-    - Suggest: `Mise à jour de la synchronisation`
-    - The comment says this banner announces a change to sync behaviour (sync choices now apply only to this device). The French says "updates that are synchronized", which is a different meaning.
-- `Settings.Translation.AutoTranslate.Footer.v151` — `fr/firefox-ios.xliff` — "your top preferred language" is rendered as "la langue de votre choix", losing the notion of the highest-ranked preferred language.
-    - Current: `Traduit automatiquement les pages dans la langue de votre choix.`
-    - Source: `Translates pages to your top preferred language automatically.`
-    - Suggest: `Traduit automatiquement les pages dans votre première langue préférée.`
-    - The source refers to the top entry of the Preferred Languages list, not simply any language the user chooses; the section is named « Langues préférées » in the same screen.
+_Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
-- `Settings.ScrollToHideTabAndAddressBar.Title.v138` — `fr/firefox-ios.xliff` — "la barre d’adresse et d’onglets" incorrectly merges two separate bars (tab bar and address bar) into one.
-    - Current: `Faire défiler pour masquer la barre d’adresse et d’onglets`
-    - Source: `Scroll to Hide Tab and Address Bar`
-    - Suggest: `Faire défiler pour masquer la barre d’onglets et la barre d’adresse`
-    - The source refers to the tab bar and the address bar as two distinct UI elements that are hidden on scroll.
-- `Settings.Search.Suggest.ShowNonSponsoredSuggestions.Description.v124.v2` — `fr/firefox-ios.xliff` — Missing preposition: "des suggestions %@" should be "des suggestions de %@" (get suggestions from Firefox).
-    - Current: `Obtenir des suggestions %@ en rapport avec votre recherche`
-    - Source: `Get suggestions from %@ related to your search`
-    - Suggest: `Obtenir des suggestions de %@ en rapport avec votre recherche`
-    - Source is "Get suggestions from %@"; the French drops the "from" preposition, leaving an ungrammatical noun juxtaposition.
+_Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `Settings.Search.Suggest.PrivateSession.Description.v125` — `fr/firefox-ios.xliff` — "Firefox Suggest" is rendered as "Firefox Suggest" here but as "Firefox suggère" in the neighbouring strings on the same settings screen.
-    - Current: `Afficher les suggestions de Firefox Suggest dans les sessions privées`
-    - Source: `Show suggestions from Firefox Suggest in private sessions`
-    - Suggest: `Afficher les suggestions de Firefox suggère dans les sessions privées`
-    - Settings.Search.Suggest.AddressBarSetting.Title.v124, Settings.Search.Suggest.LearnAboutSuggestions.v124 and Settings.Search.Accessibility.LearnAboutSuggestions.v124 all use "Firefox suggère" for the same product name on the same screen; one of the two renderings is inconsistent.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -172,16 +125,17 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (4)
+### Dismissed by hand (5)
 
 - `PasswordGenerator.Description.v132` — `fr/firefox-ios.xliff` — pontoon-rejected (2026-11-02): rejected in Pontoon without comment; reason unclear
 - `Search.SuggestSectionTitle.v102` — `fr/firefox-ios.xliff` — pontoon-rejected (2026-11-02): rejected in Pontoon without comment; reason unclear
+- `Settings.Translation.AutoTranslate.Footer.v151` — `fr/firefox-ios.xliff` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; likely reason (inferred): The suggestion is a word-for-word rendering of "top preferred language" ("première langue préférée"), so the reviewer probably kept the more natural original and accepted the small loss of meaning.
 - `Summarizer.Error.Unknown.Message.v142` — `fr/firefox-ios.xliff` — pontoon-rejected (2026-11-03): rejected in Pontoon without comment; reason unclear
 - `There was a problem accessing tabs from your other devices. Try again in a few moments.` — `fr/firefox-ios.xliff` — pontoon-rejected (2026-11-02): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/fr/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (17)
+### Closed by the fixer (25)
 
 - `Addresses.EditAddress.AutofillAddressTownland.v129` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-09, string f8651f61): unreliable finding: Townland has no exact French equivalent; adapting it to "Commune" is a plausible localizer choice.
 - `CloseTab.ArrivingNotification.title.v133` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-09, string 53dda1f1): unreliable finding: "Onglets Firefox fermés" carries the same reading as the source "Firefox tabs closed", and the placeholder's meaning can't be verified here.
@@ -193,10 +147,18 @@ _One line each in `locales/fr/dismissed.txt`. Delete the line and the finding re
 - `NativeErrorPage.BadCertDomain.HideAdvancedButton.v149` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-09, string 6fb7feb1): unreliable finding: A short toggle label "Masquer" paired with the "Avancé" button is plausibly a deliberate, acceptable rendering.
 - `NativeErrorPage.CellularDataRestricted.Description.v156` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-09, string 263ac79b): unreliable finding: Allowing the app to use cellular data in iOS settings is the same action as turning on cellular data for it; meaning is preserved.
 - `NativeErrorPage.GenericError.Description.v134` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-09, string cf080c59): unreliable finding: "n’a pas pu être établie" is a natural French phrasing for a connection error and does not change the message.
+- `Onboarding.Modern.BrandRefresh.TermsOfUse.Description.v148` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-30, string 5587a347): unreliable finding: Marketing copy adapted idiomatically; "digne de confiance" conveys the trust promise and the change is stylistic.
+- `Onboarding.Modern.Customization.Toolbar.Description.v145` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-30, string 8d6327e0): unreliable finding: Descriptive onboarding text, not a settings label; the established fr term for Top Sites cannot be confirmed here and "sites préférés" is plausible.
+- `Onboarding.Modern.TermsOfService.Description.v145` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-30, string 15608f0a): unreliable finding: The finding itself calls the wording acceptable; "Conçu par" vs "Proposé par" is a stylistic preference.
 - `Open Last Bookmark` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-09, string 3774d852): unreliable finding: As a 3D Touch quick-action label, a concise noun phrase « Dernier marque-page » is a common and understandable style; adding the verb is a stylistic preference.
+- `QuickAnswers.ContentView.Answering.v158` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-30, string 2c09c8df): unreliable finding: A noun with an ellipsis is a standard French progress label (cf. "Chargement…"), so "Réponse…" is plausibly fine.
 - `Search Input Field` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-09, string cbf9608f): unreliable finding: For a VoiceOver label on a search field (whose role is announced by the system), describing its purpose « Rechercher des identifiants » is plausibly acceptable.
 - `Settings.AppIconSelection.SectionNames.Gradients.Title.v139` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-09, string 5b94592a): unreliable finding: "Fond en dégradé" correctly describes the gradient icon category; singular vs plural heading is a stylistic choice.
 - `Settings.Home.Option.Wallpaper.CollectionTitle` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-02, string 7ac1c1f7): The en-US source is literally "OPENING SCREEN" and "ÉCRAN À L’OUVERTURE" translates it faithfully; any mismatch with the section purpose lies in the source.
+- `Settings.Notifications.TipsAndFeaturesNotificationsStatus.v112` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-30, string 71817c3c): unreliable finding: "des conseils pour tirer le meilleur parti" is an idiomatic rendering of "how to get the most out of"; the meaning is kept.
+- `Settings.ScrollToHideTabAndAddressBar.Title.v138` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-30, string 50bbee44): unreliable finding: The elliptical construction matches the source's "Tab and Address Bar" and is readable as two bars; the change is stylistic.
+- `Settings.Search.Suggest.PrivateSession.Description.v125` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-30, string 62680dbd): unreliable finding: Keeping the product name "Firefox Suggest" in English is legitimate; which of the two renderings is canonical cannot be confirmed here.
+- `Settings.Search.Suggest.ShowNonSponsoredSuggestions.Description.v124.v2` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-30, string 48043b6c): unreliable finding: Noun apposition with a brand name ("suggestions Firefox") is normal in French, so this is not clearly ungrammatical.
 - `Settings.TrackingProtection.ProtectionLevelStandard.Description` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-09, string af5bdb64): unreliable finding: « certains traqueurs publicitaires » conveys the same meaning as allowing some ad tracking and uses the established Firefox term « traqueurs »; « des sites » vs « les sites web » is stylistic.
 - `Summarizer.Error.RateLimited.Message.v142` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-02, string 0e68199e): In this Summarizer error, 'this one' means the page being summarized, so 'Impossible de résumer cette page pour l’instant' says the same thing.
 - `Summarizer.Footnote.Label.v144` — `fr/firefox-ios.xliff` — auto-suggest (2026-11-02, string cfb40d5c): 'Le résumé peut contenir des erreurs' is a natural and accurate disclaimer for 'Summarization can make errors'.
@@ -213,8 +175,10 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (22)
+### Fixed to date (24)
 
+- `ScanQRCode.ConfirmOpenURL.Message.v129` — `fr/firefox-ios.xliff` — fixed 2026-12-02
+- `Settings.Sync.UpdateBanner.Title.v162` — `fr/firefox-ios.xliff` — fixed 2026-12-02
 - `NativeErrorPage.BadCertDomain.Description.v149` — `fr/firefox-ios.xliff` — fixed 2026-11-16
 - `Settings.Search.GoogleLens.Footnote.v153` — `fr/firefox-ios.xliff` — fixed 2026-11-16
 - `Settings.AppIconSelection.AppIconNames.Sunrise.Title.v137` — `fr/firefox-ios.xliff` — fixed 2026-11-02
