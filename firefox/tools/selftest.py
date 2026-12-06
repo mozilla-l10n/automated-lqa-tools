@@ -41,7 +41,12 @@ MUST_FIND = [
     # the `few` form. en-US selects on the `one` *category* here, so this is
     # real grammatical agreement rather than a one-versus-many choice.
     ("pl", "plurals", "pdfjs-editor-comments-sidebar-title"),
-    ("sl", "term_params", "firefox-relay-must-login-to-fxa"),
+    # `-smart-window-brand-name(sklon: "rodilnik")`, but sl's term selects
+    # only on `plural-form`: the genitive the sentence needs never renders.
+    ("sl", "term_params", "smartwindow-assistant-error-account-header"),
+    # `capitalization: "lower"` against a term that selects on `case` and
+    # `plural-form`, so "Nové" is followed by the capitalized form.
+    ("cs", "term_params", "menu-file-new-ai-window"),
 ]
 
 FIXED_UPSTREAM = [
@@ -61,6 +66,13 @@ FIXED_UPSTREAM = [
     # The German team closed the `</span >` in both plural variants; the run
     # of 2026-08-25 reported it fixed.
     ("de", "markup", "about-logins-import-dialog-items-no-change2"),
+    # Not fixed by the team: the string was removed from en-US, and the
+    # locale dropped it with the next sync. Still listed, so that a check
+    # that stopped firing cannot pass for a defect that went away.
+    ("sl", "term_params", "firefox-relay-must-login-to-fxa"),
+    # The Italian team remapped the key to `d`, which is in "Fai una
+    # donazione" (firefox-l10n 3b1e357f, 2026-10-30).
+    ("it", "accesskey", "detail-contributions-button"),
 ]
 
 # Correct localization that earlier versions of these checks misread. Each
@@ -102,7 +114,6 @@ NOT_A_DEFECT = [
 # `.title`, which the check preferred over the message's own value.
 MUST_FIND_UNMASKED = [
     ("fy-NL", "accesskey", "styleeditor-save-button"),
-    ("it", "accesskey", "detail-contributions-button"),
 ]
 
 # Conventions the reviews established as correct. These checks must be
@@ -116,8 +127,9 @@ MUST_BE_SILENT = [
     ("tr", "accesskey", "Turkish access keys are correctly remapped"),
     # "Italian access keys are correctly remapped" was pinned here and was
     # only true because the check preferred `.title` over the message's own
-    # value. Italian has exactly one that is not remapped, and it is now
-    # pinned as a defect in MUST_FIND_UNMASKED instead of as silence here.
+    # value. Italian had exactly one that was not remapped, pinned as a
+    # defect in MUST_FIND_UNMASKED until the team fixed it on 2026-10-30.
+    ("it", "accesskey", "Italian access keys are correctly remapped"),
     ("it", "variables", "Italian has no variable mismatches"),
     ("it", "selectors", "Italian has no selector mismatches"),
     ("sl", "variables", "Slovenian sklon case params are not mismatches"),
