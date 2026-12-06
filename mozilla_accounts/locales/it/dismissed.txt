@@ -15,3 +15,4 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+checkbox-payment-required-no-charge @ payments-next.ftl — auto-suggest (2026-12-06, string 3311ab34): unreliable finding: Whether the article is needed depends on the date format, which isn't visible here, and "fino a" plus a date is acceptable.
