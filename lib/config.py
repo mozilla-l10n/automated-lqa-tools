@@ -55,6 +55,15 @@ class Project:
     def locale_subpath(self, locale: str) -> str:
         return self.data["repos"]["l10n"]["locale_path"].format(locale=locale)
 
+    def source_subpath(self) -> str:
+        """Where the reference tree sits inside the source repository.
+
+        Empty for Firefox, whose reference is a repository of its own;
+        ``locale/en`` for Mozilla accounts, whose reference sits beside the
+        locales. Only the mirrored layout reads it.
+        """
+        return (self.data["repos"].get("source") or {}).get("locale_path", "")
+
     def variant_of(self, locale: str) -> str | None:
         """The source locale this one is a variant of, if any."""
         return (self.data.get("variants") or {}).get(locale)

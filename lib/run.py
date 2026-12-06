@@ -224,8 +224,8 @@ def process(project, locale, l10n_root, source_root, args, log) -> dict:
         # trees.root, not l10n_root: partitions are written against the
         # paths a message key uses, which are relative to the locale tree.
         pass_ = llm_baseline.review(
-            project, locale, trees.root, source_root, l10n, trees,
-            only=args.partitions, log=log,
+            project, locale, trees.root, trees.source_root or source_root,
+            l10n, trees, only=args.partitions, log=log,
         )
         llm_findings = pass_.findings
         # Only the partitions that actually succeeded count as reviewed. No
@@ -500,7 +500,7 @@ def resolve_trees(project, args, log):
         log(f"cloning {cfg['url']} (sparse: {len(locales)} locales)")
         l10n_root = repos.ensure_clone(
             cfg["url"], cfg["branch"], os.path.join(work, "l10n"),
-            [f"/{loc}/" for loc in locales],
+            [f"/{project.locale_subpath(loc) or loc}/" for loc in locales],
         )
     return l10n_root, source_root
 
