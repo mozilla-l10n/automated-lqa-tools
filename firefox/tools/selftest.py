@@ -47,6 +47,11 @@ MUST_FIND = [
     # `capitalization: "lower"` against a term that selects on `case` and
     # `plural-form`, so "Nové" is followed by the capitalized form.
     ("cs", "term_params", "menu-file-new-ai-window"),
+    # A `[many]` variant. CLDR has the category for Czech decimals, Pontoon
+    # does not list it, and Pontoon's list takes precedence (lib/plurals.py).
+    # Pinned so the decision cannot be undone by accident: cs and sk carry
+    # about 150 of these each, reported as one systemic item per locale.
+    ("cs", "plurals", "login-list-count2"),
 ]
 
 FIXED_UPSTREAM = [
