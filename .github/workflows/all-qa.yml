@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       projects:
-        description: 'Comma-separated projects (firefox, android, focus_android, firefox_ios), or "all"'
+        description: 'Comma-separated projects (firefox, android, focus_android, firefox_ios, mozilla_accounts), or "all"'
         required: false
         default: 'all'
       locales:
@@ -61,7 +61,7 @@ jobs:
           NO_LLM: ${{ inputs.no_llm }}
         run: |
           set -euo pipefail
-          known="firefox android focus_android firefox_ios"
+          known="firefox android focus_android firefox_ios mozilla_accounts"
           requested="$(echo "$PROJECTS" | tr -d ' ')"
           if [ -z "$requested" ] || [ "$requested" = "all" ]; then
             selected="$known"

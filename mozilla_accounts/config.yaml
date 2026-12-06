@@ -1,0 +1,89 @@
+# Mozilla accounts l10n QA configuration.
+project: mozilla_accounts
+name: Mozilla accounts (sign-in, settings, emails, subscriptions)
+display_name: Mozilla accounts
+
+# Fluent, and the same shape as Firefox one level down: the reference and
+# every locale sit side by side under locale/, as locale/en/settings.ftl and
+# locale/it/settings.ftl, so matching on the path relative to each is enough.
+layout: mirrored
+
+repos:
+  l10n:
+    url: https://github.com/mozilla/fxa-content-server-l10n
+    branch: main
+    # Locale directories use underscores (pt_BR, es_ES, sv_SE), so `locales:`
+    # below holds Mozilla codes (pt-BR) and only the path is converted.
+    # Where both exist, the underscore directory is the one Pontoon writes:
+    # `sv`, `pt`, `fy` and `es` are touched only by the product's string
+    # merges, `sv_SE`, `pt_PT`, `fy_NL` and `es_ES` by Pontoon.
+    locale_path: "locale/{locale_underscore}"
+  # The same repository is its own reference: locale/en/ is the source.
+  source:
+    url: https://github.com/mozilla/fxa-content-server-l10n
+    branch: main
+    locale_path: "locale/en"
+
+extensions: [".ftl"]
+
+exclude: []
+
+llm:
+  model: claude-opus-5-5
+  # Explicit because Opus 5.5's default is `medium`, where Opus 5 ran at
+  # `high`. Read by the incremental reviewer and the auto-suggest fixer.
+  effort: medium
+  batch_size: 40
+  max_output_tokens: 16000
+  baseline_model: claude-opus-5-5
+  baseline_timeout_seconds: 3600
+
+# Checks this project runs, in report order. `term_params` is shared with
+# Firefox from lib/fluent_checks.py; everything else from lib/common_checks.py.
+# See tools/checks.py for what is deliberately absent and why.
+checks:
+  - variables
+  - term_params
+  - plurals
+  - markup
+  - ui_references
+  - typography
+
+check_overrides:
+  # branding.ftl is brand and product names, which are meant to stay as
+  # they are in en.
+  untranslated:
+    skip_paths:
+      - "branding.ftl"
+
+systemic_threshold: 25
+
+# A from-scratch review batches strings through the API. settings.ftl alone
+# holds about 1,300 messages, and with its translation beside it that is
+# more than one agent reads comfortably -- the same reason Firefox for
+# Android batches.
+baseline: batched
+
+# For --baseline-strategy agent: one partition per file, since the tree is
+# six files with no directories to split on. Without this every file would
+# fall into Firefox's default `other` bucket.
+partitions:
+  - name: settings
+    paths: ["settings.ftl"]
+  - name: auth
+    paths: ["auth.ftl", "react.ftl", "branding.ftl"]
+  - name: emails
+    paths: ["emails.ftl"]
+  - name: payments
+    paths: ["payments-next.ftl"]
+
+# Locales checked by this project. Adding a code here triggers a full
+# from-scratch baseline on the next run.
+locales:
+  - it
+
+# Where these strings live in Pontoon, for lib/suggest.py. The reference
+# path relative to locale/en/ is also the resource path.
+pontoon:
+  projects:
+    - slug: firefox-accounts
