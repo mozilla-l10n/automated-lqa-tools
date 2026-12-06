@@ -30,7 +30,7 @@ on:
         required: true
         default: 'all'
         type: choice
-        options: [all, firefox, android, focus_android, firefox_ios]
+        options: [all, firefox, android, focus_android, firefox_ios, mozilla_accounts]
       locales:
         description: 'Comma-separated locale codes, or "all"'
         required: true
@@ -73,7 +73,7 @@ jobs:
         # As each job does: suggestions waiting in an open pull request are
         # not on `main` yet, and count as already sent.
         run: |
-          for project in firefox android focus_android firefox_ios; do
+          for project in firefox android focus_android firefox_ios mozilla_accounts; do
             branch="l10n-suggestions/$project"
             if gh pr view "$branch" --json state --jq .state 2>/dev/null | grep -qx OPEN; then
               git fetch --depth 1 origin "$branch:refs/remotes/open/$project"
@@ -103,7 +103,8 @@ jobs:
           print("groups=" + ",".join(groups))
           product = os.environ["PRODUCT"]
           requested = os.environ["REQUESTED"].strip()
-          projects = (["firefox", "android", "focus_android", "firefox_ios"]
+          projects = (["firefox", "android", "focus_android", "firefox_ios",
+                       "mozilla_accounts"]
                       if product == "all" else [product])
           wanted = (None if not requested or requested == "all"
                     else [x.strip() for x in requested.split(",") if x.strip()])
@@ -198,6 +199,15 @@ jobs:
             firefox_ios)
               git clone --depth 1 --filter=blob:none \
                 https://github.com/mozilla-l10n/firefoxios-l10n work/l10n
+              ;;
+            mozilla_accounts)
+              # The en reference is locale/en/ in the same repository.
+              git clone --depth 1 --filter=blob:none \
+                https://github.com/mozilla/fxa-content-server-l10n work/l10n
+              ;;
+            *)
+              echo "::error::no checkout step for $PROJECT"
+              exit 1
               ;;
           esac
           [ -d work/source ] || ln -s l10n work/source
