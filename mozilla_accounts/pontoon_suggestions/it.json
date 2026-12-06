@@ -1,0 +1,240 @@
+{
+ "project": "mozilla_accounts",
+ "locale": "it",
+ "suggestions": [
+  {
+   "date": "2026-12-06",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "freeTrialEndingReminder-content-signature",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "freeTrialEndingReminder-content-signature"
+    ]
+   },
+   "fids": [
+    "144c39830351"
+   ],
+   "findings": [
+    "The email signature line starts with a lowercase article."
+   ],
+   "source": "The { $productName } team",
+   "original": "il team di { $productName }",
+   "text": "Il team di { $productName }",
+   "status": "pending",
+   "status_date": "2026-12-06",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-06",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "codes-reminder-description-create-codes",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "codes-reminder-description-create-codes"
+    ]
+   },
+   "fids": [
+    "cc0f44b3e0fb"
+   ],
+   "findings": [
+    "The verb after \"nel caso in cui\" is indicative (\"rimani\") where standard Italian needs the subjunctive."
+   ],
+   "source": "Create new backup authentication codes to help you get back into your account if you’re locked out.",
+   "original": "Genera nuovi codici di autenticazione di backup per poter accedere al tuo account nel caso in cui rimani bloccato fuori.",
+   "text": "Genera nuovi codici di autenticazione di backup per poter accedere al tuo account nel caso in cui rimanga bloccato fuori.",
+   "status": "pending",
+   "status_date": "2026-12-06",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-06",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "churn-cancel-flow-thanks-valued-subscriber",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "churn-cancel-flow-thanks-valued-subscriber"
+    ]
+   },
+   "fids": [
+    "3bfc56ddd718"
+   ],
+   "findings": [
+    "\"Grazie per\" is followed by a present infinitive, which is non-standard Italian."
+   ],
+   "source": "Thanks for using { $productName }!",
+   "original": "Grazie per utilizzare { $productName }.",
+   "text": "Grazie per aver utilizzato { $productName }.",
+   "status": "pending",
+   "status_date": "2026-12-06",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-06",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "footer-nav-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "footer-nav-label"
+    ]
+   },
+   "fids": [
+    "473143aff8a5"
+   ],
+   "findings": [
+    "The name of the footer navigation landmark is translated as \"footer image\" instead of \"footer\", and \"pié\" has the wrong accent."
+   ],
+   "source": "Footer",
+   "original": "Immagine di pié di pagina",
+   "text": "Piè di pagina",
+   "status": "pending",
+   "status_date": "2026-12-06",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-06",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "pair2-authority-timeout-and-cancel-sync-settings-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "pair2-authority-timeout-and-cancel-sync-settings-button"
+    ]
+   },
+   "fids": [
+    "3af4d4b6d783"
+   ],
+   "findings": [
+    "\"Sync\" is rendered as an imperative verb (\"Synchronize settings\") instead of naming the Sync feature's settings."
+   ],
+   "source": "Sync settings",
+   "original": "Sincronizza impostazioni",
+   "text": "Impostazioni di sincronizzazione",
+   "status": "pending",
+   "status_date": "2026-12-06",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-06",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "permissions-page-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "permissions-page-title"
+    ]
+   },
+   "fids": [
+    "dab9c3a58c5d"
+   ],
+   "findings": [
+    "\"Review permissions\" is translated as \"Permessi di revisione\" (\"revision permissions\") when it should tell the user to review the permissions."
+   ],
+   "source": "Review permissions",
+   "original": "Permessi di revisione",
+   "text": "Controlla i permessi",
+   "status": "pending",
+   "status_date": "2026-12-06",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-06",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "recent-activity-show-more-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "recent-activity-show-more-button"
+    ]
+   },
+   "fids": [
+    "fafa4d9a6646"
+   ],
+   "findings": [
+    "“Show more” is translated as “Mostra dettagli” (“Show details”), but the button shows more activity entries, not details."
+   ],
+   "source": "Show more",
+   "original": "Mostra dettagli",
+   "text": "Mostra altro",
+   "status": "pending",
+   "status_date": "2026-12-06",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-06",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "report-signin-link-damaged-page-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "report-signin-link-damaged-page-title"
+    ]
+   },
+   "fids": [
+    "f977445389e4"
+   ],
+   "findings": [
+    "The tab title reads as an instruction (“Report a non-working link”) instead of saying that the report link is damaged."
+   ],
+   "source": "Report link damaged",
+   "original": "Segnala link non funzionante",
+   "text": "Link di segnalazione danneggiato",
+   "status": "pending",
+   "status_date": "2026-12-06",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-06",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "signin-token-code-page-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "signin-token-code-page-title"
+    ]
+   },
+   "fids": [
+    "135af3b534b2"
+   ],
+   "findings": [
+    "The apostrophe in the elided article is missing, so the tab title reads \"laccesso\" instead of \"l’accesso\"."
+   ],
+   "source": "Confirm sign-in with email code",
+   "original": "Conferma laccesso con codice email",
+   "text": "Conferma l’accesso con codice email",
+   "status": "pending",
+   "status_date": "2026-12-06",
+   "comment": ""
+  }
+ ]
+}
