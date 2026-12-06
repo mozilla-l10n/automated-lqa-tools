@@ -1,8 +1,9 @@
 """Checks specific to Fluent and the legacy `.properties` files.
 
 Everything that reasons about messages in the abstract is in `lib/checks.py`.
-What is left here needs Fluent itself: terms and their parameters, access
-keys paired with a label attribute, and HTML markup embedded in values.
+What is left here is Firefox's own: access keys paired with a label
+attribute. Term parameters are Fluent rather than Firefox, and live in
+`lib/fluent_checks.py` because Mozilla accounts runs them too.
 
 Not run, and why -- checked against the repository rather than assumed:
 
@@ -22,75 +23,11 @@ from __future__ import annotations
 
 import re
 
-from moz.l10n.model import Expression, PatternMessage, SelectMessage
-
 import common_checks as common
+import fluent_checks
 from common_checks import Health, _mk, _message_vars, _selectors, _vars  # noqa: F401
 from findings import Finding
-
-def _term_calls(msg) -> dict[str, frozenset]:
-    """Term references and the parameter names each is called with."""
-    calls: dict[str, frozenset] = {}
-
-    def walk(pattern):
-        for part in pattern:
-            if isinstance(part, Expression) and isinstance(part.arg, str):
-                if part.arg.startswith("-"):
-                    calls[part.arg] = frozenset(part.options)
-
-    if isinstance(msg, PatternMessage):
-        walk(msg.pattern)
-    elif isinstance(msg, SelectMessage):
-        for variant in msg.variants.values():
-            walk(variant)
-    return calls
-
-
-def check_term_params(locale, l10n, source) -> list[Finding]:
-    """A term called with parameters its definition does not select on."""
-    out = []
-    term_selectors: dict[str, set[str]] = {}
-    for (file, mid), msg in l10n.items():
-        if not mid.startswith("-"):
-            continue
-        names: set[str] = set()
-        for raw in msg.raw.values():
-            names.update(_selectors(raw))
-        term_selectors.setdefault(mid, set()).update(names)
-
-    for key, msg in l10n.items():
-        for prop, raw in msg.raw.items():
-            for term, params in _term_calls(raw).items():
-                if not params:
-                    continue
-                known = term_selectors.get(term)
-                if known is None:
-                    continue  # term defined elsewhere/not parsed: do not guess
-                unused = set(params) - known
-                if not unused or not known:
-                    # A parameter a flat term ignores is harmless in Fluent
-                    # (confirmed in the Dutch review), so only flag it when
-                    # the term *does* select, on something else.
-                    continue
-                label = f"`{msg.id}`" + (f" (`.{prop}`)" if prop else "")
-                out.append(
-                    _mk(
-                        locale,
-                        msg,
-                        "A",
-                        "term_params",
-                        f"{label} calls `{term}` with {sorted(unused)}, but that term "
-                        f"selects on {sorted(known)}",
-                        current=msg.props.get(prop, ""),
-                        rationale=(
-                            "The term falls back to its catch-all variant, so the "
-                            "intended form is never selected."
-                        ),
-                        impact=1,
-                    )
-                )
-    return out
-
+from fluent_checks import _term_calls, check_term_params  # noqa: F401
 
 # Only attributes that carry a *visible* label, because an access key is
 # underlined in one and is meaningless without one.
@@ -180,7 +117,7 @@ def check_accesskeys(locale, l10n, source) -> list[Finding]:
 
 CHECKS = {
     **common.CHECKS,
-    "term_params": lambda c: check_term_params(c.locale, c.l10n, c.source),
+    **fluent_checks.CHECKS,
     "accesskey": lambda c: check_accesskeys(c.locale, c.l10n, c.source),
 }
 
