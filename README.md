@@ -24,6 +24,7 @@ reports/it/android.md
 | [`android/`](android/) | Firefox for Android, and the Android Components it is built on | [README](android/README.md) · [reports](reports/android.md) |
 | [`focus_android/`](focus_android/) | Focus for Android | [README](focus_android/README.md) · [reports](reports/focus_android.md) |
 | [`firefox_ios/`](firefox_ios/) | Firefox for iOS | [README](firefox_ios/README.md) · [reports](reports/firefox_ios.md) |
+| [`mozilla_accounts/`](mozilla_accounts/) | Mozilla accounts: sign-in, settings, emails, subscriptions | [README](mozilla_accounts/README.md) · [reports](reports/mozilla_accounts.md) |
 
 Each has its own workflow and opens its own pull request, so a reviewer only
 sees the project they work on.

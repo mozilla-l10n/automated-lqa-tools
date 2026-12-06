@@ -1,9 +1,9 @@
 # Working in this repository
 
 LLM-assisted localization QA. `lib/` is the pipeline; each project directory
-(`firefox/`, `android/`, `focus_android/`, `firefox_ios/`) holds only what
-differs. Read `README.md` first for the shape of a run, then the project's
-own README.
+(`firefox/`, `android/`, `focus_android/`, `firefox_ios/`,
+`mozilla_accounts/`) holds only what differs. Read `README.md` first for
+the shape of a run, then the project's own README.
 
 ## Commands
 
@@ -20,16 +20,17 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python lib/run.py --project android --locale it \
     --l10n-dir ~/github/android-l10n --source-dir ~/github/android-l10n
 
-# the tests — run all four after touching anything in lib/
+# the tests — run all five after touching anything in lib/
 .venv/bin/python firefox/tools/selftest.py
 .venv/bin/python android/tools/selftest.py
 .venv/bin/python focus_android/tools/selftest.py
 .venv/bin/python firefox_ios/tools/selftest.py
+.venv/bin/python mozilla_accounts/tools/selftest.py
 ```
 
 Local clones are used exactly as they are on disk; nothing is fetched. Pull
-them yourself. Android, Focus and iOS pass the same path twice: the
-repository is its own reference.
+them yourself. Android, Focus, iOS and Mozilla accounts pass the same
+path twice: the repository is its own reference.
 
 ## The rule that matters most
 

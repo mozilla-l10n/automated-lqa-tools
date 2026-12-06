@@ -5,7 +5,10 @@ Two shapes so far, and they are genuinely different.
 **mirrored** -- Firefox. Two repositories with identical relative paths:
 ``firefox-l10n/<locale>/browser/browser/appmenu.ftl`` against
 ``firefox-l10n-source/browser/browser/appmenu.ftl``. Walking both trees and
-matching on the relative path is enough.
+matching on the relative path is enough. The reference may also be a
+subdirectory, named by ``repos.source.locale_path``: Mozilla accounts keeps
+``locale/en/settings.ftl`` beside ``locale/it/settings.ftl`` in one
+repository, which is the same shape with both trees one level down.
 
 **xliff** -- firefoxios-l10n. One file per locale, and each trans-unit
 carries the English and the translation together, so there is no second
@@ -46,6 +49,9 @@ import parse
 class Trees:
     # Directory the `file` keys and `locale_paths` are relative to.
     root: str = ""
+    # Same, for the reference side, where it is not simply the directory the
+    # caller passed in. Read by the baseline, which hands an agent real paths.
+    source_root: str = ""
     l10n: dict = field(default_factory=dict)
     source: dict = field(default_factory=dict)
     l10n_files: set = field(default_factory=set)
@@ -95,10 +101,13 @@ def load(project, locale: str, l10n_root: str, source_root: str) -> Trees:
 
 def _mirrored(project, locale, l10n_root, source_root) -> Trees:
     tree = os.path.join(l10n_root, project.locale_subpath(locale))
+    if project.source_subpath():
+        source_root = os.path.join(source_root, project.source_subpath())
     errors: dict = {}
     source_errors: dict = {}
     return Trees(
         root=tree,
+        source_root=source_root,
         l10n=parse.parse_tree(tree, project.extensions, project.exclude, errors),
         source=parse.parse_tree(
             source_root, project.extensions, project.exclude, source_errors

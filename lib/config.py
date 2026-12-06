@@ -53,7 +53,26 @@ class Project:
         return dict(self.data.get("llm", {}))
 
     def locale_subpath(self, locale: str) -> str:
-        return self.data["repos"]["l10n"]["locale_path"].format(locale=locale)
+        """Where a locale's tree sits in the localization repository.
+
+        ``{locale}`` is the Mozilla code as configured (``pt-BR``);
+        ``{locale_underscore}`` is the same code with underscores
+        (``pt_BR``), which is how fxa-content-server-l10n names its
+        directories. Everything else -- state, reports, Pontoon -- keeps
+        the Mozilla code; only the path on disk changes.
+        """
+        return self.data["repos"]["l10n"]["locale_path"].format(
+            locale=locale, locale_underscore=locale.replace("-", "_"),
+        )
+
+    def source_subpath(self) -> str:
+        """Where the reference tree sits inside the source repository.
+
+        Empty for Firefox, whose reference is a repository of its own;
+        ``locale/en`` for Mozilla accounts, whose reference sits beside the
+        locales. Only the mirrored layout reads it.
+        """
+        return (self.data["repos"].get("source") or {}).get("locale_path", "")
 
     def variant_of(self, locale: str) -> str | None:
         """The source locale this one is a variant of, if any."""

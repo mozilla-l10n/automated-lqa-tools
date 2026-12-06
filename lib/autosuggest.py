@@ -78,7 +78,7 @@ from llm_incremental import _call, _close, language_of  # noqa: E402
 from moz.l10n.model import PatternMessage  # noqa: E402
 from moz.l10n.resource import serialize_resource  # noqa: E402
 
-PROJECTS = ("android", "firefox", "firefox_ios", "focus_android")
+PROJECTS = ("android", "firefox", "firefox_ios", "focus_android", "mozilla_accounts")
 BATCH_SIZE = 10
 # Model batches for one locale are asked concurrently. Only the Anthropic API
 # sees this: the answers are handled in batch order afterwards, and Pontoon is
