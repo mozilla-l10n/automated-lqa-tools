@@ -84,6 +84,10 @@ locales:
 
 # Where these strings live in Pontoon, for lib/suggest.py. The reference
 # path relative to locale/en/ is also the resource path.
+#
+# The slug is `mozilla-accounts`. The old `firefox-accounts` (still linked
+# from the repository's README) only redirects for pages: the API answers
+# 404 for every entity under it, and a suggestions run sends nothing.
 pontoon:
   projects:
-    - slug: firefox-accounts
+    - slug: mozilla-accounts

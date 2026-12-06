@@ -10,7 +10,7 @@ emails the service sends, and the subscription and payment pages.
 | Format | Fluent — six files per locale under `locale/<code>/` |
 | Source | `locale/en/` in the same repository |
 | Locales checked | 1 — it (from [`config.yaml`](config.yaml)) |
-| Pontoon | [`firefox-accounts`](https://pontoon.mozilla.org/projects/firefox-accounts/) |
+| Pontoon | [`mozilla-accounts`](https://pontoon.mozilla.org/projects/mozilla-accounts/) |
 | Workflow | **Actions → Mozilla accounts l10n QA** |
 
 Results arrive as a pull request on `l10n-qa/mozilla_accounts`, separate
