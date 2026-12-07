@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 41 of 2,675 |
+| **Strings reviewed this run** | 11 of 2,674 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,31 +18,13 @@ Also for tr: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `mozac_menu_customize_item_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-tr/strings.xml` — The Turkish uses the wrong case ending: it says the item was hidden "in the menu" (locative) when it should say "from the menu" (ablative).
-    - Current: `%1$s menüde gizlendi`
-    - Source: `%1$s hidden from menu`
-    - Suggest: `%1$s menüden gizlendi`
-    - The source says "hidden from menu", meaning the item was taken out of the menu and moved to the Hidden items area. That takes the ablative "menüden". The locative "menüde" means "hidden in the menu", which is the wrong case and blurs what happened.
+_No new findings._
 
-### ✅ Fixed since the last run (3)
+### ✅ Fixed since the last run (0)
 
-- `mozac_lib_send_crash_report_in_progress` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-tr/strings.xml` — `mozac_lib_send_crash_report_in_progress` uses a straight apostrophe
-    - Current: `Çökme raporu %1$s'ya gönderiliyor`
-    - Source: `Sending crash report to %1$s`
-    - Suggest: `%1$s’ya`
-    - The tree uses ’ 147 times against 1 straight.
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
-    - Current: `Web adresi "https://" veya "http://" içermelidir`
-    - Source: `Web address must contain “https://” or “http://”`
-    - Suggest: `Web adresi “https://” veya “http://” içermelidir`
-    - The locale's quote convention is `curly-double` (19 occurrences).
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
-    - Current: `Ana menüden "Çık"ı seçtiğinizde gezinti verilerini otomatik olarak siler`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - Suggest: `“Çık”ı`
-    - The locale's quote convention is `curly-double` (19 occurrences).
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -52,9 +34,16 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (2)
 
-_Nothing retired._
+- `mozac_feature_passwords_importer_dialog_description` — `mozilla-mobile/android-components/components/feature/password-importer/src/main/res/values/strings.xml` — "It should only take a few seconds" is translated as a definite statement, dropping the hedge "should only".
+    - Current: `İşlem birkaç saniye sürecek.`
+    - Suggest: `İşlem yalnızca birkaç saniye sürmeli.`
+    - The source expresses an estimate ("should only take"), not a certainty.
+- `browser_menu_recommended_extensions_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "More info" is rendered as an imperative "Get more info" instead of a noun phrase.
+    - Current: `Daha fazla bilgi al`
+    - Suggest: `Daha fazla bilgi`
+    - The source is a noun phrase label/content description "More info"; "Daha fazla bilgi al" adds the verb "al" (get), changing it into a command.
 
 ---
 
@@ -62,8 +51,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,675 |
+| Files | 43 |
+| Strings | 2,674 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -103,14 +92,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (119)
+## 3. Open findings (117)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 68 |
-| 3 | Degraded language (grammar, spelling, terminology) | 50 |
+| 3 | Degraded language (grammar, spelling, terminology) | 48 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -159,11 +148,6 @@ _Nothing in this category._
     - Source: `Dismiss find in page`
     - Suggest: `Sayfada bul özelliğini kapat`
     - The source refers to dismissing the "find in page" feature, which is translated elsewhere in this file as "Sayfada bul"; "Sayfa bulmayı" means "finding a page".
-- `mozac_feature_passwords_importer_dialog_description` — `mozilla-mobile/android-components/components/feature/password-importer/src/main/res/values-tr/strings.xml` — "It should only take a few seconds" is translated as a definite statement, dropping the hedge "should only".
-    - Current: `İşlem birkaç saniye sürecek.`
-    - Source: `Keep this screen open. It should only take a few seconds.`
-    - Suggest: `İşlem yalnızca birkaç saniye sürmeli.`
-    - The source expresses an estimate ("should only take"), not a certainty.
 - `mozac_feature_prompts_identity_credentials_continue` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-tr/strings.xml` — "Continue" translated as "İleri" (Next) instead of "Devam".
     - Current: `İleri`
     - Source: `Continue`
@@ -254,11 +238,6 @@ _Nothing in this category._
     - Source: `Close custom tab menu sheet`
     - Suggest: `Özel sekme menüsü sayfasını kapat`
     - The source describes closing the bottom-sheet of the custom tab menu; the translation drops "sheet", which the screen reader description needs to identify the control.
-- `browser_menu_recommended_extensions_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "More info" is rendered as an imperative "Get more info" instead of a noun phrase.
-    - Current: `Daha fazla bilgi al`
-    - Source: `More info`
-    - Suggest: `Daha fazla bilgi`
-    - The source is a noun phrase label/content description "More info"; "Daha fazla bilgi al" adds the verb "al" (get), changing it into a command.
 - `browser_menu_try_a_recommended_extension_description` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — Singular "a recommended extension" is translated as plural "önerilen uzantıları".
     - Current: `Önerilen uzantıları deneyin`
     - Source: `Try a recommended extension`
@@ -419,7 +398,17 @@ _Nothing in this category._
     - Source: `Firefox will improve features, performance, and stability between updates. Changes applied remotely.`
     - Suggest: `Firefox, güncellemeler arasında özellikleri`
     - The source says improvements happen between updates (remotely, without an update), whereas the target says they happen with each update — the opposite point.
-- _…and 16 more; see `state/` for the full list._
+- `saved_login_clear_hostname` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "Clear hostname" is translated as "Sunucuyu temizle" (clear the server), losing the "hostname" field meaning.
+    - Current: `Sunucuyu temizle`
+    - Source: `Clear hostname`
+    - Suggest: `Sunucu adını temizle`
+    - The button clears the hostname field; "Sunucu" means server, not hostname, and is inconsistent with the sibling strings that name the field (e.g. "Kullanıcı adını temizle").
+- `saved_login_hostname_required` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "Hostname" is rendered as "Sunucu" (server) instead of host/site name.
+    - Current: `Sunucu gereklidir`
+    - Source: `Hostname required`
+    - Suggest: `Sunucu adı gereklidir`
+    - The source refers to the hostname field; "Sunucu" means "server", losing the "name" component and misnaming the field.
+- _…and 14 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 

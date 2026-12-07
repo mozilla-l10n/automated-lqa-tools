@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 38 of 2,675 |
+| **Strings reviewed this run** | 12 of 2,674 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,22 +18,17 @@ Also for es-AR: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `ip_protection_settings_message_gpi_reset_upsell_message` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the formal usted imperative instead of es-AR voseo.
-    - Current: `Active la VPN`
-    - Source: `Turn on VPN for an extra privacy boost, free every month.`
-    - Suggest: `Activá la VPN`
-    - The es-AR locale addresses the user with voseo (e.g. "Cambiá", "Ingresá" in this same batch); "Active" is the usted form and breaks the established register.
-- `ip_protection_settings_message_gpi_upsell_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the formal usted imperative instead of es-AR voseo.
-    - Current: `Aumente el límite`
-    - Source: `Boost your VPN data limit to %1$s GB`
-    - Suggest: `Aumentá el límite`
-    - The es-AR locale addresses the user with voseo (e.g. "Cambiá", "Ingresá"); "Aumente" is the usted form and breaks the established register.
+_No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `create_collection_deselect_all` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "Dejar deseleccionar todo" is ungrammatical for "Deselect all".
+    - Current: `Dejar deseleccionar todo`
+    - Source: `Deselect all`
+    - Suggest: `Deseleccionar todo`
+    - The source is a simple button label "Deselect all"; the extra verb "Dejar" makes the phrase ungrammatical and changes the meaning.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -53,8 +48,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,675 |
+| Files | 43 |
+| Strings | 2,674 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -93,14 +88,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (103)
+## 3. Open findings (102)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 41 |
-| 3 | Degraded language (grammar, spelling, terminology) | 62 |
+| 3 | Degraded language (grammar, spelling, terminology) | 61 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -377,11 +372,6 @@ _Nothing in this category._
     - Source: `Live page`
     - Suggest: `Página actual`
     - Spanish requires the accent on "Página"; "Pagina" is a different word/misspelling.
-- `create_collection_deselect_all` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "Dejar deseleccionar todo" is ungrammatical for "Deselect all".
-    - Current: `Dejar deseleccionar todo`
-    - Source: `Deselect all`
-    - Suggest: `Deseleccionar todo`
-    - The source is a simple button label "Deselect all"; the extra verb "Dejar" makes the phrase ungrammatical and changes the meaning.
 - `debug_drawer_tab_tools_tab_count_active` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Gender inconsistency: "Activo" is masculine while the parallel tab-count labels use feminine ("Inactiva", "Privada") agreeing with "pestaña".
     - Current: `Activo`
     - Source: `Active`
@@ -661,8 +651,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (7)
+### Fixed to date (8)
 
+- `create_collection_deselect_all` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-07
 - `mozac_browser_errorpages_httpsonly_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rAR/strings.xml` — fixed 2026-10-18
 - `mozac_feature_pwa_site_controls_notification_text` — `mozilla-mobile/android-components/components/feature/pwa/src/main/res/values-es-rAR/strings.xml` — fixed 2026-10-18
 - `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-10-18

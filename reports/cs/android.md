@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 40 of 2,675 |
+| **Strings reviewed this run** | 7 of 2,670 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -44,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,675 |
-| Missing strings | 0 |
+| Files | 43 |
+| Strings | 2,670 |
+| Missing strings | 4 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,7 +62,11 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**4 strings** are not translated yet, concentrated in:
+
+- `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — 4
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 

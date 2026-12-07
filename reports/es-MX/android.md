@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 23 of 2,528 |
+| **Strings reviewed this run** | 151 of 2,670 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,28 @@ Also for es-MX: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (4)
 
-_No new findings._
+- `preferences_enable_sync_summary_sync_disabled_2` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — Summary shown when sync is off says the device syncs the account's saved data, instead of saying it is using saved data from the account.
+    - Current: `Sincroniza los datos guardados en tu cuenta.`
+    - Source: `Using saved data in your account.`
+    - Suggest: `Usando los datos guardados en tu cuenta.`
+    - The source "Using saved data in your account" appears when sync is off and explains where the data comes from. The translation uses the imperative/third-person "Sincroniza" ("Syncs/Sync the saved data"), which tells the user syncing is taking place, or asks them to do it, while the toggle is off.
+- `search_bar_with_lens_widget_description` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — Comma before "y" at the end of a list, which Spanish punctuation doesn't use.
+    - Current: `por imagen, y por voz`
+    - Source: `Search bar with image, private and voice search`
+    - Suggest: `por imagen y por voz`
+    - In Spanish the last item in a simple list is joined by "y" with no comma before it, so the serial comma here is a punctuation error.
+- `move_last_tab_and_delete_group_confirmation_dialog_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — "ultima" is missing its written accent.
+    - Current: `ultima`
+    - Source: `Move the last tab from %s?`
+    - Suggest: `última`
+    - "Última" is written with an accent in Spanish. Without it, the word is misspelled.
+- `move_last_tab_and_delete_group_confirmation_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — The verb needs the reflexive "se": the tab moves ("se moverá"), it doesn't move something else.
+    - Current: `Esta pestaña moverá al grupo`
+    - Source: `This tab will move to %1$s. %2$s will be deleted because it will be empty.`
+    - Suggest: `Esta pestaña se moverá al grupo`
+    - "Mover" used without "se" means to move something else, so the sentence reads as the tab moving an unnamed object. The source means "This tab will move to %1$s", which in Spanish needs "se moverá".
 
 ### ✅ Fixed since the last run (0)
 
@@ -44,9 +63,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,528 |
-| Missing strings | 147 |
+| Files | 43 |
+| Strings | 2,670 |
+| Missing strings | 4 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,12 +81,9 @@ _Nothing retired._
 
 ### Completeness
 
-**147 strings** are not translated yet, concentrated in:
+**4 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — 114
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-es-rMX/strings.xml` — 23
-- `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — 9
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-es-rMX/strings.xml` — 1
+- `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — 4
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -79,11 +95,11 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 22 | **curly-double** |
+| quotes | `curly-double` 32 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
-| inverted marks | `open-question` 109, `open-exclamation` 29 | **open-question** |
-| register | `informal` 184, `formal` 12 | **informal** |
+| inverted marks | `open-question` 112, `open-exclamation` 29 | **open-question** |
+| register | `informal` 197, `formal` 13 | **informal** |
 
 ---
 
@@ -93,15 +109,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (130)
+## 3. Open findings (134)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 75 |
-| 3 | Degraded language (grammar, spelling, terminology) | 53 |
-| 4 | Cosmetic (typography, spacing) | 2 |
+| 2 | Wrong content (says something other than the English) | 76 |
+| 3 | Degraded language (grammar, spelling, terminology) | 55 |
+| 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -409,7 +425,7 @@ _Nothing in this category._
     - Source: `Known Fingerprinters`
     - Suggest: `Detectores de huellas digitales conocidos`
     - Fingerprinters are scripts/entities that perform digital fingerprinting; "huellas dactilares" (physical fingerprints) names the wrong thing.
-- _…and 18 more; see `state/` for the full list._
+- _…and 19 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -488,6 +504,16 @@ _Nothing in this category._
     - Source: `Enable telemetry to send data.`
     - Suggest: `Habilita la telemetría para enviar datos.`
     - The source "Enable telemetry to send data." is an instruction to the user shown in a snackbar; es-MX uses the informal imperative for user instructions.
+- `move_last_tab_and_delete_group_confirmation_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — The verb needs the reflexive "se": the tab moves ("se moverá"), it doesn't move something else.
+    - Current: `Esta pestaña moverá al grupo`
+    - Source: `This tab will move to %1$s. %2$s will be deleted because it will be empty.`
+    - Suggest: `Esta pestaña se moverá al grupo`
+    - "Mover" used without "se" means to move something else, so the sentence reads as the tab moving an unnamed object. The source means "This tab will move to %1$s", which in Spanish needs "se moverá".
+- `move_last_tab_and_delete_group_confirmation_dialog_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — "ultima" is missing its written accent.
+    - Current: `ultima`
+    - Source: `Move the last tab from %s?`
+    - Suggest: `última`
+    - "Última" is written with an accent in Spanish. Without it, the word is misspelled.
 - `nova_onboarding_customize_prompt_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — "navegadas" is a misspelling of the verb form "navegabas".
     - Current: `mientras navegadas por la web`
     - Source: `{$quantity ->} [one] %1$s blocked %2$,d tracker while you roamed the web. [other] %1$s blocked %2$,d trackers while you roamed the web.`
@@ -679,6 +705,11 @@ _Nothing in this category._
     - Source: `1× (Default)`
     - Suggest: `1×`
     - The source uses the multiplication sign × ("1×"). The translation uses a capital letter X instead.
+- `search_bar_with_lens_widget_description` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — Comma before "y" at the end of a list, which Spanish punctuation doesn't use.
+    - Current: `por imagen, y por voz`
+    - Source: `Search bar with image, private and voice search`
+    - Suggest: `por imagen y por voz`
+    - In Spanish the last item in a simple list is joined by "y" with no comma before it, so the serial comma here is a punctuation error.
 
 ---
 

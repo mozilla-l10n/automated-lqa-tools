@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 54 of 2,675 |
+| **Strings reviewed this run** | 1 of 2,664 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,73 +22,9 @@ Also for pl: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 _No new findings._
 
-### ✅ Fixed since the last run (13)
+### ✅ Fixed since the last run (0)
 
-- `mozac_feature_addons_extension_failed_to_install_network_error` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-pl/strings.xml` — Source says the extension could not be downloaded, but the translation says it could not be installed.
-    - Current: `Nie udało się zainstalować tego rozszerzenia z powodu błędu połączenia.`
-    - Source: `This extension could not be downloaded because of a connection failure.`
-    - Suggest: `Nie udało się pobrać tego rozszerzenia z powodu błędu połączenia.`
-    - en-US: "This extension could not be downloaded because of a connection failure." — "downloaded" (pobrane), not "installed".
-- `mozac_feature_addons_optional_permissions_with_data_collection_dialog_title` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-pl/strings.xml` — "additional settings" is rendered as "nowe ustawienia" (new settings) instead of "dodatkowe ustawienia".
-    - Current: `prosi o nowe ustawienia`
-    - Source: `%1$s requests additional settings`
-    - Suggest: `prosi o dodatkowe ustawienia`
-    - The source says "additional settings"; the parallel string uses "dodatkowe" for "additional", so "nowe" (new) changes the meaning and is inconsistent.
-- `bookmark_item_menu_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — Singular "Item Menu" rendered as plural "Menu elementów" instead of "Menu elementu".
-    - Current: `Menu elementów „%s”`
-    - Source: `Item Menu for %s`
-    - Suggest: `Menu elementu „%s”`
-    - The source refers to the overflow menu of a single bookmark or folder item (%s is one item's name), so the genitive singular "elementu" is required.
-- `delete_language_file_dialog_title` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — Placeholder %1$s is the language name, but the Polish text renders it as an unnamed "this language" plus size, losing the language name reference.
-    - Current: `Czy usunąć ten język (%1$s – %2$s)?`
-    - Source: `Delete %1$s (%2$s)?`
-    - Suggest: `Czy usunąć język %1$s (%2$s)?`
-    - Per the developer comment %1$s is the language name (e.g. "Spanish") and %2$s the file size; the translation says "delete this language (Spanish – 5 MB)", changing the sentence structure and implying the placeholders are of the same kind.
-- `felt_privacy_info_card_subtitle_link_text` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — Missing comma before the subordinate clause in "Kto może zobaczyć co robię?".
-    - Current: `Kto może zobaczyć co robię?`
-    - Source: `Who might be able to see my activity?`
-    - Suggest: `Kto może zobaczyć, co robię?`
-    - Polish punctuation requires a comma before the subordinate clause introduced by "co".
-- `nova_onboarding_sync_subtitle` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — Idiom misspelled: "w mgnieniu okna" instead of "w mgnieniu oka".
-    - Current: `w mgnieniu okna`
-    - Source: `Grab bookmarks, passwords, and more on any device in a snap. Your personal data stays safe and secure with encryption.`
-    - Suggest: `w mgnieniu oka`
-    - The Polish idiom for "in a snap" is "w mgnieniu oka"; "okna" (of the window) is a typo producing nonsense.
-- `onboarding_preferences_dialog_usage_data_description_2` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — Case agreement error: "sposobu" should be "sposobie" to match the locative series after "o".
-    - Current: `Informacje o Twoim urządzeniu, konfiguracji sprzętowej i sposobu korzystania z Firefoksa`
-    - Source: `Data about your device, hardware configuration, and how you use Firefox helps improve features, performance, and stability for everyone.`
-    - Suggest: `Informacje o Twoim urządzeniu, konfiguracji sprzętowej i sposobie korzystania z Firefoksa`
-    - The enumeration after the preposition "o" requires the locative case (urządzeniu, konfiguracji, sposobie), not the genitive "sposobu".
-- `preferences_inactive_tabs_title` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — Missing comma closing the relative clause before the predicate.
-    - Current: `Karty, których nie odwiedzono od dwóch tygodni są przenoszone`
-    - Source: `Tabs you haven’t viewed for two weeks get moved to the inactive section.`
-    - Suggest: `Karty, których nie odwiedzono od dwóch tygodni, są przenoszone`
-    - Polish punctuation requires the subordinate clause to be closed with a comma before "są przenoszone".
-- `preferences_marketing_data_description_4` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — The phrase "with Mozilla’s marketing technology partners" is attached to "that you use it", making it read "that you use it with Mozilla's partners".
-    - Current: `Podziel się informacją, skąd wiesz o Firefoksie i że go używasz z partnerami technologii marketingowych Mozilli.`
-    - Source: `Share how you discovered Firefox and that you use it with Mozilla’s marketing technology partners.`
-    - Suggest: `Podziel się z partnerami technologii marketingowych Mozilli informacją, skąd wiesz o Firefoksie i że go używasz.`
-    - In the source the sharing is done with Mozilla's marketing technology partners; the Polish word order makes it say the user uses Firefox together with those partners.
-- `settings_search_title` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — "Search settings" (verb, i.e. search through settings) is rendered as "Ustawienia wyszukiwania" (search settings as a noun phrase), the wrong meaning.
-    - Current: `Ustawienia wyszukiwania`
-    - Source: `Search settings`
-    - Suggest: `Przeszukaj ustawienia`
-    - The developer comment explicitly states "Search" is a verb here — the screen lets users search through settings, not configure search. The current text duplicates search_settings_menu_item ("Ustawienia wyszukiwania").
-- `tab_group_color_purple` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — "Purple" is translated as "Purpurowy" instead of "Fioletowy".
-    - Current: `Purpurowy`
-    - Source: `Purple`
-    - Suggest: `Fioletowy`
-    - Polish "purpurowy" denotes a crimson/dark red hue; the standard equivalent of English "purple" is "fioletowy". Colour labels are used for accessibility, so naming the wrong colour is misleading.
-- `wallpapers_onboarding_dialog_title_text` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — Wrong case after "Wypróbuj": should be genitive singular "odrobinę koloru" (accusative) rather than plural/genitive "odrobiny".
-    - Current: `Wypróbuj odrobiny koloru`
-    - Source: `Try a splash of color`
-    - Suggest: `Wypróbuj odrobinę koloru`
-    - "Wypróbuj" takes the accusative: "odrobinę koloru". "odrobiny" is ungrammatical here.
-- `webcompat_reporter_problem_description_placeholder_text_2` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — "Co powinno się było stać?" is an awkward/incorrect rendering of "What did you expect to happen?".
-    - Current: `Co powinno się było stać?`
-    - Source: `What happened? What did you expect to happen? Please provide steps to reproduce the issue.`
-    - Suggest: `Czego oczekiwano? / Co powinno się stać?`
-    - The source asks what the user expected; the Polish double past construction "powinno się było stać" is grammatically clumsy and shifts meaning.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -108,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,675 |
-| Missing strings | 0 |
+| Files | 43 |
+| Strings | 2,664 |
+| Missing strings | 10 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -126,7 +62,12 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**10 strings** are not translated yet, concentrated in:
+
+- `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — 8
+- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-pl/strings.xml` — 2
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -139,7 +80,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | quotes | `polish-double` 109 | **polish-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2, `en` 3 | _mixed_ |
-| nbsp | `total` 752, `before-punctuation` 29 | **total** |
+| nbsp | `total` 751, `before-punctuation` 29 | **total** |
 | register | `informal` 11 | **informal** |
 
 ---

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 2,559 |
+| **Strings reviewed this run** | 59 of 2,604 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,39 @@ Also for vi: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `mozac_menu_customize_section_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-vi/strings.xml` — The opening curly quote before the section name placeholder is missing, so the quotes are unbalanced.
+    - Current: `Phần %1$s” đã bị xoá`
+    - Source: `Section “%1$s” removed`
+    - Suggest: `Phần “%1$s” đã bị xoá`
+    - The source wraps the section name in paired curly quotes (“%1$s”), and the sibling strings in this file do the same. Only the closing quote is present here.
+- `mozac_feature_prompts_edit_credit_card_number_error` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-vi/strings.xml` — The word for "card" is misspelled as "thể" instead of "thẻ".
+    - Current: `Nhập số thể hợp lệ`
+    - Source: `Enter a valid card number`
+    - Suggest: `Nhập số thẻ hợp lệ`
+    - The source says "card number", which is "số thẻ" in Vietnamese, the same as in the Card Number label. "Thể" has the wrong tone mark and means something unrelated, such as "body/form" or "can".
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (4)
 
-_Nothing was fixed._
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — This string uses straight double quotes, but the locale convention (and the source) uses curly double quotes.
+    - Current: `"https://" hoặc "http://"`
+    - Source: `Web address must contain “https://” or “http://”`
+    - Suggest: `“https://” hoặc “http://”`
+    - The en-US string uses curly quotes “…”, and the vi tree's established convention is curly double quotes.
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
+    - Current: `Địa chỉ trang web phải chứa "https://" hoặc "http://"`
+    - Source: `Web address must contain “https://” or “http://”`
+    - The locale's quote convention is `curly-double` (13 occurrences).
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
+    - Current: `Tự động xóa dữ liệu duyệt khi bạn chọn "Thoát" từ menu chính`
+    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
+    - The locale's quote convention is `curly-double` (13 occurrences).
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — Straight double quotes used around “Thoát” instead of the locale's curly double quotes.
+    - Current: `"Thoát"`
+    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
+    - Suggest: `“Thoát”`
+    - The vi convention is curly double quotes, and the en-US source also uses curly quotes around “Quit”.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -44,9 +70,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,559 |
-| Missing strings | 116 |
+| Files | 43 |
+| Strings | 2,604 |
+| Missing strings | 70 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -58,17 +84,13 @@ _Nothing retired._
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 2 |
+| Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
-**116 strings** are not translated yet, concentrated in:
+**70 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — 62
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-vi/strings.xml` — 34
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-vi/strings.xml` — 18
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-vi/strings.xml` — 1
-- `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-vi/strings.xml` — 1
+- `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — 70
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -80,7 +102,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 13, `straight-double` 2 | **curly-double** |
+| quotes | `curly-double` 22 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 3 | **em** |
 
@@ -92,7 +114,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (50)
+## 3. Open findings (48)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -113,8 +135,8 @@ _Also listed under their own category below._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 27 |
-| 3 | Degraded language (grammar, spelling, terminology) | 17 |
-| 4 | Cosmetic (typography, spacing) | 6 |
+| 3 | Degraded language (grammar, spelling, terminology) | 18 |
+| 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -290,6 +312,11 @@ _Nothing in this category._
     - Source: `Reminder: %1$s is still using your microphone and camera. Tap to open the tab.`
     - Suggest: `Nhắc nhở`
     - "Reminder" is "Nhắc nhở" in Vietnamese, as in the sibling microphone string. "Nhăc" without the tone mark is not a real word.
+- `mozac_feature_prompts_edit_credit_card_number_error` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-vi/strings.xml` — The word for "card" is misspelled as "thể" instead of "thẻ".
+    - Current: `Nhập số thể hợp lệ`
+    - Source: `Enter a valid card number`
+    - Suggest: `Nhập số thẻ hợp lệ`
+    - The source says "card number", which is "số thẻ" in Vietnamese, the same as in the Card Number label. "Thể" has the wrong tone mark and means something unrelated, such as "body/form" or "can".
 - `automotive_authentication_setup_dialog_title` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — The word for "sensitive" is misspelled as "nhảy cảm" instead of "nhạy cảm".
     - Current: `nhảy cảm`
     - Source: `Secure your sensitive data`
@@ -351,29 +378,16 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — This string uses straight double quotes, but the locale convention (and the source) uses curly double quotes.
-    - Current: `"https://" hoặc "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - Suggest: `“https://” hoặc “http://”`
-    - The en-US string uses curly quotes “…”, and the vi tree's established convention is curly double quotes.
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
-    - Current: `Địa chỉ trang web phải chứa "https://" hoặc "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - The locale's quote convention is `curly-double` (13 occurrences).
+- `mozac_menu_customize_section_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-vi/strings.xml` — The opening curly quote before the section name placeholder is missing, so the quotes are unbalanced.
+    - Current: `Phần %1$s” đã bị xoá`
+    - Source: `Section “%1$s” removed`
+    - Suggest: `Phần “%1$s” đã bị xoá`
+    - The source wraps the section name in paired curly quotes (“%1$s”), and the sibling strings in this file do the same. Only the closing quote is present here.
 - `microsurvey_uninstall_survey_title` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — There appear to be stray zero-width characters between "kiến" and "phản hồi".
     - Current: `Ý kiến ​​phản hồi`
     - Source: `Your feedback matters. Why are you uninstalling?`
     - Suggest: `Ý kiến phản hồi`
     - Invisible zero-width characters seem to sit next to the space, probably left over from a paste. They can affect line wrapping and screen readers. A single normal space is enough.
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
-    - Current: `Tự động xóa dữ liệu duyệt khi bạn chọn "Thoát" từ menu chính`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - The locale's quote convention is `curly-double` (13 occurrences).
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — Straight double quotes used around “Thoát” instead of the locale's curly double quotes.
-    - Current: `"Thoát"`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - Suggest: `“Thoát”`
-    - The vi convention is curly double quotes, and the en-US source also uses curly quotes around “Quit”.
 - `preferences_show_nonsponsored_suggestions_summary` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — The translation has two invisible zero-width spaces (U+200B) between "từ" and "web".
     - Current: `từ ​​web`
     - Source: `Get suggestions from the web related to your search`
@@ -406,6 +420,10 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (1)
+### Fixed to date (5)
 
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — fixed 2026-12-07
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — fixed 2026-12-07
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — fixed 2026-12-07
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — fixed 2026-12-07
 - `lens_camera_upload_failed` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — fixed 2026-11-02

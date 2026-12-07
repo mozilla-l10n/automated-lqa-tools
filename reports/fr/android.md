@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 38 of 2,675 |
+| **Strings reviewed this run** | 21 of 2,674 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,8 +18,17 @@ Also for fr: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (3)
+### 🆕 New findings (0)
 
+_No new findings._
+
+### ✅ Fixed since the last run (3)
+
+- `mozac_menu_customize_item_collapsed` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fr/strings.xml` — The noun "réduction" is used where the past participle "réduit" is needed.
+    - Current: `%1$s réduction`
+    - Source: `%1$s collapsed`
+    - Suggest: `%1$s réduit`
+    - The announcement means "<item> collapsed" and needs a participle, just as the expanded counterpart uses "%1$s déplié". "%1$s réduction" is ungrammatical.
 - `browser_menu_customize_banner_subtitle` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — "Change up the order" is mistranslated as "Augmentez l’ordre" (increase the order).
     - Current: `Augmentez l’ordre`
     - Source: `Change up the order, or hide what you don’t use.`
@@ -30,15 +39,6 @@ Also for fr: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
     - Source: `Matches and Results`
     - Suggest: `Matchs et résultats`
     - The developer comment says this is a sports widget that opens the team's matches and results page. The sports sense of "matches" is "matchs".
-- `mozac_menu_customize_item_collapsed` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fr/strings.xml` — The noun "réduction" is used where the past participle "réduit" is needed.
-    - Current: `%1$s réduction`
-    - Source: `%1$s collapsed`
-    - Suggest: `%1$s réduit`
-    - The announcement means "<item> collapsed" and needs a participle, just as the expanded counterpart uses "%1$s déplié". "%1$s réduction" is ungrammatical.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -58,8 +58,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,675 |
+| Files | 43 |
+| Strings | 2,674 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -87,11 +87,11 @@ The count includes Focus for Android's strings for this locale, which the same t
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `guillemet` 33 | **guillemet** |
-| apostrophe | `typographic` 695 | **typographic** |
+| apostrophe | `typographic` 692 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
 | nbsp | `total` 250, `before-punctuation` 163, `space-before-punctuation` 62 | _mixed_ |
-| register | `formal` 451 | **formal** |
+| register | `formal` 450 | **formal** |
 
 ---
 
@@ -101,14 +101,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (4)
+## 3. Open findings (1)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 3 |
-| 3 | Degraded language (grammar, spelling, terminology) | 1 |
+| 2 | Wrong content (says something other than the English) | 1 |
+| 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -117,29 +117,15 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `browser_menu_customize_banner_subtitle` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — "Change up the order" is mistranslated as "Augmentez l’ordre" (increase the order).
-    - Current: `Augmentez l’ordre`
-    - Source: `Change up the order, or hide what you don’t use.`
-    - Suggest: `Modifiez l’ordre`
-    - The source means rearrange the order of menu items. "Augmentez" means increase, which makes no sense here.
 - `preferences_marketing_data_description_4` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — The translation turns a data-sharing statement into an instruction to tell someone a story, and misattaches "with Mozilla's marketing partners".
     - Current: `Racontez votre découverte de Firefox et expliquez que vous l’utilisez avec les partenaires en technologies marketing de Mozilla.`
     - Source: `Share how you discovered Firefox and that you use it with Mozilla’s marketing technology partners.`
     - Suggest: `Partagez avec les partenaires en technologies marketing de Mozilla la façon dont vous avez découvert Firefox et le fait que vous l’utilisez.`
     - The source means sharing, with Mozilla's marketing technology partners, how the user discovered Firefox and that they use it. The French reads as "Tell the story of your discovery... and explain that you use it with Mozilla's marketing partners", which changes the meaning (suggesting the user uses Firefox together with the partners) and loses the sharing/opt-in sense described in the developer co…
-- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — Sports "Matches" is translated as "Concordances" (matches in the sense of correspondences).
-    - Current: `Concordances et résultats`
-    - Source: `Matches and Results`
-    - Suggest: `Matchs et résultats`
-    - The developer comment says this is a sports widget that opens the team's matches and results page. The sports sense of "matches" is "matchs".
 
 ### C. Grammar, agreement & spelling
 
-- `mozac_menu_customize_item_collapsed` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fr/strings.xml` — The noun "réduction" is used where the past participle "réduit" is needed.
-    - Current: `%1$s réduction`
-    - Source: `%1$s collapsed`
-    - Suggest: `%1$s réduit`
-    - The announcement means "<item> collapsed" and needs a participle, just as the expanded counterpart uses "%1$s déplié". "%1$s réduction" is ungrammatical.
+_Nothing in this category._
 
 ### D. Terminology, register & consistency
 
@@ -212,8 +198,11 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (42)
+### Fixed to date (45)
 
+- `mozac_menu_customize_item_collapsed` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fr/strings.xml` — fixed 2026-12-07
+- `browser_menu_customize_banner_subtitle` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — fixed 2026-12-07
+- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — fixed 2026-12-07
 - `unsubmitted_crash_dialog_positive_button_3` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — fixed 2026-11-30
 - `mozac_browser_errorpages_redirect_loop_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-fr/strings.xml` — fixed 2026-11-16
 - `mozac_feature_addons_permissions_devtools_description_for_update` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-fr/strings.xml` — fixed 2026-11-16
@@ -251,6 +240,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `mozac_browser_errorpages_unknown_host_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-fr/strings.xml` — fixed 2026-10-12
 - `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — fixed 2026-10-12
 - `firefox_labs_feature_conflict` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — fixed 2026-10-12
-- `mozac_feature_listentopage_notification_playback_speed_0_25` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-fr/strings.xml` — fixed 2026-10-05
-- `mozac_feature_listentopage_notification_playback_speed_0_75` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-fr/strings.xml` — fixed 2026-10-05
-- `mozac_feature_listentopage_notification_playback_speed_1_25` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-fr/strings.xml` — fixed 2026-10-05

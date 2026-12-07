@@ -1,8 +1,8 @@
 # Firefox for Android and the shared Android Components — l10n QA
 
-- **Generated:** 2026-12-02
+- **Generated:** 2026-12-07
 - **Locales tracked:** 34 (34 with recorded state)
-- **Findings:** 3,440 raised, 761 fixed (22%), 2,144 open
+- **Findings:** 3,450 raised, 771 fixed (22%), 2,137 open
 - **Closed by a person:** 75 dismissed, 59 suppressed by rule
 - **Closed by the fixer:** 200 — the suggestions workflow's model judged them wrong or could not confirm them; no person has decided, and each lapses when its string changes
 
@@ -111,46 +111,46 @@ The translation makes the product assert something the en-US never said. Nothing
 
 _Nothing open at impact 1._
 
-### Wrong content — impact 2 (1168)
+### Wrong content — impact 2 (1163)
 
 Too many to list here; the per-locale counts are in the table below and every one of them is in `reports/<locale>/android.md`.
 
 | Locale | Last run | Mode | Commit | Strings | Missing | Open | Impact 1–2 | Fixed | Dismissed | Suppressed | Closed by fixer |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [ar](ar/android.md) | 2026-12-02 | incremental | `226bc011` | 2,346 | 329 | **120** | 48 | 0 | 0 | 0 | 0 |
-| [cs](cs/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **99** | 63 | 7 | 2 | 0 | 0 |
-| [de](de/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **2** | 1 | 55 | 6 | 0 | 43 |
-| [el](el/android.md) | 2026-12-02 | incremental | `226bc011` | 2,630 | 45 | **29** | 13 | 2 | 0 | 0 | 0 |
-| [en-CA](en-CA/android.md) | 2026-12-02 | incremental | `226bc011` | 2,625 | 50 | **1** | 0 | 0 | 0 | 0 | 0 |
-| [en-GB](en-GB/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **5** | 1 | 0 | 2 | 55 | 0 |
-| [es-AR](es-AR/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **103** | 41 | 7 | 0 | 0 | 0 |
-| [es-ES](es-ES/android.md) | 2026-12-02 | incremental | `226bc011` | 2,625 | 50 | **107** | 48 | 3 | 0 | 0 | 0 |
-| [es-MX](es-MX/android.md) | 2026-12-02 | incremental | `226bc011` | 2,528 | 147 | **130** | 75 | 13 | 0 | 0 | 0 |
-| [fa](fa/android.md) | 2026-12-02 | incremental | `226bc011` | 2,635 | 40 | **61** | 25 | 78 | 0 | 0 | 0 |
-| [fi](fi/android.md) | 2026-12-02 | incremental | `226bc011` | 2,617 | 58 | **44** | 16 | 0 | 0 | 0 | 0 |
-| [fr](fr/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **4** | 3 | 42 | 7 | 0 | 32 |
-| [fy-NL](fy-NL/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **1** | 1 | 90 | 9 | 0 | 39 |
-| [hi-IN](hi-IN/android.md) | 2026-12-02 | incremental | `226bc011` | 2,623 | 52 | **0** | 0 | 213 | 8 | 0 | 0 |
-| [hu](hu/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **123** | 69 | 4 | 0 | 0 | 2 |
-| [id](id/android.md) | 2026-12-02 | incremental | `226bc011` | 2,554 | 121 | **146** | 84 | 4 | 0 | 0 | 1 |
-| [it](it/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **0** | 0 | 45 | 11 | 4 | 0 |
-| [ja](ja/android.md) | 2026-12-02 | incremental | `226bc011` | 2,640 | 35 | **140** | 110 | 1 | 0 | 0 | 1 |
-| [ko](ko/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **79** | 39 | 7 | 0 | 0 | 0 |
-| [nl](nl/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **3** | 1 | 31 | 4 | 0 | 26 |
-| [pl](pl/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **66** | 50 | 18 | 1 | 0 | 0 |
-| [pt-BR](pt-BR/android.md) | 2026-12-02 | incremental | `226bc011` | 2,640 | 35 | **95** | 61 | 7 | 4 | 0 | 0 |
-| [pt-PT](pt-PT/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **63** | 23 | 11 | 0 | 0 | 1 |
-| [ro](ro/android.md) | 2026-12-02 | incremental | `226bc011` | 2,572 | 103 | **85** | 29 | 3 | 0 | 0 | 0 |
-| [ru](ru/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **130** | 82 | 6 | 0 | 0 | 0 |
-| [sk](sk/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **43** | 25 | 4 | 0 | 0 | 1 |
-| [sl](sl/android.md) | 2026-12-02 | incremental | `226bc011` | 2,534 | 141 | **0** | 0 | 46 | 6 | 0 | 48 |
-| [sv-SE](sv-SE/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **78** | 30 | 2 | 0 | 0 | 0 |
-| [th](th/android.md) | 2026-12-02 | incremental | `226bc011` | 2,393 | 282 | **47** | 27 | 0 | 0 | 0 | 0 |
-| [tr](tr/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **119** | 68 | 8 | 0 | 0 | 2 |
-| [uk](uk/android.md) | 2026-12-02 | incremental | `226bc011` | 2,477 | 198 | **46** | 21 | 3 | 0 | 0 | 0 |
-| [vi](vi/android.md) | 2026-12-02 | incremental | `226bc011` | 2,559 | 116 | **50** | 27 | 1 | 0 | 0 | 1 |
-| [zh-CN](zh-CN/android.md) | 2026-12-02 | incremental | `226bc011` | 2,616 | 59 | **123** | 85 | 0 | 0 | 0 | 2 |
-| [zh-TW](zh-TW/android.md) | 2026-12-02 | incremental | `226bc011` | 2,675 | 0 | **2** | 2 | 50 | 15 | 0 | 1 |
+| [ar](ar/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,338 | 336 | **120** | 48 | 0 | 0 | 0 | 0 |
+| [cs](cs/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,670 | 4 | **99** | 63 | 7 | 2 | 0 | 0 |
+| [de](de/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,674 | 0 | **2** | 1 | 55 | 6 | 0 | 43 |
+| [el](el/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,655 | 19 | **29** | 13 | 2 | 0 | 0 | 0 |
+| [en-CA](en-CA/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,614 | 60 | **1** | 0 | 0 | 0 | 0 | 0 |
+| [en-GB](en-GB/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,674 | 0 | **5** | 1 | 0 | 2 | 55 | 0 |
+| [es-AR](es-AR/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,674 | 0 | **102** | 41 | 8 | 0 | 0 | 0 |
+| [es-ES](es-ES/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,614 | 60 | **107** | 48 | 3 | 0 | 0 | 0 |
+| [es-MX](es-MX/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,670 | 4 | **134** | 76 | 13 | 0 | 0 | 0 |
+| [fa](fa/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,672 | 2 | **61** | 25 | 78 | 0 | 0 | 0 |
+| [fi](fi/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,606 | 68 | **44** | 16 | 0 | 0 | 0 | 0 |
+| [fr](fr/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,674 | 0 | **1** | 1 | 45 | 7 | 0 | 32 |
+| [fy-NL](fy-NL/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,670 | 4 | **1** | 1 | 90 | 9 | 0 | 39 |
+| [hi-IN](hi-IN/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,612 | 62 | **0** | 0 | 213 | 8 | 0 | 0 |
+| [hu](hu/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,674 | 0 | **122** | 68 | 4 | 0 | 0 | 2 |
+| [id](id/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,543 | 131 | **146** | 84 | 4 | 0 | 0 | 1 |
+| [it](it/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,674 | 0 | **0** | 0 | 45 | 11 | 4 | 0 |
+| [ja](ja/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,629 | 45 | **140** | 110 | 1 | 0 | 0 | 1 |
+| [ko](ko/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,674 | 0 | **77** | 38 | 7 | 0 | 0 | 0 |
+| [nl](nl/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,672 | 2 | **3** | 1 | 31 | 4 | 0 | 26 |
+| [pl](pl/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,664 | 10 | **66** | 50 | 18 | 1 | 0 | 0 |
+| [pt-BR](pt-BR/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,674 | 0 | **97** | 61 | 7 | 4 | 0 | 0 |
+| [pt-PT](pt-PT/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,674 | 0 | **61** | 22 | 13 | 0 | 0 | 1 |
+| [ro](ro/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,670 | 4 | **87** | 30 | 3 | 0 | 0 | 0 |
+| [ru](ru/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,674 | 0 | **129** | 81 | 6 | 0 | 0 | 0 |
+| [sk](sk/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,670 | 4 | **43** | 25 | 4 | 0 | 0 | 1 |
+| [sl](sl/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,524 | 150 | **0** | 0 | 46 | 6 | 0 | 48 |
+| [sv-SE](sv-SE/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,674 | 0 | **78** | 30 | 2 | 0 | 0 | 0 |
+| [th](th/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,384 | 290 | **47** | 27 | 0 | 0 | 0 | 0 |
+| [tr](tr/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,674 | 0 | **117** | 68 | 8 | 0 | 0 | 2 |
+| [uk](uk/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,468 | 206 | **46** | 21 | 3 | 0 | 0 | 0 |
+| [vi](vi/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,604 | 70 | **48** | 27 | 5 | 0 | 0 | 1 |
+| [zh-CN](zh-CN/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,606 | 68 | **122** | 84 | 0 | 0 | 0 | 2 |
+| [zh-TW](zh-TW/android.md) | 2026-12-07 | incremental | `fde05a4d` | 2,674 | 0 | **2** | 2 | 50 | 15 | 0 | 1 |
 
 **Impact 1–2** is the queue that matters: broken output and wrong content. Impact 3–4 is language polish and typography.
 

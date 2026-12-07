@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 5 of 2,630 |
+| **Strings reviewed this run** | 37 of 2,655 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,18 +22,9 @@ Also for el: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 _No new findings._
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `browser_toolbar_summarize_cfr_description` — `mozilla-mobile/fenix/app/src/main/res/values-el/strings.xml` — The space between the final period and the emoji is missing.
-    - Current: `δευτερόλεπτα.⚡️`
-    - Source: `Shake your device to summarize this page in seconds. ⚡️`
-    - Suggest: `δευτερόλεπτα. ⚡️`
-    - The source has a space before ⚡️. Without it the emoji sits directly against the sentence punctuation.
-- `onboarding_redesign_tou_body_three` — `mozilla-mobile/fenix/app/src/main/res/values-el/strings.xml` — There is a double space between two words in the visible text.
-    - Current: `και  αλληλεπίδρασης`
-    - Source: `To help improve the browser, Firefox sends diagnostic and interaction data to Mozilla. %1$s`
-    - Suggest: `και αλληλεπίδρασης`
-    - The extra space is shown to the user in the onboarding body text.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -53,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,630 |
-| Missing strings | 45 |
+| Files | 43 |
+| Strings | 2,655 |
+| Missing strings | 19 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -71,11 +62,10 @@ _Nothing retired._
 
 ### Completeness
 
-**45 strings** are not translated yet, concentrated in:
+**19 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-el/strings.xml` — 26
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-el/strings.xml` — 17
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-el/strings.xml` — 1
+- `mozilla-mobile/fenix/app/src/main/res/values-el/strings.xml` — 16
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-el/strings.xml` — 2
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-el/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
@@ -88,7 +78,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 51 | **guillemet** |
+| quotes | `guillemet` 63 | **guillemet** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
 

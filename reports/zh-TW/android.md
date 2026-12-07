@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 41 of 2,675 |
+| **Strings reviewed this run** | 11 of 2,674 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,31 +18,13 @@ Also for zh-TW: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `mozac_compose_base_cfr_dismiss_button_content_description` — `mozilla-mobile/android-components/components/compose/base/src/main/res/values-zh-rTW/strings.xml` — Screen-reader description of the close button is rendered as "Got it!" instead of describing the dismiss/close action.
-    - Current: `知道了！`
-    - Source: `Dismiss`
-    - Suggest: `關閉`
-    - The comment says this is the content description for the close button of a CFR tooltip; "Dismiss" should describe the control (close/dismiss), not an acknowledgement phrase like "Got it!".
-- `ip_protection_data_limit_value_styled` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rTW/strings.xml` — The total monthly allowance is labelled 可用 (available), which clashes with the remaining amount shown next to it.
-    - Current: `可用 %2$.1f GB，`
-    - Source: `{ <b> }%1$.1f GB{ </b> } of %2$.1f GB left`
-    - Suggest: `共 %2$.1f GB，`
-    - %2$ is the total monthly allowance (e.g. 50.0) and %1$ is the remaining amount. 可用 reads as "available", so the text says 50 GB available and 8.3 GB left at the same time. Saying it as a total (共) keeps the source meaning.
+_No new findings._
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `mozac_menu_customize_hide` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rTW/strings.xml` — "Section" is rendered as 段落 (paragraph) here, while every other customize-menu string uses 區段.
-    - Current: `隱藏段落`
-    - Source: `Hide section`
-    - Suggest: `隱藏區段`
-    - The other strings on this screen (named and unnamed section, moved, removed, added) all use 區段. 段落 means a text paragraph, which is wrong for a menu section.
-- `mozac_menu_customize_unhide` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rTW/strings.xml` — "Section" is rendered as 段落 (paragraph) instead of 區段, which the rest of the screen uses.
-    - Current: `取消隱藏段落`
-    - Source: `Unhide section`
-    - Suggest: `取消隱藏區段`
-    - This doesn't match the 區段 used by the other section strings on the same screen. 段落 means a text paragraph.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -62,8 +44,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,675 |
+| Files | 43 |
+| Strings | 2,674 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -92,7 +74,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 |---|---|---|
 | quotes | `corner` 43 | **corner** |
 | ellipsis | `char` 21 | **char** |
-| fullwidth | `punctuation` 1116 | **punctuation** |
+| fullwidth | `punctuation` 1113 | **punctuation** |
 
 ---
 
@@ -104,7 +86,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `android/locales/zh-TW/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- 知道了！ is an accepted zh-TW rendering of a "Dismiss" button on prompts, dialogs and settings messages (for example on `mozac_feature_prompts_save_payment_method_dismiss`, `ip_protection_settings_message_dismiss` and `webcompat_reporter_edit_url_dialog_dismiss`). Do not flag it as wrong or as if it meant accepting the offer. Do not suggest 取消 instead: 取消 means "Cancel", which is a different action. Still flag a Dismiss label that has been translated as a different action, such as confirming or saving.
+- Dismiss buttons on prompts, settings messages and dialogs are often translated as 知道了！, and that is an accepted zh-TW rendering. Do not flag 知道了！ on a Dismiss button as a mistranslation or as something that could be read as accepting, and do not suggest 取消 instead, because 取消 means "Cancel", which is a different action. Examples: mozac_feature_prompts_save_payment_method_dismiss, ip_protection_settings_message_dismiss, webcompat_reporter_edit_url_dialog_dismiss. Still flag the label if the source string is not a Dismiss action, such as an accessibility description or a button that confirms or saves.
     _Behind it: 3 dismissals, 2 of them rejected in Pontoon._
 
     - `ip_protection_settings_message_dismiss` — _rejected, reason inferred_: The string ID points to a visible dismiss button on a settings message, not an accessibility description, and 知道了！ is a normal, valid acknowledgement label for that button, so the finding was likely wrong.

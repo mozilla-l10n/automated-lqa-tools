@@ -24,6 +24,54 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "Element ascuns",
+  "dismissed_because": "",
+  "fid": "d18e5f8f3399",
+  "file": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ro",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The comment says this is the name of the action that hides a menu item. \"Element ascuns\" means \"hidden item\" and describes a state, not an action. It also doesn't match the parallel actions \"Ascunde secțiunea\" and \"Afișează elementul\".",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "22c07d6a",
+  "string_id": "mozac_menu_customize_hide_item",
+  "suggest": "Ascunde elementul",
+  "summary": "Action label \"Hide item\" is translated as the noun phrase \"Hidden item\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "a fost ascuns în meniu",
+  "dismissed_because": "",
+  "fid": "e826fc0b3235",
+  "file": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "ro",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The item is removed from the menu and moved to the Hidden items area. \"ascuns în meniu\" reads as hidden inside the menu, while \"din meniu\" gives the source's meaning of \"from\".",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "4475ecc2",
+  "string_id": "mozac_menu_customize_item_hidden",
+  "suggest": "a fost ascuns din meniu",
+  "summary": "\"hidden from menu\" is rendered with the wrong preposition, giving \"hidden in the menu\".",
+  "suppressed_by": ""
+ },
+ {
   "category": "D",
   "check": "llm",
   "current": "Manager de extensii",

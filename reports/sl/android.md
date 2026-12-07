@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 2,534 |
+| **Strings reviewed this run** | 0 of 2,524 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,13 +22,9 @@ Also for sl: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 _No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `certificate_details_panel_issued_to_label` — `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — The preposition "to" is missing, so the label reads "Certificate issued:" instead of "Certificate issued to:".
-    - Current: `Potrdilo izdano:`
-    - Source: `Certificate issued to:`
-    - Suggest: `Potrdilo izdano za:`
-    - The label introduces the organisation the certificate was issued to. Without "za", the Slovenian reads like an issue date or status. It no longer introduces the recipient.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -48,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,534 |
-| Missing strings | 141 |
+| Files | 43 |
+| Strings | 2,524 |
+| Missing strings | 150 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -66,11 +62,11 @@ _Nothing retired._
 
 ### Completeness
 
-**141 strings** are not translated yet, concentrated in:
+**150 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — 72
+- `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — 79
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sl/strings.xml` — 34
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-sl/strings.xml` — 18
+- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-sl/strings.xml` — 20
 - `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-sl/strings.xml` — 5
 - `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sl/strings.xml` — 5
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-sl/strings.xml` — 5

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 9 of 2,625 |
+| **Strings reviewed this run** | 1 of 2,614 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,31 +18,13 @@ Also for es-ES: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `mozac_feature_prompts_save_payment_method_prompt_body_with_security_code` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rES/strings.xml` — The preposition "de" is missing in "el número su tarjeta".
-    - Current: `el número su tarjeta`
-    - Source: `%s encrypts your card number and security code for faster payments later.`
-    - Suggest: `el número de su tarjeta`
-    - In Spanish, "número" needs "de" before "su tarjeta". The sibling strings correctly say "el número de su tarjeta".
-- `mozac_feature_prompts_edit_credit_card_security_code_error` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rES/strings.xml` — The formal imperative "Introduzca" breaks the locale's informal form of address.
-    - Current: `Introduzca`
-    - Source: `Enter a 3 or 4 digit security code`
-    - Suggest: `Introduce`
-    - The es-ES tree addresses the user informally (179 informal vs 11 formal), so the informal "tú" imperative is expected.
+_No new findings._
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `mozac_feature_pwa_site_controls_notification_text` — `mozilla-mobile/android-components/components/feature/pwa/src/main/res/values-es-rES/strings.xml` — Trailing period added that is not in the source notification text.
-    - Current: `Toca para copiar la URL de esta aplicación.`
-    - Source: `Tap to copy the URL for this app`
-    - Suggest: `Toca para copiar la URL de esta aplicación`
-    - The en-US string "Tap to copy the URL for this app" has no final period; the translation adds one.
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
-    - Current: `Eliminar automáticamente los datos de navegación cuando selecciones "Salir" en el menú principal`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - Suggest: `“Salir”`
-    - The locale's quote convention is `curly-double` (17 occurrences).
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -62,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,625 |
-| Missing strings | 50 |
+| Files | 43 |
+| Strings | 2,614 |
+| Missing strings | 60 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -80,10 +62,11 @@ _Nothing retired._
 
 ### Completeness
 
-**50 strings** are not translated yet, concentrated in:
+**60 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — 26
+- `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — 34
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-es-rES/strings.xml` — 23
+- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rES/strings.xml` — 2
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-es-rES/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
@@ -100,7 +83,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
 | inverted marks | `open-question` 110, `open-exclamation` 26 | **open-question** |
-| register | `informal` 176, `formal` 12 | **informal** |
+| register | `informal` 175, `formal` 12 | **informal** |
 
 ---
 

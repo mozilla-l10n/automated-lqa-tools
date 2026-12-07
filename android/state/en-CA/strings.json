@@ -512,11 +512,6 @@
   "mozac_feature_media_sharing_microphone_reminder_text_2": "d74a8b2d d74a8b2d",
   "mozac_feature_media_sharing_microphone_text": "2a1281ce 2a1281ce"
  },
- "mozilla-mobile/android-components/components/feature/password-importer/src/main/res/values/strings.xml": {
-  "mozac_feature_passwords_importer_dialog_cancel": "871d661d 871d661d",
-  "mozac_feature_passwords_importer_dialog_description": "9c1a9868 9c1a9868",
-  "mozac_feature_passwords_importer_dialog_title": "3b7273c1 3b7273c1"
- },
  "mozilla-mobile/android-components/components/feature/privatemode/src/main/res/values/strings.xml": {
   "mozac_feature_privatemode_notification_channel_name": "89afad9d 89afad9d"
  },
@@ -1032,7 +1027,6 @@
   "browser_custom_tab_menu_handlebar_content_description": "b08192c7 b08192c7",
   "browser_feature_desktop_site_off": "4c5ca662 4c5ca662",
   "browser_feature_desktop_site_on": "201cd7a0 201cd7a0",
-  "browser_main_menu_content_description_navigation_header": "bae09cc2 bae09cc2",
   "browser_menu_account_settings": "ac551f79 ac551f79",
   "browser_menu_add_app_to_homescreen": "a2e08e5f a2e08e5f",
   "browser_menu_add_to_homescreen": "660b4a6e 660b4a6e",
@@ -1065,7 +1059,6 @@
   "browser_menu_no_extensions_installed_description": "f37c5899 f37c5899",
   "browser_menu_open_app_link": "177c9c47 177c9c47",
   "browser_menu_open_in_fenix": "3f38935b 3f38935b",
-  "browser_menu_page_badge_text": "2270dfc6 2270dfc6 817a2998",
   "browser_menu_passwords": "05ba3b72 05ba3b72",
   "browser_menu_powered_by2": "d8171741 d8171741",
   "browser_menu_preview_heading_content_description": "a3891c2c a3891c2c 2350774b",
@@ -1073,7 +1066,6 @@
   "browser_menu_read": "8cfb3ea8 8cfb3ea8",
   "browser_menu_read_close": "8bf12b96 8bf12b96",
   "browser_menu_read_or_listen": "42a232ec 42a232ec 58590d6f",
-  "browser_menu_recommended_extensions_content_description": "d56c61e2 d56c61e2",
   "browser_menu_refresh": "80a73a4c 80a73a4c",
   "browser_menu_remove_from_shortcuts": "29584211 29584211",
   "browser_menu_save_as_pdf_2": "4b34ed7e 4b34ed7e",
@@ -1091,11 +1083,9 @@
   "browser_menu_signed_in_caption": "9fd148f7 9fd148f7",
   "browser_menu_stop": "48867ff7 48867ff7",
   "browser_menu_summarize_page": "18290f9f 18290f9f",
-  "browser_menu_summarize_page_badge": "2270dfc6 2270dfc6",
   "browser_menu_syncing_paused_caption": "569343d7 569343d7",
   "browser_menu_translate_page_2": "c514c141 c514c141",
   "browser_menu_translated": "71b98291 71b98291",
-  "browser_menu_translations": "c514c141 c514c141",
   "browser_menu_try_a_recommended_extension_description": "04e7c12c 04e7c12c",
   "browser_menu_webcompat_reporter_2": "8309fd16 8309fd16",
   "browser_toolbar_cached_page_indicator": "5b0e0fb9 5b0e0fb9 63ae33c5",
@@ -1957,7 +1947,6 @@
   "preferences_account_settings": "f2173a1c f2173a1c",
   "preferences_account_sync_error": "2ffb0887 2ffb0887",
   "preferences_add_private_browsing_shortcut": "09c82d17 09c82d17",
-  "preferences_add_search_widget_from_settings": "3fc34d0f 3fc34d0f",
   "preferences_addresses": "eb89d4cc eb89d4cc",
   "preferences_addresses_add_address": "864a07c8 864a07c8",
   "preferences_addresses_manage_addresses": "ad59731a ad59731a",
@@ -2035,7 +2024,6 @@
   "preferences_email_masks_suggest_title": "75239743 75239743",
   "preferences_enable_autocomplete_urls": "b46a76fa b46a76fa",
   "preferences_enable_gecko_logs": "7c249462 7c249462",
-  "preferences_enable_sync_summary_sync_disabled": "25dfc73c 25dfc73c 1b0e545e",
   "preferences_enable_sync_summary_sync_disabled_2": "611f2a00 611f2a00 baae0ea9",
   "preferences_enable_sync_summary_sync_enabled": "7c71fb69 7c71fb69 6b9da64a",
   "preferences_enable_sync_title": "36edbbc8 36edbbc8 45b08566",
@@ -2700,7 +2688,7 @@
   "wrex_widget_match_extra_time_short": "f5ad95e5 f5ad95e5 e75c20b2",
   "wrex_widget_match_full_time_short": "6c45c14c 6c45c14c 79731198",
   "wrex_widget_match_half_time": "609e1a5a 609e1a5a 37bc8430",
-  "wrex_widget_match_live": "67dd663e 67dd663e 2c6a24d8",
+  "wrex_widget_match_live": "67dd663e 67dd663e e2814ca2",
   "wrex_widget_match_penalties": "28e9ef0a 28e9ef0a bfb12f08",
   "wrex_widget_match_postponed": "8fcd388c 8fcd388c 562fbc86",
   "wrex_widget_match_suspended": "64397c7b 64397c7b 61ba89dd",
@@ -2709,7 +2697,6 @@
   "wrex_widget_remove_widget": "2e5547bc 5df7a39d f64142eb",
   "wrex_widget_results": "ba9addbc ba9addbc c93629a2",
   "wrex_widget_standings": "b20f6e3d b20f6e3d 207d5df1",
-  "wrex_widget_team_to_be_determined": "d8892072 d8892072 73d8ef4f",
   "wrex_widget_wallpapers": "2f55ec96 2f55ec96 3ebcb6b6"
  }
 }

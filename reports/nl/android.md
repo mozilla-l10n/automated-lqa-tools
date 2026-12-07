@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 38 of 2,675 |
+| **Strings reviewed this run** | 9 of 2,672 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for nl: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — English title case was copied into Dutch, which uses sentence case for labels.
-    - Current: `Wedstrijden en Uitslagen`
-    - Source: `Matches and Results`
-    - Suggest: `Wedstrijden en uitslagen`
-    - In Dutch only the first word of a label is capitalized. "Uitslagen" is a common noun and should be lowercase.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -48,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,675 |
-| Missing strings | 0 |
+| Files | 43 |
+| Strings | 2,672 |
+| Missing strings | 2 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -66,7 +62,11 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**2 strings** are not translated yet, concentrated in:
+
+- `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — 2
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -80,7 +80,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | apostrophe | `typographic` 55 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `en` 6 | **en** |
-| register | `formal` 438 | **formal** |
+| register | `formal` 437 | **formal** |
 
 ---
 
