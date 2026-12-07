@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 1,986 |
+| **Strings reviewed this run** | 27 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -45,10 +45,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 1,986 |
-| Missing strings | 27 |
+| Strings | 2,013 |
+| Missing strings | 94 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,18 +59,15 @@ _Nothing retired._
 
 ### Completeness
 
-**27 strings** are not translated yet, concentrated in:
+**94 strings** are not translated yet, concentrated in:
 
-- `ro/firefox-ios.xliff` — 8
-- `ro/firefox-ios.xliff` — 3
-- `ro/firefox-ios.xliff` — 3
-- `ro/firefox-ios.xliff` — 3
-- `ro/firefox-ios.xliff` — 2
-- `ro/firefox-ios.xliff` — 2
-- `ro/firefox-ios.xliff` — 2
-- `ro/firefox-ios.xliff` — 2
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
+- `ro/firefox-ios.xliff` — 5
 - `ro/firefox-ios.xliff` — 1
-- `ro/firefox-ios.xliff` — 1
+
+**Files absent from the locale:**
+
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -81,7 +78,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `polish-double` 14 | **polish-double** |
-| ellipsis | `char` 31 | **char** |
+| ellipsis | `char` 32 | **char** |
 | dash | `em` 2, `en` 2 | _mixed_ |
 
 ---

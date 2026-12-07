@@ -30,6 +30,9 @@
   "AddressToolbar.SearchEngine.A11y.Label.v128": "e02a527e 20d25eb5 748f8905"
  },
  "Shared/Supporting Files/en-US.lproj/Alert.strings": {
+  "CreditCard.Alert.DeleteCard.Button.Title.v162": "89baf472 d438d1ec 7629a536",
+  "CreditCard.Alert.DeleteCard.Message.v162": "1d34d53e c4779f87 ec56b81b",
+  "CreditCard.Alert.DeleteCard.Title.v162": "5618c54b fa985e86 994b36e3",
   "CreditCard.SnackBar.CancelRemoveCardButton.v112": "b2eb5e2b 871d661d 112443ff",
   "CreditCard.SnackBar.RemoveCardSublabel.v112": "9e08f62a 04c3883d 1c0ff987",
   "CreditCard.SnackBar.RemoveCardTitle.v122": "5618c54b c6fd7239 14084de8",
@@ -40,6 +43,11 @@
   "Alerts.AddToCalendar.BodyDefault.v134": "691bd305 70fe87b8 8dbcd3a5",
   "Alerts.AddToCalendar.Button.Add.v134": "aa6d3375 01172d28 8f018583",
   "Alerts.AddToCalendar.Title.v134": "08346979 08d8ff50 ea781d29",
+  "Alerts.ConfigurationProfile.Body.v160.1": "f7784d40 e60e0053 074a52b6",
+  "Alerts.ConfigurationProfile.BodyDefault.v160.1": "068a4ad5 54eba705 c891871a",
+  "Alerts.ConfigurationProfile.Button.Cancel.v160.1": "b2eb5e2b 871d661d 9f7d31af",
+  "Alerts.ConfigurationProfile.Button.Continue.v160.1": "b9c2269a 5009bc49 248707f1",
+  "Alerts.ConfigurationProfile.Title.v160.1": "366c0864 7ed5ad40 983f661d",
   "Alerts.FeltDeletion.Body.v122": "298315f4 7183e636 a55c275d",
   "Alerts.FeltDeletion.Button.Cancel.v122": "b2eb5e2b 871d661d 3e734601",
   "Alerts.FeltDeletion.Button.Cancel.v134": "b2eb5e2b 871d661d 1bfe1810",
@@ -144,6 +152,19 @@
  "Shared/Supporting Files/en-US.lproj/BottomSheet.strings": {
   "Addresses.BottomSheet.UseSavedAddressBottomSheet.v124": "70bf934a a78ab860 b56cb9e0"
  },
+ "Shared/Supporting Files/en-US.lproj/BrowserDataTransfer.strings": {
+  "BrowserDataTransfer.ImportFailure.DismissButton.v160": "6de89233 b21634a9 ecd697d2",
+  "BrowserDataTransfer.ImportFailure.Message.v160": "14d9fdc1 5f77c9f8 da9f3649",
+  "BrowserDataTransfer.ImportFailure.Title.v160": "b743a530 833c045e b24761ff",
+  "BrowserDataTransfer.ImportSuccess.GotItButton.v160": "1cc84cf6 41cd3e20 600d26c1",
+  "BrowserDataTransfer.ImportSuccess.Message.v160": "13d73fa3 469f532a edc937f6",
+  "BrowserDataTransfer.ImportSuccess.Title.v160": "859e2b07 1fe96e71 bdf9d80a",
+  "BrowserDataTransfer.ImportedBookmarksFolder.Title.v160": "a8e579a4 ebb4f638 a0508270",
+  "BrowserDataTransfer.Settings.ExportButton.v160": "15203ccb 7d444a32 84e6b1a9",
+  "BrowserDataTransfer.Settings.ImportButton.v160": "40cbd4a2 96bd6fd2 0e637a01",
+  "BrowserDataTransfer.Settings.SectionTitle.v160": "f041b6f3 a5b72aca 84ba8d13",
+  "BrowserDataTransfer.Settings.SupportedDataFooter.v160": "b4584301 d9ec6542 3320e51d"
+ },
  "Shared/Supporting Files/en-US.lproj/Camera.strings": {
   "CameraAccess.DisabledAlertMessage.v153": "41b1bb78 a6d5aa3e 22850307"
  },
@@ -182,6 +203,9 @@
  },
  "Shared/Supporting Files/en-US.lproj/EditAddress.strings": {
   "Addresses.EditAddress.Alert.CancelButton.v129": "b2eb5e2b 871d661d 7a51e9d5",
+  "Addresses.EditAddress.Alert.DeleteButton.v162": "89baf472 d438d1ec be6a753f",
+  "Addresses.EditAddress.Alert.DeleteMessage.v162": "829660d7 0095414f 752e8812",
+  "Addresses.EditAddress.Alert.DeleteTitle.v162": "99198c2f 8eb8b882 e4e1234a",
   "Addresses.EditAddress.Alert.Message.v129": "0a7eb6fc be16377e 3156a97d",
   "Addresses.EditAddress.Alert.RemoveButton.v129": "89baf472 31282eee b77963b3",
   "Addresses.EditAddress.Alert.Title.v129": "a3d71363 f03aae38 b57407f1",
@@ -314,12 +338,15 @@
   "ExternalLink.ExternalSmsLinkConfirmation.v136": "492cf8e8 bc105275 2d0a7110"
  },
  "Shared/Supporting Files/en-US.lproj/FirefoxHomepage.strings": {
+  "FirefoxHome.PrivacyNotice.Body.Markdown.v160": "9ff1aba5 291c8443 5ce7ea0c",
   "FirefoxHome.PrivacyNotice.Body.v148": "629f6d16 e9082260 fade0257",
+  "FirefoxHome.PrivacyNotice.Headline.v160": "79ce7c55 c8dc72ab 2bcb2a8c",
   "FirefoxHome.PrivacyNotice.LearnMoreLink.v148": "d3ef2296 8ed49578 79d95a90",
   "FirefoxHome.PrivacyNotice.PrivacyNoticeLink.v148": "48be7ebd f90e5f8c 260331a6",
   "FirefoxHome.ScreenTitle.v144": "8c4692b1 9e90592c a9e45512",
   "FirefoxHome.Stories.NewsAffordanceLabel.v149": "cebfe9e0 e7dcae2d 81963938",
   "FirefoxHome.Stories.NewsSectionTitle.v149": "cebfe9e0 e7dcae2d 880cb980",
+  "FirefoxHomepage.ContextualMenu.ChangeWallpaper.v162": "dd9f497a a0b36141 ea9ee24c",
   "FirefoxHomepage.FeltDeletion.Link.v122": "d176745b 246b65ab 1ea5c7c5",
   "FirefoxHomepage.FeltPrivacyUI.Body.v122": "0827ed49 d4ef0e4e 8bf5c311",
   "FirefoxHomepage.FeltPrivacyUI.Link.v122": "72ea6500 3899f022 a6d15bc4",
@@ -434,9 +461,11 @@
   "MainMenu.SettingsSection.WhatsNew.Title.v131": "dd2fb6e2 0068f643 4ce85dc8",
   "MainMenu.SiteProtection.AdBlocker.Title.v153": "bcd86698 ef07e8df 95558a54",
   "MainMenu.SiteProtection.ConnectionNotSecure.Title.v141": "e6bc6b54 b3115394 c5f25825",
+  "MainMenu.SiteProtection.Protections.ReaderModeSubtitle.v162": "d9f33c7a 9dea0549 7e2681c9",
   "MainMenu.SiteProtection.Protections.Title.v153": "2933ea17 4f5e721b a20472bf",
   "MainMenu.SiteProtection.ProtectionsOff.Title.v141": "cc59d68b 54948b66 268a02d3",
   "MainMenu.SiteProtection.ProtectionsOn.Title.v141": "04336c3f 0f76f2fd 29145267",
+  "MainMenu.SiteProtection.VPN.Title.v162": "ba165965 ba165965 6712916c",
   "MainMenu.Submenus.Save.AccessibilityLabels.AddToHomeScreen.Subtitle.v132": "97ca8615 3d4475ff 8c207f52",
   "MainMenu.Submenus.Save.AccessibilityLabels.AddToHomeScreen.Title.v132": "b004a435 ac0715f9 c7af67f2",
   "MainMenu.Submenus.Save.AccessibilityLabels.AddToShortcuts.Subtitle.v132": "03857f11 de41b209 b0904a75",
@@ -723,6 +752,8 @@
   "Onboarding.Modern.Welcome.Skip.v145": "22b8a052 ea2c8b0d 23756acf",
   "Onboarding.Modern.Welcome.Title.v140": "bac27644 e5eaf45a 42b6b9a4",
   "Onboarding.Modern.Welcome.Title.v145": "f058fd1d 37e03612 448ed1d2",
+  "Onboarding.MultiDay.HomeScreenNotificationsPopup.EnableButtonText.v158": "0c290333 8518fb28 3dc7dbd9",
+  "Onboarding.MultiDay.HomeScreenNotificationsPopup.EnableCloseButtonText.v159": "6de89233 0e7c6115 8905a46f",
   "Onboarding.Notification.Continue.Action.v114": "b9c2269a 5009bc49 610da445",
   "Onboarding.Notification.Description.v120": "216739d3 14dd1e0e 3f911e4f",
   "Onboarding.Notification.Skip.Action.v115": "098ec5c3 dfb31eca c69f06a2",
@@ -871,6 +902,10 @@
   "CreditCards.Settings.UseASavedCard.v122": "f4d38c8d caa702a9 1584677c",
   "CreditCards.Settings.UseSavedCardFromKeyboard.v112": "f4d38c8d caa702a9 2fc26843",
   "FxA.FirefoxAccount.v119": "97d99bbc f38ba9ee a402065d",
+  "QuickAnswers.Settings.LearnMore.v158": "d3ef2296 d9b20450 9378d0d2",
+  "QuickAnswers.Settings.StatusOff.v158": "ec40191c 4c5ca662 838cce79",
+  "QuickAnswers.Settings.StatusOn.v158": "44287496 201cd7a0 88bef294",
+  "QuickAnswers.Settings.Title.v158": "ec12f9c7 bdbb9902 98dc9d4c",
   "Settings.AIControls.AIPoweredFeaturesSection.AvailableStatus.v151": "4e92fb40 98d71668 82a6d9e6",
   "Settings.AIControls.AIPoweredFeaturesSection.AvailableStatusDescription.v151": "b8e4ad90 0b042611 a72f03b3",
   "Settings.AIControls.AIPoweredFeaturesSection.BlockedStatus.v151": "9771851b 039bd67d edd81423",
@@ -907,6 +942,7 @@
   "Settings.Autoplay.BlockAudioAndVideo.v137": "ce9a9ce8 a9a59753 17483845",
   "Settings.Autoplay.Footer.v137": "8c906bcd ddb053ea 17483845",
   "Settings.Autoplay.SettingsTitle.v137": "d1b2c09a 3d0b2720 f9033318",
+  "Settings.BoolSetting.LearnMoreAction.v157": "1a3a2a12 8ed49578 b08cfb8c",
   "Settings.Browsing.AdBlocker.Description.v155": "9fb1a01c 7262855c 9bb6c254",
   "Settings.Browsing.AdBlocker.LearnMore.v155": "d3ef2296 d9b20450 96eba1fe",
   "Settings.Browsing.AdBlocker.Title.v155": "bcd86698 ef07e8df 9f9096d1",
@@ -1234,6 +1270,7 @@
   "Copy URL": "adddffcb 0ebf2b8b 111efe11",
   "Menu.SendLinkToDevice": "f077bcce d015e941 2e440aaa",
   "Open Last Bookmark": "435c89e0 881fe42a f5c732fb",
+  "QuickActions.CombineWindows.Title.v155": "d1316f82 1e1ff656 c20aa1c1",
   "Send to Device": "b54c36da b6b743f8 749ef080",
   "TabPeek.RemoveBookmark.v146": "bb2078a4 02dc4436 304af0b9"
  },
@@ -1244,6 +1281,8 @@
  "Shared/en-US.lproj/ClearHistoryConfirm.strings": {
   "Cancel": "b2eb5e2b 871d661d 1f3be33e",
   "OK": "062a1645 322b41af e315af30",
+  "Settings.DataManagement.SyncedHistoryDeletion.Button.Title.v162": "89baf472 d438d1ec fe5a4790",
+  "Settings.DataManagement.SyncedHistoryDeletion.Message.v162": "278ce14f dd78c166 278b18e1",
   "This action will clear all of your private data, including history from your synced devices.": "43dad3e2 c9c0bf26 e9fff003"
  },
  "Shared/en-US.lproj/ClearPrivateData.strings": {
@@ -1291,6 +1330,7 @@
  "Shared/en-US.lproj/HistoryPanel.strings": {
   "Delete": "89baf472 d438d1ec 0e3ee84c",
   "LibraryPanel.History.AllTimeOption.v138": "48fd90f9 4da4aff4 192cb0e2",
+  "LibraryPanel.History.ClearHistorySheet.Title.v162": "5b159415 7ed619fd 4c56b44d",
   "LibraryPanel.History.LastFourWeeksOption.v138": "209591fa fc921400 93399734",
   "LibraryPanel.History.LastHourOption.v138": "12c0bcbb dcbc189d 3975c5eb",
   "LibraryPanel.History.LastSevenDaysOption.v138": "3e8d9a4f 77102e9b 868c0b37",
@@ -1486,7 +1526,7 @@
   "Keyboard.Shortcuts.Section.History": "52bf019b fede2e3e 0ff4c814",
   "Keyboard.Shortcuts.Section.Tools": "bad9c597 493e5646 e5ba7dd0",
   "Keyboard.Shortcuts.Section.Window": "89ecd82c 70d5de62 bca8b0da",
-  "Keyboard.Shortcuts.Settings": "cc204815 58def853 1bcca683",
+  "Keyboard.Shortcuts.Settings": "b41f75cf 58def853 1bcca683",
   "Keyboard.Shortcuts.ShowBookmarks": "05ef6bd3 a15bf49c e3a3e81d",
   "Keyboard.Shortcuts.ShowDownloads": "d5f841ee e3238842 5c202e79",
   "Keyboard.Shortcuts.ShowFirstTab": "79155202 2c8e48a7 9b29cbab",
@@ -1579,7 +1619,7 @@
   "Menu.TrackingProtectionDescription.CrossSiteNew": "58d14f5b f5a601d6 dd6eb6a4",
   "Menu.TrackingProtectionDescription.CryptominersNew": "3ff066cf da38db89 5c20c512",
   "Menu.TrackingProtectionDescription.Fingerprinters": "aaf6d074 4b2fb921 668db7ec",
-  "Menu.TrackingProtectionDescription.SocialNetworksNew": "006b97d9 c09b30d3 8aa2ef82",
+  "Menu.TrackingProtectionDescription.SocialNetworksNew": "f4f96d8a c09b30d3 8aa2ef82",
   "Menu.TrackingProtectionFingerprintersBlocked.Title": "8fe97148 8283347a 99d94e51",
   "Menu.WhatsNew.Title": "863dafbe 27602c9e 2e40df41",
   "Menu.ZoomPage.Title.v113": "f13cd1e9 f13cd1e9 822c0f4b",
@@ -1813,6 +1853,7 @@
   "Settings.TrackingProtection.ProtectionCellFooter": "6d857b89 41828a75 74b1ec2b",
   "Settings.TrackingProtection.ProtectionLevel.Footer": "c25f6f17 44557f5b 1cbf119c",
   "Settings.TrackingProtection.ProtectionLevel.Footer.Lock": "c25f6f17 44557f5b 1cbf119c",
+  "Settings.TrackingProtection.ProtectionLevel.Footer.Strict.v161": "10927424 3f835981 1cbf119c",
   "Settings.TrackingProtection.ProtectionLevelStandard.Description": "dbd1c485 f7865570 d3328cde",
   "Settings.TrackingProtection.ProtectionLevelStrict.Description": "236ab6a0 108edbae 6a35d06a",
   "Settings.TrackingProtection.ProtectionLevelTitle": "17b52c57 47824440 5d711e1f",
@@ -1919,8 +1960,11 @@
   "Delete": "89baf472 d438d1ec fe7cd67a",
   "DeleteLoginAlert.DeleteButton.Cancel.v122": "b2eb5e2b 871d661d 13a233fd",
   "DeleteLoginAlert.DeleteButton.Title.v122": "89baf472 31282eee fe7cd67a",
+  "DeleteLoginAlert.DeleteButton.Title.v162": "89baf472 d438d1ec cd57ab4f",
   "DeleteLoginAlert.Message.Local.v122": "97f2af83 13bc1363 b4c31041",
   "DeleteLoginAlert.Message.Synced.v122": "6d5ac47c 355bc1f4 2ba3efec",
+  "DeleteLoginAlert.Message.Synced.v162": "2e6f296f 44cad767 3f365b36",
+  "DeleteLoginAlert.Title.v162": "ffff57df 78987e5b a4c70b76",
   "DeleteLoginsAlert.Title.v122": "ffff57df 88d7be09 7dbc7a49",
   "Deselect All": "29ce934d f300343e 3c808496",
   "Enter Search Mode": "21e39286 22d25a9b ea09eed3",
@@ -1978,6 +2022,8 @@
  "Shared/en-US.lproj/Search.strings": {
   "%@ search": "6760d018 96b1c913 d67060bc",
   "Search Settings": "b13de257 17978b25 52378033",
+  "Search.ResultsAbove.A11yAnnouncement.v158": "d4e15e9c 30771ce3 82228132",
+  "Search.ResultsBelow.A11yAnnouncement.v158": "5f94a1c3 27b7349f 5dbf6bbf",
   "Search.SponsoredSuggestionDescription.v119": "d5d4db4d 31b7b94f 16ab3d7a"
  },
  "Shared/en-US.lproj/Shared.strings": {

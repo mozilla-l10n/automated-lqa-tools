@@ -57,9 +57,13 @@
    "source": "View Card",
    "original": "Ver Cartão",
    "text": "Ver cartão",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516902,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=281499",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -116,9 +120,13 @@
    "source": "Add Card",
    "original": "Adicionar Cartão",
    "text": "Adicionar cartão",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516903,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=290619",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -239,9 +247,13 @@
    "source": "Privacy Notice",
    "original": "Informação de privacidade.",
    "text": "Informação de privacidade",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516904,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=315674",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -298,9 +310,13 @@
    "source": "New Folder",
    "original": "Nova Pasta",
    "text": "Nova pasta",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516898,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=152625",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -325,9 +341,13 @@
    "source": "Reload Ignoring Cache",
    "original": "Recarregar Ignorando a Cache",
    "text": "Recarregar ignorando a cache",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516899,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=263424",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -352,9 +372,13 @@
    "source": "Send Link to Device",
    "original": "Enviar Ligação para o Dispositivo",
    "text": "Enviar ligação para o dispositivo",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516900,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=266146",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",

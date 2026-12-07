@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 2,013 |
+| **Strings reviewed this run** | 100 of 2,107 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,22 +18,71 @@ Also for pt-PT: [Firefox for Android](android.md) · [Firefox](firefox.md)
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (7)
 
-_No new findings._
+- `TabGroups.IconNames.Car.v163` — `pt-PT/firefox-ios.xliff` — The label for a single car icon is in the plural ("Automóveis" = "Cars").
+    - Current: `Automóveis`
+    - Source: `Car`
+    - Suggest: `Automóvel`
+    - The en-US "Car" is a VoiceOver label for one car icon. The other icon labels are singular (Cama, Livro, Nuvem), so the plural is the wrong grammatical number.
+- `TabGroups.IconNames.Map.v163` — `pt-PT/firefox-ios.xliff` — The icon name 'Map' (a noun) was translated as the verb 'Mapear' (to map).
+    - Current: `Mapear`
+    - Source: `Map`
+    - Suggest: `Mapa`
+    - The developer comment says this labels the map icon, so a noun is needed. 'Mapear' means 'to map'.
+- `TabGroups.IconNames.Default.v163` — `pt-PT/firefox-ios.xliff` — The English word 'stack' was left untranslated in the VoiceOver label.
+    - Current: `stack de separadores`
+    - Source: `Default, tab stack`
+    - Suggest: `pilha de separadores`
+    - 'Tab stack' describes the icon and should be in Portuguese, e.g. 'pilha de separadores'.
+- `TabGroups.IconNames.Smiley.v163` — `pt-PT/firefox-ios.xliff` — 'Face' drops the 'smiling' meaning of 'Smiley'.
+    - Current: `Face`
+    - Source: `Smiley`
+    - Suggest: `Cara sorridente`
+    - The developer comment describes a smiling face icon. 'Face' alone does not identify it for VoiceOver users.
+- `TabGroups.SelectTabs.v163` — `pt-PT/firefox-ios.xliff` — The menu item uses the imperative 'Selecione' instead of the infinitive used by other menu items.
+    - Current: `Selecione os separadores`
+    - Source: `Select Tabs`
+    - Suggest: `Selecionar separadores`
+    - This is a menu item that switches to selection mode. Other actions in the file use the infinitive (e.g. 'Selecionar tudo', 'Mover separador'), but this one reads as an instruction to the user.
+- `TabGroups.ShareGroup.v163` — `pt-PT/firefox-ios.xliff` — "Share Group" is translated as "Novo" ("New"), which is an unrelated action.
+    - Current: `Novo`
+    - Source: `Share Group`
+    - Suggest: `Partilhar grupo`
+    - The source and the comment describe a menu item that shares links to all tabs in the group. "Novo" means "New", so it names the wrong action.
+- `Wallpapers.Editor.Confirm.A11yLabel.v162` — `pt-PT/firefox-ios.xliff` — English-style title case: "Fundo" is capitalised, unlike the sentence case used in the rest of the locale.
+    - Current: `Definir Fundo`
+    - Source: `Set Wallpaper`
+    - Suggest: `Definir fundo`
+    - pt-PT strings use sentence case (e.g. "Nova pasta", "Ver cartão"), and the capital F copies English title case.
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (5)
 
-- `Settings.PrivacyNotice.Title.v137` — `pt-PT/firefox-ios.xliff` — A settings menu title ends with a stray full stop.
-    - Current: `Informação de privacidade.`
-    - Source: `Privacy Notice`
-    - Suggest: `Informação de privacidade`
-    - The en-US title "Privacy Notice" has no ending punctuation, and none of the other settings titles have one.
-- `TopSites.RemovePage.Button` — `pt-PT/firefox-ios.xliff` — A hyphen-minus is used where the source has a dash; the pt-PT house dash is the en dash.
-    - Current: `Remover página - %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Remover página – %@`
-    - The en-US uses an em dash as a separator. The pt-PT conventions use the en dash as the house dash, so a plain hyphen with spaces around it is the wrong character.
+- `CreditCard.EditCard.ViewCreditCardTitle.v116` — `pt-PT/firefox-ios.xliff` — This title uses title case, unlike the sentence-case titles on the same screen.
+    - Current: `Ver Cartão`
+    - Source: `View Card`
+    - Suggest: `Ver cartão`
+    - Similar titles in the same file use sentence case ("Adicionar cartão", "Remover cartão", "Número do cartão"), and pt-PT normally does not capitalise common nouns like this.
+- `CreditCard.Settings.AddCard.AccessibilityLabel.v121` — `pt-PT/firefox-ios.xliff` — English title case was copied into the Portuguese label, so "Cartão" has a capital letter it shouldn't.
+    - Current: `Adicionar Cartão`
+    - Source: `Add Card`
+    - Suggest: `Adicionar cartão`
+    - pt-PT uses lowercase here, and every other card and address label on this screen does too, e.g. "Guardar cartões no %@" and "Gerir cartões".
+- `Bookmarks.NewFolder.Label` — `pt-PT/firefox-ios.xliff` — "Pasta" is capitalised, unlike the sentence-case bookmark labels around it.
+    - Current: `Nova Pasta`
+    - Source: `New Folder`
+    - Suggest: `Nova pasta`
+    - Sibling labels in the same group use sentence case ("Novo marcador", "Novo separador", "Editar pasta"). The capital P is inconsistent on the same screen.
+- `Keyboard.Shortcuts.RefreshWithoutCache.v108` — `pt-PT/firefox-ios.xliff` — English-style title case, unlike the sentence case used by the other shortcut labels.
+    - Current: `Recarregar Ignorando a Cache`
+    - Source: `Reload Ignoring Cache`
+    - Suggest: `Recarregar ignorando a cache`
+    - pt-PT labels in this group use sentence case (e.g. "Recarregar página", "Localizar novamente"). Capitalising "Ignorando" and "Cache" is inconsistent.
+- `ShareSheet.SendToDevice.Title.v108` — `pt-PT/firefox-ios.xliff` — English-style title case is used; pt-PT strings in this batch use sentence case.
+    - Current: `Enviar Ligação para o Dispositivo`
+    - Source: `Send Link to Device`
+    - Suggest: `Enviar ligação para o dispositivo`
+    - Portuguese doesn't capitalise every word in a label. The other action labels here (e.g. "Adicionar à lista de leitura") use sentence case.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -53,8 +102,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,013 |
+| Files | 100 |
+| Strings | 2,107 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -76,9 +125,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 10, `curly-double` 4 | _mixed_ |
+| quotes | `curly-single` 10, `curly-double` 7 | _mixed_ |
 | apostrophe | `typographic` 10 | **typographic** |
-| ellipsis | `char` 32 | **char** |
+| ellipsis | `char` 39 | **char** |
 | dash | `em` 2, `en` 4 | _mixed_ |
 
 ---
@@ -89,7 +138,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (57)
+## 3. Open findings (59)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -104,9 +153,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 17 |
-| 3 | Degraded language (grammar, spelling, terminology) | 35 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 2 | Wrong content (says something other than the English) | 20 |
+| 3 | Degraded language (grammar, spelling, terminology) | 38 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -149,6 +198,21 @@ _Nothing in this category._
     - Source: `Autoplay settings will only apply to newly opened tabs. Changes cannot be applied to existing tabs unless the application is restarted.`
     - Suggest: `As alterações não podem ser aplicadas`
     - The en-US says existing tabs cannot get the changes without a restart. The translation says they might not, so the user is left thinking it could work.
+- `TabGroups.IconNames.Map.v163` — `pt-PT/firefox-ios.xliff` — The icon name 'Map' (a noun) was translated as the verb 'Mapear' (to map).
+    - Current: `Mapear`
+    - Source: `Map`
+    - Suggest: `Mapa`
+    - The developer comment says this labels the map icon, so a noun is needed. 'Mapear' means 'to map'.
+- `TabGroups.IconNames.Smiley.v163` — `pt-PT/firefox-ios.xliff` — 'Face' drops the 'smiling' meaning of 'Smiley'.
+    - Current: `Face`
+    - Source: `Smiley`
+    - Suggest: `Cara sorridente`
+    - The developer comment describes a smiling face icon. 'Face' alone does not identify it for VoiceOver users.
+- `TabGroups.ShareGroup.v163` — `pt-PT/firefox-ios.xliff` — "Share Group" is translated as "Novo" ("New"), which is an unrelated action.
+    - Current: `Novo`
+    - Source: `Share Group`
+    - Suggest: `Partilhar grupo`
+    - The source and the comment describe a menu item that shares links to all tabs in the group. "Novo" means "New", so it names the wrong action.
 - `ContextMenu.DownloadLinkButtonTitle` — `pt-PT/firefox-ios.xliff` — The menu action "Download Link" was translated as a noun phrase meaning "a download link".
     - Current: `Ligação de transferência`
     - Source: `Download Link`
@@ -262,6 +326,11 @@ _Nothing in this category._
     - Source: `Add extra protection in %1$@ when you browse on the go.`
     - Suggest: `no %1$@`
     - "in %1$@" (e.g. "in Firefox") should be "no %1$@" in Portuguese; "nop" is not a word.
+- `TabGroups.IconNames.Car.v163` — `pt-PT/firefox-ios.xliff` — The label for a single car icon is in the plural ("Automóveis" = "Cars").
+    - Current: `Automóveis`
+    - Source: `Car`
+    - Suggest: `Automóvel`
+    - The en-US "Car" is a VoiceOver label for one car icon. The other icon labels are singular (Cama, Livro, Nuvem), so the plural is the wrong grammatical number.
 - `TermsOfUse.ReviewAndAcceptText.v142` — `pt-PT/firefox-ios.xliff` — "despender" takes a direct object; "despenda de um momento" is ungrammatical.
     - Current: `despenda de um momento`
     - Source: `Please take a moment to review and accept. Learn more`
@@ -325,6 +394,16 @@ _Nothing in this category._
     - Source: `You turned off all %1$@ notifications. Turn them on by going to device Settings > Notifications > %2$@`
     - Suggest: `Definições do dispositivo`
     - In pt-PT the iOS Settings app is "Definições", and the sibling string TurnOnNotificationsMessage on the same screen uses "Definições do seu dispositivo". The path the user is told to follow should match the real menu name.
+- `TabGroups.IconNames.Default.v163` — `pt-PT/firefox-ios.xliff` — The English word 'stack' was left untranslated in the VoiceOver label.
+    - Current: `stack de separadores`
+    - Source: `Default, tab stack`
+    - Suggest: `pilha de separadores`
+    - 'Tab stack' describes the icon and should be in Portuguese, e.g. 'pilha de separadores'.
+- `TabGroups.SelectTabs.v163` — `pt-PT/firefox-ios.xliff` — The menu item uses the imperative 'Selecione' instead of the infinitive used by other menu items.
+    - Current: `Selecione os separadores`
+    - Source: `Select Tabs`
+    - Suggest: `Selecionar separadores`
+    - This is a menu item that switches to selection mode. Other actions in the file use the infinitive (e.g. 'Selecionar tudo', 'Mover separador'), but this one reads as an instruction to the user.
 - `TabLocation.ETP.Off.NotSecure.A11y.Label.v119` — `pt-PT/firefox-ios.xliff` — "Tracking" rendered as Brazilian "rastreamento", inconsistent with "monitorização" used for Tracking Protection in the same file.
     - Current: `Proteção Melhorada contra rastreamento`
     - Source: `Connection not secure. Enhanced Tracking Protection is off.`
@@ -383,31 +462,11 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `CreditCard.EditCard.ViewCreditCardTitle.v116` — `pt-PT/firefox-ios.xliff` — This title uses title case, unlike the sentence-case titles on the same screen.
-    - Current: `Ver Cartão`
-    - Source: `View Card`
-    - Suggest: `Ver cartão`
-    - Similar titles in the same file use sentence case ("Adicionar cartão", "Remover cartão", "Número do cartão"), and pt-PT normally does not capitalise common nouns like this.
-- `CreditCard.Settings.AddCard.AccessibilityLabel.v121` — `pt-PT/firefox-ios.xliff` — English title case was copied into the Portuguese label, so "Cartão" has a capital letter it shouldn't.
-    - Current: `Adicionar Cartão`
-    - Source: `Add Card`
-    - Suggest: `Adicionar cartão`
-    - pt-PT uses lowercase here, and every other card and address label on this screen does too, e.g. "Guardar cartões no %@" and "Gerir cartões".
-- `Bookmarks.NewFolder.Label` — `pt-PT/firefox-ios.xliff` — "Pasta" is capitalised, unlike the sentence-case bookmark labels around it.
-    - Current: `Nova Pasta`
-    - Source: `New Folder`
-    - Suggest: `Nova pasta`
-    - Sibling labels in the same group use sentence case ("Novo marcador", "Novo separador", "Editar pasta"). The capital P is inconsistent on the same screen.
-- `Keyboard.Shortcuts.RefreshWithoutCache.v108` — `pt-PT/firefox-ios.xliff` — English-style title case, unlike the sentence case used by the other shortcut labels.
-    - Current: `Recarregar Ignorando a Cache`
-    - Source: `Reload Ignoring Cache`
-    - Suggest: `Recarregar ignorando a cache`
-    - pt-PT labels in this group use sentence case (e.g. "Recarregar página", "Localizar novamente"). Capitalising "Ignorando" and "Cache" is inconsistent.
-- `ShareSheet.SendToDevice.Title.v108` — `pt-PT/firefox-ios.xliff` — English-style title case is used; pt-PT strings in this batch use sentence case.
-    - Current: `Enviar Ligação para o Dispositivo`
-    - Source: `Send Link to Device`
-    - Suggest: `Enviar ligação para o dispositivo`
-    - Portuguese doesn't capitalise every word in a label. The other action labels here (e.g. "Adicionar à lista de leitura") use sentence case.
+- `Wallpapers.Editor.Confirm.A11yLabel.v162` — `pt-PT/firefox-ios.xliff` — English-style title case: "Fundo" is capitalised, unlike the sentence case used in the rest of the locale.
+    - Current: `Definir Fundo`
+    - Source: `Set Wallpaper`
+    - Suggest: `Definir fundo`
+    - pt-PT strings use sentence case (e.g. "Nova pasta", "Ver cartão"), and the capital F copies English title case.
 
 ---
 
@@ -440,8 +499,13 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (5)
+### Fixed to date (10)
 
+- `CreditCard.EditCard.ViewCreditCardTitle.v116` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-07
+- `CreditCard.Settings.AddCard.AccessibilityLabel.v121` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-07
+- `Bookmarks.NewFolder.Label` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-07
+- `Keyboard.Shortcuts.RefreshWithoutCache.v108` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-07
+- `ShareSheet.SendToDevice.Title.v108` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-07
 - `Settings.PrivacyNotice.Title.v137` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-02
 - `TopSites.RemovePage.Button` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-02
 - `FirefoxHome.PrivacyNotice.Body.Markdown.v160` — `pt-PT/firefox-ios.xliff` — fixed 2026-11-08

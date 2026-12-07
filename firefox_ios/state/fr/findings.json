@@ -962,6 +962,30 @@
  {
   "category": "B",
   "check": "llm",
+  "current": "Options des groupes d’onglets",
+  "dismissed_because": "",
+  "fid": "9bfd8dc56320",
+  "file": "Shared/Supporting Files/en-US.lproj/TabGroups.strings",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "fr",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The developer comment says the button opens the management menu for the current group (or ungrouped tabs), so the label should be singular; the plural suggests a menu covering all groups, unlike the separate 'Menu des groupes d’onglets' switcher.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "493551d2",
+  "string_id": "TabGroups.Accessibility.OptionsButton.v163",
+  "suggest": "Options du groupe d’onglets",
+  "summary": "Plural \"des groupes\" describes options for several groups, while the button manages only the current group.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
   "current": "Access est réinitialisé le mois prochain",
   "dismissed_because": "",
   "fid": "6cab28676871",

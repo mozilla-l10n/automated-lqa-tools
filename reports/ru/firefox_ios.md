@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 2,013 |
+| **Strings reviewed this run** | 95 of 2,107 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,22 +18,22 @@ Also for ru: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `TabGroups.MoveToNewTabGroup.v163` — `ru/firefox-ios.xliff` — "New Tab Group" is rendered as a group named «Новая вкладка» ("New Tab") instead of "a new tab group".
+    - Current: `Переместить в группу «Новая вкладка»…`
+    - Source: `Move to New Tab Group…`
+    - Suggest: `Переместить в новую группу вкладок…`
+    - The comment says this item opens the panel to create a new group and moves the current tab into it. The Russian instead names an existing group called "New Tab". Sibling strings correctly use «новой группе вкладок».
+- `Wallpapers.Editor.Confirm.A11yLabel.v162` — `ru/firefox-ios.xliff` — The button's accessibility label is a noun phrase ("wallpaper setup") rather than the action "Set Wallpaper".
+    - Current: `Установка обоев`
+    - Source: `Set Wallpaper`
+    - Suggest: `Установить обои`
+    - The developer comment says this labels the checkmark button that confirms the photo as the wallpaper. The en-US "Set Wallpaper" is a command, but "Установка обоев" reads like the name of a process or a screen title. A VoiceOver user would not hear it as the action the button performs.
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `Could not add page to Reading List. Maybe it’s already there?` — `ru/firefox-ios.xliff` — Missing comma after the introductory phrase «Может быть».
-    - Current: `Может быть она уже там?`
-    - Source: `Could not add page to Reading List. Maybe it’s already there?`
-    - Suggest: `Может быть, она уже там?`
-    - In Russian, «может быть» as a parenthetical requires a comma before the clause it introduces.
-- `TopSites.RemovePage.Button` — `ru/firefox-ios.xliff` — En dash/hyphen used where the source and locale convention use an em dash.
-    - Current: `Удалить страницу – %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Удалить страницу — %@`
-    - Source uses an em dash (—) and the locale's house dash is the em dash.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -53,8 +53,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,013 |
+| Files | 100 |
+| Strings | 2,107 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -76,10 +76,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 23 | **guillemet** |
-| ellipsis | `char` 32 | **char** |
+| quotes | `guillemet` 27 | **guillemet** |
+| ellipsis | `char` 39 | **char** |
 | dash | `em` 7 | **em** |
-| register | `informal` 90, `formal` 306 | **formal** |
+| register | `informal` 92, `formal` 316 | **formal** |
 
 ---
 
@@ -89,14 +89,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (88)
+## 3. Open findings (90)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 39 |
-| 3 | Degraded language (grammar, spelling, terminology) | 48 |
+| 2 | Wrong content (says something other than the English) | 40 |
+| 3 | Degraded language (grammar, spelling, terminology) | 49 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -230,11 +230,21 @@ _Nothing in this category._
     - Source: `Accept consent`
     - Suggest: `Дать согласие`
     - The a11y label is for the allow/accept button; "принять согласие" is meaningless in Russian.
+- `TabGroups.MoveToNewTabGroup.v163` — `ru/firefox-ios.xliff` — "New Tab Group" is rendered as a group named «Новая вкладка» ("New Tab") instead of "a new tab group".
+    - Current: `Переместить в группу «Новая вкладка»…`
+    - Source: `Move to New Tab Group…`
+    - Suggest: `Переместить в новую группу вкладок…`
+    - The comment says this item opens the panel to create a new group and moves the current tab into it. The Russian instead names an existing group called "New Tab". Sibling strings correctly use «новой группе вкладок».
 - `Upgrade.Welcome.Description.v114` — `ru/firefox-ios.xliff` — "Same commitment" loses "same" and is rephrased as a contrast about chasing profit.
     - Current: `Обязательство перед людьми, а не погоня за прибылью.`
     - Source: `New colors. New convenience. Same commitment to people over profits.`
     - Suggest: `Та же приверженность интересам людей, а не прибыли.`
     - The source stresses continuity ("Same commitment to people over profits"); the Russian drops "same".
+- `Wallpapers.Editor.Confirm.A11yLabel.v162` — `ru/firefox-ios.xliff` — The button's accessibility label is a noun phrase ("wallpaper setup") rather than the action "Set Wallpaper".
+    - Current: `Установка обоев`
+    - Source: `Set Wallpaper`
+    - Suggest: `Установить обои`
+    - The developer comment says this labels the checkmark button that confirms the photo as the wallpaper. The en-US "Set Wallpaper" is a command, but "Установка обоев" reads like the name of a process or a screen title. A VoiceOver user would not hear it as the action the button performs.
 - `WebCompatReporter.Preview.Data.BlockedTrackers.v155` — `ru/firefox-ios.xliff` — "Hostnames" translated as "Имена", losing the host-name meaning.
     - Current: `Имена трекеров`
     - Source: `Hostnames of trackers blocked on this page`

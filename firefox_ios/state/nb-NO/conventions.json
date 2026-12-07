@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "nb-NO",
-  "prose_chunks": 2013,
-  "strings": 2013
+  "prose_chunks": 2087,
+  "strings": 2087
  },
  "apostrophe": {
   "straight": 0,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 32
+  "char": 35
  },
  "fullwidth": {
   "punctuation": 0
@@ -30,6 +30,6 @@
   "total": 1
  },
  "quotes": {
-  "guillemet": 16
+  "guillemet": 18
  }
 }

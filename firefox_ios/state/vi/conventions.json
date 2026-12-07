@@ -6,7 +6,7 @@
  },
  "apostrophe": {
   "straight": 0,
-  "typographic": 5
+  "typographic": 10
  },
  "dash": {
   "em": 3,
@@ -31,6 +31,6 @@
  },
  "quotes": {
   "curly-double": 4,
-  "curly-single": 5
+  "curly-single": 10
  }
 }

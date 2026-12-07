@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 2,013 |
+| **Strings reviewed this run** | 15 of 2,028 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,18 +22,9 @@ Also for cs: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `ContextualHints.FeltDeletion.Body.v122` — `cs/firefox-ios.xliff` — Em dash of the source replaced with a hyphen.
-    - Current: `soubory cookie - všechno`
-    - Source: `Tap here to start a fresh private session. Delete your history, cookies — everything.`
-    - Suggest: `soubory cookie – všechno`
-    - The source uses a dash (—); a plain hyphen with spaces is not a valid dash in Czech typography.
-- `TopSites.RemovePage.Button` — `cs/firefox-ios.xliff` — Em dash from the source replaced with a hyphen.
-    - Current: `Odebrat stránku - %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Odebrat stránku — %@`
-    - The en-US string uses an em dash "Remove page — %@"; a plain hyphen surrounded by spaces is not correct Czech typography.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -53,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,013 |
-| Missing strings | 0 |
+| Files | 100 |
+| Strings | 2,028 |
+| Missing strings | 79 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -68,7 +59,13 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**79 strings** are not translated yet, concentrated in:
+
+- `cs/firefox-ios.xliff` — 76
+- `cs/firefox-ios.xliff` — 2
+- `cs/firefox-ios.xliff` — 1
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 

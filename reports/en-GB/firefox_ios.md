@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 2,013 |
+| **Strings reviewed this run** | 94 of 2,107 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,16 @@ Also for en-GB: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `TabGroups.ColorNames.Gray.v163` — `en-GB/firefox-ios.xliff` — The colour name keeps the en-US spelling "Gray" instead of the British "Grey".
+    - Current: `Gray`
+    - Suggest: `Grey`
+    - British English spells this colour "grey". The same file already adapts "color" to "colour" in the colour-picker labels, so leaving the swatch name in the US spelling is inconsistent.
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `QuickAnswers.Errors.OK.v158` — `en-GB/firefox-ios.xliff` — "OK" has been changed to "Ok", which is not an en-GB adaptation and breaks the standard iOS button capitalisation.
-    - Current: `Ok`
-    - Source: `OK`
-    - Suggest: `OK`
-    - The source is "OK"; en-GB uses the same form. "Ok" is an unnecessary and non-standard alteration of a platform button label.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -48,8 +47,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,013 |
+| Files | 100 |
+| Strings | 2,107 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -71,9 +70,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 10, `curly-double` 4 | _mixed_ |
-| apostrophe | `typographic` 110 | **typographic** |
-| ellipsis | `char` 32 | **char** |
+| quotes | `curly-single` 10, `curly-double` 7 | _mixed_ |
+| apostrophe | `typographic` 111 | **typographic** |
+| ellipsis | `char` 39 | **char** |
 | dash | `em` 3, `en` 2 | _mixed_ |
 
 ---
@@ -84,14 +83,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (6)
+## 3. Open findings (7)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 4 |
-| 3 | Degraded language (grammar, spelling, terminology) | 0 |
+| 3 | Degraded language (grammar, spelling, terminology) | 1 |
 | 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
@@ -123,7 +122,10 @@ _Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
-_Nothing in this category._
+- `TabGroups.ColorNames.Gray.v163` — `en-GB/firefox-ios.xliff` — The colour name keeps the en-US spelling "Gray" instead of the British "Grey".
+    - Current: `Gray`
+    - Suggest: `Grey`
+    - British English spells this colour "grey". The same file already adapts "color" to "colour" in the colour-picker labels, so leaving the swatch name in the US spelling is inconsistent.
 
 ### D. Terminology, register & consistency
 

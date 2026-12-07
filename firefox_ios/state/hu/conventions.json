@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "hu",
-  "prose_chunks": 2013,
-  "strings": 2013
+  "prose_chunks": 2107,
+  "strings": 2107
  },
  "apostrophe": {
   "straight": 0,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 36
+  "char": 43
  },
  "fullwidth": {
   "punctuation": 0
@@ -30,6 +30,6 @@
   "total": 0
  },
  "quotes": {
-  "polish-double": 14
+  "polish-double": 17
  }
 }

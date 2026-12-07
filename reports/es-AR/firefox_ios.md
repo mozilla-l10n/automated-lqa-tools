@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,013 |
+| **Strings reviewed this run** | 94 of 2,107 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -44,8 +44,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,013 |
+| Files | 100 |
+| Strings | 2,107 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -67,11 +67,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `straight-double` 6, `curly-double` 4, `curly-single` 3 | _mixed_ |
+| quotes | `curly-double` 7, `straight-double` 6, `curly-single` 3 | _mixed_ |
 | apostrophe | `typographic` 3 | **typographic** |
-| ellipsis | `char` 32 | **char** |
+| ellipsis | `char` 39 | **char** |
 | dash | `em` 3, `en` 2 | _mixed_ |
-| inverted marks | `open-question` 48, `open-exclamation` 9 | **open-question** |
+| inverted marks | `open-question` 50, `open-exclamation` 9 | **open-question** |
 
 ---
 

@@ -410,6 +410,30 @@
  {
   "category": "C",
   "check": "llm",
+  "current": "Fanegrupper-meny",
+  "dismissed_because": "",
+  "fid": "e2c69197c55f",
+  "file": "Shared/Supporting Files/en-US.lproj/TabGroups.strings",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "nb-NO",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "Norwegian compounds are written as one word with the joining form ('fanegruppe'), not the plural plus a hyphen; 'Fanegruppemeny' (or 'Meny for fanegrupper') is the correct form for 'Tab groups menu'.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "d53dc585",
+  "string_id": "TabGroups.Accessibility.MenuButton.v163",
+  "suggest": "Fanegruppemeny",
+  "summary": "Malformed compound: plural first element joined with a hyphen instead of a closed compound.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
   "current": "Plassering utilgjengelige",
   "dismissed_because": "",
   "fid": "527c14ae92af",

@@ -30,6 +30,7 @@
   "AddressToolbar.SearchEngine.A11y.Label.v128": "d0abb317 20d25eb5 748f8905"
  },
  "Shared/Supporting Files/en-US.lproj/Alert.strings": {
+  "CreditCard.Alert.DeleteCard.Button.Title.v162": "8d8f5635 d438d1ec 7629a536",
   "CreditCard.SnackBar.CancelRemoveCardButton.v112": "d23e2db7 871d661d 112443ff",
   "CreditCard.SnackBar.RemoveCardSublabel.v112": "400245cb 04c3883d 1c0ff987",
   "CreditCard.SnackBar.RemoveCardTitle.v122": "949f5a09 c6fd7239 14084de8",
@@ -190,6 +191,8 @@
  },
  "Shared/Supporting Files/en-US.lproj/EditAddress.strings": {
   "Addresses.EditAddress.Alert.CancelButton.v129": "d23e2db7 871d661d 7a51e9d5",
+  "Addresses.EditAddress.Alert.DeleteButton.v162": "8d8f5635 d438d1ec be6a753f",
+  "Addresses.EditAddress.Alert.DeleteTitle.v162": "393802b7 8eb8b882 e4e1234a",
   "Addresses.EditAddress.Alert.Message.v129": "2db88b97 be16377e 3156a97d",
   "Addresses.EditAddress.Alert.RemoveButton.v129": "8693b5ef 31282eee b77963b3",
   "Addresses.EditAddress.Alert.Title.v129": "910ac5cb f03aae38 b57407f1",
@@ -446,6 +449,7 @@
   "MainMenu.SiteProtection.Protections.Title.v153": "e4cc7146 4f5e721b a20472bf",
   "MainMenu.SiteProtection.ProtectionsOff.Title.v141": "d7a8f70b 54948b66 268a02d3",
   "MainMenu.SiteProtection.ProtectionsOn.Title.v141": "1341513b 0f76f2fd 29145267",
+  "MainMenu.SiteProtection.VPN.Title.v162": "ba165965 ba165965 6712916c",
   "MainMenu.Submenus.Save.AccessibilityLabels.AddToHomeScreen.Subtitle.v132": "21b8ea5e 3d4475ff 8c207f52",
   "MainMenu.Submenus.Save.AccessibilityLabels.AddToHomeScreen.Title.v132": "f69b6b7c ac0715f9 c7af67f2",
   "MainMenu.Submenus.Save.AccessibilityLabels.AddToShortcuts.Subtitle.v132": "9da04319 de41b209 b0904a75",
@@ -736,7 +740,9 @@
   "Onboarding.Modern.Welcome.Skip.v145": "736fb274 ea2c8b0d 23756acf",
   "Onboarding.Modern.Welcome.Title.v140": "5a0caae5 e5eaf45a 42b6b9a4",
   "Onboarding.Modern.Welcome.Title.v145": "08ef68bc 37e03612 448ed1d2",
+  "Onboarding.MultiDay.HomeScreenNotificationsPopup.EnableButtonText.v158": "ef7eaec0 8518fb28 3dc7dbd9",
   "Onboarding.MultiDay.HomeScreenNotificationsPopup.EnableCloseButtonText.v159": "14b4777c 0e7c6115 8905a46f",
+  "Onboarding.MultiDay.NotificationCard.AcceptButtonText.v159": "ef7eaec0 8518fb28 23be3f70",
   "Onboarding.MultiDay.NotificationCard.DeclineButtonText.v159": "736fb274 ea2c8b0d cb493f6c",
   "Onboarding.MultiDay.NotificationCard.Title.v159": "e60edb15 614699d2 594b705c",
   "Onboarding.MultiDay.SyncCard.AcceptButtonText.v159": "34410593 6be48633 44e30e82",
@@ -1996,6 +2002,7 @@
   "DeleteLoginAlert.DeleteButton.Title.v122": "8693b5ef 31282eee fe7cd67a",
   "DeleteLoginAlert.Message.Local.v122": "8ba9de24 13bc1363 b4c31041",
   "DeleteLoginAlert.Message.Synced.v122": "187309e8 355bc1f4 2ba3efec",
+  "DeleteLoginAlert.Title.v162": "e135cc7b 78987e5b a4c70b76",
   "DeleteLoginsAlert.Title.v122": "e135cc7b 88d7be09 7dbc7a49",
   "Deselect All": "e2e5b463 f300343e 3c808496",
   "Enter Search Mode": "4f56906f 22d25a9b ea09eed3",

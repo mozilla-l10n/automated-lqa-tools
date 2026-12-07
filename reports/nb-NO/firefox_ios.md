@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,013 |
+| **Strings reviewed this run** | 74 of 2,087 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Findings are keyed by string id, never by line number. The locale is assessed ag
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `TabGroups.Accessibility.MenuButton.v163` — `nb-NO/firefox-ios.xliff` — Malformed compound: plural first element joined with a hyphen instead of a closed compound.
+    - Current: `Fanegrupper-meny`
+    - Source: `Tab groups menu`
+    - Suggest: `Fanegruppemeny`
+    - Norwegian compounds are written as one word with the joining form ('fanegruppe'), not the plural plus a hyphen; 'Fanegruppemeny' (or 'Meny for fanegrupper') is the correct form for 'Tab groups menu'.
 
 ### ✅ Fixed since the last run (0)
 
@@ -44,9 +48,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,013 |
-| Missing strings | 0 |
+| Files | 100 |
+| Strings | 2,087 |
+| Missing strings | 20 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -59,7 +63,11 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**20 strings** are not translated yet, concentrated in:
+
+- `nb-NO/firefox-ios.xliff` — 20
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -67,8 +75,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 16 | **guillemet** |
-| ellipsis | `char` 32 | **char** |
+| quotes | `guillemet` 18 | **guillemet** |
+| ellipsis | `char` 35 | **char** |
 | dash | `em` 2, `en` 2 | _mixed_ |
 | nbsp | `total` 1 | **total** |
 
@@ -80,14 +88,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (32)
+## 3. Open findings (33)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 5 |
-| 3 | Degraded language (grammar, spelling, terminology) | 26 |
+| 3 | Degraded language (grammar, spelling, terminology) | 27 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -174,6 +182,11 @@ _Nothing in this category._
     - Source: `Scroll to Hide Tab and Address Bar`
     - Suggest: `Rull til skjul fane`
     - Norwegian doesn't use title case. The English title case shouldn't carry over to a word in the middle of a running phrase, and here the capital makes "Skjul" look like the name of a separate command.
+- `TabGroups.Accessibility.MenuButton.v163` — `nb-NO/firefox-ios.xliff` — Malformed compound: plural first element joined with a hyphen instead of a closed compound.
+    - Current: `Fanegrupper-meny`
+    - Source: `Tab groups menu`
+    - Suggest: `Fanegruppemeny`
+    - Norwegian compounds are written as one word with the joining form ('fanegruppe'), not the plural plus a hyphen; 'Fanegruppemeny' (or 'Meny for fanegrupper') is the correct form for 'Tab groups menu'.
 - `VPN.LocationPicker.LocationUnavailableTitle.v162` — `nb-NO/firefox-ios.xliff` — The adjective is in the plural but the noun it describes is singular.
     - Current: `Plassering utilgjengelige`
     - Source: `Location Unavailable`

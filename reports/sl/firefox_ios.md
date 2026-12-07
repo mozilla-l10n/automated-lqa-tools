@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 1,899 |
+| **Strings reviewed this run** | 0 of 1,899 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,13 +22,9 @@ Also for sl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `Onboarding.Modern.Sync.Description.v145` — `sl/firefox-ios.xliff` — "sync on any device" mistranslated as syncing "with any other device".
-    - Current: `se sinhronizirajo s katerokoli drugo napravo`
-    - Source: `Your bookmarks, passwords, and more sync on any device. Everything’s protected with encryption, so only you can access it.`
-    - Suggest: `se sinhronizirajo na vseh vaših napravah`
-    - The source says bookmarks, passwords and more sync on any device, not that they sync with some other single device; the added "drugo" (other) is not in the source and changes the meaning.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -50,9 +46,9 @@ _Nothing retired._
 |---|---|
 | Files | 98 |
 | Strings | 1,899 |
-| Missing strings | 114 |
+| Missing strings | 208 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 2 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -63,23 +59,24 @@ _Nothing retired._
 
 ### Completeness
 
-**114 strings** are not translated yet, concentrated in:
+**208 strings** are not translated yet, concentrated in:
 
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
 - `sl/firefox-ios.xliff` — 35
 - `sl/firefox-ios.xliff` — 28
 - `sl/firefox-ios.xliff` — 13
 - `sl/firefox-ios.xliff` — 8
+- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings` — 7
 - `sl/firefox-ios.xliff` — 5
 - `sl/firefox-ios.xliff` — 3
 - `sl/firefox-ios.xliff` — 3
 - `sl/firefox-ios.xliff` — 3
-- `sl/firefox-ios.xliff` — 2
-- `sl/firefox-ios.xliff` — 2
-- `sl/firefox-ios.xliff` — 2
+- `sl/firefox-ios.xliff` — 3
 - `sl/firefox-ios.xliff` — 2
 
 **Files absent from the locale:**
 
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
 - `Shared/Supporting Files/en-US.lproj/Wallpapers.strings`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
