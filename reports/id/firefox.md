@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 14,319 |
+| **Strings reviewed this run** | 298 of 14,609 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,93 @@ Also for id: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (18)
 
-_No new findings._
+- `debugger-source-tree-add-override` — `devtools/client/debugger.ftl` — Access key `o` of `debugger-source-tree-add-override` is not present in its label
+    - Current: `o`
+    - Source: `accesskey: o label: Add script override`
+    - The label is “Tambahkan penimpaan skrip”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `debugger-source-tree-remove-override` — `devtools/client/debugger.ftl` — Access key `o` of `debugger-source-tree-remove-override` is not present in its label
+    - Current: `o`
+    - Source: `accesskey: o label: Remove script override`
+    - The label is “Hapus penimpaan skrip”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `network-request-list-save-response-as` — `devtools/client/netmonitor.ftl` — Access key `v` of `network-request-list-save-response-as` is not present in its label
+    - Current: `v`
+    - Source: `accesskey: v label: Save Response As`
+    - The label is “Simpan Respons sebagai”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `network-request-list-set-override` — `devtools/client/netmonitor.ftl` — Access key `O` of `network-request-list-set-override` is not present in its label
+    - Current: `O`
+    - Source: `accesskey: O label: Set Network Override`
+    - The label is “Setel Penimpaan Jaringan”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `network-request-list-remove-override` — `devtools/client/netmonitor.ftl` — Access key `O` of `network-request-list-remove-override` is not present in its label
+    - Current: `O`
+    - Source: `accesskey: m label: Remove Network Override`
+    - The label is “Hapus Penimpaan Jaringan”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `sidebar-history-context-menu-bookmark-page2` — `browser/browser/sidebar.ftl` — Typo: "Markahl" instead of "Markahi".
+    - Current: `Markahl Laman…`
+    - Source: `accesskey: B label: Bookmark Page…`
+    - Suggest: `Markahi Laman…`
+    - The verb for "bookmark" is "Markahi", spelled that way elsewhere in this batch ("Markahi laman ini", "Markahi Tab…"). The "l" is a misspelling.
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" is translated as the imperative "Hentikan jeda" ("Stop the delay") instead of a noun phrase meaning the delay at the end of the animation.
+    - Current: `Hentikan jeda`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `Jeda akhir`
+    - The en-US labels the animation's end-delay property, a noun phrase parallel to "Delay: …". "Hentikan jeda" turns it into an instruction to stop a delay, which says something different.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Em dash from the source replaced by a hyphen, contrary to the locale's em-dash convention.
+    - Current: `{ $name } - Animasi CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Animasi CSS`
+    - The en-US uses an em dash as a separator, and the id locale's house dash is the em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Em dash from the source replaced by a hyphen, contrary to the locale's em-dash convention.
+    - Current: `{ $name } - Transisi CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Transisi CSS`
+    - The en-US uses an em dash as a separator, and the id locale's house dash is the em dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Em dash from the source replaced by a hyphen, contrary to the locale's em-dash convention.
+    - Current: `{ $name } - Animasi Skrip`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Animasi Skrip`
+    - The en-US uses an em dash as a separator, and the id locale's house dash is the em dash.
+- `animation-inspector-tooltip-overall-easing` — `devtools/client/animation-inspector.ftl` — Wrong word order: the modifier comes before the head noun, so it reads as 'the whole of easing' instead of 'overall easing'.
+    - Current: `Keseluruhan easing`
+    - Source: `Overall easing: { $easing }`
+    - Suggest: `Easing keseluruhan`
+    - In Indonesian the modifier follows the noun. 'Overall easing' is 'easing keseluruhan', while 'keseluruhan easing' means 'the entirety of easing'.
+- `debugger-source-tree-unignore-in-group` — `devtools/client/debugger.ftl` — The "Unignore files in this group" label is translated as "Ignore files in this group", which reverses the action.
+    - Current: `Abaikan berkas dalam grup ini`
+    - Source: `accesskey: u label: Unignore files in this group`
+    - Suggest: `Batalkan mengabaikan berkas dalam grup ini`
+    - The en-US says "Unignore". The translation is identical to the ignore-in-group label, so two menu items show the same text and this one names the opposite action. The sibling unignore strings use "Batalkan mengabaikan …".
+- `markup-context-menu-use-in-console` — `devtools/client/inspector.ftl` — The passive "Digunakan" ("Used") is used where the menu action needs the imperative "Gunakan" ("Use").
+    - Current: `Digunakan dalam Konsol`
+    - Source: `accesskey: U label: Use in Console`
+    - Suggest: `Gunakan dalam Konsol`
+    - "Use in Console" is an imperative menu action. "Digunakan dalam Konsol" means "Used in Console" and describes a state instead of naming the action, unlike the other imperative labels in this menu.
+- `markup-context-menu-copy-css-path` — `devtools/client/inspector.ftl` — "CSS Path" is rendered as "Direktori CSS" (CSS directory), which names the wrong thing.
+    - Current: `Direktori CSS`
+    - Source: `accesskey: P label: CSS Path`
+    - Suggest: `Jalur CSS`
+    - A CSS path is a selector path through the DOM, not a file-system directory. "Direktori" means a folder or directory.
+- `markup-context-menu-copy-image-data-url` — `devtools/client/inspector.ftl` — "Image Data-URL" is mis-structured as "Data Gambar-URL", which splits the compound term "data URL".
+    - Current: `Data Gambar-URL`
+    - Source: `accesskey: g label: Image Data-URL`
+    - Suggest: `URL Data Gambar`
+    - The item copies the image as a data URL. The current hyphenation attaches "URL" to "Gambar" and breaks the term apart.
+- `markup-context-menu-copy-attribute-value` — `devtools/client/inspector.ftl` — The menu command uses the verb form "Menyalin" instead of the imperative "Salin" used by every other copy item.
+    - Current: `Menyalin Nilai Atribut`
+    - Source: `accesskey: V label: Copy Attribute Value “{ $value }”`
+    - Suggest: `Salin Nilai Atribut`
+    - All other context-menu copy items use "Salin …" (e.g. Salin, Salin Alamat Tautan). "Menyalin" reads as a description ("copying") rather than a command.
+- `markup-context-menu-edit-attribute` — `devtools/client/inspector.ftl` — The curly quotes around the attribute name in the source are dropped.
+    - Current: `Edit Atribut { $name }`
+    - Source: `accesskey: E label: Edit Attribute “{ $name }”`
+    - Suggest: `Edit Atribut “{ $name }”`
+    - The en-US quotes the attribute name, the locale uses curly double quotes, and the sibling string Copy Attribute Value keeps them.
+- `markup-context-menu-remove-attribute` — `devtools/client/inspector.ftl` — The curly quotes around the attribute name in the source are dropped.
+    - Current: `Hapus Atribut { $name }`
+    - Source: `accesskey: R label: Remove Attribute “{ $name }”`
+    - Suggest: `Hapus Atribut “{ $name }”`
+    - The en-US quotes the attribute name, the locale uses curly double quotes, and the sibling string Copy Attribute Value keeps them.
 
 ### ✅ Fixed since the last run (0)
 
@@ -44,9 +128,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 339 |
-| Strings | 14,319 |
-| Missing strings | 3,172 |
+| Files | 344 |
+| Strings | 14,609 |
+| Missing strings | 3,311 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 8 |
 | Files with no en-US counterpart | 0 |
@@ -57,26 +141,26 @@ _Nothing retired._
 | Plural variants (dead or missing forms) | 7 |
 | Text quoting a UI label that no longer matches | 6 |
 | Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 13 |
+| Access keys not in their label | 18 |
 | Markup & `data-l10n-name` defects | 0 |
 | Typography deviations from this locale's own norm | 80 |
 
 ### Completeness
 
-**3,172 strings** are not translated yet, concentrated in:
+**3,311 strings** are not translated yet, concentrated in:
 
-- `browser/browser/newtab/newtab.ftl` — 498
-- `browser/browser/preferences/preferences.ftl` — 473
-- `browser/browser/ipProtection.ftl` — 168
-- `browser/browser/newtab/onboarding.ftl` — 153
+- `browser/browser/newtab/newtab.ftl` — 510
+- `browser/browser/preferences/preferences.ftl` — 495
+- `browser/browser/ipProtection.ftl` — 173
+- `browser/browser/newtab/onboarding.ftl` — 166
 - `browser/browser/browser.ftl` — 89
 - `toolkit/toolkit/pdfviewer/viewer.ftl` — 89
 - `browser/browser/newtab/asrouter.ftl` — 87
 - `browser/browser/aiWindow.ftl` — 64
 - `toolkit/toolkit/about/aboutAddons.ftl` — 63
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 63
 - `browser/browser/featureCallout.ftl` — 62
 - `browser/browser/profiles.ftl` — 57
-- `toolkit/toolkit/neterror/netError.ftl` — 46
 
 **Files absent from the locale:**
 
@@ -97,10 +181,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 423, `straight-double` 114, `curly-single` 79 | **curly-double** |
+| quotes | `curly-double` 424, `straight-double` 114, `curly-single` 79 | **curly-double** |
 | apostrophe | `typographic` 89, `straight` 41 | _mixed_ |
-| ellipsis | `char` 364, `ascii` 9 | **char** |
-| dash | `em` 52, `en` 1 | **em** |
+| ellipsis | `char` 370, `ascii` 9 | **char** |
+| dash | `em` 54, `en` 1 | **em** |
 | nbsp | `total` 8, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
 ---
@@ -112,15 +196,15 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (308)
+## 3. Open findings (326)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 65 |
-| 2 | Wrong content (says something other than the English) | 161 |
-| 3 | Degraded language (grammar, spelling, terminology) | 59 |
-| 4 | Cosmetic (typography, spacing) | 22 |
+| 2 | Wrong content (says something other than the English) | 169 |
+| 3 | Degraded language (grammar, spelling, terminology) | 64 |
+| 4 | Cosmetic (typography, spacing) | 27 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -390,22 +474,20 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `title: Close settings`
     - Suggest: `Tutup pengaturan`
     - en-US "Close settings" is an imperative describing what the button does; the translation is a passive statement of state.
+- `debugger-source-tree-add-override` — `devtools/client/debugger.ftl` — Access key `o` of `debugger-source-tree-add-override` is not present in its label
+    - Current: `o`
+    - Source: `accesskey: o label: Add script override`
+    - The label is “Tambahkan penimpaan skrip”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `debugger-source-tree-remove-override` — `devtools/client/debugger.ftl` — Access key `o` of `debugger-source-tree-remove-override` is not present in its label
+    - Current: `o`
+    - Source: `accesskey: o label: Remove script override`
+    - The label is “Hapus penimpaan skrip”. An access key not in the label cannot be underlined and is unreachable by keyboard.
 - `copyFunction.label` — `devtools/client/debugger.properties` — "Copy function" rendered with reversed word order as "Function Copy".
     - Current: `Fungsi Salin`
     - Source: `Copy function`
     - Suggest: `Salin fungsi`
     - All neighbouring copy commands use "Salin <object>" (Salin teks sumber, Salin URI sumber); "Fungsi Salin" is ungrammatical for the intended action.
-- `scopes.block` — `devtools/client/debugger.properties` — The noun "Block" (a code block) translated as the verb "to block".
-    - Current: `Blokir`
-    - Source: `Block`
-    - Suggest: `Blok`
-    - The comment says it refers to a block of code in the scopes pane; "Blokir" means "block/ban (something)".
-- `sourceFooter.prettyPrint.hasSourceMapMessage` — `devtools/client/debugger.properties` — "valid sourcemaps" mistranslated as "valid sourced applications".
-    - Current: `aplikasi bersumber yang valid`
-    - Source: `Can’t pretty print generated sources with valid sourcemaps. Please use the original sources.`
-    - Suggest: `peta sumber yang valid`
-    - en-US is "Can’t pretty print generated sources with valid sourcemaps"; "aplikasi bersumber" introduces an "application" that does not exist in the source.
-- _…and 64 more; see `state/` for the full list._
+- _…and 69 more; see `state/` for the full list._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
@@ -539,6 +621,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Documents must have a <code>title</code>. <a>Learn more</a>`
     - Suggest: `<code>title</code>`
     - en-US is "Documents must have a <code>title</code>"; the content of <code> is the literal HTML element/attribute name and must stay in English, as it is kept in all sibling strings (fieldset, legend, alt, optgroup).
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" is translated as the imperative "Hentikan jeda" ("Stop the delay") instead of a noun phrase meaning the delay at the end of the animation.
+    - Current: `Hentikan jeda`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `Jeda akhir`
+    - The en-US labels the animation's end-delay property, a noun phrase parallel to "Delay: …". "Hentikan jeda" turns it into an instruction to stop a delay, which says something different.
+- `debugger-source-tree-unignore-in-group` — `devtools/client/debugger.ftl` — The "Unignore files in this group" label is translated as "Ignore files in this group", which reverses the action.
+    - Current: `Abaikan berkas dalam grup ini`
+    - Source: `accesskey: u label: Unignore files in this group`
+    - Suggest: `Batalkan mengabaikan berkas dalam grup ini`
+    - The en-US says "Unignore". The translation is identical to the ignore-in-group label, so two menu items show the same text and this one names the opposite action. The sibling unignore strings use "Batalkan mengabaikan …".
+- `markup-context-menu-copy-css-path` — `devtools/client/inspector.ftl` — "CSS Path" is rendered as "Direktori CSS" (CSS directory), which names the wrong thing.
+    - Current: `Direktori CSS`
+    - Source: `accesskey: P label: CSS Path`
+    - Suggest: `Jalur CSS`
+    - A CSS path is a selector path through the DOM, not a file-system directory. "Direktori" means a folder or directory.
 - `network-menu-summary-tooltip-load` — `devtools/client/netmonitor.ftl` — The DOM event name "load" was translated as the common noun "beban" (burden).
     - Current: `peristiwa “beban”`
     - Source: `title: Time when “load” event occurred`
@@ -697,6 +794,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `{ -brand-short-name } blocked this page because it might try to install dangerous apps that steal or delete your information (for example, photos, passwords, messages and credit cards).`
     - Suggest: `menghapus informasi Anda`
     - "infomasi" is a typo; the correct spelling "informasi" is used in the parallel malware string.
+- `sidebar-history-context-menu-bookmark-page2` — `browser/browser/sidebar.ftl` — Typo: "Markahl" instead of "Markahi".
+    - Current: `Markahl Laman…`
+    - Source: `accesskey: B label: Bookmark Page…`
+    - Suggest: `Markahi Laman…`
+    - The verb for "bookmark" is "Markahi", spelled that way elsewhere in this batch ("Markahi laman ini", "Markahi Tab…"). The "l" is a misspelling.
 - `speech-dispatcher-open-fail` — `browser/browser/speechDispatcher.ftl` — The product name "Speech Dispatcher" is rendered as "Switch Dispatcher", although the file comment says the name must not be localized.
     - Current: `Switch Dispatcher tidak akan terbuka`
     - Source: `You can’t use speech synthesis because Speech Dispatcher won’t open.`
@@ -722,6 +824,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Toolbars must be labeled when there is more than one toolbar. <a>Learn more</a>`
     - Suggest: `Jika ada lebih dari satu`
     - Typo; the shared/accessibility.properties counterpart spells it "Jika".
+- `animation-inspector-tooltip-overall-easing` — `devtools/client/animation-inspector.ftl` — Wrong word order: the modifier comes before the head noun, so it reads as 'the whole of easing' instead of 'overall easing'.
+    - Current: `Keseluruhan easing`
+    - Source: `Overall easing: { $easing }`
+    - Suggest: `Easing keseluruhan`
+    - In Indonesian the modifier follows the noun. 'Overall easing' is 'easing keseluruhan', while 'keseluruhan easing' means 'the entirety of easing'.
 - `serviceworker-empty-intro2` — `devtools/client/application.ftl` — Stray capital letter inside the first word.
     - Current: `TIdak ada service worker ditemukan`
     - Source: `No service workers found`
@@ -737,6 +844,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Pause on any URL`
     - Suggest: `Jeda pada semua URL`
     - en-US is "Pause on any URL"; the Indonesian repeats "URL" and leaves a dangling preposition.
+- `markup-context-menu-copy-image-data-url` — `devtools/client/inspector.ftl` — "Image Data-URL" is mis-structured as "Data Gambar-URL", which splits the compound term "data URL".
+    - Current: `Data Gambar-URL`
+    - Source: `accesskey: g label: Image Data-URL`
+    - Suggest: `URL Data Gambar`
+    - The item copies the image as a data URL. The current hyphenation attaches "URL" to "Gambar" and breaks the term apart.
+- `markup-context-menu-use-in-console` — `devtools/client/inspector.ftl` — The passive "Digunakan" ("Used") is used where the menu action needs the imperative "Gunakan" ("Use").
+    - Current: `Digunakan dalam Konsol`
+    - Source: `accesskey: U label: Use in Console`
+    - Suggest: `Gunakan dalam Konsol`
+    - "Use in Console" is an imperative menu action. "Digunakan dalam Konsol" means "Used in Console" and describes a state instead of naming the action, unlike the other imperative labels in this menu.
 - `markupView.scrollableBadge.tooltip` — `devtools/client/inspector.properties` — The scrollable-badge tooltip is garbled and reverses the head noun.
     - Current: `Elemen ini memiliki scrollable bernilai overflow.`
     - Source: `This element has scrollable overflow.`
@@ -1070,6 +1187,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Source Maps`
     - Suggest: `Peta Sumber`
     - "Sumber Peta" means "map source"; the same file uses the correct "Peta Sumber" in sourceFooter.sourceMapButton.* and in settings.enableSourceMapIgnoreList.tooltip.
+- `markup-context-menu-copy-attribute-value` — `devtools/client/inspector.ftl` — The menu command uses the verb form "Menyalin" instead of the imperative "Salin" used by every other copy item.
+    - Current: `Menyalin Nilai Atribut`
+    - Source: `accesskey: V label: Copy Attribute Value “{ $value }”`
+    - Suggest: `Salin Nilai Atribut`
+    - All other context-menu copy items use "Salin …" (e.g. Salin, Salin Alamat Tautan). "Menyalin" reads as a description ("copying") rather than a command.
 - `layout.toggleGridHighlighter` — `devtools/client/layout.properties` — "Grid" translated as "Kisi" in one string while the rest of the panel keeps "Grid".
     - Current: `Jungkitkan Penyorot Kisi`
     - Source: `Toggle Grid Highlighter`
@@ -1180,12 +1302,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `use stored payment method information`
     - Suggest: `menggunakan informasi metode pembayaran yang tersimpan`
     - The parallel strings autofill-use-payment-method-os-prompt-windows/-other in the same file correctly spell "menggunakan".
-- `videocontrols-error-src-not-supported` — `toolkit/toolkit/global/videocontrols.ftl` — "dudukung" is a misspelling of "didukung".
-    - Current: `Format atau jenis MIME video tidak dudukung.`
-    - Source: `Video format or MIME type is not supported.`
-    - Suggest: `Format atau jenis MIME video tidak didukung.`
-    - The next string in the same file correctly uses "didukung".
-- _…and 6 more; see `state/` for the full list._
+- _…and 7 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
@@ -1269,6 +1386,31 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Properties for “%S”`
     - Suggest: `Properti untuk “%S”`
     - dialogTitleEditBookmark in the same file uses “%S”; en-US uses curly quotes throughout.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Em dash from the source replaced by a hyphen, contrary to the locale's em-dash convention.
+    - Current: `{ $name } - Animasi CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Animasi CSS`
+    - The en-US uses an em dash as a separator, and the id locale's house dash is the em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Em dash from the source replaced by a hyphen, contrary to the locale's em-dash convention.
+    - Current: `{ $name } - Transisi CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Transisi CSS`
+    - The en-US uses an em dash as a separator, and the id locale's house dash is the em dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Em dash from the source replaced by a hyphen, contrary to the locale's em-dash convention.
+    - Current: `{ $name } - Animasi Skrip`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Animasi Skrip`
+    - The en-US uses an em dash as a separator, and the id locale's house dash is the em dash.
+- `markup-context-menu-edit-attribute` — `devtools/client/inspector.ftl` — The curly quotes around the attribute name in the source are dropped.
+    - Current: `Edit Atribut { $name }`
+    - Source: `accesskey: E label: Edit Attribute “{ $name }”`
+    - Suggest: `Edit Atribut “{ $name }”`
+    - The en-US quotes the attribute name, the locale uses curly double quotes, and the sibling string Copy Attribute Value keeps them.
+- `markup-context-menu-remove-attribute` — `devtools/client/inspector.ftl` — The curly quotes around the attribute name in the source are dropped.
+    - Current: `Hapus Atribut { $name }`
+    - Source: `accesskey: R label: Remove Attribute “{ $name }”`
+    - Suggest: `Hapus Atribut “{ $name }”`
+    - The en-US quotes the attribute name, the locale uses curly double quotes, and the sibling string Copy Attribute Value keeps them.
 - `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes used around the URL instead of the locale's curly double quotes.
     - Current: `"{ $url }"`
     - Source: `Requests to URL containing “{ $url }” are now blocked`

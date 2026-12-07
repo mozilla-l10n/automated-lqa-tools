@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `f79d92c0b73a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `f79d92c0b73a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 56 of 17,286 |
+| **Strings reviewed this run** | 328 of 17,597 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,14 +18,42 @@ Also for zh-CN: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (6)
 
-_No new findings._
+- `containers-delete-alert-history-kept` — `browser/browser/preferences/preferences.ftl` — The translation leaves out that the container's browsing history will be kept outside of containers.
+    - Current: `此身份的浏览历史将保留，除非您选择删除。`
+    - Source: `Browsing history from this container will be kept outside of containers unless you choose to delete it.`
+    - Suggest: `此身份的浏览历史将保留在身份之外，除非您选择删除。`
+    - The en-US says the history "will be kept outside of containers". The developer comment confirms that the history is moved out of every container. The Chinese only says the history will be kept, so the user isn't told that it moves out of the container.
+- `animation-inspector-tooltip-duration` — `devtools/client/animation-inspector.ftl` — This label uses a half-width colon where zh-CN uses a fullwidth one.
+    - Current: `持续时间:`
+    - Source: `Duration: { $duration }`
+    - Suggest: `持续时间：`
+    - zh-CN uses fullwidth punctuation (`：`). The sibling tooltip strings, such as 延迟： and 结束延迟：, all use the fullwidth colon.
+- `animation-inspector-tooltip-iteration-count` — `devtools/client/animation-inspector.ftl` — This label uses a half-width colon where zh-CN uses a fullwidth one.
+    - Current: `重复:`
+    - Source: `Repeats: { $count }`
+    - Suggest: `重复：`
+    - zh-CN uses fullwidth punctuation (`：`). This is inconsistent with the sibling tooltip strings.
+- `animation-inspector-tooltip-playback-rate` — `devtools/client/animation-inspector.ftl` — The colon between the label and the value is missing.
+    - Current: `播放速率 { $rate }`
+    - Source: `Playback rate: { $rate }`
+    - Suggest: `播放速率：{ $rate }`
+    - The en-US has 'Playback rate: { $rate }', and every sibling tooltip puts a fullwidth colon between label and value. Without it, the label runs straight into the number.
+- `animation-inspector-rewind-button-title` — `devtools/client/animation-inspector.ftl` — "Rewind" is rendered as "play in reverse" instead of returning the animations to their start.
+    - Current: `反向播放动画`
+    - Source: `Rewind the animations`
+    - Suggest: `倒回动画`
+    - The Rewind button in the Animation Inspector sets the animations back to their beginning. "反向播放" means playing them backwards, which is a different action.
+- `debugger-reveal-in-tree` — `devtools/client/debugger.ftl` — “树状显示” means “display as a tree”, not “reveal/locate the source in the tree”.
+    - Current: `树状显示`
+    - Source: `accesskey: r label: Reveal in tree`
+    - Suggest: `在树中显示`
+    - The developer comment says the command selects the source in the Sources pane. “树状显示” suggests switching to a tree-style view instead of finding the current file in the existing source tree.
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `performance-default-content-process-count` — `browser/browser/preferences/preferences.ftl` — Half-width parentheses / comma. performance-default-content-process-count "(默认)" → （默认）; about-mozilla-title-6-27/-from-6-27 "书, 6:27" → 书，.
-    - Source: `label: { $num } (default)`
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,9 +73,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,286 |
-| Missing strings | 205 |
+| Files | 352 |
+| Strings | 17,597 |
+| Missing strings | 323 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -64,20 +92,20 @@ _Nothing retired._
 
 ### Completeness
 
-**205 strings** are not translated yet, concentrated in:
+**323 strings** are not translated yet, concentrated in:
 
+- `browser/browser/ipProtection.ftl` — 65
 - `browser/browser/aiWindow.ftl` — 62
-- `browser/browser/ipProtection.ftl` — 60
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
+- `browser/browser/preferences/preferences.ftl` — 18
 - `devtools/client/toolbox-options.ftl` — 18
+- `browser/browser/newtab/onboarding.ftl` — 14
 - `browser/browser/autoTabGrouping.ftl` — 13
 - `dom/chrome/dom/dom.properties` — 13
+- `browser/browser/newtab/newtab.ftl` — 12
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
 - `devtools/client/debugger.properties` — 6
-- `toolkit/toolkit/about/aboutGlean.ftl` — 5
-- `dom/chrome/layout/htmlparser.properties` — 3
-- `browser/browser/aboutLogins.ftl` — 2
-- `browser/browser/browser.ftl` — 2
-- `dom/chrome/accessibility/win/accessible.properties` — 2
-- `dom/chrome/accessibility/mac/accessible.properties` — 2
+- `browser/browser/customkeys.ftl` — 5
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -87,12 +115,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 926, `straight-double` 46, `curly-single` 37 | **curly-double** |
+| quotes | `curly-double` 928, `straight-double` 46, `curly-single` 37 | **curly-double** |
 | apostrophe | `typographic` 42, `straight` 20 | _mixed_ |
-| ellipsis | `char` 391, `ascii` 12 | **char** |
-| dash | `em` 55, `en` 2 | **em** |
-| fullwidth | `punctuation` 9067 | **punctuation** |
-| register | `informal` 28, `formal` 1611 | **formal** |
+| ellipsis | `char` 398, `ascii` 12 | **char** |
+| dash | `em` 60, `en` 2 | **em** |
+| fullwidth | `punctuation` 9101 | **punctuation** |
+| register | `informal` 28, `formal` 1615 | **formal** |
 
 ---
 
@@ -103,15 +131,15 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (95)
+## 3. Open findings (101)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 4 |
-| 2 | Wrong content (says something other than the English) | 27 |
+| 2 | Wrong content (says something other than the English) | 30 |
 | 3 | Degraded language (grammar, spelling, terminology) | 25 |
-| 4 | Cosmetic (typography, spacing) | 39 |
+| 4 | Cosmetic (typography, spacing) | 42 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -235,6 +263,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `aria-label: Your images, wallpapers that you have saved`
     - Suggest: `aria-label: 您的图片，您保存的壁纸`
     - en-US is "Your images, wallpapers that you have saved" — the folder name "Your images" followed by a description; the Chinese merges them into a list of two nouns and loses the folder name.
+- `containers-delete-alert-history-kept` — `browser/browser/preferences/preferences.ftl` — The translation leaves out that the container's browsing history will be kept outside of containers.
+    - Current: `此身份的浏览历史将保留，除非您选择删除。`
+    - Source: `Browsing history from this container will be kept outside of containers unless you choose to delete it.`
+    - Suggest: `此身份的浏览历史将保留在身份之外，除非您选择删除。`
+    - The en-US says the history "will be kept outside of containers". The developer comment confirms that the history is moved out of every container. The Chinese only says the history will be kept, so the user isn't told that it moves out of the container.
 - `containers-external-links-check` — `browser/browser/preferences/preferences.ftl` — Meaning reversed/garbled: source says links from external apps should not use containers, target reads as "do not use container tabs to open links from external apps" losing the intended structure.
     - Current: `不使用身份标签页打开来自外部应用的链接`
     - Source: `accesskey: D label: Don’t use containers for links opened from external apps`
@@ -261,6 +294,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 - `tab-note-preview-expand` — `browser/browser/tabbrowser.ftl` — tab-note-preview-expand (tabbrowser.ftl) — "Read more" (expand truncated note, per comment) → "详细了解" (Learn more) → SUGGEST: "阅读全文" / "展开".
     - Source: `Read more`
     - Suggest: `"详细了解"`
+- `animation-inspector-rewind-button-title` — `devtools/client/animation-inspector.ftl` — "Rewind" is rendered as "play in reverse" instead of returning the animations to their start.
+    - Current: `反向播放动画`
+    - Source: `Rewind the animations`
+    - Suggest: `倒回动画`
+    - The Rewind button in the Animation Inspector sets the animations back to their beginning. "反向播放" means playing them backwards, which is a different action.
+- `debugger-reveal-in-tree` — `devtools/client/debugger.ftl` — “树状显示” means “display as a tree”, not “reveal/locate the source in the tree”.
+    - Current: `树状显示`
+    - Source: `accesskey: r label: Reveal in tree`
+    - Suggest: `在树中显示`
+    - The developer comment says the command selects the source in the Sources pane. “树状显示” suggests switching to a tree-style view instead of finding the current file in the existing source tree.
 - `inspector-emulation-panel-reduced-motion-no-preference` — `devtools/client/inspector.ftl` — The aria-label says not to enable the preference, when it should say to enable emulation of the "no preference" value.
     - Current: `不启用减弱动态效果模拟的首选项`
     - Source: `(value): No preference aria-label: Enable no preference for reduced motion emulation`
@@ -470,6 +513,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Current: `...`
     - Source: `Connecting…`
     - Suggest: `…`
+- `animation-inspector-tooltip-duration` — `devtools/client/animation-inspector.ftl` — This label uses a half-width colon where zh-CN uses a fullwidth one.
+    - Current: `持续时间:`
+    - Source: `Duration: { $duration }`
+    - Suggest: `持续时间：`
+    - zh-CN uses fullwidth punctuation (`：`). The sibling tooltip strings, such as 延迟： and 结束延迟：, all use the fullwidth colon.
+- `animation-inspector-tooltip-iteration-count` — `devtools/client/animation-inspector.ftl` — This label uses a half-width colon where zh-CN uses a fullwidth one.
+    - Current: `重复:`
+    - Source: `Repeats: { $count }`
+    - Suggest: `重复：`
+    - zh-CN uses fullwidth punctuation (`：`). This is inconsistent with the sibling tooltip strings.
+- `animation-inspector-tooltip-playback-rate` — `devtools/client/animation-inspector.ftl` — The colon between the label and the value is missing.
+    - Current: `播放速率 { $rate }`
+    - Source: `Playback rate: { $rate }`
+    - Suggest: `播放速率：{ $rate }`
+    - The en-US has 'Playback rate: { $rate }', and every sibling tooltip puts a fullwidth colon between label and value. Without it, the label runs straight into the number.
 - `options-enable-f12-tooltip` — `devtools/client/toolbox-options.ftl` — Stray space. options-enable-f12-tooltip (toolbox-options.ftl, space after 「，」); firefox-relay-mask-generation-failed (firefoxRelay.ftl, space after 「。」before HTTP).
     - Source: `title: Turning this option on will bind the F12 key to open or close the DevTools toolbox`
 - `IDBObjectStoreMozGetAllWarning` — `dom/chrome/dom/dom.properties` — There is a stray space before the fullwidth full stop at the end of the message.

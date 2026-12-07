@@ -24,9 +24,14 @@
    "source": "{$count ->} [other] <div data-l10n-name=\"count\">{ $count }</div> <div data-l10n-name=\"details\">New passwords added</div>",
    "original": "<div data-l10n-name=\"count\">{ $count }</div> <div data-l10n-name=\"details\">novas senhas adicionadas</div>",
    "text": "<div data-l10n-name=\"count\">{ $count }</div> <div data-l10n-name=\"details\">Novas senhas adicionadas</div>",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "dismissal": "about-logins-import-report-added2 @ browser/browser/aboutLogins.ftl — pontoon-rejected (2026-12-02): rejected in Pontoon without comment; likely reason (inferred): The lowercase looks deliberate: the finding says all three -2 variants use it, and the text follows the number like a continuation (\"5 novas senhas adicionadas\"), so the reviewer probably considered the original acceptable.",
+   "pontoon_pk": 12516299,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/aboutLogins.ftl/?string=291818",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -50,9 +55,13 @@
    "source": "We are having trouble restoring your last browsing session. Select Restore Session to try again.",
    "original": "Houve um problema ao restaurar sua última sessão de navegação. Clique abaixo em 'Restaurar sessão' para tentar novamente.",
    "text": "Houve um problema ao restaurar sua última sessão de navegação. Clique abaixo em “Restaurar sessão” para tentar novamente.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516300,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/aboutSessionRestore.ftl/?string=192847",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -76,9 +85,13 @@
    "source": "Choose { crashed-restore-tab-button } or { crashed-restore-all-button } to reload the page/pages.",
    "original": "Clique em '{ crashed-restore-tab-button }' ou '{ crashed-restore-all-button }' para recarregar as páginas.",
    "text": "Clique em “{ crashed-restore-tab-button }” ou “{ crashed-restore-all-button }” para recarregar as páginas.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516302,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/aboutTabCrashed.ftl/?string=195155",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -102,9 +115,13 @@
    "source": "Choose { crashed-restore-tab-button } to reload the page.",
    "original": "Clique em '{ crashed-restore-tab-button }' para recarregar a página.",
    "text": "Clique em “{ crashed-restore-tab-button }” para recarregar a página.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516301,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/aboutTabCrashed.ftl/?string=195091",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -128,9 +145,13 @@
    "source": "The Default Browser Agent task checks when the default changes from { -brand-short-name } to another browser. If the change happens under suspicious circumstances, it will prompt users to change back to { -brand-short-name } no more than two times. This task is installed automatically by { -brand-short-name }, and is reinstalled when { -brand-short-name } updates. To disable this task, update the “default-browser-agent.enabled” preference on the about:config page or the { -brand-short-name } enterprise policy setting “DisableDefaultBrowserAgent”.",
    "original": "A tarefa 'Default Browser Agent' verifica quando o padrão muda de { -brand-short-name } para outro navegador. Se a mudança ocorrer em circunstâncias suspeitas, a tarefa pergunta ao usuário se quer voltar para { -brand-short-name }, no máximo duas vezes. Esta tarefa é instalada automaticamente pelo { -brand-short-name } e é reinstalada quando o { -brand-short-name } é atualizado. Para desativar esta tarefa, altere a preferência “default-browser-agent.enabled” na página about:config, ou a configuração de diretiva corporativa “DisableDefaultBrowserAgent” do { -brand-short-name }.",
    "text": "A tarefa “Default Browser Agent” verifica quando o padrão muda de { -brand-short-name } para outro navegador. Se a mudança ocorrer em circunstâncias suspeitas, a tarefa pergunta ao usuário se quer voltar para { -brand-short-name }, no máximo duas vezes. Esta tarefa é instalada automaticamente pelo { -brand-short-name } e é reinstalada quando o { -brand-short-name } é atualizado. Para desativar esta tarefa, altere a preferência “default-browser-agent.enabled” na página about:config, ou a configuração de diretiva corporativa “DisableDefaultBrowserAgent” do { -brand-short-name }.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516303,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/backgroundtasks/defaultagent.ftl/?string=286252",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -156,9 +177,13 @@
    "text": "Ver barra de favoritos",
    "full_original": ".label = Ver barra de favoritos",
    "full_text": ".label = Ver barra de favoritos",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516305,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/browser.ftl/?string=220147",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -184,9 +209,13 @@
    "text": "Pesquisar em nova janela",
    "full_original": "Pesquisar em  nova janela\n.accesskey = n",
    "full_text": "Pesquisar em nova janela\n.accesskey = n",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516304,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/browser.ftl/?string=344137",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -214,9 +243,13 @@
    "text": "Salvar seleção como…",
    "full_original": ".label = Salvar seleção como...",
    "full_text": ".label = Salvar seleção como…",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516307,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/browserContext.ftl/?string=331282",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -244,9 +277,13 @@
    "text": "S",
    "full_original": ".accesskey = S\n.label = Salvar seleção como...",
    "full_text": ".accesskey = S\n.label = Salvar seleção como…",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516306,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/browserContext.ftl/?string=344576",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -270,9 +307,13 @@
    "source": "All passwords are encrypted and we’ll watch out for breaches and alerts if you’re affected.",
    "original": "Todas as senhas são criptografadas, Estamos atentos a vazamentos e alertas se você for afetado.",
    "text": "Todas as senhas são criptografadas. Estamos atentos a vazamentos e alertas se você for afetado.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516308,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/contextual-manager.ftl/?string=316749",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -296,9 +337,13 @@
    "source": "Drag a tab to the start of the tab strip to pin it. Or right-click and choose Pin Tab.",
    "original": "Arraste uma aba para o início da barra de abas para fixar. Ou clique com o botão direito e escolha 'Fixar aba'.",
    "text": "Arraste uma aba para o início da barra de abas para fixar. Ou clique com o botão direito e escolha “Fixar aba”.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516309,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/featureCallout.ftl/?string=320912",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -324,9 +369,13 @@
    "source": "To pin any tab, drag it to the start of the tab strip. Or right-click and choose Pin Tab.",
    "original": "Para fixar qualquer aba, arraste para o início da barra de abas. Ou clique com o botão direito e escolha  'Fixar aba'.",
    "text": "Para fixar qualquer aba, arraste para o início da barra de abas. Ou clique com o botão direito e escolha “Fixar aba”.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516310,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/featureCallout.ftl/?string=320915",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -350,9 +399,13 @@
    "source": "By choosing Le Chat Mistral, you agree to the Mistral AI <a data-l10n-name=\"link1\">Terms of Service</a> and <a data-l10n-name=\"link2\">Privacy Policy</a>.",
    "original": "Ao escolher o Le Chat Mistral, você declara que concorda com os <a data-l10n-name=\"link1\">termos do serviço</a> e a <a data-l10n-name=\"link2\">Política de privacidade</a> da Mistral AI .",
    "text": "Ao escolher o Le Chat Mistral, você declara que concorda com os <a data-l10n-name=\"link1\">termos do serviço</a> e a <a data-l10n-name=\"link2\">Política de privacidade</a> da Mistral AI.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516311,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/genai.ftl/?string=309355",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -378,9 +431,13 @@
    "text": "A VPN não está disponível",
    "full_original": "A VPN não está disponível.\n.aria-label = A VPN não está disponível.",
    "full_text": "A VPN não está disponível\n.aria-label = A VPN não está disponível",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516314,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/ipProtection.ftl/?string=334209",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -404,9 +461,13 @@
    "source": "Get <a data-l10n-name=\"learn-more-vpn\">extra privacy</a> by choosing from several locations to hide where you browse.",
    "original": "Tenha <a data-l10n-name=\"learn-more-vpn\">privacidade extra</a> ao escolher entre vários locais, para ocultar onde você está ao navegar",
    "text": "Tenha <a data-l10n-name=\"learn-more-vpn\">privacidade extra</a> ao escolher entre vários locais, para ocultar onde você está ao navegar.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516312,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/ipProtection.ftl/?string=334449",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -430,9 +491,13 @@
    "source": "Turn VPN off for a specific site and we’ll remember it next time you visit.",
    "original": "Desative a VPN em um site específico, isso será lembrado na próxima vez que você visitar.",
    "text": "Desative a VPN em um site específico e isso será lembrado na próxima vez que você visitar.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516313,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/ipProtection.ftl/?string=329417",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -458,9 +523,13 @@
    "text": "Ocultar outros",
    "full_original": ".label = Ocultar Outros",
    "full_text": ".label = Ocultar outros",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516315,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/menubar.ftl/?string=219673",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -484,9 +553,13 @@
    "source": "Try add-ons: simple upgrades, big impacts",
    "original": "Experimente extensões: mudanças simples, grandes impactos.",
    "text": "Experimente extensões: mudanças simples, grandes impactos",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516316,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/newtab/asrouter.ftl/?string=322472",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -512,9 +585,13 @@
    "source": "Loading…",
    "original": "Carregando...",
    "text": "Carregando…",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516317,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/newtab/newtab.ftl/?string=200459",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -540,9 +617,13 @@
    "text": "Já vi isso demais",
    "full_original": ".label = Já vi isso demais.",
    "full_text": ".label = Já vi isso demais",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516320,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/newtab/newtab.ftl/?string=317267",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -566,9 +647,13 @@
    "source": "Your favorites at your fingertips",
    "original": "Seus preferidos na ponta dos dedos.",
    "text": "Seus preferidos na ponta dos dedos",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516319,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/newtab/newtab.ftl/?string=321116",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -592,9 +677,13 @@
    "source": "Sky with pink clouds",
    "original": "Céu com nuvens cor-de-rosa.",
    "text": "Céu com nuvens cor-de-rosa",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516318,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/newtab/newtab.ftl/?string=306696",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -618,9 +707,13 @@
    "source": "Use Ask to open it on any page. Change this anytime in <a data-l10n-name=\"settings\">Settings</a>.",
    "original": "Use ˝Fazer uma pergunta˝ para abrir em qualquer página. Mude isso quando quiser nas <a data-l10n-name=\"settings\">configurações</a>.",
    "text": "Use “Fazer uma pergunta” para abrir em qualquer página. Mude isso quando quiser nas <a data-l10n-name=\"settings\">configurações</a>.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516322,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/newtab/onboarding.ftl/?string=336636",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -644,9 +737,13 @@
    "source": "Try tab groups for less clutter, more focus",
    "original": "Experimente grupos de abas para reduzir a desordem e aumentar a concentração.",
    "text": "Experimente grupos de abas para reduzir a desordem e aumentar a concentração",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516321,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/newtab/onboarding.ftl/?string=313967",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -672,9 +769,13 @@
    "text": "Informações do frame — { $website }",
    "full_original": ".title = Informações do frame { $website }",
    "full_text": ".title = Informações do frame — { $website }",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516324,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/pageInfo.ftl/?string=195996",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -700,9 +801,13 @@
    "text": "Informações da página — { $website }",
    "full_original": ".title = Informações da página - { $website }",
    "full_text": ".title = Informações da página — { $website }",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516323,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/pageInfo.ftl/?string=195967",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -726,9 +831,13 @@
    "source": "Prevent access to the Forget button.",
    "original": "Impedir acesso ao botão \"Esquecer\".",
    "text": "Impedir acesso ao botão “Esquecer”.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516325,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/policies/policies-descriptions.ftl/?string=190039",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -752,9 +861,13 @@
    "source": "Disable the Refresh { -brand-short-name } button in the about:support page.",
    "original": "Desativar o botão \"Restaurar o { -brand-short-name }\" na página about:support.",
    "text": "Desativar o botão “Restaurar o { -brand-short-name }” na página about:support.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516327,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/policies/policies-descriptions.ftl/?string=190072",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -780,9 +893,13 @@
    "source": "Disable the Refresh { -brand-short-name } button in Troubleshooting Information (about:support) and on support.mozilla.org, as well as the prompt offering to refresh { -brand-short-name } when it hasn’t been used for a while.",
    "original": "Desativar o botão \"Restaurar o { -brand-short-name }\" na página de informações para solução de problemas (about:support) e em support.mozilla.org, bem como o aviso que oferece restaurar o { -brand-short-name } quando não tiver sido usado por um tempo.",
    "text": "Desativar o botão “Restaurar o { -brand-short-name }” na página de informações para solução de problemas (about:support) e em support.mozilla.org, bem como o aviso que oferece restaurar o { -brand-short-name } quando não tiver sido usado por um tempo.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516326,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/policies/policies-descriptions.ftl/?string=341510",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -806,9 +923,13 @@
    "source": "Install, uninstall or lock extensions. The Install option takes URLs or paths as parameters. The Uninstall and Locked options take extension IDs.",
    "original": "Instalar, desinstalar e bloquear extensões. A opção “Instalar” recebe URLs ou caminhos como parâmetros. As opções “Desinstalar” e \"Bloqueado\" usam IDs de extensões.",
    "text": "Instalar, desinstalar e bloquear extensões. A opção “Instalar” recebe URLs ou caminhos como parâmetros. As opções “Desinstalar” e “Bloqueado” usam IDs de extensões.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516328,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/policies/policies-descriptions.ftl/?string=190065",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -832,9 +953,13 @@
    "source": "Configure generative AI features.",
    "original": "Configurar recursos de IA generativa",
    "text": "Configurar recursos de IA generativa.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516329,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/policies/policies-descriptions.ftl/?string=323395",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -858,9 +983,13 @@
    "source": "If false, turn off hardware acceleration.",
    "original": "Caso definido como \"false\", desativar a aceleração de hardware.",
    "text": "Caso definido como “false”, desativar a aceleração de hardware.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516330,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/policies/policies-descriptions.ftl/?string=190068",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -884,9 +1013,13 @@
    "source": "Enforce the setting to allow { -brand-short-name } to offer to remember saved logins and passwords. Both true and false values are accepted.",
    "original": "Impor as configurações para permitir que o { -brand-short-name } ofereça memorizar contas de acesso e senhas salvas. Tanto \"true\" como \"false\" são valores aceitos.",
    "text": "Impor as configurações para permitir que o { -brand-short-name } ofereça memorizar contas de acesso e senhas salvas. Tanto “true” como “false” são valores aceitos.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516331,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/policies/policies-descriptions.ftl/?string=190049",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -910,9 +1043,13 @@
    "source": "Connections to localhost, 127.0.0.1/8, and ::1 are never proxied.",
    "original": "Conexões para localhost, 127.0.0.1/8, e ::1 nunca passam por proxy.",
    "text": "Conexões para localhost, 127.0.0.1/8 e ::1 nunca passam por proxy.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516332,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/connection.ftl/?string=219691",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -936,9 +1073,13 @@
    "source": "Exp. Year",
    "original": "Ano de Expiração",
    "text": "Ano de expiração",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516333,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/formAutofill.ftl/?string=248163",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -964,9 +1105,13 @@
    "text": "{ $locale } [{ $code }]",
    "full_original": ".label = { $locale }  [{ $code }]",
    "full_text": ".label = { $locale } [{ $code }]",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516334,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/languages.ftl/?string=178953",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -990,9 +1135,13 @@
    "source": "You can specify which websites have Enhanced Tracking Protection turned off. Type the exact address of the site you want to manage and then click Add Exception.",
    "original": "Você pode especificar quais sites têm a proteção aprimorada contra rastreamento desativada. Digite o endereço exato do site que você quer gerenciar e clique em 'Adicionar exceção'.",
    "text": "Você pode especificar quais sites têm a proteção aprimorada contra rastreamento desativada. Digite o endereço exato do site que você quer gerenciar e clique em “Adicionar exceção”.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516335,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/permissions.ftl/?string=266505",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1018,9 +1167,13 @@
    "text": "Extensões e temas",
    "full_original": "Extensões e Temas\n.title = Extensões e Temas",
    "full_text": "Extensões e temas\n.title = Extensões e temas",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516336,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/preferences.ftl/?string=334269",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1048,9 +1201,13 @@
    "text": "Cole uma URL…",
    "full_original": ".placeholder = Cole uma URL...",
    "full_text": ".placeholder = Cole uma URL…",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516337,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/preferences.ftl/?string=177413",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1076,9 +1233,13 @@
    "text": "Cookies de terceiros são usados para rastrear você de um site para outro.",
    "full_original": ".description = Cookies de terceiros são usados para rastrear você de um site para outro.\n.label = Cookies de terceiros estão habilitados.",
    "full_text": ".description = Cookies de terceiros são usados para rastrear você de um site para outro.\n.label = Cookies de terceiros estão habilitados",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516339,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/preferences.ftl/?string=330940",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1106,9 +1267,13 @@
    "text": "Não está sincronizando nada… ainda. Escolha o que sincronizar neste dispositivo.",
    "full_original": ".description = Não está sincronizando nada... ainda. Escolha o que sincronizar neste dispositivo.\n.label = Gerenciar dados sincronizados",
    "full_text": ".description = Não está sincronizando nada… ainda. Escolha o que sincronizar neste dispositivo.\n.label = Gerenciar dados sincronizados",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516338,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/preferences.ftl/?string=341172",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1132,9 +1297,13 @@
    "source": "{ $name } in { $profile } — { -brand-full-name }",
    "original": "{ $name } em { $profile } - { -brand-full-name }",
    "text": "{ $name } em { $profile } — { -brand-full-name }",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516340,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/taskbartabs.ftl/?string=323514",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1158,9 +1327,13 @@
    "source": "Allow this local file to use your camera and microphone?",
    "original": "Permitir que este arquivo local use sua câmera e  microfone?",
    "text": "Permitir que este arquivo local use sua câmera e microfone?",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516341,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/webrtcIndicator.ftl/?string=300113",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1184,9 +1357,13 @@
    "source": "Error opening file for writing:\n\n{ $FilePath }\n\nClick Retry to try again, or\nCancel to stop the installation.",
    "original": "Erro ao abrir arquivo para escrita:\n\n{ $FilePath }\n\nClique em \"Tentar novamente\", ou\nem \"Cancelar\" para parar a instalação.",
    "text": "Erro ao abrir arquivo para escrita:\n\n{ $FilePath }\n\nClique em “Tentar novamente”, ou\nem “Cancelar” para parar a instalação.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516342,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/installer/override.ftl/?string=344911",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1212,9 +1389,13 @@
    "text": "Adicionar item",
    "full_original": ".title = Adicionar Item",
    "full_text": ".title = Adicionar item",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516343,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/devtools/client/storage.ftl/?string=243688",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1240,9 +1421,13 @@
    "text": "Adicionar item",
    "full_original": ".label = Adicionar Item",
    "full_text": ".label = Adicionar item",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516344,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/devtools/client/storage.ftl/?string=243707",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1266,9 +1451,13 @@
    "source": "<strong>{ $property }</strong> is not supported on ::cue pseudo-elements.",
    "original": "Não há suporte para<strong>{ $property }</strong> em pseudo-elementos ::cue.",
    "text": "Não há suporte para <strong>{ $property }</strong> em pseudo-elementos ::cue.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516348,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/devtools/client/tooltips.ftl/?string=285258",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1292,9 +1481,13 @@
    "source": "<strong>{ $property }</strong> is not supported on ::first-letter pseudo-elements.",
    "original": "Não há suporte para<strong>{ $property }</strong> em pseudo-elementos ::first-letter.",
    "text": "Não há suporte para <strong>{ $property }</strong> em pseudo-elementos ::first-letter.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516346,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/devtools/client/tooltips.ftl/?string=285260",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1318,9 +1511,13 @@
    "source": "<strong>{ $property }</strong> is not supported on ::placeholder pseudo-elements.",
    "original": "Não há suporte para<strong>{ $property }</strong> em pseudo-elementos ::placeholder.",
    "text": "Não há suporte para <strong>{ $property }</strong> em pseudo-elementos ::placeholder.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516347,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/devtools/client/tooltips.ftl/?string=284950",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1344,9 +1541,13 @@
    "source": "The name of the file (should have a ‘.png’ extension) to which we write the screenshot.",
    "original": "O nome do arquivo (deve ter extensão \".png\") onde gravar a captura de tela.",
    "text": "O nome do arquivo (deve ter extensão “.png”) onde gravar a captura de tela.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516351,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/devtools/shared/screenshot.properties/?string=179964",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1370,9 +1571,13 @@
    "source": "Request for fullscreen was denied because of Permissions Policy directives.",
    "original": "A requisição de tela inteira foi negada por causa de diretivas Permissions Policy .",
    "text": "A requisição de tela inteira foi negada por causa de diretivas Permissions Policy.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516352,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/dom/chrome/dom/dom.properties/?string=340294",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1396,9 +1601,13 @@
    "source": "HTTP “Content-Type” of “%1$S” is not supported. Load of media resource %2$S failed.",
    "original": "O atributo HTTP \"Content-Type\" de \"%1$S\" não é suportado. Falha no carregamento do recurso de mídia %2$S.",
    "text": "O atributo HTTP “Content-Type” de “%1$S” não é suportado. Falha no carregamento do recurso de mídia %2$S.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516354,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/dom/chrome/dom/dom.properties/?string=69679",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1422,9 +1631,13 @@
    "source": "Specified “type” attribute of “%1$S” is not supported. Load of media resource %2$S failed.",
    "original": "O atributo \"type\" especificado de \"%1$S\" não é suportado. Falha no carregamento do recurso de mídia %2$S.",
    "text": "O atributo “type” especificado de “%1$S” não é suportado. Falha no carregamento do recurso de mídia %2$S.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516353,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/dom/chrome/dom/dom.properties/?string=69677",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1448,9 +1661,13 @@
    "source": "When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html> element’s own values. Consider setting these properties on the :root CSS pseudo-class. For more information see “The Principal Writing Mode” in https://www.w3.org/TR/css-writing-modes-3/#principal-flow",
    "original": "Ao renderizar o elemento <html>, os valores usados das propriedades CSS \"writing-mode\", \"direction\" e \"text-orientation\" no elemento <html> são obtidos dos valores calculados do elemento <body>, não dos próprios valores do elemento <html>. Considere definir essas propriedades na pseudo-classe CSS :root. Para mais informações, consulte \"The Principal Writing Mode\" em https://www.w3.org/TR/css-writing-modes-3/#principal-flow",
    "text": "Ao renderizar o elemento <html>, os valores usados das propriedades CSS “writing-mode”, “direction” e “text-orientation” no elemento <html> são obtidos dos valores calculados do elemento <body>, não dos próprios valores do elemento <html>. Considere definir essas propriedades na pseudo-classe CSS :root. Para mais informações, consulte “The Principal Writing Mode” em https://www.w3.org/TR/css-writing-modes-3/#principal-flow",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516355,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/dom/chrome/layout/layout_errors.properties/?string=204766",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1474,9 +1691,13 @@
    "source": "Connection-Allowlist: (Report-Only policy) The page’s settings would block a redirect of %1$S.",
    "original": "Connection-Allowlist: (diretiva Report-Only ) As configurações da página bloqueariam um redirecionamento de %1$S.",
    "text": "Connection-Allowlist: (diretiva Report-Only) As configurações da página bloqueariam um redirecionamento de %1$S.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516357,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/dom/chrome/security/security.properties/?string=344063",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1500,9 +1721,13 @@
    "source": "The script element has a malformed hash in its integrity attribute: “%1$S”. The correct format is “<hash algorithm>-<hash value>”.",
    "original": "O elemento de script tem uma hash mal formada no atributo de integridade: \"%1$S\". O formato correto é \"<algorítmo do hash>-<valor do hash>\".",
    "text": "O elemento de script tem uma hash mal formada no atributo de integridade: “%1$S”. O formato correto é “<algorítmo do hash>-<valor do hash>”.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516356,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/dom/chrome/security/security.properties/?string=99175",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1526,9 +1751,13 @@
    "source": "Cookie “%1$S” does not have a proper “SameSite” attribute value. Soon, cookies without the “SameSite” attribute or with an invalid value will be treated as “Lax”. This means that the cookie will no longer be sent in third-party contexts. If your application depends on this cookie being available in such contexts, please add the “SameSite=None“ attribute to it. To know more about the “SameSite“ attribute, read %2$S",
    "original": "O cookie \"%1$S\" não tem o atributo \"SameSite\" com valor válido. Em breve, cookies sem o atributo \"SameSite\" ou com valor inválido serão tratados como \"Lax\". Significa que o cookie não será mais enviado em contextos de terceiros. Se sua aplicação depender da disponibilidade deste cookie em tais contextos, adicione o atributo \"SameSite=None\". Saiba mais sobre o atributo \"SameSite\" em %2$S",
    "text": "O cookie “%1$S” não tem o atributo “SameSite” com valor válido. Em breve, cookies sem o atributo “SameSite” ou com valor inválido serão tratados como “Lax”. Significa que o cookie não será mais enviado em contextos de terceiros. Se sua aplicação depender da disponibilidade deste cookie em tais contextos, adicione o atributo “SameSite=None”. Saiba mais sobre o atributo “SameSite” em %2$S",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516359,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/netwerk/necko.properties/?string=213337",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1552,9 +1781,13 @@
    "source": "Cookie “%1$S” rejected because it has the “SameSite=None” attribute but is missing the “secure” attribute.",
    "original": "O cookie \"%1$S\" foi rejeitado porque tem o atributo \"SameSite=None\", mas está faltando o atributo \"secure\".",
    "text": "O cookie “%1$S” foi rejeitado porque tem o atributo “SameSite=None”, mas está faltando o atributo “secure”.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516358,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/netwerk/necko.properties/?string=213346",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1578,9 +1811,13 @@
    "source": "Invalid “SameSite“ value for cookie “%1$S”. The supported values are: “Lax“, “Strict“, “None“.",
    "original": "Valor inválido de \"SameSite\" no cookie \"%1$S\". Os valores suportados são: \"Lax\", \"Strict\" e \"None\".",
    "text": "Valor inválido de “SameSite” no cookie “%1$S”. Os valores suportados são: “Lax”, “Strict” e “None”.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516360,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/netwerk/necko.properties/?string=213333",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1606,9 +1843,13 @@
    "text": "Algumas dessas recomendações são personalizadas. Elas são feitas com base\nem outras extensões que você instalou, preferências de perfil e estatísticas de uso.",
    "full_original": ".message = Algumas dessas recomendações são personalizadas. Elas são feitas com base \nem outras extensões que você instalou, preferências de perfil e estatísticas de uso.",
    "full_text": ".message = Algumas dessas recomendações são personalizadas. Elas são feitas com base\nem outras extensões que você instalou, preferências de perfil e estatísticas de uso.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516361,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/toolkit/toolkit/about/aboutAddons.ftl/?string=284192",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1632,9 +1873,13 @@
    "source": "Accessibility Instantiator",
    "original": "Instanciador de Acessibilidade",
    "text": "Instanciador de acessibilidade",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516362,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=193972",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1658,9 +1903,13 @@
    "source": "Audio Backend",
    "original": "Infraestrutura de Áudio",
    "text": "Infraestrutura de áudio",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516363,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=193999",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1684,9 +1933,13 @@
    "source": "Max Channels",
    "original": "Máximo de Canais",
    "text": "Máximo de canais",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516364,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=194012",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1710,9 +1963,13 @@
    "source": "Older",
    "original": "Mais Antigo",
    "text": "Mais antigo",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516366,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/toolkit/toolkit/about/aboutTelemetry.ftl/?string=197656",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1736,9 +1993,13 @@
    "source": "Open sites you frequently visit as a web app from your taskbar. Look for the “Add tab to taskbar” icon to the right the address bar to launch that site in a streamlined window with all of { -brand-product-name }’s protections. <a data-l10n-name=\"connect\">Share feedback</a>",
    "original": "Abra sites que você visita com frequência como aplicativos web a partir da barra de tarefas. Procure o ícone \"Adicionar aba à barra de tarefas\" à direita da barra de endereços para abrir o site em uma janela simplificada, com todas as proteções do { -brand-product-name }. <a data-l10n-name=\"connect\">Compartilhar opinião</a>",
    "text": "Abra sites que você visita com frequência como aplicativos web a partir da barra de tarefas. Procure o ícone “Adicionar aba à barra de tarefas” à direita da barra de endereços para abrir o site em uma janela simplificada, com todas as proteções do { -brand-product-name }. <a data-l10n-name=\"connect\">Compartilhar opinião</a>",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516367,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/toolkit/toolkit/firefoxlabs/features.ftl/?string=322014",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1762,9 +2023,13 @@
    "source": "Policy is missing a required ‘{ $directive }’ directive",
    "original": "Falta uma diretiva '{ $directive }' obrigatória",
    "text": "Falta uma diretiva ‘{ $directive }’ obrigatória",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516368,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/toolkit/toolkit/global/cspErrors.ftl/?string=237181",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1788,9 +2053,13 @@
    "source": "To delete this profile, open it and select ”Manage profiles” from the profiles section of the { -brand-short-name } menu. After deleting any additional profiles you have created here, you can return to about:profiles and delete this profile.",
    "original": "Para excluir este perfil, o abra e selecione \"Gerenciar perfis\" na seção de perfis do menu do { -brand-short-name }. Após excluir quaisquer perfis adicionais que você tenha criado aqui, pode voltar para about:profiles e excluir este perfil.",
    "text": "Para excluir este perfil, o abra e selecione “Gerenciar perfis” na seção de perfis do menu do { -brand-short-name }. Após excluir quaisquer perfis adicionais que você tenha criado aqui, pode voltar para about:profiles e excluir este perfil.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516369,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/toolkit/toolkit/global/profileSelection.ftl/?string=328725",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1814,9 +2083,13 @@
    "source": "Click Try Again to re-request the document from the website.",
    "original": "Clique em 'Tentar novamente' para solicitar novamente o documento do site.",
    "text": "Clique em “Tentar novamente” para solicitar novamente o documento do site.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516370,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/toolkit/toolkit/neterror/netError.ftl/?string=261793",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1840,9 +2113,13 @@
    "source": "{ $progress }%",
    "original": "{ $progress } %",
    "text": "{ $progress }%",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516371,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/toolkit/toolkit/pdfviewer/viewer.ftl/?string=286330",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

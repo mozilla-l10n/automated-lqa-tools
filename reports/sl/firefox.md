@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 17 of 16,497 |
+| **Strings reviewed this run** | 307 of 16,794 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,97 +18,82 @@ Also for sl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (14)
 
-_No new findings._
+- `a11y-role-tab` — `dom/dom/accessible.ftl` — The role for a tab button is translated as "tabulator" (the Tab key or a tab stop) instead of "zavihek".
+    - Current: `tabulator`
+    - Source: `tab`
+    - Suggest: `zavihek`
+    - The developer comment says this describes a tab button, i.e. a UI tab. Slovenian, and this locale throughout, uses "zavihek" for that. "Tabulator" refers to the Tab key or a tab stop.
+- `a11y-action-uncheck` — `dom/dom/accessible.ftl` — "Uncheck" is rendered as "Prekliči", which means "Cancel".
+    - Current: `Prekliči`
+    - Source: `Uncheck`
+    - Suggest: `Odznači`
+    - The action removes a checkbox's check mark and pairs with "Označi" (Check). "Prekliči" is the standard word for Cancel, so a screen reader user hears the wrong action.
+- `a11y-landmark-navigation` — `dom/dom/accessible.ftl` — The navigation landmark is translated as "meni" (menu).
+    - Current: `meni`
+    - Source: `navigation`
+    - Suggest: `navigacija`
+    - The ARIA navigation landmark is a navigation region, not a menu. Menus have their own role, so "meni" names a different thing.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description for the HTML mark element is translated with the imperative verb "označi" ("mark!") when it should be a noun describing the element.
+    - Current: `označi`
+    - Source: `highlight`
+    - Suggest: `poudarek`
+    - The developer comment says this is the role description for the HTML mark element. Like the other role names in the file (izraz, definicija, opomba), it should name what the element is. Here, "highlight" is a noun for highlighted text, but the translation is a command that a screen reader would read aloud as "mark".
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen-minus stands where the source has a dash; the locale convention is the en dash.
+    - Current: `{ $name } - Animacija CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } – Animacija CSS`
+    - The en-US uses an em dash as a separator. The sl convention is the en dash, not a hyphen.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen-minus stands where the source has a dash; the locale convention is the en dash.
+    - Current: `{ $name } - Prehod CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } – Prehod CSS`
+    - The en-US uses an em dash as a separator. The sl convention is the en dash, not a hyphen.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen-minus stands where the source has a dash; the locale convention is the en dash.
+    - Current: `{ $name } - skriptna animacija`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } – skriptna animacija`
+    - The en-US uses an em dash as a separator. The sl convention is the en dash, not a hyphen.
+- `animation-inspector-playback-rate` — `devtools/client/animation-inspector.ftl` — The letter x is used instead of the multiplication sign ×.
+    - Current: `{ $rate }x`
+    - Source: `{ $rate }×`
+    - Suggest: `{ $rate }×`
+    - The source uses the multiplication sign for the playback-rate multiplier. The Latin letter x is a typographic substitute.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The adjective comes after the noun ("mesto ustvarjeno"), which is unnatural and reads as ungrammatical in a Slovenian UI label.
+    - Current: `Skoči na mesto ustvarjeno`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `Skoči na ustvarjeno mesto`
+    - In Slovenian an adjective normally comes before its noun; "Jump to generated location" should read "Skoči na ustvarjeno mesto".
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The adjective comes after the noun ("mesto izvirno"), which is unnatural and reads as ungrammatical in a Slovenian UI label.
+    - Current: `Skoči na mesto izvirno`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `Skoči na izvirno mesto`
+    - In Slovenian an adjective normally comes before its noun; "Jump to original location" should read "Skoči na izvirno mesto".
+- `debugger-source-tree-remove-directory-root` — `devtools/client/debugger.ftl` — "Izbriši korensko mapo" means "Delete the root folder" instead of removing the directory-root setting.
+    - Current: `Izbriši korensko mapo`
+    - Source: `accesskey: R label: Remove directory root`
+    - Suggest: `Odstrani korensko mapo`
+    - The en-US 'Remove directory root' unsets the folder chosen as the source tree root (the counterpart of 'Set directory root'). 'Izbriši' means delete and implies the folder itself is erased. The sibling label 'Odstrani preglasitev skripta' already uses 'Odstrani' for 'Remove'.
+- `markup-context-menu-break-on-subtree-modification` — `devtools/client/inspector.ftl` — The breakpoint event "Subtree Modification" is translated as the imperative command "Change subtree" instead of naming the event.
+    - Current: `Spremeni poddrevo`
+    - Source: `label: Subtree Modification`
+    - Suggest: `Sprememba poddrevesa`
+    - This item sits under "Break on…" and toggles a DOM mutation breakpoint, so it has to name an event (a noun phrase). The imperative "Spremeni poddrevo" reads as an action that modifies the subtree. It also doesn't match the sibling item "Odstranitev vozlišča", which correctly uses a noun.
+- `markup-context-menu-break-on-attribute-modification` — `devtools/client/inspector.ftl` — The breakpoint event "Attribute Modification" is translated as the imperative command "Change attribute" instead of naming the event.
+    - Current: `Spremeni atribut`
+    - Source: `label: Attribute Modification`
+    - Suggest: `Sprememba atributa`
+    - This item sits under "Break on…" and toggles a breakpoint that fires when an attribute changes. The imperative "Spremeni atribut" reads as a command to edit the attribute. It needs the noun form used by "Odstranitev vozlišča".
+- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — The label ends with a space and three ASCII dots instead of the ellipsis character.
+    - Current: `učinkovitosti ...`
+    - Source: `accesskey: A label: Start Performance Analysis…`
+    - Suggest: `učinkovitosti …`
+    - The en-US uses the ellipsis character (…), and the locale convention is the ellipsis character (420 uses against 40 ASCII). The ASCII dots after a space differ from both.
 
-### ✅ Fixed since the last run (17)
+### ✅ Fixed since the last run (0)
 
-- `mini-window-overlay-instructions` — `browser/browser/miniWindow.ftl` — "Mini okno" is capitalized here, but every other string writes it as "mini okno".
-    - Current: `v Mini okno`
-    - Source: `Drag or click to select an area to move to a Mini Window. It’ll stay on top while you browse.`
-    - Suggest: `v mini okno`
-    - The other miniWindow.ftl strings (e.g. "Premakni v mini okno", "Izberite, kaj premakniti v mini okno") write the feature name in lowercase.
-- `speech-recognition-model-download-message` — `browser/browser/permissions.ftl` — The Slovenian drops "when you continue" and mangles "the audio never leaves your device" into a relative clause saying the device never leaves the audio.
-    - Current: `V { -brand-short-name } prepoznavanje govora poteka na napravi, ki je zvok v nobenem trenutku ne zapusti. V ta namen bo na napravo preneslo ~{ $sizeMB } MB podatkov.`
-    - Source: `{ -brand-short-name } runs speech recognition locally, so the audio never leaves your device. To set this up, a ~{ $sizeMB } MB download will start when you continue.`
-    - Suggest: `V { -brand-short-name } prepoznavanje govora poteka krajevno, zato zvok nikoli ne zapusti vaše naprave. Za nastavitev se bo ob nadaljevanju začel prenos velikosti ~{ $sizeMB } MB.`
-    - The en-US says the download will start when you continue; the target states it will simply be downloaded, omitting the condition, and the second sentence also lacks a subject ("bo na napravo preneslo").
-- `tab-context-close-duplicate-tabs-alt` — `browser/browser/tabContextMenu.ftl` — "Podvoji zavihke" is the command "duplicate tabs", but the item names the duplicate tabs that the Close Multiple submenu will close.
-    - Current: `Podvoji zavihke`
-    - Source: `accesskey: x label: Duplicate Tabs`
-    - Suggest: `Podvojene zavihke`
-    - The developer comment says this label sits under "Close Multiple" and closes all duplicate tabs. The Slovenian imperative tells the user it will create duplicates, so the menu says the opposite of what it does.
-- `banner-check-existing` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
-    - Current: `namestitve ...`
-    - Source: `Checking existing installation…`
-    - Suggest: `namestitve …`
-    - The locale convention is the single ellipsis character (420 vs 40), and en-US uses … with no space.
-- `reg-app-desc` — `browser/installer/custom.ftl` — The aside is set off with hyphens; the locale uses the en dash for this.
-    - Current: `okrepljene varnostne možnosti - vključno z zaščito pred spletno krajo identitete - in`
-    - Source: `{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.`
-    - Suggest: `okrepljene varnostne možnosti – vključno z zaščito pred spletno krajo identitete – in`
-    - The sl conventions use the en dash (150 vs 13 em) for dashes. A spaced hyphen marking off an aside breaks that convention.
-- `status-cleanup` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
-    - Current: `urejanje ...`
-    - Source: `A Little Housekeeping…`
-    - Suggest: `urejanje …`
-    - The locale convention is the single ellipsis character.
-- `status-install-app` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
-    - Current: `{ $BrandShortName } ...`
-    - Source: `Installing { $BrandShortName }…`
-    - Suggest: `{ $BrandShortName } …`
-    - The locale convention is the single ellipsis character.
-- `status-uninstall-main` — `browser/installer/custom.ftl` — Uses a space plus three ASCII dots instead of the ellipsis character.
-    - Current: `{ $BrandShortName } ...`
-    - Source: `Uninstalling { $BrandShortName }…`
-    - Suggest: `{ $BrandShortName } …`
-    - The locale convention is the single ellipsis character.
-- `warn-min-supported-osver-cpu-msg` — `browser/installer/custom.ftl` — Brand name is not declined in the genitive after "različica".
-    - Current: `Ta različica { $BrandShortName } zahteva`
-    - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for additional info…`
-    - Suggest: `Ta različica { $BrandShortName }a zahteva`
-    - "Ta različica" needs the genitive form of the brand name. The sibling strings warn-min-supported-osver-msg and warn-min-supported-cpu-msg correctly use "{ $BrandShortName }a".
-- `mui-untext-confirm-title` — `browser/installer/mui.ftl` — The brand name follows the noun "Odstranjevanje" without being declined and without a governing noun, which is ungrammatical.
-    - Current: `Odstranjevanje { $BrandFullNameDA }`
-    - Source: `Uninstall { $BrandFullNameDA }`
-    - Suggest: `Odstranjevanje programa { $BrandFullNameDA }`
-    - After a verbal noun, Slovenian needs the genitive. The name can't be declined here, so the sibling strings put "programa" before it (e.g. "Zaključevanje odstranjevanja programa { $BrandFullNameDA }"). This title leaves the name as a bare nominative with no governing noun.
-- `nsis-browse-btn` — `browser/installer/override.ftl` — The label uses three ASCII dots with a space before them instead of the ellipsis character the locale uses by convention.
-    - Current: `Prebrskaj ...`
-    - Source: `(value): Browse… accesskey: r`
-    - Suggest: `Prebrskaj …`
-    - The en-US uses the ellipsis character (…), and the sl convention is the ellipsis character (420 against 40 uses of three dots). The space before it is also non-standard.
-- `webconsole-editor-toolbar-close-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip says "close the history of reverse search" instead of "close the reverse search of the history".
-    - Current: `Zapri zgodovino obratnega iskanja`
-    - Source: `Close History Reverse Search ({ $shortcut })`
-    - Suggest: `Zapri obratno iskanje po zgodovini`
-    - This is the same misreading as in the open tooltip: what gets closed is the reverse search through the command history, not a history of searches.
-- `webconsole-editor-toolbar-open-reverse-search-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip says "open the history of reverse search" instead of "open a reverse search of the history".
-    - Current: `Odpri zgodovino obratnega iskanja`
-    - Source: `Open History Reverse Search ({ $shortcut })`
-    - Suggest: `Odpri obratno iskanje po zgodovini`
-    - The developer comment says this feature runs a reverse search through the command history. The Slovenian makes "history" the object being opened, as if there were a history of reverse searches.
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — "Scam Warning" is rendered only as "Opozorilo" (Warning), dropping the scam qualifier.
-    - Current: `Opozorilo: bodite`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `Opozorilo pred prevaro: bodite`
-    - The en-US heading says this is a scam warning. The Slovenian drops 'Scam', so the message no longer says what kind of threat it is warning about.
-- `dialog-button-revert` — `toolkit/toolkit/global/dialog.ftl` — "Revert" is translated as "Obrni" (turn/flip over) instead of a word meaning restore to the previous state.
-    - Current: `Obrni`
-    - Source: `accesskey: R label: Revert`
-    - Suggest: `Povrni`
-    - en-US "Revert" means going back to the previous saved state. "Obrni" means turn, flip or reverse direction, so the button label says the wrong thing. "Povrni" is the usual Slovenian word for revert/restore. The access key will need updating to match.
-- `warn-restart-required-upgrade` — `browser/installer/custom.ftl` — Double space after the comma.
-    - Current: `{ $BrandShortName },  morate`
-    - Source: `Your computer must be restarted to complete a previous upgrade of { $BrandShortName }. Do you want to reboot now?`
-    - Suggest: `{ $BrandShortName }, morate`
-    - There are two spaces between words in the text the user reads.
-- `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — There are two spaces between "če" and "želite" in text the user sees.
-    - Current: `če  želite`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Retry to try again, or Cancel to stop the installation.`
-    - Suggest: `če želite`
-    - The extra space appears in the dialog text the user reads. The sister string nsis-file-error uses a single space in the same phrase.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -128,9 +113,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 345 |
-| Strings | 16,497 |
-| Missing strings | 994 |
+| Files | 350 |
+| Strings | 16,794 |
+| Missing strings | 1,126 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 2 |
 | Files with no en-US counterpart | 0 |
@@ -143,24 +128,24 @@ _Nothing retired._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 28 |
+| Typography deviations from this locale's own norm | 29 |
 
 ### Completeness
 
-**994 strings** are not translated yet, concentrated in:
+**1,126 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 190
-- `browser/browser/ipProtection.ftl` — 94
+- `browser/browser/ipProtection.ftl` — 99
+- `browser/browser/preferences/preferences.ftl` — 71
 - `browser/browser/aiWindowContent.ftl` — 61
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 54
+- `browser/browser/newtab/newtab.ftl` — 57
+- `toolkit/toolkit/about/aboutWebauthn.ftl` — 57
 - `dom/chrome/dom/dom.properties` — 53
-- `browser/browser/preferences/preferences.ftl` — 49
 - `browser/browser/browser.ftl` — 48
-- `browser/browser/newtab/newtab.ftl` — 45
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 39
+- `browser/browser/newtab/onboarding.ftl` — 38
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 36
 - `browser/browser/aiFeatures.ftl` — 33
-- `dom/chrome/security/security.properties` — 30
-- `toolkit/toolkit/about/aboutProcesses.ftl` — 30
-- `browser/browser/newtab/onboarding.ftl` — 25
 
 **Files absent from the locale:**
 
@@ -175,31 +160,31 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 275, `straight-double` 268, `curly-single` 50, `guillemet` 5 | _mixed_ |
+| quotes | `curly-double` 276, `straight-double` 268, `curly-single` 50, `guillemet` 5 | _mixed_ |
 | apostrophe | `typographic` 50, `straight` 51 | _mixed_ |
-| ellipsis | `char` 375, `ascii` 33 | **char** |
-| dash | `em` 15, `en` 123 | **en** |
+| ellipsis | `char` 381, `ascii` 34 | **char** |
+| dash | `em` 15, `en` 125 | **en** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 8 | _mixed_ |
-| register | `informal` 8, `formal` 545 | **formal** |
+| register | `informal` 8, `formal` 546 | **formal** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 28 strings** — 28 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `about-debugging-sidebar-runtime-item-waiting-for-browser`, `about-logins-menu-menuitem-export-logins2`, `browser-languages-downloading`, `browser-languages-search`, `browser-languages-searching`, `choose-other-app-window-title`, `crashreporter-button-details`, `crashreporter-resubmit-status`, `diffing.state.taking-diff`, `diffing.state.taking-diff.full`, `fxa-menu-send-tab-to-device-syncnotready`, `home-homepage-custom-url` …and 16 more
+- **typography — 29 strings** — 29 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `about-debugging-sidebar-runtime-item-waiting-for-browser`, `about-logins-menu-menuitem-export-logins2`, `browser-languages-downloading`, `browser-languages-search`, `browser-languages-searching`, `choose-other-app-window-title`, `crashreporter-button-details`, `crashreporter-resubmit-status`, `diffing.state.taking-diff`, `diffing.state.taking-diff.full`, `fxa-menu-send-tab-to-device-syncnotready`, `home-homepage-custom-url` …and 17 more
 
 ---
 
-## 3. Open findings (7)
+## 3. Open findings (21)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 2 |
-| 3 | Degraded language (grammar, spelling, terminology) | 4 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 2 | Wrong content (says something other than the English) | 9 |
+| 3 | Degraded language (grammar, spelling, terminology) | 6 |
+| 4 | Cosmetic (typography, spacing) | 6 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -217,10 +202,54 @@ _Nothing in this category._
     - Source: `Offset parent of the selected element`
     - Suggest: `Nadrejeni element za odmik izbranega elementa`
     - In the en-US, "offset parent" is a single DOM term for the ancestor element that serves as the positioning reference. The translation instead describes an offset (a distance) of the parent element relative to the selected element, so the tooltip names a measurement instead of the referenced element.
+- `debugger-source-tree-remove-directory-root` — `devtools/client/debugger.ftl` — "Izbriši korensko mapo" means "Delete the root folder" instead of removing the directory-root setting.
+    - Current: `Izbriši korensko mapo`
+    - Source: `accesskey: R label: Remove directory root`
+    - Suggest: `Odstrani korensko mapo`
+    - The en-US 'Remove directory root' unsets the folder chosen as the source tree root (the counterpart of 'Set directory root'). 'Izbriši' means delete and implies the folder itself is erased. The sibling label 'Odstrani preglasitev skripta' already uses 'Odstrani' for 'Remove'.
+- `markup-context-menu-break-on-attribute-modification` — `devtools/client/inspector.ftl` — The breakpoint event "Attribute Modification" is translated as the imperative command "Change attribute" instead of naming the event.
+    - Current: `Spremeni atribut`
+    - Source: `label: Attribute Modification`
+    - Suggest: `Sprememba atributa`
+    - This item sits under "Break on…" and toggles a breakpoint that fires when an attribute changes. The imperative "Spremeni atribut" reads as a command to edit the attribute. It needs the noun form used by "Odstranitev vozlišča".
+- `markup-context-menu-break-on-subtree-modification` — `devtools/client/inspector.ftl` — The breakpoint event "Subtree Modification" is translated as the imperative command "Change subtree" instead of naming the event.
+    - Current: `Spremeni poddrevo`
+    - Source: `label: Subtree Modification`
+    - Suggest: `Sprememba poddrevesa`
+    - This item sits under "Break on…" and toggles a DOM mutation breakpoint, so it has to name an event (a noun phrase). The imperative "Spremeni poddrevo" reads as an action that modifies the subtree. It also doesn't match the sibling item "Odstranitev vozlišča", which correctly uses a noun.
+- `a11y-action-uncheck` — `dom/dom/accessible.ftl` — "Uncheck" is rendered as "Prekliči", which means "Cancel".
+    - Current: `Prekliči`
+    - Source: `Uncheck`
+    - Suggest: `Odznači`
+    - The action removes a checkbox's check mark and pairs with "Označi" (Check). "Prekliči" is the standard word for Cancel, so a screen reader user hears the wrong action.
+- `a11y-landmark-navigation` — `dom/dom/accessible.ftl` — The navigation landmark is translated as "meni" (menu).
+    - Current: `meni`
+    - Source: `navigation`
+    - Suggest: `navigacija`
+    - The ARIA navigation landmark is a navigation region, not a menu. Menus have their own role, so "meni" names a different thing.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description for the HTML mark element is translated with the imperative verb "označi" ("mark!") when it should be a noun describing the element.
+    - Current: `označi`
+    - Source: `highlight`
+    - Suggest: `poudarek`
+    - The developer comment says this is the role description for the HTML mark element. Like the other role names in the file (izraz, definicija, opomba), it should name what the element is. Here, "highlight" is a noun for highlighted text, but the translation is a command that a screen reader would read aloud as "mark".
+- `a11y-role-tab` — `dom/dom/accessible.ftl` — The role for a tab button is translated as "tabulator" (the Tab key or a tab stop) instead of "zavihek".
+    - Current: `tabulator`
+    - Source: `tab`
+    - Suggest: `zavihek`
+    - The developer comment says this describes a tab button, i.e. a UI tab. Slovenian, and this locale throughout, uses "zavihek" for that. "Tabulator" refers to the Tab key or a tab stop.
 
 ### C. Grammar, agreement & spelling
 
-_Nothing in this category._
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The adjective comes after the noun ("mesto ustvarjeno"), which is unnatural and reads as ungrammatical in a Slovenian UI label.
+    - Current: `Skoči na mesto ustvarjeno`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `Skoči na ustvarjeno mesto`
+    - In Slovenian an adjective normally comes before its noun; "Jump to generated location" should read "Skoči na ustvarjeno mesto".
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The adjective comes after the noun ("mesto izvirno"), which is unnatural and reads as ungrammatical in a Slovenian UI label.
+    - Current: `Skoči na mesto izvirno`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `Skoči na izvirno mesto`
+    - In Slovenian an adjective normally comes before its noun; "Jump to original location" should read "Skoči na izvirno mesto".
 
 ### D. Terminology, register & consistency
 
@@ -239,6 +268,31 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen-minus stands where the source has a dash; the locale convention is the en dash.
+    - Current: `{ $name } - Animacija CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } – Animacija CSS`
+    - The en-US uses an em dash as a separator. The sl convention is the en dash, not a hyphen.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen-minus stands where the source has a dash; the locale convention is the en dash.
+    - Current: `{ $name } - Prehod CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } – Prehod CSS`
+    - The en-US uses an em dash as a separator. The sl convention is the en dash, not a hyphen.
+- `animation-inspector-playback-rate` — `devtools/client/animation-inspector.ftl` — The letter x is used instead of the multiplication sign ×.
+    - Current: `{ $rate }x`
+    - Source: `{ $rate }×`
+    - Suggest: `{ $rate }×`
+    - The source uses the multiplication sign for the playback-rate multiplier. The Latin letter x is a typographic substitute.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen-minus stands where the source has a dash; the locale convention is the en dash.
+    - Current: `{ $name } - skriptna animacija`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } – skriptna animacija`
+    - The en-US uses an em dash as a separator. The sl convention is the en dash, not a hyphen.
+- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — The label ends with a space and three ASCII dots instead of the ellipsis character.
+    - Current: `učinkovitosti ...`
+    - Source: `accesskey: A label: Start Performance Analysis…`
+    - Suggest: `učinkovitosti …`
+    - The en-US uses the ellipsis character (…), and the locale convention is the ellipsis character (420 uses against 40 ASCII). The ASCII dots after a space differ from both.
 - `btp-warning-tracker-classified` — `toolkit/toolkit/global/antiTracking.ftl` — btp-warning-tracker-classified ([two]) — toolkit/toolkit/global/antiTracking.ftl — Missing space before the variable: "v naslednjih{ $gracePeriodSeconds } sekundah" → "v naslednjih { $gracePeriodSeconds } sekundah" (the [few]/[other] variants have the space).
     - Source: `{$gracePeriodSeconds ->} [other] “{ $siteHost }” has been classified as a bounce tracker. If it does not receive user activation within the next { $gracePeriodSeconds } seconds it will have its state purged.`
     - Suggest: `[few]`

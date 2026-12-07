@@ -1,20 +1,20 @@
 {
  "_meta": {
   "locale": "uk",
-  "prose_chunks": 16608,
-  "strings": 15936
+  "prose_chunks": 16922,
+  "strings": 16229
  },
  "apostrophe": {
-  "straight": 749,
+  "straight": 752,
   "typographic": 128
  },
  "dash": {
   "em": 14,
-  "en": 101
+  "en": 106
  },
  "ellipsis": {
   "ascii": 4,
-  "char": 395
+  "char": 402
  },
  "fullwidth": {
   "punctuation": 0
@@ -30,7 +30,7 @@
   "total": 5
  },
  "quotes": {
-  "curly-double": 522,
+  "curly-double": 523,
   "curly-single": 113,
   "straight-double": 131
  }

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 30 of 17,491 |
+| **Strings reviewed this run** | 310 of 17,781 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,84 +18,72 @@ Also for el: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (12)
 
-- `trustpanel-connection-not-secure-description` — `browser/browser/browser.ftl` — Case disagreement: genitive adjective with nominative/accusative noun in «πιστωτικών κάρτες».
-    - Current: `πιστωτικών κάρτες`
-    - Source: `Avoid entering info like passwords or credit cards to help protect them from being stolen.`
-    - Suggest: `πιστωτικών καρτών`
-    - The phrase depends on «πληροφοριών» and is in the genitive plural, so the noun must be «καρτών» to agree with «πιστωτικών».
-- `effective-content-sandbox-level` — `toolkit/toolkit/about/aboutSupport.ftl` — "Effective" (actually applied) rendered as «Αποτελεσματικό» (efficacious).
-    - Current: `Αποτελεσματικό επίπεδο`
-    - Source: `Effective Content Process Sandbox Level`
-    - Suggest: `Ισχύον επίπεδο`
-    - In en-US "Effective Content Process Sandbox Level" means the level actually in force. «Αποτελεσματικό» means effective in the sense of working well, which is a different meaning.
+- `toolbar-button-new-private-window-without-shortcut` — `browser/browser/browser.ftl` — The tooltip says "Open in a new private browsing window" when the source says "Open a new private browsing window".
+    - Current: `Άνοιγμα σε νέο παράθυρο ιδιωτικής περιήγησης`
+    - Source: `label: New private window tooltiptext: Open a new private browsing window`
+    - Suggest: `Άνοιγμα νέου παραθύρου ιδιωτικής περιήγησης`
+    - The button opens a new private window. It does not open some item inside one. The Greek "σε" turns the action into opening something else in a new window. The jump-list string uses the correct construction, "Άνοιγμα νέου παραθύρου".
+- `sidebar-opentabs-sort-option-order2` — `browser/browser/sidebar.ftl` — "Tab order" is rendered as "Ταξινόμηση καρτελών" ("Sort tabs"), which names an action instead of a sort order.
+    - Current: `Ταξινόμηση καρτελών`
+    - Source: `accesskey: T label: Tab order`
+    - Suggest: `Σειρά καρτελών`
+    - The developer comment says this sort option lists tabs in the order they appear on the tab strip. The label should name that order ("Σειρά καρτελών"). "Ταξινόμηση καρτελών" reads as a generic sort command and doesn't tell the user which order they get.
+- `a11y-action-press` — `dom/dom/accessible.ftl` — "Press" is rendered as "long press".
+    - Current: `Παρατεταμένο πάτημα`
+    - Source: `Press`
+    - Suggest: `Πάτημα`
+    - The en-US action is a simple "Press"; "Παρατεταμένο πάτημα" means "long press", a different action.
+- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — "Intercepted" is rendered as "παρεμποδίζεται" (obstructed/hindered) rather than intercepted.
+    - Current: `παρεμποδίζεται`
+    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
+    - Suggest: `υποκλέπτεται`
+    - The en-US says a TLS proxy is intercepting the connection (a man-in-the-middle). "Παρεμποδίζεται" means the connection is being hindered or blocked, which describes a different situation. "Υποκλέπτεται" (or "αναχαιτίζεται") carries the intended meaning.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Ungrammatical phrase: a finite verb «παράχθηκε» is used instead of an adjective.
+    - Current: `Μετάβαση στην τοποθεσία παράχθηκε`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `Μετάβαση στην παραγόμενη τοποθεσία`
+    - «Generated location» needs an attributive adjective agreeing with «τοποθεσία». «τοποθεσία παράχθηκε» means 'location was produced' and is not grammatical.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — Gender and position agreement error: the neuter «αρχικό» follows the feminine «τοποθεσία».
+    - Current: `Μετάβαση στην τοποθεσία αρχικό`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `Μετάβαση στην αρχική τοποθεσία`
+    - The adjective must agree with the feminine noun «τοποθεσία» and normally comes before it.
+- `debugger-editor-continue-to-here` — `devtools/client/debugger.ftl` — «Συνέχεια εδώ» means 'continue here', not 'continue up to here'.
+    - Current: `Συνέχεια εδώ`
+    - Source: `accesskey: H label: Continue to here`
+    - Suggest: `Συνέχεια έως εδώ`
+    - The developer comment says execution resumes until it reaches the line. The Greek drops the 'until/up to' sense.
+- `markup-context-menu-duplicate-node` — `devtools/client/inspector.ftl` — "Duplicate Node" is rendered as "Αντιγραφή κόμβου" (Copy Node), the same verb this menu uses for copying to the clipboard.
+    - Current: `Αντιγραφή κόμβου`
+    - Source: `accesskey: N label: Duplicate Node`
+    - Suggest: `Δημιουργία διπλότυπου κόμβου`
+    - Duplicating a node inserts a second copy into the document. In this context menu "Αντιγραφή" consistently means copying to the clipboard, so users can't tell the duplicate action from the copy actions.
+- `debugger-source-tree-remove-directory-root` — `devtools/client/debugger.ftl` — "Remove directory root" is rendered with "Διαγραφή" (delete), which suggests deleting the directory rather than unsetting it as the root.
+    - Current: `Διαγραφή ριζικού καταλόγου`
+    - Source: `accesskey: R label: Remove directory root`
+    - Suggest: `Αφαίρεση ριζικού καταλόγου`
+    - The action only clears the directory-root setting made by "Ορισμός ριζικού καταλόγου"; nothing is deleted. Nearby remove actions in the same file use "Αφαίρεση" (e.g. "Αφαίρεση παράκαμψης σεναρίου").
+- `markup-context-menu-copy-css-selector` — `devtools/client/inspector.ftl` — "CSS Selector" is translated as "Επιλογή CSS", which means "CSS selection" rather than the selector itself.
+    - Current: `Επιλογή CSS`
+    - Source: `accesskey: S label: CSS Selector`
+    - Suggest: `Επιλογέας CSS`
+    - This item in the Copy submenu copies the element's CSS selector, which is the selector expression. In Greek a CSS selector is "επιλογέας". "Επιλογή" means a selection or choice, which is a different thing.
+- `network-request-list-copy-as-fetch` — `devtools/client/netmonitor.ftl` — The code name "Fetch" (the JavaScript Fetch API / fetch() call) is translated as «Λήψη» ("download").
+    - Current: `Αντιγραφή ως «Λήψη»`
+    - Source: `accesskey: F label: Copy as Fetch`
+    - Suggest: `Αντιγραφή ως Fetch`
+    - This command copies the request as a JavaScript fetch() call. "Fetch" is the name of the API and should stay as it is, the same way cURL, PowerShell and HAR stay in English in this menu. «Λήψη» suggests a download, which is not what the command does.
+- `network-request-list-use-as-fetch-in-console` — `devtools/client/netmonitor.ftl` — "Fetch" is translated as «Λήψη», and the quotes wrongly take in "in console", which changes the structure of the label.
+    - Current: `Χρήση ως «Λήψη σε κονσόλα»`
+    - Source: `accesskey: F label: Use as Fetch in Console`
+    - Suggest: `Χρήση ως Fetch στην κονσόλα`
+    - The source means "use the request as a fetch() call in the Console". The Greek reads as using something called «Download in console»: it translates the API name and puts "in console" inside the quoted name.
 
-### ✅ Fixed since the last run (13)
+### ✅ Fixed since the last run (0)
 
-- `about-logins-menu-menuitem-export-logins2` — `browser/browser/aboutLogins.ftl` — `about-logins-menu-menuitem-export-logins2` uses three dots where this locale uses …
-    - Current: `Εξαγωγή κωδικών πρόσβασης...`
-    - Source: `Export Passwords…`
-    - The tree uses … 412 times against 2 ASCII runs.
-- `bar-tooltip-social` — `browser/browser/protections.ftl` — The plural variant of the aria-label is missing the opening parenthesis before the percentage.
-    - Current: `ιχνηλάτες κοινωνικών δικτύων { $percentage }%)`
-    - Source: `aria-label: {$count ->} [one] { $count } social media tracker ({ $percentage }%) [other] { $count } social media trackers ({ $percentage }%) title: Social Media Trackers`
-    - Suggest: `ιχνηλάτες κοινωνικών δικτύων ({ $percentage }%)`
-    - Every other variant and every other bar-tooltip-* message wraps the percentage in parentheses; here only the closing one is present, so the screen reader announces an unbalanced string.
-- `mui-untext-welcome-info-text` — `browser/installer/mui.ftl` — There is a stray space between the brand name and the period at the end of the sentence.
-    - Current: `{ $BrandFullNameDA } .`
-    - Source: `This wizard will guide you through the uninstallation of { $BrandFullNameDA }.  Before starting the uninstallation, make sure { $BrandFullNameDA } is not running.  { $ClickInstructions }`
-    - Suggest: `{ $BrandFullNameDA }.`
-    - The en-US has no space before the period. In the Greek the space shows up in the text the user reads, so the period sits apart from the product name.
-- `accessibility-text-label-issue-glyph` — `devtools/client/accessibility.ftl` — Missing space between the word and the element name.
-    - Current: `για επισήμανση στοιχείων<span>mglyph</span>`
-    - Source: `Use <code>alt</code> attribute to label <span>mglyph</span> elements. <a>Learn more</a>`
-    - Suggest: `για επισήμανση στοιχείων <span>mglyph</span>`
-    - The rendered sentence shows “στοιχείωνmglyph” with no space between two words.
-- `MathML_DeprecatedMathVariantWarning` — `dom/chrome/dom/dom.properties` — Closing single quote dropped from the code literal.
-    - Current: `Το «mathvariant='%S» σε στοιχεία MathML`
-    - Source: `“mathvariant='%S'” on MathML elements is deprecated and will be removed at a future date.`
-    - Suggest: `Το «mathvariant='%S'» σε στοιχεία MathML`
-    - The source literal is “mathvariant='%S'”; the trailing apostrophe is missing, so the quoted attribute value shown to developers is malformed.
-- `CompositorAnimationWarningContentTooLarge2` — `dom/chrome/layout/layout_errors.properties` — Period instead of comma between the two frame-size values.
-    - Current: `(%1$S. %2$S)`
-    - Source: `Animation cannot be run on the compositor because the frame size (%1$S, %2$S) is too large relative to the viewport (larger than (%3$S, %4$S)) or larger than the maximum allowed value (%5$S, %6$S)`
-    - Suggest: `(%1$S, %2$S)`
-    - The pair is a width/height tuple, printed as “(%1$S, %2$S)” in en-US and as “(%3$S, %4$S)” later in the same Greek string; the stray period makes the first pair read inconsistently.
-- `effective-content-sandbox-level` — `toolkit/toolkit/about/aboutSupport.ftl` — “Content Process” becomes “content processing/editing” and the word order garbles the term.
-    - Current: `Αποτελεσματικό επίπεδο επεξεργασίας περιεχομένου sandbox`
-    - Source: `Effective Content Process Sandbox Level`
-    - Suggest: `Ισχύον επίπεδο sandbox διεργασίας περιεχομένου`
-    - “επεξεργασία” means processing/editing, not “process” (“διεργασία”), which is how the adjacent content-sandbox-level renders the same term; the label as written does not name the content process.
-- `media-codec-support-error` — `toolkit/toolkit/about/aboutSupport.ftl` — “Codec support information” becomes “encoding support information”, inconsistent with the heading on the same page.
-    - Current: `Οι πληροφορίες υποστήριξης κωδικοποίησης δεν είναι διαθέσιμες.`
-    - Source: `Codec support information unavailable. Try again after playing back a media file.`
-    - Suggest: `Οι πληροφορίες υποστήριξης codec δεν είναι διαθέσιμες.`
-    - media-codec-support-info on the same page renders the same term as “Πληροφορίες υποστήριξης codec”; the table covers both decoding and encoding, so “κωδικοποίησης” is wrong here.
-- `about-telemetry-slow-sql-main` — `toolkit/toolkit/about/aboutTelemetry.ftl` — “Slow SQL statements” becomes “statements of slow SQL”, attaching “slow” to SQL instead of the statements.
-    - Current: `Εντολές αργής SQL στο κύριο νήμα`
-    - Source: `Slow SQL Statements on Main Thread`
-    - Suggest: `Αργές εντολές SQL στο κύριο νήμα`
-    - The section heading about-telemetry-slow-sql-section renders the same term correctly as “Αργές εντολές SQL”; here the adjective modifies the language rather than the statements.
-- `third-party-detail-occurrences` — `toolkit/toolkit/about/aboutThirdParty.ftl` — “Module” is rendered as “add-on” in the tooltip, naming a different Firefox concept.
-    - Current: `Αριθμός φορτώσεων αυτού του προσθέτου.`
-    - Source: `(value): Occurrences title: How many times this module was loaded.`
-    - Suggest: `Αριθμός φορτώσεων αυτής της μονάδας.`
-    - The page is about third-party Windows modules (“λειτουργικές μονάδες”), not add-ons; the same substitution occurs in third-party-detail-duration, third-party-tag-ime and third-party-tag-shellex.
-- `third-party-tag-background` — `toolkit/toolkit/about/aboutThirdParty.ftl` — “This module” is rendered as “this add-on” in the tooltip.
-    - Current: `Αυτό το πρόσθετο δεν απέκλεισε την εφαρμογή`
-    - Source: `(value): Background title: This module did not block the application because it was loaded in the background.`
-    - Suggest: `Αυτή η μονάδα δεν απέκλεισε την εφαρμογή`
-    - Same term error as third-party-detail-occurrences: “πρόσθετο” is Firefox's word for add-on, a different object from the injected module this row describes.
-- `certificate-viewer-organization` — `toolkit/toolkit/about/certviewer.ftl` — The certificate field “Organization” is narrowed to “company”.
-    - Current: `Εταιρεία`
-    - Source: `Organization`
-    - Suggest: `Οργανισμός`
-    - The O field can hold any organization, not only a company, and the adjacent “Organizational Unit” is rendered with “οργανισμού”, so the same source term appears two ways in one panel.
-- `unknowncontenttype-other` — `toolkit/toolkit/global/unknownContentType.ftl` — `unknowncontenttype-other` uses three dots where this locale uses …
-    - Current: `Άλλο...`
-    - Source: `label: Other…`
-    - The tree uses … 412 times against 2 ASCII runs.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -105,9 +93,12 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (1)
 
-_Nothing retired._
+- `credit-card-label-with-security-code-2` — `toolkit/toolkit/payments/payments.ftl` — Plural verb «αποθηκεύτηκαν» doesn't agree with the single security code name.
+    - Current: `{ $securityCode } αποθηκεύτηκαν`
+    - Suggest: `{ $securityCode } αποθηκεύτηκε`
+    - $securityCode is one code name (e.g. "CVV"), so the verb must be singular.
 
 ---
 
@@ -115,9 +106,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,491 |
-| Missing strings | 0 |
+| Files | 352 |
+| Strings | 17,781 |
+| Missing strings | 139 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -134,7 +125,22 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**139 strings** are not translated yet, concentrated in:
+
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
+- `browser/browser/preferences/preferences.ftl` — 24
+- `browser/browser/newtab/onboarding.ftl` — 14
+- `browser/browser/newtab/newtab.ftl` — 13
+- `toolkit/toolkit/about/certviewer.ftl` — 11
+- `browser/browser/ipProtection.ftl` — 7
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
+- `browser/browser/customkeys.ftl` — 5
+- `browser/browser/appmenu.ftl` — 3
+- `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
+- `browser/browser/browserContext.ftl` — 2
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -142,10 +148,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 1069, `curly-single` 94, `straight-double` 25, `curly-double` 2 | **guillemet** |
+| quotes | `guillemet` 1077, `curly-single` 94, `straight-double` 25, `curly-double` 2 | **guillemet** |
 | apostrophe | `typographic` 98, `straight` 5 | **typographic** |
-| ellipsis | `char` 414 | **char** |
-| dash | `em` 65, `en` 2 | **em** |
+| ellipsis | `char` 419 | **char** |
+| dash | `em` 70, `en` 2 | **em** |
 | nbsp | `total` 15, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
 ---
@@ -156,14 +162,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (216)
+## 3. Open findings (227)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 129 |
-| 2 | Wrong content (says something other than the English) | 76 |
-| 3 | Degraded language (grammar, spelling, terminology) | 11 |
+| 2 | Wrong content (says something other than the English) | 86 |
+| 3 | Degraded language (grammar, spelling, terminology) | 12 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -486,21 +492,61 @@ _Nothing reported._
     - Source: `libavcodec may be vulnerable or is not supported, and should be updated to play video.`
     - Suggest: `ενδέχεται να παρουσιάζει ευπάθειες`
     - en-US says libavcodec "may be vulnerable or is not supported"; the Greek asserts it is vulnerable, stating as fact what the source presents only as a possibility.
+- `toolbar-button-new-private-window-without-shortcut` — `browser/browser/browser.ftl` — The tooltip says "Open in a new private browsing window" when the source says "Open a new private browsing window".
+    - Current: `Άνοιγμα σε νέο παράθυρο ιδιωτικής περιήγησης`
+    - Source: `label: New private window tooltiptext: Open a new private browsing window`
+    - Suggest: `Άνοιγμα νέου παραθύρου ιδιωτικής περιήγησης`
+    - The button opens a new private window. It does not open some item inside one. The Greek "σε" turns the action into opening something else in a new window. The jump-list string uses the correct construction, "Άνοιγμα νέου παραθύρου".
 - `newtab-clock-widget-input-nickname2` — `browser/browser/newtab/newtab.ftl` — "Nickname" for a saved location is rendered as "Ψευδώνυμο" (pseudonym/alias), which the developer comment explicitly rules out.
     - Current: `Ψευδώνυμο (προαιρετικό)`
     - Source: `aria-label: Nickname (optional) description: {$count ->} [one] { $count } character left [other] { $count } characters left label: Nickname (optional) placeholder: Add a nickname`
     - Suggest: `Ετικέτα (προαιρετικό)`
     - The comment says the nickname is a user-defined label for a saved location such as Home or Office, and must not be translated as an alias. Ψευδώνυμο means pseudonym or alias. A label term such as Ετικέτα fits the meaning; the placeholder would need the same change (Προσθήκη ετικέτας).
+- `sidebar-opentabs-sort-option-order2` — `browser/browser/sidebar.ftl` — "Tab order" is rendered as "Ταξινόμηση καρτελών" ("Sort tabs"), which names an action instead of a sort order.
+    - Current: `Ταξινόμηση καρτελών`
+    - Source: `accesskey: T label: Tab order`
+    - Suggest: `Σειρά καρτελών`
+    - The developer comment says this sort option lists tabs in the order they appear on the tab strip. The label should name that order ("Σειρά καρτελών"). "Ταξινόμηση καρτελών" reads as a generic sort command and doesn't tell the user which order they get.
 - `tab-context-close-duplicate-tabs-alt` — `browser/browser/tabContextMenu.ftl` — "Duplicate Tabs" (an adjective describing tabs) is translated as the action "Copying tabs".
     - Current: `Αντιγραφή καρτελών`
     - Source: `accesskey: x label: Duplicate Tabs`
     - Suggest: `Διπλότυπες καρτέλες`
     - The developer comment says this item, under "Close Multiple", closes all duplicates of the selected tab. «Αντιγραφή καρτελών» means "copying/duplicating tabs", which is the opposite kind of action.
+- `debugger-editor-continue-to-here` — `devtools/client/debugger.ftl` — «Συνέχεια εδώ» means 'continue here', not 'continue up to here'.
+    - Current: `Συνέχεια εδώ`
+    - Source: `accesskey: H label: Continue to here`
+    - Suggest: `Συνέχεια έως εδώ`
+    - The developer comment says execution resumes until it reaches the line. The Greek drops the 'until/up to' sense.
+- `debugger-source-tree-remove-directory-root` — `devtools/client/debugger.ftl` — "Remove directory root" is rendered with "Διαγραφή" (delete), which suggests deleting the directory rather than unsetting it as the root.
+    - Current: `Διαγραφή ριζικού καταλόγου`
+    - Source: `accesskey: R label: Remove directory root`
+    - Suggest: `Αφαίρεση ριζικού καταλόγου`
+    - The action only clears the directory-root setting made by "Ορισμός ριζικού καταλόγου"; nothing is deleted. Nearby remove actions in the same file use "Αφαίρεση" (e.g. "Αφαίρεση παράκαμψης σεναρίου").
 - `font-inspector-letter-spacing-label` — `devtools/client/font-inspector.ftl` — Letter spacing is translated as «Διάστιχο», which means line spacing (leading).
     - Current: `Διάστιχο`
     - Source: `Spacing`
     - Suggest: `Απόσταση χαρακτήρων`
     - The string id and its place among the font controls show that this label controls the spacing between letters. «Διάστιχο» means the space between lines, so it names a different setting and could be confused with the next label, «Ύψος γραμμής» (Line Height).
+- `markup-context-menu-copy-css-selector` — `devtools/client/inspector.ftl` — "CSS Selector" is translated as "Επιλογή CSS", which means "CSS selection" rather than the selector itself.
+    - Current: `Επιλογή CSS`
+    - Source: `accesskey: S label: CSS Selector`
+    - Suggest: `Επιλογέας CSS`
+    - This item in the Copy submenu copies the element's CSS selector, which is the selector expression. In Greek a CSS selector is "επιλογέας". "Επιλογή" means a selection or choice, which is a different thing.
+- `markup-context-menu-duplicate-node` — `devtools/client/inspector.ftl` — "Duplicate Node" is rendered as "Αντιγραφή κόμβου" (Copy Node), the same verb this menu uses for copying to the clipboard.
+    - Current: `Αντιγραφή κόμβου`
+    - Source: `accesskey: N label: Duplicate Node`
+    - Suggest: `Δημιουργία διπλότυπου κόμβου`
+    - Duplicating a node inserts a second copy into the document. In this context menu "Αντιγραφή" consistently means copying to the clipboard, so users can't tell the duplicate action from the copy actions.
+- `network-request-list-copy-as-fetch` — `devtools/client/netmonitor.ftl` — The code name "Fetch" (the JavaScript Fetch API / fetch() call) is translated as «Λήψη» ("download").
+    - Current: `Αντιγραφή ως «Λήψη»`
+    - Source: `accesskey: F label: Copy as Fetch`
+    - Suggest: `Αντιγραφή ως Fetch`
+    - This command copies the request as a JavaScript fetch() call. "Fetch" is the name of the API and should stay as it is, the same way cURL, PowerShell and HAR stay in English in this menu. «Λήψη» suggests a download, which is not what the command does.
+- `network-request-list-use-as-fetch-in-console` — `devtools/client/netmonitor.ftl` — "Fetch" is translated as «Λήψη», and the quotes wrongly take in "in console", which changes the structure of the label.
+    - Current: `Χρήση ως «Λήψη σε κονσόλα»`
+    - Source: `accesskey: F label: Use as Fetch in Console`
+    - Suggest: `Χρήση ως Fetch στην κονσόλα`
+    - The source means "use the request as a fetch() call in the Console". The Greek reads as using something called «Download in console»: it translates the API name and puts "in console" inside the quoted name.
 - `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Iterate on your code" is translated as "repeat your code", which is the wrong meaning.
     - Current: `Επαναλάβετε τον κώδικά σας ταχύτερα`
     - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
@@ -521,6 +567,11 @@ _Nothing reported._
     - Source: `Connection-Allowlist: (Report-Only policy) The page’s settings would block %1$S.`
     - Suggest: `θα απέκλειαν`
     - A report-only policy blocks nothing; the source uses the conditional "would block", which in Greek is «θα απέκλειαν», not the future «θα αποκλείσουν».
+- `a11y-action-press` — `dom/dom/accessible.ftl` — "Press" is rendered as "long press".
+    - Current: `Παρατεταμένο πάτημα`
+    - Source: `Press`
+    - Suggest: `Πάτημα`
+    - The en-US action is a simple "Press"; "Παρατεταμένο πάτημα" means "long press", a different action.
 - `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — "synchronously in the event listener" is rendered as "synchronized with the event listener", which changes the meaning.
     - Current: `συγχρονισμένα με τον ακροατή συμβάντων`
     - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
@@ -536,6 +587,11 @@ _Nothing reported._
     - Source: `This connection is not secure. Logins entered here could be compromised.`
     - Suggest: `Τα στοιχεία σύνδεσης που εισάγονται εδώ`
     - The en-US warns that login details typed into this field could be compromised. As translated, the Greek says the connections made here could be intercepted. That is a different statement, and it gets mixed up with "Αυτή η σύνδεση" (this connection) in the first sentence.
+- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — "Intercepted" is rendered as "παρεμποδίζεται" (obstructed/hindered) rather than intercepted.
+    - Current: `παρεμποδίζεται`
+    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
+    - Suggest: `υποκλέπτεται`
+    - The en-US says a TLS proxy is intercepting the connection (a man-in-the-middle). "Παρεμποδίζεται" means the connection is being hindered or blocked, which describes a different situation. "Υποκλέπτεται" (or "αναχαιτίζεται") carries the intended meaning.
 
 ### C. Grammar, agreement & spelling
 
@@ -609,6 +665,16 @@ _Nothing reported._
     - Source: `There was an error while loading the manifest:`
     - Suggest: `Προέκυψε σφάλμα κατά τη φόρτωση της δήλωσης:`
     - «κατά τη» requires the accusative «φόρτωση»; «φόρτωσης» is genitive and ungrammatical.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Ungrammatical phrase: a finite verb «παράχθηκε» is used instead of an adjective.
+    - Current: `Μετάβαση στην τοποθεσία παράχθηκε`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `Μετάβαση στην παραγόμενη τοποθεσία`
+    - «Generated location» needs an attributive adjective agreeing with «τοποθεσία». «τοποθεσία παράχθηκε» means 'location was produced' and is not grammatical.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — Gender and position agreement error: the neuter «αρχικό» follows the feminine «τοποθεσία».
+    - Current: `Μετάβαση στην τοποθεσία αρχικό`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `Μετάβαση στην αρχική τοποθεσία`
+    - The adjective must agree with the feminine noun «τοποθεσία» and normally comes before it.
 - `eventsTooltip.toggleButton.label` — `devtools/client/inspector.properties` — «Κωδικός» (code number/PIN) used where source code «κώδικας» is meant.
     - Current: `Κωδικός ανίχνευσης συμβάντος «%S»`
     - Source: `“%S” event listener code`
@@ -789,11 +855,6 @@ _Nothing reported._
     - Source: `Client’s SSL session ID not found in server’s session cache.`
     - Suggest: `Το ID συνεδρίας SSL`
     - The first character is U+0054 (Latin T), making the word a mixed-script string that breaks search, spell-check and screen-reader pronunciation.
-- `credit-card-label-with-security-code-2` — `toolkit/toolkit/payments/payments.ftl` — Plural verb «αποθηκεύτηκαν» doesn't agree with the single security code name.
-    - Current: `{ $securityCode } αποθηκεύτηκαν`
-    - Source: `(value): { $label } \| { $securityCode } ••• aria-label: { $ariaLabel }, { $securityCode } saved`
-    - Suggest: `{ $securityCode } αποθηκεύτηκε`
-    - $securityCode is one code name (e.g. "CVV"), so the verb must be singular.
 - `pdfjs-editor-comments-sidebar-title` — `toolkit/toolkit/pdfviewer/viewer.ftl` — The singular plural-variant uses the plural noun.
     - Current: `[one] Σχόλια`
     - Source: `{$count ->} [one] Comment [other] Comments`

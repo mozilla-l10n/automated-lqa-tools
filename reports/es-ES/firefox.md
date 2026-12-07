@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 73 of 17,255 |
+| **Strings reviewed this run** | 305 of 17,545 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,23 +18,81 @@ Also for es-ES: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (3)
+### 🆕 New findings (15)
 
-- `about-logins-confirm-delete-all-sync-dialog-title` — `browser/browser/aboutLogins.ftl` — The singular variant uses the plural noun "contraseñas".
-    - Current: `[one] ¿Eliminar { $count } contraseñas?`
-    - Source: `{$count ->} [one] Delete { $count } password? [other] Delete { $count } passwords?`
-    - Suggest: `[one] ¿Eliminar { $count } contraseña?`
-    - The en-US [one] variant says "password" (singular). The Spanish copies the plural, so the title reads "1 contraseñas".
-- `ai-smart-form-fill-review-description` — `browser/browser/aiWindow.ftl` — Uses informal tú ("Edita o elimina") where the locale uses formal usted.
-    - Current: `Edita o elimina las sugerencias incorrectas.`
-    - Source: `{$count ->} [one] We found suggestions for { $count } field. Edit or delete anything that’s not correct. [other] We found suggestions for { $count } fields. Edit or delete anything that’s not correct.`
-    - Suggest: `Edite o elimine las sugerencias incorrectas.`
-    - The locale convention is formal register, and the surrounding strings in the same feature use usted ("Abra o seleccione").
-- `smart-window-model-section-v2` — `browser/browser/aiFeatures.ftl` — The participle does not agree in gender with a mixed-gender subject.
-    - Current: `Los chats y las acciones son impulsadas por modelos.`
-    - Source: `description: Models are what power chats and actions. label: Model`
-    - Suggest: `Los chats y las acciones son impulsados por modelos.`
-    - A subject that coordinates a masculine noun (chats) and a feminine noun (acciones) takes masculine plural agreement in Spanish.
+- `debugger-editor-unignore-lines` — `devtools/client/debugger.ftl` — Access key `u` of `debugger-editor-unignore-lines` is not present in its label
+    - Current: `u`
+    - Source: `accesskey: n label: Unignore lines`
+    - The label is “Dejar de ignorar líneas”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `markup-context-menu-edit-as-svg` — `devtools/client/inspector.ftl` — Access key `H` of `markup-context-menu-edit-as-svg` is not present in its label
+    - Current: `H`
+    - Source: `accesskey: E label: Edit As SVG`
+    - The label is “Editar como SVG”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `jump-list-task-new-window` — `browser/browser/jumpLists.ftl` — Typo: "navegado" should be "navegador".
+    - Current: `Abrir una ventana nueva del navegado.`
+    - Source: `description: Open a new browser window. label: Open new window`
+    - Suggest: `Abrir una ventana nueva del navegador.`
+    - en-US "browser window". The final letter is missing, so "navegado" ("navigated") appears where "navegador" ("browser") is meant. The same file spells it correctly in jump-list-task-new-tab.
+- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — "Ancestor" (the container element) is rendered as "elemento anterior" (the previous element).
+    - Current: `Hacer clic en el elemento anterior`
+    - Source: `Click ancestor`
+    - Suggest: `Hacer clic en el elemento contenedor`
+    - The developer comment explains that the click is handled by a container (ancestor) element. "Anterior" means preceding or previous, which names a different element. "Contenedor" or "ascendiente" keeps the meaning.
+- `a11y-role-figure` — `dom/dom/accessible.ftl` — The figure role is translated as "cantidad" (amount) rather than "figura" (illustration).
+    - Current: `cantidad`
+    - Source: `figure`
+    - Suggest: `figura`
+    - The developer comment links to the ARIA figure role, which is an illustration or diagram, not a number. "cantidad" means amount, so screen-reader users hear the wrong role.
+- `changes-context-menu-copy-rule2` — `devtools/client/changes.ftl` — The label "Regla para copiar" means "rule to copy" rather than the action "Copy Rule".
+    - Current: `Regla para copiar`
+    - Source: `accesskey: R label: Copy Rule`
+    - Suggest: `Copiar regla`
+    - The comment says this menu item copies the CSS rule, so it must be an action label. That also makes it match the sibling "Copiar declaración".
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A double space and a hyphen are used where the source and the locale convention use a spaced em dash.
+    - Current: `{ $name }  - Animación CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Animación CSS`
+    - The en-US uses "—", and es-ES conventionally uses the em dash. The double space shows up in the visible text.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A double space and a hyphen are used where the source and the locale convention use a spaced em dash.
+    - Current: `{ $name }  - Transición CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Transición CSS`
+    - The en-US uses "—", and es-ES conventionally uses the em dash. The double space shows up in the visible text.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Animación de script`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Animación de script`
+    - The en-US uses "—", and es-ES conventionally uses the em dash.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The adjective "generado" should be feminine to agree with "ubicación".
+    - Current: `la ubicación generado`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `la ubicación generada`
+    - "Ubicación" is a feminine noun, so the adjective has to be feminine too. The companion string correctly uses "la ubicación original".
+- `markup-context-menu-edit-as-xml` — `devtools/client/inspector.ftl` — The "Edit As XML" menu item is translated as "Edit As HTML".
+    - Current: `Editar como HTML`
+    - Source: `accesskey: E label: Edit As XML`
+    - Suggest: `Editar como XML`
+    - The en-US label names XML. The Spanish says HTML, which repeats the label of the HTML item next to it, so XML nodes show the wrong format name.
+- `markup-context-menu-copy-attribute-value` — `devtools/client/inspector.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $value }"`
+    - Source: `accesskey: V label: Copy Attribute Value “{ $value }”`
+    - Suggest: `“{ $value }”`
+    - en-US uses curly quotes and the es-ES convention is curly-double quotes.
+- `markup-context-menu-edit-attribute` — `devtools/client/inspector.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $name }"`
+    - Source: `accesskey: E label: Edit Attribute “{ $name }”`
+    - Suggest: `“{ $name }”`
+    - en-US uses curly quotes and the es-ES convention is curly-double quotes.
+- `markup-context-menu-remove-attribute` — `devtools/client/inspector.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $name }"`
+    - Source: `accesskey: R label: Remove Attribute “{ $name }”`
+    - Suggest: `“{ $name }”`
+    - en-US uses curly quotes and the es-ES convention is curly-double quotes.
+- `network-request-list-set-override` — `devtools/client/netmonitor.ftl` — “Network Override” is translated as “anulación de red” here but as “sustitución de red” in the paired Remove item of the same menu.
+    - Current: `Establecer anulación de red`
+    - Source: `accesskey: O label: Set Network Override`
+    - Suggest: `Establecer sustitución de red`
+    - Both items appear in the same context menu and refer to the same feature, which replaces a network response with a local file. “Anulación” means cancellation, which misdescribes the feature. “Sustitución”, already used in network-request-list-remove-override, is the accurate term.
 
 ### ✅ Fixed since the last run (0)
 
@@ -48,9 +106,12 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (1)
 
-_Nothing retired._
+- `changes-context-menu-copy-rule` — `devtools/client/changes.ftl` — Context menu item "Copy Rule" is rendered as "Regla para copiar" ("rule to copy") instead of the command "Copiar regla".
+    - Current: `Regla para copiar`
+    - Suggest: `Copiar regla`
+    - The developer comment says this item copies the complete contents of the CSS rule, so it is an action. The sibling item reads "Copiar declaración", but this one reads as a noun phrase.
 
 ---
 
@@ -58,9 +119,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 346 |
-| Strings | 17,255 |
-| Missing strings | 236 |
+| Files | 351 |
+| Strings | 17,545 |
+| Missing strings | 375 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -71,26 +132,26 @@ _Nothing retired._
 | Plural variants (dead or missing forms) | 0 |
 | Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 13 |
+| Access keys not in their label | 15 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 99 |
+| Typography deviations from this locale's own norm | 102 |
 
 ### Completeness
 
-**236 strings** are not translated yet, concentrated in:
+**375 strings** are not translated yet, concentrated in:
 
 - `browser/browser/browser.ftl` — 46
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
 - `devtools/client/toolbox-options.ftl` — 28
+- `browser/browser/preferences/preferences.ftl` — 27
 - `dom/chrome/dom/dom.properties` — 15
 - `devtools/client/inspector.ftl` — 15
 - `browser/browser/aiWindow.ftl` — 14
+- `browser/browser/newtab/onboarding.ftl` — 14
+- `browser/browser/newtab/newtab.ftl` — 13
+- `browser/browser/browserContext.ftl` — 12
 - `devtools/client/debugger.properties` — 12
-- `browser/browser/browserContext.ftl` — 10
-- `browser/browser/windowLock.ftl` — 8
-- `dom/chrome/security/security.properties` — 8
-- `browser/browser/featureCallout.ftl` — 5
-- `browser/browser/reportBrokenSite.ftl` — 5
-- `devtools/client/toolbox.ftl` — 5
+- `toolkit/toolkit/about/certviewer.ftl` — 11
 
 **Files absent from the locale:**
 
@@ -104,32 +165,32 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 471, `straight-double` 142, `curly-single` 42, `guillemet` 1 | **curly-double** |
+| quotes | `curly-double` 471, `straight-double` 145, `curly-single` 42, `guillemet` 1 | **curly-double** |
 | apostrophe | `typographic` 57, `straight` 71 | _mixed_ |
-| ellipsis | `char` 405 | **char** |
-| dash | `em` 59, `en` 1 | **em** |
+| ellipsis | `char` 412 | **char** |
+| dash | `em` 61, `en` 1 | **em** |
 | nbsp | `total` 8, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 | inverted marks | `open-question` 363, `open-exclamation` 79 | **open-question** |
-| register | `informal` 6, `formal` 1398 | **formal** |
+| register | `informal` 6, `formal` 1401 | **formal** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 99 strings** — 99 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `BlockTopLevelDataURINavigation`, `CORSPreflightDidNotSucceed3`, `CookieLaxForced2`, `CookieOversize`, `CookieRejectedByPermissionManager`, `CookieRejectedInvalidCharName`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords` …and 87 more
+- **typography — 102 strings** — 102 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `BlockTopLevelDataURINavigation`, `CORSPreflightDidNotSucceed3`, `CookieLaxForced2`, `CookieOversize`, `CookieRejectedByPermissionManager`, `CookieRejectedInvalidCharName`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords` …and 90 more
 
 ---
 
-## 3. Open findings (71)
+## 3. Open findings (85)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 30 |
-| 3 | Degraded language (grammar, spelling, terminology) | 36 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 2 | Wrong content (says something other than the English) | 35 |
+| 3 | Degraded language (grammar, spelling, terminology) | 39 |
+| 4 | Cosmetic (typography, spacing) | 11 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -181,6 +242,14 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Current: `b`
     - Source: `accesskey: p label: Unpin Tabs`
     - The label is “Soltar pestañas”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `debugger-editor-unignore-lines` — `devtools/client/debugger.ftl` — Access key `u` of `debugger-editor-unignore-lines` is not present in its label
+    - Current: `u`
+    - Source: `accesskey: n label: Unignore lines`
+    - The label is “Dejar de ignorar líneas”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `markup-context-menu-edit-as-svg` — `devtools/client/inspector.ftl` — Access key `H` of `markup-context-menu-edit-as-svg` is not present in its label
+    - Current: `H`
+    - Source: `accesskey: E label: Edit As SVG`
+    - The label is “Editar como SVG”. An access key not in the label cannot be underlined and is unreachable by keyboard.
 - `view-source-context-go-to-line` — `toolkit/toolkit/global/viewSource.ftl` — Access key `x` of `view-source-context-go-to-line` is not present in its label
     - Current: `x`
     - Source: `accesskey: L label: Go to Line…`
@@ -223,11 +292,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Clear all cookies and site data`
     - Suggest: `datos de sitios`
     - "Clear all cookies and site data" covers all sites; singular definite "del sitio" narrows it to one site.
-- `changes-context-menu-copy-rule` — `devtools/client/changes.ftl` — Context menu item "Copy Rule" is rendered as "Regla para copiar" ("rule to copy") instead of the command "Copiar regla".
+- `changes-context-menu-copy-rule2` — `devtools/client/changes.ftl` — The label "Regla para copiar" means "rule to copy" rather than the action "Copy Rule".
     - Current: `Regla para copiar`
-    - Source: `label: Copy Rule`
+    - Source: `accesskey: R label: Copy Rule`
     - Suggest: `Copiar regla`
-    - The developer comment says this item copies the complete contents of the CSS rule, so it is an action. The sibling item reads "Copiar declaración", but this one reads as a noun phrase.
+    - The comment says this menu item copies the CSS rule, so it must be an action label. That also makes it match the sibling "Copiar declaración".
 - `changes-copy-rule-button` — `devtools/client/changes.ftl` — Button label "Copy Rule" is rendered as a noun phrase meaning "Rule to copy" instead of an action.
     - Current: `Regla para copiar`
     - Source: `Copy Rule`
@@ -238,6 +307,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Instance`
     - Suggest: `Instancia`
     - The developer comment says an instance is a named group of predefined font settings, similar to a preset. "Ejemplo" means "example", which is a different thing.
+- `markup-context-menu-edit-as-xml` — `devtools/client/inspector.ftl` — The "Edit As XML" menu item is translated as "Edit As HTML".
+    - Current: `Editar como HTML`
+    - Source: `accesskey: E label: Edit As XML`
+    - Suggest: `Editar como XML`
+    - The en-US label names XML. The Spanish says HTML, which repeats the label of the HTML item next to it, so XML nodes show the wrong format name.
 - `webconsole-commands-start-tracing-to-debugger-sidebar` — `devtools/shared/webconsole-commands.ftl` — "Debugger Sidebar" is rendered as "the debugger of the sidebar", which reverses the relationship.
     - Current: `en el depurador de la barra lateral`
     - Source: `Started tracing to Debugger Sidebar`
@@ -253,6 +327,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Content-Security-Policy warnings`
     - Suggest: `Advertencias de Content-Security-Policy`
     - The developer comment says "Content-Security-Policy" is the name of an HTTP header and must not be translated.
+- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — "Ancestor" (the container element) is rendered as "elemento anterior" (the previous element).
+    - Current: `Hacer clic en el elemento anterior`
+    - Source: `Click ancestor`
+    - Suggest: `Hacer clic en el elemento contenedor`
+    - The developer comment explains that the click is handled by a container (ancestor) element. "Anterior" means preceding or previous, which names a different element. "Contenedor" or "ascendiente" keeps the meaning.
+- `a11y-role-figure` — `dom/dom/accessible.ftl` — The figure role is translated as "cantidad" (amount) rather than "figura" (illustration).
+    - Current: `cantidad`
+    - Source: `figure`
+    - Suggest: `figura`
+    - The developer comment links to the ARIA figure role, which is an illustration or diagram, not a number. "cantidad" means amount, so screen-reader users hear the wrong role.
 - `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — 'Unresponsive' is rendered as 'responds slowly' instead of 'stops responding'.
     - Current: `responda con lentitud`
     - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
@@ -291,6 +375,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Completed`
     - Suggest: `Completado`
     - The download states shown together are 'Fallido', 'Pausado', 'Cancelado' and 'Bloqueado por el Control parental', all masculine. 'Completada' is the only feminine one, so the gender of the status labels is inconsistent.
+- `jump-list-task-new-window` — `browser/browser/jumpLists.ftl` — Typo: "navegado" should be "navegador".
+    - Current: `Abrir una ventana nueva del navegado.`
+    - Source: `description: Open a new browser window. label: Open new window`
+    - Suggest: `Abrir una ventana nueva del navegador.`
+    - en-US "browser window". The final letter is missing, so "navegado" ("navigated") appears where "navegador" ("browser") is meant. The same file spells it correctly in jump-list-task-new-tab.
 - `launch-on-login-autostart-infobar-message` — `browser/browser/newtab/asrouter.ftl` — Incorrect verb mood/agreement: "se inicia cuando usted inicie sesión" mixes indicative and subjunctive.
     - Current: `Ahora { -brand-short-name } se inicia cuando usted inicie sesión en Windows.`
     - Source: `{ -brand-short-name } now starts up when you sign in to Windows. You can always change this later in settings.`
@@ -336,6 +425,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Unregistering:{   }`
     - Suggest: `Desregistrando:`
     - en-US "Unregistering" is the reverse of "Registrando". Spanish forms that reverse with the prefix "des-" (desregistrar), not "de-". So "Deregistrando" is a misspelling.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The adjective "generado" should be feminine to agree with "ubicación".
+    - Current: `la ubicación generado`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `la ubicación generada`
+    - "Ubicación" is a feminine noun, so the adjective has to be feminine too. The companion string correctly uses "la ubicación original".
 - `webconsole-commands-start-tracing-to-profiler` — `devtools/shared/webconsole-commands.ftl` — The preposition "hacia" is wrongly written with an accent as "hacía", which is a form of the verb "hacer".
     - Current: `hacía el analizador`
     - Source: `Started tracing to the Profiler. The traces will be displayed in the profiler on stop.`
@@ -422,6 +516,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 - `manifest-view-header` — `devtools/client/application.ftl` — manifest — "Manifesto" (manifest-view-header, manifest-loading, etc.) vs "Manifiesto" (manifest-empty-intro2) → Manifiesto.
     - Source: `App Manifest`
     - Suggest: `Manifiesto.`
+- `network-request-list-set-override` — `devtools/client/netmonitor.ftl` — “Network Override” is translated as “anulación de red” here but as “sustitución de red” in the paired Remove item of the same menu.
+    - Current: `Establecer anulación de red`
+    - Source: `accesskey: O label: Set Network Override`
+    - Suggest: `Establecer sustitución de red`
+    - Both items appear in the same context menu and refer to the same feature, which replaces a network response with a local file. “Anulación” means cancellation, which misdescribes the feature. “Sustitución”, already used in network-request-list-remove-override, is the accurate term.
 - `toolbox-meatball-menu-dock-bottom-label` — `devtools/client/toolbox.ftl` — Dock — "Fijar" (toolbox-meatball-menu-dock-bottom-label) vs "Anclar" (left/right).
     - Source: `Dock to Bottom`
 - `certificate-viewer-subject-name` — `toolkit/toolkit/about/certviewer.ftl` — Subject (cert) — "asunto" (certificate-viewer-subject-name/-key-id) vs "sujeto" (-subject-alt-names).
@@ -444,6 +543,36 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Selecting ‘Clear Now’ will clear all cookies and site data stored by { -brand-short-name }. This may sign you out of websites and remove offline web content.`
     - Suggest: `“Limpiar ahora”`
     - The en-US uses typographic quotes and es-ES convention is curly double quotes; straight ASCII apostrophes deviate from it.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A double space and a hyphen are used where the source and the locale convention use a spaced em dash.
+    - Current: `{ $name }  - Animación CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Animación CSS`
+    - The en-US uses "—", and es-ES conventionally uses the em dash. The double space shows up in the visible text.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A double space and a hyphen are used where the source and the locale convention use a spaced em dash.
+    - Current: `{ $name }  - Transición CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Transición CSS`
+    - The en-US uses "—", and es-ES conventionally uses the em dash. The double space shows up in the visible text.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Animación de script`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Animación de script`
+    - The en-US uses "—", and es-ES conventionally uses the em dash.
+- `markup-context-menu-copy-attribute-value` — `devtools/client/inspector.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $value }"`
+    - Source: `accesskey: V label: Copy Attribute Value “{ $value }”`
+    - Suggest: `“{ $value }”`
+    - en-US uses curly quotes and the es-ES convention is curly-double quotes.
+- `markup-context-menu-edit-attribute` — `devtools/client/inspector.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $name }"`
+    - Source: `accesskey: E label: Edit Attribute “{ $name }”`
+    - Suggest: `“{ $name }”`
+    - en-US uses curly quotes and the es-ES convention is curly-double quotes.
+- `markup-context-menu-remove-attribute` — `devtools/client/inspector.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $name }"`
+    - Source: `accesskey: R label: Remove Attribute “{ $name }”`
+    - Suggest: `“{ $name }”`
+    - en-US uses curly quotes and the es-ES convention is curly-double quotes.
 - `webconsole-timer-already-exists` — `devtools/shared/webconsole.ftl` — Straight double quotes where the locale uses curly double quotes.
     - Current: `"{ $name }"`
     - Source: `Timer “{ $name }” already exists.`

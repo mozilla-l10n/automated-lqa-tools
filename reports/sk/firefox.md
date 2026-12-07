@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 17 of 17,491 |
+| **Strings reviewed this run** | 310 of 17,781 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,102 +18,42 @@ Also for sk: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (6)
 
-_No new findings._
+- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — This action name is an imperative ("Kliknite"), but every other action name uses the infinitive.
+    - Current: `Kliknite na predka`
+    - Source: `Click ancestor`
+    - Suggest: `Kliknúť na predka`
+    - This is an action label like "Click" (rendered "Kliknúť") and should be an infinitive like the other a11y-action strings. The imperative form addresses the user as a command instead.
+- `a11y-role-heading` — `dom/dom/accessible.ftl` — The heading role is rendered as "hlavička" (header) instead of "nadpis" (heading).
+    - Current: `hlavička`
+    - Source: `heading`
+    - Suggest: `nadpis`
+    - The ARIA heading role (h1–h6) is a heading, which is "nadpis" in Slovak. "Hlavička" means a header or banner, a different ARIA concept, so screen-reader users hear the wrong role.
+- `mozilla-pkix-error-insufficient-certificate-transparency` — `toolkit/toolkit/neterror/nsserrors.ftl` — "Certificate" is rendered as "certifikát" and then "osvedčenie" in the same sentence.
+    - Current: `Jeho osvedčenie možno`
+    - Source: `The server presented insufficient certificate transparency information. Its certificate may not have been publicly disclosed, and it may have been misissued.`
+    - Suggest: `Jeho certifikát možno`
+    - The same string and the surrounding certificate errors use "certifikát". Switching to "osvedčenie" for the same certificate is inconsistent and can confuse the reader.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "skript animácie" (the script of an animation) instead of an animation driven by a script.
+    - Current: `skript animácie`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `skriptová animácia`
+    - en-US "Script Animation" is a kind of animation (one created by a script), parallel to "CSS Animation". "skript animácie" names a script, not an animation.
+- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animácie" (the script of an animation) instead of an animation driven by a script.
+    - Current: `Skript animácie`
+    - Source: `Script Animation`
+    - Suggest: `Skriptová animácia`
+    - en-US labels an animation created by a script. The Slovak names a script belonging to an animation, which is the wrong head noun.
+- `markup-context-menu-copy-css-path` — `devtools/client/inspector.ftl` — "Cesta k CSS" means "path to CSS" rather than the node's CSS path (selector path).
+    - Current: `Cesta k CSS`
+    - Source: `accesskey: P label: CSS Path`
+    - Suggest: `Cesta CSS`
+    - The en-US "CSS Path" is the full CSS selector path of the node. "Cesta k CSS" reads as the path to a CSS file or stylesheet, so it changes what the item copies.
 
-### ✅ Fixed since the last run (18)
+### ✅ Fixed since the last run (0)
 
-- `downloads-blocked-potentially-insecure` — `browser/browser/downloads.ftl` — A hyphen with spaces is used as a dash instead of a real dash.
-    - Current: `stiahnutý - predstavuje`
-    - Source: `File not downloaded: Potential security risk.`
-    - Suggest: `stiahnutý – predstavuje`
-    - The locale uses real dashes (en/em) for sentence punctuation; a spaced hyphen is a typographic error.
-- `newtab-widget-timer-celebration-heading-break` — `browser/browser/newtab/newtab.ftl` — Uses informal second person singular where the whole tree uses the formal form.
-    - Current: `Tvoja prestávka sa skončila`
-    - Source: `Your break is over`
-    - Suggest: `Vaša prestávka sa skončila`
-    - The identical message newtab-widget-timer-notification-break uses "Vaša prestávka sa skončila"; the locale consistently addresses the user with the formal "vy" form.
-- `more-from-moz-solo-title-2` — `browser/browser/preferences/moreFromMozilla.ftl` — A plain hyphen with spaces on both sides is used as a dash instead of an en dash.
-    - Current: `{ -solo-ai-brand-name } - tvorca`
-    - Source: `{ -solo-ai-brand-name } AI Website Creator`
-    - Suggest: `{ -solo-ai-brand-name } – tvorca`
-    - In Slovak, a dash with spaces around it should be an en dash (the locale's most common dash), not a hyphen-minus.
-- `space-alert-over-5gb-message2` — `browser/browser/preferences/preferences.ftl` — Menu path cites “Možnosti” where the UI (and this file) calls it “Nastavenia”.
-    - Current: `v ponuke Možnosti > Súkromie a bezpečnosť`
-    - Source: `<strong>{ -brand-short-name } is running out of disk space.</strong> Website contents may not display properly. You can clear stored data in Settings > Privacy & Security > Cookies and Site Data.`
-    - Suggest: `v ponuke Nastavenia > Súkromie a bezpečnosť`
-    - en-US reads “Settings > Privacy & Security”, and settings-page-title in this same file is “Nastavenia”; the stale “Možnosti” names a menu item that no longer exists.
-- `sparkle-single-avatar-tooltip` — `browser/browser/profiles.ftl` — Informal second-person singular imperative in a surface that otherwise uses the infinitive/formal form.
-    - Current: `Použi trblietavý avatar`
-    - Source: `tooltiptext: Apply sparkle avatar`
-    - Suggest: `Použiť trblietavý avatar`
-    - Every other avatar tooltip in this file uses the infinitive "Použiť" (a few use the formal plural "Použite"); "Použi" addresses the user with the familiar singular, which the locale does not use elsewhere.
-- `nsis-file-error` — `browser/installer/override.ftl` — The line break comes before the comma, so the second instruction line starts with a comma.
-    - Current: `tlačidlo Prerušiť , alebo`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `tlačidlo Prerušiť, alebo`
-    - The user sees a line that begins with ", alebo". The comma should end the previous line, as in the en-US layout and in nsis-file-error-no-ignore.
-- `inactive-css-not-floated` — `devtools/client/tooltips.ftl` — “floated elements” rendered as “pohyblivé prvky” (movable) instead of “plávajúce”.
-    - Current: `pretože sa vzťahuje iba na pohyblivé prvky`
-    - Source: `<strong>{ $property }</strong> has no effect because it only applies to floated elements.`
-    - Suggest: `pretože sa vzťahuje iba na plávajúce prvky`
-    - inactive-css-not-display-block-on-floated-2 in the same file uses “plávajúci” for float; “pohyblivé” means movable and does not denote CSS float.
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — "Scam Warning" is rendered as a generic "Warning", so the scam context is lost.
-    - Current: `Upozornenie:`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `Upozornenie na podvod:`
-    - The source tells the user explicitly that this is a scam warning. A generic "Upozornenie" drops that key information.
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — Straight apostrophes are used as quotes around the text to type.
-    - Current: `'{ $okString }'`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `„{ $okString }“`
-    - The source uses typographic quotes, and this locale's convention is curly quotes. Straight ASCII apostrophes don't follow it.
-- `download-cert-trust-header` — `security/manager/security/pippki/pippki.ftl` — The question ends with a colon instead of a question mark.
-    - Current: `pre nasledujúce účely:`
-    - Source: `Do you want to trust “{ $caName }” for the following purposes?`
-    - Suggest: `pre nasledujúce účely?`
-    - The en-US is a question ('...for the following purposes?') and the Slovak is a question too ('Chcete dôverovať...'), but it ends with a colon.
-- `download-cert-view-text` — `security/manager/security/pippki/pippki.ftl` — CA rendered as "certifikačná agentúra" instead of "certifikačná autorita".
-    - Current: `Preskúmať certifikát certifikačnej agentúry`
-    - Source: `Examine CA certificate`
-    - Suggest: `Preskúmať certifikát certifikačnej autority`
-    - Every other string in this file and in certManager.ftl uses "certifikačná autorita" for CA; "agentúra" is not the established term and names a different kind of body.
-- `available-updates-heading` — `toolkit/toolkit/about/aboutAddons.ftl` — Plural heading “Available Updates” rendered as a singular sentence.
-    - Current: `K dispozícii je aktualizácia`
-    - Source: `Available Updates`
-    - Suggest: `Dostupné aktualizácie`
-    - This heading sits above the list of all available add-on updates and the matching sidebar entry addon-category-available-updates is already “Dostupné aktualizácie”; the singular “An update is available” contradicts the list it heads.
-- `about-glean-label-for-ping-names` — `toolkit/toolkit/about/aboutGlean.ftl` — Glean pings described as the “ping command”.
-    - Current: `vyberte príkaz ping, v ktorom sa nachádza vaša inštrumentácia`
-    - Source: `Select from the preceding list the ping your instrumentation is in. If it’s in a <a data-l10n-name="custom-ping-link">custom ping</a>, choose that one. Otherwise, the default for <code>event</code> metrics is the <code>…`
-    - Suggest: `vyberte ping, v ktorom sa nachádza vaša inštrumentácia`
-    - A Glean ping is a data payload; “príkaz ping” (the ping command) is a different thing, and the rest of the file correctly uses “ping/pingy” as a noun.
-- `about-processes-cpu-almost-idle` — `toolkit/toolkit/about/aboutProcesses.ftl` — Decimal separator inconsistent between the two “< 0.1%” cells of the same table.
-    - Current: `< 0.1%`
-    - Source: `(value): < 0.1% title: Total CPU time: { $total }{ $unit }`
-    - Suggest: `< 0,1 %`
-    - about-processes-tab-cpu-almost-idle was localized to “< 0,1 %” with the Slovak decimal comma, while this adjacent CPU cell keeps the English “< 0.1%”, so the same value is formatted two ways in one view.
-- `about-processes-shutdown-process` — `toolkit/toolkit/about/aboutProcesses.ftl` — “Unload tabs and kill process” uses different verbs than the dedicated unload/kill tooltips on the same table.
-    - Current: `Zavrieť karty a zrušiť proces`
-    - Source: `title: Unload tabs and kill process`
-    - Suggest: `Uvoľniť karty a ukončiť proces`
-    - In the same tooltip group about-processes-unload-tab renders “Unload tab” as “Uvoľniť kartu”, about-processes-shutdown-tab renders “Close tab” as “Zavrieť kartu”, and about-processes-kill-process renders “Kill process” as “Ukončiť proces”; here “unload” becomes “close” and “kill” becomes “cancel”, so the icons no longer match their descriptions.
-- `url-classifier-disable-sbjs-log` — `toolkit/toolkit/about/url-classifier.ftl` — The Safe Browsing JS log is called “denník” here and “protokol” in the row it controls.
-    - Current: `Zakázať denník JS služby Safe Browsing`
-    - Source: `Disable Safe Browsing JS Log`
-    - Suggest: `Zakázať protokol JS služby Safe Browsing`
-    - url-classifier-debug-sbjs-modules renders the same “Safe Browsing JS log” as “Protokol JS pre službu Safe Browsing”, and every other log string in the file uses “protokol”; the toggle and the row it affects therefore read as different features.
-- `geolocation.shareWithSiteUnsafeDelegation2` — `browser/chrome/browser/browser.properties` — Double space inside the visible sentence
-    - Current: `aby umožnila  prístup`
-    - Source: `Allow %1$S to give %2$S permission to access your location?`
-    - Suggest: `aby umožnila prístup`
-    - Two consecutive spaces between words appear in the rendered prompt text.
-- `pending-reports` — `toolkit/toolkit/about/aboutSupport.ftl` — The [few] and [other] variants have a double space between "hlásenia" and "o zlyhaní".
-    - Current: `Všetky hlásenia  o zlyhaní`
-    - Source: `{$reports ->} [one] All Crash Reports (including { $reports } pending crash in the given time range) [other] All Crash Reports (including { $reports } pending crashes in the given time range)`
-    - Suggest: `Všetky hlásenia o zlyhaní`
-    - Users will see the extra space in the text. The [one] variant and the other crash-report strings use a single space.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -133,9 +73,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,491 |
-| Missing strings | 0 |
+| Files | 352 |
+| Strings | 17,781 |
+| Missing strings | 139 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -143,7 +83,7 @@ _Nothing retired._
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
-| Plural variants (dead or missing forms) | 0 |
+| Plural variants (dead or missing forms) | 145 |
 | Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 0 |
@@ -152,7 +92,22 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**139 strings** are not translated yet, concentrated in:
+
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
+- `browser/browser/preferences/preferences.ftl` — 24
+- `browser/browser/newtab/onboarding.ftl` — 14
+- `browser/browser/newtab/newtab.ftl` — 13
+- `toolkit/toolkit/about/certviewer.ftl` — 11
+- `browser/browser/ipProtection.ftl` — 7
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
+- `browser/browser/customkeys.ftl` — 5
+- `browser/browser/appmenu.ftl` — 3
+- `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
+- `browser/browser/browserContext.ftl` — 2
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -160,29 +115,31 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 540, `curly-single` 79, `straight-double` 78, `german-double` 10 | **curly-double** |
+| quotes | `curly-double` 541, `curly-single` 79, `straight-double` 78, `german-double` 10 | **curly-double** |
 | apostrophe | `typographic` 89, `straight` 54 | _mixed_ |
-| ellipsis | `char` 415 | **char** |
-| dash | `em` 29, `en` 73 | _mixed_ |
+| ellipsis | `char` 420 | **char** |
+| dash | `em` 31, `en` 73 | _mixed_ |
 | nbsp | `total` 117, `before-punctuation` 4, `space-before-punctuation` 7 | **total** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
+- **plurals — 145 strings** — 145 strings. The locale's plural variants differ from what the rest of its tree does. At this scale it is a convention to settle once, not a defect per string.
+    - Affected: `about-logins-confirm-remove-all-dialog-checkbox-label2`, `about-logins-confirm-remove-all-dialog-message2`, `about-logins-confirm-remove-all-dialog-title2`, `about-logins-confirm-remove-all-sync-dialog-message3`, `about-logins-confirm-remove-all-sync-dialog-title2`, `about-logins-import-dialog-items-added2`, `about-logins-import-dialog-items-modified2`, `about-logins-import-dialog-items-no-change2`, `about-logins-import-report-added2`, `about-logins-import-report-modified2`, `about-logins-import-report-no-change2`, `about-networking-ssl-tokens-summary-count` …and 133 more
 - **typography — 42 strings** — 42 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
     - Affected: `CookieAttributeIgnored`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `LenientThisWarning`, `MediaLoadSourceMissingSrc`, `MediaLoadUnsupportedMimeType`, `MediaLoadUnsupportedTypeAttribute`, `MimeNotCss`, `MimeNotCssWarn` …and 30 more
 
 ---
 
-## 3. Open findings (222)
+## 3. Open findings (228)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 135 |
-| 2 | Wrong content (says something other than the English) | 76 |
-| 3 | Degraded language (grammar, spelling, terminology) | 11 |
+| 2 | Wrong content (says something other than the English) | 80 |
+| 3 | Degraded language (grammar, spelling, terminology) | 13 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -536,11 +493,26 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Installer corrupted: invalid opcode`
     - Suggest: `neplatný operačný kód`
     - en-US "invalid opcode" refers to an invalid instruction (operation code). "Kontrolný kód" suggests a checksum or control code, which is a different thing.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "skript animácie" (the script of an animation) instead of an animation driven by a script.
+    - Current: `skript animácie`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `skriptová animácia`
+    - en-US "Script Animation" is a kind of animation (one created by a script), parallel to "CSS Animation". "skript animácie" names a script, not an animation.
+- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animácie" (the script of an animation) instead of an animation driven by a script.
+    - Current: `Skript animácie`
+    - Source: `Script Animation`
+    - Suggest: `Skriptová animácia`
+    - en-US labels an animation created by a script. The Slovak names a script belonging to an animation, which is the wrong head noun.
 - `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" (the ancestor element used as the positioning reference) is translated as "offset of the parent", which names a different thing.
     - Current: `Posunutie rodiča vybratého prvku`
     - Source: `Offset parent of the selected element`
     - Suggest: `Rodičovský prvok posunutia vybratého prvku`
     - The developer comment says this tooltip goes with a label shown in front of the DOM node that is the offset parent. So the tooltip names an element, not an offset value. The Slovak reads as "the displacement of the selected element's parent", which misdescribes what the label refers to.
+- `markup-context-menu-copy-css-path` — `devtools/client/inspector.ftl` — "Cesta k CSS" means "path to CSS" rather than the node's CSS path (selector path).
+    - Current: `Cesta k CSS`
+    - Source: `accesskey: P label: CSS Path`
+    - Suggest: `Cesta CSS`
+    - The en-US "CSS Path" is the full CSS selector path of the node. "Cesta k CSS" reads as the path to a CSS file or stylesheet, so it changes what the item copies.
 - `webconsole-close-split-console-button-tooltip` — `devtools/shared/webconsole.ftl` — "Split" is dropped: the tooltip says "Close Console" instead of "Close Split Console".
     - Current: `Zavrie konzolu`
     - Source: `Close Split Console (Esc)`
@@ -551,6 +523,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Select evaluation context`
     - Suggest: `kontext vyhodnocovania`
     - In the console, "evaluation" means running an expression (vyhodnotenie/vyhodnocovanie). "hodnotenie" means rating or appraisal, which is the wrong sense.
+- `a11y-role-heading` — `dom/dom/accessible.ftl` — The heading role is rendered as "hlavička" (header) instead of "nadpis" (heading).
+    - Current: `hlavička`
+    - Source: `heading`
+    - Suggest: `nadpis`
+    - The ARIA heading role (h1–h6) is a heading, which is "nadpis" in Slovak. "Hlavička" means a header or banner, a different ARIA concept, so screen-reader users hear the wrong role.
 - `dom-performance-observer-no-valid-entry-types` — `dom/dom/dom.ftl` — The do-not-translate identifier "entryTypes" was translated as "typ vstupu".
     - Current: `Žiadny platný typ vstupu;`
     - Source: `No valid entryTypes; aborting registration.`
@@ -1057,6 +1034,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Failed to load ‘%S’. A ServiceWorker intercepted the request and encountered an unexpected error.`
     - Suggest: `ServiceWorker zachytil požiadavku`
     - The developer comment says "Do not translate 'ServiceWorker'". The locale renders it as "skript typu worker" here and in roughly twenty further strings (CorsResponseForSameOriginRequest, ServiceWorker* registration errors, PushMessage* etc.), which also loses the distinction from the plain Worker API that the same phrase is used for.
+- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — This action name is an imperative ("Kliknite"), but every other action name uses the infinitive.
+    - Current: `Kliknite na predka`
+    - Source: `Click ancestor`
+    - Suggest: `Kliknúť na predka`
+    - This is an action label like "Click" (rendered "Kliknúť") and should be an infinitive like the other a11y-action strings. The imperative form addresses the user as a command instead.
 - `plugins-widevine-description` — `toolkit/toolkit/about/aboutAddons.ftl` — Typo “požívané” (consumed) for “používané” (used).
     - Current: `Šifrované médiá sú typicky požívané`
     - Source: `This plugin enables playback of encrypted media in compliance with the Encrypted Media Extensions specification. Encrypted media is typically used by sites to protect against copying of premium media content. Visit http…`
@@ -1102,6 +1084,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `(value): Shell Extension title: This type of module is loaded when you open the system file dialog.`
     - Suggest: `systémové dialógové okno pre prácu so súbormi`
     - “dialógové okno” and “prácu so súbormi” are juxtaposed with no preposition or case link; a preposition such as “pre/na” is required.
+- `mozilla-pkix-error-insufficient-certificate-transparency` — `toolkit/toolkit/neterror/nsserrors.ftl` — "Certificate" is rendered as "certifikát" and then "osvedčenie" in the same sentence.
+    - Current: `Jeho osvedčenie možno`
+    - Source: `The server presented insufficient certificate transparency information. Its certificate may not have been publicly disclosed, and it may have been misissued.`
+    - Suggest: `Jeho certifikát možno`
+    - The same string and the surrounding certificate errors use "certifikát". Switching to "osvedčenie" for the same certificate is inconsistent and can confuse the reader.
 - `settings-pp-erased-ok` — `toolkit/toolkit/preferences/preferences.ftl` — Primary Password called “primárne heslo” where the whole file uses “hlavné heslo”.
     - Current: `Odstránili ste svoje primárne heslo.`
     - Source: `You have deleted your Primary Password. Stored passwords and certificate private keys managed by { -brand-short-name } will not be protected.`

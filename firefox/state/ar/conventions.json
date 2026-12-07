@@ -1,20 +1,20 @@
 {
  "_meta": {
   "locale": "ar",
-  "prose_chunks": 14547,
-  "strings": 13937
+  "prose_chunks": 14842,
+  "strings": 14211
  },
  "apostrophe": {
   "straight": 0,
   "typographic": 55
  },
  "dash": {
-  "em": 37,
+  "em": 39,
   "en": 0
  },
  "ellipsis": {
   "ascii": 14,
-  "char": 381
+  "char": 388
  },
  "fullwidth": {
   "punctuation": 0

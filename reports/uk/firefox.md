@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 15,936 |
+| **Strings reviewed this run** | 304 of 16,229 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,16 +18,49 @@ Also for uk: [Firefox for Android](android.md) · [Focus for Android](focus_andr
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (8)
 
-_No new findings._
+- `debugger-editor-add-breakpoint` — `devtools/client/debugger.ftl` — Access key `е` of `debugger-editor-add-breakpoint` is not present in its label
+    - Current: `е`
+    - Source: `accesskey: B label: Add breakpoint`
+    - The label is “Додати точку зупинки”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `debugger-editor-remove-breakpoint` — `devtools/client/debugger.ftl` — Access key `е` of `debugger-editor-remove-breakpoint` is not present in its label
+    - Current: `е`
+    - Source: `accesskey: B label: Remove breakpoint`
+    - The label is “Вилучити точку зупинки”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — Access key `ш` of `network-request-list-start-performance-analysis` is not present in its label
+    - Current: `ш`
+    - Source: `accesskey: A label: Start Performance Analysis…`
+    - The label is “Розпочати аналіз продуктивності…”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description for the HTML mark element is translated as a verb ('to highlight') instead of a noun.
+    - Current: `підсвітити`
+    - Source: `highlight`
+    - Suggest: `підсвічування`
+    - Role descriptions name the kind of element, so they must be nouns. Here 'highlight' is the noun for marked text. 'Підсвітити' is a verb that means 'to highlight', which reads as a command to the user.
+- `a11y-role-summary` — `dom/dom/accessible.ftl` — The HTML summary element is rendered as 'звіт' (report), which names a different thing.
+    - Current: `звіт`
+    - Source: `summary`
+    - Suggest: `підсумок`
+    - The developer comment says this is the role for the HTML summary element. That element is the short caption of a details disclosure, not a report. 'Звіт' means 'report' and misleads screen-reader users.
+- `a11y-role-tab-panel` — `dom/dom/accessible.ftl` — 'Панель вкладок' means a bar of tabs, not the content panel that belongs to one tab.
+    - Current: `панель вкладок`
+    - Source: `tab panel`
+    - Suggest: `панель вкладки`
+    - The ARIA tabpanel role is the content area tied to a single tab. 'Панель вкладок' (plural) means the tab strip, which is the tablist role, so it names the wrong control.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Ungrammatical phrase: the adverb "згенеровано" is used where an adjective agreeing with "розташування" is needed.
+    - Current: `Перейти в розташування згенеровано`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `Перейти до згенерованого розташування`
+    - "Jump to generated location" needs an adjective modifying the noun; "розташування згенеровано" doesn't parse in Ukrainian.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — Ungrammatical phrase: the noun "оригінал" is stuck onto the phrase instead of an adjective.
+    - Current: `Перейти в розташування оригінал`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `Перейти до оригінального розташування`
+    - "Jump to original location" needs an adjective that agrees with the noun; "розташування оригінал" is ungrammatical.
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `action-log-searched-and-answered-with-exa` — `browser/browser/aiWindowContent.ftl` — `data-l10n-name` mismatch in `action-log-searched-and-answered-with-exa`: en-US has ['exa-link'], the locale has none
-    - Current: `Виконано пошук і надано відповідь за допомогою <a data-l10n-name=«exa-link»>Exa</a>`
-    - Source: `Searched and answered with <a data-l10n-name="exa-link">Exa</a>`
-    - The element is matched by its data-l10n-name; a missing or renamed one drops the link, icon or button entirely.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -47,9 +80,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 345 |
-| Strings | 15,936 |
-| Missing strings | 1,555 |
+| Files | 350 |
+| Strings | 16,229 |
+| Missing strings | 1,691 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 2 |
 | Files with no en-US counterpart | 0 |
@@ -60,26 +93,26 @@ _Nothing retired._
 | Plural variants (dead or missing forms) | 0 |
 | Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 0 |
+| Access keys not in their label | 3 |
 | Markup & `data-l10n-name` defects | 1 |
 | Typography deviations from this locale's own norm | 83 |
 
 ### Completeness
 
-**1,555 strings** are not translated yet, concentrated in:
+**1,691 strings** are not translated yet, concentrated in:
 
-- `browser/browser/newtab/newtab.ftl` — 370
+- `browser/browser/newtab/newtab.ftl` — 382
+- `browser/browser/preferences/preferences.ftl` — 92
+- `browser/browser/newtab/onboarding.ftl` — 87
+- `browser/browser/ipProtection.ftl` — 80
 - `browser/browser/aiWindow.ftl` — 79
 - `browser/browser/browser.ftl` — 75
-- `browser/browser/ipProtection.ftl` — 75
-- `browser/browser/newtab/onboarding.ftl` — 74
-- `browser/browser/preferences/preferences.ftl` — 70
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 56
 - `toolkit/toolkit/pdfviewer/viewer.ftl` — 37
 - `browser/browser/newtab/asrouter.ftl` — 34
-- `toolkit/toolkit/neterror/netError.ftl` — 30
+- `toolkit/toolkit/neterror/netError.ftl` — 31
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 31
 - `browser/browser/genai.ftl` — 28
-- `toolkit/toolkit/formautofill/formAutofill.ftl` — 28
-- `toolkit/toolkit/global/theme-picker.ftl` — 27
 
 **Files absent from the locale:**
 
@@ -94,10 +127,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 522, `straight-double` 131, `curly-single` 113 | **curly-double** |
-| apostrophe | `typographic` 128, `straight` 749 | **straight** |
-| ellipsis | `char` 395, `ascii` 4 | **char** |
-| dash | `em` 14, `en` 101 | **en** |
+| quotes | `curly-double` 523, `straight-double` 131, `curly-single` 113 | **curly-double** |
+| apostrophe | `typographic` 128, `straight` 752 | **straight** |
+| ellipsis | `char` 402, `ascii` 4 | **char** |
+| dash | `em` 14, `en` 106 | **en** |
 | nbsp | `total` 5, `space-before-punctuation` 7 | _mixed_ |
 
 ---
@@ -109,14 +142,14 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (222)
+## 3. Open findings (230)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 112 |
-| 2 | Wrong content (says something other than the English) | 87 |
-| 3 | Degraded language (grammar, spelling, terminology) | 18 |
+| 2 | Wrong content (says something other than the English) | 93 |
+| 3 | Degraded language (grammar, spelling, terminology) | 20 |
 | 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
@@ -324,6 +357,14 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Contrast loss`
     - Suggest: `accessibility.simulation.contrastLoss = Втрата контрасту`
     - “Контрастні втрати” reads as losses that are contrasty; the simulation option is about loss of contrast.
+- `debugger-editor-add-breakpoint` — `devtools/client/debugger.ftl` — Access key `е` of `debugger-editor-add-breakpoint` is not present in its label
+    - Current: `е`
+    - Source: `accesskey: B label: Add breakpoint`
+    - The label is “Додати точку зупинки”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `debugger-editor-remove-breakpoint` — `devtools/client/debugger.ftl` — Access key `е` of `debugger-editor-remove-breakpoint` is not present in its label
+    - Current: `е`
+    - Source: `accesskey: B label: Remove breakpoint`
+    - The label is “Вилучити точку зупинки”. An access key not in the label cannot be underlined and is unreachable by keyboard.
 - `pauseOnCaughtExceptionsItem` — `devtools/client/debugger.properties` — “caught exceptions” is rendered as “defined/specified exceptions”.
     - Current: `pauseOnCaughtExceptionsItem = Призупиняти на визначених винятках`
     - Source: `Pause on caught exceptions`
@@ -354,6 +395,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Shallow Size (Bytes)`
     - Suggest: `heapview.field.shallowSize = Поверхневий розмір (байт)`
     - “Малий” means small; shallow size is a technical term for the size of the object itself, as the column's tooltip says.
+- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — Access key `ш` of `network-request-list-start-performance-analysis` is not present in its label
+    - Current: `ш`
+    - Source: `accesskey: A label: Start Performance Analysis…`
+    - The label is “Розпочати аналіз продуктивності…”. An access key not in the label cannot be underlined and is unreachable by keyboard.
 - `netmonitor.headers.referrerPolicy` — `devtools/client/netmonitor.properties` — “Referrer Policy” is rendered as “Redirect policy”.
     - Current: `netmonitor.headers.referrerPolicy = Політика перенаправлення`
     - Source: `Referrer Policy`
@@ -404,22 +449,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Parent Match`
     - Suggest: `rule.status.PARENT_MATCH = Збіг на батьківському елементі`
     - The status says the rule matched a parent node, not that a source matched; as translated the user cannot distinguish it from a plain match.
-- `webconsole.filterInput.placeholder` — `devtools/shared/webconsole.properties` — “Filter Output” (filter the output) is rendered as “Filter's output”.
-    - Current: `webconsole.filterInput.placeholder = Вивід фільтру`
-    - Source: `Filter Output`
-    - Suggest: `webconsole.filterInput.placeholder = Фільтрувати вивід`
-    - The genitive construction names the output produced by a filter, not the action the input performs; comparable inputs in the tree use “Фільтрувати…”.
-- `webconsole.input.selector.top` — `devtools/shared/webconsole.properties` — “Top” (the page's primary execution thread/context) is rendered as the direction “Up”.
-    - Current: `webconsole.input.selector.top = Вгору`
-    - Source: `Top`
-    - Suggest: `webconsole.input.selector.top = Верхній`
-    - The developer comment states this is the term for the primary thread of execution; “Вгору” is a direction adverb ("upwards"), so the context selector reads as a movement command instead of naming the top-level context.
-- `webconsole.navigated` — `devtools/shared/webconsole.properties` — “Navigated to %S” is rendered as “Transferred/handed over to %S”.
-    - Current: `webconsole.navigated = Передано до %S`
-    - Source: `Navigated to %S`
-    - Suggest: `webconsole.navigated = Перейдено до %S`
-    - “Передано” means "was handed over/transmitted"; the message reports that the inspected page navigated to a new URL, which is a different event from something being transferred.
-- _…and 37 more; see `state/` for the full list._
+- _…and 40 more; see `state/` for the full list._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
@@ -468,6 +498,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Evaluation result`
     - Suggest: `Результат обчислення`
     - en-US means the result produced by evaluating code. "Обчислюваний результат" means a result that is itself being computed.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description for the HTML mark element is translated as a verb ('to highlight') instead of a noun.
+    - Current: `підсвітити`
+    - Source: `highlight`
+    - Suggest: `підсвічування`
+    - Role descriptions name the kind of element, so they must be nouns. Here 'highlight' is the noun for marked text. 'Підсвітити' is a verb that means 'to highlight', which reads as a command to the user.
+- `a11y-role-summary` — `dom/dom/accessible.ftl` — The HTML summary element is rendered as 'звіт' (report), which names a different thing.
+    - Current: `звіт`
+    - Source: `summary`
+    - Suggest: `підсумок`
+    - The developer comment says this is the role for the HTML summary element. That element is the short caption of a details disclosure, not a report. 'Звіт' means 'report' and misleads screen-reader users.
+- `a11y-role-tab-panel` — `dom/dom/accessible.ftl` — 'Панель вкладок' means a bar of tabs, not the content panel that belongs to one tab.
+    - Current: `панель вкладок`
+    - Source: `tab panel`
+    - Suggest: `панель вкладки`
+    - The ARIA tabpanel role is the content area tied to a single tab. 'Панель вкладок' (plural) means the tab strip, which is the tablist role, so it names the wrong control.
 - `language-name-dz` — `toolkit/toolkit/intl/languageNames.ftl` — Dzongkha is named after the country Bhutan rather than the language.
     - Current: `Бутанська`
     - Source: `Dzongkha`
@@ -581,6 +626,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Clean up and speed up. Go back to default settings and delete old add-ons.`
     - Suggest: `Очистіть`
     - The plural imperative of the verb очистити is "очистіть". "Очистьте" is not a valid Ukrainian form.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Ungrammatical phrase: the adverb "згенеровано" is used where an adjective agreeing with "розташування" is needed.
+    - Current: `Перейти в розташування згенеровано`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `Перейти до згенерованого розташування`
+    - "Jump to generated location" needs an adjective modifying the noun; "розташування згенеровано" doesn't parse in Ukrainian.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — Ungrammatical phrase: the noun "оригінал" is stuck onto the phrase instead of an adjective.
+    - Current: `Перейти в розташування оригінал`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `Перейти до оригінального розташування`
+    - "Jump to original location" needs an adjective that agrees with the noun; "розташування оригінал" is ungrammatical.
 - `inactive-css-position-property-on-unpositioned-box-fix` — `devtools/client/tooltips.ftl` — The CSS property name inside <strong> is translated, although the section comment says CSS properties must not be translated.
     - Current: `Спробуйте налаштувати його властивість <strong>позиції</strong> на щось інше, ніж <strong>static</strong>.`
     - Source: `Try setting its <strong>position</strong> property to something other than <strong>static</strong>. { learn-more }`

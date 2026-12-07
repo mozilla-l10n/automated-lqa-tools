@@ -148,9 +148,13 @@
    "text": "Mostrar mais na barra lateral",
    "full_original": ".label = Mostrar Mais na Barra Lateral",
    "full_text": ".label = Mostrar mais na barra lateral",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516377,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox/browser/browser/menubar.ftl/?string=343485",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -176,9 +180,13 @@
    "text": "M",
    "full_original": ".accesskey = M\n.label = Mini janelas",
    "full_text": ".accesskey = M\n.label = Mini janelas",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516379,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox/browser/browser/miniWindow.ftl/?string=345471",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -234,9 +242,13 @@
    "source": "Bring in your bookmarks, passwords, and more from another browser.",
    "original": "Traga os seus marcadores, palavras-passe, e muito mais de outro navegador.",
    "text": "Traga os seus marcadores, palavras-passe e muito mais de outro navegador.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516382,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox/browser/browser/newtab/onboarding.ftl/?string=344008",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -294,9 +306,13 @@
    "text": "{ $name } (predefinição)",
    "full_original": ".label = { $name } (predefinição)\n.tooltiptext = Utilize o endereço predefinido para resolver DNS sob HTTPS",
    "full_text": ".label = { $name } (predefinição)\n.tooltiptext = Utilize o endereço predefinido para resolver DNS sobre HTTPS",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516383,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox/browser/browser/preferences/connection.ftl/?string=198314",
+   "outcome": "kept",
+   "note": "rejected; its findings were already closed"
   },
   {
    "date": "2026-11-30",
@@ -414,9 +430,13 @@
    "source": "Primary password is <strong>ON</strong>",
    "original": "A palavra-passe primária está <strong>ATIVADA</strong>",
    "text": "A palavra-passe principal está <strong>ATIVADA</strong>",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516391,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox/browser/browser/preferences/preferences.ftl/?string=335704",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -442,9 +462,13 @@
    "text": "Receba tutoriais, dicas e notícias para fazer com que a sua experiência com o { -brand-product-name } seja a melhor para si.",
    "full_original": ".description = Receba tutoriais, dicas, e notícias para fazer com que a sua experiência com o { -brand-product-name } seja a melhor para si.\n.label = { -brand-product-name } newsletter",
    "full_text": ".description = Receba tutoriais, dicas e notícias para fazer com que a sua experiência com o { -brand-product-name } seja a melhor para si.\n.label = { -brand-product-name } newsletter",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516389,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox/browser/browser/preferences/preferences.ftl/?string=344582",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -593,9 +617,13 @@
    "source": "Names, emails, and form entries",
    "original": "Nomes, e-mails, e dados introduzidos em formulários",
    "text": "Nomes, e-mails e dados introduzidos em formulários",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516397,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox/browser/browser/sanitize.ftl/?string=343505",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -683,9 +711,13 @@
    "text": "Ativar monitorização de rede",
    "full_original": ".label = Ativar Monitorização de Rede\n.title = Ative isto para começar a ouvir pedidos de rede",
    "full_text": ".label = Ativar monitorização de rede\n.title = Ative isto para começar a ouvir pedidos de rede",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-02",
+   "comment": "",
+   "pontoon_pk": 12516401,
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox/devtools/shared/webconsole.ftl/?string=345641",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 15 of 17,720 |
+| **Strings reviewed this run** | 446 of 18,152 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,86 +18,87 @@ Also for de: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (15)
 
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — The verb for "using" is missing, so the sentence tells users to deactivate "Fix site issue" rather than use it.
-    - Current: `Versuchen Sie, "Problem mit der Website beheben" oder den Tracking-Schutz für diese Website zu deaktivieren.`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Versuchen Sie, "Problem mit der Website beheben" zu verwenden oder den Tracking-Schutz für diese Website zu deaktivieren.`
-    - The en-US says "Try using 'Fix site issue' or turning off tracking protection". The German has only the single verb "deaktivieren", so it applies to both items and the instruction becomes wrong.
+- `tabbrowser-manager-current-window-tab-group-expanded` — `browser/browser/tabbrowser.ftl` — The tooltip uses a plain hyphen instead of the locale's en dash separator.
+    - Current: `{ $tabGroupName } - aktuelles Fenster`
+    - Source: `aria-description: { $tabGroupName } — Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `{ $tabGroupName } – Aktuelles Fenster`
+    - The source uses an em dash, and the locale's convention is the en dash. The aria-description in this message and the collapsed variant both use '–', and the collapsed variant also capitalizes 'Aktuelles'.
+- `containers-delete-alert-history-checkbox` — `browser/browser/preferences/preferences.ftl` — The singular variant attaches the number to "Seite" with a hyphen, so it displays as "(1-Seite)" instead of "(1 Seite)".
+    - Current: `({ $pageCount }-Seite)`
+    - Source: `{$pageCount ->} [one] Also delete browsing history from this container ({ $pageCount } page) [other] Also delete browsing history from this container ({ $pageCount } pages)`
+    - Suggest: `({ $pageCount } Seite)`
+    - The en-US says "(1 page)". In German that is "1 Seite". The hyphenated compound "1-Seite" is ungrammatical here and does not match the plural variant "({ $pageCount } Seiten)".
+- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — "Proxies" is the wrong genitive singular of "Proxy": after "des" it should be "Proxys".
+    - Current: `des TLS-Proxies`
+    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
+    - Suggest: `des TLS-Proxys`
+    - In German, the English loanword "Proxy" takes -s in the genitive singular ("des Proxys"), and Duden lists the plural as "Proxys" too. "Proxies" is the English plural spelling, used here after a singular article.
+- `about-processes-tab-estimate-tooltip` — `toolkit/toolkit/about/aboutProcesses.ftl` — "annähernd" is used as a predicate adjective, which is ungrammatical.
+    - Current: `daher ist dieser Wert nur annähernd`
+    - Source: `Estimated. Tabs that run together can only be measured as a group, so this figure is approximate.`
+    - Suggest: `daher ist dieser Wert nur ein Näherungswert`
+    - "annähernd" is an adverb and can't stand alone after "ist". The en-US "this figure is approximate" needs a noun or a complete predicate, for example "nur ein Näherungswert" or "nur annähernd genau".
+- `certificate-viewer-title` — `toolkit/toolkit/about/certviewer.ftl` — "Titel" suggests an academic or honorary title, but the comment says this field is a job title within an organization.
+    - Current: `Titel`
+    - Source: `Title`
+    - Suggest: `Position`
+    - The developer comment says this is "the title of a person within their organization, e.g. 'Manager'". Without context, German "Titel" usually means something like "Dr.". "Position" or "Funktion" gives the intended meaning.
+- `animation-inspector-no-animation` — `devtools/client/animation-inspector.ftl` — "No animations were found" is rendered as "no information found".
+    - Current: `Keine Informationen für das aktuelle gewählte Element gefunden.`
+    - Source: `No animations were found for the current element. Pick another element from the page.`
+    - Suggest: `Keine Animationen für das aktuell gewählte Element gefunden.`
+    - The en-US and the developer comment are about animations, not information in general.
+- `animation-inspector-no-animation` — `devtools/client/animation-inspector.ftl` — The adverb "aktuell" is wrongly inflected as "aktuelle".
+    - Current: `aktuelle gewählte`
+    - Source: `No animations were found for the current element. Pick another element from the page.`
+    - Suggest: `aktuell gewählte`
+    - "aktuell" modifies the participle "gewählte" as an adverb, so it takes no inflection ending.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used as a spaced dash instead of the locale's en dash.
+    - Current: `{ $name } - CSS-Animation`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } – CSS-Animation`
+    - The en-US uses a dash, and the locale convention is the en dash; a hyphen is not a dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used as a spaced dash instead of the locale's en dash.
+    - Current: `{ $name } - CSS-Transition`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } – CSS-Transition`
+    - The en-US uses a dash, and the locale convention is the en dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used as a spaced dash instead of the locale's en dash.
+    - Current: `{ $name } - Skript-Animation`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } – Skript-Animation`
+    - The en-US uses a dash, and the locale convention is the en dash.
+- `network-request-list-copy-as-curl` — `devtools/client/netmonitor.ftl` — "Copy as cURL" is rendered as copying a cURL address, but the item copies the request as a cURL command.
+    - Current: `Als cURL-Adresse kopieren`
+    - Source: `accesskey: C label: Copy as cURL`
+    - Suggest: `Als cURL-Befehl kopieren`
+    - The item puts a cURL command line on the clipboard, not a URL. "cURL-Adresse" calls it an address, which is a different thing.
+- `network-request-list-copy-as-curl-windows` — `devtools/client/netmonitor.ftl` — "Copy as cURL (Windows)" is rendered as copying a cURL address instead of a cURL command.
+    - Current: `Als cURL-Adresse kopieren (Windows)`
+    - Source: `accesskey: C label: Copy as cURL (Windows)`
+    - Suggest: `Als cURL-Befehl kopieren (Windows)`
+    - The item copies a cURL command for Windows, not an address.
+- `network-request-list-copy-as-curl-posix` — `devtools/client/netmonitor.ftl` — "Copy as cURL (POSIX)" is rendered as copying a cURL address instead of a cURL command.
+    - Current: `Als cURL-Adresse kopieren (POSIX)`
+    - Source: `accesskey: X label: Copy as cURL (POSIX)`
+    - Suggest: `Als cURL-Befehl kopieren (POSIX)`
+    - The item copies a cURL command for POSIX shells, not an address.
+- `network-request-list-open-in-debugger` — `devtools/client/netmonitor.ftl` — The article is missing: "In Debugger öffnen" should be "Im Debugger öffnen".
+    - Current: `In Debugger öffnen`
+    - Source: `accesskey: D label: Open in Debugger`
+    - Suggest: `Im Debugger öffnen`
+    - "Debugger" is a masculine noun here and needs the article, so German requires "im" (in dem). "In Debugger" is ungrammatical.
+- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — "Performance Analysis" is translated as "Netzwerkanalyse" (network analysis) instead of performance analysis.
+    - Current: `Netzwerkanalyse starten`
+    - Source: `accesskey: A label: Start Performance Analysis…`
+    - Suggest: `Leistungsanalyse starten`
+    - The en-US label names the Performance Analysis feature (page load performance statistics). "Netzwerkanalyse" means network analysis, which is a different term for a different concept.
 
-### ✅ Fixed since the last run (14)
+### ✅ Fixed since the last run (0)
 
-- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — Instruction refers to the menu item as "Aus Quellen ausfüllen", but the visible label is "Aus Quellen einfügen".
-    - Current: `dann Aus Quellen ausfüllen`
-    - Source: `Something went wrong. To try again, select a form field and choose Fill from sources.`
-    - Suggest: `dann „Aus Quellen einfügen“`
-    - The en-US refers to the "Fill from sources" UI label. In German that label is "Aus Quellen einfügen" (ai-smart-form-fill-autocomplete-sources-label), so the user is told to choose an item that doesn't exist under that name.
-- `ai-smart-form-fill-no-changes-description` — `browser/browser/aiWindow.ftl` — Instruction refers to the menu item as "Aus Quellen ausfüllen", but the visible label is "Aus Quellen einfügen".
-    - Current: `wählen Sie dann Aus Quellen ausfüllen`
-    - Source: `Some fields may have changed or were already filled in. To try again, clear a field, select it, and then choose Fill from sources.`
-    - Suggest: `wählen Sie dann „Aus Quellen einfügen“`
-    - The en-US says to choose "Fill from sources", which is the label of ai-smart-form-fill-autocomplete-sources-label. In German that label is "Aus Quellen einfügen", so this instruction points to a UI label that doesn't exist. The fix can go either way, but the name has to match the label.
-- `main-context-menu-open-link-mini-window` — `browser/browser/browserContext.ftl` — The preposition "In" is wrongly capitalised in the middle of the label.
-    - Current: `Link In Mini-Fenster öffnen`
-    - Source: `accesskey: M label: Open in Mini Window`
-    - Suggest: `Link in Mini-Fenster öffnen`
-    - German prepositions are lowercase mid-sentence; the sibling labels use "Link in neuem … öffnen".
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Website-Problem beheben” but the string it names, `trustpanel-fix-site-issue-button`, reads “Problem mit der Website beheben”
-    - Current: `heading: Achtung! Einige Websites funktionieren möglicherweise nicht wie erwartet. message: Einige Websites integrieren Tracker in ihre Funktionen oder Inhalte. Wenn { -brand-short-name } diese blockiert, sieht die Webs…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Problem mit der Website beheben`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `error-create-directory-suffix` — `browser/installer/custom.ftl` — The button name "Wiederholen" is written in lowercase, so it reads as a verb rather than a button label.
-    - Current: `wiederholen, um es erneut zu versuchen.`
-    - Source: `Click Cancel to stop the installation or Retry to try again.`
-    - Suggest: `auf Wiederholen, um es erneut zu versuchen.`
-    - The en-US names the "Retry" button, just as it names "Cancel" (rendered as "Abbrechen" in this string). The German button label is "Wiederholen" and must be capitalized like "Abbrechen". Lowercase "wiederholen" does not read as a button name.
-- `nsis-components-text` — `browser/installer/override.ftl` — Missing comma closing the relative clause before the second main clause.
-    - Current: `die Sie installieren möchten und wählen Sie`
-    - Source: `Check the components you want to install and uncheck the components you don’t want to install. { $ClickInstructions }`
-    - Suggest: `die Sie installieren möchten, und wählen Sie`
-    - In German, a comma must close the relative clause "die Sie installieren möchten" before the sentence carries on with "und wählen Sie …". Without it the sentence is punctuated wrongly.
-- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — The phrase after "für" has the wrong case and no article: "für übergeordneten Prozesses" should be "für den übergeordneten Prozess".
-    - Current: `für übergeordneten Prozesses`
-    - Source: `Parent process Browser Console`
-    - Suggest: `für den übergeordneten Prozess`
-    - "für" takes the accusative case. "Prozesses" is the genitive form and the article is missing, so the title is ungrammatical German. The meaning, "Parent process Browser Console", is otherwise kept.
-- `webconsole-editor-toolbar-close-button-tooltip` — `devtools/shared/webconsole.ftl` — The separable verb "zurückwechseln" is wrongly written as two words.
-    - Current: `Zu Einzeilenmodus zurück wechseln`
-    - Source: `Switch back to inline mode ({ $shortcut })`
-    - Suggest: `Zum Einzeilenmodus zurückwechseln`
-    - In German, the verb particle "zurück" is joined to the verb ("zurückwechseln"), and the infinitive phrase needs the article contraction "zum".
-- `webconsole-filtered-messages-by-text-tooltip` — `devtools/shared/webconsole.ftl` — The plural variant drops "text" from "text filter", so it is inconsistent with the singular variant and the source.
-    - Current: `Einträge durch Filter ausgeblendet`
-    - Source: `{$count ->} [one] { $count } item hidden by text filter [other] { $count } items hidden by text filter`
-    - Suggest: `Einträge durch Textfilter ausgeblendet`
-    - The en-US says "items hidden by text filter" in both variants, and the German singular says "Textfilter". The plural variant says only "Filter", which hides which filter caused the messages to be hidden.
-- `webconsole-settings-button-tooltip` — `devtools/shared/webconsole.ftl` — The compound "Konsole-Einstellungen" is missing the linking -n (Fugen-n) German needs here.
-    - Current: `Konsole-Einstellungen`
-    - Source: `Console Settings`
-    - Suggest: `Konsolen-Einstellungen`
-    - German compounds built from "Konsole" take the linking -n, as in "Konsolenausgabe" and "Konsoleneinstellungen". Without it, "Konsole-Einstellungen" is ungrammatical.
-- `errDisallowedProcessingInstructionTarget` — `dom/chrome/layout/htmlparser.properties` — "Processing instruction" is rendered as "Verarbeitungsanleitung" in the second sentence, though the first sentence and the related strings use "Verarbeitungsanweisung".
-    - Current: `Verarbeitungsanleitung wird als Kommentar behandelt.`
-    - Source: `Processing instruction targets “xml” and “xml-stylesheet” are not allowed. Treating the processing instruction as a comment.`
-    - Suggest: `Die Verarbeitungsanweisung wird als Kommentar behandelt.`
-    - The same technical term (XML processing instruction) appears twice in this one message. The sibling parser errors use "Verarbeitungsanweisung" throughout and "Die Verarbeitungsanweisung wird als Kommentar behandelt." "Verarbeitungsanleitung" means a set of processing directions (a manual), not the XML construct, and the article is also missing.
-- `dom-deprecated-mathml-mo-explicit-accent` — `dom/dom/deprecations.ftl` — The attribute name "accent" was translated as "Akzent" despite the do-not-translate instruction.
-    - Current: `Akzent-Attributs`
-    - Source: `Setting the accent attribute on mo elements is deprecated. Use the “{ $attribute }” attribute on “{ $element }” instead.`
-    - Suggest: `accent-Attributs`
-    - The developer comment says: Do not translate "accent" and "mo". It is a literal MathML attribute name.
-- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — "move around unexpectedly" was rendered as "wechseln" (switch) instead of a change of position.
-    - Current: `unerwartet wechseln`
-    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
-    - Suggest: `sich unerwartet verschieben`
-    - The source means the IME interface may move on screen. "wechseln" means switch or change, which is a different meaning.
-- `dom-form-validation-bad-input-number` — `dom/dom/form-validation.ftl` — "number" in a numeric input field is rendered as "Nummer" (identifier) instead of "Zahl" (numeric value).
-    - Current: `eine Nummer ein`
-    - Source: `Please enter a number.`
-    - Suggest: `eine Zahl ein`
-    - The message is shown when a number input contains a non-numeric value; German "Nummer" denotes an identifying number (phone, house number), the numeric value is "Zahl".
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -117,8 +118,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 357 |
-| Strings | 17,720 |
+| Files | 362 |
+| Strings | 18,152 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -128,7 +129,7 @@ _Nothing retired._
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 4 |
+| Text quoting a UI label that no longer matches | 3 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 1 |
 | Markup & `data-l10n-name` defects | 0 |
@@ -155,7 +156,7 @@ _Completeness is reported, never raised as a finding: a missing string needs tra
 - `toolkit/toolkit/enterprise/enterprise.ftl`
 - `toolkit/toolkit/enterprise/felt.ftl`
 
-_229 strings. These files exist in the locale tree but not in the en-US reference — they are maintained elsewhere. The model review is a comparison against en-US, so it skips them entirely; only the checks that need no reference ran. Nothing reported from these files means nothing was looked for, not that they are clean._
+_232 strings. These files exist in the locale tree but not in the en-US reference — they are maintained elsewhere. The model review is a comparison against en-US, so it skips them entirely; only the checks that need no reference ran. Nothing reported from these files means nothing was looked for, not that they are clean._
 
 ### Conventions detected in this locale
 
@@ -163,12 +164,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `straight-double` 765, `curly-double` 70, `german-double` 15, `curly-single` 2 | **straight-double** |
+| quotes | `straight-double` 770, `curly-double` 70, `german-double` 15, `curly-single` 2 | **straight-double** |
 | apostrophe | `typographic` 6, `straight` 115 | **straight** |
-| ellipsis | `char` 429 | **char** |
-| dash | `em` 19, `en` 71 | **en** |
-| nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
-| register | `informal` 12, `formal` 4237 | **formal** |
+| ellipsis | `char` 436 | **char** |
+| dash | `em` 19, `en` 74 | **en** |
+| nbsp | `total` 6, `before-punctuation` 4, `space-before-punctuation` 6 | _mixed_ |
+| register | `informal` 12, `formal` 4278 | **formal** |
 
 ---
 
@@ -178,15 +179,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (4)
+## 3. Open findings (19)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 2 |
-| 3 | Degraded language (grammar, spelling, terminology) | 1 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 2 | Wrong content (says something other than the English) | 8 |
+| 3 | Degraded language (grammar, spelling, terminology) | 6 |
+| 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -202,10 +203,64 @@ _Nothing reported._
     - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
     - Suggest: `Versuchen Sie, "Problem mit der Website beheben" zu verwenden oder den Tracking-Schutz für diese Website zu deaktivieren.`
     - The en-US says "Try using 'Fix site issue' or turning off tracking protection". The German has only the single verb "deaktivieren", so it applies to both items and the instruction becomes wrong.
+- `animation-inspector-no-animation` — `devtools/client/animation-inspector.ftl` — "No animations were found" is rendered as "no information found".
+    - Current: `Keine Informationen für das aktuelle gewählte Element gefunden.`
+    - Source: `No animations were found for the current element. Pick another element from the page.`
+    - Suggest: `Keine Animationen für das aktuell gewählte Element gefunden.`
+    - The en-US and the developer comment are about animations, not information in general.
+- `network-request-list-copy-as-curl` — `devtools/client/netmonitor.ftl` — "Copy as cURL" is rendered as copying a cURL address, but the item copies the request as a cURL command.
+    - Current: `Als cURL-Adresse kopieren`
+    - Source: `accesskey: C label: Copy as cURL`
+    - Suggest: `Als cURL-Befehl kopieren`
+    - The item puts a cURL command line on the clipboard, not a URL. "cURL-Adresse" calls it an address, which is a different thing.
+- `network-request-list-copy-as-curl-posix` — `devtools/client/netmonitor.ftl` — "Copy as cURL (POSIX)" is rendered as copying a cURL address instead of a cURL command.
+    - Current: `Als cURL-Adresse kopieren (POSIX)`
+    - Source: `accesskey: X label: Copy as cURL (POSIX)`
+    - Suggest: `Als cURL-Befehl kopieren (POSIX)`
+    - The item copies a cURL command for POSIX shells, not an address.
+- `network-request-list-copy-as-curl-windows` — `devtools/client/netmonitor.ftl` — "Copy as cURL (Windows)" is rendered as copying a cURL address instead of a cURL command.
+    - Current: `Als cURL-Adresse kopieren (Windows)`
+    - Source: `accesskey: C label: Copy as cURL (Windows)`
+    - Suggest: `Als cURL-Befehl kopieren (Windows)`
+    - The item copies a cURL command for Windows, not an address.
+- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — "Performance Analysis" is translated as "Netzwerkanalyse" (network analysis) instead of performance analysis.
+    - Current: `Netzwerkanalyse starten`
+    - Source: `accesskey: A label: Start Performance Analysis…`
+    - Suggest: `Leistungsanalyse starten`
+    - The en-US label names the Performance Analysis feature (page load performance statistics). "Netzwerkanalyse" means network analysis, which is a different term for a different concept.
+- `certificate-viewer-title` — `toolkit/toolkit/about/certviewer.ftl` — "Titel" suggests an academic or honorary title, but the comment says this field is a job title within an organization.
+    - Current: `Titel`
+    - Source: `Title`
+    - Suggest: `Position`
+    - The developer comment says this is "the title of a person within their organization, e.g. 'Manager'". Without context, German "Titel" usually means something like "Dr.". "Position" or "Funktion" gives the intended meaning.
 
 ### C. Grammar, agreement & spelling
 
-_Nothing in this category._
+- `containers-delete-alert-history-checkbox` — `browser/browser/preferences/preferences.ftl` — The singular variant attaches the number to "Seite" with a hyphen, so it displays as "(1-Seite)" instead of "(1 Seite)".
+    - Current: `({ $pageCount }-Seite)`
+    - Source: `{$pageCount ->} [one] Also delete browsing history from this container ({ $pageCount } page) [other] Also delete browsing history from this container ({ $pageCount } pages)`
+    - Suggest: `({ $pageCount } Seite)`
+    - The en-US says "(1 page)". In German that is "1 Seite". The hyphenated compound "1-Seite" is ungrammatical here and does not match the plural variant "({ $pageCount } Seiten)".
+- `animation-inspector-no-animation` — `devtools/client/animation-inspector.ftl` — The adverb "aktuell" is wrongly inflected as "aktuelle".
+    - Current: `aktuelle gewählte`
+    - Source: `No animations were found for the current element. Pick another element from the page.`
+    - Suggest: `aktuell gewählte`
+    - "aktuell" modifies the participle "gewählte" as an adverb, so it takes no inflection ending.
+- `network-request-list-open-in-debugger` — `devtools/client/netmonitor.ftl` — The article is missing: "In Debugger öffnen" should be "Im Debugger öffnen".
+    - Current: `In Debugger öffnen`
+    - Source: `accesskey: D label: Open in Debugger`
+    - Suggest: `Im Debugger öffnen`
+    - "Debugger" is a masculine noun here and needs the article, so German requires "im" (in dem). "In Debugger" is ungrammatical.
+- `about-processes-tab-estimate-tooltip` — `toolkit/toolkit/about/aboutProcesses.ftl` — "annähernd" is used as a predicate adjective, which is ungrammatical.
+    - Current: `daher ist dieser Wert nur annähernd`
+    - Source: `Estimated. Tabs that run together can only be measured as a group, so this figure is approximate.`
+    - Suggest: `daher ist dieser Wert nur ein Näherungswert`
+    - "annähernd" is an adverb and can't stand alone after "ist". The en-US "this figure is approximate" needs a noun or a complete predicate, for example "nur ein Näherungswert" or "nur annähernd genau".
+- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — "Proxies" is the wrong genitive singular of "Proxy": after "des" it should be "Proxys".
+    - Current: `des TLS-Proxies`
+    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
+    - Suggest: `des TLS-Proxys`
+    - In German, the English loanword "Proxy" takes -s in the genitive singular ("des Proxys"), and Duden lists the plural as "Proxys" too. "Proxies" is the English plural spelling, used here after a singular article.
 
 ### D. Terminology, register & consistency
 
@@ -222,6 +277,26 @@ _Nothing in this category._
     - Source: `Want to help? <label data-l10n-name="helpus-donateLink">Make a donation</label>, <label data-l10n-name="helpus-shareFirefoxLink">share { -brand-product-name }</label>, or <label data-l10n-name="helpus-getInvolvedLink">g…`
     - Suggest: `Teilen Sie { -brand-product-name }</label> oder`
     - German does not use a comma before "oder" joining the last item of a simple enumeration; the comma is a direct carry-over of the English serial comma.
+- `tabbrowser-manager-current-window-tab-group-expanded` — `browser/browser/tabbrowser.ftl` — The tooltip uses a plain hyphen instead of the locale's en dash separator.
+    - Current: `{ $tabGroupName } - aktuelles Fenster`
+    - Source: `aria-description: { $tabGroupName } — Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `{ $tabGroupName } – Aktuelles Fenster`
+    - The source uses an em dash, and the locale's convention is the en dash. The aria-description in this message and the collapsed variant both use '–', and the collapsed variant also capitalizes 'Aktuelles'.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used as a spaced dash instead of the locale's en dash.
+    - Current: `{ $name } - CSS-Animation`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } – CSS-Animation`
+    - The en-US uses a dash, and the locale convention is the en dash; a hyphen is not a dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used as a spaced dash instead of the locale's en dash.
+    - Current: `{ $name } - CSS-Transition`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } – CSS-Transition`
+    - The en-US uses a dash, and the locale convention is the en dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used as a spaced dash instead of the locale's en dash.
+    - Current: `{ $name } - Skript-Animation`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } – Skript-Animation`
+    - The en-US uses a dash, and the locale convention is the en dash.
 
 ---
 
