@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 13,937 |
+| **Strings reviewed this run** | 285 of 14,211 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,53 @@ Also for ar: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (9)
 
-_No new findings._
+- `a11y-role-html-content` — `dom/dom/accessible.ftl` — "محتوي" is misspelled; the word for content ends in alef maqsura.
+    - Current: `محتوي HTML`
+    - Source: `HTML Content`
+    - Suggest: `محتوى HTML`
+    - "Content" is spelled "محتوى" in Arabic. Writing it with a final ya is a spelling error.
+- `tabbrowser-manager-current-window-tab-group-expanded` — `browser/browser/tabbrowser.ftl` — "Tab Group" is rendered as "مجموعة اللسان" (the tab's group) instead of a group of tabs.
+    - Current: `مجموعة اللسان`
+    - Source: `aria-description: { $tabGroupName } — Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `مجموعة ألسنة`
+    - A tab group is a group of several tabs, so it needs the plural "ألسنة". The singular, definite "اللسان" means the group that belongs to one particular tab.
+- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — The instruction tells the user to configure the proxy rather than their device to trust the root certificate.
+    - Current: `أو اضبطه ليثق في شهادة جذره`
+    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
+    - Suggest: `أو اضبط جهازك ليثق في شهادة جذره`
+    - The en-US says 'configure your device to trust its root certificate'. The pronoun in 'اضبطه' refers back to the TLS proxy, so the instruction is wrong.
+- `mozilla-pkix-error-insufficient-certificate-transparency` — `toolkit/toolkit/neterror/nsserrors.ftl` — The word 'أٌصدرت' carries a double damma (tanween) where a single damma is needed.
+    - Current: `أٌصدرت`
+    - Source: `The server presented insufficient certificate transparency information. Its certificate may not have been publicly disclosed, and it may have been misissued.`
+    - Suggest: `أُصدرت`
+    - The passive verb 'أُصدرت' takes a damma on the hamza. The dammatan mark here is a spelling error.
+- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — Word order inverted: 'سكربت حركة' means 'animation script' rather than 'script animation'.
+    - Current: `سكربت حركة`
+    - Source: `Script Animation`
+    - Suggest: `حركة سكربت`
+    - The en-US labels an animation created by script. The Arabic construct state makes the script the head noun, so it names a script instead of an animation.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Word order inverted: 'سكربت حركة' means 'animation script' rather than 'script animation'.
+    - Current: `- سكربت حركة`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `— حركة سكربت`
+    - The en-US labels an animation created by script. The Arabic makes the script the head noun. It also uses a hyphen instead of the source's em dash, which is the locale's house dash.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `- رسمة`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `— رسمة`
+    - The locale convention is the em dash, and the source uses '—'.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `- انتقال`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `— انتقال`
+    - The locale convention is the em dash, and the source uses '—'.
+- `markup-context-menu-edit-as-mathml` — `devtools/client/inspector.ftl` — The space in this label is in the wrong place, so the tatweel (ـ) stands alone and is joined directly to "MathML".
+    - Current: `ك ـ‍MathML`
+    - Source: `accesskey: E label: Edit As MathML`
+    - Suggest: `كـ MathML`
+    - The sibling labels read "حرّر كـ SVG" and "حرّر كـ‍ XML", with the tatweel attached to ك and a space before the format name. Here a space separates ك from the tatweel and there is no space before MathML, so users see a detached "ـMathML".
 
 ### ✅ Fixed since the last run (0)
 
@@ -44,9 +88,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 340 |
-| Strings | 13,937 |
-| Missing strings | 3,554 |
+| Files | 345 |
+| Strings | 14,211 |
+| Missing strings | 3,709 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 7 |
 | Files with no en-US counterpart | 0 |
@@ -63,20 +107,20 @@ _Nothing retired._
 
 ### Completeness
 
-**3,554 strings** are not translated yet, concentrated in:
+**3,709 strings** are not translated yet, concentrated in:
 
-- `browser/browser/newtab/newtab.ftl` — 357
+- `browser/browser/newtab/newtab.ftl` — 369
 - `dom/chrome/dom/dom.properties` — 218
 - `browser/browser/aiWindow.ftl` — 209
 - `dom/chrome/layout/htmlparser.properties` — 98
 - `devtools/client/tooltips.ftl` — 98
+- `browser/browser/ipProtection.ftl` — 95
 - `devtools/client/netmonitor.properties` — 92
-- `browser/browser/ipProtection.ftl` — 90
 - `dom/chrome/security/security.properties` — 85
 - `devtools/client/debugger.properties` — 83
+- `browser/browser/newtab/onboarding.ftl` — 82
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 79
 - `browser/browser/browser.ftl` — 74
-- `browser/browser/newtab/onboarding.ftl` — 69
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 69
 
 **Files absent from the locale:**
 
@@ -98,8 +142,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `straight-double` 96, `curly-double` 76, `curly-single` 9, `guillemet` 4 | _mixed_ |
 | apostrophe | `typographic` 55 | **typographic** |
-| ellipsis | `char` 381, `ascii` 14 | **char** |
-| dash | `em` 37 | **em** |
+| ellipsis | `char` 388, `ascii` 14 | **char** |
+| dash | `em` 39 | **em** |
 | nbsp | `total` 167, `space-before-punctuation` 3 | **total** |
 
 ---
@@ -110,15 +154,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (387)
+## 3. Open findings (396)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 193 |
-| 2 | Wrong content (says something other than the English) | 131 |
-| 3 | Degraded language (grammar, spelling, terminology) | 48 |
-| 4 | Cosmetic (typography, spacing) | 15 |
+| 2 | Wrong content (says something other than the English) | 134 |
+| 3 | Degraded language (grammar, spelling, terminology) | 51 |
+| 4 | Cosmetic (typography, spacing) | 18 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -443,6 +487,11 @@ _Nothing reported._
     - Source: `Encryption makes it difficult for unauthorized people to view information traveling between computers. It is therefore unlikely that anyone read this page as it traveled across the network.`
     - Suggest: `تصعّب التعمية على غير المخوّلين الاطلاع على المعلومات`
     - The source says encryption makes it difficult for unauthorized people to view information. The Arabic leaves out "الاطلاع" (view) and puts the preposition in the wrong place, so the sentence does not say what is made difficult.
+- `tabbrowser-manager-current-window-tab-group-expanded` — `browser/browser/tabbrowser.ftl` — "Tab Group" is rendered as "مجموعة اللسان" (the tab's group) instead of a group of tabs.
+    - Current: `مجموعة اللسان`
+    - Source: `aria-description: { $tabGroupName } — Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `مجموعة ألسنة`
+    - A tab group is a group of several tabs, so it needs the plural "ألسنة". The singular, definite "اللسان" means the group that belongs to one particular tab.
 - `warn-manually-close-app-install` — `browser/installer/custom.ftl` — The installation warning says "uninstall" (الإزالة) instead of "installation".
     - Current: `لتواصِل الإزالة`
     - Source: `{ $BrandShortName } must be closed to proceed with the installation.  Please close { $BrandShortName } to continue.`
@@ -453,6 +502,16 @@ _Nothing reported._
     - Source: `Clean up and speed up. Go back to default settings and delete old add-ons.`
     - Suggest: `نظّف وسرّع`
     - The source refers to cleaning up the Firefox install: resetting default settings and deleting old add-ons. The translation says it cleans the (operating) system, which overstates what the option does.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Word order inverted: 'سكربت حركة' means 'animation script' rather than 'script animation'.
+    - Current: `- سكربت حركة`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `— حركة سكربت`
+    - The en-US labels an animation created by script. The Arabic makes the script the head noun. It also uses a hyphen instead of the source's em dash, which is the locale's house dash.
+- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — Word order inverted: 'سكربت حركة' means 'animation script' rather than 'script animation'.
+    - Current: `سكربت حركة`
+    - Source: `Script Animation`
+    - Suggest: `حركة سكربت`
+    - The en-US labels an animation created by script. The Arabic construct state makes the script the head noun, so it names a script instead of an animation.
 - `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — The tooltip is translated as a command ("move the parent of the selected element") when the source is a noun phrase naming the element's offset parent.
     - Current: `أزِح والد العنصر المُحدد`
     - Source: `Offset parent of the selected element`
@@ -503,6 +562,11 @@ _Nothing reported._
     - Source: `Manifest should be an object.`
     - Suggest: `يجب أن يكون البيان كائنًا.`
     - The source refers to the web app manifest, which is usually rendered as "البيان" or "ملف البيان". "الكيان" means "entity", so the message no longer names the manifest.
+- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — The instruction tells the user to configure the proxy rather than their device to trust the root certificate.
+    - Current: `أو اضبطه ليثق في شهادة جذره`
+    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
+    - Suggest: `أو اضبط جهازك ليثق في شهادة جذره`
+    - The en-US says 'configure your device to trust its root certificate'. The pronoun in 'اضبطه' refers back to the TLS proxy, so the instruction is wrong.
 
 ### C. Grammar, agreement & spelling
 
@@ -721,6 +785,11 @@ _Nothing reported._
     - Source: `Request for pointer lock was denied because the requesting element is not in a document.`
     - Suggest: `رُفض طلب قفل المؤشر`
     - Letters transposed; PointerLockDeniedDisabled spells it correctly as ”قفل المؤشر“. The same typo appears in PointerLockDeniedHidden, PointerLockDeniedNotFocused and PointerLockDeniedMovedDocument.
+- `a11y-role-html-content` — `dom/dom/accessible.ftl` — "محتوي" is misspelled; the word for content ends in alef maqsura.
+    - Current: `محتوي HTML`
+    - Source: `HTML Content`
+    - Suggest: `محتوى HTML`
+    - "Content" is spelled "محتوى" in Arabic. Writing it with a final ya is a spelling error.
 - `dom-slow-script-dialog-dont-ask-again` — `dom/dom/dialogs.ftl` — ثانيا means "secondly", not "again".
     - Current: `لا تسألني ثانيا`
     - Source: `&Don’t ask me again`
@@ -801,12 +870,7 @@ _Nothing reported._
     - Source: `Send no client certificate`
     - Suggest: `لا ترسل أي شهادة عميل`
     - The negation is placed as a noun phrase (”أرسل لا شهادة“), which is not Arabic; the string is a user-selectable option meaning the browser should send no client certificate at all.
-- `about-service-workers-title` — `toolkit/toolkit/about/aboutServiceWorkers.ftl` — The group comment states that "Service Workers" and "Workers" must not be translated, but the whole file renders them as "عمّال الخدمة".
-    - Current: `عن عمّال الخدمة`
-    - Source: `About Service Workers`
-    - Suggest: `عن Service Workers`
-    - The file-level comment `### The term "Service Workers" and "Workers" should not be translated` is explicit; the term is translated in the title, main title, warnings and unregister-error.
-- _…and 7 more; see `state/` for the full list._
+- _…and 9 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1117,7 +1181,7 @@ _Nothing reported._
 - `appmenu-help-share-ideas` — `browser/browser/appmenu.ftl` — `appmenu-help-share-ideas` uses three dots where this locale uses …
     - Current: `شارك الأفكار والتعليقات...`
     - Source: `accesskey: S label: Share Ideas and Feedback…`
-    - The tree uses … 381 times against 14 ASCII runs.
+    - The tree uses … 388 times against 14 ASCII runs.
 - `decoder-doctor-unsupported-libavcodec-message` — `browser/browser/browser.ftl` — Stray space after the conjunction و, which is written joined to the next word in Arabic.
     - Current: `و يجب`
     - Source: `libavcodec may be vulnerable or is not supported, and should be updated to play video.`
@@ -1126,11 +1190,11 @@ _Nothing reported._
 - `menu-share-mac-picker-multiple` — `browser/browser/browser.ftl` — `menu-share-mac-picker-multiple` uses three dots where this locale uses …
     - Current: `الرسائل والبريد والمزيد...`
     - Source: `accesskey: M label: Messages, Mail, and More…`
-    - The tree uses … 381 times against 14 ASCII runs.
+    - The tree uses … 388 times against 14 ASCII runs.
 - `main-context-menu-pdfjs-save-page` — `browser/browser/browserContext.ftl` — `main-context-menu-pdfjs-save-page` uses three dots where this locale uses …
     - Current: `احفظ التحديد باسم...`
     - Source: `label: Save selection as…`
-    - The tree uses … 381 times against 14 ASCII runs.
+    - The tree uses … 388 times against 14 ASCII runs.
 - `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — Three ASCII periods are used where the locale uses the single ellipsis character.
     - Current: `احفظ التحديد باسم...`
     - Source: `accesskey: S label: Save selection as…`
@@ -1139,11 +1203,11 @@ _Nothing reported._
 - `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — `main-context-menu-pdfjs-save-page2` uses three dots where this locale uses …
     - Current: `احفظ التحديد باسم...`
     - Source: `accesskey: S label: Save selection as…`
-    - The tree uses … 381 times against 14 ASCII runs.
+    - The tree uses … 388 times against 14 ASCII runs.
 - `content-sharing-modal-generating-page` — `browser/browser/contentSharing.ftl` — `content-sharing-modal-generating-page` uses three dots where this locale uses …
     - Current: `يولّد الصفحة...`
     - Source: `label: Generating page…`
-    - The tree uses … 381 times against 14 ASCII runs.
+    - The tree uses … 388 times against 14 ASCII runs.
 - `continuous-onboarding-firefox-view-tab-pickup-subtitle` — `browser/browser/featureCallout.ftl` — “bookmarks” rendered with a term the rest of the tree never uses.
     - Current: `الإشارات المرجعية`
     - Source: `Access your open tabs from any device. Plus sync your bookmarks, passwords, and more.`
@@ -1162,15 +1226,15 @@ _Nothing reported._
 - `ipprotection-connection-status-connecting-1` — `browser/browser/ipProtection.ftl` — `ipprotection-connection-status-connecting-1` uses three dots where this locale uses …
     - Current: `يتصل VPN...`
     - Source: `(value): VPN is connecting… aria-label: VPN is connecting…`
-    - The tree uses … 381 times against 14 ASCII runs.
+    - The tree uses … 388 times against 14 ASCII runs.
 - `menu-file-share-qrcode` — `browser/browser/menubar.ftl` — `menu-file-share-qrcode` uses three dots where this locale uses …
     - Current: `ولّد رمز QR...`
     - Source: `accesskey: Q label: Generate QR Code…`
-    - The tree uses … 381 times against 14 ASCII runs.
+    - The tree uses … 388 times against 14 ASCII runs.
 - `menu-help-share-ideas` — `browser/browser/menubar.ftl` — `menu-help-share-ideas` uses three dots where this locale uses …
     - Current: `شارك الأفكار والانطباعات...`
     - Source: `accesskey: S label: Share Ideas and Feedback…`
-    - The tree uses … 381 times against 14 ASCII runs.
+    - The tree uses … 388 times against 14 ASCII runs.
 - `welcome-back-spotlight-subtitle` — `browser/browser/newtab/asrouter.ftl` — The string switches from singular to plural address mid-sentence.
     - Current: `لحماية بياناتكم أينما كنتم`
     - Source: `Welcome back to the only major browser backed by a non-profit. We take extra steps to protect your data wherever you roam.`
@@ -1179,11 +1243,11 @@ _Nothing reported._
 - `onboarding-live-language-installing` — `browser/browser/newtab/onboarding.ftl` — `onboarding-live-language-installing` uses three dots where this locale uses …
     - Current: `جارٍ تثبيت حزمة اللغة لـ{ $negotiatedLanguage }...`
     - Source: `Installing the language pack for { $negotiatedLanguage }…`
-    - The tree uses … 381 times against 14 ASCII runs.
+    - The tree uses … 388 times against 14 ASCII runs.
 - `onboarding-live-language-waiting-button` — `browser/browser/newtab/onboarding.ftl` — `onboarding-live-language-waiting-button` uses three dots where this locale uses …
     - Current: `جارٍ الحصول على اللغات المتاحة...`
     - Source: `Getting available languages…`
-    - The tree uses … 381 times against 14 ASCII runs.
+    - The tree uses … 388 times against 14 ASCII runs.
 - `panic-button-delete-history` — `browser/browser/panicButton.ftl` — “History” rendered as السجل where the locale uses التأريخ.
     - Current: `تحذف <strong>السجل</strong> الحديث`
     - Source: `Delete Recent <strong>History</strong>`
@@ -1202,11 +1266,11 @@ _Nothing reported._
 - `sync-syncing-across-devices-empty-state2` — `browser/browser/preferences/preferences.ftl` — `sync-syncing-across-devices-empty-state2` uses three dots where this locale uses …
     - Current: `أنت لا تُزامن أي شيء... حتى الآن. ابدأ المزامنة للحصول على جميع بياناتك على جميع أجهزتك.`
     - Source: `description: You aren’t syncing anything… yet. Start syncing to get all of your data on all your devices. label: Manage synced data`
-    - The tree uses … 381 times against 14 ASCII runs.
+    - The tree uses … 388 times against 14 ASCII runs.
 - `sync-syncing-across-devices-empty-state3` — `browser/browser/preferences/preferences.ftl` — `sync-syncing-across-devices-empty-state3` uses three dots where this locale uses …
     - Current: `لم تُزامِن أي شيء... حتى الآن. اختر ما تريد مُزامنته على هذا الجهاز.`
     - Source: `description: You aren’t syncing anything… yet. Choose what to sync on this device. label: Manage synced data`
-    - The tree uses … 381 times against 14 ASCII runs.
+    - The tree uses … 388 times against 14 ASCII runs.
 - `preonboarding-checklist-crash-reports-description` — `browser/browser/preonboarding.ftl` — “Crash reports” called تقارير الإنهيار in the description but تقارير الأعطال in its own label, and الإنهيار is misspelled.
     - Current: `تقارير الإنهيار`
     - Source: `Crash reports allow us to diagnose and fix issues with the browser. Reports may include personal or sensitive data.`
@@ -1225,7 +1289,7 @@ _Nothing reported._
 - `sanitize-calculating-size` — `browser/browser/sanitize.ftl` — `sanitize-calculating-size` uses three dots where this locale uses …
     - Current: `يحسب...`
     - Source: `Calculating…`
-    - The tree uses … 381 times against 14 ASCII runs.
+    - The tree uses … 388 times against 14 ASCII runs.
 - `sidebar-menu-close-ai-chatbot-tooltip-generic` — `browser/browser/sidebar.ftl` — “AI” left in Latin script where the paired open-tooltip translates it.
     - Current: `أغلق روبوت المحادثة AI`
     - Source: `Close AI chatbot ({ $shortcut })`
@@ -1251,11 +1315,26 @@ _Nothing reported._
     - Source: `message: All extensions have been disabled by Troubleshoot Mode.`
     - Suggest: `وضع مواجهة الأعطال`
     - menubar.ftl and safeMode.ftl consistently name this feature وضع مواجهة الأعطال; a second name for the same mode leaves the user unable to match the notice to the menu item.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `- رسمة`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `— رسمة`
+    - The locale convention is the em dash, and the source uses '—'.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `- انتقال`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `— انتقال`
+    - The locale convention is the em dash, and the source uses '—'.
 - `evaluateInConsole.label` — `devtools/client/debugger.properties` — “console” rendered as الطرفية (terminal) where the tree consistently uses المِعراض.
     - Current: `نفّذ في الطرفية`
     - Source: `Evaluate in console`
     - Suggest: `نفّذ في المِعراض`
     - startup.properties (ToolboxTabWebconsole.label), webconsole.properties (consoleCleared, webconsole.console.settings.menu.button.tooltip), inspector.properties (inspectorUseInConsole.label) and even eventlisteners.log.label in this same file all use المِعراض for Console.
+- `markup-context-menu-edit-as-mathml` — `devtools/client/inspector.ftl` — The space in this label is in the wrong place, so the tatweel (ـ) stands alone and is joined directly to "MathML".
+    - Current: `ك ـ‍MathML`
+    - Source: `accesskey: E label: Edit As MathML`
+    - Suggest: `كـ MathML`
+    - The sibling labels read "حرّر كـ SVG" and "حرّر كـ‍ XML", with the tatweel attached to ك and a space before the format name. Here a space separates ك from the tatweel and there is no space before MathML, so users see a detached "ـMathML".
 - `inspectorEditAttribute.label` — `devtools/client/inspector.properties` — “Attribute” rendered as الخاصية (property) inside the same submenu that calls attributes صفات.
     - Current: `حرر الخاصية ”%S“`
     - Source: `Edit Attribute “%S”`

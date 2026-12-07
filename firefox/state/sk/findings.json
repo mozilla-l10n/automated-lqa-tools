@@ -1780,7 +1780,7 @@
   "file": "browser/browser/preferences/preferences.ftl",
   "first_seen": "2026-11-30",
   "impact": 2,
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-07",
   "locale": "sk",
   "origin": {},
   "rationale": "In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.",
@@ -2682,6 +2682,54 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "skript animácie",
+  "dismissed_because": "",
+  "fid": "32030eede50a",
+  "file": "devtools/client/animation-inspector.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "sk",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "en-US \"Script Animation\" is a kind of animation (one created by a script), parallel to \"CSS Animation\". \"skript animácie\" names a script, not an animation.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "dbf5345d",
+  "string_id": "animation-inspector-script-animation-name",
+  "suggest": "skriptová animácia",
+  "summary": "\"Script Animation\" is rendered as \"skript animácie\" (the script of an animation) instead of an animation driven by a script.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Skript animácie",
+  "dismissed_because": "",
+  "fid": "906f5c62954e",
+  "file": "devtools/client/animation-inspector.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "sk",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "en-US labels an animation created by a script. The Slovak names a script belonging to an animation, which is the wrong head noun.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "87df956f",
+  "string_id": "animation-inspector-script-animation-unnamed",
+  "suggest": "Skriptová animácia",
+  "summary": "\"Script Animation\" is rendered as \"Skript animácie\" (the script of an animation) instead of an animation driven by a script.",
+  "suppressed_by": ""
+ },
+ {
   "category": "A",
   "check": "llm",
   "current": "%S - skript animácie",
@@ -2874,6 +2922,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "Cesta k CSS",
+  "dismissed_because": "",
+  "fid": "6e07d5ddee6f",
+  "file": "devtools/client/inspector.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "sk",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The en-US \"CSS Path\" is the full CSS selector path of the node. \"Cesta k CSS\" reads as the path to a CSS file or stylesheet, so it changes what the item copies.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "58ff3276",
+  "string_id": "markup-context-menu-copy-css-path",
+  "suggest": "Cesta CSS",
+  "summary": "\"Cesta k CSS\" means \"path to CSS\" rather than the node's CSS path (selector path).",
+  "suppressed_by": ""
+ },
+ {
   "category": "A",
   "check": "llm",
   "current": "Konzistentná navigácia",
@@ -3026,7 +3098,7 @@
   "file": "devtools/client/toolbox.ftl",
   "first_seen": "2026-10-16",
   "impact": 2,
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-07",
   "locale": "sk",
   "origin": {},
   "rationale": "In the source this string quotes “Local Mode”, which is exactly the value of `options-local-mode-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.",
@@ -3949,6 +4021,54 @@
   "string_id": "STSCouldNotSaveState",
   "suggest": "vyskytla sa chyba pri označovaní stránky ako hostiteľa",
   "summary": "Participle does not agree and the clause is ungrammatical.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "D",
+  "check": "llm",
+  "current": "Kliknite na predka",
+  "dismissed_because": "",
+  "fid": "798f653a1c51",
+  "file": "dom/dom/accessible.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "sk",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "This is an action label like \"Click\" (rendered \"Kliknúť\") and should be an infinitive like the other a11y-action strings. The imperative form addresses the user as a command instead.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "4fc63008",
+  "string_id": "a11y-action-click-ancestor",
+  "suggest": "Kliknúť na predka",
+  "summary": "This action name is an imperative (\"Kliknite\"), but every other action name uses the infinitive.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "hlavička",
+  "dismissed_because": "",
+  "fid": "79510ea44302",
+  "file": "dom/dom/accessible.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "sk",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The ARIA heading role (h1–h6) is a heading, which is \"nadpis\" in Slovak. \"Hlavička\" means a header or banner, a different ARIA concept, so screen-reader users hear the wrong role.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "d4be76e2",
+  "string_id": "a11y-role-heading",
+  "suggest": "nadpis",
+  "summary": "The heading role is rendered as \"hlavička\" (header) instead of \"nadpis\" (heading).",
   "suppressed_by": ""
  },
  {
@@ -5867,6 +5987,30 @@
   "string_id": "fp-certerror-untrusted-issuer-why-dangerous-body",
   "suggest": "ktorá už nie je dôveryhodná.",
   "summary": "Double negation reverses the meaning: “no longer untrustworthy”.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "D",
+  "check": "llm",
+  "current": "Jeho osvedčenie možno",
+  "dismissed_because": "",
+  "fid": "ff805f07ccca",
+  "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "sk",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The same string and the surrounding certificate errors use \"certifikát\". Switching to \"osvedčenie\" for the same certificate is inconsistent and can confuse the reader.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "4f13aa09",
+  "string_id": "mozilla-pkix-error-insufficient-certificate-transparency",
+  "suggest": "Jeho certifikát možno",
+  "summary": "\"Certificate\" is rendered as \"certifikát\" and then \"osvedčenie\" in the same sentence.",
   "suppressed_by": ""
  },
  {

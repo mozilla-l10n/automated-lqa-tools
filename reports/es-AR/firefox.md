@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 28 of 17,452 |
+| **Strings reviewed this run** | 428 of 17,857 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,136 @@ Also for es-AR: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (23)
 
-_No new findings._
+- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — "Ancestor" is rendered as "anterior" (previous) instead of the containing element.
+    - Current: `elemento anterior`
+    - Source: `Click ancestor`
+    - Suggest: `elemento contenedor`
+    - The developer comment says the click is handled by a container (ancestor) element. "Anterior" means preceding in order, not an enclosing element.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description for the mark element uses the verb "resaltar" instead of a noun.
+    - Current: `resaltar`
+    - Source: `highlight`
+    - Suggest: `resaltado`
+    - The comment says this is the role description for the HTML mark element, so it must name the element (a noun, like the other role strings), not an action.
+- `fp-neterror-vpn-error-description-1` — `toolkit/toolkit/neterror/netError.ftl` — Mixed form of address in one string: usted imperative "Intente conectarse" alongside voseo/tuteo possessive "tu ubicación".
+    - Current: `Intente conectarse de nuevo.`
+    - Source: `Try connecting again. Without VPN connected, { $hostname } can see your location.`
+    - Suggest: `Intentá conectarte de nuevo.`
+    - The same message addresses the user formally (Intente conectarse) and informally (tu ubicación); es-AR Firefox uses voseo, so the imperative should be "Intentá conectarte" to match "tu".
+- `keyboard-key-page-up` — `toolkit/toolkit/global/keys.ftl` — Page Up is shown with the Page Down label: "Av. Pág." means "Avanzar página".
+    - Current: `Av. Pág.`
+    - Source: `Page Up`
+    - Suggest: `Re. Pág.`
+    - On Spanish keyboards Page Up is "Re Pág" (Retroceder página) and Page Down is "Av Pág" (Avanzar página). The two labels are swapped between page-up and page-down.
+- `keyboard-key-page-down` — `toolkit/toolkit/global/keys.ftl` — Page Down is shown with the Page Up label: "Re. Pág." means "Retroceder página".
+    - Current: `Re. Pág.`
+    - Source: `Page Down`
+    - Suggest: `Av. Pág.`
+    - On Spanish keyboards Page Down is "Av Pág" (Avanzar página). "Re Pág" is Page Up, so this label is swapped with keyboard-key-page-up.
+- `keyboard-key-return` — `toolkit/toolkit/global/keys.ftl` — The macOS Return key is translated as "Volver" (go back), which names the wrong key.
+    - Current: `[macos] Volver`
+    - Source: `{$sel_1 ->} [macos] Return [other] Enter`
+    - Suggest: `[macos] Retorno`
+    - The developer comment says this is the Enter key, labeled Return on macOS. "Volver" means "go back" and sounds like a Back key. The usual Spanish name for this key is "Retorno".
+- `animation-inspector-no-animation` — `devtools/client/animation-inspector.ftl` — The English verb "Pick" was left untranslated in the middle of the Spanish sentence.
+    - Current: `Pick otro elemento de la página.`
+    - Source: `No animations were found for the current element. Pick another element from the page.`
+    - Suggest: `Elegí otro elemento de la página.`
+    - The en-US "Pick another element" is only half translated, which leaves an English word in user-facing text.
+- `animation-inspector-all-properties-on-compositor` — `devtools/client/animation-inspector.ftl` — The accent is missing on "animación".
+    - Current: `animacion`
+    - Source: `All animation properties are optimized`
+    - Suggest: `animación`
+    - This is a spelling error: "animación" takes an accent.
+- `animation-inspector-some-properties-on-compositor` — `devtools/client/animation-inspector.ftl` — The accent is missing on "animación".
+    - Current: `animacion`
+    - Source: `Some animation properties are optimized`
+    - Suggest: `animación`
+    - This is a spelling error: "animación" takes an accent.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Animación CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Animación CSS`
+    - The en-US uses an em dash, and the locale's established dash is the em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Transición CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Transición CSS`
+    - The en-US uses an em dash, and the locale's established dash is the em dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Animación de script`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Animación de script`
+    - The en-US uses an em dash, and the locale's established dash is the em dash.
+- `animation-inspector-playback-rate` — `devtools/client/animation-inspector.ftl` — The letter x is used instead of the multiplication sign ×.
+    - Current: `{ $rate }x`
+    - Source: `{ $rate }×`
+    - Suggest: `{ $rate }×`
+    - The en-US uses the multiplication sign (U+00D7) for the rate multiplier.
+- `changes-context-menu-copy-declaration2` — `devtools/client/changes.ftl` — The common noun "Declaración" is capitalized in the middle of the label, unlike its sibling "Copiar la regla".
+    - Current: `Copiar la Declaración`
+    - Source: `accesskey: D label: Copy Declaration`
+    - Suggest: `Copiar la declaración`
+    - Spanish sentence-case labels don't capitalize common nouns, and the sibling label uses lowercase "regla".
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "Fin de retardo" means "end of delay", not the CSS end delay (a delay applied at the end).
+    - Current: `Fin de retardo`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `Retardo final`
+    - The en-US "End delay" is the animation's endDelay property, a delay that comes after the animation. It is not the end of the delay.
+- `debugger-source-tree-unignore-outside-group` — `devtools/client/debugger.ftl` — "Outside this group" is translated as "in this group", so this label is identical to the unignore-in-group label.
+    - Current: `Dejar de ignorar archivos en este grupo`
+    - Source: `accesskey: o label: Unignore files outside this group`
+    - Suggest: `Dejar de ignorar archivos fuera de este grupo`
+    - The en-US says "Unignore files outside this group". The translation says "in this group" and duplicates debugger-source-tree-unignore-in-group.
+- `debugger-source-tree-unignore-outside-directory` — `devtools/client/debugger.ftl` — "Outside this directory" is translated as "in this directory", so this label is identical to the unignore-in-directory label.
+    - Current: `Dejar de ignorar archivos en este directorio`
+    - Source: `accesskey: o label: Unignore files outside this directory`
+    - Suggest: `Dejar de ignorar archivos fuera de este directorio`
+    - The en-US says "Unignore files outside this directory". The translation says "in this directory" and duplicates debugger-source-tree-unignore-in-directory.
+- `debugger-source-tree-remove-directory-root` — `devtools/client/debugger.ftl` — The translation says "delete the root directory" instead of "remove the directory root setting".
+    - Current: `Eliminar el directorio raíz`
+    - Source: `accesskey: R label: Remove directory root`
+    - Suggest: `Quitar raíz de directorio`
+    - This option undoes "Set directory root" (Establecer raíz de directorio). "Eliminar el directorio raíz" reads as deleting the directory itself.
+- `style-inspector-context-menu-copy-declaration` — `devtools/client/inspector.ftl` — A common noun is capitalized in the middle of a label.
+    - Current: `Copiar la Declaración`
+    - Source: `accesskey: D label: Copy Declaration`
+    - Suggest: `Copiar la declaración`
+    - Spanish doesn't capitalize common nouns, and the sibling labels use sentence case (Copiar regla, Copiar selector).
+- `markup-context-menu-copy-xpath` — `devtools/client/inspector.ftl` — The name of the XPath standard is capitalized wrongly as "Xpath".
+    - Current: `Xpath`
+    - Source: `accesskey: X label: XPath`
+    - Suggest: `XPath`
+    - The en-US label is "XPath". That is the standard's proper name, and its capitalization should stay the same in every language.
+- `url-classifier-trigger-update` — `toolkit/toolkit/about/url-classifier.ftl` — "Trigger Update" (start an update) is translated as "update the trigger".
+    - Current: `Actualizar el disparador`
+    - Source: `Trigger Update`
+    - Suggest: `Forzar actualización`
+    - In en-US, 'Trigger' is a verb: the button starts an update. The es-AR treats 'trigger' as a noun that gets updated, which says something different.
+- `perftools-intro-description` — `devtools/client/perftools.ftl` — Subject and verb don't agree: the plural subject "Las grabaciones" takes the singular verb "abre".
+    - Current: `Las grabaciones abre`
+    - Source: `Recordings launch profiler.firefox.com in a new tab. All data is stored locally, but you can choose to upload it for sharing.`
+    - Suggest: `Las grabaciones abren`
+    - A plural subject needs a plural verb.
+- `perftools-intro-description` — `devtools/client/perftools.ftl` — The pronouns are feminine singular, but they refer to the masculine plural "Todos los datos".
+    - Current: `subirla para compartirla`
+    - Source: `Recordings launch profiler.firefox.com in a new tab. All data is stored locally, but you can choose to upload it for sharing.`
+    - Suggest: `subirlos para compartirlos`
+    - The pronouns refer back to 'los datos', which is masculine plural, so they must agree with it.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `perftools-intro-description` — `devtools/client/perftools.ftl` — Profiler URL misspelled as perfiler.firefox.com
+    - Current: `Las grabaciones inician el perfiler.firefox.com en una nueva pestaña.`
+    - Source: `Recordings launch profiler.firefox.com in a new tab. All data is stored locally, but you can choose to upload it for sharing.`
+    - Suggest: `Las grabaciones inician profiler.firefox.com en una nueva pestaña.`
+    - profiler.firefox.com is a domain name and must not be altered; the string points users to a non-existent host (perftools-description-intro in the same file has it right).
+- `url-classifier-trigger-update` — `toolkit/toolkit/about/url-classifier.ftl` — “Trigger Update” translated as “Actualizar el gatillo” (update the trigger), reversing the verb/object.
+    - Current: `url-classifier-trigger-update = Actualizar el gatillo`
+    - Source: `Trigger Update`
+    - Suggest: `Iniciar actualización`
+    - “Trigger” is the verb and “Update” the object; the button as translated describes updating a “trigger”, which does not exist on this page.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -34,9 +157,16 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (2)
 
-_Nothing retired._
+- `changes-context-menu-copy-declaration` — `devtools/client/changes.ftl` — The word "Declaración" is wrongly capitalized in the middle of the label.
+    - Current: `Copiar la Declaración`
+    - Suggest: `Copiar la declaración`
+    - Spanish labels use sentence case, as in "Copiar la regla" and "Seleccionar todo" in the same menu. The capital D is a stray carry-over of English title case.
+- `credit-card-label-with-security-code-2` — `toolkit/toolkit/payments/payments.ftl` — The participle "guardados" is plural but agrees with a single security code name, so it should be the singular "guardado".
+    - Current: `{ $securityCode } guardados`
+    - Suggest: `{ $securityCode } guardado`
+    - $securityCode is one code name, such as "CVV" or "Código de seguridad" in this locale. Both are masculine singular, so the plural "guardados" is an agreement error. The en-US means "(the) security code saved", which is singular.
 
 ---
 
@@ -44,9 +174,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,452 |
-| Missing strings | 39 |
+| Files | 352 |
+| Strings | 17,857 |
+| Missing strings | 63 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -63,20 +193,20 @@ _Nothing retired._
 
 ### Completeness
 
-**39 strings** are not translated yet, concentrated in:
+**63 strings** are not translated yet, concentrated in:
 
-- `browser/browser/newtab/newtab.ftl` — 10
+- `browser/browser/newtab/newtab.ftl` — 13
+- `browser/browser/preferences/preferences.ftl` — 13
 - `toolkit/toolkit/about/url-classifier.ftl` — 6
 - `browser/browser/aiWindow.ftl` — 5
+- `browser/browser/newtab/onboarding.ftl` — 5
 - `browser/browser/featureCallout.ftl` — 3
-- `browser/browser/newtab/onboarding.ftl` — 3
-- `browser/browser/preferences/preferences.ftl` — 2
+- `browser/browser/appmenu.ftl` — 2
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 2
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 2
+- `devtools/client/perftools.ftl` — 2
 - `browser/browser/browser.ftl` — 1
-- `browser/browser/newtab/asrouter.ftl` — 1
-- `dom/chrome/dom/dom.properties` — 1
-- `toolkit/toolkit/about/aboutAddons.ftl` — 1
-- `toolkit/toolkit/about/aboutLogging.ftl` — 1
+- `browser/browser/browserContext.ftl` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -86,12 +216,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 488, `straight-double` 142, `curly-single` 94 | **curly-double** |
-| apostrophe | `typographic` 106, `straight` 67 | _mixed_ |
-| ellipsis | `char` 413, `ascii` 1 | **char** |
-| dash | `em` 63, `en` 1 | **em** |
+| quotes | `curly-double` 489, `straight-double` 142, `curly-single` 94 | **curly-double** |
+| apostrophe | `typographic` 106, `straight` 68 | _mixed_ |
+| ellipsis | `char` 421, `ascii` 1 | **char** |
+| dash | `em` 67, `en` 1 | **em** |
 | nbsp | `total` 5, `before-punctuation` 3, `space-before-punctuation` 7 | _mixed_ |
-| inverted marks | `open-question` 367, `open-exclamation` 75 | **open-question** |
+| inverted marks | `open-question` 369, `open-exclamation` 75 | **open-question** |
 
 ---
 
@@ -102,15 +232,15 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (326)
+## 3. Open findings (345)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 47 |
-| 2 | Wrong content (says something other than the English) | 107 |
-| 3 | Degraded language (grammar, spelling, terminology) | 132 |
-| 4 | Cosmetic (typography, spacing) | 35 |
+| 2 | Wrong content (says something other than the English) | 118 |
+| 3 | Degraded language (grammar, spelling, terminology) | 136 |
+| 4 | Cosmetic (typography, spacing) | 39 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -412,7 +542,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `The client has encountered bad data from the server.`
     - Suggest: `El cliente encontró datos erróneos del servidor.`
     - en-US: “The client has encountered bad data from the server.” The subject is wrong, and the string becomes identical in sense to SSL_ERROR_BAD_CLIENT.
-- _…and 41 more; see `state/` for the full list._
+- _…and 40 more; see `state/` for the full list._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
@@ -531,6 +661,36 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Installer corrupted: invalid opcode`
     - Suggest: `código de operación no válido`
     - The rest of the string is translated, so the English fragment is a partial translation slip that users will see in the middle of a Spanish message.
+- `animation-inspector-no-animation` — `devtools/client/animation-inspector.ftl` — The English verb "Pick" was left untranslated in the middle of the Spanish sentence.
+    - Current: `Pick otro elemento de la página.`
+    - Source: `No animations were found for the current element. Pick another element from the page.`
+    - Suggest: `Elegí otro elemento de la página.`
+    - The en-US "Pick another element" is only half translated, which leaves an English word in user-facing text.
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "Fin de retardo" means "end of delay", not the CSS end delay (a delay applied at the end).
+    - Current: `Fin de retardo`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `Retardo final`
+    - The en-US "End delay" is the animation's endDelay property, a delay that comes after the animation. It is not the end of the delay.
+- `debugger-source-tree-remove-directory-root` — `devtools/client/debugger.ftl` — The translation says "delete the root directory" instead of "remove the directory root setting".
+    - Current: `Eliminar el directorio raíz`
+    - Source: `accesskey: R label: Remove directory root`
+    - Suggest: `Quitar raíz de directorio`
+    - This option undoes "Set directory root" (Establecer raíz de directorio). "Eliminar el directorio raíz" reads as deleting the directory itself.
+- `debugger-source-tree-unignore-outside-directory` — `devtools/client/debugger.ftl` — "Outside this directory" is translated as "in this directory", so this label is identical to the unignore-in-directory label.
+    - Current: `Dejar de ignorar archivos en este directorio`
+    - Source: `accesskey: o label: Unignore files outside this directory`
+    - Suggest: `Dejar de ignorar archivos fuera de este directorio`
+    - The en-US says "Unignore files outside this directory". The translation says "in this directory" and duplicates debugger-source-tree-unignore-in-directory.
+- `debugger-source-tree-unignore-outside-group` — `devtools/client/debugger.ftl` — "Outside this group" is translated as "in this group", so this label is identical to the unignore-in-group label.
+    - Current: `Dejar de ignorar archivos en este grupo`
+    - Source: `accesskey: o label: Unignore files outside this group`
+    - Suggest: `Dejar de ignorar archivos fuera de este grupo`
+    - The en-US says "Unignore files outside this group". The translation says "in this group" and duplicates debugger-source-tree-unignore-in-group.
+- `markup-context-menu-copy-xpath` — `devtools/client/inspector.ftl` — The name of the XPath standard is capitalized wrongly as "Xpath".
+    - Current: `Xpath`
+    - Source: `accesskey: X label: XPath`
+    - Suggest: `XPath`
+    - The en-US label is "XPath". That is the standard's proper name, and its capitalization should stay the same in every language.
 - `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — "Browser Console" is translated as "Caja de herramientas del navegador" (Browser Toolbox), which is a different tool.
     - Current: `Caja de herramientas del navegador del proceso principal`
     - Source: `Parent process Browser Console`
@@ -606,6 +766,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Permissions Policy: Skipping unsupported allow value “%S”.`
     - Suggest: `el valor permitido no soportado “%S”`
     - In en-US, %S is the unsupported allow value itself ("Skipping unsupported allow value “%S”"). The translation says "value ... for “%S”", so the placeholder now reads as the feature rather than the value that was rejected.
+- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — "Ancestor" is rendered as "anterior" (previous) instead of the containing element.
+    - Current: `elemento anterior`
+    - Source: `Click ancestor`
+    - Suggest: `elemento contenedor`
+    - The developer comment says the click is handled by a container (ancestor) element. "Anterior" means preceding in order, not an enclosing element.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description for the mark element uses the verb "resaltar" instead of a noun.
+    - Current: `resaltar`
+    - Source: `highlight`
+    - Suggest: `resaltado`
+    - The comment says this is the role description for the HTML mark element, so it must name the element (a noun, like the other role strings), not an action.
 - `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — "until it next reloads" (page reload) is rendered as "hasta el próximo reinicio" (restart).
     - Current: `hasta el próximo reinicio`
     - Source: `Prevent the extension script from running on this page until it next reloads`
@@ -646,66 +816,37 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Open PDF Attachments Inline`
     - Suggest: `Abrir adjuntos PDF en línea`
     - The en-US means opening PDF attachments inline (within the page); the target says "open embedded PDF attachments", changing the meaning.
+- `url-classifier-trigger-update` — `toolkit/toolkit/about/url-classifier.ftl` — "Trigger Update" (start an update) is translated as "update the trigger".
+    - Current: `Actualizar el disparador`
+    - Source: `Trigger Update`
+    - Suggest: `Forzar actualización`
+    - In en-US, 'Trigger' is a verb: the button starts an update. The es-AR treats 'trigger' as a noun that gets updated, which says something different.
 - `autofill-delete-payment-method-os-prompt-windows` — `toolkit/toolkit/formautofill/formAutofill.ftl` — "Confirm access to this Windows account below" is mistranslated as confirming access to the Windows account that is below.
     - Current: `Confirme el acceso a la cuenta de Windows que está abajo.`
     - Source: `{ -brand-short-name } is trying to delete stored payment method information. Confirm access to this Windows account below.`
     - Suggest: `Confirme abajo el acceso a esta cuenta de Windows.`
     - In en-US "below" modifies where the user confirms, not which account; the target asserts there is an account shown below.
+- `keyboard-key-page-down` — `toolkit/toolkit/global/keys.ftl` — Page Down is shown with the Page Up label: "Re. Pág." means "Retroceder página".
+    - Current: `Re. Pág.`
+    - Source: `Page Down`
+    - Suggest: `Av. Pág.`
+    - On Spanish keyboards Page Down is "Av Pág" (Avanzar página). "Re Pág" is Page Up, so this label is swapped with keyboard-key-page-up.
+- `keyboard-key-page-up` — `toolkit/toolkit/global/keys.ftl` — Page Up is shown with the Page Down label: "Av. Pág." means "Avanzar página".
+    - Current: `Av. Pág.`
+    - Source: `Page Up`
+    - Suggest: `Re. Pág.`
+    - On Spanish keyboards Page Up is "Re Pág" (Retroceder página) and Page Down is "Av Pág" (Avanzar página). The two labels are swapped between page-up and page-down.
+- `keyboard-key-return` — `toolkit/toolkit/global/keys.ftl` — The macOS Return key is translated as "Volver" (go back), which names the wrong key.
+    - Current: `[macos] Volver`
+    - Source: `{$sel_1 ->} [macos] Return [other] Enter`
+    - Suggest: `[macos] Retorno`
+    - The developer comment says this is the Enter key, labeled Return on macOS. "Volver" means "go back" and sounds like a Back key. The usual Spanish name for this key is "Retorno".
 - `language-name-af` — `toolkit/toolkit/intl/languageNames.ftl` — Afrikaans rendered as "Africano" (African)
     - Current: `language-name-af = Africano`
     - Source: `Afrikaans`
     - Suggest: `language-name-af = Afrikáans`
     - "Africano" names the continent's inhabitants, not the language Afrikaans.
-- `language-name-hi` — `toolkit/toolkit/intl/languageNames.ftl` — Hindi rendered as "Hindú" (a Hindu person)
-    - Current: `language-name-hi = Hindú`
-    - Source: `Hindi`
-    - Suggest: `language-name-hi = Hindi`
-    - "hindú" designates an adherent of Hinduism; the language is "hindi".
-- `language-name-lo` — `toolkit/toolkit/intl/languageNames.ftl` — Lao language named with the country "Laos"
-    - Current: `language-name-lo = Laos`
-    - Source: `Lao`
-    - Suggest: `language-name-lo = Lao`
-    - en-US is "Lao" (the language); "Laos" is the country, already used as region-name-la.
-- `language-name-ml` — `toolkit/toolkit/intl/languageNames.ftl` — Malayalam labelled "Malayo", duplicating Malay (ms)
-    - Current: `language-name-ml = Malayo`
-    - Source: `Malayalam`
-    - Suggest: `language-name-ml = Malayalam`
-    - en-US ml is Malayalam and ms is Malay; both are "Malayo" here, so Malayalam names the wrong language.
-- `language-name-sg` — `toolkit/toolkit/intl/languageNames.ftl` — Sango misspelled as "Sangro"
-    - Current: `language-name-sg = Sangro`
-    - Source: `Sango`
-    - Suggest: `language-name-sg = Sango`
-    - en-US "Sango"; "Sangro" is not a language name.
-- `language-name-su` — `toolkit/toolkit/intl/languageNames.ftl` — Sundanese rendered as "Sudanés" (Sudanese)
-    - Current: `language-name-su = Sudanés`
-    - Source: `Sundanese`
-    - Suggest: `language-name-su = Sundanés`
-    - en-US "Sundanese" is the language of Java; "sudanés" refers to Sudan.
-- `region-name-ae` — `toolkit/toolkit/intl/regionNames.ftl` — English abbreviation "U.A.E." left untranslated
-    - Current: `region-name-ae = U.A.E.`
-    - Source: `United Arab Emirates`
-    - Suggest: `region-name-ae = Emiratos Árabes Unidos`
-    - en-US spells out "United Arab Emirates" and every other country in the file is given its Spanish name.
-- `region-name-fo` — `toolkit/toolkit/intl/regionNames.ftl` — Faroe Islands left in English form
-    - Current: `region-name-fo = Islas Faroe`
-    - Source: `Faroe Islands`
-    - Suggest: `region-name-fo = Islas Feroe`
-    - The Spanish exonym is "Islas Feroe".
-- `region-name-sb` — `toolkit/toolkit/intl/regionNames.ftl` — Solomon Islands half-untranslated
-    - Current: `region-name-sb = Islas Solomon`
-    - Source: `Solomon Islands`
-    - Suggest: `region-name-sb = Islas Salomón`
-    - The Spanish name is "Islas Salomón"; the locale translates every other island group in this file.
-- `region-name-sz-2019` — `toolkit/toolkit/intl/regionNames.ftl` — Uses the pre-2018 name Swaziland instead of Eswatini
-    - Current: `region-name-sz-2019 = Suazilandia`
-    - Source: `Eswatini`
-    - Suggest: `region-name-sz-2019 = Esuatini`
-    - en-US is "Eswatini"; the -2019 key suffix exists precisely because the country was renamed, so the old name is now the wrong name.
-- `printui-portrait-2` — `toolkit/toolkit/printing/printUI.ftl` — "Portrait" page orientation rendered as "Normal" instead of "Vertical".
-    - Current: `label: Normal`
-    - Source: `label: Portrait title: Portrait`
-    - Suggest: `label: Vertical`
-    - The en-US "Portrait" is the page orientation paired with "Landscape" ("Apaisada"); "Normal" does not name the orientation and is inconsistent with the standard es-AR term "Vertical".
+- _…and 10 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -999,17 +1140,17 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
     - Suggest: `tratar nuevamente o en`
     - "or" is English, so the sentence is ungrammatical in Spanish. The sibling string nsis-file-error-no-ignore correctly uses "o en".
-- `serviceworker-list-aboutdebugging` — `devtools/client/application.ftl` — "domínios" is misspelled (Portuguese form); Spanish is "dominios".
-    - Current: `de otros domínios`
-    - Source: `Open <a>about:debugging</a> for Service Workers from other domains`
-    - Suggest: `de otros dominios`
-    - en-US "from other domains"; the correct Spanish spelling has no accent: "dominios".
-- `changes-context-menu-copy-declaration` — `devtools/client/changes.ftl` — The word "Declaración" is wrongly capitalized in the middle of the label.
-    - Current: `Copiar la Declaración`
-    - Source: `label: Copy Declaration`
-    - Suggest: `Copiar la declaración`
-    - Spanish labels use sentence case, as in "Copiar la regla" and "Seleccionar todo" in the same menu. The capital D is a stray carry-over of English title case.
-- _…and 55 more; see `state/` for the full list._
+- `animation-inspector-all-properties-on-compositor` — `devtools/client/animation-inspector.ftl` — The accent is missing on "animación".
+    - Current: `animacion`
+    - Source: `All animation properties are optimized`
+    - Suggest: `animación`
+    - This is a spelling error: "animación" takes an accent.
+- `animation-inspector-some-properties-on-compositor` — `devtools/client/animation-inspector.ftl` — The accent is missing on "animación".
+    - Current: `animacion`
+    - Source: `Some animation properties are optimized`
+    - Suggest: `animación`
+    - This is a spelling error: "animación" takes an accent.
+- _…and 58 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1123,6 +1264,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Changing your language setting to English will make you more difficult to identify and enhance your privacy. Do you want to request English language versions of web pages?`
     - Suggest: `Cambiar la configuración de idioma a inglés`
     - Spanish writes language names in lowercase; the string capitalizes "Inglés" twice, following English convention.
+- `fp-neterror-vpn-error-description-1` — `toolkit/toolkit/neterror/netError.ftl` — Mixed form of address in one string: usted imperative "Intente conectarse" alongside voseo/tuteo possessive "tu ubicación".
+    - Current: `Intente conectarse de nuevo.`
+    - Source: `Try connecting again. Without VPN connected, { $hostname } can see your location.`
+    - Suggest: `Intentá conectarte de nuevo.`
+    - The same message addresses the user formally (Intente conectarse) and informally (tu ubicación); es-AR Firefox uses voseo, so the imperative should be "Intentá conectarte" to match "tu".
 
 ### E. Typography, punctuation & spacing
 
@@ -1211,6 +1357,26 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Welcome to the { $BrandFullNameDA } Setup Wizard`
     - Suggest: `asistente de instalación`
     - Users see this extra space in the welcome screen title. The en-US has a single space there.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Animación CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Animación CSS`
+    - The en-US uses an em dash, and the locale's established dash is the em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Transición CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Transición CSS`
+    - The en-US uses an em dash, and the locale's established dash is the em dash.
+- `animation-inspector-playback-rate` — `devtools/client/animation-inspector.ftl` — The letter x is used instead of the multiplication sign ×.
+    - Current: `{ $rate }x`
+    - Source: `{ $rate }×`
+    - Suggest: `{ $rate }×`
+    - The en-US uses the multiplication sign (U+00D7) for the rate multiplier.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Animación de script`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Animación de script`
+    - The en-US uses an em dash, and the locale's established dash is the em dash.
 - `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — There is no space between the colon and the error message.
     - Current: `cadena:{ $error }`
     - Source: `` `copy` command failed, object can’t be stringified: { $error } ``
@@ -1320,8 +1486,10 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (145)
+### Fixed to date (147)
 
+- `perftools-intro-description` — `devtools/client/perftools.ftl` — fixed 2026-12-07
+- `url-classifier-trigger-update` — `toolkit/toolkit/about/url-classifier.ftl` — fixed 2026-12-07
 - `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-11-23
 - `tab-context-move-tab-to-group` — `browser/browser/tabbrowser.ftl` — fixed 2026-11-08
 - `about-pdf-features-intro` — `toolkit/toolkit/about/aboutPDF.ftl` — fixed 2026-09-28
@@ -1360,5 +1528,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `firefoxview-dont-remember-history-empty-header-2` — `browser/browser/firefoxView.ftl` — fixed 2026-08-25
 - `firefoxview-syncedtabs-adddevice-description-3` — `browser/browser/firefoxView.ftl` — fixed 2026-08-25
 - `genai-prompts-quiz` — `browser/browser/genai.ftl` — fixed 2026-08-25
-- `link-preview-optin-message` — `browser/browser/genai.ftl` — fixed 2026-08-25
-- `ipprotection-come-back-title` — `browser/browser/ipProtection.ftl` — fixed 2026-08-25

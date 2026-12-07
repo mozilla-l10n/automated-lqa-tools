@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 56 of 17,491 |
+| **Strings reviewed this run** | 333 of 17,807 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,154 +18,52 @@ Also for tr: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (5)
+### 🆕 New findings (8)
 
-- `ai-window-learn-from-browsing-activity` — `browser/browser/aiFeatures.ftl` — "Learn from browsing" is rendered as "use my browsing for training", which suggests model training.
-    - Current: `Eğitim için klasik ve { -smart-window-brand-name }deki gezintilerimi kullan`
-    - Source: `label: Learn from browsing in Classic and { -smart-window-brand-name }`
-    - Suggest: `Klasik ve { -smart-window-brand-name } gezintilerimden öğren`
-    - The en-US says Firefox learns from browsing to create memories. "Eğitim için ... kullan" says the browsing data is used for training, which is a different account of how the user's data is used.
-- `ai-window-memories-section-v2` — `browser/browser/aiFeatures.ftl` — "Stored locally on your device" is rendered as "never leaves your device", a stronger guarantee than the source gives.
-    - Current: `cihazınızdan dışarı çıkmaz`
-    - Source: `description: { -brand-short-name } can learn from your activity to create memories. They’re used to help tailor your experience and are stored locally on your device. label: Memories`
-    - Suggest: `cihazınızda yerel olarak depolanır`
-    - The source only says memories are stored locally. "Dışarı çıkmaz" promises the data never leaves the device, a privacy guarantee the source does not make.
-- `MediaEMENoCodecsDeprecatedWarning` — `dom/chrome/dom/dom.properties` — The warning reverses the condition: "aktarmadan" says the call is made without passing the configuration, and "ve" replaces "or".
-    - Current: `contentType olmadan “codecs” ifadesine sahip audioCapabilities ve videoCapabilities içeren MediaKeySystemConfiguration adayını aktarmadan`
-    - Source: `Calling navigator.requestMediaKeySystemAccess() (at %S) passing a candidate MediaKeySystemConfiguration containing audioCapabilities or videoCapabilities without a contentType with a “codecs” string is deprecated and wi…`
-    - Suggest: `“codecs” ifadesi içeren bir contentType olmadan audioCapabilities veya videoCapabilities içeren bir MediaKeySystemConfiguration adayı aktararak`
-    - The source deprecates passing a configuration whose capabilities lack a contentType with a codecs string. The Turkish says calling the API without passing such a configuration is deprecated, uses "and" instead of "or", and attaches "without contentType" to the wrong phrase.
-- `PushMessageBadSalt` — `dom/chrome/dom/dom.properties` — The translation adds a requirement about uncompressed/raw form and 65 bytes that is not in the source; it was copied from the dh key message.
-    - Current: `“sıkıştırılmamış” veya “ham” biçimde olmalıdır. (Kodlamadan önce 65 bayt.)`
-    - Source: `The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. The ‘salt‘ parameter in the ‘Encryption‘ header must be base64url-encoded (https://tools.ietf.org/html/rfc7515#appendix-C), and be at least 16 bytes b…`
-    - The en-US salt message only says the salt must be base64url-encoded and at least 16 bytes before encoding. The sentence about uncompressed/raw form and 65 bytes belongs to PushMessageBadSenderKey, so this error message misstates the salt requirements.
-- `PushMessageBadCryptoError` — `dom/chrome/dom/dom.properties` — Straight apostrophes are used around the scope placeholder instead of the typographic single quotes used in the source and the sibling strings.
-    - Current: `'%1$S'`
-    - Source: `The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. For help with encryption, please see https://developer.mozilla.org/docs/Web/API/Push_API/Using_the_Push_API#Encryption`
-    - Suggest: `‘%1$S’`
-    - The source and the other push messages use ‘…’. The locale's convention is typographic quotes.
+- `toolbar-button-history-without-shortcut` — `browser/browser/browser.ftl` — Tooltip says “show my history” instead of the formal “show your history”.
+    - Current: `Geçmişimi göster`
+    - Source: `label: History tooltiptext: Show your history`
+    - Suggest: `Geçmişinizi göster`
+    - en-US “Show your history” addresses the user; the locale’s established register is formal siz, so the possessive should be -inizi, not first-person -imi.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description is given as the command "vurgula" ("highlight!") instead of a noun.
+    - Current: `vurgula`
+    - Source: `highlight`
+    - Suggest: `vurgu`
+    - The developer comment says this names the role of the HTML mark element, so it needs a noun like the other roles (ipucu, ayraç, özet). "vurgula" is the command form of the verb.
+- `animation-inspector-tooltip-fill` — `devtools/client/animation-inspector.ftl` — The tooltip label "Fill" is given as the command "Doldur" instead of the noun "Dolgu".
+    - Current: `Doldur: { $fill }`
+    - Source: `Fill: { $fill }`
+    - Suggest: `Dolgu: { $fill }`
+    - The label names the CSS fill mode (e.g. forwards), like the nearby labels Süre and Gecikme. "Doldur" is a command meaning "fill!", not a property name.
+- `animation-inspector-running-on-compositor` — `devtools/client/animation-inspector.ftl` — "compositor thread" is rendered as "compositor işleminde" (compositor process) instead of thread.
+    - Current: `compositor işleminde`
+    - Source: `This animation is running on compositor thread`
+    - Suggest: `compositor iş parçacığında`
+    - The en-US says "compositor thread". In Turkish, "işlem" means "process", which is a different technical concept. "Thread" is normally "iş parçacığı".
+- `debugger-editor-continue-to-here` — `devtools/client/debugger.ftl` — "Buradan devam et" means "continue from here" rather than "continue to here".
+    - Current: `Buradan devam et`
+    - Source: `accesskey: H label: Continue to here`
+    - Suggest: `Buraya kadar devam et`
+    - The developer comment says execution resumes until it reaches the line. That means continuing up to this line, not starting from it.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Uses the finite verb "oluşturuldu" where a participle is needed, and the label starts lowercase.
+    - Current: `oluşturuldu konumuna git`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `Oluşturulan konuma git`
+    - "oluşturuldu" means "was generated" and cannot modify a noun. The participle "oluşturulan" is needed to say "generated location". The label also starts lowercase, unlike the other labels.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The label starts with a lowercase letter, unlike the other menu labels.
+    - Current: `orijinal konumuna git`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `Orijinal konuma git`
+    - Every other context-menu label starts with a capital letter. The extra possessive in "konumuna" is also unnecessary.
+- `markup-context-menu-select-element` — `devtools/client/inspector.ftl` — The id selector "#{ $id }" is rendered as an ordinal "{ $id }.", so the label reads "select the {id}th element".
+    - Current: `{ $id }. elemanı seç`
+    - Source: `accesskey: m label: Select Element #{ $id }`
+    - Suggest: `#{ $id } elemanını seç`
+    - The en-US label means the element whose id is $id (CSS '#id' notation). In Turkish, a period after a number or variable marks an ordinal, so the label now says 'select the Nth element'. That is a different action from the one the source describes.
 
-### ✅ Fixed since the last run (34)
+### ✅ Fixed since the last run (0)
 
-- `reader-view-enter-button` — `browser/browser/browser.ftl` — `reader-view-enter-button` uses a straight apostrophe
-    - Current: `Okuyucu Görünümü'ne geç`
-    - Source: `aria-label: Enter Reader View`
-    - The tree uses ’ 899 times against 46 straight.
-- `menu-view-enter-readerview` — `browser/browser/menubar.ftl` — `menu-view-enter-readerview` uses a straight apostrophe
-    - Current: `Okuyucu Görünümü'ne geç`
-    - Source: `accesskey: R label: Enter Reader View`
-    - The tree uses ’ 899 times against 46 straight.
-- `policy-DisableSafeMode` — `browser/browser/policies/policies-descriptions.ftl` — `policy-DisableSafeMode` uses a straight apostrophe
-    - Current: `Güvenli kipte yeniden başlatma özelliğini devre dışı bırak. Not: Güvenli kipe girmek için kullanılan Shift tuşu, Windows'ta ancak Grup İlkesi ile devre dışı bırakılabilir.`
-    - Source: `Disable the feature to restart in Safe Mode. Note: the Shift key to enter Safe Mode can only be disabled on Windows using Group Policy.`
-    - The tree uses ’ 899 times against 46 straight.
-- `connection-dns-over-https-url-item-default` — `browser/browser/preferences/connection.ftl` — `connection-dns-over-https-url-item-default` uses a straight apostrophe
-    - Current: `DNS'i HTTPS üzerinden çözümlemek için varsayılan URL'yi kullan`
-    - Source: `label: { $name } (Default) tooltiptext: Use the default URL for resolving DNS over HTTPS`
-    - The tree uses ’ 899 times against 46 straight.
-- `BlockAutoplayWebAudioStartError` — `dom/chrome/dom/dom.properties` — `BlockAutoplayWebAudioStartError` uses a straight apostrophe
-    - Current: `Bir AudioContext'in otomatik başlaması engellendi. AudioContext, sayfadaki bir kullanıcı hareketinden sonra oluşturulmalı veya devam ettirilmelidir.`
-    - Source: `An AudioContext was prevented from starting automatically. It must be created or resumed after a user gesture on the page.`
-    - The tree uses ’ 899 times against 46 straight.
-- `LenientThisWarning` — `dom/chrome/dom/dom.properties` — `LenientThisWarning` uses a straight apostrophe
-    - Current: `“this” nesnesi yanlış olduğundan [LenientThis] içeren özelliğin get veya set'i yok sayılıyor.`
-    - Source: `Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.`
-    - The tree uses ’ 899 times against 46 straight.
-- `ManifestIdIsInvalid` — `dom/chrome/dom/dom.properties` — `ManifestIdIsInvalid` uses a straight apostrophe
-    - Current: `id elemanı geçerli bir URL'ye işaret etmiyor.`
-    - Source: `The id member did not resolve to a valid URL.`
-    - The tree uses ’ 899 times against 46 straight.
-- `MediaEMENoCodecsDeprecatedWarning` — `dom/chrome/dom/dom.properties` — `MediaEMENoCodecsDeprecatedWarning` uses straight double quotes
-    - Current: `contentType olmadan "codecs" ifadesine sahip audioCapabilities ve videoCapabilities içeren MediaKeySystemConfiguration adayını aktarmadan navigator.requestMediaKeySystemAccess() çağrısı gerçekleştirmek (%S adresinde) ar…`
-    - Source: `Calling navigator.requestMediaKeySystemAccess() (at %S) passing a candidate MediaKeySystemConfiguration containing audioCapabilities or videoCapabilities without a contentType with a “codecs” string is deprecated and wi…`
-    - The locale's quote convention is `curly-double` (621 occurrences).
-- `NavigatorGetUserMediaWarning` — `dom/chrome/dom/dom.properties` — `NavigatorGetUserMediaWarning` uses a straight apostrophe
-    - Current: `navigator.mozGetUserMedia'nın yerini navigator.mediaDevices.getUserMedia almıştır`
-    - Source: `navigator.mozGetUserMedia has been replaced by navigator.mediaDevices.getUserMedia`
-    - The tree uses ’ 899 times against 46 straight.
-- `PushMessageBadCryptoError` — `dom/chrome/dom/dom.properties` — `PushMessageBadCryptoError` uses a straight apostrophe
-    - Current: `'%1$S' kapsamının ServiceWorker'ı bir anında ilet mesajını çözemedi. Şifreleme ile ilgili yardım için lütfen https://developer.mozilla.org/docs/Web/API/Push_API/Using_the_Push_API#Encryption adresine bakın.`
-    - Source: `The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. For help with encryption, please see https://developer.mozilla.org/docs/Web/API/Push_API/Using_the_Push_API#Encryption`
-    - The tree uses ’ 899 times against 46 straight.
-- `PushMessageBadSalt` — `dom/chrome/dom/dom.properties` — `PushMessageBadSalt` uses straight double quotes
-    - Current: `‘%1$S’ kapsamı için ServiceWorker bir push iletisini çözmeyi başaramadı. ‘Encryption‘ üst bilgisinde yer alan ‘salt‘ değişkeni base64url olarak kodlanmış (https://tools.ietf.org/html/rfc7515#appendix-C) ve kodlamadan ön…`
-    - Source: `The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. The ‘salt‘ parameter in the ‘Encryption‘ header must be base64url-encoded (https://tools.ietf.org/html/rfc7515#appendix-C), and be at least 16 bytes b…`
-    - The locale's quote convention is `curly-double` (621 occurrences).
-- `PushMessageBadSenderKey` — `dom/chrome/dom/dom.properties` — The suffix apostrophe in “ServiceWorker‘ı” is a left single quote (U+2018) instead of the typographic apostrophe ’ (U+2019).
-    - Current: `ServiceWorker‘ı`
-    - Source: `The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. The ‘dh‘ parameter in the ‘Crypto-Key‘ header must be the app server’s Diffie-Hellman public key, base64url-encoded (https://tools.ietf.org/html/rfc75…`
-    - Suggest: `ServiceWorker’ı`
-    - The locale convention is ’ (U+2019) for the apostrophe before a suffix on a proper noun. The same string already uses ’ correctly in ‘dh’, so the U+2018 here is a slip.
-- `RewriteYouTubeEmbedPathParams` — `dom/chrome/dom/dom.properties` — `RewriteYouTubeEmbedPathParams` uses a straight apostrophe
-    - Current: `Eski tarz YouTube Flash embed (%S) yerine iframe embed (%S) yazılıyor. iframe embed'lerindeki parametreler desteklenmediği için dönüştürüldüler. Mümkünse lütfen sayfayı güncelleyerek embed/object yerine iframe kullanın.`
-    - Source: `Rewriting old-style YouTube Flash embed (%S) to iframe embed (%S). Params were unsupported by iframe embeds and converted. Please update page to use iframe instead of embed/object, if possible.`
-    - The tree uses ’ 899 times against 46 straight.
-- `SVGDeselectAllWarning` — `dom/chrome/dom/dom.properties` — `SVGDeselectAllWarning` uses a straight apostrophe
-    - Current: `SVGSVGElement.deselectAll, Selection API'sindeki işlevle benzer olduğu için kullanımdan kaldırılmıştır.`
-    - Source: `SVGSVGElement.deselectAll is deprecated as it duplicates functionality from the Selection API.`
-    - The tree uses ’ 899 times against 46 straight.
-- `SVGRefLoopWarning` — `dom/chrome/dom/dom.properties` — `SVGRefLoopWarning` uses a straight apostrophe
-    - Current: `%S SVG'si (“%S” kimliğine sahip) bir başvuru döngüsüne sahip.`
-    - Source: `The SVG <%S> with ID “%S” has a reference loop.`
-    - The tree uses ’ 899 times against 46 straight.
-- `ScriptSourceMalformed` — `dom/chrome/dom/dom.properties` — `ScriptSourceMalformed` uses a straight apostrophe
-    - Current: `<script> kaynak URI'sı kusurlu: “%S”.`
-    - Source: `<script> source URI is malformed: “%S”.`
-    - The tree uses ’ 899 times against 46 straight.
-- `TargetPrincipalDoesNotMatch` — `dom/chrome/dom/dom.properties` — `TargetPrincipalDoesNotMatch` uses a straight apostrophe
-    - Current: `'DOMWindow'da 'postMessage' çalıştırılamadı. Sağlanan hedef köken ('%S') alıcının pencere kökeniyle ('%S') eşleşmiyor.`
-    - Source: `Failed to execute ‘postMessage’ on ‘DOMWindow’: The target origin provided (‘%S’) does not match the recipient window’s origin (‘%S’).`
-    - The tree uses ’ 899 times against 46 straight.
-- `PEDisallowedImportRule` — `dom/chrome/layout/css.properties` — `PEDisallowedImportRule` uses straight double quotes
-    - Current: `@import kuralları, "constructed" stil sayfalarında henüz geçerli değildir.`
-    - Source: `@import rules are not yet valid in constructed stylesheets.`
-    - The locale's quote convention is `curly-double` (621 occurrences).
-- `errProcessingInstruction` — `dom/chrome/layout/htmlparser.properties` — `errProcessingInstruction` uses a straight apostrophe
-    - Current: `“<?” görüldü. Olası sebep: HTML içinde XML işleme talimatı girişimi. (XML işleme talimatları HTML'de desteklenmez.)`
-    - Source: `Saw “<?”. Probable cause: Attempt to use an XML processing instruction in HTML. (XML processing instructions are not supported in HTML.)`
-    - The tree uses ’ 899 times against 46 straight.
-- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — A straight apostrophe is used instead of the typographic apostrophe.
-    - Current: `SVG'si`
-    - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
-    - Suggest: `SVG’si`
-    - The locale's convention is the typographic apostrophe ’ (U+2019).
-- `dom-manifest-id-is-invalid` — `dom/dom/manifest.ftl` — Straight apostrophe used instead of the typographic apostrophe required by the locale convention.
-    - Current: `URL'ye`
-    - Source: `The id member did not resolve to a valid URL.`
-    - Suggest: `URL’ye`
-    - tr convention is the typographic apostrophe ’ (U+2019); sibling strings in the same file use “URL’si”.
-- `about-glean-label-for-tag-pings-with-requirements` — `toolkit/toolkit/about/aboutGlean.ftl` — `about-glean-label-for-tag-pings-with-requirements` uses a straight apostrophe
-    - Current: `Ping'lerinizi daha sonra tanıyabilmeniz için akılda kalıcı bir hata ayıklama etiketi <span>(en fazla 20 karakter; yalnızca harf, rakam ve “-”)</span> belirleyin.`
-    - Source: `Set a memorable debug tag <span>(20 characters or fewer, alphanumerics and - only)</span> so you can recognize your pings later.`
-    - The tree uses ’ 899 times against 46 straight.
-- `profiles-opendir` — `toolkit/toolkit/about/aboutProfiles.ftl` — `profiles-opendir` uses a straight apostrophe
-    - Current: `{$sel_1 ->} [macos] Finder'da göster [windows] Klasörü aç [other] Dizini aç`
-    - Source: `{$sel_1 ->} [macos] Show in Finder [windows] Open Folder [other] Open Directory`
-    - The tree uses ’ 899 times against 46 straight.
-- `show-dir-label` — `toolkit/toolkit/about/aboutSupport.ftl` — `show-dir-label` uses a straight apostrophe
-    - Current: `{$sel_1 ->} [macos] Finder'da göster [windows] Klasörü aç [other] Dizini aç`
-    - Source: `{$sel_1 ->} [macos] Show in Finder [windows] Open Folder [other] Open Directory`
-    - The tree uses ’ 899 times against 46 straight.
-- `reader-view-enter-button` — `browser/browser/browser.ftl` — reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…
-    - Source: `aria-label: Enter Reader View`
-- `menu-view-enter-readerview` — `browser/browser/menubar.ftl` — reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…
-    - Source: `accesskey: R label: Enter Reader View`
-- `mr2022-onboarding-pin-primary-button-label` — `browser/browser/newtab/onboarding.ftl` — set-password-reminder (security/…/pippki.ftl), protections-vpn-header-content-subscribed (browser/protections.ftl), permissions-block-popups-exceptions-button4.description (browser/preferences/preferences.ftl), mr2022-onboarding-pin-primary-button-label [macos variant] (browser/newtab/onboarding.ftl), profiles-delete-profile-confirm (toolkit/about/aboutProfiles.ftl), rights-webservices-term-3, ri…
-    - Source: `{$sel_1 ->} [macos] Keep { -brand-short-name } in Dock [other] Pin { -brand-short-name } to taskbar`
-- `policy-DisableSafeMode` — `browser/browser/policies/policies-descriptions.ftl` — reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…
-    - Source: `Disable the feature to restart in Safe Mode. Note: the Shift key to enter Safe Mode can only be disabled on Windows using Group Policy.`
-- `connection-dns-over-https-url-item-default` — `browser/browser/preferences/connection.ftl` — reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…
-    - Source: `label: { $name } (Default) tooltiptext: Use the default URL for resolving DNS over HTTPS`
-- `permissions-block-popups-exceptions-button4` — `browser/browser/preferences/preferences.ftl` — set-password-reminder (security/…/pippki.ftl), protections-vpn-header-content-subscribed (browser/protections.ftl), permissions-block-popups-exceptions-button4.description (browser/preferences/preferences.ftl), mr2022-onboarding-pin-primary-button-label [macos variant] (browser/newtab/onboarding.ftl), profiles-delete-profile-confirm (toolkit/about/aboutProfiles.ftl), rights-webservices-term-3, ri…
-    - Source: `accesskey: E description: Add websites that can open pop-ups and use third-party redirects. label: Manage exceptions searchkeywords: popups`
-- `profiles-opendir` — `toolkit/toolkit/about/aboutProfiles.ftl` — reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…
-    - Source: `{$sel_1 ->} [macos] Show in Finder [windows] Open Folder [other] Open Directory`
-- `show-dir-label` — `toolkit/toolkit/about/aboutSupport.ftl` — reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…
-    - Source: `{$sel_1 ->} [macos] Show in Finder [windows] Open Folder [other] Open Directory`
-- `about-webrtc-save-page-dialog-title` — `toolkit/toolkit/about/aboutWebrtc.ftl` — reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…
-    - Source: `save about:webrtc as`
-- `experimental-features-media-jxl-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — reader-view-enter-button.aria-label (browser/browser.ftl), menu-view-enter-readerview.label (browser/menubar.ftl), connection-dns-over-https-url-item-default.tooltiptext (browser/preferences/connection.ftl), policy-DisableSafeMode, policy-FirefoxHome2 (browser/policies/policies-descriptions.ftl), about-glean-label-for-tag-pings-with-requirements (toolkit/about/aboutGlean.ftl), profiles-opendir (t…
-    - Source: `With this feature enabled, { -brand-short-name } supports the JPEG XL (JXL) format. This is an enhanced image file format that supports lossless transition from traditional JPEG files. See <a data-l10n-name="bugzilla">b…`
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -175,9 +73,12 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (1)
 
-_Nothing retired._
+- `credit-card-label-with-security-code-2` — `toolkit/toolkit/payments/payments.ftl` — The aria-label puts the variables in the wrong order, so it reads as the card being saved rather than its security code.
+    - Current: `{ $securityCode }, { $ariaLabel } kaydedildi`
+    - Suggest: `{ $ariaLabel }, { $securityCode } kaydedildi`
+    - en-US reads '{ $ariaLabel }, { $securityCode } saved': the card description, then the note that the security code is saved. The reordered Turkish attaches 'kaydedildi' to the card description, which changes what the screen reader says was saved.
 
 ---
 
@@ -185,9 +86,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,491 |
-| Missing strings | 0 |
+| Files | 352 |
+| Strings | 17,807 |
+| Missing strings | 113 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -204,7 +105,22 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**113 strings** are not translated yet, concentrated in:
+
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
+- `browser/browser/preferences/preferences.ftl` — 18
+- `browser/browser/newtab/onboarding.ftl` — 12
+- `toolkit/toolkit/about/certviewer.ftl` — 11
+- `browser/browser/newtab/newtab.ftl` — 6
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
+- `browser/browser/ipProtection.ftl` — 4
+- `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
+- `browser/browser/appmenu.ftl` — 2
+- `browser/browser/browserContext.ftl` — 2
+- `browser/browser/originControls.ftl` — 2
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -212,10 +128,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 643, `curly-single` 162, `straight-double` 25 | **curly-double** |
-| apostrophe | `typographic` 951, `straight` 26 | **typographic** |
-| ellipsis | `char` 411 | **char** |
-| dash | `em` 46, `en` 2 | **em** |
+| quotes | `curly-double` 644, `curly-single` 162, `straight-double` 25 | **curly-double** |
+| apostrophe | `typographic` 962, `straight` 26 | **typographic** |
+| ellipsis | `char` 418 | **char** |
+| dash | `em` 51, `en` 2 | **em** |
 | nbsp | `total` 6, `before-punctuation` 2, `space-before-punctuation` 5 | _mixed_ |
 | register | `informal` 2, `formal` 48 | **formal** |
 
@@ -227,7 +143,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (153)
+## 3. Open findings (160)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -247,9 +163,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 3 |
-| 2 | Wrong content (says something other than the English) | 72 |
-| 3 | Degraded language (grammar, spelling, terminology) | 74 |
-| 4 | Cosmetic (typography, spacing) | 4 |
+| 2 | Wrong content (says something other than the English) | 74 |
+| 3 | Degraded language (grammar, spelling, terminology) | 78 |
+| 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -430,11 +346,26 @@ _Also listed under their own category below._
     - Source: `Could not find symbol:{   }`
     - Suggest: `Sembol bulunamadı:`
     - In this installer error, 'symbol' is an exported function or symbol in a DLL. “Simge” means icon or graphic symbol, which is the wrong concept. The technical term is “sembol”.
+- `animation-inspector-running-on-compositor` — `devtools/client/animation-inspector.ftl` — "compositor thread" is rendered as "compositor işleminde" (compositor process) instead of thread.
+    - Current: `compositor işleminde`
+    - Source: `This animation is running on compositor thread`
+    - Suggest: `compositor iş parçacığında`
+    - The en-US says "compositor thread". In Turkish, "işlem" means "process", which is a different technical concept. "Thread" is normally "iş parçacığı".
+- `debugger-editor-continue-to-here` — `devtools/client/debugger.ftl` — "Buradan devam et" means "continue from here" rather than "continue to here".
+    - Current: `Buradan devam et`
+    - Source: `accesskey: H label: Continue to here`
+    - Suggest: `Buraya kadar devam et`
+    - The developer comment says execution resumes until it reaches the line. That means continuing up to this line, not starting from it.
 - `inspector-emulation-panel-reduced-motion-no-preference` — `devtools/client/inspector.ftl` — The aria-label says "do not specify any preference" instead of "Enable no preference for reduced motion emulation", dropping the "enable" action.
     - Current: `Daha az hareket öykünümü için herhangi bir tercih belirtme`
     - Source: `(value): No preference aria-label: Enable no preference for reduced motion emulation`
     - Suggest: `Azaltılmış hareket öykünümü için “tercih yok” seçeneğini etkinleştir`
     - en-US is "Enable no preference for reduced motion emulation"; the Turkish renders it as a negative imperative ("do not specify a preference") and omits "Enable". It also uses "Daha az hareket" whereas the sibling strings consistently use "Azaltılmış hareket".
+- `markup-context-menu-select-element` — `devtools/client/inspector.ftl` — The id selector "#{ $id }" is rendered as an ordinal "{ $id }.", so the label reads "select the {id}th element".
+    - Current: `{ $id }. elemanı seç`
+    - Source: `accesskey: m label: Select Element #{ $id }`
+    - Suggest: `#{ $id } elemanını seç`
+    - The en-US label means the element whose id is $id (CSS '#id' notation). In Turkish, a period after a number or variable marks an ordinal, so the label now says 'select the Nth element'. That is a different action from the one the source describes.
 - `webconsole-message-render-error` — `devtools/shared/webconsole.ftl` — The instruction to put the message metadata in the bug description comes out as "with the metadata that is in the description".
     - Current: `Açıklamadaki meta verileriyle birlikte`
     - Source: `[DEVTOOLS ERROR] We’re sorry, we couldn’t render the message. This shouldn’t have happened - please file a bug at { $url } with the message metadata in the description.`
@@ -519,21 +450,7 @@ _Also listed under their own category below._
     - Source: `copied content`
     - Suggest: `kopyalanan içerik`
     - The en-US is a noun phrase describing the operation type, not a statement that copying happened.
-- `csp-error-illegal-protocol` — `toolkit/toolkit/global/cspErrors.ftl` — the colon belongs to { $scheme }: "yasaklı bir { $scheme } içeriyor: protokol kaynağı" → "yasaklı bir { $scheme }: protokol kaynağı içeriyor".
-    - Current: `{ $scheme }`
-    - Source: `‘{ $directive }’ directive contains a forbidden { $scheme }: protocol source`
-    - Suggest: `"yasaklı bir { $scheme }: protokol kaynağı içeriyor".`
-- `narrate-rate-input` — `toolkit/toolkit/global/narrate.ftl` — The lower bound of the narration speed range is -10 instead of -100.
-    - Current: `-10 ile 100 arasında`
-    - Source: `aria-label: Choose a narration speed from -100 to 100, where 0 is the default speed. title: Speed`
-    - Suggest: `-100 ile 100 arasında`
-    - The en-US says the range is -100 to 100. The Turkish tells users the minimum is -10, which is the wrong value.
-- `theme-picker-dusk` — `toolkit/toolkit/global/theme-picker.ftl` — "Dusk" (just after sunset) is translated as "Şafak" (dawn), the opposite time of day.
-    - Current: `Şafak`
-    - Source: `label: Dusk`
-    - Suggest: `Alacakaranlık`
-    - The developer comment says the name refers to the sky just after sunset; "Şafak" means dawn/daybreak.
-- _…and 13 more; see `state/` for the full list._
+- _…and 15 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -572,6 +489,16 @@ _Also listed under their own category below._
     - Source: `Select the Start Menu folder in which you would like to create the program’s shortcuts. You can also enter a name to create a new folder.`
     - Suggest: `Yeni bir klasör oluşturmak`
     - The source says “enter a name to create a new folder”. In Turkish, “oluşturmak” takes a direct object, so the correct form is “bir klasör oluşturmak”. The dative “klasöre oluşturmak” is ungrammatical.
+- `animation-inspector-tooltip-fill` — `devtools/client/animation-inspector.ftl` — The tooltip label "Fill" is given as the command "Doldur" instead of the noun "Dolgu".
+    - Current: `Doldur: { $fill }`
+    - Source: `Fill: { $fill }`
+    - Suggest: `Dolgu: { $fill }`
+    - The label names the CSS fill mode (e.g. forwards), like the nearby labels Süre and Gecikme. "Doldur" is a command meaning "fill!", not a property name.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Uses the finite verb "oluşturuldu" where a participle is needed, and the label starts lowercase.
+    - Current: `oluşturuldu konumuna git`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `Oluşturulan konuma git`
+    - "oluşturuldu" means "was generated" and cannot modify a noun. The participle "oluşturulan" is needed to say "generated location". The label also starts lowercase, unlike the other labels.
 - `whypaused-breakpoint` — `devtools/shared/debugger-paused-reasons.ftl` — the identical en pattern "Paused on X" takes three different verb forms in one file.
     - Source: `Paused on breakpoint`
 - `whypaused-event-breakpoint` — `devtools/shared/debugger-paused-reasons.ftl` — the identical en pattern "Paused on X" takes three different verb forms in one file.
@@ -588,6 +515,11 @@ _Also listed under their own category below._
     - Source: `Debug`
     - Suggest: `Hata ayıklama`
     - This label names a message level, alongside the nouns Hata, Uyarı, Bilgi and Kayıt. "Hata ayıkla" is a command ("debug!"), so it doesn't fit as a level name. The noun form "Hata ayıklama" does.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description is given as the command "vurgula" ("highlight!") instead of a noun.
+    - Current: `vurgula`
+    - Source: `highlight`
+    - Suggest: `vurgu`
+    - The developer comment says this names the role of the HTML mark element, so it needs a noun like the other roles (ipucu, ayraç, özet). "vurgula" is the command form of the verb.
 - `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The verb "durdurabilir" (can stop, transitive) is misspelled as "durabilir" (can stand still / come to a stop), so the sentence is ungrammatical.
     - Current: `Betiği şimdi durabilir`
     - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
@@ -623,6 +555,11 @@ _Also listed under their own category below._
     - Source: `label: Delete some or all data tooltiptext: Delete some or all of your browsing data`
     - Suggest: `Gezinti verilerinizin`
     - en-US 'of your browsing data'; the locale's form of address is formal siz, so the possessive should be -iniz.
+- `toolbar-button-history-without-shortcut` — `browser/browser/browser.ftl` — Tooltip says “show my history” instead of the formal “show your history”.
+    - Current: `Geçmişimi göster`
+    - Source: `label: History tooltiptext: Show your history`
+    - Suggest: `Geçmişinizi göster`
+    - en-US “Show your history” addresses the user; the locale’s established register is formal siz, so the possessive should be -inizi, not first-person -imi.
 - `toolbar-button-stop-reload-2` — `browser/browser/browserContext.ftl` — "Reload" is rendered as "Tazele" instead of the established Turkish term "Yeniden yükle".
     - Current: `title: Tazele`
     - Source: `title: Reload`
@@ -769,18 +706,23 @@ _Also listed under their own category below._
 
 ### E. Typography, punctuation & spacing
 
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The label starts with a lowercase letter, unlike the other menu labels.
+    - Current: `orijinal konumuna git`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `Orijinal konuma git`
+    - Every other context-menu label starts with a capital letter. The extra possessive in "konumuna" is also unnecessary.
 - `BadOpaqueRedirectInterceptionWithURL` — `dom/chrome/dom/dom.properties` — `BadOpaqueRedirectInterceptionWithURL` uses a straight apostrophe
     - Current: `'%S' yüklenemedi. Bir ServiceWorker, navigasyon dışı bir FetchEvent'i işlerken FetchEvent.respondWith()'e bir opaqueredirect Response aktardı.`
     - Source: `Failed to load ‘%S’. A ServiceWorker passed an opaqueredirect Response to FetchEvent.respondWith() while handling a non-navigation FetchEvent.`
-    - The tree uses ’ 951 times against 26 straight.
+    - The tree uses ’ 962 times against 26 straight.
 - `InterceptedErrorResponseWithURL` — `dom/chrome/dom/dom.properties` — `InterceptedErrorResponseWithURL` uses a straight apostrophe
     - Current: `'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()'e bir Error Response aktardı. Bu genellikle ServiceWorker'ın geçersiz bir fetch() çağrısı yaptığını gösterir.`
     - Source: `Failed to load ‘%S’. A ServiceWorker passed an Error Response to FetchEvent.respondWith(). This typically means the ServiceWorker performed an invalid fetch() call.`
-    - The tree uses ’ 951 times against 26 straight.
+    - The tree uses ’ 962 times against 26 straight.
 - `InterceptedUsedResponseWithURL` — `dom/chrome/dom/dom.properties` — `InterceptedUsedResponseWithURL` uses a straight apostrophe
     - Current: `'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()'e kullanılmış bir Response aktardı. Bir Response'un gövdesi yalnızca bir kez okunabilir. Gövdeye birden fazla kez ulaşmak için Response.clone() kullanın.`
     - Source: `Failed to load ‘%S’. A ServiceWorker passed a used Response to FetchEvent.respondWith(). The body of a Response may only be read once. Use Response.clone() to access the body multiple times.`
-    - The tree uses ’ 951 times against 26 straight.
+    - The tree uses ’ 962 times against 26 straight.
 - `PushMessageBadCryptoError` — `dom/chrome/dom/dom.properties` — Straight apostrophes are used around the scope placeholder instead of the typographic single quotes used in the source and the sibling strings.
     - Current: `'%1$S'`
     - Source: `The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. For help with encryption, please see https://developer.mozilla.org/docs/Web/API/Push_API/Using_the_Push_API#Encryption`

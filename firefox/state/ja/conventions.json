@@ -1,23 +1,23 @@
 {
  "_meta": {
   "locale": "ja",
-  "prose_chunks": 18335,
-  "strings": 17491
+  "prose_chunks": 18651,
+  "strings": 17788
  },
  "apostrophe": {
   "straight": 11,
   "typographic": 259
  },
  "dash": {
-  "em": 57,
+  "em": 62,
   "en": 1
  },
  "ellipsis": {
-  "ascii": 411,
+  "ascii": 418,
   "char": 0
  },
  "fullwidth": {
-  "punctuation": 5451
+  "punctuation": 5459
  },
  "inverted_marks": {
   "open-exclamation": 0,
@@ -31,7 +31,7 @@
  },
  "quotes": {
   "corner": 5,
-  "curly-double": 464,
+  "curly-double": 467,
   "curly-single": 182,
   "straight-double": 120
  }

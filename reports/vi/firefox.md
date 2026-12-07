@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 17,111 |
+| **Strings reviewed this run** | 464 of 17,494 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,452 @@ Also for vi: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (28)
 
-_No new findings._
+- `main-context-menu-copy-selection` — `browser/browser/browserContext.ftl` — Misspelling: "Sao phép" instead of "Sao chép" (copy).
+    - Current: `Sao phép phần đã chọn`
+    - Source: `accesskey: C label: Copy Selection`
+    - Suggest: `Sao chép phần đã chọn`
+    - The Vietnamese word for "copy" is "sao chép", as used elsewhere (e.g. "Sao chép liên kết"); "sao phép" is a typo.
+- `main-context-menu-forward-without-shortcut` — `browser/browser/browserContext.ftl` — Misspelling: "Tiếc tục" should be "Tiếp tục".
+    - Current: `Tiếc tục`
+    - Source: `aria-label: Forward tooltiptext: Go forward one page`
+    - Suggest: `Tiếp tục`
+    - "Tiếc" means "regret"; the intended word is "Tiếp tục" (continue/forward). The typo is exposed via the aria-label to screen readers.
+- `customkeys-split-view-add-split-view` — `browser/browser/customkeys.ftl` — The verb "Add" is dropped, so the command reads as just the mode name.
+    - Current: `Chế độ chia cửa sổ`
+    - Source: `Add Split View`
+    - Suggest: `Thêm chế độ chia cửa sổ`
+    - en-US "Add Split View" names an action. The translation is identical to the category heading "Split View" and leaves out the action.
+- `containers-delete-alert-history-kept` — `browser/browser/preferences/preferences.ftl` — The Vietnamese says the history is kept "outside the other containers" rather than outside any container.
+    - Current: `bên ngoài các ngăn chứa khác`
+    - Source: `Browsing history from this container will be kept outside of containers unless you choose to delete it.`
+    - Suggest: `bên ngoài mọi ngăn chứa`
+    - The en-US says "outside of containers". The developer comment says the history is moved outside of any container. Adding "khác" ("other") changes this: it suggests the history stays in some container-related place, just not the other containers.
+- `a11y-landmark-navigation` — `dom/dom/accessible.ftl` — The navigation landmark is rendered as "duyệt" (browse) instead of "điều hướng" (navigation).
+    - Current: `duyệt`
+    - Source: `navigation`
+    - Suggest: `điều hướng`
+    - The ARIA navigation landmark marks a navigation section. "duyệt" means to browse or view, which names a different concept.
+- `a11y-role-marquee` — `dom/dom/accessible.ftl` — "Marquee" is rendered as "vùng đánh dấu" (marked area) instead of a scrolling-text region.
+    - Current: `vùng đánh dấu`
+    - Source: `marquee`
+    - Suggest: `vùng chữ chạy`
+    - An ARIA marquee is a live region of scrolling, non-essential text like a ticker. "vùng đánh dấu" means a highlighted or marked area, likely confused with marquee selection.
+- `ConnectionAllowlistReportOnlyRedirectBlocked` — `dom/chrome/security/security.properties` — "redirect of %1$S" is rendered as "redirect to %1$S", so the URI reads as the destination.
+    - Current: `việc chuyển hướng đến %1$S`
+    - Source: `Connection-Allowlist: (Report-Only policy) The page’s settings would block a redirect of %1$S.`
+    - Suggest: `việc chuyển hướng của %1$S`
+    - The developer comment says %1$S is the URI of the resource that was redirected, not the target. The sibling string ConnectionAllowlistRedirectBlocked correctly uses "của".
+- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — "intercepted" is translated as "bị chặn" (blocked) instead of intercepted.
+    - Current: `đang bị chặn bởi proxy TLS`
+    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
+    - Suggest: `đang bị chặn bắt bởi proxy TLS`
+    - The en-US says a TLS proxy is intercepting the connection (MITM). "bị chặn" tells the user the connection is blocked, which is a different fact.
+- `RequestStorageAccessPermissionsPolicy` — `dom/chrome/dom/dom.properties` — "storage-access" was translated even though the localization note says not to.
+    - Current: `tính năng truy cập bộ nhớ`
+    - Source: `document.requestStorageAccess() may not be called where the storage-access feature is blocked by the Permissions Policy.`
+    - Suggest: `tính năng storage-access`
+    - The localization note says explicitly: Do not translate ... storage-access. It is the name of the Permissions Policy feature.
+- `CompositorAnimationWarningMaybeAnchorOrAncestorOf` — `dom/chrome/layout/layout_errors.properties` — "animations", "potential anchor" and "ancestors" are left in English inside the Vietnamese sentence.
+    - Current: `Không thể chạy animations của potential anchor và các ancestors của nó trên compositor`
+    - Source: `Animations of a potential anchor and their ancestors cannot be run on the compositor`
+    - Suggest: `Không thể chạy hiệu ứng chuyển động của phần tử neo tiềm năng và các phần tử tổ tiên của nó trên compositor`
+    - These are ordinary descriptive words, not identifiers. Leaving them in English produces a mixed-language sentence that is hard to read.
+- `CSPROInlineStyleViolation2` — `dom/chrome/security/csp.properties` — "block X from being applied" is rendered as "chặn X không được áp dụng", a confusing double negative.
+    - Current: `sẽ chặn một inline style (%2$S) không được áp dụng`
+    - Source: `(Report-Only policy) The page’s settings would block an inline style (%2$S) from being applied because it violates the following directive: “%1$S”. Consider using a hash ('sha256-%3$S', requires 'unsafe-hashes' for styl…`
+    - Suggest: `sẽ chặn việc áp dụng một inline style (%2$S)`
+    - "chặn … không được áp dụng" literally reads as blocking it from not being applied. The sibling CSP strings use the clearer "chặn việc …" construction.
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" is rendered as "end the delay" rather than "the delay at the end".
+    - Current: `Kết thúc độ trễ`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `Độ trễ kết thúc`
+    - In CSS animation terms, end delay is a delay that comes after the animation. "Kết thúc độ trễ" reads as an instruction to end the delay.
+- `animation-inspector-running-on-compositor` — `devtools/client/animation-inspector.ftl` — "Thread" is translated as "chủ đề" (topic/theme) instead of an execution thread.
+    - Current: `chủ đề tổng hợp`
+    - Source: `This animation is running on compositor thread`
+    - Suggest: `luồng tổng hợp`
+    - "Compositor thread" is a processing thread. In Vietnamese a thread is "luồng"; "chủ đề" means a subject or theme.
+- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "animation code snippet", which doesn't match the sibling string "Hiệu ứng Script".
+    - Current: `Đoạn mã hoạt hình`
+    - Source: `Script Animation`
+    - Suggest: `Hiệu ứng Script`
+    - The source means an animation created by a script, not a piece of code. The sibling string animation-inspector-script-animation-name uses "Hiệu ứng Script".
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Hiệu ứng CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Hiệu ứng CSS`
+    - The source uses an em dash, and the em dash is the vi house dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Chuyển hình CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Chuyển hình CSS`
+    - The source uses an em dash, and the em dash is the vi house dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Hiệu ứng Script`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Hiệu ứng Script`
+    - The source uses an em dash, and the em dash is the vi house dash.
+- `animation-inspector-tooltip-iteration-start` — `devtools/client/animation-inspector.ftl` — The space before the opening parenthesis is missing.
+    - Current: `{ $iterationStart }({ $time })`
+    - Source: `Iteration start: { $iterationStart } ({ $time })`
+    - Suggest: `{ $iterationStart } ({ $time })`
+    - The source has a space between the value and the parenthesis. Without it, the number runs into the bracket in the visible text.
+- `debugger-breakpoint-remove-all` — `devtools/client/debugger.ftl` — "tất cả" is misspelled as "tắt cả".
+    - Current: `Xóa tắt cả`
+    - Source: `accesskey: a label: Remove all`
+    - Suggest: `Xóa tất cả`
+    - "All" is "tất cả". "Tắt" means "turn off", so it is wrong here. Other strings in this batch spell it correctly, e.g. "Kích hoạt tất cả".
+- `debugger-editor-continue-to-here` — `devtools/client/debugger.ftl` — "Continue to here" is translated as "continue from here", which is the wrong direction.
+    - Current: `Tiếp tục từ đây`
+    - Source: `accesskey: H label: Continue to here`
+    - Suggest: `Tiếp tục đến đây`
+    - The developer comment says to "Resume execution until it reaches the line". "Từ đây" means "from here", not "until here".
+- `markup-context-menu-copy-attribute-value` — `devtools/client/inspector.ftl` — The word "Value" is missing, so the label says it copies the attribute rather than the attribute's value.
+    - Current: `Sao chép thuộc tính “{ $value }”`
+    - Source: `accesskey: V label: Copy Attribute Value “{ $value }”`
+    - Suggest: `Sao chép giá trị thuộc tính “{ $value }”`
+    - en-US is 'Copy Attribute Value'. The command copies the value, and the translation leaves out 'giá trị' (value).
+- `markup-context-menu-edit-attribute` — `devtools/client/inspector.ftl` — Uses straight double quotes where the locale uses curly quotes.
+    - Current: `"{ $name }"`
+    - Source: `accesskey: E label: Edit Attribute “{ $name }”`
+    - Suggest: `“{ $name }”`
+    - The source and the vi convention both use curly double quotes.
+- `markup-context-menu-remove-attribute` — `devtools/client/inspector.ftl` — Uses straight double quotes where the locale uses curly quotes.
+    - Current: `"{ $name }"`
+    - Source: `accesskey: R label: Remove Attribute “{ $name }”`
+    - Suggest: `“{ $name }”`
+    - The source and the vi convention both use curly double quotes.
+- `network-request-list-copy-request-headers` — `devtools/client/netmonitor.ftl` — The modifier comes before the noun, so it reads as 'request for a header' instead of 'request headers'.
+    - Current: `yêu cầu header`
+    - Source: `accesskey: q label: Copy Request Headers`
+    - Suggest: `header yêu cầu`
+    - In Vietnamese the modifier follows the noun. 'Request headers' should be 'header yêu cầu'.
+- `network-request-list-copy-response-headers` — `devtools/client/netmonitor.ftl` — The modifier comes before the noun, so it reads as 'response for a header' instead of 'response headers'.
+    - Current: `phản hồi header`
+    - Source: `accesskey: n label: Copy Response Headers`
+    - Suggest: `header phản hồi`
+    - In Vietnamese the modifier follows the noun. 'Response headers' should be 'header phản hồi'.
+- `AttributeParsingErrorNoTag` — `dom/chrome/mathml/mathml.properties` — Straight single quotes are used around the placeholders instead of the curly quotes used in the sibling string and across the locale.
+    - Current: `'%1$S' cho thuộc tính '%2$S'`
+    - Source: `Error in parsing the value ‘%1$S’ for ‘%2$S’ attribute.  Attribute ignored.`
+    - Suggest: `‘%1$S’ cho thuộc tính ‘%2$S’`
+    - The en-US source and the companion string AttributeParsingError both use ‘…’, and the locale convention is typographic quotes.
+- `accessibility.text.label.issue.glyph` — `devtools/shared/accessibility.properties` — "elements" is rendered as "yếu tố" (factor) instead of the established markup term "phần tử".
+    - Current: `các yếu tố “mglyph”`
+    - Source: `Use “alt” attribute to label “mglyph” elements.`
+    - Suggest: `các phần tử “mglyph”`
+    - In markup, "element" is translated as "phần tử" throughout the locale (e.g. "phần tử meta" in csp.properties). "yếu tố" means factor or component, which is the wrong term for a MathML element.
+- `experimental-features-newtab-widget-lists-and-timer-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — "packing lists" is translated literally as "danh sách đóng gói" (a packaging list) instead of a list of things to pack.
+    - Current: `danh sách đóng gói`
+    - Source: `Keep your to-do list top-of-mind when you open a new tab. From packing lists to shopping lists, make your plans in { -brand-product-name }. Set a timer to keep you focused, nudge you to stay on track, or remind you to r…`
+    - Suggest: `danh sách đồ cần mang theo`
+    - In the source, "packing lists" means lists of items to pack for a trip. "đóng gói" means packaging or wrapping goods, so the phrase reads as a packaging or shipping list.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (64)
 
-_Nothing was fixed._
+- `default-browser-agent-task-description` — `browser/browser/backgroundtasks/defaultagent.ftl` — There is a stray space before the final period.
+    - Current: `{ -brand-short-name } .`
+    - Source: `The Default Browser Agent task checks when the default changes from { -brand-short-name } to another browser. If the change happens under suspicious circumstances, it will prompt users to change back to { -brand-short-n…`
+    - Suggest: `{ -brand-short-name }.`
+    - Vietnamese does not put a space before a period. The space appears in the text the user reads.
+- `customkeys-history-reopen-tab-current-window` — `browser/browser/customkeys.ftl` — A trailing full stop was added to a shortcut label that has none in the source.
+    - Current: `Mở lại thẻ đã đóng gần nhất của cửa sổ hiện tại.`
+    - Source: `Reopen Last Closed Tab of the Current Window`
+    - Suggest: `Mở lại thẻ đã đóng gần nhất của cửa sổ hiện tại`
+    - The en-US label has no final punctuation, and none of the other shortcut labels end with a period.
+- `genai-more-actions-all-off-notice` — `browser/browser/genai.ftl` — A literal ">" was added after the chevron span, so the path shows two separators.
+    - Current: `<span data-l10n-name="chevron"></span> > Thẻ và duyệt web`
+    - Source: `You won’t see this menu when you select text. Visit Settings <span data-l10n-name="chevron"></span> Tabs and browsing to show it again.`
+    - Suggest: `<span data-l10n-name="chevron"></span> Thẻ và duyệt web`
+    - The developer comment says the span is a chevron shown in place of a ">" character, so the added ">" makes the separator appear twice.
+- `migration-chrome-windows-password-import-step3` — `browser/browser/migrationWizard.ftl` — `migration-chrome-windows-password-import-step3` quotes “Tải tệp xuống” but the string it names, `downloadFile.label`, reads “Tải tập tin”
+    - Current: `Chọn “Tải tệp xuống” và lưu vào thiết bị của bạn.`
+    - Source: `Choose “Download file” and save it to your device.`
+    - Suggest: `Tải tập tin`
+    - In the source this string quotes “Download file”, which is exactly the value of `downloadFile.label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `ask-on-close-multiple-tabs-pbmode` — `browser/browser/preferences/preferences.ftl` — "Private windows" is rendered as "cửa sổ ẩn danh" instead of the term used everywhere else, "cửa sổ riêng tư".
+    - Current: `cửa sổ ẩn danh`
+    - Source: `accesskey: v label: Ask before closing multiple tabs in private windows`
+    - Suggest: `cửa sổ riêng tư`
+    - Every other Private Window string in this batch (window lock, preferences, places) uses "cửa sổ riêng tư". "Ẩn danh" (anonymous/incognito) is a different term and makes the feature name inconsistent in the same settings surface.
+- `ask-on-close-multiple-tabs-pbmode` — `browser/browser/preferences/preferences.ftl` — Invisible zero-width characters appear between "Hỏi" and "trước".
+    - Current: `Hỏi ​​trước`
+    - Source: `accesskey: v label: Ask before closing multiple tabs in private windows`
+    - Suggest: `Hỏi trước`
+    - The label contains stray zero-width spaces after "Hỏi ". They can affect search and text selection and should be removed.
+- `item-cookies-site-data-description2` — `browser/browser/sanitize.ftl` — This item description ends with a full stop that the source and the other descriptions in the dialog don't have.
+    - Current: `có thể xoá giỏ hàng.`
+    - Source: `Signs you out and may clear shopping carts`
+    - Suggest: `có thể xoá giỏ hàng`
+    - The en-US description has no final punctuation, and the other descriptions in this dialog (e.g. "Giúp trang web tải nhanh hơn") don't end with a period either.
+- `sidebar-pins-promo-text` — `browser/browser/sidebar.ftl` — The English word 'tab' is left in, although the locale always uses 'thẻ'.
+    - Current: `Kéo các tab quan trọng vào đây`
+    - Source: `Drag important tabs here to keep them within reach`
+    - Suggest: `Kéo các thẻ quan trọng vào đây`
+    - 'Thẻ' is used for tab throughout this file and the tree.
+- `tabbrowser-confirm-close-all-duplicate-tabs-text` — `browser/browser/tabbrowser.ftl` — No space after the full stop between the two sentences.
+    - Current: `trong cửa sổ này.Thẻ hoạt động`
+    - Source: `We’ll close duplicate tabs in this window. The last active tab will stay open.`
+    - Suggest: `trong cửa sổ này. Thẻ hoạt động`
+    - Users see this as visible text, and the sentences run together.
+- `styleeditor-no-stylesheet-tip` — `devtools/client/styleeditor.ftl` — A space is missing before the link text
+    - Current: `thích<a`
+    - Source: `Perhaps you’d like to <a data-l10n-name="append-new-stylesheet">append a new style sheet</a>?`
+    - Suggest: `thích <a`
+    - The words 'thích' and 'gắn' run together in the visible text.
+- `accessibility.text.label.issue.glyph` — `devtools/shared/accessibility.properties` — The element name mglyph is misspelled
+    - Current: `mglylyph`
+    - Source: `Use “alt” attribute to label “mglyph” elements.`
+    - Suggest: `mglyph`
+    - This is a code identifier for the MathML element, and it must match exactly.
+- `webconsole-commands-usage-block` — `devtools/shared/webconsole-commands.ftl` — The argument identifier URL_STRING is altered to URLSTRING
+    - Current: `tham số URLSTRING`
+    - Source: `:block URL_STRING  Start blocking network requests    It accepts only one URL_STRING argument, an unquoted string which will be used to block all requests whose URL includes this string.   Use :unblock or the Network Mo…`
+    - Suggest: `tham số URL_STRING`
+    - The usage line above shows ':block URL_STRING', so the identifier in the description should match it exactly.
+- `FullscreenDeniedContainerNotAllowed` — `dom/chrome/dom/dom.properties` — "The document's containing elements" is translated as "một trang" (a page).
+    - Current: `có ít nhất một trang không phải là iframe`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `có ít nhất một phần tử chứa tài liệu không phải là iframe`
+    - The source is about the elements that contain the document, not a page.
+- `FullscreenDeniedContainerNotAllowed` — `dom/chrome/dom/dom.properties` — Straight double quotes are used where the locale uses curly quotes.
+    - Current: `"allowfullscreen"`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `“allowfullscreen”`
+    - The source and the locale convention both use curly double quotes.
+- `MediaLoadUnsupportedMimeType` — `dom/chrome/dom/dom.properties` — The translation says the server doesn't support the Content-Type, but it is the browser that doesn't support the type the server sent.
+    - Current: `Máy chủ không hỗ trợ HTTP "Content-Type" của "%1$S".`
+    - Source: `HTTP “Content-Type” of “%1$S” is not supported. Load of media resource %2$S failed.`
+    - Suggest: `HTTP “Content-Type” “%1$S” không được hỗ trợ.`
+    - Per the developer comment, %1$S is the MIME type the web server sends. en-US says that type is not supported (by the browser). The translation puts the lack of support on the server.
+- `MediaLoadUnsupportedMimeType` — `dom/chrome/dom/dom.properties` — Straight double quotes are used instead of the locale's curly double quotes.
+    - Current: `"Content-Type" của "%1$S"`
+    - Source: `HTTP “Content-Type” of “%1$S” is not supported. Load of media resource %2$S failed.`
+    - Suggest: `“Content-Type” của “%1$S”`
+    - The locale uses curly double quotes, and the en-US source has curly quotes here too.
+- `MediaLoadUnsupportedTypeAttribute` — `dom/chrome/dom/dom.properties` — Straight double quotes are used instead of the locale's curly double quotes.
+    - Current: `"%1$S"`
+    - Source: `Specified “type” attribute of “%1$S” is not supported. Load of media resource %2$S failed.`
+    - Suggest: `“%1$S”`
+    - The locale uses curly double quotes, and the en-US source has curly quotes here too.
+- `TitleWithStatus` — `dom/chrome/layout/MediaDocument.properties` — A hyphen is used where the source and the locale's convention use an em dash.
+    - Current: `%S - %S`
+    - Source: `%S — %S`
+    - Suggest: `%S — %S`
+    - The source uses an em dash, and the locale's detected convention is em dash.
+- `MimeNotCss` — `dom/chrome/layout/css.properties` — Uses straight double quotes instead of the locale's curly double quotes.
+    - Current: `"%2$S", không phải là "text/css"`
+    - Source: `The stylesheet %1$S was not loaded because its MIME type, “%2$S”, is not “text/css”.`
+    - Suggest: `“%2$S”, không phải là “text/css”`
+    - The source uses curly quotes, and the locale's convention is curly-double.
+- `MimeNotCssWarn` — `dom/chrome/layout/css.properties` — Uses straight double quotes instead of the locale's curly double quotes.
+    - Current: `"%2$S", không phải là "text/css"`
+    - Source: `The stylesheet %1$S was loaded as CSS even though its MIME type, “%2$S”, is not “text/css”.`
+    - Suggest: `“%2$S”, không phải là “text/css”`
+    - The source uses curly quotes, and the locale's convention is curly-double.
+- `PEColorNotColor` — `dom/chrome/layout/css.properties` — Straight quotes where the source and the locale use curly quotes.
+    - Current: `'%1$S'`
+    - Source: `Expected color but found ‘%1$S’.`
+    - Suggest: `‘%1$S’`
+    - The locale convention is typographic quotes, and the source uses ‘’.
+- `PEMQExpectedFeatureName` — `dom/chrome/layout/css.properties` — Straight quotes where the source and the locale use curly quotes.
+    - Current: `'%1$S'`
+    - Source: `Expected media feature name but found ‘%1$S’.`
+    - Suggest: `‘%1$S’`
+    - The locale convention is typographic quotes, and the source uses ‘’.
+- `PEParseDeclarationDeclExpected` — `dom/chrome/layout/css.properties` — Straight quotes where the source and the locale use curly quotes.
+    - Current: `'%1$S'`
+    - Source: `Expected declaration but found ‘%1$S’.`
+    - Suggest: `‘%1$S’`
+    - The locale convention is typographic quotes, and the source uses ‘’.
+- `PEPseudoClassArgNotIdent` — `dom/chrome/layout/css.properties` — Straight quotes where the source and the locale use curly quotes.
+    - Current: `'%1$S'`
+    - Source: `Expected identifier for pseudo-class parameter but found ‘%1$S’.`
+    - Suggest: `‘%1$S’`
+    - The locale convention is typographic quotes, and the source uses ‘’.
+- `PEPseudoSelUnknown` — `dom/chrome/layout/css.properties` — Straight quotes where the source and the locale use curly quotes.
+    - Current: `'%1$S'`
+    - Source: `Unknown pseudo-class or pseudo-element ‘%1$S’.`
+    - Suggest: `‘%1$S’`
+    - The locale convention is typographic quotes, and the source uses ‘’.
+- `PEUnknownFontDesc` — `dom/chrome/layout/css.properties` — Straight quotes where the source and the locale use curly quotes.
+    - Current: `'%1$S'`
+    - Source: `Unknown descriptor ‘%1$S’ in @font-face rule.`
+    - Suggest: `‘%1$S’`
+    - The locale convention is typographic quotes, and the source uses ‘’.
+- `errEndTagAfterBody` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of curly quotes.
+    - Current: `"body"`
+    - Source: `Saw an end tag after “body” had been closed.`
+    - Suggest: `“body”`
+    - The locale convention and the source both use curly double quotes.
+- `errEndTagSeenWithSelectOpen` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of curly quotes.
+    - Current: `"select"`
+    - Source: `“%1$S” end tag with “select” open.`
+    - Suggest: `“select”`
+    - The locale convention and the source both use curly double quotes.
+- `errEndTagViolatesNestingRules` — `dom/chrome/layout/htmlparser.properties` — Uses straight double quotes instead of the curly quotes the locale uses.
+    - Current: `"%1$S"`
+    - Source: `End tag “%1$S” violates nesting rules.`
+    - Suggest: `“%1$S”`
+    - The English and the locale convention both use curly double quotes.
+- `errGarbageInColgroup` — `dom/chrome/layout/htmlparser.properties` — The English word 'Garbage' is left untranslated.
+    - Current: `Garbage trong mảnh`
+    - Source: `Garbage in “colgroup” fragment.`
+    - Suggest: `Dữ liệu rác trong mảnh`
+    - The rest of the string is translated, and 'Garbage' is an ordinary word, not a technical term.
+- `errGarbageInColgroup` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of curly quotes, and the final period is missing.
+    - Current: `"colgroup"`
+    - Source: `Garbage in “colgroup” fragment.`
+    - Suggest: `“colgroup”.`
+    - The locale convention and the source both use curly double quotes, and the source ends with a period.
+- `errImage` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of curly quotes.
+    - Current: `"image"`
+    - Source: `Saw a start tag “image”.`
+    - Suggest: `“image”`
+    - The locale convention and the source both use curly double quotes.
+- `errNoSelectInTableScope` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of curly quotes.
+    - Current: `"select"`
+    - Source: `No “select” in table scope.`
+    - Suggest: `“select”`
+    - The locale convention and the source both use curly double quotes.
+- `errNonSpaceInColgroupInFragment` — `dom/chrome/layout/htmlparser.properties` — 'parse fragment' is left in English inside the Vietnamese sentence.
+    - Current: `khi parse fragment`
+    - Source: `Non-space in “colgroup” when parsing fragment.`
+    - Suggest: `khi phân tích mảnh`
+    - Elsewhere the locale translates 'fragment' as 'mảnh' and parsing as 'phân tích'.
+- `errNonSpaceInColgroupInFragment` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of the curly quotes the locale uses.
+    - Current: `"colgroup"`
+    - Source: `Non-space in “colgroup” when parsing fragment.`
+    - Suggest: `“colgroup”`
+    - The locale convention and the source both use curly double quotes.
+- `errNonSpaceInNoscriptInHead` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of curly quotes.
+    - Current: `"noscript" trong "head"`
+    - Source: `Non-space character inside “noscript” inside “head”.`
+    - Suggest: `“noscript” trong “head”`
+    - The locale convention and the source both use curly double quotes.
+- `errPrematureEndOfComment` — `dom/chrome/layout/htmlparser.properties` — 'Premature end of comment' is rendered as 'comment has not been ended', which reverses the meaning.
+    - Current: `Ghi chú chưa được kết thúc.`
+    - Source: `Premature end of comment. Use “-->” to end a comment properly.`
+    - Suggest: `Ghi chú kết thúc quá sớm.`
+    - Source means the comment ended too early; the target says it never ended.
+- `errPrematureEndOfComment` — `dom/chrome/layout/htmlparser.properties` — Straight double quotes where the source and the locale use curly quotes.
+    - Current: `"-->"`
+    - Source: `Premature end of comment. Use “-->” to end a comment properly.`
+    - Suggest: `“-->”`
+    - The locale convention is curly double quotes, and the source uses “”.
+- `errUnclosedChildrenInRuby` — `dom/chrome/layout/htmlparser.properties` — Uses straight double quotes instead of the curly quotes the locale uses.
+    - Current: `"ruby"`
+    - Source: `Unclosed children in “ruby”.`
+    - Suggest: `“ruby”`
+    - The English and the locale convention both use curly double quotes.
+- `errUnquotedAttributeStartEquals` — `dom/chrome/layout/htmlparser.properties` — Probable cause is translated as a missing pair of equals signs instead of a stray duplicate equals sign.
+    - Current: `Thiếu mất cặp dấu bằng`
+    - Source: `“=” at the start of an unquoted attribute value. Probable cause: Stray duplicate equals sign.`
+    - Suggest: `Dấu bằng bị lặp thừa`
+    - en-US says 'Stray duplicate equals sign' (an extra '='), the Vietnamese says a pair of '=' is missing — the opposite cause.
+- `errUnquotedAttributeStartEquals` — `dom/chrome/layout/htmlparser.properties` — Mismatched quotes: curly opening quote paired with a straight closing quote.
+    - Current: `“="`
+    - Source: `“=” at the start of an unquoted attribute value. Probable cause: Stray duplicate equals sign.`
+    - Suggest: `“=”`
+    - Locale convention is curly double quotes; the pair is mismatched.
+- `AttributeParsingError` — `dom/chrome/mathml/mathml.properties` — Straight single quotes are used instead of the locale's curly quotes.
+    - Current: `'%1$S' cho thuộc tính '%2$S'`
+    - Source: `Error in parsing the value ‘%1$S’ for ‘%2$S’ attribute of <%3$S/>.  Attribute ignored.`
+    - Suggest: `‘%1$S’ cho thuộc tính ‘%2$S’`
+    - The developer comment asks for the locale's quote conventions, and the vi tree uses curly quotes; the source also uses ‘ ’.
+- `AttributeParsingErrorNoTag` — `dom/chrome/mathml/mathml.properties` — Straight single quotes are used around the placeholders instead of the curly quotes used in the sibling string and across the locale.
+    - Current: `'%1$S' cho thuộc tính '%2$S'`
+    - Source: `Error in parsing the value ‘%1$S’ for ‘%2$S’ attribute.  Attribute ignored.`
+    - Suggest: `‘%1$S’ cho thuộc tính ‘%2$S’`
+    - The en-US source and the companion string AttributeParsingError both use ‘…’, and the locale convention is typographic quotes.
+- `ignoringSrcFromMetaCSP` — `dom/chrome/security/csp.properties` — There is a stray comma before the parenthesis.
+    - Current: `‘%1$S’, (Không`
+    - Source: `Ignoring source ‘%1$S’ (Not supported when delivered via meta element).`
+    - Suggest: `‘%1$S’ (Không`
+    - The source has no comma there. It is a punctuation error.
+- `xpath-bad-bang` — `dom/dom/xslt.ftl` — Straight single quotes are used where the source and the locale convention use curly ones.
+    - Current: `'!'`
+    - Source: `XPath parse failure: ‘!’ unexpected, negation is not():`
+    - Suggest: `‘!’`
+    - en-US uses ‘!’. The locale convention is typographic quotes.
+- `xpath-bad-colon` — `dom/dom/xslt.ftl` — Straight single quotes are used where the source and the locale convention use curly ones.
+    - Current: `':'`
+    - Source: `XPath parse failure: ‘:’ unexpected:`
+    - Suggest: `‘:’`
+    - en-US uses ‘:’. The locale convention is typographic quotes.
+- `xpath-bracket-expected` — `dom/dom/xslt.ftl` — Straight single quotes are used where the source and the locale convention use curly ones.
+    - Current: `']'`
+    - Source: `XPath parse failure: ‘]’ expected:`
+    - Suggest: `‘]’`
+    - en-US uses ‘]’. The locale convention is typographic quotes.
+- `xpath-paren-expected` — `dom/dom/xslt.ftl` — Straight single quotes are used where the source and the locale convention use curly ones.
+    - Current: `')'`
+    - Source: `XPath parse failure: ‘)’ expected:`
+    - Suggest: `‘)’`
+    - en-US uses ‘)’. The locale convention is typographic quotes.
+- `CookieRejectedAttributeExpiryOversize` — `netwerk/necko.properties` — The cookie name is in straight quotes instead of curly quotes.
+    - Current: `Cookie "%1$S"`
+    - Source: `Cookie “%1$S” has been rejected because its expiration date is over the limit.`
+    - Suggest: `Cookie “%1$S”`
+    - The locale uses curly double quotes, and so do the source and every sibling string.
+- `edit-trust-ca` — `security/manager/security/certificates/certManager.ftl` — Straight double quotes are used instead of the locale's curly quotes.
+    - Current: `"{ $certName }"`
+    - Source: `The certificate “{ $certName }” represents a Certificate Authority.`
+    - Suggest: `“{ $certName }”`
+    - The locale convention is curly double quotes, and the source also uses curly quotes.
+- `load-module-help-root-certs-module-name` — `security/manager/security/certificates/deviceManager.ftl` — The quotes don't match: a curly opening quote is closed with a straight apostrophe.
+    - Current: `‘Root Certs'`
+    - Source: `value: ‘Root Certs‘ is reserved and cannot be used as the module name.`
+    - Suggest: `‘Root Certs’`
+    - The locale uses typographic quotes and apostrophes, and the closing mark here is a straight ASCII apostrophe.
+- `set-password-window` — `security/manager/security/pippki/pippki.ftl` — Title copies English title case, which Vietnamese does not use.
+    - Current: `Chọn một Mật khẩu Sao lưu Chứng chỉ`
+    - Source: `title: Choose a Certificate Backup Password`
+    - Suggest: `Chọn một mật khẩu sao lưu chứng chỉ`
+    - Vietnamese uses sentence case. Other titles in the same surface use it too, e.g. "Xác thực được bảo vệ" and "Trình quản lí chứng chỉ".
+- `about-webauthn-auth-info-false` — `toolkit/toolkit/about/aboutWebauthn.ftl` — 'False' is translated even though the developer comment says it should not be.
+    - Current: `Sai`
+    - Source: `False`
+    - Suggest: `False`
+    - The comment reads: 'False should not be translated.'
+- `about-webauthn-auth-info-true` — `toolkit/toolkit/about/aboutWebauthn.ftl` — 'True' is translated even though the developer comment says it should not be.
+    - Current: `Đúng`
+    - Source: `True`
+    - Suggest: `True`
+    - The comment reads: 'True should not be translated.'
+- `about-webauthn-auth-option-false` — `toolkit/toolkit/about/aboutWebauthn.ftl` — 'False' is translated even though the developer comment says it should not be.
+    - Current: `Sai`
+    - Source: `False`
+    - Suggest: `False`
+    - The comment reads: 'False should not be translated.'
+- `about-webauthn-auth-option-true` — `toolkit/toolkit/about/aboutWebauthn.ftl` — 'True' is translated even though the developer comment says it should not be.
+    - Current: `Đúng`
+    - Source: `True`
+    - Suggest: `True`
+    - The comment reads: 'True should not be translated.'
+- `experimental-features-newtab-widget-lists-and-timer-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — 'tab' is left in English while the locale uses 'thẻ' everywhere else
+    - Current: `khi mở một tab mới`
+    - Source: `Keep your to-do list top-of-mind when you open a new tab. From packing lists to shopping lists, make your plans in { -brand-product-name }. Set a timer to keep you focused, nudge you to stay on track, or remind you to r…`
+    - Suggest: `khi mở một thẻ mới`
+    - The sibling widget-lists-description and the whole tree say 'thẻ mới'.
+- `launch-on-login-autostart-infobar-message` — `browser/browser/newtab/asrouter.ftl` — There is a double space after the brand name in the visible text.
+    - Current: `{ -brand-short-name }  bây giờ`
+    - Source: `{ -brand-short-name } now starts up when you sign in to Windows. You can always change this later in settings.`
+    - Suggest: `{ -brand-short-name } bây giờ`
+    - The extra space is part of the rendered infobar text.
+- `site-data-settings-window` — `browser/browser/preferences/siteDataSettings.ftl` — The window title has a double space between 'cookie' and 'và'.
+    - Current: `cookie  và`
+    - Source: `title: Manage Cookies and Site Data`
+    - Suggest: `cookie và`
+    - The double space is visible in the window title.
+- `errNoDigitsInNCR` — `dom/chrome/layout/htmlparser.properties` — Double space between 'Không' and 'có'.
+    - Current: `Không  có`
+    - Source: `No digits in numeric character reference.`
+    - Suggest: `Không có`
+    - There is an extra space in the user-visible text.
+- _…and 4 more._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -44,9 +483,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,111 |
-| Missing strings | 380 |
+| Files | 352 |
+| Strings | 17,494 |
+| Missing strings | 426 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -54,29 +493,29 @@ _Nothing retired._
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
-| Plural variants (dead or missing forms) | 35 |
-| Text quoting a UI label that no longer matches | 3 |
+| Plural variants (dead or missing forms) | 0 |
+| Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 601 |
+| Access keys not in their label | 690 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 73 |
+| Typography deviations from this locale's own norm | 58 |
 
 ### Completeness
 
-**380 strings** are not translated yet, concentrated in:
+**426 strings** are not translated yet, concentrated in:
 
 - `devtools/client/debugger.properties` — 57
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 46
-- `dom/chrome/dom/dom.properties` — 31
+- `toolkit/toolkit/about/aboutWebauthn.ftl` — 44
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
+- `dom/chrome/dom/dom.properties` — 29
 - `devtools/client/tooltips.ftl` — 28
-- `browser/browser/aiWindow.ftl` — 24
 - `dom/chrome/layout/htmlparser.properties` — 19
-- `dom/chrome/security/csp.properties` — 19
+- `browser/browser/preferences/preferences.ftl` — 17
 - `toolkit/toolkit/about/aboutWebrtc.ftl` — 17
 - `toolkit/toolkit/about/url-classifier.ftl` — 16
 - `toolkit/toolkit/about/aboutGlean.ftl` — 14
-- `devtools/client/perftools.ftl` — 11
-- `dom/chrome/accessibility/AccessFu.properties` — 10
+- `browser/browser/newtab/newtab.ftl` — 11
+- `dom/chrome/security/csp.properties` — 11
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -86,26 +525,24 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 523, `curly-single` 135, `straight-double` 88 | **curly-double** |
-| apostrophe | `typographic` 136, `straight` 12 | **typographic** |
-| ellipsis | `char` 390, `ascii` 18 | **char** |
-| dash | `em` 69, `en` 3 | **em** |
+| quotes | `curly-double` 554, `curly-single` 149, `straight-double` 69 | **curly-double** |
+| apostrophe | `typographic` 150, `straight` 8 | **typographic** |
+| ellipsis | `char` 395, `ascii` 18 | **char** |
+| dash | `em` 74, `en` 3 | **em** |
 | nbsp | `space-before-punctuation` 6 | **space-before-punctuation** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **plurals — 35 strings** — 35 strings. The locale's plural variants differ from what the rest of its tree does. At this scale it is a convention to settle once, not a defect per string.
-    - Affected: `about-processes-active-threads`, `about-processes-inactive-threads`, `about-processes-profile-process`, `about-telemetry-histogram-stats`, `about-webrtc-channels`, `about-webrtc-frames`, `about-webrtc-lost-label`, `about-webrtc-received-label`, `about-webrtc-sent-label`, `addon-detail-reviews-link`, `bar-tooltip-cookie`, `bar-tooltip-cryptominer` …and 23 more
-- **accesskey — 601 strings** — 601 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
-    - Affected: `addon-install-accept-button`, `addon-install-cancel-button`, `addon-manage-extensions-shortcuts`, `addon-open-about-debugging`, `addon-updates-reset-updates-to-automatic`, `addon-updates-reset-updates-to-manual`, `addon-updates-update-addons-automatically`, `addon-updates-view-updates`, `addressbar-locbar-bookmarks-option`, `addressbar-locbar-clipboard-option`, `addressbar-locbar-engines-option-1`, `addressbar-locbar-openpage-option` …and 582 more
-- **typography — 73 strings** — 73 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `CookieRejectedAttributeExpiryOversize`, `FullscreenDeniedContainerNotAllowed`, `MediaLoadUnsupportedMimeType`, `MediaLoadUnsupportedTypeAttribute`, `MimeNotCss`, `MimeNotCssWarn`, `about-debugging-network-location-form-duplicate`, `about-debugging-network-location-form-invalid`, `about-debugging-setup-usb-status-updating`, `about-debugging-setup-usb-updating-button` …and 60 more
+- **accesskey — 690 strings** — 690 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
+    - Affected: `addon-install-accept-button`, `addon-install-cancel-button`, `addon-manage-extensions-shortcuts`, `addon-open-about-debugging`, `addon-updates-reset-updates-to-automatic`, `addon-updates-reset-updates-to-manual`, `addon-updates-update-addons-automatically`, `addon-updates-view-updates`, `addressbar-locbar-bookmarks-option`, `addressbar-locbar-clipboard-option`, `addressbar-locbar-engines-option-1`, `addressbar-locbar-openpage-option` …and 671 more
+- **typography — 58 strings** — 58 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `about-debugging-network-location-form-duplicate`, `about-debugging-network-location-form-invalid`, `about-debugging-setup-usb-status-updating`, `about-debugging-setup-usb-updating-button`, `about-debugging-sidebar-runtime-item-waiting-for-browser`, `about-logins-import-dialog-error-try-import-again`, `about-unloads-column-weight`, `accessibility-progress-finishing`, `badApp`, `browser-languages-downloading` …and 45 more
 
 ---
 
-## 3. Open findings (539)
+## 3. Open findings (503)
 
 > **Reads as a deliberate edit (4).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -134,10 +571,10 @@ _Also listed under their own category below._
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 208 |
-| 2 | Wrong content (says something other than the English) | 210 |
-| 3 | Degraded language (grammar, spelling, terminology) | 75 |
-| 4 | Cosmetic (typography, spacing) | 46 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 192 |
+| 2 | Wrong content (says something other than the English) | 217 |
+| 3 | Degraded language (grammar, spelling, terminology) | 80 |
+| 4 | Cosmetic (typography, spacing) | 14 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -485,6 +922,11 @@ _Also listed under their own category below._
     - Source: `In flight`
     - Suggest: `Đang bay`
     - In the flight status suggestion, "In flight" is a status meaning the flight is currently airborne, like the other statuses (On time, Arrived, Delayed). "Trên chuyến bay" means "on the flight / on board" and doesn't work as a status label.
+- `customkeys-split-view-add-split-view` — `browser/browser/customkeys.ftl` — The verb "Add" is dropped, so the command reads as just the mode name.
+    - Current: `Chế độ chia cửa sổ`
+    - Source: `Add Split View`
+    - Suggest: `Thêm chế độ chia cửa sổ`
+    - en-US "Add Split View" names an action. The translation is identical to the category heading "Split View" and leaves out the action.
 - `downloads-file-moved-or-missing` — `browser/browser/downloads.ftl` — "Missing" is rendered as "deleted" (bị xoá), which states a cause the source does not claim.
     - Current: `bị di chuyển hoặc bị xoá`
     - Source: `File moved or missing`
@@ -510,6 +952,11 @@ _Also listed under their own category below._
     - Source: `Encryption makes it difficult for unauthorized people to view information traveling between computers. It is therefore unlikely that anyone read this page as it traveled across the network.`
     - Suggest: `Do đó, khó có khả năng ai đó đã đọc được trang này khi nó di chuyển trên mạng.`
     - The en-US only says it is unlikely the page was read. The Vietnamese says nobody can read it, a security guarantee the product does not make.
+- `containers-delete-alert-history-kept` — `browser/browser/preferences/preferences.ftl` — The Vietnamese says the history is kept "outside the other containers" rather than outside any container.
+    - Current: `bên ngoài các ngăn chứa khác`
+    - Source: `Browsing history from this container will be kept outside of containers unless you choose to delete it.`
+    - Suggest: `bên ngoài mọi ngăn chứa`
+    - The en-US says "outside of containers". The developer comment says the history is moved outside of any container. Adding "khác" ("other") changes this: it suggests the history stays in some container-related place, just not the other containers.
 - `tab-context-close-duplicate-tabs-alt` — `browser/browser/tabContextMenu.ftl` — "Duplicate Tabs" is rendered as the verb "duplicate the tabs" instead of the noun phrase "tabs that are duplicates".
     - Current: `Nhân đôi các thẻ`
     - Source: `accesskey: x label: Duplicate Tabs`
@@ -560,11 +1007,36 @@ _Also listed under their own category below._
     - Source: `Could not find symbol:{   }`
     - Suggest: `Không thể tìm ký hiệu:`
     - In this NSIS error, a symbol is an exported function name that could not be found when loading a DLL. "Biểu tượng" means an icon or emblem, so the message says the wrong thing.
+- `animation-inspector-running-on-compositor` — `devtools/client/animation-inspector.ftl` — "Thread" is translated as "chủ đề" (topic/theme) instead of an execution thread.
+    - Current: `chủ đề tổng hợp`
+    - Source: `This animation is running on compositor thread`
+    - Suggest: `luồng tổng hợp`
+    - "Compositor thread" is a processing thread. In Vietnamese a thread is "luồng"; "chủ đề" means a subject or theme.
+- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "animation code snippet", which doesn't match the sibling string "Hiệu ứng Script".
+    - Current: `Đoạn mã hoạt hình`
+    - Source: `Script Animation`
+    - Suggest: `Hiệu ứng Script`
+    - The source means an animation created by a script, not a piece of code. The sibling string animation-inspector-script-animation-name uses "Hiệu ứng Script".
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" is rendered as "end the delay" rather than "the delay at the end".
+    - Current: `Kết thúc độ trễ`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `Độ trễ kết thúc`
+    - In CSS animation terms, end delay is a delay that comes after the animation. "Kết thúc độ trễ" reads as an instruction to end the delay.
+- `debugger-editor-continue-to-here` — `devtools/client/debugger.ftl` — "Continue to here" is translated as "continue from here", which is the wrong direction.
+    - Current: `Tiếp tục từ đây`
+    - Source: `accesskey: H label: Continue to here`
+    - Suggest: `Tiếp tục đến đây`
+    - The developer comment says to "Resume execution until it reaches the line". "Từ đây" means "from here", not "until here".
 - `font-inspector-custom-instance-name` — `devtools/client/font-inspector.ftl` — "Custom" is translated as "Tùy chọn" (options) instead of "Tùy chỉnh" (custom).
     - Current: `Tùy chọn`
     - Source: `Custom`
     - Suggest: `Tùy chỉnh`
     - This entry holds settings the user adjusted by hand, which is "custom". "Tùy chọn" means "options". "Custom" is "Tùy chỉnh" elsewhere, e.g. device-type-custom.
+- `markup-context-menu-copy-attribute-value` — `devtools/client/inspector.ftl` — The word "Value" is missing, so the label says it copies the attribute rather than the attribute's value.
+    - Current: `Sao chép thuộc tính “{ $value }”`
+    - Source: `accesskey: V label: Copy Attribute Value “{ $value }”`
+    - Suggest: `Sao chép giá trị thuộc tính “{ $value }”`
+    - en-US is 'Copy Attribute Value'. The command copies the value, and the translation leaves out 'giá trị' (value).
 - `webconsole-commands-start-tracing-to-profiler` — `devtools/shared/webconsole-commands.ftl` — The translation drops 'started' and says the Profiler was traced, when tracing output is actually being sent to the Profiler.
     - Current: `Đã theo dõi Profiler.`
     - Source: `Started tracing to the Profiler. The traces will be displayed in the profiler on stop.`
@@ -640,11 +1112,6 @@ _Also listed under their own category below._
     - Source: `Please select a value that is no earlier than %S.`
     - Suggest: `Vui lòng chọn một giá trị không sớm hơn %S.`
     - The developer comment says %S may be a date or a time. Saying "a date" gives the wrong instruction on time inputs.
-- `FullscreenDeniedContainerNotAllowed` — `dom/chrome/dom/dom.properties` — "The document's containing elements" is translated as "một trang" (a page).
-    - Current: `có ít nhất một trang không phải là iframe`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `có ít nhất một phần tử chứa tài liệu không phải là iframe`
-    - The source is about the elements that contain the document, not a page.
 - `FullscreenDeniedMovedDocument` — `dom/chrome/dom/dom.properties` — The sentence is garbled: it says "request element has moved document".
     - Current: `vì yêu cầu yếu tố đã di chuyển tài liệu`
     - Source: `Request for fullscreen was denied because requesting element has moved document.`
@@ -685,11 +1152,6 @@ _Also listed under their own category below._
     - Source: `The HTMLMediaElement passed to createMediaElementSource has a cross-origin resource, the node will output silence.`
     - Suggest: `có tài nguyên khác nguồn gốc (cross-origin)`
     - Cross-origin means the resource comes from a different origin. It has nothing to do with how many resources there are.
-- `MediaLoadUnsupportedMimeType` — `dom/chrome/dom/dom.properties` — The translation says the server doesn't support the Content-Type, but it is the browser that doesn't support the type the server sent.
-    - Current: `Máy chủ không hỗ trợ HTTP "Content-Type" của "%1$S".`
-    - Source: `HTTP “Content-Type” of “%1$S” is not supported. Load of media resource %2$S failed.`
-    - Suggest: `HTTP “Content-Type” “%1$S” không được hỗ trợ.`
-    - Per the developer comment, %1$S is the MIME type the web server sends. en-US says that type is not supported (by the browser). The translation puts the lack of support on the server.
 - `MediaStreamAudioSourceNodeCrossOrigin` — `dom/chrome/dom/dom.properties` — The wrong API name, createMediaElementSource, is used instead of createMediaStreamSource.
     - Current: `createMediaElementSource`
     - Source: `The MediaStream passed to createMediaStreamSource has a cross-origin resource, the node will output silence.`
@@ -715,37 +1177,12 @@ _Also listed under their own category below._
     - Source: `The video on this page can’t be played. Your system has an unsupported version of libavcodec`
     - Suggest: `Video trên trang này không thể phát.`
     - en-US says the video can't be played, but 'có thể được phát' means 'can be played'. That reverses the meaning and contradicts the next sentence about an unsupported libavcodec.
-- `ResponseTypeSyncXHRWarning` — `dom/chrome/dom/dom.properties` — "No longer supported" lost the "no longer" ("còn").
-    - Current: `không được hỗ trợ ở chế độ đồng bộ`
-    - Source: `Use of XMLHttpRequest’s responseType attribute is no longer supported in the synchronous mode in window context.`
-    - Suggest: `không còn được hỗ trợ ở chế độ đồng bộ`
-    - The source says responseType is no longer supported, which means support was removed. The translation just says it is not supported.
-- `SVGDeselectAllWarning` — `dom/chrome/dom/dom.properties` — 'is deprecated' is rendered as 'đã bị loại bỏ' ('has been removed').
-    - Current: `đã bị loại bỏ`
-    - Source: `SVGSVGElement.deselectAll is deprecated as it duplicates functionality from the Selection API.`
-    - Suggest: `đã dừng phát triển`
-    - Deprecated means the method still exists but is discouraged, not that it has been removed. Elsewhere in this file the locale uses 'đã dừng phát triển' for 'deprecated'.
-- `ServiceWorkerGetClientStorageError` — `dom/chrome/dom/dom.properties` — The possessive is reversed: the Vietnamese says the clients' service worker could not be loaded, instead of the service worker's clients.
-    - Current: `Không tải được service worker của (các) máy khách`
-    - Source: `Failed to get service worker’s client(s): Storage access is restricted in this context due to user settings or private browsing mode.`
-    - Suggest: `Không lấy được (các) máy khách của service worker`
-    - en-US "Failed to get service worker's client(s)" means the clients belonging to the service worker. The Vietnamese says "failed to load the service worker of the client(s)".
-- `WebExtContentScriptModuleSourceNotAllowed` — `dom/chrome/dom/dom.properties` — 'and not' is translated as 'hoặc không' ('or not'), which reverses the meaning of the restriction.
-    - Current: `với moz-extension URLs hoặc không: “%S”`
-    - Source: `WebExtension content scripts may only load modules with moz-extension URLs and not: “%S”.`
-    - Suggest: `có URL moz-extension, không được tải: “%S”`
-    - The en-US says content scripts may load only moz-extension URLs, and the URL shown is not allowed. 'hoặc không' means 'or not', so the sentence no longer says the URL is rejected.
-- `PENeverMatchingHostSelector` — `dom/chrome/layout/css.properties` — 'not featureless' is rendered as 'không hữu dụng' (not useful).
-    - Current: `không hữu dụng`
-    - Source: `:host selector in ‘%S’ is not featureless and will never match. Maybe you intended to use :host()?`
-    - Suggest: `không phải featureless`
-    - Source says the :host selector is not featureless (it has compound selectors attached), not that it is useless.
-- `PESelectorGroupExtraCombinator` — `dom/chrome/layout/css.properties` — "Dangling combinator" is half left in English and the Vietnamese makes no sense.
-    - Current: `Kết hợp Dangling`
-    - Source: `Dangling combinator.`
-    - Suggest: `Bộ kết hợp bị treo.`
-    - The source means a combinator with no selector after it. "Kết hợp Dangling" keeps the English word "Dangling" and doesn't describe the error.
-- _…and 79 more; see `state/` for the full list._
+- `RequestStorageAccessPermissionsPolicy` — `dom/chrome/dom/dom.properties` — "storage-access" was translated even though the localization note says not to.
+    - Current: `tính năng truy cập bộ nhớ`
+    - Source: `document.requestStorageAccess() may not be called where the storage-access feature is blocked by the Permissions Policy.`
+    - Suggest: `tính năng storage-access`
+    - The localization note says explicitly: Do not translate ... storage-access. It is the name of the Permissions Policy feature.
+- _…and 88 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -764,6 +1201,16 @@ _Also listed under their own category below._
     - Source: `Turn on protections and { -brand-short-name } will block known trackers from collecting info about your browsing.`
     - Suggest: `Bật trình chống theo dõi và`
     - Elsewhere the locale renders the protection as "Trình chống theo dõi". "Trình chống" alone means only "the anti-…" and leaves the phrase unfinished.
+- `main-context-menu-copy-selection` — `browser/browser/browserContext.ftl` — Misspelling: "Sao phép" instead of "Sao chép" (copy).
+    - Current: `Sao phép phần đã chọn`
+    - Source: `accesskey: C label: Copy Selection`
+    - Suggest: `Sao chép phần đã chọn`
+    - The Vietnamese word for "copy" is "sao chép", as used elsewhere (e.g. "Sao chép liên kết"); "sao phép" is a typo.
+- `main-context-menu-forward-without-shortcut` — `browser/browser/browserContext.ftl` — Misspelling: "Tiếc tục" should be "Tiếp tục".
+    - Current: `Tiếc tục`
+    - Source: `aria-label: Forward tooltiptext: Go forward one page`
+    - Suggest: `Tiếp tục`
+    - "Tiếc" means "regret"; the intended word is "Tiếp tục" (continue/forward). The typo is exposed via the aria-label to screen readers.
 - `bookmark-overlay-tags-caption-label` — `browser/browser/editBookmarkOverlay.ftl` — 'Tags' rendered as 'thẻ' (the locale's word for browser tabs) instead of 'nhãn'
     - Current: `Sử dụng các thẻ`
     - Source: `Use tags to organize and search for bookmarks from the address bar`
@@ -929,6 +1376,11 @@ _Also listed under their own category below._
     - Source: `End delay:`
     - Suggest: `Độ trễ kết thúc:`
     - This label names the endDelay value. The Vietnamese word order makes it a verb phrase.
+- `debugger-breakpoint-remove-all` — `devtools/client/debugger.ftl` — "tất cả" is misspelled as "tắt cả".
+    - Current: `Xóa tắt cả`
+    - Source: `accesskey: a label: Remove all`
+    - Suggest: `Xóa tất cả`
+    - "All" is "tất cả". "Tắt" means "turn off", so it is wrong here. Other strings in this batch spell it correctly, e.g. "Kích hoạt tất cả".
 - `breakpointMenuItem.deleteAll2.label` — `devtools/client/debugger.properties` — Typo: 'tắt' instead of 'tất'
     - Current: `Xóa tắt cả`
     - Source: `Remove all`
@@ -944,6 +1396,16 @@ _Also listed under their own category below._
     - Source: `Show custom element definition`
     - Suggest: `Hiển thị định nghĩa phần tử tùy chỉnh`
     - The en-US is 'Show custom element definition'. The Vietnamese reads 'Show customize the component definition'.
+- `network-request-list-copy-request-headers` — `devtools/client/netmonitor.ftl` — The modifier comes before the noun, so it reads as 'request for a header' instead of 'request headers'.
+    - Current: `yêu cầu header`
+    - Source: `accesskey: q label: Copy Request Headers`
+    - Suggest: `header yêu cầu`
+    - In Vietnamese the modifier follows the noun. 'Request headers' should be 'header yêu cầu'.
+- `network-request-list-copy-response-headers` — `devtools/client/netmonitor.ftl` — The modifier comes before the noun, so it reads as 'response for a header' instead of 'response headers'.
+    - Current: `phản hồi header`
+    - Source: `accesskey: n label: Copy Response Headers`
+    - Suggest: `header phản hồi`
+    - In Vietnamese the modifier follows the noun. 'Response headers' should be 'header phản hồi'.
 - `netmonitor.requestBlockingMenu.removeAllBlockedUrls` — `devtools/client/netmonitor.properties` — Typo: 'tắt' instead of 'tất'
     - Current: `Xóa tắt cả`
     - Source: `Remove all`
@@ -1024,32 +1486,7 @@ _Also listed under their own category below._
     - Source: `Expected a system identifier but the doctype ended.`
     - Suggest: `định danh hệ thống`
     - 'identifier' is 'định danh', as used in errEofInSystemId.
-- `errLtInAttributeName` — `dom/chrome/layout/htmlparser.properties` — Misspelling of 'dấu' as 'đấu'.
-    - Current: `Thiếu mất đấu`
-    - Source: `“<” in attribute name. Probable cause: “>” missing immediately before.`
-    - Suggest: `Thiếu mất dấu`
-    - 'đấu' (fight) is a typo for 'dấu' (sign/mark).
-- `errNcrZero` — `dom/chrome/layout/htmlparser.properties` — Missing 'thành', so it reads 'transforms the number 0' instead of 'expands to zero'.
-    - Current: `biến đổi số 0`
-    - Source: `Character reference expands to zero.`
-    - Suggest: `biến đổi thành số 0`
-    - en-US 'expands to zero'; sibling strings use 'biến đổi thành'.
-- `errNoNamedCharacterMatch` — `dom/chrome/layout/htmlparser.properties` — Misspelling of 'bắt đầu'.
-    - Current: `bắt đâu`
-    - Source: `“&” did not start a character reference. (“&” probably should have been escaped as “&amp;”.)`
-    - Suggest: `bắt đầu`
-    - 'đâu' is a wrong tone mark; 'start' is 'bắt đầu'.
-- `errNoSpaceBetweenPublicAndSystemIds` — `dom/chrome/layout/htmlparser.properties` — Misspelling of 'định danh' as 'định dang'.
-    - Current: `định dang hệ thống`
-    - Source: `No space between the doctype public and system identifiers.`
-    - Suggest: `định danh hệ thống`
-    - 'identifier' is 'định danh'.
-- `errStartTagWithSelectOpen` — `dom/chrome/layout/htmlparser.properties` — The sentence is garbled: it says the element 'starts a tag with select open'.
-    - Current: `“%1$S” bắt đầu thẻ với “select” mở.`
-    - Source: `“%1$S” start tag with “select” open.`
-    - Suggest: `Thẻ bắt đầu “%1$S” trong khi “select” đang mở.`
-    - The source means a start tag for %1$S appeared while select was open. The Vietnamese word order makes %1$S the subject of 'bắt đầu thẻ', so the sentence doesn't say that.
-- _…and 28 more; see `state/` for the full list._
+- _…and 34 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1158,11 +1595,6 @@ _Also listed under their own category below._
     - Source: `This site already has a rule.`
     - Suggest: `Trang này`
     - 'Trạng' is a different word. The error is about the website already having a rule.
-- `migration-chrome-windows-password-import-step3` — `browser/browser/migrationWizard.ftl` — `migration-chrome-windows-password-import-step3` quotes “Tải tệp xuống” but the string it names, `downloadFile.label`, reads “Tải tập tin”
-    - Current: `Chọn “Tải tệp xuống” và lưu vào thiết bị của bạn.`
-    - Source: `Choose “Download file” and save it to your device.`
-    - Suggest: `Tải tập tin`
-    - In the source this string quotes “Download file”, which is exactly the value of `downloadFile.label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `windows-10-eos-challenger-callout-title` — `browser/browser/newtab/asrouter.ftl` — Typo: 'điểm nhắn' should be 'điểm nhấn'.
     - Current: `Đó chính là điểm nhắn.`
     - Source: `{ -brand-product-name } isn’t preloaded like other Big Tech browsers. That’s the point.`
@@ -1203,11 +1635,6 @@ _Also listed under their own category below._
     - Source: `Do not display the Terms of Use and Privacy Notice upon startup. You represent that you accept and have the authority to accept the Terms of Use on behalf of all individuals to whom you provide access to this browser.`
     - Suggest: `điều khoản sử dụng thay mặt`
     - 'd' was typed in place of 'đ'. The first mention in the same string is spelled correctly.
-- `ask-on-close-multiple-tabs-pbmode` — `browser/browser/preferences/preferences.ftl` — "Private windows" is rendered as "cửa sổ ẩn danh" instead of the term used everywhere else, "cửa sổ riêng tư".
-    - Current: `cửa sổ ẩn danh`
-    - Source: `accesskey: v label: Ask before closing multiple tabs in private windows`
-    - Suggest: `cửa sổ riêng tư`
-    - Every other Private Window string in this batch (window lock, preferences, places) uses "cửa sổ riêng tư". "Ẩn danh" (anonymous/incognito) is a different term and makes the feature name inconsistent in the same settings surface.
 - `httpsonly-radio-enabled-pbm` — `browser/browser/preferences/preferences.ftl` — The feature name 'HTTPS-Only Mode' loses its 'Only' and becomes 'HTTPS mode'.
     - Current: `Chỉ kích hoạt chế độ HTTPS trong các cửa sổ riêng tư`
     - Source: `label: Enable HTTPS-Only Mode in private windows only`
@@ -1223,11 +1650,6 @@ _Also listed under their own category below._
     - Source: `label: Refresh { -brand-short-name }`
     - Suggest: `Làm mới { -brand-short-name }`
     - The very next string in this dialog says 'làm mới { -brand-short-name }', as do resetProfile.ftl, browser.ftl and asrouter.ftl. 'Cài đặt lại' suggests a reinstall.
-- `sidebar-pins-promo-text` — `browser/browser/sidebar.ftl` — The English word 'tab' is left in, although the locale always uses 'thẻ'.
-    - Current: `Kéo các tab quan trọng vào đây`
-    - Source: `Drag important tabs here to keep them within reach`
-    - Suggest: `Kéo các thẻ quan trọng vào đây`
-    - 'Thẻ' is used for tab throughout this file and the tree.
 - `about-debugging-multiprocess-toolbox-description` — `devtools/client/aboutdebugging.ftl` — 'Process' is rendered as 'quy trình' (procedure)
     - Current: `Quy trình chính và quy trình nội dung`
     - Source: `Main Process and Content Processes for the target browser`
@@ -1258,6 +1680,11 @@ _Also listed under their own category below._
     - Source: `Process`
     - Suggest: `Tiến trình`
     - Everywhere else, including the same file ('đa tiến trình', 'tiến trình chính'), the locale uses 'tiến trình' for an OS process.
+- `accessibility.text.label.issue.glyph` — `devtools/shared/accessibility.properties` — "elements" is rendered as "yếu tố" (factor) instead of the established markup term "phần tử".
+    - Current: `các yếu tố “mglyph”`
+    - Source: `Use “alt” attribute to label “mglyph” elements.`
+    - Suggest: `các phần tử “mglyph”`
+    - In markup, "element" is translated as "phần tử" throughout the locale (e.g. "phần tử meta" in csp.properties). "yếu tố" means factor or component, which is the wrong term for a MathML element.
 - `rule.togglePseudo.tooltip` — `devtools/shared/styleinspector.properties` — 'Pseudo-classes' is rendered as 'lớp giả định' (hypothetical classes)
     - Current: `Chuyển đổi các lớp giả định`
     - Source: `Toggle pseudo-classes`
@@ -1313,21 +1740,16 @@ _Also listed under their own category below._
     - Source: `(%S Image, %S × %S pixels)`
     - Suggest: `%S × %S pixel`
     - The source has "%S × %S pixels", and ImageTitleWithDimensions2AndFile renders it as "%S × %S pixel". Vietnamese doesn't add a plural -s, so the two strings should match.
-- `errGarbageInColgroup` — `dom/chrome/layout/htmlparser.properties` — The English word 'Garbage' is left untranslated.
-    - Current: `Garbage trong mảnh`
-    - Source: `Garbage in “colgroup” fragment.`
-    - Suggest: `Dữ liệu rác trong mảnh`
-    - The rest of the string is translated, and 'Garbage' is an ordinary word, not a technical term.
 - `errNestedComment` — `dom/chrome/layout/htmlparser.properties` — HTML 'comment' is rendered inconsistently as 'bình luận' and 'Nhận xét' in the same message.
     - Current: `Nhận xét lồng nhau`
     - Source: `Saw “<!--” within a comment. Probable cause: Nested comment (not allowed).`
     - Suggest: `Chú thích lồng nhau`
     - The same term 'comment' gets two different words in one string; errEofInComment uses 'chú thích', which fits an HTML comment.
-- `errNonSpaceInColgroupInFragment` — `dom/chrome/layout/htmlparser.properties` — 'parse fragment' is left in English inside the Vietnamese sentence.
-    - Current: `khi parse fragment`
-    - Source: `Non-space in “colgroup” when parsing fragment.`
-    - Suggest: `khi phân tích mảnh`
-    - Elsewhere the locale translates 'fragment' as 'mảnh' and parsing as 'phân tích'.
+- `CompositorAnimationWarningMaybeAnchorOrAncestorOf` — `dom/chrome/layout/layout_errors.properties` — "animations", "potential anchor" and "ancestors" are left in English inside the Vietnamese sentence.
+    - Current: `Không thể chạy animations của potential anchor và các ancestors của nó trên compositor`
+    - Source: `Animations of a potential anchor and their ancestors cannot be run on the compositor`
+    - Suggest: `Không thể chạy hiệu ứng chuyển động của phần tử neo tiềm năng và các phần tử tổ tiên của nó trên compositor`
+    - These are ordinary descriptive words, not identifiers. Leaving them in English produces a mixed-language sentence that is hard to read.
 - `SEC_ERROR_BAD_KEY` — `security/manager/chrome/pipnss/nsserrors.properties` — "Public key" is rendered as "khoá chung" (shared key) instead of "khóa công khai", the term used elsewhere in this batch.
     - Current: `Khoá chung`
     - Source: `Peer’s public key is invalid.`
@@ -1353,205 +1775,65 @@ _Also listed under their own category below._
     - Source: `The certificate provided cannot be used with the selected key exchange algorithm.`
     - Suggest: `thuật toán trao đổi khóa`
     - "Chuyển đổi" means convert. The correct term "trao đổi khóa" is used elsewhere in the same file.
-- _…and 27 more; see `state/` for the full list._
+- `SSL_ERROR_CIPHER_DISALLOWED_FOR_VERSION` — `security/manager/chrome/pipnss/nsserrors.properties` — "peer" is left in English, unlike the rest of the file.
+    - Current: `SSL peer đã chọn`
+    - Source: `SSL peer selected a cipher suite disallowed for the selected protocol version.`
+    - Suggest: `Máy ngang hàng SSL đã chọn`
+    - Every other string in this file translates "peer" as "máy ngang hàng".
+- `SSL_ERROR_EXPORT_ONLY_SERVER` — `security/manager/chrome/pipnss/nsserrors.properties` — "Peer" is left in English, although the locale translates it as "máy ngang hàng" elsewhere.
+    - Current: `Peer không hỗ trợ`
+    - Source: `Unable to communicate securely. Peer does not support high-grade encryption.`
+    - Suggest: `Máy ngang hàng không hỗ trợ`
+    - Inconsistent terminology: other strings in this file render peer as "máy ngang hàng".
+- `SSL_ERROR_NO_SERVER_KEY_FOR_ALG` — `security/manager/chrome/pipnss/nsserrors.properties` — "key exchange" is translated as "chuyển đổi khoá" (key conversion) instead of "trao đổi khóa".
+    - Current: `thuật toán chuyển đổi khoá`
+    - Source: `Server has no key for the attempted key exchange algorithm.`
+    - Suggest: `thuật toán trao đổi khóa`
+    - "Chuyển đổi" means convert. The file already uses the correct term "trao đổi khóa" in SSL_ERROR_DECRYPT_ERROR_ALERT.
+- _…and 24 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
-- `default-browser-agent-task-description` — `browser/browser/backgroundtasks/defaultagent.ftl` — There is a stray space before the final period.
-    - Current: `{ -brand-short-name } .`
-    - Source: `The Default Browser Agent task checks when the default changes from { -brand-short-name } to another browser. If the change happens under suspicious circumstances, it will prompt users to change back to { -brand-short-n…`
-    - Suggest: `{ -brand-short-name }.`
-    - Vietnamese does not put a space before a period. The space appears in the text the user reads.
-- `customkeys-history-reopen-tab-current-window` — `browser/browser/customkeys.ftl` — A trailing full stop was added to a shortcut label that has none in the source.
-    - Current: `Mở lại thẻ đã đóng gần nhất của cửa sổ hiện tại.`
-    - Source: `Reopen Last Closed Tab of the Current Window`
-    - Suggest: `Mở lại thẻ đã đóng gần nhất của cửa sổ hiện tại`
-    - The en-US label has no final punctuation, and none of the other shortcut labels end with a period.
-- `genai-more-actions-all-off-notice` — `browser/browser/genai.ftl` — A literal ">" was added after the chevron span, so the path shows two separators.
-    - Current: `<span data-l10n-name="chevron"></span> > Thẻ và duyệt web`
-    - Source: `You won’t see this menu when you select text. Visit Settings <span data-l10n-name="chevron"></span> Tabs and browsing to show it again.`
-    - Suggest: `<span data-l10n-name="chevron"></span> Thẻ và duyệt web`
-    - The developer comment says the span is a chevron shown in place of a ">" character, so the added ">" makes the separator appear twice.
-- `launch-on-login-autostart-infobar-message` — `browser/browser/newtab/asrouter.ftl` — There is a double space after the brand name in the visible text.
-    - Current: `{ -brand-short-name }  bây giờ`
-    - Source: `{ -brand-short-name } now starts up when you sign in to Windows. You can always change this later in settings.`
-    - Suggest: `{ -brand-short-name } bây giờ`
-    - The extra space is part of the rendered infobar text.
-- `ask-on-close-multiple-tabs-pbmode` — `browser/browser/preferences/preferences.ftl` — Invisible zero-width characters appear between "Hỏi" and "trước".
-    - Current: `Hỏi ​​trước`
-    - Source: `accesskey: v label: Ask before closing multiple tabs in private windows`
-    - Suggest: `Hỏi trước`
-    - The label contains stray zero-width spaces after "Hỏi ". They can affect search and text selection and should be removed.
-- `site-data-settings-window` — `browser/browser/preferences/siteDataSettings.ftl` — The window title has a double space between 'cookie' and 'và'.
-    - Current: `cookie  và`
-    - Source: `title: Manage Cookies and Site Data`
-    - Suggest: `cookie và`
-    - The double space is visible in the window title.
-- `item-cookies-site-data-description2` — `browser/browser/sanitize.ftl` — This item description ends with a full stop that the source and the other descriptions in the dialog don't have.
-    - Current: `có thể xoá giỏ hàng.`
-    - Source: `Signs you out and may clear shopping carts`
-    - Suggest: `có thể xoá giỏ hàng`
-    - The en-US description has no final punctuation, and the other descriptions in this dialog (e.g. "Giúp trang web tải nhanh hơn") don't end with a period either.
-- `tabbrowser-confirm-close-all-duplicate-tabs-text` — `browser/browser/tabbrowser.ftl` — No space after the full stop between the two sentences.
-    - Current: `trong cửa sổ này.Thẻ hoạt động`
-    - Source: `We’ll close duplicate tabs in this window. The last active tab will stay open.`
-    - Suggest: `trong cửa sổ này. Thẻ hoạt động`
-    - Users see this as visible text, and the sentences run together.
 - `dialogTitleEdit` — `browser/chrome/browser/places/bookmarkProperties.properties` — Straight quotes are used, while the en-US and the rest of this file use curly quotes.
     - Current: `"%S"`
     - Source: `Properties for “%S”`
     - Suggest: `“%S”`
     - dialogTitleEditBookmark in the same file uses “%S”.
-- `styleeditor-no-stylesheet-tip` — `devtools/client/styleeditor.ftl` — A space is missing before the link text
-    - Current: `thích<a`
-    - Source: `Perhaps you’d like to <a data-l10n-name="append-new-stylesheet">append a new style sheet</a>?`
-    - Suggest: `thích <a`
-    - The words 'thích' and 'gắn' run together in the visible text.
-- `accessibility.text.label.issue.glyph` — `devtools/shared/accessibility.properties` — The element name mglyph is misspelled
-    - Current: `mglylyph`
-    - Source: `Use “alt” attribute to label “mglyph” elements.`
-    - Suggest: `mglyph`
-    - This is a code identifier for the MathML element, and it must match exactly.
-- `webconsole-commands-usage-block` — `devtools/shared/webconsole-commands.ftl` — The argument identifier URL_STRING is altered to URLSTRING
-    - Current: `tham số URLSTRING`
-    - Source: `:block URL_STRING  Start blocking network requests    It accepts only one URL_STRING argument, an unquoted string which will be used to block all requests whose URL includes this string.   Use :unblock or the Network Mo…`
-    - Suggest: `tham số URL_STRING`
-    - The usage line above shows ':block URL_STRING', so the identifier in the description should match it exactly.
-- `FullscreenDeniedContainerNotAllowed` — `dom/chrome/dom/dom.properties` — Straight double quotes are used where the locale uses curly quotes.
-    - Current: `"allowfullscreen"`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `“allowfullscreen”`
-    - The source and the locale convention both use curly double quotes.
-- `MediaLoadUnsupportedMimeType` — `dom/chrome/dom/dom.properties` — Straight double quotes are used instead of the locale's curly double quotes.
-    - Current: `"Content-Type" của "%1$S"`
-    - Source: `HTTP “Content-Type” of “%1$S” is not supported. Load of media resource %2$S failed.`
-    - Suggest: `“Content-Type” của “%1$S”`
-    - The locale uses curly double quotes, and the en-US source has curly quotes here too.
-- `MediaLoadUnsupportedTypeAttribute` — `dom/chrome/dom/dom.properties` — Straight double quotes are used instead of the locale's curly double quotes.
-    - Current: `"%1$S"`
-    - Source: `Specified “type” attribute of “%1$S” is not supported. Load of media resource %2$S failed.`
-    - Suggest: `“%1$S”`
-    - The locale uses curly double quotes, and the en-US source has curly quotes here too.
-- `TitleWithStatus` — `dom/chrome/layout/MediaDocument.properties` — A hyphen is used where the source and the locale's convention use an em dash.
-    - Current: `%S - %S`
-    - Source: `%S — %S`
-    - Suggest: `%S — %S`
-    - The source uses an em dash, and the locale's detected convention is em dash.
-- `MimeNotCss` — `dom/chrome/layout/css.properties` — Uses straight double quotes instead of the locale's curly double quotes.
-    - Current: `"%2$S", không phải là "text/css"`
-    - Source: `The stylesheet %1$S was not loaded because its MIME type, “%2$S”, is not “text/css”.`
-    - Suggest: `“%2$S”, không phải là “text/css”`
-    - The source uses curly quotes, and the locale's convention is curly-double.
-- `MimeNotCssWarn` — `dom/chrome/layout/css.properties` — Uses straight double quotes instead of the locale's curly double quotes.
-    - Current: `"%2$S", không phải là "text/css"`
-    - Source: `The stylesheet %1$S was loaded as CSS even though its MIME type, “%2$S”, is not “text/css”.`
-    - Suggest: `“%2$S”, không phải là “text/css”`
-    - The source uses curly quotes, and the locale's convention is curly-double.
-- `PEColorNotColor` — `dom/chrome/layout/css.properties` — Straight quotes where the source and the locale use curly quotes.
-    - Current: `'%1$S'`
-    - Source: `Expected color but found ‘%1$S’.`
-    - Suggest: `‘%1$S’`
-    - The locale convention is typographic quotes, and the source uses ‘’.
-- `PEMQExpectedFeatureName` — `dom/chrome/layout/css.properties` — Straight quotes where the source and the locale use curly quotes.
-    - Current: `'%1$S'`
-    - Source: `Expected media feature name but found ‘%1$S’.`
-    - Suggest: `‘%1$S’`
-    - The locale convention is typographic quotes, and the source uses ‘’.
-- `PEParseDeclarationDeclExpected` — `dom/chrome/layout/css.properties` — Straight quotes where the source and the locale use curly quotes.
-    - Current: `'%1$S'`
-    - Source: `Expected declaration but found ‘%1$S’.`
-    - Suggest: `‘%1$S’`
-    - The locale convention is typographic quotes, and the source uses ‘’.
-- `PEPseudoClassArgNotIdent` — `dom/chrome/layout/css.properties` — Straight quotes where the source and the locale use curly quotes.
-    - Current: `'%1$S'`
-    - Source: `Expected identifier for pseudo-class parameter but found ‘%1$S’.`
-    - Suggest: `‘%1$S’`
-    - The locale convention is typographic quotes, and the source uses ‘’.
-- `PEPseudoSelUnknown` — `dom/chrome/layout/css.properties` — Straight quotes where the source and the locale use curly quotes.
-    - Current: `'%1$S'`
-    - Source: `Unknown pseudo-class or pseudo-element ‘%1$S’.`
-    - Suggest: `‘%1$S’`
-    - The locale convention is typographic quotes, and the source uses ‘’.
-- `PEUnknownFontDesc` — `dom/chrome/layout/css.properties` — Straight quotes where the source and the locale use curly quotes.
-    - Current: `'%1$S'`
-    - Source: `Unknown descriptor ‘%1$S’ in @font-face rule.`
-    - Suggest: `‘%1$S’`
-    - The locale convention is typographic quotes, and the source uses ‘’.
-- `errEndTagAfterBody` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of curly quotes.
-    - Current: `"body"`
-    - Source: `Saw an end tag after “body” had been closed.`
-    - Suggest: `“body”`
-    - The locale convention and the source both use curly double quotes.
-- `errEndTagSeenWithSelectOpen` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of curly quotes.
-    - Current: `"select"`
-    - Source: `“%1$S” end tag with “select” open.`
-    - Suggest: `“select”`
-    - The locale convention and the source both use curly double quotes.
-- `errEndTagViolatesNestingRules` — `dom/chrome/layout/htmlparser.properties` — Uses straight double quotes instead of the curly quotes the locale uses.
-    - Current: `"%1$S"`
-    - Source: `End tag “%1$S” violates nesting rules.`
-    - Suggest: `“%1$S”`
-    - The English and the locale convention both use curly double quotes.
-- `errGarbageInColgroup` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of curly quotes, and the final period is missing.
-    - Current: `"colgroup"`
-    - Source: `Garbage in “colgroup” fragment.`
-    - Suggest: `“colgroup”.`
-    - The locale convention and the source both use curly double quotes, and the source ends with a period.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Hiệu ứng CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Hiệu ứng CSS`
+    - The source uses an em dash, and the em dash is the vi house dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Chuyển hình CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Chuyển hình CSS`
+    - The source uses an em dash, and the em dash is the vi house dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Hiệu ứng Script`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Hiệu ứng Script`
+    - The source uses an em dash, and the em dash is the vi house dash.
+- `animation-inspector-tooltip-iteration-start` — `devtools/client/animation-inspector.ftl` — The space before the opening parenthesis is missing.
+    - Current: `{ $iterationStart }({ $time })`
+    - Source: `Iteration start: { $iterationStart } ({ $time })`
+    - Suggest: `{ $iterationStart } ({ $time })`
+    - The source has a space between the value and the parenthesis. Without it, the number runs into the bracket in the visible text.
+- `markup-context-menu-edit-attribute` — `devtools/client/inspector.ftl` — Uses straight double quotes where the locale uses curly quotes.
+    - Current: `"{ $name }"`
+    - Source: `accesskey: E label: Edit Attribute “{ $name }”`
+    - Suggest: `“{ $name }”`
+    - The source and the vi convention both use curly double quotes.
+- `markup-context-menu-remove-attribute` — `devtools/client/inspector.ftl` — Uses straight double quotes where the locale uses curly quotes.
+    - Current: `"{ $name }"`
+    - Source: `accesskey: R label: Remove Attribute “{ $name }”`
+    - Suggest: `“{ $name }”`
+    - The source and the vi convention both use curly double quotes.
 - `errGtInPublicId` — `dom/chrome/layout/htmlparser.properties` — Straight double quotes where the source and the locale use curly quotes.
     - Current: `">"`
     - Source: `“>” in public identifier.`
     - Suggest: `“>”`
     - The locale convention is curly double quotes, and the source uses “”.
-- `errImage` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of curly quotes.
-    - Current: `"image"`
-    - Source: `Saw a start tag “image”.`
-    - Suggest: `“image”`
-    - The locale convention and the source both use curly double quotes.
-- `errNoDigitsInNCR` — `dom/chrome/layout/htmlparser.properties` — Double space between 'Không' and 'có'.
-    - Current: `Không  có`
-    - Source: `No digits in numeric character reference.`
-    - Suggest: `Không có`
-    - There is an extra space in the user-visible text.
-- `errNoSelectInTableScope` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of curly quotes.
-    - Current: `"select"`
-    - Source: `No “select” in table scope.`
-    - Suggest: `“select”`
-    - The locale convention and the source both use curly double quotes.
-- `errNonSpaceInColgroupInFragment` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of the curly quotes the locale uses.
-    - Current: `"colgroup"`
-    - Source: `Non-space in “colgroup” when parsing fragment.`
-    - Suggest: `“colgroup”`
-    - The locale convention and the source both use curly double quotes.
-- `errNonSpaceInNoscriptInHead` — `dom/chrome/layout/htmlparser.properties` — Straight quotes are used instead of curly quotes.
-    - Current: `"noscript" trong "head"`
-    - Source: `Non-space character inside “noscript” inside “head”.`
-    - Suggest: `“noscript” trong “head”`
-    - The locale convention and the source both use curly double quotes.
-- `errPrematureEndOfComment` — `dom/chrome/layout/htmlparser.properties` — Straight double quotes where the source and the locale use curly quotes.
-    - Current: `"-->"`
-    - Source: `Premature end of comment. Use “-->” to end a comment properly.`
-    - Suggest: `“-->”`
-    - The locale convention is curly double quotes, and the source uses “”.
-- `errUnclosedChildrenInRuby` — `dom/chrome/layout/htmlparser.properties` — Uses straight double quotes instead of the curly quotes the locale uses.
-    - Current: `"ruby"`
-    - Source: `Unclosed children in “ruby”.`
-    - Suggest: `“ruby”`
-    - The English and the locale convention both use curly double quotes.
-- `errUnquotedAttributeStartEquals` — `dom/chrome/layout/htmlparser.properties` — Mismatched quotes: curly opening quote paired with a straight closing quote.
-    - Current: `“="`
-    - Source: `“=” at the start of an unquoted attribute value. Probable cause: Stray duplicate equals sign.`
-    - Suggest: `“=”`
-    - Locale convention is curly double quotes; the pair is mismatched.
-- `AttributeParsingError` — `dom/chrome/mathml/mathml.properties` — Straight single quotes are used instead of the locale's curly quotes.
-    - Current: `'%1$S' cho thuộc tính '%2$S'`
-    - Source: `Error in parsing the value ‘%1$S’ for ‘%2$S’ attribute of <%3$S/>.  Attribute ignored.`
-    - Suggest: `‘%1$S’ cho thuộc tính ‘%2$S’`
-    - The developer comment asks for the locale's quote conventions, and the vi tree uses curly quotes; the source also uses ‘ ’.
-- `AttributeParsingErrorNoTag` — `dom/chrome/mathml/mathml.properties` — There is a stray space before the full stop.
-    - Current: `'%2$S' .`
-    - Source: `Error in parsing the value ‘%1$S’ for ‘%2$S’ attribute.  Attribute ignored.`
-    - Suggest: `‘%2$S’.`
-    - The en-US has no space before the period, and Vietnamese punctuation does not use one.
 - `fileAlreadyExistsError` — `dom/chrome/nsWebBrowserPersist.properties` — Straight single quotes are used instead of curly quotes.
     - Current: `'_files'`
     - Source: `%S could not be saved, because a file already exists with the same name as the ‘_files’ directory.  Try saving to a different location.`
@@ -1562,11 +1844,6 @@ _Also listed under their own category below._
     - Source: `Couldn’t process unknown directive ‘%1$S’`
     - Suggest: `‘%1$S’`
     - The source uses ‘ ’, and the locale's convention is typographic quotes.
-- `ignoringSrcFromMetaCSP` — `dom/chrome/security/csp.properties` — There is a stray comma before the parenthesis.
-    - Current: `‘%1$S’, (Không`
-    - Source: `Ignoring source ‘%1$S’ (Not supported when delivered via meta element).`
-    - Suggest: `‘%1$S’ (Không`
-    - The source has no comma there. It is a punctuation error.
 - `BlockMixedActiveContent` — `dom/chrome/security/security.properties` — Straight double quotes are used instead of curly ones.
     - Current: `"%1$S"`
     - Source: `Blocked loading mixed active content “%1$S”`
@@ -1577,87 +1854,11 @@ _Also listed under their own category below._
     - Source: `Blocked loading mixed display content “%1$S”`
     - Suggest: `“%1$S”`
     - The source uses curly quotes, and the locale's convention is curly double quotes.
-- `xpath-bad-bang` — `dom/dom/xslt.ftl` — Straight single quotes are used where the source and the locale convention use curly ones.
-    - Current: `'!'`
-    - Source: `XPath parse failure: ‘!’ unexpected, negation is not():`
-    - Suggest: `‘!’`
-    - en-US uses ‘!’. The locale convention is typographic quotes.
-- `xpath-bad-colon` — `dom/dom/xslt.ftl` — Straight single quotes are used where the source and the locale convention use curly ones.
-    - Current: `':'`
-    - Source: `XPath parse failure: ‘:’ unexpected:`
-    - Suggest: `‘:’`
-    - en-US uses ‘:’. The locale convention is typographic quotes.
-- `xpath-bracket-expected` — `dom/dom/xslt.ftl` — Straight single quotes are used where the source and the locale convention use curly ones.
-    - Current: `']'`
-    - Source: `XPath parse failure: ‘]’ expected:`
-    - Suggest: `‘]’`
-    - en-US uses ‘]’. The locale convention is typographic quotes.
-- `xpath-paren-expected` — `dom/dom/xslt.ftl` — Straight single quotes are used where the source and the locale convention use curly ones.
-    - Current: `')'`
-    - Source: `XPath parse failure: ‘)’ expected:`
-    - Suggest: `‘)’`
-    - en-US uses ‘)’. The locale convention is typographic quotes.
-- `CookieRejectedAttributeExpiryOversize` — `netwerk/necko.properties` — The cookie name is in straight quotes instead of curly quotes.
-    - Current: `Cookie "%1$S"`
-    - Source: `Cookie “%1$S” has been rejected because its expiration date is over the limit.`
-    - Suggest: `Cookie “%1$S”`
-    - The locale uses curly double quotes, and so do the source and every sibling string.
-- `edit-trust-ca` — `security/manager/security/certificates/certManager.ftl` — Straight double quotes are used instead of the locale's curly quotes.
-    - Current: `"{ $certName }"`
-    - Source: `The certificate “{ $certName }” represents a Certificate Authority.`
-    - Suggest: `“{ $certName }”`
-    - The locale convention is curly double quotes, and the source also uses curly quotes.
-- `load-module-help-root-certs-module-name` — `security/manager/security/certificates/deviceManager.ftl` — The quotes don't match: a curly opening quote is closed with a straight apostrophe.
-    - Current: `‘Root Certs'`
-    - Source: `value: ‘Root Certs‘ is reserved and cannot be used as the module name.`
-    - Suggest: `‘Root Certs’`
-    - The locale uses typographic quotes and apostrophes, and the closing mark here is a straight ASCII apostrophe.
-- `set-password-window` — `security/manager/security/pippki/pippki.ftl` — Title copies English title case, which Vietnamese does not use.
-    - Current: `Chọn một Mật khẩu Sao lưu Chứng chỉ`
-    - Source: `title: Choose a Certificate Backup Password`
-    - Suggest: `Chọn một mật khẩu sao lưu chứng chỉ`
-    - Vietnamese uses sentence case. Other titles in the same surface use it too, e.g. "Xác thực được bảo vệ" and "Trình quản lí chứng chỉ".
-- `about-webauthn-auth-info-false` — `toolkit/toolkit/about/aboutWebauthn.ftl` — 'False' is translated even though the developer comment says it should not be.
-    - Current: `Sai`
-    - Source: `False`
-    - Suggest: `False`
-    - The comment reads: 'False should not be translated.'
-- `about-webauthn-auth-info-true` — `toolkit/toolkit/about/aboutWebauthn.ftl` — 'True' is translated even though the developer comment says it should not be.
-    - Current: `Đúng`
-    - Source: `True`
-    - Suggest: `True`
-    - The comment reads: 'True should not be translated.'
-- `about-webauthn-auth-option-false` — `toolkit/toolkit/about/aboutWebauthn.ftl` — 'False' is translated even though the developer comment says it should not be.
-    - Current: `Sai`
-    - Source: `False`
-    - Suggest: `False`
-    - The comment reads: 'False should not be translated.'
-- `about-webauthn-auth-option-true` — `toolkit/toolkit/about/aboutWebauthn.ftl` — 'True' is translated even though the developer comment says it should not be.
-    - Current: `Đúng`
-    - Source: `True`
-    - Suggest: `True`
-    - The comment reads: 'True should not be translated.'
-- `experimental-features-newtab-widget-lists-and-timer-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — 'tab' is left in English while the locale uses 'thẻ' everywhere else
-    - Current: `khi mở một tab mới`
-    - Source: `Keep your to-do list top-of-mind when you open a new tab. From packing lists to shopping lists, make your plans in { -brand-product-name }. Set a timer to keep you focused, nudge you to stay on track, or remind you to r…`
-    - Suggest: `khi mở một thẻ mới`
-    - The sibling widget-lists-description and the whole tree say 'thẻ mới'.
-- `btp-warning-tracker-purged` — `toolkit/toolkit/global/antiTracking.ftl` — Double space before the hostname in visible text
-    - Current: `Trạng thái của  “`
-    - Source: `The state of “{ $siteHost }” was recently purged because it was detected as a bounce tracker.`
-    - Suggest: `Trạng thái của “`
-    - Two spaces where one is meant, in a user-visible message.
 - `user-context-color-violet` — `toolkit/toolkit/global/contextual-identity.ftl` — Violet and Purple have the same label, so the two swatches look identical
     - Current: `Tím`
     - Source: `label: Violet`
     - Suggest: `Tím hồng`
     - user-context-color-purple is also 'Tím', which leaves two identical labels in the colour picker.
-- `neterror-proxy-connect-failure-contact-admin` — `toolkit/toolkit/neterror/netError.ftl` — Double space between words in visible text
-    - Current: `proxy  vẫn`
-    - Source: `Contact your network administrator to make sure the proxy server is working.`
-    - Suggest: `proxy vẫn`
-    - Two spaces where one is meant, in a user-visible message.
-- _…and 1 more; see `state/` for the full list._
 
 ---
 
@@ -1685,10 +1886,45 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (5)
+### Fixed to date (68)
 
-- `rule.warningName.title` — `devtools/shared/styleinspector.properties` — fixed 2026-11-30
-- `styleinspector.contextmenu.copyPropertyName` — `devtools/shared/styleinspector.properties` — fixed 2026-11-30
-- `styleinspector.contextmenu.copyPropertyValue` — `devtools/shared/styleinspector.properties` — fixed 2026-11-30
-- `ai-window-manage-memories-header` — `browser/browser/aiFeatures.ftl` — fixed 2026-11-23
-- `splitview-onboarding-callout-subtitle-1` — `browser/browser/featureCallout.ftl` — fixed 2026-11-23
+- `default-browser-agent-task-description` — `browser/browser/backgroundtasks/defaultagent.ftl` — fixed 2026-12-07
+- `customkeys-history-reopen-tab-current-window` — `browser/browser/customkeys.ftl` — fixed 2026-12-07
+- `genai-more-actions-all-off-notice` — `browser/browser/genai.ftl` — fixed 2026-12-07
+- `migration-chrome-windows-password-import-step3` — `browser/browser/migrationWizard.ftl` — fixed 2026-12-07
+- `launch-on-login-autostart-infobar-message` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-07
+- `ask-on-close-multiple-tabs-pbmode` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-07
+- `ask-on-close-multiple-tabs-pbmode` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-07
+- `site-data-settings-window` — `browser/browser/preferences/siteDataSettings.ftl` — fixed 2026-12-07
+- `item-cookies-site-data-description2` — `browser/browser/sanitize.ftl` — fixed 2026-12-07
+- `sidebar-pins-promo-text` — `browser/browser/sidebar.ftl` — fixed 2026-12-07
+- `tabbrowser-confirm-close-all-duplicate-tabs-text` — `browser/browser/tabbrowser.ftl` — fixed 2026-12-07
+- `styleeditor-no-stylesheet-tip` — `devtools/client/styleeditor.ftl` — fixed 2026-12-07
+- `accessibility.text.label.issue.glyph` — `devtools/shared/accessibility.properties` — fixed 2026-12-07
+- `webconsole-commands-usage-block` — `devtools/shared/webconsole-commands.ftl` — fixed 2026-12-07
+- `FullscreenDeniedContainerNotAllowed` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
+- `FullscreenDeniedContainerNotAllowed` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
+- `MediaLoadUnsupportedMimeType` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
+- `MediaLoadUnsupportedMimeType` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
+- `MediaLoadUnsupportedTypeAttribute` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
+- `TitleWithStatus` — `dom/chrome/layout/MediaDocument.properties` — fixed 2026-12-07
+- `MimeNotCss` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
+- `MimeNotCssWarn` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
+- `PEColorNotColor` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
+- `PEMQExpectedFeatureName` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
+- `PEParseDeclarationDeclExpected` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
+- `PEPseudoClassArgNotIdent` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
+- `PEPseudoSelUnknown` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
+- `PEUnknownFontDesc` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
+- `errEndTagAfterBody` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
+- `errEndTagSeenWithSelectOpen` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
+- `errEndTagViolatesNestingRules` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
+- `errGarbageInColgroup` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
+- `errGarbageInColgroup` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
+- `errImage` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
+- `errNoDigitsInNCR` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
+- `errNoSelectInTableScope` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
+- `errNonSpaceInColgroupInFragment` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
+- `errNonSpaceInColgroupInFragment` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
+- `errNonSpaceInNoscriptInHead` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
+- `errPrematureEndOfComment` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07

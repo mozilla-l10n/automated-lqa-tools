@@ -24,9 +24,13 @@
    "source": "Existing memories will be deleted. If you don’t want any new memories created, uncheck the options to “Learn from…” in { -smart-window-brand-name } settings.",
    "original": "기존에 저장된 기억이 모두 삭제됩니다. 새로운 기억이 생성되는 것을 원치 않으시면 { -smart-window-brand-name } 설정에서 '...에서 학습' 옵션을 끄세요.",
    "text": "기존에 저장된 기억이 모두 삭제됩니다. 새로운 기억이 생성되는 것을 원치 않으시면 { -smart-window-brand-name } 설정에서 '…에서 학습' 옵션을 끄세요.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516266,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/browser/browser/aiFeatures.ftl/?string=336275",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -50,9 +54,13 @@
    "source": "Search with…",
    "original": "다음으로 검색...",
    "text": "다음으로 검색…",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516267,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/browser/browser/aiWindow.ftl/?string=336305",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -76,9 +84,13 @@
    "source": "Use @ to mention recent tabs…",
    "original": "@로 최근 탭 지정...",
    "text": "@로 최근 탭 지정…",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516268,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/browser/browser/aiWindow.ftl/?string=336309",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -104,9 +116,13 @@
    "text": "이 페이지의 일부가 손상되었습니다. { -brand-product-name }에게 이 문제를 알리고 더 빨리 해결하려면 보고서를 제출하세요.",
    "full_original": ".title = 이 페이지의 일부가 손상되었습니다.{ -brand-product-name }에게 이 문제를 알리고 더 빨리 해결하려면 보고서를 제출하세요.",
    "full_text": ".title = 이 페이지의 일부가 손상되었습니다. { -brand-product-name }에게 이 문제를 알리고 더 빨리 해결하려면 보고서를 제출하세요.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516270,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/browser/browser/contentCrash.ftl/?string=261650",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -130,9 +146,13 @@
    "source": "To show your tabs, select the sidebar button in the toolbar.",
    "original": "탭을 표시하려면, 도구 모음에서 사이드바 버튼 을 선택하세요.",
    "text": "탭을 표시하려면, 도구 모음에서 사이드바 버튼을 선택하세요.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516272,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/browser/browser/featureCallout.ftl/?string=315228",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -158,9 +178,13 @@
    "text": "{ $provider }에게 물어보기…",
    "full_original": ".placeholder = { $provider }에게 물어보기...",
    "full_text": ".placeholder = { $provider }에게 물어보기…",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516274,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/browser/browser/genai.ftl/?string=309360",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -184,9 +208,13 @@
    "source": "Get { -relay-brand-short-name }",
    "original": "{ -relay-brand-short-name }받기",
    "text": "{ -relay-brand-short-name } 받기",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516275,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/browser/browser/preferences/moreFromMozilla.ftl/?string=267317",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -212,9 +240,13 @@
    "source": "Right click an element in the Inspector and select “Break on…” to add a breakpoint",
    "original": "검사기에서 요소를 마우스 오른쪽 버튼으로 누르고 \"중단...\"을 선택하여 중단점 추가",
    "text": "검사기에서 요소를 마우스 오른쪽 버튼으로 누르고 \"중단…\"을 선택하여 중단점 추가",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516276,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/devtools/client/debugger.properties/?string=333973",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -238,9 +270,13 @@
    "source": "Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener",
    "original": "captureEvents()는 더 이상 사용되지 않습니다. DOM 2의 addEventListener()메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener 를 참조하세요.",
    "text": "captureEvents()는 더 이상 사용되지 않습니다. DOM 2의 addEventListener() 메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener 를 참조하세요.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516277,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/dom/chrome/dom/dom.properties/?string=69696",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -264,9 +300,13 @@
    "source": "Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/removeEventListener",
    "original": "releaseEvents()는 더 이상 사용되지 않습니다. DOM 2의 removeEventListener()메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 https://developer.mozilla.org/docs/Web/API/EventTarget/removeEventListener 를 참조하세요.",
    "text": "releaseEvents()는 더 이상 사용되지 않습니다. DOM 2의 removeEventListener() 메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 https://developer.mozilla.org/docs/Web/API/EventTarget/removeEventListener 를 참조하세요.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516278,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/dom/chrome/dom/dom.properties/?string=69697",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -290,9 +330,13 @@
    "source": "Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help { $url }",
    "original": "captureEvents()는 더 이상 사용되지 않습니다. DOM 2의 addEventListener()메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.",
    "text": "captureEvents()는 더 이상 사용되지 않습니다. DOM 2의 addEventListener() 메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516280,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/dom/dom/deprecations.ftl/?string=345675",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -316,9 +360,13 @@
    "source": "Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }",
    "original": "releaseEvents()는 더 이상 사용되지 않습니다. DOM 2의 removeEventListener()메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.",
    "text": "releaseEvents()는 더 이상 사용되지 않습니다. DOM 2의 removeEventListener() 메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516281,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/dom/dom/deprecations.ftl/?string=345676",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -344,9 +392,13 @@
    "text": "단축키 제거",
    "full_original": ".aria-label = 바로 가기 제거",
    "full_text": ".aria-label = 단축키 제거",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516282,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/toolkit/toolkit/about/aboutAddons.ftl/?string=300108",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -372,9 +424,13 @@
    "text": "내장 핑",
    "full_original": ".label = 내장 Ping",
    "full_text": ".label = 내장 핑",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516283,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/toolkit/toolkit/about/aboutGlean.ftl/?string=324167",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -398,9 +454,13 @@
    "source": "Content Process Sandboxing",
    "original": "콘텐트 프로세스 샌드박싱",
    "text": "콘텐츠 프로세스 샌드박싱",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516285,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=193981",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -424,9 +484,13 @@
    "source": "Raw Local Candidate",
    "original": "원시 지역 후보자",
    "text": "원시 로컬 후보자",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-04",
+   "comment": "",
+   "pontoon_pk": 12516286,
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/toolkit/toolkit/about/aboutWebrtc.ftl/?string=219878",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

@@ -1592,6 +1592,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "Speedmetry",
+  "dismissed_because": "",
+  "fid": "c73cc9f9bb27",
+  "file": "browser/browser/appmenu.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The en-US names the Speedometer benchmark. This is a product name and must stay unchanged. \"Speedmetry\" names something that does not exist.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "d6279d34",
+  "string_id": "profiler-popup-presets-benchmark-description",
+  "suggest": "Speedometer",
+  "summary": "The benchmark name \"Speedometer\" has been changed to the nonexistent name \"Speedmetry\".",
+  "suppressed_by": ""
+ },
+ {
   "category": "C",
   "check": "llm",
   "current": "Только что создан",
@@ -3117,8 +3141,8 @@
   },
   "rationale": "",
   "reads_as_deliberate": false,
-  "resolved_on": "",
-  "status": "open",
+  "resolved_on": "2026-12-07",
+  "status": "fixed",
   "string_hash": "ad5dabc8",
   "string_id": "customkeys-shortcut-unassigned",
   "suggest": "",
@@ -5256,6 +5280,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "Псевдоним (необязательно)",
+  "dismissed_because": "",
+  "fid": "eca2a0ee42c2",
+  "file": "browser/browser/newtab/newtab.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The comment says this is a user-defined name for a saved location (Home, Office), not to be translated as a username or alias. «Псевдоним» means a pseudonym or alias for a person. The placeholder «Добавить псевдоним» should change the same way.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "0a848fdb",
+  "string_id": "newtab-clock-widget-input-nickname2",
+  "suggest": "Название (необязательно)",
+  "summary": "\"Псевдоним\" renders the nickname as a person's alias, which the developer comment explicitly rules out.",
+  "suppressed_by": ""
+ },
+ {
   "category": "D",
   "check": "llm",
   "current": "Ник (необязательно)",
@@ -5271,8 +5319,8 @@
   },
   "rationale": "The comment says this is a custom label for a saved location (Home, Office) and must not be translated as a username or alias. «Ник» means an online username, and the placeholder uses a different term, «псевдоним», so one field has two names.",
   "reads_as_deliberate": false,
-  "resolved_on": "",
-  "status": "open",
+  "resolved_on": "2026-12-07",
+  "status": "fixed",
   "string_hash": "8c5cecd1",
   "string_id": "newtab-clock-widget-input-nickname2",
   "suggest": "Название (необязательно)",
@@ -5633,6 +5681,54 @@
   "string_id": "newtab-report-ads-reason-seen-it-too-many-times",
   "suggest": "Я видел это слишком много раз",
   "summary": "tense: Я вижу это слишком много раз → Я видел это слишком много раз",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "встречать новый год",
+  "dismissed_because": "",
+  "fid": "1465dd94d2ff",
+  "file": "browser/browser/newtab/newtab.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The comment says this refers to the New Year celebration, so the holiday name is capitalised: «Новый год». It also needs the perfective, parallel to «понежиться».",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "69dd7033",
+  "string_id": "newtab-seasonal-wallpaper-callout-summer-message",
+  "suggest": "встретить Новый год",
+  "summary": "The holiday Новый год is written in lowercase, and the verb aspect doesn't match the parallel perfective «понежиться».",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "для нового времени года",
+  "dismissed_because": "",
+  "fid": "bd9ec9e89e93",
+  "file": "browser/browser/newtab/newtab.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The developer comment explains that \"cozy season\" means the cold months when people enjoy staying warm at home. \"Нового времени года\" (\"new season of the year\") drops that meaning and also repeats \"новые\".",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "6a131113",
+  "string_id": "newtab-seasonal-wallpaper-callout-winter-header",
+  "suggest": "для уютного сезона",
+  "summary": "\"Cozy season\" is rendered as \"new season of the year\", losing the meaning the comment explains.",
   "suppressed_by": ""
  },
  {
@@ -6819,6 +6915,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "D",
+  "check": "llm",
+  "current": "Используйте функции ИИ",
+  "dismissed_because": "",
+  "fid": "17fcc2582b45",
+  "file": "browser/browser/newtab/onboarding.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "These are two parallel choice labels. The paired label is «Блокировать функции ИИ …», and choice labels in ru take the infinitive.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "59701e6b",
+  "string_id": "onboarding-refresh-ai-killswitch-use-label",
+  "suggest": "Использовать функции ИИ",
+  "summary": "The option label uses the imperative «Используйте», while its paired option uses the infinitive «Блокировать».",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "llm",
   "current": "Внесите свои данные",
@@ -6890,6 +7010,30 @@
   "string_id": "onboarding-refresh-gratitude-subtitle",
   "suggest": "единственный крупный браузер",
   "summary": "en-US \"the only major browser\". Current: единственный глобальный браузер → Suggest: единственный крупный браузер (as welcome-back-spotlight-subtitle already does)",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "которая применит ИИ на боковой панели",
+  "dismissed_because": "",
+  "fid": "2664e9413c46",
+  "file": "browser/browser/newtab/onboarding.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "\"Power\" means the model drives or runs the AI. «применит ИИ» means \"will apply AI\", which misstates the relationship.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "bfba9b83",
+  "string_id": "onboarding-refresh-model-choice-title",
+  "suggest": "для работы ИИ на боковой панели",
+  "summary": "\"Model to power AI\" is rendered as a model that \"will apply AI\", which is wrong.",
   "suppressed_by": ""
  },
  {
@@ -8459,6 +8603,54 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "удалит свои куки",
+  "dismissed_because": "",
+  "fid": "02d86f3da5cf",
+  "file": "browser/browser/preferences/preferences.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "In en-US \"its cookies\" means the container's cookies. The reflexive «свои» refers back to the subject { -brand-short-name }, which changes what gets deleted.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "ffed5cba",
+  "string_id": "containers-delete-alert-msg-with-tabs",
+  "suggest": "удалит его куки",
+  "summary": "In the few/many variants «удалит свои куки» says Firefox deletes its own cookies, not the container's.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "удалит её куки",
+  "dismissed_because": "",
+  "fid": "34d032fa7191",
+  "file": "browser/browser/preferences/preferences.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "In the source, \"its cookies and site data\" belongs to the container. «её» agrees with «вкладку» instead.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "ffed5cba",
+  "string_id": "containers-delete-alert-msg-with-tabs",
+  "suggest": "удалит его куки",
+  "summary": "In the one variant «её» refers to the tab instead of the masculine «контейнер».",
+  "suppressed_by": ""
+ },
+ {
   "category": "E",
   "check": "legacy",
   "current": "",
@@ -8794,6 +8986,30 @@
   "string_id": "preferences-doh-manage-exceptions2",
   "suggest": "",
   "summary": "Access keys. The locale remaps access keys to Cyrillic thoroughly — 998 of 1052 are Cyrillic, and 88% of those appear in their own label. The actionable subset is the 34 access keys still carrying the en-US Latin letter, which a user typing in a Cyrillic layout cannot reach: tab-context-unpin-tab2, tab-context-open-in-new-container-tab2, tab-context-close-duplicate-tabs2, tab-context-move-tabs2,…",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "пока недоступен в { $region }",
+  "dismissed_because": "",
+  "fid": "c04b936944c9",
+  "file": "browser/browser/preferences/preferences.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "$region is a localized name in the nominative (the comment's example is Germany), so the preposition «в» needs a construction that doesn't decline the name.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "35e89515",
+  "string_id": "preferences-doh-off-reason-region",
+  "suggest": "пока недоступен в регионе «{ $region }»",
+  "summary": "The region name is inserted in the nominative after «в», which produces ungrammatical output such as «в Германия».",
   "suppressed_by": ""
  },
  {
@@ -11172,6 +11388,30 @@
  },
  {
   "category": "E",
+  "check": "llm",
+  "current": "Свёрнутая группа вкладок",
+  "dismissed_because": "",
+  "fid": "57f16ff5a241",
+  "file": "browser/browser/tabbrowser.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 4,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "In Russian the text after a dash in the middle of a phrase is lowercase, and the sibling string uses \"группа вкладок\" and \"текущее окно\". The tooltip \"Текущее окно\" needs the same fix.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "c68882c4",
+  "string_id": "tabbrowser-manager-current-window-tab-group-collapsed",
+  "suggest": "свёрнутая группа вкладок",
+  "summary": "Text after the dash is capitalised here, but the matching expanded-group string uses lowercase.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "E",
   "check": "legacy",
   "current": "",
   "dismissed_because": "auto-suggest (2026-11-30, string 91d71f60): unreliable finding: The -left string is not visible to confirm, and the capitalization matches en-US \"Split view right\".",
@@ -12797,6 +13037,54 @@
   "suppressed_by": ""
  },
  {
+  "category": "C",
+  "check": "llm",
+  "current": "Прыгнуть в расположение сгенерировано",
+  "dismissed_because": "",
+  "fid": "1026c1ec7313",
+  "file": "devtools/client/debugger.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "\"Jump to generated location\" needs an attributive adjective that agrees with the noun. \"расположение сгенерировано\" is a broken word-for-word construction. \"Прыгнуть\" is also too colloquial for UI navigation, where \"Перейти\" is the usual verb.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "e22f2bb3",
+  "string_id": "debugger-editor-jump-to-generated-location",
+  "suggest": "Перейти к сгенерированному расположению",
+  "summary": "The label is ungrammatical: the short participle \"сгенерировано\" doesn't agree with \"расположение\" and doesn't work as a modifier here.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "Прыгнуть в расположение оригинал",
+  "dismissed_because": "",
+  "fid": "f8d9d11251a5",
+  "file": "devtools/client/debugger.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "\"Jump to original location\" needs an adjective, \"исходному\" or \"оригинальному\", that agrees with the noun. Putting two nouns side by side in the nominative is ungrammatical Russian.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "aca08496",
+  "string_id": "debugger-editor-jump-to-original-location",
+  "suggest": "Перейти к исходному расположению",
+  "summary": "The label is ungrammatical: the noun \"оригинал\" sits next to \"расположение\" with no agreement or case.",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "llm",
   "current": "Точка останова на строке %1$S, столбец %2$S",
@@ -12933,7 +13221,7 @@
   "file": "devtools/client/debugger.properties",
   "first_seen": "2026-08-07",
   "impact": 3,
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-07",
   "locale": "ru",
   "origin": {
    "report": "legacy",
@@ -13416,6 +13704,54 @@
   "string_id": "inspector-emulation-panel-reduced-motion-no-preference",
   "suggest": "Включить эмуляцию значения no-preference для уменьшения движения",
   "summary": "en-US: \"Enable no preference for reduced motion emulation\". Current: Отключить настройку для эмуляции замедленного движения — which makes it indistinguishable from …-reduced-motion-none (Отключить эмуляцию…) → Suggest: Включить эмуляцию значения no-preference для уменьшения движения",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Путь к CSS",
+  "dismissed_because": "",
+  "fid": "5cacc16151ac",
+  "file": "devtools/client/inspector.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "This item copies the node's full CSS selector path, not a path to a CSS file. \"Путь к CSS\" reads as the location of a stylesheet.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "0eef9570",
+  "string_id": "markup-context-menu-copy-css-path",
+  "suggest": "CSS-путь",
+  "summary": "\"CSS Path\" is rendered as \"path to CSS\" instead of the node's CSS selector path.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Дубликат узла",
+  "dismissed_because": "",
+  "fid": "f2daa0a9ac02",
+  "file": "devtools/client/inspector.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "In the en-US, \"Duplicate\" is the imperative verb of a context-menu command. \"Дубликат узла\" names an object, not the action, and doesn't match the verb form of the neighbouring items (Удалить узел, Создать новый узел).",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "ffca4675",
+  "string_id": "markup-context-menu-duplicate-node",
+  "suggest": "Дублировать узел",
+  "summary": "The menu action \"Duplicate Node\" is translated as a noun (\"a duplicate of the node\") instead of a verb.",
   "suppressed_by": ""
  },
  {
@@ -15162,6 +15498,30 @@
  },
  {
   "category": "B",
+  "check": "llm",
+  "current": "Speedmetry",
+  "dismissed_because": "",
+  "fid": "78ce7894f5d2",
+  "file": "devtools/client/perftools.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The en-US names the Speedometer benchmark. Proper names of benchmarks are not translated, and \"Speedmetry\" names no real benchmark.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "d6279d34",
+  "string_id": "perftools-presets-benchmark-description",
+  "suggest": "Speedometer",
+  "summary": "The benchmark name Speedometer is misspelled as \"Speedmetry\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
   "check": "legacy",
   "current": "",
   "dismissed_because": "",
@@ -16853,6 +17213,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "панель вкладок",
+  "dismissed_because": "",
+  "fid": "f15bb0144d62",
+  "file": "dom/dom/accessible.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The ARIA tabpanel role is the content container linked to one tab. \"панель вкладок\" means the strip of tabs, which is the tablist role.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "3536f09f",
+  "string_id": "a11y-role-tab-panel",
+  "suggest": "панель вкладки",
+  "summary": "The ARIA \"tab panel\" role is rendered as \"панель вкладок\" (the tab bar) instead of the content panel of a tab.",
+  "suppressed_by": ""
+ },
+ {
   "category": "C",
   "check": "llm",
   "current": "остановить скрипт сейчас, или продолжить",
@@ -18465,6 +18849,54 @@
   "suppressed_by": ""
  },
  {
+  "category": "D",
+  "check": "llm",
+  "current": "{ $bytes } B (",
+  "dismissed_because": "",
+  "fid": "9467a4524f6f",
+  "file": "toolkit/toolkit/about/aboutNetworking.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "Every other byte figure in this surface uses \"Б\", including the sibling tooltips; this one keeps the English unit.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "411922e6",
+  "string_id": "about-networking-ssl-tokens-capacity-certs-details",
+  "suggest": "{ $bytes } Б (",
+  "summary": "The byte unit is left as Latin \"B\" instead of Cyrillic \"Б\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Тема",
+  "dismissed_because": "",
+  "fid": "18c4cb6a69ca",
+  "file": "toolkit/toolkit/about/aboutNetworking.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "This column sits under the Certs heading next to Issuer, so it means the certificate subject. \"Тема\" is the subject of an email. Russian certificate terminology uses \"Субъект\".",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "e0520784",
+  "string_id": "about-networking-ssl-tokens-cert-subject",
+  "suggest": "Субъект",
+  "summary": "Certificate \"Subject\" is rendered as \"Тема\" (the topic of a message) instead of the PKI term \"Субъект\".",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "legacy",
   "current": "Зашифровано:",
@@ -18540,6 +18972,54 @@
   "string_id": "about-networking-ssl-tokens-summary-compression",
   "suggest": "сэкономлено",
   "summary": "dev comment: \"Percentage of space saved by compression\". Current: ({ $saved }% сохранено) (= stored) → Suggest: сэкономлено",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "{ $saved }% сохранено",
+  "dismissed_because": "",
+  "fid": "51a677810465",
+  "file": "toolkit/toolkit/about/aboutNetworking.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The developer comment says $saved is the percentage of space saved by compression. \"Сохранено\" means stored or preserved, not economized.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "999243ba",
+  "string_id": "about-networking-ssl-tokens-summary-compression-saved",
+  "suggest": "{ $saved }% сэкономлено",
+  "summary": "\"saved\" (space economized) is rendered as \"сохранено\" (stored).",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Зашифровано:",
+  "dismissed_because": "",
+  "fid": "2ad5b93e7e48",
+  "file": "toolkit/toolkit/about/aboutNetworking.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The en-US says the tokens are encoded, and the arrow joins the sizes before and after compression (see the comment). Nothing is encrypted here, so \"Зашифровано\" says something different.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "d5789066",
+  "string_id": "about-networking-ssl-tokens-tokens-size",
+  "suggest": "Закодировано:",
+  "summary": "\"Encoded\" is translated as \"Зашифровано\" (encrypted), not \"encoded\".",
   "suppressed_by": ""
  },
  {
@@ -18686,6 +19166,30 @@
   "string_id": "about-processes-bulk-selected-count",
   "suggest": "[one] Выбрана { $count } вкладка",
   "summary": "In the [one] variant, the participle does not agree with the feminine noun.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "показывают предполагаемую общую стоимость",
+  "dismissed_because": "",
+  "fid": "bda2197df5f3",
+  "file": "toolkit/toolkit/about/aboutProcesses.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The en-US says tabs that run together show an estimated share of CPU. \"Стоимость\" means cost, which is a different concept. The sibling memory tooltip correctly says \"примерную часть\".",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "3cad5202",
+  "string_id": "about-processes-column-cpu-total-tab2",
+  "suggest": "показывают предполагаемую долю",
+  "summary": "\"estimated share\" is rendered as \"estimated total cost\".",
   "suppressed_by": ""
  },
  {
@@ -19411,6 +19915,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "C",
+  "check": "llm",
+  "current": "У вас осталось { $retriesLeft } попытка.",
+  "dismissed_because": "",
+  "fid": "a623950c00bf",
+  "file": "toolkit/toolkit/about/aboutWebauthn.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "With «попытка» (feminine singular, used for 1, 21, 31…) the past-tense verb must be «осталась», as already done in webauthn-pin-invalid-long-prompt.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "3c731e62",
+  "string_id": "about-webauthn-results-pin-invalid-error",
+  "suggest": "У вас осталась { $retriesLeft } попытка.",
+  "summary": "The verb does not agree with the singular feminine noun in the [one] variant.",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "legacy",
   "current": "сканирование",
@@ -20006,6 +20534,30 @@
   "string_id": "certificate-viewer-public-value",
   "suggest": "Открытое значение",
   "summary": "certificate-viewer-public-value and certificate-viewer-given-name — certviewer.ftl — both collapse onto an existing label (Значение = certificate-viewer-value; Имя = certificate-viewer-name), erasing distinctions en-US makes → Suggest: Открытое значение, Личное имя",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Заголовок",
+  "dismissed_because": "",
+  "fid": "fce39208c263",
+  "file": "toolkit/toolkit/about/certviewer.ftl",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The developer comment says this is the title of a person within their organization, e.g. \"Manager\". In Russian that is \"Должность\", not a document heading.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "6cbb87c5",
+  "string_id": "certificate-viewer-title",
+  "suggest": "Должность",
+  "summary": "A person's job title is rendered as \"Заголовок\" (a heading).",
   "suppressed_by": ""
  },
  {
@@ -22920,8 +23472,8 @@
   },
   "rationale": "",
   "reads_as_deliberate": false,
-  "resolved_on": "",
-  "status": "open",
+  "resolved_on": "2026-12-07",
+  "status": "fixed",
   "string_hash": "4dd3ae02",
   "string_id": "webauthn-device-blocked-prompt",
   "suggest": "-location-desc",
@@ -22946,8 +23498,8 @@
   },
   "rationale": "",
   "reads_as_deliberate": false,
-  "resolved_on": "",
-  "status": "open",
+  "resolved_on": "2026-12-07",
+  "status": "fixed",
   "string_hash": "16aeef56",
   "string_id": "webauthn-pin-auth-blocked-prompt",
   "suggest": "-location-desc",

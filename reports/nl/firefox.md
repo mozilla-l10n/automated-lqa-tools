@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 100 of 17,491 |
+| **Strings reviewed this run** | 392 of 17,863 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,45 +18,64 @@ Also for nl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (10)
 
-- `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — ‘Finale’ means a tournament final, not the status ‘game ended’.
-    - Current: `Finale`
-    - Source: `Final`
-    - Suggest: `Afgelopen`
-    - In this sports status string, en-US ‘Final’ means the game has finished (final score). Dutch ‘Finale’ names a championship final match, so users would read it as the match type, not that the game is over.
-- `dom-form-validation-text-too-long` — `dom/dom/form-validation.ftl` — The singular variant leaves out "or less" ("of minder"), even though the en-US and the Dutch plural variant both include it.
-    - Current: `Kort deze tekst in tot { $maxLengthText } teken (huidige`
-    - Source: `{$maxLength ->} [one] Please shorten this text to { $maxLengthText } character or less (current length: { $textLength }). [other] Please shorten this text to { $maxLengthText } characters or less (current length: { $tex…`
-    - Suggest: `Kort deze tekst in tot { $maxLengthText } teken of minder (huidige`
-    - The en-US [one] variant reads "character or less". The Dutch drops "of minder", so it now asks for exactly one character, and it no longer matches the [other] variant.
+- `main-context-menu-back-without-shortcut` — `browser/browser/browserContext.ftl` — The separable compound verb 'teruggaan' is wrongly split into two words.
+    - Current: `Een pagina terug gaan`
+    - Source: `aria-label: Back tooltiptext: Go back one page`
+    - Suggest: `Een pagina teruggaan`
+    - The Woordenlijst spells 'teruggaan' as one word. Writing it as two words is a spelling error.
+- `navbar-tooltip-back-without-shortcut` — `browser/browser/browserContext.ftl` — The separable compound verb 'teruggaan' is wrongly split into two words.
+    - Current: `Een pagina terug gaan`
+    - Source: `value: Go back one page`
+    - Suggest: `Een pagina teruggaan`
+    - The Woordenlijst spells 'teruggaan' as one word. Writing it as two words is a spelling error.
+- `main-context-menu-forward-without-shortcut` — `browser/browser/browserContext.ftl` — The separable compound verb 'vooruitgaan' is wrongly split into two words.
+    - Current: `Een pagina vooruit gaan`
+    - Source: `aria-label: Forward tooltiptext: Go forward one page`
+    - Suggest: `Een pagina vooruitgaan`
+    - The Woordenlijst spells 'vooruitgaan' as one word. Writing it as two words is a spelling error.
+- `navbar-tooltip-forward-without-shortcut` — `browser/browser/browserContext.ftl` — The separable compound verb 'vooruitgaan' is wrongly split into two words.
+    - Current: `Een pagina vooruit gaan`
+    - Source: `value: Go forward one page`
+    - Suggest: `Een pagina vooruitgaan`
+    - The Woordenlijst spells 'vooruitgaan' as one word. Writing it as two words is a spelling error.
+- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — Wrong adjective inflection: 'Huidige venster' should be 'Huidig venster'.
+    - Current: `Huidige venster`
+    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `Huidig venster`
+    - 'Venster' is neuter (het venster). With no article in front, the adjective takes no -e, so it must be 'Huidig venster'. That is also how the sibling string tabbrowser-manager-current-window-tab-group-expanded renders it.
+- `a11y-action-press` — `dom/dom/accessible.ftl` — The action name "Press" is rendered as "Pers", which is a noun (the news press) or the imperative of "persen" (to squeeze), not the press action.
+    - Current: `Pers`
+    - Source: `Press`
+    - Suggest: `Drukken`
+    - The other action names in this group are all infinitives (Springen, Aanvinken, Klikken). Pressing a control is "drukken" in Dutch, and "Pers" reads as "the press" or "squeeze!".
+- `about-networking-ssl-tokens-tokens-size` — `toolkit/toolkit/about/aboutNetworking.ftl` — "Encoded" is translated as "Versleuteld" (encrypted) instead of "encoded".
+    - Current: `Versleuteld:`
+    - Source: `(value): { $compressedLength } B ({ $saved }% saved) title: Tokens: { $tokenLength } B. Encoded: { $decompressedLength } → { $compressedLength } B.`
+    - Suggest: `Gecodeerd:`
+    - The en-US says "Encoded" and gives sizes before and after compression. "Versleuteld" means encrypted, which is a different operation, so the label misdescribes the data.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description uses the verb "markeren" where a noun is needed.
+    - Current: `markeren`
+    - Source: `highlight`
+    - Suggest: `markering`
+    - The comment says this is the role description for the HTML mark element, so screen readers announce it as a noun like the other roles ("kop", "figuur"). "markeren" is the infinitive "to highlight".
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The adjective is joined to the noun with a hyphen instead of being declined, so the phrase is not grammatical Dutch.
+    - Current: `gegenereerd-locatie`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `gegenereerde locatie`
+    - 'Generated location' needs an attributive adjective with the -e ending before a 'de' word: 'gegenereerde locatie'. A hyphenated compound with the bare participle is not valid Dutch.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The adjective is joined to the noun with a hyphen instead of being declined, so the phrase is not grammatical Dutch.
+    - Current: `origineel-locatie`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `originele locatie`
+    - 'Original location' needs the declined adjective: 'originele locatie'. 'origineel-locatie' is not valid Dutch.
 
-### ✅ Fixed since the last run (9)
+### ✅ Fixed since the last run (1)
 
-- `ipprotection-locations-subview-promo` — `browser/browser/ipProtection.ftl` — Superfluous sentence-final period (absent in en-US and in the sibling strings): home-prefs-weather-description (preferences/preferences.ftl; newtab-custom-weather-toggle.description has none), preferences-doh-radio-default (.description), preferences-doh-radio-off (.description), ip-protection-vpn-upgrade-link-1 (.description) vs ipprotection-locations-subview-promo.
-    - Source: `heading: Take protection further with { -mozilla-vpn-brand-name } message: Choose from 300+ locations and protect all your apps on up to 5 devices.`
-- `ipprotection-locations-subview-promo` — `browser/browser/ipProtection.ftl` — Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…
-    - Source: `heading: Take protection further with { -mozilla-vpn-brand-name } message: Choose from 300+ locations and protect all your apps on up to 5 devices.`
-    - Suggest: `.message`
-- `create-backup-screen-1-title` — `browser/browser/newtab/onboarding.ftl` — Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…
-    - Source: `Upgrading to Windows 11? Let’s back up your { -brand-product-name } data.`
-    - Suggest: `.message`
-- `mr2022-onboarding-no-mobile-download-cta-text` — `browser/browser/newtab/onboarding.ftl` — Missing sentence-final period (present in en-US and in the sibling strings): ipprotection-message-bandwidth-warning (.message), ipprotection-locations-subview-promo (.message), inactive-css-first-line-pseudo-element-not-supported, inactive-css-first-letter-pseudo-element-not-supported, pippki-reset-password-confirmation-message, crashreporter-checkbox-send-report, policy-LegacyProfiles, policy-Di…
-    - Source: `Scan the QR code to get { -brand-product-name } for mobile.`
-    - Suggest: `.message`
-- `preferences-doh-radio-default` — `browser/browser/preferences/preferences.ftl` — preferences-doh-overview-default, preferences-doh-overview-custom, preferences-doh-radio-default (.description), preferences-doh-radio-custom — preferences/preferences.ftl — "secure DNS" as "Veilige DNS" while preferences-doh-default-desc, -strict-desc, permissions-exceptions-manage-doh-desc, preferences-doh-fallback-label and preferences-doh-default-detailed-desc-1 use "Beveiligde DNS".
-    - Source: `description: Use secure DNS in regions where it’s available label: Default`
-- `preferences-doh-radio-default` — `browser/browser/preferences/preferences.ftl` — Superfluous sentence-final period (absent in en-US and in the sibling strings): home-prefs-weather-description (preferences/preferences.ftl; newtab-custom-weather-toggle.description has none), preferences-doh-radio-default (.description), preferences-doh-radio-off (.description), ip-protection-vpn-upgrade-link-1 (.description) vs ipprotection-locations-subview-promo.
-    - Source: `description: Use secure DNS in regions where it’s available label: Default`
-- `preferences-doh-radio-off` — `browser/browser/preferences/preferences.ftl` — Superfluous sentence-final period (absent in en-US and in the sibling strings): home-prefs-weather-description (preferences/preferences.ftl; newtab-custom-weather-toggle.description has none), preferences-doh-radio-default (.description), preferences-doh-radio-off (.description), ip-protection-vpn-upgrade-link-1 (.description) vs ipprotection-locations-subview-promo.
-    - Source: `description: Use your default DNS resolver label: Off`
-- `download-ui-confirm-quit-title` — `toolkit/toolkit/downloads/downloadUI.ftl` — There is a double space between 'en' and the brand name in the [other 1] variant.
-    - Current: `1 download stoppen en  { -brand-short-name } afsluiten?`
-    - Source: `{$sel_1, downloadsCount ->} [windows 1] Stop 1 download and exit { -brand-short-name }? [windows other] Stop { $downloadsCount } downloads and exit { -brand-short-name }? [other 1] Stop 1 download and quit { -brand-shor…`
-    - Suggest: `1 download stoppen en { -brand-short-name } afsluiten?`
-    - Users will see two spaces in the dialog title. The other variants use a single space.
-- `fp-certerror-not-yet-valid-why-dangerous-body` — `toolkit/toolkit/neterror/certError.ftl` — stray space before the final period.
-    - Source: `Sites use certificates issued by a certificate authority to prove they’re really who they say they are. { -brand-short-name } doesn’t trust this site because it looks like the certificate will not be valid until { $date…`
+- `newtab-custom-web-notifications-toggle` — `browser/browser/newtab/newtab.ftl` — newtab-custom-web-notifications-toggle (.description), newtab-topsites-hover-card-header — newtab/newtab.ftl — "Meldingen" vs "notificaties" in the same feature's own label.
+    - Source: `description: Show notifications from your sites on their shortcuts label: Web notifications`
+    - Suggest: `.description`
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -76,9 +95,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,491 |
-| Missing strings | 0 |
+| Files | 352 |
+| Strings | 17,863 |
+| Missing strings | 57 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -95,7 +114,21 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**57 strings** are not translated yet, concentrated in:
+
+- `browser/browser/preferences/preferences.ftl` — 17
+- `browser/browser/newtab/newtab.ftl` — 11
+- `toolkit/toolkit/about/certviewer.ftl` — 11
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
+- `browser/browser/ipProtection.ftl` — 5
+- `browser/browser/originControls.ftl` — 2
+- `browser/browser/browserContext.ftl` — 1
+- `browser/browser/preferences/containers.ftl` — 1
+- `browser/browser/policies/policies-descriptions.ftl` — 1
+- `toolkit/toolkit/neterror/netError.ftl` — 1
+- `toolkit/toolkit/about/aboutLogging.ftl` — 1
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -103,12 +136,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 841, `straight-double` 25, `curly-double` 9 | **curly-single** |
-| apostrophe | `typographic` 1074 | **typographic** |
-| ellipsis | `char` 413 | **char** |
-| dash | `en` 115 | **en** |
+| quotes | `curly-single` 845, `straight-double` 25, `curly-double` 9 | **curly-single** |
+| apostrophe | `typographic` 1080 | **typographic** |
+| ellipsis | `char` 418 | **char** |
+| dash | `en` 122 | **en** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
-| register | `formal` 2942 | **formal** |
+| register | `formal` 2958 | **formal** |
 
 ---
 
@@ -118,14 +151,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (326)
+## 3. Open findings (335)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 9 |
-| 2 | Wrong content (says something other than the English) | 118 |
-| 3 | Degraded language (grammar, spelling, terminology) | 198 |
+| 2 | Wrong content (says something other than the English) | 120 |
+| 3 | Degraded language (grammar, spelling, terminology) | 205 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -337,7 +370,7 @@ _Nothing reported._
     - Source: `Try adding <strong>column-count</strong> or <strong>column-width</strong> to one of its ancestor elements. { learn-more }`
 - `inactive-css-column-span-fix-1` — `devtools/client/tooltips.ftl` — inactive-css-column-span-fix, inactive-css-column-span-fix-1 — client/tooltips.ftl — "voorlopende" is not a Dutch word and "ancestor" ≠ "preceding". Suggest: "…aan een van de bovenliggende elementen…"
     - Source: `Try adding <strong>column-count</strong> or <strong>column-width</strong> to one of its ancestor elements.`
-- _…and 63 more; see `state/` for the full list._
+- _…and 65 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -371,10 +404,30 @@ _Nothing reported._
     - Current: `{ $date }`
     - Source: `You last visited { $date }`
     - Suggest: `…-last-visited-absolute`
+- `main-context-menu-back-without-shortcut` — `browser/browser/browserContext.ftl` — The separable compound verb 'teruggaan' is wrongly split into two words.
+    - Current: `Een pagina terug gaan`
+    - Source: `aria-label: Back tooltiptext: Go back one page`
+    - Suggest: `Een pagina teruggaan`
+    - The Woordenlijst spells 'teruggaan' as one word. Writing it as two words is a spelling error.
+- `main-context-menu-forward-without-shortcut` — `browser/browser/browserContext.ftl` — The separable compound verb 'vooruitgaan' is wrongly split into two words.
+    - Current: `Een pagina vooruit gaan`
+    - Source: `aria-label: Forward tooltiptext: Go forward one page`
+    - Suggest: `Een pagina vooruitgaan`
+    - The Woordenlijst spells 'vooruitgaan' as one word. Writing it as two words is a spelling error.
 - `main-context-menu-link-send-to-mobile` — `browser/browser/browserContext.ftl` — main-context-menu-send-to-mobile-2, main-context-menu-link-send-to-mobile — browserContext.ftl; fxviewtabrow-send-to-mobile — fxviewTabList.ftl; tab-context-send-to-mobile ([1] variant) — tabContextMenu.ftl — "Naar Mobiel verzenden" → "Naar mobiel verzenden"; note tab-context-send-to-mobile is inconsistent within itself (only the [1] variant capitalises).
     - Source: `accesskey: n label: Send Link to Mobile`
 - `main-context-menu-send-to-mobile-2` — `browser/browser/browserContext.ftl` — main-context-menu-send-to-mobile-2, main-context-menu-link-send-to-mobile — browserContext.ftl; fxviewtabrow-send-to-mobile — fxviewTabList.ftl; tab-context-send-to-mobile ([1] variant) — tabContextMenu.ftl — "Naar Mobiel verzenden" → "Naar mobiel verzenden"; note tab-context-send-to-mobile is inconsistent within itself (only the [1] variant capitalises).
     - Source: `accesskey: n label: Send to Mobile`
+- `navbar-tooltip-back-without-shortcut` — `browser/browser/browserContext.ftl` — The separable compound verb 'teruggaan' is wrongly split into two words.
+    - Current: `Een pagina terug gaan`
+    - Source: `value: Go back one page`
+    - Suggest: `Een pagina teruggaan`
+    - The Woordenlijst spells 'teruggaan' as one word. Writing it as two words is a spelling error.
+- `navbar-tooltip-forward-without-shortcut` — `browser/browser/browserContext.ftl` — The separable compound verb 'vooruitgaan' is wrongly split into two words.
+    - Current: `Een pagina vooruit gaan`
+    - Source: `value: Go forward one page`
+    - Suggest: `Een pagina vooruitgaan`
+    - The Woordenlijst spells 'vooruitgaan' as one word. Writing it as two words is a spelling error.
 - `contextual-manager-passwords-no-passwords-message` — `browser/browser/contextual-manager.ftl` — calque of "watch out for". Suggest: "…en we letten op datalekken en waarschuwen u als u wordt getroffen."
     - Source: `All passwords are encrypted and we’ll watch out for breaches and alerts if you’re affected.`
 - `default-browser-guidance-notification-body-instruction-win10` — `browser/browser/defaultBrowserNotification.ftl` — defaultBrowserNotification.ftl — step sentences inconsistently capitalised after the colon, both between and within the two variants.
@@ -491,21 +544,12 @@ _Nothing reported._
     - Source: `title: Not Blocking Third-Party Cookies`
 - `tab-context-separate-split-view` — `browser/browser/tabbrowser.ftl` — two verbs for the same "Separate" action in one file. Current: "Gesplitste weergave afzonderen" → Suggest: "Gesplitste weergave scheiden" (cf. split-view-menuitem-separate-tabs)
     - Source: `accesskey: t label: Separate Split View`
-- `select-translations-panel-from-label` — `browser/browser/translations.ftl` — its pair select-translations-panel-to-label is "Naar het", which carries the article the following language name needs. Current: "Van" → Suggest: "Van het" (cf. translations-panel-from-label / -to-label)
-    - Source: `From`
-- `about-debugging-setup-usb-step-enable-file-transfer` — `devtools/client/aboutdebugging.ftl` — about-debugging-setup-usb-step-enable-file-transfer, about-debugging-setup-usb-step-plug-device — devtools/client/aboutdebugging.ftl — two of five step instructions switch to the imperative. Suggest: align with -enable-dev-menu2, -enable-debug2, -enable-debug-firefox2 (infinitive).
-    - Source: `Enable file transfer and ensure that your device is not in charging-only mode.`
-- `about-debugging-setup-usb-step-plug-device` — `devtools/client/aboutdebugging.ftl` — about-debugging-setup-usb-step-enable-file-transfer, about-debugging-setup-usb-step-plug-device — devtools/client/aboutdebugging.ftl — two of five step instructions switch to the imperative. Suggest: align with -enable-dev-menu2, -enable-debug2, -enable-debug-firefox2 (infinitive).
-    - Source: `Connect the Android device to your computer.`
-- `styleeditor-go-to-line` — `devtools/client/styleeditor.ftl` — imperative among infinitive menu labels. Current: "Spring naar regel…" → Suggest: "Naar regel springen…"
-    - Source: `accesskey: J label: Jump to Line…`
-    - Suggest: `"Naar regel springen…"`
-- `inactive-css-at-position-try-not-supported` — `devtools/client/tooltips.ftl` — The preposition 'in' is missing before the @position-try rules.
-    - Current: `wordt niet ondersteund <strong>@position-try</strong>-regels`
-    - Source: `<strong>{ $property }</strong> is not supported in <strong>@position-try</strong> rules.`
-    - Suggest: `wordt niet ondersteund in <strong>@position-try</strong>-regels`
-    - The en-US says 'is not supported in @position-try rules'. Without 'in', the Dutch sentence is ungrammatical.
-- _…and 26 more; see `state/` for the full list._
+- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — Wrong adjective inflection: 'Huidige venster' should be 'Huidig venster'.
+    - Current: `Huidige venster`
+    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `Huidig venster`
+    - 'Venster' is neuter (het venster). With no article in front, the adjective takes no -e, so it must be 'Huidig venster'. That is also how the sibling string tabbrowser-manager-current-window-tab-group-expanded renders it.
+- _…and 34 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -547,9 +591,6 @@ _Nothing reported._
     - Suggest: `.label`
 - `menu-view-enter-full-screen` — `browser/browser/menubar.ftl` — "Schermvullende weergave" while its siblings menu-view-exit-full-screen / menu-view-full-screen use "Volledig scherm".
     - Source: `accesskey: F label: Enter Full Screen`
-- `newtab-custom-web-notifications-toggle` — `browser/browser/newtab/newtab.ftl` — newtab-custom-web-notifications-toggle (.description), newtab-topsites-hover-card-header — newtab/newtab.ftl — "Meldingen" vs "notificaties" in the same feature's own label.
-    - Source: `description: Show notifications from your sites on their shortcuts label: Web notifications`
-    - Suggest: `.description`
 - `newtab-menu-section-unfollow-topic` — `browser/browser/newtab/newtab.ftl` — newtab-menu-section-unfollow-topic, newtab-section-unfollow-button — newtab/newtab.ftl — "Ontvolgen" (a non-standard neologism) vs "niet meer volgen" in newtab-menu-section-unfollow, newtab-section-unfollow-topic, newtab-section-toast-unfollow.
     - Source: `Unfollow`
 - `newtab-picture-header` — `browser/browser/newtab/newtab.ftl` — newtab-picture-header, newtab-picture-menu-hide-photo, newtab-picture-image-alt — newtab/newtab.ftl — "Afbeelding van de dag" vs "Foto van de dag" in newtab-picture-header-main, home-prefs-picture-header, newtab-custom-widget-picture-toggle, newtab-picture-menu-show-photo, newtab-picture-widget-menu-button — both shown side by side in the same widget.
@@ -658,7 +699,9 @@ _Nothing reported._
     - Suggest: `.aria-label`
 - `network-menu-summary-tooltip-transferred` — `devtools/client/netmonitor.ftl` — network-menu-summary-transferred vs network-menu-summary-tooltip-transferred — "overgebracht" vs "overgedragen".
     - Source: `title: Size/transferred size of all requests`
-- _…and 45 more; see `state/` for the full list._
+- `network-menu-summary-transferred` — `devtools/client/netmonitor.ftl` — network-menu-summary-transferred vs network-menu-summary-tooltip-transferred — "overgebracht" vs "overgedragen".
+    - Source: `{ $formattedContentSize } / { $formattedTransferredSize } transferred`
+- _…and 44 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
@@ -723,8 +766,9 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (156)
+### Fixed to date (157)
 
+- `newtab-custom-web-notifications-toggle` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
 - `ipprotection-locations-subview-promo` — `browser/browser/ipProtection.ftl` — fixed 2026-12-02
 - `ipprotection-locations-subview-promo` — `browser/browser/ipProtection.ftl` — fixed 2026-12-02
 - `create-backup-screen-1-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-02
@@ -764,4 +808,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `duplicate-tabs2` — `browser/browser/tabContextMenu.ftl` — fixed 2026-08-24
 - `devmgr-button-unload` — `security/manager/security/certificates/deviceManager.ftl` — fixed 2026-08-24
 - `shortcuts-duplicate` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-08-24
-- `shortcuts-duplicate-warning-message` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-08-24

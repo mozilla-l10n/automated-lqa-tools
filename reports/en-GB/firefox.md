@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 3 of 17,491 |
+| **Strings reviewed this run** | 446 of 17,920 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,23 +22,9 @@ Also for en-GB: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 _No new findings._
 
-### ✅ Fixed since the last run (3)
+### ✅ Fixed since the last run (0)
 
-- `ip-protection-site-rule-website-field` — `browser/browser/ipProtection.ftl` — The placeholder puts a colon after "e.g.", which doubles the punctuation.
-    - Current: `e.g.: acme.com`
-    - Source: `label: Website placeholder: ex: acme.com`
-    - Suggest: `e.g. acme.com`
-    - The en-US "ex:" is short for "example" (per the developer comment). Replacing it with "e.g." is a sensible en-GB change, but "e.g." already ends in a full stop and is normally followed directly by the example, so the extra colon is redundant.
-- `dom-slow-script-dialog-dont-ask-again` — `dom/dom/dialogs.ftl` — Straight apostrophe used where the source and the locale convention use the typographic apostrophe.
-    - Current: `&Don't ask me again`
-    - Source: `&Don’t ask me again`
-    - Suggest: `&Don’t ask me again`
-    - The en-US source has ’, and en-GB uses the typographic apostrophe consistently (1121 vs 56). The straight one is a regression.
-- `dom-manifest-invalid-type` — `dom/dom/manifest.ftl` — Straight apostrophe used where the source and locale convention use the typographic apostrophe.
-    - Current: `{ $objectName }'s`
-    - Source: `Expected the { $objectName }’s { $property } member to be a { $expectedType }.`
-    - Suggest: `{ $objectName }’s`
-    - The en-US source uses ’ and the locale overwhelmingly uses typographic apostrophes (1121 vs 56).
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -58,8 +44,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,491 |
+| Files | 352 |
+| Strings | 17,920 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -85,10 +71,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 563, `curly-single` 95, `straight-double` 55 | **curly-double** |
-| apostrophe | `typographic` 1094, `straight` 43 | **typographic** |
-| ellipsis | `char` 413, `ascii` 1 | **char** |
-| dash | `em` 83, `en` 4 | **em** |
+| quotes | `curly-double` 567, `curly-single` 96, `straight-double` 55 | **curly-double** |
+| apostrophe | `typographic` 1102, `straight` 43 | **typographic** |
+| ellipsis | `char` 420, `ascii` 1 | **char** |
+| dash | `em` 90, `en` 4 | **em** |
 | nbsp | `total` 5, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
 ---

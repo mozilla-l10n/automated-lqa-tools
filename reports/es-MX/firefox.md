@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 16,593 |
+| **Strings reviewed this run** | 374 of 16,954 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,172 @@ Also for es-MX: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (32)
 
-_No new findings._
+- `site-rules-inclusion-prompt` — `browser/browser/ipProtection.ftl` — The heading opens with an inverted question mark but has no closing question mark.
+    - Current: `¿Activar siempre la VPN al visitar { $website }`
+    - Source: `heading: Always turn on VPN for { $website }? message: Update your rules anytime in settings.`
+    - Suggest: `¿Activar siempre la VPN al visitar { $website }?`
+    - Spanish question marks come in pairs. The en-US heading is a question, and the target opens it with ¿ but never closes it with ?.
+- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — The message says 'thanks for always using' instead of 'thanks for making it your default'.
+    - Current: `Gracias por usar siempre { -brand-short-name }`
+    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
+    - Suggest: `Gracias por establecer { -brand-short-name } como tu navegador predeterminado`
+    - The en-US thanks the user for setting Firefox as the default browser, which is the action that unlocked the extra locations. The translation thanks them for always using it and drops the 'default browser' meaning.
+- `jump-list-task-new-window` — `browser/browser/jumpLists.ftl` — Typo: "venta" (sale) instead of "ventana" (window).
+    - Current: `una nueva venta de navegación`
+    - Source: `description: Open a new browser window. label: Open new window`
+    - Suggest: `una nueva ventana de navegación`
+    - The en-US says "browser window". "Venta" is a misspelling that turns it into a different word meaning "sale".
+- `extension-controlling-proxy-config-noicon` — `browser/browser/preferences/preferences.ftl` — "como" needs an accent here because it is the interrogative "cómo" (how).
+    - Current: `controla como`
+    - Source: `<strong>{ $name }</strong> controls how { -brand-short-name } connects to the internet.`
+    - Suggest: `controla cómo`
+    - In "controls how … connects", "how" starts an indirect question, and Spanish spelling requires the accent: "cómo".
+- `extension-controlling-privacy-containers-noicon` — `browser/browser/preferences/preferences.ftl` — Container Tabs is rendered "contenedor de pestañas" (a container of tabs), not the locale's term "pestañas contenedoras".
+    - Current: `requiere contenedor de pestañas`
+    - Source: `<strong>{ $name }</strong> requires Container Tabs.`
+    - Suggest: `requiere pestañas contenedoras`
+    - The feature is Container Tabs, and this locale calls it "pestaña contenedora" (for example in sidebar-context-menu-open-in-container-tab2). "Contenedor de pestañas" means a container that holds tabs, which is a different thing.
+- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — "Ancestor" (containing element) is rendered as "anterior" (previous).
+    - Current: `Haz clic en el elemento anterior`
+    - Source: `Click ancestor`
+    - Suggest: `Haz clic en el elemento contenedor`
+    - The developer comment says the click is handled by a container (ancestor) element. "Anterior" means the preceding element, which is a different fact.
+- `a11y-role-search-text-field` — `dom/dom/accessible.ftl` — The role name reads as the verb phrase "search for a text field" instead of naming a search text field.
+    - Current: `buscar campo de texto`
+    - Source: `search text field`
+    - Suggest: `campo de texto de búsqueda`
+    - The en-US names a text field used for searching (input type="search"). "Buscar campo de texto" is an imperative meaning "search for a text field".
+- `a11y-role-alert-dialog` — `dom/dom/accessible.ftl` — The words are reversed: "alerta de diálogo" means an alert of a dialog, not a dialog that serves as an alert.
+    - Current: `alerta de diálogo`
+    - Source: `alert dialog`
+    - Suggest: `diálogo de alerta`
+    - The ARIA role alertdialog is a dialog, so the head noun must be "diálogo".
+- `a11y-role-tooltip` — `dom/dom/accessible.ftl` — "Tooltip" is translated as "consejo" (advice/tip), which does not name the pop-up description element.
+    - Current: `consejo`
+    - Source: `tooltip`
+    - Suggest: `descripción emergente`
+    - The tooltip role is a small pop-up label that describes an element, not a piece of advice. "Consejo" names a different thing.
+- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — Spelling error: "posble" instead of "posible".
+    - Current: `si es posble`
+    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
+    - Suggest: `si es posible`
+    - "posble" is a misspelling of "posible".
+- `keyboard-key-return` — `toolkit/toolkit/global/keys.ftl` — The macOS Return key label is translated as "Volver" (go back) instead of the key name.
+    - Current: `[macos] Volver`
+    - Source: `{$sel_1 ->} [macos] Return [other] Enter`
+    - Suggest: `[macos] Retorno`
+    - The comment says this is the Enter/Return key. "Volver" means "go back" and does not name the Return key, which is usually called "Retorno" in Spanish.
+- `animation-inspector-tooltip-iteration-start` — `devtools/client/animation-inspector.ftl` — An extra "s" is appended after $time, which already carries its unit, producing output like "0.5ss".
+    - Current: `({ $time }s)`
+    - Source: `Iteration start: { $iterationStart } ({ $time })`
+    - Suggest: `({ $time })`
+    - The developer comment says $time is already formatted with animation-inspector-time-seconds (e.g. 0.5s) or is the infinity string, so adding "s" doubles the unit.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description uses the verb "resaltar" instead of a noun.
+    - Current: `resaltar`
+    - Source: `highlight`
+    - Suggest: `resaltado`
+    - This is the role name for the HTML mark element, a noun like the other roles (separador, resumen, detalles). The infinitive reads as a command.
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" is rendered as "Fin de retardo" (end of delay), and the term for delay doesn't match the sibling tooltip's "Retraso".
+    - Current: `Fin de retardo`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `Retraso final`
+    - "End delay" is the delay applied at the end, not the end of a delay. The neighbouring tooltip translates Delay as "Retraso".
+- `animation-inspector-tooltip-duration` — `devtools/client/animation-inspector.ftl` — The colon between the label and the value is missing.
+    - Current: `Duración { $duration }`
+    - Source: `Duration: { $duration }`
+    - Suggest: `Duración: { $duration }`
+    - The source has "Duration:" and all sibling tooltips keep the colon.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — 'Script Animation' (an animation created by script) is rendered as 'animation script'.
+    - Current: `Guión de animación`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `Animación de script`
+    - The en-US labels an animation type created through script, parallel to 'CSS Animation'. 'Guión de animación' means 'animation script', which is a different thing.
+- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — 'Script Animation' is rendered as 'animation script'.
+    - Current: `Guión de animación`
+    - Source: `Script Animation`
+    - Suggest: `Animación de script`
+    - This is the same label as the named variant. It refers to an animation created by script, not to a script for an animation.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used instead of the em dash from the source and the locale convention.
+    - Current: `{ $name } - Animación CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Animación CSS`
+    - The en-US uses an em dash, and the es-MX convention is em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used instead of the em dash from the source and the locale convention.
+    - Current: `{ $name } - Transición CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Transición CSS`
+    - The en-US uses an em dash, and the es-MX convention is em dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used instead of the em dash from the source and the locale convention.
+    - Current: `{ $name } -`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } —`
+    - The en-US uses an em dash, and the es-MX convention is em dash.
+- `debugger-editor-add-breakpoint` — `devtools/client/debugger.ftl` — 'Breakpoint' is rendered as 'punto de quiebre', while sibling strings in the same menu use 'punto de interrupción'.
+    - Current: `punto de quiebre`
+    - Source: `accesskey: B label: Add breakpoint`
+    - Suggest: `punto de interrupción`
+    - The same debugger context menu uses three different terms for 'breakpoint'. 'Punto de quiebre' is not the established debugging term.
+- `debugger-editor-remove-breakpoint` — `devtools/client/debugger.ftl` — 'Breakpoint' is rendered as 'punto de quiebre', which is inconsistent with the sibling strings.
+    - Current: `punto de quiebre`
+    - Source: `accesskey: B label: Remove breakpoint`
+    - Suggest: `punto de interrupción`
+    - The same menu uses 'punto de interrupción' in the enable and disable breakpoint strings.
+- `debugger-editor-remove-breakpoints-on-line` — `devtools/client/debugger.ftl` — 'Breakpoints' is rendered as 'puntos de ruptura', a third term in the same menu.
+    - Current: `puntos de ruptura`
+    - Source: `accesskey: X label: Remove breakpoints on line`
+    - Suggest: `puntos de interrupción`
+    - The term is inconsistent with 'punto de interrupción' used in the neighbouring enable and disable breakpoint items.
+- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — 'Guión' carries an accent that current orthography drops.
+    - Current: `Guión`
+    - Source: `Script Animation`
+    - Suggest: `Guion`
+    - Under RAE 2010 rules, 'guion' is a monosyllable and takes no accent. This applies only if the word is kept.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Gender agreement error: the adjective is masculine but "ubicación" is feminine.
+    - Current: `ubicación generado`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `ubicación generada`
+    - "ubicación" is a feminine noun, so the adjective must be "generada".
+- `debugger-editor-continue-to-here` — `devtools/client/debugger.ftl` — "Continuar aquí" means "continue here", but the action resumes execution until it reaches this line.
+    - Current: `Continuar aquí`
+    - Source: `accesskey: H label: Continue to here`
+    - Suggest: `Continuar hasta aquí`
+    - The developer comment says the action resumes execution until it reaches the line. That requires "hasta aquí" ("up to here"), not "aquí".
+- `debugger-source-tree-remove-directory-root` — `devtools/client/debugger.ftl` — "Eliminar directorio raíz" reads as deleting the root directory, but the action only removes the directory-root setting.
+    - Current: `Eliminar directorio raíz`
+    - Source: `accesskey: R label: Remove directory root`
+    - Suggest: `Quitar raíz de directorio`
+    - This action undoes "Set directory root" ("Establecer raíz de directorio"). Rendering it as "directorio raíz" suggests that a directory gets deleted.
+- `network-request-list-copy-request-headers` — `devtools/client/netmonitor.ftl` — "Request Headers" is rendered as "requested headers" instead of the headers of the request.
+    - Current: `Copiar encabezados solicitados`
+    - Source: `accesskey: q label: Copy Request Headers`
+    - Suggest: `Copiar encabezados de solicitud`
+    - In en-US, "Request Headers" means the HTTP headers sent with the request. "Encabezados solicitados" means headers that were asked for, which is a different meaning. The item next to it uses "encabezados de respuesta", so "encabezados de solicitud" is the parallel form.
+- `ip-protection-autostart-checkbox` — `browser/browser/ipProtection.ftl` — "When I open" is translated as "Cuando visito" ("When I visit").
+    - Current: `Cuando visito { -brand-short-name }`
+    - Source: `label: When I open { -brand-short-name }`
+    - Suggest: `Cuando abro { -brand-short-name }`
+    - The en-US means launching the browser; "visitar" is the word for visiting a site, not opening an application.
+- `network-request-list-set-override` — `devtools/client/netmonitor.ftl` — English title case is copied into Spanish.
+    - Current: `Establecer Anulación de Red`
+    - Source: `accesskey: O label: Set Network Override`
+    - Suggest: `Establecer anulación de red`
+    - Spanish labels use sentence case, and sibling labels such as "Abrir en una nueva pestaña" already do.
+- `network-request-list-remove-override` — `devtools/client/netmonitor.ftl` — English title case is copied into Spanish.
+    - Current: `Eliminar Anulación de Red`
+    - Source: `accesskey: m label: Remove Network Override`
+    - Suggest: `Eliminar anulación de red`
+    - Spanish labels use sentence case, and sibling labels in the same menu do.
+- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — Three periods are used instead of the ellipsis character, and the label uses title case.
+    - Current: `Iniciar Análisis de Rendimiento...`
+    - Source: `accesskey: A label: Start Performance Analysis…`
+    - Suggest: `Iniciar análisis de rendimiento…`
+    - The locale convention is the single ellipsis character (…), which the en-US also uses. Spanish also uses sentence case here.
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `toolbar-switcher-customizable-label-v2` — `browser/browser/aiWindow.ftl` — "Windows" is left as the English word, which reads as Microsoft Windows instead of browser windows.
-    - Current: `Cambiar entre Windows inteligente y Windows clásico`
-    - Source: `label: { -smart-window-brand-name } switcher tooltiptext: Switch between Smart and Classic Windows`
-    - Suggest: `Cambiar entre ventanas inteligentes y ventanas clásicas`
-    - The source means Smart and Classic browser windows, not the operating system.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -48,9 +203,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 343 |
-| Strings | 16,593 |
-| Missing strings | 898 |
+| Files | 348 |
+| Strings | 16,954 |
+| Missing strings | 966 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 4 |
 | Files with no en-US counterpart | 0 |
@@ -61,26 +216,26 @@ _Nothing retired._
 | Plural variants (dead or missing forms) | 0 |
 | Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 123 |
+| Access keys not in their label | 142 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 115 |
+| Typography deviations from this locale's own norm | 116 |
 
 ### Completeness
 
-**898 strings** are not translated yet, concentrated in:
+**966 strings** are not translated yet, concentrated in:
 
-- `browser/browser/newtab/newtab.ftl` — 132
+- `browser/browser/newtab/newtab.ftl` — 139
+- `browser/browser/preferences/preferences.ftl` — 78
 - `browser/browser/browser.ftl` — 71
-- `browser/browser/ipProtection.ftl` — 59
-- `browser/browser/preferences/preferences.ftl` — 56
-- `browser/browser/newtab/onboarding.ftl` — 53
-- `browser/browser/aiWindow.ftl` — 40
+- `browser/browser/newtab/onboarding.ftl` — 66
+- `browser/browser/aiWindow.ftl` — 38
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 36
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 28
 - `toolkit/services/aboutSyncLog.ftl` — 25
 - `toolkit/toolkit/pdfviewer/viewer.ftl` — 23
-- `toolkit/toolkit/about/aboutProcesses.ftl` — 22
-- `toolkit/toolkit/neterror/netError.ftl` — 19
+- `toolkit/toolkit/neterror/netError.ftl` — 20
 - `toolkit/toolkit/formautofill/formAutofill.ftl` — 19
-- `browser/browser/miniWindow.ftl` — 18
+- `browser/browser/sidebar.ftl` — 17
 
 **Files absent from the locale:**
 
@@ -97,26 +252,26 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 474, `straight-double` 137, `curly-single` 79, `guillemet` 1 | **curly-double** |
+| quotes | `curly-double` 475, `straight-double` 137, `curly-single` 79, `guillemet` 1 | **curly-double** |
 | apostrophe | `typographic` 91, `straight` 37 | _mixed_ |
-| ellipsis | `char` 379, `ascii` 19 | **char** |
-| dash | `em` 52, `en` 1 | **em** |
+| ellipsis | `char` 385, `ascii` 20 | **char** |
+| dash | `em` 54, `en` 1 | **em** |
 | nbsp | `total` 16, `narrow` 10, `before-punctuation` 12, `space-before-punctuation` 6 | _mixed_ |
-| inverted marks | `open-question` 343, `open-exclamation` 79 | **open-question** |
-| register | `informal` 1268, `formal` 215 | **informal** |
+| inverted marks | `open-question` 346, `open-exclamation` 79 | **open-question** |
+| register | `informal` 1282, `formal` 216 | **informal** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **accesskey — 123 strings** — 123 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
-    - Affected: `addressbar-locbar-clipboard-option`, `addressbar-locbar-openpage-option`, `addressbar-locbar-quickactions-option`, `appmenu-addon-post-install-pin-toolbarbutton-checkbox`, `appmenu-help-more-troubleshooting-info`, `appmenu-help-not-deceptive`, `appmenu-homepage-controlled-changes`, `appmenu-new-tab-controlled-changes`, `appmenu-tab-hide-controlled`, `appmenu-theme-installed`, `appmenu-update-available2`, `appmenu-update-manual2` …and 110 more
-- **typography — 115 strings** — 115 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `CORSPreflightDidNotSucceed3`, `CookieRejectedByPermissionManager`, `CookieRejectedInvalidCharName`, `CookieSameSiteValueInvalid2`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError` …and 103 more
+- **accesskey — 142 strings** — 142 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
+    - Affected: `addressbar-locbar-clipboard-option`, `addressbar-locbar-openpage-option`, `addressbar-locbar-quickactions-option`, `appmenu-addon-post-install-pin-toolbarbutton-checkbox`, `appmenu-help-more-troubleshooting-info`, `appmenu-help-not-deceptive`, `appmenu-homepage-controlled-changes`, `appmenu-new-tab-controlled-changes`, `appmenu-tab-hide-controlled`, `appmenu-theme-installed`, `appmenu-update-available2`, `appmenu-update-manual2` …and 129 more
+- **typography — 116 strings** — 116 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `CORSPreflightDidNotSucceed3`, `CookieRejectedByPermissionManager`, `CookieRejectedInvalidCharName`, `CookieSameSiteValueInvalid2`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError` …and 104 more
 
 ---
 
-## 3. Open findings (121)
+## 3. Open findings (153)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -131,13 +286,17 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 47 |
-| 3 | Degraded language (grammar, spelling, terminology) | 59 |
-| 4 | Cosmetic (typography, spacing) | 15 |
+| 2 | Wrong content (says something other than the English) | 60 |
+| 3 | Degraded language (grammar, spelling, terminology) | 72 |
+| 4 | Cosmetic (typography, spacing) | 21 |
 
 ### A. Functional, markup, variables & plurals
 
-_Nothing in this category._
+- `animation-inspector-tooltip-iteration-start` — `devtools/client/animation-inspector.ftl` — An extra "s" is appended after $time, which already carries its unit, producing output like "0.5ss".
+    - Current: `({ $time }s)`
+    - Source: `Iteration start: { $iterationStart } ({ $time })`
+    - Suggest: `({ $time })`
+    - The developer comment says $time is already formatted with animation-inspector-time-seconds (e.g. 0.5s) or is the infinity string, so adding "s" doubles the unit.
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
@@ -181,11 +340,21 @@ _Nothing in this category._
     - Source: `label: Edit controls title: Edit controls`
     - Suggest: `Controles de edición`
     - This is the toolbar item that holds the Cut/Copy/Paste buttons, parallel to "Zoom Controls". "Edit" is a modifier here, not a verb.
+- `ip-protection-autostart-checkbox` — `browser/browser/ipProtection.ftl` — "When I open" is translated as "Cuando visito" ("When I visit").
+    - Current: `Cuando visito { -brand-short-name }`
+    - Source: `label: When I open { -brand-short-name }`
+    - Suggest: `Cuando abro { -brand-short-name }`
+    - The en-US means launching the browser; "visitar" is the word for visiting a site, not opening an application.
 - `ip-protection-delete-all-site-rules-message` — `browser/browser/ipProtection.ftl` — "todas las reglas del sitio web" reads as the rules of one website, not all website rules.
     - Current: `¿Eliminar todas las reglas del sitio web?`
     - Source: `Delete all website rules?`
     - Suggest: `¿Eliminar todas las reglas de sitios web?`
     - The source deletes every per-website rule, across all sites. The singular "del sitio web" points to a single site.
+- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — The message says 'thanks for always using' instead of 'thanks for making it your default'.
+    - Current: `Gracias por usar siempre { -brand-short-name }`
+    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
+    - Suggest: `Gracias por establecer { -brand-short-name } como tu navegador predeterminado`
+    - The en-US thanks the user for setting Firefox as the default browser, which is the action that unlocked the extra locations. The translation thanks them for always using it and drops the 'default browser' meaning.
 - `ipprotection-site-inclusions-callout-secondary-button-lapsed-users` — `browser/browser/ipProtection.ftl` — "Dismiss" translated as "Ahora no" (Not now), duplicating the other button's label.
     - Current: `No ahora`
     - Source: `Dismiss`
@@ -271,6 +440,16 @@ _Nothing in this category._
     - Source: `Uninstall { $BrandFullNameDA }`
     - Suggest: `Desinstalar { $BrandFullNameDA }`
     - The en-US title is an action label on the confirmation page, shown before anything is removed. The progressive "Desinstalando" says uninstallation is already happening, and it repeats the separate "Uninstalling" title.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — 'Script Animation' (an animation created by script) is rendered as 'animation script'.
+    - Current: `Guión de animación`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `Animación de script`
+    - The en-US labels an animation type created through script, parallel to 'CSS Animation'. 'Guión de animación' means 'animation script', which is a different thing.
+- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — 'Script Animation' is rendered as 'animation script'.
+    - Current: `Guión de animación`
+    - Source: `Script Animation`
+    - Suggest: `Animación de script`
+    - This is the same label as the named variant. It refers to an animation created by script, not to a script for an animation.
 - `boxmodel-offset-parent` — `devtools/client/boxmodel.ftl` — CSS "offset" (offset parent) translated as "ajuste" (adjustment).
     - Current: `ajuste`
     - Source: `offset`
@@ -286,6 +465,16 @@ _Nothing in this category._
     - Source: `Inline`
     - Suggest: `En línea`
     - The comment says this labels changes to an inline <style> element. "En el cuerpo del mensaje" comes from an email context and is meaningless here.
+- `debugger-editor-continue-to-here` — `devtools/client/debugger.ftl` — "Continuar aquí" means "continue here", but the action resumes execution until it reaches this line.
+    - Current: `Continuar aquí`
+    - Source: `accesskey: H label: Continue to here`
+    - Suggest: `Continuar hasta aquí`
+    - The developer comment says the action resumes execution until it reaches the line. That requires "hasta aquí" ("up to here"), not "aquí".
+- `debugger-source-tree-remove-directory-root` — `devtools/client/debugger.ftl` — "Eliminar directorio raíz" reads as deleting the root directory, but the action only removes the directory-root setting.
+    - Current: `Eliminar directorio raíz`
+    - Source: `accesskey: R label: Remove directory root`
+    - Suggest: `Quitar raíz de directorio`
+    - This action undoes "Set directory root" ("Establecer raíz de directorio"). Rendering it as "directorio raíz" suggests that a directory gets deleted.
 - `device-type-custom` — `devtools/client/device.ftl` — The device category "Custom" is translated as the verb "Personalizar" instead of the adjective "Personalizado".
     - Current: `Personalizar`
     - Source: `Custom`
@@ -296,6 +485,11 @@ _Nothing in this category._
     - Source: `Custom`
     - Suggest: `Personalizada`
     - The developer comment says this is the name of the instance entry that holds settings the user adjusted by hand. That calls for the adjective "Personalizada", agreeing with "instancia". The verb "Personalizar" reads as an action.
+- `network-request-list-copy-request-headers` — `devtools/client/netmonitor.ftl` — "Request Headers" is rendered as "requested headers" instead of the headers of the request.
+    - Current: `Copiar encabezados solicitados`
+    - Source: `accesskey: q label: Copy Request Headers`
+    - Suggest: `Copiar encabezados de solicitud`
+    - In en-US, "Request Headers" means the HTTP headers sent with the request. "Encabezados solicitados" means headers that were asked for, which is a different meaning. The item next to it uses "encabezados de respuesta", so "encabezados de solicitud" is the parallel form.
 - `perftools-presets-networking-with-logs-description` — `devtools/client/perftools.ftl` — "networking logs" rendered as "registros de tráfico" and "the URLs you visit" changed to past tense.
     - Current: `incluyendo registros de tráfico`
     - Source: `Preset for investigating networking bugs in { -brand-shorter-name }, including networking logs. These logs may contain sensitive information such as the URLs you visit.`
@@ -346,6 +540,26 @@ _Nothing in this category._
     - Source: `Navigated to { $url }`
     - Suggest: `Se navegó a { $url }`
     - The comment says this is shown after the page has navigated; 'Navegar a' reads as an instruction ('Navigate to') rather than a report that navigation happened.
+- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — "Ancestor" (containing element) is rendered as "anterior" (previous).
+    - Current: `Haz clic en el elemento anterior`
+    - Source: `Click ancestor`
+    - Suggest: `Haz clic en el elemento contenedor`
+    - The developer comment says the click is handled by a container (ancestor) element. "Anterior" means the preceding element, which is a different fact.
+- `a11y-role-alert-dialog` — `dom/dom/accessible.ftl` — The words are reversed: "alerta de diálogo" means an alert of a dialog, not a dialog that serves as an alert.
+    - Current: `alerta de diálogo`
+    - Source: `alert dialog`
+    - Suggest: `diálogo de alerta`
+    - The ARIA role alertdialog is a dialog, so the head noun must be "diálogo".
+- `a11y-role-search-text-field` — `dom/dom/accessible.ftl` — The role name reads as the verb phrase "search for a text field" instead of naming a search text field.
+    - Current: `buscar campo de texto`
+    - Source: `search text field`
+    - Suggest: `campo de texto de búsqueda`
+    - The en-US names a text field used for searching (input type="search"). "Buscar campo de texto" is an imperative meaning "search for a text field".
+- `a11y-role-tooltip` — `dom/dom/accessible.ftl` — "Tooltip" is translated as "consejo" (advice/tip), which does not name the pop-up description element.
+    - Current: `consejo`
+    - Source: `tooltip`
+    - Suggest: `descripción emergente`
+    - The tooltip role is a small pop-up label that describes an element, not a piece of advice. "Consejo" names a different thing.
 - `dom-form-validation-date-time-range-overflow` — `dom/dom/form-validation.ftl` — "no later than" rendered as strictly "before", and the article "el" is wrong.
     - Current: `Selecciona el valor antes de { $maximum }.`
     - Source: `Please select a value that is no later than { $maximum }.`
@@ -383,36 +597,7 @@ _Nothing in this category._
     - The heading is a list of themes that have been saved. It is not an action to save themes.
 - `about-webrtc-closed-peerconnection-disclosure-show-msg` — `toolkit/toolkit/about/aboutWebrtc.ftl` — "PeerConnections" translated to "conexiones de pares" in the hide-msg variant only (comment: keep PeerConnection).
     - Source: `Show Closed PeerConnections`
-- `url-classifier-content-classifier-force-third-party` — `toolkit/toolkit/about/url-classifier.ftl` — The reference to the top frame is dropped from the checkbox label.
-    - Current: `Forzar como solicitud de terceros`
-    - Source: `Force third-party to top frame`
-    - Suggest: `Forzar como de terceros respecto al marco superior`
-    - en-US is "Force third-party to top frame"; the developer comment says the request is forced to be third-party relative to the top-level page. The Spanish omits "to top frame".
-- `moz-box-link-opens-in-new-tab` — `toolkit/toolkit/global/mozBoxBase.ftl` — Descriptive text "Opens in a new tab" was rendered as an imperative/infinitive command "Abrir en una nueva pestaña".
-    - Current: `Abrir en una nueva pestaña`
-    - Source: `Opens in a new tab`
-    - Suggest: `Se abre en una nueva pestaña`
-    - The en-US string describes the link's behavior (third person, "Opens in a new tab"), typically used as an accessible label; the Spanish infinitive reads as an action command, changing the meaning.
-- `narrate-start` — `toolkit/toolkit/global/narrate.ftl` — "Inicio" (beginning/home) is a noun; the button tooltip is the command to start narration.
-    - Current: `Inicio ({ $shortcut })`
-    - Source: `title: Start ({ $shortcut })`
-    - Suggest: `Iniciar ({ $shortcut })`
-    - It sits next to "Detener" (Stop), so it should be a verb. "Inicio" reads as "go to the beginning" or "home".
-- `text-action-copy-clean-link-to-highlight-2` — `toolkit/toolkit/global/textActions.ftl` — Same misreading: "para resaltar" instead of a link to the highlighted text.
-    - Current: `Copiar enlace limpio para resaltar`
-    - Source: `accesskey: k label: Copy Clean Link to Highlight`
-    - Suggest: `Copiar enlace limpio al resaltado`
-    - The developer comment says this creates a link to the current selection with trackers removed. "para resaltar" means "in order to highlight".
-- `text-action-copy-link-to-highlight-2` — `toolkit/toolkit/global/textActions.ftl` — "para resaltar" (in order to highlight) misreads "Copy Link to Highlight", which copies a link to the highlighted text.
-    - Current: `Copiar enlace para resaltar`
-    - Source: `accesskey: h label: Copy Link to Highlight`
-    - Suggest: `Copiar enlace al resaltado`
-    - The developer comment says this copies a Text Fragment link to the current selection. It does not copy a link so that something can be highlighted.
-- `autocomplete-insecure-login-warning` — `toolkit/toolkit/main-window/autocomplete.ftl` — "could be compromised" is rendered as "pueden ser peligrosos" (could be dangerous).
-    - Current: `Inicios de sesión ingresados aquí pueden ser peligrosos.`
-    - Source: `This connection is not secure. Logins entered here could be compromised.`
-    - Suggest: `Los inicios de sesión ingresados aquí podrían verse comprometidos.`
-    - The en-US says credentials typed on an insecure page could be compromised, meaning exposed or stolen. The Spanish says the logins themselves are dangerous, which is a different meaning.
+- _…and 7 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -441,6 +626,11 @@ _Nothing in this category._
     - Source: `label: Ask { $provider }`
     - Suggest: `Preguntar a { $provider }`
     - "Preguntar" takes the person or entity being asked with "a"; the sibling string correctly reads "Preguntar a la IA".
+- `jump-list-task-new-window` — `browser/browser/jumpLists.ftl` — Typo: "venta" (sale) instead of "ventana" (window).
+    - Current: `una nueva venta de navegación`
+    - Source: `description: Open a new browser window. label: Open new window`
+    - Suggest: `una nueva ventana de navegación`
+    - The en-US says "browser window". "Venta" is a misspelling that turns it into a different word meaning "sale".
 - `launch-on-login-autostart-infobar-message` — `browser/browser/newtab/asrouter.ftl` — "mas" is missing its accent; should be "más adelante".
     - Current: `Puedes cambiar esta preferencia mas adelante en los ajustes.`
     - Source: `{ -brand-short-name } now starts up when you sign in to Windows. You can always change this later in settings.`
@@ -461,6 +651,11 @@ _Nothing in this category._
     - Source: `Your connection to this website uses weak encryption and is not private. Other people can view your information or modify the website’s behavior.`
     - Suggest: `no es privada`
     - The subject is "Tu conexión", which is feminine.
+- `extension-controlling-proxy-config-noicon` — `browser/browser/preferences/preferences.ftl` — "como" needs an accent here because it is the interrogative "cómo" (how).
+    - Current: `controla como`
+    - Source: `<strong>{ $name }</strong> controls how { -brand-short-name } connects to the internet.`
+    - Suggest: `controla cómo`
+    - In "controls how … connects", "how" starts an indirect question, and Spanish spelling requires the accent: "cómo".
 - `un-survey-checkbox-label` — `browser/installer/custom.ftl` — The preposition "a" is missing before the indirect object "Mozilla".
     - Current: `Dile Mozilla`
     - Source: `Tell Mozilla why you uninstalled { $BrandShortName }`
@@ -471,8 +666,28 @@ _Nothing in this category._
     - Source: `Setup was not completed successfully.`
     - Suggest: `no se completó correctamente`
     - Without the accent, "completo" reads as "I complete" (or the adjective "complete") instead of "was completed". The uninstall version of this string writes "completó" correctly.
+- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — 'Guión' carries an accent that current orthography drops.
+    - Current: `Guión`
+    - Source: `Script Animation`
+    - Suggest: `Guion`
+    - Under RAE 2010 rules, 'guion' is a monosyllable and takes no accent. This applies only if the word is kept.
 - `manifest-icon-img-title-no-sizes` — `devtools/client/application.ftl` — Wrong word / duplicated word: perftools-thread-jvm-pool ("creador" → "creados", devtools/perftools.ftl); manifest-icon-img-title-no-sizes (see devtools terminology); accessibility-text-label-issue-figure ("más más", devtools/accessibility.ftl); inactive-css-not-grid-or-flex-item ("un un ítem", devtools/tooltips.ftl); permissions-exceptions-manage-etp-desc ("clic en en", preferences/permissions.ft…
     - Source: `Unspecified size icon`
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Gender agreement error: the adjective is masculine but "ubicación" is feminine.
+    - Current: `ubicación generado`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `ubicación generada`
+    - "ubicación" is a feminine noun, so the adjective must be "generada".
+- `network-request-list-remove-override` — `devtools/client/netmonitor.ftl` — English title case is copied into Spanish.
+    - Current: `Eliminar Anulación de Red`
+    - Source: `accesskey: m label: Remove Network Override`
+    - Suggest: `Eliminar anulación de red`
+    - Spanish labels use sentence case, and sibling labels in the same menu do.
+- `network-request-list-set-override` — `devtools/client/netmonitor.ftl` — English title case is copied into Spanish.
+    - Current: `Establecer Anulación de Red`
+    - Source: `accesskey: O label: Set Network Override`
+    - Suggest: `Establecer anulación de red`
+    - Spanish labels use sentence case, and sibling labels such as "Abrir en una nueva pestaña" already do.
 - `webconsole-commands-start-tracing-to-profiler` — `devtools/shared/webconsole-commands.ftl` — "hacía" is misspelled: the preposition "hacia" takes no accent.
     - Current: `hacía el perfilador`
     - Source: `Started tracing to the Profiler. The traces will be displayed in the profiler on stop.`
@@ -488,6 +703,11 @@ _Nothing in this category._
     - Source: `Console Settings`
     - Suggest: `Ajustes de la consola`
     - 'Console Settings' refers to the settings menu. The singular 'Ajuste' reads as 'adjustment' rather than 'settings'.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description uses the verb "resaltar" instead of a noun.
+    - Current: `resaltar`
+    - Source: `highlight`
+    - Suggest: `resaltado`
+    - This is the role name for the HTML mark element, a noun like the other roles (separador, resumen, detalles). The infinitive reads as a command.
 - `dom-slow-script-dialog-message` — `dom/dom/dialogs.ftl` — Common noun "script" wrongly capitalized mid-sentence.
     - Current: `Algún Script`
     - Source: `A script on this page may be busy, or it may have stopped responding. You can stop the script now, or you can continue to see if the script will complete.`
@@ -518,6 +738,11 @@ _Nothing in this category._
     - Source: `Probe blocking`
     - Suggest: `Sondar bloqueo`
     - en-US "Probe blocking" refers to a single probe reporting whether the request would be blocked; the plural "bloqueos" does not match, while the sibling "Sondar funcionalidad" is singular.
+- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — Spelling error: "posble" instead of "posible".
+    - Current: `si es posble`
+    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
+    - Suggest: `si es posible`
+    - "posble" is a misspelling of "posible".
 
 ### D. Terminology, register & consistency
 
@@ -587,6 +812,11 @@ _Nothing in this category._
     - Source: `Known and suspected fingerprinters`
 - `content-blocking-known-fingerprinters-label` — `browser/browser/preferences/preferences.ftl` — Fingerprinters: "Huellas dactilares" (content-blocking-fingerprinters, content-blocking-fingerprinters-label) vs "Detectores de huellas digitales" (content-blocking-known-and-suspected-fingerprinters, content-blocking-known-fingerprinters-label).
     - Source: `accesskey: K label: Known fingerprinters`
+- `extension-controlling-privacy-containers-noicon` — `browser/browser/preferences/preferences.ftl` — Container Tabs is rendered "contenedor de pestañas" (a container of tabs), not the locale's term "pestañas contenedoras".
+    - Current: `requiere contenedor de pestañas`
+    - Source: `<strong>{ $name }</strong> requires Container Tabs.`
+    - Suggest: `requiere pestañas contenedoras`
+    - The feature is Container Tabs, and this locale calls it "pestaña contenedora" (for example in sidebar-context-menu-open-in-container-tab2). "Contenedor de pestañas" means a container that holds tabs, which is a different thing.
 - `protocolhandler-add-handler-button` — `browser/browser/webProtocolHandler.ftl` — The button says 'Añadir' while its own prompt says 'Agregar' for the same 'Add' action.
     - Current: `Añadir aplicación`
     - Source: `accesskey: A label: Add application`
@@ -607,8 +837,28 @@ _Nothing in this category._
     - Source: `Please wait while { $BrandFullNameDA } is being uninstalled.`
     - Suggest: `Espera mientras`
     - The locale convention is informal address, and the matching install string uses "Espera mientras".
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" is rendered as "Fin de retardo" (end of delay), and the term for delay doesn't match the sibling tooltip's "Retraso".
+    - Current: `Fin de retardo`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `Retraso final`
+    - "End delay" is the delay applied at the end, not the end of a delay. The neighbouring tooltip translates Delay as "Retraso".
 - `sidebar-item-session-history` — `devtools/client/application.ftl` — click: "haz clic" vs "da clic" (permissions.ftl); Subject (cert) certificate-viewer-subject-name "interesado" / certificate-viewer-subject-alt-names "sujeto" / certificate-viewer-subject-key-id "asunto"; Rating detail-rating "Clasificación" vs addon-detail-rating-label "Calificación"; Icon "Icono" vs "Ícono" (sidebar-item-session-history and siblings).
     - Source: `(value): Session History alt: Session History Icon title: Session History`
+- `debugger-editor-add-breakpoint` — `devtools/client/debugger.ftl` — 'Breakpoint' is rendered as 'punto de quiebre', while sibling strings in the same menu use 'punto de interrupción'.
+    - Current: `punto de quiebre`
+    - Source: `accesskey: B label: Add breakpoint`
+    - Suggest: `punto de interrupción`
+    - The same debugger context menu uses three different terms for 'breakpoint'. 'Punto de quiebre' is not the established debugging term.
+- `debugger-editor-remove-breakpoint` — `devtools/client/debugger.ftl` — 'Breakpoint' is rendered as 'punto de quiebre', which is inconsistent with the sibling strings.
+    - Current: `punto de quiebre`
+    - Source: `accesskey: B label: Remove breakpoint`
+    - Suggest: `punto de interrupción`
+    - The same menu uses 'punto de interrupción' in the enable and disable breakpoint strings.
+- `debugger-editor-remove-breakpoints-on-line` — `devtools/client/debugger.ftl` — 'Breakpoints' is rendered as 'puntos de ruptura', a third term in the same menu.
+    - Current: `puntos de ruptura`
+    - Source: `accesskey: X label: Remove breakpoints on line`
+    - Suggest: `puntos de interrupción`
+    - The term is inconsistent with 'punto de interrupción' used in the neighbouring enable and disable breakpoint items.
 - `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` quotes “Interrumpir en……” but the string it names, `watchpoints.submenu`, reads “Interrumpir en…”
     - Current: `Haz clic derecho en un elemento del Inspector y selecciona “Interrumpir en……” para agregar un punto de interrupción`
     - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
@@ -666,6 +916,11 @@ _Nothing in this category._
     - Source: `title: Pick a search engine`
     - Suggest: `Elige un motor de búsqueda`
     - en-US uses English title-style capitalization, but Spanish convention (and the rest of the tree) uses sentence case for common nouns like "motor de búsqueda".
+- `site-rules-inclusion-prompt` — `browser/browser/ipProtection.ftl` — The heading opens with an inverted question mark but has no closing question mark.
+    - Current: `¿Activar siempre la VPN al visitar { $website }`
+    - Source: `heading: Always turn on VPN for { $website }? message: Update your rules anytime in settings.`
+    - Suggest: `¿Activar siempre la VPN al visitar { $website }?`
+    - Spanish question marks come in pairs. The en-US heading is a question, and the target opens it with ¿ but never closes it with ?.
 - `newtab-privacy-message-info-8` — `browser/browser/newtab/newtab.ftl` — Double space before the brand placeable.
     - Current: `Cuando navegas con  { -brand-short-name } apoyas`
     - Source: `Browsing with { -brand-short-name } supports { -vendor-short-name }’s mission to build a better web.`
@@ -691,6 +946,31 @@ _Nothing in this category._
     - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for additional info…`
     - Suggest: `{ $MinSupportedCPU }.`
     - The space between the placeholder and the period shows up in the user-visible text. The source has none.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used instead of the em dash from the source and the locale convention.
+    - Current: `{ $name } - Animación CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Animación CSS`
+    - The en-US uses an em dash, and the es-MX convention is em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used instead of the em dash from the source and the locale convention.
+    - Current: `{ $name } - Transición CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Transición CSS`
+    - The en-US uses an em dash, and the es-MX convention is em dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used instead of the em dash from the source and the locale convention.
+    - Current: `{ $name } -`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } —`
+    - The en-US uses an em dash, and the es-MX convention is em dash.
+- `animation-inspector-tooltip-duration` — `devtools/client/animation-inspector.ftl` — The colon between the label and the value is missing.
+    - Current: `Duración { $duration }`
+    - Source: `Duration: { $duration }`
+    - Suggest: `Duración: { $duration }`
+    - The source has "Duration:" and all sibling tooltips keep the colon.
+- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — Three periods are used instead of the ellipsis character, and the label uses title case.
+    - Current: `Iniciar Análisis de Rendimiento...`
+    - Source: `accesskey: A label: Start Performance Analysis…`
+    - Suggest: `Iniciar análisis de rendimiento…`
+    - The locale convention is the single ellipsis character (…), which the en-US also uses. Spanish also uses sentence case here.
 - `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes are used where the source and the locale convention use curly quotes.
     - Current: `"{ $url }"`
     - Source: `Requests to URL containing “{ $url }” are now blocked`

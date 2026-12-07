@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 38 of 17,491 |
+| **Strings reviewed this run** | 313 of 17,787 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,148 +18,96 @@ Also for cs: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (17)
 
-- `fp-neterror-denied-port-access` — `toolkit/toolkit/neterror/netError.ftl` — The browser name is called a company ("Společnost") instead of an application.
-    - Current: `Společnost { -brand-short-name } zrušila`
-    - Source: `This address uses a network port which is normally used for purposes other than Web browsing. { -brand-short-name } has canceled the request for your protection.`
-    - Suggest: `Aplikace { -brand-short-name } zrušila`
-    - In the en-US, the browser product cancels the request. "Společnost" means company, so it wrongly says a company did it. The locale elsewhere uses "Aplikace" with the brand name.
+- `debugger-editor-ignore-line` — `devtools/client/debugger.ftl` — Access key `l` of `debugger-editor-ignore-line` is not present in its label
+    - Current: `l`
+    - Source: `accesskey: g label: Ignore line`
+    - The label is “Ignorovat řádek”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `a11y-role-section-header` — `dom/dom/accessible.ftl` — "section header" is rendered as "nadpis oddílu" (section heading) rather than "záhlaví oddílu" (section header).
+    - Current: `nadpis oddílu`
+    - Source: `section header`
+    - Suggest: `záhlaví oddílu`
+    - The role is a section header, the counterpart of the section footer ("zápatí oddílu"). "Nadpis" means "heading", which is a separate accessibility role. "Záhlaví" is the standard Czech term for a header and pairs with "zápatí".
+- `a11y-role-heading` — `dom/dom/accessible.ftl` — "heading" is rendered as "záhlaví" (header) instead of "nadpis" (heading).
+    - Current: `záhlaví`
+    - Source: `heading`
+    - Suggest: `nadpis`
+    - The ARIA heading role is a section title. Czech calls that "nadpis". "Záhlaví" means a page or document header, which is a different landmark.
+- `a11y-role-date-field` — `dom/dom/accessible.ftl` — "pole datum" is ungrammatical because the two nouns sit side by side with nothing linking them.
+    - Current: `pole datum`
+    - Source: `date field`
+    - Suggest: `pole pro datum`
+    - Czech needs a preposition or a genitive or adjective form here ("pole pro datum" or "datumové pole"). The bare nominative "datum" after "pole" is incorrect.
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" (delay after the animation ends) is rendered as "Konec zpoždění" (end of the delay).
+    - Current: `Konec zpoždění`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `Zpoždění na konci`
+    - CSS end-delay is a delay applied at the end of the animation. "Konec zpoždění" means "the end of the delay", which is a different concept.
+- `animation-inspector-running-on-compositor` — `devtools/client/animation-inspector.ftl` — "Compositor thread" is translated with the word for a music composer.
+    - Current: `skladatelském vlákně`
+    - Source: `This animation is running on compositor thread`
+    - Suggest: `vlákně kompozitoru`
+    - In graphics, a compositor composes layers. "Skladatel" means a composer of music, so the technical meaning is lost.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash, and the noun is capitalized mid-phrase.
+    - Current: `- CSS Animace`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `— CSS animace`
+    - The locale's house dash is the em dash, which the source also uses. Czech does not capitalize a common noun in the middle of a phrase.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash, and the noun is capitalized mid-phrase.
+    - Current: `- CSS Přechod`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `— CSS přechod`
+    - The locale's house dash is the em dash, which the source also uses. Czech does not capitalize a common noun in the middle of a phrase.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash.
+    - Current: `- Skript animace`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `— Skript animace`
+    - The locale's house dash is the em dash, which the source also uses.
+- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animace" (the animation's script) instead of an animation created by a script.
+    - Current: `Skript animace`
+    - Source: `Script Animation`
+    - Suggest: `Skriptovaná animace`
+    - The source names a kind of animation, one created through script (the Web Animations API). The Czech names a script instead.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animace" (the animation's script) instead of an animation created by a script.
+    - Current: `Skript animace`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `Skriptovaná animace`
+    - The source names a kind of animation created through script. The Czech names a script instead.
+- `debugger-editor-remove-breakpoints-on-line` — `devtools/client/debugger.ftl` — Plural 'breakpoints' rendered as singular 'zarážku'.
+    - Current: `Odebrat zarážku na řádku`
+    - Source: `accesskey: X label: Remove breakpoints on line`
+    - Suggest: `Odebrat zarážky na řádku`
+    - en-US says 'Remove breakpoints on line' (all breakpoints on the line); the sibling enable/disable strings correctly use plural 'zarážky'.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Ungrammatical noun + bare participle 'umístění generováno'.
+    - Current: `umístění generováno`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `generované umístění`
+    - 'Jump to generated location' needs an attributive adjective agreeing with 'umístění'; 'umístění generováno' is not grammatical Czech.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — Ungrammatical juxtaposition 'umístění originál'.
+    - Current: `umístění originál`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `původní umístění`
+    - 'Jump to original location' requires an adjective ('původní umístění'); appending the noun 'originál' is ungrammatical.
+- `style-inspector-context-menu-copy-image-data-url` — `devtools/client/inspector.ftl` — "Copy Image Data-URL" is rendered as "Copy image URL", dropping the Data-URL meaning.
+    - Current: `Kopírovat URL obrázku`
+    - Source: `accesskey: I label: Copy Image Data-URL`
+    - Suggest: `Kopírovat obrázek jako data-URL`
+    - The developer comment says this item copies the image as a Data-URL (the encoded image content). The Czech "Kopírovat URL obrázku" means copying the image's URL, which is what the neighbouring "Copy URL" item (Kopírovat URL) does. The two actions can't be told apart, and this label describes the wrong one.
+- `markup-context-menu-create-new-node` — `devtools/client/inspector.ftl` — Menu label uses the third-person indicative 'Vytvoří' ('creates') instead of the infinitive command form used by all sibling items.
+    - Current: `Vytvoří nový uzel`
+    - Source: `accesskey: w label: Create New Node`
+    - Suggest: `Vytvořit nový uzel`
+    - en-US 'Create New Node' is a command label. Czech menu commands here use the infinitive (Duplikovat uzel, Smazat uzel), but 'Vytvoří' reads as 'Creates new node'.
+- `markup-context-menu-show-accessibility-properties` — `devtools/client/inspector.ftl` — 'Properties' is translated as 'nastavení' (settings) instead of 'vlastnosti'.
+    - Current: `Zobrazit nastavení přístupnosti`
+    - Source: `accesskey: i label: Show Accessibility Properties`
+    - Suggest: `Zobrazit vlastnosti přístupnosti`
+    - The item shows the node's accessibility properties, not settings. The neighbouring 'Show DOM Properties' is correctly rendered 'Zobrazit vlastnosti DOM'.
 
-### ✅ Fixed since the last run (27)
+### ✅ Fixed since the last run (0)
 
-- `smart-window-opened-tabs-summary-group` — `browser/browser/aiWindowContent.ftl` — English quotation marks around the group label, unlike the parallel string in the same file.
-    - Current: `Byla vytvořena skupina “{ $label }” a otevřen { $count } panel.`
-    - Source: `{$count ->} [other] Created the group “{ $label }” and opened { $count } tabs.`
-    - Suggest: `Byla vytvořena skupina „{ $label }“ a otevřen { $count } panel.`
-    - smart-window-grouped-tabs-summary in the same file uses „{ $label }“; smart-window-switched-tab-summary has the same problem.
-- `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — English quotation marks around a UI label that is also quoted differently from the actual button text.
-    - Current: `Klepněte na “Obnovit data” a vyberte tento soubor`
-    - Source: `Click “Restore your data” and select this file`
-    - Suggest: `Klepněte na „Obnovení vašich dat“ a vyberte tento soubor`
-    - Czech quotes are „…“ in this tree, and the quoted control is localized as “Obnovení vašich dat” (restore-from-backup-header), so the instruction does not match the UI. Same issue in backup-file-other-browser-restore-step-3-1.
-- `popup-trigger-redirect-menuitem` — `browser/browser/browser.ftl` — English quotation marks used where the file otherwise uses Czech quotes.
-    - Current: `Zobrazit “{ $redirectURI }”`
-    - Source: `label: Show “{ $redirectURI }”`
-    - Suggest: `Zobrazit „{ $redirectURI }“`
-    - The directly preceding, parallel string popup-show-popup-menuitem uses „{ $popupURI }“, as do other quoted strings in browser.ftl.
-- `urlbar-result-explanation-last-visited-months` — `browser/browser/browser.ftl` — Missing space between the number placeholder and the noun in the [one] branch.
-    - Current: `[one] Naposledy navštívena před { $monthsAgo }měsícem`
-    - Source: `{$monthsAgo ->} [one] You last visited { $monthsAgo } month ago [other] You last visited { $monthsAgo } months ago`
-    - Suggest: `[one] Naposledy navštívena před { $monthsAgo } měsícem`
-    - All sibling branches and the -2 variant of the same message include the space, so this renders as “před 1měsícem”.
-- `main-context-menu-audio-save-as` — `browser/browser/browserContext.ftl` — Doubled ellipsis at the end of the menu label.
-    - Current: `Uložit audio jako……`
-    - Source: `accesskey: v label: Save Audio As…`
-    - Suggest: `Uložit audio jako…`
-    - en-US has a single ellipsis, as do all neighbouring “Uložit … jako…” items in this file.
-- `customkeys-conflict-unusable-body` — `browser/browser/customkeys.ftl` — English quotation marks where the sibling dialog string uses Czech quotes.
-    - Current: `Tato klávesa je již použita pro akci “{ $conflict }” a není možné ji použít.`
-    - Source: `This key is already used by “{ $conflict }” and cannot be used.`
-    - Suggest: `Tato klávesa je již použita pro akci „{ $conflict }“ a není možné ji použít.`
-    - customkeys-conflict-confirm-body, shown in the same dialog family, uses „{ $conflict }“.
-- `launch-on-login-infobar-final-message` — `browser/browser/newtab/asrouter.ftl` — Uses ASCII straight quotes where the file otherwise uses Czech quotation marks.
-    - Current: `vyhledejte v nastavení položku "spuštění"`
-    - Source: `<strong>Open { -brand-short-name } every time you restart your computer?</strong> To manage your Startup preferences, search “startup” in settings.`
-    - Suggest: `vyhledejte v nastavení položku „spuštění“`
-    - set-default-pdf-handler-headline in the same file correctly uses „PDF“; straight ASCII quotes are not Czech typography.
-- `windows-10-eos-global-infobar-title` — `browser/browser/newtab/asrouter.ftl` — Missing space after the closing </strong> tag, so two sentences run together.
-    - Current: `systém Windows 10.</strong>Zálohujte si svá data`
-    - Source: `<strong>Microsoft is no longer supporting Windows 10.</strong> Back up your info to get { -brand-product-name } ready for Windows 11.`
-    - Suggest: `systém Windows 10.</strong> Zálohujte si svá data`
-    - en-US has a space after </strong>; without it the rendered text reads "…Windows 10.Zálohujte…".
-- `newtab-privacy-message-info-13` — `browser/browser/newtab/newtab.ftl` — Trackers rendered as "sledovací soubory" (tracking files) instead of the established "sledovací prvky".
-    - Current: `{ -brand-short-name } blokuje sledovací soubory, čímž uvolňuje šířku pásma pro plynulejší streamování.`
-    - Source: `{ -brand-short-name } blocks trackers, freeing up bandwidth for smoother streaming.`
-    - Suggest: `{ -brand-short-name } blokuje sledovací prvky, čímž uvolňuje šířku pásma pro plynulejší streamování.`
-    - Every other message in the Privacy widget group renders "trackers" as "sledovací prvky"; "sledovací soubory" additionally misstates what a tracker is (it is not a file).
-- `newtab-stocks-search-no-results` — `browser/browser/newtab/newtab.ftl` — Wrong quotation marks: English opening curly quotes used instead of Czech quotes.
-    - Current: `Žádné výsledky pro “{ $query }”`
-    - Source: `No results for “{ $query }”`
-    - Suggest: `Žádné výsledky pro „{ $query }“`
-    - Czech uses German-style double quotes („ “); the string copies the English “ ” pair, and the opening mark is a closing-style quote in Czech typography.
-- `newtab-weather-sponsored` — `browser/browser/newtab/newtab.ftl` — Missing space after the separator character.
-    - Current: `{ $provider } ∙Sponzorované`
-    - Source: `{ $provider } ∙ Sponsored`
-    - Suggest: `{ $provider } ∙ Sponzorované`
-    - en-US has spaces on both sides of "∙"; the same defect is repeated in newtab-weather-see-forecast-description.
-- `content-blocking-rfp-incompatibility-warning` — `browser/browser/preferences/preferences.ftl` — Stray space before the sentence-final period.
-    - Current: `otisku prohlížeče . To může`
-    - Source: `You’re using Resist Fingerprinting (RFP), which replaces some of { -brand-short-name }’s fingerprinting protection settings. This might cause some sites to break.`
-    - Suggest: `otisku prohlížeče. To může`
-    - A space separates the last word from the period. The identical defect appears in preferences-etp-rfp-warning-message.
-- `sync-button-switch-profile` — `browser/browser/sync.ftl` — Mismatched quotation marks: the closing mark is a left double quote.
-    - Current: `Přepnout na profil “{ $profileName }“`
-    - Source: `Switch to “{ $profileName }”`
-    - Suggest: `Přepnout na profil „{ $profileName }“`
-    - The pair opens with “ and closes with “ instead of a proper closing mark; the file's other strings use matched pairs.
-- `serviceworker-empty-suggestions2` — `devtools/client/application.ftl` — Missing space before the <a> link, rendering "vKonzoli"
-    - Current: `případné jeho chyby najdete v<a>Konzoli</a>`
-    - Source: `If the current page should have a service worker, you could look for errors in the <a>Console</a> or step through your service worker registration in the <span>Debugger</span>.`
-    - Suggest: `případné jeho chyby najdete v <a>Konzoli</a>`
-    - The preposition "v" is glued to the link text because there is no space before the markup, so the UI shows "vKonzoli".
-- `netmonitor.context.perfTools` — `devtools/client/netmonitor.properties` — `netmonitor.context.perfTools` uses three dots where this locale uses …
-    - Current: `Zahájit analýzu výkonu...`
-    - Source: `Start Performance Analysis…`
-    - The tree uses … 405 times against 3 ASCII runs.
-- `styleeditor-stylesheet-rule-count` — `devtools/client/styleeditor.ftl` — Doubled period in the [few] plural variant
-    - Current: `{ $ruleCount } pravidla..`
-    - Source: `{$ruleCount ->} [one] { $ruleCount } rule. [other] { $ruleCount } rules.`
-    - Suggest: `{ $ruleCount } pravidla.`
-    - The other variants end with a single period; the extra dot is a typo.
-- `crashreporter-submit-waiting-hardware-tests` — `toolkit/crashreporter/crashreporter.ftl` — `crashreporter-submit-waiting-hardware-tests` uses three dots where this locale uses …
-    - Current: `Probíhá kontrola problémů s hardwarem a konfigurací...`
-    - Source: `Checking for hardware and configuration problems…`
-    - The tree uses … 405 times against 3 ASCII runs.
-- `gpu-vendor-id` — `toolkit/toolkit/about/aboutSupport.ftl` — "Vendor" rendered as "prodejce" (seller), inconsistent with the rest of the page
-    - Current: `ID prodejce`
-    - Source: `Vendor ID`
-    - Suggest: `ID výrobce`
-    - The same page uses "Výrobce" for media-device-vendor and "Autor ovladače" for gpu-driver-vendor; a GPU vendor ID identifies the hardware manufacturer, not a seller.
-- `webgl2-renderer` — `toolkit/toolkit/about/aboutSupport.ftl` — WebGL 2 renderer row drops "Driver" and diverges from the WebGL 1 row
-    - Current: `Zobrazování WebGL2`
-    - Source: `WebGL 2 Driver Renderer`
-    - Suggest: `Ovladač pro zobrazování WebGL 2`
-    - en-US "WebGL 2 Driver Renderer" mirrors "WebGL 1 Driver Renderer", which is translated "Ovladač pro zobrazování WebGL 1"; the WebGL 2 row also drops the space in "WebGL 2" used by every other row in the block.
-- `about-telemetry-keyed-scalar-section` — `toolkit/toolkit/about/aboutTelemetry.ftl` — "Keyed" rendered as "key/important" here but as "s klíčem" for histograms
-    - Current: `Klíčové skaláry`
-    - Source: `Keyed Scalars`
-    - Suggest: `Skaláry s klíčem`
-    - "Klíčové" means "key/crucial", not "keyed"; the sibling section about-telemetry-keyed-histogram-section correctly uses "Histogramy s klíčem" on the same page.
-- `about-webrtc-ice-pair-bytes-received` — `toolkit/toolkit/about/aboutWebrtc.ftl` — "Bytes received" rendered as "bytes downloaded", inconsistent with the paired sent label
-    - Current: `Staženo bajtů:`
-    - Source: `Bytes received:`
-    - Suggest: `Přijato bajtů:`
-    - The paired label uses "Odesláno bajtů"; "staženo" (downloaded) is not the counterpart of "odesláno" and misdescribes ICE pair statistics, where the locale elsewhere uses "přijato".
-- `contentanalysis-block-dialog-body-download-file` — `toolkit/toolkit/contentanalysis/contentanalysis.ftl` — Straight ASCII quotes around the filename while the parallel upload string uses „…“.
-    - Current: `"{ $filename }"`
-    - Source: `Under your organization’s data protection policies, you’re not permitted to download the file “{ $filename }”. Contact your administrator for more info.`
-    - Suggest: `„{ $filename }“`
-    - contentanalysis-block-dialog-body-upload-file and contentanalysis-error-message-upload-file in the same file use „…“.
-- `contentanalysis-slow-agent-notification` — `toolkit/toolkit/contentanalysis/contentanalysis.ftl` — Mismatched quotation marks: „ closed with ”.
-    - Current: `„{ $content }”`
-    - Source: `The Content Analysis tool is taking a long time to respond for resource “{ $content }”`
-    - Suggest: `„{ $content }“`
-    - Czech pairs „…“; the closing mark here is the English right double quote.
-- `neterror-search-cta-hint-search-query` — `toolkit/toolkit/neterror/netError.ftl` — Mismatched quotation marks: Czech opening quote closed with an ASCII double quote.
-    - Current: `„{ $query }"`
-    - Source: `Search the web for <strong>“{ $query }”</strong>`
-    - Suggest: `„{ $query }“`
-    - The tree consistently uses the paired „…“ quotes; here the closing mark is a straight ASCII ".
-- `pdfjs-free-text2` — `toolkit/toolkit/pdfviewer/viewer.ftl` — `pdfjs-free-text2` uses three dots where this locale uses …
-    - Current: `Začněte psát...`
-    - Source: `aria-label: Text Editor default-content: Start typing…`
-    - The tree uses … 405 times against 3 ASCII runs.
-- `places-add-bookmark` — `browser/browser/places.ftl` — Missing ellipsis present in the source label "Add Bookmark…".
-    - Current: `Nová záložka`
-    - Source: `accesskey: k label: Add Bookmark…`
-    - Suggest: `Nová záložka…`
-    - The en-US label ends with an ellipsis indicating a dialog follows; the Czech drops it.
-- `download-ui-confirm-offline-title` — `toolkit/toolkit/downloads/downloadUI.ftl` — Double space between words that users can see.
-    - Current: `stahování  a přejít`
-    - Source: `{$downloadsCount ->} [1] Stop 1 download and go offline? [other] Stop { $downloadsCount } downloads and go offline?`
-    - Suggest: `stahování a přejít`
-    - The one, few and other variants contain two spaces between "stahování" and "a".
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -179,9 +127,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,491 |
-| Missing strings | 0 |
+| Files | 352 |
+| Strings | 17,787 |
+| Missing strings | 133 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -189,16 +137,31 @@ _Nothing retired._
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 3 |
-| Plural variants (dead or missing forms) | 91 |
+| Plural variants (dead or missing forms) | 242 |
 | Text quoting a UI label that no longer matches | 4 |
 | Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 2 |
+| Access keys not in their label | 3 |
 | Markup & `data-l10n-name` defects | 0 |
 | Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**133 strings** are not translated yet, concentrated in:
+
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 30
+- `browser/browser/preferences/preferences.ftl` — 24
+- `browser/browser/newtab/onboarding.ftl` — 14
+- `browser/browser/newtab/newtab.ftl` — 13
+- `toolkit/toolkit/about/certviewer.ftl` — 11
+- `browser/browser/ipProtection.ftl` — 7
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
+- `browser/browser/customkeys.ftl` — 5
+- `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
+- `browser/browser/appmenu.ftl` — 2
+- `browser/browser/browserContext.ftl` — 2
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -206,30 +169,30 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `german-double` 498, `curly-double` 213, `curly-single` 56, `straight-double` 40, `polish-double` 1 | _mixed_ |
+| quotes | `german-double` 499, `curly-double` 213, `curly-single` 56, `straight-double` 40, `polish-double` 1 | _mixed_ |
 | apostrophe | `typographic` 70, `straight` 9 | **typographic** |
-| ellipsis | `char` 408 | **char** |
-| dash | `em` 68, `en` 31 | _mixed_ |
+| ellipsis | `char` 413 | **char** |
+| dash | `em` 70, `en` 31 | _mixed_ |
 | nbsp | `total` 14, `before-punctuation` 4, `space-before-punctuation` 7 | _mixed_ |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **plurals — 91 strings** — 91 strings. The locale's plural variants differ from what the rest of its tree does. At this scale it is a convention to settle once, not a defect per string.
-    - Affected: `about-logins-confirm-delete-all-sync-dialog-title`, `about-processes-active-threads`, `about-processes-bulk-selected-count`, `about-processes-inactive-threads`, `about-processes-profile-process`, `about-processes-site-tab-count`, `about-processes-tab-count`, `about-telemetry-histogram-stats`, `about-webrtc-channels`, `about-webrtc-frames`, `about-webrtc-lost-label`, `about-webrtc-received-label` …and 79 more
+- **plurals — 242 strings** — 242 strings. The locale's plural variants differ from what the rest of its tree does. At this scale it is a convention to settle once, not a defect per string.
+    - Affected: `about-logins-confirm-delete-all-sync-dialog-title`, `about-logins-confirm-remove-all-dialog-checkbox-label2`, `about-logins-confirm-remove-all-dialog-title2`, `about-logins-confirm-remove-all-sync-dialog-title2`, `about-logins-import-dialog-items-added2`, `about-logins-import-dialog-items-modified2`, `about-logins-import-dialog-items-no-change2`, `about-logins-import-report-added2`, `about-logins-import-report-modified2`, `about-logins-import-report-no-change2`, `about-networking-ssl-tokens-summary-count`, `about-networking-ssl-tokens-summary-expired` …and 230 more
 
 ---
 
-## 3. Open findings (255)
+## 3. Open findings (272)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 23 |
-| 2 | Wrong content (says something other than the English) | 140 |
-| 3 | Degraded language (grammar, spelling, terminology) | 74 |
-| 4 | Cosmetic (typography, spacing) | 13 |
+| 2 | Wrong content (says something other than the English) | 149 |
+| 3 | Degraded language (grammar, spelling, terminology) | 79 |
+| 4 | Cosmetic (typography, spacing) | 16 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -403,6 +366,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Offset parent of the selected element`
     - Suggest: `Offsetový rodič vybraného prvku`
     - The tooltip labels the previewed DOM node that is the offset *parent*; as translated it reads as the offset value of the selected element.
+- `debugger-editor-ignore-line` — `devtools/client/debugger.ftl` — Access key `l` of `debugger-editor-ignore-line` is not present in its label
+    - Current: `l`
+    - Source: `accesskey: g label: Ignore line`
+    - The label is “Ignorovat řádek”. An access key not in the label cannot be underlined and is unreachable by keyboard.
 - `pauseOnDebuggerStatement` — `devtools/client/debugger.properties` — "debugger statement" translated as generic "debugging"
     - Current: `Pozastavit při odlaďování`
     - Source: `Pause on debugger statement`
@@ -523,12 +490,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `(Report-Only policy) The page’s settings would block a script (%3$S) at %2$S from being executed because it violates the following directive: “%1$S”`
     - Suggest: `(Politika Report-Only) Nastavení stránky by zablokovalo provedení skriptu (%3$S) na %2$S`
     - A report-only policy never blocks; en-US uses “would block”. The same indicative-vs-conditional shift occurs in CSPROStyleViolation, CSPROWorkerViolation, CSPROGenericViolation and CSPROEvalScriptViolation, while other RO strings in the file correctly use “by zablokovalo”.
-- `IgnoringSrcBecauseOfDirective` — `dom/chrome/security/csp.properties` — The ignored source is called a directive.
-    - Current: `Direktiva „%1$S“ byla ignorována, protože je definována direktiva „%2$S“.`
-    - Source: `Ignoring ‘%1$S’ because of ‘%2$S’ directive.`
-    - Suggest: `Zdroj „%1$S“ byl ignorován kvůli direktivě „%2$S“.`
-    - The developer comment states %1$S is the name of the src that is ignored, not a directive.
-- _…and 35 more; see `state/` for the full list._
+- _…and 36 more; see `state/` for the full list._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
@@ -652,16 +614,51 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Installer corrupted: invalid opcode`
     - Suggest: `neplatný operační kód`
     - An opcode is an instruction or operation code, not a checksum or control code. 'Kontrolní kód' points to a different kind of corruption than the one the source names.
+- `animation-inspector-running-on-compositor` — `devtools/client/animation-inspector.ftl` — "Compositor thread" is translated with the word for a music composer.
+    - Current: `skladatelském vlákně`
+    - Source: `This animation is running on compositor thread`
+    - Suggest: `vlákně kompozitoru`
+    - In graphics, a compositor composes layers. "Skladatel" means a composer of music, so the technical meaning is lost.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animace" (the animation's script) instead of an animation created by a script.
+    - Current: `Skript animace`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `Skriptovaná animace`
+    - The source names a kind of animation created through script. The Czech names a script instead.
+- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animace" (the animation's script) instead of an animation created by a script.
+    - Current: `Skript animace`
+    - Source: `Script Animation`
+    - Suggest: `Skriptovaná animace`
+    - The source names a kind of animation, one created through script (the Web Animations API). The Czech names a script instead.
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" (delay after the animation ends) is rendered as "Konec zpoždění" (end of the delay).
+    - Current: `Konec zpoždění`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `Zpoždění na konci`
+    - CSS end-delay is a delay applied at the end of the animation. "Konec zpoždění" means "the end of the delay", which is a different concept.
 - `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" is rendered as just "Offset", so the tooltip describes the element's offset instead of its offset-parent element.
     - Current: `Offset vybraného prvku`
     - Source: `Offset parent of the selected element`
     - Suggest: `Offset parent vybraného prvku`
     - The en-US says 'Offset parent of the selected element', and the comment confirms the label sits in front of the DOM node that is the offset parent. The Czech drops 'parent' and so names a different concept.
+- `debugger-editor-remove-breakpoints-on-line` — `devtools/client/debugger.ftl` — Plural 'breakpoints' rendered as singular 'zarážku'.
+    - Current: `Odebrat zarážku na řádku`
+    - Source: `accesskey: X label: Remove breakpoints on line`
+    - Suggest: `Odebrat zarážky na řádku`
+    - en-US says 'Remove breakpoints on line' (all breakpoints on the line); the sibling enable/disable strings correctly use plural 'zarážky'.
 - `font-inspector-font-vendor` — `devtools/client/font-inspector.ftl` — "Vendor" is translated as "Autor" (author) rather than vendor/supplier.
     - Current: `Autor:`
     - Source: `Vendor:`
     - Suggest: `Dodavatel:`
     - In font metadata, the vendor field is the supplier or foundry, not the author. The designer already has its own field ("Designér"), so "Autor" gives the wrong meaning and blurs the two fields.
+- `markup-context-menu-show-accessibility-properties` — `devtools/client/inspector.ftl` — 'Properties' is translated as 'nastavení' (settings) instead of 'vlastnosti'.
+    - Current: `Zobrazit nastavení přístupnosti`
+    - Source: `accesskey: i label: Show Accessibility Properties`
+    - Suggest: `Zobrazit vlastnosti přístupnosti`
+    - The item shows the node's accessibility properties, not settings. The neighbouring 'Show DOM Properties' is correctly rendered 'Zobrazit vlastnosti DOM'.
+- `style-inspector-context-menu-copy-image-data-url` — `devtools/client/inspector.ftl` — "Copy Image Data-URL" is rendered as "Copy image URL", dropping the Data-URL meaning.
+    - Current: `Kopírovat URL obrázku`
+    - Source: `accesskey: I label: Copy Image Data-URL`
+    - Suggest: `Kopírovat obrázek jako data-URL`
+    - The developer comment says this item copies the image as a Data-URL (the encoded image content). The Czech "Kopírovat URL obrázku" means copying the image's URL, which is what the neighbouring "Copy URL" item (Kopírovat URL) does. The two actions can't be told apart, and this label describes the wrong one.
 - `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — The title reads as "the parent process of the Browser Console" instead of a Browser Console limited to the parent process.
     - Current: `Nadřazený proces Konzole prohlížeče`
     - Source: `Parent process Browser Console`
@@ -687,6 +684,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Connection-Allowlist: (Report-Only policy) The page’s settings would block a redirect of %1$S.`
     - Suggest: `Nastavení této stránky by zablokovalo přesměrování`
     - A Report-Only policy does not block. The source says the settings would block the redirect, but "zablokuje" states that it will be blocked.
+- `a11y-role-heading` — `dom/dom/accessible.ftl` — "heading" is rendered as "záhlaví" (header) instead of "nadpis" (heading).
+    - Current: `záhlaví`
+    - Source: `heading`
+    - Suggest: `nadpis`
+    - The ARIA heading role is a section title. Czech calls that "nadpis". "Záhlaví" means a page or document header, which is a different landmark.
+- `a11y-role-section-header` — `dom/dom/accessible.ftl` — "section header" is rendered as "nadpis oddílu" (section heading) rather than "záhlaví oddílu" (section header).
+    - Current: `nadpis oddílu`
+    - Source: `section header`
+    - Suggest: `záhlaví oddílu`
+    - The role is a section header, the counterpart of the section footer ("zápatí oddílu"). "Nadpis" means "heading", which is a separate accessibility role. "Záhlaví" is the standard Czech term for a header and pairs with "zápatí".
 - `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The do-not-translate event name "characterboundsupdate" was partly translated as "charakteruboundsupdate".
     - Current: `charakteruboundsupdate`
     - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
@@ -905,11 +912,26 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Copy Details To Clipboard`
     - Suggest: `Zkopírování podrobností do schránky`
     - The verbal noun "zkopírování" governs the genitive.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Ungrammatical noun + bare participle 'umístění generováno'.
+    - Current: `umístění generováno`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `generované umístění`
+    - 'Jump to generated location' needs an attributive adjective agreeing with 'umístění'; 'umístění generováno' is not grammatical Czech.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — Ungrammatical juxtaposition 'umístění originál'.
+    - Current: `umístění originál`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `původní umístění`
+    - 'Jump to original location' requires an adjective ('původní umístění'); appending the noun 'originál' is ungrammatical.
 - `dom-panel-filter-placeholder` — `devtools/client/dom.ftl` — Placeholder uses the noun "Filtr" plus English word order and capitalization, giving an ungrammatical Czech phrase.
     - Current: `Filtr DOM Panel`
     - Source: `Filter DOM Panel`
     - Suggest: `Filtrovat panel DOM`
     - In the en-US placeholder, "Filter" is a verb ("Filter DOM Panel"). "Filtr DOM Panel" puts a noun next to English-style "DOM Panel" with a capital P, which does not form a grammatical Czech phrase.
+- `markup-context-menu-create-new-node` — `devtools/client/inspector.ftl` — Menu label uses the third-person indicative 'Vytvoří' ('creates') instead of the infinitive command form used by all sibling items.
+    - Current: `Vytvoří nový uzel`
+    - Source: `accesskey: w label: Create New Node`
+    - Suggest: `Vytvořit nový uzel`
+    - en-US 'Create New Node' is a command label. Czech menu commands here use the infinitive (Duplikovat uzel, Smazat uzel), but 'Vytvoří' reads as 'Creates new node'.
 - `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — Typo "natvralo" instead of "natrvalo".
     - Current: `natvralo`
     - Source: `console.clear() was prevented due to “Persist Logs”`
@@ -945,6 +967,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. The ‘Content-Encoding‘ header must be ‘aesgcm‘. ‘aesgcm128‘ is allowed, but deprecated and will soon be removed. See https://tools.ietf.org/html/draft…`
     - Suggest: `Hlavička ‘Content-Encoding‘ musí být ‘aesgcm‘`
     - en-US and the developer comment name the “Content-Encoding” header; “Content-Encryption” is a non-existent header.
+- `a11y-role-date-field` — `dom/dom/accessible.ftl` — "pole datum" is ungrammatical because the two nouns sit side by side with nothing linking them.
+    - Current: `pole datum`
+    - Source: `date field`
+    - Suggest: `pole pro datum`
+    - Czech needs a preposition or a genitive or adjective form here ("pole pro datum" or "datumové pole"). The bare nominative "datum" after "pole" is incorrect.
 - `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — A comma is missing before "nebo" in the "buď … nebo" construction.
     - Current: `buď zaneprázdněn nebo přestal`
     - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
@@ -1307,7 +1334,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash, and the noun is capitalized mid-phrase.
+    - Current: `- CSS Animace`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `— CSS animace`
+    - The locale's house dash is the em dash, which the source also uses. Czech does not capitalize a common noun in the middle of a phrase.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash, and the noun is capitalized mid-phrase.
+    - Current: `- CSS Přechod`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `— CSS přechod`
+    - The locale's house dash is the em dash, which the source also uses. Czech does not capitalize a common noun in the middle of a phrase.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash.
+    - Current: `- Skript animace`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `— Skript animace`
+    - The locale's house dash is the em dash, which the source also uses.
 
 ---
 

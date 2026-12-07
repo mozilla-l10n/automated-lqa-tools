@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `f79d92c0b73a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `f79d92c0b73a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 63 of 17,491 |
+| **Strings reviewed this run** | 392 of 17,863 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,131 +18,52 @@ Also for zh-TW: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (8)
 
-- `webconsole-menu-open-in-sidebar` — `devtools/shared/webconsole.ftl` — The translation means "inspect the object that is in the sidebar" instead of "inspect the object in the sidebar".
-    - Current: `檢測側邊欄中的物件`
-    - Source: `accesskey: V label: Inspect object in Sidebar`
-    - Suggest: `在側邊欄中檢測物件`
-    - In en-US, "in Sidebar" says where the inspection happens: this menu item opens the logged object in the sidebar. The zh-TW makes 側邊欄中 describe the object, which suggests the object is already in the sidebar.
+- `profiler-popup-presets-benchmark-description` — `browser/browser/appmenu.ftl` — The sentence opens with a bare 於, which is ungrammatical and looks like a dropped 用 (用於, "used for").
+    - Current: `於分析`
+    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
+    - Suggest: `用於分析`
+    - The en-US says "Preset for investigating…". In Chinese, "for (the purpose of)" needs 用於 or 適用於. A bare 於 at the start of the sentence leaves it without a predicate and reads as truncated.
+- `a11y-role-tab` — `dom/dom/accessible.ftl` — Role description for a tab button is translated as the keyboard Tab key.
+    - Current: `Tab 鍵`
+    - Source: `tab`
+    - Suggest: `分頁`
+    - The developer comment says this is the role description for a tab button (a UI tab), not the Tab key; 「Tab 鍵」 means the keyboard key.
+- `a11y-action-uncheck` — `dom/dom/accessible.ftl` — "Uncheck" action rendered as "do not check" instead of "clear the check".
+    - Current: `不勾選`
+    - Source: `Uncheck`
+    - Suggest: `取消勾選`
+    - The action clears a checkbox; 不勾選 reads as "don't check"/"not checked" rather than the action of unchecking.
+- `a11y-role-section-footer` — `dom/dom/accessible.ftl` — "Section footer" is rendered as "paragraph footnote".
+    - Current: `段落註腳`
+    - Source: `section footer`
+    - Suggest: `區段頁尾`
+    - 註腳 means footnote, a different concept from a footer landmark/role of a section.
+- `about-networking-ssl-tokens-cert-references` — `toolkit/toolkit/about/aboutNetworking.ftl` — Column header for a reference count is translated as 參考資料 ("reference materials").
+    - Current: `參考資料`
+    - Source: `References`
+    - Suggest: `參照次數`
+    - Per the developer comment, the column shows the number of times tokens use each certificate, i.e. a reference count; 參考資料 means bibliography/reference materials, which misdescribes the column.
+- `about-networking-ssl-tokens-summary-certs-references` — `toolkit/toolkit/about/aboutNetworking.ftl` — "references" (usage references to a stored certificate) is rendered as 參考資料, meaning reference materials.
+    - Current: `{ $references } 筆參考資料`
+    - Source: `{$references ->} [one] { $references } reference [other] { $references } references`
+    - Suggest: `{ $references } 次參照`
+    - The developer comment says this is the number of times tokens use a stored certificate, which is a reference count. 參考資料 means reference documents or a bibliography, so the label says something different from the en-US.
+- `experimental-features-copy-clean-link-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — The feature name 'Copy Clean Link' is written as 「複製乾淨連結」 here but as 「複製乾淨鏈結」 in the label just above it.
+    - Current: `「複製乾淨連結」`
+    - Source: `Automatically scrub clutter and trackers from your links as you copy them, making the Copy Clean Link feature the default copy.`
+    - Suggest: `「複製乾淨鏈結」`
+    - This is the name of one feature, quoted in its label and again in its description. Showing two spellings side by side is inconsistent. The label uses 鏈結, which matches the usual zh-TW Mozilla term for 'link', so the description should use the same spelling.
+- `perftools-presets-benchmark-description` — `devtools/client/perftools.ftl` — The sentence starts with 於分析, which lacks the verb 用 and leaves the clause ungrammatical.
+    - Current: `於分析 { -brand-shorter-name }`
+    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
+    - Suggest: `用於分析 { -brand-shorter-name }`
+    - The en-US "Preset for investigating…" means "used for analysing", which is 用於分析. On its own, 於分析 at the start of the sentence is a broken fragment.
 
-### ✅ Fixed since the last run (23)
+### ✅ Fixed since the last run (0)
 
-- `smartwindow-onboarding-model-label` — `browser/browser/aiWindow.ftl` — Uses informal 你 instead of the polite 您 used throughout the surrounding onboarding strings.
-    - Current: `挑選你的 AI 模型`
-    - Source: `Pick your AI model`
-    - Suggest: `挑選您的 AI 模型`
-    - All sibling strings in the Smart Window onboarding flow (e.g. 依照您的喜好設定, 選擇…要如何了解您) address the user with 您; this label breaks the established form of address.
-- `toolbar-switcher-customizable-label-v2` — `browser/browser/aiWindow.ftl` — 'Classic Window' is rendered as 經典視窗 here, while the rest of the Smart Window UI uses 傳統視窗.
-    - Current: `切換智慧視窗與經典視窗`
-    - Source: `label: { -smart-window-brand-name } switcher tooltiptext: Switch between Smart and Classic Windows`
-    - Suggest: `切換智慧視窗與傳統視窗`
-    - The same file uses 傳統視窗 throughout, including the v1 tooltip of this string and the switcher labels. Users would see two different names for the same window type.
-- `smartwindow-nl-retry-message` — `browser/browser/aiWindowContent.ftl` — The phrase 關閉分頁起來 is ungrammatical.
-    - Current: `若您還是想要關閉分頁起來`
-    - Source: `If you still want to close tabs, choose <strong>Retry</strong> and make your selection in the card that opens.`
-    - Suggest: `若您還是想要關閉分頁`
-    - The complement 起來 does not combine with 關閉. It looks copied from the group-tabs sibling string (將分頁群組起來).
-- `smartwindow-search-loader-text` — `browser/browser/aiWindowContent.ftl` — 'Loaded search results in this tab' is rendered as 'in this window'.
-    - Current: `已於此視窗載入搜尋結果。`
-    - Source: `Loaded search results in this tab. Analyzing…`
-    - Suggest: `已於此分頁載入搜尋結果。`
-    - The developer comment says the results were loaded into the current tab and that the tab's content changed. 視窗 (window) points the user to the wrong place.
-- `confirmation-hint-tab-group-button-removed` — `browser/browser/confirmationHints.ftl` — "Find" (locate) is rendered as 搜尋 (search), wrongly suggesting the menu lets you search tab groups.
-    - Current: `可在此選單搜尋分頁群組`
-    - Source: `Find tab groups in this menu`
-    - Suggest: `可在此選單找到分頁群組`
-    - Per the developer comment, this hint points to the app menu where tab groups can still be found after the toolbar button is removed. 'Find' means 'locate', not 'search'; 搜尋 implies a search function in the menu.
-- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — The heading leaves out "more", so the additional locations read as the total number of locations.
-    - Current: `您已獲得 { $additionalLocationsCount } 個 VPN 連線位置`
-    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
-    - Suggest: `您已額外獲得 { $additionalLocationsCount } 個 VPN 連線位置`
-    - The en-US says "You've got N more VPN locations", and the developer comment describes the variable as the number of additional locations. The translation says the user has N locations, which gets the count wrong.
-- `ipprotection-summer-promo-offramp-subscription-upsell-description` — `browser/browser/ipProtection.ftl` — Date is missing 日 and "Keep … after August 31" is rendered as "from August 31 enjoy", losing the sense of continuing the benefit.
-    - Current: `於 8 月 31 起享有`
-    - Source: `Keep unlimited bandwidth after August 31, with 300+ locations on 5 devices to make your browsing harder to trace back to you.`
-    - Suggest: `8 月 31 日後仍可繼續享有`
-    - en-US says to keep unlimited bandwidth after August 31; 「於 8 月 31 起」 omits 日 (other promo strings use 8 月 31 日) and drops 'keep'.
-- `policy-Authentication2` — `browser/browser/policies/policies-descriptions.ftl` — The phrase 進行設定相關功能 is ungrammatical.
-    - Current: `對支援整合式驗證的網站進行設定相關功能`
-    - Source: `Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.`
-    - Suggest: `為支援整合式驗證的網站設定該功能`
-    - 進行設定相關功能 is a garbled construction. The source means 'configure integrated authentication for websites that support it'.
-- `policy-DisableThirdPartyModuleBlocking2` — `browser/browser/policies/policies-descriptions.ftl` — The policy's purpose is misdescribed: the Chinese says the page is blocked in order to block third-party modules
-    - Current: `防止使用者開啟第三方模組資訊（about:third-party）頁面，以封鎖第三方模組注入 { -brand-short-name } 程序。`
-    - Source: `Prevent the user from using Third-party Module Information (about:third-party) to block third-party modules injected into the { -brand-short-name } process.`
-    - Suggest: `防止使用者透過第三方模組資訊（about:third-party）頁面封鎖注入 { -brand-short-name } 程序的第三方模組。`
-    - The en-US says the policy stops the user from using about:third-party to block injected modules. The Chinese 以封鎖… turns module blocking into the purpose of the policy, which is the reverse of what it does.
-- `tab-context-add-tab-to-group` — `browser/browser/tabbrowser.ftl` — The plural variant uses the possessive 的 where it needs the measure word 個, so it reads 'add the tabs of N to group'.
-    - Current: `將 { $tabCount } 的分頁加入至群組`
-    - Source: `accesskey: G label: {$tabCount ->} [1] Add to Group [other] Add { $tabCount } Tabs to Group`
-    - Suggest: `將 { $tabCount } 個分頁加入至群組`
-    - The en-US is 'Add N Tabs to Group'. A number in Chinese needs the classifier 個, as in the sibling string 移動 { $tabCount } 個分頁到. With 的 the phrase is ungrammatical.
-- `httpAuthSchemeDisabled` — `browser/chrome/overrides/appstrings.properties` — The agent construction is ungrammatical: 在您的連線設定已停用 lacks 中, or a passive 被.
-    - Current: `在您的連線設定已停用`
-    - Source: `The authentication method requested by the site has been disabled by your connection settings.`
-    - Suggest: `已被您的連線設定停用`
-    - The source says the method 'has been disabled by your connection settings'. The Chinese is missing the passive or locative marker.
-- `mui-text-welcome-info-text` — `browser/installer/mui.ftl` — The translation says updating system files may require a reboot, but the source says closing other apps lets setup update them without rebooting.
-    - Current: `為了更新相關的系統檔案可能必須重新啟動電腦。`
-    - Source: `This wizard will guide you through the installation of { $BrandFullNameDA }.  It is recommended that you close all other applications before starting Setup. This will make it possible to update relevant system files wit…`
-    - Suggest: `如此一來，更新相關系統檔案時就不必重新啟動電腦。`
-    - The en-US gives the reason for closing other applications: it makes it possible to update system files without rebooting. The zh-TW drops that reason and says a reboot may be needed to update system files. That is the opposite of what the en-US says.
-- `MUI_TEXT_WELCOME_INFO_TEXT` — `browser/installer/mui.properties` — The meaning is reversed: the en-US says closing other apps lets Setup avoid a reboot, but the Chinese says a reboot may be needed
-    - Current: `安裝前建議您關閉其他的常駐程式，為了更新相關的系統檔案可能必須重新啟動電腦。`
-    - Source: `This wizard will guide you through the installation of $BrandFullNameDA.  It is recommended that you close all other applications before starting Setup. This will make it possible to update relevant system files without…`
-    - Suggest: `安裝前建議您關閉其他所有程式，這樣就可以更新相關的系統檔案而不需要重新啟動電腦。`
-    - The en-US says 'This will make it possible to update relevant system files without having to reboot your computer.' The Chinese says the computer may have to be restarted to update system files, which is the opposite.
-- `nsis-dir-text` — `browser/installer/override.ftl` — Extra space after the full-width period before the placeable.
-    - Current: `選擇其他資料夾。 { $ClickInstructions }`
-    - Source: `Setup will install { $BrandFullNameDA } in the following folder. To install in a different folder, click Browse and select another folder. { $ClickInstructions }`
-    - Suggest: `選擇其他資料夾。{ $ClickInstructions }`
-    - Locale convention forbids spaces adjacent to full-width punctuation; sibling strings (e.g. nsis-license-text-rb) have no space here.
-- `webconsole-css-warning-elements` — `devtools/shared/webconsole.ftl` — A half-width colon follows Chinese text, but this locale uses full-width punctuation.
-    - Current: `符合選擇器的元素:`
-    - Source: `Elements matching selector: { $selector }`
-    - Suggest: `符合選擇器的元素：`
-    - In the zh-TW tree, full-width punctuation after Chinese characters is the overwhelming norm (8324 counted). The full-width colon also replaces the space that follows the half-width one.
-- `httpAuthSchemeDisabled` — `dom/chrome/appstrings.properties` — The locative phrase 在…連線設定 is missing 中, so the sentence is ungrammatical.
-    - Current: `在您的連線設定已停用`
-    - Source: `The authentication method requested by the site has been disabled by your connection settings.`
-    - Suggest: `在您的連線設定中已停用`
-    - In Chinese, 在 + noun used as a location needs a locative such as 中. The related netError string correctly says 已在連線設定中停用.
-- `KillAddonScriptMessage` — `dom/chrome/dom/dom.properties` — The second paragraph refers to the browser and a 'plugin' (外掛程式) instead of the extension script.
-    - Current: `瀏覽器可能還在忙碌中，或是已經無法回應。您可以現在就中斷該指令碼，或是繼續等待外掛程式完成工作。`
-    - Source: `A script from the extension “%1$S” is running on this page, and making %2$S unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or you can continue to see if it wil…`
-    - Suggest: `該指令碼可能還在忙碌中，或是已經永久停止回應。您可以現在就中斷該指令碼，或是繼續等待它完成工作。`
-    - In en-US, 'It may be busy … see if it will complete' refers to the extension's script. Plugins are a different and obsolete concept.
-- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — 'it' (the extension script) is rendered as 外掛程式 (plugin).
-    - Current: `繼續等待外掛程式完成工作`
-    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
-    - Suggest: `繼續等待指令碼完成工作`
-    - The source says to continue to see if the script will complete. 外掛程式 means plugin, which is a different thing.
-- `dom-slow-script-dialog-location` — `dom/dom/dialogs.ftl` — A half-width colon is used after Chinese text.
-    - Current: `指令碼:`
-    - Source: `Script: { $location }`
-    - Suggest: `指令碼：`
-    - The locale convention is full-width punctuation.
-- `dom-slow-script-dialog-stop-button` — `dom/dom/dialogs.ftl` — 'Script' is left in English, while the surrounding strings translate it as 指令碼.
-    - Current: `停止執行 Script`
-    - Source: `Stop script`
-    - Suggest: `停止執行指令碼`
-    - The same dialog uses 指令碼 for 'script' in its title, message and location strings.
-- `dom-parser-speculation-failed` — `dom/dom/dom.ftl` — A half-width colon is used after Chinese text.
-    - Current: `請參考:`
-    - Source: `An unbalanced tree was written using document.write() causing data from the network to be reparsed. More information: { $url }`
-    - Suggest: `請參考：`
-    - The locale convention is full-width punctuation.
-- `dom-form-validation-pattern-mismatch-with-title` — `dom/dom/form-validation.ftl` — Half-width colon followed by a space is used instead of the full-width colon.
-    - Current: `輸入: { $title }`
-    - Source: `Please match the requested format: { $title }.`
-    - Suggest: `輸入：{ $title }`
-    - The zh-TW convention is full-width punctuation with no surrounding spaces, as in （目前長度：{ $textLength }） in the same file.
-- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The subject 'It may be busy' is rendered as the browser instead of the script.
-    - Current: `瀏覽器可能還在忙碌中`
-    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
-    - Suggest: `該指令碼可能還在忙碌中`
-    - In the source, 'It' refers to the extension script, not the browser.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -162,9 +83,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,491 |
-| Missing strings | 0 |
+| Files | 352 |
+| Strings | 17,863 |
+| Missing strings | 57 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -181,6 +102,20 @@ _Nothing retired._
 
 ### Completeness
 
+**57 strings** are not translated yet, concentrated in:
+
+- `browser/browser/preferences/preferences.ftl` — 17
+- `browser/browser/newtab/newtab.ftl` — 11
+- `toolkit/toolkit/about/certviewer.ftl` — 11
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
+- `browser/browser/ipProtection.ftl` — 5
+- `browser/browser/originControls.ftl` — 2
+- `browser/browser/browserContext.ftl` — 1
+- `browser/browser/preferences/containers.ftl` — 1
+- `browser/browser/policies/policies-descriptions.ftl` — 1
+- `toolkit/toolkit/neterror/netError.ftl` — 1
+- `toolkit/toolkit/about/aboutLogging.ftl` — 1
+
 **Files present but identical to en-US:**
 
 - `toolkit/toolkit/about/aboutMozilla.ftl`
@@ -193,12 +128,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `corner` 950, `straight-double` 25, `curly-single` 9, `curly-double` 6 | **corner** |
+| quotes | `corner` 956, `straight-double` 25, `curly-single` 9, `curly-double` 6 | **corner** |
 | apostrophe | `typographic` 9, `straight` 9 | _mixed_ |
-| ellipsis | `char` 417 | **char** |
-| dash | `em` 54, `en` 1 | **em** |
+| ellipsis | `char` 422 | **char** |
+| dash | `em` 61, `en` 1 | **em** |
 | nbsp | `total` 1, `space-before-punctuation` 5 | **space-before-punctuation** |
-| fullwidth | `punctuation` 8973 | **punctuation** |
+| fullwidth | `punctuation` 9028 | **punctuation** |
 
 ---
 
@@ -206,16 +141,27 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 _Nothing reported._
 
+### Proposed conventions — not applied (1)
+
+Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `firefox/locales/zh-TW/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
+
+- 知道了！ is an accepted zh-TW label for a visible "Dismiss" button on a prompt, message or dialog (for example on the save-payment-method prompt, the IP Protection settings message and the edit-URL dialog). Do not flag it as accepting the action or as too informal, and do not suggest 取消: that means "Cancel", which is a different action. Still flag a Dismiss label that is left in English or that clearly says the opposite of closing the message, such as confirming or saving.
+    _Behind it: 3 dismissals, 2 of them rejected in Pontoon._
+
+    - `ip_protection_settings_message_dismiss` (android) — _rejected, reason inferred_: The string ID points to a visible dismiss button on a settings message, not an accessibility description, and 知道了！ is a normal, valid acknowledgement label for that button, so the finding was likely wrong.
+    - `webcompat_reporter_edit_url_dialog_dismiss` (android) — _rejected, reason inferred_: Likely rejected because 取消 means "Cancel", which is a different action from "Dismiss"; the original 知道了！ is an acceptable, natural wording for closing the dialog, so the finding is a wording preference, not an error.
+    - `mozac_feature_prompts_save_payment_method_dismiss` (android) — _model_: unreliable finding: 知道了！ is a common zh-TW Mozilla rendering for Dismiss buttons on prompts, and nothing shows it would be read as accepting the save.
+
 ---
 
-## 3. Open findings (16)
+## 3. Open findings (24)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 4 |
-| 2 | Wrong content (says something other than the English) | 7 |
-| 3 | Degraded language (grammar, spelling, terminology) | 0 |
+| 2 | Wrong content (says something other than the English) | 12 |
+| 3 | Degraded language (grammar, spelling, terminology) | 3 |
 | 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
@@ -278,11 +224,36 @@ _Nothing reported._
     - Source: `accesskey: V label: Inspect object in Sidebar`
     - Suggest: `在側邊欄中檢測物件`
     - In en-US, "in Sidebar" says where the inspection happens: this menu item opens the logged object in the sidebar. The zh-TW makes 側邊欄中 describe the object, which suggests the object is already in the sidebar.
+- `a11y-action-uncheck` — `dom/dom/accessible.ftl` — "Uncheck" action rendered as "do not check" instead of "clear the check".
+    - Current: `不勾選`
+    - Source: `Uncheck`
+    - Suggest: `取消勾選`
+    - The action clears a checkbox; 不勾選 reads as "don't check"/"not checked" rather than the action of unchecking.
+- `a11y-role-section-footer` — `dom/dom/accessible.ftl` — "Section footer" is rendered as "paragraph footnote".
+    - Current: `段落註腳`
+    - Source: `section footer`
+    - Suggest: `區段頁尾`
+    - 註腳 means footnote, a different concept from a footer landmark/role of a section.
+- `a11y-role-tab` — `dom/dom/accessible.ftl` — Role description for a tab button is translated as the keyboard Tab key.
+    - Current: `Tab 鍵`
+    - Source: `tab`
+    - Suggest: `分頁`
+    - The developer comment says this is the role description for a tab button (a UI tab), not the Tab key; 「Tab 鍵」 means the keyboard key.
 - `dom-svg-reference-loop` — `dom/dom/dom.ftl` — The tag name and ID variables are swapped, so the ID is shown as the tag and the tag as the ID.
     - Current: `ID 為「{ $tagName }」的 SVG <{ $id }>`
     - Source: `The SVG <{ $tagName }> with ID “{ $id }” has a reference loop.`
     - Suggest: `ID 為「{ $id }」的 SVG <{ $tagName }>`
     - The source reads 'SVG <{ $tagName }> with ID “{ $id }”'. The translation puts each variable in the other's slot.
+- `about-networking-ssl-tokens-cert-references` — `toolkit/toolkit/about/aboutNetworking.ftl` — Column header for a reference count is translated as 參考資料 ("reference materials").
+    - Current: `參考資料`
+    - Source: `References`
+    - Suggest: `參照次數`
+    - Per the developer comment, the column shows the number of times tokens use each certificate, i.e. a reference count; 參考資料 means bibliography/reference materials, which misdescribes the column.
+- `about-networking-ssl-tokens-summary-certs-references` — `toolkit/toolkit/about/aboutNetworking.ftl` — "references" (usage references to a stored certificate) is rendered as 參考資料, meaning reference materials.
+    - Current: `{ $references } 筆參考資料`
+    - Source: `{$references ->} [one] { $references } reference [other] { $references } references`
+    - Suggest: `{ $references } 次參照`
+    - The developer comment says this is the number of times tokens use a stored certificate, which is a reference count. 參考資料 means reference documents or a bibliography, so the label says something different from the en-US.
 - `download-ui-confirm-private-browsing-message` — `toolkit/toolkit/downloads/downloadUI.ftl` — The singular variant uses the plural 「這些檔案」 (these files) for a single download.
     - Current: `[1] 將無法繼續下載這些檔案。`
     - Source: `{$downloadsCount ->} [1] You won’t be able to resume this download. [other] You won’t be able to resume these downloads.`
@@ -296,6 +267,16 @@ _Nothing reported._
     - Source: `I don’t use multiple profiles or instances. Why is this happening?`
     - Suggest: `安裝多種 { -brand-short-name }`
     - en-US: 'I don't use multiple profiles or instances.' The locale adds a literal 'Firefox', which will show in Nightly, Developer Edition and other branded builds. The sibling question uses { -brand-short-name }.
+- `profiler-popup-presets-benchmark-description` — `browser/browser/appmenu.ftl` — The sentence opens with a bare 於, which is ungrammatical and looks like a dropped 用 (用於, "used for").
+    - Current: `於分析`
+    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
+    - Suggest: `用於分析`
+    - The en-US says "Preset for investigating…". In Chinese, "for (the purpose of)" needs 用於 or 適用於. A bare 於 at the start of the sentence leaves it without a predicate and reads as truncated.
+- `perftools-presets-benchmark-description` — `devtools/client/perftools.ftl` — The sentence starts with 於分析, which lacks the verb 用 and leaves the clause ungrammatical.
+    - Current: `於分析 { -brand-shorter-name }`
+    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
+    - Suggest: `用於分析 { -brand-shorter-name }`
+    - The en-US "Preset for investigating…" means "used for analysing", which is 用於分析. On its own, 於分析 at the start of the sentence is a broken fragment.
 
 ### D. Terminology, register & consistency
 
@@ -304,6 +285,11 @@ _Nothing reported._
     - Source: `Row { $number }`
     - Suggest: `第 { $number } 行`
     - This labels a single row index in the import report. Chinese needs the ordinal 第 here. Without it the text reads as a count.
+- `experimental-features-copy-clean-link-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — The feature name 'Copy Clean Link' is written as 「複製乾淨連結」 here but as 「複製乾淨鏈結」 in the label just above it.
+    - Current: `「複製乾淨連結」`
+    - Source: `Automatically scrub clutter and trackers from your links as you copy them, making the Copy Clean Link feature the default copy.`
+    - Suggest: `「複製乾淨鏈結」`
+    - This is the name of one feature, quoted in its label and again in its description. Showing two spellings side by side is inconsistent. The label uses 鏈結, which matches the usual zh-TW Mozilla term for 'link', so the description should use the same spelling.
 
 ### E. Typography, punctuation & spacing
 

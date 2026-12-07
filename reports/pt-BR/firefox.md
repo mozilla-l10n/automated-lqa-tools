@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 17,398 |
+| **Strings reviewed this run** | 501 of 17,814 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,325 @@ Also for pt-BR: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (18)
 
-_No new findings._
+- `debugger-unignore-source` — `devtools/client/debugger.ftl` — Access key `U` of `debugger-unignore-source` is not present in its label
+    - Current: `U`
+    - Source: `accesskey: U label: Unignore source`
+    - The label is “Deixar de ignorar fonte”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `trustpanel-connection-not-secure-description` — `browser/browser/browser.ftl` — The phrase "proteger de ser roubadas" is ungrammatical: the object pronoun is missing and the infinitive does not agree with its plural subject.
+    - Current: `para ajudar a proteger de ser roubadas`
+    - Source: `Avoid entering info like passwords or credit cards to help protect them from being stolen.`
+    - Suggest: `para ajudar a protegê-las de serem roubadas`
+    - The en-US says "help protect them from being stolen". In Portuguese, "proteger" needs an object pronoun here ("protegê-las", referring to the feminine plural "informações"). The infinitive must also be plural to agree with them ("serem roubadas"). As written, the sentence is broken.
+- `sidebar-widget-hide-sidebar-without-shortcut` — `browser/browser/sidebar.ftl` — Misspelling: "Ocular" should be "Ocultar" (hide).
+    - Current: `Ocular painel lateral`
+    - Source: `label: Sidebars tooltiptext: Hide sidebar`
+    - Suggest: `Ocultar painel lateral`
+    - en-US "Hide sidebar"; "Ocular" is not the verb "to hide" (ocultar).
+- `onboarding-refresh-ai-killswitch-block-body` — `browser/browser/newtab/onboarding.ftl` — Incomplete clause: "avisos que oferecem usar" has no object, so the sentence is ungrammatical.
+    - Current: `avisos que oferecem usar`
+    - Source: `Hides AI features and pop-ups promoting them.`
+    - Suggest: `avisos que promovem esses recursos`
+    - en-US "pop-ups promoting them"; "oferecem usar" leaves out the object (them/the features), so the phrase is broken.
+- `onboarding-refresh-ai-killswitch-block-tooltip` — `browser/browser/newtab/onboarding.ftl` — Incomplete clause: "avisos que oferecem usar" has no object, so the sentence is ungrammatical.
+    - Current: `avisos que oferecem usar`
+    - Source: `title: Hides AI features and pop-ups promoting them.`
+    - Suggest: `avisos que promovem esses recursos`
+    - en-US "pop-ups promoting them"; "oferecem usar" leaves out the object, so the phrase is broken.
+- `onboarding-refresh-ai-killswitch-block-description` — `browser/browser/newtab/onboarding.ftl` — Incomplete clause: "avisos que oferecem usar" has no object, so the sentence is ungrammatical.
+    - Current: `avisos que oferecem usar`
+    - Source: `aria-description: Hides AI features and pop-ups promoting them.`
+    - Suggest: `avisos que promovem esses recursos`
+    - en-US "pop-ups promoting them"; "oferecem usar" leaves out the object, so the phrase is broken.
+- `a11y-landmark-banner` — `dom/dom/accessible.ftl` — The ARIA "banner" landmark is translated as "aviso" (warning/notice), which names the wrong thing.
+    - Current: `aviso`
+    - Source: `banner`
+    - Suggest: `banner`
+    - The ARIA banner landmark is the site's header region, not a notice. "aviso" makes screen-reader users hear "warning/notice" for the page header.
+- `a11y-landmark-search` — `dom/dom/accessible.ftl` — The search landmark name is rendered as a verb ("pesquisar") instead of a noun.
+    - Current: `pesquisar`
+    - Source: `search`
+    - Suggest: `pesquisa`
+    - Landmark labels name a region of the page. The other landmarks are nouns (navegação, região, principal), so the search landmark should be the noun "pesquisa", not the infinitive.
+- `a11y-action-cycle` — `dom/dom/accessible.ftl` — The action "Cycle" is translated as the noun "Ciclo", while all other actions are infinitive verbs.
+    - Current: `Ciclo`
+    - Source: `Cycle`
+    - Suggest: `Alternar ciclicamente`
+    - In the source, "Cycle" is a verb naming an action, like Press, Expand and Switch. Those are all rendered as infinitives (Pressionar, Expandir, Alternar), but this one became a noun.
+- `a11y-role-marquee` — `dom/dom/accessible.ftl` — "marquee" (scrolling text region role) is translated as "marcação" (markup/marking).
+    - Current: `marcação`
+    - Source: `marquee`
+    - Suggest: `letreiro`
+    - The ARIA marquee role is a scrolling ticker/marquee. "Marcação" means markup or marking, so screen readers would announce the wrong role.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description for the mark element uses the verb "destacar" instead of the noun "destaque".
+    - Current: `destacar`
+    - Source: `highlight`
+    - Suggest: `destaque`
+    - The developer comment says this is the role description for the HTML mark element. That needs a noun, like the other role names ("alerta", "nota"), not the infinitive "to highlight".
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" is rendered as "Final do atraso" ("end of the delay") instead of the delay applied at the end of the animation.
+    - Current: `Final do atraso`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `Atraso final`
+    - In en-US, 'End delay' is the CSS animation endDelay: a delay that comes after the animation ends. 'Final do atraso' means 'the end of the delay', which describes a different thing. 'Atraso final' keeps the intended meaning.
+- `debugger-editor-show-inline-preview` — `devtools/client/debugger.ftl` — "Preview" is translated as "previsão", which means forecast/prediction rather than preview.
+    - Current: `Exibir previsão inline`
+    - Source: `accesskey: p label: Show inline preview`
+    - Suggest: `Exibir prévia inline`
+    - The en-US "inline preview" means a visual preview of values shown in the editor. "Previsão" means forecast or prediction in Portuguese. The correct terms are "prévia" or "pré-visualização".
+- `debugger-editor-hide-inline-preview` — `devtools/client/debugger.ftl` — "Preview" is translated as "previsão", which means forecast/prediction rather than preview.
+    - Current: `Ocultar previsão inline`
+    - Source: `accesskey: p label: Hide inline preview`
+    - Suggest: `Ocultar prévia inline`
+    - The en-US "inline preview" means a visual preview of values. "Previsão" means forecast or prediction. The correct terms are "prévia" or "pré-visualização".
+- `debugger-tab-pretty-print` — `devtools/client/debugger.ftl` — "Pretty print" is translated as formatting for printing ("para impressão"), but the feature reformats minified code for readability.
+    - Current: `Formatar fonte para impressão`
+    - Source: `accesskey: p label: Pretty print source`
+    - Suggest: `Formatar fonte para leitura`
+    - The developer comment says pretty printing reformats minified code to make it readable. It has nothing to do with printing, and "para impressão" makes it sound like a print feature.
+- `MalformedIntegrityHash` — `dom/chrome/security/security.properties` — "algoritmo" is misspelled with an accent.
+    - Current: `algorítmo`
+    - Source: `The script element has a malformed hash in its integrity attribute: “%1$S”. The correct format is “<hash algorithm>-<hash value>”.`
+    - Suggest: `algoritmo`
+    - In Portuguese the correct spelling is "algoritmo", without an accent.
+- `MalformedIntegrityHash` — `dom/chrome/security/security.properties` — The keyword "integrity" was translated even though the developer comment says not to.
+    - Current: `no atributo de integridade`
+    - Source: `The script element has a malformed hash in its integrity attribute: “%1$S”. The correct format is “<hash algorithm>-<hash value>”.`
+    - Suggest: `no atributo integrity`
+    - The localization note says: Do not translate "script" or "integrity". It refers to the HTML attribute name.
+- `MediaLoadUnsupportedMimeType` — `dom/chrome/dom/dom.properties` — The HTTP Content-Type header is called an "attribute" instead of a header.
+    - Current: `O atributo HTTP “Content-Type”`
+    - Source: `HTTP “Content-Type” of “%1$S” is not supported. Load of media resource %2$S failed.`
+    - Suggest: `O cabeçalho HTTP “Content-Type”`
+    - The developer comment says %1$S is the MIME type HTTP header sent by the server. Content-Type is a header, not an attribute (the word was probably copied from the neighbouring "type" attribute string).
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (76)
 
-_Nothing was fixed._
+- `main-context-menu-pdfjs-save-page` — `browser/browser/browserContext.ftl` — `main-context-menu-pdfjs-save-page` uses three dots where this locale uses …
+    - Current: `Salvar seleção como...`
+    - Source: `label: Save selection as…`
+    - The tree uses … 406 times against 5 ASCII runs.
+- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — The label uses three periods instead of the ellipsis character the locale uses.
+    - Current: `Salvar seleção como...`
+    - Source: `accesskey: S label: Save selection as…`
+    - Suggest: `Salvar seleção como…`
+    - The en-US source uses the single ellipsis character (…), and so does the pt-BR tree by convention (454 vs 3).
+- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — `main-context-menu-pdfjs-save-page2` uses three dots where this locale uses …
+    - Current: `Salvar seleção como...`
+    - Source: `accesskey: S label: Save selection as…`
+    - The tree uses … 406 times against 5 ASCII runs.
+- `contextual-manager-passwords-no-passwords-message` — `browser/browser/contextual-manager.ftl` — Comma where a period belongs: contextual-manager-passwords-no-passwords-message (contextual-manager.ftl) — são criptografadas, Estamos atentos → criptografadas. Estamos atentos
+    - Current: `são criptografadas, Estamos atentos`
+    - Source: `All passwords are encrypted and we’ll watch out for breaches and alerts if you’re affected.`
+    - Suggest: `criptografadas. Estamos atentos`
+- `genai-settings-chat-lechat-links` — `browser/browser/genai.ftl` — da Mistral AI . → da Mistral AI.
+    - Current: `da Mistral AI .`
+    - Source: `By choosing Le Chat Mistral, you agree to the Mistral AI <a data-l10n-name="link1">Terms of Service</a> and <a data-l10n-name="link2">Privacy Policy</a>.`
+    - Suggest: `da Mistral AI.`
+- `ipprotection-site-settings-callout-subtitle` — `browser/browser/ipProtection.ftl` — Comma splice: ipprotection-site-settings-callout-subtitle (ipProtection.ftl) — em um site específico, isso será lembrado → …e isso será lembrado; about-logins-confirm-export-dialog-message (aboutLogins.ftl) — also drops the consecutive "so" and the object pronoun → …, portanto qualquer pessoa … poderá vê-las.
+    - Current: `em um site específico, isso será lembrado`
+    - Source: `Turn VPN off for a specific site and we’ll remember it next time you visit.`
+    - Suggest: `…e isso será lembrado`
+- `menu-application-hide-other` — `browser/browser/menubar.ftl` — Ocultar Outros → Ocultar outros
+    - Current: `Ocultar Outros`
+    - Source: `label: Hide Others`
+    - Suggest: `Ocultar outros`
+- `newtab-discovery-empty-section-topstories-loading` — `browser/browser/newtab/newtab.ftl` — `newtab-discovery-empty-section-topstories-loading` uses three dots where this locale uses …
+    - Current: `Carregando...`
+    - Source: `Loading…`
+    - The tree uses … 406 times against 5 ASCII runs.
+- `smartwindow-sidebar-auto-open-callout-accepted-subtitle` — `browser/browser/newtab/onboarding.ftl` — uses U+02DD (˝) instead of quotes: Use ˝Fazer uma pergunta˝ → Use “Fazer uma pergunta”
+    - Current: `Use ˝Fazer uma pergunta˝`
+    - Source: `Use Ask to open it on any page. Change this anytime in <a data-l10n-name="settings">Settings</a>.`
+    - Suggest: `Use “Fazer uma pergunta”`
+- `page-info-frame` — `browser/browser/pageInfo.ftl` — the separator was dropped entirely: Informações do frame { $website } → Informações do frame — { $website }
+    - Current: `Informações do frame { $website }`
+    - Source: `title: Frame Info — { $website }`
+    - Suggest: `Informações do frame — { $website }`
+- `page-info-page` — `browser/browser/pageInfo.ftl` — Informações da página - { $website } → —
+    - Current: `Informações da página - { $website }`
+    - Source: `title: Page Info — { $website }`
+    - Suggest: `—`
+- `policy-DisableForgetButton` — `browser/browser/policies/policies-descriptions.ftl` — `policy-DisableForgetButton` uses straight double quotes
+    - Current: `Impedir acesso ao botão "Esquecer".`
+    - Source: `Prevent access to the Forget button.`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `policy-DisableProfileRefresh` — `browser/browser/policies/policies-descriptions.ftl` — `policy-DisableProfileRefresh` uses straight double quotes
+    - Current: `Desativar o botão "Restaurar o { -brand-short-name }" na página about:support.`
+    - Source: `Disable the Refresh { -brand-short-name } button in the about:support page.`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — Straight double quotes are used instead of the locale's curly double quotes.
+    - Current: `"Restaurar o { -brand-short-name }"`
+    - Source: `Disable the Refresh { -brand-short-name } button in Troubleshooting Information (about:support) and on support.mozilla.org, as well as the prompt offering to refresh { -brand-short-name } when it hasn’t been used for a…`
+    - Suggest: `“Restaurar o { -brand-short-name }”`
+    - Per the locale conventions, pt-BR uses curly double quotes.
+- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — `policy-DisableProfileRefresh2` uses straight double quotes
+    - Current: `Desativar o botão "Restaurar o { -brand-short-name }" na página de informações para solução de problemas (about:support) e em support.mozilla.org, bem como o aviso que oferece restaurar o { -brand-short-name } quando nã…`
+    - Source: `Disable the Refresh { -brand-short-name } button in Troubleshooting Information (about:support) and on support.mozilla.org, as well as the prompt offering to refresh { -brand-short-name } when it hasn’t been used for a…`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `policy-Extensions` — `browser/browser/policies/policies-descriptions.ftl` — the comment says the keys may be translated as verbs: "Bloqueado" → “Bloquear”
+    - Current: `"Bloqueado"`
+    - Source: `Install, uninstall or lock extensions. The Install option takes URLs or paths as parameters. The Uninstall and Locked options take extension IDs.`
+    - Suggest: `“Bloquear”`
+- `policy-Extensions` — `browser/browser/policies/policies-descriptions.ftl` — `policy-Extensions` uses straight double quotes
+    - Current: `Instalar, desinstalar e bloquear extensões. A opção “Instalar” recebe URLs ou caminhos como parâmetros. As opções “Desinstalar” e "Bloqueado" usam IDs de extensões.`
+    - Source: `Install, uninstall or lock extensions. The Install option takes URLs or paths as parameters. The Uninstall and Locked options take extension IDs.`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `policy-HardwareAcceleration` — `browser/browser/policies/policies-descriptions.ftl` — `policy-HardwareAcceleration` uses straight double quotes
+    - Current: `Caso definido como "false", desativar a aceleração de hardware.`
+    - Source: `If false, turn off hardware acceleration.`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `policy-OfferToSaveLogins` — `browser/browser/policies/policies-descriptions.ftl` — `policy-OfferToSaveLogins` uses straight double quotes
+    - Current: `Impor as configurações para permitir que o { -brand-short-name } ofereça memorizar contas de acesso e senhas salvas. Tanto "true" como "false" são valores aceitos.`
+    - Source: `Enforce the setting to allow { -brand-short-name } to offer to remember saved logins and passwords. Both true and false values are accepted.`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `autofill-card-expires-year` — `browser/browser/preferences/formAutofill.ftl` — autofill-card-expires-month, autofill-card-expires-year — preferences/formAutofill.ftl — Mês de Expiração / Ano de Expiração → sentence case (the -2 variants are correct)
+    - Current: `Ano de Expiração`
+    - Source: `Exp. Year`
+    - Suggest: `-2`
+- `addons-button-label2` — `browser/browser/preferences/preferences.ftl` — addons-button-label2 (.label, .title), addons-button-label — preferences.ftl — Extensões e Temas → Extensões e temas
+    - Current: `Extensões e Temas`
+    - Source: `(value): Extensions and themes title: Extensions and themes`
+    - Suggest: `Extensões e temas`
+- `home-homepage-custom-url` — `browser/browser/preferences/preferences.ftl` — `home-homepage-custom-url` uses three dots where this locale uses …
+    - Current: `Cole uma URL...`
+    - Source: `placeholder: Paste a URL…`
+    - The tree uses … 406 times against 5 ASCII runs.
+- `sync-syncing-across-devices-empty-state3` — `browser/browser/preferences/preferences.ftl` — ASCII three-dot ellipsis used instead of the house ellipsis character.
+    - Current: `Não está sincronizando nada... ainda.`
+    - Source: `description: You aren’t syncing anything… yet. Choose what to sync on this device. label: Manage synced data`
+    - Suggest: `Não está sincronizando nada… ainda.`
+    - The pt-BR convention is the ellipsis character (…), as in the en-US source "anything… yet".
+- `sync-syncing-across-devices-empty-state3` — `browser/browser/preferences/preferences.ftl` — `sync-syncing-across-devices-empty-state3` uses three dots where this locale uses …
+    - Current: `Não está sincronizando nada... ainda. Escolha o que sincronizar neste dispositivo.`
+    - Source: `description: You aren’t syncing anything… yet. Choose what to sync on this device. label: Manage synced data`
+    - The tree uses … 406 times against 5 ASCII runs.
+- `taskbar-tab-title-profile` — `browser/browser/taskbartabs.ftl` — - { -brand-full-name } → — { -brand-full-name }
+    - Current: `- { -brand-full-name }`
+    - Source: `{ $name } in { $profile } — { -brand-full-name }`
+    - Suggest: `— { -brand-full-name }`
+- `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — Straight double quotes are used where the locale convention is curly double quotes.
+    - Current: `Clique em "Tentar novamente", ou em "Cancelar" para parar a instalação.`
+    - Source: `Error opening file for writing:  { $FilePath }  Click Retry to try again, or Cancel to stop the installation.`
+    - Suggest: `Clique em “Tentar novamente”, ou em “Cancelar” para parar a instalação.`
+    - The locale convention is curly double quotes, and the sibling string nsis-file-error already uses “ ”.
+- `storage-add-button` — `devtools/client/storage.ftl` — storage-add-button (.title), storage-context-menu-add-item (.label) — devtools/client/storage.ftl — Adicionar Item → Adicionar item
+    - Current: `Adicionar Item`
+    - Source: `title: Add Item`
+    - Suggest: `Adicionar item`
+- `storage-context-menu-add-item` — `devtools/client/storage.ftl` — storage-add-button (.title), storage-context-menu-add-item (.label) — devtools/client/storage.ftl — Adicionar Item → Adicionar item
+    - Current: `Adicionar Item`
+    - Source: `label: Add Item`
+    - Suggest: `Adicionar item`
+- `inactive-css-cue-pseudo-element-not-supported` — `devtools/client/tooltips.ftl` — inactive-css-first-letter-pseudo-element-not-supported, inactive-css-placeholder-pseudo-element-not-supported, inactive-css-cue-pseudo-element-not-supported — devtools/client/tooltips.ftl — Não há suporte para<strong> → para <strong> (the first-line sibling has the space)
+    - Current: `Não há suporte para<strong>`
+    - Source: `<strong>{ $property }</strong> is not supported on ::cue pseudo-elements.`
+    - Suggest: `para <strong>`
+- `inactive-css-first-letter-pseudo-element-not-supported` — `devtools/client/tooltips.ftl` — inactive-css-first-letter-pseudo-element-not-supported, inactive-css-placeholder-pseudo-element-not-supported, inactive-css-cue-pseudo-element-not-supported — devtools/client/tooltips.ftl — Não há suporte para<strong> → para <strong> (the first-line sibling has the space)
+    - Current: `Não há suporte para<strong>`
+    - Source: `<strong>{ $property }</strong> is not supported on ::first-letter pseudo-elements.`
+    - Suggest: `para <strong>`
+- `inactive-css-placeholder-pseudo-element-not-supported` — `devtools/client/tooltips.ftl` — inactive-css-first-letter-pseudo-element-not-supported, inactive-css-placeholder-pseudo-element-not-supported, inactive-css-cue-pseudo-element-not-supported — devtools/client/tooltips.ftl — Não há suporte para<strong> → para <strong> (the first-line sibling has the space)
+    - Current: `Não há suporte para<strong>`
+    - Source: `<strong>{ $property }</strong> is not supported on ::placeholder pseudo-elements.`
+    - Suggest: `para <strong>`
+- `screenshotFilenameManual` — `devtools/shared/screenshot.properties` — `screenshotFilenameManual` uses straight double quotes
+    - Current: `O nome do arquivo (deve ter extensão ".png") onde gravar a captura de tela.`
+    - Source: `The name of the file (should have a ‘.png’ extension) to which we write the screenshot.`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `FullscreenDeniedPermissionsPolicy` — `dom/chrome/dom/dom.properties` — Stray space before the final period.
+    - Current: `diretivas Permissions Policy .`
+    - Source: `Request for fullscreen was denied because of Permissions Policy directives.`
+    - Suggest: `diretivas Permissions Policy.`
+    - The en-US has no space before the period; the extra space is a typography defect in the user-visible text.
+- `MediaLoadUnsupportedMimeType` — `dom/chrome/dom/dom.properties` — `MediaLoadUnsupportedMimeType` uses straight double quotes
+    - Current: `O atributo HTTP "Content-Type" de "%1$S" não é suportado. Falha no carregamento do recurso de mídia %2$S.`
+    - Source: `HTTP “Content-Type” of “%1$S” is not supported. Load of media resource %2$S failed.`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `MediaLoadUnsupportedTypeAttribute` — `dom/chrome/dom/dom.properties` — `MediaLoadUnsupportedTypeAttribute` uses straight double quotes
+    - Current: `O atributo "type" especificado de "%1$S" não é suportado. Falha no carregamento do recurso de mídia %2$S.`
+    - Source: `Specified “type” attribute of “%1$S” is not supported. Load of media resource %2$S failed.`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `PrincipalWritingModePropagationWarning` — `dom/chrome/layout/layout_errors.properties` — `PrincipalWritingModePropagationWarning` uses straight double quotes
+    - Current: `Ao renderizar o elemento <html>, os valores usados das propriedades CSS "writing-mode", "direction" e "text-orientation" no elemento <html> são obtidos dos valores calculados do elemento <body>, não dos próprios valores…`
+    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `ConnectionAllowlistReportOnlyRedirectBlocked` — `dom/chrome/security/security.properties` — There is a stray space before the closing parenthesis.
+    - Current: `(diretiva Report-Only )`
+    - Source: `Connection-Allowlist: (Report-Only policy) The page’s settings would block a redirect of %1$S.`
+    - Suggest: `(diretiva Report-Only)`
+    - The space before ")" is part of the text the user reads, and the en-US source does not have it.
+- `MalformedIntegrityHash` — `dom/chrome/security/security.properties` — `MalformedIntegrityHash` uses straight double quotes
+    - Current: `O elemento de script tem uma hash mal formada no atributo de integridade: "%1$S". O formato correto é "<algorítmo do hash>-<valor do hash>".`
+    - Source: `The script element has a malformed hash in its integrity attribute: “%1$S”. The correct format is “<hash algorithm>-<hash value>”.`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `CookieLaxForcedForBeta2` — `netwerk/necko.properties` — `CookieLaxForcedForBeta2` uses straight double quotes
+    - Current: `O cookie "%1$S" não tem o atributo "SameSite" com valor válido. Em breve, cookies sem o atributo "SameSite" ou com valor inválido serão tratados como "Lax". Significa que o cookie não será mais enviado em contextos de t…`
+    - Source: `Cookie “%1$S” does not have a proper “SameSite” attribute value. Soon, cookies without the “SameSite” attribute or with an invalid value will be treated as “Lax”. This means that the cookie will no longer be sent in thi…`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `CookieRejectedNonRequiresSecure2` — `netwerk/necko.properties` — `CookieRejectedNonRequiresSecure2` uses straight double quotes
+    - Current: `O cookie "%1$S" foi rejeitado porque tem o atributo "SameSite=None", mas está faltando o atributo "secure".`
+    - Source: `Cookie “%1$S” rejected because it has the “SameSite=None” attribute but is missing the “secure” attribute.`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `CookieSameSiteValueInvalid2` — `netwerk/necko.properties` — `CookieSameSiteValueInvalid2` uses straight double quotes
+    - Current: `Valor inválido de "SameSite" no cookie "%1$S". Os valores suportados são: "Lax", "Strict" e "None".`
+    - Source: `Invalid “SameSite“ value for cookie “%1$S”. The supported values are: “Lax“, “Strict“, “None“.`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `experimental-features-fx-web-apps-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — `experimental-features-fx-web-apps-description` uses straight double quotes
+    - Current: `Abra sites que você visita com frequência como aplicativos web a partir da barra de tarefas. Procure o ícone "Adicionar aba à barra de tarefas" à direita da barra de endereços para abrir o site em uma janela simplificad…`
+    - Source: `Open sites you frequently visit as a web app from your taskbar. Look for the “Add tab to taskbar” icon to the right the address bar to launch that site in a streamlined window with all of { -brand-product-name }’s prote…`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `profile-has-selectable-profiles-message` — `toolkit/toolkit/global/profileSelection.ftl` — `profile-has-selectable-profiles-message` uses straight double quotes
+    - Current: `Para excluir este perfil, o abra e selecione "Gerenciar perfis" na seção de perfis do menu do { -brand-short-name }. Após excluir quaisquer perfis adicionais que você tenha criado aqui, pode voltar para about:profiles e…`
+    - Source: `To delete this profile, open it and select ”Manage profiles” from the profiles section of the { -brand-short-name } menu. After deleting any additional profiles you have created here, you can return to about:profiles an…`
+    - The locale's quote convention is `curly-double` (622 occurrences).
+- `pdfjs-print-progress-percent` — `toolkit/toolkit/pdfviewer/viewer.ftl` — { $progress } % → { $progress }% (cf. pdfjs-page-scale-percent)
+    - Current: `{ $progress } %`
+    - Source: `{ $progress }%`
+    - Suggest: `{ $progress }%`
+- `restore-page-problem-desc` — `browser/browser/aboutSessionRestore.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
+    - Source: `We are having trouble restoring your last browsing session. Select Restore Session to try again.`
+- `crashed-multiple-offer-help-message` — `browser/browser/aboutTabCrashed.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
+    - Source: `Choose { crashed-restore-tab-button } or { crashed-restore-all-button } to reload the page/pages.`
+- `crashed-single-offer-help-message` — `browser/browser/aboutTabCrashed.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
+    - Source: `Choose { crashed-restore-tab-button } to reload the page.`
+- `default-browser-agent-task-description` — `browser/browser/backgroundtasks/defaultagent.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
+    - Source: `The Default Browser Agent task checks when the default changes from { -brand-short-name } to another browser. If the change happens under suspicious circumstances, it will prompt users to change back to { -brand-short-n…`
+- `bookmarks-tools-toolbar-visibility-menuitem` — `browser/browser/browser.ftl` — the [true] variant is Ocultar Barra de Favoritos while [other] is sentence case
+    - Source: `label: {$isVisible ->} [true] Hide Bookmarks Toolbar [other] View Bookmarks Toolbar`
+    - Suggest: `.label`
+- `urlbar-view-context-menu-search-in-window` — `browser/browser/browser.ftl` — The menu label has a double space between "em" and "nova".
+    - Current: `Pesquisar em  nova janela`
+    - Source: `(value): Search in New Window accesskey: N`
+    - Suggest: `Pesquisar em nova janela`
+    - Users see a doubled space between two words in the label. The sibling strings ("Pesquisar em nova aba", "Pesquisar em nova janela privativa") use a single space.
+- `main-context-menu-pdfjs-save-page` — `browser/browser/browserContext.ftl` — main-context-menu-pdfjs-save-page (.label, browserContext.ftl), home-homepage-custom-url (.placeholder, preferences.ftl), newtab-discovery-empty-section-topstories-loading (newtab.ftl).
+    - Source: `label: Save selection as…`
+    - Suggest: `.label`
+- `pin-tabs-callout-1-subtitle` — `browser/browser/featureCallout.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
+    - Source: `Drag a tab to the start of the tab strip to pin it. Or right-click and choose Pin Tab.`
+- `pin-tabs-callout-2-subtitle` — `browser/browser/featureCallout.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
+    - Source: `To pin any tab, drag it to the start of the tab strip. Or right-click and choose Pin Tab.`
+- `pin-tabs-callout-2-subtitle` — `browser/browser/featureCallout.ftl` — escolha 'Fixar aba'
+    - Source: `To pin any tab, drag it to the start of the tab strip. Or right-click and choose Pin Tab.`
+- `ipprotection-connection-status-blocked-error-title-1` — `browser/browser/ipProtection.ftl` — Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…
+    - Source: `(value): VPN is unavailable aria-label: VPN is unavailable`
+    - Suggest: `.aria-label`
+- `ipprotection-feature-introduction-link-text-captive-portal-1` — `browser/browser/ipProtection.ftl` — Final period dropped: ipprotection-feature-introduction-link-text-captive-portal-1 (ipProtection.ftl), policy-GenerativeAI (policies-descriptions.ftl)
+    - Source: `Get <a data-l10n-name="learn-more-vpn">extra privacy</a> by choosing from several locations to hide where you browse.`
+- `windows-10-eos-callout-addons-title` — `browser/browser/newtab/asrouter.ftl` — Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…
+    - Source: `Try add-ons: simple upgrades, big impacts`
+    - Suggest: `.aria-label`
+- `newtab-discovery-empty-section-topstories-loading` — `browser/browser/newtab/newtab.ftl` — main-context-menu-pdfjs-save-page (.label, browserContext.ftl), home-homepage-custom-url (.placeholder, preferences.ftl), newtab-discovery-empty-section-topstories-loading (newtab.ftl).
+    - Source: `Loading…`
+    - Suggest: `.label`
+- `newtab-report-ads-reason-seen-it-too-many-times` — `browser/browser/newtab/newtab.ftl` — Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…
+    - Source: `label: I’ve seen it too many times`
+    - Suggest: `.aria-label`
+- `newtab-shortcuts-highlight-title` — `browser/browser/newtab/newtab.ftl` — Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…
+    - Source: `Your favorites at your fingertips`
+    - Suggest: `.aria-label`
+- _…and 16 more._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -44,9 +356,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,398 |
-| Missing strings | 93 |
+| Files | 352 |
+| Strings | 17,814 |
+| Missing strings | 106 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -57,26 +369,26 @@ _Nothing retired._
 | Plural variants (dead or missing forms) | 6 |
 | Text quoting a UI label that no longer matches | 4 |
 | Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 5 |
+| Access keys not in their label | 6 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 24 |
+| Typography deviations from this locale's own norm | 3 |
 
 ### Completeness
 
-**93 strings** are not translated yet, concentrated in:
+**106 strings** are not translated yet, concentrated in:
 
-- `browser/browser/browser.ftl` — 35
-- `browser/browser/aiWindow.ftl` — 33
-- `browser/browser/reportBrokenSite.ftl` — 5
-- `browser/browser/translations.ftl` — 3
-- `toolkit/toolkit/neterror/netError.ftl` — 3
-- `browser/browser/preferences/permissions.ftl` — 2
-- `dom/dom/form-validation.ftl` — 2
-- `toolkit/toolkit/about/aboutLogging.ftl` — 2
-- `browser/browser/miniWindow.ftl` — 1
-- `browser/browser/preferences/preferences.ftl` — 1
-- `browser/browser/policies/policies-descriptions.ftl` — 1
-- `browser/chrome/overrides/appstrings.properties` — 1
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
+- `browser/browser/preferences/preferences.ftl` — 24
+- `toolkit/toolkit/about/certviewer.ftl` — 11
+- `browser/browser/newtab/newtab.ftl` — 10
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
+- `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
+- `browser/browser/newtab/onboarding.ftl` — 2
+- `devtools/client/perftools.ftl` — 2
+- `browser/browser/browserContext.ftl` — 1
+- `browser/browser/ipProtection.ftl` — 1
+- `browser/browser/tabbrowser.ftl` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -86,12 +398,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 622, `curly-single` 125, `straight-double` 66 | **curly-double** |
-| apostrophe | `typographic` 138, `straight` 106 | _mixed_ |
-| ellipsis | `char` 406, `ascii` 5 | **char** |
-| dash | `em` 49, `en` 1 | **em** |
+| quotes | `curly-double` 673, `curly-single` 126, `straight-double` 30 | **curly-double** |
+| apostrophe | `typographic` 139, `straight` 103 | _mixed_ |
+| ellipsis | `char` 418 | **char** |
+| dash | `em` 57, `en` 1 | **em** |
 | nbsp | `total` 10, `narrow` 10, `before-punctuation` 5, `space-before-punctuation` 6 | _mixed_ |
-| register | `informal` 1603 | **informal** |
+| register | `informal` 1616 | **informal** |
 
 ---
 
@@ -101,15 +413,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (563)
+## 3. Open findings (504)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 11 |
-| 2 | Wrong content (says something other than the English) | 189 |
-| 3 | Degraded language (grammar, spelling, terminology) | 277 |
-| 4 | Cosmetic (typography, spacing) | 86 |
+| 2 | Wrong content (says something other than the English) | 197 |
+| 3 | Degraded language (grammar, spelling, terminology) | 286 |
+| 4 | Cosmetic (typography, spacing) | 10 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -123,23 +435,23 @@ _Nothing reported._
 - `urlbar-trust-icon-trackers-blocked-longform-label` — `browser/browser/browser.ftl` — `urlbar-trust-icon-trackers-blocked-longform-label` has plural variant ['zero'], which pt-BR does not have
     - Current: `{$count ->} [zero] Nenhum rastreador bloqueado [one] { $count } rastreador bloqueado [other] { $count } rastreadores bloqueados`
     - Source: `{$count ->} [one] { $count } tracker blocked [other] { $count } trackers blocked`
-    - pt-BR has the categories ['many', 'one', 'other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
+    - pt-BR has the categories ['one', 'other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
 - `newtab-privacy-message-milestone-month` — `browser/browser/newtab/newtab.ftl` — `newtab-privacy-message-milestone-month` has plural variant ['zero'], which pt-BR does not have
     - Current: `{$count ->} [zero] Nenhum rastreador bloqueado este mês. Um pequeno passo para privacidade. Um grande passo para sua tranquilidade. [one] { $count } rastreador bloqueado este mês. Um pequeno passo para privacidade. Um g…`
     - Source: `{$count ->} [one] { $count } tracker blocked this month. One small step for privacy. One big step for peace of mind. [other] { $count } trackers blocked this month. One small step for privacy. One big step for peace of…`
-    - pt-BR has the categories ['many', 'one', 'other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
+    - pt-BR has the categories ['one', 'other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
 - `newtab-privacy-message-milestone-total` — `browser/browser/newtab/newtab.ftl` — `newtab-privacy-message-milestone-total` has plural variant ['zero'], which pt-BR does not have
     - Current: `{$count ->} [zero] Nenhum rastreador bloqueado. Um grande avanço para sua privacidade, sempre sob seu controle. [one] { $count } rastreador bloqueado. Um grande avanço para sua privacidade, sempre sob seu controle. [oth…`
     - Source: `{$count ->} [one] { $count } tracker blocked. That’s major progress towards privacy on your terms. [other] { $count } trackers blocked. That’s major progress towards privacy on your terms.`
-    - pt-BR has the categories ['many', 'one', 'other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
+    - pt-BR has the categories ['one', 'other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
 - `newtab-privacy-message-milestone-week` — `browser/browser/newtab/newtab.ftl` — `newtab-privacy-message-milestone-week` has plural variant ['zero'], which pt-BR does not have
     - Current: `{$count ->} [zero] Nenhum rastreador bloqueado esta semana. Descubra como o { -brand-short-name } protege sua privacidade [one] { $count } rastreador bloqueado esta semana. Descubra como o { -brand-short-name } protege…`
     - Source: `{$count ->} [one] { $count } tracker blocked this week. See what { -brand-short-name } is keeping out of your way [other] { $count } trackers blocked this week. See what { -brand-short-name } is keeping out of your way`
-    - pt-BR has the categories ['many', 'one', 'other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
+    - pt-BR has the categories ['one', 'other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
 - `newtab-privacy-message-milestone-year` — `browser/browser/newtab/newtab.ftl` — `newtab-privacy-message-milestone-year` has plural variant ['zero'], which pt-BR does not have
     - Current: `{$count ->} [zero] Nenhum rastreador bloqueado este ano. Um ano marcante na proteção da sua privacidade. [one] { $count } rastreador bloqueado este ano. Um ano marcante na proteção da sua privacidade. [other] { $count }…`
     - Source: `{$count ->} [one] { $count } tracker blocked this year. That’s a powerful year of protecting your privacy. [other] { $count } trackers blocked this year. That’s a powerful year of protecting your privacy.`
-    - pt-BR has the categories ['many', 'one', 'other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
+    - pt-BR has the categories ['one', 'other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
 - `newtab-widget-lists-completed-list` — `browser/browser/newtab/newtab.ftl` — the parentheses of the en-US format are dropped, leaving a bare number. Current: Tarefas concluídas { $number } → Suggest: Concluídas ({ $number })
     - Current: `Tarefas concluídas { $number }`
     - Source: `Completed ({ $number })`
@@ -147,12 +459,16 @@ _Nothing reported._
 - `security-privacy-status-trackers-label` — `browser/browser/preferences/preferences.ftl` — `security-privacy-status-trackers-label` has plural variant ['zero'], which pt-BR does not have
     - Current: `{$trackerCount ->} [zero] Nenhum rastreador bloqueado no último mês [one] { $trackerCount } rastreador bloqueado no último mês [other] { $trackerCount } rastreadores bloqueados no último mês`
     - Source: `{$trackerCount ->} [one] { $trackerCount } tracker blocked over the last month [other] { $trackerCount } trackers blocked over the last month`
-    - pt-BR has the categories ['many', 'one', 'other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
+    - pt-BR has the categories ['one', 'other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
 - `protections-vpn-header-content-subscribed` — `browser/browser/protections.ftl` — trailing space inside the link text: >Apple App Store </a> → >Apple App Store</a>
     - Source: `{$count ->} [other] Using the { -mozilla-vpn-brand-name } encrypts all your traffic and hides your location — on up to { $count } devices. Get the most from your subscription — add it from the <a data-l10n-name="playsto…`
 - `tou-existing-user-spotlight-body` — `browser/browser/termsofuse.ftl` — stray > character left in the text: …Aviso de privacidade</a> >.<br><br> → remove the >
     - Source: `We’ve introduced a <a data-l10n-name="terms-of-use">Terms of Use</a> and updated our <a data-l10n-name="privacy-notice">Privacy Notice</a>.<br><br> Please take a moment to review and accept. <a data-l10n-name="learn-mor…`
     - Suggest: `>`
+- `debugger-unignore-source` — `devtools/client/debugger.ftl` — Access key `U` of `debugger-unignore-source` is not present in its label
+    - Current: `U`
+    - Source: `accesskey: U label: Unignore source`
+    - The label is “Deixar de ignorar fonte”. An access key not in the label cannot be underlined and is unreachable by keyboard.
 - `perftools-menu-more-actions-copy-for-startup` — `devtools/client/perftools.ftl` — contains two U+200B zero-width spaces ("variáveis ​​de ambiente"). Only invisible-character occurrence in the tree; remove them.
     - Source: `Copy environment variables for startup profiling`
 - `inactive-css-no-size-containment-fix` — `devtools/client/tooltips.ftl` — inactive-css-no-size-containment-fix, inactive-css-no-size-containment-fix-1 — devtools/client/tooltips.ftl — stray space captured inside the CSS-keyword element: <strong>inline-table </strong> → <strong>inline-table</strong>
@@ -410,7 +726,7 @@ _Nothing reported._
     - Current: `para direita`
     - Source: `Move Sidebar to Right`
     - Suggest: `para a esquerda`
-- _…and 125 more; see `state/` for the full list._
+- _…and 132 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -511,6 +827,11 @@ _Nothing reported._
     - Current: `impediu redirecionamentos { $popupCount } aberturas de janelas`
     - Source: `{$popupCount ->} [0] { -brand-short-name } prevented this site from redirecting. [1] { -brand-short-name } prevented this site from opening a pop-up window and redirecting. [other] { -brand-short-name } prevented this s…`
     - Suggest: `impediu redirecionamentos e { $popupCount } aberturas de janelas`
+- `trustpanel-connection-not-secure-description` — `browser/browser/browser.ftl` — The phrase "proteger de ser roubadas" is ungrammatical: the object pronoun is missing and the infinitive does not agree with its plural subject.
+    - Current: `para ajudar a proteger de ser roubadas`
+    - Source: `Avoid entering info like passwords or credit cards to help protect them from being stolen.`
+    - Suggest: `para ajudar a protegê-las de serem roubadas`
+    - The en-US says "help protect them from being stolen". In Portuguese, "proteger" needs an object pronoun here ("protegê-las", referring to the feminine plural "informações"). The infinitive must also be plural to agree with them ("serem roubadas"). As written, the sentence is broken.
 - `trustpanel-etp-description-disabled` — `browser/browser/browser.ftl` — o máximo possivel → possível
     - Current: `o máximo possivel`
     - Source: `{ -brand-product-name } thinks companies should follow you less. We block as many trackers as we can when you turn on protections.`
@@ -645,11 +966,7 @@ _Nothing reported._
     - Source: `Make this screen feel like home with a background you love.`
     - Suggest: `se sentir em casa`
     - The idiom for "feel like home" is "sentir-se em casa". Without "em", the sentence is ungrammatical.
-- `mr2022-onboarding-get-started-primary-subtitle` — `browser/browser/newtab/onboarding.ftl` — refers to "versão": Está repleto → Está repleta
-    - Current: `Está repleto`
-    - Source: `Our latest version is built around you, making it easier than ever to zip around the web. It’s packed with features we think you’ll adore.`
-    - Suggest: `Está repleta`
-- _…and 103 more; see `state/` for the full list._
+- _…and 112 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -761,10 +1078,6 @@ _Nothing reported._
 - `places-sortby-name` — `browser/browser/places.ftl` — "Sort by name": Ordenar pelo nome (places-sortby-name) vs Ordenar por nome (places-view-sortby-name)
     - Current: `Ordenar pelo nome`
     - Source: `accesskey: r label: Sort By Name`
-- `policy-Extensions` — `browser/browser/policies/policies-descriptions.ftl` — the comment says the keys may be translated as verbs: "Bloqueado" → “Bloquear”
-    - Current: `"Bloqueado"`
-    - Source: `Install, uninstall or lock extensions. The Install option takes URLs or paths as parameters. The Uninstall and Locked options take extension IDs.`
-    - Suggest: `“Bloquear”`
 - `appearance-browser-icon-unlocked` — `browser/browser/preferences/browserIcon.ftl` — appearance-browser-icon-unlocked (.message) — "bonus icons" is ícones de bônus here but ícones extras de raposas in appearance-browser-icon-requirement
     - Source: `message: You unlocked all of the bonus icons!`
     - Suggest: `.message`
@@ -837,230 +1150,35 @@ _Nothing reported._
     - Current: `Envie mais informações`
     - Source: `label: Send more info`
     - Suggest: `Enviar mais informações`
+- `reset-search-settings-message` — `browser/browser/search.ftl` — removed-search-engine-message/-message2 (vá em configurações) vs reset-search-settings-message (vá nas configurações)
+    - Source: `Due to a technical issue, your default search engine has been changed back to { $newEngine }. To change the default search engine, go to settings.`
+    - Suggest: `-message2`
 - _…and 56 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
-- `about-logins-import-report-added2` — `browser/browser/aboutLogins.ftl` — about-logins-import-report-added2, -modified2, -no-change2 — aboutLogins.ftl — the details spans start lowercase, unlike the identical non-2 variants and en-US
-    - Source: `{$count ->} [other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">New passwords added</div>`
-    - Suggest: `-modified2`
-- `restore-page-problem-desc` — `browser/browser/aboutSessionRestore.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
-    - Source: `We are having trouble restoring your last browsing session. Select Restore Session to try again.`
-- `crashed-multiple-offer-help-message` — `browser/browser/aboutTabCrashed.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
-    - Source: `Choose { crashed-restore-tab-button } or { crashed-restore-all-button } to reload the page/pages.`
-- `crashed-single-offer-help-message` — `browser/browser/aboutTabCrashed.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
-    - Source: `Choose { crashed-restore-tab-button } to reload the page.`
-- `default-browser-agent-task-description` — `browser/browser/backgroundtasks/defaultagent.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
-    - Source: `The Default Browser Agent task checks when the default changes from { -brand-short-name } to another browser. If the change happens under suspicious circumstances, it will prompt users to change back to { -brand-short-n…`
-- `bookmarks-tools-toolbar-visibility-menuitem` — `browser/browser/browser.ftl` — the [true] variant is Ocultar Barra de Favoritos while [other] is sentence case
-    - Source: `label: {$isVisible ->} [true] Hide Bookmarks Toolbar [other] View Bookmarks Toolbar`
-    - Suggest: `.label`
-- `urlbar-view-context-menu-search-in-window` — `browser/browser/browser.ftl` — The menu label has a double space between "em" and "nova".
-    - Current: `Pesquisar em  nova janela`
-    - Source: `(value): Search in New Window accesskey: N`
-    - Suggest: `Pesquisar em nova janela`
-    - Users see a doubled space between two words in the label. The sibling strings ("Pesquisar em nova aba", "Pesquisar em nova janela privativa") use a single space.
-- `main-context-menu-pdfjs-save-page` — `browser/browser/browserContext.ftl` — main-context-menu-pdfjs-save-page (.label, browserContext.ftl), home-homepage-custom-url (.placeholder, preferences.ftl), newtab-discovery-empty-section-topstories-loading (newtab.ftl).
-    - Source: `label: Save selection as…`
-    - Suggest: `.label`
-- `main-context-menu-pdfjs-save-page` — `browser/browser/browserContext.ftl` — `main-context-menu-pdfjs-save-page` uses three dots where this locale uses …
-    - Current: `Salvar seleção como...`
-    - Source: `label: Save selection as…`
-    - The tree uses … 406 times against 5 ASCII runs.
-- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — The label uses three periods instead of the ellipsis character the locale uses.
-    - Current: `Salvar seleção como...`
-    - Source: `accesskey: S label: Save selection as…`
-    - Suggest: `Salvar seleção como…`
-    - The en-US source uses the single ellipsis character (…), and so does the pt-BR tree by convention (454 vs 3).
-- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — `main-context-menu-pdfjs-save-page2` uses three dots where this locale uses …
-    - Current: `Salvar seleção como...`
-    - Source: `accesskey: S label: Save selection as…`
-    - The tree uses … 406 times against 5 ASCII runs.
-- `contextual-manager-passwords-no-passwords-message` — `browser/browser/contextual-manager.ftl` — Comma where a period belongs: contextual-manager-passwords-no-passwords-message (contextual-manager.ftl) — são criptografadas, Estamos atentos → criptografadas. Estamos atentos
-    - Current: `são criptografadas, Estamos atentos`
-    - Source: `All passwords are encrypted and we’ll watch out for breaches and alerts if you’re affected.`
-    - Suggest: `criptografadas. Estamos atentos`
-- `pin-tabs-callout-1-subtitle` — `browser/browser/featureCallout.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
-    - Source: `Drag a tab to the start of the tab strip to pin it. Or right-click and choose Pin Tab.`
-- `pin-tabs-callout-2-subtitle` — `browser/browser/featureCallout.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
-    - Source: `To pin any tab, drag it to the start of the tab strip. Or right-click and choose Pin Tab.`
-- `pin-tabs-callout-2-subtitle` — `browser/browser/featureCallout.ftl` — escolha 'Fixar aba'
-    - Source: `To pin any tab, drag it to the start of the tab strip. Or right-click and choose Pin Tab.`
-- `genai-settings-chat-lechat-links` — `browser/browser/genai.ftl` — da Mistral AI . → da Mistral AI.
-    - Current: `da Mistral AI .`
-    - Source: `By choosing Le Chat Mistral, you agree to the Mistral AI <a data-l10n-name="link1">Terms of Service</a> and <a data-l10n-name="link2">Privacy Policy</a>.`
-    - Suggest: `da Mistral AI.`
-- `ipprotection-connection-status-blocked-error-title-1` — `browser/browser/ipProtection.ftl` — Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…
-    - Source: `(value): VPN is unavailable aria-label: VPN is unavailable`
-    - Suggest: `.aria-label`
-- `ipprotection-feature-introduction-link-text-captive-portal-1` — `browser/browser/ipProtection.ftl` — Final period dropped: ipprotection-feature-introduction-link-text-captive-portal-1 (ipProtection.ftl), policy-GenerativeAI (policies-descriptions.ftl)
-    - Source: `Get <a data-l10n-name="learn-more-vpn">extra privacy</a> by choosing from several locations to hide where you browse.`
-- `ipprotection-site-settings-callout-subtitle` — `browser/browser/ipProtection.ftl` — Comma splice: ipprotection-site-settings-callout-subtitle (ipProtection.ftl) — em um site específico, isso será lembrado → …e isso será lembrado; about-logins-confirm-export-dialog-message (aboutLogins.ftl) — also drops the consecutive "so" and the object pronoun → …, portanto qualquer pessoa … poderá vê-las.
-    - Current: `em um site específico, isso será lembrado`
-    - Source: `Turn VPN off for a specific site and we’ll remember it next time you visit.`
-    - Suggest: `…e isso será lembrado`
-- `menu-application-hide-other` — `browser/browser/menubar.ftl` — Ocultar Outros → Ocultar outros
-    - Current: `Ocultar Outros`
-    - Source: `label: Hide Others`
-    - Suggest: `Ocultar outros`
-- `windows-10-eos-callout-addons-title` — `browser/browser/newtab/asrouter.ftl` — Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…
-    - Source: `Try add-ons: simple upgrades, big impacts`
-    - Suggest: `.aria-label`
-- `newtab-discovery-empty-section-topstories-loading` — `browser/browser/newtab/newtab.ftl` — `newtab-discovery-empty-section-topstories-loading` uses three dots where this locale uses …
-    - Current: `Carregando...`
-    - Source: `Loading…`
-    - The tree uses … 406 times against 5 ASCII runs.
-- `newtab-discovery-empty-section-topstories-loading` — `browser/browser/newtab/newtab.ftl` — main-context-menu-pdfjs-save-page (.label, browserContext.ftl), home-homepage-custom-url (.placeholder, preferences.ftl), newtab-discovery-empty-section-topstories-loading (newtab.ftl).
-    - Source: `Loading…`
-    - Suggest: `.label`
-- `newtab-report-ads-reason-seen-it-too-many-times` — `browser/browser/newtab/newtab.ftl` — Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…
-    - Source: `label: I’ve seen it too many times`
-    - Suggest: `.aria-label`
-- `newtab-shortcuts-highlight-title` — `browser/browser/newtab/newtab.ftl` — Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…
-    - Source: `Your favorites at your fingertips`
-    - Suggest: `.aria-label`
-- `newtab-wallpaper-sky-with-pink-clouds` — `browser/browser/newtab/newtab.ftl` — Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…
-    - Source: `Sky with pink clouds`
-    - Suggest: `.aria-label`
-- `smartwindow-sidebar-auto-open-callout-accepted-subtitle` — `browser/browser/newtab/onboarding.ftl` — uses U+02DD (˝) instead of quotes: Use ˝Fazer uma pergunta˝ → Use “Fazer uma pergunta”
-    - Current: `Use ˝Fazer uma pergunta˝`
-    - Source: `Use Ask to open it on any page. Change this anytime in <a data-l10n-name="settings">Settings</a>.`
-    - Suggest: `Use “Fazer uma pergunta”`
-- `tab-groups-onboarding-feature-callout-title` — `browser/browser/newtab/onboarding.ftl` — Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…
-    - Source: `Try tab groups for less clutter, more focus`
-    - Suggest: `.aria-label`
-- `page-info-frame` — `browser/browser/pageInfo.ftl` — the separator was dropped entirely: Informações do frame { $website } → Informações do frame — { $website }
-    - Current: `Informações do frame { $website }`
-    - Source: `title: Frame Info — { $website }`
-    - Suggest: `Informações do frame — { $website }`
-- `page-info-page` — `browser/browser/pageInfo.ftl` — Informações da página - { $website } → —
-    - Current: `Informações da página - { $website }`
-    - Source: `title: Page Info — { $website }`
-    - Suggest: `—`
-- `policy-DisableForgetButton` — `browser/browser/policies/policies-descriptions.ftl` — `policy-DisableForgetButton` uses straight double quotes
-    - Current: `Impedir acesso ao botão "Esquecer".`
-    - Source: `Prevent access to the Forget button.`
-    - The locale's quote convention is `curly-double` (622 occurrences).
-- `policy-DisableProfileRefresh` — `browser/browser/policies/policies-descriptions.ftl` — `policy-DisableProfileRefresh` uses straight double quotes
-    - Current: `Desativar o botão "Restaurar o { -brand-short-name }" na página about:support.`
-    - Source: `Disable the Refresh { -brand-short-name } button in the about:support page.`
-    - The locale's quote convention is `curly-double` (622 occurrences).
-- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — Straight double quotes are used instead of the locale's curly double quotes.
-    - Current: `"Restaurar o { -brand-short-name }"`
-    - Source: `Disable the Refresh { -brand-short-name } button in Troubleshooting Information (about:support) and on support.mozilla.org, as well as the prompt offering to refresh { -brand-short-name } when it hasn’t been used for a…`
-    - Suggest: `“Restaurar o { -brand-short-name }”`
-    - Per the locale conventions, pt-BR uses curly double quotes.
-- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — `policy-DisableProfileRefresh2` uses straight double quotes
-    - Current: `Desativar o botão "Restaurar o { -brand-short-name }" na página de informações para solução de problemas (about:support) e em support.mozilla.org, bem como o aviso que oferece restaurar o { -brand-short-name } quando nã…`
-    - Source: `Disable the Refresh { -brand-short-name } button in Troubleshooting Information (about:support) and on support.mozilla.org, as well as the prompt offering to refresh { -brand-short-name } when it hasn’t been used for a…`
-    - The locale's quote convention is `curly-double` (622 occurrences).
-- `policy-Extensions` — `browser/browser/policies/policies-descriptions.ftl` — `policy-Extensions` uses straight double quotes
-    - Current: `Instalar, desinstalar e bloquear extensões. A opção “Instalar” recebe URLs ou caminhos como parâmetros. As opções “Desinstalar” e "Bloqueado" usam IDs de extensões.`
-    - Source: `Install, uninstall or lock extensions. The Install option takes URLs or paths as parameters. The Uninstall and Locked options take extension IDs.`
-    - The locale's quote convention is `curly-double` (622 occurrences).
-- `policy-GenerativeAI` — `browser/browser/policies/policies-descriptions.ftl` — Final period dropped: ipprotection-feature-introduction-link-text-captive-portal-1 (ipProtection.ftl), policy-GenerativeAI (policies-descriptions.ftl)
-    - Source: `Configure generative AI features.`
-- `policy-HardwareAcceleration` — `browser/browser/policies/policies-descriptions.ftl` — `policy-HardwareAcceleration` uses straight double quotes
-    - Current: `Caso definido como "false", desativar a aceleração de hardware.`
-    - Source: `If false, turn off hardware acceleration.`
-    - The locale's quote convention is `curly-double` (622 occurrences).
-- `policy-OfferToSaveLogins` — `browser/browser/policies/policies-descriptions.ftl` — `policy-OfferToSaveLogins` uses straight double quotes
-    - Current: `Impor as configurações para permitir que o { -brand-short-name } ofereça memorizar contas de acesso e senhas salvas. Tanto "true" como "false" são valores aceitos.`
-    - Source: `Enforce the setting to allow { -brand-short-name } to offer to remember saved logins and passwords. Both true and false values are accepted.`
-    - The locale's quote convention is `curly-double` (622 occurrences).
-- `connection-proxy-noproxy-localhost-desc-2` — `browser/browser/preferences/connection.ftl` — serial comma before "e" is not pt-BR usage: 127.0.0.1/8, e ::1 → 127.0.0.1/8 e ::1
-    - Source: `Connections to localhost, 127.0.0.1/8, and ::1 are never proxied.`
-- `autofill-card-expires-year` — `browser/browser/preferences/formAutofill.ftl` — autofill-card-expires-month, autofill-card-expires-year — preferences/formAutofill.ftl — Mês de Expiração / Ano de Expiração → sentence case (the -2 variants are correct)
-    - Current: `Ano de Expiração`
-    - Source: `Exp. Year`
-    - Suggest: `-2`
-- `languages-code-format` — `browser/browser/preferences/languages.ftl` — { $locale } [{ $code }] → single space
-    - Current: `{ $locale } [{ $code }]`
-    - Source: `label: { $locale } [{ $code }]`
-    - Suggest: `single space`
-- `permissions-exceptions-manage-etp-desc` — `browser/browser/preferences/permissions.ftl` — restore-page-problem-desc (aboutSessionRestore.ftl), crashed-single-offer-help-message, crashed-multiple-offer-help-message (aboutTabCrashed.ftl), enable-devtools-popup-description2 (browser.ftl), pin-tabs-callout-1-subtitle, pin-tabs-callout-2-subtitle (featureCallout.ftl), permissions-exceptions-manage-etp-desc (preferences/permissions.ftl), update-setting-write-failure-message2 (preferences.ft…
-    - Source: `You can specify which websites have Enhanced Tracking Protection turned off. Type the exact address of the site you want to manage and then click Add Exception.`
-- `addons-button-label2` — `browser/browser/preferences/preferences.ftl` — addons-button-label2 (.label, .title), addons-button-label — preferences.ftl — Extensões e Temas → Extensões e temas
-    - Current: `Extensões e Temas`
-    - Source: `(value): Extensions and themes title: Extensions and themes`
-    - Suggest: `Extensões e temas`
-- `home-homepage-custom-url` — `browser/browser/preferences/preferences.ftl` — main-context-menu-pdfjs-save-page (.label, browserContext.ftl), home-homepage-custom-url (.placeholder, preferences.ftl), newtab-discovery-empty-section-topstories-loading (newtab.ftl).
-    - Source: `placeholder: Paste a URL…`
-    - Suggest: `.label`
-- `home-homepage-custom-url` — `browser/browser/preferences/preferences.ftl` — `home-homepage-custom-url` uses three dots where this locale uses …
-    - Current: `Cole uma URL...`
-    - Source: `placeholder: Paste a URL…`
-    - The tree uses … 406 times against 5 ASCII runs.
-- `security-privacy-issue-warning-third-party-cookies` — `browser/browser/preferences/preferences.ftl` — Trailing period added where en-US has none: ipprotection-connection-status-blocked-error-title-1 (.aria-label too), security-privacy-issue-warning-third-party-cookies (.label, preferences.ftl), newtab-wallpaper-sky-with-pink-clouds, newtab-shortcuts-highlight-title, newtab-report-ads-reason-seen-it-too-many-times (.label) (newtab.ftl), windows-10-eos-callout-addons-title (asrouter.ftl), tab-group…
-    - Source: `description: Third-party cookies are used to track you across websites. label: Third-party cookies are enabled`
-    - Suggest: `.aria-label`
-- `sync-syncing-across-devices-empty-state3` — `browser/browser/preferences/preferences.ftl` — ASCII three-dot ellipsis used instead of the house ellipsis character.
-    - Current: `Não está sincronizando nada... ainda.`
-    - Source: `description: You aren’t syncing anything… yet. Choose what to sync on this device. label: Manage synced data`
-    - Suggest: `Não está sincronizando nada… ainda.`
-    - The pt-BR convention is the ellipsis character (…), as in the en-US source "anything… yet".
-- `sync-syncing-across-devices-empty-state3` — `browser/browser/preferences/preferences.ftl` — `sync-syncing-across-devices-empty-state3` uses three dots where this locale uses …
-    - Current: `Não está sincronizando nada... ainda. Escolha o que sincronizar neste dispositivo.`
-    - Source: `description: You aren’t syncing anything… yet. Choose what to sync on this device. label: Manage synced data`
-    - The tree uses … 406 times against 5 ASCII runs.
-- `taskbar-tab-title-profile` — `browser/browser/taskbartabs.ftl` — - { -brand-full-name } → — { -brand-full-name }
-    - Current: `- { -brand-full-name }`
-    - Source: `{ $name } in { $profile } — { -brand-full-name }`
-    - Suggest: `— { -brand-full-name }`
-- `webrtc-allow-share-camera-and-microphone-with-file` — `browser/browser/webrtcIndicator.ftl` — sua câmera e microfone? (also missing the possessive: → sua câmera e seu microfone?)
-    - Current: `sua câmera e microfone?`
-    - Source: `Allow this local file to use your camera and microphone?`
-    - Suggest: `sua câmera e seu microfone?`
 - `webrtc-indicator-menuitem-sharing-browser-with` — `browser/browser/webrtcIndicator.ftl` — `webrtc-indicator-menuitem-sharing-browser-with` uses straight double quotes
     - Current: `Compartilhando uma aba com "{ $streamTitle }"`
     - Source: `label: Sharing a Tab with “{ $streamTitle }”`
-    - The locale's quote convention is `curly-double` (622 occurrences).
-- `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — Straight double quotes are used where the locale convention is curly double quotes.
-    - Current: `Clique em "Tentar novamente", ou em "Cancelar" para parar a instalação.`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Retry to try again, or Cancel to stop the installation.`
-    - Suggest: `Clique em “Tentar novamente”, ou em “Cancelar” para parar a instalação.`
-    - The locale convention is curly double quotes, and the sibling string nsis-file-error already uses “ ”.
-- `storage-add-button` — `devtools/client/storage.ftl` — storage-add-button (.title), storage-context-menu-add-item (.label) — devtools/client/storage.ftl — Adicionar Item → Adicionar item
-    - Current: `Adicionar Item`
-    - Source: `title: Add Item`
-    - Suggest: `Adicionar item`
-- `storage-context-menu-add-item` — `devtools/client/storage.ftl` — storage-add-button (.title), storage-context-menu-add-item (.label) — devtools/client/storage.ftl — Adicionar Item → Adicionar item
-    - Current: `Adicionar Item`
-    - Source: `label: Add Item`
-    - Suggest: `Adicionar item`
-- `inactive-css-cue-pseudo-element-not-supported` — `devtools/client/tooltips.ftl` — inactive-css-first-letter-pseudo-element-not-supported, inactive-css-placeholder-pseudo-element-not-supported, inactive-css-cue-pseudo-element-not-supported — devtools/client/tooltips.ftl — Não há suporte para<strong> → para <strong> (the first-line sibling has the space)
-    - Current: `Não há suporte para<strong>`
-    - Source: `<strong>{ $property }</strong> is not supported on ::cue pseudo-elements.`
-    - Suggest: `para <strong>`
-- `inactive-css-first-letter-pseudo-element-not-supported` — `devtools/client/tooltips.ftl` — inactive-css-first-letter-pseudo-element-not-supported, inactive-css-placeholder-pseudo-element-not-supported, inactive-css-cue-pseudo-element-not-supported — devtools/client/tooltips.ftl — Não há suporte para<strong> → para <strong> (the first-line sibling has the space)
-    - Current: `Não há suporte para<strong>`
-    - Source: `<strong>{ $property }</strong> is not supported on ::first-letter pseudo-elements.`
-    - Suggest: `para <strong>`
-- `inactive-css-placeholder-pseudo-element-not-supported` — `devtools/client/tooltips.ftl` — inactive-css-first-letter-pseudo-element-not-supported, inactive-css-placeholder-pseudo-element-not-supported, inactive-css-cue-pseudo-element-not-supported — devtools/client/tooltips.ftl — Não há suporte para<strong> → para <strong> (the first-line sibling has the space)
-    - Current: `Não há suporte para<strong>`
-    - Source: `<strong>{ $property }</strong> is not supported on ::placeholder pseudo-elements.`
-    - Suggest: `para <strong>`
-- `screenshotFilenameManual` — `devtools/shared/screenshot.properties` — `screenshotFilenameManual` uses straight double quotes
-    - Current: `O nome do arquivo (deve ter extensão ".png") onde gravar a captura de tela.`
-    - Source: `The name of the file (should have a ‘.png’ extension) to which we write the screenshot.`
-    - The locale's quote convention is `curly-double` (622 occurrences).
-- `FullscreenDeniedPermissionsPolicy` — `dom/chrome/dom/dom.properties` — Stray space before the final period.
-    - Current: `diretivas Permissions Policy .`
-    - Source: `Request for fullscreen was denied because of Permissions Policy directives.`
-    - Suggest: `diretivas Permissions Policy.`
-    - The en-US has no space before the period; the extra space is a typography defect in the user-visible text.
-- `MediaLoadUnsupportedMimeType` — `dom/chrome/dom/dom.properties` — `MediaLoadUnsupportedMimeType` uses straight double quotes
-    - Current: `O atributo HTTP "Content-Type" de "%1$S" não é suportado. Falha no carregamento do recurso de mídia %2$S.`
-    - Source: `HTTP “Content-Type” of “%1$S” is not supported. Load of media resource %2$S failed.`
-    - The locale's quote convention is `curly-double` (622 occurrences).
-- _…and 20 more; see `state/` for the full list._
+    - The locale's quote convention is `curly-double` (673 occurrences).
+- `IneligibleResource` — `dom/chrome/security/security.properties` — `IneligibleResource` uses straight double quotes
+    - Current: `"%1$S" não é elegível para verificações de integridade, pois não é ativado por CORS nem é same-origin.`
+    - Source: `“%1$S” is not eligible for integrity checks since it’s neither CORS-enabled nor same-origin.`
+    - The locale's quote convention is `curly-double` (673 occurrences).
+- `UnsupportedHashAlg` — `dom/chrome/security/security.properties` — `UnsupportedHashAlg` uses straight double quotes
+    - Current: `Algoritmo hash não suportado no atributo 'integrity': "%1$S"`
+    - Source: `Unsupported hash algorithm in the integrity attribute: “%1$S”`
+    - The locale's quote convention is `curly-double` (673 occurrences).
+- `pageInfo_Privacy_None2` — `security/manager/chrome/pippki/pippki.properties` — explicit trailing not present in en-US
+    - Source: `Information sent over the Internet without encryption can be seen by other people while it is in transit.`
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (5)
+### Dismissed by hand (6)
 
+- `about-logins-import-report-added2` — `browser/browser/aboutLogins.ftl` — pontoon-rejected (2026-12-02): rejected in Pontoon without comment; likely reason (inferred): The lowercase looks deliberate: the finding says all three -2 variants use it, and the text follows the number like a continuation ("5 novas senhas adicionadas"), so the reviewer probably considered the original acceptable.
 - `newtab-menu-dismiss` — `browser/browser/newtab/newtab.ftl` — newtab.ftl widget terms — "Dismiss": Dispensar (newtab-menu-dismiss) vs Descartar (4 other strings); "Unfollow": Parar de seguir (newtab-section-unfollow-button) vs Deixar de seguir (3 others); "feed": canal de notícias / canal de informações / feed; "break": Intervalo vs pausa in the timer strings; "teams": equipes (newtab-sports-widget-follow-teams-title) vs times everywhere else
 - `newtab-section-unfollow-button` — `browser/browser/newtab/newtab.ftl` — newtab.ftl widget terms — "Dismiss": Dispensar (newtab-menu-dismiss) vs Descartar (4 other strings); "Unfollow": Parar de seguir (newtab-section-unfollow-button) vs Deixar de seguir (3 others); "feed": canal de notícias / canal de informações / feed; "break": Intervalo vs pausa in the timer strings; "teams": equipes (newtab-sports-widget-follow-teams-title) vs times everywhere else
 - `newtab-sports-widget-follow-teams-title` — `browser/browser/newtab/newtab.ftl` — newtab.ftl widget terms — "Dismiss": Dispensar (newtab-menu-dismiss) vs Descartar (4 other strings); "Unfollow": Parar de seguir (newtab-section-unfollow-button) vs Deixar de seguir (3 others); "feed": canal de notícias / canal de informações / feed; "break": Intervalo vs pausa in the timer strings; "teams": equipes (newtab-sports-widget-follow-teams-title) vs times everywhere else
@@ -1097,45 +1215,45 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (141)
+### Fixed to date (217)
 
-- `pictureinpicture-subtitles-toggle` — `toolkit/toolkit/pictureinpicture/pictureinpicture.ftl` — fixed 2026-10-19
-- `webauthn-related-origin-create-header` — `toolkit/toolkit/webauthnDialog.ftl` — fixed 2026-10-19
-- `webauthn-related-origin-use-header` — `toolkit/toolkit/webauthnDialog.ftl` — fixed 2026-10-19
-- `about-processes-utility-actor-hw-inference` — `toolkit/toolkit/about/aboutProcesses.ftl` — fixed 2026-09-14
-- `firefox-relay-offer-legal-notice-1` — `browser/browser/browser.ftl` — fixed 2026-08-24
-- `popup-warning-exceeded-with-redirect-message` — `browser/browser/browser.ftl` — fixed 2026-08-24
-- `firefox-relay-offer-legal-notice-control` — `browser/browser/firefoxRelay.ftl` — fixed 2026-08-24
-- `report-broken-site-panel-reason-choose` — `browser/browser/reportBrokenSite.ftl` — fixed 2026-08-24
-- `split-view-menuitem-reverse-tabs` — `browser/browser/tabbrowser.ftl` — fixed 2026-08-24
-- `about-glean-about-data-list-item-dictionary` — `toolkit/toolkit/about/aboutGlean.ftl` — fixed 2026-08-24
-- `about-logins-confirm-remove-all-sync-dialog-message` — `browser/browser/aboutLogins.ftl` — fixed 2026-08-07
-- `login-intro-instructions-fxa` — `browser/browser/aboutLogins.ftl` — fixed 2026-08-07
-- `addon-confirm-install-message` — `browser/browser/addonNotifications.ftl` — fixed 2026-08-07
-- `addon-install-error-file-access` — `browser/browser/addonNotifications.ftl` — fixed 2026-08-07
-- `addon-install-error-incorrect-hash` — `browser/browser/addonNotifications.ftl` — fixed 2026-08-07
-- `addon-local-install-error-file-access` — `browser/browser/addonNotifications.ftl` — fixed 2026-08-07
-- `addon-local-install-error-incorrect-hash` — `browser/browser/addonNotifications.ftl` — fixed 2026-08-07
-- `all-tabs-menu-hidden-tabs` — `browser/browser/allTabsMenu.ftl` — fixed 2026-08-07
-- `appmenu-fxa-header2` — `browser/browser/appmenu.ftl` — fixed 2026-08-07
-- `enable-backup-encryption-header` — `browser/browser/backupSettings.ftl` — fixed 2026-08-07
-- `turn-on-scheduled-backups-header` — `browser/browser/backupSettings.ftl` — fixed 2026-08-07
-- `browser-main-private-window-title` — `browser/browser/browser.ftl` — fixed 2026-08-07
-- `identity-verifier-label` — `browser/browser/browser.ftl` — fixed 2026-08-07
-- `urlbar-dismissal-acknowledgment-weather` — `browser/browser/browser.ftl` — fixed 2026-08-07
-- `urlbar-result-dismissal-acknowledgment-all` — `browser/browser/browser.ftl` — fixed 2026-08-07
-- `urlbar-trending-dismissal-acknowledgment` — `browser/browser/browser.ftl` — fixed 2026-08-07
-- `urlbar-trending-dismissal-acknowledgment` — `browser/browser/browser.ftl` — fixed 2026-08-07
-- `main-context-menu-media-play-speed-slow-2` — `browser/browser/browserContext.ftl` — fixed 2026-08-07
-- `main-context-menu-video-take-snapshot` — `browser/browser/browserContext.ftl` — fixed 2026-08-07
-- `toolbar-button-fxaccount` — `browser/browser/browserContext.ftl` — fixed 2026-08-07
-- `default-browser-guidance-notification-v2-body` — `browser/browser/defaultBrowserNotification.ftl` — fixed 2026-08-07
-- `downloads-blocked-download-detailed-info` — `browser/browser/downloads.ftl` — fixed 2026-08-07
-- `downloads-error-generic` — `browser/browser/downloads.ftl` — fixed 2026-08-07
-- `callout-firefox-view-tab-pickup-title` — `browser/browser/featureCallout.ftl` — fixed 2026-08-07
-- `continuous-onboarding-firefox-view-tab-pickup-title` — `browser/browser/featureCallout.ftl` — fixed 2026-08-07
-- `link-preview-onboarding-callout-title` — `browser/browser/featureCallout.ftl` — fixed 2026-08-07
-- `perplexity-callout-theme-1-subtitle-1` — `browser/browser/featureCallout.ftl` — fixed 2026-08-07
-- `perplexity-callout-theme-2-title` — `browser/browser/featureCallout.ftl` — fixed 2026-08-07
-- `firefoxview-closed-tabs-description2` — `browser/browser/firefoxView.ftl` — fixed 2026-08-07
-- `genai-chatbot-summarize-sidebar-generic-subtitle` — `browser/browser/genai.ftl` — fixed 2026-08-07
+- `restore-page-problem-desc` — `browser/browser/aboutSessionRestore.ftl` — fixed 2026-12-07
+- `crashed-multiple-offer-help-message` — `browser/browser/aboutTabCrashed.ftl` — fixed 2026-12-07
+- `crashed-single-offer-help-message` — `browser/browser/aboutTabCrashed.ftl` — fixed 2026-12-07
+- `default-browser-agent-task-description` — `browser/browser/backgroundtasks/defaultagent.ftl` — fixed 2026-12-07
+- `bookmarks-tools-toolbar-visibility-menuitem` — `browser/browser/browser.ftl` — fixed 2026-12-07
+- `urlbar-view-context-menu-search-in-window` — `browser/browser/browser.ftl` — fixed 2026-12-07
+- `main-context-menu-pdfjs-save-page` — `browser/browser/browserContext.ftl` — fixed 2026-12-07
+- `main-context-menu-pdfjs-save-page` — `browser/browser/browserContext.ftl` — fixed 2026-12-07
+- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — fixed 2026-12-07
+- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — fixed 2026-12-07
+- `contextual-manager-passwords-no-passwords-message` — `browser/browser/contextual-manager.ftl` — fixed 2026-12-07
+- `pin-tabs-callout-1-subtitle` — `browser/browser/featureCallout.ftl` — fixed 2026-12-07
+- `pin-tabs-callout-2-subtitle` — `browser/browser/featureCallout.ftl` — fixed 2026-12-07
+- `pin-tabs-callout-2-subtitle` — `browser/browser/featureCallout.ftl` — fixed 2026-12-07
+- `genai-settings-chat-lechat-links` — `browser/browser/genai.ftl` — fixed 2026-12-07
+- `ipprotection-connection-status-blocked-error-title-1` — `browser/browser/ipProtection.ftl` — fixed 2026-12-07
+- `ipprotection-feature-introduction-link-text-captive-portal-1` — `browser/browser/ipProtection.ftl` — fixed 2026-12-07
+- `ipprotection-site-settings-callout-subtitle` — `browser/browser/ipProtection.ftl` — fixed 2026-12-07
+- `menu-application-hide-other` — `browser/browser/menubar.ftl` — fixed 2026-12-07
+- `windows-10-eos-callout-addons-title` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-07
+- `newtab-discovery-empty-section-topstories-loading` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
+- `newtab-discovery-empty-section-topstories-loading` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
+- `newtab-report-ads-reason-seen-it-too-many-times` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
+- `newtab-shortcuts-highlight-title` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
+- `newtab-wallpaper-sky-with-pink-clouds` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
+- `smartwindow-sidebar-auto-open-callout-accepted-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-07
+- `tab-groups-onboarding-feature-callout-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-07
+- `page-info-frame` — `browser/browser/pageInfo.ftl` — fixed 2026-12-07
+- `page-info-page` — `browser/browser/pageInfo.ftl` — fixed 2026-12-07
+- `policy-DisableForgetButton` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
+- `policy-DisableProfileRefresh` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
+- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
+- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
+- `policy-Extensions` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
+- `policy-Extensions` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
+- `policy-GenerativeAI` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
+- `policy-HardwareAcceleration` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
+- `policy-OfferToSaveLogins` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
+- `connection-proxy-noproxy-localhost-desc-2` — `browser/browser/preferences/connection.ftl` — fixed 2026-12-07
+- `autofill-card-expires-year` — `browser/browser/preferences/formAutofill.ftl` — fixed 2026-12-07

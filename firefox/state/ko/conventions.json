@@ -1,20 +1,20 @@
 {
  "_meta": {
   "locale": "ko",
-  "prose_chunks": 18333,
-  "strings": 17491
+  "prose_chunks": 18796,
+  "strings": 17920
  },
  "apostrophe": {
   "straight": 92,
-  "typographic": 89
+  "typographic": 91
  },
  "dash": {
-  "em": 44,
+  "em": 48,
   "en": 1
  },
  "ellipsis": {
-  "ascii": 5,
-  "char": 406
+  "ascii": 0,
+  "char": 418
  },
  "fullwidth": {
   "punctuation": 0
@@ -30,8 +30,8 @@
   "total": 0
  },
  "quotes": {
-  "curly-double": 418,
-  "curly-single": 89,
+  "curly-double": 422,
+  "curly-single": 91,
   "straight-double": 208
  }
 }

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 39 of 17,491 |
+| **Strings reviewed this run** | 449 of 17,920 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,200 +18,117 @@ Also for sv-SE: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (21)
 
-- `menu-share-mac-picker-multiple` — `browser/browser/browser.ftl` — The macOS app name "Mail" is translated as the common noun "e-post" instead of the app's Swedish macOS name.
-    - Current: `Meddelanden, e-post och mer…`
-    - Source: `accesskey: M label: Messages, Mail, and More…`
-    - Suggest: `Meddelanden, Mail och mer…`
-    - The developer comment says "Messages" and "Mail" are macOS app names and should match the macOS translations. On Swedish macOS the Mail app is called "Mail", while Messages is "Meddelanden".
+- `jump-list-frequent` — `browser/browser/jumpLists.ftl` — The jump-list heading "Frequent" is translated as "recurring tabs" instead of frequently visited pages.
+    - Current: `Återkommande flikar`
+    - Source: `Frequent`
+    - Suggest: `Ofta besökta`
+    - This is the Windows jump-list "Frequent" category, which lists frequently visited pages. "Återkommande flikar" (recurring tabs) wrongly adds "tabs" and misstates what the list contains.
+- `extension-controlling-doh-noicon` — `browser/browser/preferences/preferences.ftl` — The Swedish splits the feature name, so it means "your DNS settings over HTTPS" instead of "your DNS over HTTPS settings".
+    - Current: `styr dina DNS-inställningar över HTTPS`
+    - Source: `<strong>{ $name }</strong> controls your DNS over HTTPS settings.`
+    - Suggest: `styr dina inställningar för DNS över HTTPS`
+    - The en-US means the settings for the feature named "DNS over HTTPS". The Swedish makes "över HTTPS" describe "DNS-inställningar", which suggests the DNS settings are sent or controlled over HTTPS. The other strings keep the feature name whole as "DNS över HTTPS".
+- `a11y-role-section-footer` — `dom/dom/accessible.ftl` — "sidfot sektion" puts two nouns side by side without forming a compound or linking them, which is ungrammatical in Swedish.
+    - Current: `sidfot sektion`
+    - Source: `section footer`
+    - Suggest: `sektionssidfot`
+    - The en-US "section footer" means a section's footer. In Swedish that needs a compound ("sektionssidfot") or a linking word ("sidfot för sektion"). Two separate nouns side by side is not grammatical.
+- `a11y-role-section-header` — `dom/dom/accessible.ftl` — "sidhuvud sektion" puts two nouns side by side without forming a compound or linking them, which is ungrammatical in Swedish.
+    - Current: `sidhuvud sektion`
+    - Source: `section header`
+    - Suggest: `sektionssidhuvud`
+    - The en-US "section header" means a section's header. In Swedish that needs a compound ("sektionssidhuvud") or a linking word ("sidhuvud för sektion"). Two separate nouns side by side is not grammatical.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role name for the HTML mark element is rendered as the verb "markera" (to highlight) instead of a noun.
+    - Current: `markera`
+    - Source: `highlight`
+    - Suggest: `markering`
+    - The developer comment says this is the role description for the HTML mark element, so screen readers announce it as a role name and it needs a noun. "markera" is the imperative or infinitive of the verb ("highlight!") and reads like an action command.
+- `certificate-viewer-directory-name` — `toolkit/toolkit/about/certviewer.ftl` — X.500 directory name is translated as a file-system folder name.
+    - Current: `Mappnamn`
+    - Source: `Directory Name`
+    - Suggest: `Katalognamn`
+    - The developer comment says this is a name in an X.500 directory. In that sense the directory is a "katalog", not a "mapp" (a file-system folder).
+- `certificate-viewer-registered-id` — `toolkit/toolkit/about/certviewer.ftl` — Adjective does not agree with the neuter noun "ID".
+    - Current: `Registrerad ID`
+    - Source: `Registered ID`
+    - Suggest: `Registrerat ID`
+    - "ID" is neuter in Swedish (ett ID), so the adjective has to be "registrerat".
+- `about-networking-ssl-tokens-summary-certs-stored` — `toolkit/toolkit/about/aboutNetworking.ftl` — Singular participle is used for a count that is usually more than one.
+    - Current: `{ $count } lagrad`
+    - Source: `{ $count } stored ({ $bytes } B)`
+    - Suggest: `{ $count } lagrade`
+    - The string has no plural variants, so "lagrad" appears after every number (e.g. "5 lagrad"). That is ungrammatical, while "lagrade" works for any count.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
+    - Current: `{ $name } - CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — CSS`
+    - en-US uses an em dash; sv-SE convention is em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
+    - Current: `{ $name } - CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — CSS`
+    - en-US uses an em dash; sv-SE convention is em dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
+    - Current: `{ $name } - Skriptanimation`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Skriptanimation`
+    - en-US uses an em dash; sv-SE convention is em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Compound is written as two words with a capitalized second part instead of a hyphenated compound.
+    - Current: `CSS Övergång`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `CSS-övergång`
+    - Swedish compounds with an abbreviation take a hyphen and lowercase noun: "CSS-övergång".
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — "CSS Animation" is left in English, unlike the sibling string "Skriptanimation".
+    - Current: `CSS Animation`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `CSS-animation`
+    - The sibling string "Script Animation" is translated as "Skriptanimation". Leaving "CSS Animation" in English is inconsistent and not correct Swedish.
+- `debugger-editor-copy-to-clipboard` — `devtools/client/debugger.ftl` — The action label is translated as a past participle ("Copied to clipboard") when it should be an imperative.
+    - Current: `Kopierad till urklipp`
+    - Source: `accesskey: C label: Copy to clipboard`
+    - Suggest: `Kopiera till urklipp`
+    - en-US "Copy to clipboard" is a menu action. "Kopierad" means "copied", which reads like a status message.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The adjective comes after the noun, which is not grammatical Swedish.
+    - Current: `Hoppa till position genererad`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `Hoppa till genererad position`
+    - In Swedish an attributive adjective goes before the noun. "position genererad" is ungrammatical.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The word order is ungrammatical and "original" sits after the noun.
+    - Current: `Hoppa till position original`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `Hoppa till ursprunglig position`
+    - In Swedish an attributive adjective goes before the noun. "position original" is ungrammatical.
+- `debugger-editor-unignore-lines` — `devtools/client/debugger.ftl` — Lines of code are called "linjer" here, while the matching Ignore string uses the correct "rader".
+    - Current: `Ignorera inte linjer`
+    - Source: `accesskey: n label: Unignore lines`
+    - Suggest: `Ignorera inte rader`
+    - The paired string debugger-editor-ignore-lines uses "rader". "Linjer" means geometric lines, not lines of text or code.
+- `debugger-tab-pretty-print` — `devtools/client/debugger.ftl` — The label is a string of nouns ("Source code-formatting") instead of an action.
+    - Current: `Källa kodformatering`
+    - Source: `accesskey: p label: Pretty print source`
+    - Suggest: `Kodformatera källa`
+    - en-US "Pretty print source" is an imperative menu action. "Källa kodformatering" places two nouns side by side and doesn't form a grammatical phrase.
+- `markup-context-menu-show-dom-properties` — `devtools/client/inspector.ftl` — Abbreviation compound written as two words; Swedish requires a hyphen.
+    - Current: `Visa DOM egenskaper`
+    - Source: `accesskey: O label: Show DOM Properties`
+    - Suggest: `Visa DOM-egenskaper`
+    - Swedish compounds with an abbreviation take a hyphen (cf. 'CSS-väljare', 'CSS-sökväg' in the same file); 'DOM egenskaper' is a särskrivning error.
+- `markup-context-menu-screenshot-node` — `devtools/client/inspector.ftl` — The command 'Screenshot Node' is translated as the noun 'Skärmdumpsnod' ('screenshot node') instead of an action.
+    - Current: `Skärmdumpsnod`
+    - Source: `accesskey: r label: Screenshot Node`
+    - Suggest: `Ta skärmdump av nod`
+    - In en-US 'Screenshot' is a verb: the command takes a screenshot of the selected node. The compound 'Skärmdumpsnod' names a kind of node and doesn't say what the menu item does.
+- `network-request-list-copy-request-data` — `devtools/client/netmonitor.ftl` — The compound "{ $method } data" is split into two words; Swedish needs a hyphenated compound.
+    - Current: `Kopiera { $method } data`
+    - Source: `accesskey: D label: Copy { $method } Data`
+    - Suggest: `Kopiera { $method }-data`
+    - In Swedish a compound made of a code word and a noun is joined with a hyphen, so "POST data" should be "POST-data". The locale does this elsewhere, for example in "URL-parametrar" and "data-URI".
 
-### ✅ Fixed since the last run (40)
+### ✅ Fixed since the last run (0)
 
-- `ai-window-delete-all-memories-message` — `browser/browser/aiFeatures.ftl` — `ai-window-delete-all-memories-message` uses three dots where this locale uses …
-    - Current: `Befintliga minnen raderas. Om du inte vill skapa några nya minnen, avmarkera alternativen för "Lär dig av..." i inställningarna för { -smart-window-brand-name }.`
-    - Source: `Existing memories will be deleted. If you don’t want any new memories created, uncheck the options to “Learn from…” in { -smart-window-brand-name } settings.`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `smart-window-grouped-tabs-summary` — `browser/browser/aiWindowContent.ftl` — Missing space between "till" and the count in the singular variant, producing e.g. "la till1 flik".
-    - Current: `och la till{ $count } flik.`
-    - Source: `{$count ->} [one] Created the group “{ $label }” and added { $count } tab. [other] Created the group “{ $label }” and added { $count } tabs.`
-    - Suggest: `och lade till { $count } flik.`
-    - The plural variant has the space ("lade till { $count } flikar"); the singular renders the number glued to the verb in the visible text.
-- `appmenu-help-share-ideas` — `browser/browser/appmenu.ftl` — `appmenu-help-share-ideas` uses three dots where this locale uses …
-    - Current: `Dela idéer och feedback...`
-    - Source: `accesskey: S label: Share Ideas and Feedback…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `edit-popup-settings2` — `browser/browser/browser.ftl` — `edit-popup-settings2` uses three dots where this locale uses …
-    - Current: `Hantera popup-inställningar och omdirigeringsinställningar för tredje part...`
-    - Source: `accesskey: M label: Manage pop-up and third-party redirect settings…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `menu-share-mac-picker-multiple` — `browser/browser/browser.ftl` — `menu-share-mac-picker-multiple` uses three dots where this locale uses …
-    - Current: `Meddelanden, Mail och mer...`
-    - Source: `accesskey: M label: Messages, Mail, and More…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `restore-session-startup-suggestion-message` — `browser/browser/browser.ftl` — Missing space after the bold question, so the two sentences run together in the visible text.
-    - Current: `</strong>Du kan återställa`
-    - Source: `<strong>Open previous tabs?</strong> You can restore your previous session from the { -brand-short-name } application menu <img data-l10n-name="icon"/>, under History.`
-    - Suggest: `</strong> Du kan återställa`
-    - The en-US has a space after </strong>; without it the infobar renders "Öppna tidigare flikar?Du kan återställa…".
-- `menu-help-share-ideas` — `browser/browser/menubar.ftl` — `menu-help-share-ideas` uses three dots where this locale uses …
-    - Current: `Dela idéer och feedback...`
-    - Source: `accesskey: S label: Share Ideas and Feedback…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `migration-chrome-windows-password-import-step1` — `browser/browser/migrationWizard.ftl` — Missing space before the ">" separator in the menu path.
-    - Current: `Lösenord och autofyll> Googles lösenordshantering.`
-    - Source: `Open the main menu <img data-l10n-name="chrome-icon-3dots"/> and go to Passwords and Autofill > Google Password Manager.`
-    - Suggest: `Lösenord och autofyll > Googles lösenordshantering.`
-    - The en-US has "Passwords and Autofill > Google Password Manager"; the missing space runs the menu name into the separator in text the user reads.
-- `cfr-doorhanger-bookmark-fxa-link-text` — `browser/browser/newtab/asrouter.ftl` — `cfr-doorhanger-bookmark-fxa-link-text` uses three dots where this locale uses …
-    - Current: `Synkronisera bokmärken nu...`
-    - Source: `Sync bookmarks now…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `restore-session-startup-suggestion-message` — `browser/browser/newtab/asrouter.ftl` — Missing space between the bold heading and the following sentence.
-    - Current: `flikar?</strong>Du`
-    - Source: `<strong>Open previous tabs?</strong> You can restore your previous session from the { -brand-short-name } application menu <img data-l10n-name="icon"/>, under History.`
-    - Suggest: `flikar?</strong> Du`
-    - The en-US has a space after </strong>. Without it the rendered text reads "flikar?Du kan…" with the two sentences run together.
-- `home-mode-choice-custom-srd` — `browser/browser/newtab/newtab.ftl` — `home-mode-choice-custom-srd` uses three dots where this locale uses …
-    - Current: `Anpassade webbadresser...`
-    - Source: `label: Custom URLs…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `newtab-widget-section-minimize` — `browser/browser/newtab/newtab.ftl` — The English plural "widgets" is left untranslated in the tooltip while the rest of the surface uses "widgetar".
-    - Current: `Minimera widgets`
-    - Source: `aria-label: Collapse all widgets to compact size title: Minimize widgets`
-    - Suggest: `Minimera widgetar`
-    - Adjacent strings (newtab-widget-section-hide-all-button, -maximize, -show-widgets, -menu-manage) all use "widgetar"; only this tooltip keeps the English plural.
-- `places-edit-folder2` — `browser/browser/places.ftl` — `places-edit-folder2` uses three dots where this locale uses …
-    - Current: `Redigera mapp...`
-    - Source: `accesskey: E label: Edit Folder…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `browser-languages-search` — `browser/browser/preferences/languages.ftl` — `browser-languages-search` uses three dots where this locale uses …
-    - Current: `Sök efter fler språk...'`
-    - Source: `Search for more languages…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `browser-languages-search` — `browser/browser/preferences/languages.ftl` — Stray apostrophe at end of the string
-    - Current: `Sök efter fler språk...'`
-    - Source: `Search for more languages…`
-    - Suggest: `Sök efter fler språk…`
-    - A stray straight apostrophe is appended to visible UI text; the en-US also uses a true ellipsis character, as the neighbouring Swedish strings in this file do.
-- `browser-languages-searching` — `browser/browser/preferences/languages.ftl` — `browser-languages-searching` uses three dots where this locale uses …
-    - Current: `Söker efter språk...`
-    - Source: `label: Searching for languages…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `home-mode-choice-custom` — `browser/browser/preferences/preferences.ftl` — `home-mode-choice-custom` uses three dots where this locale uses …
-    - Current: `Anpassade webbadresser...`
-    - Source: `label: Custom URLs…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `sync-syncing-across-devices-empty-state2` — `browser/browser/preferences/preferences.ftl` — `sync-syncing-across-devices-empty-state2` uses three dots where this locale uses …
-    - Current: `Du synkroniserar ingenting ... ännu. Börja synkronisera för att få all din data på alla dina enheter.`
-    - Source: `description: You aren’t syncing anything… yet. Start syncing to get all of your data on all your devices. label: Manage synced data`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `safeb-blocked-malware-page-learn-more-sumo` — `browser/browser/safebrowsing/blockedSite.ftl` — English genitive apostrophe used on the brand term
-    - Current: `{ -brand-short-name }’s skydd mot nätfiske och skadlig programvara`
-    - Source: `Learn more about { -brand-short-name }’s Phishing and Malware Protection at <a data-l10n-name='firefox_support'>support.mozilla.org</a>.`
-    - Suggest: `{ -brand-short-name }:s skydd mot nätfiske och skadlig programvara`
-    - Swedish forms the genitive of such names with ":s"; the same file uses "{ -brand-short-name }:s" in safeb-blocked-addon-page-learn-more3, and the other learn-more strings avoid the genitive entirely.
-- `synced-tabs-sidebar-title` — `browser/browser/syncedTabs.ftl` — English title-casing of the second word ("Flikar").
-    - Current: `Synkade Flikar`
-    - Source: `Synced Tabs`
-    - Suggest: `Synkade flikar`
-    - Swedish does not capitalize non-initial words; every other occurrence in the tree (menubar.ftl, sidebarMenu.ftl) writes "Synkade flikar".
-- `tou-existing-user-spotlight-body` — `browser/browser/termsofuse.ftl` — Stray ">" character after the privacy notice link.
-    - Current: `sekretessmeddelande</a> >.`
-    - Source: `We’ve introduced a <a data-l10n-name="terms-of-use">Terms of Use</a> and updated our <a data-l10n-name="privacy-notice">Privacy Notice</a>.<br><br> Please take a moment to review and accept. <a data-l10n-name="learn-mor…`
-    - Suggest: `sekretessmeddelande</a>.`
-    - The en-US has no such character; the user sees a visible " >." after the link text.
-- `open-sidebar` — `browser/browser/touchbar/touchbar.ftl` — "Sidebars" rendered as the obsolete "Sidrad" instead of the term used elsewhere in the product.
-    - Current: `Sidrad`
-    - Source: `Sidebars`
-    - Suggest: `Sidofält`
-    - The locale renders "sidebar" as "sidofält" elsewhere (e.g. onboarding-vertical-tabs-tooltip, onboarding-new-tabs-subtitle); "Sidrad" is a legacy term no longer used in the UI.
-- `corruptedContentErrorv2` — `browser/chrome/overrides/appstrings.properties` — "network protocol violation" rendered as "kränkning", inconsistent with networkProtocolError
-    - Current: `har upplevt en kränkning av nätverksprotokollet`
-    - Source: `The site at %S has experienced a network protocol violation that cannot be repaired.`
-    - Suggest: `har upplevt en överträdelse av nätverksprotokollet`
-    - networkProtocolError in the same file translates the identical phrase as "överträdelse av nätverksprotokoll"; "kränkning" means violation of a person or their rights and is wrong for a protocol.
-- `STUB_BLURB_THIRD2` — `browser/installer/nsisstrings.properties` — Uses the plural/formal address "ni" where the locale consistently addresses the user with "du".
-    - Current: `Tack för att ni skapar en bättre webb tillsammans med oss`
-    - Source: `Thanks for building a better web with us`
-    - Suggest: `Tack för att du skapar en bättre webb tillsammans med oss`
-    - Every other string in these installer files and in the sibling STUB_BLURB_THIRD2_DEVEDITION uses "du"/"dig"; "ni" breaks the established form of address.
-- `about-debugging-sidebar-runtime-item-waiting-for-browser` — `devtools/client/aboutdebugging.ftl` — `about-debugging-sidebar-runtime-item-waiting-for-browser` uses three dots where this locale uses …
-    - Current: `Väntar på webbläsare...`
-    - Source: `Waiting for browser…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `manifest-loading` — `devtools/client/application.ftl` — `manifest-loading` uses three dots where this locale uses …
-    - Current: `Laddar manifest...`
-    - Source: `Loading manifest…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `ignoreContextItem.ignoreLines` — `devtools/client/debugger.properties` — Editor lines called "linjer" here but "rad" in the adjacent singular item.
-    - Current: `Ignorera linjer`
-    - Source: `Ignore lines`
-    - Suggest: `Ignorera rader`
-    - ignoreContextItem.ignoreLine uses "rad"; "linjer" are geometric lines, so the same menu pair uses two different terms, one of them wrong.
-- `settings.autoPrettyPrint.label` — `devtools/client/debugger.properties` — "pretty printing" rendered as "snygg utskrift" (nice printout) instead of the file's own "kodformatera".
-    - Current: `Automatisk snygg utskrift`
-    - Source: `Automatic pretty printing`
-    - Suggest: `Automatisk kodformatering`
-    - sourceFooter.prettyPrint.* consistently use "kodformatera"; "utskrift" suggests printing on paper.
-- `sourceSearch.search` — `devtools/client/debugger.properties` — `sourceSearch.search` uses three dots where this locale uses …
-    - Current: `Sök...`
-    - Source: `Search sources…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `inspectorBreakpointSubmenu.label` — `devtools/client/inspector.properties` — "Break on…" rendered as "Avbryt vid…" (cancel at…), while the debugger uses "Bryt vid…".
-    - Current: `Avbryt vid…`
-    - Source: `Break on…`
-    - Suggest: `Bryt vid…`
-    - watchpoints.submenu in debugger.properties renders the same en-US string as "Bryt vid…"; "Avbryt" normally means cancel/abort.
-- `perftools-presets-web-developer-description` — `devtools/client/perftools.ftl` — "overhead" rendered as "pålägg" (topping/markup) instead of the file's "omkostnad".
-    - Current: `med lite pålägg`
-    - Source: `Recommended preset for most web app debugging, with low overhead.`
-    - Suggest: `med låg omkostnad`
-    - The other presets render "overhead" as "omkostnad"; "pålägg" does not mean processing overhead.
-- `gridtype-dual` — `devtools/shared/highlighters.ftl` — Half-translated label: "Rutnätsbehållare/Item".
-    - Current: `Rutnätsbehållare/Item`
-    - Source: `Grid Container/Item`
-    - Suggest: `Rutnätsbehållare/Rutnätsobjekt`
-    - gridtype-item is translated as "Rutnätsobjekt", so the dual label leaves the second half in English (flextype-dual has the same issue).
-- `rule.colorSwatch.tooltip` — `devtools/shared/styleinspector.properties` — Stray space before the comma in visible tooltip text.
-    - Current: `färgväljaren , skift + klicka`
-    - Source: `Click to open the color picker, Shift+click to change the color format`
-    - Suggest: `färgväljaren, skift + klicka`
-    - A space precedes the comma in text the user reads.
-- `webconsole-reverse-search-previous-button-tooltip` — `devtools/shared/webconsole.ftl` — There is no space between "träff" and the opening bracket of the shortcut.
-    - Current: `träff({ $shortcut })`
-    - Source: `Previous result ({ $shortcut })`
-    - Suggest: `träff ({ $shortcut })`
-    - The en-US has a space before the bracket, and so does the matching "Nästa träff ({ $shortcut })" string. Without it the shortcut runs into the word.
-- `uninstall.confirmation.message` — `toolkit/chrome/global/extensions.properties` — "extension" rendered "Utökningen" while the same file uses "tillägg" elsewhere.
-    - Current: `Utökningen “%S” begär att avinstalleras.`
-    - Source: `The extension “%S” is requesting to be uninstalled. What would you like to do?`
-    - Suggest: `Tillägget “%S” begär att avinstalleras.`
-    - newTabControlled.message2 and tabHideControlled.message in this very file use "Ett tillägg" for the same en-US word.
-- `context_goToLine_label` — `toolkit/chrome/global/viewSource.properties` — A text line is called "linje" here but "rad" in every other string of the same dialog.
-    - Current: `Gå till linje…`
-    - Source: `Go to Line…`
-    - Suggest: `Gå till rad…`
-    - goToLineTitle/goToLineText/outOfRangeText all use "rad"; "linje" is a geometric line, not a line of text.
-- `about-reader-loading` — `toolkit/toolkit/about/aboutReader.ftl` — `about-reader-loading` uses three dots where this locale uses …
-    - Current: `Laddar...`
-    - Source: `Loading…`
-    - The tree uses … 400 times against 16 ASCII runs.
-- `about-reader-loading` — `toolkit/toolkit/about/aboutReader.ftl` — Three periods instead of an ellipsis character
-    - Current: `Laddar...`
-    - Source: `Loading…`
-    - Suggest: `Laddar…`
-    - Every other truncation in the partition uses the ellipsis character (“Laddar…”, “Väntar…”, “Tar bort…”), matching the en-US.
-- `process-type-extension` — `toolkit/toolkit/global/processTypes.ftl` — "Extension" rendered "Utökning" where the tree uses "Tillägg".
-    - Current: `Utökning`
-    - Source: `Extension`
-    - Suggest: `Tillägg`
-    - browser-utils.ftl, extensions.ftl and extensions.properties all use "tillägg" for extension/add-on.
-- `pdfjs-document-properties-page-size-orientation-landscape` — `toolkit/toolkit/pdfviewer/viewer.ftl` — Page orientation called "landskap" instead of the term used throughout printing UI.
-    - Current: `landskap`
-    - Source: `landscape`
-    - Suggest: `liggande`
-    - printUI.ftl, printDialogs.ftl and printPreview.ftl all render landscape orientation as "Liggande"; "landskap" is the scenery sense.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -231,8 +148,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,491 |
+| Files | 352 |
+| Strings | 17,920 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -258,10 +175,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `straight-double` 308, `curly-double` 233, `curly-single` 123 | _mixed_ |
+| quotes | `straight-double` 308, `curly-double` 235, `curly-single` 123 | _mixed_ |
 | apostrophe | `typographic` 126, `straight` 43 | _mixed_ |
-| ellipsis | `char` 416 | **char** |
-| dash | `em` 69, `en` 9 | **em** |
+| ellipsis | `char` 424 | **char** |
+| dash | `em` 73, `en` 9 | **em** |
 | nbsp | `total` 9, `before-punctuation` 2, `space-before-punctuation` 7 | _mixed_ |
 
 ---
@@ -272,15 +189,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (319)
+## 3. Open findings (340)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 187 |
-| 2 | Wrong content (says something other than the English) | 110 |
-| 3 | Degraded language (grammar, spelling, terminology) | 22 |
-| 4 | Cosmetic (typography, spacing) | 0 |
+| 2 | Wrong content (says something other than the English) | 116 |
+| 3 | Degraded language (grammar, spelling, terminology) | 34 |
+| 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -610,6 +527,11 @@ _Nothing reported._
     - Source: `By choosing Anthropic Claude, you agree to the Anthropic <a data-l10n-name="link1">Consumer Terms of Service</a>, <a data-l10n-name="link2">Usage Policy</a>, and <a data-l10n-name="link3">Privacy Policy</a>.`
     - Suggest: `Genom att välja Anthropic Claude godkänner du`
     - The same brand is spelled correctly in genai-onboarding-claude-tooltip ("Anthropic Claude"); brand names must not be altered.
+- `jump-list-frequent` — `browser/browser/jumpLists.ftl` — The jump-list heading "Frequent" is translated as "recurring tabs" instead of frequently visited pages.
+    - Current: `Återkommande flikar`
+    - Source: `Frequent`
+    - Suggest: `Ofta besökta`
+    - This is the Windows jump-list "Frequent" category, which lists frequently visited pages. "Återkommande flikar" (recurring tabs) wrongly adds "tabs" and misstates what the list contains.
 - `newtab-widget-wrexhamafc-menu-view` — `browser/browser/newtab/newtab.ftl` — “View” is translated as the verb “Visa” (show), but the developer comment says it is a noun.
     - Current: `Visa`
     - Source: `View`
@@ -620,6 +542,11 @@ _Nothing reported._
     - Source: `Department`
     - Suggest: `Departement`
     - The comment marks this as the primary administrative subdivision in Nicaragua and Colombia; Swedish "Avdelning" means a department of a company or store, while the administrative unit is "departement".
+- `extension-controlling-doh-noicon` — `browser/browser/preferences/preferences.ftl` — The Swedish splits the feature name, so it means "your DNS settings over HTTPS" instead of "your DNS over HTTPS settings".
+    - Current: `styr dina DNS-inställningar över HTTPS`
+    - Source: `<strong>{ $name }</strong> controls your DNS over HTTPS settings.`
+    - Suggest: `styr dina inställningar för DNS över HTTPS`
+    - The en-US means the settings for the feature named "DNS over HTTPS". The Swedish makes "över HTTPS" describe "DNS-inställningar", which suggests the DNS settings are sent or controlled over HTTPS. The other strings keep the feature name whole as "DNS över HTTPS".
 - `set-desktop-background-filename` — `browser/browser/setDesktopBackground.ftl` — The filename "Desktop Background" is translated as "Firefox-bakgrund" (Firefox background) instead of desktop background.
     - Current: `Firefox-bakgrund`
     - Source: `Desktop Background`
@@ -655,6 +582,16 @@ _Nothing reported._
     - Source: `Ask to open app links`
     - Suggest: `Fråga om att öppna applänkar`
     - The comment says this permission controls whether the site may ask to open app links. "för att" expresses purpose, which changes the meaning. It is also inconsistent with "fråga om att öppna applänkar" in preferences.ftl.
+- `debugger-editor-copy-to-clipboard` — `devtools/client/debugger.ftl` — The action label is translated as a past participle ("Copied to clipboard") when it should be an imperative.
+    - Current: `Kopierad till urklipp`
+    - Source: `accesskey: C label: Copy to clipboard`
+    - Suggest: `Kopiera till urklipp`
+    - en-US "Copy to clipboard" is a menu action. "Kopierad" means "copied", which reads like a status message.
+- `markup-context-menu-screenshot-node` — `devtools/client/inspector.ftl` — The command 'Screenshot Node' is translated as the noun 'Skärmdumpsnod' ('screenshot node') instead of an action.
+    - Current: `Skärmdumpsnod`
+    - Source: `accesskey: r label: Screenshot Node`
+    - Suggest: `Ta skärmdump av nod`
+    - In en-US 'Screenshot' is a verb: the command takes a screenshot of the selected node. The compound 'Skärmdumpsnod' names a kind of node and doesn't say what the menu item does.
 - `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — The title reads "Parent process for the browser console" instead of "Browser Console for the parent process".
     - Current: `Överordnad process för webbläsarkonsol`
     - Source: `Parent process Browser Console`
@@ -670,11 +607,21 @@ _Nothing reported._
     - Source: `Content-Security-Policy warnings`
     - Suggest: `Content-Security-Policy`
     - The developer comment says "Content-Security-Policy" is the name of an HTTP header and should not be translated. The literal calque also hides which header the warnings are about.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role name for the HTML mark element is rendered as the verb "markera" (to highlight) instead of a noun.
+    - Current: `markera`
+    - Source: `highlight`
+    - Suggest: `markering`
+    - The developer comment says this is the role description for the HTML mark element, so screen readers announce it as a role name and it needs a noun. "markera" is the imperative or infinitive of the verb ("highlight!") and reads like an action command.
 - `dom-slow-script-dialog-title` — `dom/dom/dialogs.ftl` — "Unresponsive" is translated as "Opåverkbart", which means "unaffectable".
     - Current: `Opåverkbart skript`
     - Source: `Warning: Unresponsive script`
     - Suggest: `Skript svarar inte`
     - "Unresponsive" means the script has stopped responding. The add-on version of the same dialog correctly says "svarar inte".
+- `certificate-viewer-directory-name` — `toolkit/toolkit/about/certviewer.ftl` — X.500 directory name is translated as a file-system folder name.
+    - Current: `Mappnamn`
+    - Source: `Directory Name`
+    - Suggest: `Katalognamn`
+    - The developer comment says this is a name in an X.500 directory. In that sense the directory is a "katalog", not a "mapp" (a file-system folder).
 - `language-name-se` — `toolkit/toolkit/intl/languageNames.ftl` — "Northern Sami" rendered as the name of the whole Sami language group.
     - Current: `Samiska`
     - Source: `Northern Sami`
@@ -863,11 +810,41 @@ _Nothing reported._
     - Source: `Use a <code>label</code> attribute to label an <span>optgroup</span>. <a>Learn more</a>`
     - Suggest: `<span>optgroup</span>`
     - The element name inside the markup span is a code identifier (the shared string keeps "optgroup"); "optgrupp" is not a valid HTML element.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Compound is written as two words with a capitalized second part instead of a hyphenated compound.
+    - Current: `CSS Övergång`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `CSS-övergång`
+    - Swedish compounds with an abbreviation take a hyphen and lowercase noun: "CSS-övergång".
 - `changes-no-changes-description` — `devtools/client/changes.ftl` — "i inspektör" has no article; the common noun needs the definite form.
     - Current: `i inspektör`
     - Source: `Changes to CSS in Inspector will appear here.`
     - Suggest: `i inspektören`
     - The en-US names the Inspector tool. In lowercase Swedish a bare singular count noun after "i" is ungrammatical, so it should read "i inspektören" (or "i Inspektör" if it is treated as a proper panel name).
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The adjective comes after the noun, which is not grammatical Swedish.
+    - Current: `Hoppa till position genererad`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `Hoppa till genererad position`
+    - In Swedish an attributive adjective goes before the noun. "position genererad" is ungrammatical.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The word order is ungrammatical and "original" sits after the noun.
+    - Current: `Hoppa till position original`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `Hoppa till ursprunglig position`
+    - In Swedish an attributive adjective goes before the noun. "position original" is ungrammatical.
+- `debugger-tab-pretty-print` — `devtools/client/debugger.ftl` — The label is a string of nouns ("Source code-formatting") instead of an action.
+    - Current: `Källa kodformatering`
+    - Source: `accesskey: p label: Pretty print source`
+    - Suggest: `Kodformatera källa`
+    - en-US "Pretty print source" is an imperative menu action. "Källa kodformatering" places two nouns side by side and doesn't form a grammatical phrase.
+- `markup-context-menu-show-dom-properties` — `devtools/client/inspector.ftl` — Abbreviation compound written as two words; Swedish requires a hyphen.
+    - Current: `Visa DOM egenskaper`
+    - Source: `accesskey: O label: Show DOM Properties`
+    - Suggest: `Visa DOM-egenskaper`
+    - Swedish compounds with an abbreviation take a hyphen (cf. 'CSS-väljare', 'CSS-sökväg' in the same file); 'DOM egenskaper' is a särskrivning error.
+- `network-request-list-copy-request-data` — `devtools/client/netmonitor.ftl` — The compound "{ $method } data" is split into two words; Swedish needs a hyphenated compound.
+    - Current: `Kopiera { $method } data`
+    - Source: `accesskey: D label: Copy { $method } Data`
+    - Suggest: `Kopiera { $method }-data`
+    - In Swedish a compound made of a code word and a noun is joined with a hyphen, so "POST data" should be "POST-data". The locale does this elsewhere, for example in "URL-parametrar" and "data-URI".
 - `screenshotFileManual` — `devtools/shared/screenshot.properties` — The literal parameter value "True" was translated to "Sant".
     - Current: `Sant om skärmdumpen ska spara filen`
     - Source: `True if the screenshot should save the file even when other options are enabled (eg. clipboard).`
@@ -928,6 +905,16 @@ _Nothing reported._
     - Source: `Loading script from file: URI (“%1$S”) was blocked because its MIME type (“%2$S”) is not a valid JavaScript MIME type.`
     - Suggest: `Laddar skript från file: URI`
     - The developer comment says do not translate "file: URI"; “fil:” is not a valid scheme.
+- `a11y-role-section-footer` — `dom/dom/accessible.ftl` — "sidfot sektion" puts two nouns side by side without forming a compound or linking them, which is ungrammatical in Swedish.
+    - Current: `sidfot sektion`
+    - Source: `section footer`
+    - Suggest: `sektionssidfot`
+    - The en-US "section footer" means a section's footer. In Swedish that needs a compound ("sektionssidfot") or a linking word ("sidfot för sektion"). Two separate nouns side by side is not grammatical.
+- `a11y-role-section-header` — `dom/dom/accessible.ftl` — "sidhuvud sektion" puts two nouns side by side without forming a compound or linking them, which is ungrammatical in Swedish.
+    - Current: `sidhuvud sektion`
+    - Source: `section header`
+    - Suggest: `sektionssidhuvud`
+    - The en-US "section header" means a section's header. In Swedish that needs a compound ("sektionssidhuvud") or a linking word ("sidhuvud för sektion"). Two separate nouns side by side is not grammatical.
 - `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — The phrase "tills det nästa omladdning" is ungrammatical.
     - Current: `tills det nästa omladdning`
     - Source: `Prevent the extension script from running on this page until it next reloads`
@@ -948,47 +935,7 @@ _Nothing reported._
     - Source: `The start URL is outside the scope, so the scope is invalid.`
     - Suggest: `Start-URL:en`
     - In Swedish this compound is written as one word, joined with a hyphen before the abbreviation: "start-URL".
-- `dom-manifest-start-url-should-be-same-origin` — `dom/dom/manifest.ftl` — Compound written as two words ("Start URL:en").
-    - Current: `Start URL:en`
-    - Source: `The start URL must be same origin as document.`
-    - Suggest: `Start-URL:en`
-    - In Swedish this compound is written as one word, joined with a hyphen before the abbreviation: "start-URL".
-- `SSL_ERROR_MISSING_EXTENDED_MASTER_SECRET` — `security/manager/chrome/pipnss/nsserrors.properties` — Technical identifier mangled: extended_master_secre.
-    - Current: `extended_master_secre utökning`
-    - Source: `The peer tried to resume without a correct extended_master_secret extension.`
-    - Suggest: `extended_master_secret-utökning`
-    - The TLS extension name is an identifier and must be spelled exactly, as it is in the neighbouring SSL_ERROR_UNEXPECTED_EXTENDED_MASTER_SECRET.
-- `addon-badge-line4` — `toolkit/toolkit/about/aboutAddons.ftl` — Hard-coded vendor name expanded to “Mozilla Firefox”
-    - Current: `Officiellt tillägg byggt av Mozilla Firefox.`
-    - Source: `title: Official extension built by Mozilla. Meets security and performance standards`
-    - Suggest: `Officiellt tillägg byggt av Mozilla.`
-    - The en-US hard-codes only “Mozilla” with the comment explaining the extensions are built by Mozilla; adding “Firefox” attributes the build to a different entity than the source states.
-- `about-glean-label-for-ping-names` — `toolkit/toolkit/about/aboutGlean.ftl` — Code identifier `event` changed to `events` and “metrics” dropped
-    - Current: `Annars är standardvärdena för <code>events</code>`
-    - Source: `Select from the preceding list the ping your instrumentation is in. If it’s in a <a data-l10n-name="custom-ping-link">custom ping</a>, choose that one. Otherwise, the default for <code>event</code> metrics is the <code>…`
-    - Suggest: `Annars är standardvärdet för <code>event</code>-mätvärden`
-    - The en-US distinguishes `event` metrics (the metric type) from the `events` ping; the comment marks <code> content as untranslatable. The Swedish names the wrong identifier and loses “metrics”.
-- `glean-debug-ping-viewer-brand-name` — `toolkit/toolkit/about/aboutGlean.ftl` — Tool name partly translated as an imperative verb
-    - Current: `{ -glean-brand-name } Felsök Ping Viewer`
-    - Source: `{ -glean-brand-name } Debug Ping Viewer`
-    - Suggest: `{ -glean-brand-name } Debug Ping Viewer`
-    - “Glean Debug Ping Viewer” is the name of the external tool the link points to; translating only “Debug” to the imperative “Felsök” yields a half-translated product name.
-- `about-webauthn-auth-info-true` — `toolkit/toolkit/about/aboutWebauthn.ftl` — Boolean value translated despite do-not-translate comment
-    - Current: `Sant`
-    - Source: `True`
-    - Suggest: `True`
-    - The developer comment says “True should not be translated”; the parallel option fields (about-webauthn-auth-option-true/false) correctly keep “True”/“False”. The same applies to about-webauthn-auth-info-false (“Falskt”).
-- `url-classifier-content-classifier-col-important` — `toolkit/toolkit/about/url-classifier.ftl` — Syntax keyword “Important” translated despite do-not-translate comment
-    - Current: `Viktigt`
-    - Source: `Important`
-    - Suggest: `Important`
-    - The developer comment states “‘Important’ should not be translated as it refers to technical syntax” (the filter-list `important` option).
-- `-mdn-brand-name` — `toolkit/toolkit/branding/brandings.ftl` — The brand "MDN Web Docs" is partly translated.
-    - Current: `MDN webbdokument`
-    - Source: `MDN Web Docs`
-    - Suggest: `MDN Web Docs`
-    - The file header states these feature names must be treated as brands and neither transliterated nor translated; sibling entries keep their English names.
-- _…and 3 more; see `state/` for the full list._
+- _…and 13 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1177,6 +1124,16 @@ _Nothing reported._
     - Source: `{$nodeCount ->} [one] Checking { $nodeCount } node [other] Checking { $nodeCount } nodes`
     - Suggest: `[one] Kontrollerar { $nodeCount } nod`
     - The plural variant correctly reads "Kontrollerar" (is checking); the singular reads as a command.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — "CSS Animation" is left in English, unlike the sibling string "Skriptanimation".
+    - Current: `CSS Animation`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `CSS-animation`
+    - The sibling string "Script Animation" is translated as "Skriptanimation". Leaving "CSS Animation" in English is inconsistent and not correct Swedish.
+- `debugger-editor-unignore-lines` — `devtools/client/debugger.ftl` — Lines of code are called "linjer" here, while the matching Ignore string uses the correct "rader".
+    - Current: `Ignorera inte linjer`
+    - Source: `accesskey: n label: Unignore lines`
+    - Suggest: `Ignorera inte rader`
+    - The paired string debugger-editor-ignore-lines uses "rader". "Linjer" means geometric lines, not lines of text or code.
 - `editor.continueToHere.label` — `devtools/client/debugger.properties` — Ungrammatical "Fortsätt till hit".
     - Current: `Fortsätt till hit`
     - Source: `Continue to here`
@@ -1282,17 +1239,7 @@ _Nothing reported._
     - Source: `Rewriting old-style YouTube Flash embed (%S) to iframe embed (%S). Params were unsupported by iframe embeds and converted. Please update page to use iframe instead of embed/object, if possible.`
     - Suggest: `Parametrar stöds inte av iframe-inbäddning`
     - Simple misspelling of the negation.
-- `PEBadSelectorKeyframeRuleIgnored` — `dom/chrome/layout/css.properties` — Redundant “pga. av”.
-    - Current: `ignorerades pga. av ogiltig selektor`
-    - Source: `Keyframe rule ignored due to bad selector.`
-    - Suggest: `ignorerades pga. ogiltig selektor`
-    - “pga.” already contains “av”; the sibling PEBadSelectorRSIgnored is correct.
-- `errEndTagSeenWithoutDoctype` — `dom/chrome/layout/htmlparser.properties` — Typo “föregåenden”.
-    - Current: `utan föregåenden doctype`
-    - Source: `End tag seen without seeing a doctype first. Expected “<!DOCTYPE html>”.`
-    - Suggest: `utan föregående doctype`
-    - The parallel errStartTagWithoutDoctype spells it “föregående”.
-- _…and 46 more; see `state/` for the full list._
+- _…and 48 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
@@ -1301,6 +1248,21 @@ _Nothing reported._
     - Source: `label: {$tabCount ->} [1] Send to device [other] Send { $tabCount } tabs to device`
     - Suggest: `Skicka { $tabCount } flikar till enhet`
     - The singular variant and the parallel fxa-menu-send-to-mobile variants all start with a capital "S"; this label would display lowercase in the menu.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
+    - Current: `{ $name } - CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — CSS`
+    - en-US uses an em dash; sv-SE convention is em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
+    - Current: `{ $name } - CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — CSS`
+    - en-US uses an em dash; sv-SE convention is em dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
+    - Current: `{ $name } - Skriptanimation`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Skriptanimation`
+    - en-US uses an em dash; sv-SE convention is em dash.
 - `collapseSources` — `devtools/client/debugger.properties` — The Sources pane is called "resurs" here but "Källor" everywhere else in the debugger.
     - Current: `Fäll ihop resurs och konturpanel`
     - Source: `Collapse Sources and Outline panes`

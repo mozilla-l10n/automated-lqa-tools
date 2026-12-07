@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 17,491 |
+| **Strings reviewed this run** | 466 of 17,920 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,226 @@ Also for ko: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (27)
 
-_No new findings._
+- `profiler-popup-presets-benchmark-description` — `browser/browser/appmenu.ftl` — The benchmark name "Speedometer" is translated as the ordinary word "속도계" (a speedometer gauge).
+    - Current: `속도계와 같은 벤치마크`
+    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
+    - Suggest: `Speedometer와 같은 벤치마크`
+    - Speedometer is the proper name of a specific browser benchmark. Translating it as "속도계" turns it into a generic noun, so readers can't recognise the benchmark the preset is for.
+- `newtab-privacy-message-daily-cap2` — `browser/browser/newtab/newtab.ftl` — The connective ending -ㄹ수록 is wrongly written with a space, as "적을 수록".
+    - Current: `적을 수록`
+    - Source: `Fewer trackers means more privacy.`
+    - Suggest: `적을수록`
+    - -ㄹ수록 is a single connective ending, so standard Korean spelling writes it attached to the verb stem (적을수록). It is not a separate word, so the space is a spelling error.
+- `a11y-action-check` — `dom/dom/accessible.ftl` — 'Check' (tick a checkbox) is rendered as '확인' (confirm/verify).
+    - Current: `확인`
+    - Source: `Check`
+    - Suggest: `체크`
+    - This is an accessibility action for checking a checkbox. '확인' means confirm/verify, so a screen reader user hears the wrong action.
+- `a11y-action-uncheck` — `dom/dom/accessible.ftl` — 'Uncheck' is rendered as '확인 안 함' (do not confirm) instead of a checkbox-clearing action.
+    - Current: `확인 안 함`
+    - Source: `Uncheck`
+    - Suggest: `체크 해제`
+    - The action clears a checkbox. '확인 안 함' means 'do not confirm', which is the wrong sense of the word and not an action.
+- `a11y-role-search-text-field` — `dom/dom/accessible.ftl` — The role 'search text field' is rendered as the verb phrase 'search the text field'.
+    - Current: `텍스트 필드 검색`
+    - Source: `search text field`
+    - Suggest: `검색 텍스트 필드`
+    - This is the role description for an input of type=search, so it should be a text field used for searching. '텍스트 필드 검색' means searching a text field.
+- `a11y-landmark-navigation` — `dom/dom/accessible.ftl` — Non-standard loanword spelling '네비게이션'.
+    - Current: `네비게이션`
+    - Source: `navigation`
+    - Suggest: `내비게이션`
+    - The standard Korean spelling for 'navigation' under the loanword rules is '내비게이션'.
+- `a11y-role-heading` — `dom/dom/accessible.ftl` — Misspelling: standard Korean orthography is 머리말, not 머릿말.
+    - Current: `머릿말`
+    - Source: `heading`
+    - Suggest: `머리말`
+    - Under the standard Korean spelling rules the word is written 머리말 without the medial ㅅ, because 말 does not trigger reinforcement here.
+- `CompositorAnimationWarningMaybeAnchorOrAncestorOf` — `dom/chrome/layout/layout_errors.properties` — The translation is garbled: it repeats 애니메이션 and attaches 'ancestors' to the animations instead of the anchor.
+    - Current: `잠재적인 앵커 및 그 상위 애니메이션의 애니메이션은`
+    - Source: `Animations of a potential anchor and their ancestors cannot be run on the compositor`
+    - Suggest: `잠재적인 앵커 및 그 상위 요소의 애니메이션은`
+    - The en-US means animations of a potential anchor and of its ancestor elements. The Korean says 'animations of the potential anchor and its ancestor animations', which duplicates the noun and does not make sense.
+- `about-networking-ssl-tokens-cert-subject` — `toolkit/toolkit/about/aboutNetworking.ftl` — Certificate 'Subject' is rendered as 제목 (title) instead of the certificate term 주체.
+    - Current: `제목`
+    - Source: `Subject`
+    - Suggest: `주체`
+    - In a certificate context, Subject is the entity the certificate identifies, and it sits next to Issuer (발급자). Korean certificate UIs, including Firefox's certificate viewer, use 주체. 제목 means a title or heading.
+- `about-networking-ssl-tokens-protocol-not-decoded` — `toolkit/toolkit/about/aboutNetworking.ftl` — 'Not decoded' is rendered as 'not decrypted' (복호화).
+    - Current: `복호화되지 않음`
+    - Source: `Not decoded`
+    - Suggest: `디코딩되지 않음`
+    - The developer comment says the stored data couldn't be decoded, which is about parsing, not encryption. 복호화 means decryption.
+- `certificate-viewer-title` — `toolkit/toolkit/about/certviewer.ftl` — "Title" is translated as a document title (제목) instead of a person's job title.
+    - Current: `제목`
+    - Source: `Title`
+    - Suggest: `직함`
+    - The developer comment says this is a person's title within their organisation (e.g. "Manager"). 제목 means the title of a document or work; the job-title sense is 직함.
+- `about-networking-ssl-tokens-summary-compression-saved` — `toolkit/toolkit/about/aboutNetworking.ftl` — "saved" (space saved by compression) is rendered as 저장됨, meaning "stored".
+    - Current: `{ $saved }% 저장됨`
+    - Source: `{ $saved }% saved`
+    - Suggest: `{ $saved }% 절약됨`
+    - The comment says $saved is the percentage of space saved by compression. 저장됨 means stored or persisted; the right word for space saved is 절약됨.
+- `keyboard-key-up` — `toolkit/toolkit/global/keys.ftl` — "위측" is a non-standard form; the standard word is "위쪽".
+    - Current: `위측 화살표`
+    - Source: `Up Arrow`
+    - Suggest: `위쪽 화살표`
+    - "Up Arrow" is normally "위쪽 화살표". The "-측" form is unidiomatic and doesn't match the sibling strings "왼쪽/오른쪽 화살표".
+- `keyboard-key-down` — `toolkit/toolkit/global/keys.ftl` — "아래측" is a non-standard form; the standard word is "아래쪽".
+    - Current: `아래측 화살표`
+    - Source: `Down Arrow`
+    - Suggest: `아래쪽 화살표`
+    - "Down Arrow" is normally "아래쪽 화살표". The "-측" form is unidiomatic and doesn't match the sibling strings "왼쪽/오른쪽 화살표".
+- `animation-inspector-tooltip-iteration-start` — `devtools/client/animation-inspector.ftl` — "초" is added after $time, which already includes its unit or is the infinity string.
+    - Current: `({ $time }초)`
+    - Source: `Iteration start: { $iterationStart } ({ $time })`
+    - Suggest: `({ $time })`
+    - The developer comment says $time is already formatted with animation-inspector-time-seconds (e.g. 0.5s) or is animation-inspector-infinity. Adding "초" doubles the unit or attaches it to infinity.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and locale convention use an em dash.
+    - Current: `{ $name } - CSS 애니메이션`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — CSS 애니메이션`
+    - The source uses an em dash, and the locale convention is the em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and locale convention use an em dash.
+    - Current: `{ $name } - CSS 트랜지션`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — CSS 트랜지션`
+    - The source uses an em dash, and the locale convention is the em dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and locale convention use an em dash.
+    - Current: `{ $name } - 스크립트 애니메이션`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — 스크립트 애니메이션`
+    - The source uses an em dash, and the locale convention is the em dash.
+- `debugger-editor-continue-to-here` — `devtools/client/debugger.ftl` — "Continue to here" is translated as "continue from here" (여기부터) instead of "continue up to here" (여기까지).
+    - Current: `여기부터 계속`
+    - Source: `accesskey: H label: Continue to here`
+    - Suggest: `여기까지 계속`
+    - The developer comment says the command resumes execution until it reaches the line. 부터 means "from", which gets the direction wrong. 까지 ("up to / until") gives the intended meaning.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The word for "generated" is misspelled as "성성됨", which is not a Korean word.
+    - Current: `성성됨 위치로 이동`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `생성된 위치로 이동`
+    - The en-US says "Jump to generated location". The Korean word for "generated" is "생성된". "성성됨" is a typo.
+- `network-request-list-copy-all-as-har` — `devtools/client/netmonitor.ftl` — "All" is dropped, so the label no longer says that all requests are copied.
+    - Current: `HAR로 복사`
+    - Source: `accesskey: o label: Copy All as HAR`
+    - Suggest: `모두 HAR로 복사`
+    - The en-US "Copy All as HAR" copies every request. The Korean only says "Copy as HAR", which does not match the source.
+- `network-request-list-save-all-as-har` — `devtools/client/netmonitor.ftl` — "All" is dropped, so this label is identical to the one for network-request-list-save-as-har.
+    - Current: `HAR로 저장`
+    - Source: `accesskey: H label: Save All as HAR`
+    - Suggest: `모두 HAR로 저장`
+    - "Save All as HAR" and "Save as HAR" are different actions. Both are now rendered as "HAR로 저장", so users cannot tell them apart.
+- `network-request-list-save-response-as` — `devtools/client/netmonitor.ftl` — "Response" is translated as 답변 (answer) here, while the neighbouring strings use 응답.
+    - Current: `다른 이름으로 답변 저장`
+    - Source: `accesskey: v label: Save Response As`
+    - Suggest: `다른 이름으로 응답 저장`
+    - An HTTP response is 응답, as in "응답 복사" and "응답 헤더 복사" in this same menu. 답변 means a reply to a question and is the wrong term here.
+- `markup-context-menu-paste-as-first-child` — `devtools/client/inspector.ftl` — Spacing error: 첫번째 should be written 첫 번째.
+    - Current: `첫번째 자식으로`
+    - Source: `accesskey: F label: As First Child`
+    - Suggest: `첫 번째 자식으로`
+    - Standard Korean spelling puts a space between the determiner 첫 and the counter 번째.
+- `perftools-presets-benchmark-description` — `devtools/client/perftools.ftl` — The benchmark name "Speedometer" was translated literally as "속도계".
+    - Current: `속도계와 같은 벤치마크`
+    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
+    - Suggest: `Speedometer와 같은 벤치마크`
+    - Speedometer is the name of a browser benchmark and should be kept as is. As 속도계 (a car's speedometer), readers can't recognise or look up the benchmark.
+- `perftools-presets-benchmark-description` — `devtools/client/perftools.ftl` — "with low overhead" describes Firefox's performance instead of the preset.
+    - Current: `오버헤드가 낮은 { -brand-shorter-name } 성능을 조사하기 위한 프리셋입니다.`
+    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
+    - Suggest: `{ -brand-shorter-name } 성능을 낮은 오버헤드로 조사하기 위한 프리셋입니다.`
+    - In the source, low overhead is a property of the preset, meaning profiling has little impact. The Korean says the browser's performance has low overhead, which is a different meaning.
+- `about-webrtc-raw-local-candidate` — `toolkit/toolkit/about/aboutWebrtc.ftl` — The ICE "candidate" was translated as 후보자, which means a person who is a candidate.
+    - Current: `원시 로컬 후보자`
+    - Source: `Raw Local Candidate`
+    - Suggest: `원시 로컬 후보`
+    - In WebRTC an ICE candidate is a network address candidate, not a person. 후보자 is used for people such as election candidates, so 후보 is the right term.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (17)
 
-_Nothing was fixed._
+- `ai-window-delete-all-memories-message` — `browser/browser/aiFeatures.ftl` — `ai-window-delete-all-memories-message` uses three dots where this locale uses …
+    - Current: `기존에 저장된 기억이 모두 삭제됩니다. 새로운 기억이 생성되는 것을 원치 않으시면 { -smart-window-brand-name } 설정에서 '...에서 학습' 옵션을 끄세요.`
+    - Source: `Existing memories will be deleted. If you don’t want any new memories created, uncheck the options to “Learn from…” in { -smart-window-brand-name } settings.`
+    - The tree uses … 406 times against 5 ASCII runs.
+- `aiwindow-input-cta-menu-label-search-with` — `browser/browser/aiWindow.ftl` — `aiwindow-input-cta-menu-label-search-with` uses three dots where this locale uses …
+    - Current: `다음으로 검색...`
+    - Source: `Search with…`
+    - The tree uses … 406 times against 5 ASCII runs.
+- `smartbar-placeholder-hint-1` — `browser/browser/aiWindow.ftl` — `smartbar-placeholder-hint-1` uses three dots where this locale uses …
+    - Current: `@로 최근 탭 지정...`
+    - Source: `Use @ to mention recent tabs…`
+    - The tree uses … 406 times against 5 ASCII runs.
+- `crashed-subframe-title` — `browser/browser/contentCrash.ftl` — A space is missing between the two sentences.
+    - Current: `손상되었습니다.{ -brand-product-name }`
+    - Source: `title: Part of this page crashed. To let { -brand-product-name } know about this issue and get it fixed faster, please submit a report.`
+    - Suggest: `손상되었습니다. { -brand-product-name }`
+    - The visible tooltip text runs the sentences together. The comment says it should match crashed-subframe-message, which has the space.
+- `sidebar-button-callout-vertical-tabs` — `browser/browser/featureCallout.ftl` — A stray space separates the noun from its object particle.
+    - Current: `사이드바 버튼 을`
+    - Source: `To show your tabs, select the sidebar button in the toolbar.`
+    - Suggest: `사이드바 버튼을`
+    - Korean particles attach directly to the noun. '버튼 을' is a visible spacing error.
+- `genai-input-ask-provider` — `browser/browser/genai.ftl` — `genai-input-ask-provider` uses three dots where this locale uses …
+    - Current: `{ $provider }에게 물어보기...`
+    - Source: `placeholder: Ask { $provider }…`
+    - The tree uses … 406 times against 5 ASCII runs.
+- `more-from-moz-firefox-relay-button` — `browser/browser/preferences/moreFromMozilla.ftl` — The space between the brand name and 받기 is missing.
+    - Current: `{ -relay-brand-short-name }받기`
+    - Source: `Get { -relay-brand-short-name }`
+    - Suggest: `{ -relay-brand-short-name } 받기`
+    - Every other 'Get <brand>' label in the same file puts a space before 받기 ({ -monitor-brand-short-name } 받기, { -thunderbird-brand-short-name } 받기, { -relay-brand-short-name } 받기 in the box-link). Without the space, the brand name and the verb run together on screen.
+- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` quotes “중단...” but the string it names, `watchpoints.submenu`, reads “중단…”
+    - Current: `검사기에서 요소를 마우스 오른쪽 버튼으로 누르고 "중단..."을 선택하여 중단점 추가`
+    - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
+    - Suggest: `중단…`
+    - In the source this string quotes “Break on…”, which is exactly the value of `watchpoints.submenu` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` uses three dots where this locale uses …
+    - Current: `검사기에서 요소를 마우스 오른쪽 버튼으로 누르고 "중단..."을 선택하여 중단점 추가`
+    - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
+    - The tree uses … 406 times against 5 ASCII runs.
+- `UseOfCaptureEventsWarning` — `dom/chrome/dom/dom.properties` — The space between the method name and 메소드 is missing.
+    - Current: `addEventListener()메소드`
+    - Source: `Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener`
+    - Suggest: `addEventListener() 메소드`
+    - The identifier and the following Korean noun are separate words and need a space between them.
+- `UseOfReleaseEventsWarning` — `dom/chrome/dom/dom.properties` — The space between the method name and 메소드 is missing.
+    - Current: `removeEventListener()메소드`
+    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/removeEventListener`
+    - Suggest: `removeEventListener() 메소드`
+    - The identifier and the following Korean noun are separate words and need a space between them.
+- `dom-deprecated-capture-events` — `dom/dom/deprecations.ftl` — There is no space between the method name and "메소드".
+    - Current: `addEventListener()메소드`
+    - Source: `Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help { $url }`
+    - Suggest: `addEventListener() 메소드`
+    - The words run together in visible text, so a space is needed.
+- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — There is no space between the method name and "메소드".
+    - Current: `removeEventListener()메소드`
+    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
+    - Suggest: `removeEventListener() 메소드`
+    - The words run together in visible text, so a space is needed.
+- `shortcuts-remove-button` — `toolkit/toolkit/about/aboutAddons.ftl` — 'Shortcut' is rendered as 바로 가기 here but as 단축키 in every other string in the shortcut-management UI.
+    - Current: `바로 가기 제거`
+    - Source: `aria-label: Remove shortcut`
+    - Suggest: `단축키 제거`
+    - The same surface uses 단축키 for keyboard shortcuts, for example '단축키 입력' and '중복 단축키'. 바로 가기 usually means a link or file shortcut.
+- `about-glean-ping-list-optgroup-built-in` — `toolkit/toolkit/about/aboutGlean.ftl` — 'Pings' is left in English here, but the rest of the page, including the sibling optgroup, translates it as 핑.
+    - Current: `내장 Ping`
+    - Source: `label: Built-in Pings`
+    - Suggest: `내장 핑`
+    - The sibling label is '사용자 지정 핑', and the whole file uses 핑.
+- `can-sandbox-content` — `toolkit/toolkit/about/aboutSupport.ftl` — 'Content' is spelled 콘텐트 here, while the rest of the file uses 콘텐츠.
+    - Current: `콘텐트 프로세스 샌드박싱`
+    - Source: `Content Process Sandboxing`
+    - Suggest: `콘텐츠 프로세스 샌드박싱`
+    - The neighbouring strings content-sandbox-level and content-win32k-lockdown-state use 콘텐츠.
+- `about-webrtc-raw-local-candidate` — `toolkit/toolkit/about/aboutWebrtc.ftl` — 'Local' is rendered as 지역 here but as 로컬 everywhere else on the page.
+    - Current: `원시 지역 후보자`
+    - Source: `Raw Local Candidate`
+    - Suggest: `원시 로컬 후보자`
+    - about-webrtc-local-candidate uses '로컬 후보자', and Local SDP is '로컬 SDP'. 지역 means 'regional'.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -44,8 +257,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,491 |
+| Files | 352 |
+| Strings | 17,920 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -55,11 +268,11 @@ _Nothing retired._
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 4 |
-| Text quoting a UI label that no longer matches | 2 |
+| Text quoting a UI label that no longer matches | 1 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | _skipped for this locale_ |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 5 |
+| Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
@@ -71,10 +284,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 418, `straight-double` 208, `curly-single` 89 | _mixed_ |
-| apostrophe | `typographic` 89, `straight` 92 | _mixed_ |
-| ellipsis | `char` 406, `ascii` 5 | **char** |
-| dash | `em` 44, `en` 1 | **em** |
+| quotes | `curly-double` 422, `straight-double` 208, `curly-single` 91 | _mixed_ |
+| apostrophe | `typographic` 91, `straight` 92 | _mixed_ |
+| ellipsis | `char` 418 | **char** |
+| dash | `em` 48, `en` 1 | **em** |
 | nbsp | `space-before-punctuation` 5 | **space-before-punctuation** |
 
 ---
@@ -85,15 +298,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (324)
+## 3. Open findings (334)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 157 |
-| 2 | Wrong content (says something other than the English) | 140 |
-| 3 | Degraded language (grammar, spelling, terminology) | 14 |
-| 4 | Cosmetic (typography, spacing) | 13 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 150 |
+| 2 | Wrong content (says something other than the English) | 154 |
+| 3 | Degraded language (grammar, spelling, terminology) | 23 |
+| 4 | Cosmetic (typography, spacing) | 7 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -310,6 +523,11 @@ _Nothing reported._
     - Source: `This wizard will guide you through the uninstallation of $BrandFullNameDA.  Before starting the uninstallation, make sure $BrandFullNameDA is not running.  $_CLICK`
     - Suggest: `$BrandFullNameDA가 실행 중이 아닌지 먼저 확인하세요`
     - en-US: 'make sure $BrandFullNameDA is not running'. The Korean drops 'not', so the instruction is the opposite of what is needed before uninstalling.
+- `animation-inspector-tooltip-iteration-start` — `devtools/client/animation-inspector.ftl` — "초" is added after $time, which already includes its unit or is the infinity string.
+    - Current: `({ $time }초)`
+    - Source: `Iteration start: { $iterationStart } ({ $time })`
+    - Suggest: `({ $time })`
+    - The developer comment says $time is already formatted with animation-inspector-time-seconds (e.g. 0.5s) or is animation-inspector-infinity. Adding "초" doubles the unit or attaches it to infinity.
 - `pauseOnCaughtExceptionsItem` — `devtools/client/debugger.properties` — 'Pause on caught exceptions' loses 'caught' and reads as 'pause when an exception occurs'
     - Current: `예외 발생시 일시중지`
     - Source: `Pause on caught exceptions`
@@ -390,15 +608,15 @@ _Nothing reported._
     - Source: `Request for pointer lock was denied because the document is not visible.`
     - Suggest: `문서가 보이지 않아서`
     - en-US: 'because the document is not visible.'
-- `PointerLockDeniedMovedDocument` — `dom/chrome/dom/dom.properties` — Says the element moved the document, instead of the element moving to another document
-    - Current: `요청한 요소가 문서를 이동시켜서`
-    - Source: `Request for pointer lock was denied because the requesting element has moved document.`
-    - Suggest: `요청한 요소가 다른 문서로 이동해서`
-    - en-US: 'the requesting element has moved document.'
-- _…and 107 more; see `state/` for the full list._
+- _…and 108 more; see `state/` for the full list._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `profiler-popup-presets-benchmark-description` — `browser/browser/appmenu.ftl` — The benchmark name "Speedometer" is translated as the ordinary word "속도계" (a speedometer gauge).
+    - Current: `속도계와 같은 벤치마크`
+    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
+    - Suggest: `Speedometer와 같은 벤치마크`
+    - Speedometer is the proper name of a specific browser benchmark. Translating it as "속도계" turns it into a generic noun, so readers can't recognise the benchmark the preset is for.
 - `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — "Final" is a game status that means the game is over, but it was translated as 결승, which means a championship final match.
     - Current: `결승`
     - Source: `Final`
@@ -439,6 +657,31 @@ _Nothing reported._
     - Source: `This wizard will guide you through the uninstallation of { $BrandFullNameDA }.  Before starting the uninstallation, make sure { $BrandFullNameDA } is not running.  { $ClickInstructions }`
     - Suggest: `{ $BrandFullNameDA }가 실행되고 있지 않은지 확인하세요`
     - en-US says "make sure { $BrandFullNameDA } is not running". The Korean leaves out the "not", so the instruction no longer tells the user to close the app before uninstalling.
+- `debugger-editor-continue-to-here` — `devtools/client/debugger.ftl` — "Continue to here" is translated as "continue from here" (여기부터) instead of "continue up to here" (여기까지).
+    - Current: `여기부터 계속`
+    - Source: `accesskey: H label: Continue to here`
+    - Suggest: `여기까지 계속`
+    - The developer comment says the command resumes execution until it reaches the line. 부터 means "from", which gets the direction wrong. 까지 ("up to / until") gives the intended meaning.
+- `network-request-list-copy-all-as-har` — `devtools/client/netmonitor.ftl` — "All" is dropped, so the label no longer says that all requests are copied.
+    - Current: `HAR로 복사`
+    - Source: `accesskey: o label: Copy All as HAR`
+    - Suggest: `모두 HAR로 복사`
+    - The en-US "Copy All as HAR" copies every request. The Korean only says "Copy as HAR", which does not match the source.
+- `network-request-list-save-all-as-har` — `devtools/client/netmonitor.ftl` — "All" is dropped, so this label is identical to the one for network-request-list-save-as-har.
+    - Current: `HAR로 저장`
+    - Source: `accesskey: H label: Save All as HAR`
+    - Suggest: `모두 HAR로 저장`
+    - "Save All as HAR" and "Save as HAR" are different actions. Both are now rendered as "HAR로 저장", so users cannot tell them apart.
+- `perftools-presets-benchmark-description` — `devtools/client/perftools.ftl` — The benchmark name "Speedometer" was translated literally as "속도계".
+    - Current: `속도계와 같은 벤치마크`
+    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
+    - Suggest: `Speedometer와 같은 벤치마크`
+    - Speedometer is the name of a browser benchmark and should be kept as is. As 속도계 (a car's speedometer), readers can't recognise or look up the benchmark.
+- `perftools-presets-benchmark-description` — `devtools/client/perftools.ftl` — "with low overhead" describes Firefox's performance instead of the preset.
+    - Current: `오버헤드가 낮은 { -brand-shorter-name } 성능을 조사하기 위한 프리셋입니다.`
+    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
+    - Suggest: `{ -brand-shorter-name } 성능을 낮은 오버헤드로 조사하기 위한 프리셋입니다.`
+    - In the source, low overhead is a property of the preset, meaning profiling has little impact. The Korean says the browser's performance has low overhead, which is a different meaning.
 - `webconsole-css-warning-elements` — `devtools/shared/webconsole.ftl` — The Korean label has scrambled word order and reads as "element-matching selector" instead of "elements that match the selector".
     - Current: `요소 일치 선택자:`
     - Source: `Elements matching selector: { $selector }`
@@ -474,11 +717,31 @@ _Nothing reported._
     - Source: `Invalid character in processing instruction target. Treating the processing instruction as a comment.`
     - Suggest: `처리 명령어를 주석으로 취급합니다.`
     - 'Processing instruction' is an XML technical term, rendered '처리 명령어' elsewhere. '처리중인 명령어' means 'the instruction being processed', and 중 should be spaced.
+- `CompositorAnimationWarningMaybeAnchorOrAncestorOf` — `dom/chrome/layout/layout_errors.properties` — The translation is garbled: it repeats 애니메이션 and attaches 'ancestors' to the animations instead of the anchor.
+    - Current: `잠재적인 앵커 및 그 상위 애니메이션의 애니메이션은`
+    - Source: `Animations of a potential anchor and their ancestors cannot be run on the compositor`
+    - Suggest: `잠재적인 앵커 및 그 상위 요소의 애니메이션은`
+    - The en-US means animations of a potential anchor and of its ancestor elements. The Korean says 'animations of the potential anchor and its ancestor animations', which duplicates the noun and does not make sense.
 - `ConnectionAllowlistReportOnlyRedirectBlocked` — `dom/chrome/security/security.properties` — The conditional "would block" of a report-only policy is translated as a plain statement that the redirect is blocked.
     - Current: `페이지 설정에서 %1$S의 리디렉션을 차단합니다.`
     - Source: `Connection-Allowlist: (Report-Only policy) The page’s settings would block a redirect of %1$S.`
     - Suggest: `페이지 설정에서 %1$S의 리디렉션을 차단했을 것입니다.`
     - Under a Report-Only policy nothing is actually blocked. The source says the settings 'would block' the redirect. The Korean says they block it, which misleads developers reading the console.
+- `a11y-action-check` — `dom/dom/accessible.ftl` — 'Check' (tick a checkbox) is rendered as '확인' (confirm/verify).
+    - Current: `확인`
+    - Source: `Check`
+    - Suggest: `체크`
+    - This is an accessibility action for checking a checkbox. '확인' means confirm/verify, so a screen reader user hears the wrong action.
+- `a11y-action-uncheck` — `dom/dom/accessible.ftl` — 'Uncheck' is rendered as '확인 안 함' (do not confirm) instead of a checkbox-clearing action.
+    - Current: `확인 안 함`
+    - Source: `Uncheck`
+    - Suggest: `체크 해제`
+    - The action clears a checkbox. '확인 안 함' means 'do not confirm', which is the wrong sense of the word and not an action.
+- `a11y-role-search-text-field` — `dom/dom/accessible.ftl` — The role 'search text field' is rendered as the verb phrase 'search the text field'.
+    - Current: `텍스트 필드 검색`
+    - Source: `search text field`
+    - Suggest: `검색 텍스트 필드`
+    - This is the role description for an input of type=search, so it should be a text field used for searching. '텍스트 필드 검색' means searching a text field.
 - `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The translation says the script runs on the extension's page, not that the extension's script runs on this page.
     - Current: `“{ $extensionName }” 확장 기능의 페이지에서 작동 중인 스크립트가`
     - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
@@ -519,6 +782,31 @@ _Nothing reported._
     - Source: `Please select a valid value. The nearest valid value is { $value }.`
     - Suggest: `가장 가까운 유효한 값은`
     - The source names the nearest valid value. The Korean says a value that approximates the "most valid value", which is a different and confusing meaning.
+- `about-networking-ssl-tokens-cert-subject` — `toolkit/toolkit/about/aboutNetworking.ftl` — Certificate 'Subject' is rendered as 제목 (title) instead of the certificate term 주체.
+    - Current: `제목`
+    - Source: `Subject`
+    - Suggest: `주체`
+    - In a certificate context, Subject is the entity the certificate identifies, and it sits next to Issuer (발급자). Korean certificate UIs, including Firefox's certificate viewer, use 주체. 제목 means a title or heading.
+- `about-networking-ssl-tokens-protocol-not-decoded` — `toolkit/toolkit/about/aboutNetworking.ftl` — 'Not decoded' is rendered as 'not decrypted' (복호화).
+    - Current: `복호화되지 않음`
+    - Source: `Not decoded`
+    - Suggest: `디코딩되지 않음`
+    - The developer comment says the stored data couldn't be decoded, which is about parsing, not encryption. 복호화 means decryption.
+- `about-networking-ssl-tokens-summary-compression-saved` — `toolkit/toolkit/about/aboutNetworking.ftl` — "saved" (space saved by compression) is rendered as 저장됨, meaning "stored".
+    - Current: `{ $saved }% 저장됨`
+    - Source: `{ $saved }% saved`
+    - Suggest: `{ $saved }% 절약됨`
+    - The comment says $saved is the percentage of space saved by compression. 저장됨 means stored or persisted; the right word for space saved is 절약됨.
+- `about-webrtc-raw-local-candidate` — `toolkit/toolkit/about/aboutWebrtc.ftl` — The ICE "candidate" was translated as 후보자, which means a person who is a candidate.
+    - Current: `원시 로컬 후보자`
+    - Source: `Raw Local Candidate`
+    - Suggest: `원시 로컬 후보`
+    - In WebRTC an ICE candidate is a network address candidate, not a person. 후보자 is used for people such as election candidates, so 후보 is the right term.
+- `certificate-viewer-title` — `toolkit/toolkit/about/certviewer.ftl` — "Title" is translated as a document title (제목) instead of a person's job title.
+    - Current: `제목`
+    - Source: `Title`
+    - Suggest: `직함`
+    - The developer comment says this is a person's title within their organisation (e.g. "Manager"). 제목 means the title of a document or work; the job-title sense is 직함.
 - `-mdn-brand-name` — `toolkit/toolkit/branding/brandings.ftl` — The brand 'MDN Web Docs' is partly translated as 'MDN 웹 문서'.
     - Current: `MDN 웹 문서`
     - Source: `MDN Web Docs`
@@ -562,6 +850,11 @@ _Nothing reported._
     - Source: `See what’s blocked`
     - Suggest: `차단된 내용 보기`
     - Under standard Korean spacing rules, the suffix -되다 attaches to the noun (차단된), and 보기 is a separate word.
+- `newtab-privacy-message-daily-cap2` — `browser/browser/newtab/newtab.ftl` — The connective ending -ㄹ수록 is wrongly written with a space, as "적을 수록".
+    - Current: `적을 수록`
+    - Source: `Fewer trackers means more privacy.`
+    - Suggest: `적을수록`
+    - -ㄹ수록 is a single connective ending, so standard Korean spelling writes it attached to the verb stem (적을수록). It is not a separate word, so the space is a spelling error.
 - `newtab-privacy-message-info-5` — `browser/browser/newtab/newtab.ftl` — Word-spacing error: 줄어 든다는 should be one word.
     - Current: `줄어 든다는`
     - Source: `Blocked trackers means fewer companies can follow you across sites.`
@@ -632,6 +925,16 @@ _Nothing reported._
     - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
     - Suggest: `건너뛰려면`
     - Standard Korean spelling treats 건너뛰다 (to skip) as a single word, so it should have no space.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The word for "generated" is misspelled as "성성됨", which is not a Korean word.
+    - Current: `성성됨 위치로 이동`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `생성된 위치로 이동`
+    - The en-US says "Jump to generated location". The Korean word for "generated" is "생성된". "성성됨" is a typo.
+- `markup-context-menu-paste-as-first-child` — `devtools/client/inspector.ftl` — Spacing error: 첫번째 should be written 첫 번째.
+    - Current: `첫번째 자식으로`
+    - Source: `accesskey: F label: As First Child`
+    - Suggest: `첫 번째 자식으로`
+    - Standard Korean spelling puts a space between the determiner 첫 and the counter 번째.
 - `netmonitor.context.saveResponseAs` — `devtools/client/netmonitor.properties` — 'Response' is rendered as '답변' here, but as '응답' everywhere else in the Network panel
     - Current: `다른 이름으로 답변 저장`
     - Source: `Save Response As`
@@ -742,6 +1045,16 @@ _Nothing reported._
     - Source: `Cannot download file because the SD card is in use.`
     - Suggest: `사용 중이어서`
     - Misspelling of 사용 중.
+- `a11y-landmark-navigation` — `dom/dom/accessible.ftl` — Non-standard loanword spelling '네비게이션'.
+    - Current: `네비게이션`
+    - Source: `navigation`
+    - Suggest: `내비게이션`
+    - The standard Korean spelling for 'navigation' under the loanword rules is '내비게이션'.
+- `a11y-role-heading` — `dom/dom/accessible.ftl` — Misspelling: standard Korean orthography is 머리말, not 머릿말.
+    - Current: `머릿말`
+    - Source: `heading`
+    - Suggest: `머리말`
+    - Under the standard Korean spelling rules the word is written 머리말 without the medial ㅅ, because 말 does not trigger reinforcement here.
 - `CookieBlockedAll` — `netwerk/necko.properties` — Typo
     - Current: `떄문에`
     - Source: `Request to access cookie or storage on “%1$S” was blocked because we are blocking all storage access requests.`
@@ -812,32 +1125,7 @@ _Nothing reported._
     - Source: `Select from the preceding list the ping your instrumentation is in. If it’s in a <a data-l10n-name="custom-ping-link">custom ping</a>, choose that one. Otherwise, the default for <code>event</code> metrics is the <code>…`
     - Suggest: `<code>event</code> 메트릭의 기본값은 <code>events</code> 핑이고      다른 모든 메트릭의 기본값은 <code>metrics</code> 핑입니다.`
     - The comment says 'Do not translate strings between <code> </code> tags.' These are literal metric and ping type names that developers look up. The translation also merges 'event' and 'events' into one word, so the two different identifiers can no longer be told apart.
-- `language-name-ee` — `toolkit/toolkit/intl/languageNames.ftl` — Ewe is mistransliterated as 이유어.
-    - Current: `이유어`
-    - Source: `Ewe`
-    - Suggest: `에웨어`
-    - en-US: Ewe. The standard Korean name is 에웨어.
-- `language-name-io` — `toolkit/toolkit/intl/languageNames.ftl` — Ido is misspelled as 이다어.
-    - Current: `이다어`
-    - Source: `Ido`
-    - Suggest: `이도어`
-    - en-US: Ido.
-- `language-name-kr` — `toolkit/toolkit/intl/languageNames.ftl` — Kanuri is misspelled as 카두리 and is missing the 어 suffix used everywhere else.
-    - Current: `카두리`
-    - Source: `Kanuri`
-    - Suggest: `카누리어`
-    - en-US: Kanuri.
-- `language-name-pi` — `toolkit/toolkit/intl/languageNames.ftl` — Pali is misspelled as 파리어 (which reads as 'Paris language').
-    - Current: `파리어`
-    - Source: `Pali`
-    - Suggest: `팔리어`
-    - en-US: Pali.
-- `region-name-ba` — `toolkit/toolkit/intl/regionNames.ftl` — Herzegovina is misspelled as 헤르체코비나.
-    - Current: `보스니아 헤르체코비나`
-    - Source: `Bosnia and Herzegovina`
-    - Suggest: `보스니아 헤르체고비나`
-    - Spelling error.
-- _…and 8 more; see `state/` for the full list._
+- _…and 15 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -891,16 +1179,16 @@ _Nothing reported._
     - Source: `generated`
     - Suggest: `생성됨`
     - en-US 'generated' is the Source Map term for a generated source. '성성됨' is not a Korean word; it is a typo for 생성됨.
-- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` quotes “중단...” but the string it names, `watchpoints.submenu`, reads “중단…”
-    - Current: `검사기에서 요소를 마우스 오른쪽 버튼으로 누르고 "중단..."을 선택하여 중단점 추가`
-    - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
-    - Suggest: `중단…`
-    - In the source this string quotes “Break on…”, which is exactly the value of `watchpoints.submenu` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `eyedropper.disabled.title` — `devtools/client/inspector.properties` — Typo: 'HTM' instead of 'HTML'
     - Current: `HTM이 아닌 문서에서 사용할 수 없음`
     - Source: `Unavailable in non-HTML documents`
     - Suggest: `HTML이 아닌 문서에서 사용할 수 없음`
     - en-US: 'Unavailable in non-HTML documents'. The 'L' of HTML is missing.
+- `network-request-list-save-response-as` — `devtools/client/netmonitor.ftl` — "Response" is translated as 답변 (answer) here, while the neighbouring strings use 응답.
+    - Current: `다른 이름으로 답변 저장`
+    - Source: `accesskey: v label: Save Response As`
+    - Suggest: `다른 이름으로 응답 저장`
+    - An HTTP response is 응답, as in "응답 복사" and "응답 헤더 복사" in this same menu. 답변 means a reply to a question and is the wrong term here.
 - `netmonitor.security.state.weak` — `devtools/client/netmonitor.properties` — The adjective is doubled: '약한 취약한 암호화'
     - Current: `약한 취약한 암호화`
     - Source: `This resource was transferred over a connection that used weak encryption.`
@@ -1064,41 +1352,21 @@ _Nothing reported._
 
 ### E. Typography, punctuation & spacing
 
-- `ai-window-delete-all-memories-message` — `browser/browser/aiFeatures.ftl` — `ai-window-delete-all-memories-message` uses three dots where this locale uses …
-    - Current: `기존에 저장된 기억이 모두 삭제됩니다. 새로운 기억이 생성되는 것을 원치 않으시면 { -smart-window-brand-name } 설정에서 '...에서 학습' 옵션을 끄세요.`
-    - Source: `Existing memories will be deleted. If you don’t want any new memories created, uncheck the options to “Learn from…” in { -smart-window-brand-name } settings.`
-    - The tree uses … 406 times against 5 ASCII runs.
-- `aiwindow-input-cta-menu-label-search-with` — `browser/browser/aiWindow.ftl` — `aiwindow-input-cta-menu-label-search-with` uses three dots where this locale uses …
-    - Current: `다음으로 검색...`
-    - Source: `Search with…`
-    - The tree uses … 406 times against 5 ASCII runs.
-- `smartbar-placeholder-hint-1` — `browser/browser/aiWindow.ftl` — `smartbar-placeholder-hint-1` uses three dots where this locale uses …
-    - Current: `@로 최근 탭 지정...`
-    - Source: `Use @ to mention recent tabs…`
-    - The tree uses … 406 times against 5 ASCII runs.
-- `crashed-subframe-title` — `browser/browser/contentCrash.ftl` — A space is missing between the two sentences.
-    - Current: `손상되었습니다.{ -brand-product-name }`
-    - Source: `title: Part of this page crashed. To let { -brand-product-name } know about this issue and get it fixed faster, please submit a report.`
-    - Suggest: `손상되었습니다. { -brand-product-name }`
-    - The visible tooltip text runs the sentences together. The comment says it should match crashed-subframe-message, which has the space.
-- `sidebar-button-callout-vertical-tabs` — `browser/browser/featureCallout.ftl` — A stray space separates the noun from its object particle.
-    - Current: `사이드바 버튼 을`
-    - Source: `To show your tabs, select the sidebar button in the toolbar.`
-    - Suggest: `사이드바 버튼을`
-    - Korean particles attach directly to the noun. '버튼 을' is a visible spacing error.
-- `genai-input-ask-provider` — `browser/browser/genai.ftl` — `genai-input-ask-provider` uses three dots where this locale uses …
-    - Current: `{ $provider }에게 물어보기...`
-    - Source: `placeholder: Ask { $provider }…`
-    - The tree uses … 406 times against 5 ASCII runs.
-- `more-from-moz-firefox-relay-button` — `browser/browser/preferences/moreFromMozilla.ftl` — The space between the brand name and 받기 is missing.
-    - Current: `{ -relay-brand-short-name }받기`
-    - Source: `Get { -relay-brand-short-name }`
-    - Suggest: `{ -relay-brand-short-name } 받기`
-    - Every other 'Get <brand>' label in the same file puts a space before 받기 ({ -monitor-brand-short-name } 받기, { -thunderbird-brand-short-name } 받기, { -relay-brand-short-name } 받기 in the box-link). Without the space, the brand name and the verb run together on screen.
-- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` uses three dots where this locale uses …
-    - Current: `검사기에서 요소를 마우스 오른쪽 버튼으로 누르고 "중단..."을 선택하여 중단점 추가`
-    - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
-    - The tree uses … 406 times against 5 ASCII runs.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and locale convention use an em dash.
+    - Current: `{ $name } - CSS 애니메이션`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — CSS 애니메이션`
+    - The source uses an em dash, and the locale convention is the em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and locale convention use an em dash.
+    - Current: `{ $name } - CSS 트랜지션`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — CSS 트랜지션`
+    - The source uses an em dash, and the locale convention is the em dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and locale convention use an em dash.
+    - Current: `{ $name } - 스크립트 애니메이션`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — 스크립트 애니메이션`
+    - The source uses an em dash, and the locale convention is the em dash.
 - `netmonitor.status.tooltip.cached` — `devtools/client/netmonitor.properties` — The space between status code and status text is missing
     - Current: `%1$S%2$S (캐시)`
     - Source: `%1$S %2$S (cached)`
@@ -1109,46 +1377,6 @@ _Nothing reported._
     - Source: `%1$S %2$S`
     - Suggest: `%1$S %2$S`
     - en-US '%1$S %2$S' renders as '200 OK'. Without the space the tooltip reads '200OK'. The sibling worker strings keep the space.
-- `UseOfCaptureEventsWarning` — `dom/chrome/dom/dom.properties` — The space between the method name and 메소드 is missing.
-    - Current: `addEventListener()메소드`
-    - Source: `Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener`
-    - Suggest: `addEventListener() 메소드`
-    - The identifier and the following Korean noun are separate words and need a space between them.
-- `UseOfReleaseEventsWarning` — `dom/chrome/dom/dom.properties` — The space between the method name and 메소드 is missing.
-    - Current: `removeEventListener()메소드`
-    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help https://developer.mozilla.org/docs/Web/API/EventTarget/removeEventListener`
-    - Suggest: `removeEventListener() 메소드`
-    - The identifier and the following Korean noun are separate words and need a space between them.
-- `dom-deprecated-capture-events` — `dom/dom/deprecations.ftl` — There is no space between the method name and "메소드".
-    - Current: `addEventListener()메소드`
-    - Source: `Use of captureEvents() is deprecated. To upgrade your code, use the DOM 2 addEventListener() method. For more help { $url }`
-    - Suggest: `addEventListener() 메소드`
-    - The words run together in visible text, so a space is needed.
-- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — There is no space between the method name and "메소드".
-    - Current: `removeEventListener()메소드`
-    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
-    - Suggest: `removeEventListener() 메소드`
-    - The words run together in visible text, so a space is needed.
-- `shortcuts-remove-button` — `toolkit/toolkit/about/aboutAddons.ftl` — 'Shortcut' is rendered as 바로 가기 here but as 단축키 in every other string in the shortcut-management UI.
-    - Current: `바로 가기 제거`
-    - Source: `aria-label: Remove shortcut`
-    - Suggest: `단축키 제거`
-    - The same surface uses 단축키 for keyboard shortcuts, for example '단축키 입력' and '중복 단축키'. 바로 가기 usually means a link or file shortcut.
-- `about-glean-ping-list-optgroup-built-in` — `toolkit/toolkit/about/aboutGlean.ftl` — 'Pings' is left in English here, but the rest of the page, including the sibling optgroup, translates it as 핑.
-    - Current: `내장 Ping`
-    - Source: `label: Built-in Pings`
-    - Suggest: `내장 핑`
-    - The sibling label is '사용자 지정 핑', and the whole file uses 핑.
-- `can-sandbox-content` — `toolkit/toolkit/about/aboutSupport.ftl` — 'Content' is spelled 콘텐트 here, while the rest of the file uses 콘텐츠.
-    - Current: `콘텐트 프로세스 샌드박싱`
-    - Source: `Content Process Sandboxing`
-    - Suggest: `콘텐츠 프로세스 샌드박싱`
-    - The neighbouring strings content-sandbox-level and content-win32k-lockdown-state use 콘텐츠.
-- `about-webrtc-raw-local-candidate` — `toolkit/toolkit/about/aboutWebrtc.ftl` — 'Local' is rendered as 지역 here but as 로컬 everywhere else on the page.
-    - Current: `원시 지역 후보자`
-    - Source: `Raw Local Candidate`
-    - Suggest: `원시 로컬 후보자`
-    - about-webrtc-local-candidate uses '로컬 후보자', and Local SDP is '로컬 SDP'. 지역 means 'regional'.
 
 ---
 
@@ -1176,6 +1404,22 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (17)
 
-_Nothing fixed yet._
+- `ai-window-delete-all-memories-message` — `browser/browser/aiFeatures.ftl` — fixed 2026-12-07
+- `aiwindow-input-cta-menu-label-search-with` — `browser/browser/aiWindow.ftl` — fixed 2026-12-07
+- `smartbar-placeholder-hint-1` — `browser/browser/aiWindow.ftl` — fixed 2026-12-07
+- `crashed-subframe-title` — `browser/browser/contentCrash.ftl` — fixed 2026-12-07
+- `sidebar-button-callout-vertical-tabs` — `browser/browser/featureCallout.ftl` — fixed 2026-12-07
+- `genai-input-ask-provider` — `browser/browser/genai.ftl` — fixed 2026-12-07
+- `more-from-moz-firefox-relay-button` — `browser/browser/preferences/moreFromMozilla.ftl` — fixed 2026-12-07
+- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — fixed 2026-12-07
+- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — fixed 2026-12-07
+- `UseOfCaptureEventsWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
+- `UseOfReleaseEventsWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
+- `dom-deprecated-capture-events` — `dom/dom/deprecations.ftl` — fixed 2026-12-07
+- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — fixed 2026-12-07
+- `shortcuts-remove-button` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-12-07
+- `about-glean-ping-list-optgroup-built-in` — `toolkit/toolkit/about/aboutGlean.ftl` — fixed 2026-12-07
+- `can-sandbox-content` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-07
+- `about-webrtc-raw-local-candidate` — `toolkit/toolkit/about/aboutWebrtc.ftl` — fixed 2026-12-07

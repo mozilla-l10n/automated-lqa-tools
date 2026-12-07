@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 17,353 |
+| **Strings reviewed this run** | 280 of 17,645 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -44,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,353 |
-| Missing strings | 138 |
+| Files | 352 |
+| Strings | 17,645 |
+| Missing strings | 275 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -63,20 +63,20 @@ _Nothing retired._
 
 ### Completeness
 
-**138 strings** are not translated yet, concentrated in:
+**275 strings** are not translated yet, concentrated in:
 
 - `browser/browser/browser.ftl` — 46
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
 - `browser/browser/aiWindow.ftl` — 34
-- `browser/browser/browserContext.ftl` — 10
+- `browser/browser/preferences/preferences.ftl` — 27
+- `browser/browser/newtab/onboarding.ftl` — 14
+- `browser/browser/newtab/newtab.ftl` — 13
+- `browser/browser/browserContext.ftl` — 12
+- `toolkit/toolkit/about/certviewer.ftl` — 11
+- `browser/browser/ipProtection.ftl` — 8
 - `browser/browser/windowLock.ftl` — 8
-- `browser/browser/featureCallout.ftl` — 5
-- `browser/browser/reportBrokenSite.ftl` — 5
-- `toolkit/toolkit/neterror/netError.ftl` — 4
-- `browser/browser/ipProtection.ftl` — 3
-- `browser/browser/translations.ftl` — 3
-- `browser/browser/preferences/preferences.ftl` — 3
-- `browser/browser/miniWindow.ftl` — 2
-- `browser/browser/preferences/permissions.ftl` — 2
+- `browser/browser/customkeys.ftl` — 6
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -86,10 +86,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 712, `curly-single` 64, `straight-double` 25 | **curly-double** |
-| apostrophe | `typographic` 1064, `straight` 4 | **typographic** |
-| ellipsis | `char` 410 | **char** |
-| dash | `em` 84, `en` 3 | **em** |
+| quotes | `curly-double` 715, `curly-single` 64, `straight-double` 25 | **curly-double** |
+| apostrophe | `typographic` 1061, `straight` 4 | **typographic** |
+| ellipsis | `char` 417 | **char** |
+| dash | `em` 89, `en` 3 | **em** |
 | nbsp | `total` 5, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
 ---

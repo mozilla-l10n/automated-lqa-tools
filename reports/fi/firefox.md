@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 16,803 |
+| **Strings reviewed this run** | 304 of 17,090 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,23 @@ Also for fi: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (3)
 
-_No new findings._
+- `toolbar-button-developer-without-shortcut` — `browser/browser/browser.ftl` — The tooltip ends with the stray word "englanninkielisiä" ("English-language"), which is not in the source.
+    - Current: `Avaa web-työkalut englanninkielisiä`
+    - Source: `label: Developer tooltiptext: Open Web developer tools`
+    - Suggest: `Avaa web-työkalut`
+    - The en-US says "Open Web developer tools". The extra word means "English-language (ones)", so the tooltip reads as ungrammatical nonsense and suggests the tools are in English.
+- `extension-controlling-proxy-config-noicon` — `browser/browser/preferences/preferences.ftl` — The comma required before the subordinate clause introduced by "miten" is missing.
+    - Current: `hallitsee miten`
+    - Source: `<strong>{ $name }</strong> controls how { -brand-short-name } connects to the internet.`
+    - Suggest: `hallitsee, miten`
+    - In Finnish, a subordinate clause starting with a question word ("miten") must be set off with a comma: "hallitsee, miten { -brand-short-name } yhdistää internetiin".
+- `a11y-role-math` — `dom/dom/accessible.ftl` — 'Matematiikka' is misspelled with a doubled 'a'.
+    - Current: `matemaatiikka`
+    - Source: `math`
+    - Suggest: `matematiikka`
+    - The Finnish word for mathematics is 'matematiikka'. The form 'matemaatiikka' is a spelling error, and screen readers will read it out as given.
 
 ### ✅ Fixed since the last run (0)
 
@@ -34,9 +48,12 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (1)
 
-_Nothing retired._
+- `urlbar-result-menu-trending-dont-show2` — `browser/browser/browser.ftl` — Typo "suositujja" instead of "suosittuja".
+    - Current: `Älä näytä suositujja hakuja`
+    - Suggest: `Älä näytä suosittuja hakuja`
+    - "suositujja" is not a word; the partitive plural of "suosittu" is "suosittuja", as used correctly in urlbar-trending-dismissal-acknowledgment.
 
 ---
 
@@ -44,9 +61,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 346 |
-| Strings | 16,803 |
-| Missing strings | 688 |
+| Files | 351 |
+| Strings | 17,090 |
+| Missing strings | 830 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -63,20 +80,20 @@ _Nothing retired._
 
 ### Completeness
 
-**688 strings** are not translated yet, concentrated in:
+**830 strings** are not translated yet, concentrated in:
 
 - `dom/chrome/dom/dom.properties` — 75
 - `browser/browser/aiWindow.ftl` — 63
 - `toolkit/toolkit/about/aboutGlean.ftl` — 63
 - `browser/browser/browser.ftl` — 59
-- `toolkit/toolkit/about/aboutLogging.ftl` — 42
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 46
+- `toolkit/toolkit/about/aboutLogging.ftl` — 43
+- `browser/browser/newtab/newtab.ftl` — 36
 - `dom/chrome/security/csp.properties` — 35
 - `dom/chrome/security/security.properties` — 32
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 28
-- `browser/browser/newtab/newtab.ftl` — 24
-- `toolkit/toolkit/about/url-classifier.ftl` — 21
-- `toolkit/toolkit/about/aboutProcesses.ftl` — 15
-- `toolkit/toolkit/about/aboutSupport.ftl` — 15
+- `browser/browser/preferences/preferences.ftl` — 31
+- `toolkit/toolkit/about/aboutWebauthn.ftl` — 31
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 21
 
 **Files absent from the locale:**
 
@@ -87,16 +104,15 @@ _Nothing retired._
 - `devtools/client/aboutdebugging.ftl`
 - `devtools/client/accessibility.ftl`
 - `devtools/client/accessibility.properties`
+- `devtools/client/animation-inspector.ftl`
 - `devtools/client/animationinspector.properties`
 - `devtools/client/boxmodel.ftl`
 - `devtools/client/boxmodel.properties`
-- `devtools/client/changes.ftl`
 - `devtools/client/changes.properties`
 - `devtools/client/compatibility.ftl`
 - `devtools/client/components.properties`
 - `devtools/client/device.ftl`
 - `devtools/client/device.properties`
-- `devtools/client/inspector.ftl`
 - `devtools/client/jsonview.properties`
 - `devtools/client/layout.properties`
 - `devtools/client/memory.properties`
@@ -104,6 +120,7 @@ _Nothing retired._
 - `devtools/client/responsive.properties`
 - `devtools/client/shared.properties`
 - `devtools/client/sourceeditor.properties`
+- `devtools/client/startup.properties`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -113,10 +130,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 317, `straight-double` 116, `curly-single` 71 | _mixed_ |
+| quotes | `curly-double` 320, `straight-double` 116, `curly-single` 71 | _mixed_ |
 | apostrophe | `typographic` 157, `straight` 33 | **typographic** |
-| ellipsis | `char` 410, `ascii` 1 | **char** |
-| dash | `em` 44, `en` 29 | _mixed_ |
+| ellipsis | `char` 417, `ascii` 1 | **char** |
+| dash | `em` 49, `en` 29 | _mixed_ |
 | nbsp | `total` 11, `before-punctuation` 3, `space-before-punctuation` 6 | _mixed_ |
 
 ---
@@ -127,14 +144,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (169)
+## 3. Open findings (171)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 107 |
-| 2 | Wrong content (says something other than the English) | 43 |
-| 3 | Degraded language (grammar, spelling, terminology) | 8 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 106 |
+| 2 | Wrong content (says something other than the English) | 44 |
+| 3 | Degraded language (grammar, spelling, terminology) | 10 |
 | 4 | Cosmetic (typography, spacing) | 11 |
 
 ### A. Functional, markup, variables & plurals
@@ -411,6 +428,11 @@ _Nothing reported._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `toolbar-button-developer-without-shortcut` — `browser/browser/browser.ftl` — The tooltip ends with the stray word "englanninkielisiä" ("English-language"), which is not in the source.
+    - Current: `Avaa web-työkalut englanninkielisiä`
+    - Source: `label: Developer tooltiptext: Open Web developer tools`
+    - Suggest: `Avaa web-työkalut`
+    - The en-US says "Open Web developer tools". The extra word means "English-language (ones)", so the tooltip reads as ungrammatical nonsense and suggests the tools are in English.
 - `ipprotection-site-inclusions-callout-title-existing-users` — `browser/browser/ipProtection.ftl` — The Finnish makes "built-in" describe the rules instead of the VPN, so it reads as "set the built-in VPN rules".
     - Current: `Aseta sisäänrakennetut VPN-säännöt`
     - Source: `Set built-in VPN rules, then browse on`
@@ -504,6 +526,11 @@ _Nothing reported._
     - Source: `Do not display the Terms of Use and Privacy Notice upon startup. You represent that you accept and have the authority to accept the Terms of Use on behalf of all individuals to whom you provide access to this browser.`
     - Suggest: `käyttöehtoja ja tietosuojakäytäntöä`
     - Vowel error in a standard term; everywhere else in the tree it is "tietosuojakäytäntö".
+- `extension-controlling-proxy-config-noicon` — `browser/browser/preferences/preferences.ftl` — The comma required before the subordinate clause introduced by "miten" is missing.
+    - Current: `hallitsee miten`
+    - Source: `<strong>{ $name }</strong> controls how { -brand-short-name } connects to the internet.`
+    - Suggest: `hallitsee, miten`
+    - In Finnish, a subordinate clause starting with a question word ("miten") must be set off with a comma: "hallitsee, miten { -brand-short-name } yhdistää internetiin".
 - `sync-engine-payment-methods3` — `browser/browser/preferences/preferences.ftl` — Spelling error in "Tallennetamasi".
     - Current: `Tallennetamasi`
     - Source: `accesskey: n label: Payment methods tooltiptext: Payment methods you’ve saved`
@@ -529,6 +556,11 @@ _Nothing reported._
     - Source: `Select the Start Menu folder in which you would like to create the program’s shortcuts. You can also enter a name to create a new folder.`
     - Suggest: `pikakuvakkeet tallennetaan, tai kirjoita`
     - In Finnish, a relative clause ("johon … tallennetaan") must be closed with a comma when the main clause continues with "tai kirjoita…". Without the comma, "tai kirjoita" reads as part of the relative clause.
+- `a11y-role-math` — `dom/dom/accessible.ftl` — 'Matematiikka' is misspelled with a doubled 'a'.
+    - Current: `matemaatiikka`
+    - Source: `math`
+    - Suggest: `matematiikka`
+    - The Finnish word for mathematics is 'matematiikka'. The form 'matemaatiikka' is a spelling error, and screen readers will read it out as given.
 - `dom-form-validation-checkbox-missing` — `dom/dom/form-validation.ftl` — The comma before the subordinate clause starting with "jos" is missing.
     - Current: `Valitse tämä kohta jos haluat jatkaa.`
     - Source: `Please check this box if you want to proceed.`
@@ -627,11 +659,6 @@ _Nothing reported._
     - Source: `accesskey: D label: Don’t show trending searches`
     - Suggest: `Älä näytä suosittuja hakuja`
     - Same misspelling as in urlbar-result-menu-trending-dont-show2; the correct partitive plural is "suosittuja".
-- `urlbar-result-menu-trending-dont-show2` — `browser/browser/browser.ftl` — Typo "suositujja" instead of "suosittuja".
-    - Current: `Älä näytä suositujja hakuja`
-    - Source: `(value): Don’t show trending searches accesskey: D`
-    - Suggest: `Älä näytä suosittuja hakuja`
-    - "suositujja" is not a word; the partitive plural of "suosittu" is "suosittuja", as used correctly in urlbar-trending-dismissal-acknowledgment.
 - `default-browser-guidance-notification-body-instruction-win10` — `browser/browser/defaultBrowserNotification.ftl` — `default-browser-guidance-notification-body-instruction-win10` quotes “Selain” but the string it names, `desktop-entry-generic-name`, reads “Verkkoselain”
     - Current: `Vaihe 1: Siirry kohtaan Asetukset > Oletussovellukset Vaihe 2: Vieritä alas kohtaan "Selain" Vaihe 3: Valitse { -brand-short-name }`
     - Source: `Step 1: Go to Settings > Default apps Step 2: Scroll down to “Web browser” Step 3: Select and choose { -brand-short-name }`
@@ -852,7 +879,12 @@ _Nothing reported._
     - Source: `{ -brand-short-name } stores information about your settings and preferences in your personal profile.`
     - Suggest: `henkilökohtaiseen profiiliisi`
     - "tallentaa … henkilökohtaiseen profiili-" requires the illative (profiiliisi) to agree with the illative adjective "henkilökohtaiseen"; "profiilisi" is nominative with a possessive suffix and does not agree.
-- _…and 2 more; see `state/` for the full list._
+- `webext-perms-description-data-short-personalCommunications` — `toolkit/toolkit/global/extensionPermissions.ftl` — This list item is in the genitive case while every other short-form item in the list is nominative.
+    - Current: `henkilökohtaisen yhteydenpidon`
+    - Source: `personal communications`
+    - Suggest: `henkilökohtainen yhteydenpito`
+    - These short forms are joined with Intl.ListFormat into one list (see the section comment and webext-perms-description-data-some); mixing a genitive item into a list of nominatives produces an ungrammatical enumeration.
+- _…and 1 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
@@ -947,7 +979,7 @@ _Nothing reported._
 - `headerFooterCustom` — `toolkit/chrome/global/printdialog.properties` — `headerFooterCustom` uses three dots where this locale uses …
     - Current: `Oma...`
     - Source: `Custom…`
-    - The tree uses … 410 times against 1 ASCII runs.
+    - The tree uses … 417 times against 1 ASCII runs.
 - `addon-category-dictionary` — `toolkit/toolkit/about/aboutAddons.ftl` — “Dictionaries” rendered as “Oikoluvut” while the rest of the page uses “sanastot”.
     - Current: `Oikoluvut`
     - Source: `Dictionaries`

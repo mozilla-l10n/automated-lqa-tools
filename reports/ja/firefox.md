@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 216 of 17,491 |
+| **Strings reviewed this run** | 307 of 17,788 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,66 +18,42 @@ Also for ja: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (9)
+### 🆕 New findings (6)
 
-- `urlbar-result-flight-status-status-inflight` — `browser/browser/browser.ftl` — "In flight" is rendered with 航行中, a term mainly used for ships, instead of the standard aviation term 飛行中.
-    - Current: `航行中`
-    - Source: `In flight`
-    - Suggest: `飛行中`
-    - For an aircraft that is in the air, the standard Japanese flight status is 飛行中. 航行中 usually describes a ship underway, so it reads oddly in a flight status display.
-- `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — "Final" as a game status (game finished) is translated as 決勝戦 (championship final match).
-    - Current: `決勝戦`
-    - Source: `Final`
-    - Suggest: `試合終了`
-    - Here "Final" is a sports status label sitting next to "Live". It means the game is over. 決勝戦 means the final round of a tournament, so every finished game would be wrongly labelled as a championship final.
-- `trustpanel-connection-not-secure-description` — `browser/browser/browser.ftl` — The phrase 盗聴から保護に役立ちます is ungrammatical because it is missing the particle の, and 盗聴 (eavesdropping) does not match "stolen".
-    - Current: `盗聴から保護に役立ちます。`
-    - Source: `Avoid entering info like passwords or credit cards to help protect them from being stolen.`
-    - Suggest: `盗難からの保護に役立ちます。`
-    - から保護に is not grammatical Japanese. It needs からの保護に. Also, the source says "stolen", which is 盗難 or 盗まれる, not eavesdropping.
-- `stub-blurb-first2` — `browser/installer/nsisstrings.ftl` — The installer blurb is translated as an unrelated slogan ("Get ready to roam the open web") instead of "Built to protect you, not track you".
-    - Current: `オープンウェブを歩き回る準備を整えましょう`
-    - Source: `Built to protect you, not track you`
-    - Suggest: `追跡ではなく、あなたを守るために作られました`
-    - The en-US says the product is built to protect the user rather than track them. The Japanese says to get ready to roam the open web, which looks like a leftover from an older string.
-- `policy-Authentication2` — `browser/browser/policies/policies-descriptions.ftl` — The policy description wrongly says the HTTP authentication schemes are disabled, when the policy actually configures which schemes are disabled.
-    - Current: `ウェブサイトが対応する統合認証を設定します。その HTTP 認証スキームは無効化されます。`
-    - Source: `Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.`
-    - Suggest: `対応するウェブサイトの統合認証と、無効化する HTTP 認証スキームを設定します。`
-    - In en-US, "which HTTP authentication schemes are disabled" is a second thing the policy lets you configure. The Japanese turns it into a statement that those schemes are disabled.
-- `newsletter-sign-up-link` — `browser/browser/preferences/preferences.ftl` — "Sign up" for the newsletter is rendered as account registration instead of subscribing.
-    - Current: `アカウント登録`
-    - Source: `label: Sign up`
-    - Suggest: `購読登録`
-    - This link is in the newsletter settings section and signs the user up for the newsletter. It does not create an account.
-- `preferences-window-lock-macos` — `browser/browser/preferences/preferences.ftl` — The coordinated list has no verb for the sleep item, so the sentence is ungrammatical.
-    - Current: `ロック、スリープ状態、またはスクリーンセーバーが開始された後`
-    - Source: `description: { -brand-short-name } will ask for your device password or passkey after your computer locks, goes to sleep, or starts the screen saver. label: Lock Private Windows automatically`
-    - Suggest: `ロック、スリープ状態へ移行、またはスクリーンセーバーが開始された後`
-    - "スリープ状態" is a bare noun inside a list of events, so it doesn't fit the sentence. The matching lock-screen string (window-lock-private-description-macos) correctly uses "スリープ状態へ移行".
-- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — The sentence "Evaluation results might not be accurate." is missing from the translation.
-    - Current: `デバッガーでの元のソースの変数名マッピングは無効化されています。有効にするには`
-    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
-    - Suggest: `デバッガーでの元のソースの変数名マッピングは無効化されています。評価結果が正確でない可能性があります。有効にするには`
-    - The en-US warns that evaluation results may be inaccurate. The Japanese drops this sentence, so the user is not told about the possible inaccuracy.
-- `about-webauthn-logging-scope-note` — `toolkit/toolkit/about/aboutWebauthn.ftl` — The subject 「これは」 does not agree with the passive 「〜のみが記録されます」.
-    - Current: `これは { -brand-short-name } ネイティブの CTAP 実装への要求のみが記録されます。`
-    - Source: `This only logs requests to the native CTAP implementation of { -brand-short-name }. It does not log requests to platform WebAuthn APIs or browser extensions.`
-    - Suggest: `これは { -brand-short-name } ネイティブの CTAP 実装への要求のみを記録します。`
-    - The topic 「これは」 needs an active verb such as 「〜のみを記録します」, matching the second sentence 「…は記録しません」. As written, the subject and predicate do not agree.
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — “End delay” (the delay that comes after the animation) is rendered as “遅延終了”, which means “end of the delay”.
+    - Current: `遅延終了`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `終了遅延`
+    - en-US “End delay” is the CSS/Web Animations endDelay, a delay that comes after the active interval. “遅延終了” reads as “the delay ends” or “end of the delay”, which is a different concept. It sits next to “遅延” (Delay), so “終了遅延” is the parallel rendering.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — There's a stray space between 生成場所 and の.
+    - Current: `生成場所 の位置へジャンプ`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `生成場所の位置へジャンプ`
+    - The space looks left over from a placeholder-based string ("%S の位置へ"). Japanese text has no space here, and users can see it.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — There's a stray space between 元の場所 and の.
+    - Current: `元の場所 の位置へジャンプ`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `元の場所の位置へジャンプ`
+    - The space looks left over from a placeholder-based string. Japanese text has no space here, and users can see it.
+- `debugger-editor-evaluate-in-console` — `devtools/client/debugger.ftl` — This menu label uses the 〜します form instead of the noun form.
+    - Current: `コンソール内で評価します`
+    - Source: `accesskey: v label: Evaluate in console`
+    - Suggest: `コンソール内で評価`
+    - Locale convention: .label uses the noun form and only .title uses 〜します. The neighbouring menu items use the noun form, e.g. 監視式を追加.
+- `debugger-reveal-in-tree` — `devtools/client/debugger.ftl` — "ツリー表示" means "tree view" rather than "reveal (this source) in the tree".
+    - Current: `ツリー表示`
+    - Source: `accesskey: r label: Reveal in tree`
+    - Suggest: `ツリーに表示`
+    - The developer comment says the action selects the source in the Sources pane. "ツリー表示" reads like switching to a tree view mode.
+- `style-inspector-context-menu-copy-location` — `devtools/client/inspector.ftl` — "Copy Location" is rendered as "URL をコピー", identical to the separate "Copy URL" item in the same context menu.
+    - Current: `URL をコピー`
+    - Source: `accesskey: t label: Copy Location`
+    - Suggest: `場所をコピー`
+    - The comment says this copies the source location of the rule, which is not the same as the 'Copy URL' action (style-inspector-context-menu-copy-url, which copies an image URL). Both items can appear in the same context menu, and the identical label makes them indistinguishable. 'Location' should be rendered as 場所.
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `webconsole-filter-button-chrome-tooltip` — `devtools/shared/webconsole.ftl` — The particle "から" appears twice in a row.
-    - Current: `ブラウザー自身からから発信された`
-    - Source: `Show messages emitted by the browser itself`
-    - Suggest: `ブラウザー自身から発信された`
-    - The doubled particle "からから" is a typo. The en-US "emitted by the browser itself" needs only one "から", which matches the parallel content tooltip.
-- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — The sentence "Evaluation results might not be accurate." is missing from the translation.
-    - Current: `デバッガーでの元のソースの変数名マッピングは無効化されています。有効にするには`
-    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
-    - Suggest: `デバッガーでの元のソースの変数名マッピングは無効化されています。評価結果が正確でない可能性があります。有効にするには`
-    - The en-US warns that evaluation results may be inaccurate. The Japanese drops this sentence, so the user is not told about the possible inaccuracy.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -87,9 +63,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `aiwindow-firstrun-model-personal-label` — `browser/browser/aiWindow.ftl` — aiwindow-firstrun-model-personal-label, aiwindow-input-model-select-button-label-personal — browser/browser/aiWindow.ftl — the "Personal" model is パーソナル in aiFeatures.ftl but 私的 here.
+_Nothing retired._
 
 ---
 
@@ -97,10 +73,10 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,491 |
-| Missing strings | 0 |
-| Obsolete strings | 0 |
+| Files | 352 |
+| Strings | 17,788 |
+| Missing strings | 139 |
+| Obsolete strings | 7 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
@@ -116,6 +92,21 @@ _Nothing to re-read._
 
 ### Completeness
 
+**139 strings** are not translated yet, concentrated in:
+
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
+- `browser/browser/preferences/preferences.ftl` — 24
+- `browser/browser/newtab/onboarding.ftl` — 14
+- `browser/browser/newtab/newtab.ftl` — 13
+- `toolkit/toolkit/about/certviewer.ftl` — 11
+- `browser/browser/ipProtection.ftl` — 7
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
+- `browser/browser/customkeys.ftl` — 5
+- `browser/browser/appmenu.ftl` — 3
+- `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
+- `browser/browser/browserContext.ftl` — 2
+
 **Files present but identical to en-US:**
 
 - `security/manager/chrome/pipnss/nsserrors.properties`
@@ -129,12 +120,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 464, `curly-single` 182, `straight-double` 120, `corner` 5 | _mixed_ |
+| quotes | `curly-double` 467, `curly-single` 182, `straight-double` 120, `corner` 5 | _mixed_ |
 | apostrophe | `typographic` 259, `straight` 11 | **typographic** |
-| ellipsis | `ascii` 411 | **ascii** |
-| dash | `em` 57, `en` 1 | **em** |
+| ellipsis | `ascii` 418 | **ascii** |
+| dash | `em` 62, `en` 1 | **em** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 5 | _mixed_ |
-| fullwidth | `punctuation` 5451 | **punctuation** |
+| fullwidth | `punctuation` 5459 | **punctuation** |
 
 ---
 
@@ -144,7 +135,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (180)
+## 3. Open findings (186)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -164,9 +155,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 11 |
-| 2 | Wrong content (says something other than the English) | 90 |
-| 3 | Degraded language (grammar, spelling, terminology) | 47 |
-| 4 | Cosmetic (typography, spacing) | 32 |
+| 2 | Wrong content (says something other than the English) | 93 |
+| 3 | Degraded language (grammar, spelling, terminology) | 48 |
+| 4 | Cosmetic (typography, spacing) | 34 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -577,7 +568,7 @@ _Also listed under their own category below._
     - Source: `Built to protect you, not track you`
     - Suggest: `追跡ではなく、あなたを守るために作られました`
     - The en-US says the product is built to protect the user rather than track them. The Japanese says to get ready to roam the open web, which looks like a leftover from an older string.
-- _…and 40 more; see `state/` for the full list._
+- _…and 43 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -710,6 +701,11 @@ _Also listed under their own category below._
     - Source: `Show`
     - Suggest: `表示`
     - Under the locale conventions, labels use the noun form and only titles use 〜します. This is a short toggle label for Show.
+- `debugger-editor-evaluate-in-console` — `devtools/client/debugger.ftl` — This menu label uses the 〜します form instead of the noun form.
+    - Current: `コンソール内で評価します`
+    - Source: `accesskey: v label: Evaluate in console`
+    - Suggest: `コンソール内で評価`
+    - Locale convention: .label uses the noun form and only .title uses 〜します. The neighbouring menu items use the noun form, e.g. 監視式を追加.
 - `options-context-inspector` — `devtools/client/toolbox-options.ftl` — the Inspector panel name rendered with the verb for the Inspect action (調査); the same file's tooltips say インスペクター.
     - Current: `調査`
     - Source: `Inspector`
@@ -754,6 +750,16 @@ _Also listed under their own category below._
     - Source: `This wizard will guide you through the installation of { $BrandFullNameDA }.  It is recommended that you close all other applications before starting Setup. This will make it possible to update relevant system files wit…`
     - Suggest: `{ $BrandFullNameDA } のインストール`
     - A doubled space appears in the displayed text; the locale uses a single space around placeables.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — There's a stray space between 生成場所 and の.
+    - Current: `生成場所 の位置へジャンプ`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `生成場所の位置へジャンプ`
+    - The space looks left over from a placeholder-based string ("%S の位置へ"). Japanese text has no space here, and users can see it.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — There's a stray space between 元の場所 and の.
+    - Current: `元の場所 の位置へジャンプ`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `元の場所の位置へジャンプ`
+    - The space looks left over from a placeholder-based string. Japanese text has no space here, and users can see it.
 - `columnBreakpoint.label` — `devtools/client/debugger.properties` — ASCII comma used between the line and column instead of the fullwidth punctuation convention.
     - Current: `列ブレークポイント: 行 %1$S, 列 %2$S`
     - Source: `Column breakpoint at line %1$S, column %2$S`
@@ -785,9 +791,12 @@ _Nothing closed by the fixer._
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/ja/dismissed.txt` brings the finding back now._
 
-### Suppressed as false positives (0)
+### Suppressed as false positives (1)
 
-_No suppression rules have matched._
+- **`ja-nsserrors-english`** (1) — nsserrors.ftl is deliberately left untranslated.
+    - `psmerr-mitm-detected`
+
+_Suppressions live in `locales/ja/suppressions.yaml`. Removing a rule brings its findings back._
 
 ### Withdrawn to date (3)
 

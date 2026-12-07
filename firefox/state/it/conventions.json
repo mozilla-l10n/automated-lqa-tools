@@ -1,12 +1,12 @@
 {
  "_meta": {
   "locale": "it",
-  "prose_chunks": 18889,
-  "strings": 17995
+  "prose_chunks": 19128,
+  "strings": 18223
  },
  "apostrophe": {
   "straight": 6,
-  "typographic": 1865
+  "typographic": 1886
  },
  "dash": {
   "em": 57,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 436
+  "char": 439
  },
  "fullwidth": {
   "punctuation": 0
@@ -30,11 +30,11 @@
   "total": 12
  },
  "quotes": {
-  "curly-double": 999,
+  "curly-double": 1003,
   "straight-double": 25
  },
  "register": {
-  "formal": 51,
-  "informal": 757
+  "formal": 52,
+  "informal": 764
  }
 }

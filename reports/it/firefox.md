@@ -2,48 +2,103 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 4 of 17,995 |
+| **Strings reviewed this run** | 450 of 18,223 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
 
-Also for it: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.md)
+Also for it: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.md) · [Mozilla accounts](mozilla_accounts.md)
 
 ---
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (15)
 
-_No new findings._
+- `sidebar-bookmarks-context-menu-delete-bookmark2` — `browser/browser/sidebar.ftl` — The singular "Delete Bookmark" is translated with the plural "segnalibri", so the menu item reads "Delete Bookmarks".
+    - Current: `Elimina segnalibri`
+    - Source: `accesskey: D label: Delete Bookmark`
+    - Suggest: `Elimina segnalibro`
+    - The en-US label deletes the single bookmark the user right-clicked. "segnalibri" is plural and wrongly suggests the item deletes several bookmarks.
+- `preferences-doh-advanced-button-on` — `browser/browser/preferences/preferences.ftl` — 'DNS over HTTPS' is left in English here, but the rest of the DoH section uses 'DNS su HTTPS'.
+    - Current: `DNS over HTTPS è attivo.`
+    - Source: `description: DNS over HTTPS is on. label: Advanced settings`
+    - Suggest: `DNS su HTTPS è attivo.`
+    - The same feature is called 'DNS su HTTPS' in other strings on this panel: the heading, the region reason and the extension notice. The mixed English form in the same surface is inconsistent.
+- `preferences-doh-advanced-button-off` — `browser/browser/preferences/preferences.ftl` — 'DNS over HTTPS' is left in English here, but the heading right next to it says 'DNS su HTTPS è disattivato'.
+    - Current: `DNS over HTTPS è disattivato.`
+    - Source: `description: DNS over HTTPS is off. label: Advanced settings`
+    - Suggest: `DNS su HTTPS è disattivato.`
+    - The heading preferences-doh-status-item-off-reasons and the other DoH strings use 'DNS su HTTPS'. This description should match.
+- `policy-CompressionDictionaryTransportEnabled` — `browser/browser/policies/policies-descriptions.ftl` — The two verbs in this string are in different forms: the infinitive "Attivare" and the imperative "disattiva".
+    - Current: `Attivare o disattiva`
+    - Source: `Enable or disable HTTP compression dictionaries.`
+    - Suggest: `Attiva o disattiva`
+    - The phrase pairs two coordinated verbs that should be in the same form. The infinitive "Attivare" next to the imperative "disattiva" is ungrammatical. Both should be imperative to match the other policy descriptions.
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" is rendered as "Fine ritardo" (end of the delay) instead of a delay applied after the animation ends.
+    - Current: `Fine ritardo`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `Ritardo finale`
+    - endDelay is the delay that comes after the animation ends. "Fine ritardo" reads as "end of the delay", which is a different concept.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Uses an en dash where the source and the locale convention use an em dash.
+    - Current: `{ $name } – Animazione CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Animazione CSS`
+    - The locale convention is the em dash (—), and the source uses an em dash here too.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Uses an en dash where the source and the locale convention use an em dash.
+    - Current: `{ $name } – Transizione CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Transizione CSS`
+    - The locale convention is the em dash (—), and the source uses an em dash here too.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Uses an en dash where the source and the locale convention use an em dash.
+    - Current: `{ $name } – Animazione script`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Animazione script`
+    - The locale convention is the em dash (—), and the source uses an em dash here too.
+- `debugger-ignore-source` — `devtools/client/debugger.ftl` — Singular "source" is rendered as plural "sorgenti".
+    - Current: `Ignora sorgenti`
+    - Source: `accesskey: I label: Ignore source`
+    - Suggest: `Ignora sorgente`
+    - The en-US "Ignore source" refers to the single selected source; "sorgenti" is the plural of "sorgente".
+- `debugger-unignore-source` — `devtools/client/debugger.ftl` — Singular "source" is rendered as plural "sorgenti".
+    - Current: `Includi sorgenti`
+    - Source: `accesskey: U label: Unignore source`
+    - Suggest: `Includi sorgente`
+    - The en-US "Unignore source" refers to a single source; "sorgenti" is plural.
+- `debugger-tab-unignore-source` — `devtools/client/debugger.ftl` — Singular "source" is rendered as plural "sorgenti".
+    - Current: `Includi sorgenti`
+    - Source: `accesskey: I label: Unignore source`
+    - Suggest: `Includi sorgente`
+    - The en-US "Unignore source" in the tab context menu refers to the single source shown in that tab; "sorgenti" is plural.
+- `network-request-list-copy-as-curl` — `devtools/client/netmonitor.ftl` — "Copy as cURL" is rendered as "Copia con cURL" (copy with cURL) instead of "Copia come cURL".
+    - Current: `Copia con cURL`
+    - Source: `accesskey: C label: Copy as cURL`
+    - Suggest: `Copia come cURL`
+    - The action copies the request as a cURL command; it does not copy it by means of cURL. The same submenu uses "Copia come" for PowerShell and HAR.
+- `network-request-list-copy-as-curl-windows` — `devtools/client/netmonitor.ftl` — "Copy as cURL (Windows)" is rendered with "con" (with) instead of "come" (as).
+    - Current: `Copia con cURL (Windows)`
+    - Source: `accesskey: C label: Copy as cURL (Windows)`
+    - Suggest: `Copia come cURL (Windows)`
+    - The request is copied as a cURL command. The other "Copy as" items in this menu use "Copia come".
+- `network-request-list-copy-as-curl-posix` — `devtools/client/netmonitor.ftl` — "Copy as cURL (POSIX)" is rendered with "con" (with) instead of "come" (as).
+    - Current: `Copia con cURL (POSIX)`
+    - Source: `accesskey: X label: Copy as cURL (POSIX)`
+    - Suggest: `Copia come cURL (POSIX)`
+    - The request is copied as a cURL command. The other "Copy as" items in this menu use "Copia come".
+- `network-request-list-copy-as-fetch` — `devtools/client/netmonitor.ftl` — "Copy as Fetch" is rendered as "Copia con Fetch" (copy with Fetch) instead of "Copia come Fetch".
+    - Current: `Copia con Fetch`
+    - Source: `accesskey: F label: Copy as Fetch`
+    - Suggest: `Copia come Fetch`
+    - The request is copied as a fetch() call, not copied by means of Fetch. The sibling items use "Copia come".
 
-### ✅ Fixed since the last run (4)
+### ✅ Fixed since the last run (0)
 
-- `trustpanel-connection-not-secure-description` — `browser/browser/browser.ftl` — The pronoun "li" is masculine, but the nouns it stands for ("password", "carte di credito") are feminine plural.
-    - Current: `per proteggerli dal furto`
-    - Source: `Avoid entering info like passwords or credit cards to help protect them from being stolen.`
-    - Suggest: `per proteggerle dal furto`
-    - The object pronoun stands for "password" and "carte di credito", which are both feminine in Italian, so it must be "le" and not "li".
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Risolvi il problema con il sito” but the string it names, `trustpanel-fix-site-issue-button`, reads “Risolvi problemi con il sito”
-    - Current: `heading: Attenzione! Alcuni siti potrebbero non funzionare come previsto. message: Alcuni siti integrano elementi traccianti nelle proprie funzionalità o nei contenuti. Quando { -brand-short-name } li blocca, il sito po…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Risolvi problemi con il sito`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `webconsole-filtered-messages-by-text-tooltip` — `devtools/shared/webconsole.ftl` — 'by text filter' is rendered as the generic 'dai filtri', losing the reference to the text filter.
-    - Current: `nascosto dai filtri`
-    - Source: `{$count ->} [one] { $count } item hidden by text filter [other] { $count } items hidden by text filter`
-    - Suggest: `nascosto dal filtro di testo`
-    - The tooltip is specifically about messages hidden by the text filter (see the developer comment for webconsole-filtered-messages-by-text). The console also has level filters, so 'dai filtri' is inaccurate. The same applies to the [other] variant ('nascosti dai filtri' → 'nascosti dal filtro di testo').
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — The warning drops the identity-theft risk and mentions only taking control of the computer.
-    - Current: `Questo potrebbe consentire a malintenzionati di prendere il controllo del computer.`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `Questo potrebbe consentire a malintenzionati di rubare la tua identità o prendere il controllo del computer.`
-    - en-US: 'This could allow attackers to steal your identity or take control of your computer.' The Italian leaves out 'steal your identity', so it warns about only part of the risk.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -63,12 +118,12 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 361 |
-| Strings | 17,995 |
+| Files | 362 |
+| Strings | 18,223 |
 | Missing strings | 0 |
-| Obsolete strings | 127 |
+| Obsolete strings | 71 |
 | Files absent from the locale | 0 |
-| Files with no en-US counterpart | 14 |
+| Files with no en-US counterpart | 10 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
@@ -91,17 +146,13 @@ The locale is complete against the en-US source.
 - `browser/browser/enterprise/enterprise-policies-descriptions.ftl`
 - `browser/browser/enterprise/enterprise.ftl`
 - `browser/browser/enterprise/felt.ftl`
-- `browser/browser/jumpLists.ftl`
 - `browser/chrome/overrides/enterprise.properties`
-- `devtools/client/animation-inspector.ftl`
-- `devtools/client/debugger.ftl`
 - `dom/chrome/enterprise.properties`
-- `dom/dom/accessible.ftl`
 - `toolkit/crashreporter/crashreporter-enterprise.ftl`
 - `toolkit/toolkit/enterprise/enterprise.ftl`
 - `toolkit/toolkit/enterprise/felt.ftl`
 
-_377 strings. These files exist in the locale tree but not in the en-US reference — they are maintained elsewhere. The model review is a comparison against en-US, so it skips them entirely; only the checks that need no reference ran. Nothing reported from these files means nothing was looked for, not that they are clean._
+_232 strings. These files exist in the locale tree but not in the en-US reference — they are maintained elsewhere. The model review is a comparison against en-US, so it skips them entirely; only the checks that need no reference ran. Nothing reported from these files means nothing was looked for, not that they are clean._
 
 ### Conventions detected in this locale
 
@@ -109,12 +160,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 999, `straight-double` 25 | **curly-double** |
-| apostrophe | `typographic` 1865, `straight` 6 | **typographic** |
-| ellipsis | `char` 436 | **char** |
+| quotes | `curly-double` 1003, `straight-double` 25 | **curly-double** |
+| apostrophe | `typographic` 1886, `straight` 6 | **typographic** |
+| ellipsis | `char` 439 | **char** |
 | dash | `em` 57, `en` 22 | _mixed_ |
 | nbsp | `total` 12, `before-punctuation` 4, `space-before-punctuation` 6 | _mixed_ |
-| register | `informal` 757, `formal` 51 | **informal** |
+| register | `informal` 764, `formal` 52 | **informal** |
 
 ---
 
@@ -124,15 +175,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (0)
+## 3. Open findings (15)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 0 |
-| 3 | Degraded language (grammar, spelling, terminology) | 0 |
-| 4 | Cosmetic (typography, spacing) | 0 |
+| 2 | Wrong content (says something other than the English) | 6 |
+| 3 | Degraded language (grammar, spelling, terminology) | 6 |
+| 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -140,19 +191,90 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-_Nothing in this category._
+- `sidebar-bookmarks-context-menu-delete-bookmark2` — `browser/browser/sidebar.ftl` — The singular "Delete Bookmark" is translated with the plural "segnalibri", so the menu item reads "Delete Bookmarks".
+    - Current: `Elimina segnalibri`
+    - Source: `accesskey: D label: Delete Bookmark`
+    - Suggest: `Elimina segnalibro`
+    - The en-US label deletes the single bookmark the user right-clicked. "segnalibri" is plural and wrongly suggests the item deletes several bookmarks.
+- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" is rendered as "Fine ritardo" (end of the delay) instead of a delay applied after the animation ends.
+    - Current: `Fine ritardo`
+    - Source: `End delay: { $endDelay }`
+    - Suggest: `Ritardo finale`
+    - endDelay is the delay that comes after the animation ends. "Fine ritardo" reads as "end of the delay", which is a different concept.
+- `debugger-ignore-source` — `devtools/client/debugger.ftl` — Singular "source" is rendered as plural "sorgenti".
+    - Current: `Ignora sorgenti`
+    - Source: `accesskey: I label: Ignore source`
+    - Suggest: `Ignora sorgente`
+    - The en-US "Ignore source" refers to the single selected source; "sorgenti" is the plural of "sorgente".
+- `debugger-tab-unignore-source` — `devtools/client/debugger.ftl` — Singular "source" is rendered as plural "sorgenti".
+    - Current: `Includi sorgenti`
+    - Source: `accesskey: I label: Unignore source`
+    - Suggest: `Includi sorgente`
+    - The en-US "Unignore source" in the tab context menu refers to the single source shown in that tab; "sorgenti" is plural.
+- `debugger-unignore-source` — `devtools/client/debugger.ftl` — Singular "source" is rendered as plural "sorgenti".
+    - Current: `Includi sorgenti`
+    - Source: `accesskey: U label: Unignore source`
+    - Suggest: `Includi sorgente`
+    - The en-US "Unignore source" refers to a single source; "sorgenti" is plural.
+- `network-request-list-copy-as-curl` — `devtools/client/netmonitor.ftl` — "Copy as cURL" is rendered as "Copia con cURL" (copy with cURL) instead of "Copia come cURL".
+    - Current: `Copia con cURL`
+    - Source: `accesskey: C label: Copy as cURL`
+    - Suggest: `Copia come cURL`
+    - The action copies the request as a cURL command; it does not copy it by means of cURL. The same submenu uses "Copia come" for PowerShell and HAR.
+- `network-request-list-copy-as-curl-posix` — `devtools/client/netmonitor.ftl` — "Copy as cURL (POSIX)" is rendered with "con" (with) instead of "come" (as).
+    - Current: `Copia con cURL (POSIX)`
+    - Source: `accesskey: X label: Copy as cURL (POSIX)`
+    - Suggest: `Copia come cURL (POSIX)`
+    - The request is copied as a cURL command. The other "Copy as" items in this menu use "Copia come".
+- `network-request-list-copy-as-curl-windows` — `devtools/client/netmonitor.ftl` — "Copy as cURL (Windows)" is rendered with "con" (with) instead of "come" (as).
+    - Current: `Copia con cURL (Windows)`
+    - Source: `accesskey: C label: Copy as cURL (Windows)`
+    - Suggest: `Copia come cURL (Windows)`
+    - The request is copied as a cURL command. The other "Copy as" items in this menu use "Copia come".
+- `network-request-list-copy-as-fetch` — `devtools/client/netmonitor.ftl` — "Copy as Fetch" is rendered as "Copia con Fetch" (copy with Fetch) instead of "Copia come Fetch".
+    - Current: `Copia con Fetch`
+    - Source: `accesskey: F label: Copy as Fetch`
+    - Suggest: `Copia come Fetch`
+    - The request is copied as a fetch() call, not copied by means of Fetch. The sibling items use "Copia come".
 
 ### C. Grammar, agreement & spelling
 
-_Nothing in this category._
+- `policy-CompressionDictionaryTransportEnabled` — `browser/browser/policies/policies-descriptions.ftl` — The two verbs in this string are in different forms: the infinitive "Attivare" and the imperative "disattiva".
+    - Current: `Attivare o disattiva`
+    - Source: `Enable or disable HTTP compression dictionaries.`
+    - Suggest: `Attiva o disattiva`
+    - The phrase pairs two coordinated verbs that should be in the same form. The infinitive "Attivare" next to the imperative "disattiva" is ungrammatical. Both should be imperative to match the other policy descriptions.
 
 ### D. Terminology, register & consistency
 
-_Nothing in this category._
+- `preferences-doh-advanced-button-off` — `browser/browser/preferences/preferences.ftl` — 'DNS over HTTPS' is left in English here, but the heading right next to it says 'DNS su HTTPS è disattivato'.
+    - Current: `DNS over HTTPS è disattivato.`
+    - Source: `description: DNS over HTTPS is off. label: Advanced settings`
+    - Suggest: `DNS su HTTPS è disattivato.`
+    - The heading preferences-doh-status-item-off-reasons and the other DoH strings use 'DNS su HTTPS'. This description should match.
+- `preferences-doh-advanced-button-on` — `browser/browser/preferences/preferences.ftl` — 'DNS over HTTPS' is left in English here, but the rest of the DoH section uses 'DNS su HTTPS'.
+    - Current: `DNS over HTTPS è attivo.`
+    - Source: `description: DNS over HTTPS is on. label: Advanced settings`
+    - Suggest: `DNS su HTTPS è attivo.`
+    - The same feature is called 'DNS su HTTPS' in other strings on this panel: the heading, the region reason and the extension notice. The mixed English form in the same surface is inconsistent.
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Uses an en dash where the source and the locale convention use an em dash.
+    - Current: `{ $name } – Animazione CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Animazione CSS`
+    - The locale convention is the em dash (—), and the source uses an em dash here too.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Uses an en dash where the source and the locale convention use an em dash.
+    - Current: `{ $name } – Transizione CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Transizione CSS`
+    - The locale convention is the em dash (—), and the source uses an em dash here too.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Uses an en dash where the source and the locale convention use an em dash.
+    - Current: `{ $name } – Animazione script`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Animazione script`
+    - The locale convention is the em dash (—), and the source uses an em dash here too.
 
 ---
 

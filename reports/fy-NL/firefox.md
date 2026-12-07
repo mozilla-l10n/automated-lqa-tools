@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `4e2b4346c9a7` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3cffe8b4bd13` |
-| **Previous run** | 2026-11-30 @ `86333dde1d6e` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
+| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 162 of 17,491 |
+| **Strings reviewed this run** | 389 of 17,863 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,172 +18,107 @@ Also for fy-NL: [Firefox for Android](android.md) · [Focus for Android](focus_a
 
 ## Changes in this run
 
-### 🆕 New findings (6)
+### 🆕 New findings (19)
 
-- `ai-smart-form-fill-other-tabs-heading` — `browser/browser/aiWindow.ftl` — The word for 'tabs' is misspelled as 'ljeplêden': the 'b' is missing.
-    - Current: `Oare ljeplêden`
-    - Source: `Other tabs`
-    - Suggest: `Oare ljepblêden`
-    - The Frisian word for tab is 'ljepblêd' (plural 'ljepblêden'). It is spelled that way in the sibling strings ai-smart-form-fill-suggested-tabs-heading and ai-smart-form-fill-autocomplete-tabs-count.
-- `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — Game status "Final" (game has ended) is rendered as "Finale", which means the final match of a tournament.
-    - Current: `Finale`
-    - Source: `Final`
-    - Suggest: `Ofrûn`
-    - In the sports suggestion UI, "Final" is a game status meaning the game has finished. Frisian "Finale" names a championship final, so users would read it as "this is the final" rather than "this game is over".
-- `dom-form-validation-text-too-long` — `dom/dom/form-validation.ftl` — The singular variant leaves out "or less", which the plural variant has.
-    - Current: `Koartsje dizze tekst yn oant { $maxLengthText } teken (aktuele`
-    - Source: `{$maxLength ->} [one] Please shorten this text to { $maxLengthText } character or less (current length: { $textLength }). [other] Please shorten this text to { $maxLengthText } characters or less (current length: { $tex…`
-    - Suggest: `Koartsje dizze tekst yn oant { $maxLengthText } teken of minder (aktuele`
-    - en-US says "character or less". The [one] variant omits "of minder", so it asks for exactly that length, which differs from the source and from the [other] variant.
-- `dom-form-validation-step-mismatch` — `dom/dom/form-validation.ftl` — "valid" is rendered as "falide", while the sibling validation messages use "jildige".
-    - Current: `Selektearje in falide wearde. De twa tichtstbykommende falide weardes`
-    - Source: `Please select a valid value. The two nearest valid values are { $lowValue } and { $highValue }.`
-    - Suggest: `Selektearje in jildige wearde. De twa tichtstbylizzende jildige weardes`
-    - The matching one-value message and all the other form-validation messages translate "valid" as "jildige". "falide" looks like a Dutch calque ("valide") and is out of line with this surface.
-- `about-unloads-column-weight` — `browser/browser/aboutUnloads.ftl` — In the tooltip, "first sorted" is translated as "alteast" (at least/always) instead of "earst" (first).
-    - Current: `Ljepblêden wurde alteast op dizze wearde sortearre`
-    - Source: `(value): Base Weight title: Tabs are first sorted by this value, which derives from some special attributes such as playing a sound, WebRTC, etc.`
-    - Suggest: `Ljepblêden wurde earst op dizze wearde sortearre`
-    - The en-US says tabs are first sorted by this value. The base weight is the primary sort key, and the secondary weight's tooltip relies on that order. 'alteast' means 'at least/always', so the ordering is lost.
-- `nsis-file-error` — `browser/installer/override.ftl` — The instruction for the Retry button no longer names the button, so the user can't tell which button to click.
-    - Current: `Probearje it noch in kear opnij, of`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `Opnij probearje om it nochris te probearjen, of`
-    - The en-US lists button labels (Abort, Retry, Ignore) and what each does. The translation names Ofbrekke and Negearje, but turns 'Retry' into a plain sentence ('try it once more') with no button label.
+- `sidebar-bookmarks-context-menu-delete-bookmark2` — `browser/browser/sidebar.ftl` — Singular 'Delete Bookmark' is translated as plural 'Blêdwizers'.
+    - Current: `Blêdwizers fuortsmite`
+    - Source: `accesskey: D label: Delete Bookmark`
+    - Suggest: `Blêdwizer fuortsmite`
+    - The en-US source deletes a single bookmark. The plural form says something different, and the sibling 'Blêdwizer bewurkje…' uses the singular.
+- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — An em dash is used where the locale's house dash is the en dash.
+    - Current: `{ $tabGroupName } — Ynklapte ljepblêdgroep`
+    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `{ $tabGroupName } – Ynklapte ljepblêdgroep`
+    - The fy-NL convention is the en dash, and the sibling expanded-group string uses '–'. The tooltiptext has the same em dash.
+- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — The adjective is inflected before the article-less neuter noun 'finster'.
+    - Current: `Aktuele finster`
+    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `Aktueel finster`
+    - An article-less neuter noun takes the uninflected adjective. The sibling string uses 'Aktueel finster'.
+- `about-networking-ssl-tokens-tokens-size` — `toolkit/toolkit/about/aboutNetworking.ftl` — 'Encoded' is translated as 'Fersifere', which means 'encrypted'.
+    - Current: `Fersifere:`
+    - Source: `(value): { $compressedLength } B ({ $saved }% saved) title: Tokens: { $tokenLength } B. Encoded: { $decompressedLength } → { $compressedLength } B.`
+    - Suggest: `Kodearre:`
+    - The en-US 'Encoded' refers to token encoding/compression sizes (decompressed → compressed), not encryption; 'fersiferje' means to encrypt.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description for the mark element is rendered as a verb ('markearje') instead of a noun.
+    - Current: `markearje`
+    - Source: `highlight`
+    - Suggest: `markearring`
+    - The developer comment says this is a role description for the HTML mark element, which needs a noun like the other role names; 'markearje' is the infinitive 'to mark'.
+- `keyboard-key-right` — `toolkit/toolkit/global/keys.ftl` — The Right Arrow label wrongly capitalises 'Rjochts' in the middle of the phrase.
+    - Current: `Pylkje Rjochts`
+    - Source: `Right Arrow`
+    - Suggest: `Pylkje rjochts`
+    - Frisian doesn't capitalise direction words mid-phrase. The matching labels 'Pylkje omheech' and 'Pylkje omleech' use lowercase.
+- `keyboard-key-end` — `toolkit/toolkit/global/keys.ftl` — The End key label uses the Dutch word 'Eind' instead of the Frisian 'Ein'.
+    - Current: `Eind`
+    - Source: `End`
+    - Suggest: `Ein`
+    - The Frisian word for 'end' is 'ein'. 'Eind' is Dutch.
+- `animation-inspector-tooltip-duration` — `devtools/client/animation-inspector.ftl` — 'Djoer' (expensive) is used instead of 'Doer' (duration).
+    - Current: `Djoer:`
+    - Source: `Duration: { $duration }`
+    - Suggest: `Doer:`
+    - The en-US label is 'Duration'. In Frisian 'djoer' means 'expensive/dear' and 'doer' means duration.
+- `keyboard-key-return` — `toolkit/toolkit/global/keys.ftl` — The macOS variant says 'Enter', but the key is labelled Return on macOS.
+    - Current: `[macos] Enter`
+    - Source: `{$sel_1 ->} [macos] Return [other] Enter`
+    - Suggest: `[macos] Return`
+    - The developer comment says the key is labelled Return on macOS. The macOS variant should name the key as it is labelled.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the locale's en dash belongs.
+    - Current: `{ $name } - CSS-animaasje`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } – CSS-animaasje`
+    - The source uses a dash as a separator. The fy-NL house dash is the en dash, not a hyphen.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the locale's en dash belongs.
+    - Current: `{ $name } - CSS-oergong`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } – CSS-oergong`
+    - The source uses a dash as a separator. The fy-NL house dash is the en dash, not a hyphen.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the locale's en dash belongs.
+    - Current: `{ $name } - Scriptanimaasje`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } – Scriptanimaasje`
+    - The source uses a dash as a separator. The fy-NL house dash is the en dash, not a hyphen.
+- `debugger-editor-remove-breakpoints-on-line` — `devtools/client/debugger.ftl` — English term 'Breakpoints' left untranslated while the surface consistently uses 'Brekpunt'.
+    - Current: `Breakpoints op rigel fuortsmite`
+    - Source: `accesskey: X label: Remove breakpoints on line`
+    - Suggest: `Brekpunten op rigel fuortsmite`
+    - Sibling strings render 'breakpoint' as 'Brekpunt' (e.g. 'Brekpunt tafoegje', 'Brekpunt fuortsmite'); the English word here is inconsistent in the same context menu.
+- `debugger-editor-enable-breakpoints-on-line` — `devtools/client/debugger.ftl` — English term 'Breakpoints' left untranslated while the surface consistently uses 'Brekpunt'.
+    - Current: `Breakpoints op rigel ynskeakelje`
+    - Source: `accesskey: o label: Enable breakpoints on line`
+    - Suggest: `Brekpunten op rigel ynskeakelje`
+    - Sibling strings render 'breakpoint' as 'Brekpunt' (e.g. 'Brekpunt ynskeakelje'); the English word here is inconsistent.
+- `debugger-editor-disable-breakpoints-on-line` — `devtools/client/debugger.ftl` — English term 'Breakpoints' left untranslated while the surface consistently uses 'Brekpunt'.
+    - Current: `Breakpoints op rigel útskeakelje`
+    - Source: `accesskey: K label: Disable breakpoints on line`
+    - Suggest: `Brekpunten op rigel útskeakelje`
+    - Sibling strings render 'breakpoint' as 'Brekpunt' (e.g. 'Brekpunt útskeakelje'); the English word here is inconsistent.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The adjective 'generearre' is wrongly joined to the noun with a hyphen.
+    - Current: `generearre-lokaasje`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `generearre lokaasje`
+    - 'generated location' is adjective + noun; in Frisian the participle adjective stands separately before the noun, not hyphenated as a compound.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The adjective is uninflected and hyphenated to the noun.
+    - Current: `orizjineel-lokaasje`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `orizjinele lokaasje`
+    - 'original location' is adjective + common-gender noun; Frisian requires the inflected attributive form 'orizjinele' written as a separate word.
+- `markup-context-menu-break-on-node-removal` — `devtools/client/inspector.ftl` — 'Node' is used here, but the same menu translates it as 'noade' everywhere else.
+    - Current: `Nodefuortsmiten`
+    - Source: `label: Node Removal`
+    - Suggest: `Noadefuortsmiten`
+    - In the same context menu, 'Delete Node' is 'Noade fuortsmite' and 'Screenshot Node' is 'Skermôfbylding fan noade meitsje'. 'Node' is the English spelling, not the Frisian term, so it is wrong and out of line with the rest of the menu.
+- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — The compound 'Prestaasjanalyse' is missing the final -e of 'prestaasje'.
+    - Current: `Prestaasjanalyse starte…`
+    - Source: `accesskey: A label: Start Performance Analysis…`
+    - Suggest: `Prestaasjeanalyse starte…`
+    - The Frisian noun is 'prestaasje', and the locale writes it that way elsewhere ('prestaasjes'). Joined with 'analyse' it should be 'prestaasjeanalyse'. Dropping the -e is a spelling error.
 
-### ✅ Fixed since the last run (28)
+### ✅ Fixed since the last run (0)
 
-- `about-logins-import-report-page-title` — `browser/browser/aboutLogins.ftl` — Gearfettend rapport ymportearje → Rapport ymportgearfetting
-    - Current: `Gearfettend rapport ymportearje`
-    - Source: `Import Summary Report`
-    - Suggest: `Rapport ymportgearfetting`
-- `about-unloads-column-sortweight` — `browser/browser/aboutUnloads.ftl` — ôflaad → ôflaat
-    - Current: `ôflaad`
-    - Source: `(value): Secondary Weight title: If available, tabs are sorted by this value after being sorted by the base weight. The value derives from tab’s memory usage and the count of processes.`
-    - Suggest: `ôflaat`
-- `about-unloads-column-weight` — `browser/browser/aboutUnloads.ftl` — alteart → allearst; ôflaad → ôflaat
-    - Current: `alteart`
-    - Source: `(value): Base Weight title: Tabs are first sorted by this value, which derives from some special attributes such as playing a sound, WebRTC, etc.`
-    - Suggest: `allearst`
-- `appmenu-homepage-controlled-message` — `browser/browser/appMenuNotifications.ftl` — The adjective before the plural noun 'finsters' is not inflected.
-    - Current: `nij finsters`
-    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, changed what you see when you open your homepage and new windows.`
-    - Suggest: `nije finsters`
-    - In Frisian, an attributive adjective before a plural noun takes -e. 'New windows' is therefore 'nije finsters', not 'nij finsters'.
-- `keyword-uri-fixup-go-to-button` — `browser/browser/browser.ftl` — Typo: 'mt' instead of the pronoun 'my'.
-    - Current: `bring mt nei`
-    - Source: `accesskey: Y label: Yes, take me to { $hostName }`
-    - Suggest: `bring my nei`
-    - The source 'take me to' needs the Frisian object pronoun 'my'. 'mt' is not a word.
-- `main-context-menu-open-link-new-private-window-2` — `browser/browser/browserContext.ftl` — 'Priveefinster' is capitalised in the middle of the label.
-    - Current: `Iepenje yn nij Priveefinster`
-    - Source: `accesskey: P label: Open in New Private Window`
-    - Suggest: `Iepenje yn nij priveefinster`
-    - Frisian doesn't capitalise common nouns, and the sibling labels use lowercase ('nij finster', 'nij ljepblêd'). The capital P is an error.
-- `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — Singular 'selection' is translated as plural 'Seleksjes'.
-    - Current: `Seleksjes bewarje as…`
-    - Source: `accesskey: S label: Save selection as…`
-    - Suggest: `Seleksje bewarje as…`
-    - The en-US says 'Save selection as…', which refers to one selection. The plural 'Seleksjes' means 'selections'. Elsewhere the locale uses the singular 'Seleksje', as in 'Seleksje brûke foar sykjen'.
-- `preferences-etp-advanced-settings-group` — `browser/browser/preferences/preferences.ftl` — "wylst it sneupen" is ungrammatical; the clause needs a subject and finite verb.
-    - Current: `wylst it sneupen`
-    - Source: `description: Sites use trackers to follow you online and show creepy ads. { -brand-short-name } shields you as you browse, blocking most trackers automatically so you’re in control of your digital trail. label: Advanced…`
-    - Suggest: `wylst jo sneupe`
-    - en-US 'as you browse'; the sibling string preferences-etp-status-header correctly has 'wylst jo sneupe'. 'wylst' is a conjunction requiring a clause, not a nominalised verb.
-- `un-refresh-page-explanation` — `browser/installer/custom.ftl` — Typo: 'standetdynstellingen' should be 'standertynstellingen'.
-    - Current: `standetdynstellingen`
-    - Source: `If you’re having problems with { $BrandShortName }, a refresh can help.  This will restore the default settings and remove add-ons. Start fresh for optimal performance.`
-    - Suggest: `standertynstellingen`
-    - 'Default settings' is 'standertynstellingen' in Frisian (cf. 'Standert' in option-standard-radio); 'standetd' is a misspelling.
-- `un-survey-checkbox-label` — `browser/installer/custom.ftl` — 'deynstallearre' is missing the hyphen used everywhere else in the installer ('de-ynstallearre').
-    - Current: `deynstallearre`
-    - Source: `Tell Mozilla why you uninstalled { $BrandShortName }`
-    - Suggest: `de-ynstallearre`
-    - The surrounding installer strings consistently spell the word with a hyphen ('de-ynstallearje', 'de-ynstallearre', 'de-ynstallaasje'), so this form is a spelling inconsistency.
-- `mui-untext-uninstalling-subtitle` — `browser/installer/mui.ftl` — The verb 'wurd' doesn't agree with its third-person singular subject; it should be 'wurdt'.
-    - Current: `de-ynstallearre wurd.`
-    - Source: `Please wait while { $BrandFullNameDA } is being uninstalled.`
-    - Suggest: `de-ynstallearre wurdt.`
-    - With the singular subject { $BrandFullNameDA }, the passive auxiliary takes the form 'wurdt'. The installing counterpart, mui-text-installing-subtitle, correctly reads 'ynstallearre wurdt'.
-- `nsis-create-folder` — `browser/installer/override.ftl` — The common noun 'Map' is wrongly capitalised in the middle of the label.
-    - Current: `Meitsje Map:`
-    - Source: `Create folder:{   }`
-    - Suggest: `Map meitsje:`
-    - Frisian does not capitalise common nouns in running text. The suggested word order also matches the sibling 'Fluchkeppeling meitsje:'.
-- `nsis-file-error` — `browser/installer/override.ftl` — 'te stoppen' is the Dutch form; the Frisian infinitive of 'stopje' is 'te stopjen'.
-    - Current: `om de ynstallaasje te stoppen`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `om de ynstallaasje te stopjen`
-    - The Frisian verb is 'stopje', which takes 'te stopjen'. 'stoppen' is Dutch.
-- `nsis-remove-folder` — `browser/installer/override.ftl` — 'Remove folder' became the compound noun 'Fuortsmytmap', which names a kind of folder instead of the action of removing one.
-    - Current: `Fuortsmytmap:`
-    - Source: `Remove folder:{   }`
-    - Suggest: `Map fuortsmite:`
-    - The en-US is an action label in the installer log ('Remove folder: X'). 'Fuortsmytmap' is a malformed compound that reads like 'remove-folder' as a noun. Sibling strings use verb phrases such as 'Smyt bestân fuort:'.
-- `dom-panel-refresh-button-title` — `devtools/client/dom.ftl` — 'Vernieuwen' is the Dutch word, not Frisian.
-    - Current: `Vernieuwen`
-    - Source: `Refresh`
-    - Suggest: `Fernije`
-    - The Frisian verb for refresh/renew is 'fernije'. 'Vernieuwen' uses Dutch spelling and morphology.
-- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — In a main clause, the finite verb is placed at the end as if it were a subordinate clause.
-    - Current: `yn de debugger útskeakele is.`
-    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
-    - Suggest: `yn de debugger is útskeakele.`
-    - In a Frisian main clause the finite verb must come in second position ('… is útskeakele'). Verb-final order is only correct in a subordinate clause.
-- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — Typo: 'binn' instead of 'binne'.
-    - Current: `binn mooglik`
-    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
-    - Suggest: `binne mooglik`
-    - The plural form of the verb 'wêze' is 'binne'; 'binn' is a misspelling.
-- `webconsole-filter-button-css-inactive-tooltip` — `devtools/shared/webconsole.ftl` — 'te sjen' appears twice, which leaves an ungrammatical ending to the second sentence.
-    - Current: `wizige binne fan Javascript út te sjen.`
-    - Source: `Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.`
-    - Suggest: `wizige binne fan Javascript út.`
-    - The sentence already has 'om ek flaters te sjen', so the 'te sjen' at the end repeats the verb and breaks the sentence.
-- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — "Iterate on your code faster" is rendered as "execute your code faster".
-    - Current: `Fier jo koade flugger út`
-    - Source: `Iterate on your code faster with the new multi-line editor mode. Use <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> to add new lines and <span data-l10n-name="run-shortcut">{ $runShortcut }</span> to r…`
-    - Suggest: `Wurkje flugger oan jo koade`
-    - The en-US means you can edit and re-run code more quickly with the multi-line editor. "Fier jo koade flugger út" says the code itself runs faster, which is a different meaning.
-- `webconsole-reverse-search-results` — `devtools/shared/webconsole.ftl` — English 'of' carried over literally; in Frisian 'of' means 'or', so the counter reads 'X or Y results'.
-    - Current: `{ $index } of { $total } resultaten`
-    - Source: `{$total ->} [one] { $total } result [other] { $index } of { $total } results`
-    - Suggest: `{ $index } fan { $total } resultaten`
-    - en-US 'X of Y results' means result X out of Y. Frisian 'of' is the conjunction 'or', and the right preposition is 'fan'.
-- `webconsole-stacktrace-async-stack` — `devtools/shared/webconsole.ftl` — 'Async' is misspelled as 'Asyng'.
-    - Current: `Asyng:`
-    - Source: `(Async: { $cause })`
-    - Suggest: `Async:`
-    - 'Async' is a technical abbreviation for asynchronous. 'Asyng' is not a Frisian word and not a valid form of the term, so it is very likely a typo.
-- `dom-deprecated-mathml-mo-explicit-accent` — `dom/dom/deprecations.ftl` — 'attribuut' is the Dutch spelling; the same string later uses the correct Frisian 'attribút'.
-    - Current: `accent-attribuut`
-    - Source: `Setting the accent attribute on mo elements is deprecated. Use the “{ $attribute }” attribute on “{ $element }” instead.`
-    - Suggest: `accent-attribút`
-    - The Frisian spelling is 'attribút', and the second half of the same sentence uses it.
-- `about-glean-about-data-list-item-debug-ping-viewer` — `toolkit/toolkit/about/aboutGlean.ftl` — The compound "statistykfisualisaasjes" is split with a hyphen across a line break, so users see "statistyk- fisualisaasjes".
-    - Current: `statistyk- fisualisaasjes`
-    - Source: `To browse debug tags, see full pings, see a live event stream, or view metric visualizations, please consult the <a data-l10n-name="glean-debug-ping-viewer">{ glean-debug-ping-viewer-brand-name }</a>.`
-    - Suggest: `statistykfisualisaasjes`
-    - A line break in the message is shown as a space, so the hyphenated compound appears broken in the displayed text.
-- `sample-rate` — `toolkit/toolkit/about/aboutSupport.ftl` — "Preferred" is translated as "recommended" (Oanrekommandearre).
-    - Current: `Oanrekommandearre samplefrekwinsje`
-    - Source: `Preferred Sample Rate`
-    - Suggest: `Foarkar-samplefrekwinsje`
-    - The en-US label means the device's preferred sample rate, not a recommended one; 'oanrekommandearre' means recommended.
-- `error-try-again` — `browser/browser/aboutRobots.ftl` — .label2 left in English while the value is translated
-    - Source: `(value): Try Again label2: Please do not press this button again.`
-- `smartwindow-nl-retry-group-tabs-message` — `browser/browser/aiWindowContent.ftl` — Dangling hokker ljepblêden at the end
-    - Source: `If you still want to group tabs, choose <strong>Retry</strong> and select which ones in the card that opens.`
-- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — Typo 'o' makes the sentence ungrammatical; the phrase should be 'ta jo standertbrowser'.
-    - Current: `o standertbrowser`
-    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
-    - Suggest: `ta jo standertbrowser`
-    - 'Thanks for making Firefox your default' needs 'ta jo standertbrowser meitsje'. 'o' isn't a word here and is clearly a typo.
-- `nsis-file-error` — `browser/installer/override.ftl` — The instruction for the Retry button no longer names the button, so the user can't tell which button to click.
-    - Current: `Probearje it noch in kear opnij, of`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `Opnij probearje om it nochris te probearjen, of`
-    - The en-US lists button labels (Abort, Retry, Ignore) and what each does. The translation names Ofbrekke and Negearje, but turns 'Retry' into a plain sentence ('try it once more') with no button label.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -203,9 +138,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 17,491 |
-| Missing strings | 0 |
+| Files | 352 |
+| Strings | 17,863 |
+| Missing strings | 57 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -222,7 +157,21 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**57 strings** are not translated yet, concentrated in:
+
+- `browser/browser/preferences/preferences.ftl` — 17
+- `browser/browser/newtab/newtab.ftl` — 11
+- `toolkit/toolkit/about/certviewer.ftl` — 11
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
+- `browser/browser/ipProtection.ftl` — 5
+- `browser/browser/originControls.ftl` — 2
+- `browser/browser/browserContext.ftl` — 1
+- `browser/browser/preferences/containers.ftl` — 1
+- `browser/browser/policies/policies-descriptions.ftl` — 1
+- `toolkit/toolkit/neterror/netError.ftl` — 1
+- `toolkit/toolkit/about/aboutLogging.ftl` — 1
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -230,10 +179,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 831, `straight-double` 26, `curly-double` 16 | **curly-single** |
-| apostrophe | `typographic` 1580 | **typographic** |
-| ellipsis | `char` 417 | **char** |
-| dash | `em` 12, `en` 88 | **en** |
+| quotes | `curly-single` 833, `straight-double` 26, `curly-double` 16 | **curly-single** |
+| apostrophe | `typographic` 1590 | **typographic** |
+| ellipsis | `char` 422 | **char** |
+| dash | `em` 14, `en` 90 | **en** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
 ---
@@ -244,15 +193,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (19)
+## 3. Open findings (38)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 1 |
-| 2 | Wrong content (says something other than the English) | 6 |
-| 3 | Degraded language (grammar, spelling, terminology) | 7 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 2 | Wrong content (says something other than the English) | 10 |
+| 3 | Degraded language (grammar, spelling, terminology) | 18 |
+| 4 | Cosmetic (typography, spacing) | 9 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -282,11 +231,26 @@ _Nothing reported._
     - In the sports suggestion UI, "Final" is a game status meaning the game has finished. Frisian "Finale" names a championship final, so users would read it as "this is the final" rather than "this game is over".
 - `newtab-privacy-message-streak` — `browser/browser/newtab/newtab.ftl` — "op rige" dropped in the singular variant only
     - Source: `{$count ->} [one] You’ve been protected { $count } day in a row. [other] You’ve been protected { $count } days in a row.`
+- `sidebar-bookmarks-context-menu-delete-bookmark2` — `browser/browser/sidebar.ftl` — Singular 'Delete Bookmark' is translated as plural 'Blêdwizers'.
+    - Current: `Blêdwizers fuortsmite`
+    - Source: `accesskey: D label: Delete Bookmark`
+    - Suggest: `Blêdwizer fuortsmite`
+    - The en-US source deletes a single bookmark. The plural form says something different, and the sibling 'Blêdwizer bewurkje…' uses the singular.
 - `dom-form-validation-text-too-long` — `dom/dom/form-validation.ftl` — The singular variant leaves out "or less", which the plural variant has.
     - Current: `Koartsje dizze tekst yn oant { $maxLengthText } teken (aktuele`
     - Source: `{$maxLength ->} [one] Please shorten this text to { $maxLengthText } character or less (current length: { $textLength }). [other] Please shorten this text to { $maxLengthText } characters or less (current length: { $tex…`
     - Suggest: `Koartsje dizze tekst yn oant { $maxLengthText } teken of minder (aktuele`
     - en-US says "character or less". The [one] variant omits "of minder", so it asks for exactly that length, which differs from the source and from the [other] variant.
+- `about-networking-ssl-tokens-tokens-size` — `toolkit/toolkit/about/aboutNetworking.ftl` — 'Encoded' is translated as 'Fersifere', which means 'encrypted'.
+    - Current: `Fersifere:`
+    - Source: `(value): { $compressedLength } B ({ $saved }% saved) title: Tokens: { $tokenLength } B. Encoded: { $decompressedLength } → { $compressedLength } B.`
+    - Suggest: `Kodearre:`
+    - The en-US 'Encoded' refers to token encoding/compression sizes (decompressed → compressed), not encryption; 'fersiferje' means to encrypt.
+- `keyboard-key-return` — `toolkit/toolkit/global/keys.ftl` — The macOS variant says 'Enter', but the key is labelled Return on macOS.
+    - Current: `[macos] Enter`
+    - Source: `{$sel_1 ->} [macos] Return [other] Enter`
+    - Suggest: `[macos] Return`
+    - The developer comment says the key is labelled Return on macOS. The macOS variant should name the key as it is labelled.
 
 ### C. Grammar, agreement & spelling
 
@@ -313,11 +277,71 @@ _Nothing reported._
     - Current: `om wer te ferbinen { $email }`
     - Source: `Please sign in to reconnect { $email }`
     - Suggest: `om { $email } wer te ferbinen`
+- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — The adjective is inflected before the article-less neuter noun 'finster'.
+    - Current: `Aktuele finster`
+    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `Aktueel finster`
+    - An article-less neuter noun takes the uninflected adjective. The sibling string uses 'Aktueel finster'.
+- `animation-inspector-tooltip-duration` — `devtools/client/animation-inspector.ftl` — 'Djoer' (expensive) is used instead of 'Doer' (duration).
+    - Current: `Djoer:`
+    - Source: `Duration: { $duration }`
+    - Suggest: `Doer:`
+    - The en-US label is 'Duration'. In Frisian 'djoer' means 'expensive/dear' and 'doer' means duration.
+- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The adjective 'generearre' is wrongly joined to the noun with a hyphen.
+    - Current: `generearre-lokaasje`
+    - Source: `accesskey: m label: Jump to generated location`
+    - Suggest: `generearre lokaasje`
+    - 'generated location' is adjective + noun; in Frisian the participle adjective stands separately before the noun, not hyphenated as a compound.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The adjective is uninflected and hyphenated to the noun.
+    - Current: `orizjineel-lokaasje`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `orizjinele lokaasje`
+    - 'original location' is adjective + common-gender noun; Frisian requires the inflected attributive form 'orizjinele' written as a separate word.
+- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — The compound 'Prestaasjanalyse' is missing the final -e of 'prestaasje'.
+    - Current: `Prestaasjanalyse starte…`
+    - Source: `accesskey: A label: Start Performance Analysis…`
+    - Suggest: `Prestaasjeanalyse starte…`
+    - The Frisian noun is 'prestaasje', and the locale writes it that way elsewhere ('prestaasjes'). Joined with 'analyse' it should be 'prestaasjeanalyse'. Dropping the -e is a spelling error.
+- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description for the mark element is rendered as a verb ('markearje') instead of a noun.
+    - Current: `markearje`
+    - Source: `highlight`
+    - Suggest: `markearring`
+    - The developer comment says this is a role description for the HTML mark element, which needs a noun like the other role names; 'markearje' is the infinitive 'to mark'.
 - `download-ui-confirm-quit-cancel-downloads` — `toolkit/toolkit/downloads/downloadUI.ftl` — Singular verb+noun in the plural branch
     - Source: `{$downloadsCount ->} [1] If you exit now, 1 download will be canceled. Are you sure you want to exit? [other] If you exit now, { $downloadsCount } downloads will be canceled. Are you sure you want to exit?`
+- `keyboard-key-end` — `toolkit/toolkit/global/keys.ftl` — The End key label uses the Dutch word 'Eind' instead of the Frisian 'Ein'.
+    - Current: `Eind`
+    - Source: `End`
+    - Suggest: `Ein`
+    - The Frisian word for 'end' is 'ein'. 'Eind' is Dutch.
+- `keyboard-key-right` — `toolkit/toolkit/global/keys.ftl` — The Right Arrow label wrongly capitalises 'Rjochts' in the middle of the phrase.
+    - Current: `Pylkje Rjochts`
+    - Source: `Right Arrow`
+    - Suggest: `Pylkje rjochts`
+    - Frisian doesn't capitalise direction words mid-phrase. The matching labels 'Pylkje omheech' and 'Pylkje omleech' use lowercase.
 
 ### D. Terminology, register & consistency
 
+- `debugger-editor-disable-breakpoints-on-line` — `devtools/client/debugger.ftl` — English term 'Breakpoints' left untranslated while the surface consistently uses 'Brekpunt'.
+    - Current: `Breakpoints op rigel útskeakelje`
+    - Source: `accesskey: K label: Disable breakpoints on line`
+    - Suggest: `Brekpunten op rigel útskeakelje`
+    - Sibling strings render 'breakpoint' as 'Brekpunt' (e.g. 'Brekpunt útskeakelje'); the English word here is inconsistent.
+- `debugger-editor-enable-breakpoints-on-line` — `devtools/client/debugger.ftl` — English term 'Breakpoints' left untranslated while the surface consistently uses 'Brekpunt'.
+    - Current: `Breakpoints op rigel ynskeakelje`
+    - Source: `accesskey: o label: Enable breakpoints on line`
+    - Suggest: `Brekpunten op rigel ynskeakelje`
+    - Sibling strings render 'breakpoint' as 'Brekpunt' (e.g. 'Brekpunt ynskeakelje'); the English word here is inconsistent.
+- `debugger-editor-remove-breakpoints-on-line` — `devtools/client/debugger.ftl` — English term 'Breakpoints' left untranslated while the surface consistently uses 'Brekpunt'.
+    - Current: `Breakpoints op rigel fuortsmite`
+    - Source: `accesskey: X label: Remove breakpoints on line`
+    - Suggest: `Brekpunten op rigel fuortsmite`
+    - Sibling strings render 'breakpoint' as 'Brekpunt' (e.g. 'Brekpunt tafoegje', 'Brekpunt fuortsmite'); the English word here is inconsistent in the same context menu.
+- `markup-context-menu-break-on-node-removal` — `devtools/client/inspector.ftl` — 'Node' is used here, but the same menu translates it as 'noade' everywhere else.
+    - Current: `Nodefuortsmiten`
+    - Source: `label: Node Removal`
+    - Suggest: `Noadefuortsmiten`
+    - In the same context menu, 'Delete Node' is 'Noade fuortsmite' and 'Screenshot Node' is 'Skermôfbylding fan noade meitsje'. 'Node' is the English spelling, not the Frisian term, so it is wrong and out of line with the rest of the menu.
 - `dom-form-validation-step-mismatch` — `dom/dom/form-validation.ftl` — "valid" is rendered as "falide", while the sibling validation messages use "jildige".
     - Current: `Selektearje in falide wearde. De twa tichtstbykommende falide weardes`
     - Source: `Please select a valid value. The two nearest valid values are { $lowValue } and { $highValue }.`
@@ -342,6 +366,26 @@ _Nothing reported._
     - Source: `aria-label: Edit Bookmark… tooltiptext: Edit bookmark`
     - Suggest: `tooltiptext: Blêdwizer bewurkje`
     - The en-US tooltiptext is "Edit bookmark" without ellipsis (only the aria-label has one).
+- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — An em dash is used where the locale's house dash is the en dash.
+    - Current: `{ $tabGroupName } — Ynklapte ljepblêdgroep`
+    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `{ $tabGroupName } – Ynklapte ljepblêdgroep`
+    - The fy-NL convention is the en dash, and the sibling expanded-group string uses '–'. The tooltiptext has the same em dash.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the locale's en dash belongs.
+    - Current: `{ $name } - CSS-animaasje`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } – CSS-animaasje`
+    - The source uses a dash as a separator. The fy-NL house dash is the en dash, not a hyphen.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the locale's en dash belongs.
+    - Current: `{ $name } - CSS-oergong`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } – CSS-oergong`
+    - The source uses a dash as a separator. The fy-NL house dash is the en dash, not a hyphen.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the locale's en dash belongs.
+    - Current: `{ $name } - Scriptanimaasje`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } – Scriptanimaasje`
+    - The source uses a dash as a separator. The fy-NL house dash is the en dash, not a hyphen.
 
 ---
 
