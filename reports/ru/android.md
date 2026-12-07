@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 42 of 2,675 |
+| **Strings reviewed this run** | 12 of 2,674 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,40 +18,13 @@ Also for ru: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Sports "Matches" is translated as «Совпадения» (coincidences/search matches) instead of «Матчи».
-    - Current: `Совпадения и результаты`
-    - Source: `Matches and Results`
-    - Suggest: `Матчи и результаты`
-    - The developer comment says this is a sports widget item that opens the team's matches and results page. «Совпадения» means coincidences or matches in a search, not sports games.
+_No new findings._
 
-### ✅ Fixed since the last run (5)
+### ✅ Fixed since the last run (0)
 
-- `mozac_feature_downloads_third_party_app_chooser_dialog_title` — `mozilla-mobile/android-components/components/feature/downloads/src/main/res/values-ru/strings.xml` — Missing comma before the adverbial participle «используя».
-    - Current: `Завершить действие используя`
-    - Source: `Complete action using`
-    - Suggest: `Завершить действие с помощью`
-    - In Russian a деепричастный оборот requires a comma («Завершить действие, используя»); the usual chooser-dialog wording is «Завершить действие с помощью».
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — The English conjunction "or" was left untranslated and the typographic quotes were replaced with straight double quotes.
-    - Current: `Сетевой адрес должен содержать "https://" or "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - Suggest: `Сетевой адрес должен содержать «https://» или «http://»`
-    - The source reads “https://” or “http://”; the Russian keeps the English word "or" and uses straight quotes instead of the locale's guillemets.
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
-    - Current: `Сетевой адрес должен содержать "https://" or "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - The locale's quote convention is `guillemet` (47 occurrences).
-- `preference_search_address_bar_fx_suggest` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Hyphen used instead of an em dash as separator.
-    - Current: `Адресная строка - Firefox Suggest`
-    - Source: `Address bar - Firefox Suggest`
-    - Suggest: `Адресная строка — Firefox Suggest`
-    - Russian typography uses an em dash as a separator; the locale's house dash is the em dash.
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
-    - Current: `Автоматически удаляет данные просмотра сети, когда вы выбираете "Выйти" в главном меню`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - Suggest: `«Выйти»`
-    - The locale's quote convention is `guillemet` (47 occurrences).
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -61,9 +34,12 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (1)
 
-_Nothing retired._
+- `browser_menu_summarize_page_badge` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "New" (a badge marking a new feature) is translated as "Создать" ("Create").
+    - Current: `Создать`
+    - Suggest: `Новое`
+    - The source is a badge label meaning "new feature", not the verb "create"; "Создать" says something entirely different.
 
 ---
 
@@ -71,8 +47,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,675 |
+| Files | 43 |
+| Strings | 2,674 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -101,8 +77,8 @@ The count includes Focus for Android's strings for this locale, which the same t
 |---|---|---|
 | quotes | `guillemet` 53 | **guillemet** |
 | ellipsis | `char` 21 | **char** |
-| dash | `em` 8 | **em** |
-| register | `informal` 165, `formal` 478 | _mixed_ |
+| dash | `em` 9 | **em** |
+| register | `informal` 165, `formal` 477 | _mixed_ |
 
 ---
 
@@ -112,13 +88,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (130)
+## 3. Open findings (129)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 82 |
+| 2 | Wrong content (says something other than the English) | 81 |
 | 3 | Degraded language (grammar, spelling, terminology) | 47 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
@@ -288,11 +264,6 @@ _Nothing in this category._
     - Source: `Close custom tab menu sheet`
     - Suggest: `Закрыть панель меню пользовательской вкладки`
     - The source refers to closing the bottom-sheet of the custom tab menu, not a "page"; the developer comment says it is a bottom sheet handlebar.
-- `browser_menu_summarize_page_badge` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "New" (a badge marking a new feature) is translated as "Создать" ("Create").
-    - Current: `Создать`
-    - Source: `New`
-    - Suggest: `Новое`
-    - The source is a badge label meaning "new feature", not the verb "create"; "Создать" says something entirely different.
 - `browser_toolbar_summarize_cfr_description` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Translation adds "просмотреть и" and rewords, saying "view and retell this page" instead of "summarize this page in seconds".
     - Current: `чтобы просмотреть и пересказать эту страницу, займёт всего несколько секунд`
     - Source: `Shake your device to summarize this page in seconds. ⚡️`
@@ -428,7 +399,12 @@ _Nothing in this category._
     - Source: `Delete or remove downloads`
     - Suggest: `Удаление или удаление загрузок с устройства`
     - The source distinguishes deleting the download record from removing the file; "уничтожение" (destruction) is not the meaning, and "загрузки" singular contradicts the plural "downloads".
-- _…and 25 more; see `state/` for the full list._
+- `preferences_downloads_default_location_title` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "Default download location" is rendered as "Адрес для загрузок" (address) instead of a folder/save location.
+    - Current: `Адрес для загрузок по умолчанию`
+    - Source: `Default download location`
+    - Suggest: `Папка для загрузок по умолчанию`
+    - The preference sets the default folder on the device where downloads are saved; "адрес" suggests a URL, which is the wrong content.
+- _…and 24 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 

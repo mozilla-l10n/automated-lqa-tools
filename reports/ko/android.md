@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 45 of 2,675 |
+| **Strings reviewed this run** | 11 of 2,674 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,52 +18,13 @@ Also for ko: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `edit_menu_items_extensions_cannot_be_moved_into_more` uses straight double quotes
-    - Current: `확장 기능을 "더보기"로 이동할 수 없음`
-    - Source: `Extensions can’t be moved into “More”`
-    - The locale's quote convention is `curly-double` (20 occurrences).
-- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "Matches" (sports games) is translated as "일치" (agreement/correspondence) instead of "경기".
-    - Current: `일치 및 결과`
-    - Source: `Matches and Results`
-    - Suggest: `경기 및 결과`
-    - The developer comment says this sports widget item opens the team's matches and results page. Here "Matches" means games, so "일치" (matching) is the wrong sense of the word.
+_No new findings._
 
-### ✅ Fixed since the last run (7)
+### ✅ Fixed since the last run (0)
 
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
-    - Current: `웹 주소에는 "https://" 또는 "http://"가 포함되어야 합니다.`
-    - Source: `Web address must contain “https://” or “http://”`
-    - The locale's quote convention is `curly-double` (14 occurrences).
-- `download_rename_error_invalid_name_error` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `download_rename_error_invalid_name_error` uses straight double quotes
-    - Current: `파일 이름에 "/"를 사용할 수 없음`
-    - Source: `File names can’t use “/”`
-    - The locale's quote convention is `curly-double` (14 occurrences).
-- `etp_known_fingerprinters_description` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — Missing space in "않도록합니다".
-    - Current: `않도록합니다`
-    - Source: `Stops uniquely identifiable data from being collected about your device that can be used for tracking purposes.`
-    - Suggest: `않도록 합니다`
-    - Standard Korean spacing separates the connective ending -도록 from the auxiliary verb 합니다.
-- `preference_doh_title` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — The protocol name is capitalized as "DNS Over HTTPS", unlike the source and the summary string on the same screen.
-    - Current: `DNS Over HTTPS`
-    - Source: `DNS over HTTPS`
-    - Suggest: `DNS over HTTPS`
-    - The protocol's proper name is "DNS over HTTPS" with a lowercase "over". The source uses that form, and so does the Korean summary string (preference_doh_summary), so the title is inconsistent with it.
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
-    - Current: `주 메뉴에서 "종료"를 선택하면 탐색 데이터를 자동으로 삭제합니다`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - The locale's quote convention is `curly-double` (14 occurrences).
-- `unsubmitted_crash_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "해결하는데" needs a space before 데, which is a separate word here.
-    - Current: `해결하는데 도움을`
-    - Source: `Crash reports help us to diagnose and fix issues with the browser. Reports may include personal or sensitive data. %s`
-    - Suggest: `해결하는 데 도움을`
-    - In '~하는 데 도움을 주다', 데 is a separate word meaning 'for doing' and is normally written with a space before it.
-- `protection_panel_banner_protected_blocked_trackers_description` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — Double space between "추적기" and the tracker count in the visible text.
-    - Current: `추적기  %1$d개`
-    - Source: `{$quantity ->} [one] %1$d tracker blocked on this site. [other] %1$d trackers blocked on this site.`
-    - Suggest: `추적기 %1$d개`
-    - The doubled space is part of the text users read on the banner; a single space is correct.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -73,9 +34,16 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (2)
 
-_Nothing retired._
+- `browser_main_menu_content_description_navigation_header` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — Non-standard spelling 네비게이션; the standard loanword spelling is 내비게이션.
+    - Current: `네비게이션`
+    - Suggest: `내비게이션`
+    - The National Institute of Korean Language's standard spelling of 'navigation' is 내비게이션.
+- `wrex_widget_team_to_be_determined` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "팀 결정" ("team decision/decide team") drops the 'to be determined' meaning, so it no longer says the team is not yet known.
+    - Current: `팀 결정`
+    - Suggest: `미정 팀`
+    - The source and the developer comment both refer to a team that has not been determined yet. "팀 결정" reads as a noun meaning "team decision", and screen readers will announce that wrong meaning.
 
 ---
 
@@ -83,8 +51,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,675 |
+| Files | 43 |
+| Strings | 2,674 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -123,7 +91,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (79)
+## 3. Open findings (77)
 
 > **Reads as a deliberate edit (6).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -163,8 +131,8 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 39 |
-| 3 | Degraded language (grammar, spelling, terminology) | 34 |
+| 2 | Wrong content (says something other than the English) | 38 |
+| 3 | Degraded language (grammar, spelling, terminology) | 33 |
 | 4 | Cosmetic (typography, spacing) | 6 |
 
 ### A. Functional, markup, variables & plurals
@@ -373,11 +341,6 @@ _Nothing in this category._
     - Source: `Matches and Results`
     - Suggest: `경기 및 결과`
     - The developer comment says this sports widget item opens the team's matches and results page. Here "Matches" means games, so "일치" (matching) is the wrong sense of the word.
-- `wrex_widget_team_to_be_determined` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "팀 결정" ("team decision/decide team") drops the 'to be determined' meaning, so it no longer says the team is not yet known.
-    - Current: `팀 결정`
-    - Source: `Team to be determined`
-    - Suggest: `미정 팀`
-    - The source and the developer comment both refer to a team that has not been determined yet. "팀 결정" reads as a noun meaning "team decision", and screen readers will announce that wrong meaning.
 
 ### C. Grammar, agreement & spelling
 
@@ -426,11 +389,6 @@ _Nothing in this category._
     - Source: `Can’t edit default folders`
     - Suggest: `편집할 수 없습니다`
     - In the verb "편집하다", "하다" attaches to the noun. Korean spelling rules require "편집할 수".
-- `browser_main_menu_content_description_navigation_header` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — Non-standard spelling 네비게이션; the standard loanword spelling is 내비게이션.
-    - Current: `네비게이션`
-    - Source: `Navigation`
-    - Suggest: `내비게이션`
-    - The National Institute of Korean Language's standard spelling of 'navigation' is 내비게이션.
 - `browser_menu_no_extensions_installed_description` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — Spacing error: 사용중인 should be written 사용 중인.
     - Current: `사용중인`
     - Source: `No extensions enabled`

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 145 of 2,616 |
+| **Strings reviewed this run** | 2 of 2,606 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,18 +18,9 @@ Also for zh-CN: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `mozac_feature_prompts_save_payment_method_dismiss` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-zh-rCN/strings.xml` — "Dismiss" (close without saving) is rendered as "知道了" ("Got it"), which reads as acknowledging or accepting the save prompt.
-    - Current: `知道了`
-    - Source: `Dismiss`
-    - Suggest: `关闭`
-    - The comment says this button closes the save/update card dialog without saving. "知道了" is an acknowledgement, so users could take it as agreeing to save.
-- `mozac_feature_passwords_importer_dialog_title` — `mozilla-mobile/android-components/components/feature/importer/src/main/res/values-zh-rCN/strings.xml` — The loading-dialog title is rendered as the command "Import passwords" rather than the progress state "Importing passwords".
-    - Current: `导入密码`
-    - Source: `Importing passwords`
-    - Suggest: `正在导入密码`
-    - The comment says this is the title of a loading dialog, so it should read as an action in progress.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -43,9 +34,12 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (1)
 
-_Nothing retired._
+- `mozac_feature_passwords_importer_dialog_title` — `mozilla-mobile/android-components/components/feature/password-importer/src/main/res/values/strings.xml` — Progress title "Importing passwords" rendered as an imperative/action label instead of ongoing state.
+    - Current: `导入密码`
+    - Suggest: `正在导入密码`
+    - The comment says it is the title of a loading dialog showing progress; the parallel bookmarks string uses 正在导入书签.
 
 ---
 
@@ -53,9 +47,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,616 |
-| Missing strings | 59 |
+| Files | 43 |
+| Strings | 2,606 |
+| Missing strings | 68 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -71,10 +65,11 @@ _Nothing retired._
 
 ### Completeness
 
-**59 strings** are not translated yet, concentrated in:
+**68 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — 43
+- `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — 50
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rCN/strings.xml` — 15
+- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-zh-rCN/strings.xml` — 2
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-zh-rCN/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
@@ -89,8 +84,8 @@ The count includes Focus for Android's strings for this locale, which the same t
 |---|---|---|
 | quotes | `curly-double` 82 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
-| fullwidth | `punctuation` 1028 | **punctuation** |
-| register | `informal` 1, `formal` 248 | **formal** |
+| fullwidth | `punctuation` 1025 | **punctuation** |
+| register | `informal` 1, `formal` 247 | **formal** |
 
 ---
 
@@ -100,13 +95,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (123)
+## 3. Open findings (122)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 85 |
+| 2 | Wrong content (says something other than the English) | 84 |
 | 3 | Degraded language (grammar, spelling, terminology) | 32 |
 | 4 | Cosmetic (typography, spacing) | 6 |
 
@@ -221,11 +216,6 @@ _Nothing in this category._
     - Source: `Playback rate 75 percent faster`
     - Suggest: `播放速度加快 75%`
     - The source gives a percentage increase; expressing it as 四分之三 is acceptable arithmetically but the set should state the percentage consistently as the source does.
-- `mozac_feature_passwords_importer_dialog_title` — `mozilla-mobile/android-components/components/feature/password-importer/src/main/res/values-zh-rCN/strings.xml` — Progress title "Importing passwords" rendered as an imperative/action label instead of ongoing state.
-    - Current: `导入密码`
-    - Source: `Importing passwords`
-    - Suggest: `正在导入密码`
-    - The comment says it is the title of a loading dialog showing progress; the parallel bookmarks string uses 正在导入书签.
 - `mozac_feature_prompts_collapse_credit_cards_content_description_2` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-zh-rCN/strings.xml` — "Collapse saved cards" is rendered as "信用卡" (credit cards) instead of the generic "卡"/"银行卡".
     - Current: `折叠保存的信用卡`
     - Source: `Collapse saved cards`
@@ -416,7 +406,12 @@ _Nothing in this category._
     - Source: `%1$d GB of VPN data used. Access will reset next month.`
     - Suggest: `已用完 %1$d GB VPN 流量，使用权限将于下个月重置。`
     - The source reads "%1$d GB of VPN data used"; the Chinese word order makes "%1$d GB VPN 流量" the subject of "已用完" awkwardly and reads as a fragment. Reordering keeps the meaning and grammar.
-- _…and 34 more; see `state/` for the full list._
+- `ip_protection_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — "Navigate back" is rendered as "浏览上一页" (browse the previous page), which describes page navigation rather than the back button of the settings screen.
+    - Current: `浏览上一页`
+    - Source: `Navigate back`
+    - Suggest: `返回`
+    - The developer comment says this is the content description for the settings screen top bar back button; "浏览上一页" wrongly implies browsing to a previous web page.
+- _…and 33 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 

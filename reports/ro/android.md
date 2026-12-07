@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 2,572 |
+| **Strings reviewed this run** | 110 of 2,670 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,18 @@ Also for ro: [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `mozac_menu_customize_hide_item` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ro/strings.xml` — Action label "Hide item" is translated as the noun phrase "Hidden item".
+    - Current: `Element ascuns`
+    - Source: `Hide item`
+    - Suggest: `Ascunde elementul`
+    - The comment says this is the name of the action that hides a menu item. "Element ascuns" means "hidden item" and describes a state, not an action. It also doesn't match the parallel actions "Ascunde secțiunea" and "Afișează elementul".
+- `mozac_menu_customize_item_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ro/strings.xml` — "hidden from menu" is rendered with the wrong preposition, giving "hidden in the menu".
+    - Current: `a fost ascuns în meniu`
+    - Source: `%1$s hidden from menu`
+    - Suggest: `a fost ascuns din meniu`
+    - The item is removed from the menu and moved to the Hidden items area. "ascuns în meniu" reads as hidden inside the menu, while "din meniu" gives the source's meaning of "from".
 
 ### ✅ Fixed since the last run (0)
 
@@ -44,9 +53,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,572 |
-| Missing strings | 103 |
+| Files | 43 |
+| Strings | 2,670 |
+| Missing strings | 4 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,13 +71,9 @@ _Nothing retired._
 
 ### Completeness
 
-**103 strings** are not translated yet, concentrated in:
+**4 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — 49
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ro/strings.xml` — 34
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-ro/strings.xml` — 18
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-ro/strings.xml` — 1
-- `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-ro/strings.xml` — 1
+- `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — 4
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -80,7 +85,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `polish-double` 18 | **polish-double** |
+| quotes | `polish-double` 28 | **polish-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 3 | **em** |
 
@@ -92,14 +97,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (85)
+## 3. Open findings (87)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 29 |
-| 3 | Degraded language (grammar, spelling, terminology) | 50 |
+| 2 | Wrong content (says something other than the English) | 30 |
+| 3 | Degraded language (grammar, spelling, terminology) | 51 |
 | 4 | Cosmetic (typography, spacing) | 6 |
 
 ### A. Functional, markup, variables & plurals
@@ -108,6 +113,11 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `mozac_menu_customize_hide_item` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ro/strings.xml` — Action label "Hide item" is translated as the noun phrase "Hidden item".
+    - Current: `Element ascuns`
+    - Source: `Hide item`
+    - Suggest: `Ascunde elementul`
+    - The comment says this is the name of the action that hides a menu item. "Element ascuns" means "hidden item" and describes a state, not an action. It also doesn't match the parallel actions "Ascunde secțiunea" and "Afișează elementul".
 - `mozac_feature_addons_permissions_dialog_heading_required_data_collection` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ro/strings.xml` — The heading reads as "collection of the required data" rather than "data collection that is required".
     - Current: `Colectarea datelor necesare:`
     - Source: `Required data collection:`
@@ -281,6 +291,11 @@ _Nothing in this category._
     - Source: `%1$s can look for an earlier version of this page from the Internet Archive’s %2$s.`
     - Suggest: `din %2$s al Arhivei Internet`
     - %2$s is a proper name with no article (the archive service's name), so the genitive that follows it needs the possessive article "al". As written, "din %2$s Arhivei Internet" is broken Romanian for "from the Internet Archive's %2$s".
+- `mozac_menu_customize_item_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ro/strings.xml` — "hidden from menu" is rendered with the wrong preposition, giving "hidden in the menu".
+    - Current: `a fost ascuns în meniu`
+    - Source: `%1$s hidden from menu`
+    - Suggest: `a fost ascuns din meniu`
+    - The item is removed from the menu and moved to the Hidden items area. "ascuns în meniu" reads as hidden inside the menu, while "din meniu" gives the source's meaning of "from".
 - `mozac_feature_addons_migrated_from_a_previous_version_label` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ro/strings.xml` — The genitive article is missing before the app name, so "o versiune anterioară %1$s" is ungrammatical.
     - Current: `de la o versiune anterioară %1$s`
     - Source: `This add-on was migrated from a previous version of %1$s`

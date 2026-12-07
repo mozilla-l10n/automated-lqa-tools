@@ -464,11 +464,6 @@
   "mozac_feature_media_sharing_microphone_reminder_text_2": "de1e2825 d74a8b2d 115fe26d",
   "mozac_feature_media_sharing_microphone_text": "27bd7bee 2a1281ce 3dd38464"
  },
- "mozilla-mobile/android-components/components/feature/password-importer/src/main/res/values/strings.xml": {
-  "mozac_feature_passwords_importer_dialog_cancel": "d23e2db7 871d661d 3b2b2c77",
-  "mozac_feature_passwords_importer_dialog_description": "ce267c91 9c1a9868 602a28c7",
-  "mozac_feature_passwords_importer_dialog_title": "a62ff2d5 3b7273c1 42770328"
- },
  "mozilla-mobile/android-components/components/feature/privatemode/src/main/res/values/strings.xml": {
   "mozac_feature_privatemode_notification_channel_name": "cd6bff58 89afad9d 0e6a9f20"
  },
@@ -951,7 +946,6 @@
   "browser_custom_tab_menu_handlebar_content_description": "980dfb80 b08192c7 cfdf7c51",
   "browser_feature_desktop_site_off": "14b4777c 4c5ca662 ac30ec29",
   "browser_feature_desktop_site_on": "3fafae1c 201cd7a0 9e0f2a2c",
-  "browser_main_menu_content_description_navigation_header": "95cd5ecd bae09cc2 3a9f1444",
   "browser_menu_account_settings": "85f25763 ac551f79 44fcba86",
   "browser_menu_add_app_to_homescreen": "bfb62b17 a2e08e5f 41555cd1",
   "browser_menu_add_to_homescreen": "f69b6b7c 660b4a6e 7aa6fc1c",
@@ -981,13 +975,11 @@
   "browser_menu_no_extensions_installed_description": "97323e06 f37c5899 8115e18f",
   "browser_menu_open_app_link": "e09b218e 177c9c47 e56cb735",
   "browser_menu_open_in_fenix": "090bafdd 3f38935b 8206df99",
-  "browser_menu_page_badge_text": "455cc5b0 2270dfc6 817a2998",
   "browser_menu_passwords": "364cfaa5 05ba3b72 00476760",
   "browser_menu_powered_by2": "5154abbd d8171741 0f9ca330",
   "browser_menu_print_2": "4c74b48b a5bd5b46 155fe3f8",
   "browser_menu_read": "cb774790 8cfb3ea8 1319c1a9",
   "browser_menu_read_close": "8791d7bc 8bf12b96 3c58690d",
-  "browser_menu_recommended_extensions_content_description": "429a4a08 d56c61e2 87b1af83",
   "browser_menu_refresh": "53a121d2 80a73a4c 8696d2f4",
   "browser_menu_remove_from_shortcuts": "94070fa8 29584211 26d843f6",
   "browser_menu_save_as_pdf_2": "2611d50d 4b34ed7e e4e19d31",
@@ -1000,11 +992,9 @@
   "browser_menu_signed_in_caption": "f677f3b7 9fd148f7 a2819fea",
   "browser_menu_stop": "1593d69f 48867ff7 9500b3a8",
   "browser_menu_summarize_page": "648affc9 18290f9f ee0a50cc",
-  "browser_menu_summarize_page_badge": "455cc5b0 2270dfc6 ded11850",
   "browser_menu_syncing_paused_caption": "e3e19192 569343d7 7cc9d7a9",
   "browser_menu_translate_page_2": "f2437dc6 c514c141 43c7a974",
   "browser_menu_translated": "7267ae1f 71b98291 586d4935",
-  "browser_menu_translations": "f2437dc6 c514c141 aa4b6b45",
   "browser_menu_try_a_recommended_extension_description": "1d77ccb2 04e7c12c 4cf424cb",
   "browser_menu_webcompat_reporter_2": "64e6b05f 8309fd16 1e1b1109",
   "browser_toolbar_cached_page_indicator": "c12b8a6c 5b0e0fb9 63ae33c5",
@@ -1808,7 +1798,6 @@
   "preferences_account_settings": "acb5837b f2173a1c ad8e8c0d",
   "preferences_account_sync_error": "71ae2e7a 2ffb0887 a1fc43db",
   "preferences_add_private_browsing_shortcut": "60a7d6f2 09c82d17 134e1b5d",
-  "preferences_add_search_widget_from_settings": "7ba15bdc 3fc34d0f a3aa9d76",
   "preferences_addresses": "d05f9d94 eb89d4cc da4f690f",
   "preferences_addresses_add_address": "74e86205 864a07c8 6ce70462",
   "preferences_addresses_manage_addresses": "ab74e474 ad59731a 37bdd332",
@@ -2475,7 +2464,7 @@
   "widget_picket_description": "f2d7cadf 42c21c47 bccae655",
   "wrex_widget_error_refresh": "53a121d2 80a73a4c f182ff7c",
   "wrex_widget_match_delayed": "51b60b14 0b0694cd d8bcda65",
-  "wrex_widget_match_live": "0fe974eb 67dd663e 2c6a24d8",
+  "wrex_widget_match_live": "0fe974eb 67dd663e e2814ca2",
   "wrex_widget_match_postponed": "7930ee62 8fcd388c 562fbc86",
   "wrex_widget_match_suspended": "68a61a2a 64397c7b 61ba89dd",
   "wrex_widget_results": "554882cd ba9addbc c93629a2"

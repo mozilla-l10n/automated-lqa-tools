@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 42 of 2,675 |
+| **Strings reviewed this run** | 11 of 2,674 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,36 +18,13 @@ Also for hu: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `mozac_menu_customize_move_out_of` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-hu/strings.xml` — The action label is translated as a past-tense statement ("Moved out of") instead of an action name ("Move out of").
-    - Current: `Áthelyezve innen:`
-    - Source: `Move out of “%1$s”`
-    - Suggest: `Áthelyezés innen:`
-    - Per the comment, this is the label for an action, so it should be phrased as an action. "Áthelyezve" is a past participle that announces a finished move, which is the wording of the separate announcement string mozac_menu_customize_item_moved_out_of. The paired action string mozac_menu_customize_move_into correctly uses "Áthelyezés ide:".
+_No new findings._
 
-### ✅ Fixed since the last run (4)
+### ✅ Fixed since the last run (0)
 
-- `certificate_warning_push_notification_pnw2_title` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Period added to a notification title that has no final punctuation in the source.
-    - Current: `A Firefox egy régebbi verzióját használja.`
-    - Source: `You’re on an older version of Firefox`
-    - Suggest: `A Firefox egy régebbi verzióját használja`
-    - The source title "You’re on an older version of Firefox" has no terminal punctuation; titles in this set (e.g. "Frissítés javasolt") are unpunctuated.
-- `micro_survey_feedback_confirmation` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Exclamation mark of the source replaced with a period.
-    - Current: `Köszönjük visszajelzését.`
-    - Source: `Thanks for your feedback!`
-    - Suggest: `Köszönjük a visszajelzését!`
-    - Source "Thanks for your feedback!" ends with an exclamation mark.
-- `nova_onboarding_tou_body_line_3` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Superfluous comma between the adverbial phrase and the subject.
-    - Current: `A böngésző fejlesztése érdekében, a Firefox`
-    - Source: `To help improve the browser, Firefox sends diagnostic and interaction data to Mozilla. %1$s`
-    - Suggest: `A böngésző fejlesztése érdekében a Firefox`
-    - Hungarian punctuation does not place a comma after a sentence-initial adverbial phrase here; the comma is an anglicism.
-- `onboarding_redesign_tou_body_three` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Superfluous comma between the adverbial clause and the subject.
-    - Current: `A böngésző fejlesztése érdekében, a Firefox`
-    - Source: `To help improve the browser, Firefox sends diagnostic and interaction data to Mozilla. %1$s`
-    - Suggest: `A böngésző fejlesztése érdekében a Firefox`
-    - Hungarian punctuation does not place a comma after a fronted purpose adverbial like "…érdekében" before the main clause subject.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -57,9 +34,12 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (1)
 
-_Nothing retired._
+- `mozac_feature_passwords_importer_dialog_description` — `mozilla-mobile/android-components/components/feature/password-importer/src/main/res/values/strings.xml` — "It should only take a few seconds" translated without the hedging "should only" and misses the sense of duration limit.
+    - Current: `Csak néhány másodpercig tart.`
+    - Suggest: `Ez várhatóan csak néhány másodpercig tart.`
+    - Source expresses expectation ("should only take"), the target states it as fact.
 
 ---
 
@@ -67,8 +47,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,675 |
+| Files | 43 |
+| Strings | 2,674 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -107,13 +87,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (123)
+## 3. Open findings (122)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 69 |
+| 2 | Wrong content (says something other than the English) | 68 |
 | 3 | Degraded language (grammar, spelling, terminology) | 54 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -203,11 +183,6 @@ _Nothing in this category._
     - Source: `More options`
     - Suggest: `További lehetőségek`
     - The source is "More options" for the overflow menu button; "beállítások" means "settings", which names a different concept.
-- `mozac_feature_passwords_importer_dialog_description` — `mozilla-mobile/android-components/components/feature/password-importer/src/main/res/values-hu/strings.xml` — "It should only take a few seconds" translated without the hedging "should only" and misses the sense of duration limit.
-    - Current: `Csak néhány másodpercig tart.`
-    - Source: `Keep this screen open. It should only take a few seconds.`
-    - Suggest: `Ez várhatóan csak néhány másodpercig tart.`
-    - Source expresses expectation ("should only take"), the target states it as fact.
 - `mozac_feature_prompt_folder_upload_confirm_title` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-hu/strings.xml` — Plural "files" rendered as singular "Fájl".
     - Current: `Fájl feltöltése?`
     - Source: `Upload files?`
@@ -423,7 +398,12 @@ _Nothing in this category._
     - Source: `Show search suggestions`
     - Suggest: `Keresési javaslatok megjelenítése`
     - Source is "Show search suggestions"; sibling strings (Show clipboard suggestions, Show recent searches, Show trending suggestions, Show voice search) all keep "megjelenítése". Here the action word is missing.
-- _…and 10 more; see `state/` for the full list._
+- `preferences_show_sponsored_suggestions` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "Suggestions from sponsors" is translated as "Szponzorált javaslatok" (sponsored suggestions), losing the "from sponsors" source meaning and duplicating the summary's wording.
+    - Current: `Szponzorált javaslatok`
+    - Source: `Suggestions from sponsors`
+    - Suggest: `Javaslatok szponzoroktól`
+    - The source names the source of the suggestions (sponsors), parallel to "Suggestions from %1$s" which is correctly rendered as "Javaslatok a következőtől: %1$s".
+- _…and 9 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 

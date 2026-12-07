@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 39 of 2,675 |
+| **Strings reviewed this run** | 7 of 2,670 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,21 +18,13 @@ Also for fy-NL: [Firefox](firefox.md) · [Focus for Android](focus_android.md)
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `mozac_menu_customize_item_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fy-rNL/strings.xml` — 'ferburgen yn menu' says the item is hidden in the menu rather than hidden from (removed out of) the menu.
-    - Current: `ferburgen yn menu`
-    - Source: `%1$s hidden from menu`
-    - Suggest: `ferburgen út menu`
-    - The source and comment describe the item being removed from the menu into the 'Hidden items' area; 'yn' (in) implies it stays in the menu.
+_No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `preferences_credit_cards_save_security_codes_summary` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — The comparative adjective before a plural noun is missing its -e ending.
-    - Current: `flugger betellingen`
-    - Source: `%s encrypts your card number and security code for faster payments later`
-    - Suggest: `fluggere betellingen`
-    - In Frisian, a comparative adjective placed before a plural noun takes the -e ending, so it should be 'fluggere betellingen'.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -52,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,675 |
-| Missing strings | 0 |
+| Files | 43 |
+| Strings | 2,670 |
+| Missing strings | 4 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -70,7 +62,11 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**4 strings** are not translated yet, concentrated in:
+
+- `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — 4
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 

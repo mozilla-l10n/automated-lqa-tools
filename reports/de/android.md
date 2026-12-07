@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 41 of 2,675 |
+| **Strings reviewed this run** | 11 of 2,674 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,31 +18,13 @@ Also for de: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `mozac_menu_customize_move_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-de/strings.xml` — The action label is translated as a past participle ("moved into") instead of an infinitive action ("move into").
-    - Current: `Nach „%1$s“ verschoben`
-    - Source: `Move into “%1$s”`
-    - Suggest: `Nach „%1$s“ verschieben`
-    - The developer comment says this is the name of an action offered to screen readers and shown in the long-press action list. "verschoben" reads as a completed-move announcement, not the action itself. The sibling action labels use the infinitive ("Aus „%1$s“ entfernen").
+_No new findings._
 
-### ✅ Fixed since the last run (3)
+### ✅ Fixed since the last run (0)
 
-- `browser_toolbar_picture_in_picture_close` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — Picture-in-picture is rendered "Bild-in-Bild" here but "Bild-im-Bild" in the companion toolbar string browser_toolbar_picture_in_picture.
-    - Current: `Bild-in-Bild-Fenster schließen`
-    - Source: `Close picture-in-picture`
-    - Suggest: `Bild-im-Bild-Fenster schließen`
-    - Both strings describe the same toolbar button, which opens or closes the same feature. German Firefox uses "Bild-im-Bild", as the open-PiP string in this batch does. The close string uses a different form, so screen readers announce two different names for the feature.
-- `notification_erase_text_android_14` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — Wrong verb government: "tippen ... auf diese Benachrichtigung" combined with "wischen" is ungrammatical.
-    - Current: `Tippen oder wischen Sie auf diese Benachrichtigung`
-    - Source: `Tap or swipe this notification to close private tabs.`
-    - Suggest: `Tippen Sie auf diese Benachrichtigung oder wischen Sie sie weg`
-    - "wischen auf" is not correct German for swiping a notification away; the coordinated construction forces the wrong preposition for one of the verbs.
-- `wrex_widget_match_canceled` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — "Abgebrochen" means a match that was started and stopped (abandoned), not one that was canceled.
-    - Current: `Abgebrochen`
-    - Source: `Canceled`
-    - Suggest: `Abgesagt`
-    - The comment says the badge shows that a match has been canceled. In German sports usage a canceled match is "abgesagt". "Abgebrochen" is a different status (a match stopped while in progress), and sports widgets often show both.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -62,8 +44,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 44 |
-| Strings | 2,675 |
+| Files | 43 |
+| Strings | 2,674 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
