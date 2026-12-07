@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 251 |
+| **Strings reviewed this run** | 0 of 251 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,13 +22,9 @@ Also for pl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 _No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `preference_autocomplete_title_remove` — `mozilla-mobile/focus-android/app/src/main/res/values-pl/strings.xml` — Plural "custom URLs" rendered as singular in Polish.
-    - Current: `Usuń inny adres`
-    - Source: `Remove custom URLs`
-    - Suggest: `Usuń inne adresy`
-    - The source "Remove custom URLs" is plural (screen for removing multiple URLs); the translation says "remove one other address".
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -78,7 +74,7 @@ The count includes Firefox for Android's strings for this locale, which the same
 | quotes | `polish-double` 109 | **polish-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2, `en` 3 | _mixed_ |
-| nbsp | `total` 752, `before-punctuation` 29 | **total** |
+| nbsp | `total` 751, `before-punctuation` 29 | **total** |
 | register | `informal` 11 | **informal** |
 
 ---

@@ -1,15 +1,15 @@
 {
  "_meta": {
   "locale": "ru",
-  "prose_chunks": 2926,
-  "strings": 2926
+  "prose_chunks": 2925,
+  "strings": 2925
  },
  "apostrophe": {
   "straight": 0,
   "typographic": 0
  },
  "dash": {
-  "em": 8,
+  "em": 9,
   "en": 0
  },
  "ellipsis": {
@@ -33,7 +33,7 @@
   "guillemet": 53
  },
  "register": {
-  "formal": 478,
+  "formal": 477,
   "informal": 165
  }
 }

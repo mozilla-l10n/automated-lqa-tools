@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "pl",
-  "prose_chunks": 2926,
-  "strings": 2926
+  "prose_chunks": 2915,
+  "strings": 2915
  },
  "apostrophe": {
   "straight": 0,
@@ -27,7 +27,7 @@
   "before-punctuation": 29,
   "narrow": 0,
   "space-before-punctuation": 0,
-  "total": 752
+  "total": 751
  },
  "quotes": {
   "polish-double": 109
