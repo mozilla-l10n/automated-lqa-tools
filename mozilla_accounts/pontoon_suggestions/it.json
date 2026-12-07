@@ -24,9 +24,14 @@
    "source": "The { $productName } team",
    "original": "il team di { $productName }",
    "text": "Il team di { $productName }",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-06",
-   "comment": ""
+   "comment": "mZuzEFP7EcmgBBTbvtgJP2LFFTY: <p>This is displayed after freeTrialEndingReminder-content-closing, which ends with a comma</p>",
+   "dismissal": "freeTrialEndingReminder-content-signature @ auth.ftl — pontoon-rejected (2026-12-06): rejected in Pontoon: mZuzEFP7EcmgBBTbvtgJP2LFFTY: <p>This is displayed after freeTrialEndingReminder-content-closing, which ends with a comma</p>",
+   "pontoon_pk": 12566795,
+   "pontoon_url": "https://pontoon.mozilla.org/it/mozilla-accounts/auth.ftl/?string=332098",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-06",
@@ -50,9 +55,13 @@
    "source": "Create new backup authentication codes to help you get back into your account if you’re locked out.",
    "original": "Genera nuovi codici di autenticazione di backup per poter accedere al tuo account nel caso in cui rimani bloccato fuori.",
    "text": "Genera nuovi codici di autenticazione di backup per poter accedere al tuo account nel caso in cui rimanga bloccato fuori.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-06",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12566797,
+   "pontoon_url": "https://pontoon.mozilla.org/it/mozilla-accounts/emails.ftl/?string=330436",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-06",
@@ -76,9 +85,13 @@
    "source": "Thanks for using { $productName }!",
    "original": "Grazie per utilizzare { $productName }.",
    "text": "Grazie per aver utilizzato { $productName }.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-06",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 11641357,
+   "pontoon_url": "https://pontoon.mozilla.org/it/mozilla-accounts/payments-next.ftl/?string=328942",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-12-06",
@@ -102,9 +115,13 @@
    "source": "Footer",
    "original": "Immagine di pié di pagina",
    "text": "Piè di pagina",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-06",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12566798,
+   "pontoon_url": "https://pontoon.mozilla.org/it/mozilla-accounts/settings.ftl/?string=345773",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-06",
@@ -128,9 +145,13 @@
    "source": "Sync settings",
    "original": "Sincronizza impostazioni",
    "text": "Impostazioni di sincronizzazione",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-06",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12566801,
+   "pontoon_url": "https://pontoon.mozilla.org/it/mozilla-accounts/settings.ftl/?string=338889",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-06",
@@ -154,9 +175,13 @@
    "source": "Review permissions",
    "original": "Permessi di revisione",
    "text": "Controlla i permessi",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-06",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12566802,
+   "pontoon_url": "https://pontoon.mozilla.org/it/mozilla-accounts/settings.ftl/?string=345049",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-06",
@@ -180,9 +205,13 @@
    "source": "Show more",
    "original": "Mostra dettagli",
    "text": "Mostra altro",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-06",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12566800,
+   "pontoon_url": "https://pontoon.mozilla.org/it/mozilla-accounts/settings.ftl/?string=338865",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-06",
@@ -206,9 +235,13 @@
    "source": "Report link damaged",
    "original": "Segnala link non funzionante",
    "text": "Link di segnalazione danneggiato",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-06",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12566799,
+   "pontoon_url": "https://pontoon.mozilla.org/it/mozilla-accounts/settings.ftl/?string=344995",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-06",
@@ -232,9 +265,13 @@
    "source": "Confirm sign-in with email code",
    "original": "Conferma laccesso con codice email",
    "text": "Conferma l’accesso con codice email",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-06",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12566803,
+   "pontoon_url": "https://pontoon.mozilla.org/it/mozilla-accounts/settings.ftl/?string=345078",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }
