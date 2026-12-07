@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 1,993 |
 
@@ -46,9 +46,9 @@ _Nothing retired._
 |---|---|
 | Files | 99 |
 | Strings | 1,993 |
-| Missing strings | 20 |
+| Missing strings | 114 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,15 +59,22 @@ _Nothing retired._
 
 ### Completeness
 
-**20 strings** are not translated yet, concentrated in:
+**114 strings** are not translated yet, concentrated in:
 
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
 - `en-CA/firefox-ios.xliff` — 6
+- `en-CA/firefox-ios.xliff` — 5
 - `en-CA/firefox-ios.xliff` — 3
 - `en-CA/firefox-ios.xliff` — 3
 - `en-CA/firefox-ios.xliff` — 3
 - `en-CA/firefox-ios.xliff` — 2
 - `en-CA/firefox-ios.xliff` — 2
 - `en-CA/firefox-ios.xliff` — 1
+- `en-CA/firefox-ios.xliff` — 1
+
+**Files absent from the locale:**
+
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 

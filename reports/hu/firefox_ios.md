@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 2,013 |
+| **Strings reviewed this run** | 95 of 2,107 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,18 +22,9 @@ Also for hu: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `TermsOfUse.Link.HereText.v147` — `hu/firefox-ios.xliff` — Link text "here" is capitalized mid-sentence.
-    - Current: `Itt`
-    - Source: `here`
-    - Suggest: `itt`
-    - The link is inserted inside the sentence 'You can learn more here.', so Hungarian sentence-case rules require lowercase.
-- `Settings.SendUsage.Link` — `hu/firefox-ios.xliff` — Final period of "Learn More." is missing, inconsistent with Settings.Studies.Toggle.Link which keeps it.
-    - Current: `További tudnivalók`
-    - Source: `Learn More.`
-    - Suggest: `További tudnivalók.`
-    - Source is "Learn More." with a period; the parallel string Settings.Studies.Toggle.Link translates it as "További tudnivalók."
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -53,8 +44,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,013 |
+| Files | 100 |
+| Strings | 2,107 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -76,8 +67,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `polish-double` 14 | **polish-double** |
-| ellipsis | `char` 36 | **char** |
+| quotes | `polish-double` 17 | **polish-double** |
+| ellipsis | `char` 43 | **char** |
 | dash | `en` 6 | **en** |
 
 ---

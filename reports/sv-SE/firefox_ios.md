@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,013 |
+| **Strings reviewed this run** | 94 of 2,107 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,23 @@ Also for sv-SE: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (3)
 
-_No new findings._
+- `TabGroups.MoveTabsToTitle.v163` — `sv-SE/firefox-ios.xliff` — The count sits in front of the plural noun "flikar", which is ungrammatical when the count is 1.
+    - Current: `Flytta (%@) flikar till…`
+    - Source: `Move Tabs (%@) to…`
+    - Suggest: `Flytta flikar (%@) till…`
+    - The developer comment says the number can be 1, which gives "Flytta (1) flikar". The source puts the count after the noun, as a label, and that form works for any number.
+- `TabGroups.IconNames.Sparkles.v163` — `sv-SE/firefox-ios.xliff` — "Gnistra" is a verb, but this VoiceOver label names an icon and needs a noun.
+    - Current: `Gnistra`
+    - Source: `Sparkle`
+    - Suggest: `Gnistor`
+    - Here "Sparkle" is a noun naming the sparkles icon. In Swedish "gnistra" means "to sparkle", not the thing itself.
+- `TabGroups.ManageTitle.v163` — `sv-SE/firefox-ios.xliff` — Uses an English-style opening curly quote instead of the locale's straight double quotes.
+    - Current: `Hantera “%@”`
+    - Source: `Manage “%@”`
+    - Suggest: `Hantera "%@"`
+    - The sv-SE convention is straight double quotes. The opening “ is English typography and is not used in Swedish.
 
 ### ✅ Fixed since the last run (0)
 
@@ -44,8 +58,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,013 |
+| Files | 100 |
+| Strings | 2,107 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -67,9 +81,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `straight-double` 10, `curly-double` 2, `curly-single` 2 | **straight-double** |
+| quotes | `straight-double` 10, `curly-double` 5, `curly-single` 2 | _mixed_ |
 | apostrophe | `typographic` 2 | **typographic** |
-| ellipsis | `char` 32 | **char** |
+| ellipsis | `char` 39 | **char** |
 | dash | `em` 3, `en` 3 | _mixed_ |
 
 ---
@@ -80,15 +94,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (49)
+## 3. Open findings (52)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 18 |
-| 3 | Degraded language (grammar, spelling, terminology) | 31 |
-| 4 | Cosmetic (typography, spacing) | 0 |
+| 3 | Degraded language (grammar, spelling, terminology) | 33 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -244,6 +258,16 @@ _Nothing in this category._
     - Source: `You’ve used your 5 free email masks, so we picked one for you to reuse.`
     - Suggest: `vi valde ut ett som du kan återanvända`
     - "Alias" is a neuter noun, so the pronoun referring back to it must be "ett". The same file already treats it as neuter ("E-postalias infogat").
+- `TabGroups.IconNames.Sparkles.v163` — `sv-SE/firefox-ios.xliff` — "Gnistra" is a verb, but this VoiceOver label names an icon and needs a noun.
+    - Current: `Gnistra`
+    - Source: `Sparkle`
+    - Suggest: `Gnistor`
+    - Here "Sparkle" is a noun naming the sparkles icon. In Swedish "gnistra" means "to sparkle", not the thing itself.
+- `TabGroups.MoveTabsToTitle.v163` — `sv-SE/firefox-ios.xliff` — The count sits in front of the plural noun "flikar", which is ungrammatical when the count is 1.
+    - Current: `Flytta (%@) flikar till…`
+    - Source: `Move Tabs (%@) to…`
+    - Suggest: `Flytta flikar (%@) till…`
+    - The developer comment says the number can be 1, which gives "Flytta (1) flikar". The source puts the count after the noun, as a label, and that form works for any number.
 - `TermsOfUse.Description.v142` — `sv-SE/firefox-ios.xliff` — "ett användarvillkor" uses the singular, meaning one term of use, instead of the Terms of Use as a document.
     - Current: `introducerat ett användarvillkor för %@`
     - Source: `We’ve introduced a %@ Terms of Use and updated our Privacy Notice.`
@@ -350,7 +374,11 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `TabGroups.ManageTitle.v163` — `sv-SE/firefox-ios.xliff` — Uses an English-style opening curly quote instead of the locale's straight double quotes.
+    - Current: `Hantera “%@”`
+    - Source: `Manage “%@”`
+    - Suggest: `Hantera "%@"`
+    - The sv-SE convention is straight double quotes. The opening “ is English typography and is not used in Swedish.
 
 ---
 

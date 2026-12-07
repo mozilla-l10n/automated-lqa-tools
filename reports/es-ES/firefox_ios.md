@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 1,844 |
+| **Strings reviewed this run** | 46 of 1,888 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,21 @@ Also for es-ES: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `Search.ResultsAbove.A11yAnnouncement.v158` — `es-ES/firefox-ios.xliff` — "Anteriores" means "previous", not "above": it says the suggestions came earlier in time, not where they are on screen.
+    - Current: `Sugerencias anteriores`
+    - Source: `Suggestions above: %d`
+    - Suggest: `Sugerencias arriba`
+    - The developer comment says this VoiceOver announcement tells the user where the results are: above the address bar. "Sugerencias anteriores" reads as "previous suggestions", so it doesn't give the location and misleads screen-reader users.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `Menu.TrackingProtectionDescription.SocialNetworksNew` — `es-ES/firefox-ios.xliff` — The Spanish reverses the relationship (social networks place trackers ON other websites) and overstates the effect of blocking.
+    - Current: `Las redes sociales colocan rastreadores para que otros sitios web construyan un perfil más completo dirigido a ti. Si bloqueas estos rastreadores, muchas empresas de medios sociales dejarán de tener acceso a tus datos y…`
+    - Source: `Social networks place trackers on other websites to build a more complete and targeted profile of you. Blocking these trackers reduces how much social media companies can see what do you online.`
+    - Suggest: `Las redes sociales colocan rastreadores en otros sitios web para crear un perfil tuyo más completo y segmentado. Bloquear estos rastreadores reduce lo que las empresas de redes sociales pueden ver de lo que haces en lín…`
+    - Source says social networks place trackers on other websites (not so that other sites build a profile), and that blocking reduces how much they can see — not that they will lose access to your data entirely.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -44,9 +52,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 95 |
-| Strings | 1,844 |
-| Missing strings | 169 |
+| Files | 96 |
+| Strings | 1,888 |
+| Missing strings | 219 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 4 |
 | Files with no en-US counterpart | 0 |
@@ -59,25 +67,21 @@ _Nothing retired._
 
 ### Completeness
 
-**169 strings** are not translated yet, concentrated in:
+**219 strings** are not translated yet, concentrated in:
 
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
 - `Shared/Supporting Files/en-US.lproj/QuickAnswers.strings` — 44
-- `es-ES/firefox-ios.xliff` — 34
+- `es-ES/firefox-ios.xliff` — 29
 - `Shared/Supporting Files/en-US.lproj/VPN.strings` — 25
-- `es-ES/firefox-ios.xliff` — 20
-- `Shared/Supporting Files/en-US.lproj/BrowserDataTransfer.strings` — 11
+- `es-ES/firefox-ios.xliff` — 18
+- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings` — 7
 - `es-ES/firefox-ios.xliff` — 6
-- `es-ES/firefox-ios.xliff` — 5
-- `es-ES/firefox-ios.xliff` — 3
-- `es-ES/firefox-ios.xliff` — 3
-- `es-ES/firefox-ios.xliff` — 3
-- `es-ES/firefox-ios.xliff` — 2
 - `es-ES/firefox-ios.xliff` — 2
 
 **Files absent from the locale:**
 
-- `Shared/Supporting Files/en-US.lproj/BrowserDataTransfer.strings`
 - `Shared/Supporting Files/en-US.lproj/QuickAnswers.strings`
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
 - `Shared/Supporting Files/en-US.lproj/VPN.strings`
 - `Shared/Supporting Files/en-US.lproj/Wallpapers.strings`
 
@@ -91,10 +95,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `straight-double` 6, `curly-double` 4, `curly-single` 2 | _mixed_ |
 | apostrophe | `typographic` 2 | **typographic** |
-| ellipsis | `char` 22 | **char** |
+| ellipsis | `char` 23 | **char** |
 | dash | `em` 1 | **em** |
-| inverted marks | `open-question` 40, `open-exclamation` 8 | **open-question** |
-| register | `informal` 148, `formal` 4 | **informal** |
+| inverted marks | `open-question` 44, `open-exclamation` 8 | **open-question** |
+| register | `informal` 151, `formal` 4 | **informal** |
 
 ---
 
@@ -106,15 +110,6 @@ _Nothing reported._
 
 ## 3. Open findings (57)
 
-> **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
-
-- `Menu.TrackingProtectionDescription.SocialNetworksNew` — `es-ES/firefox-ios.xliff` — The Spanish reverses the relationship (social networks place trackers ON other websites) and overstates the effect of blocking.
-    - Current: `Las redes sociales colocan rastreadores para que otros sitios web construyan un perfil más completo dirigido a ti. Si bloqueas estos rastreadores, muchas empresas de medios sociales dejarán de tener acceso a tus datos y…`
-    - Source: `Social networks place trackers on other websites to build a more complete and targeted profile of you. Blocking these trackers reduces how much social media companies can see what do you online.`
-    - Suggest: `Las redes sociales colocan rastreadores en otros sitios web para crear un perfil tuyo más completo y segmentado. Bloquear estos rastreadores reduce lo que las empresas de redes sociales pueden ver de lo que haces en lín…`
-    - Source says social networks place trackers on other websites (not so that other sites build a profile), and that blocking reduces how much they can see — not that they will lose access to your data entirely.
-
-_Also listed under their own category below._
 
 | Impact | Meaning | Count |
 |---|---|---|
@@ -228,11 +223,6 @@ _Also listed under their own category below._
     - Source: `These cookies follow you from site to site to gather data about what you do online. They are set by third parties such as advertisers and analytics companies.`
     - Suggest: `Las establecen terceros, como anunciantes y empresas de analítica web.`
     - The source gives advertisers/analytics as examples of third parties; the translation presents them as the only source.
-- `Menu.TrackingProtectionDescription.SocialNetworksNew` — `es-ES/firefox-ios.xliff` — The Spanish reverses the relationship (social networks place trackers ON other websites) and overstates the effect of blocking.
-    - Current: `Las redes sociales colocan rastreadores para que otros sitios web construyan un perfil más completo dirigido a ti. Si bloqueas estos rastreadores, muchas empresas de medios sociales dejarán de tener acceso a tus datos y…`
-    - Source: `Social networks place trackers on other websites to build a more complete and targeted profile of you. Blocking these trackers reduces how much social media companies can see what do you online.`
-    - Suggest: `Las redes sociales colocan rastreadores en otros sitios web para crear un perfil tuyo más completo y segmentado. Bloquear estos rastreadores reduce lo que las empresas de redes sociales pueden ver de lo que haces en lín…`
-    - Source says social networks place trackers on other websites (not so that other sites build a profile), and that blocking reduces how much they can see — not that they will lose access to your data entirely.
 - `Open Tabs` — `es-ES/firefox-ios.xliff` — The noun phrase "Open Tabs" (a sync data-type toggle) is translated as the verb phrase "Abrir pestañas".
     - Current: `Abrir pestañas`
     - Source: `Open Tabs`
@@ -293,6 +283,11 @@ _Also listed under their own category below._
     - Source: `Well, this is embarrassing.`
     - Suggest: `Bueno, esto es un poco vergonzoso.`
     - "embarrassing" here refers to the app's own awkwardness; "embarazoso" in es-ES means awkward/tricky for a situation but is commonly a translation artifact; "vergonzoso" conveys the intended tone.
+- `Search.ResultsAbove.A11yAnnouncement.v158` — `es-ES/firefox-ios.xliff` — "Anteriores" means "previous", not "above": it says the suggestions came earlier in time, not where they are on screen.
+    - Current: `Sugerencias anteriores`
+    - Source: `Suggestions above: %d`
+    - Suggest: `Sugerencias arriba`
+    - The developer comment says this VoiceOver announcement tells the user where the results are: above the address bar. "Sugerencias anteriores" reads as "previous suggestions", so it doesn't give the location and misleads screen-reader users.
 - `%@ on %@` — `es-ES/firefox-ios.xliff` — The connector word is left in German ("war") instead of Spanish "en".
     - Current: `%1$@ war %2$@`
     - Source: `%1$@ on %2$@`
@@ -449,6 +444,6 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (1)
 
-_Nothing fixed yet._
+- `Menu.TrackingProtectionDescription.SocialNetworksNew` — `es-ES/firefox-ios.xliff` — fixed 2026-12-07

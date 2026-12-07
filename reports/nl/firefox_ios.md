@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 16 of 2,013 |
+| **Strings reviewed this run** | 94 of 2,107 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,13 +22,9 @@ Also for nl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `Onboarding.Modern.Sync.Description.v145` — `nl/firefox-ios.xliff` — Superfluous comma before "en meer" in a Dutch enumeration.
-    - Current: `Uw bladwijzers, wachtwoorden, en meer`
-    - Source: `Your bookmarks, passwords, and more sync on any device. Everything’s protected with encryption, so only you can access it.`
-    - Suggest: `Uw bladwijzers, wachtwoorden en meer`
-    - Dutch does not use a serial comma before "en"; the source's Oxford comma should not be carried over.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -48,8 +44,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,013 |
+| Files | 100 |
+| Strings | 2,107 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -71,9 +67,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 14 | **curly-single** |
-| apostrophe | `typographic` 29 | **typographic** |
-| ellipsis | `char` 32 | **char** |
+| quotes | `curly-single` 17 | **curly-single** |
+| apostrophe | `typographic` 32 | **typographic** |
+| ellipsis | `char` 39 | **char** |
 | dash | `en` 4 | **en** |
 | register | `formal` 321 | **formal** |
 

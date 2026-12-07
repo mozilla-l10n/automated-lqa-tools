@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,000 |
+| **Strings reviewed this run** | 112 of 2,107 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,38 @@ Also for fa: [Firefox for Android](android.md) · [Focus for Android](focus_andr
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (6)
 
-_Nothing was fixed._
+- `Settings.AutofillAndPassword.Title.v137` — `fa/firefox-ios.xliff` — The ampersand is kept instead of the Persian conjunction "و".
+    - Current: `پرکردن‌های خودکار & گذرواژه‌ها`
+    - Source: `Autofills & Passwords`
+    - Suggest: `پرکردن‌های خودکار و گذرواژه‌ها`
+    - In Persian the "&" is not used as a conjunction; it should be rendered as "و".
+- `ScanQRCode.Instructions.Label` — `fa/firefox-ios.xliff` — Missing space between "کد" and "QR".
+    - Current: `کدQR`
+    - Source: `Align QR code within frame to scan`
+    - Suggest: `کد QR`
+    - Other strings in the same group write "کد QR" with a space; here the words are run together.
+- `SendTo.Error.Message` — `fa/firefox-ios.xliff` — Missing spaces around the conjunction between HTTP and HTTPS.
+    - Current: `پیوند‌های HTTPوHTTPS`
+    - Source: `Only HTTP and HTTPS links can be shared.`
+    - Suggest: `پیوند‌های HTTP و HTTPS`
+    - The words are run together without spaces, unlike the source's "HTTP and HTTPS".
+- `Welcome to your Reading List` — `fa/firefox-ios.xliff` — "Reading List" is rendered as "reader view" instead of the reading list feature.
+    - Current: `به نمای خواندن خوش‌ آمدید`
+    - Source: `Welcome to your Reading List`
+    - Suggest: `به فهرست خواندنی خود خوش آمدید`
+    - The source refers to the user's Reading List, not to Reader View (نمای خواندن).
+- `Welcome to your Reading List` — `fa/firefox-ios.xliff` — Stray space after the ZWNJ in "خوش‌ آمدید".
+    - Current: `خوش‌ آمدید`
+    - Source: `Welcome to your Reading List`
+    - Suggest: `خوش آمدید`
+    - A zero-width non-joiner immediately followed by a space produces incorrect spacing.
+- `TodayWidget.QuickActionGalleryDescription` — `fa/firefox-ios.xliff` — Space before the comma ("ابزارک ،") violates Persian punctuation spacing.
+    - Current: `پس از افزودن ابزارک ، آن را`
+    - Source: `Add a Firefox shortcut to your Home screen. After adding the widget, touch and hold to edit it and select a different shortcut.`
+    - Suggest: `پس از افزودن ابزارک، آن را`
+    - In Persian the comma attaches to the preceding word with no space before it.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -44,9 +73,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,000 |
-| Missing strings | 13 |
+| Files | 100 |
+| Strings | 2,107 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -59,15 +88,7 @@ _Nothing retired._
 
 ### Completeness
 
-**13 strings** are not translated yet, concentrated in:
-
-- `fa/firefox-ios.xliff` — 6
-- `fa/firefox-ios.xliff` — 3
-- `fa/firefox-ios.xliff` — 2
-- `fa/firefox-ios.xliff` — 1
-- `fa/firefox-ios.xliff` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -75,9 +96,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 8, `guillemet` 5, `curly-double` 3 | _mixed_ |
+| quotes | `guillemet` 8, `curly-single` 8, `curly-double` 3 | _mixed_ |
 | apostrophe | `typographic` 34 | **typographic** |
-| ellipsis | `char` 31 | **char** |
+| ellipsis | `char` 39 | **char** |
 | dash | `em` 1 | **em** |
 
 ---
@@ -88,15 +109,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (404)
+## 3. Open findings (398)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 205 |
+| 2 | Wrong content (says something other than the English) | 204 |
 | 3 | Degraded language (grammar, spelling, terminology) | 194 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -404,7 +425,7 @@ _Nothing in this category._
     - Source: `(no username)`
     - Suggest: `(بدون نام کاربری)`
     - The source means "no username saved"; "نه username" is ungrammatical and leaves the term in English.
-- _…and 127 more; see `state/` for the full list._
+- _…and 126 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -790,31 +811,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `Settings.AutofillAndPassword.Title.v137` — `fa/firefox-ios.xliff` — The ampersand is kept instead of the Persian conjunction "و".
-    - Current: `پرکردن‌های خودکار & گذرواژه‌ها`
-    - Source: `Autofills & Passwords`
-    - Suggest: `پرکردن‌های خودکار و گذرواژه‌ها`
-    - In Persian the "&" is not used as a conjunction; it should be rendered as "و".
-- `ScanQRCode.Instructions.Label` — `fa/firefox-ios.xliff` — Missing space between "کد" and "QR".
-    - Current: `کدQR`
-    - Source: `Align QR code within frame to scan`
-    - Suggest: `کد QR`
-    - Other strings in the same group write "کد QR" with a space; here the words are run together.
-- `SendTo.Error.Message` — `fa/firefox-ios.xliff` — Missing spaces around the conjunction between HTTP and HTTPS.
-    - Current: `پیوند‌های HTTPوHTTPS`
-    - Source: `Only HTTP and HTTPS links can be shared.`
-    - Suggest: `پیوند‌های HTTP و HTTPS`
-    - The words are run together without spaces, unlike the source's "HTTP and HTTPS".
-- `Welcome to your Reading List` — `fa/firefox-ios.xliff` — Stray space after the ZWNJ in "خوش‌ آمدید".
-    - Current: `خوش‌ آمدید`
-    - Source: `Welcome to your Reading List`
-    - Suggest: `خوش آمدید`
-    - A zero-width non-joiner immediately followed by a space produces incorrect spacing.
-- `TodayWidget.QuickActionGalleryDescription` — `fa/firefox-ios.xliff` — Space before the comma ("ابزارک ،") violates Persian punctuation spacing.
-    - Current: `پس از افزودن ابزارک ، آن را`
-    - Source: `Add a Firefox shortcut to your Home screen. After adding the widget, touch and hold to edit it and select a different shortcut.`
-    - Suggest: `پس از افزودن ابزارک، آن را`
-    - In Persian the comma attaches to the preceding word with no space before it.
+_Nothing in this category._
 
 ---
 
@@ -842,8 +839,14 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (66)
+### Fixed to date (72)
 
+- `Settings.AutofillAndPassword.Title.v137` — `fa/firefox-ios.xliff` — fixed 2026-12-07
+- `ScanQRCode.Instructions.Label` — `fa/firefox-ios.xliff` — fixed 2026-12-07
+- `SendTo.Error.Message` — `fa/firefox-ios.xliff` — fixed 2026-12-07
+- `Welcome to your Reading List` — `fa/firefox-ios.xliff` — fixed 2026-12-07
+- `Welcome to your Reading List` — `fa/firefox-ios.xliff` — fixed 2026-12-07
+- `TodayWidget.QuickActionGalleryDescription` — `fa/firefox-ios.xliff` — fixed 2026-12-07
 - `QuickAnswers.AccessibilityLabels.OpenQuickAnswers.v158` — `fa/firefox-ios.xliff` — fixed 2026-10-17
 - `QuickAnswers.Errors.DailyLimitMessage.v158` — `fa/firefox-ios.xliff` — fixed 2026-10-17
 - `QuickAnswers.Errors.PermissionAlertTitle.v158` — `fa/firefox-ios.xliff` — fixed 2026-10-17
@@ -878,9 +881,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `DefaultBrowserCard.Title` — `fa/firefox-ios.xliff` — fixed 2026-10-05
 - `DefaultBrowserOnboarding.Description1` — `fa/firefox-ios.xliff` — fixed 2026-10-05
 - `DefaultBrowserOnboarding.Description2` — `fa/firefox-ios.xliff` — fixed 2026-10-05
-- `AddPass.Error.Message` — `fa/firefox-ios.xliff` — fixed 2026-10-05
-- `AddPass.Error.Title` — `fa/firefox-ios.xliff` — fixed 2026-10-05
-- `BreachAlerts.Description` — `fa/firefox-ios.xliff` — fixed 2026-10-05
-- `Changes font type.` — `fa/firefox-ios.xliff` — fixed 2026-10-05
-- `ContextMenu.BookmarkLinkButtonTitle` — `fa/firefox-ios.xliff` — fixed 2026-10-05
-- `ContextMenu.CopyImageButtonTitle` — `fa/firefox-ios.xliff` — fixed 2026-10-05

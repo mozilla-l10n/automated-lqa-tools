@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 1,243 |
 
@@ -46,9 +46,9 @@ _Nothing retired._
 |---|---|
 | Files | 72 |
 | Strings | 1,243 |
-| Missing strings | 770 |
+| Missing strings | 864 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 27 |
+| Files absent from the locale | 28 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,10 +59,11 @@ _Nothing retired._
 
 ### Completeness
 
-**770 strings** are not translated yet, concentrated in:
+**864 strings** are not translated yet, concentrated in:
 
 - `ar/firefox-ios.xliff` — 158
 - `ar/firefox-ios.xliff` — 100
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
 - `ar/firefox-ios.xliff` — 83
 - `Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings` — 50
 - `Shared/Supporting Files/en-US.lproj/QuickAnswers.strings` — 44
@@ -70,9 +71,8 @@ _Nothing retired._
 - `Shared/Supporting Files/en-US.lproj/Translations.strings` — 31
 - `Shared/Supporting Files/en-US.lproj/VPN.strings` — 25
 - `Shared/Supporting Files/en-US.lproj/Summarizer.strings` — 21
-- `ar/firefox-ios.xliff` — 16
+- `ar/firefox-ios.xliff` — 17
 - `ar/firefox-ios.xliff` — 14
-- `ar/firefox-ios.xliff` — 12
 
 **Files absent from the locale:**
 
@@ -95,7 +95,7 @@ _Nothing retired._
 - `Shared/Supporting Files/en-US.lproj/SuggestedSites.strings`
 - `Shared/Supporting Files/en-US.lproj/Summarize.strings`
 - `Shared/Supporting Files/en-US.lproj/Summarizer.strings`
-- `Shared/Supporting Files/en-US.lproj/TabToolbar.strings`
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 

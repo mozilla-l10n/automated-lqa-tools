@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 1,905 |
 
@@ -46,9 +46,9 @@ _Nothing retired._
 |---|---|
 | Files | 96 |
 | Strings | 1,905 |
-| Missing strings | 108 |
+| Missing strings | 202 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 3 |
+| Files absent from the locale | 4 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,24 +59,25 @@ _Nothing retired._
 
 ### Completeness
 
-**108 strings** are not translated yet, concentrated in:
+**202 strings** are not translated yet, concentrated in:
 
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
 - `zh-CN/firefox-ios.xliff` — 27
 - `Shared/Supporting Files/en-US.lproj/VPN.strings` — 25
 - `zh-CN/firefox-ios.xliff` — 13
 - `Shared/Supporting Files/en-US.lproj/BrowserDataTransfer.strings` — 11
+- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings` — 7
 - `zh-CN/firefox-ios.xliff` — 5
 - `zh-CN/firefox-ios.xliff` — 3
 - `zh-CN/firefox-ios.xliff` — 3
 - `zh-CN/firefox-ios.xliff` — 3
 - `zh-CN/firefox-ios.xliff` — 3
-- `zh-CN/firefox-ios.xliff` — 2
-- `zh-CN/firefox-ios.xliff` — 2
-- `zh-CN/firefox-ios.xliff` — 2
+- `zh-CN/firefox-ios.xliff` — 3
 
 **Files absent from the locale:**
 
 - `Shared/Supporting Files/en-US.lproj/BrowserDataTransfer.strings`
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
 - `Shared/Supporting Files/en-US.lproj/VPN.strings`
 - `Shared/Supporting Files/en-US.lproj/Wallpapers.strings`
 

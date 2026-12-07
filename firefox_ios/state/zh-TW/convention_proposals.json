@@ -1,5 +1,38 @@
 {
- "input": "98bdfb25cd112b33ba9fef395c0a0dc6a08b4ba96c8d2d2c0b5e0fef628e4c4f",
- "date": "2026-12-02",
- "proposals": []
+ "input": "cbbbfd64c42be7a1b013890ad9047ce4e6a69c198830cd7a7b447b1acfb1d8b7",
+ "date": "2026-12-07",
+ "proposals": [
+  {
+   "rule": "知道了！ is an accepted zh-TW rendering for \"Dismiss\" buttons on prompts, dialogs and settings messages. Do not flag it as wrong, as sounding like acceptance, or as something to replace with 取消, which means \"Cancel\", a different action. Examples: mozac_feature_prompts_save_payment_method_dismiss, ip_protection_settings_message_dismiss and webcompat_reporter_edit_url_dialog_dismiss all use 知道了！. This only covers 知道了！ for Dismiss. A Dismiss translation that actually says something else, such as accepting or saving, can still be flagged.",
+   "support": [
+    {
+     "project": "android",
+     "string_id": "mozac_feature_prompts_save_payment_method_dismiss",
+     "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+     "tag": "auto-suggest",
+     "kind": "model",
+     "date": "2026-11-30",
+     "reason": "unreliable finding: 知道了！ is a common zh-TW Mozilla rendering for Dismiss buttons on prompts, and nothing shows it would be read as accepting the save."
+    },
+    {
+     "project": "android",
+     "string_id": "ip_protection_settings_message_dismiss",
+     "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-12-01",
+     "reason": "The string ID points to a visible dismiss button on a settings message, not an accessibility description, and 知道了！ is a normal, valid acknowledgement label for that button, so the finding was likely wrong."
+    },
+    {
+     "project": "android",
+     "string_id": "webcompat_reporter_edit_url_dialog_dismiss",
+     "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-11-11",
+     "reason": "Likely rejected because 取消 means \"Cancel\", which is a different action from \"Dismiss\"; the original 知道了！ is an acceptable, natural wording for closing the dialog, so the finding is a wording preference, not an error."
+    }
+   ]
+  }
+ ]
 }

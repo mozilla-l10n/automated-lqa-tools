@@ -1180,6 +1180,20 @@
   "Summarizer.ToS.InfoPanel.Title.Label.v143": "8c4b4961 9a71f67d 56450cda",
   "Summarizer.ToastLabel.v149": "1142e51f f011fcee 334365b2"
  },
+ "Shared/Supporting Files/en-US.lproj/TabGroups.strings": {
+  "TabGroups.Cancel.v163": "c19dfee7 871d661d 5a521249",
+  "TabGroups.CloseSelectionButton.v163": "4a2eb779 0e7c6115 f3c7b180",
+  "TabGroups.ColorNames.Blue.v163": "c3c1ca04 cd661020 b678c28b",
+  "TabGroups.ColorNames.Cyan.v163": "ffaf3129 f5e45f58 e1c457aa",
+  "TabGroups.ColorNames.Default.v163": "91efc395 8f02fa0b d17c1000",
+  "TabGroups.ColorNames.Gray.v163": "8b707849 42567944 4992cd5c",
+  "TabGroups.ColorNames.Green.v163": "8d7d4afc 7150279f b3e357ce",
+  "TabGroups.ColorNames.Orange.v163": "063e614d 3169525b 63abf281",
+  "TabGroups.DeleteGroup.v163": "30f2183b d438d1ec be5e7e51",
+  "TabGroups.IconNames.Wallet.v163": "bc1e8de3 dbb596ed 52d57099",
+  "TabGroups.MoveSelectionButton.v163": "f76a055d 583e4c46 3d133f60",
+  "TabGroups.MoveTab.v163": "844d1ea4 9fc83eb9 a35d2bbb"
+ },
  "Shared/Supporting Files/en-US.lproj/TabLocation.strings": {
   "Address.Bar.Reload.A11y.Hint.v124": "831d2406 c43dd035 917cb17b",
   "TabLocation.ETP.Off.NotSecure.A11y.Label.v119": "8bbbd0fd 05596345 3d075c09",
@@ -1327,6 +1341,9 @@
   "VPN.ReachedDataLimitPopup.Title.v160": "3f7e4207 bdf76995 86c18226"
  },
  "Shared/Supporting Files/en-US.lproj/Wallpapers.strings": {
+  "Wallpapers.AddPhoto.A11yLabel.v162": "f580c8a4 27d97a39 7832d523",
+  "Wallpapers.DeleteCustomWallpaper.v162": "30f2183b d438d1ec 98c62d33",
+  "Wallpapers.Editor.Confirm.A11yLabel.v162": "da14e6fd 4003dfed b306a8ea",
   "Wallpapers.EngagementSheet.Button.v161": "aec42b63 d7f64fa5 930ce1a6",
   "Wallpapers.EngagementSheet.Title.v161": "ada452bb 2b7da448 4d9b8b51"
  },

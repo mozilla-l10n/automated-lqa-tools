@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 6 of 2,013 |
+| **Strings reviewed this run** | 94 of 2,107 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,22 +18,17 @@ Also for fr: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `TabGroups.Accessibility.OptionsButton.v163` — `fr/firefox-ios.xliff` — Plural "des groupes" describes options for several groups, while the button manages only the current group.
+    - Current: `Options des groupes d’onglets`
+    - Source: `Tab group options`
+    - Suggest: `Options du groupe d’onglets`
+    - The developer comment says the button opens the management menu for the current group (or ungrouped tabs), so the label should be singular; the plural suggests a menu covering all groups, unlike the separate 'Menu des groupes d’onglets' switcher.
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `ScanQRCode.ConfirmOpenURL.Message.v129` — `fr/firefox-ios.xliff` — The French reverses the roles: it says "allow opening Firefox" instead of "allow Firefox to open" (the scanned URL).
-    - Current: `Autoriser l’ouverture de %@ ?`
-    - Source: `Allow %@ to open?`
-    - Suggest: `Autoriser %@ à ouvrir cette adresse ?`
-    - Source "Allow %@ to open?" asks permission for the app (%@ = Firefox) to open the scanned URL; the French makes Firefox the object being opened.
-- `Settings.Sync.UpdateBanner.Title.v162` — `fr/firefox-ios.xliff` — "Sync Update" is rendered as "Mises à jour synchronisées" ("synced updates") instead of an update about sync.
-    - Current: `Mises à jour synchronisées`
-    - Source: `Sync Update`
-    - Suggest: `Mise à jour de la synchronisation`
-    - The comment says this banner announces a change to sync behaviour (sync choices now apply only to this device). The French says "updates that are synchronized", which is a different meaning.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -53,8 +48,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,013 |
+| Files | 100 |
+| Strings | 2,107 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -76,11 +71,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 18 | **guillemet** |
-| apostrophe | `typographic` 387 | **typographic** |
-| ellipsis | `char` 32 | **char** |
+| quotes | `guillemet` 21 | **guillemet** |
+| apostrophe | `typographic` 405 | **typographic** |
+| ellipsis | `char` 39 | **char** |
 | dash | `em` 4, `en` 1 | **em** |
-| nbsp | `total` 172, `before-punctuation` 104 | _mixed_ |
+| nbsp | `total` 180, `before-punctuation` 109 | _mixed_ |
 | register | `formal` 341 | **formal** |
 
 ---
@@ -91,14 +86,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (0)
+## 3. Open findings (1)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 0 |
-| 3 | Degraded language (grammar, spelling, terminology) | 0 |
+| 3 | Degraded language (grammar, spelling, terminology) | 1 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -107,7 +102,11 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-_Nothing in this category._
+- `TabGroups.Accessibility.OptionsButton.v163` — `fr/firefox-ios.xliff` — Plural "des groupes" describes options for several groups, while the button manages only the current group.
+    - Current: `Options des groupes d’onglets`
+    - Source: `Tab group options`
+    - Suggest: `Options du groupe d’onglets`
+    - The developer comment says the button opens the management menu for the current group (or ungrouped tabs), so the label should be singular; the plural suggests a menu covering all groups, unlike the separate 'Menu des groupes d’onglets' switcher.
 
 ### C. Grammar, agreement & spelling
 

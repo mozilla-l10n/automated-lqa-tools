@@ -25,9 +25,13 @@
    "source": "Autofills & Passwords",
    "original": "پرکردن‌های خودکار & گذرواژه‌ها",
    "text": "پرکردن‌های خودکار و گذرواژه‌ها",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-03",
+   "comment": "",
+   "pontoon_pk": 12516874,
+   "pontoon_url": "https://pontoon.mozilla.org/fa/firefox-for-ios/firefox-ios.xliff/?string=316074",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -52,9 +56,13 @@
    "source": "Align QR code within frame to scan",
    "original": "برای اسکن کدQR را با قاب تنظیم کنید",
    "text": "برای اسکن کد QR را با قاب تنظیم کنید",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-03",
+   "comment": "",
+   "pontoon_pk": 12516870,
+   "pontoon_url": "https://pontoon.mozilla.org/fa/firefox-for-ios/firefox-ios.xliff/?string=167901",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -79,9 +87,13 @@
    "source": "Only HTTP and HTTPS links can be shared.",
    "original": "تنها پیوند‌های HTTPوHTTPS قادر به اشتراک گذاشتن هستند.",
    "text": "تنها پیوند‌های HTTP و HTTPS قادر به اشتراک گذاشتن هستند.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-03",
+   "comment": "",
+   "pontoon_pk": 12516871,
+   "pontoon_url": "https://pontoon.mozilla.org/fa/firefox-for-ios/firefox-ios.xliff/?string=152608",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -108,9 +120,13 @@
    "source": "Welcome to your Reading List",
    "original": "به نمای خواندن خوش‌ آمدید",
    "text": "به فهرست خواندنی خوش آمدید",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-03",
+   "comment": "",
+   "pontoon_pk": 12516872,
+   "pontoon_url": "https://pontoon.mozilla.org/fa/firefox-for-ios/firefox-ios.xliff/?string=67088",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -135,9 +151,13 @@
    "source": "Add a Firefox shortcut to your Home screen. After adding the widget, touch and hold to edit it and select a different shortcut.",
    "original": "یک میانبر Firefox به صفحه اصلی خود اضافه کنید. پس از افزودن ابزارک ، آن را لمس کنید و نگه دارید تا ویرایش شود و یک میانبر دیگر انتخاب کنید.",
    "text": "یک میانبر Firefox به صفحه اصلی خود اضافه کنید. پس از افزودن ابزارک، آن را لمس کنید و نگه دارید تا ویرایش شود و یک میانبر دیگر انتخاب کنید.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-03",
+   "comment": "",
+   "pontoon_pk": 12516873,
+   "pontoon_url": "https://pontoon.mozilla.org/fa/firefox-for-ios/firefox-ios.xliff/?string=214782",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

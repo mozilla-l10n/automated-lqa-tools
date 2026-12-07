@@ -31,6 +31,7 @@
  },
  "Shared/Supporting Files/en-US.lproj/Alert.strings": {
   "CreditCard.Alert.DeleteCard.Button.Title.v162": "c1ff40d3 d438d1ec 7629a536",
+  "CreditCard.Alert.DeleteCard.Message.v162": "13c916c0 c4779f87 ec56b81b",
   "CreditCard.Alert.DeleteCard.Title.v162": "7211943c fa985e86 994b36e3",
   "CreditCard.SnackBar.CancelRemoveCardButton.v112": "f29fc6f9 871d661d 112443ff",
   "CreditCard.SnackBar.RemoveCardSublabel.v112": "58e13658 04c3883d 1c0ff987",
@@ -203,6 +204,7 @@
  "Shared/Supporting Files/en-US.lproj/EditAddress.strings": {
   "Addresses.EditAddress.Alert.CancelButton.v129": "f29fc6f9 871d661d 7a51e9d5",
   "Addresses.EditAddress.Alert.DeleteButton.v162": "c1ff40d3 d438d1ec be6a753f",
+  "Addresses.EditAddress.Alert.DeleteMessage.v162": "b170c382 0095414f 752e8812",
   "Addresses.EditAddress.Alert.DeleteTitle.v162": "615d2456 8eb8b882 e4e1234a",
   "Addresses.EditAddress.Alert.Message.v129": "2ccf565a be16377e 3156a97d",
   "Addresses.EditAddress.Alert.RemoveButton.v129": "acd6281e 31282eee b77963b3",
@@ -1028,6 +1030,7 @@
   "Settings.DailyUsagePing.Link.v136": "c5597dcd 8ed49578 499f17f6",
   "Settings.DailyUsagePing.Message.v135": "34474389 b9566ed2 393938ae",
   "Settings.DailyUsagePing.Title.v135": "5a13bf7d 6f077d8c 2c3df373",
+  "Settings.Disconnect.Alert.Body.v162": "c165139e d1bd6346 95441efa",
   "Settings.Disconnect.Alert.Title.v162": "3b7da347 1884f850 af7fc3cb",
   "Settings.Disconnect.Button.Title.v162": "3b7da347 1884f850 85654947",
   "Settings.FxA.Title.v119": "9e271d95 f38ba9ee 52765c56",
@@ -1209,6 +1212,7 @@
   "TabTrayOneWeekAgoTitle.v140": "1e58afed 453eedaf 833ba343",
   "TabTraySelectorAccessibilityHint.v139": "393ef7f7 1fe9192d e771ea46",
   "TabsTray.Sync.RefreshButton.Title.v162": "90a638ea 80a73a4c 2adabd80",
+  "TabsTray.Sync.SignIn.Description.v162": "0d5f0f89 67d397b1 00211787",
   "TabsTray.Sync.SyncTabsDisabled.v116": "6d895543 59268edd 2162fbb7",
   "TabsTray.SyncTabs.SyncTabsButton.Title.v119": "406d7819 71b176db 0e981ddf"
  },
@@ -1312,6 +1316,7 @@
   "VPN.LocationPicker.LocationUnavailableBody.v162": "a8b77856 451b6bc8 513f30ad",
   "VPN.LocationPicker.LocationUnavailableButtonText.v162": "50a890ad 322b41af c3ef37ac",
   "VPN.LocationPicker.LocationUnavailableTitle.v162": "2549272c 72e60a26 f4dfe9c5",
+  "VPN.ProxyLeakGuard.BlockedContentToast.v163": "1f518dd2 35dbf235 0777a7b4",
   "VPN.ProxyLeakGuard.LearnMoreButton.v163": "c5597dcd 8ed49578 a0ffcf2a",
   "VPN.ReachedDataLimitPopup.AltPopupBody.v160": "b80f931f 42e50fea 4c89c492",
   "VPN.ReachedDataLimitPopup.Body.v160": "9b767197 78f113bb e7e25f42",
@@ -1322,6 +1327,7 @@
   "VPN.ReachedDataLimitPopup.Title.v160": "fe5aff88 bdf76995 86c18226"
  },
  "Shared/Supporting Files/en-US.lproj/Wallpapers.strings": {
+  "Wallpapers.EngagementSheet.Button.v161": "a3884460 d7f64fa5 930ce1a6",
   "Wallpapers.EngagementSheet.Title.v161": "88cd692e 2b7da448 4d9b8b51"
  },
  "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings": {
@@ -1407,6 +1413,7 @@
   "Cancel": "f29fc6f9 871d661d 1f3be33e",
   "OK": "322b41af 322b41af e315af30",
   "Settings.DataManagement.SyncedHistoryDeletion.Button.Title.v162": "c1ff40d3 d438d1ec fe5a4790",
+  "Settings.DataManagement.SyncedHistoryDeletion.Message.v162": "6f6f402b dd78c166 278b18e1",
   "This action will clear all of your private data, including history from your synced devices.": "539f748c c9c0bf26 e9fff003"
  },
  "Shared/en-US.lproj/ClearPrivateData.strings": {
@@ -1454,6 +1461,7 @@
  "Shared/en-US.lproj/HistoryPanel.strings": {
   "Delete": "c1ff40d3 d438d1ec 0e3ee84c",
   "LibraryPanel.History.AllTimeOption.v138": "3cdeee4c 4da4aff4 192cb0e2",
+  "LibraryPanel.History.ClearHistorySheet.Title.v162": "a79c9139 7ed619fd 4c56b44d",
   "LibraryPanel.History.LastFourWeeksOption.v138": "2d894688 fc921400 93399734",
   "LibraryPanel.History.LastHourOption.v138": "563f8268 dcbc189d 3975c5eb",
   "LibraryPanel.History.LastSevenDaysOption.v138": "6dfac38c 77102e9b 868c0b37",
@@ -1976,6 +1984,7 @@
   "Settings.TrackingProtection.ProtectionCellFooter": "a6c8519e 41828a75 74b1ec2b",
   "Settings.TrackingProtection.ProtectionLevel.Footer": "c23f9138 44557f5b 1cbf119c",
   "Settings.TrackingProtection.ProtectionLevel.Footer.Lock": "c23f9138 44557f5b 1cbf119c",
+  "Settings.TrackingProtection.ProtectionLevel.Footer.Strict.v161": "db8978e7 3f835981 1cbf119c",
   "Settings.TrackingProtection.ProtectionLevelStandard.Description": "45a2009c f7865570 d3328cde",
   "Settings.TrackingProtection.ProtectionLevelStrict.Description": "cc593df9 108edbae 6a35d06a",
   "Settings.TrackingProtection.ProtectionLevelTitle": "c13f41ed 47824440 5d711e1f",
@@ -2085,6 +2094,7 @@
   "DeleteLoginAlert.DeleteButton.Title.v162": "c1ff40d3 d438d1ec cd57ab4f",
   "DeleteLoginAlert.Message.Local.v122": "d09dcc78 13bc1363 b4c31041",
   "DeleteLoginAlert.Message.Synced.v122": "909c78f1 355bc1f4 2ba3efec",
+  "DeleteLoginAlert.Message.Synced.v162": "cd10f210 44cad767 3f365b36",
   "DeleteLoginAlert.Title.v162": "fe3be950 78987e5b a4c70b76",
   "DeleteLoginsAlert.Title.v122": "ea6de57f 88d7be09 7dbc7a49",
   "Deselect All": "a9a38ab1 f300343e 3c808496",

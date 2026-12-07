@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 1,913 |
+| **Strings reviewed this run** | 7 of 1,920 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -45,10 +45,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 98 |
-| Strings | 1,913 |
-| Missing strings | 100 |
+| Strings | 1,920 |
+| Missing strings | 187 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 2 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,15 +59,15 @@ _Nothing retired._
 
 ### Completeness
 
-**100 strings** are not translated yet, concentrated in:
+**187 strings** are not translated yet, concentrated in:
 
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
 - `th/firefox-ios.xliff` — 19
-- `th/firefox-ios.xliff` — 16
+- `th/firefox-ios.xliff` — 14
 - `th/firefox-ios.xliff` — 14
 - `th/firefox-ios.xliff` — 12
 - `th/firefox-ios.xliff` — 7
-- `th/firefox-ios.xliff` — 3
-- `th/firefox-ios.xliff` — 3
+- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings` — 7
 - `th/firefox-ios.xliff` — 3
 - `th/firefox-ios.xliff` — 3
 - `th/firefox-ios.xliff` — 2
@@ -76,6 +76,7 @@ _Nothing retired._
 
 **Files absent from the locale:**
 
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
 - `Shared/Supporting Files/en-US.lproj/Wallpapers.strings`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._

@@ -1383,8 +1383,8 @@
   },
   "rationale": "Source says social networks place trackers on other websites (not so that other sites build a profile), and that blocking reduces how much they can see — not that they will lose access to your data entirely.",
   "reads_as_deliberate": true,
-  "resolved_on": "",
-  "status": "open",
+  "resolved_on": "2026-12-07",
+  "status": "fixed",
   "string_hash": "006b97d9",
   "string_id": "Menu.TrackingProtectionDescription.SocialNetworksNew",
   "suggest": "Las redes sociales colocan rastreadores en otros sitios web para crear un perfil tuyo más completo y segmentado. Bloquear estos rastreadores reduce lo que las empresas de redes sociales pueden ver de lo que haces en línea.",
@@ -1821,6 +1821,30 @@
   "string_id": "fxa.signin.qr-link-instruction",
   "suggest": "Abre Firefox en tu ordenador y ve a firefox.com/pair",
   "summary": "\"computador\" is Latin American usage; es-ES uses \"ordenador\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Sugerencias anteriores",
+  "dismissed_because": "",
+  "fid": "392f38d69e5e",
+  "file": "Shared/en-US.lproj/Search.strings",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "es-ES",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The developer comment says this VoiceOver announcement tells the user where the results are: above the address bar. \"Sugerencias anteriores\" reads as \"previous suggestions\", so it doesn't give the location and misleads screen-reader users.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "d4e15e9c",
+  "string_id": "Search.ResultsAbove.A11yAnnouncement.v158",
+  "suggest": "Sugerencias arriba",
+  "summary": "\"Anteriores\" means \"previous\", not \"above\": it says the suggestions came earlier in time, not where they are on screen.",
   "suppressed_by": ""
  },
  {

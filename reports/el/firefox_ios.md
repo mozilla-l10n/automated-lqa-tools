@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `f50d1d89c3a0` |
-| **Previous run** | 2026-11-30 @ `faed52b5e5fc` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
+| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 5 of 2,003 |
+| **Strings reviewed this run** | 10 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,33 +22,9 @@ Also for el: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (5)
+### ✅ Fixed since the last run (0)
 
-- `MainMenu.ToolsSection.Translation.AccessibilityLabels.TranslatedPage.v145` — `el/firefox-ios.xliff` — English title case carried over: the second word is capitalized, which Greek sentence case does not do.
-    - Current: `Μεταφρασμένη Σελίδα`
-    - Source: `Page Translated`
-    - Suggest: `Μεταφρασμένη σελίδα`
-    - Greek UI uses sentence case, and the same menu has 'Μετάφραση σελίδας' and 'Σύνοψη σελίδας' with a lowercase 'σελίδα'.
-- `TopSites.RemovePage.Button` — `el/firefox-ios.xliff` — Hyphen-minus used as separator where the source has a dash and the locale convention is the en dash.
-    - Current: `Αφαίρεση σελίδας - %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Αφαίρεση σελίδας – %@`
-    - The en-US uses a dash (—) as separator; the el convention for dashes is the en dash (–), not a hyphen-minus.
-- `fi3W24-2GqvPe` — `el/firefox-ios.xliff` — Uses curly single quotes instead of the locale's guillemets.
-    - Current: `‘Μετάβαση στον αντιγραμμένο σύνδεσμο’`
-    - Source: `There are ${count} options matching ‘Go to Copied Link’.`
-    - Suggest: `«Μετάβαση στον αντιγραμμένο σύνδεσμο»`
-    - The locale convention is guillemets, and the sibling string fi3W24-eHmH1H and the PzSrmZ strings already use «»; this one is inconsistent.
-- `fi3W24-scEmjs` — `el/firefox-ios.xliff` — Uses curly single quotes instead of the locale's guillemets.
-    - Current: `‘Νέα ιδιωτική αναζήτηση’`
-    - Source: `There are ${count} options matching ‘New Private Search’.`
-    - Suggest: `«Νέα ιδιωτική αναζήτηση»`
-    - The locale convention is guillemets, and the sibling strings use «»; this one is inconsistent.
-- `fi3W24-xRJbBP` — `el/firefox-ios.xliff` — Uses curly single quotes instead of the locale's guillemets.
-    - Current: `‘Νέα αναζήτηση’`
-    - Source: `There are ${count} options matching ‘New Search’.`
-    - Suggest: `«Νέα αναζήτηση»`
-    - The locale convention is guillemets, and the sibling strings use «»; this one is inconsistent.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -69,10 +45,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 2,003 |
-| Missing strings | 10 |
+| Strings | 2,013 |
+| Missing strings | 94 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -83,18 +59,15 @@ _Nothing retired._
 
 ### Completeness
 
-**10 strings** are not translated yet, concentrated in:
+**94 strings** are not translated yet, concentrated in:
 
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
+- `el/firefox-ios.xliff` — 5
 - `el/firefox-ios.xliff` — 1
-- `el/firefox-ios.xliff` — 1
-- `el/firefox-ios.xliff` — 1
-- `el/firefox-ios.xliff` — 1
-- `el/firefox-ios.xliff` — 1
-- `el/firefox-ios.xliff` — 1
-- `el/firefox-ios.xliff` — 1
-- `el/firefox-ios.xliff` — 1
-- `el/firefox-ios.xliff` — 1
-- `el/firefox-ios.xliff` — 1
+
+**Files absent from the locale:**
+
+- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 

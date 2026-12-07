@@ -1178,6 +1178,30 @@
  {
   "category": "B",
   "check": "llm",
+  "current": "Переместить в группу «Новая вкладка»…",
+  "dismissed_because": "",
+  "fid": "f5a37572fe5f",
+  "file": "Shared/Supporting Files/en-US.lproj/TabGroups.strings",
+  "first_seen": "2026-12-07",
+  "impact": 2,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The comment says this item opens the panel to create a new group and moves the current tab into it. The Russian instead names an existing group called \"New Tab\". Sibling strings correctly use «новой группе вкладок».",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "4dc88b7e",
+  "string_id": "TabGroups.MoveToNewTabGroup.v163",
+  "suggest": "Переместить в новую группу вкладок…",
+  "summary": "\"New Tab Group\" is rendered as a group named «Новая вкладка» (\"New Tab\") instead of \"a new tab group\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
   "current": "Обязательство перед людьми, а не погоня за прибылью.",
   "dismissed_because": "",
   "fid": "c37149e9380e",
@@ -1197,6 +1221,30 @@
   "string_id": "Upgrade.Welcome.Description.v114",
   "suggest": "Та же приверженность интересам людей, а не прибыли.",
   "summary": "\"Same commitment\" loses \"same\" and is rephrased as a contrast about chasing profit.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Установка обоев",
+  "dismissed_because": "",
+  "fid": "0ade0844ac01",
+  "file": "Shared/Supporting Files/en-US.lproj/Wallpapers.strings",
+  "first_seen": "2026-12-07",
+  "impact": 3,
+  "last_seen": "2026-12-07",
+  "locale": "ru",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The developer comment says this labels the checkmark button that confirms the photo as the wallpaper. The en-US \"Set Wallpaper\" is a command, but \"Установка обоев\" reads like the name of a process or a screen title. A VoiceOver user would not hear it as the action the button performs.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "424c2b57",
+  "string_id": "Wallpapers.Editor.Confirm.A11yLabel.v162",
+  "suggest": "Установить обои",
+  "summary": "The button's accessibility label is a noun phrase (\"wallpaper setup\") rather than the action \"Set Wallpaper\".",
   "suppressed_by": ""
  },
  {
