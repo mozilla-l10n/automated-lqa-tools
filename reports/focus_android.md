@@ -1,6 +1,6 @@
 # Firefox Focus for Android — l10n QA
 
-- **Generated:** 2026-12-02
+- **Generated:** 2026-12-07
 - **Locales tracked:** 33 (33 with recorded state)
 - **Findings:** 507 raised, 56 fixed (11%), 281 open
 - **Closed by a person:** 3 dismissed, 9 suppressed by rule
@@ -37,39 +37,39 @@ Too many to list here; the per-locale counts are in the table below and every on
 
 | Locale | Last run | Mode | Commit | Strings | Missing | Open | Impact 1–2 | Fixed | Dismissed | Suppressed | Closed by fixer |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [ar](ar/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 244 | 7 | **17** | 6 | 0 | 0 | 0 | 0 |
-| [cs](cs/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **18** | 11 | 4 | 0 | 0 | 0 |
-| [de](de/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **0** | 0 | 5 | 0 | 0 | 2 |
-| [el](el/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **8** | 2 | 1 | 0 | 0 | 0 |
-| [en-CA](en-CA/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **0** | 0 | 1 | 0 | 0 | 0 |
-| [en-GB](en-GB/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **0** | 0 | 0 | 1 | 9 | 0 |
-| [es-AR](es-AR/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **13** | 3 | 0 | 0 | 0 | 0 |
-| [es-ES](es-ES/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **10** | 4 | 0 | 0 | 0 | 0 |
-| [es-MX](es-MX/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 244 | 7 | **15** | 9 | 0 | 0 | 0 | 0 |
-| [fa](fa/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 245 | 6 | **12** | 5 | 18 | 0 | 0 | 0 |
-| [fi](fi/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 245 | 6 | **8** | 5 | 1 | 0 | 0 | 0 |
-| [fr](fr/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **0** | 0 | 1 | 0 | 0 | 3 |
-| [fy-NL](fy-NL/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **0** | 0 | 8 | 0 | 0 | 11 |
-| [hi-IN](hi-IN/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **24** | 6 | 0 | 0 | 0 | 0 |
-| [hu](hu/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **17** | 11 | 0 | 0 | 0 | 0 |
-| [id](id/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 236 | 15 | **15** | 7 | 0 | 0 | 0 | 0 |
-| [it](it/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **0** | 0 | 2 | 0 | 0 | 0 |
-| [ja](ja/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 245 | 6 | **9** | 9 | 0 | 0 | 0 | 0 |
-| [ko](ko/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **15** | 5 | 0 | 0 | 0 | 0 |
-| [nl](nl/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **3** | 2 | 0 | 0 | 0 | 0 |
-| [pl](pl/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **3** | 3 | 1 | 0 | 0 | 0 |
-| [pt-BR](pt-BR/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 245 | 6 | **11** | 7 | 1 | 0 | 0 | 0 |
-| [ro](ro/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 245 | 6 | **2** | 0 | 0 | 0 | 0 | 0 |
-| [ru](ru/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **13** | 9 | 0 | 0 | 0 | 0 |
-| [sk](sk/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **8** | 2 | 0 | 0 | 0 | 0 |
-| [sl](sl/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **0** | 0 | 8 | 0 | 0 | 11 |
-| [sv-SE](sv-SE/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **5** | 1 | 0 | 0 | 0 | 0 |
-| [th](th/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 244 | 7 | **5** | 1 | 0 | 0 | 0 | 0 |
-| [tr](tr/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **17** | 8 | 0 | 0 | 0 | 0 |
-| [uk](uk/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 245 | 6 | **7** | 2 | 0 | 0 | 0 | 0 |
-| [vi](vi/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **9** | 3 | 0 | 0 | 0 | 0 |
-| [zh-CN](zh-CN/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 245 | 6 | **17** | 13 | 0 | 0 | 0 | 0 |
-| [zh-TW](zh-TW/focus_android.md) | 2026-12-02 | incremental | `226bc011` | 251 | 0 | **0** | 0 | 5 | 2 | 0 | 0 |
+| [ar](ar/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 244 | 7 | **17** | 6 | 0 | 0 | 0 | 0 |
+| [cs](cs/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **18** | 11 | 4 | 0 | 0 | 0 |
+| [de](de/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **0** | 0 | 5 | 0 | 0 | 2 |
+| [el](el/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **8** | 2 | 1 | 0 | 0 | 0 |
+| [en-CA](en-CA/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **0** | 0 | 1 | 0 | 0 | 0 |
+| [en-GB](en-GB/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **0** | 0 | 0 | 1 | 9 | 0 |
+| [es-AR](es-AR/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **13** | 3 | 0 | 0 | 0 | 0 |
+| [es-ES](es-ES/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **10** | 4 | 0 | 0 | 0 | 0 |
+| [es-MX](es-MX/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 244 | 7 | **15** | 9 | 0 | 0 | 0 | 0 |
+| [fa](fa/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **12** | 5 | 18 | 0 | 0 | 0 |
+| [fi](fi/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 245 | 6 | **8** | 5 | 1 | 0 | 0 | 0 |
+| [fr](fr/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **0** | 0 | 1 | 0 | 0 | 3 |
+| [fy-NL](fy-NL/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **0** | 0 | 8 | 0 | 0 | 11 |
+| [hi-IN](hi-IN/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **24** | 6 | 0 | 0 | 0 | 0 |
+| [hu](hu/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **17** | 11 | 0 | 0 | 0 | 0 |
+| [id](id/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 236 | 15 | **15** | 7 | 0 | 0 | 0 | 0 |
+| [it](it/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **0** | 0 | 2 | 0 | 0 | 0 |
+| [ja](ja/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 245 | 6 | **9** | 9 | 0 | 0 | 0 | 0 |
+| [ko](ko/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **15** | 5 | 0 | 0 | 0 | 0 |
+| [nl](nl/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **3** | 2 | 0 | 0 | 0 | 0 |
+| [pl](pl/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **3** | 3 | 1 | 0 | 0 | 0 |
+| [pt-BR](pt-BR/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 245 | 6 | **11** | 7 | 1 | 0 | 0 | 0 |
+| [ro](ro/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 245 | 6 | **2** | 0 | 0 | 0 | 0 | 0 |
+| [ru](ru/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **13** | 9 | 0 | 0 | 0 | 0 |
+| [sk](sk/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **8** | 2 | 0 | 0 | 0 | 0 |
+| [sl](sl/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **0** | 0 | 8 | 0 | 0 | 11 |
+| [sv-SE](sv-SE/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **5** | 1 | 0 | 0 | 0 | 0 |
+| [th](th/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 244 | 7 | **5** | 1 | 0 | 0 | 0 | 0 |
+| [tr](tr/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **17** | 8 | 0 | 0 | 0 | 0 |
+| [uk](uk/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 245 | 6 | **7** | 2 | 0 | 0 | 0 | 0 |
+| [vi](vi/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **9** | 3 | 0 | 0 | 0 | 0 |
+| [zh-CN](zh-CN/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 245 | 6 | **17** | 13 | 0 | 0 | 0 | 0 |
+| [zh-TW](zh-TW/focus_android.md) | 2026-12-07 | incremental | `fde05a4d` | 251 | 0 | **0** | 0 | 5 | 2 | 0 | 0 |
 
 **Impact 1–2** is the queue that matters: broken output and wrong content. Impact 3–4 is language polish and typography.
 

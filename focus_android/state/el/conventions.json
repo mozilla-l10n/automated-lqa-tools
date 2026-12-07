@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "el",
-  "prose_chunks": 2881,
-  "strings": 2881
+  "prose_chunks": 2906,
+  "strings": 2906
  },
  "apostrophe": {
   "straight": 0,
@@ -30,6 +30,6 @@
   "total": 0
  },
  "quotes": {
-  "guillemet": 51
+  "guillemet": 63
  }
 }

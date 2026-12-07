@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-02 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `226bc011a2b6` |
-| **Previous run** | 2026-11-30 @ `4cdfb7b1098d` |
+| **Generated** | 2026-12-07 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
+| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 251 |
+| **Strings reviewed this run** | 0 of 251 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,13 +22,9 @@ Also for sl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 _No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `certificate_details_issued_to_label` — `mozilla-mobile/focus-android/app/src/main/res/values-sl/strings.xml` — The label drops "to", so it reads "Certificate issued:" and no longer says who the certificate was issued to.
-    - Current: `Potrdilo izdano:`
-    - Source: `Certificate issued to:`
-    - Suggest: `Potrdilo izdano za:`
-    - The source label introduces the organization the certificate was issued to. Without "za", the Slovenian says only that the certificate was issued, and the organization name after it could be read as the issuer, not the owner.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 

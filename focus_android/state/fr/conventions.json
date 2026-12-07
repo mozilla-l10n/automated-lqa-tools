@@ -1,12 +1,12 @@
 {
  "_meta": {
   "locale": "fr",
-  "prose_chunks": 2926,
-  "strings": 2926
+  "prose_chunks": 2925,
+  "strings": 2925
  },
  "apostrophe": {
   "straight": 0,
-  "typographic": 695
+  "typographic": 692
  },
  "dash": {
   "em": 2,
@@ -33,7 +33,7 @@
   "guillemet": 33
  },
  "register": {
-  "formal": 451,
+  "formal": 450,
   "informal": 0
  }
 }
