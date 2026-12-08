@@ -1,0 +1,552 @@
+{
+ "project": "mozilla_accounts",
+ "locale": "sl",
+ "suggestions": [
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "auth.ftl",
+   "string_id": "fraudulentAccountDeletion-content-part2-v2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "fraudulentAccountDeletion-content-part2-v2"
+    ]
+   },
+   "fids": [
+    "d02bf78e4142"
+   ],
+   "findings": [
+    "'nakazali' (transferred money) is the wrong verb for 'authorized'."
+   ],
+   "source": "At present, we see that the account was never confirmed. Since this step was not completed, we are not sure if this was an authorized subscription. As a result, the { -product-mozilla-account } registered to this email address was deleted and your subscription was canceled with all charges reimbursed.",
+   "original": "Trenutno vidimo, da račun ni bil nikoli potrjen. Ker ta korak ni bil opravljen, nismo prepričani, ali ste to naročnino resnično nakazali vi. Zato je bil { -product-mozilla-account }, registriran na ta e-poštni naslov, izbrisan, naročnina pa preklicana, pri čemer so bili vsi stroški povrnjeni.",
+   "text": "Trenutno vidimo, da račun ni bil nikoli potrjen. Ker ta korak ni bil opravljen, nismo prepričani, ali ste to naročnino resnično odobrili vi. Zato je bil { -product-mozilla-account }, registriran na ta e-poštni naslov, izbrisan, naročnina pa preklicana, pri čemer so bili vsi stroški povrnjeni.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "freeTrialEndingReminder-content-signature",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "freeTrialEndingReminder-content-signature"
+    ]
+   },
+   "fids": [
+    "91772235c615"
+   ],
+   "findings": [
+    "Signature line starts with a lowercase letter."
+   ],
+   "source": "The { $productName } team",
+   "original": "ekipa { $productName }",
+   "text": "Ekipa { $productName }",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "freeTrialEndingReminder-content-trial-ending",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "freeTrialEndingReminder-content-trial-ending"
+    ]
+   },
+   "fids": [
+    "95b90ac65975"
+   ],
+   "findings": [
+    "Sentence starts with a lowercase letter and drops 'Your'."
+   ],
+   "source": "Your free trial is scheduled to end on <strong>{ $serviceLastActiveDateOnly }</strong>.",
+   "original": "brezplačno preskusno obdobje se bo končalo <strong>{ $serviceLastActiveDateOnly }</strong>.",
+   "text": "Vaše brezplačno preskusno obdobje se bo končalo <strong>{ $serviceLastActiveDateOnly }</strong>.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "freeTrialEndingReminder-content-trial-ending-plaintext",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "freeTrialEndingReminder-content-trial-ending-plaintext"
+    ]
+   },
+   "fids": [
+    "36ba42585ef5"
+   ],
+   "findings": [
+    "Sentence starts with a lowercase letter and drops 'Your'."
+   ],
+   "source": "Your free trial is scheduled to end on { $serviceLastActiveDateOnly }.",
+   "original": "brezplačno preskusno obdobje se bo končalo { $serviceLastActiveDateOnly }.",
+   "text": "Vaše brezplačno preskusno obdobje se bo končalo { $serviceLastActiveDateOnly }.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "emails.ftl",
+   "string_id": "cadReminderSecond-description-sync",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "cadReminderSecond-description-sync"
+    ]
+   },
+   "fids": [
+    "d6a28083697e"
+   ],
+   "findings": [
+    "The Slovenian drops \"open tabs\" from the list of things that sync."
+   ],
+   "source": "Sync your bookmarks, passwords, open tabs and more — everywhere you use { -brand-firefox }.",
+   "original": "Sinhronizirajte svoje zaznamke, gesla in ostale podatke – povsod, kjer uporabljate { -brand-firefox }.",
+   "text": "Sinhronizirajte svoje zaznamke, gesla, odprte zavihke in ostale podatke – povsod, kjer uporabljate { -brand-firefox }.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "inactiveAccountFirstWarning-impact",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "inactiveAccountFirstWarning-impact"
+    ]
+   },
+   "fids": [
+    "8a3337da7920"
+   ],
+   "findings": [
+    "The verb \"bo\" is singular, but its subject \"vaš račun in osebni podatki\" is plural."
+   ],
+   "source": "Your account and your personal data will be permanently deleted on <strong>{ $deletionDate }</strong> because you haven’t been active.",
+   "original": "Zaradi nedejavnosti bo vaš račun in osebni podatki <strong>{ $deletionDate }</strong> trajno izbrisani.",
+   "text": "Zaradi nedejavnosti bodo vaš račun in osebni podatki <strong>{ $deletionDate }</strong> trajno izbrisani.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "postAddRecoveryPhone-preview",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "postAddRecoveryPhone-preview"
+    ]
+   },
+   "fids": [
+    "e2d3d8541863"
+   ],
+   "findings": [
+    "Wrong form of the preposition: it should be \"z\", not \"s\", before a vowel."
+   ],
+   "source": "Account protected by two-step authentication",
+   "original": "Račun je zaščiten s overjanjem v dveh korakih",
+   "text": "Račun je zaščiten z overjanjem v dveh korakih",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "emails.ftl",
+   "string_id": "postChangePrimary-description-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "postChangePrimary-description-2"
+    ]
+   },
+   "fids": [
+    "a551a38d0e4d"
+   ],
+   "findings": [
+    "The translation is cut off after \"ter\", so \"sign-in confirmations\" is missing."
+   ],
+   "source": "You have successfully changed your primary email to { $email }. This address is now your username for signing in to your { -product-mozilla-account }, as well as receiving security notifications and sign-in confirmations.",
+   "original": "Uspešno ste spremenili glavni e-poštni naslov na { $email }. Ta e-poštni naslov je zdaj vaše uporabniško ime za prijavo v { -product-mozilla-account(sklon: \"tozilnik\") }, kot tudi naslov za prejemanje varnostnih obvestil ter",
+   "text": "Uspešno ste spremenili glavni e-poštni naslov na { $email }. Ta e-poštni naslov je zdaj vaše uporabniško ime za prijavo v { -product-mozilla-account(sklon: \"tozilnik\") }, kot tudi naslov za prejemanje varnostnih obvestil ter potrditev prijave.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "postChangeRecoveryPhone-preview",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "postChangeRecoveryPhone-preview"
+    ]
+   },
+   "fids": [
+    "ba4ca6840819"
+   ],
+   "findings": [
+    "Wrong preposition form: \"s\" before a vowel-initial word must be \"z\"."
+   ],
+   "source": "Account protected by two-step authentication",
+   "original": "Račun je zaščiten s overjanjem v dveh korakih",
+   "text": "Račun je zaščiten z overjanjem v dveh korakih",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "postRemovePasskey-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "postRemovePasskey-title"
+    ]
+   },
+   "fids": [
+    "9727ebd3702f"
+   ],
+   "findings": [
+    "Common noun \"Ključ\" is wrongly capitalised in the middle of a sentence."
+   ],
+   "source": "You deleted your passkey",
+   "original": "Izbrisali ste svoj Ključ za dostop",
+   "text": "Izbrisali ste svoj ključ za dostop",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "postRemoveRecoveryPhone-preview",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "postRemoveRecoveryPhone-preview"
+    ]
+   },
+   "fids": [
+    "53143b9b11e2"
+   ],
+   "findings": [
+    "Wrong preposition form: \"s\" before a vowel-initial word must be \"z\"."
+   ],
+   "source": "Account protected by two-step authentication",
+   "original": "Račun je zaščiten s overjanjem v dveh korakih",
+   "text": "Račun je zaščiten z overjanjem v dveh korakih",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "recovery-subject",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "recovery-subject"
+    ]
+   },
+   "fids": [
+    "639bd469d030"
+   ],
+   "findings": [
+    "The non-reflexive possessive \"vaše\" is used where the subject is the addressee, and standard Slovenian requires reflexive \"svoje\" there."
+   ],
+   "source": "Reset your password",
+   "original": "Ponastavite vaše geslo",
+   "text": "Ponastavite svoje geslo",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "next-plan-details-list-price",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "next-plan-details-list-price"
+    ]
+   },
+   "fids": [
+    "39eec0214a9a"
+   ],
+   "findings": [
+    "\"List Price\" is translated as \"Cenik\", which means \"price list\", not the regular price of the plan."
+   ],
+   "source": "List Price",
+   "original": "Cenik",
+   "text": "Redna cena",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "paypal-payment-management-page-invalid-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "paypal-payment-management-page-invalid-description"
+    ]
+   },
+   "fids": [
+    "b6188b0b88c5"
+   ],
+   "findings": [
+    "\"po potrebi ukrepajte\" (act if needed) makes the required corrective action sound optional."
+   ],
+   "source": "There seems to be an error with your { -brand-paypal } account. We need you to take the necessary steps to resolve this payment issue.",
+   "original": "Videti je, da je prišlo do napake v vašem računu { -brand-paypal }. Za razrešitev težave s plačilom po potrebi ukrepajte.",
+   "text": "Videti je, da je prišlo do napake v vašem računu { -brand-paypal }. Za razrešitev težave s plačilom sprejmite potrebne ukrepe.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "E",
+   "file": "settings.ftl",
+   "string_id": "flow-recovery-key-download-storage-ideas-cloud",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "flow-recovery-key-download-storage-ideas-cloud"
+    ]
+   },
+   "fids": [
+    "208e658a0f11"
+   ],
+   "findings": [
+    "This list item starts lowercase, while the sibling items are capitalized."
+   ],
+   "source": "Trusted cloud storage",
+   "original": "zaupanja vredna shramba v oblaku",
+   "text": "Zaupanja vredna shramba v oblaku",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "E",
+   "file": "settings.ftl",
+   "string_id": "flow-recovery-key-download-storage-ideas-pwd-manager",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "flow-recovery-key-download-storage-ideas-pwd-manager"
+    ]
+   },
+   "fids": [
+    "6394ca01392a"
+   ],
+   "findings": [
+    "This list item starts lowercase, while the sibling items are capitalized."
+   ],
+   "source": "Password manager",
+   "original": "upravitelj gesel",
+   "text": "Upravitelj gesel",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "get-data-trio-title-firefox-recovery-key",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "get-data-trio-title-firefox-recovery-key"
+    ]
+   },
+   "fids": [
+    "f3174fc806d8"
+   ],
+   "findings": [
+    "The common noun \"Računa\" is wrongly capitalized in the middle of the phrase."
+   ],
+   "source": "{ -brand-firefox } account recovery key",
+   "original": "Ključ za obnovitev { -brand-firefox } Računa",
+   "text": "Ključ za obnovitev { -brand-firefox } računa",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "inline-totp-setup-enable-two-step-authentication-default-header-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "inline-totp-setup-enable-two-step-authentication-default-header-2"
+    ]
+   },
+   "fids": [
+    "346aa75ddab4"
+   ],
+   "findings": [
+    "Wrong preposition: 'nadaljevanje na nastavitve' should be 'nadaljevanje v nastavitve'."
+   ],
+   "source": "Enable two-step authentication <span>to continue to account settings</span>",
+   "original": "Omogočite overjanje v dveh korakih <span>za nadaljevanje na nastavitve računa</span>",
+   "text": "Omogočite overjanje v dveh korakih <span>za nadaljevanje v nastavitve računa</span>",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "inline-totp-setup-ready-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "inline-totp-setup-ready-button"
+    ]
+   },
+   "fids": [
+    "7d478dd8cd9e"
+   ],
+   "findings": [
+    "Button label 'Ready' is translated as 'in standby state' instead of a confirmation that the user is ready."
+   ],
+   "source": "Ready",
+   "original": "V stanju pripravljenosti.",
+   "text": "Pripravljeno",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "recent-activity-unknown",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "recent-activity-unknown"
+    ]
+   },
+   "fids": [
+    "88e4727e0726"
+   ],
+   "findings": [
+    "\"Drugačna\" means \"different/dissimilar\", not \"other\" in the sense of remaining/unspecified activity."
+   ],
+   "source": "Other account activity",
+   "original": "Drugačna dejavnost v računu",
+   "text": "Druga dejavnost v računu",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "se-delete-email-error-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "se-delete-email-error-2"
+    ]
+   },
+   "fids": [
+    "1e89d09f7ce5"
+   ],
+   "findings": [
+    "\"Email\" here means the secondary email address, but it was translated as \"sporočila\" (email message)."
+   ],
+   "source": "Sorry, there was a problem deleting this email",
+   "original": "Oprostite, pri brisanju tega sporočila je prišlo do težave",
+   "text": "Oprostite, pri brisanju tega e-poštnega naslova je prišlo do težave",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  }
+ ]
+}

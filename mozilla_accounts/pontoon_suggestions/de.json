@@ -1,0 +1,2106 @@
+{
+ "project": "mozilla_accounts",
+ "locale": "de",
+ "suggestions": [
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "freeTrialEndingReminder-content-auto-charge",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "freeTrialEndingReminder-content-auto-charge"
+    ]
+   },
+   "fids": [
+    "e0ab16682357"
+   ],
+   "findings": [
+    "The date is introduced with the wrong preposition, \"auf\" instead of \"am\"."
+   ],
+   "source": "Unless you cancel before then, your subscription will automatically begin and we’ll charge <strong>{ $invoiceTotal }</strong> to the payment method on your account on <strong>{ $serviceLastActiveDateOnly }</strong>.",
+   "original": "Wenn Sie nicht vorher stornieren, beginnt Ihr Abonnement automatisch und wir belasten die Zahlungsmethode Ihres Kontos auf <strong>{ $serviceLastActiveDateOnly }</strong> mit <strong>{ $invoiceTotal }</strong>.",
+   "text": "Wenn Sie nicht vorher stornieren, beginnt Ihr Abonnement automatisch und wir belasten die Zahlungsmethode Ihres Kontos am <strong>{ $serviceLastActiveDateOnly }</strong> mit <strong>{ $invoiceTotal }</strong>.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "freeTrialEndingReminder-content-cancel-link-plaintext",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "freeTrialEndingReminder-content-cancel-link-plaintext"
+    ]
+   },
+   "fids": [
+    "f6b84415950f"
+   ],
+   "findings": [
+    "The pronoun \"Sie\" is duplicated."
+   ],
+   "source": "To avoid being charged, cancel before { $serviceLastActiveDateOnly }:",
+   "original": "Um die Belastung zu vermeiden, kündigen Sie Ihr Abonnement Sie vor dem { $serviceLastActiveDateOnly }:",
+   "text": "Um die Belastung zu vermeiden, kündigen Sie Ihr Abonnement vor dem { $serviceLastActiveDateOnly }:",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "subscription-charges-credit-applied-plaintext",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "subscription-charges-credit-applied-plaintext"
+    ]
+   },
+   "fids": [
+    "d6565a2bf0ab"
+   ],
+   "findings": [
+    "The label starts with a lowercase noun phrase, unlike the other plaintext labels and German capitalization rules."
+   ],
+   "source": "Credit applied: { $creditApplied }",
+   "original": "genutztes Guthaben: { $creditApplied }",
+   "text": "Genutztes Guthaben: { $creditApplied }",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "auth.ftl",
+   "string_id": "subscriptionAccountReminderFirst-content-info-3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "subscriptionAccountReminderFirst-content-info-3"
+    ]
+   },
+   "fids": [
+    "9444d6167677"
+   ],
+   "findings": [
+    "'We hope you'll finish setting up' was rendered as 'we hope you have finished', which contradicts the reminder's purpose."
+   ],
+   "source": "A few days ago you created a { -product-mozilla-account } but never confirmed it. We hope you’ll finish setting up your account, so you can use your new subscription.",
+   "original": "Vor ein paar Tagen haben Sie ein { -product-mozilla-account } erstellt, es aber nie bestätigt. Wir hoffen, dass Sie die Einrichtung Ihres Kontos abgeschlossen haben, damit Sie Ihr neues Abonnement verwenden können.",
+   "text": "Vor ein paar Tagen haben Sie ein { -product-mozilla-account } erstellt, es aber nie bestätigt. Wir hoffen, dass Sie die Einrichtung Ihres Kontos abschließen, damit Sie Ihr neues Abonnement verwenden können.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "auth.ftl",
+   "string_id": "subscriptionAccountReminderSecond-content-info-3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "subscriptionAccountReminderSecond-content-info-3"
+    ]
+   },
+   "fids": [
+    "f6bf464cd698"
+   ],
+   "findings": [
+    "The German says the user has already finished setting up the account, but the English says Mozilla hopes they will finish it."
+   ],
+   "source": "A few days ago you created a { -product-mozilla-account } but never confirmed it. We hope you’ll finish setting up your account, so you can use your new subscription.",
+   "original": "Vor ein paar Tagen haben Sie ein { -product-mozilla-account } erstellt, es aber nie bestätigt. Wir hoffen, dass Sie die Einrichtung Ihres Kontos abgeschlossen haben, damit Sie Ihr neues Abonnement verwenden können.",
+   "text": "Vor ein paar Tagen haben Sie ein { -product-mozilla-account } erstellt, es aber nie bestätigt. Wir hoffen, dass Sie die Einrichtung Ihres Kontos abschließen, damit Sie Ihr neues Abonnement verwenden können.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "subscriptionEndingReminder-content-line2-plaintext-v2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "subscriptionEndingReminder-content-line2-plaintext-v2"
+    ]
+   },
+   "fids": [
+    "423f1b3bad85"
+   ],
+   "findings": [
+    "'Abonnement' is misspelled as 'Abonnenent'."
+   ],
+   "source": "If you’d like to continue using { $productName }, you can stay subscribed in Subscription Management before { $serviceLastActiveDateOnly }. If you need assistance, contact our Support Team.",
+   "original": "Wenn Sie { $productName } weiterhin verwenden möchten, können Sie Ihr Abonnenent bis zum { $serviceLastActiveDateOnly } in der Abonnementverwaltung verlängern. Wenn Sie Hilfe benötigen, kontaktieren Sie unser Hilfe-Team.",
+   "text": "Wenn Sie { $productName } weiterhin verwenden möchten, können Sie Ihr Abonnement bis zum { $serviceLastActiveDateOnly } in der Abonnementverwaltung verlängern. Wenn Sie Hilfe benötigen, kontaktieren Sie unser Hilfe-Team.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "E",
+   "file": "auth.ftl",
+   "string_id": "subscriptionEndingReminder-content-line2-v2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "subscriptionEndingReminder-content-line2-v2"
+    ]
+   },
+   "fids": [
+    "eb7e8eaab423"
+   ],
+   "findings": [
+    "There is a stray space before the period after 'verlängern'."
+   ],
+   "source": "If you’d like to continue using { $productName }, you can stay subscribed in <a data-l10n-name=\"subscriptionEndingReminder-subscription-management\">Subscription Management</a> before <strong>{ $serviceLastActiveDateOnly }</strong>. If you need assistance, <a data-l10n-name=\"subscriptionEndingReminder-contact-support\">contact our Support Team</a>.",
+   "original": "Wenn Sie { $productName } weiter verwenden möchten, können Sie das Abonnement bis <strong>{ $serviceLastActiveDateOnly }</strong> in der <a data-l10n-name=\"subscriptionEndingReminder-subscription-management\">Abonnementverwaltung</a> verlängern . Wenn Sie Hilfe benötigen, <a data-l10n-name=\"subscriptionEndingReminder-contact-support\">kontaktieren Sie unser Hilfe-Team</a>.",
+   "text": "Wenn Sie { $productName } weiter verwenden möchten, können Sie das Abonnement bis <strong>{ $serviceLastActiveDateOnly }</strong> in der <a data-l10n-name=\"subscriptionEndingReminder-subscription-management\">Abonnementverwaltung</a> verlängern. Wenn Sie Hilfe benötigen, <a data-l10n-name=\"subscriptionEndingReminder-contact-support\">kontaktieren Sie unser Hilfe-Team</a>.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "subscriptionReactivation-content",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "subscriptionReactivation-content"
+    ]
+   },
+   "fids": [
+    "b4cd82f64271"
+   ],
+   "findings": [
+    "The polite pronoun is written in lowercase (\"sie\"), so it reads as \"they\" instead of the formal \"you\"."
+   ],
+   "source": "Your billing cycle and payment will remain the same. Your next charge will be { $invoiceTotal } on { $nextInvoiceDateOnly }. Your subscription will automatically renew each billing period unless you choose to cancel.",
+   "original": "Ihr Abrechnungsrhythmus und Ihre Zahlung bleiben gleich. Ihre nächste Rechnung beträgt { $invoiceTotal } am { $nextInvoiceDateOnly }. Ihr Abonnement wird automatisch jede Abrechnungsperiode erneuert, es sei denn, sie stornieren es vorher.",
+   "text": "Ihr Abrechnungsrhythmus und Ihre Zahlung bleiben gleich. Ihre nächste Rechnung beträgt { $invoiceTotal } am { $nextInvoiceDateOnly }. Ihr Abonnement wird automatisch jede Abrechnungsperiode erneuert, es sei denn, Sie stornieren es vorher.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "subscriptionUpgrade-content-old-price-default-tax",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "subscriptionUpgrade-content-old-price-default-tax"
+    ]
+   },
+   "fids": [
+    "f1aaeeaae714"
+   ],
+   "findings": [
+    "The article doesn't agree with the noun: \"Der vorherige Gebühr\" should be \"Die vorherige Gebühr\"."
+   ],
+   "source": "The previous rate was { $paymentAmountOld } + { $paymentTaxOld } tax per billing interval.",
+   "original": "Der vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Abrechnungsintervall.",
+   "text": "Die vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Abrechnungsintervall.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "subscriptionUpgrade-content-old-price-halfyear-tax",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "subscriptionUpgrade-content-old-price-halfyear-tax"
+    ]
+   },
+   "fids": [
+    "805e3bfe7f2b"
+   ],
+   "findings": [
+    "The article doesn't agree with the noun: \"Der vorherige Gebühr\" should be \"Die vorherige Gebühr\"."
+   ],
+   "source": "The previous rate was { $paymentAmountOld } + { $paymentTaxOld } tax per six months.",
+   "original": "Der vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro sechs Monate.",
+   "text": "Die vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro sechs Monate.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "subscriptionUpgrade-content-old-price-month-tax",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "subscriptionUpgrade-content-old-price-month-tax"
+    ]
+   },
+   "fids": [
+    "43af6db23cad"
+   ],
+   "findings": [
+    "Wrong article: \"Gebühr\" is feminine, so it needs \"Die\", not \"Der\"."
+   ],
+   "source": "The previous rate was { $paymentAmountOld } + { $paymentTaxOld } tax per month.",
+   "original": "Der vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Monat.",
+   "text": "Die vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Monat.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "subscriptionUpgrade-content-old-price-week-tax",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "subscriptionUpgrade-content-old-price-week-tax"
+    ]
+   },
+   "fids": [
+    "81e4201c9665"
+   ],
+   "findings": [
+    "Wrong article: \"Gebühr\" is feminine, so it needs \"Die\", not \"Der\"."
+   ],
+   "source": "The previous rate was { $paymentAmountOld } + { $paymentTaxOld } tax per week.",
+   "original": "Der vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Woche.",
+   "text": "Die vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Woche.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "subscriptionUpgrade-content-old-price-year-tax",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "subscriptionUpgrade-content-old-price-year-tax"
+    ]
+   },
+   "fids": [
+    "246b2cfa1d81"
+   ],
+   "findings": [
+    "Wrong article: \"Gebühr\" is feminine, so it needs \"Die\", not \"Der\"."
+   ],
+   "source": "The previous rate was { $paymentAmountOld } + { $paymentTaxOld } tax per year.",
+   "original": "Der vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Jahr.",
+   "text": "Die vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Jahr.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "emails.ftl",
+   "string_id": "automated-email-reset-pwd-two-factor",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "automated-email-reset-pwd-two-factor"
+    ]
+   },
+   "fids": [
+    "1273f794ff7a"
+   ],
+   "findings": [
+    "\"right away\" is rendered literally as \"richtig entfernt\" (\"properly removed\"), which is nonsensical and drops the urgency."
+   ],
+   "source": "If you didnʼt take this action, then <a data-l10n-name=\"resetLink\">reset your password</a> and <a data-l10n-name=\"twoFactorSettingsLink\">reset two-step authentication</a> right away.\nFor more information, please visit <a data-l10n-name=\"supportLink\">{ -brand-mozilla } Support</a>.",
+   "original": "Wenn Sie diese Maßnahme nicht ausgelöst haben, <a data-l10n-name=\"resetLink\">setzen Sie Ihr Passwort zurück</a> und <a data-l10n-name=\"twoFactorSettingsLink\">setzen Sie die Zwei-Schritt-Authentifizierung zurück</a> richtig entfernt. Weitere Informationen erhalten Sie bei der <a data-l10n-name=\"supportLink\">{ -brand-mozilla }-Hilfe</a>.",
+   "text": "Wenn Sie diese Maßnahme nicht ausgelöst haben, <a data-l10n-name=\"resetLink\">setzen Sie sofort Ihr Passwort zurück</a> und <a data-l10n-name=\"twoFactorSettingsLink\">setzen Sie die Zwei-Schritt-Authentifizierung zurück</a>. Weitere Informationen erhalten Sie bei der <a data-l10n-name=\"supportLink\">{ -brand-mozilla }-Hilfe</a>.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "emails.ftl",
+   "string_id": "codes-reminder-title-one",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "codes-reminder-title-one"
+    ]
+   },
+   "fids": [
+    "43fb9d457832"
+   ],
+   "findings": [
+    "\"Backup authentication code\" is rendered as \"Sicherheits-Authentifizierungscode\" instead of the \"Sicherungs-Authentifizierungscode\" used everywhere else."
+   ],
+   "source": "You’re on your last backup authentication code",
+   "original": "Sie haben nur noch einen Sicherheits-Authentifizierungscode.",
+   "text": "Sie haben nur noch einen Sicherungs-Authentifizierungscode.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "lowRecoveryCodes-subject-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "lowRecoveryCodes-subject-2"
+    ]
+   },
+   "fids": [
+    "464fcf15d3b3",
+    "f542b3aec153",
+    "f8f6947a2542"
+   ],
+   "findings": [
+    "In the one-code version, \"ein\" is followed by the plural noun when it needs the singular.",
+    "In the zero version, \"Keine\" is followed by the singular noun when it needs the plural.",
+    "In the \"other\" version, the compound is missing its linking \"s\": it should be \"Authentifizierungscodes\"."
+   ],
+   "source": "{$numberRemaining ->} [0] No backup authentication codes left [one] Only 1 backup authentication code left [other] Only { $numberRemaining } backup authentication codes left!",
+   "original": "Nur noch { $numberRemaining } Sicherungs-Authentifizierungcodes übrig!",
+   "text": "Nur noch { $numberRemaining } Sicherungs-Authentifizierungscodes übrig!",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "postAddPasskey-sync-note",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "postAddPasskey-sync-note"
+    ]
+   },
+   "fids": [
+    "a273bee5a14f"
+   ],
+   "findings": [
+    "The brand name is placed after the noun (\"Sync-Daten Firefox\"), which is ungrammatical in German."
+   ],
+   "source": "Please note, your password will continue to be required to access your { -brand-firefox } sync data.",
+   "original": "Bitte beachten Sie, dass Ihr Passwort weiterhin für den Zugriff auf Ihre Sync-Daten { -brand-firefox } benötigt wird.",
+   "text": "Bitte beachten Sie, dass Ihr Passwort weiterhin für den Zugriff auf Ihre { -brand-firefox }-Sync-Daten benötigt wird.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "postChangeTwoStepAuthentication-use-new-account",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "postChangeTwoStepAuthentication-use-new-account"
+    ]
+   },
+   "fids": [
+    "4aa511a5b7d2"
+   ],
+   "findings": [
+    "Gender agreement error: 'Die ältere … sie' refers to the masculine noun 'Eintrag'."
+   ],
+   "source": "You now need to use the new { -product-mozilla-account } entry in your authenticator app. The older one will no longer work and you can remove it.",
+   "original": "Sie müssen jetzt den neuen Eintrag { -product-mozilla-account } in Ihrer Authentifizierungs-App verwenden. Die ältere wird nicht mehr funktionieren und Sie können sie entfernen.",
+   "text": "Sie müssen jetzt den neuen Eintrag { -product-mozilla-account } in Ihrer Authentifizierungs-App verwenden. Der ältere wird nicht mehr funktionieren und Sie können ihn entfernen.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "postNewRecoveryCodes-title-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "postNewRecoveryCodes-title-2"
+    ]
+   },
+   "fids": [
+    "519ab892883f"
+   ],
+   "findings": [
+    "Plural ending missing: 'Sicherungs-Authentifizierungscode' should be plural 'Sicherungs-Authentifizierungscodes'."
+   ],
+   "source": "You created new backup authentication codes",
+   "original": "Sie haben neue Sicherungs-Authentifizierungscode erzeugt",
+   "text": "Sie haben neue Sicherungs-Authentifizierungscodes erzeugt",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "already-canceling-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "already-canceling-title"
+    ]
+   },
+   "fids": [
+    "552526d07dc3"
+   ],
+   "findings": [
+    "The title \"Ihr Abonnement endet damit\" means \"your subscription ends with this\", not \"is set to end\"."
+   ],
+   "source": "Your subscription is set to end",
+   "original": "Ihr Abonnement endet damit",
+   "text": "Ihr Abonnement wird beendet",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "payments-next.ftl",
+   "string_id": "cancel-subscription-button-cancel-subscription",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "cancel-subscription-button-cancel-subscription"
+    ]
+   },
+   "fids": [
+    "7812b1c9f8f8"
+   ],
+   "findings": [
+    "The aria-label uses \"Stornieren\" while the button and the rest of the surface use \"kündigen\" for cancelling a subscription."
+   ],
+   "source": "(value): Cancel subscription\naria-label: Cancel your subscription to { $productName }",
+   "original": "Abonnement kündigen",
+   "text": "Abonnement kündigen",
+   "full_original": "Abonnement kündigen\n.aria-label = Stornieren Sie Ihr Abonnement für { $productName }",
+   "full_text": "Abonnement kündigen\n.aria-label = Kündigen Sie Ihr Abonnement für { $productName }",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "checkbox-confirm-free-trial-with-legal-links",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "checkbox-confirm-free-trial-with-legal-links"
+    ]
+   },
+   "fids": [
+    "0a14359d9aaf"
+   ],
+   "findings": [
+    "\"subscription\" is translated as \"Dauerauftrag\" (a bank standing order) instead of \"Abonnement\"."
+   ],
+   "source": "I authorize { -brand-mozilla } to charge my payment method for the amount shown after the free trial ends on { $endDate }, according to the <termsOfServiceLink>Terms of Service</termsOfServiceLink> and <privacyNoticeLink>Privacy Notice</privacyNoticeLink>, until I cancel my subscription.",
+   "original": "Ich ermächtige { -brand-mozilla }, meine Zahlungsmethode gemäß den <termsOfServiceLink>Nutzungsbedingungen</termsOfServiceLink> und dem <privacyNoticeLink>Datenschutzhinweis</privacyNoticeLink> nach dem Ende des kostenlosen Tests am { $endDate } mit dem angezeigten Betrag zu belasten, bis ich meinen Dauerauftrag kündige.",
+   "text": "Ich ermächtige { -brand-mozilla }, meine Zahlungsmethode gemäß den <termsOfServiceLink>Nutzungsbedingungen</termsOfServiceLink> und dem <privacyNoticeLink>Datenschutzhinweis</privacyNoticeLink> nach dem Ende des kostenlosen Tests am { $endDate } mit dem angezeigten Betrag zu belasten, bis ich mein Abonnement kündige.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "E",
+   "file": "payments-next.ftl",
+   "string_id": "churn-cancel-flow-success-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "churn-cancel-flow-success-message"
+    ]
+   },
+   "fids": [
+    "f5c4ee348fc4"
+   ],
+   "findings": [
+    "Percent sign attached directly to the number, unlike the sibling string which uses a space as German typography requires."
+   ],
+   "source": "Your subscription will continue, and you’ll save { $discountPercent }% on your next bill.",
+   "original": "Ihr Abonnement läuft weiter und Sie sparen { $discountPercent }% bei Ihrer nächsten Rechnung.",
+   "text": "Ihr Abonnement läuft weiter und Sie sparen { $discountPercent } % bei Ihrer nächsten Rechnung.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "churn-stay-subscribed-button-stay-subscribed-and-save",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "churn-stay-subscribed-button-stay-subscribed-and-save"
+    ]
+   },
+   "fids": [
+    "0c859c97635d"
+   ],
+   "findings": [
+    "The verb \"sparen\" is wrongly capitalized as a noun."
+   ],
+   "source": "Stay subscribed and save",
+   "original": "Abo verlängern und Sparen",
+   "text": "Abo verlängern und sparen",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "free-trial-content-charge-info-no-tax-halfyear",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "free-trial-content-charge-info-no-tax-halfyear"
+    ]
+   },
+   "fids": [
+    "799a08c5fda1"
+   ],
+   "findings": [
+    "Wrong preposition before the date: 'auf { $date }' instead of 'am { $date }'."
+   ],
+   "source": "You will be charged { $amount } every six months after the free trial ends on { $date }.",
+   "original": "Ihnen werden alle sechs Monate nach Ende der kostenlosen Testversion auf { $date } { $amount } berechnet.",
+   "text": "Ihnen werden alle sechs Monate nach Ende der kostenlosen Testversion am { $date } { $amount } berechnet.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "free-trial-content-charge-info-no-tax-month",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "free-trial-content-charge-info-no-tax-month"
+    ]
+   },
+   "fids": [
+    "399fc3f4522a"
+   ],
+   "findings": [
+    "Wrong preposition before the date: 'auf { $date }' instead of 'am { $date }'."
+   ],
+   "source": "You will be charged { $amount } per month after the free trial ends on { $date }.",
+   "original": "Nach dem Ende der kostenlosen Testversion auf { $date } werden Ihnen { $amount } pro Monat berechnet.",
+   "text": "Nach dem Ende der kostenlosen Testversion am { $date } werden Ihnen { $amount } pro Monat berechnet.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "free-trial-content-charge-info-no-tax-year",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "free-trial-content-charge-info-no-tax-year"
+    ]
+   },
+   "fids": [
+    "16585a21b7e3"
+   ],
+   "findings": [
+    "Wrong preposition before the date: 'auf { $date }' instead of 'am { $date }'."
+   ],
+   "source": "You will be charged { $amount } per year after the free trial ends on { $date }.",
+   "original": "Ihnen werden { $amount } pro Jahr nach Ende der kostenlosen Testversion auf { $date } berechnet.",
+   "text": "Ihnen werden { $amount } pro Jahr nach Ende der kostenlosen Testversion am { $date } berechnet.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "free-trial-content-charge-info-with-tax-year",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "free-trial-content-charge-info-with-tax-year"
+    ]
+   },
+   "fids": [
+    "51f7e0973cd7"
+   ],
+   "findings": [
+    "'per year' is missing, so a recurring yearly charge reads as a one-time charge."
+   ],
+   "source": "You will be charged { $amount } + { $tax } tax per year after the free trial ends on { $date }.",
+   "original": "Nach Ende der kostenlosen Testversion am { $date } werden Ihnen { $amount } + { $tax } Steuern in Rechnung gestellt.",
+   "text": "Nach Ende der kostenlosen Testversion am { $date } werden Ihnen { $amount } + { $tax } Steuern pro Jahr in Rechnung gestellt.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "free-trial-first-charge-message-weekly",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "free-trial-first-charge-message-weekly"
+    ]
+   },
+   "fids": [
+    "1fc2693aca7e"
+   ],
+   "findings": [
+    "'Ihnen werden … belastet' is ungrammatical; 'belasten' does not take this construction."
+   ],
+   "source": "You will be billed { $firstPrice } on { $endDate }, then weekly thereafter until you cancel.",
+   "original": "Ihnen werden { $firstPrice } am { $endDate } belastet, und dann wöchentlich, bis Sie stornieren.",
+   "text": "Ihnen werden { $firstPrice } am { $endDate } berechnet, und dann wöchentlich, bis Sie stornieren.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "free-trial-first-charge-message-yearly",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "free-trial-first-charge-message-yearly"
+    ]
+   },
+   "fids": [
+    "7312b6992747"
+   ],
+   "findings": [
+    "'für { $endDate }' and 'und dann ein Jahr' misstate both the charge date and the yearly recurrence."
+   ],
+   "source": "You will be billed { $firstPrice } on { $endDate }, then yearly thereafter until you cancel.",
+   "original": "Es werden Ihnen { $firstPrice } für { $endDate } berechnet, und dann ein Jahr, bis Sie stornieren.",
+   "text": "Es werden Ihnen { $firstPrice } am { $endDate } berechnet, dann jährlich, bis Sie stornieren.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "free-trial-start-message-halfyearly",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "free-trial-start-message-halfyearly"
+    ]
+   },
+   "fids": [
+    "e002225b704b"
+   ],
+   "findings": [
+    "Wrong preposition: 'Testversion von { $endDate }' should be 'Testversion am { $endDate }'."
+   ],
+   "source": "No payment required today. You will be charged { $firstPrice }/6 months after the free trial ends on { $endDate }.",
+   "original": "Heute ist keine Zahlung erforderlich. Es werden Ihnen { $firstPrice } / 6 Monate nach Ende der kostenlosen Testversion von { $endDate } in Rechnung gestellt.",
+   "text": "Heute ist keine Zahlung erforderlich. Es werden Ihnen { $firstPrice } / 6 Monate nach Ende der kostenlosen Testversion am { $endDate } in Rechnung gestellt.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "free-trial-start-message-monthly",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "free-trial-start-message-monthly"
+    ]
+   },
+   "fids": [
+    "0a93fade96c0"
+   ],
+   "findings": [
+    "Wrong preposition before the date: 'auf { $endDate }' instead of 'am { $endDate }'."
+   ],
+   "source": "No payment required today. You will be charged { $firstPrice }/month after the free trial ends on { $endDate }.",
+   "original": "Heute ist keine Zahlung erforderlich. Nach Ende der kostenlosen Testversion auf { $endDate } werden Ihnen { $firstPrice }/Monat berechnet.",
+   "text": "Heute ist keine Zahlung erforderlich. Nach Ende der kostenlosen Testversion am { $endDate } werden Ihnen { $firstPrice }/Monat berechnet.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "free-trial-start-message-yearly",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "free-trial-start-message-yearly"
+    ]
+   },
+   "fids": [
+    "6008ff7a215a"
+   ],
+   "findings": [
+    "Wrong preposition before the date: 'auf { $endDate }' instead of 'am { $endDate }'."
+   ],
+   "source": "No payment required today. You will be charged { $firstPrice }/year after the free trial ends on { $endDate }.",
+   "original": "Heute ist keine Zahlung erforderlich. Ihnen werden { $firstPrice }/Jahr nach Ende der kostenlosen Testversion auf { $endDate } in Rechnung gestellt.",
+   "text": "Heute ist keine Zahlung erforderlich. Ihnen werden { $firstPrice }/Jahr nach Ende der kostenlosen Testversion am { $endDate } in Rechnung gestellt.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "free-trial-success-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "free-trial-success-title"
+    ]
+   },
+   "fids": [
+    "61de81d6e396"
+   ],
+   "findings": [
+    "'-day' is missing, so the title reads as '{ $trialDayLength }-Testversion'."
+   ],
+   "source": "{$trialDayLength ->} [other] Your { $trialDayLength }-day free trial has started",
+   "original": "Ihre kostenlose { $trialDayLength }-Testversion hat begonnen",
+   "text": "Ihre kostenlose { $trialDayLength }-tägige Testversion hat begonnen",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "interstitial-offer-button-keep-current-interval-weekly",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "interstitial-offer-button-keep-current-interval-weekly"
+    ]
+   },
+   "fids": [
+    "f30178b7a924"
+   ],
+   "findings": [
+    "The button for keeping a weekly subscription says \"Monatliches\" (monthly) instead of \"Wöchentliches\" (weekly)."
+   ],
+   "source": "Keep weekly subscription",
+   "original": "Monatliches Abonnement behalten",
+   "text": "Wöchentliches Abonnement behalten",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "metadata-description-checkout-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "metadata-description-checkout-error"
+    ]
+   },
+   "fids": [
+    "ef61c7d13385"
+   ],
+   "findings": [
+    "\"Subscription\" is translated as \"Dauerauftrag\" (standing order), not \"Abonnement\"."
+   ],
+   "source": "There was an error processing your subscription. If this problem persists, please contact support.",
+   "original": "Beim Verarbeiten Ihres Dauerauftrags ist ein Fehler aufgetreten. Wenn dieses Problem weiterhin besteht, wenden Sie sich bitte an den Support.",
+   "text": "Beim Verarbeiten Ihres Abonnements ist ein Fehler aufgetreten. Wenn dieses Problem weiterhin besteht, wenden Sie sich bitte an den Support.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "E",
+   "file": "payments-next.ftl",
+   "string_id": "metadata-title-checkout-start",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "metadata-title-checkout-start"
+    ]
+   },
+   "fids": [
+    "ea3d263505f0"
+   ],
+   "findings": [
+    "There is no space before the pipe separator."
+   ],
+   "source": "Checkout | { $productTitle }",
+   "original": "Bezahlen| { $productTitle }",
+   "text": "Bezahlen | { $productTitle }",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "next-charge-next-charge-with-discount-and-tax",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "next-charge-next-charge-with-discount-and-tax"
+    ]
+   },
+   "fids": [
+    "da0d7da599d6"
+   ],
+   "findings": [
+    "The date takes the wrong preposition, \"von\", so it reads as tax from the date."
+   ],
+   "source": "You will save { $discountPercent }% on your next charge of { $nextInvoiceTotal } + { $taxDue } tax on { $currentPeriodEnd }.",
+   "original": "Sie sparen { $discountPercent }% bei Ihrer nächsten Abbuchung von { $nextInvoiceTotal } + { $taxDue } Steuern von { $currentPeriodEnd }.",
+   "text": "Sie sparen { $discountPercent }% bei Ihrer nächsten Abbuchung von { $nextInvoiceTotal } + { $taxDue } Steuern am { $currentPeriodEnd }.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "E",
+   "file": "payments-next.ftl",
+   "string_id": "next-charge-no-tax-card",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "next-charge-no-tax-card"
+    ]
+   },
+   "fids": [
+    "591956ce15df"
+   ],
+   "findings": [
+    "There is a stray space before the final period."
+   ],
+   "source": "Your next charge will be { $nextInvoiceTotal } to the card ending in { $last4 } on { $currentPeriodEnd }.",
+   "original": "Ihre nächste Abbuchung beträgt { $nextInvoiceTotal } für die Karte, die auf { $last4 } endet, am { $currentPeriodEnd } .",
+   "text": "Ihre nächste Abbuchung beträgt { $nextInvoiceTotal } für die Karte, die auf { $last4 } endet, am { $currentPeriodEnd }.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "next-charge-with-discount-and-tax-payment-method",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "next-charge-with-discount-and-tax-payment-method"
+    ]
+   },
+   "fids": [
+    "b3d54304e487"
+   ],
+   "findings": [
+    "The date takes the wrong preposition, \"mit\"."
+   ],
+   "source": "You will save { $discountPercent }% on your next charge of { $nextInvoiceTotal } + { $taxDue } tax to your { $paymentMethod } payment method on { $currentPeriodEnd }.",
+   "original": "Sie sparen { $discountPercent }% bei Ihrer nächsten Abbuchung von { $nextInvoiceTotal } + { $taxDue } Steuern auf Ihre Zahlungsmethode { $paymentMethod } mit { $currentPeriodEnd }.",
+   "text": "Sie sparen { $discountPercent }% bei Ihrer nächsten Abbuchung von { $nextInvoiceTotal } + { $taxDue } Steuern auf Ihre Zahlungsmethode { $paymentMethod } am { $currentPeriodEnd }.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "payments-next.ftl",
+   "string_id": "next-charge-with-discount-no-tax",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "next-charge-with-discount-no-tax"
+    ]
+   },
+   "fids": [
+    "f34b03b4981e"
+   ],
+   "findings": [
+    "\"Charge\" is translated as \"Entnahme\", while the sibling strings use \"Abbuchung\"."
+   ],
+   "source": "You will save { $discountPercent }% on your next charge of { $nextInvoiceTotal } on { $currentPeriodEnd }.",
+   "original": "Sie sparen { $discountPercent }% bei Ihrer nächsten Entnahme von { $nextInvoiceTotal } am { $currentPeriodEnd }.",
+   "text": "Sie sparen { $discountPercent }% bei Ihrer nächsten Abbuchung von { $nextInvoiceTotal } am { $currentPeriodEnd }.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "next-coupon-error-cannot-redeem",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "next-coupon-error-cannot-redeem"
+    ]
+   },
+   "fids": [
+    "0292a51e418b"
+   ],
+   "findings": [
+    "\"Previous subscription to one of our services\" is rendered as \"your account is already subscribed\", which drops the meaning of a past subscription."
+   ],
+   "source": "The code you entered cannot be redeemed — your account has a previous subscription to one of our services.",
+   "original": "Der eingegebene Code kann nicht eingelöst werden – Ihr Konto ist bereits abonniert.",
+   "text": "Der eingegebene Code kann nicht eingelöst werden – Ihr Konto hatte bereits ein Abonnement für einen unserer Dienste.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "next-new-user-subscribe-product-assurance",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "next-new-user-subscribe-product-assurance"
+    ]
+   },
+   "fids": [
+    "560d8027d635"
+   ],
+   "findings": [
+    "Capitalized \"Sie\" refers to the user instead of the email address, so the sentence says \"we will never sell you\"."
+   ],
+   "source": "We only use your email to create your account. We will never sell it to a third party.",
+   "original": "Wir verwenden Ihre E-Mail-Adresse nur, um Ihr Konto zu erstellen. Wir verkaufen Sie nie an Dritte.",
+   "text": "Wir verwenden Ihre E-Mail-Adresse nur, um Ihr Konto zu erstellen. Wir verkaufen sie nie an Dritte.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "payments-next.ftl",
+   "string_id": "next-payment-confirm-with-legal-links-static-3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "next-payment-confirm-with-legal-links-static-3"
+    ]
+   },
+   "fids": [
+    "35085becb2f7"
+   ],
+   "findings": [
+    "\"Subscription\" is rendered as \"Dauerauftrag\" (bank standing order), while the other strings use \"Abonnement\"."
+   ],
+   "source": "I authorize { -brand-mozilla } to charge my payment method for the amount shown, according to <termsOfServiceLink>Terms of Service</termsOfServiceLink> and <privacyNoticeLink>Privacy Notice</privacyNoticeLink>, until I cancel my subscription.",
+   "original": "Ich ermächtige { -brand-mozilla }, meine Zahlungsmethode gemäß den <termsOfServiceLink>Nutzungsbedingungen</termsOfServiceLink> und dem <privacyNoticeLink>Datenschutzhinweis</privacyNoticeLink> mit dem angezeigten Betrag zu belasten, bis ich meinen Dauerauftrag kündige.",
+   "text": "Ich ermächtige { -brand-mozilla }, meine Zahlungsmethode gemäß den <termsOfServiceLink>Nutzungsbedingungen</termsOfServiceLink> und dem <privacyNoticeLink>Datenschutzhinweis</privacyNoticeLink> mit dem angezeigten Betrag zu belasten, bis ich mein Abonnement kündige.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "payments-next.ftl",
+   "string_id": "next-payment-method-first-approve",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "next-payment-method-first-approve"
+    ]
+   },
+   "fids": [
+    "0a7b7a9b6a16"
+   ],
+   "findings": [
+    "\"Subscription\" is rendered as \"Dauerauftrag\" instead of the term \"Abonnement\" used in the rest of the surface."
+   ],
+   "source": "First you’ll need to approve your subscription",
+   "original": "Zuerst müssen Sie Ihren Dauerauftrag genehmigen",
+   "text": "Zuerst müssen Sie Ihr Abonnement genehmigen",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "payments-next.ftl",
+   "string_id": "resubscribe-success-dialog-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "resubscribe-success-dialog-title"
+    ]
+   },
+   "fids": [
+    "fc9edb9945b3"
+   ],
+   "findings": [
+    "The German adds a colloquial \"Alles top!\" and an exclamatory \"Sie sind fertig!\", so the formal title reads like two attempts at \"You're all set\" kept together."
+   ],
+   "source": "Thanks! You’re all set.",
+   "original": "Vielen Dank! Alles top! Sie sind fertig!",
+   "text": "Vielen Dank! Alles ist bereit.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "subscription-content-button-cancel-subscription",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "subscription-content-button-cancel-subscription"
+    ]
+   },
+   "fids": [
+    "2584e8fb4185",
+    "3534641808b5"
+   ],
+   "findings": [
+    "The aria-label renders \"subscription\" as \"Dauerauftrag\" instead of \"Abonnement\".",
+    "\"Subscription\" is rendered as \"Dauerauftrag\" (bank standing order) instead of \"Abonnement\"."
+   ],
+   "source": "(value): Cancel subscription\naria-label: Cancel your subscription to { $productName }",
+   "original": "Dauerauftrag stornieren",
+   "text": "Abonnement stornieren",
+   "full_original": "Dauerauftrag stornieren\n.aria-label = Ihren Dauerauftrag für { $productName } stornieren",
+   "full_text": "Abonnement stornieren\n.aria-label = Ihr Abonnement für { $productName } stornieren",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "subscription-content-button-resubscribe",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "subscription-content-button-resubscribe"
+    ]
+   },
+   "fids": [
+    "345e359dfa4b",
+    "3ba9266dc04e"
+   ],
+   "findings": [
+    "The aria-label renders \"Resubscribe\" with \"Dauerauftrag\".",
+    "\"Resubscribe\" is rendered as renewing a bank standing order."
+   ],
+   "source": "(value): Resubscribe\naria-label: Resubscribe to { $productName }",
+   "original": "Dauerauftrag erneuern",
+   "text": "Abonnement erneuern",
+   "full_original": "Dauerauftrag erneuern\n.aria-label = Dauerauftrag für { $productName } erneuern",
+   "full_text": "Abonnement erneuern\n.aria-label = Abonnement für { $productName } erneuern",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "subscription-content-button-stay-subscribed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "subscription-content-button-stay-subscribed"
+    ]
+   },
+   "fids": [
+    "1198939be0b4"
+   ],
+   "findings": [
+    "\"Stay Subscribed\" is rendered as keeping a bank standing order."
+   ],
+   "source": "(value): Stay Subscribed\naria-label: Stay subscribed to { $productName }",
+   "original": "Dauerauftrag beibehalten",
+   "text": "Abonnement beibehalten",
+   "full_original": "Dauerauftrag beibehalten\n.aria-label = { $productName } weiterhin abonnieren",
+   "full_text": "Abonnement beibehalten\n.aria-label = { $productName } weiterhin abonnieren",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "subscription-management-error-paypal-billing-agreement",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "subscription-management-error-paypal-billing-agreement"
+    ]
+   },
+   "fids": [
+    "e17ca2f12e1c"
+   ],
+   "findings": [
+    "Unidiomatic word order \"Ihrem Konto PayPal\" instead of the compound \"Ihrem PayPal-Konto\", which the sibling strings use."
+   ],
+   "source": "There is an issue with your { -brand-paypal } account. Please resolve the issue to maintain your active subscriptions.",
+   "original": "Es gibt ein Problem mit Ihrem Konto { -brand-paypal }. Bitte lösen Sie das Problem, um Ihre aktiven Abonnements zu erhalten.",
+   "text": "Es gibt ein Problem mit Ihrem { -brand-paypal }-Konto. Bitte lösen Sie das Problem, um Ihre aktiven Abonnements zu erhalten.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "subscription-title-plan-change-heading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "subscription-title-plan-change-heading"
+    ]
+   },
+   "fids": [
+    "95ff2a927b6e"
+   ],
+   "findings": [
+    "Possessive does not agree with the plural noun: \"Ihr Änderungen\"."
+   ],
+   "source": "Review your change",
+   "original": "Überprüfen Sie Ihr Änderungen",
+   "text": "Überprüfen Sie Ihre Änderungen",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "confirm-signup-code-desktop-relay",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "confirm-signup-code-desktop-relay"
+    ]
+   },
+   "fids": [
+    "617756cf2e2e"
+   ],
+   "findings": [
+    "\"Sie … zurückzugeben\" uses the wrong verb: it means \"hand you back\" like an object, not \"send you back\" to the original tab."
+   ],
+   "source": "{ -brand-firefox } will try sending you back to use an email mask after you sign in.",
+   "original": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzugeben, um eine E-Mail-Maske zu verwenden.",
+   "text": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzuleiten, um eine E-Mail-Maske zu verwenden.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "dc-subheader-content-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "dc-subheader-content-2"
+    ]
+   },
+   "fids": [
+    "8a6bfa9c4f99"
+   ],
+   "findings": [
+    "A stray \"Firefox\" is added before the Mozilla accounts product name."
+   ],
+   "source": "Allow { -product-mozilla-accounts } to send technical and interaction data to { -brand-mozilla }.",
+   "original": "Firefox { -product-mozilla-accounts } erlauben, technische und Interaktionsdaten an { -brand-mozilla } zu senden.",
+   "text": "{ -product-mozilla-accounts } erlauben, technische und Interaktionsdaten an { -brand-mozilla } zu senden.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "dc-subheader-ff-content",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "dc-subheader-ff-content"
+    ]
+   },
+   "fids": [
+    "981a1ec9d5b8"
+   ],
+   "findings": [
+    "The German says \"technical settings and interaction data\" instead of settings for technical and interaction data."
+   ],
+   "source": "To review or update your { -brand-firefox } browser technical and interaction data settings, open { -brand-firefox } settings and navigate to Privacy and Security.",
+   "original": "Um die technischen Einstellungen und Interaktionsdaten Ihres { -brand-firefox }-Browsers zu überprüfen oder zu aktualisieren, öffnen Sie die { -brand-firefox }-Einstellungen und gehen Sie zu Datenschutz und Sicherheit.",
+   "text": "Um die Einstellungen zu technischen und Interaktionsdaten Ihres { -brand-firefox }-Browsers zu überprüfen oder zu aktualisieren, öffnen Sie die { -brand-firefox }-Einstellungen und gehen Sie zu Datenschutz und Sicherheit.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "BC",
+   "file": "settings.ftl",
+   "string_id": "dc-synced-data-content",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "dc-synced-data-content"
+    ]
+   },
+   "fids": [
+    "540ad512febc",
+    "2af7079262e1",
+    "c5290afdec9b"
+   ],
+   "findings": [
+    "It is unclear whether the negation covers turning off sync, so the German can be read as saying syncing is turned off.",
+    "The hyphen in \"Konto- und Synchronisierung\" makes an incorrect compound.",
+    "\"Gehen\" is capitalized in the middle of a sentence, after the \"Um zu …\" clause."
+   ],
+   "source": "Delete synced data stored on { -brand-mozilla }’s servers. This won’t automatically delete data on your devices or turn off syncing. To manage what syncs on this device, <accountSettingsLink>go to Account and sync</accountSettingsLink> in { -brand-firefox } Settings.",
+   "original": "Löschen Sie synchronisierte Daten, die auf { -brand-mozilla }s Servern gespeichert sind. Dadurch werden nicht automatisch Daten auf Ihren Geräten gelöscht und die Synchronisation deaktiviert. Um zu verwalten, was auf diesem Gerät synchronisiert wird, <accountSettingsLink>Gehen Sie in den { -brand-firefox }-Einstellungen zu Konto- und Synchronisierung</accountSettingsLink>.",
+   "text": "Löschen Sie synchronisierte Daten, die auf { -brand-mozilla }s Servern gespeichert sind. Dadurch werden weder automatisch Daten auf Ihren Geräten gelöscht noch wird die Synchronisation deaktiviert. Um zu verwalten, was auf diesem Gerät synchronisiert wird, <accountSettingsLink>gehen Sie in den { -brand-firefox }-Einstellungen zu Konto und Synchronisierung</accountSettingsLink>.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "flow-recovery-key-download-info-v2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "flow-recovery-key-download-info-v2"
+    ]
+   },
+   "fids": [
+    "c06294340f63"
+   ],
+   "findings": [
+    "The pronoun \"sie\" does not agree with the masculine noun \"Schlüssel\" it refers to; it should be \"ihn\"."
+   ],
+   "source": "This key allows you to recover your data if you forget your password. Download it now and store it somewhere you’ll remember — you won’t be able to return to this page later.",
+   "original": "Mit diesem Schlüssel können Sie Ihre Daten wiederherstellen, wenn Sie Ihr Passwort vergessen. Laden Sie ihn jetzt herunter und speichern Sie sie an einem Ort, an den Sie sich erinnern können – Sie können später nicht zu dieser Seite zurückkehren.",
+   "text": "Mit diesem Schlüssel können Sie Ihre Daten wiederherstellen, wenn Sie Ihr Passwort vergessen. Laden Sie ihn jetzt herunter und speichern Sie ihn an einem Ort, an den Sie sich erinnern können – Sie können später nicht zu dieser Seite zurückkehren.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "force-password-change-data-info",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "force-password-change-data-info"
+    ]
+   },
+   "fids": [
+    "4eae673bf11d"
+   ],
+   "findings": [
+    "The adjective ending is wrong: \"Synchronisierter Chronik\" should be \"Synchronisierte Chronik\"."
+   ],
+   "source": "Synced history, bookmarks, logins, and other personal data will not be lost.",
+   "original": "Synchronisierter Chronik, Lesezeichen, Zugangsdaten und andere persönliche Daten gehen nicht verloren.",
+   "text": "Synchronisierte Chronik, Lesezeichen, Zugangsdaten und andere persönliche Daten gehen nicht verloren.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "locale-toggle-select-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "locale-toggle-select-label"
+    ]
+   },
+   "fids": [
+    "04f1270ce497"
+   ],
+   "findings": [
+    "\"Select language\" is rendered in the plural (\"Sprachen\"), though the selector picks a single language."
+   ],
+   "source": "Select language",
+   "original": "Sprachen auswählen",
+   "text": "Sprache auswählen",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "pair2-supplicant-download-firefox-continue-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "pair2-supplicant-download-firefox-continue-button"
+    ]
+   },
+   "fids": [
+    "6b639bb1d686"
+   ],
+   "findings": [
+    "Wrong preposition: continuing in an app is \"in\", not \"auf\"."
+   ],
+   "source": "Continue in { -brand-firefox }",
+   "original": "Auf { -brand-firefox } fortfahren",
+   "text": "In { -brand-firefox } fortfahren",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "settings.ftl",
+   "string_id": "passkey-authentication-error-not-allowed-existing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "passkey-authentication-error-not-allowed-existing"
+    ]
+   },
+   "fids": [
+    "a890e87154f0"
+   ],
+   "findings": [
+    "\"Passkey\" is used here, while the surrounding passkey strings use \"Zugangsschlüssel\"."
+   ],
+   "source": "Passkey setup isn’t available with this device. Please try again or choose another method.",
+   "original": "Die Passkey-Einrichtung ist bei diesem Gerät nicht verfügbar. Bitte versuchen Sie es erneut oder wählen Sie eine andere Methode.",
+   "text": "Die Einrichtung des Zugangsschlüssels ist bei diesem Gerät nicht verfügbar. Bitte versuchen Sie es erneut oder wählen Sie eine andere Methode.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "settings.ftl",
+   "string_id": "passkey-authentication-error-timeout-v2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "passkey-authentication-error-timeout-v2"
+    ]
+   },
+   "fids": [
+    "149da2a2efb1"
+   ],
+   "findings": [
+    "\"Passkey\" is used here, while the surrounding passkey strings use \"Zugangsschlüssel\"."
+   ],
+   "source": "Passkey sign-in timed out. Try again.",
+   "original": "Zeitüberschreitung bei der Passkey-Anmeldung. Versuchen Sie es erneut.",
+   "text": "Zeitüberschreitung bei der Anmeldung mit Zugangsschlüssel. Versuchen Sie es erneut.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "passkey-registration-error-could-not-complete",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "passkey-registration-error-could-not-complete"
+    ]
+   },
+   "fids": [
+    "caa82ae76770"
+   ],
+   "findings": [
+    "'different' is dropped for device, so the German suggests trying 'a device' rather than a different device."
+   ],
+   "source": "Passkey setup couldn’t be completed. Try a different method or device.",
+   "original": "Die Einrichtung des Zugangsschlüssels konnte nicht abgeschlossen werden. Probieren Sie eine andere Methode oder ein Gerät aus.",
+   "text": "Die Einrichtung des Zugangsschlüssels konnte nicht abgeschlossen werden. Probieren Sie eine andere Methode oder ein anderes Gerät aus.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "settings.ftl",
+   "string_id": "passkey-registration-error-not-allowed-existing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "passkey-registration-error-not-allowed-existing"
+    ]
+   },
+   "fids": [
+    "7ac4ae756a4a"
+   ],
+   "findings": [
+    "Uses the English loan 'Passkey' where the rest of the surface consistently uses 'Zugangsschlüssel'."
+   ],
+   "source": "Passkey setup isn’t available with this device. Either the device has already been registered or the setup process was cancelled.",
+   "original": "Die Passkey-Einrichtung ist für dieses Gerät nicht verfügbar. Entweder war das Gerät bereits registriert oder der Einrichtungsprozess wurde abgebrochen.",
+   "text": "Die Einrichtung des Zugangsschlüssels ist für dieses Gerät nicht verfügbar. Entweder war das Gerät bereits registriert oder der Einrichtungsprozess wurde abgebrochen.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "passkey-rename-error-too-long",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "passkey-rename-error-too-long"
+    ]
+   },
+   "fids": [
+    "593f7d98dc17"
+   ],
+   "findings": [
+    "'fewer than 256' rendered as 'at most 256', an off-by-one change in the stated limit."
+   ],
+   "source": "The name must contain fewer than 256 characters.",
+   "original": "Der Name darf maximal 256 Zeichen enthalten.",
+   "text": "Der Name muss weniger als 256 Zeichen enthalten.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "ready-complete-set-up-instruction",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "ready-complete-set-up-instruction"
+    ]
+   },
+   "fids": [
+    "be773d943ef2"
+   ],
+   "findings": [
+    "Wrong adjective ending: \"Ihr neuen Passwort\" instead of \"Ihr neues Passwort\"."
+   ],
+   "source": "Complete setup by entering your new password on your other { -brand-firefox } devices.",
+   "original": "Vervollständigen Sie die Einrichtung, indem Sie Ihr neuen Passwort auf Ihren anderen { -brand-firefox }-Geräten eingeben.",
+   "text": "Vervollständigen Sie die Einrichtung, indem Sie Ihr neues Passwort auf Ihren anderen { -brand-firefox }-Geräten eingeben.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "settings.ftl",
+   "string_id": "recent-activity-account-passkey-wrap-invalidated",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "recent-activity-account-passkey-wrap-invalidated"
+    ]
+   },
+   "fids": [
+    "8875d0303d2b"
+   ],
+   "findings": [
+    "Passkey rendered as \"Zugriffsschlüssel\" while all other passkey strings in this surface use \"Zugangsschlüssel\"."
+   ],
+   "source": "Passkey sync access removed after password reset",
+   "original": "Zugriffsschlüssel-Synchronisation nach Zurücksetzen des Passworts entfernt",
+   "text": "Zugangsschlüssel-Synchronisation nach Zurücksetzen des Passworts entfernt",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "recent-activity-account-recovery-phone-send-code",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "recent-activity-account-recovery-phone-send-code"
+    ]
+   },
+   "fids": [
+    "c4a1cc0c456b"
+   ],
+   "findings": [
+    "The translation leaves out the code: it says the recovery phone number was sent, not that a code was sent to it."
+   ],
+   "source": "Recovery phone code sent",
+   "original": "Telefonnummer zur Kontowiederherstellung gesendet",
+   "text": "Code an die Telefonnummer zur Kontowiederherstellung gesendet",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "remember-password-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "remember-password-text"
+    ]
+   },
+   "fids": [
+    "0f7fff2ec243"
+   ],
+   "findings": [
+    "\"Remember your password?\" is rendered as \"Save password?\", which is the wrong meaning."
+   ],
+   "source": "Remember your password?",
+   "original": "Passwort speichern?",
+   "text": "Kennen Sie Ihr Passwort noch?",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "report-signin-link-damaged-page-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "report-signin-link-damaged-page-title"
+    ]
+   },
+   "fids": [
+    "3ac8f5f6254b"
+   ],
+   "findings": [
+    "The tab title says \"report the link as damaged\" when it should say the reporting link is damaged."
+   ],
+   "source": "Report link damaged",
+   "original": "Link als beschädigt melden",
+   "text": "Meldelink beschädigt",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "security-set-password",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "security-set-password"
+    ]
+   },
+   "fids": [
+    "ff24cf5b605d"
+   ],
+   "findings": [
+    "The German says the security features get synced, but the source means syncing data and, separately, using certain security features."
+   ],
+   "source": "Set a password to sync and use certain account security features.",
+   "original": "Legen Sie ein Passwort fest, um bestimmte Kontosicherheitsfunktionen zu synchronisieren und zu verwenden.",
+   "text": "Legen Sie ein Passwort fest, um synchronisieren und bestimmte Kontosicherheitsfunktionen verwenden zu können.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "signin-desktop-relay",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "signin-desktop-relay"
+    ]
+   },
+   "fids": [
+    "24e0a1a5b4a3"
+   ],
+   "findings": [
+    "\"Sie … zurückzugeben\" means handing the user back like an object, not sending them back to their original tab."
+   ],
+   "source": "{ -brand-firefox } will try sending you back to use an email mask after you sign in.",
+   "original": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzugeben, um eine E-Mail-Maske zu verwenden.",
+   "text": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzuleiten, um eine E-Mail-Maske zu verwenden.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "settings.ftl",
+   "string_id": "signin-recovery-code-page-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "signin-recovery-code-page-title"
+    ]
+   },
+   "fids": [
+    "dc348b3d8a65"
+   ],
+   "findings": [
+    "Backup authentication code is rendered as \"Wiederherstellungscode\", the term this surface uses for the one-time SMS recovery code."
+   ],
+   "source": "Sign in with a backup code",
+   "original": "Mit Wiederherstellungscode anmelden",
+   "text": "Mit Sicherungs-Authentifizierungscode anmelden",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "signin-token-code-instruction-desktop-relay",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "signin-token-code-instruction-desktop-relay"
+    ]
+   },
+   "fids": [
+    "4982d8175965"
+   ],
+   "findings": [
+    "\"Sie … zurückzugeben\" uses the wrong verb; it means handing the user back like an object rather than sending them back."
+   ],
+   "source": "{ -brand-firefox } will try sending you back to use an email mask after you sign in.",
+   "original": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzugeben, um eine E-Mail-Maske zu verwenden.",
+   "text": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzuleiten, um eine E-Mail-Maske zu verwenden.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "signin-token-code-resend-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "signin-token-code-resend-error"
+    ]
+   },
+   "fids": [
+    "809eaef45cb0"
+   ],
+   "findings": [
+    "\"schief gelaufen\" should be written as one word, \"schiefgelaufen\"."
+   ],
+   "source": "Something went wrong. A new code could not be sent.",
+   "original": "Etwas ist schief gelaufen. Es konnte kein neuer Code gesendet werden.",
+   "text": "Etwas ist schiefgelaufen. Es konnte kein neuer Code gesendet werden.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "signin-totp-code-desktop-relay",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "signin-totp-code-desktop-relay"
+    ]
+   },
+   "fids": [
+    "69f3a060a8ec"
+   ],
+   "findings": [
+    "\"Sie … zurückzugeben\" uses the wrong verb; it means handing the user back like an object rather than sending them back."
+   ],
+   "source": "{ -brand-firefox } will try sending you back to use an email mask after you sign in.",
+   "original": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzugeben, um eine E-Mail-Maske zu verwenden.",
+   "text": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzuleiten, um eine E-Mail-Maske zu verwenden.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "signin-unblock-desktop-relay",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "signin-unblock-desktop-relay"
+    ]
+   },
+   "fids": [
+    "23afb679e150"
+   ],
+   "findings": [
+    "The verb \"zurückgeben\" (to give back an object) is wrong for sending the user back to their original tab."
+   ],
+   "source": "{ -brand-firefox } will try sending you back to use an email mask after you sign in.",
+   "original": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzugeben, um eine E-Mail-Maske zu verwenden.",
+   "text": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzuleiten, um eine E-Mail-Maske zu verwenden.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "terms-privacy-agreement-intro-3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "terms-privacy-agreement-intro-3"
+    ]
+   },
+   "fids": [
+    "fcc842607cc5"
+   ],
+   "findings": [
+    "Nominalized 'folgenden' must be capitalized."
+   ],
+   "source": "By proceeding, you agree to the following:",
+   "original": "Indem Sie fortfahren, stimmen Sie dem folgenden zu:",
+   "text": "Indem Sie fortfahren, stimmen Sie dem Folgenden zu:",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "settings.ftl",
+   "string_id": "tfa-replace-code-error-3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "tfa-replace-code-error-3"
+    ]
+   },
+   "fids": [
+    "b1c4fc6dc638"
+   ],
+   "findings": [
+    "'Backup authentication codes' is rendered as 'Sicherungs-Wiederherstellungscodes' instead of the term used everywhere else."
+   ],
+   "source": "There was a problem replacing your backup authentication codes",
+   "original": "Beim Ersetzen Ihrer Sicherungs-Wiederherstellungscodes ist ein Fehler aufgetreten.",
+   "text": "Beim Ersetzen Ihrer Sicherungs-Authentifizierungscodes ist ein Fehler aufgetreten.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "settings.ftl",
+   "string_id": "tfa-row-disable-modal-explain-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "tfa-row-disable-modal-explain-1"
+    ]
+   },
+   "fids": [
+    "4531d06ae375"
+   ],
+   "findings": [
+    "'Backup authentication codes' is rendered as 'Sicherungs-Wiederherstellungscodes' instead of the term used everywhere else."
+   ],
+   "source": "You won’t be able to undo this action. You also\nhave the option of <linkExternal>replacing your backup authentication codes</linkExternal>.",
+   "original": "Dies kann nicht rückgängig gemacht werden. Sie können auch\n<linkExternal>Ihre Sicherungs-Wiederherstellungscodes ersetzen</linkExternal>.",
+   "text": "Dies kann nicht rückgängig gemacht werden. Sie können auch\n<linkExternal>Ihre Sicherungs-Authentifizierungscodes ersetzen</linkExternal>.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "update-firefox-heading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "update-firefox-heading"
+    ]
+   },
+   "fids": [
+    "59d8a1655986"
+   ],
+   "findings": [
+    "The compound noun with the brand name is written with a space instead of a hyphen."
+   ],
+   "source": "{ -brand-firefox } update required",
+   "original": "{ -brand-firefox } Update erforderlich",
+   "text": "{ -brand-firefox }-Update erforderlich",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  }
+ ]
+}

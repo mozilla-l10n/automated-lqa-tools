@@ -1,0 +1,606 @@
+{
+ "project": "mozilla_accounts",
+ "locale": "fr",
+ "suggestions": [
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "auth.ftl",
+   "string_id": "subscriptionReactivation-content",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "subscriptionReactivation-content"
+    ]
+   },
+   "fids": [
+    "629cc7209063"
+   ],
+   "findings": [
+    "Singular subject \"Votre cycle de facturation et de paiement\" takes a plural verb and adjective."
+   ],
+   "source": "Your billing cycle and payment will remain the same. Your next charge will be { $invoiceTotal } on { $nextInvoiceDateOnly }. Your subscription will automatically renew each billing period unless you choose to cancel.",
+   "original": "Votre cycle de facturation et de paiement resteront les mêmes. Votre prochain paiement sera de { $invoiceTotal } le { $nextInvoiceDateOnly }. Votre abonnement sera renouvelé automatiquement à chaque période de facturation, sauf si vous choisissez de l’annuler.",
+   "text": "Votre cycle de facturation et votre paiement resteront les mêmes. Votre prochain paiement sera de { $invoiceTotal } le { $nextInvoiceDateOnly }. Votre abonnement sera renouvelé automatiquement à chaque période de facturation, sauf si vous choisissez de l’annuler.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "D",
+   "file": "auth.ftl",
+   "string_id": "subscriptionUpgrade-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "auth.ftl",
+    "key": [
+     "subscriptionUpgrade-title"
+    ]
+   },
+   "fids": [
+    "abcb9a8ba6df"
+   ],
+   "findings": [
+    "\"Upgrading\" was rendered as \"mise à jour\" (an update) instead of \"mise à niveau\", the term the sibling upgrade strings use."
+   ],
+   "source": "Thank you for upgrading!",
+   "original": "Merci pour la mise à jour !",
+   "text": "Merci pour la mise à niveau !",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "branding.ftl",
+   "string_id": "-brand-link",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "branding.ftl",
+    "key": [
+     "-brand-link"
+    ]
+   },
+   "fids": [
+    "8ab4281c4d2a"
+   ],
+   "findings": [
+    "The Stripe payment brand name \"Link\" was translated as the common noun \"Lien\"."
+   ],
+   "source": "Link",
+   "original": "Lien",
+   "text": "Link",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "passwordReset-subject-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "passwordReset-subject-2"
+    ]
+   },
+   "fids": [
+    "19dc37c9459c"
+   ],
+   "findings": [
+    "The preposition \"à\" is used where the auxiliary verb \"a\" is required."
+   ],
+   "source": "Your password has been reset",
+   "original": "Votre mot de passe à été réinitialisé",
+   "text": "Votre mot de passe a été réinitialisé",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "passwordReset-title-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "passwordReset-title-2"
+    ]
+   },
+   "fids": [
+    "05a47ae89cdc"
+   ],
+   "findings": [
+    "The preposition \"à\" is used where the auxiliary verb \"a\" is required."
+   ],
+   "source": "Your password has been reset",
+   "original": "Votre mot de passe à été réinitialisé",
+   "text": "Votre mot de passe a été réinitialisé",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "passwordResetAccountRecovery-title-3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "passwordResetAccountRecovery-title-3"
+    ]
+   },
+   "fids": [
+    "61f5ca6b611d"
+   ],
+   "findings": [
+    "The preposition \"à\" is used where the auxiliary verb \"a\" is required."
+   ],
+   "source": "Your password has been reset",
+   "original": "Votre mot de passe à été réinitialisé",
+   "text": "Votre mot de passe a été réinitialisé",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "passwordResetWithRecoveryKeyPrompt-subject",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "passwordResetWithRecoveryKeyPrompt-subject"
+    ]
+   },
+   "fids": [
+    "9e4801f6b8e6"
+   ],
+   "findings": [
+    "The preposition \"à\" is used where the auxiliary verb \"a\" is required."
+   ],
+   "source": "Your password has been reset",
+   "original": "Votre mot de passe à été réinitialisé",
+   "text": "Votre mot de passe a été réinitialisé",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "passwordResetWithRecoveryKeyPrompt-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "passwordResetWithRecoveryKeyPrompt-title"
+    ]
+   },
+   "fids": [
+    "14004a664a69"
+   ],
+   "findings": [
+    "The preposition \"à\" is used where the auxiliary verb \"a\" is required."
+   ],
+   "source": "Your password has been reset",
+   "original": "Votre mot de passe à été réinitialisé",
+   "text": "Votre mot de passe a été réinitialisé",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "emails.ftl",
+   "string_id": "postAddRecoveryPhone-enabled-device",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "postAddRecoveryPhone-enabled-device"
+    ]
+   },
+   "fids": [
+    "0fd9cf0aad1b"
+   ],
+   "findings": [
+    "In \"You enabled it from:\", \"from\" is translated with \"le\", which in French introduces a date, not the device the user enabled it from."
+   ],
+   "source": "You enabled it from:",
+   "original": "Vous l’avez activé le :",
+   "text": "Vous l’avez activé depuis :",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "emails.ftl",
+   "string_id": "postNewRecoveryCodes-description-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "emails.ftl",
+    "key": [
+     "postNewRecoveryCodes-description-2"
+    ]
+   },
+   "fids": [
+    "d252a7f29f83"
+   ],
+   "findings": [
+    "The past participle does not agree with its masculine plural subject \"Ils\" (the codes)."
+   ],
+   "source": "They were created on:",
+   "original": "Ils ont été créé sur :",
+   "text": "Ils ont été créés sur :",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "intent-card-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "intent-card-error"
+    ]
+   },
+   "fids": [
+    "15dae31eb7dc"
+   ],
+   "findings": [
+    "\"Veuillez\" is followed by an infinitive, then by an imperative in the same coordinated phrase."
+   ],
+   "source": "Your transaction could not be processed. Please verify your credit card information and try again.",
+   "original": "La transaction n’a pas pu être traitée. Veuillez vérifier les informations relatives à votre carte bancaire et réessayez.",
+   "text": "La transaction n’a pas pu être traitée. Veuillez vérifier les informations relatives à votre carte bancaire et réessayer.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "manage-payment-method-intent-error-card-declined",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "manage-payment-method-intent-error-card-declined"
+    ]
+   },
+   "fids": [
+    "8881faa6e21f"
+   ],
+   "findings": [
+    "The second verb after « Veuillez » is in the imperative instead of the infinitive."
+   ],
+   "source": "Your transaction could not be processed. Please verify your credit card information and try again.",
+   "original": "La transaction n’a pas pu être traitée. Veuillez vérifier les informations relatives à votre carte bancaire et réessayez.",
+   "text": "La transaction n’a pas pu être traitée. Veuillez vérifier les informations relatives à votre carte bancaire et réessayer.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "next-coupon-error-cannot-redeem",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "next-coupon-error-cannot-redeem"
+    ]
+   },
+   "fids": [
+    "fb6509022d82"
+   ],
+   "findings": [
+    "\"Has a previous subscription\" is rendered as \"is already subscribed\", which states a current subscription instead of a past one."
+   ],
+   "source": "The code you entered cannot be redeemed — your account has a previous subscription to one of our services.",
+   "original": "Le code que vous avez saisi ne peut être utilisé : votre compte est déjà abonné à l’un de nos services.",
+   "text": "Le code que vous avez saisi ne peut être utilisé : votre compte a déjà été abonné à l’un de nos services.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "payments-next.ftl",
+   "string_id": "next-coupon-success-repeating",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "next-coupon-success-repeating"
+    ]
+   },
+   "fids": [
+    "9f2e951bc280"
+   ],
+   "findings": [
+    "\"au bout de\" takes a duration, but $couponDurationDate is a date, so the sentence is wrong and suggests a time span."
+   ],
+   "source": "Your plan will automatically renew after { $couponDurationDate } at the list price.",
+   "original": "Votre forfait sera automatiquement renouvelé au bout de { $couponDurationDate } au prix courant.",
+   "text": "Votre forfait sera automatiquement renouvelé après le { $couponDurationDate } au prix courant.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "stay-subscribed-next-charge-with-tax",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "stay-subscribed-next-charge-with-tax"
+    ]
+   },
+   "fids": [
+    "823edb37ea19"
+   ],
+   "findings": [
+    "The date is introduced with \"sur\" (a word-for-word copy of the English \"on\") where French needs the article \"le\"."
+   ],
+   "source": "Your next charge will be { $nextInvoiceTotal } + { $taxDue } tax on { $currentPeriodEnd }.",
+   "original": "Votre prochain paiement sera de { $nextInvoiceTotal } + { $taxDue } de taxes sur { $currentPeriodEnd }.",
+   "text": "Votre prochain paiement sera de { $nextInvoiceTotal } + { $taxDue } de taxes le { $currentPeriodEnd }.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "checkmark-icon-aria-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "checkmark-icon-aria-label"
+    ]
+   },
+   "fids": [
+    "1c39bd953135"
+   ],
+   "findings": [
+    "The aria-label for a checkmark icon is translated as the verb \"Sélectionner\" (select) instead of naming the checkmark."
+   ],
+   "source": "aria-label: Check",
+   "original": "Sélectionner",
+   "text": "Coche",
+   "full_original": ".aria-label = Sélectionner",
+   "full_text": ".aria-label = Coche",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "flow-recovery-key-hint-char-limit-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "flow-recovery-key-hint-char-limit-error"
+    ]
+   },
+   "fids": [
+    "8e1253730ef2"
+   ],
+   "findings": [
+    "The character limit is given as 225 instead of 255."
+   ],
+   "source": "The hint must contain fewer than 255 characters.",
+   "original": "L’indice doit contenir moins de 225 caractères.",
+   "text": "L’indice doit contenir moins de 255 caractères.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "locale-toggle-browser-default",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "locale-toggle-browser-default"
+    ]
+   },
+   "fids": [
+    "de134974cfec"
+   ],
+   "findings": [
+    "\"Navigateur par défaut\" means \"default browser\" rather than \"the browser's default (language)\"."
+   ],
+   "source": "Browser default",
+   "original": "Navigateur par défaut",
+   "text": "Langue par défaut du navigateur",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "passkey-registration-error-invalid-state",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "passkey-registration-error-invalid-state"
+    ]
+   },
+   "fids": [
+    "8e747d4e6e4b"
+   ],
+   "findings": [
+    "The infinitive \"ajouter\" makes adding a passkey something you do with the existing passkey, instead of a separate choice."
+   ],
+   "source": "This passkey is already registered. Use it to sign in or add a different passkey.",
+   "original": "Cette clé d’accès est déjà enregistrée. Utilisez-la pour vous connecter ou ajouter une autre clé d’accès.",
+   "text": "Cette clé d’accès est déjà enregistrée. Utilisez-la pour vous connecter ou ajoutez une autre clé d’accès.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "password-reset-warning-signed-in-device-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "password-reset-warning-signed-in-device-description"
+    ]
+   },
+   "fids": [
+    "846ce08718cc"
+   ],
+   "findings": [
+    "Redundant double modal \"peuvent peut-être être\" makes the sentence ungrammatical-sounding."
+   ],
+   "source": "Your browser data may be available. Reset your password, then sign in on that device to restore and sync your data.",
+   "original": "Les données de votre navigateur peuvent peut-être être récupérées. Réinitialisez votre mot de passe, puis connectez-vous sur cet appareil pour restaurer et synchroniser vos données.",
+   "text": "Les données de votre navigateur peuvent être récupérées. Réinitialisez votre mot de passe, puis connectez-vous sur cet appareil pour restaurer et synchroniser vos données.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "B",
+   "file": "settings.ftl",
+   "string_id": "recent-activity-account-recovery-phone-reset-password-complete",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "recent-activity-account-recovery-phone-reset-password-complete"
+    ]
+   },
+   "fids": [
+    "daf74cade36b"
+   ],
+   "findings": [
+    "The word \"completed\" is missing, so the entry no longer says the reset with the recovery phone succeeded."
+   ],
+   "source": "Password reset with recovery phone completed",
+   "original": "Réinitialisation du mot de passe avec le numéro de téléphone de secours",
+   "text": "Réinitialisation du mot de passe avec le numéro de téléphone de secours effectuée",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "reset-password-complete-banner-heading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "reset-password-complete-banner-heading"
+    ]
+   },
+   "fids": [
+    "82650bad2d58"
+   ],
+   "findings": [
+    "The auxiliary verb \"a\" is misspelled as the preposition \"à\"."
+   ],
+   "source": "Your password has been reset.",
+   "original": "Votre mot de passe à été réinitialisé.",
+   "text": "Votre mot de passe a été réinitialisé.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-08",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "tfa-row-disable-modal-explain-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "tfa-row-disable-modal-explain-1"
+    ]
+   },
+   "fids": [
+    "525b4d28ae6a"
+   ],
+   "findings": [
+    "The noun \"code\" does not agree with the plural possessive \"vos\"; it should be \"codes\"."
+   ],
+   "source": "You won’t be able to undo this action. You also\nhave the option of <linkExternal>replacing your backup authentication codes</linkExternal>.",
+   "original": "Vous ne pourrez pas annuler cette action. Vous avez également\nla possibilité de <linkExternal>remplacer vos code d’authentification de secours</linkExternal>.",
+   "text": "Vous ne pourrez pas annuler cette action. Vous avez également\nla possibilité de <linkExternal>remplacer vos codes d’authentification de secours</linkExternal>.",
+   "status": "pending",
+   "status_date": "2026-12-08",
+   "comment": ""
+  }
+ ]
+}
