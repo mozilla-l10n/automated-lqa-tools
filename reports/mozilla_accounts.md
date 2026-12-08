@@ -1,8 +1,8 @@
 # Mozilla accounts (sign-in, settings, emails, subscriptions) — l10n QA
 
-- **Generated:** 2026-12-07
-- **Locales tracked:** 1 (1 with recorded state)
-- **Findings:** 10 raised, 8 fixed (80%), 0 open
+- **Generated:** 2026-12-08
+- **Locales tracked:** 4 (4 with recorded state)
+- **Findings:** 222 raised, 8 fixed (3%), 212 open
 - **Closed by a person:** 1 dismissed, 0 suppressed by rule
 - **Closed by the fixer:** 1 — the suggestions workflow's model judged them wrong or could not confirm them; no person has decided, and each lapses when its string changes
 
@@ -14,17 +14,26 @@ Counts come from `state/`, not from the rendered reports, so they always reflect
 
 _None. The reviewer sets this flag only on a finding where the localized text changes what the product says about itself, its users or its behaviour; it is left unset on the vast majority of mistranslations._
 
-### Broken output — impact 1 (0)
+### Broken output — impact 1 (1)
 
-_Nothing open at impact 1._
+The value does not render as intended: a blank string, broken markup, a variable the source never passes.
 
-### Wrong content — impact 2 (0)
+`sl` 1
+
+- **`sl`** `terms-privacy-agreement-mozilla-2` — `settings.ftl`
+    - `terms-privacy-agreement-mozilla-2` calls `-product-mozilla-accounts` with ['capitalization'], but that term selects on ['sklon', 'zacetnica']
+    - Current: `{ -product-mozilla-accounts }: <mozillaAccountsTos>pogoji uporabe</mozillaAccountsTos> in <mozillaAccountsPrivacy>obvestilo o zasebnosti</mozillaAccountsPrivacy>`
+
+### Wrong content — impact 2 (90)
 
 Too many to list here; the per-locale counts are in the table below and every one of them is in `reports/<locale>/mozilla_accounts.md`.
 
 | Locale | Last run | Mode | Commit | Strings | Missing | Open | Impact 1–2 | Fixed | Dismissed | Suppressed | Closed by fixer |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| [de](de/mozilla_accounts.md) | 2026-12-08 | baseline | `654b5b5b` | 2,341 | 0 | **88** | 29 | 0 | 0 | 0 | 0 |
+| [fr](fr/mozilla_accounts.md) | 2026-12-08 | baseline | `654b5b5b` | 2,341 | 0 | **26** | 10 | 0 | 0 | 0 | 0 |
 | [it](it/mozilla_accounts.md) | 2026-12-07 | incremental | `51f712ea` | 2,341 | 0 | **0** | 0 | 8 | 1 | 0 | 1 |
+| [sl](sl/mozilla_accounts.md) | 2026-12-08 | baseline | `654b5b5b` | 2,341 | 0 | **98** | 52 | 0 | 0 | 0 | 0 |
 
 **Impact 1–2** is the queue that matters: broken output and wrong content. Impact 3–4 is language polish and typography.
 

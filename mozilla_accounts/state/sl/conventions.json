@@ -1,0 +1,39 @@
+{
+ "_meta": {
+  "locale": "sl",
+  "prose_chunks": 2355,
+  "strings": 2341
+ },
+ "apostrophe": {
+  "straight": 0,
+  "typographic": 0
+ },
+ "dash": {
+  "em": 1,
+  "en": 17
+ },
+ "ellipsis": {
+  "ascii": 0,
+  "char": 15
+ },
+ "fullwidth": {
+  "punctuation": 0
+ },
+ "inverted_marks": {
+  "open-exclamation": 0,
+  "open-question": 0
+ },
+ "nbsp": {
+  "before-punctuation": 0,
+  "narrow": 0,
+  "space-before-punctuation": 3,
+  "total": 2
+ },
+ "quotes": {
+  "straight-double": 6
+ },
+ "register": {
+  "formal": 310,
+  "informal": 0
+ }
+}

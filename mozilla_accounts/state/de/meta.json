@@ -1,0 +1,21 @@
+{
+ "dismissed": 0,
+ "display_name": "Mozilla accounts l10n",
+ "fixed_total": 0,
+ "l10n_repo": "https://github.com/mozilla/fxa-content-server-l10n",
+ "l10n_sha": "654b5b5ba098",
+ "last_run": "2026-12-08",
+ "locale": "de",
+ "missing": 0,
+ "mode": "baseline",
+ "open": 88,
+ "previous_run": "",
+ "previous_sha": "",
+ "project": "mozilla_accounts",
+ "reviewed": 2341,
+ "source_repo": "https://github.com/mozilla/fxa-content-server-l10n",
+ "source_sha": "654b5b5ba098",
+ "strings": 2341,
+ "suppressed": 0,
+ "withdrawn_total": 0
+}

@@ -80,7 +80,10 @@ partitions:
 # Locales checked by this project. Adding a code here triggers a full
 # from-scratch baseline on the next run.
 locales:
+  - de
+  - fr
   - it
+  - sl
 
 # Where these strings live in Pontoon, for lib/suggest.py. The reference
 # path relative to locale/en/ is also the resource path.

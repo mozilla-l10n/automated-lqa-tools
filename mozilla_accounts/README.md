@@ -9,7 +9,7 @@ emails the service sends, and the subscription and payment pages.
 | Repository | [`mozilla/fxa-content-server-l10n`](https://github.com/mozilla/fxa-content-server-l10n) |
 | Format | Fluent — six files per locale under `locale/<code>/` |
 | Source | `locale/en/` in the same repository |
-| Locales checked | 1 — it (from [`config.yaml`](config.yaml)) |
+| Locales checked | 4 — de, fr, it, sl (from [`config.yaml`](config.yaml)) |
 | Pontoon | [`mozilla-accounts`](https://pontoon.mozilla.org/projects/mozilla-accounts/) |
 | Workflow | **Actions → Mozilla accounts l10n QA** |
 

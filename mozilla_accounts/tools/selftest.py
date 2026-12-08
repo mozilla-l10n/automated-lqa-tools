@@ -9,7 +9,7 @@ its own.
 
     python mozilla_accounts/tools/selftest.py --l10n-dir ~/github/fxa-content-server-l10n
 
-Only `it` is configured, but the defects pinned here are in other locales:
+The defects pinned here are in unconfigured locales:
 Italian is clean on every deterministic check, and a suite that pinned
 nothing could not tell a clean tree from a broken check. Locale codes are
 the repository's directory names.
@@ -132,7 +132,8 @@ def run(l10n_dir, project) -> int:
           "term_params comes from the shared Fluent module")
     check(project.baseline_strategy == "batched",
           "from-scratch reviews are batched, not agent-driven")
-    check(project.locales == ["it"], "only Italian is configured")
+    check(project.locales == ["de", "fr", "it", "sl"],
+          f"the configured locales are de, fr, it, sl ({project.locales})")
 
     selftest_lib.deliberate_flag_wiring(suite, project)
     selftest_lib.comment_is_evidence(suite, project)
