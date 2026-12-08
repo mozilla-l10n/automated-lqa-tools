@@ -15,3 +15,7 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+delete-sync-data-delete-and-sign-out @ settings.ftl — auto-suggest (2026-12-08, string 5dfd46fc): unreliable finding: The sl tree is uniformly formal (310 formal, 0 informal), so the polite imperative matches locale convention.
+flow-recovery-key-hint-message-v3 @ settings.ftl — auto-suggest (2026-12-08, string 9fc8edb8): unreliable finding: Slovenian lets the infinitive's reflexive clitic "si" climb into the main-clause clitic cluster ("si vam bo pomagal zapomniti"), so the current word order is plausibly acceptable and the suggested rewording is a style choice.
+inline-passwordless-sync-setup-success-banner-v2 @ settings.ftl — auto-suggest (2026-12-08, string 40062afa): unreliable finding: In Slovenian a clitic after the conjunction "in" is grammatical (e.g. "Vstal je in je odšel"), so the word order is acceptable.
+terms-privacy-agreement-mozilla-2 @ settings.ftl — auto-suggest (2026-12-08, string c43ddbb4): unreliable finding: The translation as shown calls { -product-mozilla-accounts } with no capitalization argument, so the default variant is used and the claimed mismatch can't be seen.
