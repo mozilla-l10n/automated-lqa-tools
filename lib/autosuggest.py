@@ -275,6 +275,18 @@ def _paths(values: list[str], projects: list[str], what: str) -> dict[str, str]:
     return out
 
 
+# Checks whose evidence the model cannot see. It is shown `Msg.text()`, which
+# drops the arguments of a term call, so a `term_params` finding reads as a
+# bare `{ -product-mozilla-accounts }` with nothing wrong in it: sl's
+# `terms-privacy-agreement-mozilla-2`, which passes `capitalization:` to a
+# term that selects on `sklon`/`zacetnica`, was dismissed as "the claimed
+# mismatch can't be seen" -- closing the locale's only impact-1 finding. Its
+# fix is in the call's arguments, which no edit made here can reach either.
+# Such a finding is never offered, and since it stays open on the string,
+# `closing` keeps any other verdict there from dismissing it.
+FIXER_BLIND_CHECKS = frozenset({"term_params"})
+
+
 def select(open_findings: list, groups: list[str], records: list[dict],
            dismissed: dict) -> tuple[list, int, int]:
     """The findings to work on: ``(candidates, held back, added from other groups)``.
@@ -285,8 +297,11 @@ def select(open_findings: list, groups: list[str], records: list[dict],
     other defects out of its one suggestion: fixed for its E finding, fy-NL's
     `page-info-page` kept its C one, and a C finding judged wrong could not
     be dismissed because a B finding on the same string was still open.
-    Workable: not dismissed, and not barred by `tracker.blocked`.
+    Workable: not dismissed, and not barred by `tracker.blocked`. A finding
+    from one of `FIXER_BLIND_CHECKS` is not offered at all.
     """
+    open_findings = [f for f in open_findings if f.check not in FIXER_BLIND_CHECKS]
+
     def workable(f) -> bool:
         return not tracker.blocked(records, f.key, [f.fid]) and not _dismissed(dismissed, f)
 

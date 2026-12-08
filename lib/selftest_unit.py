@@ -661,6 +661,20 @@ def run(suite) -> None:
     got, held, _ = _as.select([e1, c1], ["E"], pending, {})
     check(got == [] and held == 1, "nor is one with a suggestion still pending")
 
+    suite.section("The fixer is never offered a finding whose evidence it cannot see")
+    # sl `terms-privacy-agreement-mozilla-2`: shown `Msg.text()`, which drops
+    # the term call's `capitalization:` argument, the fixer dismissed a correct
+    # `term_params` finding as "the claimed mismatch can't be seen".
+    tp = _f(string_id="s4", category="A", check="term_params", fid="tp")
+    got, held, _ = _as.select([tp], ["A"], [], {})
+    check(got == [] and held == 0, "a term_params finding is not offered on its own")
+    other = _f(string_id="s4", category="C", check="llm", fid="c4")
+    got, _, _ = _as.select([tp, other], ["A", "C"], [], {})
+    check([f.fid for f in got] == ["c4"],
+          "nor alongside another finding on the same string")
+    check(_as.closing({"c4": {"verdict": "false_positive", "reason": "r"}}, 1)[0] is None,
+          "and while it stays open, judging the other one wrong dismisses nothing")
+
     suite.section("A fix to an attribute is seen as a fix, and a string can be suggested again")
     # fy-NL, 2026-11-05: `.label = Fragen…` → `Freegje…` was compared as
     # `F` → `F` (the access key, all Pontoon's simple rendering shows), and
