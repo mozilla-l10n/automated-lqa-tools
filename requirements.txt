@@ -1,4 +1,4 @@
 moz.l10n[xml]~=0.15
-anthropic~=2.14
+anthropic~=2.17
 PyYAML~=6.0
 babel~=2.19
