@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "th",
-  "prose_chunks": 2628,
-  "strings": 2628
+  "prose_chunks": 2627,
+  "strings": 2627
  },
  "apostrophe": {
   "straight": 0,
@@ -30,7 +30,6 @@
   "total": 0
  },
  "quotes": {
-  "curly-double": 13,
-  "straight-double": 2
+  "curly-double": 14
  }
 }

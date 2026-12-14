@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "es-MX",
-  "prose_chunks": 2914,
-  "strings": 2914
+  "prose_chunks": 2913,
+  "strings": 2913
  },
  "apostrophe": {
   "straight": 0,
@@ -33,7 +33,7 @@
   "curly-double": 32
  },
  "register": {
-  "formal": 13,
+  "formal": 12,
   "informal": 197
  }
 }
