@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,013 |
+| **Strings reviewed this run** | 4 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for pl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `NSSpeechRecognitionUsageDescription` — `pl/firefox-ios.xliff` — Permission description reworded from "This lets Firefox transcribe your audio" into a statement that Firefox uses it, altering the meaning.
+    - Current: `Firefox używa tego do zamieniania głosu na tekst.`
+    - Source: `This lets Firefox transcribe your audio.`
+    - Suggest: `Pozwoli to Firefoksowi zamieniać głos na tekst.`
+    - The source describes an enabling permission ("This lets Firefox…"), consistent with the other permission strings translated as "Pozwoli to…"; the Polish asserts that Firefox already does this.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -46,7 +50,7 @@ _Nothing retired._
 |---|---|
 | Files | 99 |
 | Strings | 2,013 |
-| Missing strings | 94 |
+| Missing strings | 130 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -59,10 +63,12 @@ _Nothing retired._
 
 ### Completeness
 
-**94 strings** are not translated yet, concentrated in:
+**130 strings** are not translated yet, concentrated in:
 
 - `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
+- `pl/firefox-ios.xliff` — 35
 - `pl/firefox-ios.xliff` — 5
+- `pl/firefox-ios.xliff` — 1
 - `pl/firefox-ios.xliff` — 1
 
 **Files absent from the locale:**
@@ -91,13 +97,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (43)
+## 3. Open findings (42)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 28 |
+| 2 | Wrong content (says something other than the English) | 27 |
 | 3 | Degraded language (grammar, spelling, terminology) | 15 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -107,11 +113,6 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `NSSpeechRecognitionUsageDescription` — `pl/firefox-ios.xliff` — Permission description reworded from "This lets Firefox transcribe your audio" into a statement that Firefox uses it, altering the meaning.
-    - Current: `Firefox używa tego do zamieniania głosu na tekst.`
-    - Source: `This lets Firefox transcribe your audio.`
-    - Suggest: `Pozwoli to Firefoksowi zamieniać głos na tekst.`
-    - The source describes an enabling permission ("This lets Firefox…"), consistent with the other permission strings translated as "Pozwoli to…"; the Polish asserts that Firefox already does this.
 - `Settings.CustomizeFirefoxHome.PrivacyReport.v153` — `pl/firefox-ios.xliff` — "Privacy Report" translated as "Informacja o prywatności" (privacy notice/information) instead of a report.
     - Current: `Informacja o prywatności`
     - Source: `Privacy Report`
@@ -362,8 +363,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (20)
+### Fixed to date (21)
 
+- `NSSpeechRecognitionUsageDescription` — `pl/firefox-ios.xliff` — fixed 2026-12-14
 - `Bookmarks.Menu.DeletedBookmark.v131` — `pl/firefox-ios.xliff` — fixed 2026-12-02
 - `Logins.PaymentMethods.DevicePasscodeRequired.Message.v124.v2` — `pl/firefox-ios.xliff` — fixed 2026-12-02
 - `MainMenu.HeaderBanner.Subtitle.v142` — `pl/firefox-ios.xliff` — fixed 2026-12-02

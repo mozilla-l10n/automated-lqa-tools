@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,013 |
+| **Strings reviewed this run** | 5 of 2,015 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for ja: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155` — `ja/firefox-ios.xliff` — Present/future statement "Firefox blocks trackers as you browse, you’ll see them here" is rendered as if trackers have already been blocked.
+    - Current: `閲覧中に %@ がブロックしたトラッカーがここに表示されます。`
+    - Source: `%@ blocks trackers as you browse. You’ll see them here.`
+    - Suggest: `%@ は閲覧中にトラッカーをブロックします。ブロックしたトラッカーはここに表示されます。`
+    - This string is shown when no trackers have been blocked yet; the past-tense Japanese implies trackers were already blocked and will be listed.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,8 +49,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 2,013 |
-| Missing strings | 94 |
+| Strings | 2,015 |
+| Missing strings | 128 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -59,9 +63,10 @@ _Nothing retired._
 
 ### Completeness
 
-**94 strings** are not translated yet, concentrated in:
+**128 strings** are not translated yet, concentrated in:
 
 - `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
+- `ja/firefox-ios.xliff` — 34
 - `ja/firefox-ios.xliff` — 5
 - `ja/firefox-ios.xliff` — 1
 
@@ -78,7 +83,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `corner` 11, `curly-double` 3 | **corner** |
-| ellipsis | `char` 12, `ascii` 20 | _mixed_ |
+| ellipsis | `char` 12, `ascii` 21 | _mixed_ |
 | fullwidth | `punctuation` 457 | **punctuation** |
 
 ---
@@ -89,7 +94,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (102)
+## 3. Open findings (100)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -109,9 +114,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 59 |
+| 2 | Wrong content (says something other than the English) | 58 |
 | 3 | Degraded language (grammar, spelling, terminology) | 42 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -274,11 +279,6 @@ _Nothing in this category._
     - Source: `Choose a wallpaper that speaks to you.`
     - Suggest: `あなたの心に響く壁紙を選んでください。`
     - The English idiom "speaks to you" means "appeals to you / resonates with you", not literally addressing the user.
-- `PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155` — `ja/firefox-ios.xliff` — Present/future statement "Firefox blocks trackers as you browse, you’ll see them here" is rendered as if trackers have already been blocked.
-    - Current: `閲覧中に %@ がブロックしたトラッカーがここに表示されます。`
-    - Source: `%@ blocks trackers as you browse, you’ll see them here.`
-    - Suggest: `%@ は閲覧中にトラッカーをブロックします。ブロックしたトラッカーはここに表示されます。`
-    - This string is shown when no trackers have been blocked yet; the past-tense Japanese implies trackers were already blocked and will be listed.
 - `QuickAnswers.ContentView.Listening.v158` — `ja/firefox-ios.xliff` — The "Listening" state indicator is dropped from the translation.
     - Current: `何でも質問してください...`
     - Source: `Listening, ask anything…`
@@ -419,7 +419,12 @@ _Nothing in this category._
     - Source: `Default to a Better Internet`
     - Suggest: `より良いインターネットをデフォルトに`
     - The source title plays on setting Firefox as the default; the translation drops the notion of "default" entirely.
-- _…and 24 more; see `state/` for the full list._
+- `A username and password are being requested by %@.` — `ja/firefox-ios.xliff` — The translation turns the informational statement into an instruction and drops the meaning that the site is requesting credentials.
+    - Current: `%@ のユーザー名とパスワードを入力してください。`
+    - Source: `A username and password are being requested by %@.`
+    - Suggest: `%@ がユーザー名とパスワードを要求しています。`
+    - The source states that the host is requesting a username and password; the Japanese instead says "Enter the username and password of %@", which changes the meaning and is inconsistent with the sibling realm string that correctly uses 「要求しています」.
+- _…and 23 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -514,19 +519,15 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `WebCompatReporter.Preview.Data.PrivateBrowsingStatus.v155` — `ja/firefox-ios.xliff` — Stray space after the fullwidth colon.
-    - Current: `プライベートブラウジングの状態： オンまたはオフ`
-    - Source: `Private browsing status: on or off`
-    - Suggest: `プライベートブラウジングの状態：オンまたはオフ`
-    - A fullwidth colon already includes trailing spacing; the extra halfwidth space is a typographic defect in Japanese text.
+_Nothing in this category._
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (1)
 
-_Nothing dismissed._
+- `WebCompatReporter.Preview.Data.PrivateBrowsingStatus.v155` — `ja/firefox-ios.xliff` — pontoon-rejected (2026-12-12): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/ja/dismissed.txt`. Delete the line and the finding returns._
 
@@ -550,6 +551,6 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (1)
 
-_Nothing fixed yet._
+- `PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155` — `ja/firefox-ios.xliff` — fixed 2026-12-14

@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 1,243 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 72 |
 | Strings | 1,243 |
-| Missing strings | 864 |
+| Missing strings | 900 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 28 |
 | Files with no en-US counterpart | 0 |
@@ -59,17 +59,17 @@ _Nothing retired._
 
 ### Completeness
 
-**864 strings** are not translated yet, concentrated in:
+**900 strings** are not translated yet, concentrated in:
 
 - `ar/firefox-ios.xliff` — 158
 - `ar/firefox-ios.xliff` — 100
 - `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
 - `ar/firefox-ios.xliff` — 83
+- `Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings` — 73
 - `Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings` — 50
 - `Shared/Supporting Files/en-US.lproj/QuickAnswers.strings` — 44
-- `Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings` — 38
 - `Shared/Supporting Files/en-US.lproj/Translations.strings` — 31
-- `Shared/Supporting Files/en-US.lproj/VPN.strings` — 25
+- `Shared/Supporting Files/en-US.lproj/VPN.strings` — 26
 - `Shared/Supporting Files/en-US.lproj/Summarizer.strings` — 21
 - `ar/firefox-ios.xliff` — 17
 - `ar/firefox-ios.xliff` — 14

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "sl",
-  "prose_chunks": 1899,
-  "strings": 1899
+  "prose_chunks": 2006,
+  "strings": 2006
  },
  "apostrophe": {
   "straight": 0,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 23
+  "char": 32
  },
  "fullwidth": {
   "punctuation": 0

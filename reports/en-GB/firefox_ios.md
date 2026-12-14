@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 94 of 2,107 |
+| **Strings reviewed this run** | 39 of 2,143 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,12 +18,18 @@ Also for en-GB: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (2)
 
-- `TabGroups.ColorNames.Gray.v163` — `en-GB/firefox-ios.xliff` — The colour name keeps the en-US spelling "Gray" instead of the British "Grey".
-    - Current: `Gray`
-    - Suggest: `Grey`
-    - British English spells this colour "grey". The same file already adapts "color" to "colour" in the colour-picker labels, so leaving the swatch name in the US spelling is inconsistent.
+- `PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155` — `en-GB/firefox-ios.xliff` — The two sentences of the source have been merged into a comma splice.
+    - Current: `as you browse, you’ll see them here.`
+    - Source: `%@ blocks trackers as you browse. You’ll see them here.`
+    - Suggest: `as you browse. You’ll see them here.`
+    - The en-US has two separate sentences. Joining two independent clauses with only a comma is ungrammatical in en-GB.
+- `VPN.Onboarding.LimitBody.v160` — `en-GB/firefox-ios.xliff` — The closing full stop from the source is missing.
+    - Current: `Start using it without signing in`
+    - Source: `Start using it without signing in.`
+    - Suggest: `Start using it without signing in.`
+    - The en-US body text ends with a full stop, and the en-GB string has dropped it.
 
 ### ✅ Fixed since the last run (0)
 
@@ -48,7 +54,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,107 |
+| Strings | 2,143 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -71,8 +77,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-single` 10, `curly-double` 7 | _mixed_ |
-| apostrophe | `typographic` 111 | **typographic** |
-| ellipsis | `char` 39 | **char** |
+| apostrophe | `typographic` 144 | **typographic** |
+| ellipsis | `char` 42 | **char** |
 | dash | `em` 3, `en` 2 | _mixed_ |
 
 ---
@@ -83,15 +89,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (7)
+## 3. Open findings (9)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 4 |
-| 3 | Degraded language (grammar, spelling, terminology) | 1 |
-| 4 | Cosmetic (typography, spacing) | 2 |
+| 3 | Degraded language (grammar, spelling, terminology) | 2 |
+| 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -122,6 +128,11 @@ _Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
+- `PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155` — `en-GB/firefox-ios.xliff` — The two sentences of the source have been merged into a comma splice.
+    - Current: `as you browse, you’ll see them here.`
+    - Source: `%@ blocks trackers as you browse. You’ll see them here.`
+    - Suggest: `as you browse. You’ll see them here.`
+    - The en-US has two separate sentences. Joining two independent clauses with only a comma is ungrammatical in en-GB.
 - `TabGroups.ColorNames.Gray.v163` — `en-GB/firefox-ios.xliff` — The colour name keeps the en-US spelling "Gray" instead of the British "Grey".
     - Current: `Gray`
     - Suggest: `Grey`
@@ -142,7 +153,11 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `VPN.Onboarding.LimitBody.v160` — `en-GB/firefox-ios.xliff` — The closing full stop from the source is missing.
+    - Current: `Start using it without signing in`
+    - Source: `Start using it without signing in.`
+    - Suggest: `Start using it without signing in.`
+    - The en-US body text ends with a full stop, and the en-GB string has dropped it.
 
 ---
 

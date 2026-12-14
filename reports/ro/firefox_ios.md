@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 27 of 2,013 |
+| **Strings reviewed this run** | 99 of 2,107 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,31 @@ Also for ro: [Firefox for Android](android.md) · [Focus for Android](focus_andr
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `TabGroups.IconNames.Controller.v163` — `ro/firefox-ios.xliff` — Uses the cedilla letter ş instead of the correct Romanian comma-below ș.
+    - Current: `Manşă`
+    - Source: `Controller`
+    - Suggest: `Manșă`
+    - Correct Romanian spelling uses ș with a comma below (U+0219). The rest of this file already does, for example "Roșu" and "Mașină". The cedilla form ş (U+015F) is a legacy substitute and is inconsistent with the rest of the file.
+- `TabGroups.IconNames.PartyPopper.v163` — `ro/firefox-ios.xliff` — "Confetti" uses the Italian spelling; the standard Romanian spelling is "confeti".
+    - Current: `Tun de confetti`
+    - Source: `Party Popper`
+    - Suggest: `Tun de confeti`
+    - DOOM, Romania's official spelling dictionary, lists the word as "confeti". The double-t form is the Italian/English spelling and counts as a misspelling in Romanian.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `Menu.EnhancedTrackingProtection.Details.TrackersStrictModeFooterText.v150` — `ro/firefox-ios.xliff` — A full stop wrongly splits the sentence before a lower-case 'așa că'; it should be a comma.
+    - Current: `înainte să se încarce pagina. așa că`
+    - Source: `Strict blocks more trackers by stopping them before a page loads, so you may see a lower tracker count. %@`
+    - Suggest: `înainte să se încarce pagina, așa că`
+    - The en-US is one sentence ('…before a page loads, so you may see…'). The full stop leaves a lower-case clause after it. The Standard mode footer correctly uses a comma here.
+- `TopSites.RemovePage.Button` — `ro/firefox-ios.xliff` — The em dash in the source was replaced with a plain hyphen.
+    - Current: `Elimină pagina - %@`
+    - Source: `Remove page — %@`
+    - Suggest: `Elimină pagina – %@`
+    - The en-US uses an em dash as a separator. The ro tree uses en or em dashes for this, never a hyphen with spaces around it, so the hyphen is a typographic deviation.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -44,11 +62,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,013 |
-| Missing strings | 94 |
+| Files | 100 |
+| Strings | 2,107 |
+| Missing strings | 36 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,15 +77,10 @@ _Nothing retired._
 
 ### Completeness
 
-**94 strings** are not translated yet, concentrated in:
+**36 strings** are not translated yet, concentrated in:
 
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
-- `ro/firefox-ios.xliff` — 5
+- `ro/firefox-ios.xliff` — 35
 - `ro/firefox-ios.xliff` — 1
-
-**Files absent from the locale:**
-
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -77,9 +90,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `polish-double` 14 | **polish-double** |
-| ellipsis | `char` 32 | **char** |
-| dash | `em` 2, `en` 2 | _mixed_ |
+| quotes | `polish-double` 17 | **polish-double** |
+| ellipsis | `char` 39 | **char** |
+| dash | `em` 3, `en` 2 | _mixed_ |
 
 ---
 
@@ -96,8 +109,8 @@ _Nothing reported._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 22 |
-| 3 | Degraded language (grammar, spelling, terminology) | 18 |
-| 4 | Cosmetic (typography, spacing) | 2 |
+| 3 | Degraded language (grammar, spelling, terminology) | 20 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -257,6 +270,16 @@ _Nothing reported._
     - Source: `Browse with extra protection by hiding your location, even on public Wi-Fi.`
     - Suggest: `chiar și în rețele Wi-Fi publice`
     - "Publice" is plural feminine, but "Wi-Fi" is not a plural noun it can agree with. The onboarding string already uses "rețelele Wi-Fi publice".
+- `TabGroups.IconNames.Controller.v163` — `ro/firefox-ios.xliff` — Uses the cedilla letter ş instead of the correct Romanian comma-below ș.
+    - Current: `Manşă`
+    - Source: `Controller`
+    - Suggest: `Manșă`
+    - Correct Romanian spelling uses ș with a comma below (U+0219). The rest of this file already does, for example "Roșu" and "Mașină". The cedilla form ş (U+015F) is a legacy substitute and is inconsistent with the rest of the file.
+- `TabGroups.IconNames.PartyPopper.v163` — `ro/firefox-ios.xliff` — "Confetti" uses the Italian spelling; the standard Romanian spelling is "confeti".
+    - Current: `Tun de confetti`
+    - Source: `Party Popper`
+    - Suggest: `Tun de confeti`
+    - DOOM, Romania's official spelling dictionary, lists the word as "confeti". The double-t form is the Italian/English spelling and counts as a misspelling in Romanian.
 - `Downloads.CancelDialog.Message` — `ro/firefox-ios.xliff` — The verb „a renunța” is missing the preposition „la” it needs before its object.
     - Current: `să renunți această descărcare`
     - Source: `Are you sure you want to cancel this download?`
@@ -313,16 +336,7 @@ _Nothing reported._
 
 ### E. Typography, punctuation & spacing
 
-- `Menu.EnhancedTrackingProtection.Details.TrackersStrictModeFooterText.v150` — `ro/firefox-ios.xliff` — A full stop wrongly splits the sentence before a lower-case 'așa că'; it should be a comma.
-    - Current: `înainte să se încarce pagina. așa că`
-    - Source: `Strict blocks more trackers by stopping them before a page loads, so you may see a lower tracker count. %@`
-    - Suggest: `înainte să se încarce pagina, așa că`
-    - The en-US is one sentence ('…before a page loads, so you may see…'). The full stop leaves a lower-case clause after it. The Standard mode footer correctly uses a comma here.
-- `TopSites.RemovePage.Button` — `ro/firefox-ios.xliff` — The em dash in the source was replaced with a plain hyphen.
-    - Current: `Elimină pagina - %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Elimină pagina – %@`
-    - The en-US uses an em dash as a separator. The ro tree uses en or em dashes for this, never a hyphen with spaces around it, so the hyphen is a typographic deviation.
+_Nothing in this category._
 
 ---
 
@@ -350,6 +364,7 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (2)
 
-_Nothing fixed yet._
+- `Menu.EnhancedTrackingProtection.Details.TrackersStrictModeFooterText.v150` — `ro/firefox-ios.xliff` — fixed 2026-12-14
+- `TopSites.RemovePage.Button` — `ro/firefox-ios.xliff` — fixed 2026-12-14

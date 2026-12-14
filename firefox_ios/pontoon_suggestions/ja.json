@@ -25,9 +25,14 @@
    "source": "Private browsing status: on or off",
    "original": "プライベートブラウジングの状態： オンまたはオフ",
    "text": "プライベートブラウジングの状態：オンまたはオフ",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-12",
+   "comment": "",
+   "dismissal": "WebCompatReporter.Preview.Data.PrivateBrowsingStatus.v155 @ Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings — pontoon-rejected (2026-12-12): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12516893,
+   "pontoon_url": "https://pontoon.mozilla.org/ja/firefox-for-ios/firefox-ios.xliff/?string=338858",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   }
  ]
 }

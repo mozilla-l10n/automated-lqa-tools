@@ -480,6 +480,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "C",
+  "check": "llm",
+  "current": "conexióney problem de nuevo",
+  "dismissed_because": "",
+  "fid": "9759c7290777",
+  "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+  "first_seen": "2026-12-14",
+  "impact": 2,
+  "last_seen": "2026-12-14",
+  "locale": "es-AR",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The source says \"Check your connection settings and try again.\" The target ends in nonsense text instead of a translation of \"and try again\".",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "544d8478",
+  "string_id": "NativeErrorPage.Generic.Description.v162",
+  "suggest": "conexión y volvé a intentarlo",
+  "summary": "The last sentence is garbled: \"conexióney problem de nuevo\" runs words together and leaves English residue, so \"and try again\" is lost.",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "llm",
   "current": "no se pudo crear una conexión segura",
@@ -549,6 +573,78 @@
   "string_id": "NativeErrorPage.NoInternetConnection.Description.v131",
   "suggest": "Probá conectarte desde otro dispositivo.",
   "summary": "\"Try connecting on a different device\" was rendered as \"connect to a different device\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "Asegurate que escribiste",
+  "dismissed_because": "",
+  "fid": "dd4f8722d361",
+  "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+  "first_seen": "2026-12-14",
+  "impact": 3,
+  "last_seen": "2026-12-14",
+  "locale": "es-AR",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "\"Asegurarse\" needs \"de que\" before a clause; dropping \"de\" is a grammar error.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "32f690cb",
+  "string_id": "NativeErrorPage.NoResponse.Description.v162",
+  "suggest": "Asegurate de que escribiste",
+  "summary": "The preposition \"de\" is missing after \"Asegurate\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "D",
+  "check": "llm",
+  "current": "cámbialo",
+  "dismissed_because": "",
+  "fid": "0dc980e2dc53",
+  "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+  "first_seen": "2026-12-14",
+  "impact": 3,
+  "last_seen": "2026-12-14",
+  "locale": "es-AR",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "es-AR uses voseo commands throughout (Probá, Verificá, Tené); the voseo command here is \"cambialo\", written without an accent.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "987e6fa9",
+  "string_id": "NativeErrorPage.Security.BadCert.DeviceClock.v162",
+  "suggest": "cambialo",
+  "summary": "The command \"cámbialo\" uses the tú form instead of the voseo form \"cambialo\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "D",
+  "check": "llm",
+  "current": "El reloj de su dispositivo",
+  "dismissed_because": "",
+  "fid": "2ac78e003822",
+  "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+  "first_seen": "2026-12-14",
+  "impact": 3,
+  "last_seen": "2026-12-14",
+  "locale": "es-AR",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "es-AR speaks to the user informally (vos/tu), and the same sentence later says \"tu dispositivo\".",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "987e6fa9",
+  "string_id": "NativeErrorPage.Security.BadCert.DeviceClock.v162",
+  "suggest": "El reloj de tu dispositivo",
+  "summary": "Uses the formal possessive \"su\", which clashes with the locale's informal tone and with \"tu dispositivo\" later in the same string.",
   "suppressed_by": ""
  },
  {

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "vi",
-  "prose_chunks": 2013,
-  "strings": 2013
+  "prose_chunks": 2014,
+  "strings": 2014
  },
  "apostrophe": {
   "straight": 0,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 32
+  "char": 33
  },
  "fullwidth": {
   "punctuation": 0

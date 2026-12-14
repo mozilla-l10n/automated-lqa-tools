@@ -818,6 +818,30 @@
  {
   "category": "C",
   "check": "llm",
+  "current": "contectarte",
+  "dismissed_because": "",
+  "fid": "f5540b2709d0",
+  "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+  "first_seen": "2026-12-14",
+  "impact": 3,
+  "last_seen": "2026-12-14",
+  "locale": "es-MX",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "Spelling error: the Spanish verb is \"conectar\", so the form with the pronoun is \"conectarte\". The extra \"t\" makes it a word that doesn't exist.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "640be9de",
+  "string_id": "NativeErrorPage.AccountSignIn.Description.v162",
+  "suggest": "conectarte",
+  "summary": "\"contectarte\" is misspelled and should be \"conectarte\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
   "current": "no puedo acceder",
   "dismissed_because": "",
   "fid": "f6f95130b8be",

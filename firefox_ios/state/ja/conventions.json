@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "ja",
-  "prose_chunks": 2013,
-  "strings": 2013
+  "prose_chunks": 2015,
+  "strings": 2015
  },
  "apostrophe": {
   "straight": 0,
@@ -13,7 +13,7 @@
   "en": 0
  },
  "ellipsis": {
-  "ascii": 20,
+  "ascii": 21,
   "char": 12
  },
  "fullwidth": {

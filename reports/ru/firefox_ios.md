@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 95 of 2,107 |
+| **Strings reviewed this run** | 39 of 2,143 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,16 +20,16 @@ Also for ru: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ### 🆕 New findings (2)
 
-- `TabGroups.MoveToNewTabGroup.v163` — `ru/firefox-ios.xliff` — "New Tab Group" is rendered as a group named «Новая вкладка» ("New Tab") instead of "a new tab group".
-    - Current: `Переместить в группу «Новая вкладка»…`
-    - Source: `Move to New Tab Group…`
-    - Suggest: `Переместить в новую группу вкладок…`
-    - The comment says this item opens the panel to create a new group and moves the current tab into it. The Russian instead names an existing group called "New Tab". Sibling strings correctly use «новой группе вкладок».
-- `Wallpapers.Editor.Confirm.A11yLabel.v162` — `ru/firefox-ios.xliff` — The button's accessibility label is a noun phrase ("wallpaper setup") rather than the action "Set Wallpaper".
-    - Current: `Установка обоев`
-    - Source: `Set Wallpaper`
-    - Suggest: `Установить обои`
-    - The developer comment says this labels the checkmark button that confirms the photo as the wallpaper. The en-US "Set Wallpaper" is a command, but "Установка обоев" reads like the name of a process or a screen title. A VoiceOver user would not hear it as the action the button performs.
+- `NativeErrorPage.Security.BadCert.DeviceClock.v162` — `ru/firefox-ios.xliff` — The pronoun «оно» has no antecedent: the subject «часы» is plural and «время» has not appeared yet.
+    - Current: `Если оно верное`
+    - Source: `Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.`
+    - Suggest: `Если время указано верно`
+    - The source's "If this is right" refers to the clock setting. In Russian the previous sentence's subject is the plural «часы», so the neuter «оно» does not agree with anything.
+- `NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162` — `ru/firefox-ios.xliff` — "on %3$@" was translated word for word as «на %3$@», which is ungrammatical before a date in Russian.
+    - Current: `до %2$@ на %3$@`
+    - Source: `%1$@ doesn’t trust this site because it looks like the certificate provided isn’t valid until %2$@ on %3$@.`
+    - Suggest: `до %2$@ %3$@`
+    - %3$@ is a date. Russian does not use «на» in front of a date in this construction. The sibling Expired.Summary string correctly uses "%2$@ %3$@" without a preposition.
 
 ### ✅ Fixed since the last run (0)
 
@@ -54,7 +54,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,107 |
+| Strings | 2,143 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -77,9 +77,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `guillemet` 27 | **guillemet** |
-| ellipsis | `char` 39 | **char** |
+| ellipsis | `char` 42 | **char** |
 | dash | `em` 7 | **em** |
-| register | `informal` 92, `formal` 316 | **formal** |
+| register | `informal` 96, `formal` 337 | **formal** |
 
 ---
 
@@ -89,14 +89,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (90)
+## 3. Open findings (92)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 40 |
-| 3 | Degraded language (grammar, spelling, terminology) | 49 |
+| 3 | Degraded language (grammar, spelling, terminology) | 51 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -403,6 +403,16 @@ _Nothing in this category._
     - Source: `%1$@ couldn’t reach the requested URL.`
     - Suggest: `%1$@ не удалось открыть запрошенный URL.`
     - The sibling string uses the impersonal "%1$@ не удалось соединиться с"; here the masculine agreement "не смог" is forced on the app-name placeholder and "связаться с URL" misrenders "reach the requested URL".
+- `NativeErrorPage.Security.BadCert.DeviceClock.v162` — `ru/firefox-ios.xliff` — The pronoun «оно» has no antecedent: the subject «часы» is plural and «время» has not appeared yet.
+    - Current: `Если оно верное`
+    - Source: `Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.`
+    - Suggest: `Если время указано верно`
+    - The source's "If this is right" refers to the clock setting. In Russian the previous sentence's subject is the plural «часы», so the neuter «оно» does not agree with anything.
+- `NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162` — `ru/firefox-ios.xliff` — "on %3$@" was translated word for word as «на %3$@», which is ungrammatical before a date in Russian.
+    - Current: `до %2$@ на %3$@`
+    - Source: `%1$@ doesn’t trust this site because it looks like the certificate provided isn’t valid until %2$@ on %3$@.`
+    - Suggest: `до %2$@ %3$@`
+    - %3$@ is a date. Russian does not use «на» in front of a date in this construction. The sibling Expired.Summary string correctly uses "%2$@ %3$@" without a preposition.
 - `Onboarding.Modern.BrandRefresh.Welcome.Description.v148` — `ru/firefox-ios.xliff` — Ungrammatical calque "блокируем компании от отслеживания".
     - Current: `автоматически блокируем компании от отслеживания ваших кликов`
     - Source: `We protect your data and automatically block companies from spying on your clicks.`

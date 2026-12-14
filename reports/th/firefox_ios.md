@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 7 of 1,920 |
+| **Strings reviewed this run** | 100 of 2,018 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for th: [Firefox for Android](android.md) · [Focus for Android](focus_andr
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `FxHomepage.Wallpaper.ButtonLabel.v99` — `th/firefox-ios.xliff` — Missing space between "Firefox" and "เปลี่ยน" runs the two parts of the label together.
+    - Current: `โลโก้ Firefoxเปลี่ยนวอลเปเปอร์`
+    - Source: `Firefox logo, change the wallpaper.`
+    - Suggest: `โลโก้ Firefox เปลี่ยนวอลเปเปอร์`
+    - The source separates 'Firefox logo' and 'change the wallpaper' with a comma. Thai uses a space as the phrase separator, but here there is none, so the brand name runs straight into the next phrase.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -44,11 +48,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 98 |
-| Strings | 1,920 |
-| Missing strings | 187 |
+| Files | 100 |
+| Strings | 2,018 |
+| Missing strings | 125 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 2 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,25 +63,20 @@ _Nothing retired._
 
 ### Completeness
 
-**187 strings** are not translated yet, concentrated in:
+**125 strings** are not translated yet, concentrated in:
 
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
-- `th/firefox-ios.xliff` — 19
-- `th/firefox-ios.xliff` — 14
-- `th/firefox-ios.xliff` — 14
+- `th/firefox-ios.xliff` — 26
+- `th/firefox-ios.xliff` — 25
+- `th/firefox-ios.xliff` — 13
 - `th/firefox-ios.xliff` — 12
+- `th/firefox-ios.xliff` — 12
+- `th/firefox-ios.xliff` — 9
 - `th/firefox-ios.xliff` — 7
-- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings` — 7
 - `th/firefox-ios.xliff` — 3
 - `th/firefox-ios.xliff` — 3
 - `th/firefox-ios.xliff` — 2
 - `th/firefox-ios.xliff` — 2
 - `th/firefox-ios.xliff` — 2
-
-**Files absent from the locale:**
-
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
-- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -89,7 +88,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `curly-single` 6, `curly-double` 5 | _mixed_ |
 | apostrophe | `typographic` 6 | **typographic** |
-| ellipsis | `char` 27 | **char** |
+| ellipsis | `char` 31 | **char** |
 | dash | `em` 1, `en` 2 | _mixed_ |
 
 ---
@@ -100,7 +99,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (37)
+## 3. Open findings (32)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -117,7 +116,7 @@ _Also listed under their own category below._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 19 |
 | 3 | Degraded language (grammar, spelling, terminology) | 11 |
-| 4 | Cosmetic (typography, spacing) | 7 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -293,39 +292,17 @@ _Nothing in this category._
     - Source: `Tap and hold the arrows to jump between pages in this tab’s history.`
     - Suggest: `ในประวัติของแท็บนี้`
     - The source has no trailing content. The run of trailing zero-width spaces looks like paste debris and can affect layout or screen-reader output.
-- `FxHomepage.Wallpaper.ButtonLabel.v99` — `th/firefox-ios.xliff` — Missing space between "Firefox" and "เปลี่ยน" runs the two parts of the label together.
-    - Current: `โลโก้ Firefoxเปลี่ยนวอลเปเปอร์`
-    - Source: `Firefox logo, change the wallpaper.`
-    - Suggest: `โลโก้ Firefox เปลี่ยนวอลเปเปอร์`
-    - The source separates 'Firefox logo' and 'change the wallpaper' with a comma. Thai uses a space as the phrase separator, but here there is none, so the brand name runs straight into the next phrase.
-- `fi3W24-2GqvPe` — `th/firefox-ios.xliff` — Closing quotation mark is a left single quote instead of a right single quote.
-    - Current: `‘ไปยังลิงก์ที่คัดลอก‘`
-    - Source: `There are ${count} options matching ‘Go to Copied Link’.`
-    - Suggest: `‘ไปยังลิงก์ที่คัดลอก’`
-    - The source pairs ‘…’; the translation closes with an opening quote ‘, giving mismatched quotation marks.
-- `fi3W24-eHmH1H` — `th/firefox-ios.xliff` — Closing quotation mark is a left single quote instead of a right single quote.
-    - Current: `‘ล้างแท็บส่วนตัว‘`
-    - Source: `There are ${count} options matching ‘Clear Private Tabs’.`
-    - Suggest: `‘ล้างแท็บส่วนตัว’`
-    - The source pairs ‘…’; the translation closes with an opening quote ‘, giving mismatched quotation marks.
-- `fi3W24-scEmjs` — `th/firefox-ios.xliff` — Closing quotation mark is a left single quote instead of a right single quote.
-    - Current: `‘การค้นหาส่วนตัวใหม่‘`
-    - Source: `There are ${count} options matching ‘New Private Search’.`
-    - Suggest: `‘การค้นหาส่วนตัวใหม่’`
-    - The source pairs ‘…’; the translation closes with an opening quote ‘, giving mismatched quotation marks.
-- `fi3W24-xRJbBP` — `th/firefox-ios.xliff` — The closing quotation mark is an opening single quote (‘) instead of a closing one (’).
-    - Current: `‘การค้นหาใหม่‘`
-    - Source: `There are ${count} options matching ‘New Search’.`
-    - Suggest: `‘การค้นหาใหม่’`
-    - The en-US source has a matched pair, ‘New Search’. The Thai uses ‘ on both sides, so the quote is never properly closed.
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (4)
 
-_Nothing dismissed._
+- `fi3W24-2GqvPe` — `th/firefox-ios.xliff` — pontoon-rejected (2026-12-07): rejected in Pontoon without comment; reason unclear
+- `fi3W24-eHmH1H` — `th/firefox-ios.xliff` — pontoon-rejected (2026-12-07): rejected in Pontoon without comment; reason unclear
+- `fi3W24-scEmjs` — `th/firefox-ios.xliff` — pontoon-rejected (2026-12-07): rejected in Pontoon without comment; reason unclear
+- `fi3W24-xRJbBP` — `th/firefox-ios.xliff` — pontoon-rejected (2026-12-07): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/th/dismissed.txt`. Delete the line and the finding returns._
 
@@ -345,6 +322,6 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (1)
 
-_Nothing fixed yet._
+- `FxHomepage.Wallpaper.ButtonLabel.v99` — `th/firefox-ios.xliff` — fixed 2026-12-14
