@@ -1497,6 +1497,596 @@
    "pontoon_url": "https://pontoon.mozilla.org/de/firefox/dom/dom/form-validation.ftl/?string=345717",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-ExtensionInstallAllowlist",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-ExtensionInstallAllowlist"
+    ]
+   },
+   "fids": [
+    "93060b48efcf"
+   ],
+   "findings": [
+    "The sentence is broken: \"alle Erweiterungen mit \"*\"…\" is cut off from the relative clause, so it no longer says what the IDs are exempt from."
+   ],
+   "source": "Extension IDs that are exempt from blocking all extensions with “*” in the extension install blocklist.",
+   "original": "Erweiterungs-IDs, die vom Blockieren ausgenommen sind, alle Erweiterungen mit \"*\" in der Blockierliste für Erweiterungen.",
+   "text": "Erweiterungs-IDs, die vom Blockieren aller Erweiterungen mit \"*\" in der Blockierliste für Erweiterungen ausgenommen sind.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "containers-delete-alert-history-checkbox",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "containers-delete-alert-history-checkbox"
+    ]
+   },
+   "fids": [
+    "b02a1d6f8eb4"
+   ],
+   "findings": [
+    "The singular variant attaches the number to \"Seite\" with a hyphen, so it displays as \"(1-Seite)\" instead of \"(1 Seite)\"."
+   ],
+   "source": "{$pageCount ->} [one] Also delete browsing history from this container ({ $pageCount } page) [other] Also delete browsing history from this container ({ $pageCount } pages)",
+   "original": "Auch Browser-Chronik aus dieser Tab-Umgebung ({ $pageCount } Seiten) löschen",
+   "text": "Auch Browser-Chronik aus dieser Tab-Umgebung ({ $pageCount } Seiten) löschen",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "browser/browser/tabbrowser.ftl",
+   "string_id": "tabbrowser-manager-current-window-tab-group-expanded",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/tabbrowser.ftl",
+    "key": [
+     "tabbrowser-manager-current-window-tab-group-expanded"
+    ]
+   },
+   "fids": [
+    "81c3a46ff8cb"
+   ],
+   "findings": [
+    "The tooltip uses a plain hyphen instead of the locale's en dash separator."
+   ],
+   "source": "aria-description: { $tabGroupName } — Tab Group\nlabel: { $tabGroupName }\ntooltiptext: { $tabGroupName } — Current window",
+   "original": "{ $tabGroupName } – Tab-Gruppe",
+   "text": "{ $tabGroupName } – Tab-Gruppe",
+   "full_original": ".aria-description = { $tabGroupName } – Tab-Gruppe\n.label = { $tabGroupName }\n.tooltiptext = { $tabGroupName } - aktuelles Fenster",
+   "full_text": ".aria-description = { $tabGroupName } – Tab-Gruppe\n.label = { $tabGroupName }\n.tooltiptext = { $tabGroupName } – aktuelles Fenster",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-animation-name"
+    ]
+   },
+   "fids": [
+    "6f9aecf3243e"
+   ],
+   "findings": [
+    "A hyphen is used as a spaced dash instead of the locale's en dash."
+   ],
+   "source": "{ $name } — CSS Animation",
+   "original": "{ $name } - CSS-Animation",
+   "text": "{ $name } – CSS-Animation",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-transition-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-transition-name"
+    ]
+   },
+   "fids": [
+    "1b280892d48d"
+   ],
+   "findings": [
+    "A hyphen is used as a spaced dash instead of the locale's en dash."
+   ],
+   "source": "{ $name } — CSS Transition",
+   "original": "{ $name } - CSS-Transition",
+   "text": "{ $name } – CSS-Transition",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "BC",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-no-animation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-no-animation"
+    ]
+   },
+   "fids": [
+    "597ed778d66f",
+    "1ae3b45a4667"
+   ],
+   "findings": [
+    "\"No animations were found\" is rendered as \"no information found\".",
+    "The adverb \"aktuell\" is wrongly inflected as \"aktuelle\"."
+   ],
+   "source": "No animations were found for the current element.\nPick another element from the page.",
+   "original": "Keine Informationen für das aktuelle gewählte Element gefunden.\nWählen Sie ein anderes Element der Seite.",
+   "text": "Keine Animationen für das aktuell gewählte Element gefunden.\nWählen Sie ein anderes Element der Seite.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-script-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-script-animation-name"
+    ]
+   },
+   "fids": [
+    "a60b3b1149c7"
+   ],
+   "findings": [
+    "A hyphen is used as a spaced dash instead of the locale's en dash."
+   ],
+   "source": "{ $name } — Script Animation",
+   "original": "{ $name } - Skript-Animation",
+   "text": "{ $name } – Skript-Animation",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-census-display-type",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-census-display-type"
+    ]
+   },
+   "fids": [
+    "fdec559a6d9e"
+   ],
+   "findings": [
+    "\"Group items by their type\" is rendered as \"sort\" rather than \"group\"."
+   ],
+   "source": "title: Group items by their type",
+   "original": "Einträge nach Typ sortieren",
+   "text": "Einträge nach Typ gruppieren",
+   "full_original": ".title = Einträge nach Typ sortieren",
+   "full_text": ".title = Einträge nach Typ gruppieren",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-snapshot-state-saving-census",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-snapshot-state-saving-census"
+    ]
+   },
+   "fids": [
+    "eab89e4e377e"
+   ],
+   "findings": [
+    "\"Saving report…\" is rendered as \"Save snapshot…\": the wrong object, in imperative form."
+   ],
+   "source": "Saving report…",
+   "original": "Abbild speichern…",
+   "text": "Bericht wird gespeichert…",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-snapshot-state-saving-census-full",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-snapshot-state-saving-census-full"
+    ]
+   },
+   "fids": [
+    "78690a847526"
+   ],
+   "findings": [
+    "\"Generating aggregate report…\" is rendered as \"Snapshot is being saved…\"."
+   ],
+   "source": "Generating aggregate report…",
+   "original": "Abbild wird gespeichert…",
+   "text": "Zusammenfassender Bericht wird erstellt…",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-tree-item-view-individuals-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-tree-item-view-individuals-button"
+    ]
+   },
+   "fids": [
+    "71ec169ac5da"
+   ],
+   "findings": [
+    "The adjective after the definite plural article \"die\" has the wrong ending: it should be \"enthaltenden\", not \"enthaltende\"."
+   ],
+   "source": "title: View individual nodes in this group and their retaining paths",
+   "original": "Individuelle Knoten in dieser Gruppe und die sie enthaltende Pfade anzeigen",
+   "text": "Individuelle Knoten in dieser Gruppe und die sie enthaltenden Pfade anzeigen",
+   "full_original": ".title = Individuelle Knoten in dieser Gruppe und die sie enthaltende Pfade anzeigen",
+   "full_text": ".title = Individuelle Knoten in dieser Gruppe und die sie enthaltenden Pfade anzeigen",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/netmonitor.ftl",
+   "string_id": "network-request-list-copy-as-curl",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.ftl",
+    "key": [
+     "network-request-list-copy-as-curl"
+    ]
+   },
+   "fids": [
+    "455e6d37b27f"
+   ],
+   "findings": [
+    "\"Copy as cURL\" is rendered as copying a cURL address, but the item copies the request as a cURL command."
+   ],
+   "source": "accesskey: C\nlabel: Copy as cURL",
+   "original": "c",
+   "text": "c",
+   "full_original": ".accesskey = c\n.label = Als cURL-Adresse kopieren",
+   "full_text": ".accesskey = c\n.label = Als cURL-Befehl kopieren",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/netmonitor.ftl",
+   "string_id": "network-request-list-copy-as-curl-posix",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.ftl",
+    "key": [
+     "network-request-list-copy-as-curl-posix"
+    ]
+   },
+   "fids": [
+    "6eb13962bb2d"
+   ],
+   "findings": [
+    "\"Copy as cURL (POSIX)\" is rendered as copying a cURL address instead of a cURL command."
+   ],
+   "source": "accesskey: X\nlabel: Copy as cURL (POSIX)",
+   "original": "P",
+   "text": "P",
+   "full_original": ".accesskey = P\n.label = Als cURL-Adresse kopieren (POSIX)",
+   "full_text": ".accesskey = P\n.label = Als cURL-Befehl kopieren (POSIX)",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/netmonitor.ftl",
+   "string_id": "network-request-list-copy-as-curl-windows",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.ftl",
+    "key": [
+     "network-request-list-copy-as-curl-windows"
+    ]
+   },
+   "fids": [
+    "a902db342a8a"
+   ],
+   "findings": [
+    "\"Copy as cURL (Windows)\" is rendered as copying a cURL address instead of a cURL command."
+   ],
+   "source": "accesskey: C\nlabel: Copy as cURL (Windows)",
+   "original": "c",
+   "text": "c",
+   "full_original": ".accesskey = c\n.label = Als cURL-Adresse kopieren (Windows)",
+   "full_text": ".accesskey = c\n.label = Als cURL-Befehl kopieren (Windows)",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/netmonitor.ftl",
+   "string_id": "network-request-list-open-in-debugger",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.ftl",
+    "key": [
+     "network-request-list-open-in-debugger"
+    ]
+   },
+   "fids": [
+    "fd221110efc4"
+   ],
+   "findings": [
+    "The article is missing: \"In Debugger öffnen\" should be \"Im Debugger öffnen\"."
+   ],
+   "source": "accesskey: D\nlabel: Open in Debugger",
+   "original": "D",
+   "text": "D",
+   "full_original": ".accesskey = D\n.label = In Debugger öffnen",
+   "full_text": ".accesskey = D\n.label = Im Debugger öffnen",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/netmonitor.ftl",
+   "string_id": "network-request-list-start-performance-analysis",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.ftl",
+    "key": [
+     "network-request-list-start-performance-analysis"
+    ]
+   },
+   "fids": [
+    "30a5cf96cf2b"
+   ],
+   "findings": [
+    "\"Performance Analysis\" is translated as \"Netzwerkanalyse\" (network analysis) instead of performance analysis."
+   ],
+   "source": "accesskey: A\nlabel: Start Performance Analysis…",
+   "original": "N",
+   "text": "N",
+   "full_original": ".accesskey = N\n.label = Netzwerkanalyse starten",
+   "full_text": ".accesskey = N\n.label = Leistungsanalyse starten",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "SpeculationRulesPrefetchDocumentBytesExceeded",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "SpeculationRulesPrefetchDocumentBytesExceeded"
+    ]
+   },
+   "fids": [
+    "940bf7119718"
+   ],
+   "findings": [
+    "Translation was copied from BodyTooLarge and says the response exceeds the maximum size instead of the page's prefetches exceeding the maximum total size."
+   ],
+   "source": "The speculation rules prefetch of “%1$S” was canceled because this page’s prefetches exceed the maximum total size (%2$S).",
+   "original": "Der durch Spekulationsregeln ausgelöste Vorabruf von “%1$S” wurde abgebrochen, da die Antwort die maximal zulässige Größe überschreitet (%2$S).",
+   "text": "Der durch Spekulationsregeln ausgelöste Vorabruf von “%1$S” wurde abgebrochen, da die Vorabrufe dieser Seite die maximal zulässige Gesamtgröße überschreiten (%2$S).",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-connection-failure",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-connection-failure"
+    ]
+   },
+   "fids": [
+    "c5e049e30b7b"
+   ],
+   "findings": [
+    "Missing comma before the infinitive group that depends on the noun 'Versuch'."
+   ],
+   "source": "The connection was refused when attempting to contact { $url }.",
+   "original": "Beim Versuch { $url } zu kontaktieren, wurde die Verbindung abgelehnt.",
+   "text": "Beim Versuch, { $url } zu kontaktieren, wurde die Verbindung abgelehnt.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "toolkit/toolkit/about/aboutProcesses.ftl",
+   "string_id": "about-processes-tab-estimate-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutProcesses.ftl",
+    "key": [
+     "about-processes-tab-estimate-tooltip"
+    ]
+   },
+   "fids": [
+    "5f45d4d85489"
+   ],
+   "findings": [
+    "\"annähernd\" is used as a predicate adjective, which is ungrammatical."
+   ],
+   "source": "Estimated. Tabs that run together can only be measured as a group, so this figure is approximate.",
+   "original": "Schätzwert. Gemeinsam ausgeführte Tabs können nur als Gruppe gemessen werden, daher ist dieser Wert nur annähernd.",
+   "text": "Schätzwert. Gemeinsam ausgeführte Tabs können nur als Gruppe gemessen werden, daher ist dieser Wert nur ein Näherungswert.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "toolkit/toolkit/global/alert.ftl",
+   "string_id": "notification-disable-when-closed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/alert.ftl",
+    "key": [
+     "notification-disable-when-closed"
+    ]
+   },
+   "fids": [
+    "d510637f4d24"
+   ],
+   "findings": [
+    "\"geschlossen wird\" means \"is being closed\" (the moment of closing) rather than the state \"is closed\"."
+   ],
+   "source": "Don’t notify me when { -brand-short-name } is closed",
+   "original": "Nicht benachrichtigen, wenn { -brand-short-name } geschlossen wird",
+   "text": "Nicht benachrichtigen, wenn { -brand-short-name } geschlossen ist",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-csp-blocked",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-csp-blocked"
+    ]
+   },
+   "fids": [
+    "c8b0e1e359c7"
+   ],
+   "findings": [
+    "The compound is missing its linking s: \"Inhaltsicherheitsrichtlinie\" should be \"Inhaltssicherheitsrichtlinie\"."
+   ],
+   "source": "This page has a content security policy that prevents it from being loaded in this way.",
+   "original": "Diese Seite hat eine Inhaltsicherheitsrichtlinie (Content Security Policy), die verhindert, dass sie auf diese Art geladen wird.",
+   "text": "Diese Seite hat eine Inhaltssicherheitsrichtlinie (Content Security Policy), die verhindert, dass sie auf diese Art geladen wird.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "psmerr-mitm-detected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "psmerr-mitm-detected"
+    ]
+   },
+   "fids": [
+    "776f87a26a1b"
+   ],
+   "findings": [
+    "\"Proxies\" is the wrong genitive singular of \"Proxy\": after \"des\" it should be \"Proxys\"."
+   ],
+   "source": "Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.",
+   "original": "Ihre Verbindung wird durch einen TLS-Proxy kontrolliert. Deinstallieren Sie diesen falls möglich oder richten Sie Ihr Gerät so ein, dass es dem Stammzertifikat des TLS-Proxies vertraut.",
+   "text": "Ihre Verbindung wird durch einen TLS-Proxy kontrolliert. Deinstallieren Sie diesen falls möglich oder richten Sie Ihr Gerät so ein, dass es dem Stammzertifikat des TLS-Proxys vertraut.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
   }
  ]
 }

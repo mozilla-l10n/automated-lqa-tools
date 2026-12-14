@@ -12199,6 +12199,1044 @@
    "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=193951",
    "outcome": "moved",
    "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "browser/browser/aboutNetError.ftl",
+   "string_id": "browser-neterror-short-desc-net-interrupt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutNetError.ftl",
+    "key": [
+     "browser-neterror-short-desc-net-interrupt"
+    ]
+   },
+   "fids": [
+    "0d49fac4e516"
+   ],
+   "findings": [
+    "The clause 'wylst it laden fan de side' has no verb, so the sentence is ungrammatical."
+   ],
+   "source": "The connection to { $hostAndPort } was interrupted while the page was loading.",
+   "original": "De ferbining mei { $hostAndPort } is ûnferwachts beëinige wylst it laden fan de side.",
+   "text": "De ferbining mei { $hostAndPort } is ûnferwachts beëinige wylst de side laden waard.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "browser/browser/aboutNetError.ftl",
+   "string_id": "browser-neterror-short-desc-net-reset",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutNetError.ftl",
+    "key": [
+     "browser-neterror-short-desc-net-reset"
+    ]
+   },
+   "fids": [
+    "6f605a088b9a"
+   ],
+   "findings": [
+    "Translation says the document contains no data instead of saying the connection was reset during loading."
+   ],
+   "source": "The connection to the server was reset while the page was loading.",
+   "original": "It dokument hat gjin gegevens.",
+   "text": "De ferbining mei de server is opnij ynsteld wylst de side laden waard.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "browser/browser/aboutNetError.ftl",
+   "string_id": "browser-neterror-short-desc-unknown-protocol-found",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutNetError.ftl",
+    "key": [
+     "browser-neterror-short-desc-unknown-protocol-found"
+    ]
+   },
+   "fids": [
+    "f7e02fc5b416"
+   ],
+   "findings": [
+    "Wrong word order: the verb should come last in this subordinate clause."
+   ],
+   "source": "{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.",
+   "original": "{ -brand-short-name } wit net hoe’t dit adres iepene wurde moat, omdat ien fan de folgjende protokollen ({ $protocols }) net assosjearre is mei in programma of is net tastien yn dizze kontekst.",
+   "text": "{ -brand-short-name } wit net hoe’t dit adres iepene wurde moat, omdat ien fan de folgjende protokollen ({ $protocols }) net assosjearre is mei in programma of net tastien is yn dizze kontekst.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "ai-smart-form-fill-other-tabs-heading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "ai-smart-form-fill-other-tabs-heading"
+    ]
+   },
+   "fids": [
+    "b3ca06c276f1"
+   ],
+   "findings": [
+    "The word for 'tabs' is misspelled as 'ljeplêden': the 'b' is missing."
+   ],
+   "source": "Other tabs",
+   "original": "Oare ljeplêden",
+   "text": "Oare ljepblêden",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-onboarding-memories-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-onboarding-memories-description"
+    ]
+   },
+   "fids": [
+    "31fd7c656f16"
+   ],
+   "findings": [
+    "The second sentence says the memories make answers more useful, not that they personalize the user's experience."
+   ],
+   "source": "{ -smart-window-brand-name } can learn from chats, browsing, or both to create memories. It uses them to personalize your experience over time.",
+   "original": "{ -smart-window-brand-name } kin leare fan jo chats, navigaasje, of beide, om oantinkens te meitsjen. Se meitsje antwurden yn de rin fan de tiid nuttiger.",
+   "text": "{ -smart-window-brand-name } kin leare fan jo chats, navigaasje, of beide, om oantinkens te meitsjen. It brûkt se om jo ûnderfining yn de rin fan de tiid oan te passen.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "urlbar-result-sports-status-final",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "urlbar-result-sports-status-final"
+    ]
+   },
+   "fids": [
+    "110b8723c077"
+   ],
+   "findings": [
+    "Game status \"Final\" (game has ended) is rendered as \"Finale\", which means the final match of a tournament."
+   ],
+   "source": "Final",
+   "original": "Finale",
+   "text": "Ofrûn",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "browser/browser/sidebar.ftl",
+   "string_id": "sidebar-bookmarks-context-menu-delete-bookmark2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sidebar.ftl",
+    "key": [
+     "sidebar-bookmarks-context-menu-delete-bookmark2"
+    ]
+   },
+   "fids": [
+    "fbf31da85dc8"
+   ],
+   "findings": [
+    "Singular 'Delete Bookmark' is translated as plural 'Blêdwizers'."
+   ],
+   "source": "accesskey: D\nlabel: Delete Bookmark",
+   "original": "f",
+   "text": "f",
+   "full_original": ".accesskey = f\n.label = Blêdwizers fuortsmite",
+   "full_text": ".accesskey = f\n.label = Blêdwizer fuortsmite",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "browser/browser/sidebar.ftl",
+   "string_id": "sidebar-syncedtabs-context-copy-tab-group-links",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sidebar.ftl",
+    "key": [
+     "sidebar-syncedtabs-context-copy-tab-group-links"
+    ]
+   },
+   "fids": [
+    "e3a0429663f3"
+   ],
+   "findings": [
+    "\"in group\" is rendered as \"nei groep\" (\"to group\"), so the item reads as copying links to the group instead of copying the links that are in the group."
+   ],
+   "source": "label: {$linkCount ->} [1] Copy link in group [other] Copy { $linkCount } links in group",
+   "original": "{ $linkCount } keppelingen nei groep kopiearje",
+   "text": "{ $linkCount } keppelingen yn groep kopiearje",
+   "full_original": ".label = { $linkCount } keppelingen nei groep kopiearje",
+   "full_text": ".label = { $linkCount } keppelingen yn groep kopiearje",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "CE",
+   "file": "browser/browser/tabbrowser.ftl",
+   "string_id": "tabbrowser-manager-current-window-tab-group-collapsed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/tabbrowser.ftl",
+    "key": [
+     "tabbrowser-manager-current-window-tab-group-collapsed"
+    ]
+   },
+   "fids": [
+    "e6b7efe26aec",
+    "fb0130f0f19e"
+   ],
+   "findings": [
+    "The adjective is inflected before the article-less neuter noun 'finster'.",
+    "An em dash is used where the locale's house dash is the en dash."
+   ],
+   "source": "aria-description: { $tabGroupName } — Collapsed Tab Group\nlabel: { $tabGroupName }\ntooltiptext: { $tabGroupName } — Current window",
+   "original": "{ $tabGroupName } — Ynklapte ljepblêdgroep",
+   "text": "{ $tabGroupName } – Ynklapte ljepblêdgroep",
+   "full_original": ".aria-description = { $tabGroupName } — Ynklapte ljepblêdgroep\n.label = { $tabGroupName }\n.tooltiptext = { $tabGroupName } — Aktuele finster",
+   "full_text": ".aria-description = { $tabGroupName } – Ynklapte ljepblêdgroep\n.label = { $tabGroupName }\n.tooltiptext = { $tabGroupName } – Aktueel finster",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-animation-name"
+    ]
+   },
+   "fids": [
+    "07b503f78173"
+   ],
+   "findings": [
+    "A hyphen is used where the locale's en dash belongs."
+   ],
+   "source": "{ $name } — CSS Animation",
+   "original": "{ $name } - CSS-animaasje",
+   "text": "{ $name } – CSS-animaasje",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-transition-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-transition-name"
+    ]
+   },
+   "fids": [
+    "3a92afbd00e0"
+   ],
+   "findings": [
+    "A hyphen is used where the locale's en dash belongs."
+   ],
+   "source": "{ $name } — CSS Transition",
+   "original": "{ $name } - CSS-oergong",
+   "text": "{ $name } – CSS-oergong",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-script-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-script-animation-name"
+    ]
+   },
+   "fids": [
+    "acef52f6a3a0"
+   ],
+   "findings": [
+    "A hyphen is used where the locale's en dash belongs."
+   ],
+   "source": "{ $name } — Script Animation",
+   "original": "{ $name } - Scriptanimaasje",
+   "text": "{ $name } – Scriptanimaasje",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-tooltip-duration",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-tooltip-duration"
+    ]
+   },
+   "fids": [
+    "634b7ccc570e"
+   ],
+   "findings": [
+    "'Djoer' (expensive) is used instead of 'Doer' (duration)."
+   ],
+   "source": "Duration: { $duration }",
+   "original": "Djoer: { $duration }",
+   "text": "Doer: { $duration }",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/debugger.ftl",
+   "string_id": "debugger-editor-jump-to-generated-location",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.ftl",
+    "key": [
+     "debugger-editor-jump-to-generated-location"
+    ]
+   },
+   "fids": [
+    "825043de4c47"
+   ],
+   "findings": [
+    "The adjective 'generearre' is wrongly joined to the noun with a hyphen."
+   ],
+   "source": "accesskey: m\nlabel: Jump to generated location",
+   "original": "s",
+   "text": "s",
+   "full_original": ".accesskey = s\n.label = Ljep nei generearre-lokaasje",
+   "full_text": ".accesskey = s\n.label = Ljep nei generearre lokaasje",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/debugger.ftl",
+   "string_id": "debugger-editor-jump-to-original-location",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.ftl",
+    "key": [
+     "debugger-editor-jump-to-original-location"
+    ]
+   },
+   "fids": [
+    "bc154c726a90"
+   ],
+   "findings": [
+    "The adjective is uninflected and hyphenated to the noun."
+   ],
+   "source": "accesskey: m\nlabel: Jump to original location",
+   "original": "s",
+   "text": "s",
+   "full_original": ".accesskey = s\n.label = Ljep nei orizjineel-lokaasje",
+   "full_text": ".accesskey = s\n.label = Ljep nei orizjinele lokaasje",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "D",
+   "file": "devtools/client/inspector.ftl",
+   "string_id": "markup-context-menu-break-on-node-removal",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.ftl",
+    "key": [
+     "markup-context-menu-break-on-node-removal"
+    ]
+   },
+   "fids": [
+    "b69d4f3400c8"
+   ],
+   "findings": [
+    "'Node' is used here, but the same menu translates it as 'noade' everywhere else."
+   ],
+   "source": "label: Node Removal",
+   "original": "Nodefuortsmiten",
+   "text": "Noadefuortsmiten",
+   "full_original": ".label = Nodefuortsmiten",
+   "full_text": ".label = Noadefuortsmiten",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-dominator-tree-state-fetching-full",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-dominator-tree-state-fetching-full"
+    ]
+   },
+   "fids": [
+    "a7b62a1d3ec5"
+   ],
+   "findings": [
+    "Noun and verb wrongly joined into 'dominatorberekkenje'."
+   ],
+   "source": "Computing dominator’s retained sizes…",
+   "original": "Behâlden gruttes fan dominatorberekkenje…",
+   "text": "Behâlden gruttes fan dominator berekkenje…",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-heap-field-shallow-size",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-heap-field-shallow-size"
+    ]
+   },
+   "fids": [
+    "013a868ca898"
+   ],
+   "findings": [
+    "Typo: 'sela' should be 'sels' (itself)."
+   ],
+   "source": "(value): Shallow Size (Bytes)\ntitle: The size of the object itself",
+   "original": "Oerflakkige grutte (Bytes)",
+   "text": "Oerflakkige grutte (Bytes)",
+   "full_original": "Oerflakkige grutte (Bytes)\n.title = De grutte fan it objekt sela",
+   "full_text": "Oerflakkige grutte (Bytes)\n.title = De grutte fan it objekt sels",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/netmonitor.ftl",
+   "string_id": "network-request-list-start-performance-analysis",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.ftl",
+    "key": [
+     "network-request-list-start-performance-analysis"
+    ]
+   },
+   "fids": [
+    "e95560703552"
+   ],
+   "findings": [
+    "The compound 'Prestaasjanalyse' is missing the final -e of 'prestaasje'."
+   ],
+   "source": "accesskey: A\nlabel: Start Performance Analysis…",
+   "original": "P",
+   "text": "P",
+   "full_original": ".accesskey = P\n.label = Prestaasjanalyse starte…",
+   "full_text": ".accesskey = P\n.label = Prestaasjeanalyse starte…",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "SpeculationRulesPrefetchDocumentBytesExceeded",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "SpeculationRulesPrefetchDocumentBytesExceeded"
+    ]
+   },
+   "fids": [
+    "60a40fdb8751"
+   ],
+   "findings": [
+    "Plural subject 'ophelaksjes' takes singular verb 'giet'."
+   ],
+   "source": "The speculation rules prefetch of “%1$S” was canceled because this page’s prefetches exceed the maximum total size (%2$S).",
+   "original": "It yn it foar opheljen fan ‘%1$S’ troch spekulaasjeregels is annulearre, omdat de yn it foar ophelaksjes fan dizze side oer de maksimale totale grutte (%2$S) giet.",
+   "text": "It yn it foar opheljen fan ‘%1$S’ troch spekulaasjeregels is annulearre, omdat de yn it foar ophelaksjes fan dizze side oer de maksimale totale grutte (%2$S) gean.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "SynologyFileStationCompatHackWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "SynologyFileStationCompatHackWarning"
+    ]
+   },
+   "fids": [
+    "ce4e05edec7f"
+   ],
+   "findings": [
+    "The do-not-translate identifier application/x-moz-file was changed to start with a capital letter."
+   ],
+   "source": "Added application/x-moz-file to DataTransfer.types for compatibility with Synology File Station’s browser detection",
+   "original": "Application/x-moz-file tafoege oan DataTransfer.types foar kompatibiliteit mei de browserdeteksje fan Synology File Station",
+   "text": "application/x-moz-file tafoege oan DataTransfer.types foar kompatibiliteit mei de browserdeteksje fan Synology File Station",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "dom/dom/accessible.ftl",
+   "string_id": "a11y-role-highlight",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/accessible.ftl",
+    "key": [
+     "a11y-role-highlight"
+    ]
+   },
+   "fids": [
+    "5272e2690d7c"
+   ],
+   "findings": [
+    "The role description for the mark element is rendered as a verb ('markearje') instead of a noun."
+   ],
+   "source": "highlight",
+   "original": "markearje",
+   "text": "markearring",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-connection-failure",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-connection-failure"
+    ]
+   },
+   "fids": [
+    "69091a3e7f2b"
+   ],
+   "findings": [
+    "Verb 'wurde' (plural/infinitive) does not agree with singular subject 'De ferbining'; past tense needed."
+   ],
+   "source": "The connection was refused when attempting to contact { $url }.",
+   "original": "De ferbining mei { $url } wurde wegere.",
+   "text": "De ferbining mei { $url } waard wegere.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "D",
+   "file": "dom/dom/form-validation.ftl",
+   "string_id": "dom-form-validation-step-mismatch",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/form-validation.ftl",
+    "key": [
+     "dom-form-validation-step-mismatch"
+    ]
+   },
+   "fids": [
+    "5f99043f218e"
+   ],
+   "findings": [
+    "\"valid\" is rendered as \"falide\", while the sibling validation messages use \"jildige\"."
+   ],
+   "source": "Please select a valid value. The two nearest valid values are { $lowValue } and { $highValue }.",
+   "original": "Selektearje in falide wearde. De twa tichtstbykommende falide weardes binne { $lowValue } en { $highValue }.",
+   "text": "Selektearje in jildige wearde. De twa tichtstbykommende jildige weardes binne { $lowValue } en { $highValue }.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "dom/dom/form-validation.ftl",
+   "string_id": "dom-form-validation-text-too-long",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/form-validation.ftl",
+    "key": [
+     "dom-form-validation-text-too-long"
+    ]
+   },
+   "fids": [
+    "a5f6daccf551"
+   ],
+   "findings": [
+    "The singular variant leaves out \"or less\", which the plural variant has."
+   ],
+   "source": "{$maxLength ->} [one] Please shorten this text to { $maxLengthText } character or less (current length: { $textLength }). [other] Please shorten this text to { $maxLengthText } characters or less (current length: { $textLength }).",
+   "original": "Koartsje dizze tekst yn oant { $maxLengthText } tekens of minder (aktuele lingte: { $textLength }).",
+   "text": "Koartsje dizze tekst yn oant { $maxLengthText } tekens of minder (aktuele lingte: { $textLength }).",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "toolkit/toolkit/about/aboutNetworking.ftl",
+   "string_id": "about-networking-ssl-tokens-tokens-size",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutNetworking.ftl",
+    "key": [
+     "about-networking-ssl-tokens-tokens-size"
+    ]
+   },
+   "fids": [
+    "c4b6ebd82244"
+   ],
+   "findings": [
+    "'Encoded' is translated as 'Fersifere', which means 'encrypted'."
+   ],
+   "source": "(value): { $compressedLength } B ({ $saved }% saved)\ntitle: Tokens: { $tokenLength } B. Encoded: { $decompressedLength } → { $compressedLength } B.",
+   "original": "{ $compressedLength } B ({ $saved }% besparre)",
+   "text": "{ $compressedLength } B ({ $saved }% besparre)",
+   "full_original": "{ $compressedLength } B ({ $saved }% besparre)\n.title = Tokens: { $tokenLength } B. Fersifere: { $decompressedLength } → { $compressedLength } B.",
+   "full_text": "{ $compressedLength } B ({ $saved }% besparre)\n.title = Tokens: { $tokenLength } B. Kodearre: { $decompressedLength } → { $compressedLength } B.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "toolkit/toolkit/about/aboutProcesses.ftl",
+   "string_id": "about-processes-column-cpu-total-tab2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutProcesses.ftl",
+    "key": [
+     "about-processes-column-cpu-total-tab2"
+    ]
+   },
+   "fids": [
+    "351e935c555b"
+   ],
+   "findings": [
+    "'estimated' rendered with the stem 'skat' instead of the participle adjective 'skatte'."
+   ],
+   "source": "(value): CPU\ntitle: % of total CPU capacity across all cores. Tabs that run together show an estimated share.",
+   "original": "CPU",
+   "text": "CPU",
+   "full_original": "CPU\n.title = % fan totale CPU-kapasiteit oer alle kearnen. Gearfoege ljepblêden toane in skat oandiel.",
+   "full_text": "CPU\n.title = % fan totale CPU-kapasiteit oer alle kearnen. Gearfoege ljepblêden toane in skatte oandiel.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "toolkit/toolkit/about/aboutProcesses.ftl",
+   "string_id": "about-processes-column-memory-resident-tab2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutProcesses.ftl",
+    "key": [
+     "about-processes-column-memory-resident-tab2"
+    ]
+   },
+   "fids": [
+    "14eae11660c1"
+   ],
+   "findings": [
+    "'estimated' rendered with the stem 'skat' instead of the participle adjective 'skatte'."
+   ],
+   "source": "(value): RAM\ntitle: Tabs that run together show an estimated share of their memory.",
+   "original": "RAM",
+   "text": "RAM",
+   "full_original": "RAM\n.title = Gearfoege ljepblêden toane in skat oandiel fan harren ûnthâld.",
+   "full_text": "RAM\n.title = Gearfoege ljepblêden toane in skatte oandiel fan harren ûnthâld.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "toolkit/toolkit/about/certviewer.ftl",
+   "string_id": "certificate-viewer-directory-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/certviewer.ftl",
+    "key": [
+     "certificate-viewer-directory-name"
+    ]
+   },
+   "fids": [
+    "632f7bee632a"
+   ],
+   "findings": [
+    "'Directory Name' (an X.500 directory name) is rendered as 'Mapnamme', i.e. a file-system folder name."
+   ],
+   "source": "Directory Name",
+   "original": "Mapnamme",
+   "text": "Directorynamme",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "toolkit/toolkit/global/alert.ftl",
+   "string_id": "notification-disable-when-closed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/alert.ftl",
+    "key": [
+     "notification-disable-when-closed"
+    ]
+   },
+   "fids": [
+    "1932cecb81e5"
+   ],
+   "findings": [
+    "'when Firefox is closed' is rendered as 'as … sletten wurdt' ('when … is being closed'), which describes the moment of closing instead of the period while it is closed."
+   ],
+   "source": "Don’t notify me when { -brand-short-name } is closed",
+   "original": "My net ynformearje as { -brand-short-name } sletten wurdt",
+   "text": "My net ynformearje as { -brand-short-name } sletten is",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "toolkit/toolkit/global/keys.ftl",
+   "string_id": "keyboard-key-end",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/keys.ftl",
+    "key": [
+     "keyboard-key-end"
+    ]
+   },
+   "fids": [
+    "dacc667b94cf"
+   ],
+   "findings": [
+    "The End key label uses the Dutch word 'Eind' instead of the Frisian 'Ein'."
+   ],
+   "source": "End",
+   "original": "Eind",
+   "text": "Ein",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "toolkit/toolkit/global/keys.ftl",
+   "string_id": "keyboard-key-right",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/keys.ftl",
+    "key": [
+     "keyboard-key-right"
+    ]
+   },
+   "fids": [
+    "63dc4a62e341"
+   ],
+   "findings": [
+    "The Right Arrow label wrongly capitalises 'Rjochts' in the middle of the phrase."
+   ],
+   "source": "Right Arrow",
+   "original": "Pylkje Rjochts",
+   "text": "Pylkje rjochts",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-basic-http-auth-disabled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-basic-http-auth-disabled"
+    ]
+   },
+   "fids": [
+    "6b876e853561"
+   ],
+   "findings": [
+    "Compound missing linking 's': 'ferbiningynstellingen'."
+   ],
+   "source": "Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.",
+   "original": "Immen dy’t him foardocht as de website kin besykje jo ynformaasje te stellen. Jo ferbiningynstellingen kinne ek ferkeard ynsteld wêze.",
+   "text": "Immen dy’t him foardocht as de website kin besykje jo ynformaasje te stellen. Jo ferbiningsynstellingen kinne ek ferkeard ynsteld wêze.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-connection-failure",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-connection-failure"
+    ]
+   },
+   "fids": [
+    "58df90884b06"
+   ],
+   "findings": [
+    "Plural verb 'wurde' used with singular subject; should be past singular."
+   ],
+   "source": "The connection was refused when attempting to contact { $hostAndPort }.",
+   "original": "De ferbining mei { $hostAndPort } wurde wegere.",
+   "text": "De ferbining mei { $hostAndPort } waard wegere.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-corrupted-content",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-corrupted-content"
+    ]
+   },
+   "fids": [
+    "97611c2227a8"
+   ],
+   "findings": [
+    "'violation' rendered as 'skansearring' (damage), inconsistent with 'skeining' used for the same phrase elsewhere."
+   ],
+   "source": "The site at { $url } has experienced a network protocol violation that cannot be repaired.",
+   "original": "De side { $url } hat in skansearring fan it netwurkprotokol ûnderfûn dy’t net reparearre wurde kin.",
+   "text": "De side { $url } hat in skeining fan it netwurkprotokol ûnderfûn dy’t net reparearre wurde kin.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-deceptive-blocked",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-deceptive-blocked"
+    ]
+   },
+   "fids": [
+    "b37af94b0175"
+   ],
+   "findings": [
+    "Double space between 'in' and 'misliedende'."
+   ],
+   "source": "This web page at { $hostname } has been reported as a deceptive site and has been blocked based on your security preferences.",
+   "original": "De website op { $hostname } is rapportearre as in  misliedende website en is blokkearre op basis fan jo befeiligingsfoarkarren.",
+   "text": "De website op { $hostname } is rapportearre as in misliedende website en is blokkearre op basis fan jo befeiligingsfoarkarren.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-is-printing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-is-printing"
+    ]
+   },
+   "fids": [
+    "dab17bb32ff3"
+   ],
+   "findings": [
+    "Infinitive used instead of past participle in passive construction."
+   ],
+   "source": "The document cannot change while Printing or in Print Preview.",
+   "original": "It dokumint kin net wizigje wurde wylst it ôfdrukken of besjen as ôfdrukfoarbyld.",
+   "text": "It dokumint kin net wizige wurde wylst it ôfdrukken of besjen as ôfdrukfoarbyld.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-malware-blocked",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-malware-blocked"
+    ]
+   },
+   "fids": [
+    "3415b2fdf24c"
+   ],
+   "findings": [
+    "'attack site' rendered as 'fertochte side' (suspicious site)."
+   ],
+   "source": "The site at { $hostname } has been reported as an attack site and has been blocked based on your security preferences.",
+   "original": "De website op { $hostname } is rapportearre as in fertochte side en is blokkearre op basis fan jo befeiligingsfoarkarren.",
+   "text": "De website op { $hostname } is rapportearre as in oanfalswebsite en is blokkearre op basis fan jo befeiligingsfoarkarren.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-xfo-blocked",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-xfo-blocked"
+    ]
+   },
+   "fids": [
+    "dba614b6fdf1"
+   ],
+   "findings": [
+    "'in this context' rendered as 'from this context', and the verb is a participle instead of a finite form."
+   ],
+   "source": "This page has an X-Frame-Options policy that prevents it from being loaded in this context.",
+   "original": "Dizze side hat in belied foar X-Frame-Options dat laden fan dizze kontekst opkeard.",
+   "text": "Dizze side hat in belied foar X-Frame-Options dat laden yn dizze kontekst foarkomt.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
   }
  ]
 }
