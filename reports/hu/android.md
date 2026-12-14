@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 2,674 |
+| **Strings reviewed this run** | 9 of 2,683 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,12 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_passwords_importer_dialog_description` — `mozilla-mobile/android-components/components/feature/password-importer/src/main/res/values/strings.xml` — "It should only take a few seconds" translated without the hedging "should only" and misses the sense of duration limit.
-    - Current: `Csak néhány másodpercig tart.`
-    - Suggest: `Ez várhatóan csak néhány másodpercig tart.`
-    - Source expresses expectation ("should only take"), the target states it as fact.
+_Nothing retired._
 
 ---
 
@@ -47,9 +44,9 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 43 |
-| Strings | 2,674 |
-| Missing strings | 0 |
+| Files | 44 |
+| Strings | 2,683 |
+| Missing strings | 3 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -65,7 +62,11 @@ _Nothing to re-read._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**3 strings** are not translated yet, concentrated in:
+
+- `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — 3
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 

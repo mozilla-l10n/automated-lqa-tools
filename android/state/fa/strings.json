@@ -189,6 +189,14 @@
   "mozac_menu_item_new_indicator_label": "2ce3fd63 2270dfc6 12033a76",
   "mozac_menu_item_new_indicator_label_2": "2ce3fd63 f4c9e098 0cfc9ac0"
  },
+ "mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml": {
+  "accessibility_text_size_sample_text_1": "89fb1488 401c8b3d b04077ad",
+  "preference_accessibility_auto_size": "51598bb0 d3b3e03c ed8de7fb",
+  "preference_accessibility_auto_size_summary": "ba831131 fc805d8a b83f35dd",
+  "preference_accessibility_font_size_title": "37de9d64 07365174 43cc6e14",
+  "preference_accessibility_force_enable_zoom": "d4d3d08d 810a8c30 18767250",
+  "preference_accessibility_text_size_summary": "3524f4b8 2922cfed 3fe34139"
+ },
  "mozilla-mobile/android-components/components/compose/tabstray/src/main/res/values/strings.xml": {
   "mozac_tab_counter_open_tab_tray_plural": "5c6b830d 40912d29 c8e9a343",
   "mozac_tab_counter_open_tab_tray_single": "bc7e5543 b0f55722 e39f6512"

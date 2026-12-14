@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 49 of 2,672 |
+| **Strings reviewed this run** | 6 of 2,678 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for fa: [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `preference_accessibility_auto_size_summary` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fa/strings.xml` — The instruction "Disable to manage font size here" was translated as "Disable font size management here", which reverses what the user should do.
+    - Current: `مدیریت اندازه قلم را در اینجا ازکار بیندازید.`
+    - Source: `Font size will match your Android settings. Disable to manage font size here.`
+    - Suggest: `برای مدیریت اندازه قلم در اینجا، این گزینه را ازکار بیندازید.`
+    - The source tells the user to turn this setting off so they can manage font size here. The Persian tells them to disable font size management itself, so the instruction now gives the opposite action.
 
 ### ✅ Fixed since the last run (0)
 
@@ -44,9 +48,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 43 |
-| Strings | 2,672 |
-| Missing strings | 2 |
+| Files | 44 |
+| Strings | 2,678 |
+| Missing strings | 8 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,9 +66,10 @@ _Nothing retired._
 
 ### Completeness
 
-**2 strings** are not translated yet, concentrated in:
+**8 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-fa/strings.xml` — 2
+- `mozilla-mobile/fenix/app/src/main/res/values-fa/strings.xml` — 7
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fa/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -87,13 +92,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (61)
+## 3. Open findings (62)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 25 |
+| 2 | Wrong content (says something other than the English) | 26 |
 | 3 | Degraded language (grammar, spelling, terminology) | 36 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -103,6 +108,11 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `preference_accessibility_auto_size_summary` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fa/strings.xml` — The instruction "Disable to manage font size here" was translated as "Disable font size management here", which reverses what the user should do.
+    - Current: `مدیریت اندازه قلم را در اینجا ازکار بیندازید.`
+    - Source: `Font size will match your Android settings. Disable to manage font size here.`
+    - Suggest: `برای مدیریت اندازه قلم در اینجا، این گزینه را ازکار بیندازید.`
+    - The source tells the user to turn this setting off so they can manage font size here. The Persian tells them to disable font size management itself, so the instruction now gives the opposite action.
 - `mozac_feature_addons_enabled` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-fa/strings.xml` — State label "Enabled" rendered as a past-tense event "was enabled".
     - Current: `فعال شد`
     - Source: `Enabled`

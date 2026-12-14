@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 46 of 2,674 |
+| **Strings reviewed this run** | 0 of 2,674 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,9 @@ Also for pt-BR: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — `edit_menu_items_extensions_cannot_be_moved_into_more` uses straight double quotes
-    - Current: `Extensões não podem ser movidas para "Mais"`
-    - Source: `Extensions can’t be moved into “More”`
-    - The locale's quote convention is `curly-double` (23 occurrences).
-- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — Straight double quotes are used around "Mais" instead of the locale's curly double quotes.
-    - Current: `"Mais"`
-    - Source: `Extensions can’t be moved into “More”`
-    - Suggest: `“Mais”`
-    - The source uses curly quotes, pt-BR's house style is curly double quotes, and the other strings in this batch use “…”.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -54,9 +46,9 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,674 |
-| Missing strings | 0 |
+| Missing strings | 12 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -70,7 +62,16 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**12 strings** are not translated yet, concentrated in:
+
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
+- `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — 5
+
+**Files absent from the locale:**
+
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml`
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 

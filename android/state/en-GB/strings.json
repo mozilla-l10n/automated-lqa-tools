@@ -189,6 +189,15 @@
   "mozac_menu_item_new_indicator_label": "2270dfc6 2270dfc6 12033a76",
   "mozac_menu_item_new_indicator_label_2": "f4c9e098 f4c9e098 0cfc9ac0"
  },
+ "mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml": {
+  "accessibility_text_size_sample_text_1": "401c8b3d 401c8b3d b04077ad",
+  "preference_accessibility_auto_size": "d3b3e03c d3b3e03c ed8de7fb",
+  "preference_accessibility_auto_size_summary": "fc805d8a fc805d8a b83f35dd",
+  "preference_accessibility_font_size_title": "07365174 07365174 43cc6e14",
+  "preference_accessibility_force_enable_zoom": "f4652888 810a8c30 18767250",
+  "preference_accessibility_force_enable_zoom_summary": "8d6ea08b 2930f66c 23a0fd38",
+  "preference_accessibility_text_size_summary": "55717b28 2922cfed 3fe34139"
+ },
  "mozilla-mobile/android-components/components/compose/tabstray/src/main/res/values/strings.xml": {
   "mozac_tab_counter_open_tab_tray_plural": "40912d29 40912d29",
   "mozac_tab_counter_open_tab_tray_single": "b0f55722 b0f55722"
@@ -1120,6 +1129,8 @@
   "browser_menu_signed_in_caption": "9c1ea5c5 9fd148f7",
   "browser_menu_stop": "48867ff7 48867ff7",
   "browser_menu_summarize_page": "7f1c0e3e 18290f9f",
+  "browser_menu_sync_off_caption": "8f60eee5 b2594903 9082583e",
+  "browser_menu_sync_on_caption": "06839f4b ff8e21a7 538b25dd",
   "browser_menu_syncing_paused_caption": "3e149146 569343d7",
   "browser_menu_translate_page_2": "c514c141 c514c141",
   "browser_menu_translated": "71b98291 71b98291",
@@ -1676,6 +1687,7 @@
   "login_detail_menu_edit_button": "79ccf84c 79ccf84c",
   "login_details_navigate_back_button_content_description": "bef74329 b5da6784",
   "logins_biometric_leave_button": "0fb3754b 0fb3754b",
+  "logins_biometric_prompt_autofill_message": "374c133b 374c133b c748a37f",
   "logins_biometric_prompt_message_2": "c1083e70 c1083e70",
   "logins_biometric_prompt_message_pin": "4ca37887 4ca37887",
   "logins_biometric_unlock_button": "39e74a34 39e74a34",
@@ -2504,6 +2516,7 @@
   "tab_group_three_dot_menu_share": "2306250a 2306250a",
   "tab_group_three_dot_menu_ungroup": "245698c2 245698c2",
   "tab_groups_strip_expand_group_content_description": "e5a8c67f e5a8c67f b898afee",
+  "tab_groups_strip_tab_content_description": "934c626f 934c626f 78d0fe83",
   "tab_indicator_media_playing": "0d3403fa 0d3403fa e3341f20",
   "tab_manager_close_all_tabs_dialog_body": "5da602b6 5da602b6",
   "tab_manager_close_all_tabs_dialog_cancel": "871d661d 871d661d",
@@ -2736,6 +2749,7 @@
   "wrex_widget_error_refresh": "80a73a4c 80a73a4c f182ff7c",
   "wrex_widget_error_results_load_failed_title": "c2ef20c2 c2ef20c2 51834a31",
   "wrex_widget_error_try_refreshing": "7e81a7ee 7e81a7ee 9887a3b4",
+  "wrex_widget_full_calendar": "627f27fc 627f27fc 88a03f42",
   "wrex_widget_live_game_content_description": "1c1eb416 1c1eb416 e1385996",
   "wrex_widget_live_score_content_description": "dee7e0a3 dee7e0a3 125ae553",
   "wrex_widget_match_canceled": "1b725510 ad415592 40290b38",

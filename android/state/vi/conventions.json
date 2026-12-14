@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "vi",
-  "prose_chunks": 2855,
-  "strings": 2855
+  "prose_chunks": 2938,
+  "strings": 2938
  },
  "apostrophe": {
   "straight": 0,
@@ -30,6 +30,6 @@
   "total": 0
  },
  "quotes": {
-  "curly-double": 22
+  "curly-double": 23
  }
 }

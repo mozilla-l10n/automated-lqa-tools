@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 110 of 2,670 |
+| **Strings reviewed this run** | 9 of 2,674 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,22 +18,37 @@ Also for ro: [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `mozac_menu_customize_hide_item` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ro/strings.xml` — Action label "Hide item" is translated as the noun phrase "Hidden item".
-    - Current: `Element ascuns`
-    - Source: `Hide item`
-    - Suggest: `Ascunde elementul`
-    - The comment says this is the name of the action that hides a menu item. "Element ascuns" means "hidden item" and describes a state, not an action. It also doesn't match the parallel actions "Ascunde secțiunea" and "Afișează elementul".
-- `mozac_menu_customize_item_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ro/strings.xml` — "hidden from menu" is rendered with the wrong preposition, giving "hidden in the menu".
-    - Current: `a fost ascuns în meniu`
-    - Source: `%1$s hidden from menu`
-    - Suggest: `a fost ascuns din meniu`
-    - The item is removed from the menu and moved to the Hidden items area. "ascuns în meniu" reads as hidden inside the menu, while "din meniu" gives the source's meaning of "from".
+_No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (5)
 
-_Nothing was fixed._
+- `mozac_feature_addons_permissions_data_collection_locationInfo_short_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ro/strings.xml` — Uses the cedilla ţ instead of the comma-below ț.
+    - Current: `locaţie`
+    - Source: `location`
+    - Suggest: `locație`
+    - Standard Romanian spelling uses the comma-below ț, and the rest of the batch does too (e.g. "îți"). The cedilla form is inconsistent with that.
+- `my_longest_fox_is` — `mozilla-mobile/fenix/app/longfox/src/main/res/values-ro/strings.xml` — There is a double space before the score placeholder.
+    - Current: `este de  %1$d`
+    - Source: `My longest fox is %1$d! #longfox %2$s`
+    - Suggest: `este de %1$d`
+    - Users see the extra space in the shared text.
+- `change_file_extension_confirm_button` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — Button label has a trailing full stop not present in the source.
+    - Current: `Da, schimbă-l.`
+    - Source: `Yes, change it`
+    - Suggest: `Da, schimbă-l`
+    - The source button label "Yes, change it" has no terminal punctuation; button labels should not end with a period.
+- `change_file_extension_description` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — A spaced hyphen is used as a dash instead of the locale's em dash.
+    - Current: `aplicație - ceea ce`
+    - Source: `This might open the file in a different app and be risky for your device.`
+    - Suggest: `aplicație — ceea ce`
+    - The ro convention is the em dash; a hyphen between spaces is used here as a sentence dash.
+- `ai_controls_banner_headline` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — There are two spaces before the app name placeholder, where there should be one.
+    - Current: `în  %s`
+    - Source: `You always have a choice in %s`
+    - Suggest: `în %s`
+    - The source has one space before %s. The extra space appears in the banner headline that users see.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -54,10 +69,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 43 |
-| Strings | 2,670 |
-| Missing strings | 4 |
+| Strings | 2,674 |
+| Missing strings | 12 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -71,9 +86,14 @@ _Nothing retired._
 
 ### Completeness
 
-**4 strings** are not translated yet, concentrated in:
+**12 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — 4
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
+- `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — 5
+
+**Files absent from the locale:**
+
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -87,7 +107,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 |---|---|---|
 | quotes | `polish-double` 28 | **polish-double** |
 | ellipsis | `char` 21 | **char** |
-| dash | `em` 3 | **em** |
+| dash | `em` 4 | **em** |
 
 ---
 
@@ -97,7 +117,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (87)
+## 3. Open findings (82)
 
 
 | Impact | Meaning | Count |
@@ -105,7 +125,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 30 |
 | 3 | Degraded language (grammar, spelling, terminology) | 51 |
-| 4 | Cosmetic (typography, spacing) | 6 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -532,31 +552,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `mozac_feature_addons_permissions_data_collection_locationInfo_short_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ro/strings.xml` — Uses the cedilla ţ instead of the comma-below ț.
-    - Current: `locaţie`
-    - Source: `location`
-    - Suggest: `locație`
-    - Standard Romanian spelling uses the comma-below ț, and the rest of the batch does too (e.g. "îți"). The cedilla form is inconsistent with that.
-- `my_longest_fox_is` — `mozilla-mobile/fenix/app/longfox/src/main/res/values-ro/strings.xml` — There is a double space before the score placeholder.
-    - Current: `este de  %1$d`
-    - Source: `My longest fox is %1$d! #longfox %2$s`
-    - Suggest: `este de %1$d`
-    - Users see the extra space in the shared text.
-- `ai_controls_banner_headline` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — There are two spaces before the app name placeholder, where there should be one.
-    - Current: `în  %s`
-    - Source: `You always have a choice in %s`
-    - Suggest: `în %s`
-    - The source has one space before %s. The extra space appears in the banner headline that users see.
-- `change_file_extension_confirm_button` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — Button label has a trailing full stop not present in the source.
-    - Current: `Da, schimbă-l.`
-    - Source: `Yes, change it`
-    - Suggest: `Da, schimbă-l`
-    - The source button label "Yes, change it" has no terminal punctuation; button labels should not end with a period.
-- `change_file_extension_description` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — A spaced hyphen is used as a dash instead of the locale's em dash.
-    - Current: `aplicație - ceea ce`
-    - Source: `This might open the file in a different app and be risky for your device.`
-    - Suggest: `aplicație — ceea ce`
-    - The ro convention is the em dash; a hyphen between spaces is used here as a sentence dash.
+_Nothing in this category._
 
 ---
 
@@ -584,8 +580,13 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (3)
+### Fixed to date (8)
 
+- `mozac_feature_addons_permissions_data_collection_locationInfo_short_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ro/strings.xml` — fixed 2026-12-14
+- `my_longest_fox_is` — `mozilla-mobile/fenix/app/longfox/src/main/res/values-ro/strings.xml` — fixed 2026-12-14
+- `ai_controls_banner_headline` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — fixed 2026-12-14
+- `change_file_extension_confirm_button` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — fixed 2026-12-14
+- `change_file_extension_description` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — fixed 2026-12-14
 - `add_to_exiting_tab_group_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — fixed 2026-11-23
 - `add_to_exiting_tab_group_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — fixed 2026-11-23
 - `add_to_exiting_tab_group_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — fixed 2026-11-23

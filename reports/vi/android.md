@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 59 of 2,604 |
+| **Strings reviewed this run** | 82 of 2,686 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,39 +18,27 @@ Also for vi: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (3)
 
-- `mozac_menu_customize_section_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-vi/strings.xml` — The opening curly quote before the section name placeholder is missing, so the quotes are unbalanced.
-    - Current: `Phần %1$s” đã bị xoá`
-    - Source: `Section “%1$s” removed`
-    - Suggest: `Phần “%1$s” đã bị xoá`
-    - The source wraps the section name in paired curly quotes (“%1$s”), and the sibling strings in this file do the same. Only the closing quote is present here.
-- `mozac_feature_prompts_edit_credit_card_number_error` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-vi/strings.xml` — The word for "card" is misspelled as "thể" instead of "thẻ".
-    - Current: `Nhập số thể hợp lệ`
-    - Source: `Enter a valid card number`
-    - Suggest: `Nhập số thẻ hợp lệ`
-    - The source says "card number", which is "số thẻ" in Vietnamese, the same as in the Card Number label. "Thể" has the wrong tone mark and means something unrelated, such as "body/form" or "can".
+- `ip_protection_data_limit_value_styled` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — The English word "of" is left untranslated in the middle of the Vietnamese sentence.
+    - Current: `of %2$.1f GB còn lại`
+    - Source: `{ <b> }%1$.1f GB{ </b> } of %2$.1f GB left`
+    - Suggest: `còn lại trong tổng số %2$.1f GB`
+    - The source "X GB of Y GB left" was only partly translated, so the English word "of" is now mixed into the Vietnamese text and the phrase doesn't read correctly.
+- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — "sign in" is translated as "đăng ký" (sign up/register) instead of "đăng nhập".
+    - Current: `hoặc đăng ký để nhận %2$d GB`
+    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
+    - Suggest: `hoặc đăng nhập để nhận %2$d GB`
+    - The source and the developer comment both say to sign in to a Mozilla account. "Đăng ký" means "register", which is a different action. The related button (ip_protection_settings_message_gpi_upsell_action) uses "Đăng nhập".
+- `account_error_never_synced` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — "không bao giờ" (will never) is used where the past sense "chưa bao giờ" (has never) is needed.
+    - Current: `không bao giờ`
+    - Source: `never`
+    - Suggest: `chưa bao giờ`
+    - The text appears after "Last sync:" to say the account has never synced so far. In Vietnamese that past sense is "chưa bao giờ". "Không bao giờ" means it will never happen.
 
-### ✅ Fixed since the last run (4)
+### ✅ Fixed since the last run (0)
 
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — This string uses straight double quotes, but the locale convention (and the source) uses curly double quotes.
-    - Current: `"https://" hoặc "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - Suggest: `“https://” hoặc “http://”`
-    - The en-US string uses curly quotes “…”, and the vi tree's established convention is curly double quotes.
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
-    - Current: `Địa chỉ trang web phải chứa "https://" hoặc "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - The locale's quote convention is `curly-double` (13 occurrences).
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
-    - Current: `Tự động xóa dữ liệu duyệt khi bạn chọn "Thoát" từ menu chính`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - The locale's quote convention is `curly-double` (13 occurrences).
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — Straight double quotes used around “Thoát” instead of the locale's curly double quotes.
-    - Current: `"Thoát"`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - Suggest: `“Thoát”`
-    - The vi convention is curly double quotes, and the en-US source also uses curly quotes around “Quit”.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -70,9 +58,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 43 |
-| Strings | 2,604 |
-| Missing strings | 70 |
+| Files | 44 |
+| Strings | 2,686 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -88,11 +76,7 @@ _Nothing retired._
 
 ### Completeness
 
-**70 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — 70
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -102,7 +86,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 22 | **curly-double** |
+| quotes | `curly-double` 23 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 3 | **em** |
 
@@ -114,7 +98,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (48)
+## 3. Open findings (51)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -134,8 +118,8 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 27 |
-| 3 | Degraded language (grammar, spelling, terminology) | 18 |
+| 2 | Wrong content (says something other than the English) | 29 |
+| 3 | Degraded language (grammar, spelling, terminology) | 19 |
 | 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
@@ -244,6 +228,16 @@ _Nothing in this category._
     - Source: `Firefox Suggest`
     - Suggest: `Firefox Suggest`
     - Firefox Suggest is a Mozilla product name for this feature and should stay untranslated. The rendering "Firefox's suggestions" turns the brand into a description.
+- `ip_protection_data_limit_value_styled` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — The English word "of" is left untranslated in the middle of the Vietnamese sentence.
+    - Current: `of %2$.1f GB còn lại`
+    - Source: `{ <b> }%1$.1f GB{ </b> } of %2$.1f GB left`
+    - Suggest: `còn lại trong tổng số %2$.1f GB`
+    - The source "X GB of Y GB left" was only partly translated, so the English word "of" is now mixed into the Vietnamese text and the phrase doesn't read correctly.
+- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — "sign in" is translated as "đăng ký" (sign up/register) instead of "đăng nhập".
+    - Current: `hoặc đăng ký để nhận %2$d GB`
+    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
+    - Suggest: `hoặc đăng nhập để nhận %2$d GB`
+    - The source and the developer comment both say to sign in to a Mozilla account. "Đăng ký" means "register", which is a different action. The related button (ip_protection_settings_message_gpi_upsell_action) uses "Đăng nhập".
 - `nova_onboarding_marketing_body_6` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — "the platform you came from" is rendered as "the platform you are currently using".
     - Current: `nền tảng bạn đang sử dụng rằng`
     - Source: `Help us reach more people by allowing Mozilla to inform the platform you came from that you use Firefox. %1$s`
@@ -317,6 +311,11 @@ _Nothing in this category._
     - Source: `Enter a valid card number`
     - Suggest: `Nhập số thẻ hợp lệ`
     - The source says "card number", which is "số thẻ" in Vietnamese, the same as in the Card Number label. "Thể" has the wrong tone mark and means something unrelated, such as "body/form" or "can".
+- `account_error_never_synced` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — "không bao giờ" (will never) is used where the past sense "chưa bao giờ" (has never) is needed.
+    - Current: `không bao giờ`
+    - Source: `never`
+    - Suggest: `chưa bao giờ`
+    - The text appears after "Last sync:" to say the account has never synced so far. In Vietnamese that past sense is "chưa bao giờ". "Không bao giờ" means it will never happen.
 - `automotive_authentication_setup_dialog_title` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — The word for "sensitive" is misspelled as "nhảy cảm" instead of "nhạy cảm".
     - Current: `nhảy cảm`
     - Source: `Secure your sensitive data`

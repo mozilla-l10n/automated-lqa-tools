@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "zh-TW",
-  "prose_chunks": 2925,
-  "strings": 2925
+  "prose_chunks": 2938,
+  "strings": 2938
  },
  "apostrophe": {
   "straight": 0,
@@ -17,7 +17,7 @@
   "char": 21
  },
  "fullwidth": {
-  "punctuation": 1113
+  "punctuation": 1121
  },
  "inverted_marks": {
   "open-exclamation": 0,
@@ -30,6 +30,6 @@
   "total": 0
  },
  "quotes": {
-  "corner": 43
+  "corner": 44
  }
 }

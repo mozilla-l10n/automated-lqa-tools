@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 151 of 2,670 |
+| **Strings reviewed this run** | 5 of 2,670 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,32 +18,17 @@ Also for es-MX: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (4)
+### 🆕 New findings (0)
 
-- `preferences_enable_sync_summary_sync_disabled_2` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — Summary shown when sync is off says the device syncs the account's saved data, instead of saying it is using saved data from the account.
-    - Current: `Sincroniza los datos guardados en tu cuenta.`
-    - Source: `Using saved data in your account.`
-    - Suggest: `Usando los datos guardados en tu cuenta.`
-    - The source "Using saved data in your account" appears when sync is off and explains where the data comes from. The translation uses the imperative/third-person "Sincroniza" ("Syncs/Sync the saved data"), which tells the user syncing is taking place, or asks them to do it, while the toggle is off.
-- `search_bar_with_lens_widget_description` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — Comma before "y" at the end of a list, which Spanish punctuation doesn't use.
-    - Current: `por imagen, y por voz`
-    - Source: `Search bar with image, private and voice search`
-    - Suggest: `por imagen y por voz`
-    - In Spanish the last item in a simple list is joined by "y" with no comma before it, so the serial comma here is a punctuation error.
-- `move_last_tab_and_delete_group_confirmation_dialog_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — "ultima" is missing its written accent.
-    - Current: `ultima`
-    - Source: `Move the last tab from %s?`
-    - Suggest: `última`
-    - "Última" is written with an accent in Spanish. Without it, the word is misspelled.
+_No new findings._
+
+### ✅ Fixed since the last run (1)
+
 - `move_last_tab_and_delete_group_confirmation_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — The verb needs the reflexive "se": the tab moves ("se moverá"), it doesn't move something else.
     - Current: `Esta pestaña moverá al grupo`
     - Source: `This tab will move to %1$s. %2$s will be deleted because it will be empty.`
     - Suggest: `Esta pestaña se moverá al grupo`
     - "Mover" used without "se" means to move something else, so the sentence reads as the tab moving an unnamed object. The source means "This tab will move to %1$s", which in Spanish needs "se moverá".
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -65,9 +50,9 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,670 |
-| Missing strings | 4 |
+| Missing strings | 16 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -81,9 +66,14 @@ _Nothing retired._
 
 ### Completeness
 
-**4 strings** are not translated yet, concentrated in:
+**16 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — 4
+- `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — 9
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
+
+**Files absent from the locale:**
+
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -99,7 +89,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
 | inverted marks | `open-question` 112, `open-exclamation` 29 | **open-question** |
-| register | `informal` 197, `formal` 13 | **informal** |
+| register | `informal` 197, `formal` 12 | **informal** |
 
 ---
 
@@ -109,14 +99,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (134)
+## 3. Open findings (133)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 76 |
-| 3 | Degraded language (grammar, spelling, terminology) | 55 |
+| 3 | Degraded language (grammar, spelling, terminology) | 54 |
 | 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
@@ -504,11 +494,6 @@ _Nothing in this category._
     - Source: `Enable telemetry to send data.`
     - Suggest: `Habilita la telemetría para enviar datos.`
     - The source "Enable telemetry to send data." is an instruction to the user shown in a snackbar; es-MX uses the informal imperative for user instructions.
-- `move_last_tab_and_delete_group_confirmation_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — The verb needs the reflexive "se": the tab moves ("se moverá"), it doesn't move something else.
-    - Current: `Esta pestaña moverá al grupo`
-    - Source: `This tab will move to %1$s. %2$s will be deleted because it will be empty.`
-    - Suggest: `Esta pestaña se moverá al grupo`
-    - "Mover" used without "se" means to move something else, so the sentence reads as the tab moving an unnamed object. The source means "This tab will move to %1$s", which in Spanish needs "se moverá".
 - `move_last_tab_and_delete_group_confirmation_dialog_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — "ultima" is missing its written accent.
     - Current: `ultima`
     - Source: `Move the last tab from %s?`
@@ -737,8 +722,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (13)
+### Fixed to date (14)
 
+- `move_last_tab_and_delete_group_confirmation_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — fixed 2026-12-14
 - `protection_panel_etp_toggle_label` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — fixed 2026-11-30
 - `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rMX/strings.xml` — fixed 2026-10-18
 - `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rMX/strings.xml` — fixed 2026-10-18

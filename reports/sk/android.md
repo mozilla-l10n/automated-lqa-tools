@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 8 of 2,670 |
+| **Strings reviewed this run** | 73 of 2,686 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,93 +18,32 @@ Also for sk: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (5)
 
-_No new findings._
+- `mozac_browser_errorpages_httpsonly_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — `mozac_browser_errorpages_httpsonly_message` uses straight double quotes
+    - Current: `Webové stránky prehliadate v režime "Len HTTPS", ale zabezpečená verzia stránky { <em> }%1$s{ </em> } nie je k dispozícii.`
+    - Source: `You’ve enabled HTTPS-Only Mode for enhanced security, and a HTTPS version of { <em> }%1$s{ </em> } is not available.`
+    - The locale's quote convention is `curly-double` (19 occurrences).
+- `preferences_https_only_title` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — `preferences_https_only_title` uses straight double quotes
+    - Current: `Režim "Len HTTPS"`
+    - Source: `HTTPS-Only Mode`
+    - The locale's quote convention is `curly-double` (19 occurrences).
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
+    - Current: `Webová adresa musí obsahovať "https://" alebo "http://"`
+    - Source: `Web address must contain “https://” or “http://”`
+    - The locale's quote convention is `curly-double` (19 occurrences).
+- `expanded_tab_group_header_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — In the singular variant, the noun after "obsahujúca" is in the nominative instead of the accusative.
+    - Current: `obsahujúca %2$d karta`
+    - Source: `{$quantity ->} [one] %1$s tab group with %2$d tab, color %3$s [other] %1$s tab group with %2$d tabs, color %3$s`
+    - Suggest: `obsahujúca %2$d kartu`
+    - The participle "obsahujúca" needs an accusative object, so the singular must be "kartu". The few and other variants ("karty", "kariet") are already correct.
+- `bookmark_item_menu_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — "Item Menu for %s" is rendered as "menu item for %s" instead of "menu of the item %s".
+    - Current: `Položka ponuky pre %s`
+    - Source: `Item Menu for %s`
+    - Suggest: `Ponuka položky %s`
+    - The source describes the overflow menu that belongs to a bookmark item. "Položka ponuky" means "menu item", which names a different control, and screen readers will announce it that way.
 
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
-
-### ↩︎ Withdrawn — no longer considered a defect (0)
-
-_Nothing withdrawn._
-
-### 🔁 String changed, defect not verifiable — needs a re-read (0)
-
-_Nothing to re-read._
-
-### 🗑 Retired — the string no longer exists upstream (0)
-
-_Nothing retired._
-
----
-
-## 1. Health check
-
-| Check | Result |
-|---|---|
-| Files | 43 |
-| Strings | 2,670 |
-| Missing strings | 4 |
-| Obsolete strings | 0 |
-| Files absent from the locale | 0 |
-| Files with no en-US counterpart | 0 |
-| Fluent / properties syntax errors | 0 |
-| Reference files that did not parse | 0 |
-| Android escaping (apostrophes, quotes, ampersands) | 0 |
-| printf placeholder mismatches | 0 |
-| Plural / select selector mismatches | 0 |
-| Text quoting a UI label that no longer matches | 0 |
-| Source-language spellings left unchanged | 0 |
-| Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 0 |
-
-### Completeness
-
-**4 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — 4
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
-
-### Conventions detected in this locale
-
-Counted over the whole tree. Checks flag deviations from the locale's **own** majority, so a convention that reads _mixed_ produces no findings at all.
-
-The count includes Focus for Android's strings for this locale, which the same team translates, so both projects infer the same conventions. Nothing there is checked here.
-
-| Convention | Counts | Inferred |
-|---|---|---|
-| quotes | `curly-double` 18, `german-double` 7, `straight-double` 4 | _mixed_ |
-| apostrophe | `straight` 2 | **straight** |
-| ellipsis | `char` 21 | **char** |
-| dash | `en` 6 | **en** |
-| nbsp | `total` 8, `space-before-punctuation` 1 | **total** |
-
----
-
-## 2. Systemic items (decisions, not line items)
-
-_Nothing reported._
-
----
-
-## 3. Open findings (43)
-
-
-| Impact | Meaning | Count |
-|---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 25 |
-| 3 | Degraded language (grammar, spelling, terminology) | 18 |
-| 4 | Cosmetic (typography, spacing) | 0 |
-
-### A. Functional, markup, variables & plurals
-
-_Nothing in this category._
-
-### B. Mistranslation, reversed meaning, wrong names & brand
+### ✅ Fixed since the last run (44)
 
 - `mozac_browser_errorpages_invalid_content_encoding_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — "Compression" is rendered as "formátovanie" (formatting).
     - Current: `neplatné alebo nepodporované formátovanie`
@@ -116,6 +55,11 @@ _Nothing in this category._
     - Source: `{ <p> }The requested site did not respond to a connection request and the browser has stopped waiting for a reply.{ </p> } { <ul> } { <li> }Could the server be experiencing high demand or a temporary outage? Try again l…`
     - Suggest: `Nedajú sa načítať ani iné stránky? Skontrolujte pripojenie zariadenia k sieti.`
     - The source bullet asks whether other sites can be browsed and tells the user to check the device's network connection. The translation instead tells the user to wait if the server is overloaded, so that guidance is lost.
+- `mozac_browser_errorpages_safe_browsing_unwanted_uri_title` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — Spelling error: standard Slovak is 'nežiaduca' (short u), not 'nežiadúca'.
+    - Current: `Nežiadúca`
+    - Source: `Unwanted site issue`
+    - Suggest: `Nežiaduca`
+    - Standard Slovak spelling is 'žiaduci/nežiaduci'. The form with a long 'ú' is a common misspelling.
 - `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — The verb for 'trust' is missing, so the sentence is incomplete and doesn't say the app distrusts the site.
     - Current: `Aplikácia %1$s nemôže stránku`
     - Source: `{ <label> }Someone could be trying to impersonate the site and you should not continue.{ </label> } { <br> }{ <br> } { <label> }Websites prove their identity via certificates. %1$s does not trust { <b> }%2$s{ </b> } bec…`
@@ -126,6 +70,11 @@ _Nothing in this category._
     - Source: `{ <p> }The browser is configured to use a proxy server, but the proxy could not be found.{ </p> } { <ul> } { <li> }Is the browser’s proxy configuration correct? Check the settings and try again.{ </li> } { <li> }Is the…`
     - Suggest: `no proxy server sa nepodarilo nájsť.`
     - Source: 'but the proxy could not be found'. The text was copied from the proxy-connection-refused message and describes a different error.
+- `mozac_extension_install_progress_caption` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sk/strings.xml` — The reflexive particle "sa" is duplicated in the caption.
+    - Current: `Rozšírenie sa sťahuje sa a overuje…`
+    - Source: `Downloading and verifying extension…`
+    - Suggest: `Rozšírenie sa sťahuje a overuje…`
+    - The two verbs share one reflexive "sa". The second "sa" is a grammatical error that makes the sentence read as broken.
 - `mozac_feature_addons_permissions_browser_data_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sk/strings.xml` — "Clear" is translated as "Čítať" (read), so the permission description is wrong.
     - Current: `Čítať nedávnu históriu prehliadania`
     - Source: `Clear recent browsing history, cookies, and related data`
@@ -151,11 +100,21 @@ _Nothing in this category._
     - Source: `You won’t see new or current AI enhancements in %1$s, or pop-ups about them. Afterwards, you can unblock anything you want to keep using.  Blocking also affects extensions that use AI provided by %1$s.`
     - Suggest: `ani kontextové okná o nich`
     - The source says "pop-ups about them". "Kontextové informácie" means contextual information, not pop-ups. The sibling string ai_controls_block_ai_description translates the same concept as "kontextové okná".
-- `bookmark_item_menu_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — "Item Menu" is translated with the plural "menu of items" instead of the menu of one item.
-    - Current: `Ponuka položiek pre %s`
+- `bookmark_add_folder` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — Wrong genitive form of "priečinok": standard Slovak is "priečinka", not "priečinku".
+    - Current: `Pridanie priečinku`
+    - Source: `Add folder`
+    - Suggest: `Pridanie priečinka`
+    - Standard Slovak dictionaries give the genitive singular of "priečinok" as "priečinka". The "-u" ending is a common non-standard form.
+- `bookmark_item_menu_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — "Item Menu for %s" is rendered as "menu item for %s" instead of "menu of the item %s".
+    - Current: `Položka ponuky pre %s`
     - Source: `Item Menu for %s`
-    - Suggest: `Ponuka položky pre %s`
-    - Here %s is a single bookmark or folder, and the menu belongs to that one item. The plural "položiek" means a menu listing items.
+    - Suggest: `Ponuka položky %s`
+    - The source describes the overflow menu that belongs to a bookmark item. "Položka ponuky" means "menu item", which names a different control, and screen readers will announce it that way.
+- `bookmark_select_folder_fragment_label` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — Wrong genitive form of "priečinok".
+    - Current: `Výber priečinku`
+    - Source: `Select folder`
+    - Suggest: `Výber priečinka`
+    - The standard genitive singular of "priečinok" is "priečinka", not "priečinku".
 - `collections_migration_homepage_card_message` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — "Tabs" is translated as "záložkách" (bookmarks) instead of "kartách" (tabs).
     - Current: `poriadok v záložkách`
     - Source: `There’s a simpler way to keep your tabs organized`
@@ -176,11 +135,21 @@ _Nothing in this category._
     - Source: `Deleting browsing data…`
     - Suggest: `údaje prehliadania`
     - The source and the developer comment both refer to browsing data. "Súkromné údaje" names a different category of data.
-- `download_item_in_progress_description_pending` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — The "• pending" status is missing from the translation.
-    - Current: `%1$s / %2$s`
-    - Source: `%1$s / %2$s • pending`
-    - Suggest: `%1$s / %2$s • čaká sa`
-    - The source adds a "pending" status after the sizes to show that the remaining time is still being calculated. The translation shows only the sizes.
+- `etp_known_fingerprinters_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — Typo: the conditional particle "by" is written as "my".
+    - Current: `ktoré my mohli byť použité`
+    - Source: `Stops uniquely identifiable data from being collected about your device that can be used for tracking purposes.`
+    - Suggest: `ktoré by mohli byť použité`
+    - The Slovak conditional needs "by" ("which could be used"). "my" means "we", so the sentence is ungrammatical.
+- `ip_protection_data_reset_info` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — Wrong case: "každý mesiac" must be genitive after "v prvý deň".
+    - Current: `v prvý deň každý mesiac`
+    - Source: `Resets to %1$.0f GB on the first of every month.`
+    - Suggest: `v prvý deň každého mesiaca`
+    - "On the first of every month" requires genitive "každého mesiaca"; the nominative/accusative form is ungrammatical here.
+- `ip_protection_locations_unavailable_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — "Location" rendered as "miesto" while all other VPN location strings use "lokalita".
+    - Current: `Prepnuté na odporúčané miesto.`
+    - Source: `Switched to the recommended location.`
+    - Suggest: `Prepnuté na odporúčanú lokalitu.`
+    - The same phrase "Switched to the recommended location" is translated "Prepnuté na odporúčanú lokalitu" in ip_protection_location_selection_reset_snackbar; the VPN surface consistently uses "lokalita".
 - `nimbus_notification_default_browser_title` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — "private" is translated as "bezpečný" (secure), so the product calls itself secure rather than private.
     - Current: `rýchly a bezpečný`
     - Source: `Firefox is fast and private`
@@ -201,79 +170,11 @@ _Nothing in this category._
     - Source: `Enable to allow pinch and zoom, even on websites that prevent this gesture.`
     - Suggest: `ktoré toto gesto blokujú`
     - The source says websites 'prevent' (block) pinch-zoom, and that is the reason this setting exists. 'Nepodporujú' means the sites don't support the gesture, which is a different statement.
-- `preference_enhanced_tracking_protection_custom_cookies_1` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — The translation leaves out cross-site trackers and mentions only social media trackers.
-    - Current: `Sledovacie prvky sociálnych sietí`
-    - Source: `Cross-site and social media trackers`
-    - Suggest: `Sledovacie prvky sociálnych sietí a sledovanie medzi stránkami`
-    - The source option covers both cross-site trackers and social media trackers. The Slovak names only social media trackers, so it misstates what this cookie option blocks.
 - `preference_enhanced_tracking_protection_standard_description_5` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — The translation says pages will contain fewer trackers, but the source says Standard mode blocks fewer trackers.
     - Current: `no budú obsahovať menej sledovacích prvkov`
     - Source: `Pages will load normally, but block fewer trackers.`
     - Suggest: `no bude blokovaných menej sledovacích prvkov`
     - The source describes a trade-off: pages load normally, but fewer trackers are blocked, so more trackers remain. The Slovak says the opposite, that pages will contain fewer trackers.
-- `search_hint` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — The 'or enter address' part of the placeholder is missing.
-    - Current: `Hľadať`
-    - Source: `Search or enter address`
-    - Suggest: `Hľadať alebo zadať adresu`
-    - Source is 'Search or enter address'. The target only says 'Search', which is the same as search_hint_short and leaves out the address-entry hint.
-- `settings_search_title` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — "Search" is translated as a noun, so the title reads "Settings for search" instead of "Search through settings".
-    - Current: `Nastavenia vyhľadávania`
-    - Source: `Search settings`
-    - Suggest: `Hľadať v nastaveniach`
-    - The developer comment says "Search" is a verb here, because the screen searches through settings. "Nastavenia vyhľadávania" means "search settings" as a noun phrase, which suggests the search engine preferences page.
-- `tab_manager_empty_tab_groups_page_header` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — The translation renders "more doing" as "more having fun", which changes the meaning.
-    - Current: `viac sa zabávať`
-    - Source: `Try tab groups for less scrolling, more doing`
-    - Suggest: `viac stihnúť`
-    - The en-US "less scrolling, more doing" is about getting more done. "Zabávať sa" means entertaining oneself or having fun, which is a different idea.
-- `tabs_header_tab_group_counter_title` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — The translation counts open tabs instead of open tab groups.
-    - Current: `%1$d otvorená karta.`
-    - Source: `{$quantity ->} [one] %1$d tab group open. Tap to switch tabs. [other] %1$d tab groups open. Tap to switch tabs.`
-    - Suggest: `%1$d otvorená skupina kariet.`
-    - The source and the developer comment both say this is the number of open tab groups. The Slovak drops "group" in every plural form (karta/karty/kariet), so screen readers announce a tab count. The other forms need the same fix: few "%1$d otvorené skupiny kariet", many/other "%1$d otvorených skupín kariet".
-- `translation_option_bottom_sheet_switch_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — 'Nebude ponúkať preklad' means 'will not offer translation', but the source says these settings take priority over the offer-to-translate setting.
-    - Current: `Nebude ponúkať preklad`
-    - Source: `Overrides offers to translate`
-    - Suggest: `Má prednosť pred ponukami na preklad`
-    - The developer comment says this text explains how the Never/Always translate switches interact with other settings: they override the 'offer to translate' setting. Under 'Always translate', the Slovak text misleadingly says no translation will be offered.
-- `webcompat_reporter_reason_checkout` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — "check out" is rendered as "view the cart" instead of completing the purchase.
-    - Current: `zobraziť košík`
-    - Source: `Can’t pay, check out or shop`
-    - Suggest: `dokončiť objednávku`
-    - In the source, "check out" means completing the order or payment. It does not mean viewing the cart, which "zobraziť košík" says.
-
-### C. Grammar, agreement & spelling
-
-- `mozac_browser_errorpages_safe_browsing_unwanted_uri_title` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — Spelling error: standard Slovak is 'nežiaduca' (short u), not 'nežiadúca'.
-    - Current: `Nežiadúca`
-    - Source: `Unwanted site issue`
-    - Suggest: `Nežiaduca`
-    - Standard Slovak spelling is 'žiaduci/nežiaduci'. The form with a long 'ú' is a common misspelling.
-- `mozac_extension_install_progress_caption` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sk/strings.xml` — The reflexive particle "sa" is duplicated in the caption.
-    - Current: `Rozšírenie sa sťahuje sa a overuje…`
-    - Source: `Downloading and verifying extension…`
-    - Suggest: `Rozšírenie sa sťahuje a overuje…`
-    - The two verbs share one reflexive "sa". The second "sa" is a grammatical error that makes the sentence read as broken.
-- `bookmark_add_folder` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — Wrong genitive form of "priečinok": standard Slovak is "priečinka", not "priečinku".
-    - Current: `Pridanie priečinku`
-    - Source: `Add folder`
-    - Suggest: `Pridanie priečinka`
-    - Standard Slovak dictionaries give the genitive singular of "priečinok" as "priečinka". The "-u" ending is a common non-standard form.
-- `bookmark_select_folder_fragment_label` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — Wrong genitive form of "priečinok".
-    - Current: `Výber priečinku`
-    - Source: `Select folder`
-    - Suggest: `Výber priečinka`
-    - The standard genitive singular of "priečinok" is "priečinka", not "priečinku".
-- `etp_known_fingerprinters_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — Typo: the conditional particle "by" is written as "my".
-    - Current: `ktoré my mohli byť použité`
-    - Source: `Stops uniquely identifiable data from being collected about your device that can be used for tracking purposes.`
-    - Suggest: `ktoré by mohli byť použité`
-    - The Slovak conditional needs "by" ("which could be used"). "my" means "we", so the sentence is ungrammatical.
-- `ip_protection_data_reset_info` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — Wrong case: "každý mesiac" must be genitive after "v prvý deň".
-    - Current: `v prvý deň každý mesiac`
-    - Source: `Resets to %1$.0f GB on the first of every month.`
-    - Suggest: `v prvý deň každého mesiaca`
-    - "On the first of every month" requires genitive "každého mesiaca"; the nominative/accusative form is ungrammatical here.
 - `preference_enhanced_tracking_protection_summary` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — Typo: 'sledovaciu' should be the dative noun 'sledovaniu'.
     - Current: `proti sledovaciu medzi stránkami`
     - Source: `Now featuring Total Cookie Protection, our most powerful barrier yet against cross-site trackers.`
@@ -299,6 +200,16 @@ _Nothing in this category._
     - Source: `Replace query with “%s”. Example: https://www.google.com/search?q=%s`
     - Suggest: `Nahraďte výraz výrazom „%s“`
     - In standard Slovak it is 'nahradiť niečo niečím'. Using 's' here is a grammatical error.
+- `search_hint` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — The 'or enter address' part of the placeholder is missing.
+    - Current: `Hľadať`
+    - Source: `Search or enter address`
+    - Suggest: `Hľadať alebo zadať adresu`
+    - Source is 'Search or enter address'. The target only says 'Search', which is the same as search_hint_short and leaves out the address-entry hint.
+- `settings_search_title` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — "Search" is translated as a noun, so the title reads "Settings for search" instead of "Search through settings".
+    - Current: `Nastavenia vyhľadávania`
+    - Source: `Search settings`
+    - Suggest: `Hľadať v nastaveniach`
+    - The developer comment says "Search" is a verb here, because the screen searches through settings. "Nastavenia vyhľadávania" means "search settings" as a noun phrase, which suggests the search engine preferences page.
 - `sign_out_confirmation_message_2` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — 'z toho zariadenia' means 'from that device'; the source says 'this device', which is 'z tohto zariadenia'.
     - Current: `z toho zariadenia`
     - Source: `%s will stop syncing with your account, but won’t delete any of your browsing data on this device.`
@@ -309,14 +220,16 @@ _Nothing in this category._
     - Source: `%s will stop syncing with your account, but won’t delete any of your browsing data on this device.`
     - Suggest: `s vaším účtom`
     - The instrumental singular masculine of 'váš' is 'vaším' (long í). 'vašim' is the dative plural form.
-
-### D. Terminology, register & consistency
-
-- `ip_protection_locations_unavailable_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — "Location" rendered as "miesto" while all other VPN location strings use "lokalita".
-    - Current: `Prepnuté na odporúčané miesto.`
-    - Source: `Switched to the recommended location.`
-    - Suggest: `Prepnuté na odporúčanú lokalitu.`
-    - The same phrase "Switched to the recommended location" is translated "Prepnuté na odporúčanú lokalitu" in ip_protection_location_selection_reset_snackbar; the VPN surface consistently uses "lokalita".
+- `tab_manager_empty_tab_groups_page_header` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — The translation renders "more doing" as "more having fun", which changes the meaning.
+    - Current: `viac sa zabávať`
+    - Source: `Try tab groups for less scrolling, more doing`
+    - Suggest: `viac stihnúť`
+    - The en-US "less scrolling, more doing" is about getting more done. "Zabávať sa" means entertaining oneself or having fun, which is a different idea.
+- `tabs_header_tab_group_counter_title` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — The translation counts open tabs instead of open tab groups.
+    - Current: `%1$d otvorená karta.`
+    - Source: `{$quantity ->} [one] %1$d tab group open. Tap to switch tabs. [other] %1$d tab groups open. Tap to switch tabs.`
+    - Suggest: `%1$d otvorená skupina kariet.`
+    - The source and the developer comment both say this is the number of open tab groups. The Slovak drops "group" in every plural form (karta/karty/kariet), so screen readers announce a tab count. The other forms need the same fix: few "%1$d otvorené skupiny kariet", many/other "%1$d otvorených skupín kariet".
 - `trackers_blocked_panel_num_trackers_blocked_this_week_2` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — The 'many' and 'other' forms say 'sledovacích zariadení' (tracking devices), not 'sledovacích prvkov' (trackers).
     - Current: `bolo zablokovaných %1$d sledovacích zariadení`
     - Source: `{$quantity ->} [one] %1$d tracker blocked this week [other] %1$d trackers blocked this week`
@@ -327,10 +240,136 @@ _Nothing in this category._
     - Source: `{$quantity ->} [one] %1$d tracker blocked this week [other] %1$d trackers blocked this week`
     - Suggest: `bol zablokovaný %1$d sledovací prvok`
     - The source means a tracker. 'Zariadenie' means a hardware device. Within this one message, the 'few' form uses 'sledovacie prvky', and the rest of the tracker panel uses 'sledovací prvok'.
+- `translation_option_bottom_sheet_switch_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — 'Nebude ponúkať preklad' means 'will not offer translation', but the source says these settings take priority over the offer-to-translate setting.
+    - Current: `Nebude ponúkať preklad`
+    - Source: `Overrides offers to translate`
+    - Suggest: `Má prednosť pred ponukami na preklad`
+    - The developer comment says this text explains how the Never/Always translate switches interact with other settings: they override the 'offer to translate' setting. Under 'Always translate', the Slovak text misleadingly says no translation will be offered.
+- `webcompat_reporter_reason_checkout` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — "check out" is rendered as "view the cart" instead of completing the purchase.
+    - Current: `zobraziť košík`
+    - Source: `Can’t pay, check out or shop`
+    - Suggest: `dokončiť objednávku`
+    - In the source, "check out" means completing the order or payment. It does not mean viewing the cart, which "zobraziť košík" says.
+- `bookmark_item_menu_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — "Item Menu for %s" is rendered as "menu item for %s" instead of "menu of the item %s".
+    - Current: `Položka ponuky pre %s`
+    - Source: `Item Menu for %s`
+    - Suggest: `Ponuka položky %s`
+    - The source describes the overflow menu that belongs to a bookmark item. "Položka ponuky" means "menu item", which names a different control, and screen readers will announce it that way.
+- `download_item_in_progress_description_pending` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — The "• pending" status is missing from the translation.
+    - Current: `%1$s / %2$s`
+    - Source: `%1$s / %2$s • pending`
+    - Suggest: `%1$s / %2$s • čaká sa`
+    - The source adds a "pending" status after the sizes to show that the remaining time is still being calculated. The translation shows only the sizes.
+- `preference_enhanced_tracking_protection_custom_cookies_1` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — The translation leaves out cross-site trackers and mentions only social media trackers.
+    - Current: `Sledovacie prvky sociálnych sietí`
+    - Source: `Cross-site and social media trackers`
+    - Suggest: `Sledovacie prvky sociálnych sietí a sledovanie medzi stránkami`
+    - The source option covers both cross-site trackers and social media trackers. The Slovak names only social media trackers, so it misstates what this cookie option blocks.
+
+### ↩︎ Withdrawn — no longer considered a defect (0)
+
+_Nothing withdrawn._
+
+### 🔁 String changed, defect not verifiable — needs a re-read (0)
+
+_Nothing to re-read._
+
+### 🗑 Retired — the string no longer exists upstream (0)
+
+_Nothing retired._
+
+---
+
+## 1. Health check
+
+| Check | Result |
+|---|---|
+| Files | 44 |
+| Strings | 2,686 |
+| Missing strings | 0 |
+| Obsolete strings | 0 |
+| Files absent from the locale | 0 |
+| Files with no en-US counterpart | 0 |
+| Fluent / properties syntax errors | 0 |
+| Reference files that did not parse | 0 |
+| Android escaping (apostrophes, quotes, ampersands) | 0 |
+| printf placeholder mismatches | 0 |
+| Plural / select selector mismatches | 0 |
+| Text quoting a UI label that no longer matches | 0 |
+| Source-language spellings left unchanged | 0 |
+| Markup & `data-l10n-name` defects | 0 |
+| Typography deviations from this locale's own norm | 3 |
+
+### Completeness
+
+The locale is complete against the en-US source.
+
+### Conventions detected in this locale
+
+Counted over the whole tree. Checks flag deviations from the locale's **own** majority, so a convention that reads _mixed_ produces no findings at all.
+
+The count includes Focus for Android's strings for this locale, which the same team translates, so both projects infer the same conventions. Nothing there is checked here.
+
+| Convention | Counts | Inferred |
+|---|---|---|
+| quotes | `curly-double` 19, `german-double` 6, `straight-double` 4 | **curly-double** |
+| apostrophe | `straight` 2 | **straight** |
+| ellipsis | `char` 21 | **char** |
+| dash | `en` 6 | **en** |
+| nbsp | `total` 9, `space-before-punctuation` 1 | **total** |
+
+---
+
+## 2. Systemic items (decisions, not line items)
+
+_Nothing reported._
+
+---
+
+## 3. Open findings (4)
+
+
+| Impact | Meaning | Count |
+|---|---|---|
+| 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
+| 2 | Wrong content (says something other than the English) | 0 |
+| 3 | Degraded language (grammar, spelling, terminology) | 1 |
+| 4 | Cosmetic (typography, spacing) | 3 |
+
+### A. Functional, markup, variables & plurals
+
+_Nothing in this category._
+
+### B. Mistranslation, reversed meaning, wrong names & brand
+
+_Nothing in this category._
+
+### C. Grammar, agreement & spelling
+
+- `expanded_tab_group_header_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — In the singular variant, the noun after "obsahujúca" is in the nominative instead of the accusative.
+    - Current: `obsahujúca %2$d karta`
+    - Source: `{$quantity ->} [one] %1$s tab group with %2$d tab, color %3$s [other] %1$s tab group with %2$d tabs, color %3$s`
+    - Suggest: `obsahujúca %2$d kartu`
+    - The participle "obsahujúca" needs an accusative object, so the singular must be "kartu". The few and other variants ("karty", "kariet") are already correct.
+
+### D. Terminology, register & consistency
+
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `mozac_browser_errorpages_httpsonly_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — `mozac_browser_errorpages_httpsonly_message` uses straight double quotes
+    - Current: `Webové stránky prehliadate v režime "Len HTTPS", ale zabezpečená verzia stránky { <em> }%1$s{ </em> } nie je k dispozícii.`
+    - Source: `You’ve enabled HTTPS-Only Mode for enhanced security, and a HTTPS version of { <em> }%1$s{ </em> } is not available.`
+    - The locale's quote convention is `curly-double` (19 occurrences).
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
+    - Current: `Webová adresa musí obsahovať "https://" alebo "http://"`
+    - Source: `Web address must contain “https://” or “http://”`
+    - The locale's quote convention is `curly-double` (19 occurrences).
+- `preferences_https_only_title` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — `preferences_https_only_title` uses straight double quotes
+    - Current: `Režim "Len HTTPS"`
+    - Source: `HTTPS-Only Mode`
+    - The locale's quote convention is `curly-double` (19 occurrences).
 
 ---
 
@@ -358,9 +397,45 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (4)
+### Fixed to date (47)
 
-- `mozac_browser_errorpages_net_reset_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — fixed 2026-12-02
-- `addresses_post_town` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-02
-- `preferences_privacy_report` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-11-02
-- `search_settings_menu_item` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-10-26
+- `mozac_browser_errorpages_invalid_content_encoding_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `mozac_browser_errorpages_net_timeout_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `mozac_browser_errorpages_safe_browsing_unwanted_uri_title` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `mozac_browser_errorpages_unknown_proxy_host_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `mozac_extension_install_progress_caption` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `mozac_feature_addons_permissions_browser_data_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `mozac_feature_prompt_before_unload_dialog_body` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `mozac_feature_relay_email_masks_cfr` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `mozac_summarize_shake_consent_on_device_message` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `ai_controls_block_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `bookmark_add_folder` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `bookmark_item_menu_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `bookmark_select_folder_fragment_label` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `collections_migration_homepage_card_message` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `debug_drawer_cfr_tools_reset_cfr_title` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `default_browser_experiment_card_text` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `deleting_browsing_data_in_progress` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `download_item_in_progress_description_pending` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `etp_known_fingerprinters_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `ip_protection_data_reset_info` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `ip_protection_locations_unavailable_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `nimbus_notification_default_browser_title` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `open_in_app_cfr_info_message_2` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `preference_accessibility_auto_size_summary` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `preference_accessibility_force_enable_zoom_summary` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `preference_enhanced_tracking_protection_custom_cookies_1` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `preference_enhanced_tracking_protection_standard_description_5` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `preference_enhanced_tracking_protection_summary` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `preference_option_autoplay_allowed_wifi_subtext` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `preferences_https_only_off` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `preferences_passwords_saved_logins_description_empty_text_2` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `search_add_custom_engine_search_string_example` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `search_hint` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `settings_search_title` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `sign_out_confirmation_message_2` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `sign_out_confirmation_message_2` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `tab_manager_empty_tab_groups_page_header` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `tabs_header_tab_group_counter_title` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14
+- `trackers_blocked_panel_num_trackers_blocked_this_week_2` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — fixed 2026-12-14

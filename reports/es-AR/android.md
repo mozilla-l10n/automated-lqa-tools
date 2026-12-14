@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 12 of 2,674 |
+| **Strings reviewed this run** | 12 of 2,686 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,13 +22,9 @@ Also for es-AR: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 _No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `create_collection_deselect_all` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "Dejar deseleccionar todo" is ungrammatical for "Deselect all".
-    - Current: `Dejar deseleccionar todo`
-    - Source: `Deselect all`
-    - Suggest: `Deseleccionar todo`
-    - The source is a simple button label "Deselect all"; the extra verb "Dejar" makes the phrase ungrammatical and changes the meaning.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -48,8 +44,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 43 |
-| Strings | 2,674 |
+| Files | 44 |
+| Strings | 2,686 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |

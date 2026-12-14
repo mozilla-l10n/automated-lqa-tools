@@ -2733,6 +2733,7 @@
   "wrex_widget_error_refresh": "87940e01 80a73a4c f182ff7c",
   "wrex_widget_error_results_load_failed_title": "1d296aa9 c2ef20c2 51834a31",
   "wrex_widget_error_try_refreshing": "f8a19b81 7e81a7ee 9887a3b4",
+  "wrex_widget_full_calendar": "a0000165 627f27fc 88a03f42",
   "wrex_widget_live_game_content_description": "9e8aac14 1c1eb416 e1385996",
   "wrex_widget_live_score_content_description": "7850fcdf dee7e0a3 125ae553",
   "wrex_widget_match_canceled": "3bd3a4bb ad415592 40290b38",
@@ -2753,6 +2754,7 @@
   "wrex_widget_results": "3819c367 ba9addbc c93629a2",
   "wrex_widget_share_title": "116e1ab5 116e1ab5 19cc5088",
   "wrex_widget_standings": "396c3c3b b20f6e3d 207d5df1",
-  "wrex_widget_wallpapers": "80eb5009 2f55ec96 3ebcb6b6"
+  "wrex_widget_wallpapers": "80eb5009 2f55ec96 3ebcb6b6",
+  "wrexham_afc_team_name": "f885a98f f885a98f 5ab443fb"
  }
 }
