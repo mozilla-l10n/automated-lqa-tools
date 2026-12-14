@@ -24,9 +24,13 @@
    "source": "%1$s tries to use an HTTPS connection whenever possible for more security. <a href=\"%2$s\">Learn more{ </a> } { <br/> }{ <br/> } Change this setting in Settings > Privacy &amp; Security > Security.",
    "original": "%1$s намагається використовувати HTTPS-з’єднання, коли це можливо для підвищення безпеки. <a href=\"%2$s\">Докладніше</a> <br/><br/> Змініть це налаштування перейшовши до Налаштування > Приватність і безпека > Безпека.",
    "text": "%1$s намагається використовувати HTTPS-з’єднання, коли це можливо для підвищення безпеки. <a href=\"%2$s\">Докладніше</a> <br/><br/> Змініть це налаштування, перейшовши до Налаштування > Приватність і безпека > Безпека.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-09",
+   "comment": "",
+   "pontoon_pk": 12516839,
+   "pontoon_url": "https://pontoon.mozilla.org/uk/focus-for-android/mozilla-mobile/focus-android/app/src/main/res/values/strings.xml/?string=274831",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -50,9 +54,13 @@
    "source": "{ <label> }Someone could be trying to impersonate the site and continuing could be risky.{ </label> } { <br> }{ <br> }\n{ <label> }%1$s does not trust { <b> }%2$s{ </b> } because its certificate issuer is unknown, the certificate is self-signed, or the server is not sending the correct intermediate certificates.{ </label> }",
    "original": "<label>Хтось може намагатися видати себе за сайт. Подальший перехід може бути ризикованим.</label> <br><br>\n<label>%1$s не довіряє <b>%2$s</b>, тому що видавець його сертифіката невідомий, сертифікат самопідписаний, або сервер не надсилає правильні посередницькі сертифікати</label>",
    "text": "<label>Хтось може намагатися видати себе за сайт. Подальший перехід може бути ризикованим.</label> <br><br>\n<label>%1$s не довіряє <b>%2$s</b>, тому що видавець його сертифіката невідомий, сертифікат самопідписаний, або сервер не надсилає правильні посередницькі сертифікати.</label>",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-09",
+   "comment": "",
+   "pontoon_pk": 12516840,
+   "pontoon_url": "https://pontoon.mozilla.org/uk/focus-for-android/mozilla-mobile/focus-android/app/src/main/res/values/strings.xml/?string=274830",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   }
  ]
 }

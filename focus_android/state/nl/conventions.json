@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "nl",
-  "prose_chunks": 2923,
-  "strings": 2923
+  "prose_chunks": 2938,
+  "strings": 2938
  },
  "apostrophe": {
   "straight": 0,
@@ -33,7 +33,7 @@
   "curly-single": 25
  },
  "register": {
-  "formal": 437,
+  "formal": 440,
   "informal": 0
  }
 }

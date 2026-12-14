@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "ru",
-  "prose_chunks": 2925,
-  "strings": 2925
+  "prose_chunks": 2938,
+  "strings": 2938
  },
  "apostrophe": {
   "straight": 0,
@@ -30,7 +30,7 @@
   "total": 0
  },
  "quotes": {
-  "guillemet": 53
+  "guillemet": 54
  },
  "register": {
   "formal": 477,

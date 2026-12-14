@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `8823d7cf075d` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `8823d7cf075d` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 245 |
+| **Strings reviewed this run** | 2 of 244 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,18 @@ Also for uk: [Firefox for Android](android.md) · [Firefox](firefox.md)
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `errorpage_httpsonly_message2` — `mozilla-mobile/focus-android/app/src/main/res/values-uk/strings.xml` — Missing comma before the participial phrase "перейшовши до…".
+    - Current: `Змініть це налаштування перейшовши`
+    - Source: `%1$s tries to use an HTTPS connection whenever possible for more security. <a href="%2$s">Learn more{ </a> } { <br/> }{ <br/> } Change this setting in Settings > Privacy &amp; Security > Security.`
+    - Suggest: `Змініть це налаштування, перейшовши`
+    - Ukrainian punctuation requires a comma to set off a дієприслівниковий зворот; without it the sentence is grammatically mis-punctuated.
+- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/focus-android/app/src/main/res/values-uk/strings.xml` — The final sentence has lost the full stop that ends the source sentence.
+    - Current: `посередницькі сертифікати{ </label> }`
+    - Source: `{ <label> }Someone could be trying to impersonate the site and continuing could be risky.{ </label> } { <br> }{ <br> } { <label> }%1$s does not trust { <b> }%2$s{ </b> } because its certificate issuer is unknown, the ce…`
+    - Suggest: `посередницькі сертифікати.{ </label> }`
+    - The en-US sentence ends with a period before </label>. The Ukrainian leaves it out, although the first sentence in the same string keeps its period.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,8 +54,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 1 |
-| Strings | 245 |
-| Missing strings | 6 |
+| Strings | 244 |
+| Missing strings | 8 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -61,9 +70,9 @@ _Nothing retired._
 
 ### Completeness
 
-**6 strings** are not translated yet, concentrated in:
+**8 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/focus-android/app/src/main/res/values-uk/strings.xml` — 6
+- `mozilla-mobile/focus-android/app/src/main/res/values-uk/strings.xml` — 8
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -76,7 +85,7 @@ The count includes Firefox for Android's strings for this locale, which the same
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-double` 13, `straight-double` 10 | _mixed_ |
-| apostrophe | `typographic` 109, `straight` 3 | **typographic** |
+| apostrophe | `typographic` 112 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `en` 9 | **en** |
 
@@ -88,7 +97,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (7)
+## 3. Open findings (5)
 
 
 | Impact | Meaning | Count |
@@ -96,7 +105,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 2 |
 | 3 | Degraded language (grammar, spelling, terminology) | 3 |
-| 4 | Cosmetic (typography, spacing) | 2 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -138,16 +147,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `errorpage_httpsonly_message2` — `mozilla-mobile/focus-android/app/src/main/res/values-uk/strings.xml` — Missing comma before the participial phrase "перейшовши до…".
-    - Current: `Змініть це налаштування перейшовши`
-    - Source: `%1$s tries to use an HTTPS connection whenever possible for more security. <a href="%2$s">Learn more{ </a> } { <br/> }{ <br/> } Change this setting in Settings > Privacy &amp; Security > Security.`
-    - Suggest: `Змініть це налаштування, перейшовши`
-    - Ukrainian punctuation requires a comma to set off a дієприслівниковий зворот; without it the sentence is grammatically mis-punctuated.
-- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/focus-android/app/src/main/res/values-uk/strings.xml` — The final sentence has lost the full stop that ends the source sentence.
-    - Current: `посередницькі сертифікати{ </label> }`
-    - Source: `{ <label> }Someone could be trying to impersonate the site and continuing could be risky.{ </label> } { <br> }{ <br> } { <label> }%1$s does not trust { <b> }%2$s{ </b> } because its certificate issuer is unknown, the ce…`
-    - Suggest: `посередницькі сертифікати.{ </label> }`
-    - The en-US sentence ends with a period before </label>. The Ukrainian leaves it out, although the first sentence in the same string keeps its period.
+_Nothing in this category._
 
 ---
 
@@ -175,6 +175,7 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (2)
 
-_Nothing fixed yet._
+- `errorpage_httpsonly_message2` — `mozilla-mobile/focus-android/app/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
+- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/focus-android/app/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
