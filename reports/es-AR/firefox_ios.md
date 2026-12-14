@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 94 of 2,107 |
+| **Strings reviewed this run** | 40 of 2,143 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,28 @@ Also for es-AR: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (4)
 
-_No new findings._
+- `NativeErrorPage.Generic.Description.v162` — `es-AR/firefox-ios.xliff` — The last sentence is garbled: "conexióney problem de nuevo" runs words together and leaves English residue, so "and try again" is lost.
+    - Current: `conexióney problem de nuevo`
+    - Source: `%1$@ couldn’t connect to %2$@. The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.  Check your connection settings and try again.`
+    - Suggest: `conexión y volvé a intentarlo`
+    - The source says "Check your connection settings and try again." The target ends in nonsense text instead of a translation of "and try again".
+- `NativeErrorPage.Security.BadCert.DeviceClock.v162` — `es-AR/firefox-ios.xliff` — Uses the formal possessive "su", which clashes with the locale's informal tone and with "tu dispositivo" later in the same string.
+    - Current: `El reloj de su dispositivo`
+    - Source: `Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.`
+    - Suggest: `El reloj de tu dispositivo`
+    - es-AR speaks to the user informally (vos/tu), and the same sentence later says "tu dispositivo".
+- `NativeErrorPage.Security.BadCert.DeviceClock.v162` — `es-AR/firefox-ios.xliff` — The command "cámbialo" uses the tú form instead of the voseo form "cambialo".
+    - Current: `cámbialo`
+    - Source: `Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.`
+    - Suggest: `cambialo`
+    - es-AR uses voseo commands throughout (Probá, Verificá, Tené); the voseo command here is "cambialo", written without an accent.
+- `NativeErrorPage.NoResponse.Description.v162` — `es-AR/firefox-ios.xliff` — The preposition "de" is missing after "Asegurate".
+    - Current: `Asegurate que escribiste`
+    - Source: `%@ sent back an empty page.  Check to make sure you’ve typed the website address correctly and try again in a few moments.`
+    - Suggest: `Asegurate de que escribiste`
+    - "Asegurarse" needs "de que" before a clause; dropping "de" is a grammar error.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +64,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,107 |
+| Strings | 2,143 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -69,7 +88,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `curly-double` 7, `straight-double` 6, `curly-single` 3 | _mixed_ |
 | apostrophe | `typographic` 3 | **typographic** |
-| ellipsis | `char` 39 | **char** |
+| ellipsis | `char` 42 | **char** |
 | dash | `em` 3, `en` 2 | _mixed_ |
 | inverted marks | `open-question` 50, `open-exclamation` 9 | **open-question** |
 
@@ -81,14 +100,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (96)
+## 3. Open findings (100)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 41 |
-| 3 | Degraded language (grammar, spelling, terminology) | 55 |
+| 2 | Wrong content (says something other than the English) | 42 |
+| 3 | Degraded language (grammar, spelling, terminology) | 58 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -370,6 +389,16 @@ _Nothing in this category._
     - Source: `Report Broken Site…`
     - Suggest: `Informar sitio roto…`
     - "a cerca de" is not valid Spanish (correct form is "acerca de"), and the sibling string MainMenu.ToolsSection.AccessibilityLabels.ReportBrokenSite.v154 renders the same source as "Informar sitio roto".
+- `NativeErrorPage.Generic.Description.v162` — `es-AR/firefox-ios.xliff` — The last sentence is garbled: "conexióney problem de nuevo" runs words together and leaves English residue, so "and try again" is lost.
+    - Current: `conexióney problem de nuevo`
+    - Source: `%1$@ couldn’t connect to %2$@. The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.  Check your connection settings and try again.`
+    - Suggest: `conexión y volvé a intentarlo`
+    - The source says "Check your connection settings and try again." The target ends in nonsense text instead of a translation of "and try again".
+- `NativeErrorPage.NoResponse.Description.v162` — `es-AR/firefox-ios.xliff` — The preposition "de" is missing after "Asegurate".
+    - Current: `Asegurate que escribiste`
+    - Source: `%@ sent back an empty page.  Check to make sure you’ve typed the website address correctly and try again in a few moments.`
+    - Suggest: `Asegurate de que escribiste`
+    - "Asegurarse" needs "de que" before a clause; dropping "de" is a grammar error.
 - `Onboarding.Modern.BrandRefresh.Marketing.LearnMoreLink.v148` — `es-AR/firefox-ios.xliff` — Missing accent on the interrogative/relative adverb "Cómo".
     - Current: `Como usamos los datos`
     - Source: `How we use the data`
@@ -488,6 +517,16 @@ _Nothing in this category._
     - Source: `The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.  Check your connection settings and try again.`
     - Suggest: `Verificá la configuración de tu conexión e intentá nuevamente.`
     - es-AR established form of address is voseo (e.g., "Mantenete", "Conseguí", "Obtené", "tu informe"); this string switches to the formal "usted" register.
+- `NativeErrorPage.Security.BadCert.DeviceClock.v162` — `es-AR/firefox-ios.xliff` — Uses the formal possessive "su", which clashes with the locale's informal tone and with "tu dispositivo" later in the same string.
+    - Current: `El reloj de su dispositivo`
+    - Source: `Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.`
+    - Suggest: `El reloj de tu dispositivo`
+    - es-AR speaks to the user informally (vos/tu), and the same sentence later says "tu dispositivo".
+- `NativeErrorPage.Security.BadCert.DeviceClock.v162` — `es-AR/firefox-ios.xliff` — The command "cámbialo" uses the tú form instead of the voseo form "cambialo".
+    - Current: `cámbialo`
+    - Source: `Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.`
+    - Suggest: `cambialo`
+    - es-AR uses voseo commands throughout (Probá, Verificá, Tené); the voseo command here is "cambialo", written without an accent.
 - `PrivacyDashboard.Fingerprinters.v155` — `es-AR/firefox-ios.xliff` — "Fingerprinters" translated as "Detectores de huellas digitales" instead of the Firefox term "Detectores de huellas (digitales)" used for the tracker category.
     - Current: `Detectores de huellas digitales`
     - Source: `Fingerprinters`

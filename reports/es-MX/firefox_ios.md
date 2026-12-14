@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 2,013 |
+| **Strings reviewed this run** | 8 of 2,016 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for es-MX: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `NativeErrorPage.AccountSignIn.Description.v162` — `es-MX/firefox-ios.xliff` — "contectarte" is misspelled and should be "conectarte".
+    - Current: `contectarte`
+    - Source: `The URL %1$@ used for your Mozilla account isn’t working.  You can try to sign in and return to %1$@ after.`
+    - Suggest: `conectarte`
+    - Spelling error: the Spanish verb is "conectar", so the form with the pronoun is "conectarte". The extra "t" makes it a word that doesn't exist.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,8 +49,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 2,013 |
-| Missing strings | 94 |
+| Strings | 2,016 |
+| Missing strings | 127 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -59,10 +63,11 @@ _Nothing retired._
 
 ### Completeness
 
-**94 strings** are not translated yet, concentrated in:
+**127 strings** are not translated yet, concentrated in:
 
 - `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
-- `es-MX/firefox-ios.xliff` — 5
+- `es-MX/firefox-ios.xliff` — 34
+- `es-MX/firefox-ios.xliff` — 4
 - `es-MX/firefox-ios.xliff` — 1
 
 **Files absent from the locale:**
@@ -79,10 +84,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `curly-single` 10, `curly-double` 4, `straight-double` 1 | _mixed_ |
 | apostrophe | `typographic` 10 | **typographic** |
-| ellipsis | `char` 32 | **char** |
+| ellipsis | `char` 33 | **char** |
 | dash | `em` 2 | **em** |
 | inverted marks | `open-question` 48, `open-exclamation` 8 | **open-question** |
-| register | `informal` 196, `formal` 4 | **informal** |
+| register | `informal` 197, `formal` 4 | **informal** |
 
 ---
 
@@ -92,14 +97,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (117)
+## 3. Open findings (118)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 65 |
-| 3 | Degraded language (grammar, spelling, terminology) | 50 |
+| 3 | Degraded language (grammar, spelling, terminology) | 51 |
 | 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
@@ -441,6 +446,11 @@ _Nothing reported._
     - Source: `Your tabs are syncing! Pick up where you left off on your other device.`
     - Suggest: `Continúa donde te quedaste`
     - The imperative of "continuar" is "continúa" with an accent; "continua" is an adjective.
+- `NativeErrorPage.AccountSignIn.Description.v162` — `es-MX/firefox-ios.xliff` — "contectarte" is misspelled and should be "conectarte".
+    - Current: `contectarte`
+    - Source: `The URL %1$@ used for your Mozilla account isn’t working.  You can try to sign in and return to %1$@ after.`
+    - Suggest: `conectarte`
+    - Spelling error: the Spanish verb is "conectar", so the form with the pronoun is "conectarte". The extra "t" makes it a word that doesn't exist.
 - `NativeErrorPage.GenericError.Description.v158.withoutURL` — `es-MX/firefox-ios.xliff` — The verb is conjugated as "puedo" (first person, present) when it should be "pudo" (third person, past).
     - Current: `no puedo acceder`
     - Source: `%1$@ couldn’t reach the requested URL.`

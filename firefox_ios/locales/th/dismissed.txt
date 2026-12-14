@@ -15,3 +15,7 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+fi3W24-2GqvPe @ WidgetKit/Base.lproj/WidgetIntents.intentdefinition — pontoon-rejected (2026-12-07): rejected in Pontoon without comment; reason unclear
+fi3W24-eHmH1H @ WidgetKit/Base.lproj/WidgetIntents.intentdefinition — pontoon-rejected (2026-12-07): rejected in Pontoon without comment; reason unclear
+fi3W24-scEmjs @ WidgetKit/Base.lproj/WidgetIntents.intentdefinition — pontoon-rejected (2026-12-07): rejected in Pontoon without comment; reason unclear
+fi3W24-xRJbBP @ WidgetKit/Base.lproj/WidgetIntents.intentdefinition — pontoon-rejected (2026-12-07): rejected in Pontoon without comment; reason unclear

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "es-ES",
-  "prose_chunks": 1888,
-  "strings": 1888
+  "prose_chunks": 2018,
+  "strings": 2018
  },
  "apostrophe": {
   "straight": 0,
@@ -14,14 +14,14 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 23
+  "char": 34
  },
  "fullwidth": {
   "punctuation": 0
  },
  "inverted_marks": {
   "open-exclamation": 8,
-  "open-question": 44
+  "open-question": 47
  },
  "nbsp": {
   "before-punctuation": 0,
@@ -35,7 +35,7 @@
   "straight-double": 6
  },
  "register": {
-  "formal": 4,
-  "informal": 151
+  "formal": 5,
+  "informal": 183
  }
 }

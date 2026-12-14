@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 95 of 2,107 |
+| **Strings reviewed this run** | 39 of 2,143 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for zh-TW: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `NativeErrorPage.NoInternet.Description.v162` — `zh-TW/firefox-ios.xliff` — "Try connecting on a different device" is rendered as "try connecting to another device".
+    - Current: `試著連線到其他裝置`
+    - Source: `Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.`
+    - Suggest: `試著用其他裝置連線`
+    - The source means trying to get online using a different device. 連線到其他裝置 means connecting to another device, which is not the troubleshooting step the source suggests.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +49,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,107 |
+| Strings | 2,143 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -68,9 +72,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `corner` 32 | **corner** |
-| ellipsis | `char` 39 | **char** |
+| ellipsis | `char` 42 | **char** |
 | dash | `em` 2 | **em** |
-| fullwidth | `punctuation` 709 | **punctuation** |
+| fullwidth | `punctuation` 767 | **punctuation** |
 
 ---
 
@@ -91,13 +95,13 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ---
 
-## 3. Open findings (0)
+## 3. Open findings (1)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 0 |
+| 2 | Wrong content (says something other than the English) | 1 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -107,7 +111,11 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-_Nothing in this category._
+- `NativeErrorPage.NoInternet.Description.v162` — `zh-TW/firefox-ios.xliff` — "Try connecting on a different device" is rendered as "try connecting to another device".
+    - Current: `試著連線到其他裝置`
+    - Source: `Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.`
+    - Suggest: `試著用其他裝置連線`
+    - The source means trying to get online using a different device. 連線到其他裝置 means connecting to another device, which is not the troubleshooting step the source suggests.
 
 ### C. Grammar, agreement & spelling
 

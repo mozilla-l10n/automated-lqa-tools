@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 46 of 1,888 |
+| **Strings reviewed this run** | 132 of 2,018 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,19 +20,15 @@ Also for es-ES: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ### 🆕 New findings (1)
 
-- `Search.ResultsAbove.A11yAnnouncement.v158` — `es-ES/firefox-ios.xliff` — "Anteriores" means "previous", not "above": it says the suggestions came earlier in time, not where they are on screen.
-    - Current: `Sugerencias anteriores`
-    - Source: `Suggestions above: %d`
-    - Suggest: `Sugerencias arriba`
-    - The developer comment says this VoiceOver announcement tells the user where the results are: above the address bar. "Sugerencias anteriores" reads as "previous suggestions", so it doesn't give the location and misleads screen-reader users.
+- `Onboarding.MultiDay.NotificationCard.BodyText.v159` — `es-ES/firefox-ios.xliff` — "reportes de privacidad" uses the Latin American term; es-ES uses "informe".
+    - Current: `reportes de privacidad`
+    - Source: `Get %@ protection updates, tips, and your privacy report.`
+    - Suggest: `tu informe de privacidad`
+    - In Spain the usual word for "report" is "informe", and Mozilla's es-ES translations call this the "informe de privacidad". The en-US also refers to a single report ("your privacy report").
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `Menu.TrackingProtectionDescription.SocialNetworksNew` — `es-ES/firefox-ios.xliff` — The Spanish reverses the relationship (social networks place trackers ON other websites) and overstates the effect of blocking.
-    - Current: `Las redes sociales colocan rastreadores para que otros sitios web construyan un perfil más completo dirigido a ti. Si bloqueas estos rastreadores, muchas empresas de medios sociales dejarán de tener acceso a tus datos y…`
-    - Source: `Social networks place trackers on other websites to build a more complete and targeted profile of you. Blocking these trackers reduces how much social media companies can see what do you online.`
-    - Suggest: `Las redes sociales colocan rastreadores en otros sitios web para crear un perfil tuyo más completo y segmentado. Bloquear estos rastreadores reduce lo que las empresas de redes sociales pueden ver de lo que haces en lín…`
-    - Source says social networks place trackers on other websites (not so that other sites build a profile), and that blocking reduces how much they can see — not that they will lose access to your data entirely.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -52,11 +48,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 96 |
-| Strings | 1,888 |
-| Missing strings | 219 |
+| Files | 100 |
+| Strings | 2,018 |
+| Missing strings | 125 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 4 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -67,23 +63,12 @@ _Nothing retired._
 
 ### Completeness
 
-**219 strings** are not translated yet, concentrated in:
+**125 strings** are not translated yet, concentrated in:
 
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
-- `Shared/Supporting Files/en-US.lproj/QuickAnswers.strings` — 44
-- `es-ES/firefox-ios.xliff` — 29
-- `Shared/Supporting Files/en-US.lproj/VPN.strings` — 25
-- `es-ES/firefox-ios.xliff` — 18
-- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings` — 7
-- `es-ES/firefox-ios.xliff` — 6
+- `es-ES/firefox-ios.xliff` — 85
+- `es-ES/firefox-ios.xliff` — 35
+- `es-ES/firefox-ios.xliff` — 3
 - `es-ES/firefox-ios.xliff` — 2
-
-**Files absent from the locale:**
-
-- `Shared/Supporting Files/en-US.lproj/QuickAnswers.strings`
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
-- `Shared/Supporting Files/en-US.lproj/VPN.strings`
-- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -95,10 +80,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `straight-double` 6, `curly-double` 4, `curly-single` 2 | _mixed_ |
 | apostrophe | `typographic` 2 | **typographic** |
-| ellipsis | `char` 23 | **char** |
+| ellipsis | `char` 34 | **char** |
 | dash | `em` 1 | **em** |
-| inverted marks | `open-question` 44, `open-exclamation` 8 | **open-question** |
-| register | `informal` 151, `formal` 4 | **informal** |
+| inverted marks | `open-question` 47, `open-exclamation` 8 | **open-question** |
+| register | `informal` 183, `formal` 5 | **informal** |
 
 ---
 
@@ -115,8 +100,8 @@ _Nothing reported._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 31 |
-| 3 | Degraded language (grammar, spelling, terminology) | 25 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 3 | Degraded language (grammar, spelling, terminology) | 26 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -369,6 +354,11 @@ _Nothing reported._
     - Source: `Remove from Shortcuts`
     - Suggest: `Eliminar de los atajos`
     - The same source term "Shortcuts" must be consistent within the Save submenu; MainMenu.Submenus.Save.AddToShortcuts.Title.v131 uses "Añadir a atajos" and its subtitle uses "Atajo".
+- `Onboarding.MultiDay.NotificationCard.BodyText.v159` — `es-ES/firefox-ios.xliff` — "reportes de privacidad" uses the Latin American term; es-ES uses "informe".
+    - Current: `reportes de privacidad`
+    - Source: `Get %@ protection updates, tips, and your privacy report.`
+    - Suggest: `tu informe de privacidad`
+    - In Spain the usual word for "report" is "informe", and Mozilla's es-ES translations call this the "informe de privacidad". The en-US also refers to a single report ("your privacy report").
 - `QRCode.Toolbar.Button.A11y.Title.v128` — `es-ES/firefox-ios.xliff` — Accessibility label for a toolbar button rendered as an imperative command instead of the noun/infinitive form used for button labels.
     - Current: `Escanea el código QR`
     - Source: `Scan QR code`
@@ -412,19 +402,16 @@ _Nothing reported._
 
 ### E. Typography, punctuation & spacing
 
-- `TopSites.RemovePage.Button` — `es-ES/firefox-ios.xliff` — Em dash in the source replaced with a hyphen.
-    - Current: `Eliminar página - %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Eliminar página — %@`
-    - The locale convention is the em dash, and the source uses an em dash separator.
+_Nothing in this category._
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (1)
+### Dismissed by hand (2)
 
 - `PzSrmZ-2GqvPe` — `es-ES/firefox-ios.xliff` — straight "…" is what this file uses for every quoted menu item (all 6 PzSrmZ-*/fi3W24-* siblings); «…» appears nowhere in the locale
+- `TopSites.RemovePage.Button` — `es-ES/firefox-ios.xliff` — pontoon-rejected (2026-12-07): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/es-ES/dismissed.txt`. Delete the line and the finding returns._
 

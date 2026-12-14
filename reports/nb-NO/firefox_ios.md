@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 74 of 2,087 |
+| **Strings reviewed this run** | 19 of 2,143 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Findings are keyed by string id, never by line number. The locale is assessed ag
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `TabGroups.Accessibility.MenuButton.v163` — `nb-NO/firefox-ios.xliff` — Malformed compound: plural first element joined with a hyphen instead of a closed compound.
-    - Current: `Fanegrupper-meny`
-    - Source: `Tab groups menu`
-    - Suggest: `Fanegruppemeny`
-    - Norwegian compounds are written as one word with the joining form ('fanegruppe'), not the plural plus a hyphen; 'Fanegruppemeny' (or 'Meny for fanegrupper') is the correct form for 'Tab groups menu'.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -49,8 +45,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,087 |
-| Missing strings | 20 |
+| Strings | 2,143 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -63,11 +59,7 @@ _Nothing retired._
 
 ### Completeness
 
-**20 strings** are not translated yet, concentrated in:
-
-- `nb-NO/firefox-ios.xliff` — 20
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -75,8 +67,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 18 | **guillemet** |
-| ellipsis | `char` 35 | **char** |
+| quotes | `guillemet` 19 | **guillemet** |
+| ellipsis | `char` 42 | **char** |
 | dash | `em` 2, `en` 2 | _mixed_ |
 | nbsp | `total` 1 | **total** |
 

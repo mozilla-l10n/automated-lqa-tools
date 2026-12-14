@@ -2,17 +2,17 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 1,899 |
+| **Strings reviewed this run** | 109 of 2,006 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
 
-Also for sl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focus for Android](focus_android.md)
+Also for sl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focus for Android](focus_android.md) · [Mozilla accounts](mozilla_accounts.md)
 
 ---
 
@@ -44,11 +44,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 98 |
-| Strings | 1,899 |
-| Missing strings | 208 |
+| Files | 100 |
+| Strings | 2,006 |
+| Missing strings | 137 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 2 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,25 +59,20 @@ _Nothing retired._
 
 ### Completeness
 
-**208 strings** are not translated yet, concentrated in:
+**137 strings** are not translated yet, concentrated in:
 
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
 - `sl/firefox-ios.xliff` — 35
 - `sl/firefox-ios.xliff` — 28
+- `sl/firefox-ios.xliff` — 27
 - `sl/firefox-ios.xliff` — 13
+- `sl/firefox-ios.xliff` — 10
 - `sl/firefox-ios.xliff` — 8
-- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings` — 7
-- `sl/firefox-ios.xliff` — 5
-- `sl/firefox-ios.xliff` — 3
-- `sl/firefox-ios.xliff` — 3
-- `sl/firefox-ios.xliff` — 3
 - `sl/firefox-ios.xliff` — 3
 - `sl/firefox-ios.xliff` — 2
-
-**Files absent from the locale:**
-
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
-- `Shared/Supporting Files/en-US.lproj/Wallpapers.strings`
+- `sl/firefox-ios.xliff` — 2
+- `sl/firefox-ios.xliff` — 2
+- `sl/firefox-ios.xliff` — 1
+- `sl/firefox-ios.xliff` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -88,7 +83,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `straight-double` 15 | **straight-double** |
-| ellipsis | `char` 23 | **char** |
+| ellipsis | `char` 32 | **char** |
 | dash | `en` 11 | **en** |
 | register | `informal` 2, `formal` 62 | **formal** |
 

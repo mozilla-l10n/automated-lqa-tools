@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 1,872 |
+| **Strings reviewed this run** | 1 of 1,872 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for hi-IN: [Firefox for Android](android.md) · [Focus for Android](focus_a
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155` — `hi-IN/firefox-ios.xliff` — "you’ll see them here" is translated as "आप उन्हें यहां देख सकते हैं" (you can see them here), turning a future statement into a present ability.
+    - Current: `आप उन्हें यहां देख सकते हैं।`
+    - Source: `%@ blocks trackers as you browse. You’ll see them here.`
+    - Suggest: `आप उन्हें यहां देखेंगे।`
+    - The source promises the user will see blocked trackers here in the future; the translation asserts they can already see them, though none have been blocked yet.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -46,7 +50,7 @@ _Nothing retired._
 |---|---|
 | Files | 96 |
 | Strings | 1,872 |
-| Missing strings | 235 |
+| Missing strings | 271 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 4 |
 | Files with no en-US counterpart | 0 |
@@ -59,16 +63,16 @@ _Nothing retired._
 
 ### Completeness
 
-**235 strings** are not translated yet, concentrated in:
+**271 strings** are not translated yet, concentrated in:
 
 - `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
+- `hi-IN/firefox-ios.xliff` — 41
 - `hi-IN/firefox-ios.xliff` — 28
-- `Shared/Supporting Files/en-US.lproj/VPN.strings` — 25
+- `Shared/Supporting Files/en-US.lproj/VPN.strings` — 26
 - `hi-IN/firefox-ios.xliff` — 22
 - `hi-IN/firefox-ios.xliff` — 20
 - `Shared/Supporting Files/en-US.lproj/BrowserDataTransfer.strings` — 11
 - `Shared/Supporting Files/en-US.lproj/Wallpapers.strings` — 7
-- `hi-IN/firefox-ios.xliff` — 6
 - `hi-IN/firefox-ios.xliff` — 5
 - `hi-IN/firefox-ios.xliff` — 3
 - `hi-IN/firefox-ios.xliff` — 3
@@ -102,13 +106,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (15)
+## 3. Open findings (14)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 12 |
+| 2 | Wrong content (says something other than the English) | 11 |
 | 3 | Degraded language (grammar, spelling, terminology) | 3 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -128,11 +132,6 @@ _Nothing in this category._
     - Source: `Speedy, safe, and won’t sell you out. Browsing just got better.`
     - Suggest: `तेज़, सुरक्षित और आपको धोखा नहीं देगा।`
     - The en-US promises specifically that the browser will not sell the user out; the Hindi replaces it with a vague self-description "is trustworthy".
-- `PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155` — `hi-IN/firefox-ios.xliff` — "you’ll see them here" is translated as "आप उन्हें यहां देख सकते हैं" (you can see them here), turning a future statement into a present ability.
-    - Current: `आप उन्हें यहां देख सकते हैं।`
-    - Source: `%@ blocks trackers as you browse, you’ll see them here.`
-    - Suggest: `आप उन्हें यहां देखेंगे।`
-    - The source promises the user will see blocked trackers here in the future; the translation asserts they can already see them, though none have been blocked yet.
 - `QuickAnswers.ContentView.Answering.v158` — `hi-IN/firefox-ios.xliff` — "Answering…" is rendered as "जवाब दिया जा रहा है…" (an answer is being given) rather than indicating the answer is being fetched/prepared; acceptable-ish but the passive completed sense misleads.
     - Current: `जवाब दिया जा रहा है…`
     - Source: `Answering…`
@@ -231,8 +230,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (79)
+### Fixed to date (80)
 
+- `PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155` — `hi-IN/firefox-ios.xliff` — fixed 2026-12-14
 - `NSMicrophoneUsageDescription` — `hi-IN/firefox-ios.xliff` — fixed 2026-09-28
 - `Bookmarks.DeleteFolderWarning.Title` — `hi-IN/firefox-ios.xliff` — fixed 2026-09-28
 - `Send to Device` — `hi-IN/firefox-ios.xliff` — fixed 2026-09-28
@@ -272,4 +272,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `Open Tabs` — `hi-IN/firefox-ios.xliff` — fixed 2026-09-28
 - `OpenURL.Error.Message` — `hi-IN/firefox-ios.xliff` — fixed 2026-09-28
 - `PhotoLibrary.FirefoxWouldLikeAccessMessage` — `hi-IN/firefox-ios.xliff` — fixed 2026-09-28
-- `PhotoLibrary.FirefoxWouldLikeAccessTitle` — `hi-IN/firefox-ios.xliff` — fixed 2026-09-28

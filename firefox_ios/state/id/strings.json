@@ -799,11 +799,11 @@
   "Onboarding.Welcome.Skip.v114": "05dd9d7d dfb31eca 2527904c",
   "Onboarding.Welcome.Title.TreatementA.v120": "0c3a7b64 8edee85e 42b6b9a4",
   "Onboarding.Welcome.Title.v114": "af69e4f0 309cad48 42b6b9a4",
-  "VPN.Onboarding.LimitBody.v160": "e5e50738 e7918393 395cc65b",
+  "VPN.Onboarding.LimitBody.v160": "e5e50738 4ec6793e 395cc65b",
   "VPN.Onboarding.LimitSubheading.v160": "83c939e9 9fddebc0 f3cdbd32",
   "VPN.Onboarding.LocationsBody.v160": "d0778d49 d1dbad46 958e7087",
   "VPN.Onboarding.LocationsSubheading.v160": "c1cd9380 da3baa74 27db0145",
-  "VPN.Onboarding.Title.v160": "6e060e7d 0996c1bd 414c90a4",
+  "VPN.Onboarding.Title.v160": "6e060e7d 604cbe0d 414c90a4",
   "VPN.Onboarding.WifiBody.v160": "d7e7e859 f48475df 99388cdc",
   "VPN.Onboarding.WifiSubheading.v160": "2f061548 b2ff4b77 d4af947c"
  },
@@ -831,7 +831,7 @@
   "PrivacyDashboard.Fingerprinters.v155": "91cd34e2 8283347a d2060217",
   "PrivacyDashboard.HeaderLabel.v155": "e2608324 d5cc9c98 d1dfadf9",
   "PrivacyDashboard.HeaderLabelAccessibilityLabel.v156": "6036af20 b13e4f60 30891c92",
-  "PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155": "faac187f 09d0f71b df677cf2",
+  "PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155": "faac187f 9856acfe df677cf2",
   "PrivacyDashboard.SocialTrackers.v155": "f88383d2 877f5062 0beca71c",
   "PrivacyDashboard.TotalTrackersBlockedSince.v155": "7ebf6fc2 89a8fb98 2a4d8438",
   "PrivacyDashboard.TrackingContent.v155": "f4e55db8 c3b6b0aa 1fc241e4"

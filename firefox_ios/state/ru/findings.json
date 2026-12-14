@@ -336,6 +336,54 @@
   "suppressed_by": ""
  },
  {
+  "category": "C",
+  "check": "llm",
+  "current": "Если оно верное",
+  "dismissed_because": "",
+  "fid": "aa656abc6f0e",
+  "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+  "first_seen": "2026-12-14",
+  "impact": 3,
+  "last_seen": "2026-12-14",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The source's \"If this is right\" refers to the clock setting. In Russian the previous sentence's subject is the plural «часы», so the neuter «оно» does not agree with anything.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "0c05893c",
+  "string_id": "NativeErrorPage.Security.BadCert.DeviceClock.v162",
+  "suggest": "Если время указано верно",
+  "summary": "The pronoun «оно» has no antecedent: the subject «часы» is plural and «время» has not appeared yet.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "до %2$@ на %3$@",
+  "dismissed_because": "",
+  "fid": "37a693f260ae",
+  "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+  "first_seen": "2026-12-14",
+  "impact": 3,
+  "last_seen": "2026-12-14",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "%3$@ is a date. Russian does not use «на» in front of a date in this construction. The sibling Expired.Summary string correctly uses \"%2$@ %3$@\" without a preposition.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "ecfc77e5",
+  "string_id": "NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162",
+  "suggest": "до %2$@ %3$@",
+  "summary": "\"on %3$@\" was translated word for word as «на %3$@», which is ungrammatical before a date in Russian.",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "llm",
   "current": "в Интернет-архиве %2$@",

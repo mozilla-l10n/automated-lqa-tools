@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 94 of 2,107 |
+| **Strings reviewed this run** | 39 of 2,143 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,23 +18,9 @@ Also for sv-SE: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (3)
+### 🆕 New findings (0)
 
-- `TabGroups.MoveTabsToTitle.v163` — `sv-SE/firefox-ios.xliff` — The count sits in front of the plural noun "flikar", which is ungrammatical when the count is 1.
-    - Current: `Flytta (%@) flikar till…`
-    - Source: `Move Tabs (%@) to…`
-    - Suggest: `Flytta flikar (%@) till…`
-    - The developer comment says the number can be 1, which gives "Flytta (1) flikar". The source puts the count after the noun, as a label, and that form works for any number.
-- `TabGroups.IconNames.Sparkles.v163` — `sv-SE/firefox-ios.xliff` — "Gnistra" is a verb, but this VoiceOver label names an icon and needs a noun.
-    - Current: `Gnistra`
-    - Source: `Sparkle`
-    - Suggest: `Gnistor`
-    - Here "Sparkle" is a noun naming the sparkles icon. In Swedish "gnistra" means "to sparkle", not the thing itself.
-- `TabGroups.ManageTitle.v163` — `sv-SE/firefox-ios.xliff` — Uses an English-style opening curly quote instead of the locale's straight double quotes.
-    - Current: `Hantera “%@”`
-    - Source: `Manage “%@”`
-    - Suggest: `Hantera "%@"`
-    - The sv-SE convention is straight double quotes. The opening “ is English typography and is not used in Swedish.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -59,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,107 |
+| Strings | 2,143 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -83,7 +69,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `straight-double` 10, `curly-double` 5, `curly-single` 2 | _mixed_ |
 | apostrophe | `typographic` 2 | **typographic** |
-| ellipsis | `char` 39 | **char** |
+| ellipsis | `char` 42 | **char** |
 | dash | `em` 3, `en` 3 | _mixed_ |
 
 ---

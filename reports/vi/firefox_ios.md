@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 5 of 2,013 |
+| **Strings reviewed this run** | 4 of 2,014 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,33 +22,9 @@ Also for vi: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (5)
+### ✅ Fixed since the last run (0)
 
-- `PzSrmZ-2GqvPe` — `vi/firefox-ios.xliff` — Straight single quotes are used where the source and sibling strings use curly quotes.
-    - Current: `'Đi đến liên kết đã sao chép'`
-    - Source: `Just to confirm, you wanted ‘Go to Copied Link’?`
-    - Suggest: `‘Đi đến liên kết đã sao chép’`
-    - The source uses ‘ ’ and the locale uses curly quotes elsewhere (e.g. fi3W24-2GqvPe).
-- `PzSrmZ-eHmH1H` — `vi/firefox-ios.xliff` — Straight single quotes are used where the source and sibling strings use curly quotes.
-    - Current: `'Xóa các thẻ riêng tư'`
-    - Source: `Just to confirm, you wanted ‘Clear Private Tabs’?`
-    - Suggest: `‘Xóa các thẻ riêng tư’`
-    - The source uses ‘ ’ and the locale uses curly quotes elsewhere.
-- `PzSrmZ-scEmjs` — `vi/firefox-ios.xliff` — Straight single quotes are used where the source and sibling strings use curly quotes.
-    - Current: `'Tìm kiếm riêng tư mới'`
-    - Source: `Just to confirm, you wanted ‘New Private Search’?`
-    - Suggest: `‘Tìm kiếm riêng tư mới’`
-    - The source uses ‘ ’ and the locale uses curly quotes elsewhere.
-- `PzSrmZ-xRJbBP` — `vi/firefox-ios.xliff` — Straight single quotes are used where the source and sibling strings use curly quotes.
-    - Current: `'Tìm kiếm mới'`
-    - Source: `Just to confirm, you wanted ‘New Search’?`
-    - Suggest: `‘Tìm kiếm mới’`
-    - The source uses ‘ ’ and the locale uses curly quotes elsewhere.
-- `fi3W24-scEmjs` — `vi/firefox-ios.xliff` — This string puts the action name in straight single quotes, but the source and its two sibling strings use curly quotes.
-    - Current: `'Tìm kiếm riêng tư mới'`
-    - Source: `There are ${count} options matching ‘New Private Search’.`
-    - Suggest: `‘Tìm kiếm riêng tư mới’`
-    - The en-US uses ‘New Private Search’ with curly quotes. The matching vi strings fi3W24-eHmH1H and fi3W24-xRJbBP use ‘…’, so this one breaks the pattern on the same screen.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -69,8 +45,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 2,013 |
-| Missing strings | 94 |
+| Strings | 2,014 |
+| Missing strings | 129 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -83,9 +59,10 @@ _Nothing retired._
 
 ### Completeness
 
-**94 strings** are not translated yet, concentrated in:
+**129 strings** are not translated yet, concentrated in:
 
 - `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
+- `vi/firefox-ios.xliff` — 35
 - `vi/firefox-ios.xliff` — 5
 - `vi/firefox-ios.xliff` — 1
 
@@ -103,7 +80,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `curly-single` 10, `curly-double` 4 | _mixed_ |
 | apostrophe | `typographic` 10 | **typographic** |
-| ellipsis | `char` 32 | **char** |
+| ellipsis | `char` 33 | **char** |
 | dash | `em` 3, `en` 2 | _mixed_ |
 
 ---

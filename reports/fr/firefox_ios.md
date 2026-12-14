@@ -2,29 +2,25 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 94 of 2,107 |
+| **Strings reviewed this run** | 39 of 2,143 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
 
-Also for fr: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focus for Android](focus_android.md)
+Also for fr: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focus for Android](focus_android.md) · [Mozilla accounts](mozilla_accounts.md)
 
 ---
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `TabGroups.Accessibility.OptionsButton.v163` — `fr/firefox-ios.xliff` — Plural "des groupes" describes options for several groups, while the button manages only the current group.
-    - Current: `Options des groupes d’onglets`
-    - Source: `Tab group options`
-    - Suggest: `Options du groupe d’onglets`
-    - The developer comment says the button opens the management menu for the current group (or ungrouped tabs), so the label should be singular; the plural suggests a menu covering all groups, unlike the separate 'Menu des groupes d’onglets' switcher.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -49,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,107 |
+| Strings | 2,143 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -72,11 +68,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `guillemet` 21 | **guillemet** |
-| apostrophe | `typographic` 405 | **typographic** |
-| ellipsis | `char` 39 | **char** |
+| apostrophe | `typographic` 436 | **typographic** |
+| ellipsis | `char` 42 | **char** |
 | dash | `em` 4, `en` 1 | **em** |
-| nbsp | `total` 180, `before-punctuation` 109 | _mixed_ |
-| register | `formal` 341 | **formal** |
+| nbsp | `total` 181, `before-punctuation` 110 | _mixed_ |
+| register | `formal` 368 | **formal** |
 
 ---
 

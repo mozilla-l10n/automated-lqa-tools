@@ -346,6 +346,7 @@
   "FirefoxHome.ScreenTitle.v144": "8c4692b1 9e90592c a9e45512",
   "FirefoxHome.Stories.NewsAffordanceLabel.v149": "cebfe9e0 e7dcae2d 81963938",
   "FirefoxHome.Stories.NewsSectionTitle.v149": "cebfe9e0 e7dcae2d 880cb980",
+  "FirefoxHomepage.ContextualMenu.ChangeWallpaper.v162": "dd9f497a a0b36141 ea9ee24c",
   "FirefoxHomepage.FeltDeletion.Link.v122": "6d28fa05 246b65ab 1ea5c7c5",
   "FirefoxHomepage.FeltPrivacyUI.Body.v122": "af242d64 d4ef0e4e 8bf5c311",
   "FirefoxHomepage.FeltPrivacyUI.Link.v122": "72ea6500 3899f022 a6d15bc4",
@@ -595,6 +596,7 @@
   "Microsurvey.Survey.Sheet.AccessibilityLabel.v130": "ee50cfa9 947593e3 40c6f7cd"
  },
  "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings": {
+  "NativeErrorPage.AccountSignIn.Description.v162": "640be9de c4d2fa92 db41f070",
   "NativeErrorPage.BadCertDomain.AdvancedButton.v149": "64905821 4b8e2823 b55975df",
   "NativeErrorPage.BadCertDomain.AdvancedInfo.v149": "b599327b 1cd2dd5a 0e33177a",
   "NativeErrorPage.BadCertDomain.AdvancedSecurityInfo.v149": "f1a7fedf aa4803e1 00af61e4",
@@ -807,12 +809,12 @@
   "Onboarding.Welcome.Skip.v114": "16515b8e dfb31eca 2527904c",
   "Onboarding.Welcome.Title.TreatementA.v120": "0c2de303 8edee85e 42b6b9a4",
   "Onboarding.Welcome.Title.v114": "48c6f433 309cad48 42b6b9a4",
-  "VPN.Onboarding.LimitBody.v160": "62f5cfee e7918393 395cc65b",
+  "VPN.Onboarding.LimitBody.v160": "62f5cfee 4ec6793e 395cc65b",
   "VPN.Onboarding.LimitSubheading.v160": "997ea76d 9fddebc0 f3cdbd32",
   "VPN.Onboarding.LocationsBody.v160": "4cbcd967 d1dbad46 958e7087",
   "VPN.Onboarding.LocationsSubheading.v160": "6fc6eab5 da3baa74 27db0145",
   "VPN.Onboarding.Subheading.v162": "09f8719d a801e272 f66727c6",
-  "VPN.Onboarding.Title.v160": "d6e045d3 0996c1bd 414c90a4",
+  "VPN.Onboarding.Title.v160": "d6e045d3 604cbe0d 414c90a4",
   "VPN.Onboarding.TurnOnVPNButton.v162": "e1d331d4 d0149e5d e16942a9",
   "VPN.Onboarding.WifiBody.v160": "bc23300e f48475df 99388cdc",
   "VPN.Onboarding.WifiSubheading.v160": "70a16474 b2ff4b77 d4af947c"
@@ -841,7 +843,7 @@
   "PrivacyDashboard.Fingerprinters.v155": "231b9697 8283347a d2060217",
   "PrivacyDashboard.HeaderLabel.v155": "1b8d7983 d5cc9c98 d1dfadf9",
   "PrivacyDashboard.HeaderLabelAccessibilityLabel.v156": "09e4936b b13e4f60 30891c92",
-  "PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155": "c25e82f3 09d0f71b df677cf2",
+  "PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155": "c25e82f3 9856acfe df677cf2",
   "PrivacyDashboard.SocialTrackers.v155": "4a8647aa 877f5062 0beca71c",
   "PrivacyDashboard.TotalTrackersBlockedSince.v155": "7a6d6d70 89a8fb98 2a4d8438",
   "PrivacyDashboard.TrackingContent.v155": "0630dee4 c3b6b0aa 1fc241e4"
@@ -853,7 +855,7 @@
   "QuickAnswers.AccessibilityLabels.Close.v158": "6de89233 0e7c6115 41e2a5cf",
   "QuickAnswers.AccessibilityLabels.OpenQuickAnswers.v158": "145f2089 551ce079 e2f82871",
   "QuickAnswers.ContentView.AboutYourPrivacy.v158": "93567473 7533760f 5a1b1589",
-  "QuickAnswers.ContentView.Answering.v158": "f0749a49 9d1c4fa0 e4cbba5b",
+  "QuickAnswers.ContentView.Answering.v158": "e0ee302d 9d1c4fa0 e4cbba5b",
   "QuickAnswers.ContentView.FollowUpButton.v160": "633a4e95 7bdf8904 3c1d883d",
   "QuickAnswers.ContentView.Footer.v158": "bf80e831 2f8ace80 51573155",
   "QuickAnswers.ContentView.Listening.v158": "d0bda075 647477fe 206365c4",
@@ -861,7 +863,7 @@
   "QuickAnswers.ContentView.NewQuestionButton.v161": "61f03c3f c8f2cc6e 139d73fc",
   "QuickAnswers.ContentView.Placeholder.v158": "dd04f968 07b487b5 d5c1aeb3",
   "QuickAnswers.ContentView.ResultHeader.v160": "fe018df3 e2ed6049 0b132920",
-  "QuickAnswers.ContentView.SearchingSources.v158": "c9dc54ec 955b7c57 a6d3ccc8",
+  "QuickAnswers.ContentView.SearchingSources.v158": "3bf11d3e 955b7c57 a6d3ccc8",
   "QuickAnswers.ContentView.Sources.v158": "953f3c80 5eb95cd9 2d3bdb88",
   "QuickAnswers.ContentView.Thinking.v158": "c814d9c6 c2a5972a 17e9ea87",
   "QuickAnswers.Errors.Cancel.v158": "b2eb5e2b 871d661d 584c7ac2",
@@ -1328,7 +1330,8 @@
  },
  "Shared/Supporting Files/en-US.lproj/Wallpapers.strings": {
   "Wallpapers.EngagementSheet.Button.v161": "d30f4c44 d7f64fa5 930ce1a6",
-  "Wallpapers.EngagementSheet.Title.v161": "2bc00147 2b7da448 4d9b8b51"
+  "Wallpapers.EngagementSheet.Title.v161": "2bc00147 2b7da448 4d9b8b51",
+  "Wallpapers.PhotoLoadError.Title.v162": "9b02eb0d 817a5b64 0311e829"
  },
  "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings": {
   "WebCompatReporter.AdditionalInfo.FooterText.v154": "506636b8 3076b2c4 d1b45d55",

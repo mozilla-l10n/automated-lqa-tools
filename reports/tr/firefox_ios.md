@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 53 of 2,066 |
+| **Strings reviewed this run** | 70 of 2,132 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for tr: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `CreditCard.EditCard.ViewCreditCardTitle.v116` — `tr/firefox-ios.xliff` — Inconsistent sentence casing: "Kartı Görüntüle" capitalizes the second word while all sibling strings in the same file use sentence case (e.g. "Kart ekle", "Kartı kaldır").
+    - Current: `Kartı Görüntüle`
+    - Source: `View Card`
+    - Suggest: `Kartı görüntüle`
+    - Turkish does not use title case; the rest of the EditCard strings consistently use sentence case.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,8 +49,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,066 |
-| Missing strings | 41 |
+| Strings | 2,132 |
+| Missing strings | 11 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -59,10 +63,10 @@ _Nothing retired._
 
 ### Completeness
 
-**41 strings** are not translated yet, concentrated in:
+**11 strings** are not translated yet, concentrated in:
 
-- `tr/firefox-ios.xliff` — 40
-- `tr/firefox-ios.xliff` — 1
+- `tr/firefox-ios.xliff` — 8
+- `tr/firefox-ios.xliff` — 3
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -72,9 +76,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 10, `curly-double` 7 | _mixed_ |
-| apostrophe | `typographic` 107 | **typographic** |
-| ellipsis | `char` 33 | **char** |
+| quotes | `curly-single` 10, `curly-double` 8 | _mixed_ |
+| apostrophe | `typographic` 108 | **typographic** |
+| ellipsis | `char` 41 | **char** |
 | register | `formal` 5 | **formal** |
 
 ---
@@ -85,7 +89,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (80)
+## 3. Open findings (79)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -102,7 +106,7 @@ _Also listed under their own category below._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 44 |
 | 3 | Degraded language (grammar, spelling, terminology) | 34 |
-| 4 | Cosmetic (typography, spacing) | 2 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -513,11 +517,7 @@ _Also listed under their own category below._
 
 ### E. Typography, punctuation & spacing
 
-- `CreditCard.EditCard.ViewCreditCardTitle.v116` — `tr/firefox-ios.xliff` — Inconsistent sentence casing: "Kartı Görüntüle" capitalizes the second word while all sibling strings in the same file use sentence case (e.g. "Kart ekle", "Kartı kaldır").
-    - Current: `Kartı Görüntüle`
-    - Source: `View Card`
-    - Suggest: `Kartı görüntüle`
-    - Turkish does not use title case; the rest of the EditCard strings consistently use sentence case.
+_Nothing in this category._
 
 ---
 
@@ -546,6 +546,6 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (1)
 
-_Nothing fixed yet._
+- `CreditCard.EditCard.ViewCreditCardTitle.v116` — `tr/firefox-ios.xliff` — fixed 2026-12-14

@@ -1,20 +1,20 @@
 {
  "_meta": {
   "locale": "ro",
-  "prose_chunks": 2013,
-  "strings": 2013
+  "prose_chunks": 2107,
+  "strings": 2107
  },
  "apostrophe": {
   "straight": 0,
   "typographic": 0
  },
  "dash": {
-  "em": 2,
+  "em": 3,
   "en": 2
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 32
+  "char": 39
  },
  "fullwidth": {
   "punctuation": 0
@@ -30,6 +30,6 @@
   "total": 0
  },
  "quotes": {
-  "polish-double": 14
+  "polish-double": 17
  }
 }

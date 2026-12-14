@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "th",
-  "prose_chunks": 1920,
-  "strings": 1920
+  "prose_chunks": 2018,
+  "strings": 2018
  },
  "apostrophe": {
   "straight": 0,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 27
+  "char": 31
  },
  "fullwidth": {
   "punctuation": 0

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `b518737a9a24` |
-| **Previous run** | 2026-12-02 @ `f50d1d89c3a0` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
+| **Previous run** | 2026-12-07 @ `b518737a9a24` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 1,905 |
+| **Strings reviewed this run** | 1 of 1,905 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 96 |
 | Strings | 1,905 |
-| Missing strings | 202 |
+| Missing strings | 238 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 4 |
 | Files with no en-US counterpart | 0 |
@@ -59,16 +59,16 @@ _Nothing retired._
 
 ### Completeness
 
-**202 strings** are not translated yet, concentrated in:
+**238 strings** are not translated yet, concentrated in:
 
 - `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
+- `zh-CN/firefox-ios.xliff` — 38
 - `zh-CN/firefox-ios.xliff` — 27
-- `Shared/Supporting Files/en-US.lproj/VPN.strings` — 25
+- `Shared/Supporting Files/en-US.lproj/VPN.strings` — 26
 - `zh-CN/firefox-ios.xliff` — 13
 - `Shared/Supporting Files/en-US.lproj/BrowserDataTransfer.strings` — 11
 - `Shared/Supporting Files/en-US.lproj/Wallpapers.strings` — 7
 - `zh-CN/firefox-ios.xliff` — 5
-- `zh-CN/firefox-ios.xliff` — 3
 - `zh-CN/firefox-ios.xliff` — 3
 - `zh-CN/firefox-ios.xliff` — 3
 - `zh-CN/firefox-ios.xliff` — 3
