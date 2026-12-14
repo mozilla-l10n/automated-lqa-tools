@@ -2470,6 +2470,34 @@
    "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=344987",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml",
+   "string_id": "accessibility_text_size_sample_text_1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml",
+    "key": [
+     "accessibility_text_size_sample_text_1"
+    ]
+   },
+   "fids": [
+    "b805351cfe8f",
+    "eacb8739ff51"
+   ],
+   "findings": [
+    "Straight apostrophes are used in \"hoe't\" and \"wannear't\", but the fy-NL house style is the typographic apostrophe.",
+    "`accessibility_text_size_sample_text_1` uses a straight apostrophe"
+   ],
+   "source": "This is sample text. It is here to show how text will appear when you increase or decrease the size with this setting.",
+   "original": "Dit is foarbyldtekst. Hjir wurdt mei toand hoe't tekst werjûn wurdt, wannear't jo mei dizze ynstelling de ôfmjitting fergrutsje of ferlytsje.",
+   "text": "Dit is foarbyldtekst. Hjir wurdt mei toand hoe’t tekst werjûn wurdt, wannear’t jo mei dizze ynstelling de ôfmjitting fergrutsje of ferlytsje.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
   }
  ]
 }
