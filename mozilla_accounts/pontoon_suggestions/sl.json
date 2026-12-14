@@ -608,6 +608,32 @@
    "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/settings.ftl/?string=245245",
    "outcome": "moved",
    "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
+  },
+  {
+   "date": "2026-12-14",
+   "group": "D",
+   "file": "settings.ftl",
+   "string_id": "pair-unsupported-hint-step-close-page",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "pair-unsupported-hint-step-close-page"
+    ]
+   },
+   "fids": [
+    "52d0c43ec76f"
+   ],
+   "findings": [
+    "Informal imperative \"Zapri\" breaks the formal address used in the other steps of the same list."
+   ],
+   "source": "Close this page",
+   "original": "Zapri to stran",
+   "text": "Zaprite to stran",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
   }
  ]
 }
