@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 304 of 16,229 |
+| **Strings reviewed this run** | 377 of 16,543 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,49 +18,181 @@ Also for uk: [Firefox for Android](android.md) · [Focus for Android](focus_andr
 
 ## Changes in this run
 
-### 🆕 New findings (8)
+### 🆕 New findings (18)
 
-- `debugger-editor-add-breakpoint` — `devtools/client/debugger.ftl` — Access key `е` of `debugger-editor-add-breakpoint` is not present in its label
-    - Current: `е`
-    - Source: `accesskey: B label: Add breakpoint`
-    - The label is “Додати точку зупинки”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `debugger-editor-remove-breakpoint` — `devtools/client/debugger.ftl` — Access key `е` of `debugger-editor-remove-breakpoint` is not present in its label
-    - Current: `е`
-    - Source: `accesskey: B label: Remove breakpoint`
-    - The label is “Вилучити точку зупинки”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — Access key `ш` of `network-request-list-start-performance-analysis` is not present in its label
-    - Current: `ш`
-    - Source: `accesskey: A label: Start Performance Analysis…`
-    - The label is “Розпочати аналіз продуктивності…”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description for the HTML mark element is translated as a verb ('to highlight') instead of a noun.
-    - Current: `підсвітити`
-    - Source: `highlight`
-    - Suggest: `підсвічування`
-    - Role descriptions name the kind of element, so they must be nouns. Here 'highlight' is the noun for marked text. 'Підсвітити' is a verb that means 'to highlight', which reads as a command to the user.
-- `a11y-role-summary` — `dom/dom/accessible.ftl` — The HTML summary element is rendered as 'звіт' (report), which names a different thing.
-    - Current: `звіт`
-    - Source: `summary`
-    - Suggest: `підсумок`
-    - The developer comment says this is the role for the HTML summary element. That element is the short caption of a details disclosure, not a report. 'Звіт' means 'report' and misleads screen-reader users.
-- `a11y-role-tab-panel` — `dom/dom/accessible.ftl` — 'Панель вкладок' means a bar of tabs, not the content panel that belongs to one tab.
-    - Current: `панель вкладок`
-    - Source: `tab panel`
-    - Suggest: `панель вкладки`
-    - The ARIA tabpanel role is the content area tied to a single tab. 'Панель вкладок' (plural) means the tab strip, which is the tablist role, so it names the wrong control.
-- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Ungrammatical phrase: the adverb "згенеровано" is used where an adjective agreeing with "розташування" is needed.
-    - Current: `Перейти в розташування згенеровано`
-    - Source: `accesskey: m label: Jump to generated location`
-    - Suggest: `Перейти до згенерованого розташування`
-    - "Jump to generated location" needs an adjective modifying the noun; "розташування згенеровано" doesn't parse in Ukrainian.
-- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — Ungrammatical phrase: the noun "оригінал" is stuck onto the phrase instead of an adjective.
-    - Current: `Перейти в розташування оригінал`
-    - Source: `accesskey: m label: Jump to original location`
-    - Suggest: `Перейти до оригінального розташування`
-    - "Jump to original location" needs an adjective that agrees with the noun; "розташування оригінал" is ungrammatical.
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — There is an extra comma before "або" where it joins two predicates of the same clause.
+    - Current: `жодною програмою, або не дозволений`
+    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
+    - Suggest: `жодною програмою або не дозволений`
+    - Ukrainian punctuation rules put no comma before a single "або" joining two predicates of the same clause ("не пов'язаний… або не дозволений…").
+- `origin-controls-state-blocked-by-mozilla` — `browser/browser/originControls.ftl` — "Не дозволено { -vendor-short-name }" reads in Ukrainian as "not allowed to Mozilla" rather than "not allowed by Mozilla".
+    - Current: `Не дозволено { -vendor-short-name } на цьому сайті`
+    - Source: `Not allowed by { -vendor-short-name } on this site`
+    - Suggest: `Заборонено компанією { -vendor-short-name } на цьому сайті`
+    - With "не дозволено", the noun that follows is read as the dative (who is not allowed), so the sentence suggests Mozilla is barred from the site. The source and the comment say Mozilla is the one restricting the extension, so the agent needs to be explicit (instrumental case or "компанією").
+- `neterror-short-desc-proxy-connect-failure` — `toolkit/toolkit/neterror/netError.ftl` — There is a comma after the opening prepositional phrase "Під час спроби…" that should not be there.
+    - Current: `проксі-сервером, з'єднання`
+    - Source: `The connection was refused when attempting to contact the proxy server you have configured. Please check your proxy settings and try again.`
+    - Suggest: `проксі-сервером з'єднання`
+    - Ukrainian does not put a comma after an opening prepositional phrase like this, because it is not a participial or adverbial-participle clause. The parallel string dom-connection-failure correctly has no comma.
+- `neterror-short-desc-net-timeout` — `toolkit/toolkit/neterror/netError.ftl` — There is a comma after the opening prepositional phrase "Під час спроби…" that should not be there.
+    - Current: `{ $hostname }, час`
+    - Source: `The operation timed out when attempting to contact { $hostname }.`
+    - Suggest: `{ $hostname } час`
+    - Ukrainian does not put a comma after an opening prepositional phrase like this. The parallel string dom-connection-failure correctly has no comma.
+- `memory-toolbar-label-by` — `devtools/client/memory.ftl` — "Label by:" is rendered as "Позначено:" ("Labeled:"), so the label no longer says it chooses a labeling criterion.
+    - Current: `Позначено:`
+    - Source: `Label by:`
+    - Suggest: `Позначати за:`
+    - The developer comment says this labels the selector that chooses how objects are labeled. The other selector, "Group by:", is correctly "Групувати за:". "Позначено:" is a past participle meaning "Labeled".
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — The two verbs don't match: the infinitive "Переглянути" is joined to the noun "виявлення".
+    - Current: `і виявлення найбільших структур`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `і виявити найбільші структури`
+    - The source has two parallel actions: "View the dominator tree and surface the largest structures". The Ukrainian pairs an infinitive with a verbal noun, which is ungrammatical.
+- `memory-toolbar-view-tooltip` — `devtools/client/memory.ftl` — "вигляд купи знімків" means "view of a pile of snapshots", not "view of the snapshot".
+    - Current: `вигляд купи знімків`
+    - Source: `title: Change the view of the snapshot`
+    - Suggest: `вигляд знімка купи`
+    - The source says "Change the view of the snapshot". The other strings in this file use "знімок купи" (heap snapshot). Reversing the word order turns it into "a pile of snapshots".
+- `neterror-short-desc-deceptive-blocked` — `toolkit/toolkit/neterror/netError.ftl` — There should be no comma before "як" here.
+    - Current: `відома, як шахрайська`
+    - Source: `This web page at { $hostname } has been reported as a deceptive site and has been blocked based on your security preferences.`
+    - Suggest: `відома як шахрайська`
+    - Here "як" means "as" (in the role of), and Ukrainian doesn't put a comma before it in that use. The neighbouring strings correctly write "відомий як" without a comma.
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — The translation says "saving census", but the source says "Generating aggregate report…".
+    - Current: `Збереження перепису…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `Створення зведеного звіту…`
+    - The en-US text describes generating an aggregate report, not saving it. The Ukrainian looks like the old string that was never updated after the English changed.
+- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — "Retained Size" is translated as "Нерозподілений розмір" ("unallocated size").
+    - Current: `Нерозподілений розмір (байт)`
+    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
+    - Suggest: `Утримуваний розмір (байт)`
+    - The developer comment says retained size includes the objects an object keeps alive. "Нерозподілений" means unallocated or undistributed, which is a different concept.
+- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — "Shallow Size" is translated as "Малий розмір" ("small size").
+    - Current: `Малий розмір (байт)`
+    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
+    - Suggest: `Власний розмір (байт)`
+    - Shallow size is the size of the object alone, as the comment and title say. "Малий" means small and does not carry that meaning.
+- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The column header "Dominator" is translated as "Мітка" ("Label").
+    - Current: `Мітка`
+    - Source: `(value): Dominator title: The label for an object in memory`
+    - Suggest: `Домінатор`
+    - The en-US column value is "Dominator". The translation renders a different word, which looks like a leftover from an older source.
+- `memory-heap-field-name` — `devtools/client/memory.ftl` — The column header "Group" is translated as "Ім'я" ("Name").
+    - Current: `Ім'я`
+    - Source: `(value): Group title: The name of this group`
+    - Suggest: `Група`
+    - The en-US value is "Group", but the translation says "Name".
+- `memory-shortest-paths-header` — `devtools/client/memory.ftl` — "Retaining Paths" is rendered as "Утримання шляхів" ("keeping of paths").
+    - Current: `Утримання шляхів з коренів GC`
+    - Source: `Retaining Paths (from Garbage Collector Roots)`
+    - Suggest: `Утримувальні шляхи (від коренів GC)`
+    - Retaining paths are the paths that keep an object in memory. "Утримання шляхів" means retaining the paths themselves, which reverses the relationship.
+- `memory-shortest-paths-select-node` — `devtools/client/memory.ftl` — "its retaining paths" is rendered as "утримання його шляхів" ("keeping of its paths").
+    - Current: `утримання його шляхів`
+    - Source: `Select an item to view its retaining paths`
+    - Suggest: `його утримувальних шляхів`
+    - Same error as in the header: the source means the paths that retain the item, not keeping the item's paths.
+- `network-throttling-profile-description` — `devtools/client/network-throttling.ftl` — The "download" and "upload" labels are rendered as past participles ("downloaded", "uploaded").
+    - Current: `завантажено { $downloadValue }{ $downloadUnit }, вивантажено { $uploadValue }{ $uploadUnit }`
+    - Source: `download { $downloadValue }{ $downloadUnit }, upload { $uploadValue }{ $uploadUnit }, latency { $latency }ms`
+    - Suggest: `завантаження { $downloadValue }{ $downloadUnit }, вивантаження { $uploadValue }{ $uploadUnit }`
+    - The source labels the profile's download and upload speeds. "завантажено/вивантажено" says that an amount has already been transferred.
+- `safeb-blocked-phishing-page-error-desc-no-override` — `browser/browser/safebrowsing/blockedSite.ftl` — "Has been reported as a deceptive site" is rendered as "is a known deceptive site", which turns a report into a statement of fact.
+    - Current: `– відомий <a data-l10n-name='error_desc_link'>шахрайський сайт</a>`
+    - Source: `<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as a deceptive site</a>. You can <a data-l10n-name='report_detection'>report a detection problem</a>.`
+    - Suggest: `– <a data-l10n-name='error_desc_link'>повідомлено як про шахрайський сайт</a>`
+    - The en-US only says the site has been reported as deceptive, and the same sentence offers a way to report a detection problem. The Ukrainian states outright that the site is a known fraudulent site, which is more certain than the source.
+- `storage-table-type-cache-hint` — `devtools/client/storage.ftl` — "Cache storage entries" is rendered as "записи кешу сховища" (storage's cache entries), which reverses the compound.
+    - Current: `записи кешу сховища`
+    - Source: `View and delete the cache storage entries by selecting a storage. <a data-l10n-name="learn-more-link">Learn more</a>`
+    - Suggest: `записи сховища кешу`
+    - The en-US refers to Cache Storage entries, and the noun order has to say "storage of caches". "кешу сховища" means "of the storage's cache" instead. Elsewhere this panel uses "сховище сеансу" and "сховище розширень" in the same storage-type pattern.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (16)
 
-_Nothing was fixed._
+- `ai-window-learn-from-browsing-activity` — `browser/browser/aiFeatures.ftl` — The window mode name "Classic" is rendered as "звичайних" instead of the established "класичне".
+    - Current: `Навчатися з історії перегляду в звичайних і { -smart-window-brand-name }`
+    - Source: `label: Learn from browsing in Classic and { -smart-window-brand-name }`
+    - Suggest: `Навчатися з історії перегляду в класичних і { -smart-window-brand-name }`
+    - "Classic Window" is a named mode rendered as "Класичне вікно" throughout aiWindow.ftl (appmenuitem-new-classic-window, ai-window-toggleview-switch-classic); using "звичайних" here breaks the link to that mode in the same settings surface.
+- `main-context-menu-media-show-controls` — `browser/browser/browserContext.ftl` — "Controls" is rendered as the non-standard "керувальники" while the paired item uses "елементи керування".
+    - Current: `Показати керувальники`
+    - Source: `accesskey: C label: Show Controls`
+    - Suggest: `Показати елементи керування`
+    - main-context-menu-media-hide-controls uses "Сховати елементи керування" for the same term in the same mutually exclusive menu pair; "керувальники" is not the term used elsewhere in the tree.
+- `downloads-unblock-type-potentially-unwanted` — `browser/browser/downloads.ftl` — There is an extra comma before «як» where «як» means "as" or "in the role of".
+    - Current: `замаскований, як корисний`
+    - Source: `This file is disguised as a helpful download, but it can make unexpected changes to your programs and settings.`
+    - Suggest: `замаскований як корисний`
+    - In Ukrainian, no comma goes before «як» when it means "as" or "in the role of" rather than introducing a comparison. Here the file is disguised as a helpful download, so the comma is wrong.
+- `link-preview-first-time-setup-message` — `browser/browser/genai.ftl` — "key points" is rendered as "ключові пункти" here but "ключові тези" everywhere else in the file.
+    - Current: `Наступного разу ви побачите ключові пункти швидше.`
+    - Source: `This may take a moment. You’ll see key points more quickly next time.`
+    - Suggest: `Наступного разу ви побачите ключові тези швидше.`
+    - link-preview-key-points-header, link-preview-setup-faster-next-time (the identical en-US sentence) and the other link-preview strings all use "ключові тези" for the same feature name.
+- `safeb-blocked-phishing-page-error-desc-no-override` — `browser/browser/safebrowsing/blockedSite.ftl` — Stray space at the end of the link text produces a visible space before the sentence-final period.
+    - Current: `повідомити про невідповідність цієї інформації </a>.`
+    - Source: `<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as a deceptive site</a>. You can <a data-l10n-name='report_detection'>report a detection problem</a>.`
+    - Suggest: `повідомити про невідповідність цієї інформації</a>.`
+    - The space sits inside the rendered link label, so the user sees "…цієї інформації ." with a gap before the full stop; the parallel string safeb-blocked-phishing-page-error-desc-override has no such space.
+- `webrtc-stop-sharing-button` — `browser/browser/webrtcIndicator.ftl` — Button label ends with a full stop.
+    - Current: `Припинити спільний доступ.`
+    - Source: `Stop Sharing`
+    - Suggest: `Припинити спільний доступ`
+    - The en-US button label has no terminal punctuation, and no other button label in this file carries one.
+- `accessibility.badge.textLabel` — `devtools/client/accessibility.properties` — “text label” on the badge uses “ярлик” while the matching filter and tooltips use “мітка”.
+    - Current: `accessibility.badge.textLabel = текстовий ярлик`
+    - Source: `text label`
+    - Suggest: `accessibility.badge.textLabel = текстова мітка`
+    - In the same panel accessibility.filter.textLabel is “Текстові мітки” and accessibility-text-label-header is “Текстові мітки та імена”; “ярлик” (shortcut/tag) is a different term for the same check.
+- `heapview.noAllocationStacks` — `devtools/client/memory.properties` — “call stacks” is rendered as “алокації стеків” here but “стеки викликів” elsewhere, and the instruction becomes a noun phrase.
+    - Current: `heapview.noAllocationStacks = Не знайдено алокації стеків. Запис алокації стеків перед створенням знімку купи.`
+    - Source: `No call stacks found. Record call stacks before taking a snapshot.`
+    - Suggest: `heapview.noAllocationStacks = Стеків викликів не знайдено. Записуйте стеки викликів перед створенням знімку купи.`
+    - checkbox.recordAllocationStacks in the same panel uses “стеки викликів”; “алокації стеків” inverts the term and the second sentence loses the imperative instruction.
+- `responsive.changeDevicePixelRatio` — `devtools/client/responsive.properties` — “device pixel ratio” is rendered as “resolution”, unlike the DPR field label in the same panel.
+    - Current: `responsive.changeDevicePixelRatio = Змінити роздільну здатність точки огляду пристрою`
+    - Source: `Change device pixel ratio of the viewport`
+    - Suggest: `responsive.changeDevicePixelRatio = Змінити піксельне співвідношення (DPR) точки огляду`
+    - responsive.deviceAdderPixelRatio2 in the same tool uses “Піксельне співвідношення пристрою (DPR)”; DPR is not resolution, so the dropdown tooltip names a different setting than the field it controls.
+- `options-context-inspector` — `devtools/client/toolbox-options.ftl` — The Inspector panel is called “Ревізор” here, while the whole tree calls it “Інспектор”.
+    - Current: `options-context-inspector = Ревізор`
+    - Source: `Inspector`
+    - Suggest: `options-context-inspector = Інспектор`
+    - startup.properties (inspector.label), inspector.properties and the Settings tooltips all use “Інспектор”; “Ревізор” (auditor) names no panel the user can find.
+- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — Missing comma closing the subordinate clause after the quoted URL.
+    - Current: `що містять “{ $url }” тепер`
+    - Source: `Requests to URL containing “{ $url }” are now blocked`
+    - Suggest: `що містять “{ $url }”, тепер`
+    - Ukrainian punctuation requires the relative clause «що містять …» to be set off by commas on both sides before the main predicate «тепер блокуються».
+- `evaluationNotifcation.noOriginalVariableMapping.msg` — `devtools/shared/webconsole.properties` — The quoted checkbox name does not match the actual checkbox label in the Scopes panel.
+    - Current: `встановіть прапорець "Показати вихідні змінні" на панелі областей налагоджувача`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `встановіть прапорець "Показати оригінальні змінні" на панелі областей налагоджувача`
+    - The comment says `Show original variables` must be kept in sync with the Scopes panel checkbox, which is translated as “Показати оригінальні змінні” (debugger.properties scopes.showOriginalScopes); users are told to look for a control that does not exist under that name.
+- `shortcuts-remove-button` — `toolkit/toolkit/about/aboutAddons.ftl` — Keyboard shortcut called "ярлик" (desktop shortcut icon) instead of "комбінація клавіш".
+    - Current: `Видалити ярлик`
+    - Source: `aria-label: Remove shortcut`
+    - Suggest: `Видалити комбінацію клавіш`
+    - Every other string in this surface renders "shortcut" as "комбінація клавіш" (shortcuts-input, shortcuts-duplicate, shortcuts-system); "ярлик" means a file/desktop shortcut and is wrong here.
+- `about-glean-feedback-settings-and-ping` — `toolkit/toolkit/about/aboutGlean.ftl` — "ping" rendered as "сигнал" here while the rest of the page uses "пінг".
+    - Current: `Налаштування застосовано та сигнал відправлено!`
+    - Source: `message: Settings applied and ping sent!`
+    - Suggest: `Налаштування застосовано та пінг надіслано!`
+    - Across about:glean the term is consistently "пінг" (e.g. about-glean-no-ping-label, about-glean-ping-list-optgroup-built-in); "сигнал" names a different thing in the same surface.
+- `dialog-button-accept` — `toolkit/toolkit/global/dialog.ftl` — The OK button label seems to mix scripts: a Latin "O" followed by a Cyrillic "К".
+    - Current: `OК`
+    - Source: `label: OK`
+    - Suggest: `OK`
+    - The label seems to combine the Latin letter O with the Cyrillic letter К. Mixing scripts in one word looks the same on screen but breaks text matching and screen-reader output. The label should use one script throughout, like the en-US "OK".
+- `certificate-viewer-inc-country` — `toolkit/toolkit/about/certviewer.ftl` — "Inc. Country" rendered identically to plain "Country", erasing the distinction.
+    - Current: `Країна`
+    - Source: `Inc. Country`
+    - Suggest: `Країна реєстрації компанії`
+    - The comment explains Inc. means Incorporated; certificate-viewer-country already uses "Країна", so the two different rows become indistinguishable, unlike certificate-viewer-inc-locality which is differentiated.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -80,9 +212,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 350 |
-| Strings | 16,229 |
-| Missing strings | 1,691 |
+| Files | 353 |
+| Strings | 16,543 |
+| Missing strings | 1,693 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 2 |
 | Files with no en-US counterpart | 0 |
@@ -95,22 +227,22 @@ _Nothing retired._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 3 |
 | Markup & `data-l10n-name` defects | 1 |
-| Typography deviations from this locale's own norm | 83 |
+| Typography deviations from this locale's own norm | 86 |
 
 ### Completeness
 
-**1,691 strings** are not translated yet, concentrated in:
+**1,693 strings** are not translated yet, concentrated in:
 
 - `browser/browser/newtab/newtab.ftl` — 382
-- `browser/browser/preferences/preferences.ftl` — 92
+- `browser/browser/preferences/preferences.ftl` — 106
 - `browser/browser/newtab/onboarding.ftl` — 87
 - `browser/browser/ipProtection.ftl` — 80
 - `browser/browser/aiWindow.ftl` — 79
 - `browser/browser/browser.ftl` — 75
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 56
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 61
 - `toolkit/toolkit/pdfviewer/viewer.ftl` — 37
 - `browser/browser/newtab/asrouter.ftl` — 34
-- `toolkit/toolkit/neterror/netError.ftl` — 31
+- `toolkit/toolkit/neterror/netError.ftl` — 33
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 31
 - `browser/browser/genai.ftl` — 28
 
@@ -127,30 +259,30 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 523, `straight-double` 131, `curly-single` 113 | **curly-double** |
-| apostrophe | `typographic` 128, `straight` 752 | **straight** |
-| ellipsis | `char` 402, `ascii` 4 | **char** |
-| dash | `em` 14, `en` 106 | **en** |
+| quotes | `curly-double` 524, `straight-double` 134, `curly-single` 113 | **curly-double** |
+| apostrophe | `typographic` 128, `straight` 805 | **straight** |
+| ellipsis | `char` 430, `ascii` 4 | **char** |
+| dash | `em` 14, `en` 107 | **en** |
 | nbsp | `total` 5, `space-before-punctuation` 7 | _mixed_ |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 83 strings** — 83 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `ForgotFileEnctypeWarning`, `ForgotPostWarning`, `FullscreenDeniedContainerNotAllowed`, `FullscreenDeniedPiP`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `IneligibleResource`, `LoadingMixedActiveContent2` …and 69 more
+- **typography — 86 strings** — 86 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `ForgotFileEnctypeWarning`, `ForgotPostWarning`, `FullscreenDeniedContainerNotAllowed`, `FullscreenDeniedPiP`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `IneligibleResource`, `LoadingMixedActiveContent2` …and 72 more
 
 ---
 
-## 3. Open findings (230)
+## 3. Open findings (229)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 112 |
-| 2 | Wrong content (says something other than the English) | 93 |
-| 3 | Degraded language (grammar, spelling, terminology) | 20 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 101 |
+| 2 | Wrong content (says something other than the English) | 102 |
+| 3 | Degraded language (grammar, spelling, terminology) | 22 |
+| 4 | Cosmetic (typography, spacing) | 4 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -468,11 +600,76 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Checking tabs for useful groups…`
     - Suggest: `Пошук корисних груп серед вкладок…`
     - The developer comment says the model is forming new groups from the open tabs and is explicitly not searching for tab groups that already exist. 'Перевірка наявності груп' means 'checking for the existence of groups', which is the reading the comment rules out. The word 'useful' is also missing.
+- `origin-controls-state-blocked-by-mozilla` — `browser/browser/originControls.ftl` — "Не дозволено { -vendor-short-name }" reads in Ukrainian as "not allowed to Mozilla" rather than "not allowed by Mozilla".
+    - Current: `Не дозволено { -vendor-short-name } на цьому сайті`
+    - Source: `Not allowed by { -vendor-short-name } on this site`
+    - Suggest: `Заборонено компанією { -vendor-short-name } на цьому сайті`
+    - With "не дозволено", the noun that follows is read as the dative (who is not allowed), so the sentence suggests Mozilla is barred from the site. The source and the comment say Mozilla is the one restricting the extension, so the agent needs to be explicit (instrumental case or "компанією").
 - `places-load-js-data-url-error` — `browser/browser/placesPrompts.ftl` — The scheme “javascript:” lost its colon.
     - Current: `URL “javascript” або “data:”`
     - Source: `For security reasons, “javascript:” or “data:” URLs cannot be loaded from the history window or sidebar.`
     - Suggest: `URL “javascript:” або “data:”`
     - The developer comment marks `javascript:` and `data:` as untranslatable scheme identifiers; dropping the colon from one of them while keeping it on the other misstates the scheme.
+- `safeb-blocked-phishing-page-error-desc-no-override` — `browser/browser/safebrowsing/blockedSite.ftl` — "Has been reported as a deceptive site" is rendered as "is a known deceptive site", which turns a report into a statement of fact.
+    - Current: `– відомий <a data-l10n-name='error_desc_link'>шахрайський сайт</a>`
+    - Source: `<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as a deceptive site</a>. You can <a data-l10n-name='report_detection'>report a detection problem</a>.`
+    - Suggest: `– <a data-l10n-name='error_desc_link'>повідомлено як про шахрайський сайт</a>`
+    - The en-US only says the site has been reported as deceptive, and the same sentence offers a way to report a detection problem. The Ukrainian states outright that the site is a known fraudulent site, which is more certain than the source.
+- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The column header "Dominator" is translated as "Мітка" ("Label").
+    - Current: `Мітка`
+    - Source: `(value): Dominator title: The label for an object in memory`
+    - Suggest: `Домінатор`
+    - The en-US column value is "Dominator". The translation renders a different word, which looks like a leftover from an older source.
+- `memory-heap-field-name` — `devtools/client/memory.ftl` — The column header "Group" is translated as "Ім'я" ("Name").
+    - Current: `Ім'я`
+    - Source: `(value): Group title: The name of this group`
+    - Suggest: `Група`
+    - The en-US value is "Group", but the translation says "Name".
+- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — "Retained Size" is translated as "Нерозподілений розмір" ("unallocated size").
+    - Current: `Нерозподілений розмір (байт)`
+    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
+    - Suggest: `Утримуваний розмір (байт)`
+    - The developer comment says retained size includes the objects an object keeps alive. "Нерозподілений" means unallocated or undistributed, which is a different concept.
+- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — "Shallow Size" is translated as "Малий розмір" ("small size").
+    - Current: `Малий розмір (байт)`
+    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
+    - Suggest: `Власний розмір (байт)`
+    - Shallow size is the size of the object alone, as the comment and title say. "Малий" means small and does not carry that meaning.
+- `memory-shortest-paths-header` — `devtools/client/memory.ftl` — "Retaining Paths" is rendered as "Утримання шляхів" ("keeping of paths").
+    - Current: `Утримання шляхів з коренів GC`
+    - Source: `Retaining Paths (from Garbage Collector Roots)`
+    - Suggest: `Утримувальні шляхи (від коренів GC)`
+    - Retaining paths are the paths that keep an object in memory. "Утримання шляхів" means retaining the paths themselves, which reverses the relationship.
+- `memory-shortest-paths-select-node` — `devtools/client/memory.ftl` — "its retaining paths" is rendered as "утримання його шляхів" ("keeping of its paths").
+    - Current: `утримання його шляхів`
+    - Source: `Select an item to view its retaining paths`
+    - Suggest: `його утримувальних шляхів`
+    - Same error as in the header: the source means the paths that retain the item, not keeping the item's paths.
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — The translation says "saving census", but the source says "Generating aggregate report…".
+    - Current: `Збереження перепису…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `Створення зведеного звіту…`
+    - The en-US text describes generating an aggregate report, not saving it. The Ukrainian looks like the old string that was never updated after the English changed.
+- `memory-toolbar-label-by` — `devtools/client/memory.ftl` — "Label by:" is rendered as "Позначено:" ("Labeled:"), so the label no longer says it chooses a labeling criterion.
+    - Current: `Позначено:`
+    - Source: `Label by:`
+    - Suggest: `Позначати за:`
+    - The developer comment says this labels the selector that chooses how objects are labeled. The other selector, "Group by:", is correctly "Групувати за:". "Позначено:" is a past participle meaning "Labeled".
+- `memory-toolbar-view-tooltip` — `devtools/client/memory.ftl` — "вигляд купи знімків" means "view of a pile of snapshots", not "view of the snapshot".
+    - Current: `вигляд купи знімків`
+    - Source: `title: Change the view of the snapshot`
+    - Suggest: `вигляд знімка купи`
+    - The source says "Change the view of the snapshot". The other strings in this file use "знімок купи" (heap snapshot). Reversing the word order turns it into "a pile of snapshots".
+- `network-throttling-profile-description` — `devtools/client/network-throttling.ftl` — The "download" and "upload" labels are rendered as past participles ("downloaded", "uploaded").
+    - Current: `завантажено { $downloadValue }{ $downloadUnit }, вивантажено { $uploadValue }{ $uploadUnit }`
+    - Source: `download { $downloadValue }{ $downloadUnit }, upload { $uploadValue }{ $uploadUnit }, latency { $latency }ms`
+    - Suggest: `завантаження { $downloadValue }{ $downloadUnit }, вивантаження { $uploadValue }{ $uploadUnit }`
+    - The source labels the profile's download and upload speeds. "завантажено/вивантажено" says that an amount has already been transferred.
+- `storage-table-type-cache-hint` — `devtools/client/storage.ftl` — "Cache storage entries" is rendered as "записи кешу сховища" (storage's cache entries), which reverses the compound.
+    - Current: `записи кешу сховища`
+    - Source: `View and delete the cache storage entries by selecting a storage. <a data-l10n-name="learn-more-link">Learn more</a>`
+    - Suggest: `записи сховища кешу`
+    - The en-US refers to Cache Storage entries, and the noun order has to say "storage of caches". "кешу сховища" means "of the storage's cache" instead. Elsewhere this panel uses "сховище сеансу" and "сховище розширень" in the same storage-type pattern.
 - `webconsole-editor-toolbar-pretty-print-button-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip reads "expression of pretty print" and does not describe the action of pretty-printing the expression.
     - Current: `Вираз структурного друку`
     - Source: `Pretty print expression`
@@ -636,6 +833,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: m label: Jump to original location`
     - Suggest: `Перейти до оригінального розташування`
     - "Jump to original location" needs an adjective that agrees with the noun; "розташування оригінал" is ungrammatical.
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — The two verbs don't match: the infinitive "Переглянути" is joined to the noun "виявлення".
+    - Current: `і виявлення найбільших структур`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `і виявити найбільші структури`
+    - The source has two parallel actions: "View the dominator tree and surface the largest structures". The Ukrainian pairs an infinitive with a verbal noun, which is ungrammatical.
 - `inactive-css-position-property-on-unpositioned-box-fix` — `devtools/client/tooltips.ftl` — The CSS property name inside <strong> is translated, although the section comment says CSS properties must not be translated.
     - Current: `Спробуйте налаштувати його властивість <strong>позиції</strong> на щось інше, ніж <strong>static</strong>.`
     - Source: `Try setting its <strong>position</strong> property to something other than <strong>static</strong>. { learn-more }`
@@ -849,11 +1051,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `label: Instant Evaluation title: If you enable this option the input will be instantly evaluated as you type in it`
     - Suggest: `Миттєве обчислення`
     - Here "evaluation" means executing or computing code. Other console strings use "обчислюваний/обчислення", while "оцінка" means rating or assessment.
-- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — `preventedConsoleClear` quotes “Persist Logs” but the string it names, `webconsole.console.settings.menu.item.enablePersistentLogs.label`, reads “Постійне журналювання”
-    - Current: `console.clear() було заблоковано через “Persist Logs”`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `Постійне журналювання`
-    - In the source this string quotes “Persist Logs”, which is exactly the value of `webconsole.console.settings.menu.item.enablePersistentLogs.label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `CannotEncodeAllUnicode` — `dom/chrome/layout/HtmlForm.properties` — Garbled word “наділана” instead of “надіслана”.
     - Current: `Форма була наділана у кодуванні %S`
     - Source: `A form was submitted in the %S encoding which cannot encode all Unicode characters, so user input may get corrupted. To avoid this problem, the page should be changed so that the form is submitted in the UTF-8 encoding…`
@@ -1017,109 +1214,41 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ### E. Typography, punctuation & spacing
 
-- `ai-window-learn-from-browsing-activity` — `browser/browser/aiFeatures.ftl` — The window mode name "Classic" is rendered as "звичайних" instead of the established "класичне".
-    - Current: `Навчатися з історії перегляду в звичайних і { -smart-window-brand-name }`
-    - Source: `label: Learn from browsing in Classic and { -smart-window-brand-name }`
-    - Suggest: `Навчатися з історії перегляду в класичних і { -smart-window-brand-name }`
-    - "Classic Window" is a named mode rendered as "Класичне вікно" throughout aiWindow.ftl (appmenuitem-new-classic-window, ai-window-toggleview-switch-classic); using "звичайних" here breaks the link to that mode in the same settings surface.
-- `main-context-menu-media-show-controls` — `browser/browser/browserContext.ftl` — "Controls" is rendered as the non-standard "керувальники" while the paired item uses "елементи керування".
-    - Current: `Показати керувальники`
-    - Source: `accesskey: C label: Show Controls`
-    - Suggest: `Показати елементи керування`
-    - main-context-menu-media-hide-controls uses "Сховати елементи керування" for the same term in the same mutually exclusive menu pair; "керувальники" is not the term used elsewhere in the tree.
-- `downloads-unblock-type-potentially-unwanted` — `browser/browser/downloads.ftl` — There is an extra comma before «як» where «як» means "as" or "in the role of".
-    - Current: `замаскований, як корисний`
-    - Source: `This file is disguised as a helpful download, but it can make unexpected changes to your programs and settings.`
-    - Suggest: `замаскований як корисний`
-    - In Ukrainian, no comma goes before «як» when it means "as" or "in the role of" rather than introducing a comparison. Here the file is disguised as a helpful download, so the comma is wrong.
-- `link-preview-first-time-setup-message` — `browser/browser/genai.ftl` — "key points" is rendered as "ключові пункти" here but "ключові тези" everywhere else in the file.
-    - Current: `Наступного разу ви побачите ключові пункти швидше.`
-    - Source: `This may take a moment. You’ll see key points more quickly next time.`
-    - Suggest: `Наступного разу ви побачите ключові тези швидше.`
-    - link-preview-key-points-header, link-preview-setup-faster-next-time (the identical en-US sentence) and the other link-preview strings all use "ключові тези" for the same feature name.
-- `safeb-blocked-phishing-page-error-desc-no-override` — `browser/browser/safebrowsing/blockedSite.ftl` — Stray space at the end of the link text produces a visible space before the sentence-final period.
-    - Current: `повідомити про невідповідність цієї інформації </a>.`
-    - Source: `<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as a deceptive site</a>. You can <a data-l10n-name='report_detection'>report a detection problem</a>.`
-    - Suggest: `повідомити про невідповідність цієї інформації</a>.`
-    - The space sits inside the rendered link label, so the user sees "…цієї інформації ." with a gap before the full stop; the parallel string safeb-blocked-phishing-page-error-desc-override has no such space.
-- `webrtc-stop-sharing-button` — `browser/browser/webrtcIndicator.ftl` — Button label ends with a full stop.
-    - Current: `Припинити спільний доступ.`
-    - Source: `Stop Sharing`
-    - Suggest: `Припинити спільний доступ`
-    - The en-US button label has no terminal punctuation, and no other button label in this file carries one.
-- `error-download-cont` — `browser/installer/nsisstrings.ftl` — Straight double quotes are used instead of the locale's curly double quotes.
-    - Current: `"ОК"`
-    - Source: `It looks like { $BrandShortName } couldn’t be installed. Choose OK to start over.`
-    - Suggest: `«ОК»`
-    - The locale convention for quotes is curly double; straight quotes deviate from it.
-- `accessibility.badge.textLabel` — `devtools/client/accessibility.properties` — “text label” on the badge uses “ярлик” while the matching filter and tooltips use “мітка”.
-    - Current: `accessibility.badge.textLabel = текстовий ярлик`
-    - Source: `text label`
-    - Suggest: `accessibility.badge.textLabel = текстова мітка`
-    - In the same panel accessibility.filter.textLabel is “Текстові мітки” and accessibility-text-label-header is “Текстові мітки та імена”; “ярлик” (shortcut/tag) is a different term for the same check.
-- `heapview.noAllocationStacks` — `devtools/client/memory.properties` — “call stacks” is rendered as “алокації стеків” here but “стеки викликів” elsewhere, and the instruction becomes a noun phrase.
-    - Current: `heapview.noAllocationStacks = Не знайдено алокації стеків. Запис алокації стеків перед створенням знімку купи.`
-    - Source: `No call stacks found. Record call stacks before taking a snapshot.`
-    - Suggest: `heapview.noAllocationStacks = Стеків викликів не знайдено. Записуйте стеки викликів перед створенням знімку купи.`
-    - checkbox.recordAllocationStacks in the same panel uses “стеки викликів”; “алокації стеків” inverts the term and the second sentence loses the imperative instruction.
-- `responsive.changeDevicePixelRatio` — `devtools/client/responsive.properties` — “device pixel ratio” is rendered as “resolution”, unlike the DPR field label in the same panel.
-    - Current: `responsive.changeDevicePixelRatio = Змінити роздільну здатність точки огляду пристрою`
-    - Source: `Change device pixel ratio of the viewport`
-    - Suggest: `responsive.changeDevicePixelRatio = Змінити піксельне співвідношення (DPR) точки огляду`
-    - responsive.deviceAdderPixelRatio2 in the same tool uses “Піксельне співвідношення пристрою (DPR)”; DPR is not resolution, so the dropdown tooltip names a different setting than the field it controls.
-- `options-context-inspector` — `devtools/client/toolbox-options.ftl` — The Inspector panel is called “Ревізор” here, while the whole tree calls it “Інспектор”.
-    - Current: `options-context-inspector = Ревізор`
-    - Source: `Inspector`
-    - Suggest: `options-context-inspector = Інспектор`
-    - startup.properties (inspector.label), inspector.properties and the Settings tooltips all use “Інспектор”; “Ревізор” (auditor) names no panel the user can find.
-- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — Missing comma closing the subordinate clause after the quoted URL.
-    - Current: `що містять “{ $url }” тепер`
-    - Source: `Requests to URL containing “{ $url }” are now blocked`
-    - Suggest: `що містять “{ $url }”, тепер`
-    - Ukrainian punctuation requires the relative clause «що містять …» to be set off by commas on both sides before the main predicate «тепер блокуються».
-- `evaluationNotifcation.noOriginalVariableMapping.msg` — `devtools/shared/webconsole.properties` — The quoted checkbox name does not match the actual checkbox label in the Scopes panel.
-    - Current: `встановіть прапорець "Показати вихідні змінні" на панелі областей налагоджувача`
-    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
-    - Suggest: `встановіть прапорець "Показати оригінальні змінні" на панелі областей налагоджувача`
-    - The comment says `Show original variables` must be kept in sync with the Scopes panel checkbox, which is translated as “Показати оригінальні змінні” (debugger.properties scopes.showOriginalScopes); users are told to look for a control that does not exist under that name.
-- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — The quoted setting name is left in English while the setting itself is translated.
-    - Current: `preventedConsoleClear = console.clear() було заблоковано через “Persist Logs”`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `preventedConsoleClear = console.clear() було заблоковано через “Постійне журналювання”`
-    - The comment says this must stay in sync with webconsole.console.settings.menu.item.enablePersistentLogs.label, which is translated as “Постійне журналювання”, so the user cannot match the quoted name to any menu item.
-- `shortcuts-remove-button` — `toolkit/toolkit/about/aboutAddons.ftl` — Keyboard shortcut called "ярлик" (desktop shortcut icon) instead of "комбінація клавіш".
-    - Current: `Видалити ярлик`
-    - Source: `aria-label: Remove shortcut`
-    - Suggest: `Видалити комбінацію клавіш`
-    - Every other string in this surface renders "shortcut" as "комбінація клавіш" (shortcuts-input, shortcuts-duplicate, shortcuts-system); "ярлик" means a file/desktop shortcut and is wrong here.
-- `about-glean-feedback-settings-and-ping` — `toolkit/toolkit/about/aboutGlean.ftl` — "ping" rendered as "сигнал" here while the rest of the page uses "пінг".
-    - Current: `Налаштування застосовано та сигнал відправлено!`
-    - Source: `message: Settings applied and ping sent!`
-    - Suggest: `Налаштування застосовано та пінг надіслано!`
-    - Across about:glean the term is consistently "пінг" (e.g. about-glean-no-ping-label, about-glean-ping-list-optgroup-built-in); "сигнал" names a different thing in the same surface.
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — There is an extra comma before "або" where it joins two predicates of the same clause.
+    - Current: `жодною програмою, або не дозволений`
+    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
+    - Suggest: `жодною програмою або не дозволений`
+    - Ukrainian punctuation rules put no comma before a single "або" joining two predicates of the same clause ("не пов'язаний… або не дозволений…").
 - `app-basics-update-dir` — `toolkit/toolkit/about/aboutSupport.ftl` — Folder/Directory platform variants are swapped relative to en-US.
     - Current: `[linux] Тека оновлення`
     - Source: `{$sel_1 ->} [linux] Update Directory [other] Update Folder`
     - Suggest: `[linux] Каталог оновлення`
     - en-US has Directory on Linux and Folder elsewhere; the locale uses "тека" for Folder and "каталог" for Directory (see show-dir-label), so the two variants are reversed here.
-- `certificate-viewer-inc-country` — `toolkit/toolkit/about/certviewer.ftl` — "Inc. Country" rendered identically to plain "Country", erasing the distinction.
-    - Current: `Країна`
-    - Source: `Inc. Country`
-    - Suggest: `Країна реєстрації компанії`
-    - The comment explains Inc. means Incorporated; certificate-viewer-country already uses "Країна", so the two different rows become indistinguishable, unlike certificate-viewer-inc-locality which is differentiated.
-- `dialog-button-accept` — `toolkit/toolkit/global/dialog.ftl` — The OK button label seems to mix scripts: a Latin "O" followed by a Cyrillic "К".
-    - Current: `OК`
-    - Source: `label: OK`
-    - Suggest: `OK`
-    - The label seems to combine the Latin letter O with the Cyrillic letter К. Mixing scripts in one word looks the same on screen but breaks text matching and screen-reader output. The label should use one script throughout, like the en-US "OK".
+- `neterror-short-desc-deceptive-blocked` — `toolkit/toolkit/neterror/netError.ftl` — There should be no comma before "як" here.
+    - Current: `відома, як шахрайська`
+    - Source: `This web page at { $hostname } has been reported as a deceptive site and has been blocked based on your security preferences.`
+    - Suggest: `відома як шахрайська`
+    - Here "як" means "as" (in the role of), and Ukrainian doesn't put a comma before it in that use. The neighbouring strings correctly write "відомий як" without a comma.
+- `neterror-short-desc-net-timeout` — `toolkit/toolkit/neterror/netError.ftl` — There is a comma after the opening prepositional phrase "Під час спроби…" that should not be there.
+    - Current: `{ $hostname }, час`
+    - Source: `The operation timed out when attempting to contact { $hostname }.`
+    - Suggest: `{ $hostname } час`
+    - Ukrainian does not put a comma after an opening prepositional phrase like this. The parallel string dom-connection-failure correctly has no comma.
+- `neterror-short-desc-proxy-connect-failure` — `toolkit/toolkit/neterror/netError.ftl` — There is a comma after the opening prepositional phrase "Під час спроби…" that should not be there.
+    - Current: `проксі-сервером, з'єднання`
+    - Source: `The connection was refused when attempting to contact the proxy server you have configured. Please check your proxy settings and try again.`
+    - Suggest: `проксі-сервером з'єднання`
+    - Ukrainian does not put a comma after an opening prepositional phrase like this, because it is not a participial or adverbial-participle clause. The parallel string dom-connection-failure correctly has no comma.
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (3)
 
-_Nothing dismissed._
+- `error-download-cont` — `browser/installer/nsisstrings.ftl` — pontoon-rejected (2026-12-09): rejected in Pontoon without comment; likely reason (inferred): Likely rejected because the fix swapped straight quotes for guillemets (« »), but this locale's recorded convention is curly double quotes (“ ”), so the suggestion still didn't match house style.
+- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — pontoon-rejected (2026-12-10): rejected in Pontoon without comment; reason unclear
+- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — pontoon-rejected (2026-12-10): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/uk/dismissed.txt`. Delete the line and the finding returns._
 
@@ -1140,8 +1269,24 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (4)
+### Fixed to date (20)
 
+- `ai-window-learn-from-browsing-activity` — `browser/browser/aiFeatures.ftl` — fixed 2026-12-14
+- `main-context-menu-media-show-controls` — `browser/browser/browserContext.ftl` — fixed 2026-12-14
+- `downloads-unblock-type-potentially-unwanted` — `browser/browser/downloads.ftl` — fixed 2026-12-14
+- `link-preview-first-time-setup-message` — `browser/browser/genai.ftl` — fixed 2026-12-14
+- `safeb-blocked-phishing-page-error-desc-no-override` — `browser/browser/safebrowsing/blockedSite.ftl` — fixed 2026-12-14
+- `webrtc-stop-sharing-button` — `browser/browser/webrtcIndicator.ftl` — fixed 2026-12-14
+- `accessibility.badge.textLabel` — `devtools/client/accessibility.properties` — fixed 2026-12-14
+- `heapview.noAllocationStacks` — `devtools/client/memory.properties` — fixed 2026-12-14
+- `responsive.changeDevicePixelRatio` — `devtools/client/responsive.properties` — fixed 2026-12-14
+- `options-context-inspector` — `devtools/client/toolbox-options.ftl` — fixed 2026-12-14
+- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — fixed 2026-12-14
+- `evaluationNotifcation.noOriginalVariableMapping.msg` — `devtools/shared/webconsole.properties` — fixed 2026-12-14
+- `shortcuts-remove-button` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-12-14
+- `about-glean-feedback-settings-and-ping` — `toolkit/toolkit/about/aboutGlean.ftl` — fixed 2026-12-14
+- `certificate-viewer-inc-country` — `toolkit/toolkit/about/certviewer.ftl` — fixed 2026-12-14
+- `dialog-button-accept` — `toolkit/toolkit/global/dialog.ftl` — fixed 2026-12-14
 - `action-log-searched-and-answered-with-exa` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-02
 - `profiles-purple-theme-title` — `browser/browser/profiles.ftl` — fixed 2026-11-30
 - `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23

@@ -2,99 +2,69 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 446 of 18,152 |
+| **Strings reviewed this run** | 315 of 18,465 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
 
-Also for de: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.md)
+Also for de: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.md) · [Mozilla accounts](mozilla_accounts.md)
 
 ---
 
 ## Changes in this run
 
-### 🆕 New findings (15)
+### 🆕 New findings (9)
 
-- `tabbrowser-manager-current-window-tab-group-expanded` — `browser/browser/tabbrowser.ftl` — The tooltip uses a plain hyphen instead of the locale's en dash separator.
-    - Current: `{ $tabGroupName } - aktuelles Fenster`
-    - Source: `aria-description: { $tabGroupName } — Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
-    - Suggest: `{ $tabGroupName } – Aktuelles Fenster`
-    - The source uses an em dash, and the locale's convention is the en dash. The aria-description in this message and the collapsed variant both use '–', and the collapsed variant also capitalizes 'Aktuelles'.
-- `containers-delete-alert-history-checkbox` — `browser/browser/preferences/preferences.ftl` — The singular variant attaches the number to "Seite" with a hyphen, so it displays as "(1-Seite)" instead of "(1 Seite)".
-    - Current: `({ $pageCount }-Seite)`
-    - Source: `{$pageCount ->} [one] Also delete browsing history from this container ({ $pageCount } page) [other] Also delete browsing history from this container ({ $pageCount } pages)`
-    - Suggest: `({ $pageCount } Seite)`
-    - The en-US says "(1 page)". In German that is "1 Seite". The hyphenated compound "1-Seite" is ungrammatical here and does not match the plural variant "({ $pageCount } Seiten)".
-- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — "Proxies" is the wrong genitive singular of "Proxy": after "des" it should be "Proxys".
-    - Current: `des TLS-Proxies`
-    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
-    - Suggest: `des TLS-Proxys`
-    - In German, the English loanword "Proxy" takes -s in the genitive singular ("des Proxys"), and Duden lists the plural as "Proxys" too. "Proxies" is the English plural spelling, used here after a singular article.
-- `about-processes-tab-estimate-tooltip` — `toolkit/toolkit/about/aboutProcesses.ftl` — "annähernd" is used as a predicate adjective, which is ungrammatical.
-    - Current: `daher ist dieser Wert nur annähernd`
-    - Source: `Estimated. Tabs that run together can only be measured as a group, so this figure is approximate.`
-    - Suggest: `daher ist dieser Wert nur ein Näherungswert`
-    - "annähernd" is an adverb and can't stand alone after "ist". The en-US "this figure is approximate" needs a noun or a complete predicate, for example "nur ein Näherungswert" or "nur annähernd genau".
-- `certificate-viewer-title` — `toolkit/toolkit/about/certviewer.ftl` — "Titel" suggests an academic or honorary title, but the comment says this field is a job title within an organization.
-    - Current: `Titel`
-    - Source: `Title`
-    - Suggest: `Position`
-    - The developer comment says this is "the title of a person within their organization, e.g. 'Manager'". Without context, German "Titel" usually means something like "Dr.". "Position" or "Funktion" gives the intended meaning.
-- `animation-inspector-no-animation` — `devtools/client/animation-inspector.ftl` — "No animations were found" is rendered as "no information found".
-    - Current: `Keine Informationen für das aktuelle gewählte Element gefunden.`
-    - Source: `No animations were found for the current element. Pick another element from the page.`
-    - Suggest: `Keine Animationen für das aktuell gewählte Element gefunden.`
-    - The en-US and the developer comment are about animations, not information in general.
-- `animation-inspector-no-animation` — `devtools/client/animation-inspector.ftl` — The adverb "aktuell" is wrongly inflected as "aktuelle".
-    - Current: `aktuelle gewählte`
-    - Source: `No animations were found for the current element. Pick another element from the page.`
-    - Suggest: `aktuell gewählte`
-    - "aktuell" modifies the participle "gewählte" as an adverb, so it takes no inflection ending.
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used as a spaced dash instead of the locale's en dash.
-    - Current: `{ $name } - CSS-Animation`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } – CSS-Animation`
-    - The en-US uses a dash, and the locale convention is the en dash; a hyphen is not a dash.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used as a spaced dash instead of the locale's en dash.
-    - Current: `{ $name } - CSS-Transition`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } – CSS-Transition`
-    - The en-US uses a dash, and the locale convention is the en dash.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used as a spaced dash instead of the locale's en dash.
-    - Current: `{ $name } - Skript-Animation`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } – Skript-Animation`
-    - The en-US uses a dash, and the locale convention is the en dash.
-- `network-request-list-copy-as-curl` — `devtools/client/netmonitor.ftl` — "Copy as cURL" is rendered as copying a cURL address, but the item copies the request as a cURL command.
-    - Current: `Als cURL-Adresse kopieren`
-    - Source: `accesskey: C label: Copy as cURL`
-    - Suggest: `Als cURL-Befehl kopieren`
-    - The item puts a cURL command line on the clipboard, not a URL. "cURL-Adresse" calls it an address, which is a different thing.
-- `network-request-list-copy-as-curl-windows` — `devtools/client/netmonitor.ftl` — "Copy as cURL (Windows)" is rendered as copying a cURL address instead of a cURL command.
-    - Current: `Als cURL-Adresse kopieren (Windows)`
-    - Source: `accesskey: C label: Copy as cURL (Windows)`
-    - Suggest: `Als cURL-Befehl kopieren (Windows)`
-    - The item copies a cURL command for Windows, not an address.
-- `network-request-list-copy-as-curl-posix` — `devtools/client/netmonitor.ftl` — "Copy as cURL (POSIX)" is rendered as copying a cURL address instead of a cURL command.
-    - Current: `Als cURL-Adresse kopieren (POSIX)`
-    - Source: `accesskey: X label: Copy as cURL (POSIX)`
-    - Suggest: `Als cURL-Befehl kopieren (POSIX)`
-    - The item copies a cURL command for POSIX shells, not an address.
-- `network-request-list-open-in-debugger` — `devtools/client/netmonitor.ftl` — The article is missing: "In Debugger öffnen" should be "Im Debugger öffnen".
-    - Current: `In Debugger öffnen`
-    - Source: `accesskey: D label: Open in Debugger`
-    - Suggest: `Im Debugger öffnen`
-    - "Debugger" is a masculine noun here and needs the article, so German requires "im" (in dem). "In Debugger" is ungrammatical.
-- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — "Performance Analysis" is translated as "Netzwerkanalyse" (network analysis) instead of performance analysis.
-    - Current: `Netzwerkanalyse starten`
-    - Source: `accesskey: A label: Start Performance Analysis…`
-    - Suggest: `Leistungsanalyse starten`
-    - The en-US label names the Performance Analysis feature (page load performance statistics). "Netzwerkanalyse" means network analysis, which is a different term for a different concept.
+- `policy-ExtensionInstallAllowlist` — `browser/browser/policies/policies-descriptions.ftl` — The sentence is broken: "alle Erweiterungen mit "*"…" is cut off from the relative clause, so it no longer says what the IDs are exempt from.
+    - Current: `die vom Blockieren ausgenommen sind, alle Erweiterungen mit "*" in der Blockierliste für Erweiterungen.`
+    - Source: `Extension IDs that are exempt from blocking all extensions with “*” in the extension install blocklist.`
+    - Suggest: `die vom Blockieren aller Erweiterungen mit "*" in der Blockierliste für Erweiterungen ausgenommen sind.`
+    - The en-US says the IDs are exempt from the blocking of all extensions via "*" in the blocklist. The German leaves "alle Erweiterungen…" hanging after the comma, which is ungrammatical and hides that relationship.
+- `SpeculationRulesPrefetchDocumentBytesExceeded` — `dom/chrome/dom/dom.properties` — Translation was copied from BodyTooLarge and says the response exceeds the maximum size instead of the page's prefetches exceeding the maximum total size.
+    - Current: `da die Antwort die maximal zulässige Größe überschreitet (%2$S)`
+    - Source: `The speculation rules prefetch of “%1$S” was canceled because this page’s prefetches exceed the maximum total size (%2$S).`
+    - Suggest: `da die Vorabrufe dieser Seite die maximal zulässige Gesamtgröße überschreiten (%2$S)`
+    - en-US: 'because this page’s prefetches exceed the maximum total size'. The German says the single response is too large, which is the meaning of the other string.
+- `dom-connection-failure` — `dom/dom/dom.ftl` — Missing comma before the infinitive group that depends on the noun 'Versuch'.
+    - Current: `Beim Versuch { $url } zu kontaktieren,`
+    - Source: `The connection was refused when attempting to contact { $url }.`
+    - Suggest: `Beim Versuch, { $url } zu kontaktieren,`
+    - An infinitive group that depends on a noun must be set off by commas. The closing comma is there, but the opening one is missing.
+- `notification-disable-when-closed` — `toolkit/toolkit/global/alert.ftl` — "geschlossen wird" means "is being closed" (the moment of closing) rather than the state "is closed".
+    - Current: `geschlossen wird`
+    - Source: `Don’t notify me when { -brand-short-name } is closed`
+    - Suggest: `geschlossen ist`
+    - The comment says the option turns off notifications while the browser is closed, which is a state. "wenn … geschlossen wird" refers to the act of closing instead.
+- `neterror-short-desc-csp-blocked` — `toolkit/toolkit/neterror/netError.ftl` — The compound is missing its linking s: "Inhaltsicherheitsrichtlinie" should be "Inhaltssicherheitsrichtlinie".
+    - Current: `Inhaltsicherheitsrichtlinie`
+    - Source: `This page has a content security policy that prevents it from being loaded in this way.`
+    - Suggest: `Inhaltssicherheitsrichtlinie`
+    - "Inhalt" takes the linking s in compounds (e.g. Inhaltsverzeichnis), so the correct spelling is Inhaltssicherheitsrichtlinie.
+- `memory-census-display-type` — `devtools/client/memory.ftl` — "Group items by their type" is rendered as "sort" rather than "group".
+    - Current: `Einträge nach Typ sortieren`
+    - Source: `title: Group items by their type`
+    - Suggest: `Einträge nach Typ gruppieren`
+    - The en-US says to group items, and this option belongs to the "Group by" selector ("Gruppieren nach:"). Its sibling options use "gruppieren". Sorting and grouping are different operations, so "sortieren" describes the wrong behaviour.
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — "Generating aggregate report…" is rendered as "Snapshot is being saved…".
+    - Current: `Abbild wird gespeichert…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `Zusammenfassender Bericht wird erstellt…`
+    - The en-US status says an aggregate report is being generated. The German says the snapshot (Abbild) is being saved, which is a different action on a different object. It is probably a stale translation of an older source string.
+- `memory-snapshot-state-saving-census` — `devtools/client/memory.ftl` — "Saving report…" is rendered as "Save snapshot…": the wrong object, in imperative form.
+    - Current: `Abbild speichern…`
+    - Source: `Saving report…`
+    - Suggest: `Bericht wird gespeichert…`
+    - The source refers to a report, not the snapshot (Abbild). It is also a progress status, which the sibling strings render with "wird … " (for example "Abbild wird gelesen…").
+- `memory-tree-item-view-individuals-button` — `devtools/client/memory.ftl` — The adjective after the definite plural article "die" has the wrong ending: it should be "enthaltenden", not "enthaltende".
+    - Current: `die sie enthaltende Pfade`
+    - Source: `title: View individual nodes in this group and their retaining paths`
+    - Suggest: `die sie enthaltenden Pfade`
+    - After a definite article in the plural, German uses the weak adjective ending -en, so it must be "die … enthaltenden Pfade".
 
 ### ✅ Fixed since the last run (0)
 
@@ -118,9 +88,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 362 |
-| Strings | 18,152 |
-| Missing strings | 0 |
+| Files | 365 |
+| Strings | 18,465 |
+| Missing strings | 3 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 10 |
@@ -136,6 +106,11 @@ _Nothing retired._
 | Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
+
+**3 strings** are not translated yet, concentrated in:
+
+- `dom/dom/accessible.ftl` — 2
+- `toolkit/toolkit/about/aboutSupport.ftl` — 1
 
 **Files present but identical to en-US:**
 
@@ -164,12 +139,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `straight-double` 770, `curly-double` 70, `german-double` 15, `curly-single` 2 | **straight-double** |
+| quotes | `straight-double` 777, `curly-double` 72, `german-double` 15, `curly-single` 2 | **straight-double** |
 | apostrophe | `typographic` 6, `straight` 115 | **straight** |
-| ellipsis | `char` 436 | **char** |
+| ellipsis | `char` 464 | **char** |
 | dash | `em` 19, `en` 74 | **en** |
 | nbsp | `total` 6, `before-punctuation` 4, `space-before-punctuation` 6 | _mixed_ |
-| register | `informal` 12, `formal` 4278 | **formal** |
+| register | `informal` 12, `formal` 4317 | **formal** |
 
 ---
 
@@ -179,14 +154,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (19)
+## 3. Open findings (28)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 8 |
-| 3 | Degraded language (grammar, spelling, terminology) | 6 |
+| 2 | Wrong content (says something other than the English) | 13 |
+| 3 | Degraded language (grammar, spelling, terminology) | 10 |
 | 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
@@ -208,6 +183,21 @@ _Nothing reported._
     - Source: `No animations were found for the current element. Pick another element from the page.`
     - Suggest: `Keine Animationen für das aktuell gewählte Element gefunden.`
     - The en-US and the developer comment are about animations, not information in general.
+- `memory-census-display-type` — `devtools/client/memory.ftl` — "Group items by their type" is rendered as "sort" rather than "group".
+    - Current: `Einträge nach Typ sortieren`
+    - Source: `title: Group items by their type`
+    - Suggest: `Einträge nach Typ gruppieren`
+    - The en-US says to group items, and this option belongs to the "Group by" selector ("Gruppieren nach:"). Its sibling options use "gruppieren". Sorting and grouping are different operations, so "sortieren" describes the wrong behaviour.
+- `memory-snapshot-state-saving-census` — `devtools/client/memory.ftl` — "Saving report…" is rendered as "Save snapshot…": the wrong object, in imperative form.
+    - Current: `Abbild speichern…`
+    - Source: `Saving report…`
+    - Suggest: `Bericht wird gespeichert…`
+    - The source refers to a report, not the snapshot (Abbild). It is also a progress status, which the sibling strings render with "wird … " (for example "Abbild wird gelesen…").
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — "Generating aggregate report…" is rendered as "Snapshot is being saved…".
+    - Current: `Abbild wird gespeichert…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `Zusammenfassender Bericht wird erstellt…`
+    - The en-US status says an aggregate report is being generated. The German says the snapshot (Abbild) is being saved, which is a different action on a different object. It is probably a stale translation of an older source string.
 - `network-request-list-copy-as-curl` — `devtools/client/netmonitor.ftl` — "Copy as cURL" is rendered as copying a cURL address, but the item copies the request as a cURL command.
     - Current: `Als cURL-Adresse kopieren`
     - Source: `accesskey: C label: Copy as cURL`
@@ -228,14 +218,29 @@ _Nothing reported._
     - Source: `accesskey: A label: Start Performance Analysis…`
     - Suggest: `Leistungsanalyse starten`
     - The en-US label names the Performance Analysis feature (page load performance statistics). "Netzwerkanalyse" means network analysis, which is a different term for a different concept.
+- `SpeculationRulesPrefetchDocumentBytesExceeded` — `dom/chrome/dom/dom.properties` — Translation was copied from BodyTooLarge and says the response exceeds the maximum size instead of the page's prefetches exceeding the maximum total size.
+    - Current: `da die Antwort die maximal zulässige Größe überschreitet (%2$S)`
+    - Source: `The speculation rules prefetch of “%1$S” was canceled because this page’s prefetches exceed the maximum total size (%2$S).`
+    - Suggest: `da die Vorabrufe dieser Seite die maximal zulässige Gesamtgröße überschreiten (%2$S)`
+    - en-US: 'because this page’s prefetches exceed the maximum total size'. The German says the single response is too large, which is the meaning of the other string.
 - `certificate-viewer-title` — `toolkit/toolkit/about/certviewer.ftl` — "Titel" suggests an academic or honorary title, but the comment says this field is a job title within an organization.
     - Current: `Titel`
     - Source: `Title`
     - Suggest: `Position`
     - The developer comment says this is "the title of a person within their organization, e.g. 'Manager'". Without context, German "Titel" usually means something like "Dr.". "Position" or "Funktion" gives the intended meaning.
+- `notification-disable-when-closed` — `toolkit/toolkit/global/alert.ftl` — "geschlossen wird" means "is being closed" (the moment of closing) rather than the state "is closed".
+    - Current: `geschlossen wird`
+    - Source: `Don’t notify me when { -brand-short-name } is closed`
+    - Suggest: `geschlossen ist`
+    - The comment says the option turns off notifications while the browser is closed, which is a state. "wenn … geschlossen wird" refers to the act of closing instead.
 
 ### C. Grammar, agreement & spelling
 
+- `policy-ExtensionInstallAllowlist` — `browser/browser/policies/policies-descriptions.ftl` — The sentence is broken: "alle Erweiterungen mit "*"…" is cut off from the relative clause, so it no longer says what the IDs are exempt from.
+    - Current: `die vom Blockieren ausgenommen sind, alle Erweiterungen mit "*" in der Blockierliste für Erweiterungen.`
+    - Source: `Extension IDs that are exempt from blocking all extensions with “*” in the extension install blocklist.`
+    - Suggest: `die vom Blockieren aller Erweiterungen mit "*" in der Blockierliste für Erweiterungen ausgenommen sind.`
+    - The en-US says the IDs are exempt from the blocking of all extensions via "*" in the blocklist. The German leaves "alle Erweiterungen…" hanging after the comma, which is ungrammatical and hides that relationship.
 - `containers-delete-alert-history-checkbox` — `browser/browser/preferences/preferences.ftl` — The singular variant attaches the number to "Seite" with a hyphen, so it displays as "(1-Seite)" instead of "(1 Seite)".
     - Current: `({ $pageCount }-Seite)`
     - Source: `{$pageCount ->} [one] Also delete browsing history from this container ({ $pageCount } page) [other] Also delete browsing history from this container ({ $pageCount } pages)`
@@ -246,16 +251,31 @@ _Nothing reported._
     - Source: `No animations were found for the current element. Pick another element from the page.`
     - Suggest: `aktuell gewählte`
     - "aktuell" modifies the participle "gewählte" as an adverb, so it takes no inflection ending.
+- `memory-tree-item-view-individuals-button` — `devtools/client/memory.ftl` — The adjective after the definite plural article "die" has the wrong ending: it should be "enthaltenden", not "enthaltende".
+    - Current: `die sie enthaltende Pfade`
+    - Source: `title: View individual nodes in this group and their retaining paths`
+    - Suggest: `die sie enthaltenden Pfade`
+    - After a definite article in the plural, German uses the weak adjective ending -en, so it must be "die … enthaltenden Pfade".
 - `network-request-list-open-in-debugger` — `devtools/client/netmonitor.ftl` — The article is missing: "In Debugger öffnen" should be "Im Debugger öffnen".
     - Current: `In Debugger öffnen`
     - Source: `accesskey: D label: Open in Debugger`
     - Suggest: `Im Debugger öffnen`
     - "Debugger" is a masculine noun here and needs the article, so German requires "im" (in dem). "In Debugger" is ungrammatical.
+- `dom-connection-failure` — `dom/dom/dom.ftl` — Missing comma before the infinitive group that depends on the noun 'Versuch'.
+    - Current: `Beim Versuch { $url } zu kontaktieren,`
+    - Source: `The connection was refused when attempting to contact { $url }.`
+    - Suggest: `Beim Versuch, { $url } zu kontaktieren,`
+    - An infinitive group that depends on a noun must be set off by commas. The closing comma is there, but the opening one is missing.
 - `about-processes-tab-estimate-tooltip` — `toolkit/toolkit/about/aboutProcesses.ftl` — "annähernd" is used as a predicate adjective, which is ungrammatical.
     - Current: `daher ist dieser Wert nur annähernd`
     - Source: `Estimated. Tabs that run together can only be measured as a group, so this figure is approximate.`
     - Suggest: `daher ist dieser Wert nur ein Näherungswert`
     - "annähernd" is an adverb and can't stand alone after "ist". The en-US "this figure is approximate" needs a noun or a complete predicate, for example "nur ein Näherungswert" or "nur annähernd genau".
+- `neterror-short-desc-csp-blocked` — `toolkit/toolkit/neterror/netError.ftl` — The compound is missing its linking s: "Inhaltsicherheitsrichtlinie" should be "Inhaltssicherheitsrichtlinie".
+    - Current: `Inhaltsicherheitsrichtlinie`
+    - Source: `This page has a content security policy that prevents it from being loaded in this way.`
+    - Suggest: `Inhaltssicherheitsrichtlinie`
+    - "Inhalt" takes the linking s in compounds (e.g. Inhaltsverzeichnis), so the correct spelling is Inhaltssicherheitsrichtlinie.
 - `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — "Proxies" is the wrong genitive singular of "Proxy": after "des" it should be "Proxys".
     - Current: `des TLS-Proxies`
     - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`

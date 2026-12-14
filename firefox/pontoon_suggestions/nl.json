@@ -26,9 +26,13 @@
    "text": "P",
    "full_original": ".accesskey = P\n.label = Plakken & Gaan",
    "full_text": ".accesskey = P\n.label = Plakken en gaan",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-07",
+   "comment": "",
+   "pontoon_pk": 12516289,
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/browser.ftl/?string=341787",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 305 of 17,545 |
+| **Strings reviewed this run** | 285 of 17,818 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,81 +18,62 @@ Also for es-ES: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (15)
+### 🆕 New findings (12)
 
-- `debugger-editor-unignore-lines` — `devtools/client/debugger.ftl` — Access key `u` of `debugger-editor-unignore-lines` is not present in its label
-    - Current: `u`
-    - Source: `accesskey: n label: Unignore lines`
-    - The label is “Dejar de ignorar líneas”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `markup-context-menu-edit-as-svg` — `devtools/client/inspector.ftl` — Access key `H` of `markup-context-menu-edit-as-svg` is not present in its label
-    - Current: `H`
-    - Source: `accesskey: E label: Edit As SVG`
-    - The label is “Editar como SVG”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `jump-list-task-new-window` — `browser/browser/jumpLists.ftl` — Typo: "navegado" should be "navegador".
-    - Current: `Abrir una ventana nueva del navegado.`
-    - Source: `description: Open a new browser window. label: Open new window`
-    - Suggest: `Abrir una ventana nueva del navegador.`
-    - en-US "browser window". The final letter is missing, so "navegado" ("navigated") appears where "navegador" ("browser") is meant. The same file spells it correctly in jump-list-task-new-tab.
-- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — "Ancestor" (the container element) is rendered as "elemento anterior" (the previous element).
-    - Current: `Hacer clic en el elemento anterior`
-    - Source: `Click ancestor`
-    - Suggest: `Hacer clic en el elemento contenedor`
-    - The developer comment explains that the click is handled by a container (ancestor) element. "Anterior" means preceding or previous, which names a different element. "Contenedor" or "ascendiente" keeps the meaning.
-- `a11y-role-figure` — `dom/dom/accessible.ftl` — The figure role is translated as "cantidad" (amount) rather than "figura" (illustration).
-    - Current: `cantidad`
-    - Source: `figure`
-    - Suggest: `figura`
-    - The developer comment links to the ARIA figure role, which is an illustration or diagram, not a number. "cantidad" means amount, so screen-reader users hear the wrong role.
-- `changes-context-menu-copy-rule2` — `devtools/client/changes.ftl` — The label "Regla para copiar" means "rule to copy" rather than the action "Copy Rule".
-    - Current: `Regla para copiar`
-    - Source: `accesskey: R label: Copy Rule`
-    - Suggest: `Copiar regla`
-    - The comment says this menu item copies the CSS rule, so it must be an action label. That also makes it match the sibling "Copiar declaración".
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A double space and a hyphen are used where the source and the locale convention use a spaced em dash.
-    - Current: `{ $name }  - Animación CSS`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } — Animación CSS`
-    - The en-US uses "—", and es-ES conventionally uses the em dash. The double space shows up in the visible text.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A double space and a hyphen are used where the source and the locale convention use a spaced em dash.
-    - Current: `{ $name }  - Transición CSS`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } — Transición CSS`
-    - The en-US uses "—", and es-ES conventionally uses the em dash. The double space shows up in the visible text.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
-    - Current: `{ $name } - Animación de script`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } — Animación de script`
-    - The en-US uses "—", and es-ES conventionally uses the em dash.
-- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The adjective "generado" should be feminine to agree with "ubicación".
-    - Current: `la ubicación generado`
-    - Source: `accesskey: m label: Jump to generated location`
-    - Suggest: `la ubicación generada`
-    - "Ubicación" is a feminine noun, so the adjective has to be feminine too. The companion string correctly uses "la ubicación original".
-- `markup-context-menu-edit-as-xml` — `devtools/client/inspector.ftl` — The "Edit As XML" menu item is translated as "Edit As HTML".
-    - Current: `Editar como HTML`
-    - Source: `accesskey: E label: Edit As XML`
-    - Suggest: `Editar como XML`
-    - The en-US label names XML. The Spanish says HTML, which repeats the label of the HTML item next to it, so XML nodes show the wrong format name.
-- `markup-context-menu-copy-attribute-value` — `devtools/client/inspector.ftl` — Straight double quotes used instead of the locale's curly double quotes.
-    - Current: `"{ $value }"`
-    - Source: `accesskey: V label: Copy Attribute Value “{ $value }”`
-    - Suggest: `“{ $value }”`
-    - en-US uses curly quotes and the es-ES convention is curly-double quotes.
-- `markup-context-menu-edit-attribute` — `devtools/client/inspector.ftl` — Straight double quotes used instead of the locale's curly double quotes.
-    - Current: `"{ $name }"`
-    - Source: `accesskey: E label: Edit Attribute “{ $name }”`
-    - Suggest: `“{ $name }”`
-    - en-US uses curly quotes and the es-ES convention is curly-double quotes.
-- `markup-context-menu-remove-attribute` — `devtools/client/inspector.ftl` — Straight double quotes used instead of the locale's curly double quotes.
-    - Current: `"{ $name }"`
-    - Source: `accesskey: R label: Remove Attribute “{ $name }”`
-    - Suggest: `“{ $name }”`
-    - en-US uses curly quotes and the es-ES convention is curly-double quotes.
-- `network-request-list-set-override` — `devtools/client/netmonitor.ftl` — “Network Override” is translated as “anulación de red” here but as “sustitución de red” in the paired Remove item of the same menu.
-    - Current: `Establecer anulación de red`
-    - Source: `accesskey: O label: Set Network Override`
-    - Suggest: `Establecer sustitución de red`
-    - Both items appear in the same context menu and refer to the same feature, which replaces a network response with a local file. “Anulación” means cancellation, which misdescribes the feature. “Sustitución”, already used in network-request-list-remove-override, is the accurate term.
+- `perm-geolocation-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-geolocation-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “Permitir”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-xr-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-xr-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “Permitir”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-web-notifications-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-web-notifications-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “Permitir”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-midi-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-midi-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “Permitir”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-serial-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-serial-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “Permitir”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-canvas-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-canvas-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “Permitir”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-fullscreen-prompt-canceled` — `browser/browser/permissions.ftl` — The phrase "entrar en DOM a pantalla completa" garbles the term "DOM fullscreen".
+    - Current: `antes de entrar en DOM a pantalla completa`
+    - Source: `Canceled pending permission requests: permission requests should not be issued before entering DOM fullscreen.`
+    - Suggest: `antes de entrar en pantalla completa DOM`
+    - The source means entering DOM fullscreen mode. The Spanish wording reads as entering "the DOM" in fullscreen. It also doesn't match the sibling string perm-fullscreen-exited, which uses "pantalla completa DOM".
+- `neterror-short-desc-proxy-resolve-failure` — `toolkit/toolkit/neterror/netError.ftl` — There are two spaces between "vuelva" and "a" in the text users see.
+    - Current: `vuelva  a intentarlo`
+    - Source: `The proxy server you have configured could not be found. Please check your proxy settings and try again.`
+    - Suggest: `vuelva a intentarlo`
+    - The extra space between two words is visible to users. The same phrase in the other strings uses a single space.
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — "dominator tree" is rendered as "árbol denominador" (denominator tree) rather than "árbol dominador".
+    - Current: `árbol denominador`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `árbol dominador`
+    - The en-US and the developer comment both refer to the dominator tree, and the view's own label is "Dominadores". "Denominador" means denominator, which is a different concept.
+- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — A stray "cuando" makes the phrase "pero solo cuando con esos objetos" ungrammatical.
+    - Current: `pero solo cuando con esos objetos`
+    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
+    - Suggest: `pero solo con esos objetos`
+    - The source says "but only with those objects created after toggling this option". "cuando con" is a leftover word that breaks the sentence.
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — "Generating aggregate report…" is translated as "Saving" rather than "Generating".
+    - Current: `Guardando informe agregado…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `Generando informe agregado…`
+    - The en-US says "Generating", but the translation says "Guardando" (saving). It looks like the translation wasn't updated after the source changed.
+- `memory-dominator-tree-state-computing` — `devtools/client/memory.ftl` — The singular "report" is translated in the plural as "informes".
+    - Current: `Generando informes de dominadores…`
+    - Source: `Generating dominators report…`
+    - Suggest: `Generando informe de dominadores…`
+    - The en-US "Generating dominators report…" refers to one report, and the -full version of this message already uses the singular "informe".
 
 ### ✅ Fixed since the last run (0)
 
@@ -106,12 +87,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `changes-context-menu-copy-rule` — `devtools/client/changes.ftl` — Context menu item "Copy Rule" is rendered as "Regla para copiar" ("rule to copy") instead of the command "Copiar regla".
-    - Current: `Regla para copiar`
-    - Suggest: `Copiar regla`
-    - The developer comment says this item copies the complete contents of the CSS rule, so it is an action. The sibling item reads "Copiar declaración", but this one reads as a noun phrase.
+_Nothing retired._
 
 ---
 
@@ -119,9 +97,9 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 351 |
-| Strings | 17,545 |
-| Missing strings | 375 |
+| Files | 354 |
+| Strings | 17,818 |
+| Missing strings | 418 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -132,19 +110,19 @@ _Nothing to re-read._
 | Plural variants (dead or missing forms) | 0 |
 | Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 15 |
+| Access keys not in their label | 21 |
 | Markup & `data-l10n-name` defects | 0 |
 | Typography deviations from this locale's own norm | 102 |
 
 ### Completeness
 
-**375 strings** are not translated yet, concentrated in:
+**418 strings** are not translated yet, concentrated in:
 
 - `browser/browser/browser.ftl` — 46
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 40
+- `browser/browser/preferences/preferences.ftl` — 38
 - `devtools/client/toolbox-options.ftl` — 28
-- `browser/browser/preferences/preferences.ftl` — 27
-- `dom/chrome/dom/dom.properties` — 15
+- `dom/chrome/dom/dom.properties` — 18
 - `devtools/client/inspector.ftl` — 15
 - `browser/browser/aiWindow.ftl` — 14
 - `browser/browser/newtab/onboarding.ftl` — 14
@@ -167,11 +145,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `curly-double` 471, `straight-double` 145, `curly-single` 42, `guillemet` 1 | **curly-double** |
 | apostrophe | `typographic` 57, `straight` 71 | _mixed_ |
-| ellipsis | `char` 412 | **char** |
+| ellipsis | `char` 439 | **char** |
 | dash | `em` 61, `en` 1 | **em** |
-| nbsp | `total` 8, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
-| inverted marks | `open-question` 363, `open-exclamation` 79 | **open-question** |
-| register | `informal` 6, `formal` 1401 | **formal** |
+| nbsp | `total` 14, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
+| inverted marks | `open-question` 378, `open-exclamation` 79 | **open-question** |
+| register | `informal` 6, `formal` 1420 | **formal** |
 
 ---
 
@@ -182,15 +160,15 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (85)
+## 3. Open findings (97)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 35 |
-| 3 | Degraded language (grammar, spelling, terminology) | 39 |
-| 4 | Cosmetic (typography, spacing) | 11 |
+| 2 | Wrong content (says something other than the English) | 43 |
+| 3 | Degraded language (grammar, spelling, terminology) | 42 |
+| 4 | Cosmetic (typography, spacing) | 12 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -222,6 +200,30 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Current: `T`
     - Source: `accesskey: T label: More Troubleshooting Information`
     - The label is “Más información para solucionar problemas”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-canvas-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-canvas-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “Permitir”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-geolocation-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-geolocation-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “Permitir”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-midi-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-midi-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “Permitir”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-serial-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-serial-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “Permitir”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-web-notifications-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-web-notifications-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “Permitir”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-xr-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-xr-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “Permitir”. An access key not in the label cannot be underlined and is unreachable by keyboard.
 - `forms-primary-pw-change` — `browser/browser/preferences/preferences.ftl` — Access key `P` of `forms-primary-pw-change` is not present in its label
     - Current: `P`
     - Source: `accesskey: P label: Change Primary Password…`
@@ -312,6 +314,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: E label: Edit As XML`
     - Suggest: `Editar como XML`
     - The en-US label names XML. The Spanish says HTML, which repeats the label of the HTML item next to it, so XML nodes show the wrong format name.
+- `memory-dominator-tree-state-computing` — `devtools/client/memory.ftl` — The singular "report" is translated in the plural as "informes".
+    - Current: `Generando informes de dominadores…`
+    - Source: `Generating dominators report…`
+    - Suggest: `Generando informe de dominadores…`
+    - The en-US "Generating dominators report…" refers to one report, and the -full version of this message already uses the singular "informe".
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — "Generating aggregate report…" is translated as "Saving" rather than "Generating".
+    - Current: `Guardando informe agregado…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `Generando informe agregado…`
+    - The en-US says "Generating", but the translation says "Guardando" (saving). It looks like the translation wasn't updated after the source changed.
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — "dominator tree" is rendered as "árbol denominador" (denominator tree) rather than "árbol dominador".
+    - Current: `árbol denominador`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `árbol dominador`
+    - The en-US and the developer comment both refer to the dominator tree, and the view's own label is "Dominadores". "Denominador" means denominator, which is a different concept.
 - `webconsole-commands-start-tracing-to-debugger-sidebar` — `devtools/shared/webconsole-commands.ftl` — "Debugger Sidebar" is rendered as "the debugger of the sidebar", which reverses the relationship.
     - Current: `en el depurador de la barra lateral`
     - Source: `Started tracing to Debugger Sidebar`
@@ -395,6 +412,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Your connection to this website uses weak encryption and is not private. Other people can view your information or modify the website’s behavior.`
     - Suggest: `no es privada`
     - The subject is "Su conexión", which is feminine, so the adjective must be "privada".
+- `perm-fullscreen-prompt-canceled` — `browser/browser/permissions.ftl` — The phrase "entrar en DOM a pantalla completa" garbles the term "DOM fullscreen".
+    - Current: `antes de entrar en DOM a pantalla completa`
+    - Source: `Canceled pending permission requests: permission requests should not be issued before entering DOM fullscreen.`
+    - Suggest: `antes de entrar en pantalla completa DOM`
+    - The source means entering DOM fullscreen mode. The Spanish wording reads as entering "the DOM" in fullscreen. It also doesn't match the sibling string perm-fullscreen-exited, which uses "pantalla completa DOM".
 - `containers-sites-card-header` — `browser/browser/preferences/preferences.ftl` — Typo: "Elia" instead of "Elija".
     - Current: `Elia un contenedor para un sitio`
     - Source: `description: Choose a container for a site and { -brand-short-name } will use it every time the site opens. label: Site-specific containers`
@@ -430,6 +452,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: m label: Jump to generated location`
     - Suggest: `la ubicación generada`
     - "Ubicación" is a feminine noun, so the adjective has to be feminine too. The companion string correctly uses "la ubicación original".
+- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — A stray "cuando" makes the phrase "pero solo cuando con esos objetos" ungrammatical.
+    - Current: `pero solo cuando con esos objetos`
+    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
+    - Suggest: `pero solo con esos objetos`
+    - The source says "but only with those objects created after toggling this option". "cuando con" is a leftover word that breaks the sentence.
 - `webconsole-commands-start-tracing-to-profiler` — `devtools/shared/webconsole-commands.ftl` — The preposition "hacia" is wrongly written with an accent as "hacía", which is a form of the verb "hacer".
     - Current: `hacía el analizador`
     - Source: `Started tracing to the Profiler. The traces will be displayed in the profiler on stop.`
@@ -593,6 +620,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
     - Suggest: `visite { $url }`
     - The double space sits inside the text users read, so it shows in the console message.
+- `neterror-short-desc-proxy-resolve-failure` — `toolkit/toolkit/neterror/netError.ftl` — There are two spaces between "vuelva" and "a" in the text users see.
+    - Current: `vuelva  a intentarlo`
+    - Source: `The proxy server you have configured could not be found. Please check your proxy settings and try again.`
+    - Suggest: `vuelva a intentarlo`
+    - The extra space between two words is visible to users. The same phrase in the other strings uses a single space.
 
 ---
 

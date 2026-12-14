@@ -17,3 +17,5 @@
 # sentence in conventions.md so the reviewer never raises it.
 login-list-name-reverse-option @ browser/browser/aboutLogins.ftl — auto-suggest (2026-11-30, string 02efecee): unreliable finding: "Назва" is the appropriate rendering for the site name here (and avoids colliding with "Ім'я користувача"); the inconsistency should be resolved in the paired A-Z string, not by changing this one to "Ім'я".
 pdf-features-notification-message @ toolkit/toolkit/about/pdfFeaturesNotification.ftl — auto-suggest (2026-11-30, string 3ffb6aca): unreliable finding: The typographic apostrophe is correct Ukrainian and appears 126 times in the tree; changing it is a stylistic preference.
+error-download-cont @ browser/installer/nsisstrings.ftl — pontoon-rejected (2026-12-09): rejected in Pontoon without comment; likely reason (inferred): Likely rejected because the fix swapped straight quotes for guillemets (« »), but this locale's recorded convention is curly double quotes (“ ”), so the suggestion still didn't match house style.
+preventedConsoleClear @ devtools/shared/webconsole.properties — pontoon-rejected (2026-12-10): rejected in Pontoon without comment; reason unclear

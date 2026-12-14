@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 449 of 17,920 |
+| **Strings reviewed this run** | 316 of 18,235 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,99 +18,63 @@ Also for hu: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (19)
+### 🆕 New findings (11)
 
-- `debugger-tab-unignore-source` — `devtools/client/debugger.ftl` — Access key `k` of `debugger-tab-unignore-source` is not present in its label
-    - Current: `k`
-    - Source: `accesskey: I label: Unignore source`
-    - The label is “A forrás figyelembe vétele”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `style-inspector-context-menu-copy-url` — `devtools/client/inspector.ftl` — Access key `U` of `style-inspector-context-menu-copy-url` is not present in its label
-    - Current: `U`
-    - Source: `accesskey: U label: Copy URL`
-    - The label is “Webcím másolása”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `markup-context-menu-edit-as-svg` — `devtools/client/inspector.ftl` — Access key `H` of `markup-context-menu-edit-as-svg` is not present in its label
-    - Current: `H`
-    - Source: `accesskey: E label: Edit As SVG`
-    - The label is “Szerkesztés SVG-ként”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `markup-context-menu-edit-as-xml` — `devtools/client/inspector.ftl` — Access key `H` of `markup-context-menu-edit-as-xml` is not present in its label
-    - Current: `H`
-    - Source: `accesskey: E label: Edit As XML`
-    - The label is “Szerkesztés XML-ként”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `customkeys-split-view-separate-split-view` — `browser/browser/customkeys.ftl` — "Separate" is translated as an adjective/adverb ("Külön") instead of a verb, so the shortcut label means "a separate split view" rather than the action of separating it.
-    - Current: `Külön osztott nézet`
-    - Source: `Separate Split View`
-    - Suggest: `Osztott nézet szétválasztása`
-    - The developer comment says "Separate" is a verb. The command splits the split view apart, but "Külön osztott nézet" reads as a noun phrase, "a separate split view".
-- `sidebar-history-context-menu-bookmark-page2` — `browser/browser/sidebar.ftl` — "Bookmark Page…" in the history sidebar is rendered as "Lap könyvjelzőzése…" (Bookmark Tab) instead of "page".
-    - Current: `Lap könyvjelzőzése…`
-    - Source: `accesskey: B label: Bookmark Page…`
-    - Suggest: `Oldal könyvjelzőzése…`
-    - In hu Firefox, "lap" means tab and "oldal" means page. The neighbouring history strings correctly use "Oldal törlése az előzményekből". This item bookmarks a history page, not a tab, and the label is now identical to the "Bookmark Tab…" item.
-- `extension-controlling-doh-noicon` — `browser/browser/preferences/preferences.ftl` — The definite article is missing before the possessed noun phrase, and the compound with an abbreviation lacks its hyphen.
-    - Current: `vezérli HTTPS feletti DNS beállításait`
-    - Source: `<strong>{ $name }</strong> controls your DNS over HTTPS settings.`
-    - Suggest: `vezérli a HTTPS feletti DNS-beállításait`
-    - Hungarian needs the article 'a' before 'HTTPS feletti DNS-beállításait'. A compound built on an abbreviation is written with a hyphen (DNS-beállítás).
-- `onboarding-refresh-ai-killswitch-block-notice` — `browser/browser/newtab/onboarding.ftl` — There is an unnecessary comma before 'vagy' joining two objects of the same verb.
-    - Current: `találataira, vagy a`
-    - Source: `AI controls don’t affect Google search results or AI features on sites you visit.`
-    - Suggest: `találataira vagy a`
-    - Under Hungarian orthography, no comma goes before 'vagy' when it joins coordinated sentence parts rather than clauses.
-- `onboarding-refresh-primary-button-save-start` — `browser/browser/newtab/onboarding.ftl` — There is an unnecessary comma before 'és' joining two noun phrases.
-    - Current: `Mentés, és a böngészés megkezdése`
-    - Source: `Save and start browsing`
-    - Suggest: `Mentés és a böngészés megkezdése`
-    - Hungarian puts no comma before 'és' when it joins coordinated noun phrases.
-- `a11y-action-uncheck` — `dom/dom/accessible.ftl` — "Ne jelölje be" means "do not check" rather than "uncheck" (remove the check).
-    - Current: `Ne jelölje be`
-    - Source: `Uncheck`
-    - Suggest: `Törölje a jelölést`
-    - The en-US action "Uncheck" clears an existing check mark. "Ne jelölje be" is a negative instruction: don't tick it. That is a different action.
-- `a11y-role-search-text-field` — `dom/dom/accessible.ftl` — Ungrammatical juxtaposition "keresés szövegmező"; it needs an adjectival form or a compound.
-    - Current: `keresés szövegmező`
-    - Source: `search text field`
-    - Suggest: `keresési szövegmező`
-    - In Hungarian, two nouns can't stand side by side like this. The first one needs the -i adjectival suffix ("keresési"), or the two should be joined into one word.
-- `a11y-role-date-field` — `dom/dom/accessible.ftl` — The compound "dátum mező" is written as two words; it should be one.
-    - Current: `dátum mező`
-    - Source: `date field`
-    - Suggest: `dátummező`
-    - Hungarian spelling rules write noun+noun compounds of this kind as a single word ("dátummező").
-- `certificate-viewer-title` — `toolkit/toolkit/about/certviewer.ftl` — "Cím" reads as "address" or the title of a work, not a person's job title within an organisation.
-    - Current: `Cím`
-    - Source: `Title`
-    - Suggest: `Beosztás`
-    - The developer comment says this is a person's title within their organisation (e.g. "Manager"). In Hungarian that is "Beosztás". "Cím" mostly means address or the title of a work, and next to the address fields in the certificate viewer it will be read as "Address".
-- `animation-inspector-resume-button-title` — `devtools/client/animation-inspector.ftl` — The space between "Animációk" and "folytatása" is missing.
-    - Current: `Animációkfolytatása`
-    - Source: `Resume the animations`
-    - Suggest: `Animációk folytatása`
-    - Two separate words have run together. The sibling strings ("Animációk megállítása", "Animációk visszatekerése") keep the words apart.
-- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The template article "a(z)" is left in front of a fixed word, and the possessive "helyére" has nothing to refer to.
-    - Current: `Ugrás a(z) generált helyére`
-    - Source: `accesskey: m label: Jump to generated location`
-    - Suggest: `Ugrás a generált helyre`
-    - No variable follows the article, so it must be "a" before the consonant in "generált". "Helyére" (its place) has no possessor; "Jump to generated location" is "a generált helyre".
-- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The template article "a(z)" is left in front of a fixed word, and the possessive "helyére" has nothing to refer to.
-    - Current: `Ugrás a(z) eredeti helyére`
-    - Source: `accesskey: m label: Jump to original location`
-    - Suggest: `Ugrás az eredeti helyre`
-    - "Eredeti" starts with a vowel, so the article must be "az". "Helyére" has no possessor; "Jump to original location" is "az eredeti helyre".
-- `markup-context-menu-select-element` — `devtools/client/inspector.ftl` — The element id is rendered as an ordinal number ("{ $id }. elem"), so the label reads as "select the {id}th element".
-    - Current: `{ $id }. elem kijelölése`
-    - Source: `accesskey: m label: Select Element #{ $id }`
-    - Suggest: `#{ $id } elem kijelölése`
-    - $id is the referenced element's string id attribute (the source shows it as #id), not a position. The trailing period makes it an ordinal in Hungarian, so the label means something different and reads oddly with non-numeric ids.
-- `markup-context-menu-copy-css-path` — `devtools/client/inspector.ftl` — A common noun is capitalized mid-label, against Hungarian sentence case.
-    - Current: `CSS Útvonal`
-    - Source: `accesskey: P label: CSS Path`
-    - Suggest: `CSS útvonal`
-    - Hungarian does not capitalize common nouns inside a label. The sibling item reads "CSS választó" in lower case.
-- `markup-context-menu-remove-attribute` — `devtools/client/inspector.ftl` — The attribute name has lost its quotes and the "A(z)" article, unlike the source and the sibling attribute strings.
-    - Current: `{ $name } attribútum eltávolítása`
-    - Source: `accesskey: R label: Remove Attribute “{ $name }”`
-    - Suggest: `A(z) „{ $name }” attribútum eltávolítása`
-    - The en-US puts the name in quotes (“{ $name }”), and the sibling strings edit-attribute and copy-attribute-value both use „{ $name }” with "A(z)". Without the quotes the name runs into the text, and when $name is empty the label begins with a stray space.
+- `downloads-cmd-show-description-3` — `browser/browser/downloads.ftl` — The macOS variant says "Show in Folder" and drops the Finder name.
+    - Current: `[macos] Megjelenítés mappában`
+    - Source: `{$sel_1 ->} [macos] Show in Finder [other] Show in Folder`
+    - Suggest: `[macos] Megjelenítés a Finderben`
+    - The en-US macOS variant is "Show in Finder", naming the macOS file manager. The Hungarian copies the generic "Show in Folder" text from the other-platform variant, so the platform-specific name is lost.
+- `a11y-android-role-outline` — `dom/dom/accessible.ftl` — The accessibility role "outline" (a hierarchical outline/tree view) is translated as "körvonal", which means a contour line.
+    - Current: `körvonal`
+    - Source: `outline`
+    - Suggest: `vázlat`
+    - In accessibility roles, "outline" names a hierarchical outline/tree widget, not the outline of a shape. "körvonal" means a contour or border line, so screen reader users hear the wrong role.
+- `a11y-android-role-outlineitem` — `dom/dom/accessible.ftl` — The accessibility role "outline item" is translated as "körvonalelem" (contour element) instead of an item in a hierarchical outline.
+    - Current: `körvonalelem`
+    - Source: `outline item`
+    - Suggest: `vázlatelem`
+    - This is an item of the hierarchical outline/tree role. "körvonal" means a contour line, so the role name is mistranslated.
+- `SpeculationRulesPrefetchDocumentBytesExceeded` — `dom/chrome/dom/dom.properties` — "előzetes lekérési" is the wrong form here; it needs the plural possessive "előzetes lekérései". "total" is also missing.
+    - Current: `előzetes lekérési meghaladják a maximális méretet`
+    - Source: `The speculation rules prefetch of “%1$S” was canceled because this page’s prefetches exceed the maximum total size (%2$S).`
+    - Suggest: `előzetes lekérései meghaladják a maximális összméretet`
+    - The subject is "this page's prefetches", so the possessive plural "lekérései" is required. "lekérési" is the adjective form and makes the sentence ungrammatical. The en-US also says "maximum total size".
+- `SynologyFileStationCompatHackWarning` — `dom/chrome/dom/dom.properties` — The translation calls DataTransfer.types a file ("fájlhoz"), but it is a property.
+    - Current: `a DataTransfer.types fájlhoz`
+    - Source: `Added application/x-moz-file to DataTransfer.types for compatibility with Synology File Station’s browser detection`
+    - Suggest: `a DataTransfer.types tulajdonsághoz`
+    - The en-US says the type was added to DataTransfer.types, which is an API property. It is not a file, so "fájlhoz" is wrong.
+- `a11y-android-heading-level` — `dom/dom/accessible.ftl` — "{ $level } fejlécszint" reads as a count of heading levels ("1 heading level") instead of "heading level 1".
+    - Current: `{ $level } fejlécszint`
+    - Source: `heading level { $level }`
+    - Suggest: `{ $level }. szintű fejléc`
+    - $level is the heading's level (1–6). Putting a cardinal number before the noun in Hungarian reads as a quantity, not an ordinal level.
+- `notification-disable-when-closed` — `toolkit/toolkit/global/alert.ftl` — "bezárásakor" means "upon closing", not "while closed".
+    - Current: `a { -brand-short-name } bezárásakor`
+    - Source: `Don’t notify me when { -brand-short-name } is closed`
+    - Suggest: `amikor a { -brand-short-name } be van zárva`
+    - The comment says this turns off notifications while the browser is closed. "bezárásakor" points to the moment of closing instead.
+- `wizard-default-first-title` — `toolkit/toolkit/global/wizard.ftl` — "Welcome to the { $title }" is rendered as "first step of { $title }" instead of a welcome.
+    - Current: `{ $title } első lépése`
+    - Source: `Welcome to the { $title }`
+    - Suggest: `Üdvözli a(z) { $title }`
+    - The source is a welcome greeting. The Hungarian names the first step of the wizard, which is a different statement.
+- `neterror-short-desc-invalid-header-value` — `toolkit/toolkit/neterror/netError.ftl` — The definite article before the variable URL should be "A(z)", as in the other strings in this file.
+    - Current: `A { $url } olyan`
+    - Source: `{ $url } sent back a header with empty characters not allowed by web security standards.`
+    - Suggest: `A(z) { $url } olyan`
+    - The URL can begin with a vowel, which needs "Az". The rest of the file uses "A(z)" before variables.
+- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — The tooltip says snapshots will group and label the call stacks themselves, when the source says they group and label objects by call stack.
+    - Current: `képesek lesznek csoportosítani, és címkézni a hívási vermeket`
+    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
+    - Suggest: `képesek lesznek az objektumokat hívási verem szerint csoportosítani és címkézni`
+    - The en-US reads 'group and label objects by call stacks'. In the Hungarian, the call stacks become the thing being grouped and labelled, and the idea of grouping objects by their call stack is lost.
+- `network-throttling-profile-description` — `devtools/client/network-throttling.ftl` — No space between the latency value and "ms", unlike the other values in the same string and the profile label.
+    - Current: `késés: { $latency }ms`
+    - Source: `download { $downloadValue }{ $downloadUnit }, upload { $uploadValue }{ $uploadUnit }, latency { $latency }ms`
+    - Suggest: `késés: { $latency } ms`
+    - Hungarian puts a space between a number and its unit. This string already does so for download and upload, and network-throttling-profile-label writes "{ $latency } ms", so the latency value here is inconsistent.
 
 ### ✅ Fixed since the last run (0)
 
@@ -134,9 +98,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 352 |
-| Strings | 17,920 |
-| Missing strings | 0 |
+| Files | 355 |
+| Strings | 18,235 |
+| Missing strings | 1 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -153,7 +117,11 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**1 strings** are not translated yet, concentrated in:
+
+- `browser/browser/policies/policies-descriptions.ftl` — 1
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -161,9 +129,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `polish-double` 832, `straight-double` 31, `german-double` 2, `curly-single` 1 | **polish-double** |
+| quotes | `polish-double` 836, `straight-double` 31, `german-double` 2, `curly-single` 1 | **polish-double** |
 | apostrophe | `typographic` 1, `straight` 1 | _mixed_ |
-| ellipsis | `char` 424 | **char** |
+| ellipsis | `char` 452 | **char** |
 | dash | `em` 2, `en` 143 | **en** |
 | nbsp | `total` 6, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
@@ -175,7 +143,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (297)
+## 3. Open findings (308)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -195,9 +163,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 21 |
-| 2 | Wrong content (says something other than the English) | 148 |
-| 3 | Degraded language (grammar, spelling, terminology) | 105 |
-| 4 | Cosmetic (typography, spacing) | 19 |
+| 2 | Wrong content (says something other than the English) | 156 |
+| 3 | Degraded language (grammar, spelling, terminology) | 107 |
+| 4 | Cosmetic (typography, spacing) | 20 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -535,6 +503,11 @@ _Also listed under their own category below._
     - Source: `Separate Split View`
     - Suggest: `Osztott nézet szétválasztása`
     - The developer comment says "Separate" is a verb. The command splits the split view apart, but "Külön osztott nézet" reads as a noun phrase, "a separate split view".
+- `downloads-cmd-show-description-3` — `browser/browser/downloads.ftl` — The macOS variant says "Show in Folder" and drops the Finder name.
+    - Current: `[macos] Megjelenítés mappában`
+    - Source: `{$sel_1 ->} [macos] Show in Finder [other] Show in Folder`
+    - Suggest: `[macos] Megjelenítés a Finderben`
+    - The en-US macOS variant is "Show in Finder", naming the macOS file manager. The Hungarian copies the generic "Show in Folder" text from the other-platform variant, so the platform-specific name is lost.
 - `bookmark-properties-title-edit-folder` — `browser/browser/editBookmarkOverlay.ftl` — "Edit bookmark folder" is translated as "Add bookmark folder".
     - Current: `hozzáadása`
     - Source: `Edit bookmark folder`
@@ -670,6 +643,11 @@ _Also listed under their own category below._
     - Source: `accesskey: m label: Select Element #{ $id }`
     - Suggest: `#{ $id } elem kijelölése`
     - $id is the referenced element's string id attribute (the source shows it as #id), not a position. The trailing period makes it an ordinal in Hungarian, so the label means something different and reads oddly with non-numeric ids.
+- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — The tooltip says snapshots will group and label the call stacks themselves, when the source says they group and label objects by call stack.
+    - Current: `képesek lesznek csoportosítani, és címkézni a hívási vermeket`
+    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
+    - Suggest: `képesek lesznek az objektumokat hívási verem szerint csoportosítani és címkézni`
+    - The en-US reads 'group and label objects by call stacks'. In the Hungarian, the call stacks become the thing being grouped and labelled, and the idea of grouping objects by their call stack is lost.
 - `webconsole-input-selector-top` — `devtools/shared/webconsole.ftl` — "Top" as the name of the page's main execution context is rendered as the direction "Fel" (up).
     - Current: `Fel`
     - Source: `Top`
@@ -690,11 +668,31 @@ _Also listed under their own category below._
     - Source: `Inline event handlers on elements cloned by an SVG <use> element are not interoperable. See https://github.com/w3c/svgwg/issues/1211`
     - Suggest: `nem interoperábilisak (a böngészők eltérően kezelik őket)`
     - In web standards, "interoperable" means behaving the same way across implementations (browsers). "nem működnek egymással" says the handlers don't work together with each other, which misstates the warning.
+- `SynologyFileStationCompatHackWarning` — `dom/chrome/dom/dom.properties` — The translation calls DataTransfer.types a file ("fájlhoz"), but it is a property.
+    - Current: `a DataTransfer.types fájlhoz`
+    - Source: `Added application/x-moz-file to DataTransfer.types for compatibility with Synology File Station’s browser detection`
+    - Suggest: `a DataTransfer.types tulajdonsághoz`
+    - The en-US says the type was added to DataTransfer.types, which is an API property. It is not a file, so "fájlhoz" is wrong.
 - `a11y-action-uncheck` — `dom/dom/accessible.ftl` — "Ne jelölje be" means "do not check" rather than "uncheck" (remove the check).
     - Current: `Ne jelölje be`
     - Source: `Uncheck`
     - Suggest: `Törölje a jelölést`
     - The en-US action "Uncheck" clears an existing check mark. "Ne jelölje be" is a negative instruction: don't tick it. That is a different action.
+- `a11y-android-heading-level` — `dom/dom/accessible.ftl` — "{ $level } fejlécszint" reads as a count of heading levels ("1 heading level") instead of "heading level 1".
+    - Current: `{ $level } fejlécszint`
+    - Source: `heading level { $level }`
+    - Suggest: `{ $level }. szintű fejléc`
+    - $level is the heading's level (1–6). Putting a cardinal number before the noun in Hungarian reads as a quantity, not an ordinal level.
+- `a11y-android-role-outline` — `dom/dom/accessible.ftl` — The accessibility role "outline" (a hierarchical outline/tree view) is translated as "körvonal", which means a contour line.
+    - Current: `körvonal`
+    - Source: `outline`
+    - Suggest: `vázlat`
+    - In accessibility roles, "outline" names a hierarchical outline/tree widget, not the outline of a shape. "körvonal" means a contour or border line, so screen reader users hear the wrong role.
+- `a11y-android-role-outlineitem` — `dom/dom/accessible.ftl` — The accessibility role "outline item" is translated as "körvonalelem" (contour element) instead of an item in a hierarchical outline.
+    - Current: `körvonalelem`
+    - Source: `outline item`
+    - Suggest: `vázlatelem`
+    - This is an item of the hierarchical outline/tree role. "körvonal" means a contour line, so the role name is mistranslated.
 - `dom-manifest-image-repeated-purposes` — `dom/dom/manifest.ftl` — 'Repeated purpose(s)' is rendered as 'multiple purposes', losing the meaning of duplication.
     - Current: `több célt is tartalmaz`
     - Source: `{ $memberName } item at index { $index } includes repeated purpose(s): { $purposes }.`
@@ -750,6 +748,11 @@ _Also listed under their own category below._
     - Source: `{ -brand-short-name } is trying to delete stored payment method information. Confirm access to this Windows account below.`
     - Suggest: `A { -brand-short-name } törölni akarja a tárolt fizetésimód-információkat.`
     - The en-US says the browser is trying to delete the stored payment method information; the Hungarian says it wants to use it, which misstates the action being authorized (and is inconsistent with the sibling -other/-macos strings).
+- `notification-disable-when-closed` — `toolkit/toolkit/global/alert.ftl` — "bezárásakor" means "upon closing", not "while closed".
+    - Current: `a { -brand-short-name } bezárásakor`
+    - Source: `Don’t notify me when { -brand-short-name } is closed`
+    - Suggest: `amikor a { -brand-short-name } be van zárva`
+    - The comment says this turns off notifications while the browser is closed. "bezárásakor" points to the moment of closing instead.
 - `btp-warning-tracker-classified` — `toolkit/toolkit/global/antiTracking.ftl` — "bounce tracker" was translated although the developer comment forbids it.
     - Current: `visszapattanás-követőnek lett besorolva`
     - Source: `{$gracePeriodSeconds ->} [other] “{ $siteHost }” has been classified as a bounce tracker. If it does not receive user activation within the next { $gracePeriodSeconds } seconds it will have its state purged.`
@@ -765,11 +768,7 @@ _Also listed under their own category below._
     - Source: `accesskey: k label: Copy Clean Link to Highlight`
     - Suggest: `Tiszta hivatkozás másolása a kiemeléshez`
     - The link points to the highlighted text. It is not copied into it.
-- `text-action-copy-link-to-highlight-2` — `toolkit/toolkit/global/textActions.ftl` — "a kiemelésbe" means copying the link into the highlight rather than a link pointing to the highlight.
-    - Current: `Hivatkozás másolása a kiemelésbe`
-    - Source: `accesskey: h label: Copy Link to Highlight`
-    - Suggest: `Hivatkozás másolása a kiemeléshez`
-    - Per the developer comment, this command creates a Text Fragment link to the selection and copies it to the clipboard. The illative "-ba/-be" wrongly says the link is copied into the highlight.
+- _…and 2 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -968,6 +967,11 @@ _Also listed under their own category below._
     - Source: `Too many attempts to navigate or modify history within a short timeframe.`
     - Suggest: `túl sok kísérlet történt az előzményekben való navigálásra vagy azok módosítására`
     - "kísérlet történt" requires the sublative -ra/-re without possessive suffix; "navigálására" has a stray possessive ending that does not agree with anything.
+- `SpeculationRulesPrefetchDocumentBytesExceeded` — `dom/chrome/dom/dom.properties` — "előzetes lekérési" is the wrong form here; it needs the plural possessive "előzetes lekérései". "total" is also missing.
+    - Current: `előzetes lekérési meghaladják a maximális méretet`
+    - Source: `The speculation rules prefetch of “%1$S” was canceled because this page’s prefetches exceed the maximum total size (%2$S).`
+    - Suggest: `előzetes lekérései meghaladják a maximális összméretet`
+    - The subject is "this page's prefetches", so the possessive plural "lekérései" is required. "lekérési" is the adjective form and makes the sentence ungrammatical. The en-US also says "maximum total size".
 - `UseSendBeaconDuringUnloadAndPagehideWarning` — `dom/chrome/dom/dom.properties` — The do-not-translate event name “unload” is written as “unlode”, with a wrong article.
     - Current: `a unlode és pagehide folyamatokban`
     - Source: `Use of navigator.sendBeacon instead of synchronous XMLHttpRequest during unload and pagehide improves user experience.`
@@ -1068,12 +1072,7 @@ _Also listed under their own category below._
     - Source: `São Tomé and Príncipe`
     - Suggest: `region-name-st = São Tomé és Príncipe`
     - en-US: "São Tomé and Príncipe"; other entries in the same file preserve diacritics.
-- `sec-error-bad-nickname` — `toolkit/toolkit/neterror/nsserrors.ftl` — The article "A" was typed as the conjunction "Ha", turning the sentence into a dangling conditional.
-    - Current: `Ha tanúsítvány neve már használatban van.`
-    - Source: `Certificate nickname already in use.`
-    - Suggest: `A tanúsítvány neve már használatban van.`
-    - en-US: "Certificate nickname already in use." There is no conditional in the source and the clause has no main clause.
-- _…and 4 more; see `state/` for the full list._
+- _…and 6 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1401,14 +1400,19 @@ _Also listed under their own category below._
     - Source: `accesskey: R label: Remove Attribute “{ $name }”`
     - Suggest: `A(z) „{ $name }” attribútum eltávolítása`
     - The en-US puts the name in quotes (“{ $name }”), and the sibling strings edit-attribute and copy-attribute-value both use „{ $name }” with "A(z)". Without the quotes the name runs into the text, and when $name is empty the label begins with a stray space.
+- `network-throttling-profile-description` — `devtools/client/network-throttling.ftl` — No space between the latency value and "ms", unlike the other values in the same string and the profile label.
+    - Current: `késés: { $latency }ms`
+    - Source: `download { $downloadValue }{ $downloadUnit }, upload { $uploadValue }{ $uploadUnit }, latency { $latency }ms`
+    - Suggest: `késés: { $latency } ms`
+    - Hungarian puts a space between a number and its unit. This string already does so for download and upload, and network-throttling-profile-label writes "{ $latency } ms", so the latency value here is inconsistent.
 - `GTK2Conflict2` — `dom/chrome/dom/dom.properties` — `GTK2Conflict2` uses straight double quotes
     - Current: `A billentyűesemény nem érhető el GTK2 alatt: key="%S" modifiers="%S" id="%S"`
     - Source: `Key event not available on GTK2: key=“%S” modifiers=“%S” id=“%S”`
-    - The locale's quote convention is `polish-double` (832 occurrences).
+    - The locale's quote convention is `polish-double` (836 occurrences).
 - `WinConflict2` — `dom/chrome/dom/dom.properties` — `WinConflict2` uses straight double quotes
     - Current: `A billentyűesemény nem érhető el egyes billentyűzetkiosztások esetén: key="%S" modifiers="%S" id="%S"`
     - Source: `Key event not available on some keyboard layouts: key=“%S” modifiers=“%S” id=“%S”`
-    - The locale's quote convention is `polish-double` (832 occurrences).
+    - The locale's quote convention is `polish-double` (836 occurrences).
 - `dom-manifest-image-url-is-invalid` — `dom/dom/manifest.ftl` — A final period was added after the URL value, which the developer comment explicitly forbids.
     - Current: `érvénytelen: { $value }.`
     - Source: `{ $memberName } item at index { $index } is invalid. The { $member } member is an invalid URL { $value }`

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `f79d92c0b73a` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 392 of 17,863 |
+| **Strings reviewed this run** | 389 of 18,236 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,48 +18,97 @@ Also for zh-TW: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (8)
+### 🆕 New findings (18)
 
-- `profiler-popup-presets-benchmark-description` — `browser/browser/appmenu.ftl` — The sentence opens with a bare 於, which is ungrammatical and looks like a dropped 用 (用於, "used for").
-    - Current: `於分析`
-    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
-    - Suggest: `用於分析`
-    - The en-US says "Preset for investigating…". In Chinese, "for (the purpose of)" needs 用於 or 適用於. A bare 於 at the start of the sentence leaves it without a predicate and reads as truncated.
-- `a11y-role-tab` — `dom/dom/accessible.ftl` — Role description for a tab button is translated as the keyboard Tab key.
-    - Current: `Tab 鍵`
-    - Source: `tab`
-    - Suggest: `分頁`
-    - The developer comment says this is the role description for a tab button (a UI tab), not the Tab key; 「Tab 鍵」 means the keyboard key.
-- `a11y-action-uncheck` — `dom/dom/accessible.ftl` — "Uncheck" action rendered as "do not check" instead of "clear the check".
-    - Current: `不勾選`
-    - Source: `Uncheck`
-    - Suggest: `取消勾選`
-    - The action clears a checkbox; 不勾選 reads as "don't check"/"not checked" rather than the action of unchecking.
-- `a11y-role-section-footer` — `dom/dom/accessible.ftl` — "Section footer" is rendered as "paragraph footnote".
-    - Current: `段落註腳`
-    - Source: `section footer`
-    - Suggest: `區段頁尾`
-    - 註腳 means footnote, a different concept from a footer landmark/role of a section.
-- `about-networking-ssl-tokens-cert-references` — `toolkit/toolkit/about/aboutNetworking.ftl` — Column header for a reference count is translated as 參考資料 ("reference materials").
-    - Current: `參考資料`
-    - Source: `References`
-    - Suggest: `參照次數`
-    - Per the developer comment, the column shows the number of times tokens use each certificate, i.e. a reference count; 參考資料 means bibliography/reference materials, which misdescribes the column.
-- `about-networking-ssl-tokens-summary-certs-references` — `toolkit/toolkit/about/aboutNetworking.ftl` — "references" (usage references to a stored certificate) is rendered as 參考資料, meaning reference materials.
-    - Current: `{ $references } 筆參考資料`
-    - Source: `{$references ->} [one] { $references } reference [other] { $references } references`
-    - Suggest: `{ $references } 次參照`
-    - The developer comment says this is the number of times tokens use a stored certificate, which is a reference count. 參考資料 means reference documents or a bibliography, so the label says something different from the en-US.
-- `experimental-features-copy-clean-link-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — The feature name 'Copy Clean Link' is written as 「複製乾淨連結」 here but as 「複製乾淨鏈結」 in the label just above it.
-    - Current: `「複製乾淨連結」`
-    - Source: `Automatically scrub clutter and trackers from your links as you copy them, making the Copy Clean Link feature the default copy.`
-    - Suggest: `「複製乾淨鏈結」`
-    - This is the name of one feature, quoted in its label and again in its description. Showing two spellings side by side is inconsistent. The label uses 鏈結, which matches the usual zh-TW Mozilla term for 'link', so the description should use the same spelling.
-- `perftools-presets-benchmark-description` — `devtools/client/perftools.ftl` — The sentence starts with 於分析, which lacks the verb 用 and leaves the clause ungrammatical.
-    - Current: `於分析 { -brand-shorter-name }`
-    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
-    - Suggest: `用於分析 { -brand-shorter-name }`
-    - The en-US "Preset for investigating…" means "used for analysing", which is 用於分析. On its own, 於分析 at the start of the sentence is a broken fragment.
+- `memory-tree-map-item-count` — `devtools/client/memory.ftl` — `memory-tree-map-item-count` has plural variant ['one'], which zh-TW does not have
+    - Current: `{$count ->} [one] { $count } 個項目 [other] { $count } 個項目`
+    - Source: `{$count ->} [one] { $count } item [other] { $count } items`
+    - zh-TW has the categories ['other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
+- `about-unloads-last-updated2` — `browser/browser/aboutUnloads.ftl` — Half-width colon used after Chinese text instead of the full-width colon.
+    - Current: `最後更新於:`
+    - Source: `Last updated: { $date }`
+    - Suggest: `最後更新於：`
+    - The zh-TW convention is full-width punctuation next to Chinese characters, with no space after it. Here a half-width colon and a space follow 最後更新於.
+- `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — This string uses a half-width colon followed by a space instead of the full-width colon used across zh-TW.
+    - Current: `已離開 DOM 全螢幕模式:`
+    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
+    - Suggest: `已離開 DOM 全螢幕模式：`
+    - zh-TW uses full-width punctuation, with no space next to it. The sibling string perm-fullscreen-prompt-canceled correctly uses '：'.
+- `notifications-option-when-open` — `browser/browser/preferences/preferences.ftl` — The translation 「啟動時」 usually means "at startup", not "while the browser is open".
+    - Current: `當 { -brand-short-name } 啟動時`
+    - Source: `label: When { -brand-short-name } is open`
+    - Suggest: `當 { -brand-short-name } 開啟時`
+    - The developer comment says the site can send notifications only while the browser is running. 「啟動時」 normally means the moment the program launches, so a user could think notifications arrive only at startup. 「開啟時」 or 「執行時」 says "while it is open".
+- `a11y-android-role-comboboxlist` — `dom/dom/accessible.ftl` — "Combo box" is rendered with 複選 (multiple-choice), which describes a different kind of control.
+    - Current: `複選下拉清單`
+    - Source: `combo box list`
+    - Suggest: `下拉清單`
+    - A combo box is a single-choice dropdown you can also type into, not a multi-select control. 複選 means multiple choice, so screen-reader users hear the wrong control type announced.
+- `a11y-android-role-comboboxoption` — `dom/dom/accessible.ftl` — "Combo box option" is rendered with 複選 (multiple-choice), which wrongly calls it a multi-select item.
+    - Current: `複選下拉清單項目`
+    - Source: `combo box option`
+    - Suggest: `下拉清單項目`
+    - Same error as comboboxlist: a combo box is not a multi-select control, so 複選 misdescribes the role.
+- `about-processes-column-cpu-total-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — "Tabs that run together" is rendered as tabs "opened together" (一起開啟), which is a different meaning.
+    - Current: `一起開啟的分頁`
+    - Source: `(value): CPU title: % of total CPU capacity across all cores. Tabs that run together show an estimated share.`
+    - Suggest: `同時執行的分頁`
+    - The en-US means tabs running together (sharing a process), which is why they can only be measured as a group. 一起開啟 means opened at the same time. The related tooltip about-processes-tab-estimate-tooltip correctly uses 同時執行的分頁.
+- `about-processes-column-memory-resident-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — "Tabs that run together" is rendered as tabs "opened together" (一起開啟), which is a different meaning.
+    - Current: `一起開啟的分頁`
+    - Source: `(value): RAM title: Tabs that run together show an estimated share of their memory.`
+    - Suggest: `同時執行的分頁`
+    - The en-US means tabs running together (sharing a process), not tabs opened at the same time. This is also inconsistent with 同時執行的分頁 in about-processes-tab-estimate-tooltip.
+- `boxmodel-size-label` — `devtools/client/boxmodel.ftl` — Half-width colon followed by a space used instead of the full-width colon.
+    - Current: `大小: 寬度`
+    - Source: `Size: Width { $width }, height { $height }`
+    - Suggest: `大小：寬度`
+    - Locale convention is full-width punctuation with no surrounding spaces; boxmodel-editable-label in the same file already uses ：.
+- `boxmodel-info-label` — `devtools/client/boxmodel.ftl` — Half-width colon followed by a space used instead of the full-width colon.
+    - Current: `尺寸: 寬度`
+    - Source: `Dimensions: Width { $width }, height { $height }, position { $position }`
+    - Suggest: `尺寸：寬度`
+    - Locale convention is full-width punctuation with no surrounding spaces; boxmodel-editable-label in the same file already uses ：.
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — "Surface the largest structures" is rendered literally as 放到表面 ("put on the surface"), which doesn't make sense in Chinese.
+    - Current: `並將最大的結構放到表面`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `並顯示出最大的結構`
+    - Here "surface" means bring out or reveal (顯示出). The literal 放到表面 ("place onto the surface") does not convey that.
+- `memory-snapshot-state-error-full` — `devtools/client/memory.ftl` — The translation says the error happened while saving the snapshot, but the source says processing.
+    - Current: `儲存此快照時發生錯誤。`
+    - Source: `There was an error processing this snapshot.`
+    - Suggest: `處理此快照時發生錯誤。`
+    - en-US 'There was an error processing this snapshot.' is about processing, not saving. 儲存 means 'save', so the error is pinned on the wrong operation.
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — The translation says census data is being saved, but the source says an aggregate report is being generated.
+    - Current: `正在儲存記憶體普查資料…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `正在產生彙總報告…`
+    - en-US 'Generating aggregate report…' describes generating a report, not saving data. The translation appears to be left over from the old 'Saving report…' wording.
+- `memory-toolbar-label-by` — `devtools/client/memory.ftl` — The label uses a half-width ASCII colon instead of the full-width colon.
+    - Current: `標籤依照:`
+    - Source: `Label by:`
+    - Suggest: `標籤依照：`
+    - zh-TW consistently uses full-width punctuation, so this colon should be '：'.
+- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — Column label "Dominator" is translated as 標籤 ("label").
+    - Current: `標籤`
+    - Source: `(value): Dominator title: The label for an object in memory`
+    - Suggest: `支配節點`
+    - The en-US value is "Dominator", which is the column header in the dominator tree. 標籤 means "label", which only comes from the tooltip text, not from the header itself.
+- `memory-heap-field-total-count` — `devtools/client/memory.ftl` — "Total Count" is rendered as 總計次數 ("total number of times"), but the field counts objects.
+    - Current: `總計次數`
+    - Source: `(value): Total Count title: The number of reachable objects in this group, including subgroups`
+    - Suggest: `總計數量`
+    - The tooltip says this is the number of reachable objects, and the sibling field "Count" is 數量. 次數 means a count of occurrences or times, which is wrong here and doesn't match the sibling field.
+- `memory-dominator-tree-state-incremental-fetching-full` — `devtools/client/memory.ftl` — The English word "subtree" is left untranslated inside a translated string, and it isn't in the source.
+    - Current: `正在取回 subtree…`
+    - Source: `Fetching more…`
+    - Suggest: `正在取回更多…`
+    - The en-US is "Fetching more…". The translation has untranslated English "subtree" mixed into Chinese text, which is probably left over from an older version of the source.
+- `about-debugging-browser-version-too-recent` — `devtools/client/aboutdebugging.ftl` — There is a stray space between the full-width closing parenthesis and 還新.
+    - Current: `buildID { $localID }） 還新`
+    - Source: `The connected browser is more recent ({ $runtimeVersion }, buildID { $runtimeID }) than your { -brand-shorter-name } ({ $localVersion }, buildID { $localID }). This is an unsupported setup and may cause DevTools to fail…`
+    - Suggest: `buildID { $localID }）還新`
+    - The locale convention says there is never a space between full-width punctuation such as （） and the characters next to it.
 
 ### ✅ Fixed since the last run (0)
 
@@ -83,9 +132,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 352 |
-| Strings | 17,863 |
-| Missing strings | 57 |
+| Files | 355 |
+| Strings | 18,236 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -93,7 +142,7 @@ _Nothing retired._
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
-| Plural variants (dead or missing forms) | 13 |
+| Plural variants (dead or missing forms) | 14 |
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | _skipped for this locale_ |
@@ -101,20 +150,6 @@ _Nothing retired._
 | Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
-
-**57 strings** are not translated yet, concentrated in:
-
-- `browser/browser/preferences/preferences.ftl` — 17
-- `browser/browser/newtab/newtab.ftl` — 11
-- `toolkit/toolkit/about/certviewer.ftl` — 11
-- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
-- `browser/browser/ipProtection.ftl` — 5
-- `browser/browser/originControls.ftl` — 2
-- `browser/browser/browserContext.ftl` — 1
-- `browser/browser/preferences/containers.ftl` — 1
-- `browser/browser/policies/policies-descriptions.ftl` — 1
-- `toolkit/toolkit/neterror/netError.ftl` — 1
-- `toolkit/toolkit/about/aboutLogging.ftl` — 1
 
 **Files present but identical to en-US:**
 
@@ -128,12 +163,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `corner` 956, `straight-double` 25, `curly-single` 9, `curly-double` 6 | **corner** |
+| quotes | `corner` 969, `straight-double` 25, `curly-single` 9, `curly-double` 6 | **corner** |
 | apostrophe | `typographic` 9, `straight` 9 | _mixed_ |
-| ellipsis | `char` 422 | **char** |
+| ellipsis | `char` 452 | **char** |
 | dash | `em` 61, `en` 1 | **em** |
 | nbsp | `total` 1, `space-before-punctuation` 5 | **space-before-punctuation** |
-| fullwidth | `punctuation` 9028 | **punctuation** |
+| fullwidth | `punctuation` 9223 | **punctuation** |
 
 ---
 
@@ -154,15 +189,15 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ---
 
-## 3. Open findings (24)
+## 3. Open findings (42)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 4 |
-| 2 | Wrong content (says something other than the English) | 12 |
-| 3 | Degraded language (grammar, spelling, terminology) | 3 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 2 | Wrong content (says something other than the English) | 20 |
+| 3 | Degraded language (grammar, spelling, terminology) | 6 |
+| 4 | Cosmetic (typography, spacing) | 12 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -211,6 +246,10 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `This wizard will guide you through the uninstallation of $BrandFullNameDA.  Before starting the uninstallation, make sure $BrandFullNameDA is not running.  $_CLICK`
     - Suggest: `開始移除前請確定 $BrandFullNameDA 已經關閉。`
     - The en-US says 'Before starting the uninstallation, make sure … is not running.' This page belongs to the uninstall wizard, but the Chinese says 安裝前 (before installing).
+- `memory-tree-map-item-count` — `devtools/client/memory.ftl` — `memory-tree-map-item-count` has plural variant ['one'], which zh-TW does not have
+    - Current: `{$count ->} [one] { $count } 個項目 [other] { $count } 個項目`
+    - Source: `{$count ->} [one] { $count } item [other] { $count } items`
+    - zh-TW has the categories ['other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
 - `about-glean-label-for-ping-names` — `toolkit/toolkit/about/aboutGlean.ftl` — The code literal 'events' was changed to 'event', and the sentence no longer says the default is a ping
     - Current: `否則預設的 <code>event</code> 指標是 <code>event</code>`
     - Source: `Select from the preceding list the ping your instrumentation is in. If it’s in a <a data-l10n-name="custom-ping-link">custom ping</a>, choose that one. Otherwise, the default for <code>event</code> metrics is the <code>…`
@@ -219,6 +258,26 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `notifications-option-when-open` — `browser/browser/preferences/preferences.ftl` — The translation 「啟動時」 usually means "at startup", not "while the browser is open".
+    - Current: `當 { -brand-short-name } 啟動時`
+    - Source: `label: When { -brand-short-name } is open`
+    - Suggest: `當 { -brand-short-name } 開啟時`
+    - The developer comment says the site can send notifications only while the browser is running. 「啟動時」 normally means the moment the program launches, so a user could think notifications arrive only at startup. 「開啟時」 or 「執行時」 says "while it is open".
+- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — Column label "Dominator" is translated as 標籤 ("label").
+    - Current: `標籤`
+    - Source: `(value): Dominator title: The label for an object in memory`
+    - Suggest: `支配節點`
+    - The en-US value is "Dominator", which is the column header in the dominator tree. 標籤 means "label", which only comes from the tooltip text, not from the header itself.
+- `memory-snapshot-state-error-full` — `devtools/client/memory.ftl` — The translation says the error happened while saving the snapshot, but the source says processing.
+    - Current: `儲存此快照時發生錯誤。`
+    - Source: `There was an error processing this snapshot.`
+    - Suggest: `處理此快照時發生錯誤。`
+    - en-US 'There was an error processing this snapshot.' is about processing, not saving. 儲存 means 'save', so the error is pinned on the wrong operation.
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — The translation says census data is being saved, but the source says an aggregate report is being generated.
+    - Current: `正在儲存記憶體普查資料…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `正在產生彙總報告…`
+    - en-US 'Generating aggregate report…' describes generating a report, not saving data. The translation appears to be left over from the old 'Saving report…' wording.
 - `webconsole-menu-open-in-sidebar` — `devtools/shared/webconsole.ftl` — The translation means "inspect the object that is in the sidebar" instead of "inspect the object in the sidebar".
     - Current: `檢測側邊欄中的物件`
     - Source: `accesskey: V label: Inspect object in Sidebar`
@@ -229,6 +288,16 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `Uncheck`
     - Suggest: `取消勾選`
     - The action clears a checkbox; 不勾選 reads as "don't check"/"not checked" rather than the action of unchecking.
+- `a11y-android-role-comboboxlist` — `dom/dom/accessible.ftl` — "Combo box" is rendered with 複選 (multiple-choice), which describes a different kind of control.
+    - Current: `複選下拉清單`
+    - Source: `combo box list`
+    - Suggest: `下拉清單`
+    - A combo box is a single-choice dropdown you can also type into, not a multi-select control. 複選 means multiple choice, so screen-reader users hear the wrong control type announced.
+- `a11y-android-role-comboboxoption` — `dom/dom/accessible.ftl` — "Combo box option" is rendered with 複選 (multiple-choice), which wrongly calls it a multi-select item.
+    - Current: `複選下拉清單項目`
+    - Source: `combo box option`
+    - Suggest: `下拉清單項目`
+    - Same error as comboboxlist: a combo box is not a multi-select control, so 複選 misdescribes the role.
 - `a11y-role-section-footer` — `dom/dom/accessible.ftl` — "Section footer" is rendered as "paragraph footnote".
     - Current: `段落註腳`
     - Source: `section footer`
@@ -254,6 +323,16 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `{$references ->} [one] { $references } reference [other] { $references } references`
     - Suggest: `{ $references } 次參照`
     - The developer comment says this is the number of times tokens use a stored certificate, which is a reference count. 參考資料 means reference documents or a bibliography, so the label says something different from the en-US.
+- `about-processes-column-cpu-total-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — "Tabs that run together" is rendered as tabs "opened together" (一起開啟), which is a different meaning.
+    - Current: `一起開啟的分頁`
+    - Source: `(value): CPU title: % of total CPU capacity across all cores. Tabs that run together show an estimated share.`
+    - Suggest: `同時執行的分頁`
+    - The en-US means tabs running together (sharing a process), which is why they can only be measured as a group. 一起開啟 means opened at the same time. The related tooltip about-processes-tab-estimate-tooltip correctly uses 同時執行的分頁.
+- `about-processes-column-memory-resident-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — "Tabs that run together" is rendered as tabs "opened together" (一起開啟), which is a different meaning.
+    - Current: `一起開啟的分頁`
+    - Source: `(value): RAM title: Tabs that run together show an estimated share of their memory.`
+    - Suggest: `同時執行的分頁`
+    - The en-US means tabs running together (sharing a process), not tabs opened at the same time. This is also inconsistent with 同時執行的分頁 in about-processes-tab-estimate-tooltip.
 - `download-ui-confirm-private-browsing-message` — `toolkit/toolkit/downloads/downloadUI.ftl` — The singular variant uses the plural 「這些檔案」 (these files) for a single download.
     - Current: `[1] 將無法繼續下載這些檔案。`
     - Source: `{$downloadsCount ->} [1] You won’t be able to resume this download. [other] You won’t be able to resume these downloads.`
@@ -272,6 +351,11 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
     - Suggest: `用於分析`
     - The en-US says "Preset for investigating…". In Chinese, "for (the purpose of)" needs 用於 or 適用於. A bare 於 at the start of the sentence leaves it without a predicate and reads as truncated.
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — "Surface the largest structures" is rendered literally as 放到表面 ("put on the surface"), which doesn't make sense in Chinese.
+    - Current: `並將最大的結構放到表面`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `並顯示出最大的結構`
+    - Here "surface" means bring out or reveal (顯示出). The literal 放到表面 ("place onto the surface") does not convey that.
 - `perftools-presets-benchmark-description` — `devtools/client/perftools.ftl` — The sentence starts with 於分析, which lacks the verb 用 and leaves the clause ungrammatical.
     - Current: `於分析 { -brand-shorter-name }`
     - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
@@ -285,6 +369,16 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `Row { $number }`
     - Suggest: `第 { $number } 行`
     - This labels a single row index in the import report. Chinese needs the ordinal 第 here. Without it the text reads as a count.
+- `memory-dominator-tree-state-incremental-fetching-full` — `devtools/client/memory.ftl` — The English word "subtree" is left untranslated inside a translated string, and it isn't in the source.
+    - Current: `正在取回 subtree…`
+    - Source: `Fetching more…`
+    - Suggest: `正在取回更多…`
+    - The en-US is "Fetching more…". The translation has untranslated English "subtree" mixed into Chinese text, which is probably left over from an older version of the source.
+- `memory-heap-field-total-count` — `devtools/client/memory.ftl` — "Total Count" is rendered as 總計次數 ("total number of times"), but the field counts objects.
+    - Current: `總計次數`
+    - Source: `(value): Total Count title: The number of reachable objects in this group, including subgroups`
+    - Suggest: `總計數量`
+    - The tooltip says this is the number of reachable objects, and the sibling field "Count" is 數量. 次數 means a count of occurrences or times, which is wrong here and doesn't match the sibling field.
 - `experimental-features-copy-clean-link-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — The feature name 'Copy Clean Link' is written as 「複製乾淨連結」 here but as 「複製乾淨鏈結」 in the label just above it.
     - Current: `「複製乾淨連結」`
     - Source: `Automatically scrub clutter and trackers from your links as you copy them, making the Copy Clean Link feature the default copy.`
@@ -293,7 +387,36 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `about-unloads-last-updated2` — `browser/browser/aboutUnloads.ftl` — Half-width colon used after Chinese text instead of the full-width colon.
+    - Current: `最後更新於:`
+    - Source: `Last updated: { $date }`
+    - Suggest: `最後更新於：`
+    - The zh-TW convention is full-width punctuation next to Chinese characters, with no space after it. Here a half-width colon and a space follow 最後更新於.
+- `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — This string uses a half-width colon followed by a space instead of the full-width colon used across zh-TW.
+    - Current: `已離開 DOM 全螢幕模式:`
+    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
+    - Suggest: `已離開 DOM 全螢幕模式：`
+    - zh-TW uses full-width punctuation, with no space next to it. The sibling string perm-fullscreen-prompt-canceled correctly uses '：'.
+- `about-debugging-browser-version-too-recent` — `devtools/client/aboutdebugging.ftl` — There is a stray space between the full-width closing parenthesis and 還新.
+    - Current: `buildID { $localID }） 還新`
+    - Source: `The connected browser is more recent ({ $runtimeVersion }, buildID { $runtimeID }) than your { -brand-shorter-name } ({ $localVersion }, buildID { $localID }). This is an unsupported setup and may cause DevTools to fail…`
+    - Suggest: `buildID { $localID }）還新`
+    - The locale convention says there is never a space between full-width punctuation such as （） and the characters next to it.
+- `boxmodel-info-label` — `devtools/client/boxmodel.ftl` — Half-width colon followed by a space used instead of the full-width colon.
+    - Current: `尺寸: 寬度`
+    - Source: `Dimensions: Width { $width }, height { $height }, position { $position }`
+    - Suggest: `尺寸：寬度`
+    - Locale convention is full-width punctuation with no surrounding spaces; boxmodel-editable-label in the same file already uses ：.
+- `boxmodel-size-label` — `devtools/client/boxmodel.ftl` — Half-width colon followed by a space used instead of the full-width colon.
+    - Current: `大小: 寬度`
+    - Source: `Size: Width { $width }, height { $height }`
+    - Suggest: `大小：寬度`
+    - Locale convention is full-width punctuation with no surrounding spaces; boxmodel-editable-label in the same file already uses ：.
+- `memory-toolbar-label-by` — `devtools/client/memory.ftl` — The label uses a half-width ASCII colon instead of the full-width colon.
+    - Current: `標籤依照:`
+    - Source: `Label by:`
+    - Suggest: `標籤依照：`
+    - zh-TW consistently uses full-width punctuation, so this colon should be '：'.
 
 ---
 

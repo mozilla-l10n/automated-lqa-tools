@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 310 of 17,781 |
+| **Strings reviewed this run** | 291 of 18,056 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,72 +18,71 @@ Also for el: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (12)
+### 🆕 New findings (11)
 
-- `toolbar-button-new-private-window-without-shortcut` — `browser/browser/browser.ftl` — The tooltip says "Open in a new private browsing window" when the source says "Open a new private browsing window".
-    - Current: `Άνοιγμα σε νέο παράθυρο ιδιωτικής περιήγησης`
-    - Source: `label: New private window tooltiptext: Open a new private browsing window`
-    - Suggest: `Άνοιγμα νέου παραθύρου ιδιωτικής περιήγησης`
-    - The button opens a new private window. It does not open some item inside one. The Greek "σε" turns the action into opening something else in a new window. The jump-list string uses the correct construction, "Άνοιγμα νέου παραθύρου".
-- `sidebar-opentabs-sort-option-order2` — `browser/browser/sidebar.ftl` — "Tab order" is rendered as "Ταξινόμηση καρτελών" ("Sort tabs"), which names an action instead of a sort order.
-    - Current: `Ταξινόμηση καρτελών`
-    - Source: `accesskey: T label: Tab order`
-    - Suggest: `Σειρά καρτελών`
-    - The developer comment says this sort option lists tabs in the order they appear on the tab strip. The label should name that order ("Σειρά καρτελών"). "Ταξινόμηση καρτελών" reads as a generic sort command and doesn't tell the user which order they get.
-- `a11y-action-press` — `dom/dom/accessible.ftl` — "Press" is rendered as "long press".
-    - Current: `Παρατεταμένο πάτημα`
-    - Source: `Press`
-    - Suggest: `Πάτημα`
-    - The en-US action is a simple "Press"; "Παρατεταμένο πάτημα" means "long press", a different action.
-- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — "Intercepted" is rendered as "παρεμποδίζεται" (obstructed/hindered) rather than intercepted.
-    - Current: `παρεμποδίζεται`
-    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
-    - Suggest: `υποκλέπτεται`
-    - The en-US says a TLS proxy is intercepting the connection (a man-in-the-middle). "Παρεμποδίζεται" means the connection is being hindered or blocked, which describes a different situation. "Υποκλέπτεται" (or "αναχαιτίζεται") carries the intended meaning.
-- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Ungrammatical phrase: a finite verb «παράχθηκε» is used instead of an adjective.
-    - Current: `Μετάβαση στην τοποθεσία παράχθηκε`
-    - Source: `accesskey: m label: Jump to generated location`
-    - Suggest: `Μετάβαση στην παραγόμενη τοποθεσία`
-    - «Generated location» needs an attributive adjective agreeing with «τοποθεσία». «τοποθεσία παράχθηκε» means 'location was produced' and is not grammatical.
-- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — Gender and position agreement error: the neuter «αρχικό» follows the feminine «τοποθεσία».
-    - Current: `Μετάβαση στην τοποθεσία αρχικό`
-    - Source: `accesskey: m label: Jump to original location`
-    - Suggest: `Μετάβαση στην αρχική τοποθεσία`
-    - The adjective must agree with the feminine noun «τοποθεσία» and normally comes before it.
-- `debugger-editor-continue-to-here` — `devtools/client/debugger.ftl` — «Συνέχεια εδώ» means 'continue here', not 'continue up to here'.
-    - Current: `Συνέχεια εδώ`
-    - Source: `accesskey: H label: Continue to here`
-    - Suggest: `Συνέχεια έως εδώ`
-    - The developer comment says execution resumes until it reaches the line. The Greek drops the 'until/up to' sense.
-- `markup-context-menu-duplicate-node` — `devtools/client/inspector.ftl` — "Duplicate Node" is rendered as "Αντιγραφή κόμβου" (Copy Node), the same verb this menu uses for copying to the clipboard.
-    - Current: `Αντιγραφή κόμβου`
-    - Source: `accesskey: N label: Duplicate Node`
-    - Suggest: `Δημιουργία διπλότυπου κόμβου`
-    - Duplicating a node inserts a second copy into the document. In this context menu "Αντιγραφή" consistently means copying to the clipboard, so users can't tell the duplicate action from the copy actions.
-- `debugger-source-tree-remove-directory-root` — `devtools/client/debugger.ftl` — "Remove directory root" is rendered with "Διαγραφή" (delete), which suggests deleting the directory rather than unsetting it as the root.
-    - Current: `Διαγραφή ριζικού καταλόγου`
-    - Source: `accesskey: R label: Remove directory root`
-    - Suggest: `Αφαίρεση ριζικού καταλόγου`
-    - The action only clears the directory-root setting made by "Ορισμός ριζικού καταλόγου"; nothing is deleted. Nearby remove actions in the same file use "Αφαίρεση" (e.g. "Αφαίρεση παράκαμψης σεναρίου").
-- `markup-context-menu-copy-css-selector` — `devtools/client/inspector.ftl` — "CSS Selector" is translated as "Επιλογή CSS", which means "CSS selection" rather than the selector itself.
-    - Current: `Επιλογή CSS`
-    - Source: `accesskey: S label: CSS Selector`
-    - Suggest: `Επιλογέας CSS`
-    - This item in the Copy submenu copies the element's CSS selector, which is the selector expression. In Greek a CSS selector is "επιλογέας". "Επιλογή" means a selection or choice, which is a different thing.
-- `network-request-list-copy-as-fetch` — `devtools/client/netmonitor.ftl` — The code name "Fetch" (the JavaScript Fetch API / fetch() call) is translated as «Λήψη» ("download").
-    - Current: `Αντιγραφή ως «Λήψη»`
-    - Source: `accesskey: F label: Copy as Fetch`
-    - Suggest: `Αντιγραφή ως Fetch`
-    - This command copies the request as a JavaScript fetch() call. "Fetch" is the name of the API and should stay as it is, the same way cURL, PowerShell and HAR stay in English in this menu. «Λήψη» suggests a download, which is not what the command does.
-- `network-request-list-use-as-fetch-in-console` — `devtools/client/netmonitor.ftl` — "Fetch" is translated as «Λήψη», and the quotes wrongly take in "in console", which changes the structure of the label.
-    - Current: `Χρήση ως «Λήψη σε κονσόλα»`
-    - Source: `accesskey: F label: Use as Fetch in Console`
-    - Suggest: `Χρήση ως Fetch στην κονσόλα`
-    - The source means "use the request as a fetch() call in the Console". The Greek reads as using something called «Download in console»: it translates the API name and puts "in console" inside the quoted name.
+- `dom-connection-interrupted` — `dom/dom/dom.ftl` — "Some data may have been transferred" is rendered as "some data may not have been transferred", which reverses the meaning.
+    - Current: `Ορισμένα δεδομένα ενδέχεται να μην έχουν μεταφερθεί.`
+    - Source: `The connection to { $url } has terminated unexpectedly. Some data may have been transferred.`
+    - Suggest: `Ορισμένα δεδομένα ενδέχεται να έχουν μεταφερθεί.`
+    - The en-US says some data may have been transferred. The Greek adds a negation (μην) that is not in the source.
+- `neterror-short-desc-proxy-connect-failure` — `toolkit/toolkit/neterror/netError.ftl` — "Refused" is translated as "cancelled" (ακυρώθηκε).
+    - Current: `Η σύνδεση ακυρώθηκε`
+    - Source: `The connection was refused when attempting to contact the proxy server you have configured. Please check your proxy settings and try again.`
+    - Suggest: `Η σύνδεση απορρίφθηκε`
+    - The en-US says the connection was refused. ακυρώθηκε means cancelled. The parallel string dom-connection-failure correctly uses απορρίφθηκε.
+- `neterror-short-desc-client-socket-misconfiguration` — `toolkit/toolkit/neterror/netError.ftl` — The conjunction "και" is missing between the two clauses.
+    - Current: `δεν έχει ρυθμιστεί σωστά δεν γνωρίζει`
+    - Source: `The client is misconfigured and doesn’t know how to communicate with the server.`
+    - Suggest: `δεν έχει ρυθμιστεί σωστά και δεν γνωρίζει`
+    - The en-US joins the two clauses with "and". Without και, the Greek sentence is ungrammatical.
+- `neterror-short-desc-net-interrupt` — `toolkit/toolkit/neterror/netError.ftl` — The Greek reverses the second sentence: it says some data may not have been transferred.
+    - Current: `Ορισμένα δεδομένα ενδέχεται να μην έχουν μεταφερθεί.`
+    - Source: `The connection to { $hostAndPort } has terminated unexpectedly. Some data may have been transferred.`
+    - Suggest: `Ορισμένα δεδομένα ενδέχεται να έχουν μεταφερθεί.`
+    - en-US says 'Some data may have been transferred'. The Greek adds a negation («να μην»), which reverses the meaning.
+- `memory-toolbar-clear-snapshots-button` — `devtools/client/memory.ftl` — The genitive plural of «στιγμιότυπο» has the accent in the wrong place.
+    - Current: `στιγμιότυπων`
+    - Source: `title: Delete all snapshots`
+    - Suggest: `στιγμιοτύπων`
+    - The correct genitive plural is «στιγμιοτύπων», with the accent shifted. The same file uses that form in memory-toolbar-diff-snapshots-button.
+- `memory-toolbar-record-call-stacks` — `devtools/client/memory.ftl` — 'Call stacks' is rendered with «στοιβάδων» ('layers') instead of «στοιβών» (genitive plural of «στοίβα»).
+    - Current: `Καταγραφή στοιβάδων κλήσεων`
+    - Source: `Record call stacks`
+    - Suggest: `Καταγραφή στοιβών κλήσεων`
+    - The term for a stack used throughout this file is «στοίβα». «Στοιβάδα» is a different word meaning layer or pile, and the tooltip for this same option correctly uses «στοιβών κλήσεων».
+- `memory-toolbar-view-tree-map` — `devtools/client/memory.ftl` — 'account for' is translated as «εξηγούν» ('explain') instead of 'represent / make up'.
+    - Current: `τα μεγαλύτερα μπλοκ εξηγούν το μεγαλύτερο ποσοστό`
+    - Source: `(value): Tree Map title: Visualize memory usage: larger blocks account for a larger percent of memory usage`
+    - Suggest: `τα μεγαλύτερα μπλοκ αντιστοιχούν σε μεγαλύτερο ποσοστό`
+    - In en-US, larger blocks represent a larger share of memory usage. «εξηγούν» means 'explain', which is a literal mistranslation of 'account for'.
+- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — "Shallow Size" is translated as "shadow size" (Μέγεθος σκιάς).
+    - Current: `Μέγεθος σκιάς`
+    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
+    - Suggest: `Ρηχό μέγεθος`
+    - The developer comment says shallow size includes only the object itself. "σκιάς" means "of the shadow", which mixes up shallow and shadow.
+- `memory-shortest-paths-header` — `devtools/client/memory.ftl` — "απορριμάτων" is misspelled; the correct form has a double μ.
+    - Current: `απορριμάτων`
+    - Source: `Retaining Paths (from Garbage Collector Roots)`
+    - Suggest: `απορριμμάτων`
+    - The genitive plural of απόρριμμα is απορριμμάτων.
+- `memory-shortest-paths-select-node` — `devtools/client/memory.ftl` — "διατήρησης" is missing its second accent before the following "του".
+    - Current: `διατήρησης του`
+    - Source: `Select an item to view its retaining paths`
+    - Suggest: `διατήρησής του`
+    - A proparoxytone word followed by an enclitic pronoun takes a second accent. The sibling string correctly writes "διατήρησής τους".
+- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — Case mismatch: "τα μεγέθη" should be in the genitive because it depends on "Το άθροισμα", like "του μεγέθους".
+    - Current: `και τα μεγέθη όλων`
+    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
+    - Suggest: `και των μεγεθών όλων`
+    - Both parts of the sum are complements of "άθροισμα" and must be in the genitive. As written, the nominative/accusative breaks the grammar.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `tab-groups-onboarding-auto-saved-title` — `browser/browser/newtab/onboarding.ftl` — The pronoun after the imperative is in the wrong form: «τις» is used where Greek requires «τες».
+    - Current: `Βρείτε τις εδώ`
+    - Source: `Tab groups are auto-saved. Find them here.`
+    - Suggest: `Βρείτε τες εδώ`
+    - In standard Greek, a feminine plural object pronoun that follows an imperative takes the form «τες» («βρείτε τες»). «τις» is a common error in this position.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -93,12 +92,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `credit-card-label-with-security-code-2` — `toolkit/toolkit/payments/payments.ftl` — Plural verb «αποθηκεύτηκαν» doesn't agree with the single security code name.
-    - Current: `{ $securityCode } αποθηκεύτηκαν`
-    - Suggest: `{ $securityCode } αποθηκεύτηκε`
-    - $securityCode is one code name (e.g. "CVV"), so the verb must be singular.
+_Nothing retired._
 
 ---
 
@@ -106,9 +102,9 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 352 |
-| Strings | 17,781 |
-| Missing strings | 139 |
+| Files | 355 |
+| Strings | 18,056 |
+| Missing strings | 180 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -125,20 +121,20 @@ _Nothing to re-read._
 
 ### Completeness
 
-**139 strings** are not translated yet, concentrated in:
+**180 strings** are not translated yet, concentrated in:
 
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
-- `browser/browser/preferences/preferences.ftl` — 24
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 40
+- `browser/browser/preferences/preferences.ftl` — 35
 - `browser/browser/newtab/onboarding.ftl` — 14
 - `browser/browser/newtab/newtab.ftl` — 13
 - `toolkit/toolkit/about/certviewer.ftl` — 11
 - `browser/browser/ipProtection.ftl` — 7
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 6
 - `browser/browser/customkeys.ftl` — 5
+- `devtools/client/memory.ftl` — 5
+- `browser/browser/sidebar.ftl` — 4
+- `browser/browser/policies/policies-descriptions.ftl` — 4
 - `browser/browser/appmenu.ftl` — 3
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
-- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
-- `browser/browser/browserContext.ftl` — 2
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -148,9 +144,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 1077, `curly-single` 94, `straight-double` 25, `curly-double` 2 | **guillemet** |
+| quotes | `guillemet` 1081, `curly-single` 94, `straight-double` 25, `curly-double` 2 | **guillemet** |
 | apostrophe | `typographic` 98, `straight` 5 | **typographic** |
-| ellipsis | `char` 419 | **char** |
+| ellipsis | `char` 446 | **char** |
 | dash | `em` 70, `en` 2 | **em** |
 | nbsp | `total` 15, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
@@ -162,14 +158,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (227)
+## 3. Open findings (237)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 129 |
-| 2 | Wrong content (says something other than the English) | 86 |
-| 3 | Degraded language (grammar, spelling, terminology) | 12 |
+| 2 | Wrong content (says something other than the English) | 90 |
+| 3 | Degraded language (grammar, spelling, terminology) | 18 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -537,6 +533,16 @@ _Nothing reported._
     - Source: `accesskey: N label: Duplicate Node`
     - Suggest: `Δημιουργία διπλότυπου κόμβου`
     - Duplicating a node inserts a second copy into the document. In this context menu "Αντιγραφή" consistently means copying to the clipboard, so users can't tell the duplicate action from the copy actions.
+- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — "Shallow Size" is translated as "shadow size" (Μέγεθος σκιάς).
+    - Current: `Μέγεθος σκιάς`
+    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
+    - Suggest: `Ρηχό μέγεθος`
+    - The developer comment says shallow size includes only the object itself. "σκιάς" means "of the shadow", which mixes up shallow and shadow.
+- `memory-toolbar-view-tree-map` — `devtools/client/memory.ftl` — 'account for' is translated as «εξηγούν» ('explain') instead of 'represent / make up'.
+    - Current: `τα μεγαλύτερα μπλοκ εξηγούν το μεγαλύτερο ποσοστό`
+    - Source: `(value): Tree Map title: Visualize memory usage: larger blocks account for a larger percent of memory usage`
+    - Suggest: `τα μεγαλύτερα μπλοκ αντιστοιχούν σε μεγαλύτερο ποσοστό`
+    - In en-US, larger blocks represent a larger share of memory usage. «εξηγούν» means 'explain', which is a literal mistranslation of 'account for'.
 - `network-request-list-copy-as-fetch` — `devtools/client/netmonitor.ftl` — The code name "Fetch" (the JavaScript Fetch API / fetch() call) is translated as «Λήψη» ("download").
     - Current: `Αντιγραφή ως «Λήψη»`
     - Source: `accesskey: F label: Copy as Fetch`
@@ -572,6 +578,11 @@ _Nothing reported._
     - Source: `Press`
     - Suggest: `Πάτημα`
     - The en-US action is a simple "Press"; "Παρατεταμένο πάτημα" means "long press", a different action.
+- `dom-connection-interrupted` — `dom/dom/dom.ftl` — "Some data may have been transferred" is rendered as "some data may not have been transferred", which reverses the meaning.
+    - Current: `Ορισμένα δεδομένα ενδέχεται να μην έχουν μεταφερθεί.`
+    - Source: `The connection to { $url } has terminated unexpectedly. Some data may have been transferred.`
+    - Suggest: `Ορισμένα δεδομένα ενδέχεται να έχουν μεταφερθεί.`
+    - The en-US says some data may have been transferred. The Greek adds a negation (μην) that is not in the source.
 - `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — "synchronously in the event listener" is rendered as "synchronized with the event listener", which changes the meaning.
     - Current: `συγχρονισμένα με τον ακροατή συμβάντων`
     - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
@@ -587,6 +598,16 @@ _Nothing reported._
     - Source: `This connection is not secure. Logins entered here could be compromised.`
     - Suggest: `Τα στοιχεία σύνδεσης που εισάγονται εδώ`
     - The en-US warns that login details typed into this field could be compromised. As translated, the Greek says the connections made here could be intercepted. That is a different statement, and it gets mixed up with "Αυτή η σύνδεση" (this connection) in the first sentence.
+- `neterror-short-desc-net-interrupt` — `toolkit/toolkit/neterror/netError.ftl` — The Greek reverses the second sentence: it says some data may not have been transferred.
+    - Current: `Ορισμένα δεδομένα ενδέχεται να μην έχουν μεταφερθεί.`
+    - Source: `The connection to { $hostAndPort } has terminated unexpectedly. Some data may have been transferred.`
+    - Suggest: `Ορισμένα δεδομένα ενδέχεται να έχουν μεταφερθεί.`
+    - en-US says 'Some data may have been transferred'. The Greek adds a negation («να μην»), which reverses the meaning.
+- `neterror-short-desc-proxy-connect-failure` — `toolkit/toolkit/neterror/netError.ftl` — "Refused" is translated as "cancelled" (ακυρώθηκε).
+    - Current: `Η σύνδεση ακυρώθηκε`
+    - Source: `The connection was refused when attempting to contact the proxy server you have configured. Please check your proxy settings and try again.`
+    - Suggest: `Η σύνδεση απορρίφθηκε`
+    - The en-US says the connection was refused. ακυρώθηκε means cancelled. The parallel string dom-connection-failure correctly uses απορρίφθηκε.
 - `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — "Intercepted" is rendered as "παρεμποδίζεται" (obstructed/hindered) rather than intercepted.
     - Current: `παρεμποδίζεται`
     - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
@@ -635,11 +656,6 @@ _Nothing reported._
     - Source: `Internet Explorer`
     - Suggest: `Internet Explorer`
     - A Cyrillic/Greek homoglyph inside an otherwise Latin brand name breaks search, sorting and screen-reader pronunciation; the neighbouring migration-wizard-migrator-display-name-ie uses the correct Latin spelling.
-- `tab-groups-onboarding-auto-saved-title` — `browser/browser/newtab/onboarding.ftl` — The pronoun after the imperative is in the wrong form: «τις» is used where Greek requires «τες».
-    - Current: `Βρείτε τις εδώ`
-    - Source: `Tab groups are auto-saved. Find them here.`
-    - Suggest: `Βρείτε τες εδώ`
-    - In standard Greek, a feminine plural object pronoun that follows an imperative takes the form «τες» («βρείτε τες»). «τις» is a common error in this position.
 - `policy-NoDefaultBookmarks` — `browser/browser/policies/policies-descriptions.ftl` — Misspelling of «συμπεριλαμβάνονται».
     - Current: `συμπεριλαμβάνοται`
     - Source: `Disable creation of the default bookmarks bundled with { -brand-short-name }, and the Smart Bookmarks (Most Visited, Recent Tags). Note: this policy is only effective if used before the first run of the profile.`
@@ -680,6 +696,26 @@ _Nothing reported._
     - Source: `“%S” event listener code`
     - Suggest: `Κώδικας ακροατή συμβάντος «%S»`
     - “Event listener code” is the listener’s source code; «κωδικός» is a passcode. The same error appears in eventsTooltip.codeIframeTitle.
+- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — Case mismatch: "τα μεγέθη" should be in the genitive because it depends on "Το άθροισμα", like "του μεγέθους".
+    - Current: `και τα μεγέθη όλων`
+    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
+    - Suggest: `και των μεγεθών όλων`
+    - Both parts of the sum are complements of "άθροισμα" and must be in the genitive. As written, the nominative/accusative breaks the grammar.
+- `memory-shortest-paths-header` — `devtools/client/memory.ftl` — "απορριμάτων" is misspelled; the correct form has a double μ.
+    - Current: `απορριμάτων`
+    - Source: `Retaining Paths (from Garbage Collector Roots)`
+    - Suggest: `απορριμμάτων`
+    - The genitive plural of απόρριμμα is απορριμμάτων.
+- `memory-shortest-paths-select-node` — `devtools/client/memory.ftl` — "διατήρησης" is missing its second accent before the following "του".
+    - Current: `διατήρησης του`
+    - Source: `Select an item to view its retaining paths`
+    - Suggest: `διατήρησής του`
+    - A proparoxytone word followed by an enclitic pronoun takes a second accent. The sibling string correctly writes "διατήρησής τους".
+- `memory-toolbar-clear-snapshots-button` — `devtools/client/memory.ftl` — The genitive plural of «στιγμιότυπο» has the accent in the wrong place.
+    - Current: `στιγμιότυπων`
+    - Source: `title: Delete all snapshots`
+    - Suggest: `στιγμιοτύπων`
+    - The correct genitive plural is «στιγμιοτύπων», with the accent shifted. The same file uses that form in memory-toolbar-diff-snapshots-button.
 - `shortest-paths.header` — `devtools/client/memory.properties` — Misspelling of «απορριμμάτων».
     - Current: `Διαδρομές διατήρησης (από τις ρίζες συλλογής απορριμάτων)`
     - Source: `Retaining Paths (from Garbage Collector Roots)`
@@ -840,6 +876,11 @@ _Nothing reported._
     - Source: `If you need to sign in to this site, contact your system administrator.`
     - Suggest: `του συστήματός σας`
     - Greek spelling adds a second accent to a word stressed on the third-last syllable when an unstressed pronoun such as «σας» follows it, so the correct form is «συστήματός σας».
+- `neterror-short-desc-client-socket-misconfiguration` — `toolkit/toolkit/neterror/netError.ftl` — The conjunction "και" is missing between the two clauses.
+    - Current: `δεν έχει ρυθμιστεί σωστά δεν γνωρίζει`
+    - Source: `The client is misconfigured and doesn’t know how to communicate with the server.`
+    - Suggest: `δεν έχει ρυθμιστεί σωστά και δεν γνωρίζει`
+    - The en-US joins the two clauses with "and". Without και, the Greek sentence is ungrammatical.
 - `sec-error-pkcs11-device-error` — `toolkit/toolkit/neterror/nsserrors.ftl` — A stray accent character precedes “ότι”.
     - Current: `πράγμα που σημαίνει ΄ότι`
     - Source: `A PKCS #11 module returned CKR_DEVICE_ERROR, indicating that a problem has occurred with the token or slot.`
@@ -1043,6 +1084,11 @@ _Nothing reported._
     - Source: `No functions`
     - Suggest: `Καμία συνάρτηση`
     - The Outline pane filter directly above says «Φιλτράρισμα συναρτήσεων», so the empty state uses a different (and wrong) word for the same objects in the same surface.
+- `memory-toolbar-record-call-stacks` — `devtools/client/memory.ftl` — 'Call stacks' is rendered with «στοιβάδων» ('layers') instead of «στοιβών» (genitive plural of «στοίβα»).
+    - Current: `Καταγραφή στοιβάδων κλήσεων`
+    - Source: `Record call stacks`
+    - Suggest: `Καταγραφή στοιβών κλήσεων`
+    - The term for a stack used throughout this file is «στοίβα». «Στοιβάδα» is a different word meaning layer or pile, and the tooltip for this same option correctly uses «στοιβών κλήσεων».
 - `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — `toolbox-local-mode-notice` quotes “Τοπικής λειτουργίας” but the string it names, `options-local-mode-label`, reads “Τοπική λειτουργία”
     - Current: `Μπορείτε επίσης να φορτώσετε αυτό το έγγραφο από το «{ $url }» μέσω της «Τοπικής λειτουργίας» των εργαλείων ανάπτυξης, η οποία μπορεί να ενεργοποιηθεί στον πίνακα ρυθμίσεων.`
     - Source: `This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.`
@@ -1169,8 +1215,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (13)
+### Fixed to date (14)
 
+- `tab-groups-onboarding-auto-saved-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-14
 - `about-logins-menu-menuitem-export-logins2` — `browser/browser/aboutLogins.ftl` — fixed 2026-12-02
 - `bar-tooltip-social` — `browser/browser/protections.ftl` — fixed 2026-12-02
 - `mui-untext-welcome-info-text` — `browser/installer/mui.ftl` — fixed 2026-12-02

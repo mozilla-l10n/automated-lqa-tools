@@ -1,11 +1,11 @@
 {
  "_meta": {
   "locale": "pt-BR",
-  "prose_chunks": 18679,
-  "strings": 17814
+  "prose_chunks": 18967,
+  "strings": 18089
  },
  "apostrophe": {
-  "straight": 103,
+  "straight": 104,
   "typographic": 139
  },
  "dash": {
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 418
+  "char": 445
  },
  "fullwidth": {
   "punctuation": 0
@@ -36,6 +36,6 @@
  },
  "register": {
   "formal": 0,
-  "informal": 1616
+  "informal": 1626
  }
 }

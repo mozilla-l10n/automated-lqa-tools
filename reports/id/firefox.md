@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 298 of 14,609 |
+| **Strings reviewed this run** | 261 of 14,870 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,93 +18,88 @@ Also for id: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (18)
+### 🆕 New findings (16)
 
-- `debugger-source-tree-add-override` — `devtools/client/debugger.ftl` — Access key `o` of `debugger-source-tree-add-override` is not present in its label
-    - Current: `o`
-    - Source: `accesskey: o label: Add script override`
-    - The label is “Tambahkan penimpaan skrip”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `debugger-source-tree-remove-override` — `devtools/client/debugger.ftl` — Access key `o` of `debugger-source-tree-remove-override` is not present in its label
-    - Current: `o`
-    - Source: `accesskey: o label: Remove script override`
-    - The label is “Hapus penimpaan skrip”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `network-request-list-save-response-as` — `devtools/client/netmonitor.ftl` — Access key `v` of `network-request-list-save-response-as` is not present in its label
-    - Current: `v`
-    - Source: `accesskey: v label: Save Response As`
-    - The label is “Simpan Respons sebagai”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `network-request-list-set-override` — `devtools/client/netmonitor.ftl` — Access key `O` of `network-request-list-set-override` is not present in its label
-    - Current: `O`
-    - Source: `accesskey: O label: Set Network Override`
-    - The label is “Setel Penimpaan Jaringan”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `network-request-list-remove-override` — `devtools/client/netmonitor.ftl` — Access key `O` of `network-request-list-remove-override` is not present in its label
-    - Current: `O`
-    - Source: `accesskey: m label: Remove Network Override`
-    - The label is “Hapus Penimpaan Jaringan”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `sidebar-history-context-menu-bookmark-page2` — `browser/browser/sidebar.ftl` — Typo: "Markahl" instead of "Markahi".
-    - Current: `Markahl Laman…`
-    - Source: `accesskey: B label: Bookmark Page…`
-    - Suggest: `Markahi Laman…`
-    - The verb for "bookmark" is "Markahi", spelled that way elsewhere in this batch ("Markahi laman ini", "Markahi Tab…"). The "l" is a misspelling.
-- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" is translated as the imperative "Hentikan jeda" ("Stop the delay") instead of a noun phrase meaning the delay at the end of the animation.
-    - Current: `Hentikan jeda`
-    - Source: `End delay: { $endDelay }`
-    - Suggest: `Jeda akhir`
-    - The en-US labels the animation's end-delay property, a noun phrase parallel to "Delay: …". "Hentikan jeda" turns it into an instruction to stop a delay, which says something different.
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Em dash from the source replaced by a hyphen, contrary to the locale's em-dash convention.
-    - Current: `{ $name } - Animasi CSS`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } — Animasi CSS`
-    - The en-US uses an em dash as a separator, and the id locale's house dash is the em dash.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Em dash from the source replaced by a hyphen, contrary to the locale's em-dash convention.
-    - Current: `{ $name } - Transisi CSS`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } — Transisi CSS`
-    - The en-US uses an em dash as a separator, and the id locale's house dash is the em dash.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Em dash from the source replaced by a hyphen, contrary to the locale's em-dash convention.
-    - Current: `{ $name } - Animasi Skrip`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } — Animasi Skrip`
-    - The en-US uses an em dash as a separator, and the id locale's house dash is the em dash.
-- `animation-inspector-tooltip-overall-easing` — `devtools/client/animation-inspector.ftl` — Wrong word order: the modifier comes before the head noun, so it reads as 'the whole of easing' instead of 'overall easing'.
-    - Current: `Keseluruhan easing`
-    - Source: `Overall easing: { $easing }`
-    - Suggest: `Easing keseluruhan`
-    - In Indonesian the modifier follows the noun. 'Overall easing' is 'easing keseluruhan', while 'keseluruhan easing' means 'the entirety of easing'.
-- `debugger-source-tree-unignore-in-group` — `devtools/client/debugger.ftl` — The "Unignore files in this group" label is translated as "Ignore files in this group", which reverses the action.
-    - Current: `Abaikan berkas dalam grup ini`
-    - Source: `accesskey: u label: Unignore files in this group`
-    - Suggest: `Batalkan mengabaikan berkas dalam grup ini`
-    - The en-US says "Unignore". The translation is identical to the ignore-in-group label, so two menu items show the same text and this one names the opposite action. The sibling unignore strings use "Batalkan mengabaikan …".
-- `markup-context-menu-use-in-console` — `devtools/client/inspector.ftl` — The passive "Digunakan" ("Used") is used where the menu action needs the imperative "Gunakan" ("Use").
-    - Current: `Digunakan dalam Konsol`
-    - Source: `accesskey: U label: Use in Console`
-    - Suggest: `Gunakan dalam Konsol`
-    - "Use in Console" is an imperative menu action. "Digunakan dalam Konsol" means "Used in Console" and describes a state instead of naming the action, unlike the other imperative labels in this menu.
-- `markup-context-menu-copy-css-path` — `devtools/client/inspector.ftl` — "CSS Path" is rendered as "Direktori CSS" (CSS directory), which names the wrong thing.
-    - Current: `Direktori CSS`
-    - Source: `accesskey: P label: CSS Path`
-    - Suggest: `Jalur CSS`
-    - A CSS path is a selector path through the DOM, not a file-system directory. "Direktori" means a folder or directory.
-- `markup-context-menu-copy-image-data-url` — `devtools/client/inspector.ftl` — "Image Data-URL" is mis-structured as "Data Gambar-URL", which splits the compound term "data URL".
-    - Current: `Data Gambar-URL`
-    - Source: `accesskey: g label: Image Data-URL`
-    - Suggest: `URL Data Gambar`
-    - The item copies the image as a data URL. The current hyphenation attaches "URL" to "Gambar" and breaks the term apart.
-- `markup-context-menu-copy-attribute-value` — `devtools/client/inspector.ftl` — The menu command uses the verb form "Menyalin" instead of the imperative "Salin" used by every other copy item.
-    - Current: `Menyalin Nilai Atribut`
-    - Source: `accesskey: V label: Copy Attribute Value “{ $value }”`
-    - Suggest: `Salin Nilai Atribut`
-    - All other context-menu copy items use "Salin …" (e.g. Salin, Salin Alamat Tautan). "Menyalin" reads as a description ("copying") rather than a command.
-- `markup-context-menu-edit-attribute` — `devtools/client/inspector.ftl` — The curly quotes around the attribute name in the source are dropped.
-    - Current: `Edit Atribut { $name }`
-    - Source: `accesskey: E label: Edit Attribute “{ $name }”`
-    - Suggest: `Edit Atribut “{ $name }”`
-    - The en-US quotes the attribute name, the locale uses curly double quotes, and the sibling string Copy Attribute Value keeps them.
-- `markup-context-menu-remove-attribute` — `devtools/client/inspector.ftl` — The curly quotes around the attribute name in the source are dropped.
-    - Current: `Hapus Atribut { $name }`
-    - Source: `accesskey: R label: Remove Attribute “{ $name }”`
-    - Suggest: `Hapus Atribut “{ $name }”`
-    - The en-US quotes the attribute name, the locale uses curly double quotes, and the sibling string Copy Attribute Value keeps them.
+- `a11y-android-role-mathmltable` — `dom/dom/accessible.ftl` — "table" is the English spelling; the Indonesian word is "tabel".
+    - Current: `table matematika`
+    - Source: `math table`
+    - Suggest: `tabel matematika`
+    - The Indonesian word for "table" is "tabel", as in "tabel pohon" elsewhere in this file. "table" here is a spelling error.
+- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — Typo: "tersebit" should be "tersebut".
+    - Current: `situs tersebit`
+    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
+    - Suggest: `situs tersebut`
+    - "tersebit" is not an Indonesian word. The intended word is "tersebut" ("the/that"), which renders "the site".
+- `neterror-short-desc-redirect-loop` — `toolkit/toolkit/neterror/netError.ftl` — Double spaces between sentences in user-visible text.
+    - Current: `dilewati.  Laman tidak dapat dimuat.  Kemungkinan`
+    - Source: `Redirection limit for this URL exceeded. Unable to load the requested page. This may be caused by cookies that are blocked.`
+    - Suggest: `dilewati. Laman tidak dapat dimuat. Kemungkinan`
+    - The sentences are separated by two spaces instead of one. Users see this spacing in the error page text.
+- `memory-toolbar-clear-snapshots-button` — `devtools/client/memory.ftl` — Typo: "Hapuse" should be "Hapus".
+    - Current: `Hapuse semua snapshot`
+    - Source: `title: Delete all snapshots`
+    - Suggest: `Hapus semua snapshot`
+    - "Hapuse" is not an Indonesian word. The verb is "hapus", and the locale uses it correctly elsewhere (memory-snapshot-delete-button).
+- `memory-toolbar-view-tree-map` — `devtools/client/memory.ftl` — "account for" is mistranslated as the noun "akun" (account), so the tooltip makes no sense.
+    - Current: `blok akun lebih besar untuk persentase penggunaan memori yang lebih besar`
+    - Source: `(value): Tree Map title: Visualize memory usage: larger blocks account for a larger percent of memory usage`
+    - Suggest: `blok yang lebih besar mewakili persentase penggunaan memori yang lebih besar`
+    - The en-US says larger blocks represent a larger share of memory use. The translation took "account" literally as a user account.
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — "surface" (bring to light) is mistranslated as "ratakan" (flatten).
+    - Current: `ratakan struktur terbesar`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `tampilkan struktur terbesar`
+    - In the en-US, "surface the largest structures" means to reveal them. "Ratakan" means to flatten or level, which is a different meaning.
+- `memory-snapshot-title-loading` — `devtools/client/memory.ftl` — Misspelling: "Memroses" should be "Memproses".
+    - Current: `Memroses…`
+    - Source: `Processing…`
+    - Suggest: `Memproses…`
+    - The standard form of meN- + proses is "memproses" (the p is kept for loanwords like this).
+- `memory-snapshot-save-window-title` — `devtools/client/memory.ftl` — The "Save Snapshot" file-picker title is translated as "Ambil Snapshot" (Take Snapshot).
+    - Current: `Ambil Snapshot`
+    - Source: `Save Snapshot`
+    - Suggest: `Simpan Snapshot`
+    - The developer comment says this is the title of the file picker used to save a snapshot to disk. "Ambil" means take, the same word the locale uses for the Take snapshot button.
+- `memory-heap-field-bytes` — `devtools/client/memory.ftl` — Tooltip says "bit" where the source says bytes.
+    - Current: `Jumlah bit`
+    - Source: `(value): Bytes title: The number of bytes taken up by this group, excluding subgroups`
+    - Suggest: `Jumlah byte`
+    - en-US "The number of bytes". "bit" is a different unit, and the label beside it already uses "Byte".
+- `memory-heap-field-total-bytes` — `devtools/client/memory.ftl` — Tooltip says "bit" where the source says bytes.
+    - Current: `Jumlah bit`
+    - Source: `(value): Total Bytes title: The number of bytes taken up by this group, including subgroups`
+    - Suggest: `Jumlah byte`
+    - en-US "The number of bytes". "bit" is a different unit, and the label beside it uses "Total Byte".
+- `memory-snapshot-state-error-full` — `devtools/client/memory.ftl` — "memroses" is misspelled; the standard form is "memproses".
+    - Current: `memroses`
+    - Source: `There was an error processing this snapshot.`
+    - Suggest: `memproses`
+    - The meN- prefix plus "proses" gives "memproses" (KBBI).
+- `memory-dominator-tree-state-error-full` — `devtools/client/memory.ftl` — "memroses" is misspelled; the standard form is "memproses".
+    - Current: `memroses`
+    - Source: `There was an error while processing the dominator tree`
+    - Suggest: `memproses`
+    - The meN- prefix plus "proses" gives "memproses" (KBBI).
+- `memory-heap-no-difference` — `devtools/client/memory.ftl` — "baseline" is rendered as "berkas dasar" (base file), which doesn't match the term used elsewhere.
+    - Current: `berkas dasar`
+    - Source: `No difference between the baseline and comparison.`
+    - Suggest: `baseline`
+    - The baseline is a snapshot, not a file. The related prompts in this file use "snapshot baseline" and "baseline".
+- `memory-tree-item-view-individuals-button` — `devtools/client/memory.ftl` — "Retaining paths" is translated as "jalur pertahanan", which means "defence paths".
+    - Current: `jalur pertahanan mereka`
+    - Source: `title: View individual nodes in this group and their retaining paths`
+    - Suggest: `jalur penahan mereka`
+    - In en-US, retaining paths are the reference chains that keep an object alive. "Pertahanan" means defence or fortification, so the tooltip now talks about something unrelated.
+- `memory-shortest-paths-header` — `devtools/client/memory.ftl` — The noun phrase "Retaining Paths" is rendered as the verb phrase "Mempertahankan Jalur" ("Keep/Maintain Paths").
+    - Current: `Mempertahankan Jalur`
+    - Source: `Retaining Paths (from Garbage Collector Roots)`
+    - Suggest: `Jalur Penahan`
+    - The en-US is a section header naming paths that retain an object. The Indonesian reads as an action telling the user to keep paths.
+- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — "Retained Size" is translated as "Ukuran Sisa" ("remaining/leftover size").
+    - Current: `Ukuran Sisa`
+    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
+    - Suggest: `Ukuran Tertahan`
+    - The developer comment and the tooltip both say this is the size of the object plus the objects it keeps alive. "Sisa" means remainder, which says something different.
 
 ### ✅ Fixed since the last run (0)
 
@@ -128,9 +123,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 344 |
-| Strings | 14,609 |
-| Missing strings | 3,311 |
+| Files | 347 |
+| Strings | 14,870 |
+| Missing strings | 3,366 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 8 |
 | Files with no en-US counterpart | 0 |
@@ -147,18 +142,18 @@ _Nothing retired._
 
 ### Completeness
 
-**3,311 strings** are not translated yet, concentrated in:
+**3,366 strings** are not translated yet, concentrated in:
 
 - `browser/browser/newtab/newtab.ftl` — 510
-- `browser/browser/preferences/preferences.ftl` — 495
+- `browser/browser/preferences/preferences.ftl` — 509
 - `browser/browser/ipProtection.ftl` — 173
 - `browser/browser/newtab/onboarding.ftl` — 166
 - `browser/browser/browser.ftl` — 89
 - `toolkit/toolkit/pdfviewer/viewer.ftl` — 89
 - `browser/browser/newtab/asrouter.ftl` — 87
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 68
 - `browser/browser/aiWindow.ftl` — 64
 - `toolkit/toolkit/about/aboutAddons.ftl` — 63
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 63
 - `browser/browser/featureCallout.ftl` — 62
 - `browser/browser/profiles.ftl` — 57
 
@@ -183,9 +178,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `curly-double` 424, `straight-double` 114, `curly-single` 79 | **curly-double** |
 | apostrophe | `typographic` 89, `straight` 41 | _mixed_ |
-| ellipsis | `char` 370, `ascii` 9 | **char** |
+| ellipsis | `char` 397, `ascii` 9 | **char** |
 | dash | `em` 54, `en` 1 | **em** |
-| nbsp | `total` 8, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
+| nbsp | `total` 12, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
 ---
 
@@ -196,15 +191,15 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (326)
+## 3. Open findings (342)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 65 |
-| 2 | Wrong content (says something other than the English) | 169 |
-| 3 | Degraded language (grammar, spelling, terminology) | 64 |
-| 4 | Cosmetic (typography, spacing) | 27 |
+| 2 | Wrong content (says something other than the English) | 177 |
+| 3 | Degraded language (grammar, spelling, terminology) | 71 |
+| 4 | Cosmetic (typography, spacing) | 28 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -636,6 +631,46 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: P label: CSS Path`
     - Suggest: `Jalur CSS`
     - A CSS path is a selector path through the DOM, not a file-system directory. "Direktori" means a folder or directory.
+- `memory-heap-field-bytes` — `devtools/client/memory.ftl` — Tooltip says "bit" where the source says bytes.
+    - Current: `Jumlah bit`
+    - Source: `(value): Bytes title: The number of bytes taken up by this group, excluding subgroups`
+    - Suggest: `Jumlah byte`
+    - en-US "The number of bytes". "bit" is a different unit, and the label beside it already uses "Byte".
+- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — "Retained Size" is translated as "Ukuran Sisa" ("remaining/leftover size").
+    - Current: `Ukuran Sisa`
+    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
+    - Suggest: `Ukuran Tertahan`
+    - The developer comment and the tooltip both say this is the size of the object plus the objects it keeps alive. "Sisa" means remainder, which says something different.
+- `memory-heap-field-total-bytes` — `devtools/client/memory.ftl` — Tooltip says "bit" where the source says bytes.
+    - Current: `Jumlah bit`
+    - Source: `(value): Total Bytes title: The number of bytes taken up by this group, including subgroups`
+    - Suggest: `Jumlah byte`
+    - en-US "The number of bytes". "bit" is a different unit, and the label beside it uses "Total Byte".
+- `memory-shortest-paths-header` — `devtools/client/memory.ftl` — The noun phrase "Retaining Paths" is rendered as the verb phrase "Mempertahankan Jalur" ("Keep/Maintain Paths").
+    - Current: `Mempertahankan Jalur`
+    - Source: `Retaining Paths (from Garbage Collector Roots)`
+    - Suggest: `Jalur Penahan`
+    - The en-US is a section header naming paths that retain an object. The Indonesian reads as an action telling the user to keep paths.
+- `memory-snapshot-save-window-title` — `devtools/client/memory.ftl` — The "Save Snapshot" file-picker title is translated as "Ambil Snapshot" (Take Snapshot).
+    - Current: `Ambil Snapshot`
+    - Source: `Save Snapshot`
+    - Suggest: `Simpan Snapshot`
+    - The developer comment says this is the title of the file picker used to save a snapshot to disk. "Ambil" means take, the same word the locale uses for the Take snapshot button.
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — "surface" (bring to light) is mistranslated as "ratakan" (flatten).
+    - Current: `ratakan struktur terbesar`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `tampilkan struktur terbesar`
+    - In the en-US, "surface the largest structures" means to reveal them. "Ratakan" means to flatten or level, which is a different meaning.
+- `memory-toolbar-view-tree-map` — `devtools/client/memory.ftl` — "account for" is mistranslated as the noun "akun" (account), so the tooltip makes no sense.
+    - Current: `blok akun lebih besar untuk persentase penggunaan memori yang lebih besar`
+    - Source: `(value): Tree Map title: Visualize memory usage: larger blocks account for a larger percent of memory usage`
+    - Suggest: `blok yang lebih besar mewakili persentase penggunaan memori yang lebih besar`
+    - The en-US says larger blocks represent a larger share of memory use. The translation took "account" literally as a user account.
+- `memory-tree-item-view-individuals-button` — `devtools/client/memory.ftl` — "Retaining paths" is translated as "jalur pertahanan", which means "defence paths".
+    - Current: `jalur pertahanan mereka`
+    - Source: `title: View individual nodes in this group and their retaining paths`
+    - Suggest: `jalur penahan mereka`
+    - In en-US, retaining paths are the reference chains that keep an object alive. "Pertahanan" means defence or fortification, so the tooltip now talks about something unrelated.
 - `network-menu-summary-tooltip-load` — `devtools/client/netmonitor.ftl` — The DOM event name "load" was translated as the common noun "beban" (burden).
     - Current: `peristiwa “beban”`
     - Source: `title: Time when “load” event occurred`
@@ -859,6 +894,26 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `This element has scrollable overflow.`
     - Suggest: `Elemen ini memiliki overflow yang dapat digulir.`
     - en-US is "This element has scrollable overflow."; the translation says the element has a "scrollable" whose value is overflow, and the correct wording already exists in markupView.scrollableBadge.interactive.tooltip.
+- `memory-dominator-tree-state-error-full` — `devtools/client/memory.ftl` — "memroses" is misspelled; the standard form is "memproses".
+    - Current: `memroses`
+    - Source: `There was an error while processing the dominator tree`
+    - Suggest: `memproses`
+    - The meN- prefix plus "proses" gives "memproses" (KBBI).
+- `memory-snapshot-state-error-full` — `devtools/client/memory.ftl` — "memroses" is misspelled; the standard form is "memproses".
+    - Current: `memroses`
+    - Source: `There was an error processing this snapshot.`
+    - Suggest: `memproses`
+    - The meN- prefix plus "proses" gives "memproses" (KBBI).
+- `memory-snapshot-title-loading` — `devtools/client/memory.ftl` — Misspelling: "Memroses" should be "Memproses".
+    - Current: `Memroses…`
+    - Source: `Processing…`
+    - Suggest: `Memproses…`
+    - The standard form of meN- + proses is "memproses" (the p is kept for loanwords like this).
+- `memory-toolbar-clear-snapshots-button` — `devtools/client/memory.ftl` — Typo: "Hapuse" should be "Hapus".
+    - Current: `Hapuse semua snapshot`
+    - Source: `title: Delete all snapshots`
+    - Suggest: `Hapus semua snapshot`
+    - "Hapuse" is not an Indonesian word. The verb is "hapus", and the locale uses it correctly elsewhere (memory-snapshot-delete-button).
 - `clear-snapshots.tooltip` — `devtools/client/memory.properties` — Misspelled verb in the delete-all-snapshots tooltip.
     - Current: `Hapuse semua snapshot`
     - Source: `Delete all snapshots`
@@ -969,6 +1024,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `The loading of “%2$S” in a frame is denied by “X-Frame-Options“ directive set to “%1$S“.`
     - Suggest: `direktif “X-Frame-Options“`
     - The comment says do not translate "X-Frame-Options"; the sibling string XFrameOptionsInvalid spells it correctly.
+- `a11y-android-role-mathmltable` — `dom/dom/accessible.ftl` — "table" is the English spelling; the Indonesian word is "tabel".
+    - Current: `table matematika`
+    - Source: `math table`
+    - Suggest: `tabel matematika`
+    - The Indonesian word for "table" is "tabel", as in "tabel pohon" elsewhere in this file. "table" here is a spelling error.
 - `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — Typo: "usangi" instead of "usang".
     - Current: `sudah usangi`
     - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
@@ -999,6 +1059,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `{$gracePeriodSeconds ->} [other] “{ $siteHost }” has been classified as a bounce tracker. If it does not receive user activation within the next { $gracePeriodSeconds } seconds it will have its state purged.`
     - Suggest: `bounce tracker`
     - The comment above the string says 'Do not translate "bounce tracker"'. The sibling string btp-warning-tracker-purged correctly keeps "bounce tracker" in English, so the two console messages are also inconsistent.
+- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — Typo: "tersebit" should be "tersebut".
+    - Current: `situs tersebit`
+    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
+    - Suggest: `situs tersebut`
+    - "tersebit" is not an Indonesian word. The intended word is "tersebut" ("the/that"), which renders "the site".
 
 ### D. Terminology, register & consistency
 
@@ -1197,6 +1262,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Toggle Grid Highlighter`
     - Suggest: `Aktifkan/Nonaktifkan Penyorot Grid`
     - layout.header, layout.overlayGrid, layout.gridDisplaySettings and layout.cannotShowGridOutline.title all keep "Grid"; the toggle wording also differs from flexbox.togglesFlexboxHighlighter2 ("Aktifkan/Nonaktifkan").
+- `memory-heap-no-difference` — `devtools/client/memory.ftl` — "baseline" is rendered as "berkas dasar" (base file), which doesn't match the term used elsewhere.
+    - Current: `berkas dasar`
+    - Source: `No difference between the baseline and comparison.`
+    - Suggest: `baseline`
+    - The baseline is a snapshot, not a file. The related prompts in this file use "snapshot baseline" and "baseline".
 - `options-disable-http-cache-tooltip` — `devtools/client/toolbox-options.ftl` — "Service Workers" literally translated here but kept in English elsewhere in the same panel.
     - Current: `Layanan Pekerja tidak terpengaruh oleh opsi ini.`
     - Source: `title: Turning this option on will disable the HTTP cache for all tabs that have the toolbox open. Service Workers are not affected by this option.`
@@ -1297,12 +1367,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `{$count ->} [one] { $agent } is reviewing “{ $filename }” and { $count } additional item against your organization’s data policies. This may take a moment. [other] { $agent } is reviewing “{ $filename }” and { $count }…`
     - Suggest: `Proses ini mungkin memerlukan waktu.`
     - All the sibling contentanalysis-slow-agent-dialog-body-* strings spell it "memerlukan".
-- `autofill-use-payment-method-os-prompt-macos` — `toolkit/toolkit/formautofill/formAutofill.ftl` — "mengunakan" is missing a g.
-    - Current: `mengunakan informasi metode pembayaran yang tersimpan`
-    - Source: `use stored payment method information`
-    - Suggest: `menggunakan informasi metode pembayaran yang tersimpan`
-    - The parallel strings autofill-use-payment-method-os-prompt-windows/-other in the same file correctly spell "menggunakan".
-- _…and 7 more; see `state/` for the full list._
+- _…and 8 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
@@ -1451,6 +1516,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: W label: Whole Words tooltiptext: Search whole words only`
     - Suggest: `Seluruh Kata`
     - findbar-entire-word-status in the same file reads "(Hanya seluruh kata)"; the label and the status text of the same toggle contradict each other, and the label version is the wrong one.
+- `neterror-short-desc-redirect-loop` — `toolkit/toolkit/neterror/netError.ftl` — Double spaces between sentences in user-visible text.
+    - Current: `dilewati.  Laman tidak dapat dimuat.  Kemungkinan`
+    - Source: `Redirection limit for this URL exceeded. Unable to load the requested page. This may be caused by cookies that are blocked.`
+    - Suggest: `dilewati. Laman tidak dapat dimuat. Kemungkinan`
+    - The sentences are separated by two spaces instead of one. Users see this spacing in the error page text.
 
 ---
 

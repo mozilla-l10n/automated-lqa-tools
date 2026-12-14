@@ -1,19 +1,23 @@
 # Firefox (desktop + shared toolkit/dom strings) — l10n QA
 
-- **Generated:** 2026-12-07
+- **Generated:** 2026-12-14
 - **Locales tracked:** 30 (30 with recorded state)
-- **Findings:** 10,871 raised, 3,434 fixed (31%), 6,404 open
-- **Closed by a person:** 103 dismissed, 17 suppressed by rule
-- **Closed by the fixer:** 246 — the suggestions workflow's model judged them wrong or could not confirm them; no person has decided, and each lapses when its string changes
+- **Findings:** 11,321 raised, 3,657 fixed (32%), 6,630 open
+- **Closed by a person:** 105 dismissed, 17 suppressed by rule
+- **Closed by the fixer:** 245 — the suggestions workflow's model judged them wrong or could not confirm them; no person has decided, and each lapses when its string changes
 
 Counts come from `state/`, not from the rendered reports, so they always reflect what the pipeline recorded.
 
 ## Read these first
 
-### Reads as a deliberate edit (12)
+### Reads as a deliberate edit (14)
 
 The translation makes the product assert something the en-US never said. Nothing here says the change was intended — that cannot be read off the text, which is exactly the problem, because a user cannot read it off either.
 
+- **`cs`** `perm-midi-share-with-site` — `browser/browser/permissions.ftl`
+    - The permission prompt asks for access to the user's contacts instead of their MIDI devices, and the verb "povolit" is missing.
+    - Current: `Chcete { $host } přístup k vašim kontaktům?`
+    - Suggest: `Chcete serveru { $host } povolit přístup k vašim MIDI zařízením?`
 - **`es-MX`** `toolbar-button-forget` — `browser/browser/browser.ftl`
     - Tooltip drops "some", claiming the button forgets the browsing history as a whole.
     - Current: `Olvidar el historial de navegación`
@@ -38,6 +42,10 @@ The translation makes the product assert something the en-US never said. Nothing
     - "don’t clear all of your data" reversed into "do not delete any of your data".
     - Current: `не удаляют какие-либо ваши данные`
     - Suggest: `не удаляют все ваши данные`
+- **`sv-SE`** `neterror-short-desc-inadequate-security` — `toolkit/toolkit/neterror/netError.ftl`
+    - "inadequate" is translated as "lämplig" (adequate), which reverses the meaning.
+    - Current: `en lämplig nivå av säkerhet`
+    - Suggest: `en otillräcklig säkerhetsnivå`
 - **`tr`** `ai-window-learn-from-browsing-activity` — `browser/browser/aiFeatures.ftl`
     - "Learn from browsing" is rendered as "use my browsing for training", which suggests model training.
     - Current: `Eğitim için klasik ve { -smart-window-brand-name }deki gezintilerimi kullan`
@@ -63,11 +71,11 @@ The translation makes the product assert something the en-US never said. Nothing
     - Current: `toàn bộ các mật khẩu web, email, dữ liệu biểu mẫu, chứng chỉ và khóa cá nhân đã lưu`
     - Suggest: `toàn bộ các mật khẩu web và email, chứng chỉ cá nhân và khóa riêng đã lưu`
 
-### Broken output — impact 1 (1624)
+### Broken output — impact 1 (1526)
 
 The value does not render as intended: a blank string, broken markup, a variable the source never passes.
 
-`ar` 193 · `vi` 192 · `sv-SE` 187 · `pt-PT` 165 · `ko` 150 · `sk` 135 · `el` 129 · `uk` 112 · `fi` 106 · `id` 65 · `es-AR` 47 · `ru` 43 · `cs` 23 · `hu` 21 · `ja` 11 · `pt-BR` 11 · `nl` 9 · `pl` 8 · `en-GB` 5 · `zh-CN` 4 · `zh-TW` 4 · `tr` 3 · `fy-NL` 1
+`ar` 193 · `vi` 191 · `sv-SE` 185 · `pt-PT` 165 · `ko` 150 · `el` 129 · `fi` 106 · `uk` 101 · `id` 65 · `sk` 51 · `es-AR` 47 · `ru` 43 · `cs` 23 · `hu` 21 · `ja` 11 · `pt-BR` 11 · `nl` 9 · `pl` 8 · `en-GB` 5 · `zh-CN` 4 · `zh-TW` 4 · `tr` 3 · `fy-NL` 1
 
 - **`ar`** `about-logins-import-report-row-description-modified2` — `browser/browser/aboutLogins.ftl`
     - Gender disagreement: feminine verb and adjective with the masculine noun “الولوج”.
@@ -125,44 +133,44 @@ The value does not render as intended: a blank string, broken markup, a variable
     - The action is attributed to the user rather than reported as completed by the assistant.
     - Current: `Létrehozta a(z) „{ $label }” csoportot, és megnyitott { $count } lapot.`
     - Suggest: `A(z) „{ $label }” csoport létrehozva és { $count } lap megnyitva.`
-- _…and 1609 more, in the per-locale reports linked below._
+- _…and 1511 more, in the per-locale reports linked below._
 
-### Wrong content — impact 2 (2677)
+### Wrong content — impact 2 (2827)
 
 Too many to list here; the per-locale counts are in the table below and every one of them is in `reports/<locale>/firefox.md`.
 
 | Locale | Last run | Mode | Commit | Strings | Missing | Open | Impact 1–2 | Fixed | Dismissed | Suppressed | Closed by fixer |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [ar](ar/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 14,211 | 3,709 | **396** | 327 | 0 | 0 | 0 | 7 |
-| [cs](cs/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,787 | 133 | **272** | 172 | 35 | 0 | 0 | 2 |
-| [de](de/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 18,152 | 0 | **19** | 8 | 82 | 8 | 0 | 16 |
-| [el](el/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,781 | 139 | **227** | 215 | 13 | 2 | 0 | 1 |
-| [en-CA](en-CA/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,645 | 275 | **0** | 0 | 15 | 1 | 0 | 0 |
-| [en-GB](en-GB/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,920 | 0 | **18** | 12 | 17 | 1 | 12 | 0 |
-| [es-AR](es-AR/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,857 | 63 | **345** | 165 | 147 | 0 | 0 | 18 |
-| [es-ES](es-ES/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,545 | 375 | **85** | 35 | 116 | 0 | 0 | 0 |
-| [es-MX](es-MX/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 16,954 | 966 | **153** | 60 | 208 | 0 | 0 | 1 |
-| [fi](fi/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,090 | 830 | **171** | 150 | 0 | 0 | 0 | 1 |
-| [fr](fr/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 18,152 | 0 | **57** | 28 | 131 | 4 | 0 | 15 |
-| [fy-NL](fy-NL/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,863 | 57 | **38** | 11 | 684 | 34 | 0 | 102 |
-| [hu](hu/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,920 | 0 | **297** | 169 | 29 | 1 | 0 | 0 |
-| [id](id/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 14,609 | 3,311 | **326** | 234 | 4 | 0 | 0 | 0 |
-| [it](it/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 18,223 | 0 | **15** | 6 | 84 | 9 | 2 | 0 |
-| [ja](ja/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,788 | 139 | **186** | 104 | 277 | 0 | 1 | 0 |
-| [ko](ko/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,920 | 0 | **334** | 304 | 17 | 0 | 0 | 1 |
-| [nl](nl/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,863 | 57 | **335** | 129 | 157 | 0 | 0 | 9 |
-| [pl](pl/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,781 | 139 | **61** | 46 | 200 | 2 | 0 | 2 |
-| [pt-BR](pt-BR/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,814 | 106 | **504** | 208 | 217 | 6 | 0 | 10 |
-| [pt-PT](pt-PT/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,796 | 124 | **355** | 311 | 28 | 1 | 0 | 2 |
-| [ru](ru/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,920 | 0 | **603** | 339 | 230 | 0 | 0 | 20 |
-| [sk](sk/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,781 | 139 | **228** | 215 | 25 | 1 | 0 | 4 |
-| [sl](sl/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 16,794 | 1,126 | **21** | 9 | 87 | 5 | 2 | 16 |
-| [sv-SE](sv-SE/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,920 | 0 | **340** | 303 | 50 | 0 | 0 | 3 |
-| [tr](tr/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,807 | 113 | **160** | 77 | 234 | 0 | 0 | 0 |
-| [uk](uk/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 16,229 | 1,691 | **230** | 205 | 4 | 0 | 0 | 2 |
-| [vi](vi/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,494 | 426 | **503** | 409 | 68 | 0 | 0 | 0 |
-| [zh-CN](zh-CN/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,597 | 323 | **101** | 34 | 53 | 0 | 0 | 4 |
-| [zh-TW](zh-TW/firefox.md) | 2026-12-07 | incremental | `a2dc8d6e` | 17,863 | 57 | **24** | 16 | 222 | 28 | 0 | 10 |
+| [ar](ar/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 14,428 | 3,808 | **417** | 341 | 0 | 0 | 0 | 7 |
+| [cs](cs/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,137 | 99 | **297** | 189 | 35 | 0 | 0 | 2 |
+| [de](de/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,465 | 3 | **28** | 13 | 82 | 8 | 0 | 16 |
+| [el](el/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,056 | 180 | **237** | 219 | 14 | 2 | 0 | 1 |
+| [en-CA](en-CA/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,236 | 0 | **0** | 0 | 15 | 1 | 0 | 0 |
+| [en-GB](en-GB/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,236 | 0 | **18** | 12 | 17 | 1 | 12 | 0 |
+| [es-AR](es-AR/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,181 | 55 | **369** | 170 | 147 | 0 | 0 | 18 |
+| [es-ES](es-ES/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 17,818 | 418 | **97** | 43 | 116 | 0 | 0 | 0 |
+| [es-MX](es-MX/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 17,234 | 1,002 | **182** | 74 | 208 | 0 | 0 | 1 |
+| [fi](fi/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 17,359 | 877 | **174** | 152 | 0 | 0 | 0 | 1 |
+| [fr](fr/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,468 | 0 | **26** | 15 | 171 | 4 | 0 | 15 |
+| [fy-NL](fy-NL/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,236 | 0 | **58** | 18 | 684 | 34 | 0 | 102 |
+| [hu](hu/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,235 | 1 | **308** | 177 | 29 | 1 | 0 | 0 |
+| [id](id/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 14,870 | 3,366 | **342** | 242 | 4 | 0 | 0 | 0 |
+| [it](it/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,741 | 2 | **5** | 3 | 99 | 9 | 2 | 0 |
+| [ja](ja/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,063 | 180 | **195** | 111 | 278 | 0 | 1 | 0 |
+| [ko](ko/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,236 | 0 | **356** | 315 | 17 | 0 | 0 | 1 |
+| [nl](nl/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,236 | 0 | **343** | 134 | 158 | 0 | 0 | 9 |
+| [pl](pl/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,054 | 182 | **58** | 40 | 211 | 2 | 0 | 2 |
+| [pt-BR](pt-BR/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,089 | 147 | **508** | 210 | 217 | 6 | 0 | 10 |
+| [pt-PT](pt-PT/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,120 | 116 | **379** | 318 | 28 | 1 | 0 | 2 |
+| [ru](ru/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,236 | 0 | **619** | 346 | 230 | 0 | 0 | 20 |
+| [sk](sk/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,236 | 0 | **126** | 115 | 157 | 0 | 0 | 3 |
+| [sl](sl/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 17,078 | 1,158 | **38** | 16 | 87 | 5 | 2 | 16 |
+| [sv-SE](sv-SE/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,236 | 0 | **355** | 305 | 53 | 0 | 0 | 3 |
+| [tr](tr/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,175 | 61 | **169** | 84 | 234 | 0 | 0 | 0 |
+| [uk](uk/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 16,543 | 1,693 | **229** | 203 | 20 | 3 | 0 | 2 |
+| [vi](vi/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 17,895 | 341 | **520** | 420 | 70 | 0 | 0 | 0 |
+| [zh-CN](zh-CN/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 17,884 | 352 | **135** | 44 | 54 | 0 | 0 | 4 |
+| [zh-TW](zh-TW/firefox.md) | 2026-12-14 | incremental | `292f03ca` | 18,236 | 0 | **42** | 24 | 222 | 28 | 0 | 10 |
 
 **Impact 1–2** is the queue that matters: broken output and wrong content. Impact 3–4 is language polish and typography.
 

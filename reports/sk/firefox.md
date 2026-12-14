@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 310 of 17,781 |
+| **Strings reviewed this run** | 769 of 18,236 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,42 +18,462 @@ Also for sk: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (6)
+### 🆕 New findings (30)
 
-- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — This action name is an imperative ("Kliknite"), but every other action name uses the infinitive.
-    - Current: `Kliknite na predka`
-    - Source: `Click ancestor`
-    - Suggest: `Kliknúť na predka`
-    - This is an action label like "Click" (rendered "Kliknúť") and should be an infinitive like the other a11y-action strings. The imperative form addresses the user as a command instead.
-- `a11y-role-heading` — `dom/dom/accessible.ftl` — The heading role is rendered as "hlavička" (header) instead of "nadpis" (heading).
-    - Current: `hlavička`
-    - Source: `heading`
-    - Suggest: `nadpis`
-    - The ARIA heading role (h1–h6) is a heading, which is "nadpis" in Slovak. "Hlavička" means a header or banner, a different ARIA concept, so screen-reader users hear the wrong role.
-- `mozilla-pkix-error-insufficient-certificate-transparency` — `toolkit/toolkit/neterror/nsserrors.ftl` — "Certificate" is rendered as "certifikát" and then "osvedčenie" in the same sentence.
-    - Current: `Jeho osvedčenie možno`
-    - Source: `The server presented insufficient certificate transparency information. Its certificate may not have been publicly disclosed, and it may have been misissued.`
-    - Suggest: `Jeho certifikát možno`
-    - The same string and the surrounding certificate errors use "certifikát". Switching to "osvedčenie" for the same certificate is inconsistent and can confuse the reader.
+- `sidebar-syncedtabs-context-copy-tab-group-links` — `browser/browser/sidebar.ftl` — The singular variants say "copy link into the group" instead of "copy the link in the group".
+    - Current: `Kopírovať odkaz do skupiny`
+    - Source: `label: {$linkCount ->} [1] Copy link in group [other] Copy { $linkCount } links in group`
+    - Suggest: `Kopírovať odkaz v skupine`
+    - The en-US "Copy link in group" copies the link that belongs to the tab group. "do skupiny" means "into the group", which describes the opposite direction. The few/other variants correctly use "v skupine".
+- `a11y-android-role-whitespace` — `dom/dom/accessible.ftl` — The role name "white space" is translated as "pevná medzera", which means a non-breaking space.
+    - Current: `pevná medzera`
+    - Source: `white space`
+    - Suggest: `prázdne miesto`
+    - The en-US role means generic white space. "Pevná medzera" means a non-breaking space, a specific typographic character, so screen readers would announce the wrong concept.
+- `a11y-android-role-flatequation` — `dom/dom/accessible.ftl` — "Flat equation" is translated as "monotónna rovnica" (monotonous/monotonic equation).
+    - Current: `monotónna rovnica`
+    - Source: `flat equation`
+    - Suggest: `lineárna rovnica`
+    - Here "flat" means an equation written on one line, without nesting. "Monotónna" means monotonous or monotonic, which is a different meaning, so screen-reader users hear the wrong role name.
+- `neterror-short-desc-redirect-loop` — `toolkit/toolkit/neterror/netError.ftl` — "Exceeded" is translated as "vypršal" (expired), which is the wrong word for a limit.
+    - Current: `Limit počtu presmerovaní pre túto adresu URL vypršal`
+    - Source: `Redirection limit for this URL exceeded. Unable to load the requested page. This may be caused by cookies that are blocked.`
+    - Suggest: `Limit počtu presmerovaní pre túto adresu URL bol prekročený`
+    - The source says the redirect limit was exceeded. "Vypršal" means expired, which doesn't fit with a count limit. "Bol prekročený" is the correct wording.
+- `neterror-short-desc-malware-blocked` — `toolkit/toolkit/neterror/netError.ftl` — "Attack site" is translated as "podvodná" (deceptive), the same wording as the deceptive-site warning.
+    - Current: `bola označená ako podvodná`
+    - Source: `The site at { $hostname } has been reported as an attack site and has been blocked based on your security preferences.`
+    - Suggest: `bola nahlásená ako útočná stránka`
+    - The en-US says the site was reported as an attack (malware) site. "Podvodná" means deceptive or fraudulent, which is the separate phishing category used in neterror-short-desc-deceptive-blocked. As a result the two warnings read identically.
+- `neterror-short-desc-unsafe-content-type` — `toolkit/toolkit/neterror/netError.ftl` — "A file type that may not be safe to open" is translated as "an archive file".
+    - Current: `sa nachádza v archívnom súbore`
+    - Source: `The page you are trying to view cannot be shown because it is contained in a file type that may not be safe to open. Please contact the website owners to inform them of this problem.`
+    - Suggest: `sa nachádza v type súboru`
+    - The en-US refers to a file type that may be unsafe, not specifically to an archive file. "Archívny súbor" adds a meaning the source does not have.
+- `memory-toolbar-view-census` — `devtools/client/memory.ftl` — The Aggregate view name is translated as the verb "Agregovať" (to aggregate) instead of a name for the view.
+    - Current: `Agregovať`
+    - Source: `(value): Aggregate title: View a summary of the snapshot’s contents by aggregating objects into groups`
+    - Suggest: `Agregované`
+    - The developer comment says this is the name of one of the views (Tree Map, Aggregate, Dominators) offered in a selector. The verb form turns the view name into an action.
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — "Surface" (a verb meaning show) is translated as the adverb "povrchovo" (superficially).
+    - Current: `povrchovo najväčšie štruktúry`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `zobrazí najväčšie štruktúry`
+    - The en-US means the view brings the largest structures to the top. The sk says "superficially largest structures", which makes no sense.
+- `memory-toolbar-record-call-stacks` — `devtools/client/memory.ftl` — "Record call stacks" is translated as "record allocations on the stack".
+    - Current: `Zaznamenávať alokácie na zásobníku`
+    - Source: `Record call stacks`
+    - Suggest: `Zaznamenávať zásobníky volaní`
+    - The source is about recording the call stack at the moment an object is allocated. "alokácie na zásobníku" means stack allocations, which is a different concept.
+- `memory-diffing-prompt-select-comparison` — `devtools/client/memory.ftl` — Wrong preposition "zo" (from) instead of "so" (with) for comparing with the baseline.
+    - Current: `zo základným`
+    - Source: `Select the snapshot to compare to the baseline`
+    - Suggest: `so základným`
+    - "porovnať s(o) niečím" requires the instrumental preposition "so"; "zo" takes the genitive and means "from", making the phrase ungrammatical.
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — Translation says "Saving census…" while source says "Generating aggregate report…".
+    - Current: `Ukladanie súpisu…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `Generovanie súhrnnej správy…`
+    - The en-US was changed to "Generating aggregate report…"; the Slovak still describes saving a census, which is a different action.
+- `memory-label-display-type` — `devtools/client/memory.ftl` — "broad categories" rendered as "rozšírenej kategórie" (extended/widespread category).
+    - Current: `rozšírenej kategórie`
+    - Source: `title: Label objects by the broad categories they fit in`
+    - Suggest: `všeobecnej kategórie`
+    - "Broad" here means general/coarse; "rozšírená" means extended or widespread, which does not convey the meaning.
+- `memory-heap-field-bytes` — `devtools/client/memory.ftl` — Wrong number: "s výnimkou podskupiny" should be the plural genitive "podskupín".
+    - Current: `s výnimkou podskupiny`
+    - Source: `(value): Bytes title: The number of bytes taken up by this group, excluding subgroups`
+    - Suggest: `s výnimkou podskupín`
+    - en-US says "excluding subgroups", which is plural. The sibling strings use "podskupín" correctly.
+- `memory-heap-field-name` — `devtools/client/memory.ftl` — Column label "Group" is translated as "Názov" ("Name").
+    - Current: `Názov`
+    - Source: `(value): Group title: The name of this group`
+    - Suggest: `Skupina`
+    - en-US header is "Group". "Názov" means "Name", which is a different label.
+- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — Column label "Dominator" is translated as "Označenie" ("Label").
+    - Current: `Označenie`
+    - Source: `(value): Dominator title: The label for an object in memory`
+    - Suggest: `Dominátor`
+    - en-US header is "Dominator". "Označenie" means "Label", probably left over from an older English label. Other strings already use "dominátor".
+- `restart-required-single-instance-answer-2` — `browser/browser/aboutRestartRequired.ftl` — The reflexive “sa aktualizuje” followed by an object makes the clause ungrammatical, and the second sentence has mismatched clauses.
+    - Current: `keď sa váš operačný systém aktualizuje { -brand-short-name }. Reštartovanie udrží { -brand-short-name } v bezpečí a bude fungovať normálne.`
+    - Source: `This can happen during a long browsing session, or when your operating system updates { -brand-short-name }. Restarting keeps { -brand-short-name } secure and working normally.`
+    - Suggest: `keď váš operačný systém aktualizuje { -brand-short-name }. Reštartovanie zaistí, že { -brand-short-name } zostane v bezpečí a bude fungovať normálne.`
+    - The source means the OS updates Firefox. With “sa”, the verb reads as the OS updating itself, but it still takes { -brand-short-name } as an object, which is ungrammatical. In the second sentence, “bude fungovať” has no proper subject after “udrží … v bezpečí”.
+- `fxa-signout-dialog-body-aiwindow` — `browser/browser/aiWindow.ftl` — “Open { -smart-window-brand-name }” (meaning any Smart Windows that are open) became “by opening Smart Window”, and the verb has no clear subject.
+    - Current: `Otvorením { -smart-window-brand-name } sa prepnú na klasické okná.`
+    - Source: `Synced data will remain in your account. Open { -smart-window-brand-name } will switch to Classic Windows.`
+    - Suggest: `Otvorené okná { -smart-window-brand-name } sa prepnú na klasické okná.`
+    - The source says that Smart Windows that are currently open will switch to Classic Windows when the user signs out. The translation instead says that opening a Smart Window causes some unstated things to switch.
+- `other-backup-files-founds` — `browser/browser/backupSettings.ftl` — Singular variant uses the plural noun "súbory" with singular verb and adjective.
+    - Current: `bol nájdený { $numberOfOtherBackupsFound } ďalší súbory zálohy`
+    - Source: `{$numberOfOtherBackupsFound ->} [one] <b>Note:</b> { $numberOfOtherBackupsFound } other backup file found [other] <b>Note:</b> { $numberOfOtherBackupsFound } other backup files found`
+    - Suggest: `bol nájdený { $numberOfOtherBackupsFound } ďalší súbor zálohy`
+    - In the [one] variant, "bol nájdený … ďalší" is singular but "súbory" is plural. The noun does not agree, and the source says "1 other backup file".
+- `popup-warning-exceeded-with-redirect-message` — `browser/browser/browser.ftl` — The [one] variant leaves out "viac ako" (more than), so it states the wrong number of blocked pop-ups.
+    - Current: `[one] { -brand-short-name } zabránil tejto stránke v otvorení { $popupCount } vyskakovacieho okna a presmerovania.`
+    - Source: `{$popupCount ->} [other] { -brand-short-name } prevented this site from opening more than { $popupCount } pop-up windows and redirecting.`
+    - Suggest: `[one] { -brand-short-name } zabránil tejto stránke v otvorení viac ako { $popupCount } vyskakovacieho okna a presmerovania.`
+    - The source says the site was prevented from opening "more than { $popupCount }" pop-ups. The [few] and [other] variants keep "viac ako", but the [one] variant drops it and says exactly that many.
+- `ipprotection-summer-promo-offramp-generic-description-default-browser-users-no-upgrade` — `browser/browser/ipProtection.ftl` — "more than 20 locations" is rendered as "až 20 ďalších lokalít" (up to 20 additional locations).
+    - Current: `až 20 ďalších lokalít`
+    - Source: `Use your { $maxUsage } GB and more than 20 locations for extra privacy to make your browsing harder to trace back to you.`
+    - Suggest: `viac ako 20 lokalít`
+    - The en-US says the user gets more than 20 locations. The Slovak says "up to 20 additional locations", which gives a different number: an upper limit of 20, or 20 on top of some other set, instead of more than 20 in total.
+- `newtab-sports-widget-follow-teams-title` — `browser/browser/newtab/newtab.ftl` — The translation drops "up to": it tells users to follow exactly N teams, not at most N.
+    - Current: `Sledujte { $number } tímov`
+    - Source: `{$number ->} [other] Follow up to { $number } teams`
+    - Suggest: `Sledujte až { $number } tímov`
+    - The source says "Follow up to { $number } teams", and the developer comment confirms $number is the maximum number of teams the user can follow. The Slovak reads as "Follow N teams". The same fix (add "až" or "najviac") applies to the one and few variants.
+- `update-setting-write-failure-message2` — `browser/browser/preferences/preferences.ftl` — "Full control to this file" is weakened to "correct permissions", the file is no longer mentioned, and the sentence ends with a stray comma.
+    - Current: `udelením správnych oprávnení pre skupinu Používatelia,`
+    - Source: `{ -brand-short-name } encountered an error and didn’t save this change. Note that changing this update setting requires permission to write to the file below. You or a system administrator may be able to resolve the err…`
+    - Suggest: `udelením úplného prístupu k tomuto súboru skupine Používatelia.`
+    - The en-US gives a specific instruction: grant the Users group full control of this file. The Slovak only says to grant "correct permissions" to the group, which is vague and drops the file. The sentence also ends with a comma where it should end with a period.
+- `EditorFileDropFailed` — `dom/chrome/dom/dom.properties` — The identifier "contenteditable" was translated even though the developer comment says not to translate it.
+    - Current: `do prvku s upraviteľným obsahom`
+    - Source: `Dropping a file into a contenteditable element failed: %S.`
+    - Suggest: `do prvku contenteditable`
+    - The developer comment says: "Do not translate contenteditable". It is an HTML attribute name, and developers need to see it as-is in the console.
+- `CORSAllowHeaderFromPreflightDeprecation` — `dom/chrome/security/security.properties` — The opening backtick before the second Access-Control-Allow-Headers is missing, so the code quoting is unbalanced.
+    - Current: `` v hlavičke CORS Access-Control-Allow-Headers` ``
+    - Source: ``Cross-Origin Request Warning: The Same Origin Policy will disallow reading the remote resource at %1$S soon. (Reason: When the `Access-Control-Allow-Headers` is `*`, the `Authorization` header is not covered. To include…``
+    - Suggest: `` v hlavičke CORS `Access-Control-Allow-Headers` ``
+    - The en-US wraps the header name in backticks on both sides (`Access-Control-Allow-Headers`). The translation drops the opening one.
+- `ignoreSrcForDirective` — `dom/chrome/security/csp.properties` — Straight apostrophes are used around the directive name instead of the curly single quotes used in the source and in the neighbouring sk strings.
+    - Current: `'%1$S'`
+    - Source: `Ignoring srcs for directive ‘%1$S’`
+    - Suggest: `‘%1$S’`
+    - The en-US uses ‘%1$S’, and the other sk CSP strings in this batch keep curly single quotes. The straight quotes here are inconsistent.
+- `about-service-workers-title` — `toolkit/toolkit/about/aboutServiceWorkers.ftl` — Page title "About Service Workers" is rendered as the question "What is a Service Worker".
+    - Current: `Čo je Service Worker`
+    - Source: `About Service Workers`
+    - Suggest: `O Service Workeroch`
+    - The en-US is the title of the about:serviceworkers page, which lists the registered service workers. It is not an explanation of what a Service Worker is, so "Čo je…" changes what the title says.
+- `about-webauthn-results-pin-invalid-error` — `toolkit/toolkit/about/aboutWebauthn.ftl` — The [0] variant adds a sentence saying the user has 0 attempts left, which the source does not contain.
+    - Current: `Chyba: Nesprávny kód PIN. Skúste to znova. Zostáva vám { $retriesLeft } pokusov.`
+    - Source: `{$retriesLeft ->} [0] Error: Incorrect PIN. Try again. [one] Error: Incorrect PIN. Try again. You have one attempt left. [other] Error: Incorrect PIN. Try again. You have { $retriesLeft } attempts left.`
+    - Suggest: `Chyba: Nesprávny kód PIN. Skúste to znova.`
+    - For the 0 case the en-US only says "Error: Incorrect PIN. Try again." and leaves out the remaining-attempts count. The translation adds "you have 0 attempts left", which contradicts "try again".
+- `btp-warning-tracker-classified` — `toolkit/toolkit/global/antiTracking.ftl` — The term "bounce tracker" was translated as "sledovač odchodov" even though the developer comment says not to translate it.
+    - Current: `klasifikovaný ako sledovač odchodov`
+    - Source: `{$gracePeriodSeconds ->} [other] “{ $siteHost }” has been classified as a bounce tracker. If it does not receive user activation within the next { $gracePeriodSeconds } seconds it will have its state purged.`
+    - Suggest: `klasifikovaný ako bounce tracker`
+    - The developer comment says: Do not translate "bounce tracker". The fix applies to all three plural variants.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A plain hyphen is used where the source has a dash between the name and the label.
+    - Current: `{ $name } - skriptová animácia`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } – skriptová animácia`
+    - The en-US uses a dash (—) as a separator. A hyphen surrounded by spaces is the wrong character for this, and the locale otherwise uses en and em dashes.
+- `about-debugging-browser-version-too-recent` — `devtools/client/aboutdebugging.ftl` — "DevTools" is rendered as "ladenie" (debugging) instead of the developer tools term used in the sibling string.
+    - Current: `môže spôsobiť, že ladenie prestane fungovať`
+    - Source: `The connected browser is more recent ({ $runtimeVersion }, buildID { $runtimeID }) than your { -brand-shorter-name } ({ $localVersion }, buildID { $localID }). This is an unsupported setup and may cause DevTools to fail…`
+    - Suggest: `môže spôsobiť nefunkčnosť nástrojov pre vývojárov`
+    - The en-US says the setup may cause DevTools to fail. The parallel string about-debugging-browser-version-too-old renders this as "nástrojov pre vývojárov". "ladenie" names the activity (debugging), not the tool set, which makes the two messages inconsistent.
+
+### ✅ Fixed since the last run (134)
+
+- `about-logins-confirm-remove-all-sync-dialog-message3` — `browser/browser/aboutLogins.ftl` — Plural variants use the singular verb “odstráni” with a plural noun.
+    - Current: `Týmto sa odstráni heslá uložené vo`
+    - Source: `{$count ->} [1] This will remove the password saved to { -brand-short-name } on all your synced devices. This will also remove any breach alerts that appear here. You cannot undo this action. [other] This will remove al…`
+    - Suggest: `Týmto sa odstránia heslá uložené vo { -brand-short-name(case: "loc") }…`
+    - In the [few]/[many]/[other] variants the verb stayed singular (“sa odstráni”) while the noun is plural (“heslá”); the non-sync sibling message correctly uses “sa odstránia”.
+- `about-logins-import-dialog-items-modified2` — `browser/browser/aboutLogins.ftl` — “Existing entries updated” rendered as “Updated passwords”.
+    - Current: `Aktualizované heslá:`
+    - Source: `{$count ->} [other] <span>Existing entries updated:</span> <span data-l10n-name="count">{ $count }</span>`
+    - Suggest: `Aktualizované existujúce záznamy:`
+    - The parallel report string about-logins-import-report-modified2 correctly uses “záznam/záznamy”; the dialog and the report now name the same count differently.
+- `restart-required-single-instance-answer-2` — `browser/browser/aboutRestartRequired.ftl` — The reflexive “sa aktualizuje” followed by an object makes the clause ungrammatical, and the second sentence has mismatched clauses.
+    - Current: `keď sa váš operačný systém aktualizuje { -brand-short-name }. Reštartovanie udrží { -brand-short-name } v bezpečí a bude fungovať normálne.`
+    - Source: `This can happen during a long browsing session, or when your operating system updates { -brand-short-name }. Restarting keeps { -brand-short-name } secure and working normally.`
+    - Suggest: `keď váš operačný systém aktualizuje { -brand-short-name }. Reštartovanie zaistí, že { -brand-short-name } zostane v bezpečí a bude fungovať normálne.`
+    - The source means the OS updates Firefox. With “sa”, the verb reads as the OS updating itself, but it still takes { -brand-short-name } as an object, which is ungrammatical. In the second sentence, “bude fungovať” has no proper subject after “udrží … v bezpečí”.
+- `addon-confirm-install-unsigned-message` — `browser/browser/addonNotifications.ftl` — The [one] variant uses the indicative “Pokračujete” instead of the imperative.
+    - Current: `Pokračujete na vlastné riziko.`
+    - Source: `{$addonCount ->} [1] Caution: This site would like to install an unverified add-on in { -brand-short-name }. Proceed at your own risk. [other] Caution: This site would like to install { $addonCount } unverified add-ons…`
+    - Suggest: `Pokračujte na vlastné riziko.`
+    - en-US “Proceed at your own risk.” is an imperative, and the other variants of this message (and addon-confirm-install-some-unsigned-message, which has the same slip in [one]) use “Pokračujte”.
+- `aiwindow-firstrun-default-title` — `browser/browser/aiWindow.ftl` — Wrong case form “svojim” instead of instrumental “svojím”.
+    - Current: `svojim obľúbeným nástrojom`
+    - Source: `Make { -smart-window-brand-name } your go-to`
+    - Suggest: `svojím obľúbeným nástrojom`
+    - The instrumental singular of “svoj” is “svojím”; “svojim” is the dative plural.
+- `fxa-signout-dialog-body-aiwindow` — `browser/browser/aiWindow.ftl` — “Open Smart Windows” (adjective) was read as a verb, so the sk says opening them causes the switch.
+    - Current: `prepnete na klasické okná`
+    - Source: `Synced data will remain in your account. Open { -smart-window-brand-name } will switch to Classic Windows.`
+    - Suggest: `Otvorené { -smart-window-brand-name(plural-form: "true") } sa prepnú na klasické okná.`
+    - en-US states that currently open Smart Windows will switch to Classic Windows; the sk tells the user that by opening Smart Windows they will switch to Classic Windows, which is a different behaviour.
+- `main-context-menu-open-link-new-smart-window-2` — `browser/browser/aiWindow.ftl` — The menu action "Open in New…" is translated with the past participle "Otvorené" ("Opened") instead of the imperative "Otvoriť".
+    - Current: `Otvorené v novom`
+    - Source: `accesskey: S label: Open in New { -smart-window-brand-name }`
+    - Suggest: `Otvoriť v novom`
+    - The en-US label is a command to open a link. "Otvorené" is a participle meaning "opened", so the label describes a state instead of naming the action, unlike other Slovak menu items such as "Otvoriť v novej karte".
+- `smart-window-ungroup-success-summary` — `browser/browser/aiWindowContent.ftl` — The [one] variant uses the plural/genitive “karty” with singular participles.
+    - Current: `{ $count } karty zoskupená a potom oddelená zo skupiny.`
+    - Source: `{$count ->} [one] { $count } tab grouped, then ungrouped. [other] { $count } tabs grouped, then ungrouped.`
+    - Suggest: `{ $count } karta zoskupená a potom oddelená zo skupiny.`
+    - For count 1 the noun must be nominative singular “karta” to agree with “zoskupená… oddelená”.
+- `smartwindow-nl-thinking` — `browser/browser/aiWindowContent.ftl` — Missing reflexive “sa” makes the status read “They search matching tabs”.
+    - Current: `Hľadajú zodpovedajúce karty…`
+    - Source: `Looking for matching tabs…`
+    - Suggest: `Hľadajú sa zodpovedajúce karty…`
+    - en-US “Looking for matching tabs…” is impersonal; without “sa” the sk sentence has an unexpressed third-person plural subject.
+- `other-backup-files-founds` — `browser/browser/backupSettings.ftl` — Singular variant uses the plural noun "súbory" with singular verb and adjective.
+    - Current: `bol nájdený { $numberOfOtherBackupsFound } ďalší súbory zálohy`
+    - Source: `{$numberOfOtherBackupsFound ->} [one] <b>Note:</b> { $numberOfOtherBackupsFound } other backup file found [other] <b>Note:</b> { $numberOfOtherBackupsFound } other backup files found`
+    - Suggest: `bol nájdený { $numberOfOtherBackupsFound } ďalší súbor zálohy`
+    - In the [one] variant, "bol nájdený … ďalší" is singular but "súbory" is plural. The noun does not agree, and the source says "1 other backup file".
+- `decoder-doctor-no-pulse-audio-message` — `browser/browser/browser.ftl` — "audio" is translated as "hudby" (music), which narrows the meaning to music only.
+    - Current: `Na prehrávanie hudby`
+    - Source: `To play audio, you may need to install the required PulseAudio software.`
+    - Suggest: `Na prehrávanie zvuku`
+    - The en-US says "To play audio", meaning any sound. PulseAudio is needed for all audio, not just music, and the sibling DRM strings translate audio as "zvuk".
+- `sharing-warning-window` — `browser/browser/browser.ftl` — Warning claims others will see the content of every tab, not that they can see when you switch tabs.
+    - Current: `uvidia obsah každej karty, ktorú otvoríte`
+    - Source: `You are sharing { -brand-short-name }. Other people can see when you switch to a new tab.`
+    - Suggest: `uvidia, keď prepnete na novú kartu`
+    - en-US: “Other people can see when you switch to a new tab.” The same wording is also used in sharing-warning-screen; the sk asserts a broader disclosure than the source states.
+- `trustpanel-etp-description-disabled` — `browser/browser/browser.ftl` — “trackers” rendered as “sledovacích zariadení” (tracking devices).
+    - Current: `zablokujeme čo najviac sledovacích zariadení`
+    - Source: `{ -brand-product-name } thinks companies should follow you less. We block as many trackers as we can when you turn on protections.`
+    - Suggest: `zablokujeme čo najviac sledovacích prvkov`
+    - Throughout browser.ftl the term “tracker” is “sledovací prvok”; “zariadenie” means a physical device.
+- `unsigned-addons-disabled-message` — `browser/browser/browser.ftl` — A comma is missing before "a preto".
+    - Current: `overiť a preto boli`
+    - Source: `One or more installed add-ons cannot be verified and have been disabled.`
+    - Suggest: `overiť, a preto boli`
+    - Slovak punctuation rules require a comma before "a" when it introduces a consequence clause with "preto".
+- `urlbar-microphone-blocked` — `browser/browser/browser.ftl` — Typo “v vášmu” instead of “k vášmu”.
+    - Current: `prístup v vášmu mikrofónu`
+    - Source: `tooltiptext: You have blocked your microphone for this website.`
+    - Suggest: `prístup k vášmu mikrofónu`
+    - The parallel strings (camera, canvas, MIDI) all read “prístup k…”; “v vášmu” is not a valid preposition/case pairing.
+- `urlbar-trending-dismissal-acknowledgment` — `browser/browser/browser.ftl` — First-person singular “Ďakujem” where the product elsewhere speaks as “we”.
+    - Current: `Ďakujem za spätnú väzbu.`
+    - Source: `Thanks for your feedback. You won’t see trending searches anymore.`
+    - Suggest: `Ďakujeme za vašu spätnú väzbu.`
+    - All sibling acknowledgment strings in the same surface (urlbar-feedback-acknowledgment, urlbar-result-dismissal-acknowledgment-*) use “Ďakujeme”.
+- `customkeys-conflict-unusable-body` — `browser/browser/customkeys.ftl` — Sentence has no subject and uses “kľúč” (key as in lock/crypto) instead of “kláves”.
+    - Current: `Tento kľúč už používa pre akciu`
+    - Source: `This key is already used by “{ $conflict }” and cannot be used.`
+    - Suggest: `Tento kláves už používa skratka pre „{ $conflict }“ a nemožno ho použiť.`
+    - en-US: “This key is already used by “{ $conflict }” and cannot be used.” The sk reads “This key already uses for the action…”, and the rest of the file consistently calls a keyboard key “kláves”.
+- `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — “Key” translated as “kľúč” instead of “kláves” for a keyboard key.
+    - Current: `Kľúč nie je možné použiť`
+    - Source: `Key cannot be used`
+    - Suggest: `Kláves nie je možné použiť`
+    - The rest of the file uses “kláves” for keyboard keys (customkeys-new-key, customkeys-conflict-confirm); “kľúč” means a physical/crypto key.
+- `firefoxview-syncedtabs-adddevice-header-3` — `browser/browser/firefoxView.ftl` — Informal second person (tykanie) used where the locale consistently addresses the user formally.
+    - Current: `Volajú tvoje karty. Sú v tvojom telefóne.`
+    - Source: `Your tabs called. They’re on your phone.`
+    - Suggest: `Volajú vaše karty. Sú vo vašom telefóne.`
+    - Every other string in this file and the surrounding tree uses the formal “vy/vaše” form (e.g. the adjacent firefoxview-syncedtabs-adddevice-description-3 uses “Naskenujte… vaše”).
+- `genai-chatbot-summarize-footer-generic-subtitle` — `browser/browser/genai.ftl` — Missing conjunction between two adverbs.
+    - Current: `rýchlo jednoducho vytvárať súhrny stránok`
+    - Source: `Add an AI chatbot to the { -brand-short-name } sidebar to quickly summarize pages.`
+    - Suggest: `rýchlo a jednoducho vytvárať súhrny stránok`
+    - Two coordinated adverbs need “a”; as written the phrase is ungrammatical.
+- `genai-settings-chat-gemini-links` — `browser/browser/genai.ftl` — Third list item is in the nominative instead of the instrumental required by “súhlas so”.
+    - Current: `a <a data-l10n-name="link3">Upozornenie o ochrane osobných údajov v aplikáciách Gemini</a>`
+    - Source: `By choosing Google Gemini, you agree to the <a data-l10n-name="link1">Google Terms of Service</a>, <a data-l10n-name="link2">Generative AI Prohibited Use Policy</a>, and <a data-l10n-name="link3">Gemini Apps Privacy Not…`
+    - Suggest: `a <a data-l10n-name="link3">Upozornením o ochrane osobných údajov v aplikáciách Gemini</a>`
+    - The sentence “vyjadrujete súhlas so Zmluvnými podmienkami…, Pravidlami… a Upozornenie…” requires “Upozornením”, as the two preceding items show.
+- `ip-protection-bandwidth-left-mb-1` — `browser/browser/ipProtection.ftl` — The monthly quota unit was changed from GB to MB.
+    - Current: `z { $maxUsage } MB`
+    - Source: `<span data-l10n-name="usage">{ $usageLeft } MB</span> of { $maxUsage } GB left`
+    - Suggest: `z { $maxUsage } GB`
+    - The comment says $maxUsage is in GB and en-US reads “of { $maxUsage } GB left”; the sibling strings ip-protection-bandwidth-left-mb and -this-month-mb correctly use GB.
+- `ip-protection-bandwidth-warning-infobar-message-90` — `browser/browser/ipProtection.ftl` — “minulé” (past) is written where “minuté” (used up) is meant, making the sentence nonsense.
+    - Current: `Takmer máte minulé dáta VPN.`
+    - Source: `<strong>You’re almost out of VPN data.</strong> You have { $usageLeft } GB left. Once you use it all, your VPN will pause until your data resets on the first of next month.`
+    - Suggest: `Takmer ste minuli dáta VPN.`
+    - en-US is “You’re almost out of VPN data.”; “máte minulé dáta” literally reads “you have past data” and does not convey running out.
+- `ip-protection-bandwidth-warning-infobar-message-90-mb` — `browser/browser/ipProtection.ftl` — The remaining-data amount is labelled GB although the variable is in MB.
+    - Current: `<strong>Blížite sa k vášmu limitu pre dáta VPN.</strong> Zostáva vám { $usageLeft } GB.`
+    - Source: `<strong>You’re almost out of VPN data.</strong> You have { $usageLeft } MB left. Once you use it all, your VPN will pause until your data resets on the first of next month.`
+    - Suggest: `<strong>Takmer ste minuli dáta VPN.</strong> Zostáva vám { $usageLeft } MB.`
+    - The developer comment states $usageLeft is in MB and en-US reads “You have { $usageLeft } MB left”; showing MB values as GB misstates how much data is left.
+- `ipprotection-location-selection-callout-description-1` — `browser/browser/ipProtection.ftl` — Duplicated pronoun “vám … pre vás”.
+    - Current: `Alebo vám vyberieme pre vás tú najrýchlejšiu.`
+    - Source: `<a data-l10n-name="learn-more-vpn">{ -brand-product-name }’s built-in VPN</a> lets you choose from several browsing locations, or let us pick the fastest one for you.`
+    - Suggest: `Alebo vám vyberieme tú najrýchlejšiu.`
+    - en-US “or let us pick the fastest one for you” has one beneficiary; the sk repeats it twice, which is ungrammatical.
+- `ipprotection-summer-promo-offramp-generic-description` — `browser/browser/ipProtection.ftl` — Wrong case “pri prehliadanie” and misplaced pronoun.
+    - Current: `aby bolo pri prehliadanie webu vás ťažšie vysledovať`
+    - Source: `Use your { $maxUsage } GB and 6 locations for extra privacy to make your browsing harder to trace back to you.`
+    - Suggest: `aby vás bolo pri prehliadaní webu ťažšie vysledovať`
+    - “pri” requires the locative “prehliadaní”; the same broken phrase also appears in ipprotection-summer-promo-offramp-generic-description-default-browser-users-no-upgrade.
+- `migration-no-permissions-instructions-step2-2` — `browser/browser/migrationWizard.ftl` — The macOS variant tells the user to choose “Vybrať” (Select) when the source says “Open”.
+    - Current: `V dialógovom okne na výber súborov zvoľte “Vybrať”`
+    - Source: `{$sel_1 ->} [macos] In the file picker, choose “Open” [other] In the file picker, navigate to <code>{ $permissionsPath }</code> and choose “Select”`
+    - Suggest: `V dialógovom okne na výber súborov zvoľte “Otvoriť”`
+    - On macOS the en-US says to choose “Open”. Only the other variant says “Select”. With the wrong button name, the instruction points to a label that doesn't match the macOS picker.
+- `annotations-default-pdf-handler-body` — `browser/browser/newtab/asrouter.ftl` — Ungrammatical phrase: the adverb "nabudúce" is used to modify a noun.
+    - Current: `na nabudúce použitie`
+    - Source: `Draw, type, or upload your signature, then place it exactly where you want. Save your go-to signatures for next time.`
+    - Suggest: `na budúce použitie`
+    - "nabudúce" is an adverb and cannot premodify "použitie"; the correct form is "na budúce použitie" (or "na nabudúce").
+- `root-certificate-windows-background-notification-subtitle` — `browser/browser/newtab/asrouter.ftl` — Agreement error between possessive and noun.
+    - Current: `naše najnovšiu ochranu a funkcie`
+    - Source: `Parts of the browser will stop working soon if you don’t update. Now is a great time to get our latest protections and features.`
+    - Suggest: `našu najnovšiu ochranu a funkcie`
+    - "ochranu" is feminine accusative singular, so the possessive must be "našu", not the neuter/plural "naše".
+- `newtab-clock-city-br-brasilia` — `browser/browser/newtab/newtab.ftl` — The Brazilian capital Brasília is rendered with the Slovak name of the country Brazil.
+    - Current: `Brazília`
+    - Source: `Brasília`
+    - Suggest: `Brasília`
+    - Slovak distinguishes the country (Brazília) from the capital city (Brasília). In a list of world-clock cities this names a country instead of the city the clock is for.
+- `newtab-clock-city-ec-guayaquil` — `browser/browser/newtab/newtab.ftl` — Guayaquil is given its full ceremonial name, which clashes with the neighbouring "Santiago" (Chile) entry.
+    - Current: `Santiago de Guayaquil`
+    - Source: `Guayaquil`
+    - Suggest: `Guayaquil`
+    - The comment asks for the locale's usual spelling of the city; the usual Slovak name is simply "Guayaquil", and the added "Santiago de" duplicates the Chilean capital listed nearby.
+- `newtab-download-mobile-highlight-body-variant-b` — `browser/browser/newtab/newtab.ftl` — Indicative "Synchronizujete" used where an imperative is required.
+    - Current: `Synchronizujete svoje karty, heslá a ďalšie položky.`
+    - Source: `Pick up where you left off when you sync your tabs, passwords, and more.`
+    - Suggest: `Synchronizujte svoje karty, heslá a ďalšie položky.`
+    - As written the sentence states "you are syncing your tabs" rather than inviting the user to sync; the surrounding highlight strings all use the imperative.
+- `newtab-empty-section-topstories-generic` — `browser/browser/newtab/newtab.ftl` — "Už ste prečítali." is missing an object, so the sentence reads as cut off.
+    - Current: `Už ste prečítali.`
+    - Source: `You’ve caught up. Check back later for more stories. Can’t wait? Select a popular topic to find more great stories from around the web.`
+    - Suggest: `Už ste prečítali všetko.`
+    - The en-US "You've caught up" means the user has seen everything. The transitive verb "prečítať" ("to read") needs an object, so "Už ste prečítali." is incomplete Slovak.
+- `newtab-stocks-watchlist-full` — `browser/browser/newtab/newtab.ftl` — Typo in the [one] variant: "obstrániť" instead of "odstrániť".
+    - Current: `musíte jednu obstrániť`
+    - Source: `{$limit ->} [one] You can add up to { $limit } stock. Remove one to add another. [other] You can add up to { $limit } stocks. Remove one to add another.`
+    - Suggest: `musíte jednu odstrániť`
+    - "obstrániť" is not a Slovak word; the other plural variants of the same message correctly use "odstrániť".
+- `mr2-onboarding-default-theme-label` — `browser/browser/newtab/onboarding.ftl` — Missing preposition after "Pozrite sa".
+    - Current: `Pozrite sa predvolené témy vzhľadu`
+    - Source: `Explore default themes.`
+    - Suggest: `Pozrite sa na predvolené témy vzhľadu`
+    - "pozrieť sa" requires the preposition "na" with its object; as written the sentence is ungrammatical.
+- `mr2022-language-mismatch-subtitle` — `browser/browser/newtab/onboarding.ftl` — "zatiaľ čo" written as one word.
+    - Current: `zatiaľčo`
+    - Source: `Thanks to our community, { -brand-short-name } is translated in over 90 languages. It looks like your system is using { $systemLanguage }, and { -brand-short-name } is using { $appLanguage }.`
+    - Suggest: `zatiaľ čo`
+    - The Slovak conjunction is spelled as two words, "zatiaľ čo".
+- `onboarding-refresh-fro-tab-layout-title` — `browser/browser/newtab/onboarding.ftl` — "New tab layout" (layout of the New Tab page) is rendered as "a new layout of tabs".
+    - Current: `Vyberte si nové rozloženie kariet`
+    - Source: `Choose a new tab layout`
+    - Suggest: `Vyberte si rozloženie novej karty`
+    - In en-US "new tab" modifies "layout": this is the layout of the New Tab page. "nové rozloženie kariet" means a new arrangement of tabs, which is a different thing.
+- `smartwindow-onboarding-title` — `browser/browser/newtab/onboarding.ftl` — Wrong case form of the possessive: dative plural "svojim" where instrumental singular "svojím" is required.
+    - Current: `svojim obľúbeným nástrojom`
+    - Source: `Make { -smart-window-brand-name } your go-to`
+    - Suggest: `svojím obľúbeným nástrojom`
+    - "Urobiť si niečo svojím obľúbeným nástrojom" takes the instrumental singular, which is written with a long í.
+- `connection-proxy-autologin-checkbox` — `browser/browser/preferences/connection.ftl` — Tooltip has “prihlasovanie údaje” instead of “prihlasovacie údaje”.
+    - Current: `ak má preň uložené prihlasovanie údaje`
+    - Source: `accesskey: i label: Do not prompt for authentication if password is saved tooltiptext: This option silently authenticates you to proxies when you have saved credentials for them. You will be prompted if authentication f…`
+    - Suggest: `ak má preň uložené prihlasovacie údaje`
+    - “prihlasovanie” is a noun; the attribute of “údaje” must be the adjective “prihlasovacie”. The same phrase is spelled correctly elsewhere in the tree (e.g. pane-privacy-passwords-header searchkeywords).
+- `fonts-langgroup-malayalam` — `browser/browser/preferences/fonts.ftl` — Malayalam misspelled as “Malajamské”.
+    - Current: `Malajamské`
+    - Source: `label: Malayalam`
+    - Suggest: `Malajálamske`
+    - The Slovak name of the Malayalam language/script is malajálamčina / malajálamske; “Malajamské” drops a syllable and is not a word.
+- `more-from-moz-solo-card-1` — `browser/browser/preferences/moreFromMozilla.ftl` — Ungrammatical “V priebehu chvíľku”.
+    - Current: `V priebehu chvíľku si vytvorte`
+    - Source: `description: Create your website instantly and connect your own custom domain for free. label: { -solo-ai-brand-name }`
+    - Suggest: `Za chvíľku si vytvorte`
+    - “v priebehu” requires the genitive (“chvíľky”); “chvíľku” is accusative, so the phrase is ungrammatical as written.
+- `content-blocking-etp-standard-tcp-rollout-description` — `browser/browser/preferences/preferences.ftl` — Nonstandard plural “sledovači” for trackers.
+    - Current: `takže sledovači ich nemôžu použiť`
+    - Source: `Total Cookie Protection contains cookies to the site you’re on, so trackers can’t use them to follow you between sites.`
+    - Suggest: `takže sledovacie prvky ich nemôžu použiť`
+    - The rest of the file consistently uses “sledovacie prvky”; “sledovači” is an animate-masculine plural form that is neither standard nor used elsewhere in this surface.
+- `extension-controlled-enable` — `browser/browser/preferences/preferences.ftl` — Wrong case: “v ponuku” instead of locative “v ponuke”.
+    - Current: `Doplnky v ponuku`
+    - Source: `To enable the extension go to <img data-l10n-name="addons-icon"/> Add-ons in the <img data-l10n-name="menu-icon"/> menu.`
+    - Suggest: `Doplnky v ponuke`
+    - The preposition “v” with a static location takes the locative (“v ponuke”); “v ponuku” is accusative and ungrammatical.
+- `preferences-copy-profile-header` — `browser/browser/preferences/preferences.ftl` — Case mismatch in the coordinated subject list: “históriu” among nominatives.
+    - Current: `skopírujú vaše nastavenia, doplnky, históriu a uložené údaje`
+    - Source: `description: The new profile will copy your settings, add-ons, history, and saved data like bookmarks and passwords — but not your account or sync info. label: Copy an existing profile`
+    - Suggest: `skopírujú vaše nastavenia, doplnky, história a uložené údaje`
+    - With the reflexive passive “sa skopírujú”, the listed items are the grammatical subject and must be nominative (nastavenia, doplnky, história, údaje); “históriu” is accusative and breaks agreement.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Opraviť problém so stránkou” but the string it names, `trustpanel-fix-site-issue-button`, reads “Vyriešiť problém so stránkou”
+    - Current: `heading: Pozor! Niektoré stránky nemusia fungovať podľa očakávaní. message: Niektoré stránky zabudovávajú sledovacie prvky do svojich funkcií alebo obsahu. Keď ich { -brand-short-name } blokuje, stránka vyzerá nefunkčne…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Vyriešiť problém so stránkou`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `security-privacy-status-pending-trackers-label` — `browser/browser/preferences/preferences.ftl` — Wrong case/number: “sledovacích prvok” instead of “sledovacích prvkov”.
+    - Current: `koľko sledovacích prvok`
+    - Source: `Looking up how many trackers { -brand-short-name } blocked over the last month`
+    - Suggest: `koľko sledovacích prvkov`
+    - Genitive plural after “koľko” requires “prvkov”; “prvok” is nominative singular and does not agree with the adjective “sledovacích”.
+- `update-history-2` — `browser/browser/preferences/preferences.ftl` — Genitive plural misspelled: “aktualizácii” should be “aktualizácií”.
+    - Current: `Zobraziť históriu aktualizácii`
+    - Source: `accesskey: p label: Show update history`
+    - Suggest: `Zobraziť históriu aktualizácií`
+    - “história” governs the genitive plural “aktualizácií” (long í); “aktualizácii” is the singular locative/dative form.
+- `update-setting-write-failure-message2` — `browser/browser/preferences/preferences.ftl` — Wrong demonstrative form “toho nastavenia” instead of “tohto nastavenia”.
+    - Current: `upravenie toho nastavenia vyžaduje`
+    - Source: `{ -brand-short-name } encountered an error and didn’t save this change. Note that changing this update setting requires permission to write to the file below. You or a system administrator may be able to resolve the err…`
+    - Suggest: `upravenie tohto nastavenia vyžaduje`
+    - Genitive singular neuter of “tento” is “tohto”; “toho” is the form of “ten” and is ungrammatical here.
+- `preonboarding-subtitle` — `browser/browser/preonboarding.ftl` — Wrong form of the preposition "s" before a word beginning with z-.
+    - Current: `súhlas s Zmluvnými podmienkami`
+    - Source: `By continuing, you agree to the { -brand-product-name } Terms of Use and our Privacy Notice. To help improve the browser, { -brand-product-name } sends diagnostic and interaction data to { -vendor-short-name }.`
+    - Suggest: `súhlas so Zmluvnými podmienkami`
+    - Slovak vocalizes "s" to "so" before words starting with s, z, š, ž; "s Zmluvnými" is ungrammatical.
+- `screenshots-too-large-error-details` — `browser/browser/screenshots.ftl` — Missing "ako" in the comparative, leaving the sentence ungrammatical.
+    - Current: `jej celková plocha je menej 124 900 000 pixelov`
+    - Source: `Try selecting a region that’s smaller than 32,700 pixels on its longest side or 124,900,000 pixels total area.`
+    - Suggest: `jej celková plocha je menej ako 124 900 000 pixelov`
+    - Slovak comparison requires "menej ako"; without "ako" the clause is broken. The first half of the same sentence uses "menšia ako" correctly.
+- `opensearch-error-download-desc` — `browser/browser/search.ftl` — Misspelling of "stiahnuť".
+    - Current: `sťiahnuť`
+    - Source: `{ -brand-short-name } could not download the search plugin from: { $location-url }`
+    - Suggest: `stiahnuť`
+    - "sťiahnuť" is not a Slovak word; the infinitive is "stiahnuť" (no caron on t, as used correctly elsewhere in the tree).
+- `show-sidebars` — `browser/browser/sidebar.ftl` — Missing accent in the adjective: "bočne" instead of "bočné".
+    - Current: `Zobrazí bočne panely`
+    - Source: `label: Sidebars tooltiptext: Show sidebars`
+    - Suggest: `Zobrazí bočné panely`
+    - The plural accusative adjective is "bočné"; "bočne" is an adverb and does not agree with "panely". The same message's .label correctly reads "Bočné panely".
+- `sync-disconnect-dialog-body` — `browser/browser/sync.ftl` — Wrong instrumental form of the possessive, and a missing comma before the contrastive "ale".
+    - Current: `ukončí synchronizáciu s vašim účtom ale neodstráni`
+    - Source: `{ -brand-product-name } will stop syncing your account but won’t delete any of your browsing data on this device.`
+    - Suggest: `ukončí synchronizáciu s vaším účtom, ale neodstráni`
+    - The instrumental singular of "váš" is "vaším" ("vašim" is the dative plural), and Slovak requires a comma before the coordinating conjunction "ale".
+- `sidebar-button.tooltiptext2` — `browser/chrome/browser/customizableui/customizableWidgets.properties` — Missing accent: "bočne" instead of the adjective "bočné"
+    - Current: `Zobrazí bočne panely`
+    - Source: `Show sidebars`
+    - Suggest: `Zobrazí bočné panely`
+    - "bočne" is the adverb; the plural accusative adjective agreeing with "panely" is "bočné" (as in sidebar-button.label "Bočné panely").
+- `permission.speaker.label` — `browser/chrome/browser/sitePermissions.properties` — Permission label rendered as an imperative verb instead of a noun phrase
+    - Current: `Vyberte reproduktory`
+    - Source: `Select speakers`
+    - Suggest: `Výber reproduktorov`
+    - Every other permission label in this file is a verbal noun ("Použitie kamery", "Prístup k sériovým portom"); the imperative "Vyberte" addresses the user and reads as a command rather than as the name of a permission.
+- `basicHttpAuthDisabled` — `browser/chrome/overrides/appstrings.properties` — Case mismatch in the coordinated list: nominative items followed by an accusative one
+    - Current: `ako je vaše používateľské meno, heslo alebo e‑mailovú adresu`
+    - Source: `Someone pretending to be the site could try to steal things like your username, password, or email.`
+    - Suggest: `ako je vaše používateľské meno, heslo alebo e‑mailová adresa`
+    - The list after "ako je" is nominative ("meno, heslo"), so "e‑mailovú adresu" in the accusative does not agree with the other coordinated members.
+- `mui-text-startmenu-title` — `browser/installer/mui.ftl` — The title says 'shortcut' (odkazu) where the source says 'folder'.
+    - Current: `Výber odkazu v ponuke Štart`
+    - Source: `Choose Start Menu Folder`
+    - Suggest: `Výber priečinka v ponuke Štart`
+    - en-US 'Choose Start Menu Folder' is about choosing a folder; the subtitle and body correctly use 'priečinok', but the title says 'choose a shortcut in the Start Menu'.
+- `nsis-invalid-opcode` — `browser/installer/override.ftl` — "Opcode" is translated as "kontrolný kód", which means a check code, not an operation code.
+    - Current: `nesprávny kontrolný kód`
+    - Source: `Installer corrupted: invalid opcode`
+    - Suggest: `neplatný operačný kód`
+    - en-US "invalid opcode" refers to an invalid instruction (operation code). "Kontrolný kód" suggests a checksum or control code, which is a different thing.
+- `accessibility.checks.empty2` — `devtools/client/accessibility.properties` — Wrong genitive form “uzlu” instead of “uzla”.
+    - Current: `Žiadne kontroly tohto uzlu.`
+    - Source: `No checks for this node.`
+    - Suggest: `Žiadne kontroly tohto uzla.`
+    - The genitive singular of “uzol” is “uzla”; the rest of the tree consistently uses “uzla”.
 - `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "skript animácie" (the script of an animation) instead of an animation driven by a script.
     - Current: `skript animácie`
     - Source: `{ $name } — Script Animation`
     - Suggest: `skriptová animácia`
     - en-US "Script Animation" is a kind of animation (one created by a script), parallel to "CSS Animation". "skript animácie" names a script, not an animation.
-- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animácie" (the script of an animation) instead of an animation driven by a script.
-    - Current: `Skript animácie`
-    - Source: `Script Animation`
-    - Suggest: `Skriptová animácia`
-    - en-US labels an animation created by a script. The Slovak names a script belonging to an animation, which is the wrong head noun.
-- `markup-context-menu-copy-css-path` — `devtools/client/inspector.ftl` — "Cesta k CSS" means "path to CSS" rather than the node's CSS path (selector path).
-    - Current: `Cesta k CSS`
-    - Source: `accesskey: P label: CSS Path`
-    - Suggest: `Cesta CSS`
-    - The en-US "CSS Path" is the full CSS selector path of the node. "Cesta k CSS" reads as the path to a CSS file or stylesheet, so it changes what the item copies.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
+- _…and 74 more._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -73,9 +493,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 352 |
-| Strings | 17,781 |
-| Missing strings | 139 |
+| Files | 355 |
+| Strings | 18,236 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -83,31 +503,16 @@ _Nothing retired._
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
-| Plural variants (dead or missing forms) | 145 |
-| Text quoting a UI label that no longer matches | 2 |
+| Plural variants (dead or missing forms) | 0 |
+| Text quoting a UI label that no longer matches | 1 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 42 |
+| Typography deviations from this locale's own norm | 37 |
 
 ### Completeness
 
-**139 strings** are not translated yet, concentrated in:
-
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
-- `browser/browser/preferences/preferences.ftl` — 24
-- `browser/browser/newtab/onboarding.ftl` — 14
-- `browser/browser/newtab/newtab.ftl` — 13
-- `toolkit/toolkit/about/certviewer.ftl` — 11
-- `browser/browser/ipProtection.ftl` — 7
-- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
-- `browser/browser/customkeys.ftl` — 5
-- `browser/browser/appmenu.ftl` — 3
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
-- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
-- `browser/browser/browserContext.ftl` — 2
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -115,65 +520,33 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 541, `curly-single` 79, `straight-double` 78, `german-double` 10 | **curly-double** |
-| apostrophe | `typographic` 89, `straight` 54 | _mixed_ |
-| ellipsis | `char` 420 | **char** |
+| quotes | `curly-double` 552, `curly-single` 82, `straight-double` 69, `german-double` 10 | **curly-double** |
+| apostrophe | `typographic` 92, `straight` 53 | _mixed_ |
+| ellipsis | `char` 450 | **char** |
 | dash | `em` 31, `en` 73 | _mixed_ |
-| nbsp | `total` 117, `before-punctuation` 4, `space-before-punctuation` 7 | **total** |
+| nbsp | `total` 153, `before-punctuation` 11, `space-before-punctuation` 7 | **total** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **plurals — 145 strings** — 145 strings. The locale's plural variants differ from what the rest of its tree does. At this scale it is a convention to settle once, not a defect per string.
-    - Affected: `about-logins-confirm-remove-all-dialog-checkbox-label2`, `about-logins-confirm-remove-all-dialog-message2`, `about-logins-confirm-remove-all-dialog-title2`, `about-logins-confirm-remove-all-sync-dialog-message3`, `about-logins-confirm-remove-all-sync-dialog-title2`, `about-logins-import-dialog-items-added2`, `about-logins-import-dialog-items-modified2`, `about-logins-import-dialog-items-no-change2`, `about-logins-import-report-added2`, `about-logins-import-report-modified2`, `about-logins-import-report-no-change2`, `about-networking-ssl-tokens-summary-count` …and 133 more
-- **typography — 42 strings** — 42 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `CookieAttributeIgnored`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `LenientThisWarning`, `MediaLoadSourceMissingSrc`, `MediaLoadUnsupportedMimeType`, `MediaLoadUnsupportedTypeAttribute`, `MimeNotCss`, `MimeNotCssWarn` …and 30 more
+- **typography — 37 strings** — 37 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `LenientThisWarning`, `MediaLoadSourceMissingSrc`, `MediaLoadUnsupportedMimeType`, `MediaLoadUnsupportedTypeAttribute`, `MimeNotCss`, `MimeNotCssWarn`, `about-httpsonly-explanation-continue`, `about-httpsonly-explanation-unavailable2`, `about-httpsonly-title-alert`, `badApp` …and 25 more
 
 ---
 
-## 3. Open findings (228)
+## 3. Open findings (126)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 135 |
-| 2 | Wrong content (says something other than the English) | 80 |
-| 3 | Degraded language (grammar, spelling, terminology) | 13 |
-| 4 | Cosmetic (typography, spacing) | 0 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 51 |
+| 2 | Wrong content (says something other than the English) | 64 |
+| 3 | Degraded language (grammar, spelling, terminology) | 8 |
+| 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
 
-- `about-logins-confirm-remove-all-dialog-confirm-button-label` — `browser/browser/aboutLogins.ftl` — For a single password the button says “Remove all”.
-    - Current: `Odstrániť všetky`
-    - Source: `{$count ->} [1] Remove [other] Remove All`
-    - Suggest: `[1] Odstrániť`
-    - en-US has [1] “Remove” vs [other] “Remove All”; the sk uses “Odstrániť všetky” in every variant, so a one-password dialog offers to remove all.
-- `fxa-signout-dialog-body-aiwindow` — `browser/browser/aiWindow.ftl` — “Open Smart Windows” (adjective) was read as a verb, so the sk says opening them causes the switch.
-    - Current: `prepnete na klasické okná`
-    - Source: `Synced data will remain in your account. Open { -smart-window-brand-name } will switch to Classic Windows.`
-    - Suggest: `Otvorené { -smart-window-brand-name(plural-form: "true") } sa prepnú na klasické okná.`
-    - en-US states that currently open Smart Windows will switch to Classic Windows; the sk tells the user that by opening Smart Windows they will switch to Classic Windows, which is a different behaviour.
-- `sharing-warning-window` — `browser/browser/browser.ftl` — Warning claims others will see the content of every tab, not that they can see when you switch tabs.
-    - Current: `uvidia obsah každej karty, ktorú otvoríte`
-    - Source: `You are sharing { -brand-short-name }. Other people can see when you switch to a new tab.`
-    - Suggest: `uvidia, keď prepnete na novú kartu`
-    - en-US: “Other people can see when you switch to a new tab.” The same wording is also used in sharing-warning-screen; the sk asserts a broader disclosure than the source states.
-- `contextual-manager-passwords-remove-all-confirm-button` — `browser/browser/contextual-manager.ftl` — For a single password the button says “Remove all”.
-    - Current: `Odstrániť všetky`
-    - Source: `{$total ->} [1] Remove [other] Remove all`
-    - Suggest: `[1] Odstrániť`
-    - en-US has [1] “Remove” vs [other] “Remove all”; the sk uses “Odstrániť všetky” in all variants.
-- `ip-protection-bandwidth-left-mb-1` — `browser/browser/ipProtection.ftl` — The monthly quota unit was changed from GB to MB.
-    - Current: `z { $maxUsage } MB`
-    - Source: `<span data-l10n-name="usage">{ $usageLeft } MB</span> of { $maxUsage } GB left`
-    - Suggest: `z { $maxUsage } GB`
-    - The comment says $maxUsage is in GB and en-US reads “of { $maxUsage } GB left”; the sibling strings ip-protection-bandwidth-left-mb and -this-month-mb correctly use GB.
-- `ip-protection-bandwidth-warning-infobar-message-90-mb` — `browser/browser/ipProtection.ftl` — The remaining-data amount is labelled GB although the variable is in MB.
-    - Current: `<strong>Blížite sa k vášmu limitu pre dáta VPN.</strong> Zostáva vám { $usageLeft } GB.`
-    - Source: `<strong>You’re almost out of VPN data.</strong> You have { $usageLeft } MB left. Once you use it all, your VPN will pause until your data resets on the first of next month.`
-    - Suggest: `<strong>Takmer ste minuli dáta VPN.</strong> Zostáva vám { $usageLeft } MB.`
-    - The developer comment states $usageLeft is in MB and en-US reads “You have { $usageLeft } MB left”; showing MB values as GB misstates how much data is left.
 - `ipp-activator-breakage-turn-off-warning` — `browser/browser/ipProtection.ftl` — The “turn off” warning was translated as the “sign in” variant, adding an instruction the source does not give.
     - Current: `Skúste sa prihlásiť alebo vypnúť VPN počas používania tejto webovej stránky.`
     - Source: `<strong>This website may not work with a VPN.</strong> Try turning VPN off while you use this website.`
@@ -444,691 +817,240 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `The certificate revocation list for this certificate is not yet valid.`
     - Suggest: `Zoznam odvolania certifikátov tohto certifikátu zatiaľ nie je platný.`
     - en-US is "The certificate revocation list…"; the sk says "key revocation list", making this string identical to SEC_ERROR_KRL_NOT_YET_VALID and naming the wrong object. Elsewhere in the file CRL is correctly "zoznam odvolania certifikátov".
-- _…and 37 more; see `state/` for the full list._
+- `SEC_ERROR_INCOMPATIBLE_PKCS11` — `security/manager/chrome/pipnss/nsserrors.properties` — "the spec" rendered as "parameter".
+    - Current: `Ovládač PKCS #11 porušuje nekompatibilným spôsobom parameter.`
+    - Source: `PKCS #11 driver violates the spec in an incompatible way.`
+    - Suggest: `Ovládač PKCS #11 porušuje nekompatibilným spôsobom špecifikáciu.`
+    - en-US: "violates the spec in an incompatible way". The sk says it violates a parameter, which is a different claim.
+- `SEC_ERROR_OLD_CRL` — `security/manager/chrome/pipnss/nsserrors.properties` — Reversed comparison: "not later than" rendered as "not older than".
+    - Current: `Nové CRL nie je staršie než aktuálne.`
+    - Source: `New CRL is not later than the current one.`
+    - Suggest: `Nové CRL nie je novšie než aktuálne.`
+    - en-US says the new CRL is not later (i.e. not newer) than the current one; the sk says it is not older, which asserts the opposite relation and makes the error message nonsensical.
+- `SEC_ERROR_OLD_KRL` — `security/manager/chrome/pipnss/nsserrors.properties` — Reversed comparison: "not later than" rendered as "not older than".
+    - Current: `Nové KRL nie je staršie než aktuálne.`
+    - Source: `New KRL is not later than the current one.`
+    - Suggest: `Nové KRL nie je novšie než aktuálne.`
+    - Same reversal as SEC_ERROR_OLD_CRL: en-US "New KRL is not later than the current one" becomes "is not older".
+- `SSL_ERROR_NEXT_PROTOCOL_NO_CALLBACK` — `security/manager/chrome/pipnss/nsserrors.properties` — "callback" rendered as "queue".
+    - Current: `fronta bola vyčistená ešte predtým než bola potrebná`
+    - Source: `The next protocol negotiation extension was enabled, but the callback was cleared prior to being needed.`
+    - Suggest: `spätné volanie (callback) bolo zrušené ešte predtým, než bolo potrebné`
+    - en-US says the callback was cleared; "fronta" means queue, naming a different object than the source.
+- `SSL_ERROR_UNKNOWN_CA_ALERT` — `security/manager/chrome/pipnss/nsserrors.properties` — Negation dropped on the second verb, so the sentence says the peer trusts the CA.
+    - Current: `Partner nerozpoznáva a dôveruje CA, ktorý vydal váš certifikát.`
+    - Source: `Peer does not recognize and trust the CA that issued your certificate.`
+    - Suggest: `Partner nerozpoznáva ani nedôveruje CA, ktorá vydala váš certifikát.`
+    - Slovak requires the negation to be repeated ("ani nedôveruje"); as written the sentence states the peer does trust the CA, contradicting the en-US "does not recognize and trust".
+- `add-exception-unverified-or-bad-signature-long` — `security/manager/security/certificates/certManager.ftl` — States as fact that the certificate was not issued by a trusted authority, where en-US says only that this has not been verified.
+    - Current: `Certifikát servera nie je dôveryhodný, pretože nebol vydaný dôveryhodnou autoritou použitím bezpečného algoritmu.`
+    - Source: `The certificate is not trusted because it hasn’t been verified as issued by a trusted authority using a secure signature.`
+    - Suggest: `Certifikát servera nie je dôveryhodný, pretože sa nepodarilo overiť, že ho vydala dôveryhodná autorita s použitím bezpečného podpisu.`
+    - en-US: "it hasn’t been verified as issued by a trusted authority using a secure signature". The sk turns an unverified status into a positive assertion about the certificate's origin, and renders "signature" as "algorithm".
+- _…and 31 more; see `state/` for the full list._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `main-context-menu-open-link-new-smart-window-2` — `browser/browser/aiWindow.ftl` — The menu action "Open in New…" is translated with the past participle "Otvorené" ("Opened") instead of the imperative "Otvoriť".
-    - Current: `Otvorené v novom`
-    - Source: `accesskey: S label: Open in New { -smart-window-brand-name }`
-    - Suggest: `Otvoriť v novom`
-    - The en-US label is a command to open a link. "Otvorené" is a participle meaning "opened", so the label describes a state instead of naming the action, unlike other Slovak menu items such as "Otvoriť v novej karte".
-- `decoder-doctor-no-pulse-audio-message` — `browser/browser/browser.ftl` — "audio" is translated as "hudby" (music), which narrows the meaning to music only.
-    - Current: `Na prehrávanie hudby`
-    - Source: `To play audio, you may need to install the required PulseAudio software.`
-    - Suggest: `Na prehrávanie zvuku`
-    - The en-US says "To play audio", meaning any sound. PulseAudio is needed for all audio, not just music, and the sibling DRM strings translate audio as "zvuk".
-- `migration-no-permissions-instructions-step2-2` — `browser/browser/migrationWizard.ftl` — The macOS variant tells the user to choose “Vybrať” (Select) when the source says “Open”.
-    - Current: `V dialógovom okne na výber súborov zvoľte “Vybrať”`
-    - Source: `{$sel_1 ->} [macos] In the file picker, choose “Open” [other] In the file picker, navigate to <code>{ $permissionsPath }</code> and choose “Select”`
-    - Suggest: `V dialógovom okne na výber súborov zvoľte “Otvoriť”`
-    - On macOS the en-US says to choose “Open”. Only the other variant says “Select”. With the wrong button name, the instruction points to a label that doesn't match the macOS picker.
-- `newtab-clock-city-br-brasilia` — `browser/browser/newtab/newtab.ftl` — The Brazilian capital Brasília is rendered with the Slovak name of the country Brazil.
-    - Current: `Brazília`
-    - Source: `Brasília`
-    - Suggest: `Brasília`
-    - Slovak distinguishes the country (Brazília) from the capital city (Brasília). In a list of world-clock cities this names a country instead of the city the clock is for.
-- `newtab-clock-city-ec-guayaquil` — `browser/browser/newtab/newtab.ftl` — Guayaquil is given its full ceremonial name, which clashes with the neighbouring "Santiago" (Chile) entry.
-    - Current: `Santiago de Guayaquil`
-    - Source: `Guayaquil`
-    - Suggest: `Guayaquil`
-    - The comment asks for the locale's usual spelling of the city; the usual Slovak name is simply "Guayaquil", and the added "Santiago de" duplicates the Chilean capital listed nearby.
-- `onboarding-refresh-fro-tab-layout-title` — `browser/browser/newtab/onboarding.ftl` — "New tab layout" (layout of the New Tab page) is rendered as "a new layout of tabs".
-    - Current: `Vyberte si nové rozloženie kariet`
-    - Source: `Choose a new tab layout`
-    - Suggest: `Vyberte si rozloženie novej karty`
-    - In en-US "new tab" modifies "layout": this is the layout of the New Tab page. "nové rozloženie kariet" means a new arrangement of tabs, which is a different thing.
-- `un-refresh-page-explanation` — `browser/installer/custom.ftl` — The final sentence "Start fresh for optimal performance." is missing from the Slovak text.
-    - Current: `Obnovené budú predvolené nastavenia a budú odstránené doplnky.`
-    - Source: `If you’re having problems with { $BrandShortName }, a refresh can help.  This will restore the default settings and remove add-ons. Start fresh for optimal performance.`
-    - Suggest: `Obnovené budú predvolené nastavenia a budú odstránené doplnky. Začnite odznova a získajte optimálny výkon.`
-    - The en-US explanation ends with "Start fresh for optimal performance." The Slovak has nothing that matches this sentence, so part of the source is not translated.
-- `mui-text-startmenu-title` — `browser/installer/mui.ftl` — The title says 'shortcut' (odkazu) where the source says 'folder'.
-    - Current: `Výber odkazu v ponuke Štart`
-    - Source: `Choose Start Menu Folder`
-    - Suggest: `Výber priečinka v ponuke Štart`
-    - en-US 'Choose Start Menu Folder' is about choosing a folder; the subtitle and body correctly use 'priečinok', but the title says 'choose a shortcut in the Start Menu'.
-- `nsis-invalid-opcode` — `browser/installer/override.ftl` — "Opcode" is translated as "kontrolný kód", which means a check code, not an operation code.
-    - Current: `nesprávny kontrolný kód`
-    - Source: `Installer corrupted: invalid opcode`
-    - Suggest: `neplatný operačný kód`
-    - en-US "invalid opcode" refers to an invalid instruction (operation code). "Kontrolný kód" suggests a checksum or control code, which is a different thing.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "skript animácie" (the script of an animation) instead of an animation driven by a script.
-    - Current: `skript animácie`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `skriptová animácia`
-    - en-US "Script Animation" is a kind of animation (one created by a script), parallel to "CSS Animation". "skript animácie" names a script, not an animation.
+- `fxa-signout-dialog-body-aiwindow` — `browser/browser/aiWindow.ftl` — “Open { -smart-window-brand-name }” (meaning any Smart Windows that are open) became “by opening Smart Window”, and the verb has no clear subject.
+    - Current: `Otvorením { -smart-window-brand-name } sa prepnú na klasické okná.`
+    - Source: `Synced data will remain in your account. Open { -smart-window-brand-name } will switch to Classic Windows.`
+    - Suggest: `Otvorené okná { -smart-window-brand-name } sa prepnú na klasické okná.`
+    - The source says that Smart Windows that are currently open will switch to Classic Windows when the user signs out. The translation instead says that opening a Smart Window causes some unstated things to switch.
+- `popup-warning-exceeded-with-redirect-message` — `browser/browser/browser.ftl` — The [one] variant leaves out "viac ako" (more than), so it states the wrong number of blocked pop-ups.
+    - Current: `[one] { -brand-short-name } zabránil tejto stránke v otvorení { $popupCount } vyskakovacieho okna a presmerovania.`
+    - Source: `{$popupCount ->} [other] { -brand-short-name } prevented this site from opening more than { $popupCount } pop-up windows and redirecting.`
+    - Suggest: `[one] { -brand-short-name } zabránil tejto stránke v otvorení viac ako { $popupCount } vyskakovacieho okna a presmerovania.`
+    - The source says the site was prevented from opening "more than { $popupCount }" pop-ups. The [few] and [other] variants keep "viac ako", but the [one] variant drops it and says exactly that many.
+- `ipprotection-summer-promo-offramp-generic-description-default-browser-users-no-upgrade` — `browser/browser/ipProtection.ftl` — "more than 20 locations" is rendered as "až 20 ďalších lokalít" (up to 20 additional locations).
+    - Current: `až 20 ďalších lokalít`
+    - Source: `Use your { $maxUsage } GB and more than 20 locations for extra privacy to make your browsing harder to trace back to you.`
+    - Suggest: `viac ako 20 lokalít`
+    - The en-US says the user gets more than 20 locations. The Slovak says "up to 20 additional locations", which gives a different number: an upper limit of 20, or 20 on top of some other set, instead of more than 20 in total.
+- `newtab-sports-widget-follow-teams-title` — `browser/browser/newtab/newtab.ftl` — The translation drops "up to": it tells users to follow exactly N teams, not at most N.
+    - Current: `Sledujte { $number } tímov`
+    - Source: `{$number ->} [other] Follow up to { $number } teams`
+    - Suggest: `Sledujte až { $number } tímov`
+    - The source says "Follow up to { $number } teams", and the developer comment confirms $number is the maximum number of teams the user can follow. The Slovak reads as "Follow N teams". The same fix (add "až" or "najviac") applies to the one and few variants.
+- `update-setting-write-failure-message2` — `browser/browser/preferences/preferences.ftl` — "Full control to this file" is weakened to "correct permissions", the file is no longer mentioned, and the sentence ends with a stray comma.
+    - Current: `udelením správnych oprávnení pre skupinu Používatelia,`
+    - Source: `{ -brand-short-name } encountered an error and didn’t save this change. Note that changing this update setting requires permission to write to the file below. You or a system administrator may be able to resolve the err…`
+    - Suggest: `udelením úplného prístupu k tomuto súboru skupine Používatelia.`
+    - The en-US gives a specific instruction: grant the Users group full control of this file. The Slovak only says to grant "correct permissions" to the group, which is vague and drops the file. The sentence also ends with a comma where it should end with a period.
+- `sidebar-syncedtabs-context-copy-tab-group-links` — `browser/browser/sidebar.ftl` — The singular variants say "copy link into the group" instead of "copy the link in the group".
+    - Current: `Kopírovať odkaz do skupiny`
+    - Source: `label: {$linkCount ->} [1] Copy link in group [other] Copy { $linkCount } links in group`
+    - Suggest: `Kopírovať odkaz v skupine`
+    - The en-US "Copy link in group" copies the link that belongs to the tab group. "do skupiny" means "into the group", which describes the opposite direction. The few/other variants correctly use "v skupine".
 - `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animácie" (the script of an animation) instead of an animation driven by a script.
     - Current: `Skript animácie`
     - Source: `Script Animation`
     - Suggest: `Skriptová animácia`
     - en-US labels an animation created by a script. The Slovak names a script belonging to an animation, which is the wrong head noun.
-- `boxmodel-offset-parent-title` — `devtools/client/boxmodel.ftl` — "Offset parent" (the ancestor element used as the positioning reference) is translated as "offset of the parent", which names a different thing.
-    - Current: `Posunutie rodiča vybratého prvku`
-    - Source: `Offset parent of the selected element`
-    - Suggest: `Rodičovský prvok posunutia vybratého prvku`
-    - The developer comment says this tooltip goes with a label shown in front of the DOM node that is the offset parent. So the tooltip names an element, not an offset value. The Slovak reads as "the displacement of the selected element's parent", which misdescribes what the label refers to.
-- `markup-context-menu-copy-css-path` — `devtools/client/inspector.ftl` — "Cesta k CSS" means "path to CSS" rather than the node's CSS path (selector path).
-    - Current: `Cesta k CSS`
-    - Source: `accesskey: P label: CSS Path`
-    - Suggest: `Cesta CSS`
-    - The en-US "CSS Path" is the full CSS selector path of the node. "Cesta k CSS" reads as the path to a CSS file or stylesheet, so it changes what the item copies.
-- `webconsole-close-split-console-button-tooltip` — `devtools/shared/webconsole.ftl` — "Split" is dropped: the tooltip says "Close Console" instead of "Close Split Console".
-    - Current: `Zavrie konzolu`
-    - Source: `Close Split Console (Esc)`
-    - Suggest: `Zavrie rozdelenú konzolu`
-    - The en-US refers to the split console feature specifically, and the target loses that qualifier.
-- `webconsole-input-selector-tooltip` — `devtools/shared/webconsole.ftl` — "Evaluation context" (where code runs) is translated as "kontext hodnotenia", which means rating or assessment context.
-    - Current: `kontext hodnotenia`
-    - Source: `Select evaluation context`
-    - Suggest: `kontext vyhodnocovania`
-    - In the console, "evaluation" means running an expression (vyhodnotenie/vyhodnocovanie). "hodnotenie" means rating or appraisal, which is the wrong sense.
-- `a11y-role-heading` — `dom/dom/accessible.ftl` — The heading role is rendered as "hlavička" (header) instead of "nadpis" (heading).
-    - Current: `hlavička`
-    - Source: `heading`
-    - Suggest: `nadpis`
-    - The ARIA heading role (h1–h6) is a heading, which is "nadpis" in Slovak. "Hlavička" means a header or banner, a different ARIA concept, so screen-reader users hear the wrong role.
-- `dom-performance-observer-no-valid-entry-types` — `dom/dom/dom.ftl` — The do-not-translate identifier "entryTypes" was translated as "typ vstupu".
-    - Current: `Žiadny platný typ vstupu;`
-    - Source: `No valid entryTypes; aborting registration.`
-    - Suggest: `Žiadne platné entryTypes;`
-    - The developer comment says not to translate "entryTypes", and the sibling string keeps it as "entryTypes".
-- `dom-form-validation-date-time-range-overflow` — `dom/dom/form-validation.ftl` — "value" is translated as "dátum" (date), but the field can also be a time field.
-    - Current: `vyberte dátum, ktorý nie je neskorší než`
-    - Source: `Please select a value that is no later than { $maximum }.`
-    - Suggest: `vyberte hodnotu, ktorá nie je neskoršia než`
-    - The source says 'value', and the developer comment says $maximum can be a date or a time. Saying 'date' is wrong for time inputs.
-- `dom-form-validation-date-time-range-underflow` — `dom/dom/form-validation.ftl` — "value" is translated as "dátum" (date), but the field can also be a time field.
-    - Current: `vyberte dátum, ktorý nie je skorší než`
-    - Source: `Please select a value that is no earlier than { $minimum }.`
-    - Suggest: `vyberte hodnotu, ktorá nie je skoršia než`
-    - The source says 'value', and the developer comment says $minimum can be a date or a time. Saying 'date' is wrong for time inputs.
-- `dom-manifest-start-url-invalid` — `dom/dom/manifest.ftl` — "Start URL" is translated as "the beginning of the URL" instead of the start URL.
-    - Current: `Začiatok URL adresy je neplatný.`
-    - Source: `The start URL is invalid.`
-    - Suggest: `Úvodná URL adresa je neplatná.`
-    - 'Start URL' means the manifest's start_url, the URL the app opens at. 'Začiatok URL adresy' means 'the beginning of the URL address'.
-- `dom-manifest-start-url-outside-scope` — `dom/dom/manifest.ftl` — The translation says the start URL ("beginning of the URL") is invalid, but the source says the scope is invalid.
-    - Current: `Začiatok URL adresy je mimo rozsah, a tým je neplatný.`
-    - Source: `The start URL is outside the scope, so the scope is invalid.`
-    - Suggest: `Úvodná URL adresa je mimo rozsahu, a preto je rozsah neplatný.`
-    - en-US: 'The start URL is outside the scope, so the scope is invalid.' In the Slovak, 'neplatný' agrees with 'Začiatok', so it calls the start URL invalid. Also, 'Začiatok URL adresy' means 'beginning of the URL', not the manifest's start URL.
-- `dom-manifest-start-url-should-be-same-origin` — `dom/dom/manifest.ftl` — "Start URL" is translated as "the beginning of the URL" instead of the start URL.
-    - Current: `Začiatok URL adresy musí byť rovnakého pôvodu`
-    - Source: `The start URL must be same origin as document.`
-    - Suggest: `Úvodná URL adresa musí mať rovnaký pôvod`
-    - 'Start URL' means the manifest's start_url, not the beginning of a URL.
+- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — Column label "Dominator" is translated as "Označenie" ("Label").
+    - Current: `Označenie`
+    - Source: `(value): Dominator title: The label for an object in memory`
+    - Suggest: `Dominátor`
+    - en-US header is "Dominator". "Označenie" means "Label", probably left over from an older English label. Other strings already use "dominátor".
+- `memory-heap-field-name` — `devtools/client/memory.ftl` — Column label "Group" is translated as "Názov" ("Name").
+    - Current: `Názov`
+    - Source: `(value): Group title: The name of this group`
+    - Suggest: `Skupina`
+    - en-US header is "Group". "Názov" means "Name", which is a different label.
+- `memory-label-display-type` — `devtools/client/memory.ftl` — "broad categories" rendered as "rozšírenej kategórie" (extended/widespread category).
+    - Current: `rozšírenej kategórie`
+    - Source: `title: Label objects by the broad categories they fit in`
+    - Suggest: `všeobecnej kategórie`
+    - "Broad" here means general/coarse; "rozšírená" means extended or widespread, which does not convey the meaning.
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — Translation says "Saving census…" while source says "Generating aggregate report…".
+    - Current: `Ukladanie súpisu…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `Generovanie súhrnnej správy…`
+    - The en-US was changed to "Generating aggregate report…"; the Slovak still describes saving a census, which is a different action.
+- `memory-toolbar-record-call-stacks` — `devtools/client/memory.ftl` — "Record call stacks" is translated as "record allocations on the stack".
+    - Current: `Zaznamenávať alokácie na zásobníku`
+    - Source: `Record call stacks`
+    - Suggest: `Zaznamenávať zásobníky volaní`
+    - The source is about recording the call stack at the moment an object is allocated. "alokácie na zásobníku" means stack allocations, which is a different concept.
+- `memory-toolbar-view-census` — `devtools/client/memory.ftl` — The Aggregate view name is translated as the verb "Agregovať" (to aggregate) instead of a name for the view.
+    - Current: `Agregovať`
+    - Source: `(value): Aggregate title: View a summary of the snapshot’s contents by aggregating objects into groups`
+    - Suggest: `Agregované`
+    - The developer comment says this is the name of one of the views (Tree Map, Aggregate, Dominators) offered in a selector. The verb form turns the view name into an action.
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — "Surface" (a verb meaning show) is translated as the adverb "povrchovo" (superficially).
+    - Current: `povrchovo najväčšie štruktúry`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `zobrazí najväčšie štruktúry`
+    - The en-US means the view brings the largest structures to the top. The sk says "superficially largest structures", which makes no sense.
+- `EditorFileDropFailed` — `dom/chrome/dom/dom.properties` — The identifier "contenteditable" was translated even though the developer comment says not to translate it.
+    - Current: `do prvku s upraviteľným obsahom`
+    - Source: `Dropping a file into a contenteditable element failed: %S.`
+    - Suggest: `do prvku contenteditable`
+    - The developer comment says: "Do not translate contenteditable". It is an HTML attribute name, and developers need to see it as-is in the console.
+- `a11y-android-role-flatequation` — `dom/dom/accessible.ftl` — "Flat equation" is translated as "monotónna rovnica" (monotonous/monotonic equation).
+    - Current: `monotónna rovnica`
+    - Source: `flat equation`
+    - Suggest: `lineárna rovnica`
+    - Here "flat" means an equation written on one line, without nesting. "Monotónna" means monotonous or monotonic, which is a different meaning, so screen-reader users hear the wrong role name.
+- `a11y-android-role-whitespace` — `dom/dom/accessible.ftl` — The role name "white space" is translated as "pevná medzera", which means a non-breaking space.
+    - Current: `pevná medzera`
+    - Source: `white space`
+    - Suggest: `prázdne miesto`
+    - The en-US role means generic white space. "Pevná medzera" means a non-breaking space, a specific typographic character, so screen readers would announce the wrong concept.
+- `about-service-workers-title` — `toolkit/toolkit/about/aboutServiceWorkers.ftl` — Page title "About Service Workers" is rendered as the question "What is a Service Worker".
+    - Current: `Čo je Service Worker`
+    - Source: `About Service Workers`
+    - Suggest: `O Service Workeroch`
+    - The en-US is the title of the about:serviceworkers page, which lists the registered service workers. It is not an explanation of what a Service Worker is, so "Čo je…" changes what the title says.
+- `about-webauthn-results-pin-invalid-error` — `toolkit/toolkit/about/aboutWebauthn.ftl` — The [0] variant adds a sentence saying the user has 0 attempts left, which the source does not contain.
+    - Current: `Chyba: Nesprávny kód PIN. Skúste to znova. Zostáva vám { $retriesLeft } pokusov.`
+    - Source: `{$retriesLeft ->} [0] Error: Incorrect PIN. Try again. [one] Error: Incorrect PIN. Try again. You have one attempt left. [other] Error: Incorrect PIN. Try again. You have { $retriesLeft } attempts left.`
+    - Suggest: `Chyba: Nesprávny kód PIN. Skúste to znova.`
+    - For the 0 case the en-US only says "Error: Incorrect PIN. Try again." and leaves out the remaining-attempts count. The translation adds "you have 0 attempts left", which contradicts "try again".
+- `btp-warning-tracker-classified` — `toolkit/toolkit/global/antiTracking.ftl` — The term "bounce tracker" was translated as "sledovač odchodov" even though the developer comment says not to translate it.
+    - Current: `klasifikovaný ako sledovač odchodov`
+    - Source: `{$gracePeriodSeconds ->} [other] “{ $siteHost }” has been classified as a bounce tracker. If it does not receive user activation within the next { $gracePeriodSeconds } seconds it will have its state purged.`
+    - Suggest: `klasifikovaný ako bounce tracker`
+    - The developer comment says: Do not translate "bounce tracker". The fix applies to all three plural variants.
+- `neterror-short-desc-malware-blocked` — `toolkit/toolkit/neterror/netError.ftl` — "Attack site" is translated as "podvodná" (deceptive), the same wording as the deceptive-site warning.
+    - Current: `bola označená ako podvodná`
+    - Source: `The site at { $hostname } has been reported as an attack site and has been blocked based on your security preferences.`
+    - Suggest: `bola nahlásená ako útočná stránka`
+    - The en-US says the site was reported as an attack (malware) site. "Podvodná" means deceptive or fraudulent, which is the separate phishing category used in neterror-short-desc-deceptive-blocked. As a result the two warnings read identically.
+- `neterror-short-desc-redirect-loop` — `toolkit/toolkit/neterror/netError.ftl` — "Exceeded" is translated as "vypršal" (expired), which is the wrong word for a limit.
+    - Current: `Limit počtu presmerovaní pre túto adresu URL vypršal`
+    - Source: `Redirection limit for this URL exceeded. Unable to load the requested page. This may be caused by cookies that are blocked.`
+    - Suggest: `Limit počtu presmerovaní pre túto adresu URL bol prekročený`
+    - The source says the redirect limit was exceeded. "Vypršal" means expired, which doesn't fit with a count limit. "Bol prekročený" is the correct wording.
+- `neterror-short-desc-unsafe-content-type` — `toolkit/toolkit/neterror/netError.ftl` — "A file type that may not be safe to open" is translated as "an archive file".
+    - Current: `sa nachádza v archívnom súbore`
+    - Source: `The page you are trying to view cannot be shown because it is contained in a file type that may not be safe to open. Please contact the website owners to inform them of this problem.`
+    - Suggest: `sa nachádza v type súboru`
+    - The en-US refers to a file type that may be unsafe, not specifically to an archive file. "Archívny súbor" adds a meaning the source does not have.
 
 ### C. Grammar, agreement & spelling
 
-- `about-logins-confirm-remove-all-sync-dialog-message3` — `browser/browser/aboutLogins.ftl` — Plural variants use the singular verb “odstráni” with a plural noun.
-    - Current: `Týmto sa odstráni heslá uložené vo`
-    - Source: `{$count ->} [1] This will remove the password saved to { -brand-short-name } on all your synced devices. This will also remove any breach alerts that appear here. You cannot undo this action. [other] This will remove al…`
-    - Suggest: `Týmto sa odstránia heslá uložené vo { -brand-short-name(case: "loc") }…`
-    - In the [few]/[many]/[other] variants the verb stayed singular (“sa odstráni”) while the noun is plural (“heslá”); the non-sync sibling message correctly uses “sa odstránia”.
-- `restart-required-single-instance-answer-2` — `browser/browser/aboutRestartRequired.ftl` — “bezpečený” is not a Slovak word.
-    - Current: `bezpečený`
-    - Source: `This can happen during a long browsing session, or when your operating system updates { -brand-short-name }. Restarting keeps { -brand-short-name } secure and working normally.`
-    - Suggest: `zabezpečený`
-    - en-US “Restarting keeps { -brand-short-name } secure”; the correct form is “zabezpečený” (or “bezpečný”).
-- `addon-confirm-install-unsigned-message` — `browser/browser/addonNotifications.ftl` — The [one] variant uses the indicative “Pokračujete” instead of the imperative.
-    - Current: `Pokračujete na vlastné riziko.`
-    - Source: `{$addonCount ->} [1] Caution: This site would like to install an unverified add-on in { -brand-short-name }. Proceed at your own risk. [other] Caution: This site would like to install { $addonCount } unverified add-ons…`
-    - Suggest: `Pokračujte na vlastné riziko.`
-    - en-US “Proceed at your own risk.” is an imperative, and the other variants of this message (and addon-confirm-install-some-unsigned-message, which has the same slip in [one]) use “Pokračujte”.
-- `aiwindow-firstrun-default-title` — `browser/browser/aiWindow.ftl` — Wrong case form “svojim” instead of instrumental “svojím”.
-    - Current: `svojim obľúbeným nástrojom`
-    - Source: `Make { -smart-window-brand-name } your go-to`
-    - Suggest: `svojím obľúbeným nástrojom`
-    - The instrumental singular of “svoj” is “svojím”; “svojim” is the dative plural.
-- `smart-window-ungroup-success-summary` — `browser/browser/aiWindowContent.ftl` — The [one] variant uses the plural/genitive “karty” with singular participles.
-    - Current: `{ $count } karty zoskupená a potom oddelená zo skupiny.`
-    - Source: `{$count ->} [one] { $count } tab grouped, then ungrouped. [other] { $count } tabs grouped, then ungrouped.`
-    - Suggest: `{ $count } karta zoskupená a potom oddelená zo skupiny.`
-    - For count 1 the noun must be nominative singular “karta” to agree with “zoskupená… oddelená”.
-- `smartwindow-nl-thinking` — `browser/browser/aiWindowContent.ftl` — Missing reflexive “sa” makes the status read “They search matching tabs”.
-    - Current: `Hľadajú zodpovedajúce karty…`
-    - Source: `Looking for matching tabs…`
-    - Suggest: `Hľadajú sa zodpovedajúce karty…`
-    - en-US “Looking for matching tabs…” is impersonal; without “sa” the sk sentence has an unexpressed third-person plural subject.
-- `other-backup-files-founds` — `browser/browser/backupSettings.ftl` — The singular variant is grammatically broken (plural verb/noun with singular modifier).
-    - Current: `boli nájdený { $numberOfOtherBackupsFound } ďalší súbory zálohy`
-    - Source: `{$numberOfOtherBackupsFound ->} [one] <b>Note:</b> { $numberOfOtherBackupsFound } other backup file found [other] <b>Note:</b> { $numberOfOtherBackupsFound } other backup files found`
-    - Suggest: `bol nájdený { $numberOfOtherBackupsFound } ďalší súbor zálohy`
-    - en-US [one] is “{ $n } other backup file found”; the sk [one] mixes “boli nájdený” (plural aux + singular participle) with the plural noun “súbory”.
-- `unsigned-addons-disabled-message` — `browser/browser/browser.ftl` — A comma is missing before "a preto".
-    - Current: `overiť a preto boli`
-    - Source: `One or more installed add-ons cannot be verified and have been disabled.`
-    - Suggest: `overiť, a preto boli`
-    - Slovak punctuation rules require a comma before "a" when it introduces a consequence clause with "preto".
-- `urlbar-microphone-blocked` — `browser/browser/browser.ftl` — Typo “v vášmu” instead of “k vášmu”.
-    - Current: `prístup v vášmu mikrofónu`
-    - Source: `tooltiptext: You have blocked your microphone for this website.`
-    - Suggest: `prístup k vášmu mikrofónu`
-    - The parallel strings (camera, canvas, MIDI) all read “prístup k…”; “v vášmu” is not a valid preposition/case pairing.
-- `customkeys-conflict-unusable-body` — `browser/browser/customkeys.ftl` — Sentence has no subject and uses “kľúč” (key as in lock/crypto) instead of “kláves”.
-    - Current: `Tento kľúč už používa pre akciu`
-    - Source: `This key is already used by “{ $conflict }” and cannot be used.`
-    - Suggest: `Tento kláves už používa skratka pre „{ $conflict }“ a nemožno ho použiť.`
-    - en-US: “This key is already used by “{ $conflict }” and cannot be used.” The sk reads “This key already uses for the action…”, and the rest of the file consistently calls a keyboard key “kláves”.
-- `genai-chatbot-summarize-footer-generic-subtitle` — `browser/browser/genai.ftl` — Missing conjunction between two adverbs.
-    - Current: `rýchlo jednoducho vytvárať súhrny stránok`
-    - Source: `Add an AI chatbot to the { -brand-short-name } sidebar to quickly summarize pages.`
-    - Suggest: `rýchlo a jednoducho vytvárať súhrny stránok`
-    - Two coordinated adverbs need “a”; as written the phrase is ungrammatical.
-- `genai-settings-chat-gemini-links` — `browser/browser/genai.ftl` — Third list item is in the nominative instead of the instrumental required by “súhlas so”.
-    - Current: `a <a data-l10n-name="link3">Upozornenie o ochrane osobných údajov v aplikáciách Gemini</a>`
-    - Source: `By choosing Google Gemini, you agree to the <a data-l10n-name="link1">Google Terms of Service</a>, <a data-l10n-name="link2">Generative AI Prohibited Use Policy</a>, and <a data-l10n-name="link3">Gemini Apps Privacy Not…`
-    - Suggest: `a <a data-l10n-name="link3">Upozornením o ochrane osobných údajov v aplikáciách Gemini</a>`
-    - The sentence “vyjadrujete súhlas so Zmluvnými podmienkami…, Pravidlami… a Upozornenie…” requires “Upozornením”, as the two preceding items show.
-- `ip-protection-bandwidth-warning-infobar-message-90` — `browser/browser/ipProtection.ftl` — “minulé” (past) is written where “minuté” (used up) is meant, making the sentence nonsense.
-    - Current: `Takmer máte minulé dáta VPN.`
-    - Source: `<strong>You’re almost out of VPN data.</strong> You have { $usageLeft } GB left. Once you use it all, your VPN will pause until your data resets on the first of next month.`
-    - Suggest: `Takmer ste minuli dáta VPN.`
-    - en-US is “You’re almost out of VPN data.”; “máte minulé dáta” literally reads “you have past data” and does not convey running out.
-- `ipprotection-location-selection-callout-description-1` — `browser/browser/ipProtection.ftl` — Duplicated pronoun “vám … pre vás”.
-    - Current: `Alebo vám vyberieme pre vás tú najrýchlejšiu.`
-    - Source: `<a data-l10n-name="learn-more-vpn">{ -brand-product-name }’s built-in VPN</a> lets you choose from several browsing locations, or let us pick the fastest one for you.`
-    - Suggest: `Alebo vám vyberieme tú najrýchlejšiu.`
-    - en-US “or let us pick the fastest one for you” has one beneficiary; the sk repeats it twice, which is ungrammatical.
-- `ipprotection-summer-promo-offramp-generic-description` — `browser/browser/ipProtection.ftl` — Wrong case “pri prehliadanie” and misplaced pronoun.
-    - Current: `aby bolo pri prehliadanie webu vás ťažšie vysledovať`
-    - Source: `Use your { $maxUsage } GB and 6 locations for extra privacy to make your browsing harder to trace back to you.`
-    - Suggest: `aby vás bolo pri prehliadaní webu ťažšie vysledovať`
-    - “pri” requires the locative “prehliadaní”; the same broken phrase also appears in ipprotection-summer-promo-offramp-generic-description-default-browser-users-no-upgrade.
 - `toolbar-button-mini-window` — `browser/browser/miniWindow.ftl` — "Miniatúrne" is wrongly capitalized mid-phrase, and every other Mini Window string uses lowercase.
     - Current: `Použiť Miniatúrne okno`
     - Source: `label: Mini Window tooltiptext: Use Mini Window`
     - Suggest: `Použiť miniatúrne okno`
     - Slovak doesn't capitalize common nouns or adjectives in the middle of a phrase. The rest of the file uses lowercase "miniatúrne okno".
-- `newtab-empty-section-topstories-generic` — `browser/browser/newtab/newtab.ftl` — "Už ste prečítali." is missing an object, so the sentence reads as cut off.
-    - Current: `Už ste prečítali.`
-    - Source: `You’ve caught up. Check back later for more stories. Can’t wait? Select a popular topic to find more great stories from around the web.`
-    - Suggest: `Už ste prečítali všetko.`
-    - The en-US "You've caught up" means the user has seen everything. The transitive verb "prečítať" ("to read") needs an object, so "Už ste prečítali." is incomplete Slovak.
-- `sidebar-button.tooltiptext2` — `browser/chrome/browser/customizableui/customizableWidgets.properties` — Missing accent: "bočne" instead of the adjective "bočné"
-    - Current: `Zobrazí bočne panely`
-    - Source: `Show sidebars`
-    - Suggest: `Zobrazí bočné panely`
-    - "bočne" is the adverb; the plural accusative adjective agreeing with "panely" is "bočné" (as in sidebar-button.label "Bočné panely").
-- `permission.speaker.label` — `browser/chrome/browser/sitePermissions.properties` — Permission label rendered as an imperative verb instead of a noun phrase
-    - Current: `Vyberte reproduktory`
-    - Source: `Select speakers`
-    - Suggest: `Výber reproduktorov`
-    - Every other permission label in this file is a verbal noun ("Použitie kamery", "Prístup k sériovým portom"); the imperative "Vyberte" addresses the user and reads as a command rather than as the name of a permission.
-- `basicHttpAuthDisabled` — `browser/chrome/overrides/appstrings.properties` — Case mismatch in the coordinated list: nominative items followed by an accusative one
-    - Current: `ako je vaše používateľské meno, heslo alebo e‑mailovú adresu`
-    - Source: `Someone pretending to be the site could try to steal things like your username, password, or email.`
-    - Suggest: `ako je vaše používateľské meno, heslo alebo e‑mailová adresa`
-    - The list after "ako je" is nominative ("meno, heslo"), so "e‑mailovú adresu" in the accusative does not agree with the other coordinated members.
-- `inactive-css-ruby-element-fix` — `devtools/client/tooltips.ftl` — CSS property name font-size translated despite the do-not-translate comment.
-    - Current: `Skúste zmeniť <strong>veľkosť písma</strong> textu prvku ruby.`
-    - Source: `Try changing the <strong>font-size</strong> of the ruby text. { learn-more }`
-    - Suggest: `Skúste zmeniť <strong>font-size</strong> textu prvku ruby.`
-    - The section comment states CSS properties and values inside <strong> must not be translated; the same applies to inactive-css-ruby-element-fix-1, which has the identical issue.
-- `webconsole-commands-usage-block` — `devtools/shared/webconsole-commands.ftl` — Argument identifier URL_STRING written as URLSTRING in the usage text.
-    - Current: `Prijíma iba jeden parameter URLSTRING`
-    - Source: `:block URL_STRING  Start blocking network requests    It accepts only one URL_STRING argument, an unquoted string which will be used to block all requests whose URL includes this string.   Use :unblock or the Network Mo…`
-    - Suggest: `Prijíma iba jeden parameter URL_STRING`
-    - The usage line above it and the command itself use the identifier URL_STRING; dropping the underscore misnames the argument in help output.
-- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — Two nominative noun phrases are juxtaposed without a case relation, so the title is ungrammatical.
-    - Current: `Nadradený proces Konzola prehliadača`
-    - Source: `Parent process Browser Console`
-    - Suggest: `Konzola prehliadača nadradeného procesu`
-    - The source means 'Browser Console of the parent process'; Slovak requires the genitive ("nadradeného procesu") rather than two stacked nominatives.
-- `webconsole-confirm-dialog-getter-invoke-button` — `devtools/shared/webconsole.ftl` — The button label uses the past participle "Vyvolané" ("Invoked") instead of the command form "Vyvolať" ("Invoke").
-    - Current: `Vyvolané`
-    - Source: `Invoke ({ $shortcut })`
-    - Suggest: `Vyvolať`
-    - In en-US, "Invoke" is an action button, so it needs the infinitive or imperative form, as in the dialog question "Vyvolať getter …". "Vyvolané" means "invoked" and reads like a status, not an action.
-- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — Infinitive "zapnúť" is used where an agreeing participle is required, making the phrase ungrammatical.
-    - Current: `z dôvodu zapnúť predvoľby`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `z dôvodu zapnutej predvoľby`
-    - "z dôvodu zapnúť predvoľby" is ungrammatical Slovak; the genitive noun needs an adjectival participle ("zapnutej predvoľby") to express 'due to the enabled “Persist Logs” setting'.
-- `EditorFileDropFailed` — `dom/chrome/dom/dom.properties` — Verb does not agree with the masculine subject "Prenos".
-    - Current: `Prenos súboru do prvku s upraviteľným obsahom zlyhalo`
-    - Source: `Dropping a file into a contenteditable element failed: %S.`
-    - Suggest: `Prenos súboru do prvku s upraviteľným obsahom zlyhal`
-    - "Prenos" is masculine, so the past tense must be "zlyhal", not the neuter "zlyhalo".
-- `FullscreenDeniedMouseEventOnlyLeftBtn` — `dom/chrome/dom/dom.properties` — Verb and participle do not agree with the feminine subject "metóda".
-    - Current: `metóda Element.requestFullscreen() bol volaný z vnútra obslužnej rutiny`
-    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was called from inside a mouse event handler not triggered by left mouse button.`
-    - Suggest: `metóda Element.requestFullscreen() bola volaná z vnútra obslužnej rutiny`
-    - "metóda" is feminine; "bol volaný" is masculine agreement.
-- `MediaLoadExhaustedCandidates` — `dom/chrome/dom/dom.properties` — Wrong case after the verbal noun "Načítavanie".
-    - Current: `Načítavanie médiá bolo pozastavené.`
-    - Source: `All candidate resources failed to load. Media load paused.`
-    - Suggest: `Načítavanie média bolo pozastavené.`
-    - "Načítavanie" requires the genitive ("média"/"médií"); "médiá" is nominative/accusative plural.
-- `PEPseudoClassArgNotIdent` — `dom/chrome/layout/css.properties` — The word "parameter" is duplicated.
-    - Current: `Očakávaný identifikátor pre parameter pseudotriedy parameter, ale bol nájdený '%1$S'.`
-    - Source: `Expected identifier for pseudo-class parameter but found ‘%1$S’.`
-    - Suggest: `Očakávaný identifikátor pre parameter pseudotriedy, ale bol nájdený '%1$S'.`
-    - Leftover duplicate word in the sentence.
-- `errNestedComment` — `dom/chrome/layout/htmlparser.properties` — Number agreement between noun and relative clause.
-    - Current: `Pravdepodobne ide o vnorený komentár, ktoré nie sú povolené.`
-    - Source: `Saw “<!--” within a comment. Probable cause: Nested comment (not allowed).`
-    - Suggest: `Pravdepodobne ide o vnorený komentár, ktorý nie je povolený.`
-    - Singular "komentár" followed by plural "ktoré nie sú" is ungrammatical.
-- `errUnquotedAttributeLt` — `dom/chrome/layout/htmlparser.properties` — Wrong participle form "uzatvárací" instead of "uzatvárajúci".
-    - Current: `Pravdepodobne chýba znak “>” uzatvárací túto značku.`
-    - Source: `“<” in an unquoted attribute value. Probable cause: Missing “>” immediately before.`
-    - Suggest: `Pravdepodobne chýba znak “>” uzatvárajúci túto značku.`
-    - The adjective "uzatvárací" cannot take the accusative object "túto značku"; the active participle "uzatvárajúci" is required. The same error appears in errUnquotedAttributeStartLt.
-- `CompositorAnimationWarningHasCurrentColor` — `dom/chrome/layout/layout_errors.properties` — The main verb is missing, leaving the sentence incomplete.
-    - Current: `Animáciu vlastnosti ‘background-color’ nie je možné v kompozitore s aktuálne nastaveným kľúčovým rámcom ‘current-color’.`
-    - Source: `Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.`
-    - Suggest: `Animáciu vlastnosti ‘background-color’ nie je možné spustiť v kompozitore s kľúčovým rámcom ‘current-color’.`
-    - "nie je možné" has no infinitive; the sibling strings all end with "spustiť".
-- `ignoreSrcForDirective` — `dom/chrome/security/csp.properties` — Misspelling "Ingoruje".
-    - Current: `Ingoruje sa src pre direktívu '%1$S'`
-    - Source: `Ignoring srcs for directive ‘%1$S’`
-    - Suggest: `Ignoruje sa src pre direktívu '%1$S'`
-    - Typo: letters transposed in "Ignoruje".
-- `ignoringReportOnlyDirective` — `dom/chrome/security/csp.properties` — Misspelling "sandobxu".
-    - Current: `Ignorovanie direktívy sandobxu`
-    - Source: `Ignoring sandbox directive when delivered in a report-only policy ‘%1$S’`
-    - Suggest: `Ignorovanie direktívy sandboxu`
-    - Typo in "sandboxu".
-- `invalidRequireTrustedTypesForDirectiveValue` — `dom/chrome/security/csp.properties` — Truncated word "očaká sa".
-    - Current: `očaká sa ‘script‘`
-    - Source: `Received an invalid token for the ‘require-trusted-types-for‘ directive: %1$S; expected ‘script‘`
-    - Suggest: `očakáva sa ‘script‘`
-    - "očaká sa" is not a word; the verb is "očakáva sa".
-- `BlockTopLevelDataURINavigation` — `dom/chrome/security/security.properties` — Misspelling "zablokovavné".
-    - Current: `bolo zablokovavné`
-    - Source: `Navigation to toplevel data: URI not allowed (Blocked loading of: “%1$S”)`
-    - Suggest: `bolo zablokované`
-    - Typo: extra syllable in "zablokované".
-- `CORSAllowHeaderFromPreflightDeprecation` — `dom/chrome/security/security.properties` — Wrong case in the opening phrase.
-    - Current: `Upozornenie požiadavku cross-origin:`
-    - Source: ``Cross-Origin Request Warning: The Same Origin Policy will disallow reading the remote resource at %1$S soon. (Reason: When the `Access-Control-Allow-Headers` is `*`, the `Authorization` header is not covered. To include…``
-    - Suggest: `Upozornenie na požiadavku cross-origin:`
-    - "Upozornenie" requires "na" plus accusative; as written the two nouns do not combine grammatically.
-- `STSCouldNotSaveState` — `dom/chrome/security/security.properties` — Participle does not agree and the clause is ungrammatical.
-    - Current: `vyskytla sa chyba označujúce stránku ako hostiteľa`
-    - Source: `Strict-Transport-Security: An error occurred noting the site as a Strict-Transport-Security host.`
-    - Suggest: `vyskytla sa chyba pri označovaní stránky ako hostiteľa`
-    - "chyba" (feminine) cannot be modified by the neuter "označujúce"; en-US is "An error occurred noting the site as a … host".
-- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The comma that closes the relative clause before the main verb is missing.
-    - Current: `ktorý beží na tejto stránke spôsobil`
-    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
-    - Suggest: `ktorý beží na tejto stránke, spôsobil`
-    - In Slovak, an embedded relative clause has to be closed off with a comma before the main clause continues.
-- `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — The comma that closes the relative clause before the main verb is missing.
-    - Current: `ktorý je príliš dlhý bol`
-    - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
-    - Suggest: `ktorý je príliš dlhý, bol`
-    - In Slovak, an embedded relative clause has to be closed off with a comma before the main clause continues.
-- `xslt-aborted` — `dom/dom/xslt.ftl` — Acronym XSLT misspelled as XSTL.
-    - Current: `<xsl:message> ukončil transformáciu XSTL.`
-    - Source: `XSLT transformation was terminated by <xsl:message>.`
-    - Suggest: `<xsl:message> ukončil transformáciu XSLT.`
-    - Transposed letters in the technology name XSLT.
-- `xslt-bad-recursion` — `dom/dom/xslt.ftl` — Acronym XSLT misspelled as XSTL.
-    - Current: `Šablóna so štýlmi XSTL (pravdepodobne) obsahuje rekurziu.`
-    - Source: `XSLT Stylesheet (possibly) contains a recursion.`
-    - Suggest: `Šablóna so štýlmi XSLT (pravdepodobne) obsahuje rekurziu.`
-    - XSLT is a technology name and must be spelled correctly; the letters are transposed.
-- `xslt-bad-value` — `dom/dom/xslt.ftl` — Acronym XSLT misspelled as XSTL.
-    - Current: `Hodnota atribútu je v XSTL 1.0 nepovolená.`
-    - Source: `Attribute value illegal in XSLT 1.0.`
-    - Suggest: `Hodnota atribútu je v XSLT 1.0 nepovolená.`
-    - Transposed letters in the technology name XSLT.
-- `CookieRejectedHttpOnlyButFromScript` — `netwerk/necko.properties` — Missing space before the quoted cookie name.
-    - Current: `Súbor cookie“%1$S” bol odmietnutý`
-    - Source: `Cookie “%1$S” has been rejected because there is already an HTTP-Only cookie but script tried to store a new one.`
-    - Suggest: `Súbor cookie “%1$S” bol odmietnutý`
-    - The space between "cookie" and the opening quote is missing, so the rendered message runs the words together. Every sibling string in the file has the space.
-- `SEC_ERROR_OCSP_OLD_RESPONSE` — `security/manager/chrome/pipnss/nsserrors.properties` — Relative pronoun does not agree with its antecedent.
-    - Current: `Odozva OCSP obsahuje údaj, ktoré platnosť už uplynula.`
-    - Source: `The OCSP response contains out-of-date information.`
-    - Suggest: `Odozva OCSP obsahuje údaje, ktorých platnosť už uplynula.`
-    - "údaj" (singular) with "ktoré" (plural nominative) is ungrammatical; the possessive genitive "ktorého/ktorých" is required.
-- `SSL_ERROR_FEATURE_NOT_SUPPORTED_FOR_VERSION` — `security/manager/chrome/pipnss/nsserrors.properties` — Missing copula "je".
-    - Current: `Funkcia SSL nie podporovaná pre danú verziu protokolu.`
-    - Source: `SSL feature not supported for the protocol version.`
-    - Suggest: `Funkcia SSL nie je podporovaná pre danú verziu protokolu.`
-    - Ungrammatical: the verb "je" is missing.
-- `delete-ca-cert-confirm` — `security/manager/security/certificates/certManager.ftl` — Stray preposition and wrong case: "zrušiť od dôveryhodnosť".
-    - Current: `Naozaj chcete certifikáty odstrániť resp. zrušiť od dôveryhodnosť?`
-    - Source: `You have requested to delete these CA certificates. For built-in certificates all trust will be removed, which has the same effect. Are you sure you want to delete or distrust?`
-    - Suggest: `Naozaj chcete certifikáty odstrániť, resp. zrušiť ich dôveryhodnosť?`
-    - "od" does not belong there and "dôveryhodnosť" does not agree with it; the question is ungrammatical in a confirmation dialog.
-- `pkcs12-info-no-smartcard-backup` — `security/manager/security/certificates/certManager.ftl` — Wrong preposition "s" instead of "z".
-    - Current: `zálohovať certifikáty s hardvérového bezpečnostného zariadenia`
-    - Source: `It is not possible to back up certificates from a hardware security device such as a smart card.`
-    - Suggest: `zálohovať certifikáty z hardvérového bezpečnostného zariadenia`
-    - Backing up "from" a device requires "z"; "s" plus genitive is incorrect here.
-- `glean-debug-ping-viewer-brand-name` — `toolkit/toolkit/about/aboutGlean.ftl` — The Glean Debug Ping Viewer product name is translated.
-    - Current: `Zobrazovač pingu ladenia v nástroji { -glean-brand-name }`
-    - Source: `{ -glean-brand-name } Debug Ping Viewer`
-    - Suggest: `{ -glean-brand-name } Debug Ping Viewer`
-    - The message id marks it as a brand name and it names an external Mozilla tool (the GDPV web app); translating it means the page links users to a product under a name it is not published under.
-- `about-service-workers-title` — `toolkit/toolkit/about/aboutServiceWorkers.ftl` — “Service Workers” is translated although the file comment forbids it.
-    - Current: `Čo je skript typu worker`
-    - Source: `About Service Workers`
-    - Suggest: `Čo je Service Workers`
-    - The file-level comment states: “The term 'Service Workers' and 'Workers' should not be translated”. The sk renders it as “skript typu worker” here and in about-service-workers-main-title, -warning-not-enabled, -warning-no-service-workers and unregister-error, dropping “Service” entirely.
-- `experimental-features-newtab-widget-lists-and-timer-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — Person/number disagreement in the final clause.
-    - Current: `aby ste si pripomenul dobitie batérií`
-    - Source: `Keep your to-do list top-of-mind when you open a new tab. From packing lists to shopping lists, make your plans in { -brand-product-name }. Set a timer to keep you focused, nudge you to stay on track, or remind you to r…`
-    - Suggest: `aby ste si pripomenuli, že si treba dobiť batérie`
-    - “aby ste … pripomenul” mixes the 2nd person plural with a masculine singular participle; the rest of the string uses the plural polite form.
-- `credit-card-capture-save-as-new-payment-method-button` — `toolkit/toolkit/formautofill/formAutofill.ftl` — The feminine adjective "novú" does not agree with the masculine noun "spôsob platby" that this button refers to.
-    - Current: `Uložiť ako novú`
-    - Source: `accessKey: S label: Save as new`
-    - Suggest: `Uložiť ako nový`
-    - The developer comment says this saves the details as a new payment method. The surrounding strings translate "payment method" as "spôsob platby", which is masculine, so the adjective should be "nový". The feminine form looks left over from an older "karta" wording.
-- `fp-certerror-self-signed-why-dangerous-body` — `toolkit/toolkit/neterror/certError.ftl` — Feminine participle refers to the masculine noun “certifikát”.
-    - Current: `Nebola vydaná uznávanou certifikačnou autoritou`
-    - Source: `Because there’s an issue with the site’s certificate. Sites use certificates issued by a certificate authority to prove they’re really who they say they are. This site’s certificate is self-signed. It wasn’t issued by a…`
-    - Suggest: `Nebol vydaný uznávanou certifikačnou autoritou`
-    - The subject is “Certifikát tejto stránky” in the preceding sentence, which is masculine; “Nebola vydaná” does not agree with it.
-- `sec-error-ocsp-old-response` — `toolkit/toolkit/neterror/nsserrors.ftl` — Agreement error between noun and relative pronoun.
-    - Current: `Odozva OCSP obsahuje údaj, ktoré platnosť už uplynula.`
-    - Source: `The OCSP response contains out-of-date information.`
-    - Suggest: `Odozva OCSP obsahuje údaje, ktorých platnosť už uplynula.`
-    - “údaj, ktoré platnosť” mismatches number and case; the sentence does not parse in Slovak.
-- `ssl-error-feature-not-supported-for-version` — `toolkit/toolkit/neterror/nsserrors.ftl` — Missing copula “je”.
-    - Current: `Funkcia SSL nie podporovaná pre danú verziu protokolu.`
-    - Source: `SSL feature not supported for the protocol version.`
-    - Suggest: `Funkcia SSL nie je podporovaná pre danú verziu protokolu.`
-    - “nie podporovaná” is ungrammatical; the parallel strings in the same file use “nie je podporovaná”.
-- `ssl-error-unknown-ca-alert` — `toolkit/toolkit/neterror/nsserrors.ftl` — Negation dropped from the second verb, so the sentence says the peer trusts the CA.
-    - Current: `Partner nerozpoznáva a dôveruje CA, ktorý vydal váš certifikát.`
-    - Source: `Peer does not recognize and trust the CA that issued your certificate.`
-    - Suggest: `Partner nerozpoznáva a nedôveruje certifikačnej autorite, ktorá vydala váš certifikát.`
-    - en-US: “Peer does not recognize and trust the CA…”. Slovak requires the negative on both verbs; as written it reads “does not recognize and trusts”.
-- `backgroundupdate-task-description` — `toolkit/toolkit/updates/backgroundupdate.ftl` — Missing preposition “v” before “čase”.
-    - Current: `aj čase, keď`
-    - Source: `The Background Update task checks for updates to { -brand-short-name } when { -brand-short-name } is not running. This task is installed automatically by { -brand-short-name }, and is reinstalled when { -brand-short-nam…`
-    - Suggest: `aj v čase, keď`
-    - “aj čase, keď aplikácia nie je spustená” is ungrammatical; the locative requires “v”.
+- `memory-diffing-prompt-select-comparison` — `devtools/client/memory.ftl` — Wrong preposition "zo" (from) instead of "so" (with) for comparing with the baseline.
+    - Current: `zo základným`
+    - Source: `Select the snapshot to compare to the baseline`
+    - Suggest: `so základným`
+    - "porovnať s(o) niečím" requires the instrumental preposition "so"; "zo" takes the genitive and means "from", making the phrase ungrammatical.
+- `memory-heap-field-bytes` — `devtools/client/memory.ftl` — Wrong number: "s výnimkou podskupiny" should be the plural genitive "podskupín".
+    - Current: `s výnimkou podskupiny`
+    - Source: `(value): Bytes title: The number of bytes taken up by this group, excluding subgroups`
+    - Suggest: `s výnimkou podskupín`
+    - en-US says "excluding subgroups", which is plural. The sibling strings use "podskupín" correctly.
 
 ### D. Terminology, register & consistency
 
-- `about-logins-import-dialog-items-modified2` — `browser/browser/aboutLogins.ftl` — “Existing entries updated” rendered as “Updated passwords”.
-    - Current: `Aktualizované heslá:`
-    - Source: `{$count ->} [other] <span>Existing entries updated:</span> <span data-l10n-name="count">{ $count }</span>`
-    - Suggest: `Aktualizované existujúce záznamy:`
-    - The parallel report string about-logins-import-report-modified2 correctly uses “záznam/záznamy”; the dialog and the report now name the same count differently.
-- `trustpanel-etp-description-disabled` — `browser/browser/browser.ftl` — “trackers” rendered as “sledovacích zariadení” (tracking devices).
-    - Current: `zablokujeme čo najviac sledovacích zariadení`
-    - Source: `{ -brand-product-name } thinks companies should follow you less. We block as many trackers as we can when you turn on protections.`
-    - Suggest: `zablokujeme čo najviac sledovacích prvkov`
-    - Throughout browser.ftl the term “tracker” is “sledovací prvok”; “zariadenie” means a physical device.
-- `urlbar-trending-dismissal-acknowledgment` — `browser/browser/browser.ftl` — First-person singular “Ďakujem” where the product elsewhere speaks as “we”.
-    - Current: `Ďakujem za spätnú väzbu.`
-    - Source: `Thanks for your feedback. You won’t see trending searches anymore.`
-    - Suggest: `Ďakujeme za vašu spätnú väzbu.`
-    - All sibling acknowledgment strings in the same surface (urlbar-feedback-acknowledgment, urlbar-result-dismissal-acknowledgment-*) use “Ďakujeme”.
-- `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — “Key” translated as “kľúč” instead of “kláves” for a keyboard key.
-    - Current: `Kľúč nie je možné použiť`
-    - Source: `Key cannot be used`
-    - Suggest: `Kláves nie je možné použiť`
-    - The rest of the file uses “kláves” for keyboard keys (customkeys-new-key, customkeys-conflict-confirm); “kľúč” means a physical/crypto key.
-- `firefoxview-syncedtabs-adddevice-header-3` — `browser/browser/firefoxView.ftl` — Informal second person (tykanie) used where the locale consistently addresses the user formally.
-    - Current: `Volajú tvoje karty. Sú v tvojom telefóne.`
-    - Source: `Your tabs called. They’re on your phone.`
-    - Suggest: `Volajú vaše karty. Sú vo vašom telefóne.`
-    - Every other string in this file and the surrounding tree uses the formal “vy/vaše” form (e.g. the adjacent firefoxview-syncedtabs-adddevice-description-3 uses “Naskenujte… vaše”).
-- `annotations-default-pdf-handler-body` — `browser/browser/newtab/asrouter.ftl` — Ungrammatical phrase: the adverb "nabudúce" is used to modify a noun.
-    - Current: `na nabudúce použitie`
-    - Source: `Draw, type, or upload your signature, then place it exactly where you want. Save your go-to signatures for next time.`
-    - Suggest: `na budúce použitie`
-    - "nabudúce" is an adverb and cannot premodify "použitie"; the correct form is "na budúce použitie" (or "na nabudúce").
-- `root-certificate-windows-background-notification-subtitle` — `browser/browser/newtab/asrouter.ftl` — Agreement error between possessive and noun.
-    - Current: `naše najnovšiu ochranu a funkcie`
-    - Source: `Parts of the browser will stop working soon if you don’t update. Now is a great time to get our latest protections and features.`
-    - Suggest: `našu najnovšiu ochranu a funkcie`
-    - "ochranu" is feminine accusative singular, so the possessive must be "našu", not the neuter/plural "naše".
-- `newtab-download-mobile-highlight-body-variant-b` — `browser/browser/newtab/newtab.ftl` — Indicative "Synchronizujete" used where an imperative is required.
-    - Current: `Synchronizujete svoje karty, heslá a ďalšie položky.`
-    - Source: `Pick up where you left off when you sync your tabs, passwords, and more.`
-    - Suggest: `Synchronizujte svoje karty, heslá a ďalšie položky.`
-    - As written the sentence states "you are syncing your tabs" rather than inviting the user to sync; the surrounding highlight strings all use the imperative.
-- `newtab-stocks-watchlist-full` — `browser/browser/newtab/newtab.ftl` — Typo in the [one] variant: "obstrániť" instead of "odstrániť".
-    - Current: `musíte jednu obstrániť`
-    - Source: `{$limit ->} [one] You can add up to { $limit } stock. Remove one to add another. [other] You can add up to { $limit } stocks. Remove one to add another.`
-    - Suggest: `musíte jednu odstrániť`
-    - "obstrániť" is not a Slovak word; the other plural variants of the same message correctly use "odstrániť".
-- `mr2-onboarding-default-theme-label` — `browser/browser/newtab/onboarding.ftl` — Missing preposition after "Pozrite sa".
-    - Current: `Pozrite sa predvolené témy vzhľadu`
-    - Source: `Explore default themes.`
-    - Suggest: `Pozrite sa na predvolené témy vzhľadu`
-    - "pozrieť sa" requires the preposition "na" with its object; as written the sentence is ungrammatical.
-- `mr2022-language-mismatch-subtitle` — `browser/browser/newtab/onboarding.ftl` — "zatiaľ čo" written as one word.
-    - Current: `zatiaľčo`
-    - Source: `Thanks to our community, { -brand-short-name } is translated in over 90 languages. It looks like your system is using { $systemLanguage }, and { -brand-short-name } is using { $appLanguage }.`
-    - Suggest: `zatiaľ čo`
-    - The Slovak conjunction is spelled as two words, "zatiaľ čo".
-- `smartwindow-onboarding-title` — `browser/browser/newtab/onboarding.ftl` — Wrong case form of the possessive: dative plural "svojim" where instrumental singular "svojím" is required.
-    - Current: `svojim obľúbeným nástrojom`
-    - Source: `Make { -smart-window-brand-name } your go-to`
-    - Suggest: `svojím obľúbeným nástrojom`
-    - "Urobiť si niečo svojím obľúbeným nástrojom" takes the instrumental singular, which is written with a long í.
-- `connection-proxy-autologin-checkbox` — `browser/browser/preferences/connection.ftl` — Tooltip has “prihlasovanie údaje” instead of “prihlasovacie údaje”.
-    - Current: `ak má preň uložené prihlasovanie údaje`
-    - Source: `accesskey: i label: Do not prompt for authentication if password is saved tooltiptext: This option silently authenticates you to proxies when you have saved credentials for them. You will be prompted if authentication f…`
-    - Suggest: `ak má preň uložené prihlasovacie údaje`
-    - “prihlasovanie” is a noun; the attribute of “údaje” must be the adjective “prihlasovacie”. The same phrase is spelled correctly elsewhere in the tree (e.g. pane-privacy-passwords-header searchkeywords).
-- `fonts-langgroup-malayalam` — `browser/browser/preferences/fonts.ftl` — Malayalam misspelled as “Malajamské”.
-    - Current: `Malajamské`
-    - Source: `label: Malayalam`
-    - Suggest: `Malajálamske`
-    - The Slovak name of the Malayalam language/script is malajálamčina / malajálamske; “Malajamské” drops a syllable and is not a word.
-- `more-from-moz-solo-card-1` — `browser/browser/preferences/moreFromMozilla.ftl` — Ungrammatical “V priebehu chvíľku”.
-    - Current: `V priebehu chvíľku si vytvorte`
-    - Source: `description: Create your website instantly and connect your own custom domain for free. label: { -solo-ai-brand-name }`
-    - Suggest: `Za chvíľku si vytvorte`
-    - “v priebehu” requires the genitive (“chvíľky”); “chvíľku” is accusative, so the phrase is ungrammatical as written.
-- `content-blocking-etp-standard-tcp-rollout-description` — `browser/browser/preferences/preferences.ftl` — Nonstandard plural “sledovači” for trackers.
-    - Current: `takže sledovači ich nemôžu použiť`
-    - Source: `Total Cookie Protection contains cookies to the site you’re on, so trackers can’t use them to follow you between sites.`
-    - Suggest: `takže sledovacie prvky ich nemôžu použiť`
-    - The rest of the file consistently uses “sledovacie prvky”; “sledovači” is an animate-masculine plural form that is neither standard nor used elsewhere in this surface.
-- `extension-controlled-enable` — `browser/browser/preferences/preferences.ftl` — Wrong case: “v ponuku” instead of locative “v ponuke”.
-    - Current: `Doplnky v ponuku`
-    - Source: `To enable the extension go to <img data-l10n-name="addons-icon"/> Add-ons in the <img data-l10n-name="menu-icon"/> menu.`
-    - Suggest: `Doplnky v ponuke`
-    - The preposition “v” with a static location takes the locative (“v ponuke”); “v ponuku” is accusative and ungrammatical.
-- `preferences-copy-profile-header` — `browser/browser/preferences/preferences.ftl` — Case mismatch in the coordinated subject list: “históriu” among nominatives.
-    - Current: `skopírujú vaše nastavenia, doplnky, históriu a uložené údaje`
-    - Source: `description: The new profile will copy your settings, add-ons, history, and saved data like bookmarks and passwords — but not your account or sync info. label: Copy an existing profile`
-    - Suggest: `skopírujú vaše nastavenia, doplnky, história a uložené údaje`
-    - With the reflexive passive “sa skopírujú”, the listed items are the grammatical subject and must be nominative (nastavenia, doplnky, história, údaje); “históriu” is accusative and breaks agreement.
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Opraviť problém so stránkou” but the string it names, `trustpanel-fix-site-issue-button`, reads “Vyriešiť problém so stránkou”
-    - Current: `heading: Pozor! Niektoré stránky nemusia fungovať podľa očakávaní. message: Niektoré stránky zabudovávajú sledovacie prvky do svojich funkcií alebo obsahu. Keď ich { -brand-short-name } blokuje, stránka vyzerá nefunkčne…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Vyriešiť problém so stránkou`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `security-privacy-status-pending-trackers-label` — `browser/browser/preferences/preferences.ftl` — Wrong case/number: “sledovacích prvok” instead of “sledovacích prvkov”.
-    - Current: `koľko sledovacích prvok`
-    - Source: `Looking up how many trackers { -brand-short-name } blocked over the last month`
-    - Suggest: `koľko sledovacích prvkov`
-    - Genitive plural after “koľko” requires “prvkov”; “prvok” is nominative singular and does not agree with the adjective “sledovacích”.
-- `update-history-2` — `browser/browser/preferences/preferences.ftl` — Genitive plural misspelled: “aktualizácii” should be “aktualizácií”.
-    - Current: `Zobraziť históriu aktualizácii`
-    - Source: `accesskey: p label: Show update history`
-    - Suggest: `Zobraziť históriu aktualizácií`
-    - “história” governs the genitive plural “aktualizácií” (long í); “aktualizácii” is the singular locative/dative form.
-- `update-setting-write-failure-message2` — `browser/browser/preferences/preferences.ftl` — Wrong demonstrative form “toho nastavenia” instead of “tohto nastavenia”.
-    - Current: `upravenie toho nastavenia vyžaduje`
-    - Source: `{ -brand-short-name } encountered an error and didn’t save this change. Note that changing this update setting requires permission to write to the file below. You or a system administrator may be able to resolve the err…`
-    - Suggest: `upravenie tohto nastavenia vyžaduje`
-    - Genitive singular neuter of “tento” is “tohto”; “toho” is the form of “ten” and is ungrammatical here.
-- `preonboarding-subtitle` — `browser/browser/preonboarding.ftl` — Wrong form of the preposition "s" before a word beginning with z-.
-    - Current: `súhlas s Zmluvnými podmienkami`
-    - Source: `By continuing, you agree to the { -brand-product-name } Terms of Use and our Privacy Notice. To help improve the browser, { -brand-product-name } sends diagnostic and interaction data to { -vendor-short-name }.`
-    - Suggest: `súhlas so Zmluvnými podmienkami`
-    - Slovak vocalizes "s" to "so" before words starting with s, z, š, ž; "s Zmluvnými" is ungrammatical.
-- `screenshots-too-large-error-details` — `browser/browser/screenshots.ftl` — Missing "ako" in the comparative, leaving the sentence ungrammatical.
-    - Current: `jej celková plocha je menej 124 900 000 pixelov`
-    - Source: `Try selecting a region that’s smaller than 32,700 pixels on its longest side or 124,900,000 pixels total area.`
-    - Suggest: `jej celková plocha je menej ako 124 900 000 pixelov`
-    - Slovak comparison requires "menej ako"; without "ako" the clause is broken. The first half of the same sentence uses "menšia ako" correctly.
-- `opensearch-error-download-desc` — `browser/browser/search.ftl` — Misspelling of "stiahnuť".
-    - Current: `sťiahnuť`
-    - Source: `{ -brand-short-name } could not download the search plugin from: { $location-url }`
-    - Suggest: `stiahnuť`
-    - "sťiahnuť" is not a Slovak word; the infinitive is "stiahnuť" (no caron on t, as used correctly elsewhere in the tree).
-- `show-sidebars` — `browser/browser/sidebar.ftl` — Missing accent in the adjective: "bočne" instead of "bočné".
-    - Current: `Zobrazí bočne panely`
-    - Source: `label: Sidebars tooltiptext: Show sidebars`
-    - Suggest: `Zobrazí bočné panely`
-    - The plural accusative adjective is "bočné"; "bočne" is an adverb and does not agree with "panely". The same message's .label correctly reads "Bočné panely".
-- `sync-disconnect-dialog-body` — `browser/browser/sync.ftl` — Wrong instrumental form of the possessive, and a missing comma before the contrastive "ale".
-    - Current: `ukončí synchronizáciu s vašim účtom ale neodstráni`
-    - Source: `{ -brand-product-name } will stop syncing your account but won’t delete any of your browsing data on this device.`
-    - Suggest: `ukončí synchronizáciu s vaším účtom, ale neodstráni`
-    - The instrumental singular of "váš" is "vaším" ("vašim" is the dative plural), and Slovak requires a comma before the coordinating conjunction "ale".
 - `STATUS_UNINSTALL_MAIN` — `browser/installer/custom.properties` — Non-standard verb form "Odinštalováva sa".
     - Current: `Odinštalováva sa $BrandShortName…`
     - Source: `Uninstalling $BrandShortName…`
     - Suggest: `Odinštalúva sa $BrandShortName…`
     - The Slovak imperfective of "odinštalovať" is "odinštalúvať" (odinštalúva sa); "odinštalováva" follows the Czech pattern.
-- `accessibility.checks.empty2` — `devtools/client/accessibility.properties` — Wrong genitive form “uzlu” instead of “uzla”.
-    - Current: `Žiadne kontroly tohto uzlu.`
-    - Source: `No checks for this node.`
-    - Suggest: `Žiadne kontroly tohto uzla.`
-    - The genitive singular of “uzol” is “uzla”; the rest of the tree consistently uses “uzla”.
-- `settings.showPausedOverlay.label` — `devtools/client/debugger.properties` — Misspelling “Prí” instead of “Pri”.
-    - Current: `Prí pozastavení zobrazovať prekrytie`
-    - Source: `Show paused overlay`
-    - Suggest: `Pri pozastavení zobrazovať prekrytie`
-    - “Prí” is not a Slovak word; the preposition is “pri”.
-- `diffing.prompt.selectComparison` — `devtools/client/memory.properties` — Wrong preposition “zo” instead of “so”.
-    - Current: `Vyberte záznam na porovnanie zo základným`
-    - Source: `Select the snapshot to compare to the baseline`
-    - Suggest: `Vyberte záznam na porovnanie so základným`
-    - The instrumental “základným” takes “so” (from s); “zo” is the form of “z” and is wrong here.
+- `about-debugging-browser-version-too-recent` — `devtools/client/aboutdebugging.ftl` — "DevTools" is rendered as "ladenie" (debugging) instead of the developer tools term used in the sibling string.
+    - Current: `môže spôsobiť, že ladenie prestane fungovať`
+    - Source: `The connected browser is more recent ({ $runtimeVersion }, buildID { $runtimeID }) than your { -brand-shorter-name } ({ $localVersion }, buildID { $localID }). This is an unsupported setup and may cause DevTools to fail…`
+    - Suggest: `môže spôsobiť nefunkčnosť nástrojov pre vývojárov`
+    - The en-US says the setup may cause DevTools to fail. The parallel string about-debugging-browser-version-too-old renders this as "nástrojov pre vývojárov". "ladenie" names the activity (debugging), not the tool set, which makes the two messages inconsistent.
 - `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — `toolbox-local-mode-notice` quotes “Lokálneho režimu” but the string it names, `options-local-mode-label`, reads “Lokálny režim”
     - Current: `Tento dokument je možné načítať aj z “{ $url }” pomocou “Lokálneho režimu” vo Vývojárskych nástrojoch, ktorý je možné povoliť v paneli nastavení.`
     - Source: `This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.`
     - Suggest: `Lokálny režim`
     - In the source this string quotes “Local Mode”, which is exactly the value of `options-local-mode-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `inactive-css-not-table-cell` — `devtools/client/tooltips.ftl` — Case error: “bunku tabuľku” instead of “bunku tabuľky”.
-    - Current: `pretože nejde o bunku tabuľku`
-    - Source: `<strong>{ $property }</strong> has no effect on this element since it’s not a table cell.`
-    - Suggest: `pretože nejde o bunku tabuľky`
-    - “tabuľky” must be genitive as the modifier of “bunku”; “tabuľku” repeats the accusative and is ungrammatical.
-- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — "Evaluation results" is rendered with "hodnotenia" (rating) instead of "vyhodnotenia".
-    - Current: `Výsledky hodnotenia`
-    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
-    - Suggest: `Výsledky vyhodnotenia`
-    - Here "evaluation" means evaluating code, which is "vyhodnotenie". That matches "Vyhodnotený kód" elsewhere in the same file.
-- `webconsole-result-title` — `devtools/shared/webconsole.ftl` — Code evaluation is rendered as "hodnotenie" (rating) instead of "vyhodnotenie".
-    - Current: `Výsledok hodnotenia`
-    - Source: `Evaluation result`
-    - Suggest: `Výsledok vyhodnotenia`
-    - "Hodnotenie" means rating or assessment. The same surface uses "Vyhodnotený kód" for "Evaluated code", which makes this inconsistent and wrong.
-- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — Ungrammatical “z dôvodu zapnúť predvoľby” (infinitive instead of participle).
-    - Current: `z dôvodu zapnúť predvoľby “Protokol natrvalo”`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `z dôvodu zapnutej predvoľby “Protokol natrvalo”`
-    - “z dôvodu” requires a noun phrase in the genitive; the infinitive “zapnúť” makes the sentence ungrammatical.
-- `InterceptionFailedWithURL` — `dom/chrome/dom/dom.properties` — The API name ServiceWorker is translated despite an explicit do-not-translate comment.
-    - Current: `Skript typu worker zachytil požiadavku`
-    - Source: `Failed to load ‘%S’. A ServiceWorker intercepted the request and encountered an unexpected error.`
-    - Suggest: `ServiceWorker zachytil požiadavku`
-    - The developer comment says "Do not translate 'ServiceWorker'". The locale renders it as "skript typu worker" here and in roughly twenty further strings (CorsResponseForSameOriginRequest, ServiceWorker* registration errors, PushMessage* etc.), which also loses the distinction from the plain Worker API that the same phrase is used for.
-- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — This action name is an imperative ("Kliknite"), but every other action name uses the infinitive.
-    - Current: `Kliknite na predka`
-    - Source: `Click ancestor`
-    - Suggest: `Kliknúť na predka`
-    - This is an action label like "Click" (rendered "Kliknúť") and should be an infinitive like the other a11y-action strings. The imperative form addresses the user as a command instead.
-- `plugins-widevine-description` — `toolkit/toolkit/about/aboutAddons.ftl` — Typo “požívané” (consumed) for “používané” (used).
-    - Current: `Šifrované médiá sú typicky požívané`
-    - Source: `This plugin enables playback of encrypted media in compliance with the Encrypted Media Extensions specification. Encrypted media is typically used by sites to protect against copying of premium media content. Visit http…`
-    - Suggest: `Šifrované médiá sú typicky používané`
-    - “požívať” means to consume/ingest; the intended verb for “used by sites” is “používať”.
-- `about-glean-label-for-controls-submit` — `toolkit/toolkit/about/aboutGlean.ftl` — Verb mood/person mismatch: indicative “označíte” coordinated with imperative “odošlite”.
-    - Current: `a odošlite vybratý ping`
-    - Source: `Press the preceding button to tag all { -glean-brand-name } pings with your tag and submit the selected ping. (All pings submitted from then until you restart the application will be tagged with <code>{ $debug-tag }</co…`
-    - Suggest: `a odošlete vybratý ping`
-    - The sentence describes what pressing the button does (“Stlačením tohto tlačidla označíte…”), so the coordinated verb must be the indicative “odošlete”, not the imperative “odošlite”.
-- `about-logging-upload-question` — `toolkit/toolkit/about/aboutLogging.ftl` — Pronoun does not agree with its antecedent “údaje” (plural).
-    - Current: `Chcete ho uložiť alebo nahrať?`
-    - Source: `The profile data has been captured. Do you want to save or upload it?`
-    - Suggest: `Chcete ich uložiť alebo nahrať?`
-    - The preceding sentence is “Údaje profilu boli zaznamenané” (plural neuter); the referring pronoun must be “ich”, not the masculine singular “ho”.
-- `profiles-in-use-profile` — `toolkit/toolkit/about/aboutProfiles.ftl` — Agreement/spelling error: “používaní” instead of “používaný”.
-    - Current: `Tento profil je používaní inou aplikáciou`
-    - Source: `This profile is in use in another application and it cannot be deleted.`
-    - Suggest: `Tento profil je používaný inou aplikáciou`
-    - The passive participle must agree with the masculine singular subject “profil”: “používaný”. “používaní” is the masculine animate plural form.
-- `crashes-time-hours` — `toolkit/toolkit/about/aboutSupport.ftl` — Typo “pre hodinou” in the [one] variant.
-    - Current: `pre hodinou`
-    - Source: `{$hours ->} [one] { $hours } hour ago [other] { $hours } hours ago`
-    - Suggest: `pred hodinou`
-    - The preposition is “pred” (ago), as used in the other variants of the same message (“pred { $hours } hodinami”).
-- `media-device-channels` — `toolkit/toolkit/about/aboutSupport.ftl` — Non-standard plural “Kanále”.
-    - Current: `Kanále`
-    - Source: `Channels`
-    - Suggest: `Kanály`
-    - The standard Slovak nominative plural of “kanál” is “kanály”, as used elsewhere in the tree (e.g. about-webrtc-channels “{ $channels } kanály”).
-- `startup-cache-wrote-to-disk-cache` — `toolkit/toolkit/about/aboutSupport.ftl` — Wrong case after “do”: “pamäti” instead of genitive “pamäte”.
-    - Current: `Zapísané do vyrovnávacej pamäti na disku`
-    - Source: `Wrote to Disk Cache`
-    - Suggest: `Zapísané do vyrovnávacej pamäte na disku`
-    - The preposition “do” governs the genitive (“pamäte”); “pamäti” is the locative/dative form, correctly used in the neighbouring string “Cesta k vyrovnávacej pamäti”.
-- `third-party-detail-occurrences` — `toolkit/toolkit/about/aboutThirdParty.ftl` — “koľko krát” should be written as one word.
-    - Current: `koľko krát`
-    - Source: `(value): Occurrences title: How many times this module was loaded.`
-    - Suggest: `koľkokrát`
-    - Slovak orthography writes the adverb as a single word, “koľkokrát”.
-- `third-party-tag-shellex` — `toolkit/toolkit/about/aboutThirdParty.ftl` — Missing preposition makes the tooltip ungrammatical.
-    - Current: `systémové dialógové okno prácu so súbormi`
-    - Source: `(value): Shell Extension title: This type of module is loaded when you open the system file dialog.`
-    - Suggest: `systémové dialógové okno pre prácu so súbormi`
-    - “dialógové okno” and “prácu so súbormi” are juxtaposed with no preposition or case link; a preposition such as “pre/na” is required.
-- `mozilla-pkix-error-insufficient-certificate-transparency` — `toolkit/toolkit/neterror/nsserrors.ftl` — "Certificate" is rendered as "certifikát" and then "osvedčenie" in the same sentence.
-    - Current: `Jeho osvedčenie možno`
-    - Source: `The server presented insufficient certificate transparency information. Its certificate may not have been publicly disclosed, and it may have been misissued.`
-    - Suggest: `Jeho certifikát možno`
-    - The same string and the surrounding certificate errors use "certifikát". Switching to "osvedčenie" for the same certificate is inconsistent and can confuse the reader.
-- `settings-pp-erased-ok` — `toolkit/toolkit/preferences/preferences.ftl` — Primary Password called “primárne heslo” where the whole file uses “hlavné heslo”.
-    - Current: `Odstránili ste svoje primárne heslo.`
-    - Source: `You have deleted your Primary Password. Stored passwords and certificate private keys managed by { -brand-short-name } will not be protected.`
-    - Suggest: `Odstránili ste svoje hlavné heslo.`
-    - Every other string in this dialog renders “Primary Password” as “hlavné heslo”; the odd term makes it look like a different setting.
 
 ### E. Typography, punctuation & spacing
 
+- `contextMenuSearch` — `browser/chrome/browser/browser.properties` — Straight ASCII quotes where the rest of the file uses typographic quotes
+    - Current: `Vyhľadať "%2$S" na webe pomocou %1$S`
+    - Source: `Search %1$S for “%2$S”`
+    - Suggest: `Vyhľadať „%2$S“ na webe pomocou %1$S`
+    - The parallel string gnomeSearchProviderSearchWeb in the same file uses “%S”, and the en-US source uses curly quotes here too.
 - `dialogTitleEdit` — `browser/chrome/browser/places/bookmarkProperties.properties` — Straight ASCII quotes where the file and locale use typographic quotes
     - Current: `Vlastnosti "%S"`
     - Source: `Properties for “%S”`
     - Suggest: `Vlastnosti „%S“`
     - The adjacent dialogTitleEditBookmark uses curly quotes (“%S”), as does the en-US source here; the straight quotes in this string are inconsistent within the same dialog family.
-- `about-telemetry-show-archived-ping-data` — `toolkit/toolkit/about/aboutTelemetry.ftl` — “ping” treated as a command (“príkaz ping”) although the page otherwise uses it as a data payload.
-    - Current: `Archivované údaje príkazu ping`
-    - Source: `Archived ping data`
-    - Suggest: `Archivované údaje pingu`
-    - A Telemetry ping is a data submission, not the network “ping” command; every other string in the file uses it as a noun (“Typ pingu”, “Zvoľte ping”), so this rendering is both wrong and inconsistent.
-- `findbar-match-diacritics` — `toolkit/toolkit/main-window/findbar.ftl` — Tooltip's parenthesis is opened but never closed.
-    - Current: `(napríklad pri hľadaní slova “diéta” nebude ponúknuté slovo “dieťa”.`
-    - Source: `accesskey: i label: Match Diacritics tooltiptext: Distinguish between accented letters and their base letters (for example, when searching for “resume”, “résumé” will not be matched)`
-    - Suggest: `(napríklad pri hľadaní slova “diéta” nebude ponúknuté slovo “dieťa”).`
-    - The example clause opens with “(” and ends with a period, leaving the parenthesis unbalanced in text the user reads.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A plain hyphen is used where the source has a dash between the name and the label.
+    - Current: `{ $name } - skriptová animácia`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } – skriptová animácia`
+    - The en-US uses a dash (—) as a separator. A hyphen surrounded by spaces is the wrong character for this, and the locale otherwise uses en and em dashes.
+- `storage-table-type-localstorage-hint` — `devtools/client/storage.ftl` — “local storage” rendered as “Miestne úložisko” while the tree label uses “Lokálne úložisko”.
+    - Current: `Miestne úložisko môžete zobraziť a upraviť zvolením servera.`
+    - Source: `View and edit the local storage by selecting a host. <a data-l10n-name="learn-more-link">Learn more</a>`
+    - Suggest: `Lokálne úložisko môžete zobraziť a upraviť zvolením servera.`
+    - storage-tree-labels-local-storage and startup.properties use “Lokálne úložisko”; the hint for the same storage type uses a different term in the same panel.
+- `ignoreSrcForDirective` — `dom/chrome/security/csp.properties` — Straight apostrophes are used around the directive name instead of the curly single quotes used in the source and in the neighbouring sk strings.
+    - Current: `'%1$S'`
+    - Source: `Ignoring srcs for directive ‘%1$S’`
+    - Suggest: `‘%1$S’`
+    - The en-US uses ‘%1$S’, and the other sk CSP strings in this batch keep curly single quotes. The straight quotes here are inconsistent.
+- `CORSAllowHeaderFromPreflightDeprecation` — `dom/chrome/security/security.properties` — The opening backtick before the second Access-Control-Allow-Headers is missing, so the code quoting is unbalanced.
+    - Current: `` v hlavičke CORS Access-Control-Allow-Headers` ``
+    - Source: ``Cross-Origin Request Warning: The Same Origin Policy will disallow reading the remote resource at %1$S soon. (Reason: When the `Access-Control-Allow-Headers` is `*`, the `Authorization` header is not covered. To include…``
+    - Suggest: `` v hlavičke CORS `Access-Control-Allow-Headers` ``
+    - The en-US wraps the header name in backticks on both sides (`Access-Control-Allow-Headers`). The translation drops the opening one.
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (1)
+### Dismissed by hand (0)
 
-- `contextMenuSearch` — `browser/chrome/browser/browser.properties` — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear
+_Nothing dismissed._
 
 _One line each in `locales/sk/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (4)
+### Closed by the fixer (3)
 
 - `about-webauthn-auth-info-remaining-discoverable-credentials` — `toolkit/toolkit/about/aboutWebauthn.ftl` — auto-suggest (2026-11-30, string 7868ff01): unreliable finding: Both “poverenia” and “prihlasovacie údaje” are valid renderings and are already mixed on the page; choosing one is a terminology decision, not a clear defect in this string.
 - `about-webrtc-aec-logging-unavailable-sandbox` — `toolkit/toolkit/about/aboutWebrtc.ftl` — auto-suggest (2026-11-30, string 1b17daf6): unreliable finding: “denník” is a standard Slovak term for a log; the page already mixes several terms, so this is a stylistic consistency choice.
 - `preferences-doh-radio-off` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-11-30, string c9ffe2b7): unreliable finding: "DNS resolver" is a widely used technical term in Slovak, so changing it is a terminology preference rather than a clear error.
-- `storage-table-type-localstorage-hint` — `devtools/client/storage.ftl` — auto-suggest (2026-11-30, string 4a171298): unreliable finding: Both “Miestne úložisko” and “Lokálne úložisko” are correct Slovak for local storage; using one term throughout the panel is a style preference.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/sk/dismissed.txt` brings the finding back now._
 
@@ -1142,30 +1064,45 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (25)
+### Fixed to date (157)
 
-- `downloads-blocked-potentially-insecure` — `browser/browser/downloads.ftl` — fixed 2026-12-02
-- `newtab-widget-timer-celebration-heading-break` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
-- `more-from-moz-solo-title-2` — `browser/browser/preferences/moreFromMozilla.ftl` — fixed 2026-12-02
-- `space-alert-over-5gb-message2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `sparkle-single-avatar-tooltip` — `browser/browser/profiles.ftl` — fixed 2026-12-02
-- `geolocation.shareWithSiteUnsafeDelegation2` — `browser/chrome/browser/browser.properties` — fixed 2026-12-02
-- `nsis-file-error` — `browser/installer/override.ftl` — fixed 2026-12-02
-- `inactive-css-not-floated` — `devtools/client/tooltips.ftl` — fixed 2026-12-02
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
-- `download-cert-trust-header` — `security/manager/security/pippki/pippki.ftl` — fixed 2026-12-02
-- `download-cert-view-text` — `security/manager/security/pippki/pippki.ftl` — fixed 2026-12-02
-- `available-updates-heading` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-12-02
-- `about-glean-label-for-ping-names` — `toolkit/toolkit/about/aboutGlean.ftl` — fixed 2026-12-02
-- `about-processes-cpu-almost-idle` — `toolkit/toolkit/about/aboutProcesses.ftl` — fixed 2026-12-02
-- `about-processes-shutdown-process` — `toolkit/toolkit/about/aboutProcesses.ftl` — fixed 2026-12-02
-- `pending-reports` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-02
-- `url-classifier-disable-sbjs-log` — `toolkit/toolkit/about/url-classifier.ftl` — fixed 2026-12-02
-- `forms-breach-alerts` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-30
-- `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
-- `backup-file-other-browser-restore-step-3-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
-- `colorway-removal-notice-message` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-11-23
-- `newTabAlwaysContainer.tooltip` — `browser/chrome/browser/browser.properties` — fixed 2026-11-09
-- `home-prefs-recommended-by-option-sponsored-stories` — `browser/browser/preferences/preferences.ftl` — fixed 2026-10-26
-- `pdfjs-editor-add-signature-type-button` — `toolkit/toolkit/pdfviewer/viewer.ftl` — fixed 2026-10-26
+- `about-logins-confirm-remove-all-dialog-confirm-button-label` — `browser/browser/aboutLogins.ftl` — fixed 2026-12-14
+- `about-logins-confirm-remove-all-sync-dialog-message3` — `browser/browser/aboutLogins.ftl` — fixed 2026-12-14
+- `about-logins-import-dialog-items-modified2` — `browser/browser/aboutLogins.ftl` — fixed 2026-12-14
+- `restart-required-single-instance-answer-2` — `browser/browser/aboutRestartRequired.ftl` — fixed 2026-12-14
+- `addon-confirm-install-unsigned-message` — `browser/browser/addonNotifications.ftl` — fixed 2026-12-14
+- `aiwindow-firstrun-default-title` — `browser/browser/aiWindow.ftl` — fixed 2026-12-14
+- `fxa-signout-dialog-body-aiwindow` — `browser/browser/aiWindow.ftl` — fixed 2026-12-14
+- `main-context-menu-open-link-new-smart-window-2` — `browser/browser/aiWindow.ftl` — fixed 2026-12-14
+- `smart-window-ungroup-success-summary` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-14
+- `smartwindow-nl-thinking` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-14
+- `other-backup-files-founds` — `browser/browser/backupSettings.ftl` — fixed 2026-12-14
+- `decoder-doctor-no-pulse-audio-message` — `browser/browser/browser.ftl` — fixed 2026-12-14
+- `sharing-warning-window` — `browser/browser/browser.ftl` — fixed 2026-12-14
+- `trustpanel-etp-description-disabled` — `browser/browser/browser.ftl` — fixed 2026-12-14
+- `unsigned-addons-disabled-message` — `browser/browser/browser.ftl` — fixed 2026-12-14
+- `urlbar-microphone-blocked` — `browser/browser/browser.ftl` — fixed 2026-12-14
+- `urlbar-trending-dismissal-acknowledgment` — `browser/browser/browser.ftl` — fixed 2026-12-14
+- `contextual-manager-passwords-remove-all-confirm-button` — `browser/browser/contextual-manager.ftl` — fixed 2026-12-14
+- `customkeys-conflict-unusable-body` — `browser/browser/customkeys.ftl` — fixed 2026-12-14
+- `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — fixed 2026-12-14
+- `firefoxview-syncedtabs-adddevice-header-3` — `browser/browser/firefoxView.ftl` — fixed 2026-12-14
+- `genai-chatbot-summarize-footer-generic-subtitle` — `browser/browser/genai.ftl` — fixed 2026-12-14
+- `genai-settings-chat-gemini-links` — `browser/browser/genai.ftl` — fixed 2026-12-14
+- `ip-protection-bandwidth-left-mb-1` — `browser/browser/ipProtection.ftl` — fixed 2026-12-14
+- `ip-protection-bandwidth-warning-infobar-message-90` — `browser/browser/ipProtection.ftl` — fixed 2026-12-14
+- `ip-protection-bandwidth-warning-infobar-message-90-mb` — `browser/browser/ipProtection.ftl` — fixed 2026-12-14
+- `ipprotection-location-selection-callout-description-1` — `browser/browser/ipProtection.ftl` — fixed 2026-12-14
+- `ipprotection-summer-promo-offramp-generic-description` — `browser/browser/ipProtection.ftl` — fixed 2026-12-14
+- `migration-no-permissions-instructions-step2-2` — `browser/browser/migrationWizard.ftl` — fixed 2026-12-14
+- `annotations-default-pdf-handler-body` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-14
+- `root-certificate-windows-background-notification-subtitle` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-14
+- `newtab-clock-city-br-brasilia` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-14
+- `newtab-clock-city-ec-guayaquil` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-14
+- `newtab-download-mobile-highlight-body-variant-b` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-14
+- `newtab-empty-section-topstories-generic` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-14
+- `newtab-stocks-watchlist-full` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-14
+- `mr2-onboarding-default-theme-label` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-14
+- `mr2022-language-mismatch-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-14
+- `onboarding-refresh-fro-tab-layout-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-14
+- `smartwindow-onboarding-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-14

@@ -396,7 +396,7 @@
   "file": "browser/browser/addonNotifications.ftl",
   "first_seen": "2026-08-20",
   "impact": 2,
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "locale": "nl",
   "origin": {},
   "rationale": "The label is “Verdachte website rapporteren”. An access key not in the label cannot be underlined and is unreachable by keyboard.",
@@ -1100,8 +1100,8 @@
   },
   "rationale": "The nl conventions use sentence case for labels, and the parallel menu item 'Paste and Search' is rendered 'Plakken en zoeken'.",
   "reads_as_deliberate": false,
-  "resolved_on": "",
-  "status": "open",
+  "resolved_on": "2026-12-14",
+  "status": "fixed",
   "string_hash": "2c39bbb9",
   "string_id": "urlbar-menuitem-paste-and-go",
   "suggest": "Plakken en gaan",
@@ -4569,6 +4569,54 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "mogen niet worden toegekend terwijl",
+  "dismissed_because": "",
+  "fid": "db050b82ec86",
+  "file": "browser/browser/permissions.ftl",
+  "first_seen": "2026-12-14",
+  "impact": 2,
+  "last_seen": "2026-12-14",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The en-US says permission requests should not be issued (made) while in DOM fullscreen. “Toegekend” means granted, so the Dutch describes a different action.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "63aaa65a",
+  "string_id": "perm-fullscreen-exited",
+  "suggest": "mogen niet worden gedaan terwijl",
+  "summary": "“issued” is translated as “toegekend” (granted), not as making a request.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "mogen niet worden toegekend",
+  "dismissed_because": "",
+  "fid": "4756b629cd91",
+  "file": "browser/browser/permissions.ftl",
+  "first_seen": "2026-12-14",
+  "impact": 2,
+  "last_seen": "2026-12-14",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The en-US says the page should not issue (make) permission requests before entering DOM fullscreen. “Toegekend” means the requests are granted, which is a different action.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "d4d8f2d9",
+  "string_id": "perm-fullscreen-prompt-canceled",
+  "suggest": "mogen niet worden gedaan",
+  "summary": "“issued” is translated as “toegekend” (granted), which reverses who acts: the page should not make requests, not have them granted.",
+  "suppressed_by": ""
+ },
+ {
   "category": "C",
   "check": "legacy",
   "current": "",
@@ -7190,6 +7238,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "Koppeling naar groep kopiëren",
+  "dismissed_because": "",
+  "fid": "2fee2cbb6d64",
+  "file": "browser/browser/sidebar.ftl",
+  "first_seen": "2026-12-14",
+  "impact": 2,
+  "last_seen": "2026-12-14",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The en-US “Copy link in group” / “Copy { $linkCount } links in group” means copying the links that are in the tab group. “Koppeling(en) naar groep” reads as a link pointing to the group. The same wording appears in the other variants, which should become “{ $linkCount } koppelingen in groep kopiëren”.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "49d0b817",
+  "string_id": "sidebar-syncedtabs-context-copy-tab-group-links",
+  "suggest": "Koppeling in groep kopiëren",
+  "summary": "“naar groep” (links to the group) is used where the source says links in the group.",
+  "suppressed_by": ""
+ },
+ {
   "category": "C",
   "check": "legacy",
   "current": "",
@@ -8087,6 +8159,54 @@
   "string_id": "inspector-emulation-panel-reduced-motion-no-preference",
   "suggest": ".aria-label",
   "summary": "inspector-emulation-panel-reduced-motion-no-preference (.aria-label) — \"verminderde bewegingsemulatie\" vs \"Beperkte-bewegingsemulatie\" in -reduced-motion-reduce / -reduced-motion-none.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "Totale aantal",
+  "dismissed_because": "",
+  "fid": "8b37ed6bbe1c",
+  "file": "devtools/client/memory.ftl",
+  "first_seen": "2026-12-14",
+  "impact": 3,
+  "last_seen": "2026-12-14",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "'Aantal' is a het-word and the header has no article, so Dutch uses the uninflected adjective ('totaal aantal'), not 'totale aantal'.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "36dd72e8",
+  "string_id": "memory-heap-field-total-count",
+  "suggest": "Totaal aantal",
+  "summary": "The adjective is inflected incorrectly: a het-noun with no article takes the uninflected adjective.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "Individuelen in groep",
+  "dismissed_because": "",
+  "fid": "f10ee973f3bb",
+  "file": "devtools/client/memory.ftl",
+  "first_seen": "2026-12-14",
+  "impact": 3,
+  "last_seen": "2026-12-14",
+  "locale": "nl",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The en-US says “Viewing individuals in group”. In Dutch the plural of “individu” is “individuen”, so “Individuelen” is a misspelling. The suggestion also restores “bekijken” for “Viewing”.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "7e33c573",
+  "string_id": "memory-toolbar-viewing-individuals",
+  "suggest": "Individuen in groep bekijken",
+  "summary": "“Individuelen” is not a Dutch word; the plural of “individu” is “individuen”.",
   "suppressed_by": ""
  },
  {
@@ -9415,6 +9535,30 @@
   "string_id": "webconsole-reverse-search-results",
   "suggest": "{ $index } van { $total } resultaten",
   "summary": "The English preposition \"of\" was left in, and in Dutch it means \"or\", so the result counter reads \"X or Y results\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Application/x-moz-file aan DataTransfer.types toegevoegd",
+  "dismissed_because": "",
+  "fid": "2aaa2a09be07",
+  "file": "dom/chrome/dom/dom.properties",
+  "first_seen": "2026-12-14",
+  "impact": 3,
+  "last_seen": "2026-12-14",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The developer comment says application/x-moz-file must not be translated. It is a literal MIME type identifier, so writing it with a capital letter because it starts the sentence alters the identifier. The en-US keeps it lowercase even at the start of the sentence.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "05ab8dc4",
+  "string_id": "SynologyFileStationCompatHackWarning",
+  "suggest": "application/x-moz-file aan DataTransfer.types toegevoegd",
+  "summary": "The do-not-translate MIME type identifier was capitalised to ‘Application/x-moz-file’.",
   "suppressed_by": ""
  },
  {
@@ -12029,6 +12173,30 @@
  },
  {
   "category": "B",
+  "check": "llm",
+  "current": "Mapnaam",
+  "dismissed_because": "",
+  "fid": "e7dcd80727d0",
+  "file": "toolkit/toolkit/about/certviewer.ftl",
+  "first_seen": "2026-12-14",
+  "impact": 2,
+  "last_seen": "2026-12-14",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The developer comment says this is a name in an X.500 directory, used as an alternative name of the certificate subject. \"Map\" is a file-system folder, so the label names the wrong thing.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "37fba831",
+  "string_id": "certificate-viewer-directory-name",
+  "suggest": "Directorynaam",
+  "summary": "\"Mapnaam\" (folder name) mistranslates the X.500 directory name field.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
   "check": "legacy",
   "current": "",
   "dismissed_because": "",
@@ -12511,6 +12679,30 @@
   "string_id": "autofill-use-payment-method-os-prompt-other",
   "suggest": "\"…probeert opgeslagen betalingsgegevens te gebruiken.\"",
   "summary": "\"use stored\" became \"show\", making it identical to the edit prompt. Current: \"…probeert betalingsgegevens te tonen.\" → Suggest: \"…probeert opgeslagen betalingsgegevens te gebruiken.\"",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "als { -brand-short-name } wordt gesloten",
+  "dismissed_because": "",
+  "fid": "8384c67f0118",
+  "file": "toolkit/toolkit/global/alert.ftl",
+  "first_seen": "2026-12-14",
+  "impact": 2,
+  "last_seen": "2026-12-14",
+  "locale": "nl",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The developer comment says the item turns off notifications while the browser is closed (a state). \"wordt gesloten\" refers to the moment of closing, which changes what the option means.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "7bd6f387",
+  "string_id": "notification-disable-when-closed",
+  "suggest": "als { -brand-short-name } is gesloten",
+  "summary": "\"wordt gesloten\" means \"is being closed\" (the act of closing), not the state of being closed.",
   "suppressed_by": ""
  },
  {
@@ -13653,6 +13845,30 @@
   "string_id": "neterror-dns-not-found-hint-check-network-2",
   "suggest": "",
   "summary": "mood mismatch inside one hint list (\"Controleer uw netwerkverbinding.\" vs -hint-firewall-2 \"Controleren of…\"). Pick one.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "aanvalsite",
+  "dismissed_because": "",
+  "fid": "c0ef5895989a",
+  "file": "toolkit/toolkit/neterror/netError.ftl",
+  "first_seen": "2026-12-14",
+  "impact": 3,
+  "last_seen": "2026-12-14",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "Dutch compounds built on 'aanval' take a linking s: aanvalsplan, aanvalswapen, aanvalsoorlog. 'aanvalsite' is therefore misspelled. The rest of the string uses 'website', so 'aanvalswebsite' keeps the terms consistent.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "a6e7b2dd",
+  "string_id": "neterror-short-desc-malware-blocked",
+  "suggest": "aanvalswebsite",
+  "summary": "The compound 'aanvalsite' is missing the linking s and should be 'aanvalssite' (or 'aanvalswebsite').",
   "suppressed_by": ""
  },
  {

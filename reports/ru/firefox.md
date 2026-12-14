@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 475 of 17,920 |
+| **Strings reviewed this run** | 319 of 18,236 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,140 +18,92 @@ Also for ru: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (23)
+### 🆕 New findings (16)
 
-- `profiler-popup-presets-benchmark-description` — `browser/browser/appmenu.ftl` — The benchmark name "Speedometer" has been changed to the nonexistent name "Speedmetry".
-    - Current: `Speedmetry`
-    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
-    - Suggest: `Speedometer`
-    - The en-US names the Speedometer benchmark. This is a product name and must stay unchanged. "Speedmetry" names something that does not exist.
-- `newtab-seasonal-wallpaper-callout-winter-header` — `browser/browser/newtab/newtab.ftl` — "Cozy season" is rendered as "new season of the year", losing the meaning the comment explains.
-    - Current: `для нового времени года`
-    - Source: `New wallpapers for cozy season`
-    - Suggest: `для уютного сезона`
-    - The developer comment explains that "cozy season" means the cold months when people enjoy staying warm at home. "Нового времени года" ("new season of the year") drops that meaning and also repeats "новые".
-- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — Text after the dash is capitalised here, but the matching expanded-group string uses lowercase.
-    - Current: `Свёрнутая группа вкладок`
-    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
-    - Suggest: `свёрнутая группа вкладок`
-    - In Russian the text after a dash in the middle of a phrase is lowercase, and the sibling string uses "группа вкладок" and "текущее окно". The tooltip "Текущее окно" needs the same fix.
-- `containers-delete-alert-msg-with-tabs` — `browser/browser/preferences/preferences.ftl` — In the few/many variants «удалит свои куки» says Firefox deletes its own cookies, not the container's.
-    - Current: `удалит свои куки`
-    - Source: `{$tabCount ->} [one] { -brand-short-name } will close the tab open in this container and clear its cookies and site data. You’ll be signed out of sites you were using there. [other] { -brand-short-name } will close the…`
-    - Suggest: `удалит его куки`
-    - In en-US "its cookies" means the container's cookies. The reflexive «свои» refers back to the subject { -brand-short-name }, which changes what gets deleted.
-- `containers-delete-alert-msg-with-tabs` — `browser/browser/preferences/preferences.ftl` — In the one variant «её» refers to the tab instead of the masculine «контейнер».
-    - Current: `удалит её куки`
-    - Source: `{$tabCount ->} [one] { -brand-short-name } will close the tab open in this container and clear its cookies and site data. You’ll be signed out of sites you were using there. [other] { -brand-short-name } will close the…`
-    - Suggest: `удалит его куки`
-    - In the source, "its cookies and site data" belongs to the container. «её» agrees with «вкладку» instead.
-- `preferences-doh-off-reason-region` — `browser/browser/preferences/preferences.ftl` — The region name is inserted in the nominative after «в», which produces ungrammatical output such as «в Германия».
-    - Current: `пока недоступен в { $region }`
-    - Source: `Automatic DNS over HTTPS isn’t available in { $region } yet.`
-    - Suggest: `пока недоступен в регионе «{ $region }»`
-    - $region is a localized name in the nominative (the comment's example is Germany), so the preposition «в» needs a construction that doesn't decline the name.
-- `onboarding-refresh-ai-killswitch-use-label` — `browser/browser/newtab/onboarding.ftl` — The option label uses the imperative «Используйте», while its paired option uses the infinitive «Блокировать».
-    - Current: `Используйте функции ИИ`
-    - Source: `Use { -brand-short-name } AI features`
-    - Suggest: `Использовать функции ИИ`
-    - These are two parallel choice labels. The paired label is «Блокировать функции ИИ …», and choice labels in ru take the infinitive.
-- `onboarding-refresh-model-choice-title` — `browser/browser/newtab/onboarding.ftl` — "Model to power AI" is rendered as a model that "will apply AI", which is wrong.
-    - Current: `которая применит ИИ на боковой панели`
-    - Source: `Choose a model to power AI in your sidebar`
-    - Suggest: `для работы ИИ на боковой панели`
-    - "Power" means the model drives or runs the AI. «применит ИИ» means "will apply AI", which misstates the relationship.
-- `newtab-seasonal-wallpaper-callout-summer-message` — `browser/browser/newtab/newtab.ftl` — The holiday Новый год is written in lowercase, and the verb aspect doesn't match the parallel perfective «понежиться».
-    - Current: `встречать новый год`
-    - Source: `Pick your vibe for soaking up the sun or ringing in the new year.`
-    - Suggest: `встретить Новый год`
-    - The comment says this refers to the New Year celebration, so the holiday name is capitalised: «Новый год». It also needs the perfective, parallel to «понежиться».
-- `about-networking-ssl-tokens-tokens-size` — `toolkit/toolkit/about/aboutNetworking.ftl` — "Encoded" is translated as "Зашифровано" (encrypted), not "encoded".
-    - Current: `Зашифровано:`
-    - Source: `(value): { $compressedLength } B ({ $saved }% saved) title: Tokens: { $tokenLength } B. Encoded: { $decompressedLength } → { $compressedLength } B.`
-    - Suggest: `Закодировано:`
-    - The en-US says the tokens are encoded, and the arrow joins the sizes before and after compression (see the comment). Nothing is encrypted here, so "Зашифровано" says something different.
-- `about-networking-ssl-tokens-cert-subject` — `toolkit/toolkit/about/aboutNetworking.ftl` — Certificate "Subject" is rendered as "Тема" (the topic of a message) instead of the PKI term "Субъект".
-    - Current: `Тема`
-    - Source: `Subject`
-    - Suggest: `Субъект`
-    - This column sits under the Certs heading next to Issuer, so it means the certificate subject. "Тема" is the subject of an email. Russian certificate terminology uses "Субъект".
-- `a11y-role-tab-panel` — `dom/dom/accessible.ftl` — The ARIA "tab panel" role is rendered as "панель вкладок" (the tab bar) instead of the content panel of a tab.
-    - Current: `панель вкладок`
-    - Source: `tab panel`
-    - Suggest: `панель вкладки`
-    - The ARIA tabpanel role is the content container linked to one tab. "панель вкладок" means the strip of tabs, which is the tablist role.
-- `about-processes-column-cpu-total-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — "estimated share" is rendered as "estimated total cost".
-    - Current: `показывают предполагаемую общую стоимость`
-    - Source: `(value): CPU title: % of total CPU capacity across all cores. Tabs that run together show an estimated share.`
-    - Suggest: `показывают предполагаемую долю`
-    - The en-US says tabs that run together show an estimated share of CPU. "Стоимость" means cost, which is a different concept. The sibling memory tooltip correctly says "примерную часть".
-- `about-networking-ssl-tokens-summary-compression-saved` — `toolkit/toolkit/about/aboutNetworking.ftl` — "saved" (space economized) is rendered as "сохранено" (stored).
-    - Current: `{ $saved }% сохранено`
-    - Source: `{ $saved }% saved`
-    - Suggest: `{ $saved }% сэкономлено`
-    - The developer comment says $saved is the percentage of space saved by compression. "Сохранено" means stored or preserved, not economized.
-- `certificate-viewer-title` — `toolkit/toolkit/about/certviewer.ftl` — A person's job title is rendered as "Заголовок" (a heading).
-    - Current: `Заголовок`
-    - Source: `Title`
-    - Suggest: `Должность`
-    - The developer comment says this is the title of a person within their organization, e.g. "Manager". In Russian that is "Должность", not a document heading.
-- `about-networking-ssl-tokens-capacity-certs-details` — `toolkit/toolkit/about/aboutNetworking.ftl` — The byte unit is left as Latin "B" instead of Cyrillic "Б".
-    - Current: `{ $bytes } B (`
-    - Source: `title: Certs: { $count }, { $bytes } B ({ $percent }% of capacity)`
-    - Suggest: `{ $bytes } Б (`
-    - Every other byte figure in this surface uses "Б", including the sibling tooltips; this one keeps the English unit.
-- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The label is ungrammatical: the short participle "сгенерировано" doesn't agree with "расположение" and doesn't work as a modifier here.
-    - Current: `Прыгнуть в расположение сгенерировано`
-    - Source: `accesskey: m label: Jump to generated location`
-    - Suggest: `Перейти к сгенерированному расположению`
-    - "Jump to generated location" needs an attributive adjective that agrees with the noun. "расположение сгенерировано" is a broken word-for-word construction. "Прыгнуть" is also too colloquial for UI navigation, where "Перейти" is the usual verb.
-- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The label is ungrammatical: the noun "оригинал" sits next to "расположение" with no agreement or case.
-    - Current: `Прыгнуть в расположение оригинал`
-    - Source: `accesskey: m label: Jump to original location`
-    - Suggest: `Перейти к исходному расположению`
-    - "Jump to original location" needs an adjective, "исходному" or "оригинальному", that agrees with the noun. Putting two nouns side by side in the nominative is ungrammatical Russian.
-- `markup-context-menu-duplicate-node` — `devtools/client/inspector.ftl` — The menu action "Duplicate Node" is translated as a noun ("a duplicate of the node") instead of a verb.
-    - Current: `Дубликат узла`
-    - Source: `accesskey: N label: Duplicate Node`
-    - Suggest: `Дублировать узел`
-    - In the en-US, "Duplicate" is the imperative verb of a context-menu command. "Дубликат узла" names an object, not the action, and doesn't match the verb form of the neighbouring items (Удалить узел, Создать новый узел).
-- `markup-context-menu-copy-css-path` — `devtools/client/inspector.ftl` — "CSS Path" is rendered as "path to CSS" instead of the node's CSS selector path.
-    - Current: `Путь к CSS`
-    - Source: `accesskey: P label: CSS Path`
-    - Suggest: `CSS-путь`
-    - This item copies the node's full CSS selector path, not a path to a CSS file. "Путь к CSS" reads as the location of a stylesheet.
-- `perftools-presets-benchmark-description` — `devtools/client/perftools.ftl` — The benchmark name Speedometer is misspelled as "Speedmetry".
-    - Current: `Speedmetry`
-    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
-    - Suggest: `Speedometer`
-    - The en-US names the Speedometer benchmark. Proper names of benchmarks are not translated, and "Speedmetry" names no real benchmark.
-- `about-webauthn-results-pin-invalid-error` — `toolkit/toolkit/about/aboutWebauthn.ftl` — The verb does not agree with the singular feminine noun in the [one] variant.
-    - Current: `У вас осталось { $retriesLeft } попытка.`
-    - Source: `{$retriesLeft ->} [0] Error: Incorrect PIN. Try again. [one] Error: Incorrect PIN. Try again. You have one attempt left. [other] Error: Incorrect PIN. Try again. You have { $retriesLeft } attempts left.`
-    - Suggest: `У вас осталась { $retriesLeft } попытка.`
-    - With «попытка» (feminine singular, used for 1, 21, 31…) the past-tense verb must be «осталась», as already done in webauthn-pin-invalid-long-prompt.
-- `newtab-clock-widget-input-nickname2` — `browser/browser/newtab/newtab.ftl` — "Псевдоним" renders the nickname as a person's alias, which the developer comment explicitly rules out.
-    - Current: `Псевдоним (необязательно)`
-    - Source: `aria-label: Nickname (optional) description: {$count ->} [one] { $count } character left [other] { $count } characters left label: Nickname (optional) placeholder: Add a nickname`
-    - Suggest: `Название (необязательно)`
-    - The comment says this is a user-defined name for a saved location (Home, Office), not to be translated as a username or alias. «Псевдоним» means a pseudonym or alias for a person. The placeholder «Добавить псевдоним» should change the same way.
+- `sidebar-syncedtabs-context-copy-tab-group-links` — `browser/browser/sidebar.ftl` — The [1] variant says copy the link 'into the group' instead of 'the link in the group'.
+    - Current: `Копировать ссылку в группу`
+    - Source: `label: {$linkCount ->} [1] Copy link in group [other] Copy { $linkCount } links in group`
+    - Suggest: `Копировать ссылку в группе`
+    - en-US 'Copy link in group' refers to the link located in the group; 'в группу' (accusative) means copying it into the group. The other variants correctly use 'в группе'.
+- `a11y-android-role-outline` — `dom/dom/accessible.ftl` — The accessibility role 'outline' (tree structure) is translated as 'очертание', which means contour or shape.
+    - Current: `очертание`
+    - Source: `outline`
+    - Suggest: `структура`
+    - Here 'outline' is the hierarchical outline/tree role, not a visual contour. 'очертание' names the wrong concept for screen-reader users.
+- `a11y-android-role-outlineitem` — `dom/dom/accessible.ftl` — 'outline item' is translated as 'элемент очертания' (contour element) instead of an item of a structure/tree.
+    - Current: `элемент очертания`
+    - Source: `outline item`
+    - Suggest: `элемент структуры`
+    - Same error as the outline role: 'outline' refers to a hierarchical structure, not a visual contour.
+- `dom-connection-interrupted` — `dom/dom/dom.ftl` — "Some data may have been transferred" is rendered as "data transfer may also have been interrupted".
+    - Current: `Возможно, также была прервана передача данных.`
+    - Source: `The connection to { $url } has terminated unexpectedly. Some data may have been transferred.`
+    - Suggest: `Возможно, часть данных была передана.`
+    - The en-US says some data may already have been transferred before the connection ended. The Russian says the transfer may also have been interrupted, which is a different statement.
+- `neterror-short-desc-malformed-uri` — `toolkit/toolkit/neterror/netError.ftl` — A comma is missing to close the subordinate clause before «и попробуйте снова».
+    - Current: `проверьте, что URL корректен и попробуйте снова`
+    - Source: `Please check that the URL is correct and try again.`
+    - Suggest: `проверьте, что URL корректен, и попробуйте снова`
+    - In Russian, the clause «что URL корректен» has to be closed with a comma before the next verb, «попробуйте», which belongs to the main clause.
+- `a11y-android-role-treetable` — `dom/dom/accessible.ftl` — The compound noun is missing its hyphen.
+    - Current: `таблица дерево`
+    - Source: `tree table`
+    - Suggest: `таблица-дерево`
+    - When two nouns are joined like this, Russian spelling requires a hyphen. The same file already does this in «кнопка-переключатель».
+- `neterror-short-desc-net-interrupt` — `toolkit/toolkit/neterror/netError.ftl` — The second sentence says the data transfer may also have been interrupted, not that some data may have been transferred.
+    - Current: `Возможно, также была прервана передача данных.`
+    - Source: `The connection to { $hostAndPort } has terminated unexpectedly. Some data may have been transferred.`
+    - Suggest: `Возможно, часть данных уже была передана.`
+    - en-US says 'Some data may have been transferred', meaning part of the data may already have arrived. The Russian instead says the data transfer may also have been interrupted, which is a different fact.
+- `memory-census-display-call-stack` — `devtools/client/memory.ftl` — The participle "recorded" is rendered as the gerund «записывая» ("while recording"), so the sentence is ungrammatical and says the wrong thing.
+    - Current: `записывая при выделении памяти объекту`
+    - Source: `title: Group items by the JavaScript stack recorded when the object was allocated`
+    - Suggest: `записанному при выделении памяти объекту`
+    - In en-US, "recorded" describes the stack: the stack that was recorded when the object was allocated. It needs a participle that agrees with «стеку». The gerund «записывая» instead says that grouping is done while recording.
+- `memory-census-display-inverted-call-stack` — `devtools/client/memory.ftl` — The participle "recorded" is rendered as the gerund «записывая» instead of a participle that agrees with «стеку».
+    - Current: `записывая при создании объектов`
+    - Source: `title: Group items by the inverted JavaScript call stack recorded when the object was created`
+    - Suggest: `записанному при создании объекта`
+    - In en-US, the call stack is the thing "recorded when the object was created". «Записывая» is a gerund that attaches to the grouping action, which is ungrammatical and changes the meaning.
+- `memory-label-display-call-stack` — `devtools/client/memory.ftl` — The participle "recorded" is rendered as the gerund «записывая» instead of a participle that agrees with «стеку».
+    - Current: `записывая при выделении им памяти`
+    - Source: `title: Label objects by the JavaScript stack recorded when it was allocated`
+    - Suggest: `записанному при выделении им памяти`
+    - In en-US, "the JavaScript stack recorded when it was allocated" describes the stack and needs the participle «записанному». The gerund makes it sound as if the labelling itself does the recording.
+- `memory-dominator-tree-state-error-full` — `devtools/client/memory.ftl` — The preposition «при» needs the prepositional case, but the string uses the genitive «обработки».
+    - Current: `При обработки`
+    - Source: `There was an error while processing the dominator tree`
+    - Suggest: `При обработке`
+    - «При» takes the prepositional case, so it should read «при обработке». Other strings in the same file use that form correctly, e.g. «При обработке этого снимка произошла ошибка».
+- `memory-shortest-paths-header` — `devtools/client/memory.ftl` — "Retaining Paths" is translated as "shortest paths" and the words are capitalized English-style, which is wrong in Russian.
+    - Current: `Кратчайшие Пути (от Корней Сборщика Мусора)`
+    - Source: `Retaining Paths (from Garbage Collector Roots)`
+    - Suggest: `Удерживающие пути (от корней сборщика мусора)`
+    - The en-US says "Retaining Paths", not "Shortest Paths". The same file translates retaining paths as «удерживающих путей». Russian does not use title case.
+- `memory-shortest-paths-select-node` — `devtools/client/memory.ftl` — "retaining paths" is translated as "shortest paths".
+    - Current: `кратчайшие пути`
+    - Source: `Select an item to view its retaining paths`
+    - Suggest: `удерживающие пути`
+    - The en-US says "retaining paths". The tree-item button string translates this as «удерживающих путей».
+- `memory-tree-item-no-stack` — `devtools/client/memory.ftl` — «не доступен» should be written as one word.
+    - Current: `не доступен`
+    - Source: `(no stack available)`
+    - Suggest: `недоступен`
+    - With no contrast in the sentence, the short adjective is spelled as one word: «недоступен».
+- `memory-tree-item-no-filename` — `devtools/client/memory.ftl` — «не доступно» should be written as one word.
+    - Current: `не доступно`
+    - Source: `(no filename available)`
+    - Suggest: `недоступно`
+    - With no contrast in the sentence, the short adjective is spelled as one word: «недоступно».
+- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — The comma before the participial phrase is missing.
+    - Current: `Объём памяти занимаемый`
+    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
+    - Suggest: `Объём памяти, занимаемый`
+    - In Russian, a participial phrase that follows its noun is set off with a comma.
 
-### ✅ Fixed since the last run (4)
+### ✅ Fixed since the last run (0)
 
-- `customkeys-shortcut-unassigned` — `browser/browser/customkeys.ftl` — 9. ярлык for keyboard shortcuts — customkeys.ftl (customkeys-shortcut-unassigned, customkeys-shortcut-input, customkeys-conflict-confirm-title, customkeys-reset-all-confirm-body) and shortcuts-remove-button, where the rest uses сочетание клавиш. Worse, customkeys-conflict-confirm-body, -unusable-title, -unusable-body use ключ (a cryptographic key) for a keyboard key.
-    - Current: `ярлык`
-    - Source: `placeholder: Add shortcut`
-- `newtab-clock-widget-input-nickname2` — `browser/browser/newtab/newtab.ftl` — The label and aria-label say «Ник» (an online username) while the placeholder says «псевдоним» (an alias), and the developer comment rules out both meanings.
-    - Current: `Ник (необязательно)`
-    - Source: `aria-label: Nickname (optional) description: {$count ->} [one] { $count } character left [other] { $count } characters left label: Nickname (optional) placeholder: Add a nickname`
-    - Suggest: `Название (необязательно)`
-    - The comment says this is a custom label for a saved location (Home, Office) and must not be translated as a username or alias. «Ник» means an online username, and the placeholder uses a different term, «псевдоним», so one field has two names.
-- `webauthn-device-blocked-prompt` — `toolkit/toolkit/webauthnDialog.ftl` — Missing comma before a subordinate clause or participial phrase: permissions-site-notification-desc, -location-desc, -xr-desc, -camera-desc, -microphone-desc (permissions.ftl, 5 strings; the speaker and cookie siblings do it correctly); startup-cache-dialog-title2 (aboutSupport.ftl); about-logins-copy-password-os-auth-dialog-message-win and contextual-manager-passwords-copy-password-os-auth-dialo…
-    - Source: `User verification failed on { $hostname }. There are no attempts left and your device has been locked, because the wrong PIN was provided too many times. The device needs a reset.`
-    - Suggest: `-location-desc`
-- `webauthn-pin-auth-blocked-prompt` — `toolkit/toolkit/webauthnDialog.ftl` — Missing comma before a subordinate clause or participial phrase: permissions-site-notification-desc, -location-desc, -xr-desc, -camera-desc, -microphone-desc (permissions.ftl, 5 strings; the speaker and cookie siblings do it correctly); startup-cache-dialog-title2 (aboutSupport.ftl); about-logins-copy-password-os-auth-dialog-message-win and contextual-manager-passwords-copy-password-os-auth-dialo…
-    - Source: `User verification failed on { $hostname }. There were too many failed attempts in a row and PIN authentication has been temporarily blocked. Your device needs a power cycle (unplug and re-insert).`
-    - Suggest: `-location-desc`
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -171,8 +123,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 352 |
-| Strings | 17,920 |
+| Files | 355 |
+| Strings | 18,236 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -184,7 +136,7 @@ _Nothing retired._
 | Plural variants (dead or missing forms) | 0 |
 | Text quoting a UI label that no longer matches | 1 |
 | Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 173 |
+| Access keys not in their label | 180 |
 | Markup & `data-l10n-name` defects | 0 |
 | Typography deviations from this locale's own norm | 0 |
 
@@ -198,23 +150,23 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 1136, `straight-double` 28, `curly-single` 5, `curly-double` 1 | **guillemet** |
+| quotes | `guillemet` 1142, `straight-double` 28, `curly-single` 5, `curly-double` 1 | **guillemet** |
 | apostrophe | `typographic` 9, `straight` 15 | _mixed_ |
-| ellipsis | `char` 431 | **char** |
+| ellipsis | `char` 459 | **char** |
 | dash | `em` 152, `en` 3 | **em** |
 | nbsp | `total` 5, `before-punctuation` 2, `space-before-punctuation` 7 | _mixed_ |
-| register | `informal` 1022, `formal` 3494 | **formal** |
+| register | `informal` 1039, `formal` 3546 | **formal** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **accesskey — 173 strings** — 173 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
-    - Affected: `addon-install-or-update-from-file`, `addressbar-locbar-engines-option-1`, `addressbar-locbar-showrecentsearches-option-2`, `appmenu-theme-installed`, `appmenu-update-available2`, `appmenu-update-manual2`, `autofill-addresses-checkbox-message`, `autofill-addresses-manage-addresses-button`, `autofill-payment-methods-manage-payments-button`, `autofill-payment-methods-require-device-sign-in-checkbox`, `autofill-reauth-payment-methods-checkbox-2`, `bookmark-panel-save-button2` …and 161 more
+- **accesskey — 180 strings** — 180 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
+    - Affected: `addon-install-or-update-from-file`, `addressbar-locbar-engines-option-1`, `addressbar-locbar-showrecentsearches-option-2`, `appmenu-theme-installed`, `appmenu-update-available2`, `appmenu-update-manual2`, `autofill-addresses-checkbox-message`, `autofill-addresses-manage-addresses-button`, `autofill-payment-methods-manage-payments-button`, `autofill-payment-methods-require-device-sign-in-checkbox`, `autofill-reauth-payment-methods-checkbox-2`, `bookmark-panel-save-button2` …and 168 more
 
 ---
 
-## 3. Open findings (603)
+## 3. Open findings (619)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -229,9 +181,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 43 |
-| 2 | Wrong content (says something other than the English) | 296 |
-| 3 | Degraded language (grammar, spelling, terminology) | 251 |
-| 4 | Cosmetic (typography, spacing) | 13 |
+| 2 | Wrong content (says something other than the English) | 303 |
+| 3 | Degraded language (grammar, spelling, terminology) | 259 |
+| 4 | Cosmetic (typography, spacing) | 14 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -571,7 +523,7 @@ _Also listed under their own category below._
     - Source: `Help hide your location for <a data-l10n-name="learn-more-vpn">extra privacy</a> as you browse. Set the VPN on or off for certain sites.`
     - Suggest: `Включайте или выключайте VPN для определённых сайтов.`
     - en-US instructs the user to set the VPN on or off for certain sites; the Russian asserts that the feature does it.
-- _…and 249 more; see `state/` for the full list._
+- _…and 256 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -805,7 +757,7 @@ _Also listed under their own category below._
 - `settings-tabs-drag-to-create-tab-groups` — `browser/browser/preferences/preferences.ftl` — open-external-link-next-to-active-tab (.label), settings-tabs-drag-to-create-tab-groups (.label) — preferences.ftl — imperatives where every other checkbox label uses the infinitive
     - Source: `label: Drag tabs together to create tab groups`
     - Suggest: `.label`
-- _…and 98 more; see `state/` for the full list._
+- _…and 106 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1038,6 +990,11 @@ _Also listed under their own category below._
     - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
     - Suggest: `свёрнутая группа вкладок`
     - In Russian the text after a dash in the middle of a phrase is lowercase, and the sibling string uses "группа вкладок" and "текущее окно". The tooltip "Текущее окно" needs the same fix.
+- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — The comma before the participial phrase is missing.
+    - Current: `Объём памяти занимаемый`
+    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
+    - Suggest: `Объём памяти, занимаемый`
+    - In Russian, a participial phrase that follows its noun is set off with a comma.
 
 ---
 

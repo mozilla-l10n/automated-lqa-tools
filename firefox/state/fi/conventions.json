@@ -1,12 +1,12 @@
 {
  "_meta": {
   "locale": "fi",
-  "prose_chunks": 17925,
-  "strings": 17090
+  "prose_chunks": 18207,
+  "strings": 17359
  },
  "apostrophe": {
   "straight": 33,
-  "typographic": 157
+  "typographic": 159
  },
  "dash": {
   "em": 49,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 1,
-  "char": 417
+  "char": 444
  },
  "fullwidth": {
   "punctuation": 0
@@ -27,7 +27,7 @@
   "before-punctuation": 3,
   "narrow": 0,
   "space-before-punctuation": 6,
-  "total": 11
+  "total": 17
  },
  "quotes": {
   "curly-double": 320,

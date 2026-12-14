@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 307 of 17,781 |
+| **Strings reviewed this run** | 285 of 18,054 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,81 @@ Also for pl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (3)
+### 🆕 New findings (8)
 
-- `a11y-role-tab` — `dom/dom/accessible.ftl` — The role for a tab button is translated as "tabulacja" (the tab character) instead of "karta" (a browser or UI tab).
-    - Current: `tabulacja`
-    - Source: `tab`
-    - Suggest: `karta`
-    - The developer comment says this describes a tab button. In Polish that is "karta", and this locale uses "karta" for tabs elsewhere. "Tabulacja" means the tab key or character, so screen reader users would hear the wrong role.
+- `perm-geolocation-needs-system-setting` — `browser/browser/permissions.ftl` — The verb "udzielić" needs the genitive, but the translation has the accusative "uprawnienie".
+    - Current: `Udziel przeglądarce { -brand-short-name } uprawnienie do korzystania`
+    - Source: `This will open system location settings. Please grant location permission to { -brand-short-name }.`
+    - Suggest: `Udziel przeglądarce { -brand-short-name } uprawnienia do korzystania`
+    - "Udzielić czegoś" takes the genitive, so the correct form is "uprawnienia".
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — "One of the following protocols (list)" is translated as a single quoted protocol, which is wrong when $protocols holds several items.
+    - Current: `ponieważ protokół „{ $protocols }” nie jest przypisany`
+    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
+    - Suggest: `ponieważ jeden z następujących protokołów ({ $protocols }) nie jest przypisany`
+    - The en-US says the problem is with one protocol from a list, and $protocols can hold more than one. A singular "protokół" with a quoted list does not match that.
+- `a11y-android-role-comboboxlist` — `dom/dom/accessible.ftl` — Plural genitive "pól" makes it "list of combo boxes" instead of the list belonging to a combo box.
+    - Current: `lista pól combo`
+    - Source: `combo box list`
+    - Suggest: `lista pola combo`
+    - The en-US "combo box list" is the drop-down list of a single combo box (cf. "opcja pola combo" for combo box option); "lista pól combo" means a list of several combo boxes.
+- `neterror-short-desc-is-printing` — `toolkit/toolkit/neterror/netError.ftl` — Wrong comma before the single conjunction "lub".
+    - Current: `podczas wydruku, lub kiedy`
+    - Source: `The document cannot change while Printing or in Print Preview.`
+    - Suggest: `podczas wydruku lub kiedy`
+    - Polish punctuation rules don't put a comma before a single "lub" joining two parts of the same sentence. The comma is only used when "lub" is repeated or opens an inserted clause.
+- `memory-snapshot-save-window-title` — `devtools/client/memory.ftl` — The noun after "Zapisywanie" is in the wrong case: it should be genitive.
+    - Current: `Zapisywanie zrzut stosu`
+    - Source: `Save Snapshot`
+    - Suggest: `Zapisywanie zrzutu stosu`
+    - A verbal noun such as "Zapisywanie" takes its object in the genitive, so it must be "zrzutu", not "zrzut".
+- `neterror-short-desc-unknown-protocol-found` — `toolkit/toolkit/neterror/netError.ftl` — The Polish treats $protocols as one protocol, but the source says it is a list and that one of them is the problem.
+    - Current: `Protokół „{ $protocols }” nie jest zarejestrowany lub nie jest dozwolony w tym kontekście.`
+    - Source: `One of the following ({ $protocols }) is not a registered protocol or is not allowed in this context.`
+    - Suggest: `Jeden z następujących protokołów ({ $protocols }) nie jest zarejestrowany lub nie jest dozwolony w tym kontekście.`
+    - The en-US says "One of the following ({ $protocols })", so the variable can hold several protocols. Quoting it as the name of a single protocol is wrong when there are more than one.
+- `memory-snapshot-state-error-full` — `devtools/client/memory.ftl` — Wrong case after "podczas", and "processing" is translated as "saving".
+    - Current: `podczas zachowywanie zrzutu`
+    - Source: `There was an error processing this snapshot.`
+    - Suggest: `podczas przetwarzania zrzutu`
+    - "podczas" takes the genitive ("zachowywania"), so the nominative "zachowywanie" is ungrammatical. The en-US also says "processing this snapshot", not "saving", so the verb is wrong too.
+- `memory-heap-no-allocation-stacks` — `devtools/client/memory.ftl` — "Call stacks" is rendered as "wywołań stosu" (calls of the stack) instead of "stosów wywołań".
+    - Current: `Nie odnaleziono wywołań stosu. Zarejestruj wywołania przed`
+    - Source: `No call stacks found. Record call stacks before taking a snapshot.`
+    - Suggest: `Nie odnaleziono stosów wywołań. Zarejestruj stosy wywołań przed`
+    - The en-US term is "call stacks" (stosy wywołań). "Wywołania stosu" reverses the compound and means "stack calls", and "Zarejestruj wywołania" drops the stacks.
+
+### ✅ Fixed since the last run (11)
+
+- `action-log-checked-memories` — `browser/browser/aiWindowContent.ftl` — "Checked memories" translated as "searched remembered content".
+    - Current: `Przeszukano zapamiętane treści`
+    - Source: `Checked memories`
+    - Suggest: `Sprawdzono zapamiętane treści`
+    - en-US says "Checked" (sprawdzono), not "Searched".
+- `action-log-checking-memories` — `browser/browser/aiWindowContent.ftl` — "Checking memories" translated as "searching remembered content", changing the verb from check to search.
+    - Current: `Przeszukiwanie zapamiętanych treści`
+    - Source: `Checking memories`
+    - Suggest: `Sprawdzanie zapamiętanych treści`
+    - en-US uses "Checking" (sprawdzanie), not "Searching"; the pl string also blurs the distinction with the neighbouring "Searching…" strings.
+- `smartwindow-assistant-error-capacity-header` — `browser/browser/aiWindowContent.ftl` — "is at capacity" rendered as "jest teraz zbyt zajęte" (is too busy), an inaccurate rendering of reaching capacity.
+    - Current: `jest teraz zbyt zajęte`
+    - Source: `{ -smart-window-brand-name } is at capacity right now. Please try again later.`
+    - Suggest: `jest w tej chwili przeciążone`
+    - en-US states the service has reached its capacity; "zbyt zajęte" (too busy) is not the same statement and reads oddly.
+- `tab-groups-onboarding-auto-saved-title` — `browser/browser/newtab/onboarding.ftl` — "zachowują się automatycznie" means "behave automatically", not "are auto-saved".
+    - Current: `Grupy kart zachowują się automatycznie.`
+    - Source: `Tab groups are auto-saved. Find them here.`
+    - Suggest: `Grupy kart są automatycznie zachowywane.`
+    - The en-US says tab groups are saved automatically. The reflexive "zachowywać się" means "to behave", so the Polish says the groups behave automatically. The passive "są zachowywane" is needed for "are saved".
+- `preferences-ai-controls-speech-recognition-control` — `browser/browser/preferences/preferences.ftl` — "Transcribe speech locally" translated as "Zamienia głos na tekst na urządzeniu", replacing "speech" with "głos" and "locally" with "na urządzeniu".
+    - Current: `description: Zamienia głos na tekst na urządzeniu.`
+    - Source: `description: Transcribe speech locally. label: Speech recognition`
+    - Suggest: `description: Zamienia mowę na tekst lokalnie.`
+    - The surface consistently uses „mowa” for speech (label: „Rozpoznawanie mowy”) and „lokalnie” for locally; the description introduces different terms than the source.
+- `columnBreakpoint.label` — `devtools/client/debugger.properties` — The word "Column" from "Column breakpoint" is dropped, so the accessible name no longer identifies the marker as a column breakpoint.
+    - Current: `Punkt wstrzymania w wierszu %1$S, w kolumnie %2$S`
+    - Source: `Column breakpoint at line %1$S, column %2$S`
+    - Suggest: `Kolumnowy punkt wstrzymania w wierszu %1$S, w kolumnie %2$S`
+    - en-US is "Column breakpoint at line %1$S, column %2$S"; the type qualifier "Column" is missing in the Polish.
 - `markup-context-menu-use-in-console` — `devtools/client/inspector.ftl` — "Use in Console" is translated as "Open in Console", which describes a different action.
     - Current: `Otwórz w konsoli`
     - Source: `accesskey: U label: Use in Console`
@@ -35,10 +103,16 @@ Also for pl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
     - Source: `accesskey: F label: Use as Fetch in Console`
     - Suggest: `Użyj jako „Fetch” w konsoli`
     - The en-US label is "Use as Fetch in Console". The action puts the request into the console as a fetch() call; it does not open anything "as Fetch". "Otwórz" means "Open", which describes a different action.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
+- `a11y-role-tab` — `dom/dom/accessible.ftl` — The role for a tab button is translated as "tabulacja" (the tab character) instead of "karta" (a browser or UI tab).
+    - Current: `tabulacja`
+    - Source: `tab`
+    - Suggest: `karta`
+    - The developer comment says this describes a tab button. In Polish that is "karta", and this locale uses "karta" for tabs elsewhere. "Tabulacja" means the tab key or character, so screen reader users would hear the wrong role.
+- `main-context-menu-link-send-to-device` — `browser/browser/browserContext.ftl` — dangling preposition: "Wyślij stronę do" / "Wyślij odnośnik do". → "Wyślij stronę na urządzenie" / "Wyślij odnośnik na urządzenie" (cf. main-context-menu-send-to-device-2).
+    - Source: `accesskey: n label: Send Link to Device`
+- `fxa-qrcode-pair-step1` — `browser/browser/preferences/fxaPairDevice.ftl` — narrows "mobile device" to "telefon", contradicting the dialog title (fxa-qrcode-pair-title = "…na telefonie lub tablecie"). → "…na urządzeniu mobilnym."
+    - Source: `1. Open { -brand-product-name } on your mobile device.`
+    - Suggest: `"…na urządzeniu mobilnym."`
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -58,9 +132,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 352 |
-| Strings | 17,781 |
-| Missing strings | 139 |
+| Files | 355 |
+| Strings | 18,054 |
+| Missing strings | 182 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -77,20 +151,20 @@ _Nothing retired._
 
 ### Completeness
 
-**139 strings** are not translated yet, concentrated in:
+**182 strings** are not translated yet, concentrated in:
 
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
-- `browser/browser/preferences/preferences.ftl` — 24
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 40
+- `browser/browser/preferences/preferences.ftl` — 35
 - `browser/browser/newtab/onboarding.ftl` — 14
 - `browser/browser/newtab/newtab.ftl` — 13
 - `toolkit/toolkit/about/certviewer.ftl` — 11
 - `browser/browser/ipProtection.ftl` — 7
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 6
+- `devtools/client/memory.ftl` — 6
 - `browser/browser/customkeys.ftl` — 5
+- `browser/browser/sidebar.ftl` — 4
+- `browser/browser/policies/policies-descriptions.ftl` — 4
 - `browser/browser/appmenu.ftl` — 3
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
-- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
-- `browser/browser/browserContext.ftl` — 2
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -100,12 +174,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `polish-double` 1502, `straight-double` 36, `german-double` 7, `curly-double` 2 | **polish-double** |
+| quotes | `polish-double` 1536, `straight-double` 36, `german-double` 7, `curly-double` 2 | **polish-double** |
 | apostrophe | `straight` 1 | **straight** |
-| ellipsis | `char` 425 | **char** |
-| dash | `em` 136, `en` 14 | **em** |
-| nbsp | `total` 5235, `narrow` 3, `before-punctuation` 38, `space-before-punctuation` 14 | **total** |
-| register | `informal` 84 | **informal** |
+| ellipsis | `char` 452 | **char** |
+| dash | `em` 138, `en` 14 | **em** |
+| nbsp | `total` 5345, `narrow` 3, `before-punctuation` 38, `space-before-punctuation` 14 | **total** |
+| register | `informal` 85 | **informal** |
 
 ---
 
@@ -115,15 +189,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (61)
+## 3. Open findings (58)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 8 |
-| 2 | Wrong content (says something other than the English) | 38 |
-| 3 | Degraded language (grammar, spelling, terminology) | 15 |
-| 4 | Cosmetic (typography, spacing) | 0 |
+| 2 | Wrong content (says something other than the English) | 32 |
+| 3 | Degraded language (grammar, spelling, terminology) | 17 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -180,6 +254,11 @@ _Nothing reported._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — "One of the following protocols (list)" is translated as a single quoted protocol, which is wrong when $protocols holds several items.
+    - Current: `ponieważ protokół „{ $protocols }” nie jest przypisany`
+    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
+    - Suggest: `ponieważ jeden z następujących protokołów ({ $protocols }) nie jest przypisany`
+    - The en-US says the problem is with one protocol from a list, and $protocols can hold more than one. A singular "protokół" with a quoted list does not match that.
 - `policy-not-fully-applied` — `browser/browser/aboutPolicies.ftl` — "Not fully applied" translated as "Stosowana częściowo" (partially applied), losing the negative framing that some operations failed.
     - Current: `Stosowana częściowo`
     - Source: `Not fully applied`
@@ -190,16 +269,6 @@ _Nothing reported._
     - Source: `Update preferences to automatically submit reports when { -brand-short-name } crashes`
     - Suggest: `Zmień ustawienia, aby automatycznie wysyłać zgłoszenia awarii { -brand-short-name }`
     - en-US says "Update preferences to automatically submit reports when { -brand-short-name } crashes"; the Polish omits that preferences will be changed.
-- `action-log-checked-memories` — `browser/browser/aiWindowContent.ftl` — "Checked memories" translated as "searched remembered content".
-    - Current: `Przeszukano zapamiętane treści`
-    - Source: `Checked memories`
-    - Suggest: `Sprawdzono zapamiętane treści`
-    - en-US says "Checked" (sprawdzono), not "Searched".
-- `action-log-checking-memories` — `browser/browser/aiWindowContent.ftl` — "Checking memories" translated as "searching remembered content", changing the verb from check to search.
-    - Current: `Przeszukiwanie zapamiętanych treści`
-    - Source: `Checking memories`
-    - Suggest: `Sprawdzanie zapamiętanych treści`
-    - en-US uses "Checking" (sprawdzanie), not "Searching"; the pl string also blurs the distinction with the neighbouring "Searching…" strings.
 - `smart-window-grouped-and-ungrouped-label` — `browser/browser/aiWindowContent.ftl` — "Tabs ungrouped" rendered as "Rozgrupowane karty" while the corresponding row label uses the verb form; label describes an action result.
     - Current: `Rozgrupowane karty`
     - Source: `Tabs ungrouped`
@@ -215,11 +284,6 @@ _Nothing reported._
     - Source: `You’ve reached today’s chat limit.`
     - Suggest: `Osiągnięto dzisiejszy limit rozmów.`
     - en-US says the user reached today's chat limit (a daily quota on chats); the Polish singular genitive "ograniczenie rozmowy" says the limit of the (one) conversation, and "przekroczono" says it was exceeded rather than reached.
-- `smartwindow-assistant-error-capacity-header` — `browser/browser/aiWindowContent.ftl` — "is at capacity" rendered as "jest teraz zbyt zajęte" (is too busy), an inaccurate rendering of reaching capacity.
-    - Current: `jest teraz zbyt zajęte`
-    - Source: `{ -smart-window-brand-name } is at capacity right now. Please try again later.`
-    - Suggest: `jest w tej chwili przeciążone`
-    - en-US states the service has reached its capacity; "zbyt zajęte" (too busy) is not the same statement and reads oddly.
 - `smartwindow-assistant-error-max-length-header` — `browser/browser/aiWindowContent.ftl` — "reached its length limit" translated as "przekroczyła" (exceeded) instead of reached.
     - Current: `Ta przekroczyła ograniczenie długości.`
     - Source: `It’s time to start a new chat. This one’s reached its length limit.`
@@ -245,8 +309,6 @@ _Nothing reported._
     - Source: `label: Search and manage tabs tooltiptext: Search and manage tabs`
     - Suggest: `Wyszukaj karty i zarządzaj nimi`
     - The en-US says the button is for searching and managing tabs. The Polish only says "Search in tabs", so the management function is missing from both the label and the tooltip.
-- `main-context-menu-link-send-to-device` — `browser/browser/browserContext.ftl` — dangling preposition: "Wyślij stronę do" / "Wyślij odnośnik do". → "Wyślij stronę na urządzenie" / "Wyślij odnośnik na urządzenie" (cf. main-context-menu-send-to-device-2).
-    - Source: `accesskey: n label: Send Link to Device`
 - `site-rules-status-heading` — `browser/browser/ipProtection.ftl` — "Your rule" is rendered as "Reguła użytkownika" (the user's rule, third-person), losing the second-person address used elsewhere in the locale.
     - Current: `Reguła użytkownika`
     - Source: `Your rule`
@@ -282,14 +344,6 @@ _Nothing reported._
     - Source: `Want to keep the assistant closed?`
     - Suggest: `Czy chcesz, aby asystent pozostał zamknięty?`
     - en-US asks about keeping the assistant closed (continuing state); the pl drops that nuance.
-- `tab-groups-onboarding-auto-saved-title` — `browser/browser/newtab/onboarding.ftl` — "zachowują się automatycznie" means "behave automatically", not "are auto-saved".
-    - Current: `Grupy kart zachowują się automatycznie.`
-    - Source: `Tab groups are auto-saved. Find them here.`
-    - Suggest: `Grupy kart są automatycznie zachowywane.`
-    - The en-US says tab groups are saved automatically. The reflexive "zachowywać się" means "to behave", so the Polish says the groups behave automatically. The passive "są zachowywane" is needed for "are saved".
-- `fxa-qrcode-pair-step1` — `browser/browser/preferences/fxaPairDevice.ftl` — narrows "mobile device" to "telefon", contradicting the dialog title (fxa-qrcode-pair-title = "…na telefonie lub tablecie"). → "…na urządzeniu mobilnym."
-    - Source: `1. Open { -brand-product-name } on your mobile device.`
-    - Suggest: `"…na urządzeniu mobilnym."`
 - `permissions-capabilities-listitem-off` — `browser/browser/preferences/permissions.ftl` — This list-item value shows a status ("Off"), but it was translated as the command "Wyłącz" ("Turn off").
     - Current: `Wyłącz`
     - Source: `value: Off`
@@ -300,11 +354,6 @@ _Nothing reported._
     - Source: `value: Off temporarily`
     - Suggest: `Wyłączone tymczasowo`
     - This is the same problem as the "Off" list item. The value describes the entry's state, so it needs the adjective form, not the imperative.
-- `preferences-ai-controls-speech-recognition-control` — `browser/browser/preferences/preferences.ftl` — "Transcribe speech locally" translated as "Zamienia głos na tekst na urządzeniu", replacing "speech" with "głos" and "locally" with "na urządzeniu".
-    - Current: `description: Zamienia głos na tekst na urządzeniu.`
-    - Source: `description: Transcribe speech locally. label: Speech recognition`
-    - Suggest: `description: Zamienia mowę na tekst lokalnie.`
-    - The surface consistently uses „mowa” for speech (label: „Rozpoznawanie mowy”) and „lokalnie” for locally; the description introduces different terms than the source.
 - `preferences-doh-radio-group` — `browser/browser/preferences/preferences.ftl` — "Enable DNS over HTTPS using:" is rendered as "Włącz serwer DNS poprzez HTTPS:", dropping "using" and adding "serwer" (server).
     - Current: `Włącz serwer DNS poprzez HTTPS:`
     - Source: `aria-label: Enable DNS over HTTPS using:`
@@ -325,31 +374,21 @@ _Nothing reported._
     - Source: `Access your web anywhere`
     - Suggest: `Miej dostęp do swojego Internetu, gdziekolwiek jesteś`
     - "your web" here means the user's browsing data/web experience, not a "sieć" (network); "sieć" suggests a local network.
-- `columnBreakpoint.label` — `devtools/client/debugger.properties` — The word "Column" from "Column breakpoint" is dropped, so the accessible name no longer identifies the marker as a column breakpoint.
-    - Current: `Punkt wstrzymania w wierszu %1$S, w kolumnie %2$S`
-    - Source: `Column breakpoint at line %1$S, column %2$S`
-    - Suggest: `Kolumnowy punkt wstrzymania w wierszu %1$S, w kolumnie %2$S`
-    - en-US is "Column breakpoint at line %1$S, column %2$S"; the type qualifier "Column" is missing in the Polish.
-- `markup-context-menu-use-in-console` — `devtools/client/inspector.ftl` — "Use in Console" is translated as "Open in Console", which describes a different action.
-    - Current: `Otwórz w konsoli`
-    - Source: `accesskey: U label: Use in Console`
-    - Suggest: `Użyj w konsoli`
-    - This command doesn't open the node in the console. It makes the selected node available in the console as a temporary variable. "Otwórz" means "open", which misdescribes the action; "Użyj" matches the en-US "Use".
-- `network-request-list-use-as-fetch-in-console` — `devtools/client/netmonitor.ftl` — "Use" is translated as "Otwórz" (Open) instead of "Użyj".
-    - Current: `Otwórz jako „Fetch” w konsoli`
-    - Source: `accesskey: F label: Use as Fetch in Console`
-    - Suggest: `Użyj jako „Fetch” w konsoli`
-    - The en-US label is "Use as Fetch in Console". The action puts the request into the console as a fetch() call; it does not open anything "as Fetch". "Otwórz" means "Open", which describes a different action.
+- `memory-heap-no-allocation-stacks` — `devtools/client/memory.ftl` — "Call stacks" is rendered as "wywołań stosu" (calls of the stack) instead of "stosów wywołań".
+    - Current: `Nie odnaleziono wywołań stosu. Zarejestruj wywołania przed`
+    - Source: `No call stacks found. Record call stacks before taking a snapshot.`
+    - Suggest: `Nie odnaleziono stosów wywołań. Zarejestruj stosy wywołań przed`
+    - The en-US term is "call stacks" (stosy wywołań). "Wywołania stosu" reverses the compound and means "stack calls", and "Zarejestruj wywołania" drops the stacks.
+- `memory-snapshot-state-error-full` — `devtools/client/memory.ftl` — Wrong case after "podczas", and "processing" is translated as "saving".
+    - Current: `podczas zachowywanie zrzutu`
+    - Source: `There was an error processing this snapshot.`
+    - Suggest: `podczas przetwarzania zrzutu`
+    - "podczas" takes the genitive ("zachowywania"), so the nominative "zachowywanie" is ungrammatical. The en-US also says "processing this snapshot", not "saving", so the verb is wrong too.
 - `SpeechRecognitionBlockedByAIControlsWarning` — `dom/chrome/dom/dom.properties` — "AI Controls" settings section name rendered as „Sterowanie SI”, dropping the user's ownership and using a non-standard rendering of the section name.
     - Current: `w panelu „Sterowanie SI” w ustawieniach`
     - Source: `On-device speech recognition is turned off in the user’s AI Controls settings, so SpeechRecognition reports itself as unavailable and refuses to start.`
     - Suggest: `w ustawieniach „Sterowanie sztuczną inteligencją” użytkownika`
     - The source says "in the user’s AI Controls settings"; the Polish drops "user’s" and abbreviates the section name as „SI”, which is not the name used elsewhere in Firefox pl for the AI Controls section.
-- `a11y-role-tab` — `dom/dom/accessible.ftl` — The role for a tab button is translated as "tabulacja" (the tab character) instead of "karta" (a browser or UI tab).
-    - Current: `tabulacja`
-    - Source: `tab`
-    - Suggest: `karta`
-    - The developer comment says this describes a tab button. In Polish that is "karta", and this locale uses "karta" for tabs elsewhere. "Tabulacja" means the tab key or character, so screen reader users would hear the wrong role.
 - `about-pdf-feature-annotate-description` — `toolkit/toolkit/about/aboutPDF.ftl` — "Add text" rendered as "Dodawaj napisy" (add captions) instead of adding text.
     - Current: `Dodawaj napisy, wyróżniaj tekst i rysuj po plikach PDF.`
     - Source: `Add text, highlights, and drawings.`
@@ -379,6 +418,11 @@ _Nothing reported._
     - Source: `Caribbean Netherlands`
 - `region-name-nl` — `toolkit/toolkit/intl/regionNames.ftl` — judgment call. "Holandia" / "Holandia Karaibska"; the official Polish names per KSNG are "Niderlandy" / "Niderlandy Karaibskie". "Holandia" remains the dominant colloquial form, so this is a policy decision rather than an outright error.
     - Source: `Netherlands`
+- `neterror-short-desc-unknown-protocol-found` — `toolkit/toolkit/neterror/netError.ftl` — The Polish treats $protocols as one protocol, but the source says it is a list and that one of them is the problem.
+    - Current: `Protokół „{ $protocols }” nie jest zarejestrowany lub nie jest dozwolony w tym kontekście.`
+    - Source: `One of the following ({ $protocols }) is not a registered protocol or is not allowed in this context.`
+    - Suggest: `Jeden z następujących protokołów ({ $protocols }) nie jest zarejestrowany lub nie jest dozwolony w tym kontekście.`
+    - The en-US says "One of the following ({ $protocols })", so the variable can hold several protocols. Quoting it as the name of a single protocol is wrong when there are more than one.
 - `pdfjs-editor-add-signature-save-warning-message` — `toolkit/toolkit/pdfviewer/viewer.ftl` — "You've reached the limit" rendered as "limit exceeded".
     - Current: `Przekroczono ograniczenie wynoszące pięć`
     - Source: `You’ve reached the limit of 5 saved signatures. Remove one to save more.`
@@ -395,6 +439,21 @@ _Nothing reported._
     - Source: `label: Learn from browsing in Classic and { -smart-window-brand-name }`
     - Suggest: `Ucz się z przeglądania w oknach klasycznych i { -smart-window-brand-name }`
     - "Classic" here names the Classic window mode; the Polish leaves a plural adjective with no noun, which is ungrammatical and unintelligible.
+- `perm-geolocation-needs-system-setting` — `browser/browser/permissions.ftl` — The verb "udzielić" needs the genitive, but the translation has the accusative "uprawnienie".
+    - Current: `Udziel przeglądarce { -brand-short-name } uprawnienie do korzystania`
+    - Source: `This will open system location settings. Please grant location permission to { -brand-short-name }.`
+    - Suggest: `Udziel przeglądarce { -brand-short-name } uprawnienia do korzystania`
+    - "Udzielić czegoś" takes the genitive, so the correct form is "uprawnienia".
+- `memory-snapshot-save-window-title` — `devtools/client/memory.ftl` — The noun after "Zapisywanie" is in the wrong case: it should be genitive.
+    - Current: `Zapisywanie zrzut stosu`
+    - Source: `Save Snapshot`
+    - Suggest: `Zapisywanie zrzutu stosu`
+    - A verbal noun such as "Zapisywanie" takes its object in the genitive, so it must be "zrzutu", not "zrzut".
+- `a11y-android-role-comboboxlist` — `dom/dom/accessible.ftl` — Plural genitive "pól" makes it "list of combo boxes" instead of the list belonging to a combo box.
+    - Current: `lista pól combo`
+    - Source: `combo box list`
+    - Suggest: `lista pola combo`
+    - The en-US "combo box list" is the drop-down list of a single combo box (cf. "opcja pola combo" for combo box option); "lista pól combo" means a list of several combo boxes.
 - `temporary-override` — `security/manager/security/certificates/certManager.ftl` — the two values of one column mix an adverbial phrase and an adjective: "Na stałe" / "Tymczasowy". → "Stały" / "Tymczasowy" (both agreeing with wyjątek).
     - Source: `Temporary`
 
@@ -404,7 +463,11 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `neterror-short-desc-is-printing` — `toolkit/toolkit/neterror/netError.ftl` — Wrong comma before the single conjunction "lub".
+    - Current: `podczas wydruku, lub kiedy`
+    - Source: `The document cannot change while Printing or in Print Preview.`
+    - Suggest: `podczas wydruku lub kiedy`
+    - Polish punctuation rules don't put a comma before a single "lub" joining two parts of the same sentence. The comma is only used when "lub" is repeated or opens an inserted clause.
 
 ---
 
@@ -437,8 +500,19 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (200)
+### Fixed to date (211)
 
+- `action-log-checked-memories` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-14
+- `action-log-checking-memories` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-14
+- `smartwindow-assistant-error-capacity-header` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-14
+- `main-context-menu-link-send-to-device` — `browser/browser/browserContext.ftl` — fixed 2026-12-14
+- `tab-groups-onboarding-auto-saved-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-14
+- `fxa-qrcode-pair-step1` — `browser/browser/preferences/fxaPairDevice.ftl` — fixed 2026-12-14
+- `preferences-ai-controls-speech-recognition-control` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-14
+- `columnBreakpoint.label` — `devtools/client/debugger.properties` — fixed 2026-12-14
+- `markup-context-menu-use-in-console` — `devtools/client/inspector.ftl` — fixed 2026-12-14
+- `network-request-list-use-as-fetch-in-console` — `devtools/client/netmonitor.ftl` — fixed 2026-12-14
+- `a11y-role-tab` — `dom/dom/accessible.ftl` — fixed 2026-12-14
 - `about-private-browsing-relay-promo-title` — `browser/browser/aboutPrivateBrowsing.ftl` — fixed 2026-12-02
 - `ai-window-is-default-window` — `browser/browser/aiFeatures.ftl` — fixed 2026-12-02
 - `ai-smart-form-fill-no-changes-description` — `browser/browser/aiWindow.ftl` — fixed 2026-12-02
@@ -468,14 +542,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `nsis-file-error-no-ignore` — `browser/installer/override.ftl` — fixed 2026-11-30
 - `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
 - `backup-file-other-browser-restore-step-3-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
-- `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-11-23
-- `download-ui-cancel-downloads-ok` — `toolkit/toolkit/downloads/downloadUI.ftl` — fixed 2026-11-16
-- `download-ui-confirm-leave-private-browsing-windows-cancel-downloads` — `toolkit/toolkit/downloads/downloadUI.ftl` — fixed 2026-11-16
-- `tab-group-editor-action-copy-links` — `browser/browser/tabbrowser.ftl` — fixed 2026-09-03
-- `protections-panel-cookie-banner-blocker-view-turn-on-for-site` — `browser/browser/protectionsPanel.ftl` — fixed 2026-09-02
-- `media-count` — `browser/browser/pageInfo.ftl` — fixed 2026-08-27
-- `inactive-css-not-display-block-on-floated` — `devtools/client/tooltips.ftl` — fixed 2026-08-27
-- `whypaused-assert` — `devtools/shared/debugger-paused-reasons.ftl` — fixed 2026-08-27
-- `network-connection-status-looked-up` — `netwerk/netwerk/necko.ftl` — fixed 2026-08-27
-- `backup-file-intro` — `browser/browser/backupSettings.ftl` — fixed 2026-08-24
-- `newtab-wallpaper-dark-green` — `browser/browser/newtab/newtab.ftl` — fixed 2026-08-24
