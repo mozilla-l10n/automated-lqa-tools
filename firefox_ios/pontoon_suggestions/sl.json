@@ -935,6 +935,141 @@
    "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=324407",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-14",
+   "group": "D",
+   "file": "Client/en-US.lproj/InfoPlist.strings",
+   "string_id": "Scan QR Code",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Client/en-US.lproj/InfoPlist.strings",
+     "Scan QR Code"
+    ]
+   },
+   "fids": [
+    "8a7990ac9a6e"
+   ],
+   "findings": [
+    "QR code term inconsistent with \"kode QR\" used in NSCameraUsageDescription."
+   ],
+   "source": "Scan QR Code",
+   "original": "Skeniraj QR-kodo",
+   "text": "Skeniraj kodo QR",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "Shared/Supporting Files/en-US.lproj/AppIconSelection.strings",
+   "string_id": "Settings.AppIconSelection.Accessibility.AppIconSelectionHint.v136",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/AppIconSelection.strings",
+     "Settings.AppIconSelection.Accessibility.AppIconSelectionHint.v136"
+    ]
+   },
+   "fids": [
+    "ae1eeeda34e5"
+   ],
+   "findings": [
+    "The placeholder (app name, e.g. Firefox) is given a Slovenian genitive suffix glued to it, producing \"ikono Firefoxa\" via \"%@a\" which mangles the brand name for other values."
+   ],
+   "source": "Select the %@ app icon",
+   "original": "Izberite ikono %@a",
+   "text": "Izberite ikono %@",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "Shared/Supporting Files/en-US.lproj/ExternalLink.strings",
+   "string_id": "ExternalLink.ExternalMailLinkConfirmation.v136",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/ExternalLink.strings",
+     "ExternalLink.ExternalMailLinkConfirmation.v136"
+    ]
+   },
+   "fids": [
+    "38439324cc21"
+   ],
+   "findings": [
+    "Translation drops \"open email\", saying only \"open the default mail application\"."
+   ],
+   "source": "Open email in the default mail application?",
+   "original": "Želite odpreti privzeto aplikacijo za e-pošto?",
+   "text": "Želite odpreti e-pošto v privzeti aplikaciji za e-pošto?",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "Shared/Supporting Files/en-US.lproj/ExternalLink.strings",
+   "string_id": "ExternalLink.ExternalSmsLinkConfirmation.v136",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/ExternalLink.strings",
+     "ExternalLink.ExternalSmsLinkConfirmation.v136"
+    ]
+   },
+   "fids": [
+    "75ef6ccf2cbb"
+   ],
+   "findings": [
+    "Translation drops \"open sms\", saying only \"open an external messaging application\"."
+   ],
+   "source": "Open sms in an external application?",
+   "original": "Želite odpreti zunanjo aplikacijo za sporočila?",
+   "text": "Želite odpreti sporočilo SMS v zunanji aplikaciji?",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.HeaderBanner.Subtitle.v142",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.HeaderBanner.Subtitle.v142"
+    ]
+   },
+   "fids": [
+    "874872dc4bea"
+   ],
+   "findings": [
+    "\"Kadarkoli\" should be written as two words (\"kadar koli\") and the plural \"seconds\" is rendered as singular."
+   ],
+   "source": "Takes seconds. Change anytime.",
+   "original": "Vzame vam sekundo. Kadarkoli lahko spremenite.",
+   "text": "Vzame le nekaj sekund. Kadar koli lahko spremenite.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
   }
  ]
 }

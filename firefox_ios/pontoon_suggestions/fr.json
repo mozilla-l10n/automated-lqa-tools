@@ -688,6 +688,33 @@
    "pontoon_url": "https://pontoon.mozilla.org/fr/firefox-for-ios/firefox-ios.xliff/?string=331989",
    "outcome": "dismissed",
    "note": "rejected with the translation unchanged; dismissed"
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "Shared/Supporting Files/en-US.lproj/TabGroups.strings",
+   "string_id": "TabGroups.Accessibility.OptionsButton.v163",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/TabGroups.strings",
+     "TabGroups.Accessibility.OptionsButton.v163"
+    ]
+   },
+   "fids": [
+    "9bfd8dc56320"
+   ],
+   "findings": [
+    "Plural \"des groupes\" describes options for several groups, while the button manages only the current group."
+   ],
+   "source": "Tab group options",
+   "original": "Options des groupes d’onglets",
+   "text": "Options du groupe d’onglets",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
   }
  ]
 }
