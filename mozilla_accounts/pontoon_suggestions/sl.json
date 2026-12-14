@@ -50,9 +50,14 @@
    "source": "The { $productName } team",
    "original": "ekipa { $productName }",
    "text": "Ekipa { $productName }",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "dismissal": "freeTrialEndingReminder-content-signature @ auth.ftl — pontoon-rejected (2026-12-11): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 11808420,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/auth.ftl/?string=332098",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-12-08",
@@ -128,9 +133,13 @@
    "source": "Sync your bookmarks, passwords, open tabs and more — everywhere you use { -brand-firefox }.",
    "original": "Sinhronizirajte svoje zaznamke, gesla in ostale podatke – povsod, kjer uporabljate { -brand-firefox }.",
    "text": "Sinhronizirajte svoje zaznamke, gesla, odprte zavihke in ostale podatke – povsod, kjer uporabljate { -brand-firefox }.",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "pontoon_pk": 12586722,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/emails.ftl/?string=330406",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-08",
@@ -154,9 +163,13 @@
    "source": "Your account and your personal data will be permanently deleted on <strong>{ $deletionDate }</strong> because you haven’t been active.",
    "original": "Zaradi nedejavnosti bo vaš račun in osebni podatki <strong>{ $deletionDate }</strong> trajno izbrisani.",
    "text": "Zaradi nedejavnosti bodo vaš račun in osebni podatki <strong>{ $deletionDate }</strong> trajno izbrisani.",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "pontoon_pk": 12586723,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/emails.ftl/?string=330419",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -180,9 +193,13 @@
    "source": "Account protected by two-step authentication",
    "original": "Račun je zaščiten s overjanjem v dveh korakih",
    "text": "Račun je zaščiten z overjanjem v dveh korakih",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "pontoon_pk": 12586724,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/emails.ftl/?string=330493",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -206,9 +223,13 @@
    "source": "You have successfully changed your primary email to { $email }. This address is now your username for signing in to your { -product-mozilla-account }, as well as receiving security notifications and sign-in confirmations.",
    "original": "Uspešno ste spremenili glavni e-poštni naslov na { $email }. Ta e-poštni naslov je zdaj vaše uporabniško ime za prijavo v { -product-mozilla-account(sklon: \"tozilnik\") }, kot tudi naslov za prejemanje varnostnih obvestil ter",
    "text": "Uspešno ste spremenili glavni e-poštni naslov na { $email }. Ta e-poštni naslov je zdaj vaše uporabniško ime za prijavo v { -product-mozilla-account(sklon: \"tozilnik\") }, kot tudi naslov za prejemanje varnostnih obvestil ter potrditev prijave.",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "pontoon_pk": 12586725,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/emails.ftl/?string=330518",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -232,9 +253,13 @@
    "source": "Account protected by two-step authentication",
    "original": "Račun je zaščiten s overjanjem v dveh korakih",
    "text": "Račun je zaščiten z overjanjem v dveh korakih",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "pontoon_pk": 12586726,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/emails.ftl/?string=330521",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -258,9 +283,13 @@
    "source": "You deleted your passkey",
    "original": "Izbrisali ste svoj Ključ za dostop",
    "text": "Izbrisali ste svoj ključ za dostop",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "pontoon_pk": 12586727,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/emails.ftl/?string=332692",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -284,9 +313,13 @@
    "source": "Account protected by two-step authentication",
    "original": "Račun je zaščiten s overjanjem v dveh korakih",
    "text": "Račun je zaščiten z overjanjem v dveh korakih",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "pontoon_pk": 12586728,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/emails.ftl/?string=330549",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -310,9 +343,13 @@
    "source": "Reset your password",
    "original": "Ponastavite vaše geslo",
    "text": "Ponastavite svoje geslo",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "pontoon_pk": 12586729,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/emails.ftl/?string=330586",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-08",
@@ -362,9 +399,14 @@
    "source": "There seems to be an error with your { -brand-paypal } account. We need you to take the necessary steps to resolve this payment issue.",
    "original": "Videti je, da je prišlo do napake v vašem računu { -brand-paypal }. Za razrešitev težave s plačilom po potrebi ukrepajte.",
    "text": "Videti je, da je prišlo do napake v vašem računu { -brand-paypal }. Za razrešitev težave s plačilom sprejmite potrebne ukrepe.",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "dismissal": "paypal-payment-management-page-invalid-description @ payments-next.ftl — pontoon-rejected (2026-12-11): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12586730,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/payments-next.ftl/?string=323153",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-08",
@@ -388,9 +430,14 @@
    "source": "Trusted cloud storage",
    "original": "zaupanja vredna shramba v oblaku",
    "text": "Zaupanja vredna shramba v oblaku",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "dismissal": "flow-recovery-key-download-storage-ideas-cloud @ settings.ftl — pontoon-rejected (2026-12-11): rejected in Pontoon without comment; likely reason (inferred): The finding was likely wrong: the sibling item visible here (\"upravitelj gesel\") is also lowercase, so the list was already consistent and capitalizing only this item would break that.",
+   "pontoon_pk": 9568868,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/settings.ftl/?string=279904",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-12-08",
@@ -414,9 +461,14 @@
    "source": "Password manager",
    "original": "upravitelj gesel",
    "text": "Upravitelj gesel",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "dismissal": "flow-recovery-key-download-storage-ideas-pwd-manager @ settings.ftl — pontoon-rejected (2026-12-11): rejected in Pontoon without comment; likely reason (inferred): The finding was likely wrong: the sibling item visible here (\"zaupanja vredna shramba v oblaku\") is also lowercase, so the list was already consistent and capitalizing only this item would break that.",
+   "pontoon_pk": 9568860,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/settings.ftl/?string=279896",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-12-08",
@@ -440,9 +492,14 @@
    "source": "{ -brand-firefox } account recovery key",
    "original": "Ključ za obnovitev { -brand-firefox } Računa",
    "text": "Ključ za obnovitev { -brand-firefox } računa",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "dismissal": "get-data-trio-title-firefox-recovery-key @ settings.ftl — pontoon-rejected (2026-12-11): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12586733,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/settings.ftl/?string=254612",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-08",
@@ -544,9 +601,13 @@
    "source": "Sorry, there was a problem deleting this email",
    "original": "Oprostite, pri brisanju tega sporočila je prišlo do težave",
    "text": "Oprostite, pri brisanju tega e-poštnega naslova je prišlo do težave",
-   "status": "pending",
-   "status_date": "2026-12-08",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-11",
+   "comment": "",
+   "pontoon_pk": 12586735,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/settings.ftl/?string=245245",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   }
  ]
 }

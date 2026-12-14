@@ -1,0 +1,115 @@
+{
+ "input": "d6fa592cd6f3e96272ef49b457ebf435b1f73d2fad16db4bbefc00e2c633710a",
+ "date": "2026-12-14",
+ "proposals": [
+  {
+   "rule": "Bulleted or itemised lists follow Slovenian rules, not English ones: items may start with a lowercase letter. Do not flag a lowercase list item or suggest capitalising it. Slovenian allows either lowercase items, or items that each end with a full stop or other closing punctuation. Still flag a list that mixes the two styles, such as one capitalised item among lowercase ones, or capitalised items with no closing punctuation. Examples: the lowercase item in preference_doh_increased_protection_info_2; the storage-ideas list items \"zaupanja vredna shramba v oblaku\" and \"upravitelj gesel\".",
+   "support": [
+    {
+     "project": "android",
+     "string_id": "preference_doh_increased_protection_info_2",
+     "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reviewer's comment",
+     "date": "2026-11-03",
+     "reason": "vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Glede na kontekst je v redu, da je mala začetnica. Slovenski pravopis ima malo drugačna pravila za alinejno naštevanje kot angleški. Bodisi morajo biti male začetnice, bodisi mora biti na koncu vsake alineje končno ločilo.</p>"
+    },
+    {
+     "project": "mozilla_accounts",
+     "string_id": "flow-recovery-key-download-storage-ideas-cloud",
+     "file": "settings.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-12-11",
+     "reason": "The finding was likely wrong: the sibling item visible here (\"upravitelj gesel\") is also lowercase, so the list was already consistent and capitalizing only this item would break that."
+    },
+    {
+     "project": "mozilla_accounts",
+     "string_id": "flow-recovery-key-download-storage-ideas-pwd-manager",
+     "file": "settings.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-12-11",
+     "reason": "The finding was likely wrong: the sibling item visible here (\"zaupanja vredna shramba v oblaku\") is also lowercase, so the list was already consistent and capitalizing only this item would break that."
+    }
+   ]
+  },
+  {
+   "rule": "Short button, toggle, menu-command and link labels may use the informal 'ti' command form (e.g. \"Obnovi podatke\", \"Shrani\", \"Deli\", \"Posodobi\") even though the locale is formal. Do not flag these as register errors. The formal form is also accepted on buttons, so do not flag that either. When prose quotes a button's label, the quote must match the label's actual translation (e.g. \"Obnovi podatke\"), not a formal version of it. Running prose, descriptions and messages addressed to the user must still use the formal 'vi' form; flag informal forms there.",
+   "support": [
+    {
+     "project": "android",
+     "string_id": "link_sharing_toggle_title",
+     "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+     "tag": "auto-suggest",
+     "kind": "model",
+     "date": "2026-11-03",
+     "reason": "Slovenian UI labels and toggles conventionally use the 2nd-person singular imperative (e.g. \"Shrani\", \"Prikaži\"), which is not a register violation."
+    },
+    {
+     "project": "android",
+     "string_id": "nova_onboarding_marketing_primary_button_text",
+     "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+     "tag": "auto-suggest",
+     "kind": "model",
+     "date": "2026-11-09",
+     "reason": "Locale instructions specify that button labels use the informal singular imperative, so \"Pomagaj Firefoxu\" is correct."
+    },
+    {
+     "project": "android",
+     "string_id": "onboarding_term_of_service_line_three_link_text",
+     "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+     "tag": "auto-suggest",
+     "kind": "model",
+     "date": "2026-11-03",
+     "reason": "Slovenian UI command labels (buttons/links) normally use the singular imperative (e.g. 'Shrani', 'Prekliči'), independent of the formal register used in prose."
+    },
+    {
+     "project": "android",
+     "string_id": "preference_enhanced_tracking_protection_custom_global_privacy_control",
+     "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+     "tag": "auto-suggest",
+     "kind": "model",
+     "date": "2026-11-03",
+     "reason": "Setting labels in sl use this imperative form (cf. \"Omogoči\"), and the suggested \"sporoči\" is the same 2nd-person singular, so there is no register mismatch."
+    },
+    {
+     "project": "android",
+     "string_id": "review_prompt_feedback_button",
+     "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+     "tag": "auto-suggest",
+     "kind": "model",
+     "date": "2026-11-09",
+     "reason": "unreliable finding: \"Pošlji povratne informacije\" is the idiomatic Slovenian button label for leaving feedback, and the imperative is the house style for buttons."
+    },
+    {
+     "project": "firefox",
+     "string_id": "backup-file-moz-browser-restore-step-2-1",
+     "file": "browser/browser/backupSettings.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reviewer's comment",
+     "date": "2026-11-03",
+     "reason": "vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Sprememba na narobe. Citirani niz (backup-folder-name) je \"Obnovi podatke\". https://pontoon.mozilla.org/sl/firefox/browser/browser/backupSettings.ftl/?string=324818</p>"
+    },
+    {
+     "project": "firefox",
+     "string_id": "backup-file-other-browser-restore-step-3-1",
+     "file": "browser/browser/backupSettings.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-11-03",
+     "reason": "The quoted text is probably a button label, and this locale's convention is that short button labels use the informal singular imperative, so \"Obnovi podatke\" likely matches the actual button rather than the \"Obnovite podatke\" header the finding compared it to."
+    },
+    {
+     "project": "firefox_ios",
+     "string_id": "Onboarding.Modern.BrandRefresh.TermsOfUse.AgreementButtonTitle.v148",
+     "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "tag": "auto-suggest",
+     "kind": "model",
+     "date": "2026-11-03",
+     "reason": "Singular imperative is the standard Slovenian button form (cf. \"Posodobi\", \"Dovoli\"); the reviewer's own suggestion keeps \"nadaljuj\"."
+    }
+   ]
+  }
+ ]
+}

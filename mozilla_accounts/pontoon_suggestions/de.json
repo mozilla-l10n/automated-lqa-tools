@@ -24,9 +24,13 @@
    "source": "Unless you cancel before then, your subscription will automatically begin and we’ll charge <strong>{ $invoiceTotal }</strong> to the payment method on your account on <strong>{ $serviceLastActiveDateOnly }</strong>.",
    "original": "Wenn Sie nicht vorher stornieren, beginnt Ihr Abonnement automatisch und wir belasten die Zahlungsmethode Ihres Kontos auf <strong>{ $serviceLastActiveDateOnly }</strong> mit <strong>{ $invoiceTotal }</strong>.",
    "text": "Wenn Sie nicht vorher stornieren, beginnt Ihr Abonnement automatisch und wir belasten die Zahlungsmethode Ihres Kontos am <strong>{ $serviceLastActiveDateOnly }</strong> mit <strong>{ $invoiceTotal }</strong>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586604,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/auth.ftl/?string=332084",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -50,9 +54,13 @@
    "source": "To avoid being charged, cancel before { $serviceLastActiveDateOnly }:",
    "original": "Um die Belastung zu vermeiden, kündigen Sie Ihr Abonnement Sie vor dem { $serviceLastActiveDateOnly }:",
    "text": "Um die Belastung zu vermeiden, kündigen Sie Ihr Abonnement vor dem { $serviceLastActiveDateOnly }:",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586605,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/auth.ftl/?string=332094",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -76,9 +84,13 @@
    "source": "Credit applied: { $creditApplied }",
    "original": "genutztes Guthaben: { $creditApplied }",
    "text": "Genutztes Guthaben: { $creditApplied }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586603,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/auth.ftl/?string=323663",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -102,9 +114,13 @@
    "source": "A few days ago you created a { -product-mozilla-account } but never confirmed it. We hope you’ll finish setting up your account, so you can use your new subscription.",
    "original": "Vor ein paar Tagen haben Sie ein { -product-mozilla-account } erstellt, es aber nie bestätigt. Wir hoffen, dass Sie die Einrichtung Ihres Kontos abgeschlossen haben, damit Sie Ihr neues Abonnement verwenden können.",
    "text": "Vor ein paar Tagen haben Sie ein { -product-mozilla-account } erstellt, es aber nie bestätigt. Wir hoffen, dass Sie die Einrichtung Ihres Kontos abschließen, damit Sie Ihr neues Abonnement verwenden können.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586606,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/auth.ftl/?string=285584",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -128,9 +144,13 @@
    "source": "A few days ago you created a { -product-mozilla-account } but never confirmed it. We hope you’ll finish setting up your account, so you can use your new subscription.",
    "original": "Vor ein paar Tagen haben Sie ein { -product-mozilla-account } erstellt, es aber nie bestätigt. Wir hoffen, dass Sie die Einrichtung Ihres Kontos abgeschlossen haben, damit Sie Ihr neues Abonnement verwenden können.",
    "text": "Vor ein paar Tagen haben Sie ein { -product-mozilla-account } erstellt, es aber nie bestätigt. Wir hoffen, dass Sie die Einrichtung Ihres Kontos abschließen, damit Sie Ihr neues Abonnement verwenden können.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586607,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/auth.ftl/?string=285600",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -154,9 +174,13 @@
    "source": "If you’d like to continue using { $productName }, you can stay subscribed in Subscription Management before { $serviceLastActiveDateOnly }. If you need assistance, contact our Support Team.",
    "original": "Wenn Sie { $productName } weiterhin verwenden möchten, können Sie Ihr Abonnenent bis zum { $serviceLastActiveDateOnly } in der Abonnementverwaltung verlängern. Wenn Sie Hilfe benötigen, kontaktieren Sie unser Hilfe-Team.",
    "text": "Wenn Sie { $productName } weiterhin verwenden möchten, können Sie Ihr Abonnement bis zum { $serviceLastActiveDateOnly } in der Abonnementverwaltung verlängern. Wenn Sie Hilfe benötigen, kontaktieren Sie unser Hilfe-Team.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586609,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/auth.ftl/?string=331323",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -180,9 +204,13 @@
    "source": "If you’d like to continue using { $productName }, you can stay subscribed in <a data-l10n-name=\"subscriptionEndingReminder-subscription-management\">Subscription Management</a> before <strong>{ $serviceLastActiveDateOnly }</strong>. If you need assistance, <a data-l10n-name=\"subscriptionEndingReminder-contact-support\">contact our Support Team</a>.",
    "original": "Wenn Sie { $productName } weiter verwenden möchten, können Sie das Abonnement bis <strong>{ $serviceLastActiveDateOnly }</strong> in der <a data-l10n-name=\"subscriptionEndingReminder-subscription-management\">Abonnementverwaltung</a> verlängern . Wenn Sie Hilfe benötigen, <a data-l10n-name=\"subscriptionEndingReminder-contact-support\">kontaktieren Sie unser Hilfe-Team</a>.",
    "text": "Wenn Sie { $productName } weiter verwenden möchten, können Sie das Abonnement bis <strong>{ $serviceLastActiveDateOnly }</strong> in der <a data-l10n-name=\"subscriptionEndingReminder-subscription-management\">Abonnementverwaltung</a> verlängern. Wenn Sie Hilfe benötigen, <a data-l10n-name=\"subscriptionEndingReminder-contact-support\">kontaktieren Sie unser Hilfe-Team</a>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586608,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/auth.ftl/?string=331322",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -206,9 +234,13 @@
    "source": "Your billing cycle and payment will remain the same. Your next charge will be { $invoiceTotal } on { $nextInvoiceDateOnly }. Your subscription will automatically renew each billing period unless you choose to cancel.",
    "original": "Ihr Abrechnungsrhythmus und Ihre Zahlung bleiben gleich. Ihre nächste Rechnung beträgt { $invoiceTotal } am { $nextInvoiceDateOnly }. Ihr Abonnement wird automatisch jede Abrechnungsperiode erneuert, es sei denn, sie stornieren es vorher.",
    "text": "Ihr Abrechnungsrhythmus und Ihre Zahlung bleiben gleich. Ihre nächste Rechnung beträgt { $invoiceTotal } am { $nextInvoiceDateOnly }. Ihr Abonnement wird automatisch jede Abrechnungsperiode erneuert, es sei denn, Sie stornieren es vorher.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586610,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/auth.ftl/?string=235575",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -232,9 +264,13 @@
    "source": "The previous rate was { $paymentAmountOld } + { $paymentTaxOld } tax per billing interval.",
    "original": "Der vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Abrechnungsintervall.",
    "text": "Die vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Abrechnungsintervall.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586615,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/auth.ftl/?string=322532",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -258,9 +294,13 @@
    "source": "The previous rate was { $paymentAmountOld } + { $paymentTaxOld } tax per six months.",
    "original": "Der vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro sechs Monate.",
    "text": "Die vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro sechs Monate.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586613,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/auth.ftl/?string=322530",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -284,9 +324,13 @@
    "source": "The previous rate was { $paymentAmountOld } + { $paymentTaxOld } tax per month.",
    "original": "Der vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Monat.",
    "text": "Die vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Monat.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586612,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/auth.ftl/?string=322529",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -310,9 +354,13 @@
    "source": "The previous rate was { $paymentAmountOld } + { $paymentTaxOld } tax per week.",
    "original": "Der vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Woche.",
    "text": "Die vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Woche.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586611,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/auth.ftl/?string=322528",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -336,9 +384,13 @@
    "source": "The previous rate was { $paymentAmountOld } + { $paymentTaxOld } tax per year.",
    "original": "Der vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Jahr.",
    "text": "Die vorherige Gebühr betrug { $paymentAmountOld } + { $paymentTaxOld } Steuern pro Jahr.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586614,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/auth.ftl/?string=322531",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -362,9 +414,13 @@
    "source": "If you didnʼt take this action, then <a data-l10n-name=\"resetLink\">reset your password</a> and <a data-l10n-name=\"twoFactorSettingsLink\">reset two-step authentication</a> right away.\nFor more information, please visit <a data-l10n-name=\"supportLink\">{ -brand-mozilla } Support</a>.",
    "original": "Wenn Sie diese Maßnahme nicht ausgelöst haben, <a data-l10n-name=\"resetLink\">setzen Sie Ihr Passwort zurück</a> und <a data-l10n-name=\"twoFactorSettingsLink\">setzen Sie die Zwei-Schritt-Authentifizierung zurück</a> richtig entfernt. Weitere Informationen erhalten Sie bei der <a data-l10n-name=\"supportLink\">{ -brand-mozilla }-Hilfe</a>.",
    "text": "Wenn Sie diese Maßnahme nicht ausgelöst haben, <a data-l10n-name=\"resetLink\">setzen Sie sofort Ihr Passwort zurück</a> und <a data-l10n-name=\"twoFactorSettingsLink\">setzen Sie die Zwei-Schritt-Authentifizierung zurück</a>. Weitere Informationen erhalten Sie bei der <a data-l10n-name=\"supportLink\">{ -brand-mozilla }-Hilfe</a>.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586617,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/emails.ftl/?string=330383",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-08",
@@ -388,9 +444,13 @@
    "source": "You’re on your last backup authentication code",
    "original": "Sie haben nur noch einen Sicherheits-Authentifizierungscode.",
    "text": "Sie haben nur noch einen Sicherungs-Authentifizierungscode.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586618,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/emails.ftl/?string=330431",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -418,9 +478,13 @@
    "source": "{$numberRemaining ->} [0] No backup authentication codes left [one] Only 1 backup authentication code left [other] Only { $numberRemaining } backup authentication codes left!",
    "original": "Nur noch { $numberRemaining } Sicherungs-Authentifizierungcodes übrig!",
    "text": "Nur noch { $numberRemaining } Sicherungs-Authentifizierungscodes übrig!",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586619,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/emails.ftl/?string=330439",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -444,9 +508,13 @@
    "source": "Please note, your password will continue to be required to access your { -brand-firefox } sync data.",
    "original": "Bitte beachten Sie, dass Ihr Passwort weiterhin für den Zugriff auf Ihre Sync-Daten { -brand-firefox } benötigt wird.",
    "text": "Bitte beachten Sie, dass Ihr Passwort weiterhin für den Zugriff auf Ihre { -brand-firefox }-Sync-Daten benötigt wird.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586620,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/emails.ftl/?string=332519",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -470,9 +538,13 @@
    "source": "You now need to use the new { -product-mozilla-account } entry in your authenticator app. The older one will no longer work and you can remove it.",
    "original": "Sie müssen jetzt den neuen Eintrag { -product-mozilla-account } in Ihrer Authentifizierungs-App verwenden. Die ältere wird nicht mehr funktionieren und Sie können sie entfernen.",
    "text": "Sie müssen jetzt den neuen Eintrag { -product-mozilla-account } in Ihrer Authentifizierungs-App verwenden. Der ältere wird nicht mehr funktionieren und Sie können ihn entfernen.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586621,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/emails.ftl/?string=330528",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -496,9 +568,13 @@
    "source": "You created new backup authentication codes",
    "original": "Sie haben neue Sicherungs-Authentifizierungscode erzeugt",
    "text": "Sie haben neue Sicherungs-Authentifizierungscodes erzeugt",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586622,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/emails.ftl/?string=330540",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -522,9 +598,13 @@
    "source": "Your subscription is set to end",
    "original": "Ihr Abonnement endet damit",
    "text": "Ihr Abonnement wird beendet",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586625,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=331324",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -550,9 +630,13 @@
    "text": "Abonnement kündigen",
    "full_original": "Abonnement kündigen\n.aria-label = Stornieren Sie Ihr Abonnement für { $productName }",
    "full_text": "Abonnement kündigen\n.aria-label = Kündigen Sie Ihr Abonnement für { $productName }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586626,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=327373",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -576,9 +660,13 @@
    "source": "I authorize { -brand-mozilla } to charge my payment method for the amount shown after the free trial ends on { $endDate }, according to the <termsOfServiceLink>Terms of Service</termsOfServiceLink> and <privacyNoticeLink>Privacy Notice</privacyNoticeLink>, until I cancel my subscription.",
    "original": "Ich ermächtige { -brand-mozilla }, meine Zahlungsmethode gemäß den <termsOfServiceLink>Nutzungsbedingungen</termsOfServiceLink> und dem <privacyNoticeLink>Datenschutzhinweis</privacyNoticeLink> nach dem Ende des kostenlosen Tests am { $endDate } mit dem angezeigten Betrag zu belasten, bis ich meinen Dauerauftrag kündige.",
    "text": "Ich ermächtige { -brand-mozilla }, meine Zahlungsmethode gemäß den <termsOfServiceLink>Nutzungsbedingungen</termsOfServiceLink> und dem <privacyNoticeLink>Datenschutzhinweis</privacyNoticeLink> nach dem Ende des kostenlosen Tests am { $endDate } mit dem angezeigten Betrag zu belasten, bis ich mein Abonnement kündige.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586628,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=332101",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -602,9 +690,14 @@
    "source": "Your subscription will continue, and you’ll save { $discountPercent }% on your next bill.",
    "original": "Ihr Abonnement läuft weiter und Sie sparen { $discountPercent }% bei Ihrer nächsten Rechnung.",
    "text": "Ihr Abonnement läuft weiter und Sie sparen { $discountPercent } % bei Ihrer nächsten Rechnung.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "dismissal": "churn-cancel-flow-success-message @ payments-next.ftl — pontoon-rejected (2026-12-08): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12586629,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=328941",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-08",
@@ -628,9 +721,13 @@
    "source": "Stay subscribed and save",
    "original": "Abo verlängern und Sparen",
    "text": "Abo verlängern und sparen",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586630,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=328599",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -654,9 +751,13 @@
    "source": "You will be charged { $amount } every six months after the free trial ends on { $date }.",
    "original": "Ihnen werden alle sechs Monate nach Ende der kostenlosen Testversion auf { $date } { $amount } berechnet.",
    "text": "Ihnen werden alle sechs Monate nach Ende der kostenlosen Testversion am { $date } { $amount } berechnet.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586633,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=332540",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-08",
@@ -680,9 +781,13 @@
    "source": "You will be charged { $amount } per month after the free trial ends on { $date }.",
    "original": "Nach dem Ende der kostenlosen Testversion auf { $date } werden Ihnen { $amount } pro Monat berechnet.",
    "text": "Nach dem Ende der kostenlosen Testversion am { $date } werden Ihnen { $amount } pro Monat berechnet.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586632,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=332539",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -706,9 +811,13 @@
    "source": "You will be charged { $amount } per year after the free trial ends on { $date }.",
    "original": "Ihnen werden { $amount } pro Jahr nach Ende der kostenlosen Testversion auf { $date } berechnet.",
    "text": "Ihnen werden { $amount } pro Jahr nach Ende der kostenlosen Testversion am { $date } berechnet.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586634,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=332541",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-08",
@@ -732,9 +841,13 @@
    "source": "You will be charged { $amount } + { $tax } tax per year after the free trial ends on { $date }.",
    "original": "Nach Ende der kostenlosen Testversion am { $date } werden Ihnen { $amount } + { $tax } Steuern in Rechnung gestellt.",
    "text": "Nach Ende der kostenlosen Testversion am { $date } werden Ihnen { $amount } + { $tax } Steuern pro Jahr in Rechnung gestellt.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586631,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=332535",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -758,9 +871,13 @@
    "source": "You will be billed { $firstPrice } on { $endDate }, then weekly thereafter until you cancel.",
    "original": "Ihnen werden { $firstPrice } am { $endDate } belastet, und dann wöchentlich, bis Sie stornieren.",
    "text": "Ihnen werden { $firstPrice } am { $endDate } berechnet, und dann wöchentlich, bis Sie stornieren.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586639,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=332567",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -784,9 +901,13 @@
    "source": "You will be billed { $firstPrice } on { $endDate }, then yearly thereafter until you cancel.",
    "original": "Es werden Ihnen { $firstPrice } für { $endDate } berechnet, und dann ein Jahr, bis Sie stornieren.",
    "text": "Es werden Ihnen { $firstPrice } am { $endDate } berechnet, dann jährlich, bis Sie stornieren.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586640,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=332570",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -810,9 +931,13 @@
    "source": "No payment required today. You will be charged { $firstPrice }/6 months after the free trial ends on { $endDate }.",
    "original": "Heute ist keine Zahlung erforderlich. Es werden Ihnen { $firstPrice } / 6 Monate nach Ende der kostenlosen Testversion von { $endDate } in Rechnung gestellt.",
    "text": "Heute ist keine Zahlung erforderlich. Es werden Ihnen { $firstPrice } / 6 Monate nach Ende der kostenlosen Testversion am { $endDate } in Rechnung gestellt.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586637,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=332563",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-08",
@@ -836,9 +961,13 @@
    "source": "No payment required today. You will be charged { $firstPrice }/month after the free trial ends on { $endDate }.",
    "original": "Heute ist keine Zahlung erforderlich. Nach Ende der kostenlosen Testversion auf { $endDate } werden Ihnen { $firstPrice }/Monat berechnet.",
    "text": "Heute ist keine Zahlung erforderlich. Nach Ende der kostenlosen Testversion am { $endDate } werden Ihnen { $firstPrice }/Monat berechnet.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586636,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=332562",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -862,9 +991,13 @@
    "source": "No payment required today. You will be charged { $firstPrice }/year after the free trial ends on { $endDate }.",
    "original": "Heute ist keine Zahlung erforderlich. Ihnen werden { $firstPrice }/Jahr nach Ende der kostenlosen Testversion auf { $endDate } in Rechnung gestellt.",
    "text": "Heute ist keine Zahlung erforderlich. Ihnen werden { $firstPrice }/Jahr nach Ende der kostenlosen Testversion am { $endDate } in Rechnung gestellt.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586638,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=332564",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-08",
@@ -888,9 +1021,13 @@
    "source": "{$trialDayLength ->} [other] Your { $trialDayLength }-day free trial has started",
    "original": "Ihre kostenlose { $trialDayLength }-Testversion hat begonnen",
    "text": "Ihre kostenlose { $trialDayLength }-tägige Testversion hat begonnen",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586635,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=332559",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -914,9 +1051,13 @@
    "source": "Keep weekly subscription",
    "original": "Monatliches Abonnement behalten",
    "text": "Wöchentliches Abonnement behalten",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 11641277,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=328931",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-12-08",
@@ -940,9 +1081,13 @@
    "source": "There was an error processing your subscription. If this problem persists, please contact support.",
    "original": "Beim Verarbeiten Ihres Dauerauftrags ist ein Fehler aufgetreten. Wenn dieses Problem weiterhin besteht, wenden Sie sich bitte an den Support.",
    "text": "Beim Verarbeiten Ihres Abonnements ist ein Fehler aufgetreten. Wenn dieses Problem weiterhin besteht, wenden Sie sich bitte an den Support.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586648,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=320326",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -966,9 +1111,13 @@
    "source": "Checkout | { $productTitle }",
    "original": "Bezahlen| { $productTitle }",
    "text": "Bezahlen | { $productTitle }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586647,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=320321",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -992,9 +1141,13 @@
    "source": "You will save { $discountPercent }% on your next charge of { $nextInvoiceTotal } + { $taxDue } tax on { $currentPeriodEnd }.",
    "original": "Sie sparen { $discountPercent }% bei Ihrer nächsten Abbuchung von { $nextInvoiceTotal } + { $taxDue } Steuern von { $currentPeriodEnd }.",
    "text": "Sie sparen { $discountPercent }% bei Ihrer nächsten Abbuchung von { $nextInvoiceTotal } + { $taxDue } Steuern am { $currentPeriodEnd }.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586651,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=328623",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1018,9 +1171,13 @@
    "source": "Your next charge will be { $nextInvoiceTotal } to the card ending in { $last4 } on { $currentPeriodEnd }.",
    "original": "Ihre nächste Abbuchung beträgt { $nextInvoiceTotal } für die Karte, die auf { $last4 } endet, am { $currentPeriodEnd } .",
    "text": "Ihre nächste Abbuchung beträgt { $nextInvoiceTotal } für die Karte, die auf { $last4 } endet, am { $currentPeriodEnd }.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586653,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=328630",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1044,9 +1201,13 @@
    "source": "You will save { $discountPercent }% on your next charge of { $nextInvoiceTotal } + { $taxDue } tax to your { $paymentMethod } payment method on { $currentPeriodEnd }.",
    "original": "Sie sparen { $discountPercent }% bei Ihrer nächsten Abbuchung von { $nextInvoiceTotal } + { $taxDue } Steuern auf Ihre Zahlungsmethode { $paymentMethod } mit { $currentPeriodEnd }.",
    "text": "Sie sparen { $discountPercent }% bei Ihrer nächsten Abbuchung von { $nextInvoiceTotal } + { $taxDue } Steuern auf Ihre Zahlungsmethode { $paymentMethod } am { $currentPeriodEnd }.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586650,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=328622",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1070,9 +1231,13 @@
    "source": "You will save { $discountPercent }% on your next charge of { $nextInvoiceTotal } on { $currentPeriodEnd }.",
    "original": "Sie sparen { $discountPercent }% bei Ihrer nächsten Entnahme von { $nextInvoiceTotal } am { $currentPeriodEnd }.",
    "text": "Sie sparen { $discountPercent }% bei Ihrer nächsten Abbuchung von { $nextInvoiceTotal } am { $currentPeriodEnd }.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586652,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=328626",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1096,9 +1261,13 @@
    "source": "The code you entered cannot be redeemed — your account has a previous subscription to one of our services.",
    "original": "Der eingegebene Code kann nicht eingelöst werden – Ihr Konto ist bereits abonniert.",
    "text": "Der eingegebene Code kann nicht eingelöst werden – Ihr Konto hatte bereits ein Abonnement für einen unserer Dienste.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586649,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=320837",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1122,9 +1291,13 @@
    "source": "We only use your email to create your account. We will never sell it to a third party.",
    "original": "Wir verwenden Ihre E-Mail-Adresse nur, um Ihr Konto zu erstellen. Wir verkaufen Sie nie an Dritte.",
    "text": "Wir verwenden Ihre E-Mail-Adresse nur, um Ihr Konto zu erstellen. Wir verkaufen sie nie an Dritte.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586641,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=314213",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1148,9 +1321,13 @@
    "source": "I authorize { -brand-mozilla } to charge my payment method for the amount shown, according to <termsOfServiceLink>Terms of Service</termsOfServiceLink> and <privacyNoticeLink>Privacy Notice</privacyNoticeLink>, until I cancel my subscription.",
    "original": "Ich ermächtige { -brand-mozilla }, meine Zahlungsmethode gemäß den <termsOfServiceLink>Nutzungsbedingungen</termsOfServiceLink> und dem <privacyNoticeLink>Datenschutzhinweis</privacyNoticeLink> mit dem angezeigten Betrag zu belasten, bis ich meinen Dauerauftrag kündige.",
    "text": "Ich ermächtige { -brand-mozilla }, meine Zahlungsmethode gemäß den <termsOfServiceLink>Nutzungsbedingungen</termsOfServiceLink> und dem <privacyNoticeLink>Datenschutzhinweis</privacyNoticeLink> mit dem angezeigten Betrag zu belasten, bis ich mein Abonnement kündige.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586627,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=314179",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1174,9 +1351,13 @@
    "source": "First you’ll need to approve your subscription",
    "original": "Zuerst müssen Sie Ihren Dauerauftrag genehmigen",
    "text": "Zuerst müssen Sie Ihr Abonnement genehmigen",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586623,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=314167",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1200,9 +1381,13 @@
    "source": "Thanks! You’re all set.",
    "original": "Vielen Dank! Alles top! Sie sind fertig!",
    "text": "Vielen Dank! Alles ist bereit.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586643,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=322550",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1230,9 +1415,13 @@
    "text": "Abonnement stornieren",
    "full_original": "Dauerauftrag stornieren\n.aria-label = Ihren Dauerauftrag für { $productName } stornieren",
    "full_text": "Abonnement stornieren\n.aria-label = Ihr Abonnement für { $productName } stornieren",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586645,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=321916",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1260,9 +1449,13 @@
    "text": "Abonnement erneuern",
    "full_original": "Dauerauftrag erneuern\n.aria-label = Dauerauftrag für { $productName } erneuern",
    "full_text": "Abonnement erneuern\n.aria-label = Abonnement für { $productName } erneuern",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586642,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=322545",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1288,9 +1481,13 @@
    "text": "Abonnement beibehalten",
    "full_original": "Dauerauftrag beibehalten\n.aria-label = { $productName } weiterhin abonnieren",
    "full_text": "Abonnement beibehalten\n.aria-label = { $productName } weiterhin abonnieren",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586644,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=321915",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1314,9 +1511,13 @@
    "source": "There is an issue with your { -brand-paypal } account. Please resolve the issue to maintain your active subscriptions.",
    "original": "Es gibt ein Problem mit Ihrem Konto { -brand-paypal }. Bitte lösen Sie das Problem, um Ihre aktiven Abonnements zu erhalten.",
    "text": "Es gibt ein Problem mit Ihrem { -brand-paypal }-Konto. Bitte lösen Sie das Problem, um Ihre aktiven Abonnements zu erhalten.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586624,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=326045",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1340,9 +1541,13 @@
    "source": "Review your change",
    "original": "Überprüfen Sie Ihr Änderungen",
    "text": "Überprüfen Sie Ihre Änderungen",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586646,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/payments-next.ftl/?string=315952",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1366,9 +1571,13 @@
    "source": "{ -brand-firefox } will try sending you back to use an email mask after you sign in.",
    "original": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzugeben, um eine E-Mail-Maske zu verwenden.",
    "text": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzuleiten, um eine E-Mail-Maske zu verwenden.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586679,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=313912",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1392,9 +1601,13 @@
    "source": "Allow { -product-mozilla-accounts } to send technical and interaction data to { -brand-mozilla }.",
    "original": "Firefox { -product-mozilla-accounts } erlauben, technische und Interaktionsdaten an { -brand-mozilla } zu senden.",
    "text": "{ -product-mozilla-accounts } erlauben, technische und Interaktionsdaten an { -brand-mozilla } zu senden.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586657,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=285688",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1418,9 +1631,13 @@
    "source": "To review or update your { -brand-firefox } browser technical and interaction data settings, open { -brand-firefox } settings and navigate to Privacy and Security.",
    "original": "Um die technischen Einstellungen und Interaktionsdaten Ihres { -brand-firefox }-Browsers zu überprüfen oder zu aktualisieren, öffnen Sie die { -brand-firefox }-Einstellungen und gehen Sie zu Datenschutz und Sicherheit.",
    "text": "Um die Einstellungen zu technischen und Interaktionsdaten Ihres { -brand-firefox }-Browsers zu überprüfen oder zu aktualisieren, öffnen Sie die { -brand-firefox }-Einstellungen und gehen Sie zu Datenschutz und Sicherheit.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586658,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=309532",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1448,9 +1665,13 @@
    "source": "Delete synced data stored on { -brand-mozilla }’s servers. This won’t automatically delete data on your devices or turn off syncing. To manage what syncs on this device, <accountSettingsLink>go to Account and sync</accountSettingsLink> in { -brand-firefox } Settings.",
    "original": "Löschen Sie synchronisierte Daten, die auf { -brand-mozilla }s Servern gespeichert sind. Dadurch werden nicht automatisch Daten auf Ihren Geräten gelöscht und die Synchronisation deaktiviert. Um zu verwalten, was auf diesem Gerät synchronisiert wird, <accountSettingsLink>Gehen Sie in den { -brand-firefox }-Einstellungen zu Konto- und Synchronisierung</accountSettingsLink>.",
    "text": "Löschen Sie synchronisierte Daten, die auf { -brand-mozilla }s Servern gespeichert sind. Dadurch werden weder automatisch Daten auf Ihren Geräten gelöscht noch wird die Synchronisation deaktiviert. Um zu verwalten, was auf diesem Gerät synchronisiert wird, <accountSettingsLink>gehen Sie in den { -brand-firefox }-Einstellungen zu Konto und Synchronisierung</accountSettingsLink>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586659,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=346283",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1474,9 +1695,13 @@
    "source": "This key allows you to recover your data if you forget your password. Download it now and store it somewhere you’ll remember — you won’t be able to return to this page later.",
    "original": "Mit diesem Schlüssel können Sie Ihre Daten wiederherstellen, wenn Sie Ihr Passwort vergessen. Laden Sie ihn jetzt herunter und speichern Sie sie an einem Ort, an den Sie sich erinnern können – Sie können später nicht zu dieser Seite zurückkehren.",
    "text": "Mit diesem Schlüssel können Sie Ihre Daten wiederherstellen, wenn Sie Ihr Passwort vergessen. Laden Sie ihn jetzt herunter und speichern Sie ihn an einem Ort, an den Sie sich erinnern können – Sie können später nicht zu dieser Seite zurückkehren.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586660,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=280943",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1500,9 +1725,13 @@
    "source": "Synced history, bookmarks, logins, and other personal data will not be lost.",
    "original": "Synchronisierter Chronik, Lesezeichen, Zugangsdaten und andere persönliche Daten gehen nicht verloren.",
    "text": "Synchronisierte Chronik, Lesezeichen, Zugangsdaten und andere persönliche Daten gehen nicht verloren.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586672,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=341206",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1526,9 +1755,13 @@
    "source": "Select language",
    "original": "Sprachen auswählen",
    "text": "Sprache auswählen",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586655,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=323031",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1552,9 +1785,13 @@
    "source": "Continue in { -brand-firefox }",
    "original": "Auf { -brand-firefox } fortfahren",
    "text": "In { -brand-firefox } fortfahren",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586671,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=338895",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1578,9 +1815,13 @@
    "source": "Passkey setup isn’t available with this device. Please try again or choose another method.",
    "original": "Die Passkey-Einrichtung ist bei diesem Gerät nicht verfügbar. Bitte versuchen Sie es erneut oder wählen Sie eine andere Methode.",
    "text": "Die Einrichtung des Zugangsschlüssels ist bei diesem Gerät nicht verfügbar. Bitte versuchen Sie es erneut oder wählen Sie eine andere Methode.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586669,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=333437",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1604,9 +1845,13 @@
    "source": "Passkey sign-in timed out. Try again.",
    "original": "Zeitüberschreitung bei der Passkey-Anmeldung. Versuchen Sie es erneut.",
    "text": "Zeitüberschreitung bei der Anmeldung mit Zugangsschlüssel. Versuchen Sie es erneut.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586670,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=337639",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1630,9 +1875,13 @@
    "source": "Passkey setup couldn’t be completed. Try a different method or device.",
    "original": "Die Einrichtung des Zugangsschlüssels konnte nicht abgeschlossen werden. Probieren Sie eine andere Methode oder ein Gerät aus.",
    "text": "Die Einrichtung des Zugangsschlüssels konnte nicht abgeschlossen werden. Probieren Sie eine andere Methode oder ein anderes Gerät aus.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586668,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=335270",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1656,9 +1905,13 @@
    "source": "Passkey setup isn’t available with this device. Either the device has already been registered or the setup process was cancelled.",
    "original": "Die Passkey-Einrichtung ist für dieses Gerät nicht verfügbar. Entweder war das Gerät bereits registriert oder der Einrichtungsprozess wurde abgebrochen.",
    "text": "Die Einrichtung des Zugangsschlüssels ist für dieses Gerät nicht verfügbar. Entweder war das Gerät bereits registriert oder der Einrichtungsprozess wurde abgebrochen.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586667,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=333436",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1682,9 +1935,13 @@
    "source": "The name must contain fewer than 256 characters.",
    "original": "Der Name darf maximal 256 Zeichen enthalten.",
    "text": "Der Name muss weniger als 256 Zeichen enthalten.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12047967,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=337140",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-12-08",
@@ -1708,9 +1965,13 @@
    "source": "Complete setup by entering your new password on your other { -brand-firefox } devices.",
    "original": "Vervollständigen Sie die Einrichtung, indem Sie Ihr neuen Passwort auf Ihren anderen { -brand-firefox }-Geräten eingeben.",
    "text": "Vervollständigen Sie die Einrichtung, indem Sie Ihr neues Passwort auf Ihren anderen { -brand-firefox }-Geräten eingeben.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586656,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=275040",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1734,9 +1995,13 @@
    "source": "Passkey sync access removed after password reset",
    "original": "Zugriffsschlüssel-Synchronisation nach Zurücksetzen des Passworts entfernt",
    "text": "Zugangsschlüssel-Synchronisation nach Zurücksetzen des Passworts entfernt",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586663,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=339261",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1760,9 +2025,13 @@
    "source": "Recovery phone code sent",
    "original": "Telefonnummer zur Kontowiederherstellung gesendet",
    "text": "Code an die Telefonnummer zur Kontowiederherstellung gesendet",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586662,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=315725",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1786,9 +2055,13 @@
    "source": "Remember your password?",
    "original": "Passwort speichern?",
    "text": "Kennen Sie Ihr Passwort noch?",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 10162969,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=306238",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-12-08",
@@ -1812,9 +2085,13 @@
    "source": "Report link damaged",
    "original": "Link als beschädigt melden",
    "text": "Meldelink beschädigt",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586654,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=344995",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1838,9 +2115,13 @@
    "source": "Set a password to sync and use certain account security features.",
    "original": "Legen Sie ein Passwort fest, um bestimmte Kontosicherheitsfunktionen zu synchronisieren und zu verwenden.",
    "text": "Legen Sie ein Passwort fest, um synchronisieren und bestimmte Kontosicherheitsfunktionen verwenden zu können.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586664,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=244795",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1864,9 +2145,13 @@
    "source": "{ -brand-firefox } will try sending you back to use an email mask after you sign in.",
    "original": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzugeben, um eine E-Mail-Maske zu verwenden.",
    "text": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzuleiten, um eine E-Mail-Maske zu verwenden.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586673,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=313909",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1890,9 +2175,13 @@
    "source": "Sign in with a backup code",
    "original": "Mit Wiederherstellungscode anmelden",
    "text": "Mit Sicherungs-Authentifizierungscode anmelden",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586674,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=345075",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1916,9 +2205,13 @@
    "source": "{ -brand-firefox } will try sending you back to use an email mask after you sign in.",
    "original": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzugeben, um eine E-Mail-Maske zu verwenden.",
    "text": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzuleiten, um eine E-Mail-Maske zu verwenden.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586676,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=313913",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1942,9 +2235,13 @@
    "source": "Something went wrong. A new code could not be sent.",
    "original": "Etwas ist schief gelaufen. Es konnte kein neuer Code gesendet werden.",
    "text": "Etwas ist schiefgelaufen. Es konnte kein neuer Code gesendet werden.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586675,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=311835",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1968,9 +2265,13 @@
    "source": "{ -brand-firefox } will try sending you back to use an email mask after you sign in.",
    "original": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzugeben, um eine E-Mail-Maske zu verwenden.",
    "text": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzuleiten, um eine E-Mail-Maske zu verwenden.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586677,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=313911",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -1994,9 +2295,13 @@
    "source": "{ -brand-firefox } will try sending you back to use an email mask after you sign in.",
    "original": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzugeben, um eine E-Mail-Maske zu verwenden.",
    "text": "{ -brand-firefox } wird versuchen, Sie nach der Anmeldung zurückzuleiten, um eine E-Mail-Maske zu verwenden.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586678,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=313907",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -2020,9 +2325,13 @@
    "source": "By proceeding, you agree to the following:",
    "original": "Indem Sie fortfahren, stimmen Sie dem folgenden zu:",
    "text": "Indem Sie fortfahren, stimmen Sie dem Folgenden zu:",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586666,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=328633",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -2046,9 +2355,13 @@
    "source": "There was a problem replacing your backup authentication codes",
    "original": "Beim Ersetzen Ihrer Sicherungs-Wiederherstellungscodes ist ein Fehler aufgetreten.",
    "text": "Beim Ersetzen Ihrer Sicherungs-Authentifizierungscodes ist ein Fehler aufgetreten.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586661,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=254611",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -2072,9 +2385,13 @@
    "source": "You won’t be able to undo this action. You also\nhave the option of <linkExternal>replacing your backup authentication codes</linkExternal>.",
    "original": "Dies kann nicht rückgängig gemacht werden. Sie können auch\n<linkExternal>Ihre Sicherungs-Wiederherstellungscodes ersetzen</linkExternal>.",
    "text": "Dies kann nicht rückgängig gemacht werden. Sie können auch\n<linkExternal>Ihre Sicherungs-Authentifizierungscodes ersetzen</linkExternal>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586665,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=254651",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -2098,9 +2415,13 @@
    "source": "{ -brand-firefox } update required",
    "original": "{ -brand-firefox } Update erforderlich",
    "text": "{ -brand-firefox }-Update erforderlich",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586680,
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=341211",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

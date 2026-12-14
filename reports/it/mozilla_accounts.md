@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `51f712ea863a` |
-| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `51f712ea863a` |
-| **Previous run** | 2026-12-06 @ `e4042bb9303e` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `cd1b21b12f74` |
+| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `cd1b21b12f74` |
+| **Previous run** | 2026-12-07 @ `51f712ea863a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 8 of 2,341 |
+| **Strings reviewed this run** | 0 of 2,341 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,48 +22,9 @@ Also for it: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 _No new findings._
 
-### ✅ Fixed since the last run (8)
+### ✅ Fixed since the last run (0)
 
-- `codes-reminder-description-create-codes` — `emails.ftl` — The verb after "nel caso in cui" is indicative ("rimani") where standard Italian needs the subjunctive.
-    - Current: `nel caso in cui rimani bloccato fuori`
-    - Source: `Create new backup authentication codes to help you get back into your account if you’re locked out.`
-    - Suggest: `nel caso in cui rimanga bloccato fuori`
-    - "Nel caso in cui" sets up a hypothetical, so the verb after it must be subjunctive ("tu rimanga"). Using the indicative "rimani" is a grammar error in standard written Italian.
-- `churn-cancel-flow-thanks-valued-subscriber` — `payments-next.ftl` — "Grazie per" is followed by a present infinitive, which is non-standard Italian.
-    - Current: `Grazie per utilizzare`
-    - Source: `Thanks for using { $productName }!`
-    - Suggest: `Grazie per aver scelto`
-    - In standard Italian, "grazie per" takes the past infinitive ("per aver utilizzato"/"per aver scelto"). Another option is "Grazie di utilizzare". "Grazie per utilizzare" reads as ungrammatical.
-- `footer-nav-label` — `settings.ftl` — The name of the footer navigation landmark is translated as "footer image" instead of "footer", and "pié" has the wrong accent.
-    - Current: `Immagine di pié di pagina`
-    - Source: `Footer`
-    - Suggest: `Piè di pagina`
-    - The en-US is "Footer", the screen-reader name of the navigation landmark that holds the footer links. "Immagine" (image) is not in the source, so screen readers would announce an image instead of navigation. Also, "piè" takes a grave accent in Italian.
-- `pair2-authority-timeout-and-cancel-sync-settings-button` — `settings.ftl` — "Sync" is rendered as an imperative verb ("Synchronize settings") instead of naming the Sync feature's settings.
-    - Current: `Sincronizza impostazioni`
-    - Source: `Sync settings`
-    - Suggest: `Impostazioni di sincronizzazione`
-    - The developer comment states that "Sync" names the Firefox feature here, not the action. The button opens the Sync settings, but the Italian reads as a command to synchronize settings.
-- `permissions-page-title` — `settings.ftl` — "Review permissions" is translated as "Permessi di revisione" ("revision permissions") when it should tell the user to review the permissions.
-    - Current: `Permessi di revisione`
-    - Source: `Review permissions`
-    - Suggest: `Controlla i permessi`
-    - The comment says this tab title is for the page where the user looks over the profile information an app is asking for. In "Review permissions", "Review" is a verb, but the Italian reads it as a noun and so names a kind of permission, which is meaningless here.
-- `recent-activity-show-more-button` — `settings.ftl` — “Show more” is translated as “Mostra dettagli” (“Show details”), but the button shows more activity entries, not details.
-    - Current: `Mostra dettagli`
-    - Source: `Show more`
-    - Suggest: `Mostra altro`
-    - The developer comment says the button reveals older account activity that is hidden at first. That means showing more entries in the list. “Mostra dettagli” tells the user they will see more detail about the entries already shown.
-- `report-signin-link-damaged-page-title` — `settings.ftl` — The tab title reads as an instruction (“Report a non-working link”) instead of saying that the report link is damaged.
-    - Current: `Segnala link non funzionante`
-    - Source: `Report link damaged`
-    - Suggest: `Link di segnalazione danneggiato`
-    - The developer comment explains that this page appears when the link for reporting an unauthorized sign-in was damaged. The English means “the report link is damaged”. The Italian reads as a command to report a broken link.
-- `signin-token-code-page-title` — `settings.ftl` — The apostrophe in the elided article is missing, so the tab title reads "laccesso" instead of "l’accesso".
-    - Current: `laccesso`
-    - Source: `Confirm sign-in with email code`
-    - Suggest: `l’accesso`
-    - The article "la" before "accesso" must be elided with an apostrophe. "laccesso" is a misspelling, and this locale uses typographic apostrophes.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
