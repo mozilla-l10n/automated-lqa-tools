@@ -1936,6 +1936,58 @@
    "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=345248",
    "outcome": "dismissed",
    "note": "rejected with the translation unchanged; dismissed"
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "mozilla-mobile/android-components/components/compose/base/src/main/res/values/strings.xml",
+   "string_id": "mozac_compose_base_cfr_dismiss_button_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/compose/base/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_compose_base_cfr_dismiss_button_content_description"
+    ]
+   },
+   "fids": [
+    "d02a696ef255"
+   ],
+   "findings": [
+    "Screen-reader description of the close button is rendered as \"Got it!\" instead of describing the dismiss/close action."
+   ],
+   "source": "Dismiss",
+   "original": "知道了！",
+   "text": "關閉",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ip_protection_data_limit_value_styled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ip_protection_data_limit_value_styled"
+    ]
+   },
+   "fids": [
+    "53532067fcf4"
+   ],
+   "findings": [
+    "The total monthly allowance is labelled 可用 (available), which clashes with the remaining amount shown next to it."
+   ],
+   "source": "{ <b> }%1$.1f GB{ </b> } of %2$.1f GB left",
+   "original": "可用 %2$.1f GB，<b>剩餘 %1$.1f GB</b>",
+   "text": "共 %2$.1f GB，<b>剩餘 %1$.1f GB</b>",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
   }
  ]
 }

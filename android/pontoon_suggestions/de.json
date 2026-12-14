@@ -1807,6 +1807,32 @@
    "pontoon_url": "https://pontoon.mozilla.org/de/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=344993",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+   "string_id": "mozac_menu_customize_move_into",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_menu_customize_move_into"
+    ]
+   },
+   "fids": [
+    "83642b90ce12"
+   ],
+   "findings": [
+    "The action label is translated as a past participle (\"moved into\") instead of an infinitive action (\"move into\")."
+   ],
+   "source": "Move into “%1$s”",
+   "original": "Nach „%1$s“ verschoben",
+   "text": "Nach „%1$s“ verschieben",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
   }
  ]
 }

@@ -1178,6 +1178,32 @@
    "pontoon_url": "https://pontoon.mozilla.org/fr/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=318907",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_marketing_data_description_4",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_marketing_data_description_4"
+    ]
+   },
+   "fids": [
+    "8550e4297d25"
+   ],
+   "findings": [
+    "The translation turns a data-sharing statement into an instruction to tell someone a story, and misattaches \"with Mozilla's marketing partners\"."
+   ],
+   "source": "Share how you discovered Firefox and that you use it with Mozilla’s marketing technology partners.",
+   "original": "Racontez votre découverte de Firefox et expliquez que vous l’utilisez avec les partenaires en technologies marketing de Mozilla.",
+   "text": "Partagez avec les partenaires en technologies marketing de Mozilla la façon dont vous avez découvert Firefox et le fait que vous l’utilisez.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
   }
  ]
 }
