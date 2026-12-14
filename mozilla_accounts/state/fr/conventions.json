@@ -6,7 +6,7 @@
  },
  "apostrophe": {
   "straight": 0,
-  "typographic": 836
+  "typographic": 837
  },
  "dash": {
   "em": 5,
@@ -33,7 +33,7 @@
   "guillemet": 5
  },
  "register": {
-  "formal": 1378,
+  "formal": 1379,
   "informal": 0
  }
 }
