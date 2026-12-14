@@ -150,9 +150,21 @@
   "mozac_menu_customize_drag_to_hide": "ce846141 b6373ef0 e2002d76",
   "mozac_menu_customize_drag_to_reorder": "940c5613 28afc349 d4e7cc97",
   "mozac_menu_customize_hidden_sections": "a151f17a 5f427ddf 0d3e5965",
+  "mozac_menu_customize_hide": "e5ae08e0 98f984de 06328199",
+  "mozac_menu_customize_move_down": "835d65e3 3acd60c4 f11caf30",
+  "mozac_menu_customize_move_up": "4260c89e 34846f03 45dd9439",
+  "mozac_menu_customize_named_section": "89c89a7e fd03550c d82ac4f3",
   "mozac_menu_customize_preview": "5a70187c 06deca68 5ff88d80",
+  "mozac_menu_customize_reset_dialog_cancel": "8a511819 871d661d a840242a",
+  "mozac_menu_customize_reset_dialog_message": "0961d922 7bba7407 7c332bd9",
+  "mozac_menu_customize_reset_dialog_reset": "694e129d 64dba04b 9585d511",
+  "mozac_menu_customize_reset_dialog_title": "b0010afa ce9dfa76 bebb3606",
   "mozac_menu_customize_reset_to_default": "5581c9cb e32ba128 8e5a8ebe",
-  "mozac_menu_item_new_indicator_label": "a7e3e782 2270dfc6 12033a76"
+  "mozac_menu_customize_shown_section": "a8e188ca 77a98db1 072d00e6",
+  "mozac_menu_customize_unhide": "62e04259 704e0d7e 45723b6a",
+  "mozac_menu_customize_unnamed_section": "797aae4c 31f15af9 28c7ed2f",
+  "mozac_menu_item_new_indicator_label": "a7e3e782 2270dfc6 12033a76",
+  "mozac_menu_item_new_indicator_label_2": "4fa4183e f4c9e098 0cfc9ac0"
  },
  "mozilla-mobile/android-components/components/compose/tabstray/src/main/res/values/strings.xml": {
   "mozac_tab_counter_open_tab_tray_plural": "ac1944ed 40912d29",

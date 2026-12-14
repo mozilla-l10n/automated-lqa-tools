@@ -1034,6 +1034,7 @@
   "browser_close_custom_menu_preview_handlebar_content_description": "76ed13e7 587598d7 f907da0c",
   "browser_close_main_menu_handlebar_content_description": "b70388f5 ebc1da77",
   "browser_custom_tab_menu_handlebar_content_description": "c83d26d7 b08192c7",
+  "browser_custom_tab_menu_handlebar_content_description_2": "10fcccb0 9b2fe8ac 4d82c907",
   "browser_feature_desktop_site_off": "3d77b91f 4c5ca662",
   "browser_feature_desktop_site_on": "3907a9cd 201cd7a0",
   "browser_menu_account_settings": "3ed65901 ac551f79",
@@ -1254,6 +1255,7 @@
   "customize_toggle_pocket_sponsored": "12aa35c2 a60acc41",
   "customize_toggle_privacy_report": "fcd5e975 ba02fc9d",
   "customize_toggle_recently_visited": "7f8bb4c5 cfed8684",
+  "customize_toggle_wrexham_widget": "65ab8796 8735e363 e413f218",
   "customize_wallpapers": "aecced31 2f55ec96",
   "debug_drawer_add_new_address": "4febeedc 28563744",
   "debug_drawer_add_new_credit_card": "a1907cbd 168d8b02",
@@ -2689,6 +2691,7 @@
   "wrex_widget_remove_widget": "891e305e 5df7a39d f64142eb",
   "wrex_widget_results": "ac8be000 ba9addbc c93629a2",
   "wrex_widget_standings": "0ec64c7f b20f6e3d 207d5df1",
-  "wrex_widget_wallpapers": "aecced31 2f55ec96 3ebcb6b6"
+  "wrex_widget_wallpapers": "aecced31 2f55ec96 3ebcb6b6",
+  "wrexham_afc_team_name": "a9caa07a f885a98f 5ab443fb"
  }
 }

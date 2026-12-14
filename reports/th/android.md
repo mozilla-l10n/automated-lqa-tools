@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 2,384 |
+| **Strings reviewed this run** | 2 of 2,384 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,26 @@ Also for th: [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (4)
 
-_Nothing was fixed._
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
+    - Current: `ที่อยู่เว็บต้องมี "https://" หรือ "http://"`
+    - Source: `Web address must contain “https://” or “http://”`
+    - The locale's quote convention is `curly-double` (13 occurrences).
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — Straight double quotes are used where the locale convention and the source use curly quotes.
+    - Current: `"https://" หรือ "http://"`
+    - Source: `Web address must contain “https://” or “http://”`
+    - Suggest: `“https://” หรือ “http://”`
+    - The th convention is curly double quotes, and the en-US uses curly quotes.
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
+    - Current: `ลบข้อมูลการเรียกดูโดยอัตโนมัติเมื่อคุณเลือก "ออก" จากเมนูหลัก`
+    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
+    - The locale's quote convention is `curly-double` (13 occurrences).
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — Straight double quotes are used where the locale convention and the source use curly quotes.
+    - Current: `"ออก"`
+    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
+    - Suggest: `“ออก”`
+    - The th convention is curly double quotes, and the en-US source uses “Quit” with curly quotes.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -46,9 +63,9 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,384 |
-| Missing strings | 290 |
+| Missing strings | 302 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -58,20 +75,25 @@ _Nothing retired._
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 2 |
+| Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
-**290 strings** are not translated yet, concentrated in:
+**302 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — 190
+- `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — 195
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-th/strings.xml` — 37
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-th/strings.xml` — 27
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-th/strings.xml` — 20
 - `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-th/strings.xml` — 8
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
 - `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-th/strings.xml` — 5
 - `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-th/strings.xml` — 2
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-th/strings.xml` — 1
+
+**Files absent from the locale:**
+
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -83,7 +105,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 13, `straight-double` 2 | **curly-double** |
+| quotes | `curly-double` 14 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
 
@@ -95,7 +117,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (47)
+## 3. Open findings (43)
 
 > **Reads as a deliberate edit (6).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -137,7 +159,7 @@ _Also listed under their own category below._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 27 |
 | 3 | Degraded language (grammar, spelling, terminology) | 16 |
-| 4 | Cosmetic (typography, spacing) | 4 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -369,24 +391,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
-    - Current: `ที่อยู่เว็บต้องมี "https://" หรือ "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - The locale's quote convention is `curly-double` (13 occurrences).
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — Straight double quotes are used where the locale convention and the source use curly quotes.
-    - Current: `"https://" หรือ "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - Suggest: `“https://” หรือ “http://”`
-    - The th convention is curly double quotes, and the en-US uses curly quotes.
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
-    - Current: `ลบข้อมูลการเรียกดูโดยอัตโนมัติเมื่อคุณเลือก "ออก" จากเมนูหลัก`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - The locale's quote convention is `curly-double` (13 occurrences).
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — Straight double quotes are used where the locale convention and the source use curly quotes.
-    - Current: `"ออก"`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - Suggest: `“ออก”`
-    - The th convention is curly double quotes, and the en-US source uses “Quit” with curly quotes.
+_Nothing in this category._
 
 ---
 
@@ -414,6 +419,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (4)
 
-_Nothing fixed yet._
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — fixed 2026-12-14
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — fixed 2026-12-14
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — fixed 2026-12-14
+- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — fixed 2026-12-14

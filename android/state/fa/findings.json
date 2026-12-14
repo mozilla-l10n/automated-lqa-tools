@@ -528,6 +528,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "مدیریت اندازه قلم را در اینجا ازکار بیندازید.",
+  "dismissed_because": "",
+  "fid": "5b7fa9f997b4",
+  "file": "mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-14",
+  "impact": 2,
+  "last_seen": "2026-12-14",
+  "locale": "fa",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The source tells the user to turn this setting off so they can manage font size here. The Persian tells them to disable font size management itself, so the instruction now gives the opposite action.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "ba831131",
+  "string_id": "preference_accessibility_auto_size_summary",
+  "suggest": "برای مدیریت اندازه قلم در اینجا، این گزینه را ازکار بیندازید.",
+  "summary": "The instruction \"Disable to manage font size here\" was translated as \"Disable font size management here\", which reverses what the user should do.",
+  "suppressed_by": ""
+ },
+ {
   "category": "C",
   "check": "llm",
   "current": "زبانه ها",
@@ -2576,7 +2600,7 @@
   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
   "first_seen": "2026-11-02",
   "impact": 2,
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "locale": "fa",
   "origin": {},
   "rationale": "In the source this string quotes “Never translate this site”, which is exactly the value of `translation_option_bottom_sheet_never_translate_site` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.",

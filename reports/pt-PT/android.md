@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 19 of 2,674 |
+| **Strings reviewed this run** | 13 of 2,686 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,18 +22,9 @@ Also for pt-PT: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md)
 
 _No new findings._
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `mozac_menu_customize_item_moved_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-pt-rPT/strings.xml` — Participle is plural although it refers to a single moved item.
-    - Current: `%1$s movidos para`
-    - Source: `%1$s moved into “%2$s”`
-    - Suggest: `%1$s movido para`
-    - %1$s is the name of one menu item (e.g. "Bookmarks"); the sibling string mozac_menu_customize_item_moved_out_of correctly uses the singular "movido".
-- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "Matches" in a sports context is translated as "correspondências" (correspondences) instead of games.
-    - Current: `Correspondências e resultados`
-    - Source: `Matches and Results`
-    - Suggest: `Jogos e resultados`
-    - The developer comment says this is a sports widget that opens the team's matches and results page, so "matches" means games, not things that correspond.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -53,8 +44,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 43 |
-| Strings | 2,674 |
+| Files | 44 |
+| Strings | 2,686 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |

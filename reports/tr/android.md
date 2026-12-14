@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 2,674 |
+| **Strings reviewed this run** | 12 of 2,686 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for tr: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `preference_accessibility_force_enable_zoom_summary` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-tr/strings.xml` — The summary speaks to the user with the informal imperative "etkinleştir", but the locale's register is formal.
+    - Current: `bu hareketi etkinleştir.`
+    - Source: `Enable to allow pinch and zoom, even on websites that prevent this gesture.`
+    - Suggest: `bu hareketi etkinleştirin.`
+    - The tr locale addresses users formally, and sibling summaries in the same screen use formal imperatives ("büyütün veya küçültün", "bu ayarı kapatın"). This full-sentence summary uses the informal "etkinleştir".
 
 ### ✅ Fixed since the last run (0)
 
@@ -34,16 +38,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (2)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_passwords_importer_dialog_description` — `mozilla-mobile/android-components/components/feature/password-importer/src/main/res/values/strings.xml` — "It should only take a few seconds" is translated as a definite statement, dropping the hedge "should only".
-    - Current: `İşlem birkaç saniye sürecek.`
-    - Suggest: `İşlem yalnızca birkaç saniye sürmeli.`
-    - The source expresses an estimate ("should only take"), not a certainty.
-- `browser_menu_recommended_extensions_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "More info" is rendered as an imperative "Get more info" instead of a noun phrase.
-    - Current: `Daha fazla bilgi al`
-    - Suggest: `Daha fazla bilgi`
-    - The source is a noun phrase label/content description "More info"; "Daha fazla bilgi al" adds the verb "al" (get), changing it into a command.
+_Nothing retired._
 
 ---
 
@@ -51,8 +48,8 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 43 |
-| Strings | 2,674 |
+| Files | 44 |
+| Strings | 2,686 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -92,14 +89,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (117)
+## 3. Open findings (118)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 68 |
-| 3 | Degraded language (grammar, spelling, terminology) | 48 |
+| 3 | Degraded language (grammar, spelling, terminology) | 49 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -490,6 +487,11 @@ _Nothing in this category._
     - Source: `Try Again`
     - Suggest: `Yeniden deneyin`
     - The tr locale convention is formal address; other imperatives in this batch use the -in form.
+- `preference_accessibility_force_enable_zoom_summary` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-tr/strings.xml` — The summary speaks to the user with the informal imperative "etkinleştir", but the locale's register is formal.
+    - Current: `bu hareketi etkinleştir.`
+    - Source: `Enable to allow pinch and zoom, even on websites that prevent this gesture.`
+    - Suggest: `bu hareketi etkinleştirin.`
+    - The tr locale addresses users formally, and sibling summaries in the same screen use formal imperatives ("büyütün veya küçültün", "bu ayarı kapatın"). This full-sentence summary uses the informal "etkinleştir".
 - `mozac_feature_addons_permissions_management_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-tr/strings.xml` — "extension" is rendered as "eklenti" (add-on) here but as "uzantı" in the parallel _for_update string and elsewhere in the file.
     - Current: `Eklenti kullanımını izleme ve temaları yönetme`
     - Source: `Monitor extension usage and manage themes`

@@ -2,17 +2,17 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 21 of 2,674 |
+| **Strings reviewed this run** | 12 of 2,686 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
 
-Also for fr: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.md)
+Also for fr: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.md) · [Mozilla accounts](mozilla_accounts.md)
 
 ---
 
@@ -22,23 +22,9 @@ Also for fr: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 _No new findings._
 
-### ✅ Fixed since the last run (3)
+### ✅ Fixed since the last run (0)
 
-- `mozac_menu_customize_item_collapsed` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fr/strings.xml` — The noun "réduction" is used where the past participle "réduit" is needed.
-    - Current: `%1$s réduction`
-    - Source: `%1$s collapsed`
-    - Suggest: `%1$s réduit`
-    - The announcement means "<item> collapsed" and needs a participle, just as the expanded counterpart uses "%1$s déplié". "%1$s réduction" is ungrammatical.
-- `browser_menu_customize_banner_subtitle` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — "Change up the order" is mistranslated as "Augmentez l’ordre" (increase the order).
-    - Current: `Augmentez l’ordre`
-    - Source: `Change up the order, or hide what you don’t use.`
-    - Suggest: `Modifiez l’ordre`
-    - The source means rearrange the order of menu items. "Augmentez" means increase, which makes no sense here.
-- `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — Sports "Matches" is translated as "Concordances" (matches in the sense of correspondences).
-    - Current: `Concordances et résultats`
-    - Source: `Matches and Results`
-    - Suggest: `Matchs et résultats`
-    - The developer comment says this is a sports widget that opens the team's matches and results page. The sports sense of "matches" is "matchs".
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -58,8 +44,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 43 |
-| Strings | 2,674 |
+| Files | 44 |
+| Strings | 2,686 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -87,11 +73,11 @@ The count includes Focus for Android's strings for this locale, which the same t
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `guillemet` 33 | **guillemet** |
-| apostrophe | `typographic` 692 | **typographic** |
+| apostrophe | `typographic` 695 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
 | nbsp | `total` 250, `before-punctuation` 163, `space-before-punctuation` 62 | _mixed_ |
-| register | `formal` 450 | **formal** |
+| register | `formal` 452 | **formal** |
 
 ---
 

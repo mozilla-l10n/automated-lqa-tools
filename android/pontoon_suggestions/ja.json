@@ -24,9 +24,14 @@
    "source": "{ <p> }The network link was interrupted while negotiating a connection. Please try again.{ </p> }\n{ <ul> }\n{ <li> }The site could be temporarily unavailable or too busy. Try again in a few moments.{ </li> }\n{ <li> }If you are unable to load any pages, check your device’s data or Wi-Fi connection.{ </li> }\n{ </ul> }",
    "original": "<p>ネットワーク接続の確立中にリンクが切れました。再度試してください</p>\n<ul>\n<li>このサイトが一時的に利用できなくなっていたり、サーバーの負荷が高すぎて接続できなくなっている可能性があります。しばらくしてから再度試してください。</li>\n<li>他のサイトも表示できない場合、端末のデータ接続や Wi-Fi 接続を確認してください。</li>\n</ul>",
    "text": "<p>ネットワーク接続の確立中にリンクが切れました。再度試してください。</p>\n<ul>\n<li>このサイトが一時的に利用できなくなっていたり、サーバーの負荷が高すぎて接続できなくなっている可能性があります。しばらくしてから再度試してください。</li>\n<li>他のサイトも表示できない場合、端末のデータ接続や Wi-Fi 接続を確認してください。</li>\n</ul>",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-12",
+   "comment": "",
+   "dismissal": "mozac_browser_errorpages_net_reset_message @ mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml — pontoon-rejected (2026-12-12): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12516760,
+   "pontoon_url": "https://pontoon.mozilla.org/ja/firefox-for-android/mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml/?string=196854",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -50,9 +55,14 @@
    "source": "Web address must contain “https://” or “http://”",
    "original": "ウェブアドレスには “https://“ または “http://“ が含まれている必要があります",
    "text": "ウェブアドレスには “https://” または “http://” が含まれている必要があります",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-12",
+   "comment": "",
+   "dismissal": "add_login_hostname_invalid_text_3 @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — pontoon-rejected (2026-12-12): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12516761,
+   "pontoon_url": "https://pontoon.mozilla.org/ja/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=232144",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -76,9 +86,14 @@
    "source": "Great start! You’ve completed 1 out of 3 steps.",
    "original": "素晴らしいスタートです！ 3 ステップ中 、1 ステップを完了しました。",
    "text": "素晴らしいスタートです！ 3 ステップ中、1 ステップを完了しました。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-12",
+   "comment": "",
+   "dismissal": "setup_checklist_subtitle_3_steps_first_step @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — pontoon-rejected (2026-12-12): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12516762,
+   "pontoon_url": "https://pontoon.mozilla.org/ja/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=317212",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -102,9 +117,14 @@
    "source": "Great start! You’ve completed 1 out of 5 steps.",
    "original": "素晴らしいスタートです！ 5 ステップ中 、1 ステップを完了しました。",
    "text": "素晴らしいスタートです！ 5 ステップ中、1 ステップを完了しました。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-12",
+   "comment": "",
+   "dismissal": "setup_checklist_subtitle_5_steps_first_step @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — pontoon-rejected (2026-12-12): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12516764,
+   "pontoon_url": "https://pontoon.mozilla.org/ja/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=317587",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-11-30",
@@ -128,9 +148,13 @@
    "source": "Great start! You’ve completed 1 out of 6 steps.",
    "original": "素晴らしいスタートです！ 6 ステップ中 、1 ステップを完了しました。",
    "text": "素晴らしいスタートです！ 6 ステップ中、1 ステップを完了しました。",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-12",
+   "comment": "",
+   "pontoon_pk": 12516763,
+   "pontoon_url": "https://pontoon.mozilla.org/ja/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=317216",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

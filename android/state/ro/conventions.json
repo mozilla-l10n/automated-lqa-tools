@@ -1,15 +1,15 @@
 {
  "_meta": {
   "locale": "ro",
-  "prose_chunks": 2915,
-  "strings": 2915
+  "prose_chunks": 2924,
+  "strings": 2924
  },
  "apostrophe": {
   "straight": 0,
   "typographic": 0
  },
  "dash": {
-  "em": 3,
+  "em": 4,
   "en": 0
  },
  "ellipsis": {

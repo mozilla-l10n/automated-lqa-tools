@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 2,606 |
+| **Strings reviewed this run** | 3 of 2,609 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,12 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `mozac_feature_passwords_importer_dialog_title` — `mozilla-mobile/android-components/components/feature/password-importer/src/main/res/values/strings.xml` — Progress title "Importing passwords" rendered as an imperative/action label instead of ongoing state.
-    - Current: `导入密码`
-    - Suggest: `正在导入密码`
-    - The comment says it is the title of a loading dialog showing progress; the parallel bookmarks string uses 正在导入书签.
+_Nothing retired._
 
 ---
 
@@ -48,10 +45,10 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 43 |
-| Strings | 2,606 |
-| Missing strings | 68 |
+| Strings | 2,609 |
+| Missing strings | 77 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -65,12 +62,17 @@ _Nothing to re-read._
 
 ### Completeness
 
-**68 strings** are not translated yet, concentrated in:
+**77 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — 50
+- `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — 52
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rCN/strings.xml` — 15
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-zh-rCN/strings.xml` — 2
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-zh-rCN/strings.xml` — 1
+
+**Files absent from the locale:**
+
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 

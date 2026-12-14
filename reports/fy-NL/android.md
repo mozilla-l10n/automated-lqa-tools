@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 7 of 2,670 |
+| **Strings reviewed this run** | 16 of 2,686 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,17 @@ Also for fy-NL: [Firefox](firefox.md) · [Focus for Android](focus_android.md)
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `accessibility_text_size_sample_text_1` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fy-rNL/strings.xml` — `accessibility_text_size_sample_text_1` uses a straight apostrophe
+    - Current: `Dit is foarbyldtekst. Hjir wurdt mei toand hoe't tekst werjûn wurdt, wannear't jo mei dizze ynstelling de ôfmjitting fergrutsje of ferlytsje.`
+    - Source: `This is sample text. It is here to show how text will appear when you increase or decrease the size with this setting.`
+    - The tree uses ’ 114 times against 2 straight.
+- `accessibility_text_size_sample_text_1` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fy-rNL/strings.xml` — Straight apostrophes are used in "hoe't" and "wannear't", but the fy-NL house style is the typographic apostrophe.
+    - Current: `hoe't tekst werjûn wurdt, wannear't`
+    - Source: `This is sample text. It is here to show how text will appear when you increase or decrease the size with this setting.`
+    - Suggest: `hoe’t tekst werjûn wurdt, wannear’t`
+    - The fy-NL conventions use the typographic apostrophe (’), with 101 typographic against 8 straight. Other strings in this batch use ’, for example "dy’t".
 
 ### ✅ Fixed since the last run (0)
 
@@ -44,9 +52,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 43 |
-| Strings | 2,670 |
-| Missing strings | 4 |
+| Files | 44 |
+| Strings | 2,686 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -58,15 +66,11 @@ _Nothing retired._
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 0 |
+| Typography deviations from this locale's own norm | 1 |
 
 ### Completeness
 
-**4 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — 4
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -77,7 +81,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-single` 26 | **curly-single** |
-| apostrophe | `typographic` 113 | **typographic** |
+| apostrophe | `typographic` 114, `straight` 2 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `en` 6 | **en** |
 
@@ -89,7 +93,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (1)
+## 3. Open findings (3)
 
 
 | Impact | Meaning | Count |
@@ -97,7 +101,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 1 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
-| 4 | Cosmetic (typography, spacing) | 0 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -121,7 +125,15 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `accessibility_text_size_sample_text_1` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fy-rNL/strings.xml` — `accessibility_text_size_sample_text_1` uses a straight apostrophe
+    - Current: `Dit is foarbyldtekst. Hjir wurdt mei toand hoe't tekst werjûn wurdt, wannear't jo mei dizze ynstelling de ôfmjitting fergrutsje of ferlytsje.`
+    - Source: `This is sample text. It is here to show how text will appear when you increase or decrease the size with this setting.`
+    - The tree uses ’ 114 times against 2 straight.
+- `accessibility_text_size_sample_text_1` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fy-rNL/strings.xml` — Straight apostrophes are used in "hoe't" and "wannear't", but the fy-NL house style is the typographic apostrophe.
+    - Current: `hoe't tekst werjûn wurdt, wannear't`
+    - Source: `This is sample text. It is here to show how text will appear when you increase or decrease the size with this setting.`
+    - Suggest: `hoe’t tekst werjûn wurdt, wannear’t`
+    - The fy-NL conventions use the typographic apostrophe (’), with 101 typographic against 8 straight. Other strings in this batch use ’, for example "dy’t".
 
 ---
 

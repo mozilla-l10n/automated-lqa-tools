@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 2,614 |
+| **Strings reviewed this run** | 104 of 2,674 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,46 @@ Also for es-ES: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (5)
 
-_No new findings._
+- `mozac_menu_customize_item_moved_out_of` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-es-rES/strings.xml` — The announcement says the item was moved to the section, not out of it.
+    - Current: `se retiró a la sección`
+    - Source: `%1$s moved out of “%2$s”`
+    - Suggest: `se retiró de la sección`
+    - The source says the item was moved out of “%2$s”. The preposition "a" makes it say the item went to the section, which reverses where the screen reader says it went. It needs "de".
+- `mozac_menu_customize_section_moved` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-es-rES/strings.xml` — The masculine article "El" is used with the feminine noun "sección".
+    - Current: `El sección`
+    - Source: `Section “%1$s” moved to position %2$d of %3$d`
+    - Suggest: `La sección`
+    - "Sección" is feminine in Spanish, so the article must be "La". The other strings in this set already use "la sección".
+- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — The imperative "Activa" has a wrong written accent ("Actíva").
+    - Current: `Actíva la VPN`
+    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
+    - Suggest: `Activa la VPN`
+    - The informal imperative of "activar" is "activa" and has no written accent. "Actíva" is a spelling error.
+- `preferences_enable_sync_summary_sync_disabled_2` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — Summary shown when sync is off says the data is synced (or tells the user to sync it) instead of saying that saved account data is being used.
+    - Current: `Sincroniza los datos guardados en tu cuenta.`
+    - Source: `Using saved data in your account.`
+    - Suggest: `Usando los datos guardados en tu cuenta.`
+    - The comment says this appears when sync is off and explains where the data comes from. The source "Using saved data in your account." says nothing about syncing, so "Sincroniza" changes the meaning.
+- `search_bar_with_lens_widget_description` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — Comma before the final "y" in a list, which is incorrect in Spanish.
+    - Current: `por imagen, y por voz`
+    - Source: `Search bar with image, private and voice search`
+    - Suggest: `por imagen y por voz`
+    - Spanish spelling rules don't allow a comma before the conjunction that closes a simple list.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rES/strings.xml` — `mozac_browser_errorpages_offline_message` uses straight double quotes
+    - Current: `{ <p> }El navegador está operando en modo sin conexión y no puede conectarse con el elemento solicitado.{ </p> } { <ul> } { <li> }¿Está conectado el equipo a una red activa?{ </li> } { <li> }Pulsa "Volver a intentarlo"…`
+    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
+    - Suggest: `Pulsa “Volver a intentarlo”`
+    - The locale's quote convention is `curly-double` (18 occurrences).
+- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rES/strings.xml` — Stray space before the closing label tag after the first sentence.
+    - Current: `no deberías continuar. { </label> }`
+    - Source: `{ <label> }Someone could be trying to impersonate the site and you should not continue.{ </label> } { <br> }{ <br> } { <label> }Websites prove their identity via certificates. %1$s does not trust { <b> }%2$s{ </b> } bec…`
+    - Suggest: `no deberías continuar.{ </label> }`
+    - The source has no space before { </label> }; the extra space is a typography deviation introduced by the translation.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,10 +78,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 43 |
-| Strings | 2,614 |
-| Missing strings | 60 |
+| Strings | 2,674 |
+| Missing strings | 12 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -58,16 +91,18 @@ _Nothing retired._
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 2 |
+| Typography deviations from this locale's own norm | 1 |
 
 ### Completeness
 
-**60 strings** are not translated yet, concentrated in:
+**12 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — 34
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-es-rES/strings.xml` — 23
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rES/strings.xml` — 2
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-es-rES/strings.xml` — 1
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
+- `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — 5
+
+**Files absent from the locale:**
+
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -79,11 +114,11 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 18, `straight-double` 2 | **curly-double** |
+| quotes | `curly-double` 24, `straight-double` 1 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
-| inverted marks | `open-question` 110, `open-exclamation` 26 | **open-question** |
-| register | `informal` 175, `formal` 12 | **informal** |
+| inverted marks | `open-question` 112, `open-exclamation` 26 | **open-question** |
+| register | `informal` 177, `formal` 12 | **informal** |
 
 ---
 
@@ -93,15 +128,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (107)
+## 3. Open findings (110)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 48 |
-| 3 | Degraded language (grammar, spelling, terminology) | 54 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 2 | Wrong content (says something other than the English) | 50 |
+| 3 | Degraded language (grammar, spelling, terminology) | 56 |
+| 4 | Cosmetic (typography, spacing) | 4 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -134,6 +169,11 @@ _Nothing in this category._
     - Source: `{ <p> }The browser is configured to use a proxy server, but the proxy could not be found.{ </p> } { <ul> } { <li> }Is the browser’s proxy configuration correct? Check the settings and try again.{ </li> } { <li> }Is the…`
     - Suggest: `¿Está el dispositivo conectado a una red activa?`
     - Source says "device"; "equipo" means computer and is inconsistent with "dispositivo" used elsewhere in the same file.
+- `mozac_menu_customize_item_moved_out_of` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-es-rES/strings.xml` — The announcement says the item was moved to the section, not out of it.
+    - Current: `se retiró a la sección`
+    - Source: `%1$s moved out of “%2$s”`
+    - Suggest: `se retiró de la sección`
+    - The source says the item was moved out of “%2$s”. The preposition "a" makes it say the item went to the section, which reverses where the screen reader says it went. It needs "de".
 - `mozac_feature_addons_permissions_data_collection_technicalAndInteraction_long_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rES/strings.xml` — "extension developer" is rendered as "desarrollador de extensiones" instead of "desarrollador de la extensión", inconsistent with all sibling strings.
     - Current: `desarrollador de extensiones`
     - Source: `Share technical and interaction data with extension developer`
@@ -324,6 +364,11 @@ _Nothing in this category._
     - Source: `Ask when I delete files`
     - Suggest: `Preguntar cuando elimine archivos`
     - The source asks to be prompted when the user deletes files, not before deletion; "antes de" adds a meaning not in the source.
+- `preferences_enable_sync_summary_sync_disabled_2` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — Summary shown when sync is off says the data is synced (or tells the user to sync it) instead of saying that saved account data is being used.
+    - Current: `Sincroniza los datos guardados en tu cuenta.`
+    - Source: `Using saved data in your account.`
+    - Suggest: `Usando los datos guardados en tu cuenta.`
+    - The comment says this appears when sync is off and explains where the data comes from. The source "Using saved data in your account." says nothing about syncing, so "Sincroniza" changes the meaning.
 - `preferences_google_lens_availability_caption` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — "enabled above" is rendered as "activado en la parte superior" (enabled at the top of the screen) rather than referring to the setting above.
     - Current: `Google está activado en la parte superior`
     - Source: `Available only when Google is enabled above and is your active search engine while browsing.`
@@ -362,6 +407,11 @@ _Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
+- `mozac_menu_customize_section_moved` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-es-rES/strings.xml` — The masculine article "El" is used with the feminine noun "sección".
+    - Current: `El sección`
+    - Source: `Section “%1$s” moved to position %2$d of %3$d`
+    - Suggest: `La sección`
+    - "Sección" is feminine in Spanish, so the article must be "La". The other strings in this set already use "la sección".
 - `mozac_feature_addons_status_unsigned` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rES/strings.xml` — Duplicated/incorrect preposition sequence "para como" makes the sentence ungrammatical.
     - Current: `no ha podido ser verificado para como seguro`
     - Source: `%1$s could not be verified as secure and has been disabled.`
@@ -402,6 +452,11 @@ _Nothing in this category._
     - Source: `Try restarting extensions`
     - Suggest: `Intentar reiniciar las extensiones`
     - "Try restarting extensions" is a button action; Spanish UI buttons use the infinitive, and the surrounding buttons ("Continuar con las extensiones desactivadas") do so as well.
+- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — The imperative "Activa" has a wrong written accent ("Actíva").
+    - Current: `Actíva la VPN`
+    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
+    - Suggest: `Activa la VPN`
+    - The informal imperative of "activar" is "activa" and has no written accent. "Actíva" is a spelling error.
 - `logins_biometric_prompt_message_pin` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — Imperative form missing: "Unlock your device" is a dialog title/instruction and should be "Desbloquea tu dispositivo" to match the informal register used in the sibling string.
     - Current: `Desbloquear tu dispositivo`
     - Source: `Unlock your device`
@@ -628,21 +683,11 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rES/strings.xml` — `mozac_browser_errorpages_offline_message` uses straight double quotes
-    - Current: `{ <p> }El navegador está operando en modo sin conexión y no puede conectarse con el elemento solicitado.{ </p> } { <ul> } { <li> }¿Está conectado el equipo a una red activa?{ </li> } { <li> }Pulsa "Volver a intentarlo"…`
-    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
-    - Suggest: `Pulsa “Volver a intentarlo”`
-    - The locale's quote convention is `curly-double` (18 occurrences).
-- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rES/strings.xml` — Stray space before the closing label tag after the first sentence.
-    - Current: `no deberías continuar. { </label> }`
-    - Source: `{ <label> }Someone could be trying to impersonate the site and you should not continue.{ </label> } { <br> }{ <br> } { <label> }Websites prove their identity via certificates. %1$s does not trust { <b> }%2$s{ </b> } bec…`
-    - Suggest: `no deberías continuar.{ </label> }`
-    - The source has no space before { </label> }; the extra space is a typography deviation introduced by the translation.
 - `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
     - Current: `La dirección web debe contener "https://" o "http://"`
     - Source: `Web address must contain “https://” or “http://”`
     - Suggest: `“https://” o “http://”`
-    - The locale's quote convention is `curly-double` (18 occurrences).
+    - The locale's quote convention is `curly-double` (24 occurrences).
 - `automatic_translation_header_preference` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — Curly quotation marks are reversed (closing mark used as opening and vice versa).
     - Current: `”traducir siempre“ y ”no traducir nunca“`
     - Source: `Select a language to manage ”always translate“ and ”never translate“ preferences.`
@@ -653,6 +698,11 @@ _Nothing in this category._
     - Source: `Autofill in other apps`
     - Suggest: `Autocompletar en otras aplicaciones`
     - The source "Autofill in other apps" is a preference title with no final period; the extra period is inconsistent with other preference titles.
+- `search_bar_with_lens_widget_description` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — Comma before the final "y" in a list, which is incorrect in Spanish.
+    - Current: `por imagen, y por voz`
+    - Source: `Search bar with image, private and voice search`
+    - Suggest: `por imagen y por voz`
+    - Spanish spelling rules don't allow a comma before the conjunction that closes a simple list.
 
 ---
 
@@ -680,8 +730,10 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (3)
+### Fixed to date (5)
 
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rES/strings.xml` — fixed 2026-12-14
+- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rES/strings.xml` — fixed 2026-12-14
 - `mozac_feature_pwa_site_controls_notification_text` — `mozilla-mobile/android-components/components/feature/pwa/src/main/res/values-es-rES/strings.xml` — fixed 2026-12-02
 - `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — fixed 2026-12-02
 - `mozac_feature_prompts_content_description_input_label` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rES/strings.xml` — fixed 2026-09-01

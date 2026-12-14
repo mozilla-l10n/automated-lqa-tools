@@ -1,12 +1,12 @@
 {
  "_meta": {
   "locale": "uk",
-  "prose_chunks": 2713,
-  "strings": 2713
+  "prose_chunks": 2712,
+  "strings": 2712
  },
  "apostrophe": {
-  "straight": 3,
-  "typographic": 109
+  "straight": 0,
+  "typographic": 112
  },
  "dash": {
   "em": 0,

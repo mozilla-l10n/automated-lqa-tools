@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,468 |
+| **Strings reviewed this run** | 9 of 2,468 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,78 @@ Also for uk: [Firefox](firefox.md) · [Focus for Android](focus_android.md)
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `mozac_browser_errorpages_net_timeout_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — The source says "device", but the translation says "computer" (комп’ютер), which is wrong on Android and clashes with the other bullets.
+    - Current: `Якщо ваш комп’ютер чи мережа захищені`
+    - Source: `{ <p> }The requested site did not respond to a connection request and the browser has stopped waiting for a reply.{ </p> } { <ul> } { <li> }Could the server be experiencing high demand or a temporary outage? Try again l…`
+    - Suggest: `Якщо ваш пристрій чи мережа захищені`
+    - The en-US says "Is your device or network protected by a firewall or proxy?" This is a mobile error page, and the other bullets in the same message use "пристрій" (device).
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (13)
 
-_Nothing was fixed._
+- `mozac_browser_errorpages_net_interrupt_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — Superfluous comma before the single conjunction «або» joining homogeneous predicates.
+    - Current: `недоступним, або перевантаженим`
+    - Source: `{ <p> }The browser connected successfully, but the connection was interrupted while transferring information. Please try again.{ </p> } { <ul> } { <li> }The site could be temporarily unavailable or too busy. Try again i…`
+    - Suggest: `недоступним або перевантаженим`
+    - Ukrainian punctuation rules do not put a comma before a single «або» linking homogeneous parts of a sentence.
+- `mozac_browser_errorpages_net_reset_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — Superfluous comma before the single conjunction «або» joining homogeneous predicates.
+    - Current: `недоступним, або перевантаженим`
+    - Source: `{ <p> }The network link was interrupted while negotiating a connection. Please try again.{ </p> } { <ul> } { <li> }The site could be temporarily unavailable or too busy. Try again in a few moments.{ </li> } { <li> }If y…`
+    - Suggest: `недоступним або перевантаженим`
+    - Ukrainian punctuation rules do not put a comma before a single «або» linking homogeneous parts of a sentence.
+- `mozac_browser_errorpages_net_timeout_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — Superfluous comma before the single conjunction «або» joining homogeneous predicates.
+    - Current: `недоступний, або перевантажений`
+    - Source: `{ <p> }The requested site did not respond to a connection request and the browser has stopped waiting for a reply.{ </p> } { <ul> } { <li> }Could the server be experiencing high demand or a temporary outage? Try again l…`
+    - Suggest: `недоступний або перевантажений`
+    - Ukrainian punctuation rules do not put a comma before a single «або» linking homogeneous parts of a sentence.
+- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — "Не слід" needs the dative "вам", but the translation uses the accusative "вас".
+    - Current: `тому вас не слід продовжувати`
+    - Source: `{ <label> }Someone could be trying to impersonate the site and you should not continue.{ </label> } { <br> }{ <br> } { <label> }Websites prove their identity via certificates. %1$s does not trust { <b> }%2$s{ </b> } bec…`
+    - Suggest: `тому вам не слід продовжувати`
+    - The impersonal construction «не слід» takes a dative experiencer, so «вас не слід» is ungrammatical.
+- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — The second sentence has no full stop at the end, while the source has one.
+    - Current: `посередницькі сертифікати{ </label> }`
+    - Source: `{ <label> }Someone could be trying to impersonate the site and you should not continue.{ </label> } { <br> }{ <br> } { <label> }Websites prove their identity via certificates. %1$s does not trust { <b> }%2$s{ </b> } bec…`
+    - Suggest: `посередницькі сертифікати.{ </label> }`
+    - The source sentence ends with a period; the translation drops it.
+- `open_all_warning_message` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — A comma is missing before the subordinate clause introduced by "поки".
+    - Current: `сповільнити %s поки`
+    - Source: `Opening this many tabs may slow down %s while the pages are loading. Are you sure you want to continue?`
+    - Suggest: `сповільнити %s, поки`
+    - Ukrainian punctuation rules require a comma to set off a subordinate clause beginning with "поки".
+- `preferences_sync_category` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — Missing comma before the subordinate clause introduced by «що».
+    - Current: `Оберіть що синхронізувати`
+    - Source: `Choose what to sync`
+    - Suggest: `Оберіть, що синхронізувати`
+    - Ukrainian punctuation requires a comma before a subordinate clause starting with «що». The locale's own string preferences_sync_category_no_engine_selected_summary writes «Виберіть, що потрібно синхронізувати» with the comma.
+- `sync_send_tab_empty_state_link` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — Straight apostrophe used instead of the locale's typographic apostrophe.
+    - Current: `під'єднати`
+    - Source: `Learn how to connect a device`
+    - Suggest: `під’єднати`
+    - The uk convention is the typographic apostrophe (111 vs 3), and other strings on this surface use it (e.g. sync_connect_device).
+- `sync_send_tab_empty_state_link` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — `sync_send_tab_empty_state_link` uses a straight apostrophe
+    - Current: `Дізнатися, як під'єднати пристрій`
+    - Source: `Learn how to connect a device`
+    - The tree uses ’ 109 times against 3 straight.
+- `sync_send_tab_empty_state_title` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — `sync_send_tab_empty_state_title` uses a straight apostrophe
+    - Current: `Немає під'єднаних пристроїв`
+    - Source: `No devices connected`
+    - The tree uses ’ 109 times against 3 straight.
+- `sync_send_tab_empty_state_title` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — Straight apostrophe used instead of the locale's typographic apostrophe.
+    - Current: `під'єднаних`
+    - Source: `No devices connected`
+    - Suggest: `під’єднаних`
+    - The uk convention is the typographic apostrophe, and the matching string sync_add_new_device_message already uses "під’єднаних".
+- `sync_send_tab_error_connection_title` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — Straight apostrophe used instead of the locale's typographic apostrophe.
+    - Current: `з'єднання`
+    - Source: `Check your internet connection`
+    - Suggest: `з’єднання`
+    - The uk convention is the typographic apostrophe (111 vs 3 straight).
+- `sync_send_tab_error_connection_title` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — `sync_send_tab_error_connection_title` uses a straight apostrophe
+    - Current: `Перевірте своє з'єднання з інтернетом`
+    - Source: `Check your internet connection`
+    - The tree uses ’ 109 times against 3 straight.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -46,9 +111,9 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,468 |
-| Missing strings | 206 |
+| Missing strings | 218 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -58,19 +123,24 @@ _Nothing retired._
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 3 |
+| Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
-**206 strings** are not translated yet, concentrated in:
+**218 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — 128
+- `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — 133
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-uk/strings.xml` — 39
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-uk/strings.xml` — 20
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-uk/strings.xml` — 10
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
 - `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-uk/strings.xml` — 7
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-uk/strings.xml` — 1
 - `mozilla-mobile/android-components/components/feature/importer/src/main/res/values-uk/strings.xml` — 1
+
+**Files absent from the locale:**
+
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -83,7 +153,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-double` 13, `straight-double` 10 | _mixed_ |
-| apostrophe | `typographic` 109, `straight` 3 | **typographic** |
+| apostrophe | `typographic` 112 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `en` 9 | **en** |
 
@@ -95,7 +165,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (46)
+## 3. Open findings (34)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -110,9 +180,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 21 |
-| 3 | Degraded language (grammar, spelling, terminology) | 13 |
-| 4 | Cosmetic (typography, spacing) | 12 |
+| 2 | Wrong content (says something other than the English) | 22 |
+| 3 | Degraded language (grammar, spelling, terminology) | 12 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -120,6 +190,11 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `mozac_browser_errorpages_net_timeout_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — The source says "device", but the translation says "computer" (комп’ютер), which is wrong on Android and clashes with the other bullets.
+    - Current: `Якщо ваш комп’ютер чи мережа захищені`
+    - Source: `{ <p> }The requested site did not respond to a connection request and the browser has stopped waiting for a reply.{ </p> } { <ul> } { <li> }Could the server be experiencing high demand or a temporary outage? Try again l…`
+    - Suggest: `Якщо ваш пристрій чи мережа захищені`
+    - The en-US says "Is your device or network protected by a firewall or proxy?" This is a mobile error page, and the other bullets in the same message use "пристрій" (device).
 - `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — "Device" is translated as "computer" in a mobile app.
     - Current: `ваш комп’ютер підключений`
     - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
@@ -228,11 +303,6 @@ _Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
-- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — "Не слід" needs the dative "вам", but the translation uses the accusative "вас".
-    - Current: `тому вас не слід продовжувати`
-    - Source: `{ <label> }Someone could be trying to impersonate the site and you should not continue.{ </label> } { <br> }{ <br> } { <label> }Websites prove their identity via certificates. %1$s does not trust { <b> }%2$s{ </b> } bec…`
-    - Suggest: `тому вам не слід продовжувати`
-    - The impersonal construction «не слід» takes a dative experiencer, so «вас не слід» is ungrammatical.
 - `mozac_feature_addons_installed_dialog_description_link_text` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-uk/strings.xml` — The link text is in the nominative case, so the dialog sentence reads "в налаштування розширення", which is the wrong case after «в».
     - Current: `налаштування розширення`
     - Source: `extension settings`
@@ -299,63 +369,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `mozac_browser_errorpages_net_interrupt_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — Superfluous comma before the single conjunction «або» joining homogeneous predicates.
-    - Current: `недоступним, або перевантаженим`
-    - Source: `{ <p> }The browser connected successfully, but the connection was interrupted while transferring information. Please try again.{ </p> } { <ul> } { <li> }The site could be temporarily unavailable or too busy. Try again i…`
-    - Suggest: `недоступним або перевантаженим`
-    - Ukrainian punctuation rules do not put a comma before a single «або» linking homogeneous parts of a sentence.
-- `mozac_browser_errorpages_net_reset_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — Superfluous comma before the single conjunction «або» joining homogeneous predicates.
-    - Current: `недоступним, або перевантаженим`
-    - Source: `{ <p> }The network link was interrupted while negotiating a connection. Please try again.{ </p> } { <ul> } { <li> }The site could be temporarily unavailable or too busy. Try again in a few moments.{ </li> } { <li> }If y…`
-    - Suggest: `недоступним або перевантаженим`
-    - Ukrainian punctuation rules do not put a comma before a single «або» linking homogeneous parts of a sentence.
-- `mozac_browser_errorpages_net_timeout_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — Superfluous comma before the single conjunction «або» joining homogeneous predicates.
-    - Current: `недоступний, або перевантажений`
-    - Source: `{ <p> }The requested site did not respond to a connection request and the browser has stopped waiting for a reply.{ </p> } { <ul> } { <li> }Could the server be experiencing high demand or a temporary outage? Try again l…`
-    - Suggest: `недоступний або перевантажений`
-    - Ukrainian punctuation rules do not put a comma before a single «або» linking homogeneous parts of a sentence.
-- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — The second sentence has no full stop at the end, while the source has one.
-    - Current: `посередницькі сертифікати{ </label> }`
-    - Source: `{ <label> }Someone could be trying to impersonate the site and you should not continue.{ </label> } { <br> }{ <br> } { <label> }Websites prove their identity via certificates. %1$s does not trust { <b> }%2$s{ </b> } bec…`
-    - Suggest: `посередницькі сертифікати.{ </label> }`
-    - The source sentence ends with a period; the translation drops it.
-- `open_all_warning_message` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — A comma is missing before the subordinate clause introduced by "поки".
-    - Current: `сповільнити %s поки`
-    - Source: `Opening this many tabs may slow down %s while the pages are loading. Are you sure you want to continue?`
-    - Suggest: `сповільнити %s, поки`
-    - Ukrainian punctuation rules require a comma to set off a subordinate clause beginning with "поки".
-- `preferences_sync_category` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — Missing comma before the subordinate clause introduced by «що».
-    - Current: `Оберіть що синхронізувати`
-    - Source: `Choose what to sync`
-    - Suggest: `Оберіть, що синхронізувати`
-    - Ukrainian punctuation requires a comma before a subordinate clause starting with «що». The locale's own string preferences_sync_category_no_engine_selected_summary writes «Виберіть, що потрібно синхронізувати» with the comma.
-- `sync_send_tab_empty_state_link` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — Straight apostrophe used instead of the locale's typographic apostrophe.
-    - Current: `під'єднати`
-    - Source: `Learn how to connect a device`
-    - Suggest: `під’єднати`
-    - The uk convention is the typographic apostrophe (111 vs 3), and other strings on this surface use it (e.g. sync_connect_device).
-- `sync_send_tab_empty_state_link` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — `sync_send_tab_empty_state_link` uses a straight apostrophe
-    - Current: `Дізнатися, як під'єднати пристрій`
-    - Source: `Learn how to connect a device`
-    - The tree uses ’ 109 times against 3 straight.
-- `sync_send_tab_empty_state_title` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — `sync_send_tab_empty_state_title` uses a straight apostrophe
-    - Current: `Немає під'єднаних пристроїв`
-    - Source: `No devices connected`
-    - The tree uses ’ 109 times against 3 straight.
-- `sync_send_tab_empty_state_title` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — Straight apostrophe used instead of the locale's typographic apostrophe.
-    - Current: `під'єднаних`
-    - Source: `No devices connected`
-    - Suggest: `під’єднаних`
-    - The uk convention is the typographic apostrophe, and the matching string sync_add_new_device_message already uses "під’єднаних".
-- `sync_send_tab_error_connection_title` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — Straight apostrophe used instead of the locale's typographic apostrophe.
-    - Current: `з'єднання`
-    - Source: `Check your internet connection`
-    - Suggest: `з’єднання`
-    - The uk convention is the typographic apostrophe (111 vs 3 straight).
-- `sync_send_tab_error_connection_title` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — `sync_send_tab_error_connection_title` uses a straight apostrophe
-    - Current: `Перевірте своє з'єднання з інтернетом`
-    - Source: `Check your internet connection`
-    - The tree uses ’ 109 times against 3 straight.
+_Nothing in this category._
 
 ---
 
@@ -383,8 +397,21 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (3)
+### Fixed to date (16)
 
+- `mozac_browser_errorpages_net_interrupt_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
+- `mozac_browser_errorpages_net_reset_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
+- `mozac_browser_errorpages_net_timeout_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
+- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
+- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
+- `open_all_warning_message` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
+- `preferences_sync_category` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
+- `sync_send_tab_empty_state_link` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
+- `sync_send_tab_empty_state_link` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
+- `sync_send_tab_empty_state_title` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
+- `sync_send_tab_empty_state_title` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
+- `sync_send_tab_error_connection_title` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
+- `sync_send_tab_error_connection_title` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — fixed 2026-12-14
 - `ip_protection_onboarding_body_promo` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — fixed 2026-11-05
 - `nova_onboarding_add_search_widget_subtitle` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — fixed 2026-11-05
 - `pbm_authentication_unlock_private_tabs` — `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — fixed 2026-11-05

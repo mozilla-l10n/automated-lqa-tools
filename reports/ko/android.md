@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 2,674 |
+| **Strings reviewed this run** | 12 of 2,686 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -34,16 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (2)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `browser_main_menu_content_description_navigation_header` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — Non-standard spelling 네비게이션; the standard loanword spelling is 내비게이션.
-    - Current: `네비게이션`
-    - Suggest: `내비게이션`
-    - The National Institute of Korean Language's standard spelling of 'navigation' is 내비게이션.
-- `wrex_widget_team_to_be_determined` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "팀 결정" ("team decision/decide team") drops the 'to be determined' meaning, so it no longer says the team is not yet known.
-    - Current: `팀 결정`
-    - Suggest: `미정 팀`
-    - The source and the developer comment both refer to a team that has not been determined yet. "팀 결정" reads as a noun meaning "team decision", and screen readers will announce that wrong meaning.
+_Nothing retired._
 
 ---
 
@@ -51,8 +44,8 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 43 |
-| Strings | 2,674 |
+| Files | 44 |
+| Strings | 2,686 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |

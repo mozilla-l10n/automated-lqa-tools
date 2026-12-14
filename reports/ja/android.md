@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `fde05a4d3cf2` |
-| **Previous run** | 2026-12-02 @ `226bc011a2b6` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
+| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 2,629 |
+| **Strings reviewed this run** | 54 of 2,682 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,41 @@ Also for ja: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (5)
 
-_No new findings._
+- `mozac_menu_customize_shown_item` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ja/strings.xml` — "Position" is translated as "セクション" (section).
+    - Current: `セクション %2$d / %3$d`
+    - Source: `%1$s. Position %2$d of %3$d`
+    - Suggest: `位置 %2$d / %3$d`
+    - The source and developer comment describe the item's position among the shown items, not a section number.
+- `mozac_menu_customize_move_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ja/strings.xml` — An action label is translated as a completed announcement ("moved").
+    - Current: `“%1$s” セクションへ移動しました`
+    - Source: `Move into “%1$s”`
+    - Suggest: `“%1$s” セクションへ移動`
+    - The comment says this is the label of an action offered to screen readers and shown in a long-press action list. It is not an announcement, so the past-tense 移動しました is wrong.
+- `mozac_menu_customize_move_out_of` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ja/strings.xml` — An action label is translated as a completed announcement ("removed").
+    - Current: `“%1$s” セクションから外しました`
+    - Source: `Move out of “%1$s”`
+    - Suggest: `“%1$s” セクションから外す`
+    - This is the label of an action the user can choose, not a confirmation, so the past tense 外しました misstates it.
+- `account_error_never_synced` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — "never" is translated as "無期限" (indefinite/no expiry).
+    - Current: `無期限`
+    - Source: `never`
+    - Suggest: `なし`
+    - The string is shown after "Last sync:" when the account has never synced. 無期限 means "unlimited/no expiry", which makes no sense there.
+- `tab_groups_strip_tab_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — The placeholder holds the page title, but the translation treats it as a count of tabs ("N tabs").
+    - Current: `%1$s 個のタブ`
+    - Source: `%1$s tab`
+    - Suggest: `%1$s のタブ`
+    - The developer comment says %1$s is the page title or URL (e.g. "Homepage tab"). The counter 個 turns it into a number of tabs, so the screen reader would say something like "ホームページ 個のタブ".
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `setup_checklist_subtitle_6_steps_first_step` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — Stray space before the fullwidth comma in "6 ステップ中 、1 ステップ".
+    - Current: `6 ステップ中 、1 ステップを完了しました。`
+    - Source: `Great start! You’ve completed 1 out of 6 steps.`
+    - Suggest: `6 ステップ中、1 ステップを完了しました。`
+    - A space precedes the fullwidth comma, inconsistent with the sibling strings that use "6 ステップ中、2 ステップ".
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -44,9 +72,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 43 |
-| Strings | 2,629 |
-| Missing strings | 45 |
+| Files | 44 |
+| Strings | 2,682 |
+| Missing strings | 4 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,12 +90,9 @@ _Nothing retired._
 
 ### Completeness
 
-**45 strings** are not translated yet, concentrated in:
+**4 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — 27
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ja/strings.xml` — 15
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-ja/strings.xml` — 2
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-ja/strings.xml` — 1
+- `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — 4
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -79,9 +104,9 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 15, `corner` 2 | **curly-double** |
+| quotes | `curly-double` 20, `corner` 2 | **curly-double** |
 | ellipsis | `char` 11, `ascii` 10 | _mixed_ |
-| fullwidth | `punctuation` 714 | **punctuation** |
+| fullwidth | `punctuation` 724 | **punctuation** |
 
 ---
 
@@ -97,9 +122,9 @@ _Nothing reported._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 110 |
+| 2 | Wrong content (says something other than the English) | 115 |
 | 3 | Degraded language (grammar, spelling, terminology) | 25 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -137,6 +162,21 @@ _Nothing in this category._
     - Source: `{ <p> }The browser is configured to use a proxy server, but the proxy could not be found.{ </p> } { <ul> } { <li> }Is the browser’s proxy configuration correct? Check the settings and try again.{ </li> } { <li> }Is the…`
     - Suggest: `端末が有効なネットワークに接続されているか確認してください。`
     - The source reads “Is the device connected to an active network?”; ja says “computer”, which is not what the source names (other strings in this batch use 端末 for device).
+- `mozac_menu_customize_move_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ja/strings.xml` — An action label is translated as a completed announcement ("moved").
+    - Current: `“%1$s” セクションへ移動しました`
+    - Source: `Move into “%1$s”`
+    - Suggest: `“%1$s” セクションへ移動`
+    - The comment says this is the label of an action offered to screen readers and shown in a long-press action list. It is not an announcement, so the past-tense 移動しました is wrong.
+- `mozac_menu_customize_move_out_of` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ja/strings.xml` — An action label is translated as a completed announcement ("removed").
+    - Current: `“%1$s” セクションから外しました`
+    - Source: `Move out of “%1$s”`
+    - Suggest: `“%1$s” セクションから外す`
+    - This is the label of an action the user can choose, not a confirmation, so the past tense 外しました misstates it.
+- `mozac_menu_customize_shown_item` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ja/strings.xml` — "Position" is translated as "セクション" (section).
+    - Current: `セクション %2$d / %3$d`
+    - Source: `%1$s. Position %2$d of %3$d`
+    - Suggest: `位置 %2$d / %3$d`
+    - The source and developer comment describe the item's position among the shown items, not a section number.
 - `mozac_feature_addons_admin_install_only` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ja/strings.xml` — The reason clause is mistranslated: the source says the add-on can only be installed by an organization using enterprise policies, which isn't supported on this platform, but the Japanese reads as an unrelated contrastive statement.
     - Current: `これはエンタープライズポリシーを使用する組織によってインストールすることができますが、このプラットフォームではサポートされていません。`
     - Source: `%1$s could not be installed because it can only be installed by an organization using enterprise policies, which isn‘t supported on this platform.`
@@ -252,6 +292,11 @@ _Nothing in this category._
     - Source: `My longest fox is %1$d! #longfox %2$s`
     - Suggest: `私の最長フォックスは %1$d です！`
     - The source says the longest fox is N; the target says "my score is at most/longest N fox", changing the meaning by introducing 得点 (score) and misplacing 最長.
+- `account_error_never_synced` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — "never" is translated as "無期限" (indefinite/no expiry).
+    - Current: `無期限`
+    - Source: `never`
+    - Suggest: `なし`
+    - The string is shown after "Last sync:" when the account has never synced. 無期限 means "unlimited/no expiry", which makes no sense there.
 - `addresses_department` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — "Department" as an administrative division (Nicaragua, Colombia) is translated as 部門 (organizational department).
     - Current: `部門`
     - Source: `Department`
@@ -387,27 +432,7 @@ _Nothing in this category._
     - Source: `%s will delete the selected browsing data.`
     - Suggest: `%s は選択した閲覧データを削除します。`
     - %s is the app name (e.g. Firefox) and is the subject performing the deletion, not the location the data is removed from.
-- `delete_history_prompt_button_today_and_yesterday` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — "Today and yesterday" is rendered in reversed order as "昨日と今日".
-    - Current: `昨日と今日`
-    - Source: `Today and yesterday`
-    - Suggest: `今日と昨日`
-    - Source order is "Today and yesterday"; the translation reverses the terms.
-- `download_languages_item_content_description_delete_in_progress_state` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — "In progress" is rendered as 「削除中」 (deleting), adding meaning not in the source.
-    - Current: `削除中`
-    - Source: `In progress`
-    - Suggest: `進行中`
-    - The source string is the generic "In progress"; the Japanese states "deleting", which is a different (more specific) message than the source text.
-- `etp_social_media_trackers_title` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — "Social Media Trackers" is rendered as "SNS メディアトラッカー", mixing SNS and メディア incorrectly.
-    - Current: `SNS メディアトラッカー`
-    - Source: `Social Media Trackers`
-    - Suggest: `ソーシャルメディアトラッカー`
-    - The source refers to social media trackers; "SNS メディア" is a redundant/incorrect coinage and inconsistent with the description string which uses ソーシャルネットワーク.
-- `extension_process_crash_dialog_retry_button_text` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — Button label is translated as an instruction to the user rather than the action "Try restarting extensions".
-    - Current: `拡張機能を再起動してみてください`
-    - Source: `Try restarting extensions`
-    - Suggest: `拡張機能の再起動を試す`
-    - This is a button label; the source is an action the button performs, not a polite request to the user.
-- _…and 53 more; see `state/` for the full list._
+- _…and 58 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -527,39 +552,18 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `mozac_browser_errorpages_net_reset_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ja/strings.xml` — Missing sentence-final period after 再度試してください in the first paragraph.
-    - Current: `ネットワーク接続の確立中にリンクが切れました。再度試してください{ </p> }`
-    - Source: `{ <p> }The network link was interrupted while negotiating a connection. Please try again.{ </p> } { <ul> } { <li> }The site could be temporarily unavailable or too busy. Try again in a few moments.{ </li> } { <li> }If y…`
-    - Suggest: `ネットワーク接続の確立中にリンクが切れました。再度試してください。{ </p> }`
-    - The source sentence "Please try again." ends with a period; the ja text omits the fullwidth 。 used elsewhere in the same string set.
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — Closing curly quotes are wrong: opening quote used as closing quote in both quoted URLs.
-    - Current: `“https://“ または “http://“`
-    - Source: `Web address must contain “https://” or “http://”`
-    - Suggest: `“https://” または “http://”`
-    - The source uses “https://” and “http://” with proper closing right double quotation marks; the target repeats the left quote as the closing mark.
-- `setup_checklist_subtitle_3_steps_first_step` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — Stray space before the fullwidth comma in "3 ステップ中 、1 ステップ".
-    - Current: `3 ステップ中 、1 ステップを完了しました。`
-    - Source: `Great start! You’ve completed 1 out of 3 steps.`
-    - Suggest: `3 ステップ中、1 ステップを完了しました。`
-    - A space is inserted between 中 and the fullwidth comma, unlike the parallel strings (e.g. setup_checklist_subtitle_5_steps_second_step) which write "5 ステップ中、2 ステップ".
-- `setup_checklist_subtitle_5_steps_first_step` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — Stray space before the fullwidth comma in "5 ステップ中 、1 ステップ".
-    - Current: `5 ステップ中 、1 ステップを完了しました。`
-    - Source: `Great start! You’ve completed 1 out of 5 steps.`
-    - Suggest: `5 ステップ中、1 ステップを完了しました。`
-    - A space precedes the fullwidth comma, inconsistent with the sibling strings that use "5 ステップ中、2 ステップ".
-- `setup_checklist_subtitle_6_steps_first_step` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — Stray space before the fullwidth comma in "6 ステップ中 、1 ステップ".
-    - Current: `6 ステップ中 、1 ステップを完了しました。`
-    - Source: `Great start! You’ve completed 1 out of 6 steps.`
-    - Suggest: `6 ステップ中、1 ステップを完了しました。`
-    - A space precedes the fullwidth comma, inconsistent with the sibling strings that use "6 ステップ中、2 ステップ".
+_Nothing in this category._
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (4)
 
-_Nothing dismissed._
+- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — pontoon-rejected (2026-12-12): rejected in Pontoon without comment; reason unclear
+- `mozac_browser_errorpages_net_reset_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ja/strings.xml` — pontoon-rejected (2026-12-12): rejected in Pontoon without comment; reason unclear
+- `setup_checklist_subtitle_3_steps_first_step` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — pontoon-rejected (2026-12-12): rejected in Pontoon without comment; reason unclear
+- `setup_checklist_subtitle_5_steps_first_step` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — pontoon-rejected (2026-12-12): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/ja/dismissed.txt`. Delete the line and the finding returns._
 
@@ -579,6 +583,7 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (1)
+### Fixed to date (2)
 
+- `setup_checklist_subtitle_6_steps_first_step` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — fixed 2026-12-14
 - `mozac_browser_errorpages_malformed_uri_message_alternative` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ja/strings.xml` — fixed 2026-09-01
