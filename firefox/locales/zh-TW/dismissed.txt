@@ -53,3 +53,9 @@ protections-vpn-banner-content @ browser/browser/protections.ftl — pontoon-rej
 protections-panel-shim-allowed-indicator @ browser/browser/protectionsPanel.ftl — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear
 nsis-dir-browse-text @ browser/installer/override.ftl — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear
 dom-document-write-ignored @ dom/dom/dom.ftl — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear
+fxa-menu-device-view-all-synced-tabs @ browser/browser/appmenu.ftl — auto-suggest (2026-12-14, string 09526d99): Fluent allows extra variants; the [other] catch-all is correct and is what zh-TW displays, so nothing is wrong.
+migration-wizard-progress-success-history @ browser/browser/migrationWizard.ftl — auto-suggest (2026-12-14, string 5ad7932b): Fluent allows extra variants; the [other] catch-all is correct and is what zh-TW displays.
+home-prefs-sections-rows-option-srd @ browser/browser/newtab/newtab.ftl — auto-suggest (2026-12-14, string 9e3b965b): Fluent allows extra variants; the [other] catch-all is correct and is what zh-TW displays.
+newtab-custom-row-selector2 @ browser/browser/newtab/newtab.ftl — auto-suggest (2026-12-14, string 9e3b965b): The [one] and [other] variants are identical, so no text is lost; an extra variant is valid Fluent and the catch-all renders correctly.
+security-visits-number @ browser/browser/pageInfo.ftl — auto-suggest (2026-12-14, string 73239432): For 1 visit the [other] variant renders 有，1 次, identical to the [one] text, so nothing is lost; the extra variant is valid Fluent.
+memory-tree-map-item-count @ devtools/client/memory.ftl — auto-suggest (2026-12-14, string ebcff363): unreliable finding: The [one] variant is identical to [other] and the catch-all is shown, so no user-visible defect exists; removing it would be a structural change.

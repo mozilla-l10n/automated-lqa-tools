@@ -794,6 +794,534 @@
    "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/toolkit/toolkit/downloads/downloadUI.ftl/?string=344093",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-animation-name"
+    ]
+   },
+   "fids": [
+    "e9d210eee751"
+   ],
+   "findings": [
+    "A hyphen is used where the source has an em dash."
+   ],
+   "source": "{ $name } — CSS Animation",
+   "original": "{ $name } - Animation CSS",
+   "text": "{ $name } — Animation CSS",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-transition-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-transition-name"
+    ]
+   },
+   "fids": [
+    "ef6df25d9fa7"
+   ],
+   "findings": [
+    "A hyphen is used where the source has an em dash."
+   ],
+   "source": "{ $name } — CSS Transition",
+   "original": "{ $name } - Transition CSS",
+   "text": "{ $name } — Transition CSS",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-script-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-script-animation-name"
+    ]
+   },
+   "fids": [
+    "a86b193509de"
+   ],
+   "findings": [
+    "A hyphen is used where the source has an em dash."
+   ],
+   "source": "{ $name } — Script Animation",
+   "original": "{ $name } - Animation générée par un script",
+   "text": "{ $name } — Animation générée par un script",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/inspector.ftl",
+   "string_id": "markup-context-menu-paste-inner-html",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.ftl",
+    "key": [
+     "markup-context-menu-paste-inner-html"
+    ]
+   },
+   "fids": [
+    "c3dfc1776cd2"
+   ],
+   "findings": [
+    "\"Inner HTML\" (paste as the node's inner HTML) is rendered as \"inside the HTML\", which describes a location rather than the innerHTML property."
+   ],
+   "source": "accesskey: n\nlabel: Inner HTML",
+   "original": "i",
+   "text": "i",
+   "full_original": ".accesskey = i\n.label = À l’intérieur du HTML",
+   "full_text": ".accesskey = i\n.label = HTML interne",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/inspector.ftl",
+   "string_id": "markup-context-menu-paste-outer-html",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.ftl",
+    "key": [
+     "markup-context-menu-paste-outer-html"
+    ]
+   },
+   "fids": [
+    "aee233fc84bd"
+   ],
+   "findings": [
+    "\"Outer HTML\" is rendered as \"outside the HTML\", which suggests pasting outside the document rather than replacing the node's outer HTML."
+   ],
+   "source": "accesskey: O\nlabel: Outer HTML",
+   "original": "e",
+   "text": "e",
+   "full_original": ".accesskey = e\n.label = À l’extérieur du HTML",
+   "full_text": ".accesskey = e\n.label = HTML externe",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/inspector.ftl",
+   "string_id": "markup-context-menu-use-in-console",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.ftl",
+    "key": [
+     "markup-context-menu-use-in-console"
+    ]
+   },
+   "fids": [
+    "b241e3dab5d0"
+   ],
+   "findings": [
+    "\"Use in Console\" is translated as \"Open in Console\", which names a different action."
+   ],
+   "source": "accesskey: U\nlabel: Use in Console",
+   "original": "O",
+   "text": "O",
+   "full_original": ".accesskey = O\n.label = Ouvrir dans la console",
+   "full_text": ".accesskey = O\n.label = Utiliser dans la console",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-label-display-type",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-label-display-type"
+    ]
+   },
+   "fids": [
+    "202604319ad9"
+   ],
+   "findings": [
+    "\"Label objects\" is translated as \"Regrouper les éléments\" (group items) instead of naming the objects."
+   ],
+   "source": "title: Label objects by the broad categories they fit in",
+   "original": "Regrouper les éléments selon les grandes catégories auxquelles ils appartiennent",
+   "text": "Nommer les éléments selon les grandes catégories auxquelles ils appartiennent",
+   "full_original": ".title = Regrouper les éléments selon les grandes catégories auxquelles ils appartiennent",
+   "full_text": ".title = Nommer les éléments selon les grandes catégories auxquelles ils appartiennent",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-snapshot-state-saving-tree-map",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-snapshot-state-saving-tree-map"
+    ]
+   },
+   "fids": [
+    "d14f8087610b"
+   ],
+   "findings": [
+    "The article \"de la\" is missing between \"Enregistrement\" and \"carte proportionnelle\"."
+   ],
+   "source": "Saving tree map…",
+   "original": "Enregistrement carte proportionnelle…",
+   "text": "Enregistrement de la carte proportionnelle…",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/shared/webconsole-commands.ftl",
+   "string_id": "webconsole-commands-copy-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole-commands.ftl",
+    "key": [
+     "webconsole-commands-copy-error"
+    ]
+   },
+   "fids": [
+    "863a6f0d8eb5"
+   ],
+   "findings": [
+    "The function name `copy` was translated as « copier », but the developer comment says it must not be translated."
+   ],
+   "source": "`copy` command failed, object can’t be stringified: { $error }",
+   "original": "Échec de la commande « copier », l’objet ne peut pas être converti en chaîne : { $error }",
+   "text": "Échec de la commande « copy », l’objet ne peut pas être converti en chaîne : { $error }",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "dom/dom/accessible.ftl",
+   "string_id": "a11y-action-check",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/accessible.ftl",
+    "key": [
+     "a11y-action-check"
+    ]
+   },
+   "fids": [
+    "2b4868aed8a3"
+   ],
+   "findings": [
+    "\"Check\" is rendered as \"Sélectionner\", the same word used for the separate Select action."
+   ],
+   "source": "Check",
+   "original": "Sélectionner",
+   "text": "Cocher",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "D",
+   "file": "dom/dom/accessible.ftl",
+   "string_id": "a11y-action-click-ancestor",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/accessible.ftl",
+    "key": [
+     "a11y-action-click-ancestor"
+    ]
+   },
+   "fids": [
+    "b9bca18680a4"
+   ],
+   "findings": [
+    "The imperative \"Cliquez\" breaks the infinitive form used by all the other action names."
+   ],
+   "source": "Click ancestor",
+   "original": "Cliquez sur le parent",
+   "text": "Cliquer sur le parent",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "dom/dom/accessible.ftl",
+   "string_id": "a11y-android-role-mathmlenclosed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/accessible.ftl",
+    "key": [
+     "a11y-android-role-mathmlenclosed"
+    ]
+   },
+   "fids": [
+    "04890d88f567"
+   ],
+   "findings": [
+    "MathML 'enclosed' role (menclose) is rendered as 'entre parenthèses', which names a different notation."
+   ],
+   "source": "enclosed",
+   "original": "entre parenthèses",
+   "text": "encadré",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "dom/dom/accessible.ftl",
+   "string_id": "a11y-android-role-propertypage",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/accessible.ftl",
+    "key": [
+     "a11y-android-role-propertypage"
+    ]
+   },
+   "fids": [
+    "f728768317a7"
+   ],
+   "findings": [
+    "“property page” is rendered as “propriété de page” (“page property”), which names a different thing."
+   ],
+   "source": "property page",
+   "original": "propriété de page",
+   "text": "page de propriétés",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "dom/dom/accessible.ftl",
+   "string_id": "a11y-android-role-spinbutton",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/accessible.ftl",
+    "key": [
+     "a11y-android-role-spinbutton"
+    ]
+   },
+   "fids": [
+    "49a4a584f4e6"
+   ],
+   "findings": [
+    "“spin button” is rendered as “bouton à deux positions”, which describes a two-position toggle and not a spin button."
+   ],
+   "source": "spin button",
+   "original": "bouton à deux positions",
+   "text": "bouton fléché",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "dom/dom/accessible.ftl",
+   "string_id": "a11y-role-marquee",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/accessible.ftl",
+    "key": [
+     "a11y-role-marquee"
+    ]
+   },
+   "fids": [
+    "6d36385b6099"
+   ],
+   "findings": [
+    "Spelling error: \"rectancle\" instead of \"rectangle\"."
+   ],
+   "source": "marquee",
+   "original": "rectancle de sélection",
+   "text": "rectangle de sélection",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "D",
+   "file": "toolkit/toolkit/global/keys.ftl",
+   "string_id": "keyboard-key-down",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/keys.ftl",
+    "key": [
+     "keyboard-key-down"
+    ]
+   },
+   "fids": [
+    "759e41518aed"
+   ],
+   "findings": [
+    "\"Down Arrow\" is rendered as \"Bas\", while the left and right keys keep \"Flèche\"."
+   ],
+   "source": "Down Arrow",
+   "original": "Bas",
+   "text": "Flèche bas",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "D",
+   "file": "toolkit/toolkit/global/keys.ftl",
+   "string_id": "keyboard-key-insert",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/keys.ftl",
+    "key": [
+     "keyboard-key-insert"
+    ]
+   },
+   "fids": [
+    "4da26cf94fc3"
+   ],
+   "findings": [
+    "The Insert key is left as the English \"Insert\" instead of the French key label \"Inser\"."
+   ],
+   "source": "Ins",
+   "original": "Insert",
+   "text": "Inser",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "D",
+   "file": "toolkit/toolkit/global/keys.ftl",
+   "string_id": "keyboard-key-up",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/keys.ftl",
+    "key": [
+     "keyboard-key-up"
+    ]
+   },
+   "fids": [
+    "3af65dea685f"
+   ],
+   "findings": [
+    "\"Up Arrow\" is rendered as \"Haut\", while the left and right keys keep \"Flèche\"."
+   ],
+   "source": "Up Arrow",
+   "original": "Haut",
+   "text": "Flèche haut",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-inadequate-security",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-inadequate-security"
+    ]
+   },
+   "fids": [
+    "3423d365cf3f"
+   ],
+   "findings": [
+    "\"negotiate\" is rendered as \"accéder à\" (access), which says something different."
+   ],
+   "source": "The website tried to negotiate an inadequate level of security.",
+   "original": "Le site web a essayé d’accéder à un niveau de sécurité inapproprié.",
+   "text": "Le site web a essayé de négocier un niveau de sécurité inapproprié.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-unsafe-content-type",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-unsafe-content-type"
+    ]
+   },
+   "fids": [
+    "af8357acddea"
+   ],
+   "findings": [
+    "The French says the page contains a file type, but the source says the page is contained in a file type."
+   ],
+   "source": "The page you are trying to view cannot be shown because it is contained in a file type that may not be safe to open. Please contact the website owners to inform them of this problem.",
+   "original": "La page que vous essayez de voir ne peut être affichée car elle contient un type de fichier dont l’ouverture peut ne pas être sûre. Veuillez contacter les propriétaires du site web pour les informer de ce problème.",
+   "text": "La page que vous essayez de voir ne peut être affichée car elle est contenue dans un type de fichier dont l’ouverture peut ne pas être sûre. Veuillez contacter les propriétaires du site web pour les informer de ce problème.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
   }
  ]
 }

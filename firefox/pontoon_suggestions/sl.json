@@ -1458,6 +1458,728 @@
    "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/toolkit/toolkit/global/dialog.ftl/?string=344952",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "browser/browser/permissions.ftl",
+   "string_id": "perm-geolocation-share-with-site-unsafe-delegation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/permissions.ftl",
+    "key": [
+     "perm-geolocation-share-with-site-unsafe-delegation"
+    ]
+   },
+   "fids": [
+    "c3cb1a9093f9"
+   ],
+   "findings": [
+    "The roles are confused: the Slovenian makes $thirdParty the one granting location access, instead of $host granting permission to $thirdParty."
+   ],
+   "source": "Allow { $host } to give { $thirdParty } permission to access your location?",
+   "original": "Dovolite { $host }, da { $thirdParty } omogoči dostop do vaše lokacije?",
+   "text": "Dovolite { $host }, da strani { $thirdParty } omogoči dostop do vaše lokacije?",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-animation-name"
+    ]
+   },
+   "fids": [
+    "7935820f8498"
+   ],
+   "findings": [
+    "A hyphen-minus stands where the source has a dash; the locale convention is the en dash."
+   ],
+   "source": "{ $name } — CSS Animation",
+   "original": "{ $name } - Animacija CSS",
+   "text": "{ $name } – Animacija CSS",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-transition-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-transition-name"
+    ]
+   },
+   "fids": [
+    "9c95485a8851"
+   ],
+   "findings": [
+    "A hyphen-minus stands where the source has a dash; the locale convention is the en dash."
+   ],
+   "source": "{ $name } — CSS Transition",
+   "original": "{ $name } - Prehod CSS",
+   "text": "{ $name } – Prehod CSS",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-playback-rate",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-playback-rate"
+    ]
+   },
+   "fids": [
+    "6f76a4cf5831"
+   ],
+   "findings": [
+    "The letter x is used instead of the multiplication sign ×."
+   ],
+   "source": "{ $rate }×",
+   "original": "{ $rate }x",
+   "text": "{ $rate }×",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-script-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-script-animation-name"
+    ]
+   },
+   "fids": [
+    "cbe73be4c458"
+   ],
+   "findings": [
+    "A hyphen-minus stands where the source has a dash; the locale convention is the en dash."
+   ],
+   "source": "{ $name } — Script Animation",
+   "original": "{ $name } - skriptna animacija",
+   "text": "{ $name } – skriptna animacija",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/debugger.ftl",
+   "string_id": "debugger-editor-jump-to-generated-location",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.ftl",
+    "key": [
+     "debugger-editor-jump-to-generated-location"
+    ]
+   },
+   "fids": [
+    "35abf281fa98"
+   ],
+   "findings": [
+    "The adjective comes after the noun (\"mesto ustvarjeno\"), which is unnatural and reads as ungrammatical in a Slovenian UI label."
+   ],
+   "source": "accesskey: m\nlabel: Jump to generated location",
+   "original": "S",
+   "text": "S",
+   "full_original": ".accesskey = S\n.label = Skoči na mesto ustvarjeno",
+   "full_text": ".accesskey = S\n.label = Skoči na ustvarjeno mesto",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/debugger.ftl",
+   "string_id": "debugger-editor-jump-to-original-location",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.ftl",
+    "key": [
+     "debugger-editor-jump-to-original-location"
+    ]
+   },
+   "fids": [
+    "00f3ba639eb6"
+   ],
+   "findings": [
+    "The adjective comes after the noun (\"mesto izvirno\"), which is unnatural and reads as ungrammatical in a Slovenian UI label."
+   ],
+   "source": "accesskey: m\nlabel: Jump to original location",
+   "original": "S",
+   "text": "S",
+   "full_original": ".accesskey = S\n.label = Skoči na mesto izvirno",
+   "full_text": ".accesskey = S\n.label = Skoči na izvirno mesto",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/inspector.ftl",
+   "string_id": "markup-context-menu-break-on-attribute-modification",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.ftl",
+    "key": [
+     "markup-context-menu-break-on-attribute-modification"
+    ]
+   },
+   "fids": [
+    "7a88984690c8"
+   ],
+   "findings": [
+    "The breakpoint event \"Attribute Modification\" is translated as the imperative command \"Change attribute\" instead of naming the event."
+   ],
+   "source": "label: Attribute Modification",
+   "original": "Spremeni atribut",
+   "text": "Sprememba atributa",
+   "full_original": ".label = Spremeni atribut",
+   "full_text": ".label = Sprememba atributa",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/inspector.ftl",
+   "string_id": "markup-context-menu-break-on-subtree-modification",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.ftl",
+    "key": [
+     "markup-context-menu-break-on-subtree-modification"
+    ]
+   },
+   "fids": [
+    "febce4fc9b64"
+   ],
+   "findings": [
+    "The breakpoint event \"Subtree Modification\" is translated as the imperative command \"Change subtree\" instead of naming the event."
+   ],
+   "source": "label: Subtree Modification",
+   "original": "Spremeni poddrevo",
+   "text": "Sprememba poddrevesa",
+   "full_original": ".label = Spremeni poddrevo",
+   "full_text": ".label = Sprememba poddrevesa",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-diffing-state-taking-diff",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-diffing-state-taking-diff"
+    ]
+   },
+   "fids": [
+    "c3a62267e8eb"
+   ],
+   "findings": [
+    "Three ASCII dots instead of the ellipsis character."
+   ],
+   "source": "Computing difference…",
+   "original": "Računanje razlike ...",
+   "text": "Računanje razlike …",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-diffing-state-taking-diff-full",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-diffing-state-taking-diff-full"
+    ]
+   },
+   "fids": [
+    "ecbe9fbcc74d"
+   ],
+   "findings": [
+    "Three ASCII dots instead of the ellipsis character."
+   ],
+   "source": "Computing difference…",
+   "original": "Računanje razlike ...",
+   "text": "Računanje razlike …",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "D",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-heap-field-total-count",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-heap-field-total-count"
+    ]
+   },
+   "fids": [
+    "6c6c16ac3811"
+   ],
+   "findings": [
+    "Here \"objects\" is translated as \"predmetov\", but the matching strings use the technical term \"objektov\"."
+   ],
+   "source": "(value): Total Count\ntitle: The number of reachable objects in this group, including subgroups",
+   "original": "Skupno število",
+   "text": "Skupno število",
+   "full_original": "Skupno število\n.title = Število dosegljivih predmetov v tej skupini vključno s podskupinami",
+   "full_text": "Skupno število\n.title = Število dosegljivih objektov v tej skupini vključno s podskupinami",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-individuals-state-error-full",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-individuals-state-error-full"
+    ]
+   },
+   "fids": [
+    "ad4eb31081b4"
+   ],
+   "findings": [
+    "The preposition \"med\" needs the instrumental case, but the noun after it is in the accusative or nominative."
+   ],
+   "source": "There was an error while fetching individuals in the group",
+   "original": "Med pridobivanje posameznikov v skupini je prišlo do napake",
+   "text": "Med pridobivanjem posameznikov v skupini je prišlo do napake",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-label-display-call-stack",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-label-display-call-stack"
+    ]
+   },
+   "fids": [
+    "6b11ce088482"
+   ],
+   "findings": [
+    "Wrong preposition 'od dodelitvi' instead of 'ob dodelitvi'."
+   ],
+   "source": "title: Label objects by the JavaScript stack recorded when it was allocated",
+   "original": "Označi objekte po skladu JavaScript, ki je bil zabeležen od dodelitvi",
+   "text": "Označi objekte po skladu JavaScript, ki je bil zabeležen ob dodelitvi",
+   "full_original": ".title = Označi objekte po skladu JavaScript, ki je bil zabeležen od dodelitvi",
+   "full_text": ".title = Označi objekte po skladu JavaScript, ki je bil zabeležen ob dodelitvi",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-label-display-type",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-label-display-type"
+    ]
+   },
+   "fids": [
+    "479cfe32c359"
+   ],
+   "findings": [
+    "\"broad categories\" is translated as \"razširjeni kategoriji\" (extended category), which is a different meaning."
+   ],
+   "source": "title: Label objects by the broad categories they fit in",
+   "original": "Označi objekte po razširjeni kategoriji, v katero spadajo",
+   "text": "Označi objekte po širši kategoriji, v katero spadajo",
+   "full_original": ".title = Označi objekte po razširjeni kategoriji, v katero spadajo",
+   "full_text": ".title = Označi objekte po širši kategoriji, v katero spadajo",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-snapshot-state-importing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-snapshot-state-importing"
+    ]
+   },
+   "fids": [
+    "00194093cdbf"
+   ],
+   "findings": [
+    "Three ASCII dots instead of the ellipsis character."
+   ],
+   "source": "Importing snapshot…",
+   "original": "Uvoz posnetka ...",
+   "text": "Uvoz posnetka …",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-snapshot-state-saving-census-full",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-snapshot-state-saving-census-full"
+    ]
+   },
+   "fids": [
+    "50de5ba8f577"
+   ],
+   "findings": [
+    "Translation says 'Saving report' but the source is 'Generating aggregate report'."
+   ],
+   "source": "Generating aggregate report…",
+   "original": "Shranjevanje popisa …",
+   "text": "Ustvarjanje skupnega poročila …",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-snapshot-title-loading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-snapshot-title-loading"
+    ]
+   },
+   "fids": [
+    "3202df792f5f"
+   ],
+   "findings": [
+    "Three ASCII dots with a space before them instead of the ellipsis character."
+   ],
+   "source": "Processing…",
+   "original": "Obdelava ...",
+   "text": "Obdelava …",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "C",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-toolbar-label-by-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-toolbar-label-by-tooltip"
+    ]
+   },
+   "fids": [
+    "9dc219689098"
+   ],
+   "findings": [
+    "Typo: \"Spremni\" instead of \"Spremeni\"."
+   ],
+   "source": "title: Change how objects are labeled",
+   "original": "Spremni način označevanja objektov",
+   "text": "Spremeni način označevanja objektov",
+   "full_original": ".title = Spremni način označevanja objektov",
+   "full_text": ".title = Spremeni način označevanja objektov",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "D",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-toolbar-take-snapshot-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-toolbar-take-snapshot-button"
+    ]
+   },
+   "fids": [
+    "abfbf3db44db"
+   ],
+   "findings": [
+    "\"Take snapshot\" is translated as \"Zajemi podatke\" (capture data), unlike \"posnetek\" everywhere else."
+   ],
+   "source": "title: Take snapshot",
+   "original": "Zajemi podatke",
+   "text": "Zajemi posnetek",
+   "full_original": ".title = Zajemi podatke",
+   "full_text": ".title = Zajemi posnetek",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "E",
+   "file": "devtools/client/netmonitor.ftl",
+   "string_id": "network-request-list-start-performance-analysis",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.ftl",
+    "key": [
+     "network-request-list-start-performance-analysis"
+    ]
+   },
+   "fids": [
+    "2492e4cb679f"
+   ],
+   "findings": [
+    "The label ends with a space and three ASCII dots instead of the ellipsis character."
+   ],
+   "source": "accesskey: A\nlabel: Start Performance Analysis…",
+   "original": "S",
+   "text": "S",
+   "full_original": ".accesskey = S\n.label = Začni analizo učinkovitosti ...",
+   "full_text": ".accesskey = S\n.label = Začni analizo učinkovitosti …",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "dom/dom/accessible.ftl",
+   "string_id": "a11y-action-uncheck",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/accessible.ftl",
+    "key": [
+     "a11y-action-uncheck"
+    ]
+   },
+   "fids": [
+    "a2148bf4db79"
+   ],
+   "findings": [
+    "\"Uncheck\" is rendered as \"Prekliči\", which means \"Cancel\"."
+   ],
+   "source": "Uncheck",
+   "original": "Prekliči",
+   "text": "Odznači",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "dom/dom/accessible.ftl",
+   "string_id": "a11y-landmark-navigation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/accessible.ftl",
+    "key": [
+     "a11y-landmark-navigation"
+    ]
+   },
+   "fids": [
+    "aa183deeef61"
+   ],
+   "findings": [
+    "The navigation landmark is translated as \"meni\" (menu)."
+   ],
+   "source": "navigation",
+   "original": "meni",
+   "text": "navigacija",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "dom/dom/accessible.ftl",
+   "string_id": "a11y-role-highlight",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/accessible.ftl",
+    "key": [
+     "a11y-role-highlight"
+    ]
+   },
+   "fids": [
+    "fb1a2fc60582"
+   ],
+   "findings": [
+    "The role description for the HTML mark element is translated with the imperative verb \"označi\" (\"mark!\") when it should be a noun describing the element."
+   ],
+   "source": "highlight",
+   "original": "označi",
+   "text": "poudarek",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "dom/dom/accessible.ftl",
+   "string_id": "a11y-role-tab",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/accessible.ftl",
+    "key": [
+     "a11y-role-tab"
+    ]
+   },
+   "fids": [
+    "77d58cf6e751"
+   ],
+   "findings": [
+    "The role for a tab button is translated as \"tabulator\" (the Tab key or a tab stop) instead of \"zavihek\"."
+   ],
+   "source": "tab",
+   "original": "tabulator",
+   "text": "zavihek",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-connection-interrupted",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-connection-interrupted"
+    ]
+   },
+   "fids": [
+    "a11e76ee1770"
+   ],
+   "findings": [
+    "'Terminated' is rendered as 'uničila' (destroyed), which is the wrong verb for a connection ending."
+   ],
+   "source": "The connection to { $url } has terminated unexpectedly. Some data may have been transferred.",
+   "original": "Povezava s stranjo { $url } se je nepričakovano uničila. Nekaj podatkov pa se je morda vendarle preneslo.",
+   "text": "Povezava s stranjo { $url } se je nepričakovano prekinila. Nekaj podatkov pa se je morda vendarle preneslo.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-net-interrupt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-net-interrupt"
+    ]
+   },
+   "fids": [
+    "a53e16fd024f"
+   ],
+   "findings": [
+    "\"terminated\" is translated as \"uničila\" (was destroyed) instead of \"prekinila\"."
+   ],
+   "source": "The connection to { $hostAndPort } has terminated unexpectedly. Some data may have been transferred.",
+   "original": "Povezava s stranjo { $hostAndPort } se je nepričakovano uničila. Nekaj podatkov pa se je morda vendarle preneslo.",
+   "text": "Povezava s stranjo { $hostAndPort } se je nepričakovano prekinila. Nekaj podatkov pa se je morda vendarle preneslo.",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
   }
  ]
 }
