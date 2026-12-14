@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 285 of 14,211 |
+| **Strings reviewed this run** | 232 of 14,428 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,53 +18,107 @@ Also for ar: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (9)
+### 🆕 New findings (21)
 
-- `a11y-role-html-content` — `dom/dom/accessible.ftl` — "محتوي" is misspelled; the word for content ends in alef maqsura.
-    - Current: `محتوي HTML`
-    - Source: `HTML Content`
-    - Suggest: `محتوى HTML`
-    - "Content" is spelled "محتوى" in Arabic. Writing it with a final ya is a spelling error.
-- `tabbrowser-manager-current-window-tab-group-expanded` — `browser/browser/tabbrowser.ftl` — "Tab Group" is rendered as "مجموعة اللسان" (the tab's group) instead of a group of tabs.
-    - Current: `مجموعة اللسان`
-    - Source: `aria-description: { $tabGroupName } — Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
-    - Suggest: `مجموعة ألسنة`
-    - A tab group is a group of several tabs, so it needs the plural "ألسنة". The singular, definite "اللسان" means the group that belongs to one particular tab.
-- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — The instruction tells the user to configure the proxy rather than their device to trust the root certificate.
-    - Current: `أو اضبطه ليثق في شهادة جذره`
-    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
-    - Suggest: `أو اضبط جهازك ليثق في شهادة جذره`
-    - The en-US says 'configure your device to trust its root certificate'. The pronoun in 'اضبطه' refers back to the TLS proxy, so the instruction is wrong.
-- `mozilla-pkix-error-insufficient-certificate-transparency` — `toolkit/toolkit/neterror/nsserrors.ftl` — The word 'أٌصدرت' carries a double damma (tanween) where a single damma is needed.
-    - Current: `أٌصدرت`
-    - Source: `The server presented insufficient certificate transparency information. Its certificate may not have been publicly disclosed, and it may have been misissued.`
-    - Suggest: `أُصدرت`
-    - The passive verb 'أُصدرت' takes a damma on the hamza. The dammatan mark here is a spelling error.
-- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — Word order inverted: 'سكربت حركة' means 'animation script' rather than 'script animation'.
-    - Current: `سكربت حركة`
-    - Source: `Script Animation`
-    - Suggest: `حركة سكربت`
-    - The en-US labels an animation created by script. The Arabic construct state makes the script the head noun, so it names a script instead of an animation.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Word order inverted: 'سكربت حركة' means 'animation script' rather than 'script animation'.
-    - Current: `- سكربت حركة`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `— حركة سكربت`
-    - The en-US labels an animation created by script. The Arabic makes the script the head noun. It also uses a hyphen instead of the source's em dash, which is the locale's house dash.
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
-    - Current: `- رسمة`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `— رسمة`
-    - The locale convention is the em dash, and the source uses '—'.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
-    - Current: `- انتقال`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `— انتقال`
-    - The locale convention is the em dash, and the source uses '—'.
-- `markup-context-menu-edit-as-mathml` — `devtools/client/inspector.ftl` — The space in this label is in the wrong place, so the tatweel (ـ) stands alone and is joined directly to "MathML".
-    - Current: `ك ـ‍MathML`
-    - Source: `accesskey: E label: Edit As MathML`
-    - Suggest: `كـ MathML`
-    - The sibling labels read "حرّر كـ SVG" and "حرّر كـ‍ XML", with the tatweel attached to ك and a space before the format name. Here a space separates ك from the tatweel and there is no space before MathML, so users see a detached "ـMathML".
+- `perm-localhost-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-localhost-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “اسمح”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-localhost-block` — `browser/browser/permissions.ftl` — Access key `B` of `perm-localhost-block` is not present in its label
+    - Current: `B`
+    - Source: `accesskey: B label: Block`
+    - The label is “احجب”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-local-network-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-local-network-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “اسمح”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-local-network-block` — `browser/browser/permissions.ftl` — Access key `B` of `perm-local-network-block` is not present in its label
+    - Current: `B`
+    - Source: `accesskey: B label: Block`
+    - The label is “احجب”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-storage-access-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-storage-access-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “اسمح”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-storage-access-block` — `browser/browser/permissions.ftl` — Access key `B` of `perm-storage-access-block` is not present in its label
+    - Current: `B`
+    - Source: `accesskey: B label: Block`
+    - The label is “احجب”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `browser-neterror-short-desc-net-offline` — `browser/browser/aboutNetError.ftl` — The conjunction و is written apart from the next word ("و لا").
+    - Current: `و لا يمكنه`
+    - Source: `{ -brand-short-name } is currently in offline mode and can’t browse the Web.`
+    - Suggest: `ولا يمكنه`
+    - In Arabic the conjunction و is always attached to the word that follows it. A space after it is a spelling error.
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — "One of the following protocols" is translated as the singular "the protocol", so the meaning "one of several" is lost.
+    - Current: `لأن البروتوكول ({ $protocols }) ليس مربوطًا`
+    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
+    - Suggest: `لأن أحد البروتوكولات التالية ({ $protocols }) ليس مربوطًا`
+    - The en-US says one of several listed protocols is not associated with a program. The Arabic says it about a single protocol, which is wrong when $protocols lists more than one.
+- `perm-persistent-storage-allow-with-site` — `browser/browser/permissions.ftl` — "دائمًا" (always, adverb) is used where the adjective "دائمة" (persistent) modifying the storage is required.
+    - Current: `في مساحة تخزين دائمًا`
+    - Source: `Allow { $host } to store data in persistent storage?`
+    - Suggest: `في مساحة تخزين دائمة`
+    - en-US is 'persistent storage'; the adverb makes it read 'store data in a storage space always'.
+- `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — "خرجتُ" is first person ("I exited"), but the message should state impersonally that DOM fullscreen was exited.
+    - Current: `خرجتُ من`
+    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
+    - Suggest: `تم الخروج من`
+    - The en-US 'Exited DOM fullscreen' is an impersonal status message. The first-person verb wrongly makes the browser the speaker.
+- `perm-midi-share-sysex-with-site` — `browser/browser/permissions.ftl` — The technical term SysEx is misspelled as "SynEx".
+    - Current: `SynEx`
+    - Source: `Allow { $host } to access your MIDI devices and send/receive SysEx messages?`
+    - Suggest: `SysEx`
+    - en-US says 'SysEx' (System Exclusive MIDI messages). This is a fixed technical identifier.
+- `perm-midi-share-sysex-with-file` — `browser/browser/permissions.ftl` — The technical term SysEx is misspelled as "SynEx".
+    - Current: `SynEx`
+    - Source: `Allow this local file to access your MIDI devices and send/receive SysEx messages?`
+    - Suggest: `SysEx`
+    - en-US says 'SysEx' (System Exclusive MIDI messages). This is a fixed technical identifier.
+- `perm-serial-share-with-site` — `browser/browser/permissions.ftl` — The prompt opens with the bare noun "سماح لـ" instead of a question, unlike the parallel file prompt.
+    - Current: `سماح لـ`
+    - Source: `Allow { $host } to access your serial ports?`
+    - Suggest: `أتسمح لـ`
+    - en-US is a question ('Allow … ?'). The sibling string perm-serial-share-with-file correctly uses 'أتسمح لـ'.
+- `perm-storage-access-message` — `browser/browser/permissions.ftl` — A stray Latin "s" follows the host placeholder and will show up in the displayed text.
+    - Current: `{ $host }s`
+    - Source: `Allow { $host } to use its cookies on { $embeddingHost }?`
+    - Suggest: `{ $host }`
+    - The en-US has no suffix here, so the 's' is a leftover typo shown to users after the host name.
+- `a11y-android-role-menupopup` — `dom/dom/accessible.ftl` — "menu popup" is translated as "popup window", which drops the menu meaning of the role.
+    - Current: `نافذة منبثقة`
+    - Source: `menu popup`
+    - Suggest: `قائمة منبثقة`
+    - The en-US accessibility role is a popup menu. "نافذة منبثقة" means "popup window", so screen readers would announce the wrong kind of element. Related roles here use قائمة for "menu".
+- `neterror-short-desc-proxy-connect-failure` — `toolkit/toolkit/neterror/netError.ftl` — Typo: the definite article has lost its alif, so "الاتصال" reads "لاتصال".
+    - Current: `رُفِض لاتصال`
+    - Source: `The connection was refused when attempting to contact the proxy server you have configured. Please check your proxy settings and try again.`
+    - Suggest: `رُفِض الاتصال`
+    - The source says "The connection was refused". The word should be الاتصال, but the alif is missing.
+- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — The first sentence is ungrammatical: "يسرقة" is misspelled and the two clauses are not joined.
+    - Current: `قد يحاول شخصٌ ما انتحال هوية الموقع قد يسرقة معلوماتك.`
+    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
+    - Suggest: `قد يحاول شخصٌ ما انتحال هوية الموقع لسرقة معلوماتك.`
+    - The source says "Someone pretending to be the site could try to steal your info". "قد يسرقة" is a garbled verb form with no link to the clause before it, where the sentence needs لسرقة ("to steal").
+- `neterror-short-desc-inadequate-security` — `toolkit/toolkit/neterror/netError.ftl` — "كافِ" is misspelled: this defective noun needs tanween (كافٍ). The verb also takes the wrong preposition.
+    - Current: `التفاوض عن مستوى غير كافِ`
+    - Source: `The website tried to negotiate an inadequate level of security.`
+    - Suggest: `التفاوض على مستوى غير كافٍ`
+    - This indefinite defective noun is written كافٍ, with tanween kasra. The verb التفاوض takes على, not عن.
+- `neterror-short-desc-harmful-blocked` — `toolkit/toolkit/neterror/netError.ftl` — "أُبلِغ الموقع" means the site was told, not that it was reported as harmful.
+    - Current: `أُبلِغ الموقع { $hostname } كموقع خطر محتمل`
+    - Source: `The site at { $hostname } has been reported as a potentially harmful site and has been blocked based on your security preferences.`
+    - Suggest: `أُبلِغ عن الموقع { $hostname } كموقع خطر محتمل`
+    - The source says the site "has been reported as" potentially harmful. Without عن, the passive أُبلِغ means the site itself was informed. The sibling strings correctly use أُبلِغ عن.
+- `network-har-request-bodies-not-included` — `devtools/client/netmonitor.ftl` — "Request bodies" is translated as "response bodies" (متون الردود), so this string is the same as the response-bodies string.
+    - Current: `متون الردود`
+    - Source: `Request bodies are not included.`
+    - Suggest: `متون الطلبات`
+    - The en-US says request bodies are not included. الردود means responses, so the Arabic gives the wrong information and duplicates network-har-response-bodies-not-included.
+- `storage-table-type-cache-hint` — `devtools/client/storage.ftl` — The translation drops "and delete", so it only mentions viewing cache storage entries.
+    - Current: `اعرض مدخلات التخزين المخبّأ باختيار تخزين.`
+    - Source: `View and delete the cache storage entries by selecting a storage. <a data-l10n-name="learn-more-link">Learn more</a>`
+    - Suggest: `اعرض مدخلات التخزين المخبّأ واحذفها باختيار تخزين.`
+    - The en-US says 'View and delete the cache storage entries'. The Arabic leaves out the delete action, which the matching IndexedDB hint does include (واحذفها).
 
 ### ✅ Fixed since the last run (0)
 
@@ -88,9 +142,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 345 |
-| Strings | 14,211 |
-| Missing strings | 3,709 |
+| Files | 348 |
+| Strings | 14,428 |
+| Missing strings | 3,808 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 7 |
 | Files with no en-US counterpart | 0 |
@@ -101,25 +155,25 @@ _Nothing retired._
 | Plural variants (dead or missing forms) | 12 |
 | Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 8 |
+| Access keys not in their label | 14 |
 | Markup & `data-l10n-name` defects | 0 |
 | Typography deviations from this locale's own norm | 14 |
 
 ### Completeness
 
-**3,709 strings** are not translated yet, concentrated in:
+**3,808 strings** are not translated yet, concentrated in:
 
 - `browser/browser/newtab/newtab.ftl` — 369
-- `dom/chrome/dom/dom.properties` — 218
+- `dom/chrome/dom/dom.properties` — 221
 - `browser/browser/aiWindow.ftl` — 209
 - `dom/chrome/layout/htmlparser.properties` — 98
 - `devtools/client/tooltips.ftl` — 98
 - `browser/browser/ipProtection.ftl` — 95
 - `devtools/client/netmonitor.properties` — 92
 - `dom/chrome/security/security.properties` — 85
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 84
 - `devtools/client/debugger.properties` — 83
 - `browser/browser/newtab/onboarding.ftl` — 82
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 79
 - `browser/browser/browser.ftl` — 74
 
 **Files absent from the locale:**
@@ -142,9 +196,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `straight-double` 96, `curly-double` 76, `curly-single` 9, `guillemet` 4 | _mixed_ |
 | apostrophe | `typographic` 55 | **typographic** |
-| ellipsis | `char` 388, `ascii` 14 | **char** |
+| ellipsis | `char` 410, `ascii` 14 | **char** |
 | dash | `em` 39 | **em** |
-| nbsp | `total` 167, `space-before-punctuation` 3 | **total** |
+| nbsp | `total` 172, `space-before-punctuation` 3 | **total** |
 
 ---
 
@@ -154,14 +208,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (396)
+## 3. Open findings (417)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 193 |
-| 2 | Wrong content (says something other than the English) | 134 |
-| 3 | Degraded language (grammar, spelling, terminology) | 51 |
+| 2 | Wrong content (says something other than the English) | 148 |
+| 3 | Degraded language (grammar, spelling, terminology) | 58 |
 | 4 | Cosmetic (typography, spacing) | 18 |
 
 ### A. Functional, markup, variables & plurals
@@ -298,6 +352,30 @@ _Nothing reported._
     - Source: `Can always read and change data on this site`
     - Suggest: `يمكنه دائمًا قراءة البيانات وتغييرها على هذا الموقع`
     - The string describes what the extension is permitted to do; origin-controls-state-temporary-access correctly uses يمكنه. As written it tells the user they themselves may read and change site data.
+- `perm-local-network-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-local-network-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “اسمح”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-local-network-block` — `browser/browser/permissions.ftl` — Access key `B` of `perm-local-network-block` is not present in its label
+    - Current: `B`
+    - Source: `accesskey: B label: Block`
+    - The label is “احجب”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-localhost-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-localhost-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “اسمح”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-localhost-block` — `browser/browser/permissions.ftl` — Access key `B` of `perm-localhost-block` is not present in its label
+    - Current: `B`
+    - Source: `accesskey: B label: Block`
+    - The label is “احجب”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-storage-access-allow` — `browser/browser/permissions.ftl` — Access key `A` of `perm-storage-access-allow` is not present in its label
+    - Current: `A`
+    - Source: `accesskey: A label: Allow`
+    - The label is “اسمح”. An access key not in the label cannot be underlined and is unreachable by keyboard.
+- `perm-storage-access-block` — `browser/browser/permissions.ftl` — Access key `B` of `perm-storage-access-block` is not present in its label
+    - Current: `B`
+    - Source: `accesskey: B label: Block`
+    - The label is “احجب”. An access key not in the label cannot be underlined and is unreachable by keyboard.
 - `places-bookmarks-search` — `browser/browser/places.ftl` — “Search bookmarks” rendered as the noun phrase “bookmarks of the search”.
     - Current: `علامات البحث`
     - Source: `placeholder: Search bookmarks`
@@ -423,35 +501,15 @@ _Nothing reported._
     - Source: `label: Open Group in New Window`
     - Suggest: `افتح المجموعة في نافذة جديدة`
     - The destination is a new window, not a new group; the sibling item correctly reads افتح المجموعة في هذه النافذة.
-- `tabbrowser-close-tabs-button` — `browser/browser/tabbrowser.ftl` — `tabbrowser-close-tabs-button` (`.tooltiptext`) is missing the ['zero'] plural form
-    - Current: `{$tabCount ->} [one] أغلِق اللسان [two] أغلِق اللسانين [few] أغلِق { $tabCount } ألسنة [many] أغلِق { $tabCount } لسانًا [other] أغلِق { $tabCount } لسان`
-    - Source: `tooltiptext: {$tabCount ->} [one] Close tab [other] Close { $tabCount } tabs`
-    - This locale uses ['few', 'many', 'one', 'other', 'two', 'zero'] in most of its plurals, and en-US pluralizes this string. The catch-all variant will be shown instead, giving the wrong grammatical form.
-- `tabbrowser-confirm-caretbrowsing-message` — `browser/browser/tabbrowser.ftl` — “F7 turns Caret Browsing on or off” rendered as “F7 disables Caret Browsing”.
-    - Current: `ضغط F7 يعطّل التصفّح بالمؤشّر`
-    - Source: `Pressing F7 turns Caret Browsing on or off. This feature places a moveable cursor in web pages, allowing you to select text with the keyboard. Do you want to turn Caret Browsing on?`
-    - Suggest: `ضغط F7 يفعّل التصفّح بالمؤشّر أو يعطّله`
-    - The dialog explains that the key toggles the feature, and the same dialog then asks whether to turn it on; stating only “disables” misdescribes what the shortcut does.
-- `tabbrowser-mute-tab-audio-background-tooltip` — `browser/browser/tabbrowser.ftl` — `tabbrowser-mute-tab-audio-background-tooltip` (`.label`) is missing the ['zero'] plural form
-    - Current: `{$tabCount ->} [one] اكتم اللسان [two] اكتم اللسانين [few] اكتم { $tabCount } ألسنة [many] اكتم { $tabCount } لسانًا [other] اكتم { $tabCount } لسان`
-    - Source: `label: {$tabCount ->} [one] Mute tab [other] Mute { $tabCount } tabs`
-    - This locale uses ['few', 'many', 'one', 'other', 'two', 'zero'] in most of its plurals, and en-US pluralizes this string. The catch-all variant will be shown instead, giving the wrong grammatical form.
-- `tabbrowser-mute-tab-audio-tooltip` — `browser/browser/tabbrowser.ftl` — `tabbrowser-mute-tab-audio-tooltip` (`.label`) is missing the ['zero'] plural form
-    - Current: `{$tabCount ->} [one] اكتم اللسان ({ $shortcut }) [two] اكتم اللسانين ({ $shortcut }) [few] اكتم { $tabCount } ألسنة ({ $shortcut }) [many] اكتم { $tabCount } لسانًا ({ $shortcut }) [other] اكتم { $tabCount } لسان ({ $sh…`
-    - Source: `label: {$tabCount ->} [one] Mute tab ({ $shortcut }) [other] Mute { $tabCount } tabs ({ $shortcut })`
-    - This locale uses ['few', 'many', 'one', 'other', 'two', 'zero'] in most of its plurals, and en-US pluralizes this string. The catch-all variant will be shown instead, giving the wrong grammatical form.
-- `tabbrowser-unblock-tab-audio-tooltip` — `browser/browser/tabbrowser.ftl` — `tabbrowser-unblock-tab-audio-tooltip` (`.label`) is missing the ['zero'] plural form
-    - Current: `{$tabCount ->} [one] شغِّل اللسان [two] شغِّل اللسانين [few] شغِّل { $tabCount } ألسنة [many] شغِّل { $tabCount } لسانًا [other] شغِّل { $tabCount } لسان`
-    - Source: `label: {$tabCount ->} [one] Play tab [other] Play { $tabCount } tabs`
-    - This locale uses ['few', 'many', 'one', 'other', 'two', 'zero'] in most of its plurals, and en-US pluralizes this string. The catch-all variant will be shown instead, giving the wrong grammatical form.
-- `tabbrowser-unmute-tab-audio-background-tooltip` — `browser/browser/tabbrowser.ftl` — `tabbrowser-unmute-tab-audio-background-tooltip` (`.label`) is missing the ['zero'] plural form
-    - Current: `{$tabCount ->} [one] أطلِق صوت اللسان [two] أطلِق صوت اللسانين [few] أطلِق صوت { $tabCount } ألسنة [many] أطلِق صوت { $tabCount } لسانًا [other] أطلِق صوت { $tabCount } لسان`
-    - Source: `label: {$tabCount ->} [one] Unmute tab [other] Unmute { $tabCount } tabs`
-    - This locale uses ['few', 'many', 'one', 'other', 'two', 'zero'] in most of its plurals, and en-US pluralizes this string. The catch-all variant will be shown instead, giving the wrong grammatical form.
-- _…and 72 more; see `state/` for the full list._
+- _…and 78 more; see `state/` for the full list._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — "One of the following protocols" is translated as the singular "the protocol", so the meaning "one of several" is lost.
+    - Current: `لأن البروتوكول ({ $protocols }) ليس مربوطًا`
+    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
+    - Suggest: `لأن أحد البروتوكولات التالية ({ $protocols }) ليس مربوطًا`
+    - The en-US says one of several listed protocols is not associated with a program. The Arabic says it about a single protocol, which is wrong when $protocols lists more than one.
 - `about-private-browsing-spotlight-basics-subtitle` — `browser/browser/aboutPrivateBrowsing.ftl` — The translation drops "from others", so it no longer says who the browsing is kept private from.
     - Current: `الحفاظ على خصوصية تصفحك للإنترنت على هذا الجهاز`
     - Source: `Private Windows help keep your browsing private from others on this device. They don’t make you anonymous or clear all of your data.`
@@ -487,6 +545,21 @@ _Nothing reported._
     - Source: `Encryption makes it difficult for unauthorized people to view information traveling between computers. It is therefore unlikely that anyone read this page as it traveled across the network.`
     - Suggest: `تصعّب التعمية على غير المخوّلين الاطلاع على المعلومات`
     - The source says encryption makes it difficult for unauthorized people to view information. The Arabic leaves out "الاطلاع" (view) and puts the preposition in the wrong place, so the sentence does not say what is made difficult.
+- `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — "خرجتُ" is first person ("I exited"), but the message should state impersonally that DOM fullscreen was exited.
+    - Current: `خرجتُ من`
+    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
+    - Suggest: `تم الخروج من`
+    - The en-US 'Exited DOM fullscreen' is an impersonal status message. The first-person verb wrongly makes the browser the speaker.
+- `perm-midi-share-sysex-with-file` — `browser/browser/permissions.ftl` — The technical term SysEx is misspelled as "SynEx".
+    - Current: `SynEx`
+    - Source: `Allow this local file to access your MIDI devices and send/receive SysEx messages?`
+    - Suggest: `SysEx`
+    - en-US says 'SysEx' (System Exclusive MIDI messages). This is a fixed technical identifier.
+- `perm-midi-share-sysex-with-site` — `browser/browser/permissions.ftl` — The technical term SysEx is misspelled as "SynEx".
+    - Current: `SynEx`
+    - Source: `Allow { $host } to access your MIDI devices and send/receive SysEx messages?`
+    - Suggest: `SysEx`
+    - en-US says 'SysEx' (System Exclusive MIDI messages). This is a fixed technical identifier.
 - `tabbrowser-manager-current-window-tab-group-expanded` — `browser/browser/tabbrowser.ftl` — "Tab Group" is rendered as "مجموعة اللسان" (the tab's group) instead of a group of tabs.
     - Current: `مجموعة اللسان`
     - Source: `aria-description: { $tabGroupName } — Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
@@ -527,6 +600,16 @@ _Nothing reported._
     - Source: `Line Height`
     - Suggest: `ارتفاع السطر`
     - This label is for the CSS line-height property, the height of a line of text. In the Font Inspector, الخط means "font", so the label reads as font height rather than line height.
+- `network-har-request-bodies-not-included` — `devtools/client/netmonitor.ftl` — "Request bodies" is translated as "response bodies" (متون الردود), so this string is the same as the response-bodies string.
+    - Current: `متون الردود`
+    - Source: `Request bodies are not included.`
+    - Suggest: `متون الطلبات`
+    - The en-US says request bodies are not included. الردود means responses, so the Arabic gives the wrong information and duplicates network-har-response-bodies-not-included.
+- `storage-table-type-cache-hint` — `devtools/client/storage.ftl` — The translation drops "and delete", so it only mentions viewing cache storage entries.
+    - Current: `اعرض مدخلات التخزين المخبّأ باختيار تخزين.`
+    - Source: `View and delete the cache storage entries by selecting a storage. <a data-l10n-name="learn-more-link">Learn more</a>`
+    - Suggest: `اعرض مدخلات التخزين المخبّأ واحذفها باختيار تخزين.`
+    - The en-US says 'View and delete the cache storage entries'. The Arabic leaves out the delete action, which the matching IndexedDB hint does include (واحذفها).
 - `webconsole-reverse-search-input-placeholder` — `devtools/shared/webconsole.ftl` — Placeholder rendered as the noun phrase "history of searches" instead of an instruction to search the (command) history.
     - Current: `تأريخ البحث`
     - Source: `Search history`
@@ -547,6 +630,11 @@ _Nothing reported._
     - Source: `reserved prefix (xmlns) must not be declared or undeclared`
     - Suggest: `السّابقة المحجوزة (xmlns) يجب ألّا يصرّح عنها أو يلغى تصريحها`
     - en-US error 39 is “reserved prefix (xmlns) must not be declared or undeclared”; error 38 is the (xml) one. Naming the wrong prefix points the author at the wrong code.
+- `a11y-android-role-menupopup` — `dom/dom/accessible.ftl` — "menu popup" is translated as "popup window", which drops the menu meaning of the role.
+    - Current: `نافذة منبثقة`
+    - Source: `menu popup`
+    - Suggest: `قائمة منبثقة`
+    - The en-US accessibility role is a popup menu. "نافذة منبثقة" means "popup window", so screen readers would announce the wrong kind of element. Related roles here use قائمة for "menu".
 - `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — "Permanently" is dropped from "may have stopped responding permanently".
     - Current: `قد يكون مشغولا أو توقف عن الاستجابة.`
     - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
@@ -562,6 +650,11 @@ _Nothing reported._
     - Source: `Manifest should be an object.`
     - Suggest: `يجب أن يكون البيان كائنًا.`
     - The source refers to the web app manifest, which is usually rendered as "البيان" or "ملف البيان". "الكيان" means "entity", so the message no longer names the manifest.
+- `neterror-short-desc-harmful-blocked` — `toolkit/toolkit/neterror/netError.ftl` — "أُبلِغ الموقع" means the site was told, not that it was reported as harmful.
+    - Current: `أُبلِغ الموقع { $hostname } كموقع خطر محتمل`
+    - Source: `The site at { $hostname } has been reported as a potentially harmful site and has been blocked based on your security preferences.`
+    - Suggest: `أُبلِغ عن الموقع { $hostname } كموقع خطر محتمل`
+    - The source says the site "has been reported as" potentially harmful. Without عن, the passive أُبلِغ means the site itself was informed. The sibling strings correctly use أُبلِغ عن.
 - `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — The instruction tells the user to configure the proxy rather than their device to trust the root certificate.
     - Current: `أو اضبطه ليثق في شهادة جذره`
     - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
@@ -570,6 +663,11 @@ _Nothing reported._
 
 ### C. Grammar, agreement & spelling
 
+- `browser-neterror-short-desc-net-offline` — `browser/browser/aboutNetError.ftl` — The conjunction و is written apart from the next word ("و لا").
+    - Current: `و لا يمكنه`
+    - Source: `{ -brand-short-name } is currently in offline mode and can’t browse the Web.`
+    - Suggest: `ولا يمكنه`
+    - In Arabic the conjunction و is always attached to the word that follows it. A space after it is a spelling error.
 - `about-private-browsing-nova-info-subheader2` — `browser/browser/aboutPrivateBrowsing.ftl` — The shadda in المتعقبّات is on the wrong letter.
     - Current: `المتعقبّات`
     - Source: `We’ll erase every search and sign-in when you close all your Private Windows. { -brand-short-name }’s built-in protections are on here too, like blocking trackers.`
@@ -625,6 +723,16 @@ _Nothing reported._
     - Source: `The page you are viewing was not encrypted before being transmitted over the Internet.`
     - Suggest: `لم تُعمَّ`
     - After "لم" the verb takes the jussive, so the weak final letter of تُعمّى drops: "لم تُعمَّ".
+- `perm-persistent-storage-allow-with-site` — `browser/browser/permissions.ftl` — "دائمًا" (always, adverb) is used where the adjective "دائمة" (persistent) modifying the storage is required.
+    - Current: `في مساحة تخزين دائمًا`
+    - Source: `Allow { $host } to store data in persistent storage?`
+    - Suggest: `في مساحة تخزين دائمة`
+    - en-US is 'persistent storage'; the adverb makes it read 'store data in a storage space always'.
+- `perm-serial-share-with-site` — `browser/browser/permissions.ftl` — The prompt opens with the bare noun "سماح لـ" instead of a question, unlike the parallel file prompt.
+    - Current: `سماح لـ`
+    - Source: `Allow { $host } to access your serial ports?`
+    - Suggest: `أتسمح لـ`
+    - en-US is a question ('Allow … ?'). The sibling string perm-serial-share-with-file correctly uses 'أتسمح لـ'.
 - `policy-AllowedDomainsForApps` — `browser/browser/policies/policies-descriptions.ftl` — The product name “Google Workspace” is translated/transliterated.
     - Current: `مساحة عمل جوجل`
     - Source: `Define domains allowed to access Google Workspace.`
@@ -855,22 +963,7 @@ _Nothing reported._
     - Source: `The server rejected the handshake because the client downgraded to a lower TLS version than the server supports.`
     - Suggest: `أقل مما يدعمه الخادوم`
     - en-US: “…a lower TLS version than the server supports.” ”يدعك“ (leaves you) is a typo for ”يدعمه“ (supports it).
-- `SSL_ERROR_SYM_KEY_UNWRAP_FAILURE` — `security/manager/chrome/pipnss/nsserrors.properties` — Space misplaced inside a word: “تبادلم فتاح”.
-    - Current: `رسالة تبادلم فتاح العميل`
-    - Source: `Failure to unwrap the Symmetric key in Client Key Exchange message.`
-    - Suggest: `رسالة تبادل مفتاح العميل`
-    - The space fell inside ”مفتاح“, producing two non-words; the same phrase is spelled correctly in SSL_ERROR_RX_MALFORMED_CLIENT_KEY_EXCH.
-- `pageInfo_Privacy_Encrypted2` — `security/manager/chrome/pippki/pippki.properties` — Missing verbal noun leaves the sentence incomplete.
-    - Current: `تصعّب التعمية غير المخوّلين على المعلومات المرسلة بين الحواسيب.`
-    - Source: `Encryption makes it difficult for unauthorized people to view information traveling between computers. It is therefore unlikely that anyone read this page as it traveled across the network.`
-    - Suggest: `تصعّب التعمية على غير المخوّلين الاطلاع على المعلومات المرسلة بين الحواسيب.`
-    - en-US: “Encryption makes it difficult for unauthorized people to view information traveling between computers.” The ar omits ”الاطلاع“ and misplaces ”على“, so the clause has no predicate for what is made difficult.
-- `send-no-client-certificate` — `security/manager/security/certificates/certManager.ftl` — Ungrammatical rendering of “Send no client certificate”.
-    - Current: `أرسل لا شهادة العميل`
-    - Source: `Send no client certificate`
-    - Suggest: `لا ترسل أي شهادة عميل`
-    - The negation is placed as a noun phrase (”أرسل لا شهادة“), which is not Arabic; the string is a user-selectable option meaning the browser should send no client certificate at all.
-- _…and 9 more; see `state/` for the full list._
+- _…and 15 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1181,7 +1274,7 @@ _Nothing reported._
 - `appmenu-help-share-ideas` — `browser/browser/appmenu.ftl` — `appmenu-help-share-ideas` uses three dots where this locale uses …
     - Current: `شارك الأفكار والتعليقات...`
     - Source: `accesskey: S label: Share Ideas and Feedback…`
-    - The tree uses … 388 times against 14 ASCII runs.
+    - The tree uses … 410 times against 14 ASCII runs.
 - `decoder-doctor-unsupported-libavcodec-message` — `browser/browser/browser.ftl` — Stray space after the conjunction و, which is written joined to the next word in Arabic.
     - Current: `و يجب`
     - Source: `libavcodec may be vulnerable or is not supported, and should be updated to play video.`
@@ -1190,11 +1283,11 @@ _Nothing reported._
 - `menu-share-mac-picker-multiple` — `browser/browser/browser.ftl` — `menu-share-mac-picker-multiple` uses three dots where this locale uses …
     - Current: `الرسائل والبريد والمزيد...`
     - Source: `accesskey: M label: Messages, Mail, and More…`
-    - The tree uses … 388 times against 14 ASCII runs.
+    - The tree uses … 410 times against 14 ASCII runs.
 - `main-context-menu-pdfjs-save-page` — `browser/browser/browserContext.ftl` — `main-context-menu-pdfjs-save-page` uses three dots where this locale uses …
     - Current: `احفظ التحديد باسم...`
     - Source: `label: Save selection as…`
-    - The tree uses … 388 times against 14 ASCII runs.
+    - The tree uses … 410 times against 14 ASCII runs.
 - `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — Three ASCII periods are used where the locale uses the single ellipsis character.
     - Current: `احفظ التحديد باسم...`
     - Source: `accesskey: S label: Save selection as…`
@@ -1203,11 +1296,11 @@ _Nothing reported._
 - `main-context-menu-pdfjs-save-page2` — `browser/browser/browserContext.ftl` — `main-context-menu-pdfjs-save-page2` uses three dots where this locale uses …
     - Current: `احفظ التحديد باسم...`
     - Source: `accesskey: S label: Save selection as…`
-    - The tree uses … 388 times against 14 ASCII runs.
+    - The tree uses … 410 times against 14 ASCII runs.
 - `content-sharing-modal-generating-page` — `browser/browser/contentSharing.ftl` — `content-sharing-modal-generating-page` uses three dots where this locale uses …
     - Current: `يولّد الصفحة...`
     - Source: `label: Generating page…`
-    - The tree uses … 388 times against 14 ASCII runs.
+    - The tree uses … 410 times against 14 ASCII runs.
 - `continuous-onboarding-firefox-view-tab-pickup-subtitle` — `browser/browser/featureCallout.ftl` — “bookmarks” rendered with a term the rest of the tree never uses.
     - Current: `الإشارات المرجعية`
     - Source: `Access your open tabs from any device. Plus sync your bookmarks, passwords, and more.`
@@ -1226,15 +1319,15 @@ _Nothing reported._
 - `ipprotection-connection-status-connecting-1` — `browser/browser/ipProtection.ftl` — `ipprotection-connection-status-connecting-1` uses three dots where this locale uses …
     - Current: `يتصل VPN...`
     - Source: `(value): VPN is connecting… aria-label: VPN is connecting…`
-    - The tree uses … 388 times against 14 ASCII runs.
+    - The tree uses … 410 times against 14 ASCII runs.
 - `menu-file-share-qrcode` — `browser/browser/menubar.ftl` — `menu-file-share-qrcode` uses three dots where this locale uses …
     - Current: `ولّد رمز QR...`
     - Source: `accesskey: Q label: Generate QR Code…`
-    - The tree uses … 388 times against 14 ASCII runs.
+    - The tree uses … 410 times against 14 ASCII runs.
 - `menu-help-share-ideas` — `browser/browser/menubar.ftl` — `menu-help-share-ideas` uses three dots where this locale uses …
     - Current: `شارك الأفكار والانطباعات...`
     - Source: `accesskey: S label: Share Ideas and Feedback…`
-    - The tree uses … 388 times against 14 ASCII runs.
+    - The tree uses … 410 times against 14 ASCII runs.
 - `welcome-back-spotlight-subtitle` — `browser/browser/newtab/asrouter.ftl` — The string switches from singular to plural address mid-sentence.
     - Current: `لحماية بياناتكم أينما كنتم`
     - Source: `Welcome back to the only major browser backed by a non-profit. We take extra steps to protect your data wherever you roam.`
@@ -1243,16 +1336,21 @@ _Nothing reported._
 - `onboarding-live-language-installing` — `browser/browser/newtab/onboarding.ftl` — `onboarding-live-language-installing` uses three dots where this locale uses …
     - Current: `جارٍ تثبيت حزمة اللغة لـ{ $negotiatedLanguage }...`
     - Source: `Installing the language pack for { $negotiatedLanguage }…`
-    - The tree uses … 388 times against 14 ASCII runs.
+    - The tree uses … 410 times against 14 ASCII runs.
 - `onboarding-live-language-waiting-button` — `browser/browser/newtab/onboarding.ftl` — `onboarding-live-language-waiting-button` uses three dots where this locale uses …
     - Current: `جارٍ الحصول على اللغات المتاحة...`
     - Source: `Getting available languages…`
-    - The tree uses … 388 times against 14 ASCII runs.
+    - The tree uses … 410 times against 14 ASCII runs.
 - `panic-button-delete-history` — `browser/browser/panicButton.ftl` — “History” rendered as السجل where the locale uses التأريخ.
     - Current: `تحذف <strong>السجل</strong> الحديث`
     - Source: `Delete Recent <strong>History</strong>`
     - Suggest: `تحذف <strong>التأريخ</strong> الحديث`
     - panelUI.ftl's forget-button message and the whole browser tree use التأريخ for History, including the menu entry that opens this panel.
+- `perm-storage-access-message` — `browser/browser/permissions.ftl` — A stray Latin "s" follows the host placeholder and will show up in the displayed text.
+    - Current: `{ $host }s`
+    - Source: `Allow { $host } to use its cookies on { $embeddingHost }?`
+    - Suggest: `{ $host }`
+    - The en-US has no suffix here, so the 's' is a leftover typo shown to users after the host name.
 - `connection-proxy-socks-remote-dns` — `browser/browser/preferences/connection.ftl` — “Proxy DNS” rendered as a noun phrase “the proxy’s DNS server”, unlike the identical SOCKS v4 string
     - Current: `خادوم عناوين نطاقات الوسيط أثناء استخدام SOCKS v5`
     - Source: `accesskey: D label: Proxy DNS when using SOCKS v5`
@@ -1266,11 +1364,11 @@ _Nothing reported._
 - `sync-syncing-across-devices-empty-state2` — `browser/browser/preferences/preferences.ftl` — `sync-syncing-across-devices-empty-state2` uses three dots where this locale uses …
     - Current: `أنت لا تُزامن أي شيء... حتى الآن. ابدأ المزامنة للحصول على جميع بياناتك على جميع أجهزتك.`
     - Source: `description: You aren’t syncing anything… yet. Start syncing to get all of your data on all your devices. label: Manage synced data`
-    - The tree uses … 388 times against 14 ASCII runs.
+    - The tree uses … 410 times against 14 ASCII runs.
 - `sync-syncing-across-devices-empty-state3` — `browser/browser/preferences/preferences.ftl` — `sync-syncing-across-devices-empty-state3` uses three dots where this locale uses …
     - Current: `لم تُزامِن أي شيء... حتى الآن. اختر ما تريد مُزامنته على هذا الجهاز.`
     - Source: `description: You aren’t syncing anything… yet. Choose what to sync on this device. label: Manage synced data`
-    - The tree uses … 388 times against 14 ASCII runs.
+    - The tree uses … 410 times against 14 ASCII runs.
 - `preonboarding-checklist-crash-reports-description` — `browser/browser/preonboarding.ftl` — “Crash reports” called تقارير الإنهيار in the description but تقارير الأعطال in its own label, and الإنهيار is misspelled.
     - Current: `تقارير الإنهيار`
     - Source: `Crash reports allow us to diagnose and fix issues with the browser. Reports may include personal or sensitive data.`
@@ -1289,7 +1387,7 @@ _Nothing reported._
 - `sanitize-calculating-size` — `browser/browser/sanitize.ftl` — `sanitize-calculating-size` uses three dots where this locale uses …
     - Current: `يحسب...`
     - Source: `Calculating…`
-    - The tree uses … 388 times against 14 ASCII runs.
+    - The tree uses … 410 times against 14 ASCII runs.
 - `sidebar-menu-close-ai-chatbot-tooltip-generic` — `browser/browser/sidebar.ftl` — “AI” left in Latin script where the paired open-tooltip translates it.
     - Current: `أغلق روبوت المحادثة AI`
     - Source: `Close AI chatbot ({ $shortcut })`

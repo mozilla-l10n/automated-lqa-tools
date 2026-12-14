@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "cs",
-  "prose_chunks": 18672,
-  "strings": 17787
+  "prose_chunks": 19042,
+  "strings": 18137
  },
  "apostrophe": {
   "straight": 9,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 413
+  "char": 443
  },
  "fullwidth": {
   "punctuation": 0
@@ -30,9 +30,9 @@
   "total": 14
  },
  "quotes": {
-  "curly-double": 213,
+  "curly-double": 214,
   "curly-single": 56,
-  "german-double": 499,
+  "german-double": 501,
   "polish-double": 1,
   "straight-double": 40
  }

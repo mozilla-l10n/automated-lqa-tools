@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "ru",
-  "prose_chunks": 18798,
-  "strings": 17920
+  "prose_chunks": 19131,
+  "strings": 18236
  },
  "apostrophe": {
   "straight": 15,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 431
+  "char": 459
  },
  "fullwidth": {
   "punctuation": 0
@@ -32,11 +32,11 @@
  "quotes": {
   "curly-double": 1,
   "curly-single": 5,
-  "guillemet": 1136,
+  "guillemet": 1142,
   "straight-double": 28
  },
  "register": {
-  "formal": 3494,
-  "informal": 1022
+  "formal": 3546,
+  "informal": 1039
  }
 }

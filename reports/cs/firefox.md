@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 313 of 17,787 |
+| **Strings reviewed this run** | 351 of 18,137 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,92 +18,133 @@ Also for cs: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (17)
+### 🆕 New findings (25)
 
-- `debugger-editor-ignore-line` — `devtools/client/debugger.ftl` — Access key `l` of `debugger-editor-ignore-line` is not present in its label
-    - Current: `l`
-    - Source: `accesskey: g label: Ignore line`
-    - The label is “Ignorovat řádek”. An access key not in the label cannot be underlined and is unreachable by keyboard.
-- `a11y-role-section-header` — `dom/dom/accessible.ftl` — "section header" is rendered as "nadpis oddílu" (section heading) rather than "záhlaví oddílu" (section header).
-    - Current: `nadpis oddílu`
-    - Source: `section header`
-    - Suggest: `záhlaví oddílu`
-    - The role is a section header, the counterpart of the section footer ("zápatí oddílu"). "Nadpis" means "heading", which is a separate accessibility role. "Záhlaví" is the standard Czech term for a header and pairs with "zápatí".
-- `a11y-role-heading` — `dom/dom/accessible.ftl` — "heading" is rendered as "záhlaví" (header) instead of "nadpis" (heading).
-    - Current: `záhlaví`
-    - Source: `heading`
-    - Suggest: `nadpis`
-    - The ARIA heading role is a section title. Czech calls that "nadpis". "Záhlaví" means a page or document header, which is a different landmark.
-- `a11y-role-date-field` — `dom/dom/accessible.ftl` — "pole datum" is ungrammatical because the two nouns sit side by side with nothing linking them.
-    - Current: `pole datum`
-    - Source: `date field`
-    - Suggest: `pole pro datum`
-    - Czech needs a preposition or a genitive or adjective form here ("pole pro datum" or "datumové pole"). The bare nominative "datum" after "pole" is incorrect.
-- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" (delay after the animation ends) is rendered as "Konec zpoždění" (end of the delay).
-    - Current: `Konec zpoždění`
-    - Source: `End delay: { $endDelay }`
-    - Suggest: `Zpoždění na konci`
-    - CSS end-delay is a delay applied at the end of the animation. "Konec zpoždění" means "the end of the delay", which is a different concept.
-- `animation-inspector-running-on-compositor` — `devtools/client/animation-inspector.ftl` — "Compositor thread" is translated with the word for a music composer.
-    - Current: `skladatelském vlákně`
-    - Source: `This animation is running on compositor thread`
-    - Suggest: `vlákně kompozitoru`
-    - In graphics, a compositor composes layers. "Skladatel" means a composer of music, so the technical meaning is lost.
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash, and the noun is capitalized mid-phrase.
-    - Current: `- CSS Animace`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `— CSS animace`
-    - The locale's house dash is the em dash, which the source also uses. Czech does not capitalize a common noun in the middle of a phrase.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash, and the noun is capitalized mid-phrase.
-    - Current: `- CSS Přechod`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `— CSS přechod`
-    - The locale's house dash is the em dash, which the source also uses. Czech does not capitalize a common noun in the middle of a phrase.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash.
-    - Current: `- Skript animace`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `— Skript animace`
-    - The locale's house dash is the em dash, which the source also uses.
-- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animace" (the animation's script) instead of an animation created by a script.
-    - Current: `Skript animace`
-    - Source: `Script Animation`
-    - Suggest: `Skriptovaná animace`
-    - The source names a kind of animation, one created through script (the Web Animations API). The Czech names a script instead.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animace" (the animation's script) instead of an animation created by a script.
-    - Current: `Skript animace`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `Skriptovaná animace`
-    - The source names a kind of animation created through script. The Czech names a script instead.
-- `debugger-editor-remove-breakpoints-on-line` — `devtools/client/debugger.ftl` — Plural 'breakpoints' rendered as singular 'zarážku'.
-    - Current: `Odebrat zarážku na řádku`
-    - Source: `accesskey: X label: Remove breakpoints on line`
-    - Suggest: `Odebrat zarážky na řádku`
-    - en-US says 'Remove breakpoints on line' (all breakpoints on the line); the sibling enable/disable strings correctly use plural 'zarážky'.
-- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Ungrammatical noun + bare participle 'umístění generováno'.
-    - Current: `umístění generováno`
-    - Source: `accesskey: m label: Jump to generated location`
-    - Suggest: `generované umístění`
-    - 'Jump to generated location' needs an attributive adjective agreeing with 'umístění'; 'umístění generováno' is not grammatical Czech.
-- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — Ungrammatical juxtaposition 'umístění originál'.
-    - Current: `umístění originál`
-    - Source: `accesskey: m label: Jump to original location`
-    - Suggest: `původní umístění`
-    - 'Jump to original location' requires an adjective ('původní umístění'); appending the noun 'originál' is ungrammatical.
-- `style-inspector-context-menu-copy-image-data-url` — `devtools/client/inspector.ftl` — "Copy Image Data-URL" is rendered as "Copy image URL", dropping the Data-URL meaning.
-    - Current: `Kopírovat URL obrázku`
-    - Source: `accesskey: I label: Copy Image Data-URL`
-    - Suggest: `Kopírovat obrázek jako data-URL`
-    - The developer comment says this item copies the image as a Data-URL (the encoded image content). The Czech "Kopírovat URL obrázku" means copying the image's URL, which is what the neighbouring "Copy URL" item (Kopírovat URL) does. The two actions can't be told apart, and this label describes the wrong one.
-- `markup-context-menu-create-new-node` — `devtools/client/inspector.ftl` — Menu label uses the third-person indicative 'Vytvoří' ('creates') instead of the infinitive command form used by all sibling items.
-    - Current: `Vytvoří nový uzel`
-    - Source: `accesskey: w label: Create New Node`
-    - Suggest: `Vytvořit nový uzel`
-    - en-US 'Create New Node' is a command label. Czech menu commands here use the infinitive (Duplikovat uzel, Smazat uzel), but 'Vytvoří' reads as 'Creates new node'.
-- `markup-context-menu-show-accessibility-properties` — `devtools/client/inspector.ftl` — 'Properties' is translated as 'nastavení' (settings) instead of 'vlastnosti'.
-    - Current: `Zobrazit nastavení přístupnosti`
-    - Source: `accesskey: i label: Show Accessibility Properties`
-    - Suggest: `Zobrazit vlastnosti přístupnosti`
-    - The item shows the node's accessibility properties, not settings. The neighbouring 'Show DOM Properties' is correctly rendered 'Zobrazit vlastnosti DOM'.
+- `perm-midi-share-with-site` — `browser/browser/permissions.ftl` — The permission prompt asks for access to the user's contacts instead of their MIDI devices, and the verb "povolit" is missing.
+    - Current: `Chcete { $host } přístup k vašim kontaktům?`
+    - Source: `Allow { $host } to access your MIDI devices?`
+    - Suggest: `Chcete serveru { $host } povolit přístup k vašim MIDI zařízením?`
+    - The en-US asks to allow access to "your MIDI devices", but the Czech says "your contacts". The verb "povolit" is also missing, so the sentence is ungrammatical. The sibling strings (perm-midi-share-with-file, perm-midi-share-sysex-with-site) correctly say "MIDI zařízením". A user would think the site is asking for their contacts.
+- `policy-ExtensionInstallForcelist` — `browser/browser/policies/policies-descriptions.ftl` — The relative pronoun "které" doesn't agree with the neuter plural noun "rozšíření"; it should be "která".
+    - Current: `ID rozšíření, které se instalují automaticky`
+    - Source: `Extension IDs that are installed automatically and can’t be disabled or removed.`
+    - Suggest: `ID rozšíření, která se instalují automaticky`
+    - "Rozšíření" is neuter, and here it is plural (the IDs of multiple extensions), so the nominative relative pronoun must be "která". The sibling allowlist string correctly uses "na která".
+- `dom-connection-interrupted` — `dom/dom/dom.ftl` — The meaning is reversed: the Czech says some data may not have been transferred.
+    - Current: `Některá data nemusela být přenesena.`
+    - Source: `The connection to { $url } has terminated unexpectedly. Some data may have been transferred.`
+    - Suggest: `Některá data již mohla být přenesena.`
+    - en-US says 'Some data may have been transferred'; 'nemusela být přenesena' means 'may not have been transferred'.
+- `a11y-android-role-flatequation` — `dom/dom/accessible.ftl` — 'Flat equation' is rendered as 'equation of a plane/area'.
+    - Current: `rovnice plochy`
+    - Source: `flat equation`
+    - Suggest: `plochá rovnice`
+    - The role means a flat (linear, non-structured) equation, not an equation of a surface.
+- `a11y-android-heading-level` — `dom/dom/accessible.ftl` — 'Heading' is translated as 'záhlaví' (header) instead of 'nadpis'.
+    - Current: `záhlaví úrovně { $level }`
+    - Source: `heading level { $level }`
+    - Suggest: `nadpis úrovně { $level }`
+    - Heading levels 1–6 are document headings (nadpis), not headers (záhlaví).
+- `neterror-short-desc-net-offline` — `toolkit/toolkit/neterror/netError.ftl` — The instruction on how to go online is missing.
+    - Current: `Tento dokument nelze v režimu offline zobrazit.`
+    - Source: `This document cannot be displayed while offline. To go online, uncheck Work Offline from the File menu.`
+    - Suggest: `Tento dokument nelze v režimu offline zobrazit. Pro přechod do režimu online zrušte v nabídce Soubor volbu Pracovat offline.`
+    - en-US also says 'To go online, uncheck Work Offline from the File menu.', and the Czech leaves this out.
+- `neterror-short-desc-redirect-loop` — `toolkit/toolkit/neterror/netError.ftl` — 'Exceeded' is rendered as 'vypršel' (expired).
+    - Current: `Limit pro přesměrování adresy URL vypršel.`
+    - Source: `Redirection limit for this URL exceeded. Unable to load the requested page. This may be caused by cookies that are blocked.`
+    - Suggest: `Limit pro přesměrování adresy URL byl překročen.`
+    - The limit was exceeded, not expired; 'vypršel' is the wrong verb for a count limit.
+- `neterror-short-desc-net-interrupt` — `toolkit/toolkit/neterror/netError.ftl` — The negation is reversed: "Some data may have been transferred" is rendered as "some data may not have been transferred".
+    - Current: `Některá data nemusela být přenesena.`
+    - Source: `The connection to { $hostAndPort } has terminated unexpectedly. Some data may have been transferred.`
+    - Suggest: `Některá data mohla být přenesena.`
+    - The en-US says part of the data may already have been transferred before the connection ended. The Czech says the reverse: that some data may not have been transferred.
+- `memory-toolbar-view-tree-map` — `devtools/client/memory.ftl` — The reflexive "se zodpovídají za" is wrong here; it means "are held accountable for", not "account for".
+    - Current: `větší bloky se zodpovídají za větší procento využité paměti`
+    - Source: `(value): Tree Map title: Visualize memory usage: larger blocks account for a larger percent of memory usage`
+    - Suggest: `větší bloky odpovídají většímu procentu využité paměti`
+    - The source says larger blocks account for a larger share of memory usage. "Se zodpovídat za" means to answer for something, so the Czech is ungrammatical and the meaning is off.
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — The verb "surface" (bring to light) was translated as the adverb "povrchově" (superficially), and "the snapshot" was made plural.
+    - Current: `povrchově největší struktury v snímcích haldy`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `zvýrazní největší struktury ve snímku haldy`
+    - In the source, "surface" is a verb: the view brings the largest structures to light. "Povrchově největší" means "superficially largest". The source also refers to one snapshot, not several.
+- `memory-toolbar-viewing-individuals` — `devtools/client/memory.ftl` — "Individuals" was translated as a singular ("jednotlivce") instead of the genitive plural.
+    - Current: `Zobrazování jednotlivce ve skupině`
+    - Source: `⁂ Viewing individuals in group`
+    - Suggest: `Zobrazování jednotlivců ve skupině`
+    - The source says "individuals", plural. The Czech refers to a single individual.
+- `memory-toolbar-view-census` — `devtools/client/memory.ftl` — The view name "Aggregate" was translated as the verb "Agregovat" (to aggregate).
+    - Current: `(value): Agregovat`
+    - Source: `(value): Aggregate title: View a summary of the snapshot’s contents by aggregating objects into groups`
+    - Suggest: `(value): Agregace`
+    - The developer comment says this is the name of a view, like the sibling options "Mapa stromu" and "Dominátory". An infinitive verb doesn't work as a view name.
+- `memory-toolbar-view-tooltip` — `devtools/client/memory.ftl` — "Haldy snímků" means "heap of snapshots", not "heap snapshot".
+    - Current: `haldy snímků`
+    - Source: `title: Change the view of the snapshot`
+    - Suggest: `snímku haldy`
+    - The source means one snapshot of the heap. The file renders this correctly elsewhere as "snímek haldy".
+- `memory-toolbar-view-census` — `devtools/client/memory.ftl` — "Obsahu haldy snímků" inverts "snapshot's contents" into "contents of a heap of snapshots".
+    - Current: `obsahu haldy snímků`
+    - Source: `(value): Aggregate title: View a summary of the snapshot’s contents by aggregating objects into groups`
+    - Suggest: `obsahu snímku haldy`
+    - The source refers to the contents of one heap snapshot. The file elsewhere uses the correct form "snímek haldy".
+- `memory-toolbar-filter` — `devtools/client/memory.ftl` — "Obsah haldy snímků" inverts "contents of the snapshot" into "contents of a heap of snapshots".
+    - Current: `Filtruje obsah haldy snímků`
+    - Source: `placeholder: Filter title: Filter the contents of the snapshot`
+    - Suggest: `Filtruje obsah snímku haldy`
+    - The source refers to filtering one snapshot. The file elsewhere uses the correct form "snímek haldy".
+- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — "Následné haldy snímků" means "subsequent heaps of snapshots" instead of "subsequent snapshots".
+    - Current: `Následné haldy snímků`
+    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
+    - Suggest: `Následné snímky haldy`
+    - The source says "Subsequent snapshots", meaning heap snapshots. Swapping the two words changes what the noun refers to.
+- `memory-heap-none-match` — `devtools/client/memory.ftl` — Wrong adjective form: "Žádná shody" should be "Žádné shody".
+    - Current: `Žádná shody.`
+    - Source: `No matches.`
+    - Suggest: `Žádné shody.`
+    - "shody" is plural here (no matches), so the adjective must be "Žádné"; "Žádná" doesn't agree with it.
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — The Czech says "Saving census…" but the source says "Generating aggregate report…".
+    - Current: `Ukládání censu…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `Generování souhrnného přehledu…`
+    - The en-US now says "Generating aggregate report". The Czech is a stale translation of an older string about saving a census.
+- `memory-dominator-tree-state-fetching-full` — `devtools/client/memory.ftl` — The English term "retained sizes" is left untranslated inside the Czech sentence.
+    - Current: `Výpočet retained sizes…`
+    - Source: `Computing dominator’s retained sizes…`
+    - Suggest: `Výpočet zadržených velikostí dominátoru…`
+    - The sentence is half Czech, half English, and it also drops "dominator's" from the source "Computing dominator's retained sizes…".
+- `memory-heap-no-allocation-stacks` — `devtools/client/memory.ftl` — "Call stacks" is rendered as "alokace na zásobníku" ("allocations on the stack"), and "haldy" ("heap") is added.
+    - Current: `Nebyly nalezeny žádné alokace na zásobníku. Nahrávat alokace na zásobníku před pořízením snímku haldy.`
+    - Source: `No call stacks found. Record call stacks before taking a snapshot.`
+    - Suggest: `Nebyly nalezeny žádné zásobníky volání. Před pořízením snímku nahrávejte zásobníky volání.`
+    - The source says "No call stacks found. Record call stacks before taking a snapshot." The Czech talks about allocations on the stack, which is a different thing, and seems to follow an older source string.
+- `memory-heap-field-bytes` — `devtools/client/memory.ftl` — The title uses the singular "podskupiny" where the plural "podskupin" is needed.
+    - Current: `s výjimkou podskupiny`
+    - Source: `(value): Bytes title: The number of bytes taken up by this group, excluding subgroups`
+    - Suggest: `s výjimkou podskupin`
+    - The source says "excluding subgroups" (plural), and the matching Count title uses "s výjimkou podskupin".
+- `network-har-request-bodies-not-included` — `devtools/client/netmonitor.ftl` — The participle doesn't agree with its neuter plural subject "těla".
+    - Current: `Těla požadavků nejsou zahrnuty.`
+    - Source: `Request bodies are not included.`
+    - Suggest: `Těla požadavků nejsou zahrnuta.`
+    - "Těla" is neuter plural, so the passive participle needs the neuter plural ending "-a": "zahrnuta", not "zahrnuty".
+- `network-har-response-bodies-not-included` — `devtools/client/netmonitor.ftl` — The participle doesn't agree with its neuter plural subject "těla".
+    - Current: `Těla odpovědí nejsou zahrnuty.`
+    - Source: `Response bodies are not included.`
+    - Suggest: `Těla odpovědí nejsou zahrnuta.`
+    - "Těla" is neuter plural, so the passive participle needs the neuter plural ending "-a": "zahrnuta", not "zahrnuty".
+- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The column name "Dominator" is rendered as "Označení" ("label"), which names a different thing.
+    - Current: `Označení`
+    - Source: `(value): Dominator title: The label for an object in memory`
+    - Suggest: `Dominátor`
+    - The en-US value is "Dominator", the object that dominates others in the dominator tree. "Označení" means "label" and looks like a leftover from an older source string.
+- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — The tooltip uses the plural "objects" where the source talks about a single object.
+    - Current: `Velikost samotných objektů`
+    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
+    - Suggest: `Velikost samotného objektu`
+    - The source "The size of the object itself" is singular and describes one object's own size. The sibling tooltip for retained size correctly uses "samotného objektu".
 
 ### ✅ Fixed since the last run (0)
 
@@ -127,9 +168,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 352 |
-| Strings | 17,787 |
-| Missing strings | 133 |
+| Files | 355 |
+| Strings | 18,137 |
+| Missing strings | 99 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -146,20 +187,20 @@ _Nothing retired._
 
 ### Completeness
 
-**133 strings** are not translated yet, concentrated in:
+**99 strings** are not translated yet, concentrated in:
 
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 30
-- `browser/browser/preferences/preferences.ftl` — 24
-- `browser/browser/newtab/onboarding.ftl` — 14
-- `browser/browser/newtab/newtab.ftl` — 13
-- `toolkit/toolkit/about/certviewer.ftl` — 11
-- `browser/browser/ipProtection.ftl` — 7
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 29
+- `browser/browser/preferences/preferences.ftl` — 25
+- `toolkit/toolkit/about/certviewer.ftl` — 8
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 6
-- `browser/browser/customkeys.ftl` — 5
+- `devtools/client/memory.ftl` — 5
+- `browser/browser/sidebar.ftl` — 4
+- `dom/chrome/dom/dom.properties` — 3
 - `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
-- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
-- `browser/browser/appmenu.ftl` — 2
-- `browser/browser/browserContext.ftl` — 2
+- `browser/browser/tabbrowser.ftl` — 2
+- `browser/browser/preferences/containers.ftl` — 2
+- `dom/dom/accessible.ftl` — 2
+- `toolkit/toolkit/neterror/netError.ftl` — 2
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -169,9 +210,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `german-double` 499, `curly-double` 213, `curly-single` 56, `straight-double` 40, `polish-double` 1 | _mixed_ |
+| quotes | `german-double` 501, `curly-double` 214, `curly-single` 56, `straight-double` 40, `polish-double` 1 | _mixed_ |
 | apostrophe | `typographic` 70, `straight` 9 | **typographic** |
-| ellipsis | `char` 413 | **char** |
+| ellipsis | `char` 443 | **char** |
 | dash | `em` 70, `en` 31 | _mixed_ |
 | nbsp | `total` 14, `before-punctuation` 4, `space-before-punctuation` 7 | _mixed_ |
 
@@ -184,14 +225,23 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (272)
+## 3. Open findings (297)
 
+> **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
+
+- `perm-midi-share-with-site` — `browser/browser/permissions.ftl` — The permission prompt asks for access to the user's contacts instead of their MIDI devices, and the verb "povolit" is missing.
+    - Current: `Chcete { $host } přístup k vašim kontaktům?`
+    - Source: `Allow { $host } to access your MIDI devices?`
+    - Suggest: `Chcete serveru { $host } povolit přístup k vašim MIDI zařízením?`
+    - The en-US asks to allow access to "your MIDI devices", but the Czech says "your contacts". The verb "povolit" is also missing, so the sentence is ungrammatical. The sibling strings (perm-midi-share-with-file, perm-midi-share-sysex-with-site) correctly say "MIDI zařízením". A user would think the site is asking for their contacts.
+
+_Also listed under their own category below._
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 23 |
-| 2 | Wrong content (says something other than the English) | 149 |
-| 3 | Degraded language (grammar, spelling, terminology) | 79 |
+| 2 | Wrong content (says something other than the English) | 166 |
+| 3 | Degraded language (grammar, spelling, terminology) | 87 |
 | 4 | Cosmetic (typography, spacing) | 16 |
 
 ### A. Functional, markup, variables & plurals
@@ -554,6 +604,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `title: A browser window displaying tabs as small icons along the side of the screen, in a minimized sidebar.`
     - Suggest: `jako malé ikony podél okraje obrazovky`
     - The source describes tabs along one side of the screen in a minimized sidebar, not on multiple sides.
+- `perm-midi-share-with-site` — `browser/browser/permissions.ftl` — The permission prompt asks for access to the user's contacts instead of their MIDI devices, and the verb "povolit" is missing.
+    - Current: `Chcete { $host } přístup k vašim kontaktům?`
+    - Source: `Allow { $host } to access your MIDI devices?`
+    - Suggest: `Chcete serveru { $host } povolit přístup k vašim MIDI zařízením?`
+    - The en-US asks to allow access to "your MIDI devices", but the Czech says "your contacts". The verb "povolit" is also missing, so the sentence is ungrammatical. The sibling strings (perm-midi-share-with-file, perm-midi-share-sysex-with-site) correctly say "MIDI zařízením". A user would think the site is asking for their contacts.
 - `appearance-browser-icon-pride` — `browser/browser/preferences/browserIcon.ftl` — The Pride icon name is translated as the common noun "Hrdost".
     - Current: `Hrdost`
     - Source: `label: Pride`
@@ -659,6 +714,61 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: I label: Copy Image Data-URL`
     - Suggest: `Kopírovat obrázek jako data-URL`
     - The developer comment says this item copies the image as a Data-URL (the encoded image content). The Czech "Kopírovat URL obrázku" means copying the image's URL, which is what the neighbouring "Copy URL" item (Kopírovat URL) does. The two actions can't be told apart, and this label describes the wrong one.
+- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The column name "Dominator" is rendered as "Označení" ("label"), which names a different thing.
+    - Current: `Označení`
+    - Source: `(value): Dominator title: The label for an object in memory`
+    - Suggest: `Dominátor`
+    - The en-US value is "Dominator", the object that dominates others in the dominator tree. "Označení" means "label" and looks like a leftover from an older source string.
+- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — The tooltip uses the plural "objects" where the source talks about a single object.
+    - Current: `Velikost samotných objektů`
+    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
+    - Suggest: `Velikost samotného objektu`
+    - The source "The size of the object itself" is singular and describes one object's own size. The sibling tooltip for retained size correctly uses "samotného objektu".
+- `memory-heap-no-allocation-stacks` — `devtools/client/memory.ftl` — "Call stacks" is rendered as "alokace na zásobníku" ("allocations on the stack"), and "haldy" ("heap") is added.
+    - Current: `Nebyly nalezeny žádné alokace na zásobníku. Nahrávat alokace na zásobníku před pořízením snímku haldy.`
+    - Source: `No call stacks found. Record call stacks before taking a snapshot.`
+    - Suggest: `Nebyly nalezeny žádné zásobníky volání. Před pořízením snímku nahrávejte zásobníky volání.`
+    - The source says "No call stacks found. Record call stacks before taking a snapshot." The Czech talks about allocations on the stack, which is a different thing, and seems to follow an older source string.
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — The Czech says "Saving census…" but the source says "Generating aggregate report…".
+    - Current: `Ukládání censu…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `Generování souhrnného přehledu…`
+    - The en-US now says "Generating aggregate report". The Czech is a stale translation of an older string about saving a census.
+- `memory-toolbar-filter` — `devtools/client/memory.ftl` — "Obsah haldy snímků" inverts "contents of the snapshot" into "contents of a heap of snapshots".
+    - Current: `Filtruje obsah haldy snímků`
+    - Source: `placeholder: Filter title: Filter the contents of the snapshot`
+    - Suggest: `Filtruje obsah snímku haldy`
+    - The source refers to filtering one snapshot. The file elsewhere uses the correct form "snímek haldy".
+- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — "Následné haldy snímků" means "subsequent heaps of snapshots" instead of "subsequent snapshots".
+    - Current: `Následné haldy snímků`
+    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
+    - Suggest: `Následné snímky haldy`
+    - The source says "Subsequent snapshots", meaning heap snapshots. Swapping the two words changes what the noun refers to.
+- `memory-toolbar-view-census` — `devtools/client/memory.ftl` — The view name "Aggregate" was translated as the verb "Agregovat" (to aggregate).
+    - Current: `(value): Agregovat`
+    - Source: `(value): Aggregate title: View a summary of the snapshot’s contents by aggregating objects into groups`
+    - Suggest: `(value): Agregace`
+    - The developer comment says this is the name of a view, like the sibling options "Mapa stromu" and "Dominátory". An infinitive verb doesn't work as a view name.
+- `memory-toolbar-view-census` — `devtools/client/memory.ftl` — "Obsahu haldy snímků" inverts "snapshot's contents" into "contents of a heap of snapshots".
+    - Current: `obsahu haldy snímků`
+    - Source: `(value): Aggregate title: View a summary of the snapshot’s contents by aggregating objects into groups`
+    - Suggest: `obsahu snímku haldy`
+    - The source refers to the contents of one heap snapshot. The file elsewhere uses the correct form "snímek haldy".
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — The verb "surface" (bring to light) was translated as the adverb "povrchově" (superficially), and "the snapshot" was made plural.
+    - Current: `povrchově největší struktury v snímcích haldy`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `zvýrazní největší struktury ve snímku haldy`
+    - In the source, "surface" is a verb: the view brings the largest structures to light. "Povrchově největší" means "superficially largest". The source also refers to one snapshot, not several.
+- `memory-toolbar-view-tooltip` — `devtools/client/memory.ftl` — "Haldy snímků" means "heap of snapshots", not "heap snapshot".
+    - Current: `haldy snímků`
+    - Source: `title: Change the view of the snapshot`
+    - Suggest: `snímku haldy`
+    - The source means one snapshot of the heap. The file renders this correctly elsewhere as "snímek haldy".
+- `memory-toolbar-viewing-individuals` — `devtools/client/memory.ftl` — "Individuals" was translated as a singular ("jednotlivce") instead of the genitive plural.
+    - Current: `Zobrazování jednotlivce ve skupině`
+    - Source: `⁂ Viewing individuals in group`
+    - Suggest: `Zobrazování jednotlivců ve skupině`
+    - The source says "individuals", plural. The Czech refers to a single individual.
 - `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — The title reads as "the parent process of the Browser Console" instead of a Browser Console limited to the parent process.
     - Current: `Nadřazený proces Konzole prohlížeče`
     - Source: `Parent process Browser Console`
@@ -684,6 +794,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Connection-Allowlist: (Report-Only policy) The page’s settings would block a redirect of %1$S.`
     - Suggest: `Nastavení této stránky by zablokovalo přesměrování`
     - A Report-Only policy does not block. The source says the settings would block the redirect, but "zablokuje" states that it will be blocked.
+- `a11y-android-heading-level` — `dom/dom/accessible.ftl` — 'Heading' is translated as 'záhlaví' (header) instead of 'nadpis'.
+    - Current: `záhlaví úrovně { $level }`
+    - Source: `heading level { $level }`
+    - Suggest: `nadpis úrovně { $level }`
+    - Heading levels 1–6 are document headings (nadpis), not headers (záhlaví).
+- `a11y-android-role-flatequation` — `dom/dom/accessible.ftl` — 'Flat equation' is rendered as 'equation of a plane/area'.
+    - Current: `rovnice plochy`
+    - Source: `flat equation`
+    - Suggest: `plochá rovnice`
+    - The role means a flat (linear, non-structured) equation, not an equation of a surface.
 - `a11y-role-heading` — `dom/dom/accessible.ftl` — "heading" is rendered as "záhlaví" (header) instead of "nadpis" (heading).
     - Current: `záhlaví`
     - Source: `heading`
@@ -694,6 +814,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `section header`
     - Suggest: `záhlaví oddílu`
     - The role is a section header, the counterpart of the section footer ("zápatí oddílu"). "Nadpis" means "heading", which is a separate accessibility role. "Záhlaví" is the standard Czech term for a header and pairs with "zápatí".
+- `dom-connection-interrupted` — `dom/dom/dom.ftl` — The meaning is reversed: the Czech says some data may not have been transferred.
+    - Current: `Některá data nemusela být přenesena.`
+    - Source: `The connection to { $url } has terminated unexpectedly. Some data may have been transferred.`
+    - Suggest: `Některá data již mohla být přenesena.`
+    - en-US says 'Some data may have been transferred'; 'nemusela být přenesena' means 'may not have been transferred'.
 - `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — The do-not-translate event name "characterboundsupdate" was partly translated as "charakteruboundsupdate".
     - Current: `charakteruboundsupdate`
     - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
@@ -719,51 +844,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `The start URL is invalid.`
     - Suggest: `Počáteční adresa URL je neplatná.`
     - Start URL means the manifest's start_url (the starting address). The Czech says the beginning of the URL is invalid.
-- `dom-manifest-start-url-outside-scope` — `dom/dom/manifest.ftl` — "Start URL" is translated as "Začátek adresy URL" (the beginning of the URL) instead of the starting address.
-    - Current: `Začátek adresy URL je mimo rozsah`
-    - Source: `The start URL is outside the scope, so the scope is invalid.`
-    - Suggest: `Počáteční adresa URL je mimo rozsah`
-    - In this message, start URL means the manifest's start_url, the address the app opens at. It does not mean the beginning part of a URL. The Czech reads as "the beginning of the URL is outside the scope".
-- `dom-manifest-start-url-should-be-same-origin` — `dom/dom/manifest.ftl` — "Start URL" is translated as "Začátek adresy URL" (the beginning of the URL) instead of the starting address.
-    - Current: `Začátek adresy URL musí být stejného původu`
-    - Source: `The start URL must be same origin as document.`
-    - Suggest: `Počáteční adresa URL musí být stejného původu`
-    - Start URL means the manifest's start_url (the starting address). The Czech refers to the beginning of a URL.
-- `about-sync-log-empty-filtered` — `toolkit/services/aboutSyncLog.ftl` — Plural "filters" rendered as singular "filtru".
-    - Current: `Žádný protokol neodpovídá aktuálnímu filtru.`
-    - Source: `No logs match the current filters.`
-    - Suggest: `Žádný protokol neodpovídá aktuálním filtrům.`
-    - en-US "the current filters" is plural (the page has type and date filters); the Czech says only one filter.
-- `about-logging-preset-vpn-description` — `toolkit/toolkit/about/aboutLogging.ftl` — "Log modules" (modules to be logged) rendered as "Moduly protokolů" (modules of logs), reversing the meaning.
-    - Current: `Moduly protokolů pro diagnostiku problémů s IP Protection (VPN).`
-    - Source: `Log modules to diagnose IP Protection (VPN) issues`
-    - Suggest: `Protokolovat moduly pro diagnostiku problémů s IP Protection (VPN)`
-    - The en-US means logging the modules needed to diagnose IP Protection issues; "Moduly protokolů" means "modules of logs". Other preset descriptions in this file use the verb form.
-- `experimental-features-resource-monitor` — `toolkit/toolkit/firefoxlabs/features.ftl` — "Správce procesů" (process manager) does not match "Resource monitor".
-    - Current: `Správce procesů`
-    - Source: `label: Resource monitor`
-    - Suggest: `Monitor prostředků`
-    - The source names a resource monitor feature. "Správce procesů" means process manager, which is also the name of a different tool (about:processes), so the two get confused.
-- `btp-warning-tracker-purged` — `toolkit/toolkit/global/antiTracking.ftl` — "bounce tracker" translated as "sledovač" despite the do-not-translate note.
-    - Current: `protože byl rozpoznán jako sledovač`
-    - Source: `The state of “{ $siteHost }” was recently purged because it was detected as a bounce tracker.`
-    - Suggest: `protože byl rozpoznán jako bounce tracker`
-    - The developer comment says do not translate "bounce tracker", and the sibling string btp-warning-tracker-classified keeps the English term, so the two messages use different names for the same classification.
-- `fp-neterror-denied-port-access` — `toolkit/toolkit/neterror/netError.ftl` — The browser name is called a company ("Společnost") instead of an application.
-    - Current: `Společnost { -brand-short-name } zrušila`
-    - Source: `This address uses a network port which is normally used for purposes other than Web browsing. { -brand-short-name } has canceled the request for your protection.`
-    - Suggest: `Aplikace { -brand-short-name } zrušila`
-    - In the en-US, the browser product cancels the request. "Společnost" means company, so it wrongly says a company did it. The locale elsewhere uses "Aplikace" with the brand name.
-- `ssl-error-missing-extended-master-secret` — `toolkit/toolkit/neterror/nsserrors.ftl` — English word left in place and the extension name is truncated.
-    - Current: `bez correct extended_master_secre rozšíření`
-    - Source: `The peer tried to resume without a correct extended_master_secret extension.`
-    - Suggest: `bez správného rozšíření extended_master_secret`
-    - en-US: "without a correct extended_master_secret extension"; "correct" is untranslated and the identifier lost its final letter.
-- `pdfjs-digital-signature-properties-certificate-untrusted-self-signed` — `toolkit/toolkit/pdfviewer/viewer.ftl` — "Self-signed" left in English although the tree translates the term elsewhere.
-    - Current: `Certifikát: Self-signed ({ $issuer })`
-    - Source: `Certificate: Self-signed ({ $issuer })`
-    - Suggest: `Certifikát: Podepsán sám sebou ({ $issuer })`
-    - certError.ftl renders self-signed as "podepsán sám sebou"; the surrounding rows in this same panel are all translated.
+- _…and 12 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -847,6 +928,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Block access to Troubleshooting Information (about:support).`
     - Suggest: `Zablokuje přístup ke stránce`
     - "Zablokovat" takes the accusative, so it has to be "přístup". The sibling strings (BlockAboutConfig2, BlockAboutProfiles2) correctly use "přístup".
+- `policy-ExtensionInstallForcelist` — `browser/browser/policies/policies-descriptions.ftl` — The relative pronoun "které" doesn't agree with the neuter plural noun "rozšíření"; it should be "která".
+    - Current: `ID rozšíření, které se instalují automaticky`
+    - Source: `Extension IDs that are installed automatically and can’t be disabled or removed.`
+    - Suggest: `ID rozšíření, která se instalují automaticky`
+    - "Rozšíření" is neuter, and here it is plural (the IDs of multiple extensions), so the nominative relative pronoun must be "která". The sibling allowlist string correctly uses "na která".
 - `fonts-langgroup-canadian` — `browser/browser/preferences/fonts.ftl` — "Unified Canadian Syllabary" is translated as "Kannadština" (Kannada), the same label already used for fonts-langgroup-kannada.
     - Current: `Kannadština`
     - Source: `label: Unified Canadian Syllabary`
@@ -932,6 +1018,31 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: w label: Create New Node`
     - Suggest: `Vytvořit nový uzel`
     - en-US 'Create New Node' is a command label. Czech menu commands here use the infinitive (Duplikovat uzel, Smazat uzel), but 'Vytvoří' reads as 'Creates new node'.
+- `memory-heap-field-bytes` — `devtools/client/memory.ftl` — The title uses the singular "podskupiny" where the plural "podskupin" is needed.
+    - Current: `s výjimkou podskupiny`
+    - Source: `(value): Bytes title: The number of bytes taken up by this group, excluding subgroups`
+    - Suggest: `s výjimkou podskupin`
+    - The source says "excluding subgroups" (plural), and the matching Count title uses "s výjimkou podskupin".
+- `memory-heap-none-match` — `devtools/client/memory.ftl` — Wrong adjective form: "Žádná shody" should be "Žádné shody".
+    - Current: `Žádná shody.`
+    - Source: `No matches.`
+    - Suggest: `Žádné shody.`
+    - "shody" is plural here (no matches), so the adjective must be "Žádné"; "Žádná" doesn't agree with it.
+- `memory-toolbar-view-tree-map` — `devtools/client/memory.ftl` — The reflexive "se zodpovídají za" is wrong here; it means "are held accountable for", not "account for".
+    - Current: `větší bloky se zodpovídají za větší procento využité paměti`
+    - Source: `(value): Tree Map title: Visualize memory usage: larger blocks account for a larger percent of memory usage`
+    - Suggest: `větší bloky odpovídají většímu procentu využité paměti`
+    - The source says larger blocks account for a larger share of memory usage. "Se zodpovídat za" means to answer for something, so the Czech is ungrammatical and the meaning is off.
+- `network-har-request-bodies-not-included` — `devtools/client/netmonitor.ftl` — The participle doesn't agree with its neuter plural subject "těla".
+    - Current: `Těla požadavků nejsou zahrnuty.`
+    - Source: `Request bodies are not included.`
+    - Suggest: `Těla požadavků nejsou zahrnuta.`
+    - "Těla" is neuter plural, so the passive participle needs the neuter plural ending "-a": "zahrnuta", not "zahrnuty".
+- `network-har-response-bodies-not-included` — `devtools/client/netmonitor.ftl` — The participle doesn't agree with its neuter plural subject "těla".
+    - Current: `Těla odpovědí nejsou zahrnuty.`
+    - Source: `Response bodies are not included.`
+    - Suggest: `Těla odpovědí nejsou zahrnuta.`
+    - "Těla" is neuter plural, so the passive participle needs the neuter plural ending "-a": "zahrnuta", not "zahrnuty".
 - `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — Typo "natvralo" instead of "natrvalo".
     - Current: `natvralo`
     - Source: `console.clear() was prevented due to “Persist Logs”`
@@ -1280,6 +1391,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Toggle Flexbox Highlighter`
     - Suggest: `Přepnout zvýrazňovač flexboxu`
     - "zvýrazněný Flexboxu" is not a valid Czech phrase (adjective + genitive noun with no head noun); the parallel string layout.toggleGridHighlighter correctly uses "Přepnout zvýrazňovač mřížky".
+- `memory-dominator-tree-state-fetching-full` — `devtools/client/memory.ftl` — The English term "retained sizes" is left untranslated inside the Czech sentence.
+    - Current: `Výpočet retained sizes…`
+    - Source: `Computing dominator’s retained sizes…`
+    - Suggest: `Výpočet zadržených velikostí dominátoru…`
+    - The sentence is half Czech, half English, and it also drops "dominator's" from the source "Computing dominator's retained sizes…".
 - `heapview.none-match` — `devtools/client/memory.properties` — Number/gender disagreement in "Žádná shody"
     - Current: `Žádná shody.`
     - Source: `No matches.`
@@ -1325,12 +1441,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. The ‘rs‘ parameter of the ‘Encryption‘ header must be between %2$S and 2^36-31, or omitted entirely. See https://tools.ietf.org/html/draft-ietf-httpbi…`
     - Suggest: `Parametr ‘rs‘`
     - Plain spelling error; sibling strings use “Parametr”.
-- `ServiceWorkerRegisterStorageError` — `dom/chrome/dom/dom.properties` — Case error: coordinated noun after “nebo” left in nominative.
-    - Current: `omezený uživatelským nastavením nebo režim anonymního prohlížení`
-    - Source: `Failed to register/update a ServiceWorker for scope ‘%S’: Storage access is restricted in this context due to user settings or private browsing mode.`
-    - Suggest: `omezený uživatelským nastavením nebo režimem anonymního prohlížení`
-    - “omezený” governs the instrumental; the second conjunct must be “režimem”. The same error repeats in ServiceWorkerGetRegistrationStorageError, ServiceWorkerGetClientStorageError and ServiceWorkerPostMessageStorageError.
-- _…and 7 more; see `state/` for the full list._
+- _…and 8 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 

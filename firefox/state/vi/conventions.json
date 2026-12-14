@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "vi",
-  "prose_chunks": 18351,
-  "strings": 17494
+  "prose_chunks": 18783,
+  "strings": 17895
  },
  "apostrophe": {
   "straight": 8,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 18,
-  "char": 395
+  "char": 425
  },
  "fullwidth": {
   "punctuation": 0
@@ -30,7 +30,7 @@
   "total": 0
  },
  "quotes": {
-  "curly-double": 554,
+  "curly-double": 559,
   "curly-single": 149,
   "straight-double": 69
  }

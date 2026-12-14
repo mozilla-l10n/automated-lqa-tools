@@ -637,9 +637,13 @@
    "source": "{$count ->} [one] { $count } item hidden by text filter [other] { $count } items hidden by text filter",
    "original": "{ $count } éléments masqués par des filtres",
    "text": "{ $count } éléments masqués par le filtre textuel",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-10",
+   "comment": "",
+   "pontoon_pk": 12515574,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/devtools/shared/webconsole.ftl/?string=345620",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -753,9 +757,13 @@
    "source": "Please enter a valid time.",
    "original": "Veuillez saisir une date valide.",
    "text": "Veuillez saisir une heure valide.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-10",
+   "comment": "",
+   "pontoon_pk": 12515578,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/dom/dom/form-validation.ftl/?string=345704",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",

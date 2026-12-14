@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "ja",
-  "prose_chunks": 18651,
-  "strings": 17788
+  "prose_chunks": 18939,
+  "strings": 18063
  },
  "apostrophe": {
   "straight": 11,
@@ -13,11 +13,11 @@
   "en": 1
  },
  "ellipsis": {
-  "ascii": 418,
+  "ascii": 445,
   "char": 0
  },
  "fullwidth": {
-  "punctuation": 5459
+  "punctuation": 5566
  },
  "inverted_marks": {
   "open-exclamation": 0,

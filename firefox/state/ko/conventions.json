@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "ko",
-  "prose_chunks": 18796,
-  "strings": 17920
+  "prose_chunks": 19129,
+  "strings": 18236
  },
  "apostrophe": {
   "straight": 92,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 418
+  "char": 446
  },
  "fullwidth": {
   "punctuation": 0
@@ -30,8 +30,8 @@
   "total": 0
  },
  "quotes": {
-  "curly-double": 422,
+  "curly-double": 425,
   "curly-single": 91,
-  "straight-double": 208
+  "straight-double": 209
  }
 }

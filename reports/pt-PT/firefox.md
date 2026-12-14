@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 334 of 17,796 |
+| **Strings reviewed this run** | 340 of 18,120 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,126 +18,132 @@ Also for pt-PT: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (14)
+### 🆕 New findings (24)
 
-- `sidebar-opentabs-context-close-tab2` — `browser/browser/sidebar.ftl` — The label capitalises "Separador" mid-label, but the surrounding pt-PT labels use sentence case.
-    - Current: `Fechar Separador`
-    - Source: `accesskey: C label: Close Tab`
-    - Suggest: `Fechar separador`
-    - pt-PT menu labels use sentence case, e.g. "Fechar separador em { $deviceName }" and "Adicionar separador aos marcadores…" in the same file; only the first word should be capitalised.
-- `a11y-role-search-text-field` — `dom/dom/accessible.ftl` — The role name "search text field" became the verb phrase "search in the text field".
-    - Current: `pesquisar no campo de texto`
-    - Source: `search text field`
-    - Suggest: `campo de texto de pesquisa`
-    - Per the developer comment, this is the role description for an HTML input type="search". It should name the kind of field, not tell the user to search in a text field.
-- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role name for the HTML mark element is the verb "destacar" instead of a noun.
-    - Current: `destacar`
-    - Source: `highlight`
-    - Suggest: `destaque`
-    - The developer comment says this is the role description for the HTML mark element, so it needs a noun ("highlight" as a thing). The verb "destacar" means "to highlight".
-- `a11y-role-marquee` — `dom/dom/accessible.ftl` — "marquee" became "marcação", which means markup or marking.
-    - Current: `marcação`
-    - Source: `marquee`
-    - Suggest: `texto deslizante`
-    - The ARIA marquee role is for scrolling text that is not essential. "Marcação" means markup or marking, which is a different concept.
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and the locale convention use an em dash.
-    - Current: `{ $name } - Animação CSS`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } — Animação CSS`
-    - en-US uses an em dash as separator, and the locale's house dash is the em dash.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and the locale convention use an em dash.
-    - Current: `{ $name } - Transição CSS`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } — Transição CSS`
-    - en-US uses an em dash as separator, and the locale's house dash is the em dash.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and the locale convention use an em dash.
-    - Current: `{ $name } - Animação do script`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } — Animação do script`
-    - en-US uses an em dash as separator, and the locale's house dash is the em dash.
-- `animation-inspector-tooltip-fill` — `devtools/client/animation-inspector.ftl` — 'Fill' (CSS animation fill mode) is rendered with the verb 'Encher', the wrong sense.
-    - Current: `Encher:`
-    - Source: `Fill: { $fill }`
-    - Suggest: `Preenchimento:`
-    - The comment says $fill is the CSS fill mode (e.g. forwards). 'Encher' means filling a container. The label needs a noun naming the property, such as 'Preenchimento'.
-- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — "localização de gerado" is ungrammatical; the adjective should agree with "localização".
-    - Current: `localização de gerado`
-    - Source: `accesskey: m label: Jump to generated location`
-    - Suggest: `localização gerada`
-    - en-US "generated location" means a location that is generated. "de gerado" ("of generated") is not well-formed Portuguese. It should be the feminine adjective "gerada".
-- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — "localização de original" is ungrammatical; it should be "localização original".
-    - Current: `localização de original`
-    - Source: `accesskey: m label: Jump to original location`
-    - Suggest: `localização original`
-    - en-US "original location" means a location that is original. "de original" is not well-formed Portuguese. It should be the adjective "original".
-- `style-inspector-context-menu-copy-location` — `devtools/client/inspector.ftl` — "Location" is translated as "ligação" (link) instead of "localização".
-    - Current: `Copiar ligação`
-    - Source: `accesskey: t label: Copy Location`
-    - Suggest: `Copiar localização`
-    - The developer comment says this copies the source location of the rule (file and line), not a link. "ligação" means link or hyperlink, so the label describes the wrong thing.
-- `markup-context-menu-screenshot-node` — `devtools/client/inspector.ftl` — The action "Screenshot Node" has become a noun phrase meaning "node of screenshot".
-    - Current: `Nó de captura de ecrã`
-    - Source: `accesskey: r label: Screenshot Node`
-    - Suggest: `Captura de ecrã do nó`
-    - The en-US label is an action that takes a screenshot of the selected node. "Nó de captura de ecrã" means a node that is a screenshot, which reverses the relationship between the two words.
-- `markup-context-menu-copy-image-data-url` — `devtools/client/inspector.ftl` — "Image Data-URL" has been rendered as "Dados de imagem-URL" ("image-URL data"), which splits the term wrongly and doesn't match the rest of the file.
-    - Current: `Dados de imagem-URL`
-    - Source: `accesskey: g label: Image Data-URL`
-    - Suggest: `URL de dados da imagem`
-    - A data URL of the image is meant. The same term is translated "URL de dados da imagem" in style-inspector-context-menu-copy-image-data-url, while this string reads as "image-URL data".
-- `styleinspector.copyImageDataUrlError` — `devtools/shared/styleinspector.properties` — "Data-URL" is rendered as plain "URL", so the error refers to the image's URL rather than its data URL.
-    - Current: `Falha ao copiar o URL da imagem`
-    - Source: `Failed to copy image Data-URL`
-    - Suggest: `Falha ao copiar o Data-URL da imagem`
-    - The comment ties this error to the "Copy Image Data-URL" menu item. A data URL is the image's encoded content, not its address, so dropping "Data-" changes which thing failed to copy.
+- `perm-geolocation-system-will-request-permission` — `browser/browser/permissions.ftl` — The brand name has no article: "a { -brand-short-name }" should be "ao { -brand-short-name }".
+    - Current: `dê esta permissão a { -brand-short-name }`
+    - Source: `The system will ask you to grant this permission to { -brand-short-name }.`
+    - Suggest: `dê esta permissão ao { -brand-short-name }`
+    - pt-PT puts the masculine article before the brand name throughout this batch ("O { -brand-short-name }"), so the preposition should combine with it as "ao". The bare "a" breaks that pattern and can be misread.
+- `newtab-wallpaper-firefox-seasonal-summer-dark` — `browser/browser/newtab/newtab.ftl` — The description says Kit is sailing on a tyre inner tube and leaves out the pool, instead of floating on an inner tube in a pool.
+    - Current: `Kit a navegar numa câmara de ar à noite`
+    - Source: `Kit floating on an inner tube in a pool at night, wearing sunglasses`
+    - Suggest: `Kit a flutuar numa boia numa piscina à noite`
+    - The en-US says 'floating on an inner tube in a pool at night'. 'navegar' means sailing or browsing, and the pool is missing. It is also inconsistent with the light variant.
+- `newtab-wallpaper-firefox-seasonal-new-year-light` — `browser/browser/newtab/newtab.ftl` — Uses straight double quotes instead of the locale's curly double quotes.
+    - Current: `"língua da sogra"`
+    - Source: `Kit blowing a party horn as fireworks go off over a city skyline in a bright sky`
+    - Suggest: `“língua da sogra”`
+    - The pt-PT convention is curly double quotes.
+- `newtab-wallpaper-firefox-seasonal-new-year-dark` — `browser/browser/newtab/newtab.ftl` — Uses straight double quotes instead of the locale's curly double quotes.
+    - Current: `"língua da sogra"`
+    - Source: `Kit blowing a party horn as fireworks light up a night sky over a city skyline`
+    - Suggest: `“língua da sogra”`
+    - The pt-PT convention is curly double quotes.
+- `containers-site-include-subdomains` — `browser/browser/preferences/containers.ftl` — The real hostname blog.mozilla.org was translated into blogue.mozilla.org, which does not exist.
+    - Current: `blogue.mozilla.org`
+    - Source: `description: Example: blog.mozilla.org label: Include subdomains`
+    - Suggest: `blog.mozilla.org`
+    - The example is a real Mozilla subdomain, and hostnames should not be translated. This differs from the generic example.com placeholder, which can be localized.
+- `a11y-android-role-pagetablist` — `dom/dom/accessible.ftl` — "Tab list" uses the singular "separador" where it should be the plural.
+    - Current: `lista de separador`
+    - Source: `tab list`
+    - Suggest: `lista de separadores`
+    - A tab list holds several tabs, so the noun after "lista de" must be plural ("lista de separadores").
+- `containers-site-row-with-subdomains` — `browser/browser/preferences/preferences.ftl` — A status line was translated as an infinitive or command ("Incluir") when it should describe the current state.
+    - Current: `Incluir subdomínios`
+    - Source: `Including subdomains`
+    - Suggest: `Inclui subdomínios`
+    - The developer comment says this text appears below a site to show that the association already applies to its subdomains. "Incluir subdomínios" reads like an action for the user to take, not a description.
+- `neterror-short-desc-unsafe-content-type` — `toolkit/toolkit/neterror/netError.ftl` — The relative pronoun "cuja" is wrongly followed by the definite article "a".
+    - Current: `cuja a abertura`
+    - Source: `The page you are trying to view cannot be shown because it is contained in a file type that may not be safe to open. Please contact the website owners to inform them of this problem.`
+    - Suggest: `cuja abertura`
+    - In Portuguese, "cujo/cuja" can't be followed by an article. "cuja a abertura" is a grammatical error.
+- `a11y-android-state-partially-checked` — `dom/dom/accessible.ftl` — "checked" (a checkbox state) is translated as "verificado" (verified) instead of "marcado".
+    - Current: `parcialmente verificado`
+    - Source: `partially checked`
+    - Suggest: `parcialmente marcado`
+    - This accessibility state describes a checkbox that is partly ticked. "Verificado" means verified or confirmed, so screen-reader users hear the wrong state. The usual term for a checked checkbox is "marcado".
+- `neterror-short-desc-net-timeout` — `toolkit/toolkit/neterror/netError.ftl` — "operaçao" is misspelled; it is missing the tilde.
+    - Current: `A operaçao expirou`
+    - Source: `The operation timed out when attempting to contact { $hostname }.`
+    - Suggest: `A operação expirou`
+    - The correct Portuguese spelling is "operação".
+- `memory-label-display-type` — `devtools/client/memory.ftl` — Gender agreement error: "nos quais" refers to the feminine noun "categorias".
+    - Current: `nos quais eles se inserem`
+    - Source: `title: Label objects by the broad categories they fit in`
+    - Suggest: `nas quais se inserem`
+    - The relative pronoun has to agree with "categorias", which is feminine plural.
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — The verb "surface" is translated as the noun "superfície", so the sentence talks about the surface of the structures.
+    - Current: `e a superfície das maiores estruturas`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `e destacar as maiores estruturas`
+    - In the source, "surface" is a verb meaning to bring the largest structures to light. The translation instead says "the surface of the largest structures".
+- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — "by call stacks" is translated as "como call stacks" ("as call stacks").
+    - Current: `agrupar e etiquetar objetos como call stacks`
+    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
+    - Suggest: `agrupar e etiquetar objetos por call stacks`
+    - The source means objects are grouped and labelled according to their call stacks, not labelled as call stacks.
+- `memory-toolbar-label-by` — `devtools/client/memory.ftl` — "Etiqueta por:" uses the noun where the verb is needed, unlike the parallel label "Agrupar por:".
+    - Current: `Etiqueta por:`
+    - Source: `Label by:`
+    - Suggest: `Etiquetar por:`
+    - "Label by" is an action label, like "Group by", which is rendered with the infinitive "Agrupar por:". "Etiqueta por" reads as "label (noun) by".
+- `memory-tree-map-display-type` — `devtools/client/memory.ftl` — Relative pronoun doesn't agree with the feminine noun "categorias".
+    - Current: `nos quais eles se inserem`
+    - Source: `title: Label objects by the broad categories they fit in`
+    - Suggest: `nas quais se inserem`
+    - "categorias" is feminine plural, so the relative must be "nas quais" (and "eles" should be "elas" or dropped).
+- `memory-snapshot-state-saving` — `devtools/client/memory.ftl` — "Snapshot" is rendered as "estado" (state) instead of the "captura" used everywhere else in this panel.
+    - Current: `A guardar o estado…`
+    - Source: `Saving snapshot…`
+    - Suggest: `A guardar captura…`
+    - Elsewhere the panel translates snapshot as "captura" (Guardar captura, A importar captura). "Estado" means state, which is a different concept.
+- `memory-snapshot-state-saving-full` — `devtools/client/memory.ftl` — "Snapshot" is rendered as "estado" instead of "captura".
+    - Current: `A guardar o estado…`
+    - Source: `Saving snapshot…`
+    - Suggest: `A guardar captura…`
+    - Doesn't match the "captura" used for snapshot elsewhere in the panel. "Estado" means state.
+- `memory-snapshot-state-reading` — `devtools/client/memory.ftl` — "Snapshot" is rendered as "estado" instead of "captura".
+    - Current: `A ler o estado…`
+    - Source: `Reading snapshot…`
+    - Suggest: `A ler captura…`
+    - Doesn't match the "captura" used for snapshot elsewhere in the panel. "Estado" means state.
+- `memory-snapshot-state-reading-full` — `devtools/client/memory.ftl` — "Snapshot" is rendered as "estado" instead of "captura".
+    - Current: `A ler o estado…`
+    - Source: `Reading snapshot…`
+    - Suggest: `A ler captura…`
+    - Doesn't match the "captura" used for snapshot elsewhere in the panel. "Estado" means state.
+- `memory-snapshot-state-error-full` — `devtools/client/memory.ftl` — "Snapshot" is rendered as "estado" instead of "captura".
+    - Current: `ao processar este estado`
+    - Source: `There was an error processing this snapshot.`
+    - Suggest: `ao processar esta captura`
+    - Doesn't match the "captura" used for snapshot elsewhere in the panel. "Estado" means state.
+- `memory-individuals-state-error-full` — `devtools/client/memory.ftl` — Ungrammatical "enquanto ao obter" mixes two constructions.
+    - Current: `Ocorreu um erro enquanto ao obter`
+    - Source: `There was an error while fetching individuals in the group`
+    - Suggest: `Ocorreu um erro ao obter`
+    - "enquanto ao" is not grammatical Portuguese; use either "ao obter" or "enquanto obtinha" for "while fetching".
+- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — The second item in the coordinated phrase needs the same "de" as the first, so "os tamanhos" should be "dos tamanhos".
+    - Current: `O somatório do tamanho do objeto e os tamanhos`
+    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
+    - Suggest: `O somatório do tamanho do objeto e dos tamanhos`
+    - Both items depend on "somatório de" ("the sum of X and of Y"), so the second item also needs the contraction "dos".
+- `about-debugging-browser-version-too-old` — `devtools/client/aboutdebugging.ftl` — Ungrammatical construction "pode causar com que".
+    - Current: `pode causar com que as DevTools falhem`
+    - Source: `The connected browser has an old version ({ $runtimeVersion }). The minimum supported version is ({ $minVersion }). This is an unsupported setup and may cause DevTools to fail. Please update the connected browser. <a>Tr…`
+    - Suggest: `pode fazer com que as DevTools falhem`
+    - "causar com que" is not grammatical in Portuguese; the correct construction is "fazer com que" (as used in the sister string about-debugging-browser-version-too-recent) or "pode causar a falha das DevTools".
+- `storage-table-type-cache-hint` — `devtools/client/storage.ftl` — "selecting a storage" is translated as "selecting a server".
+    - Current: `selecionando um servidor`
+    - Source: `View and delete the cache storage entries by selecting a storage. <a data-l10n-name="learn-more-link">Learn more</a>`
+    - Suggest: `selecionando um armazenamento`
+    - The en-US asks the user to select a storage (cache storage), not a host; the translation appears copied from the host-based hints and names the wrong thing.
 
-### ✅ Fixed since the last run (9)
+### ✅ Fixed since the last run (0)
 
-- `menu-places-show-more-in-sidebar` — `browser/browser/menubar.ftl` — The label copies English title case, which pt-PT does not use.
-    - Current: `Mostrar Mais na Barra Lateral`
-    - Source: `label: Show More in Sidebar`
-    - Suggest: `Mostrar mais na barra lateral`
-    - pt-PT UI labels use sentence case. Capitalising each word copies English title case.
-- `hnt-card-import-body` — `browser/browser/newtab/onboarding.ftl` — There is a serial comma before "e", which Portuguese punctuation does not use.
-    - Current: `palavras-passe, e muito mais`
-    - Source: `Bring in your bookmarks, passwords, and more from another browser.`
-    - Suggest: `palavras-passe e muito mais`
-    - Portuguese does not put a comma before the final "e" in a list. This copies the English Oxford comma.
-- `forms-primary-pw-on-2` — `browser/browser/preferences/preferences.ftl` — “Primary password” rendered as “palavra-passe primária” where the pane otherwise uses “principal”.
-    - Current: `A palavra-passe primária está <strong>ATIVADA</strong>`
-    - Source: `Primary password is <strong>ON</strong>`
-    - Suggest: `A palavra-passe principal está <strong>ATIVADA</strong>`
-    - Every other string in this section (forms-primary-pw-use, -set, -change, -on) uses “palavra-passe principal”, so the same feature is named two ways on one screen.
-- `newsletter-settings-heading` — `browser/browser/preferences/preferences.ftl` — A serial comma before "e" is not standard in Portuguese.
-    - Current: `tutoriais, dicas, e notícias`
-    - Source: `description: Get how-tos, advice, and news to make your { -brand-product-name } experience work best for you. label: { -brand-product-name } newsletter`
-    - Suggest: `tutoriais, dicas e notícias`
-    - Portuguese punctuation does not put a comma before the "e" that closes a simple list.
-- `item-formdata-description2` — `browser/browser/sanitize.ftl` — The English serial comma before "e" was copied, which standard Portuguese punctuation doesn't use.
-    - Current: `Nomes, e-mails, e dados`
-    - Source: `Names, emails, and form entries`
-    - Suggest: `Nomes, e-mails e dados`
-    - Portuguese doesn't put a comma before the "e" that joins the last item of a list. The comma here mirrors English punctuation.
-- `translations-manage-settings-button` — `browser/browser/translations.ftl` — Three full stops used instead of the ellipsis character used throughout the tree.
-    - Current: `Definições...`
-    - Source: `accesskey: t label: Settings…`
-    - Suggest: `Definições…`
-    - Every other truncated label in this partition uses "…"; the same deviation also occurs in translations-panel-translate-button-loading ("Por favor, aguarde...").
-- `browserconsole-settings-network-monitoring` — `devtools/shared/webconsole.ftl` — The label uses English title case, unlike the other labels, which use sentence case.
-    - Current: `Ativar Monitorização de Rede`
-    - Source: `label: Enable Network Monitoring title: Enable this to start listening to network requests`
-    - Suggest: `Ativar monitorização de rede`
-    - Portuguese does not capitalize every word in titles. All the other settings labels in this file use sentence case (e.g. "Agrupar mensagens semelhantes").
-- `third-party-loading-data` — `toolkit/toolkit/about/aboutThirdParty.ftl` — Three dots instead of the ellipsis character used everywhere else.
-    - Current: `A carregar a informação do sistema...`
-    - Source: `alt: Loading system information… title: Loading system information…`
-    - Suggest: `A carregar a informação do sistema…`
-    - en-US uses “…” and the rest of this file does too (e.g. “Abrir localização do ficheiro…”).
-- `newsletter-settings-heading` — `browser/browser/preferences/preferences.ftl` — The label keeps English word order (brand + noun), which is ungrammatical in Portuguese.
-    - Current: `{ -brand-product-name } newsletter`
-    - Source: `description: Get how-tos, advice, and news to make your { -brand-product-name } experience work best for you. label: { -brand-product-name } newsletter`
-    - Suggest: `Newsletter do { -brand-product-name }`
-    - In Portuguese the noun has to come before the possessor, so "Firefox newsletter" should be "Newsletter do Firefox".
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -147,12 +153,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `credit-card-label-with-security-code-2` — `toolkit/toolkit/payments/payments.ftl` — Participle is plural but refers to a single security code name.
-    - Current: `{ $securityCode } guardados`
-    - Suggest: `{ $securityCode } guardado`
-    - $securityCode is one code name (e.g. "CVV", masculine singular), so the participle should be "guardado", not plural "guardados".
+_Nothing retired._
 
 ---
 
@@ -160,9 +163,9 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 352 |
-| Strings | 17,796 |
-| Missing strings | 124 |
+| Files | 355 |
+| Strings | 18,120 |
+| Missing strings | 116 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -175,24 +178,24 @@ _Nothing to re-read._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 28 |
 | Markup & `data-l10n-name` defects | 3 |
-| Typography deviations from this locale's own norm | 36 |
+| Typography deviations from this locale's own norm | 38 |
 
 ### Completeness
 
-**124 strings** are not translated yet, concentrated in:
+**116 strings** are not translated yet, concentrated in:
 
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
-- `browser/browser/preferences/preferences.ftl` — 24
-- `browser/browser/newtab/onboarding.ftl` — 13
-- `browser/browser/newtab/newtab.ftl` — 11
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 40
+- `browser/browser/preferences/preferences.ftl` — 25
 - `toolkit/toolkit/about/certviewer.ftl` — 11
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 6
-- `browser/browser/ipProtection.ftl` — 5
+- `devtools/client/memory.ftl` — 5
+- `browser/browser/sidebar.ftl` — 4
+- `dom/chrome/dom/dom.properties` — 3
 - `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
 - `toolkit/toolkit/firefoxlabs/features.ftl` — 3
-- `browser/browser/originControls.ftl` — 2
-- `devtools/client/perftools.ftl` — 2
-- `browser/browser/browserContext.ftl` — 1
+- `browser/browser/tabbrowser.ftl` — 2
+- `browser/browser/translations.ftl` — 2
+- `dom/dom/accessible.ftl` — 2
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -202,11 +205,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 586, `curly-single` 115, `straight-double` 40 | **curly-double** |
+| quotes | `curly-double` 589, `curly-single` 115, `straight-double` 42 | **curly-double** |
 | apostrophe | `typographic` 125, `straight` 31 | **typographic** |
-| ellipsis | `char` 397, `ascii` 23 | **char** |
+| ellipsis | `char` 426, `ascii` 23 | **char** |
 | dash | `em` 68, `en` 8 | **em** |
-| nbsp | `total` 42, `before-punctuation` 2, `space-before-punctuation` 6 | **total** |
+| nbsp | `total` 51, `before-punctuation` 2, `space-before-punctuation` 6 | **total** |
 
 ---
 
@@ -214,20 +217,20 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 - **accesskey — 28 strings** — 28 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
     - Affected: `addressbar-locbar-quickactions-option`, `containers-sites-add-button`, `debugger-editor-jump-to-generated-location`, `debugger-editor-jump-to-original-location`, `item-history-downloads-and-chat`, `launch-on-login-autostart-infobar-keep-button`, `launch-on-login-autostart-infobar-turn-off-button`, `mailto-handler-picker-set-default`, `main-context-menu-bookmark-link-2`, `media-save-image-as`, `menu-edit-find-again`, `neterror-search-cta-search-button` …and 16 more
-- **typography — 36 strings** — 36 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `LenientThisWarning`, `PushMessageBadSenderKey`, `SSL_ERROR_SYM_KEY_UNWRAP_FAILURE`, `about-debugging-setup-usb-status-updating`, `about-debugging-sidebar-runtime-item-waiting-for-browser`, `about-logins-import-dialog-error-try-import-again`, `accessibility-text-label-issue-optgroup-label2`, `appmenu-fxa-setup-sync`, `browser-languages-downloading`, `browser-languages-search`, `browser-languages-searching`, `cfr-doorhanger-bookmark-fxa-link-text` …and 24 more
+- **typography — 38 strings** — 38 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `LenientThisWarning`, `PushMessageBadSenderKey`, `SSL_ERROR_SYM_KEY_UNWRAP_FAILURE`, `about-debugging-setup-usb-status-updating`, `about-debugging-sidebar-runtime-item-waiting-for-browser`, `about-logins-import-dialog-error-try-import-again`, `accessibility-text-label-issue-optgroup-label2`, `appmenu-fxa-setup-sync`, `browser-languages-downloading`, `browser-languages-search`, `browser-languages-searching`, `cfr-doorhanger-bookmark-fxa-link-text` …and 26 more
 
 ---
 
-## 3. Open findings (355)
+## 3. Open findings (379)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 165 |
-| 2 | Wrong content (says something other than the English) | 146 |
-| 3 | Degraded language (grammar, spelling, terminology) | 40 |
-| 4 | Cosmetic (typography, spacing) | 4 |
+| 2 | Wrong content (says something other than the English) | 153 |
+| 3 | Degraded language (grammar, spelling, terminology) | 55 |
+| 4 | Cosmetic (typography, spacing) | 6 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -538,6 +541,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `By choosing ChatGPT, you agree to the OpenAI <a data-l10n-name="link1">Terms of Use</a> and <a data-l10n-name="link2">Privacy Policy</a>.`
     - Suggest: `OpenAI`
     - OpenAI is a brand name that must not be altered, and this string is the consent text pointing to that company's terms and privacy policy.
+- `newtab-wallpaper-firefox-seasonal-summer-dark` — `browser/browser/newtab/newtab.ftl` — The description says Kit is sailing on a tyre inner tube and leaves out the pool, instead of floating on an inner tube in a pool.
+    - Current: `Kit a navegar numa câmara de ar à noite`
+    - Source: `Kit floating on an inner tube in a pool at night, wearing sunglasses`
+    - Suggest: `Kit a flutuar numa boia numa piscina à noite`
+    - The en-US says 'floating on an inner tube in a pool at night'. 'navegar' means sailing or browsing, and the pool is missing. It is also inconsistent with the light variant.
 - `security-technical-broken-encryption` — `browser/browser/pageInfo.ftl` — "Broken Encryption" is rendered as "obsolete encryption".
     - Current: `Encriptação obsoleta`
     - Source: `value: Broken Encryption ({ $algorithm }, { $keySize } bit keys, { $protocol })`
@@ -548,6 +556,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `This website complies with the Certificate Transparency policy.`
     - Suggest: `política de Transparência de Certificados`
     - Certificate Transparency is the name of a framework for certificates. It is not a certificate called "transparency".
+- `containers-site-include-subdomains` — `browser/browser/preferences/containers.ftl` — The real hostname blog.mozilla.org was translated into blogue.mozilla.org, which does not exist.
+    - Current: `blogue.mozilla.org`
+    - Source: `description: Example: blog.mozilla.org label: Include subdomains`
+    - Suggest: `blog.mozilla.org`
+    - The example is a real Mozilla subdomain, and hostnames should not be translated. This differs from the generic example.com placeholder, which can be localized.
 - `fonts-langgroup-malayalam` — `browser/browser/preferences/fonts.ftl` — Malayalam is rendered as “Malaio” (Malay), a different language.
     - Current: `Malaio`
     - Source: `label: Malayalam`
@@ -558,6 +571,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Townland`
     - Suggest: `autofill-address-townland = Lugar`
     - The developer comment says this is an Irish sublocality below a locality; a townland is a small rural division, not a city, and the file already uses “Cidade” for autofill-address-city.
+- `containers-site-row-with-subdomains` — `browser/browser/preferences/preferences.ftl` — A status line was translated as an infinitive or command ("Incluir") when it should describe the current state.
+    - Current: `Incluir subdomínios`
+    - Source: `Including subdomains`
+    - Suggest: `Inclui subdomínios`
+    - The developer comment says this text appears below a site to show that the association already applies to its subdomains. "Incluir subdomínios" reads like an action for the user to take, not a description.
 - `sync-engine-tabs2` — `browser/browser/preferences/preferences.ftl` — "Open tabs" is translated as a verb instead of a noun in both the label and the tooltip.
     - Current: `Abrir separadores`
     - Source: `accesskey: t label: Open tabs tooltiptext: Open tabs from your other devices`
@@ -598,11 +616,26 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: t label: Copy Location`
     - Suggest: `Copiar localização`
     - The developer comment says this copies the source location of the rule (file and line), not a link. "ligação" means link or hyperlink, so the label describes the wrong thing.
+- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — "by call stacks" is translated as "como call stacks" ("as call stacks").
+    - Current: `agrupar e etiquetar objetos como call stacks`
+    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
+    - Suggest: `agrupar e etiquetar objetos por call stacks`
+    - The source means objects are grouped and labelled according to their call stacks, not labelled as call stacks.
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — The verb "surface" is translated as the noun "superfície", so the sentence talks about the surface of the structures.
+    - Current: `e a superfície das maiores estruturas`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `e destacar as maiores estruturas`
+    - In the source, "surface" is a verb meaning to bring the largest structures to light. The translation instead says "the surface of the largest structures".
 - `netmonitor.security.usedOcsp` — `devtools/client/netmonitor.properties` — The OCSP acronym is misspelled as OSCSP.
     - Current: `(OSCSP)`
     - Source: `Used Online Certificate Status Protocol (OCSP):`
     - Suggest: `(OCSP)`
     - en-US is “Used Online Certificate Status Protocol (OCSP):”; OCSP is a protocol acronym and must not be altered.
+- `storage-table-type-cache-hint` — `devtools/client/storage.ftl` — "selecting a storage" is translated as "selecting a server".
+    - Current: `selecionando um servidor`
+    - Source: `View and delete the cache storage entries by selecting a storage. <a data-l10n-name="learn-more-link">Learn more</a>`
+    - Suggest: `selecionando um armazenamento`
+    - The en-US asks the user to select a storage (cache storage), not a host; the translation appears copied from the host-based hints and names the wrong thing.
 - `styleinspector.copyImageDataUrlError` — `devtools/shared/styleinspector.properties` — "Data-URL" is rendered as plain "URL", so the error refers to the image's URL rather than its data URL.
     - Current: `Falha ao copiar o URL da imagem`
     - Source: `Failed to copy image Data-URL`
@@ -658,6 +691,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Sanitizer: Calling allowElement() with “attributes” or non-empty “removeAttributes” was ignored because of the global “removeElements” list.`
     - Suggest: `Sanitizer:`
     - The comment says: Do not translate Sanitizer, allowElement, attributes, removeAttributes or removeElements.
+- `a11y-android-state-partially-checked` — `dom/dom/accessible.ftl` — "checked" (a checkbox state) is translated as "verificado" (verified) instead of "marcado".
+    - Current: `parcialmente verificado`
+    - Source: `partially checked`
+    - Suggest: `parcialmente marcado`
+    - This accessibility state describes a checkbox that is partly ticked. "Verificado" means verified or confirmed, so screen-reader users hear the wrong state. The usual term for a checked checkbox is "marcado".
 - `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role name for the HTML mark element is the verb "destacar" instead of a noun.
     - Current: `destacar`
     - Source: `highlight`
@@ -778,21 +816,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Curaçao`
     - Suggest: `Curaçau`
     - en-US “Curaçao”; pt-PT “Curaçau”. “Coração” means “heart”.
-- `region-name-kg` — `toolkit/toolkit/intl/regionNames.ftl` — Kyrgyzstan is rendered as the non-existent “Kirziquistão”.
-    - Current: `Kirziquistão`
-    - Source: `Kyrgyzstan`
-    - Suggest: `Quirguizistão`
-    - en-US “Kyrgyzstan”; pt-PT “Quirguizistão”.
-- `region-name-tw` — `toolkit/toolkit/intl/regionNames.ftl` — Taiwan is rendered with the archaic colonial name “Formosa”.
-    - Current: `Formosa`
-    - Source: `Taiwan`
-    - Suggest: `Taiwan`
-    - en-US “Taiwan”; current pt-PT usage is “Taiwan”, and “Formosa” also names a province of Argentina.
-- `region-name-xw` — `toolkit/toolkit/intl/regionNames.ftl` — West Bank is rendered literally as “Banco Ocidental” (a bank, financial institution).
-    - Current: `Banco Ocidental`
-    - Source: `West Bank`
-    - Suggest: `Cisjordânia`
-    - en-US “West Bank”; the territory is “Cisjordânia” in Portuguese.
+- _…and 3 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -891,6 +915,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Your connection to this website uses weak encryption and is not private. Other people can view your information or modify the website’s behavior.`
     - Suggest: `Outras pessoas podem ver`
     - The subject "Outras pessoas" needs the conjugated verb "podem". "poder" is ungrammatical here.
+- `perm-geolocation-system-will-request-permission` — `browser/browser/permissions.ftl` — The brand name has no article: "a { -brand-short-name }" should be "ao { -brand-short-name }".
+    - Current: `dê esta permissão a { -brand-short-name }`
+    - Source: `The system will ask you to grant this permission to { -brand-short-name }.`
+    - Suggest: `dê esta permissão ao { -brand-short-name }`
+    - pt-PT puts the masculine article before the brand name throughout this batch ("O { -brand-short-name }"), so the preposition should combine with it as "ao". The bare "a" breaks that pattern and can be misread.
 - `payment-moz-box-item-with-security-code-3` — `browser/browser/preferences/preferences.ftl` — Plural participle used for a single security code.
     - Current: `{ $securityCode } guardados`
     - Source: `description: { $expDate } \| { $securityCode } saved label: { $cardNumber }`
@@ -1016,6 +1045,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Setup will install $BrandFullNameDA in the following folder. To install in a different folder, click Browse and select another folder. $_CLICK`
     - Suggest: `clique em Explorar e selecione outra pasta`
     - BrowseBtn in this file is translated as “Explo&rar…”, so the instruction points the user to a button that does not exist with that name.
+- `about-debugging-browser-version-too-old` — `devtools/client/aboutdebugging.ftl` — Ungrammatical construction "pode causar com que".
+    - Current: `pode causar com que as DevTools falhem`
+    - Source: `The connected browser has an old version ({ $runtimeVersion }). The minimum supported version is ({ $minVersion }). This is an unsupported setup and may cause DevTools to fail. Please update the connected browser. <a>Tr…`
+    - Suggest: `pode fazer com que as DevTools falhem`
+    - "causar com que" is not grammatical in Portuguese; the correct construction is "fazer com que" (as used in the sister string about-debugging-browser-version-too-recent) or "pode causar a falha das DevTools".
 - `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — "localização de gerado" is ungrammatical; the adjective should agree with "localização".
     - Current: `localização de gerado`
     - Source: `accesskey: m label: Jump to generated location`
@@ -1026,6 +1060,31 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: m label: Jump to original location`
     - Suggest: `localização original`
     - en-US "original location" means a location that is original. "de original" is not well-formed Portuguese. It should be the adjective "original".
+- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — The second item in the coordinated phrase needs the same "de" as the first, so "os tamanhos" should be "dos tamanhos".
+    - Current: `O somatório do tamanho do objeto e os tamanhos`
+    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
+    - Suggest: `O somatório do tamanho do objeto e dos tamanhos`
+    - Both items depend on "somatório de" ("the sum of X and of Y"), so the second item also needs the contraction "dos".
+- `memory-individuals-state-error-full` — `devtools/client/memory.ftl` — Ungrammatical "enquanto ao obter" mixes two constructions.
+    - Current: `Ocorreu um erro enquanto ao obter`
+    - Source: `There was an error while fetching individuals in the group`
+    - Suggest: `Ocorreu um erro ao obter`
+    - "enquanto ao" is not grammatical Portuguese; use either "ao obter" or "enquanto obtinha" for "while fetching".
+- `memory-label-display-type` — `devtools/client/memory.ftl` — Gender agreement error: "nos quais" refers to the feminine noun "categorias".
+    - Current: `nos quais eles se inserem`
+    - Source: `title: Label objects by the broad categories they fit in`
+    - Suggest: `nas quais se inserem`
+    - The relative pronoun has to agree with "categorias", which is feminine plural.
+- `memory-toolbar-label-by` — `devtools/client/memory.ftl` — "Etiqueta por:" uses the noun where the verb is needed, unlike the parallel label "Agrupar por:".
+    - Current: `Etiqueta por:`
+    - Source: `Label by:`
+    - Suggest: `Etiquetar por:`
+    - "Label by" is an action label, like "Group by", which is rendered with the infinitive "Agrupar por:". "Etiqueta por" reads as "label (noun) by".
+- `memory-tree-map-display-type` — `devtools/client/memory.ftl` — Relative pronoun doesn't agree with the feminine noun "categorias".
+    - Current: `nos quais eles se inserem`
+    - Source: `title: Label objects by the broad categories they fit in`
+    - Suggest: `nas quais se inserem`
+    - "categorias" is feminine plural, so the relative must be "nas quais" (and "eles" should be "elas" or dropped).
 - `netmonitor.headers.raw` — `devtools/client/netmonitor.properties` — “Raw” is rendered “Original” here but “Em bruto” on the request/response raw toggles in the same panel.
     - Current: `Original`
     - Source: `Raw`
@@ -1061,42 +1120,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `document.requestStorageAccess() may not be called on a document with an opaque origin, such as a sandboxed iframe without allow-same-origin in its sandbox attribute.`
     - Suggest: `como uma iframe isolada sem o valor allow-same-origin`
     - “um … isolada” mixes masculine article with feminine adjective; the neighbouring string RequestStorageAccessSandboxed uses “numa iframe isolada”.
-- `MimeNotCss` — `dom/chrome/layout/css.properties` — Broken clause: “devido ao seu tipo MIME … não é”.
-    - Current: `não foi carregada devido ao seu tipo MIME, “%2$S”, não é “text/css”`
-    - Source: `The stylesheet %1$S was not loaded because its MIME type, “%2$S”, is not “text/css”.`
-    - Suggest: `não foi carregada porque o seu tipo MIME, “%2$S”, não é “text/css”`
-    - “devido a” cannot introduce a finite clause; as written the sentence is ungrammatical and the reason reads as if the MIME type itself were the cause.
-- `errPrematureEndOfComment` — `dom/chrome/layout/htmlparser.properties` — Missing preposition “para” makes the sentence ungrammatical.
-    - Current: `Use “-->” terminar o comentário corretamente.`
-    - Source: `Premature end of comment. Use “-->” to end a comment properly.`
-    - Suggest: `Use “-->” para terminar o comentário corretamente.`
-    - “Use X terminar” is not grammatical Portuguese; the infinitive needs “para”.
-- `PERR_NOT_AVAILABLE` — `dom/chrome/layout/printing.properties` — Number disagreement: “Algumas funcionalidade”.
-    - Current: `Algumas funcionalidade de impressão ainda não estão disponíveis.`
-    - Source: `Some printing functionality is not currently available.`
-    - Suggest: `Algumas funcionalidades de impressão ainda não estão disponíveis.`
-    - “Algumas” and “estão” are plural but the noun is singular. PERR_NOT_IMPLEMENTED has the identical error.
-- `accessError` — `dom/chrome/nsWebBrowserPersist.properties` — Number disagreement: “os conteúdo dessa pasta”.
-    - Current: `porque não pode alterar os conteúdo dessa pasta`
-    - Source: `%S could not be saved, because you cannot change the contents of that folder.  Change the folder properties and try again, or try saving in a different location.`
-    - Suggest: `porque não pode alterar o conteúdo dessa pasta`
-    - Plural article with singular noun; this is a user-facing save-failure dialog.
-- `ignoringDuplicateSrc` — `dom/chrome/security/csp.properties` — Typo: “suplicada” instead of “duplicada”.
-    - Current: `A ignorar fonte suplicada %1$S`
-    - Source: `Ignoring duplicate source %1$S`
-    - Suggest: `A ignorar fonte duplicada %1$S`
-    - “suplicada” is not a word; the source says “duplicate source”.
-- `dom-form-validation-number-range-overflow` — `dom/dom/form-validation.ftl` — Incorrect comparative construction “maior a”; Portuguese requires “maior que” or “superior a”.
-    - Current: `não seja maior a { $maximum }`
-    - Source: `Please select a value that is no more than { $maximum }.`
-    - Suggest: `não seja superior a { $maximum }`
-    - “maior” takes “que” (or “do que”); “maior a” is ungrammatical. “superior a” matches the parallel “posterior a” and “anterior a” in the sibling strings.
-- `dom-manifest-image-unsupported-purposes` — `dom/dom/manifest.ftl` — The [one] variant uses the plural 'finalidades não suportadas' for a single unsupported purpose.
-    - Current: `inclui finalidades não suportadas`
-    - Source: `{$count ->} [one] { $memberName } item at index { $index } includes an unsupported purpose: { $purposes }. [other] { $memberName } item at index { $index } includes unsupported purposes: { $purposes }.`
-    - Suggest: `inclui uma finalidade não suportada`
-    - The en-US [one] variant reads 'includes an unsupported purpose' (singular), but the translation uses the plural, so the number is wrong.
-- _…and 22 more; see `state/` for the full list._
+- _…and 32 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1400,10 +1424,20 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Setup will install { $BrandFullNameDA } in the following folder. To install in a different folder, click Browse and select another folder. { $ClickInstructions }`
     - Suggest: `clique em Explorar`
     - The en-US says "click Browse", which names the button in nsis-browse-btn. That button is translated "Explorar…", so the user is told to click a button that doesn't exist. The instruction and the button label should use the same word.
-- _…and 35 more; see `state/` for the full list._
+- _…and 40 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
+- `newtab-wallpaper-firefox-seasonal-new-year-dark` — `browser/browser/newtab/newtab.ftl` — Uses straight double quotes instead of the locale's curly double quotes.
+    - Current: `"língua da sogra"`
+    - Source: `Kit blowing a party horn as fireworks light up a night sky over a city skyline`
+    - Suggest: `“língua da sogra”`
+    - The pt-PT convention is curly double quotes.
+- `newtab-wallpaper-firefox-seasonal-new-year-light` — `browser/browser/newtab/newtab.ftl` — Uses straight double quotes instead of the locale's curly double quotes.
+    - Current: `"língua da sogra"`
+    - Source: `Kit blowing a party horn as fireworks go off over a city skyline in a bright sky`
+    - Suggest: `“língua da sogra”`
+    - The pt-PT convention is curly double quotes.
 - `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and the locale convention use an em dash.
     - Current: `{ $name } - Animação CSS`
     - Source: `{ $name } — CSS Animation`

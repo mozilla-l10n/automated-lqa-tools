@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 307 of 17,788 |
+| **Strings reviewed this run** | 276 of 18,063 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,42 +18,71 @@ Also for ja: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (6)
+### 🆕 New findings (11)
 
-- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — “End delay” (the delay that comes after the animation) is rendered as “遅延終了”, which means “end of the delay”.
-    - Current: `遅延終了`
-    - Source: `End delay: { $endDelay }`
-    - Suggest: `終了遅延`
-    - en-US “End delay” is the CSS/Web Animations endDelay, a delay that comes after the active interval. “遅延終了” reads as “the delay ends” or “end of the delay”, which is a different concept. It sits next to “遅延” (Delay), so “終了遅延” is the parallel rendering.
-- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — There's a stray space between 生成場所 and の.
-    - Current: `生成場所 の位置へジャンプ`
-    - Source: `accesskey: m label: Jump to generated location`
-    - Suggest: `生成場所の位置へジャンプ`
-    - The space looks left over from a placeholder-based string ("%S の位置へ"). Japanese text has no space here, and users can see it.
-- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — There's a stray space between 元の場所 and の.
-    - Current: `元の場所 の位置へジャンプ`
-    - Source: `accesskey: m label: Jump to original location`
-    - Suggest: `元の場所の位置へジャンプ`
-    - The space looks left over from a placeholder-based string. Japanese text has no space here, and users can see it.
-- `debugger-editor-evaluate-in-console` — `devtools/client/debugger.ftl` — This menu label uses the 〜します form instead of the noun form.
-    - Current: `コンソール内で評価します`
-    - Source: `accesskey: v label: Evaluate in console`
-    - Suggest: `コンソール内で評価`
-    - Locale convention: .label uses the noun form and only .title uses 〜します. The neighbouring menu items use the noun form, e.g. 監視式を追加.
-- `debugger-reveal-in-tree` — `devtools/client/debugger.ftl` — "ツリー表示" means "tree view" rather than "reveal (this source) in the tree".
-    - Current: `ツリー表示`
-    - Source: `accesskey: r label: Reveal in tree`
-    - Suggest: `ツリーに表示`
-    - The developer comment says the action selects the source in the Sources pane. "ツリー表示" reads like switching to a tree view mode.
-- `style-inspector-context-menu-copy-location` — `devtools/client/inspector.ftl` — "Copy Location" is rendered as "URL をコピー", identical to the separate "Copy URL" item in the same context menu.
-    - Current: `URL をコピー`
-    - Source: `accesskey: t label: Copy Location`
-    - Suggest: `場所をコピー`
-    - The comment says this copies the source location of the rule, which is not the same as the 'Copy URL' action (style-inspector-context-menu-copy-url, which copies an image URL). Both items can appear in the same context menu, and the identical label makes them indistinguishable. 'Location' should be rendered as 場所.
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — Colloquial い-dropping contraction 関連付けられてない in a formal error message.
+    - Current: `関連付けられてない`
+    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
+    - Suggest: `関連付けられていない`
+    - The standard written form is 〜ていない; dropping い is casual spoken Japanese and out of place in UI error text.
+- `perm-midi-share-with-site` — `browser/browser/permissions.ftl` — The direction is reversed: the Japanese asks whether to let MIDI devices access the site.
+    - Current: `MIDI デバイスに { $host } へのアクセスを許可しますか？`
+    - Source: `Allow { $host } to access your MIDI devices?`
+    - Suggest: `{ $host } に MIDI デバイスへのアクセスを許可しますか？`
+    - The en-US asks whether to allow the site to access the user's MIDI devices. The Japanese makes the devices the ones getting access to the host.
+- `perm-midi-share-with-file` — `browser/browser/permissions.ftl` — The direction is reversed: the Japanese asks whether to let MIDI devices access the local file.
+    - Current: `MIDI デバイスにローカルファイルへのアクセスを許可しますか？`
+    - Source: `Allow this local file to access your MIDI devices?`
+    - Suggest: `このローカルファイルに MIDI デバイスへのアクセスを許可しますか？`
+    - The en-US asks whether to allow the local file to access the MIDI devices. The Japanese reverses who gets access.
+- `perm-midi-share-sysex-with-site` — `browser/browser/permissions.ftl` — The direction is reversed: the Japanese grants the MIDI devices access to the host.
+    - Current: `MIDI デバイスに { $host } へのアクセスと SysEx メッセージの送受信を許可しますか？`
+    - Source: `Allow { $host } to access your MIDI devices and send/receive SysEx messages?`
+    - Suggest: `{ $host } に MIDI デバイスへのアクセスと SysEx メッセージの送受信を許可しますか？`
+    - The en-US asks whether to allow the host to access the MIDI devices and send/receive SysEx messages. The Japanese reverses who gets access.
+- `perm-midi-share-sysex-with-file` — `browser/browser/permissions.ftl` — The direction is reversed: the Japanese grants the MIDI devices access to the local file.
+    - Current: `MIDI デバイスにローカルファイルへのアクセスと SysEx メッセージの送受信を許可しますか？`
+    - Source: `Allow this local file to access your MIDI devices and send/receive SysEx messages?`
+    - Suggest: `このローカルファイルに MIDI デバイスへのアクセスと SysEx メッセージの送受信を許可しますか？`
+    - The en-US asks whether to allow the local file to access the MIDI devices. The Japanese reverses who gets access.
+- `perm-canvas-site-prompt` — `browser/browser/permissions.ftl` — "{ $host } の" makes the canvas data belong to the site instead of letting the site use the user's data.
+    - Current: `{ $host } の HTML5 canvas 画像データの使用を許可しますか？`
+    - Source: `Allow { $host } to use your HTML5 canvas image data?`
+    - Suggest: `{ $host } に HTML5 canvas 画像データの使用を許可しますか？`
+    - The en-US asks whether to allow the host to use the user's canvas image data. With の, the Japanese reads as "allow use of the host's canvas image data".
+- `neterror-short-desc-csp-blocked` — `toolkit/toolkit/neterror/netError.ftl` — Translation says the page contains content blocked by a security policy, instead of saying the page's own content security policy prevents it from being loaded this way.
+    - Current: `このページには、セキュリティポリシーによりページへの読み込みが禁止されたコンテンツが含まれています。`
+    - Source: `This page has a content security policy that prevents it from being loaded in this way.`
+    - Suggest: `このページには、この方法での読み込みを禁止するコンテンツセキュリティポリシーが設定されています。`
+    - en-US: 'This page has a content security policy that prevents it from being loaded in this way.' The page itself is blocked by its own CSP. The Japanese describes the page as containing blocked content, which is a different error.
+- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — 'Pretending to be the site' is rendered as 'posing as a fake site', which makes no sense.
+    - Current: `何者かが偽サイトを装って`
+    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
+    - Suggest: `何者かがサイトを装って`
+    - en-US 'Someone pretending to be the site' means posing as the real site. '偽サイトを装って' means 'posing as a fake site', which is garbled.
+- `memory-toolbar-label-by-tooltip` — `devtools/client/memory.ftl` — Tooltip says 'change the label to group by' instead of 'change how objects are labeled'.
+    - Current: `グループ化するラベルを変更します`
+    - Source: `title: Change how objects are labeled`
+    - Suggest: `オブジェクトのラベル付けの方法を変更します`
+    - The en-US says 'Change how objects are labeled'. The developer comment ties this selector to labelling in the Dominators view, not grouping. The Japanese wrongly brings in grouping (グループ化).
+- `memory-label-display-type` — `devtools/client/memory.ftl` — Translation says to label objects that match broad categories, instead of labelling objects by the category they fit in.
+    - Current: `大まかなカテゴリーに一致するオブジェクトにラベル付けします`
+    - Source: `title: Label objects by the broad categories they fit in`
+    - Suggest: `オブジェクトに相応しい大まかなカテゴリーでラベル付けします`
+    - The en-US 'Label objects by the broad categories they fit in' means the category is the label. The Japanese makes the category a filter on which objects get labelled. The identical source in memory-tree-map-display-type is translated correctly.
+- `tab-groups-onboarding-auto-saved-title` — `browser/browser/newtab/onboarding.ftl` — "Find them here" is rendered as an instruction to search here rather than a statement that the saved groups can be found here.
+    - Current: `ここで検索してください。`
+    - Source: `Tab groups are auto-saved. Find them here.`
+    - Suggest: `ここから見つけられます。`
+    - en-US "Find them here" points users to the application menu button (per developer comment) as the place where saved tab groups are located; ここで検索してください means "please search here", implying a search function.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `tab-groups-onboarding-auto-saved-title` — `browser/browser/newtab/onboarding.ftl` — "Find them here" is rendered as an instruction to search here rather than a statement that the saved groups can be found here.
+    - Current: `ここで検索してください。`
+    - Source: `Tab groups are auto-saved. Find them here.`
+    - Suggest: `ここから見つけられます。`
+    - en-US "Find them here" points users to the application menu button (per developer comment) as the place where saved tab groups are located; ここで検索してください means "please search here", implying a search function.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -73,9 +102,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 352 |
-| Strings | 17,788 |
-| Missing strings | 139 |
+| Files | 355 |
+| Strings | 18,063 |
+| Missing strings | 180 |
 | Obsolete strings | 7 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -92,20 +121,20 @@ _Nothing retired._
 
 ### Completeness
 
-**139 strings** are not translated yet, concentrated in:
+**180 strings** are not translated yet, concentrated in:
 
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
-- `browser/browser/preferences/preferences.ftl` — 24
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 40
+- `browser/browser/preferences/preferences.ftl` — 35
 - `browser/browser/newtab/onboarding.ftl` — 14
 - `browser/browser/newtab/newtab.ftl` — 13
 - `toolkit/toolkit/about/certviewer.ftl` — 11
 - `browser/browser/ipProtection.ftl` — 7
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 6
 - `browser/browser/customkeys.ftl` — 5
+- `devtools/client/memory.ftl` — 5
+- `browser/browser/sidebar.ftl` — 4
+- `browser/browser/policies/policies-descriptions.ftl` — 4
 - `browser/browser/appmenu.ftl` — 3
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
-- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
-- `browser/browser/browserContext.ftl` — 2
 
 **Files present but identical to en-US:**
 
@@ -122,10 +151,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `curly-double` 467, `curly-single` 182, `straight-double` 120, `corner` 5 | _mixed_ |
 | apostrophe | `typographic` 259, `straight` 11 | **typographic** |
-| ellipsis | `ascii` 418 | **ascii** |
+| ellipsis | `ascii` 445 | **ascii** |
 | dash | `em` 62, `en` 1 | **em** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 5 | _mixed_ |
-| fullwidth | `punctuation` 5459 | **punctuation** |
+| fullwidth | `punctuation` 5566 | **punctuation** |
 
 ---
 
@@ -135,7 +164,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (186)
+## 3. Open findings (195)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -155,8 +184,8 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 11 |
-| 2 | Wrong content (says something other than the English) | 93 |
-| 3 | Degraded language (grammar, spelling, terminology) | 48 |
+| 2 | Wrong content (says something other than the English) | 100 |
+| 3 | Degraded language (grammar, spelling, terminology) | 50 |
 | 4 | Cosmetic (typography, spacing) | 34 |
 
 ### A. Functional, markup, variables & plurals
@@ -480,11 +509,31 @@ _Also listed under their own category below._
     - Source: `Play with your look`
     - Suggest: `お好みの見た目で楽しもう`
     - The string is about the theme/appearance, not the layout; レイアウト is used for the separate tab-layout strings and confuses the two.
-- `tab-groups-onboarding-auto-saved-title` — `browser/browser/newtab/onboarding.ftl` — "Find them here" is rendered as "search here".
-    - Current: `ここで検索してください`
-    - Source: `Tab groups are auto-saved. Find them here.`
-    - Suggest: `ここから見つけられます`
-    - The comment says 'here' is the application menu button; the message tells users where saved groups are, not to perform a search.
+- `perm-canvas-site-prompt` — `browser/browser/permissions.ftl` — "{ $host } の" makes the canvas data belong to the site instead of letting the site use the user's data.
+    - Current: `{ $host } の HTML5 canvas 画像データの使用を許可しますか？`
+    - Source: `Allow { $host } to use your HTML5 canvas image data?`
+    - Suggest: `{ $host } に HTML5 canvas 画像データの使用を許可しますか？`
+    - The en-US asks whether to allow the host to use the user's canvas image data. With の, the Japanese reads as "allow use of the host's canvas image data".
+- `perm-midi-share-sysex-with-file` — `browser/browser/permissions.ftl` — The direction is reversed: the Japanese grants the MIDI devices access to the local file.
+    - Current: `MIDI デバイスにローカルファイルへのアクセスと SysEx メッセージの送受信を許可しますか？`
+    - Source: `Allow this local file to access your MIDI devices and send/receive SysEx messages?`
+    - Suggest: `このローカルファイルに MIDI デバイスへのアクセスと SysEx メッセージの送受信を許可しますか？`
+    - The en-US asks whether to allow the local file to access the MIDI devices. The Japanese reverses who gets access.
+- `perm-midi-share-sysex-with-site` — `browser/browser/permissions.ftl` — The direction is reversed: the Japanese grants the MIDI devices access to the host.
+    - Current: `MIDI デバイスに { $host } へのアクセスと SysEx メッセージの送受信を許可しますか？`
+    - Source: `Allow { $host } to access your MIDI devices and send/receive SysEx messages?`
+    - Suggest: `{ $host } に MIDI デバイスへのアクセスと SysEx メッセージの送受信を許可しますか？`
+    - The en-US asks whether to allow the host to access the MIDI devices and send/receive SysEx messages. The Japanese reverses who gets access.
+- `perm-midi-share-with-file` — `browser/browser/permissions.ftl` — The direction is reversed: the Japanese asks whether to let MIDI devices access the local file.
+    - Current: `MIDI デバイスにローカルファイルへのアクセスを許可しますか？`
+    - Source: `Allow this local file to access your MIDI devices?`
+    - Suggest: `このローカルファイルに MIDI デバイスへのアクセスを許可しますか？`
+    - The en-US asks whether to allow the local file to access the MIDI devices. The Japanese reverses who gets access.
+- `perm-midi-share-with-site` — `browser/browser/permissions.ftl` — The direction is reversed: the Japanese asks whether to let MIDI devices access the site.
+    - Current: `MIDI デバイスに { $host } へのアクセスを許可しますか？`
+    - Source: `Allow { $host } to access your MIDI devices?`
+    - Suggest: `{ $host } に MIDI デバイスへのアクセスを許可しますか？`
+    - The en-US asks whether to allow the site to access the user's MIDI devices. The Japanese makes the devices the ones getting access to the host.
 - `speech-recognition-model-download-message` — `browser/browser/permissions.ftl` — "the audio never leaves your device" is rendered as "the audio only remains on this device", and "~{ $sizeMB } MB" (approximately) is rendered as "{ $sizeMB } MB or less".
     - Current: `音声はこの端末にしか残りません。セットアップを続けると、音声認識モデル ({ $sizeMB } MB 以下) のデータがダウンロードされます。`
     - Source: `{ -brand-short-name } runs speech recognition locally, so the audio never leaves your device. To set this up, a ~{ $sizeMB } MB download will start when you continue.`
@@ -549,29 +598,15 @@ _Also listed under their own category below._
     - Source: `accesskey: t label: Separate Tabs`
     - Suggest: `タブの分割を解除`
     - The comment says this separates the two split-view tabs back to normal display; 分割 means 'split', which describes creating the split view, not ending it.
-- `decoder.noCodecs.button` — `browser/chrome/browser/browser.properties` — "Learn how" button label translated as "利用方法" (usage/how to use) rather than a learn-more style label.
-    - Current: `利用方法`
-    - Source: `Learn how`
-    - Suggest: `詳細情報`
-    - en-US "Learn how" links to help content; "利用方法" states the page is about how to use something, which is not what the source says.
-- `banner-check-existing` — `browser/installer/custom.ftl` — "Checking existing installation" is rendered as "checking current settings".
-    - Current: `現在の設定を確認しています...`
-    - Source: `Checking existing installation…`
-    - Suggest: `既存のインストールを確認しています...`
-    - The en-US refers to the existing installation, not settings; 設定 means settings/configuration.
-- `reg-app-desc` — `browser/installer/custom.ftl` — The translation adds a whole sentence about countless customisation add-ons that is not in the en-US source.
-    - Current: `さらにデザインや機能を自由自在にカスタマイズする無数のアドオンにより、あなたの好みに応じたブラウザーにすることもできます。`
-    - Source: `{ $BrandShortName } delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.`
-    - The en-US description mentions only a familiar interface, security features and integrated search. It says nothing about add-ons or customisation, so the final sentence is added content, probably left over from an older source string, and should be removed.
-- `stub-blurb-first2` — `browser/installer/nsisstrings.ftl` — The installer blurb is translated as an unrelated slogan ("Get ready to roam the open web") instead of "Built to protect you, not track you".
-    - Current: `オープンウェブを歩き回る準備を整えましょう`
-    - Source: `Built to protect you, not track you`
-    - Suggest: `追跡ではなく、あなたを守るために作られました`
-    - The en-US says the product is built to protect the user rather than track them. The Japanese says to get ready to roam the open web, which looks like a leftover from an older string.
-- _…and 43 more; see `state/` for the full list._
+- _…and 51 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — Colloquial い-dropping contraction 関連付けられてない in a formal error message.
+    - Current: `関連付けられてない`
+    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
+    - Suggest: `関連付けられていない`
+    - The standard written form is 〜ていない; dropping い is casual spoken Japanese and out of place in UI error text.
 - `addon-local-install-error-file-access` — `browser/browser/addonNotifications.ftl` — double が: 必要なファイルが変更できなかった → 必要なファイルを変更できなかった (cf. addon-install-error-file-access).
     - Current: `必要なファイルが変更できなかった`
     - Source: `{ $addonName } could not be installed because { -brand-short-name } cannot modify the needed file.`
@@ -806,8 +841,9 @@ _Suppressions live in `locales/ja/suppressions.yaml`. Removing a rule brings its
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (277)
+### Fixed to date (278)
 
+- `tab-groups-onboarding-auto-saved-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-14
 - `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
 - `webconsole-filter-button-chrome-tooltip` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
 - `dom-manifest-image-repeated-purposes` — `dom/dom/manifest.ftl` — fixed 2026-11-16
@@ -847,4 +883,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `preferences-ai-controls-block-ai-description` — `browser/browser/preferences/preferences.ftl` — fixed 2026-08-24
 - `preferences-ai-controls-blocked-message` — `browser/browser/preferences/preferences.ftl` — fixed 2026-08-24
 - `preferences-web-appearance-footer` — `browser/browser/preferences/preferences.ftl` — fixed 2026-08-24
-- `preferences-web-appearance-link` — `browser/browser/preferences/preferences.ftl` — fixed 2026-08-24

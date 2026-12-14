@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 392 of 17,863 |
+| **Strings reviewed this run** | 335 of 18,236 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,64 +18,61 @@ Also for nl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (10)
+### 🆕 New findings (9)
 
-- `main-context-menu-back-without-shortcut` — `browser/browser/browserContext.ftl` — The separable compound verb 'teruggaan' is wrongly split into two words.
-    - Current: `Een pagina terug gaan`
-    - Source: `aria-label: Back tooltiptext: Go back one page`
-    - Suggest: `Een pagina teruggaan`
-    - The Woordenlijst spells 'teruggaan' as one word. Writing it as two words is a spelling error.
-- `navbar-tooltip-back-without-shortcut` — `browser/browser/browserContext.ftl` — The separable compound verb 'teruggaan' is wrongly split into two words.
-    - Current: `Een pagina terug gaan`
-    - Source: `value: Go back one page`
-    - Suggest: `Een pagina teruggaan`
-    - The Woordenlijst spells 'teruggaan' as one word. Writing it as two words is a spelling error.
-- `main-context-menu-forward-without-shortcut` — `browser/browser/browserContext.ftl` — The separable compound verb 'vooruitgaan' is wrongly split into two words.
-    - Current: `Een pagina vooruit gaan`
-    - Source: `aria-label: Forward tooltiptext: Go forward one page`
-    - Suggest: `Een pagina vooruitgaan`
-    - The Woordenlijst spells 'vooruitgaan' as one word. Writing it as two words is a spelling error.
-- `navbar-tooltip-forward-without-shortcut` — `browser/browser/browserContext.ftl` — The separable compound verb 'vooruitgaan' is wrongly split into two words.
-    - Current: `Een pagina vooruit gaan`
-    - Source: `value: Go forward one page`
-    - Suggest: `Een pagina vooruitgaan`
-    - The Woordenlijst spells 'vooruitgaan' as one word. Writing it as two words is a spelling error.
-- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — Wrong adjective inflection: 'Huidige venster' should be 'Huidig venster'.
-    - Current: `Huidige venster`
-    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
-    - Suggest: `Huidig venster`
-    - 'Venster' is neuter (het venster). With no article in front, the adjective takes no -e, so it must be 'Huidig venster'. That is also how the sibling string tabbrowser-manager-current-window-tab-group-expanded renders it.
-- `a11y-action-press` — `dom/dom/accessible.ftl` — The action name "Press" is rendered as "Pers", which is a noun (the news press) or the imperative of "persen" (to squeeze), not the press action.
-    - Current: `Pers`
-    - Source: `Press`
-    - Suggest: `Drukken`
-    - The other action names in this group are all infinitives (Springen, Aanvinken, Klikken). Pressing a control is "drukken" in Dutch, and "Pers" reads as "the press" or "squeeze!".
-- `about-networking-ssl-tokens-tokens-size` — `toolkit/toolkit/about/aboutNetworking.ftl` — "Encoded" is translated as "Versleuteld" (encrypted) instead of "encoded".
-    - Current: `Versleuteld:`
-    - Source: `(value): { $compressedLength } B ({ $saved }% saved) title: Tokens: { $tokenLength } B. Encoded: { $decompressedLength } → { $compressedLength } B.`
-    - Suggest: `Gecodeerd:`
-    - The en-US says "Encoded" and gives sizes before and after compression. "Versleuteld" means encrypted, which is a different operation, so the label misdescribes the data.
-- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description uses the verb "markeren" where a noun is needed.
-    - Current: `markeren`
-    - Source: `highlight`
-    - Suggest: `markering`
-    - The comment says this is the role description for the HTML mark element, so screen readers announce it as a noun like the other roles ("kop", "figuur"). "markeren" is the infinitive "to highlight".
-- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The adjective is joined to the noun with a hyphen instead of being declined, so the phrase is not grammatical Dutch.
-    - Current: `gegenereerd-locatie`
-    - Source: `accesskey: m label: Jump to generated location`
-    - Suggest: `gegenereerde locatie`
-    - 'Generated location' needs an attributive adjective with the -e ending before a 'de' word: 'gegenereerde locatie'. A hyphenated compound with the bare participle is not valid Dutch.
-- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The adjective is joined to the noun with a hyphen instead of being declined, so the phrase is not grammatical Dutch.
-    - Current: `origineel-locatie`
-    - Source: `accesskey: m label: Jump to original location`
-    - Suggest: `originele locatie`
-    - 'Original location' needs the declined adjective: 'originele locatie'. 'origineel-locatie' is not valid Dutch.
+- `perm-fullscreen-prompt-canceled` — `browser/browser/permissions.ftl` — “issued” is translated as “toegekend” (granted), which reverses who acts: the page should not make requests, not have them granted.
+    - Current: `mogen niet worden toegekend`
+    - Source: `Canceled pending permission requests: permission requests should not be issued before entering DOM fullscreen.`
+    - Suggest: `mogen niet worden gedaan`
+    - The en-US says the page should not issue (make) permission requests before entering DOM fullscreen. “Toegekend” means the requests are granted, which is a different action.
+- `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — “issued” is translated as “toegekend” (granted), not as making a request.
+    - Current: `mogen niet worden toegekend terwijl`
+    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
+    - Suggest: `mogen niet worden gedaan terwijl`
+    - The en-US says permission requests should not be issued (made) while in DOM fullscreen. “Toegekend” means granted, so the Dutch describes a different action.
+- `sidebar-syncedtabs-context-copy-tab-group-links` — `browser/browser/sidebar.ftl` — “naar groep” (links to the group) is used where the source says links in the group.
+    - Current: `Koppeling naar groep kopiëren`
+    - Source: `label: {$linkCount ->} [1] Copy link in group [other] Copy { $linkCount } links in group`
+    - Suggest: `Koppeling in groep kopiëren`
+    - The en-US “Copy link in group” / “Copy { $linkCount } links in group” means copying the links that are in the tab group. “Koppeling(en) naar groep” reads as a link pointing to the group. The same wording appears in the other variants, which should become “{ $linkCount } koppelingen in groep kopiëren”.
+- `SynologyFileStationCompatHackWarning` — `dom/chrome/dom/dom.properties` — The do-not-translate MIME type identifier was capitalised to ‘Application/x-moz-file’.
+    - Current: `Application/x-moz-file aan DataTransfer.types toegevoegd`
+    - Source: `Added application/x-moz-file to DataTransfer.types for compatibility with Synology File Station’s browser detection`
+    - Suggest: `application/x-moz-file aan DataTransfer.types toegevoegd`
+    - The developer comment says application/x-moz-file must not be translated. It is a literal MIME type identifier, so writing it with a capital letter because it starts the sentence alters the identifier. The en-US keeps it lowercase even at the start of the sentence.
+- `neterror-short-desc-malware-blocked` — `toolkit/toolkit/neterror/netError.ftl` — The compound 'aanvalsite' is missing the linking s and should be 'aanvalssite' (or 'aanvalswebsite').
+    - Current: `aanvalsite`
+    - Source: `The site at { $hostname } has been reported as an attack site and has been blocked based on your security preferences.`
+    - Suggest: `aanvalswebsite`
+    - Dutch compounds built on 'aanval' take a linking s: aanvalsplan, aanvalswapen, aanvalsoorlog. 'aanvalsite' is therefore misspelled. The rest of the string uses 'website', so 'aanvalswebsite' keeps the terms consistent.
+- `notification-disable-when-closed` — `toolkit/toolkit/global/alert.ftl` — "wordt gesloten" means "is being closed" (the act of closing), not the state of being closed.
+    - Current: `als { -brand-short-name } wordt gesloten`
+    - Source: `Don’t notify me when { -brand-short-name } is closed`
+    - Suggest: `als { -brand-short-name } is gesloten`
+    - The developer comment says the item turns off notifications while the browser is closed (a state). "wordt gesloten" refers to the moment of closing, which changes what the option means.
+- `certificate-viewer-directory-name` — `toolkit/toolkit/about/certviewer.ftl` — "Mapnaam" (folder name) mistranslates the X.500 directory name field.
+    - Current: `Mapnaam`
+    - Source: `Directory Name`
+    - Suggest: `Directorynaam`
+    - The developer comment says this is a name in an X.500 directory, used as an alternative name of the certificate subject. "Map" is a file-system folder, so the label names the wrong thing.
+- `memory-toolbar-viewing-individuals` — `devtools/client/memory.ftl` — “Individuelen” is not a Dutch word; the plural of “individu” is “individuen”.
+    - Current: `Individuelen in groep`
+    - Source: `⁂ Viewing individuals in group`
+    - Suggest: `Individuen in groep bekijken`
+    - The en-US says “Viewing individuals in group”. In Dutch the plural of “individu” is “individuen”, so “Individuelen” is a misspelling. The suggestion also restores “bekijken” for “Viewing”.
+- `memory-heap-field-total-count` — `devtools/client/memory.ftl` — The adjective is inflected incorrectly: a het-noun with no article takes the uninflected adjective.
+    - Current: `Totale aantal`
+    - Source: `(value): Total Count title: The number of reachable objects in this group, including subgroups`
+    - Suggest: `Totaal aantal`
+    - 'Aantal' is a het-word and the header has no article, so Dutch uses the uninflected adjective ('totaal aantal'), not 'totale aantal'.
 
 ### ✅ Fixed since the last run (1)
 
-- `newtab-custom-web-notifications-toggle` — `browser/browser/newtab/newtab.ftl` — newtab-custom-web-notifications-toggle (.description), newtab-topsites-hover-card-header — newtab/newtab.ftl — "Meldingen" vs "notificaties" in the same feature's own label.
-    - Source: `description: Show notifications from your sites on their shortcuts label: Web notifications`
-    - Suggest: `.description`
+- `urlbar-menuitem-paste-and-go` — `browser/browser/browser.ftl` — Label capitalises 'Gaan' and uses '&', breaking sentence case and the 'en' used in the sibling 'Plakken en zoeken'.
+    - Current: `Plakken & Gaan`
+    - Source: `accesskey: G label: Paste and Go`
+    - Suggest: `Plakken en gaan`
+    - The nl conventions use sentence case for labels, and the parallel menu item 'Paste and Search' is rendered 'Plakken en zoeken'.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -95,9 +92,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 352 |
-| Strings | 17,863 |
-| Missing strings | 57 |
+| Files | 355 |
+| Strings | 18,236 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -114,21 +111,7 @@ _Nothing retired._
 
 ### Completeness
 
-**57 strings** are not translated yet, concentrated in:
-
-- `browser/browser/preferences/preferences.ftl` — 17
-- `browser/browser/newtab/newtab.ftl` — 11
-- `toolkit/toolkit/about/certviewer.ftl` — 11
-- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
-- `browser/browser/ipProtection.ftl` — 5
-- `browser/browser/originControls.ftl` — 2
-- `browser/browser/browserContext.ftl` — 1
-- `browser/browser/preferences/containers.ftl` — 1
-- `browser/browser/policies/policies-descriptions.ftl` — 1
-- `toolkit/toolkit/neterror/netError.ftl` — 1
-- `toolkit/toolkit/about/aboutLogging.ftl` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -136,12 +119,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 845, `straight-double` 25, `curly-double` 9 | **curly-single** |
-| apostrophe | `typographic` 1080 | **typographic** |
-| ellipsis | `char` 418 | **char** |
+| quotes | `curly-single` 850, `straight-double` 25, `curly-double` 9 | **curly-single** |
+| apostrophe | `typographic` 1090 | **typographic** |
+| ellipsis | `char` 448 | **char** |
 | dash | `en` 122 | **en** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
-| register | `formal` 2958 | **formal** |
+| register | `formal` 3002 | **formal** |
 
 ---
 
@@ -151,14 +134,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (335)
+## 3. Open findings (343)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 9 |
-| 2 | Wrong content (says something other than the English) | 120 |
-| 3 | Degraded language (grammar, spelling, terminology) | 205 |
+| 2 | Wrong content (says something other than the English) | 125 |
+| 3 | Degraded language (grammar, spelling, terminology) | 208 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -265,6 +248,16 @@ _Nothing reported._
     - Source: `Sign up for an account and all of your important info — passwords, bookmarks, and more — will be securely stored and available when you sign in to any device.`
 - `restored-from-backup-success-title` — `browser/browser/newtab/onboarding.ftl` — possessive dropped. Suggest: "We zijn terug! Uw { -brand-short-name }-gegevens zijn hersteld."
     - Source: `We’re back! Your { -brand-short-name } data has been restored.`
+- `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — “issued” is translated as “toegekend” (granted), not as making a request.
+    - Current: `mogen niet worden toegekend terwijl`
+    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
+    - Suggest: `mogen niet worden gedaan terwijl`
+    - The en-US says permission requests should not be issued (made) while in DOM fullscreen. “Toegekend” means granted, so the Dutch describes a different action.
+- `perm-fullscreen-prompt-canceled` — `browser/browser/permissions.ftl` — “issued” is translated as “toegekend” (granted), which reverses who acts: the page should not make requests, not have them granted.
+    - Current: `mogen niet worden toegekend`
+    - Source: `Canceled pending permission requests: permission requests should not be issued before entering DOM fullscreen.`
+    - Suggest: `mogen niet worden gedaan`
+    - The en-US says the page should not issue (make) permission requests before entering DOM fullscreen. “Toegekend” means the requests are granted, which is a different action.
 - `policy-DisableRemoteImprovements` — `browser/browser/policies/policies-descriptions.ftl` — "changes" dropped. Suggest: "…wijzigingen aan prestaties, stabiliteit en functies toepast…"
     - Source: `Prevent { -brand-short-name } from applying performance, stability, and feature changes between updates.`
 - `policy-DisableSecurityBypass` — `browser/browser/policies/policies-descriptions.ftl` — "security warnings" became "security settings". Suggest: "…bepaalde beveiligingswaarschuwingen omzeilt."
@@ -314,6 +307,11 @@ _Nothing reported._
 - `safeb-blocked-malware-page-short-desc` — `browser/browser/safebrowsing/blockedSite.ftl` — safeb-blocked-malware-page-short-desc, safeb-blocked-malware-page-error-desc-override-sumo, safeb-blocked-malware-page-error-desc-no-override-sumo — safebrowsing/blockedSite.ftl — kwaadwillend describes persons with ill intent, not software. Current: "kwaadwillende software" → Suggest: "kwaadaardige software"
     - Source: `{ -brand-short-name } blocked this page because it might attempt to install malicious software that may steal or delete personal information on your computer.`
     - Suggest: `"kwaadaardige software"`
+- `sidebar-syncedtabs-context-copy-tab-group-links` — `browser/browser/sidebar.ftl` — “naar groep” (links to the group) is used where the source says links in the group.
+    - Current: `Koppeling naar groep kopiëren`
+    - Source: `label: {$linkCount ->} [1] Copy link in group [other] Copy { $linkCount } links in group`
+    - Suggest: `Koppeling in groep kopiëren`
+    - The en-US “Copy link in group” / “Copy { $linkCount } links in group” means copying the links that are in the tab group. “Koppeling(en) naar groep” reads as a link pointing to the group. The same wording appears in the other variants, which should become “{ $linkCount } koppelingen in groep kopiëren”.
 - `webrtc-sharing-menu` — `browser/browser/webrtcIndicator.ftl` — subject and object swapped. en-US "Tabs sharing devices". Current: "Apparaten die tabbladen delen" → Suggest: "Tabbladen die apparaten delen"
     - Source: `accesskey: d label: Tabs sharing devices`
     - Suggest: `"Tabbladen die apparaten delen"`
@@ -364,13 +362,7 @@ _Nothing reported._
 - `options-enable-custom-formatters-tooltip` — `devtools/client/toolbox-options.ftl` — options-enable-custom-formatters-label, options-enable-custom-formatters-tooltip — client/toolbox-options.ftl — formatters are functions, not elements. Current: "Aangepaste opmaakelementen" → Suggest: "Aangepaste formatters"
     - Source: `title: Turning this option on will allow sites to define custom formatters for DOM objects`
     - Suggest: `"Aangepaste formatters"`
-- `options-netmonitor-body-limit-label` — `devtools/client/toolbox-options.ftl` — "body" dropped. Suggest: "Maximale grootte van verzoek- en antwoordtekst…"
-    - Source: `Maximum request and response body size (set to 0 for unlimited):`
-- `inactive-css-column-span-fix` — `devtools/client/tooltips.ftl` — inactive-css-column-span-fix, inactive-css-column-span-fix-1 — client/tooltips.ftl — "voorlopende" is not a Dutch word and "ancestor" ≠ "preceding". Suggest: "…aan een van de bovenliggende elementen…"
-    - Source: `Try adding <strong>column-count</strong> or <strong>column-width</strong> to one of its ancestor elements. { learn-more }`
-- `inactive-css-column-span-fix-1` — `devtools/client/tooltips.ftl` — inactive-css-column-span-fix, inactive-css-column-span-fix-1 — client/tooltips.ftl — "voorlopende" is not a Dutch word and "ancestor" ≠ "preceding". Suggest: "…aan een van de bovenliggende elementen…"
-    - Source: `Try adding <strong>column-count</strong> or <strong>column-width</strong> to one of its ancestor elements.`
-- _…and 65 more; see `state/` for the full list._
+- _…and 71 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -549,7 +541,7 @@ _Nothing reported._
     - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
     - Suggest: `Huidig venster`
     - 'Venster' is neuter (het venster). With no article in front, the adjective takes no -e, so it must be 'Huidig venster'. That is also how the sibling string tabbrowser-manager-current-window-tab-group-expanded renders it.
-- _…and 34 more; see `state/` for the full list._
+- _…and 37 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -705,11 +697,6 @@ _Nothing reported._
 
 ### E. Typography, punctuation & spacing
 
-- `urlbar-menuitem-paste-and-go` — `browser/browser/browser.ftl` — Label capitalises 'Gaan' and uses '&', breaking sentence case and the 'en' used in the sibling 'Plakken en zoeken'.
-    - Current: `Plakken & Gaan`
-    - Source: `accesskey: G label: Paste and Go`
-    - Suggest: `Plakken en gaan`
-    - The nl conventions use sentence case for labels, and the parallel menu item 'Paste and Search' is rendered 'Plakken en zoeken'.
 - `about-processes-total-memory-size-no-change` — `toolkit/toolkit/about/aboutProcesses.ftl` — a space between the number and its unit in two of the three, none in the third. (The space is correct Dutch; the third should match.)
     - Source: `{ $total }{ $totalUnit }`
 
@@ -766,8 +753,9 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (157)
+### Fixed to date (158)
 
+- `urlbar-menuitem-paste-and-go` — `browser/browser/browser.ftl` — fixed 2026-12-14
 - `newtab-custom-web-notifications-toggle` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
 - `ipprotection-locations-subview-promo` — `browser/browser/ipProtection.ftl` — fixed 2026-12-02
 - `ipprotection-locations-subview-promo` — `browser/browser/ipProtection.ftl` — fixed 2026-12-02
@@ -807,4 +795,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `duplicate-tab2` — `browser/browser/tabContextMenu.ftl` — fixed 2026-08-24
 - `duplicate-tabs2` — `browser/browser/tabContextMenu.ftl` — fixed 2026-08-24
 - `devmgr-button-unload` — `security/manager/security/certificates/deviceManager.ftl` — fixed 2026-08-24
-- `shortcuts-duplicate` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-08-24

@@ -176,14 +176,13 @@
    "source": "Search %1$S for “%2$S”",
    "original": "Vyhľadať \"%2$S\" na webe pomocou %1$S",
    "text": "Vyhľadať “%2$S” na webe pomocou %1$S",
-   "status": "rejected",
-   "status_date": "2026-12-01",
+   "status": "approved",
+   "status_date": "2026-12-07",
    "comment": "",
-   "dismissal": "contextMenuSearch @ browser/chrome/browser/browser.properties — pontoon-rejected (2026-12-01): rejected in Pontoon without comment; reason unclear",
    "pontoon_pk": 12516451,
    "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/browser/chrome/browser/browser.properties/?string=74433",
-   "outcome": "dismissed",
-   "note": "rejected with the translation unchanged; dismissed"
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -543,9 +542,13 @@
    "source": "Archived ping data",
    "original": "Archivované údaje príkazu ping",
    "text": "Archivované údaje pingu",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-07",
+   "comment": "",
+   "pontoon_pk": 12516468,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/toolkit/toolkit/about/aboutTelemetry.ftl/?string=197629",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -601,9 +604,13 @@
    "text": "i",
    "full_original": ".accesskey = i\n.label = Rozlišovať diakritiku\n.tooltiptext = Zohľadní rozdiely medzi písmenami s diakritickými znamienkami a bez nich (napríklad pri hľadaní slova “diéta” nebude ponúknuté slovo “dieťa”.",
    "full_text": ".accesskey = i\n.label = Rozlišovať diakritiku\n.tooltiptext = Zohľadní rozdiely medzi písmenami s diakritickými znamienkami a bez nich (napríklad pri hľadaní slova “diéta” nebude ponúknuté slovo “dieťa”).",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-07",
+   "comment": "",
+   "pontoon_pk": 12516472,
+   "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/toolkit/toolkit/main-window/findbar.ftl/?string=206128",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

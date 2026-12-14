@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 333 of 17,807 |
+| **Strings reviewed this run** | 375 of 18,175 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,48 +18,53 @@ Also for tr: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (8)
+### 🆕 New findings (9)
 
-- `toolbar-button-history-without-shortcut` — `browser/browser/browser.ftl` — Tooltip says “show my history” instead of the formal “show your history”.
-    - Current: `Geçmişimi göster`
-    - Source: `label: History tooltiptext: Show your history`
-    - Suggest: `Geçmişinizi göster`
-    - en-US “Show your history” addresses the user; the locale’s established register is formal siz, so the possessive should be -inizi, not first-person -imi.
-- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description is given as the command "vurgula" ("highlight!") instead of a noun.
-    - Current: `vurgula`
-    - Source: `highlight`
-    - Suggest: `vurgu`
-    - The developer comment says this names the role of the HTML mark element, so it needs a noun like the other roles (ipucu, ayraç, özet). "vurgula" is the command form of the verb.
-- `animation-inspector-tooltip-fill` — `devtools/client/animation-inspector.ftl` — The tooltip label "Fill" is given as the command "Doldur" instead of the noun "Dolgu".
-    - Current: `Doldur: { $fill }`
-    - Source: `Fill: { $fill }`
-    - Suggest: `Dolgu: { $fill }`
-    - The label names the CSS fill mode (e.g. forwards), like the nearby labels Süre and Gecikme. "Doldur" is a command meaning "fill!", not a property name.
-- `animation-inspector-running-on-compositor` — `devtools/client/animation-inspector.ftl` — "compositor thread" is rendered as "compositor işleminde" (compositor process) instead of thread.
-    - Current: `compositor işleminde`
-    - Source: `This animation is running on compositor thread`
-    - Suggest: `compositor iş parçacığında`
-    - The en-US says "compositor thread". In Turkish, "işlem" means "process", which is a different technical concept. "Thread" is normally "iş parçacığı".
-- `debugger-editor-continue-to-here` — `devtools/client/debugger.ftl` — "Buradan devam et" means "continue from here" rather than "continue to here".
-    - Current: `Buradan devam et`
-    - Source: `accesskey: H label: Continue to here`
-    - Suggest: `Buraya kadar devam et`
-    - The developer comment says execution resumes until it reaches the line. That means continuing up to this line, not starting from it.
-- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Uses the finite verb "oluşturuldu" where a participle is needed, and the label starts lowercase.
-    - Current: `oluşturuldu konumuna git`
-    - Source: `accesskey: m label: Jump to generated location`
-    - Suggest: `Oluşturulan konuma git`
-    - "oluşturuldu" means "was generated" and cannot modify a noun. The participle "oluşturulan" is needed to say "generated location". The label also starts lowercase, unlike the other labels.
-- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The label starts with a lowercase letter, unlike the other menu labels.
-    - Current: `orijinal konumuna git`
-    - Source: `accesskey: m label: Jump to original location`
-    - Suggest: `Orijinal konuma git`
-    - Every other context-menu label starts with a capital letter. The extra possessive in "konumuna" is also unnecessary.
-- `markup-context-menu-select-element` — `devtools/client/inspector.ftl` — The id selector "#{ $id }" is rendered as an ordinal "{ $id }.", so the label reads "select the {id}th element".
-    - Current: `{ $id }. elemanı seç`
-    - Source: `accesskey: m label: Select Element #{ $id }`
-    - Suggest: `#{ $id } elemanını seç`
-    - The en-US label means the element whose id is $id (CSS '#id' notation). In Turkish, a period after a number or variable marks an ordinal, so the label now says 'select the Nth element'. That is a different action from the one the source describes.
+- `ipprotection-holiday-promo-offramp-description` — `browser/browser/ipProtection.ftl` — The opening question leaves out the "or shopping (online)" half of the source and asks only about public Wi-Fi.
+    - Current: `Halka açık Wi-Fi ağlarına bağlanıyor musunuz?`
+    - Source: `On public Wi-Fi or shopping? Use VPN to help keep your browsing private. Your { $maxUsage } GB monthly limit returns February 1.`
+    - Suggest: `Halka açık Wi-Fi ağlarına mı bağlanıyorsunuz, yoksa internetten alışveriş mi yapıyorsunuz?`
+    - The en-US asks "On public Wi-Fi or shopping?". The developer comment explains this means "Are you on public Wi-Fi or shopping online?". The Turkish keeps only the Wi-Fi part, so the online-shopping case is lost.
+- `a11y-android-role-mathmlenclosed` — `dom/dom/accessible.ftl` — The role name "enclosed" is translated as the verb "kapsar" ("it encloses/covers") instead of an adjective.
+    - Current: `kapsar`
+    - Source: `enclosed`
+    - Suggest: `çevrelenmiş`
+    - The en-US "enclosed" is an adjective naming the MathML menclose role. "kapsar" is the third-person present tense of a verb, so a screen reader announces a sentence fragment instead of a role.
+- `a11y-android-role-mathmlsquareroot` — `dom/dom/accessible.ftl` — "kare kök" is misspelled; the standard spelling is the single word "karekök".
+    - Current: `kare kök`
+    - Source: `square root`
+    - Suggest: `karekök`
+    - TDK spells the mathematical term "karekök" as one word.
+- `dom-connection-interrupted` — `dom/dom/dom.ftl` — The Turkish drops "may" and says some data definitely was transferred.
+    - Current: `Bazı verilerin aktarımı gerçekleşti.`
+    - Source: `The connection to { $url } has terminated unexpectedly. Some data may have been transferred.`
+    - Suggest: `Bazı veriler aktarılmış olabilir.`
+    - The en-US "Some data may have been transferred" is a possibility. The Turkish turns it into a fact.
+- `neterror-short-desc-harmful-blocked` — `toolkit/toolkit/neterror/netError.ftl` — "Potentially harmful" is rendered as "highly likely harmful".
+    - Current: `yüksek olasılıkla zararlı`
+    - Source: `The site at { $hostname } has been reported as a potentially harmful site and has been blocked based on your security preferences.`
+    - Suggest: `zararlı olabilecek`
+    - The en-US says "potentially harmful". "yüksek olasılıkla" means "with high probability", which is a stronger claim than the source makes.
+- `neterror-short-desc-unsafe-content-type` — `toolkit/toolkit/neterror/netError.ftl` — "May not be safe to open" is rendered as "not safe to open", dropping the hedge.
+    - Current: `açılması güvenli olmayan`
+    - Source: `The page you are trying to view cannot be shown because it is contained in a file type that may not be safe to open. Please contact the website owners to inform them of this problem.`
+    - Suggest: `açılması güvenli olmayabilecek`
+    - The en-US says the file type "may not be safe". The Turkish states that it is unsafe.
+- `a11y-key-option` — `dom/dom/accessible.ftl` — The Apple Option key is given as the phonetic spelling "Opşın", which is not a standard key name.
+    - Current: `Opşın`
+    - Source: `Option`
+    - Suggest: `Seçenek`
+    - Apple's Turkish name for the Option key is "Seçenek". The same file uses Apple's Turkish "Komut" for Command. "Opşın" is a made-up transliteration that users won't recognise.
+- `memory-census-display-inverted-call-stack` — `devtools/client/memory.ftl` — "Inverted" is rendered as "evrilmiş" (evolved) instead of "ters çevrilmiş".
+    - Current: `evrilmiş JavaScript çağrı yığınına`
+    - Source: `title: Group items by the inverted JavaScript call stack recorded when the object was created`
+    - Suggest: `ters çevrilmiş JavaScript çağrı yığınına`
+    - en-US says "inverted JavaScript call stack". "Evrilmiş" means "evolved", so this names the wrong kind of call stack. "Ters çevrilmiş" means inverted.
+- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — The tooltip has the relationship backwards: it describes the objects that keep this object alive instead of the objects this object keeps alive.
+    - Current: `onu canlı tutan diğer nesnelerin`
+    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
+    - Suggest: `onun canlı tuttuğu diğer nesnelerin`
+    - The en-US says "all the other objects kept alive by it", and the developer comment confirms that retained size includes the objects it keeps alive. "onu canlı tutan" means "that keep it alive", which describes the wrong set of objects.
 
 ### ✅ Fixed since the last run (0)
 
@@ -73,12 +78,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `credit-card-label-with-security-code-2` — `toolkit/toolkit/payments/payments.ftl` — The aria-label puts the variables in the wrong order, so it reads as the card being saved rather than its security code.
-    - Current: `{ $securityCode }, { $ariaLabel } kaydedildi`
-    - Suggest: `{ $ariaLabel }, { $securityCode } kaydedildi`
-    - en-US reads '{ $ariaLabel }, { $securityCode } saved': the card description, then the note that the security code is saved. The reordered Turkish attaches 'kaydedildi' to the card description, which changes what the screen reader says was saved.
+_Nothing retired._
 
 ---
 
@@ -86,9 +88,9 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 352 |
-| Strings | 17,807 |
-| Missing strings | 113 |
+| Files | 355 |
+| Strings | 18,175 |
+| Missing strings | 61 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -105,20 +107,20 @@ _Nothing to re-read._
 
 ### Completeness
 
-**113 strings** are not translated yet, concentrated in:
+**61 strings** are not translated yet, concentrated in:
 
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 35
-- `browser/browser/preferences/preferences.ftl` — 18
-- `browser/browser/newtab/onboarding.ftl` — 12
-- `toolkit/toolkit/about/certviewer.ftl` — 11
+- `browser/browser/preferences/preferences.ftl` — 17
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 7
 - `browser/browser/newtab/newtab.ftl` — 6
-- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
-- `browser/browser/ipProtection.ftl` — 4
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
-- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
+- `browser/browser/newtab/onboarding.ftl` — 4
+- `browser/browser/policies/policies-descriptions.ftl` — 3
+- `dom/chrome/dom/dom.properties` — 3
+- `toolkit/toolkit/about/aboutProcesses.ftl` — 3
+- `toolkit/toolkit/about/certviewer.ftl` — 3
 - `browser/browser/appmenu.ftl` — 2
-- `browser/browser/browserContext.ftl` — 2
-- `browser/browser/originControls.ftl` — 2
+- `browser/browser/translations.ftl` — 2
+- `browser/browser/preferences/containers.ftl` — 2
+- `toolkit/toolkit/about/aboutWebauthn.ftl` — 2
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -128,12 +130,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 644, `curly-single` 162, `straight-double` 25 | **curly-double** |
-| apostrophe | `typographic` 962, `straight` 26 | **typographic** |
-| ellipsis | `char` 418 | **char** |
-| dash | `em` 51, `en` 2 | **em** |
+| quotes | `curly-double` 645, `curly-single` 162, `straight-double` 25 | **curly-double** |
+| apostrophe | `typographic` 984, `straight` 26 | **typographic** |
+| ellipsis | `char` 445 | **char** |
+| dash | `em` 53, `en` 2 | **em** |
 | nbsp | `total` 6, `before-punctuation` 2, `space-before-punctuation` 5 | _mixed_ |
-| register | `informal` 2, `formal` 48 | **formal** |
+| register | `informal` 2, `formal` 49 | **formal** |
 
 ---
 
@@ -143,7 +145,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (160)
+## 3. Open findings (169)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -163,8 +165,8 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 3 |
-| 2 | Wrong content (says something other than the English) | 74 |
-| 3 | Degraded language (grammar, spelling, terminology) | 78 |
+| 2 | Wrong content (says something other than the English) | 81 |
+| 3 | Degraded language (grammar, spelling, terminology) | 80 |
 | 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
@@ -238,6 +240,11 @@ _Also listed under their own category below._
     - Source: `Local laws and restrictions limit where you can use VPN. <a data-l10n-name="learn-more-link">Learn more</a>`
     - Suggest: `VPN’i kullanabileceğiniz yerleri sınırlıyor`
     - en-US "limit" is a factual statement explaining why the connection is blocked; the Turkish "sınırlayabilir" (may limit) weakens it into speculation.
+- `ipprotection-holiday-promo-offramp-description` — `browser/browser/ipProtection.ftl` — The opening question leaves out the "or shopping (online)" half of the source and asks only about public Wi-Fi.
+    - Current: `Halka açık Wi-Fi ağlarına bağlanıyor musunuz?`
+    - Source: `On public Wi-Fi or shopping? Use VPN to help keep your browsing private. Your { $maxUsage } GB monthly limit returns February 1.`
+    - Suggest: `Halka açık Wi-Fi ağlarına mı bağlanıyorsunuz, yoksa internetten alışveriş mi yapıyorsunuz?`
+    - The en-US asks "On public Wi-Fi or shopping?". The developer comment explains this means "Are you on public Wi-Fi or shopping online?". The Turkish keeps only the Wi-Fi part, so the online-shopping case is lost.
 - `ipprotection-summer-promo-offramp-subscriber-description` — `browser/browser/ipProtection.ftl` — Statement of fact "You now get" turned into a possibility "you can have".
     - Current: `artık sınırsız bant genişliğine ve daha fazla konuma sahip olabilirsiniz`
     - Source: `You now get unlimited bandwidth and more locations as a { -mozilla-vpn-brand-name } subscriber.`
@@ -366,6 +373,16 @@ _Also listed under their own category below._
     - Source: `accesskey: m label: Select Element #{ $id }`
     - Suggest: `#{ $id } elemanını seç`
     - The en-US label means the element whose id is $id (CSS '#id' notation). In Turkish, a period after a number or variable marks an ordinal, so the label now says 'select the Nth element'. That is a different action from the one the source describes.
+- `memory-census-display-inverted-call-stack` — `devtools/client/memory.ftl` — "Inverted" is rendered as "evrilmiş" (evolved) instead of "ters çevrilmiş".
+    - Current: `evrilmiş JavaScript çağrı yığınına`
+    - Source: `title: Group items by the inverted JavaScript call stack recorded when the object was created`
+    - Suggest: `ters çevrilmiş JavaScript çağrı yığınına`
+    - en-US says "inverted JavaScript call stack". "Evrilmiş" means "evolved", so this names the wrong kind of call stack. "Ters çevrilmiş" means inverted.
+- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — The tooltip has the relationship backwards: it describes the objects that keep this object alive instead of the objects this object keeps alive.
+    - Current: `onu canlı tutan diğer nesnelerin`
+    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
+    - Suggest: `onun canlı tuttuğu diğer nesnelerin`
+    - The en-US says "all the other objects kept alive by it", and the developer comment confirms that retained size includes the objects it keeps alive. "onu canlı tutan" means "that keep it alive", which describes the wrong set of objects.
 - `webconsole-message-render-error` — `devtools/shared/webconsole.ftl` — The instruction to put the message metadata in the bug description comes out as "with the metadata that is in the description".
     - Current: `Açıklamadaki meta verileriyle birlikte`
     - Source: `[DEVTOOLS ERROR] We’re sorry, we couldn’t render the message. This shouldn’t have happened - please file a bug at { $url } with the message metadata in the description.`
@@ -400,6 +417,21 @@ _Also listed under their own category below._
     - Source: `Connection-Allowlist: (Report-Only policy) The page’s settings would block a redirect of %1$S.`
     - Suggest: `Connection-Allowlist:`
     - The localization note says not to translate Connection-Allowlist; the sibling string keeps it in English.
+- `a11y-android-role-mathmlenclosed` — `dom/dom/accessible.ftl` — The role name "enclosed" is translated as the verb "kapsar" ("it encloses/covers") instead of an adjective.
+    - Current: `kapsar`
+    - Source: `enclosed`
+    - Suggest: `çevrelenmiş`
+    - The en-US "enclosed" is an adjective naming the MathML menclose role. "kapsar" is the third-person present tense of a verb, so a screen reader announces a sentence fragment instead of a role.
+- `a11y-key-option` — `dom/dom/accessible.ftl` — The Apple Option key is given as the phonetic spelling "Opşın", which is not a standard key name.
+    - Current: `Opşın`
+    - Source: `Option`
+    - Suggest: `Seçenek`
+    - Apple's Turkish name for the Option key is "Seçenek". The same file uses Apple's Turkish "Komut" for Command. "Opşın" is a made-up transliteration that users won't recognise.
+- `dom-connection-interrupted` — `dom/dom/dom.ftl` — The Turkish drops "may" and says some data definitely was transferred.
+    - Current: `Bazı verilerin aktarımı gerçekleşti.`
+    - Source: `The connection to { $url } has terminated unexpectedly. Some data may have been transferred.`
+    - Suggest: `Bazı veriler aktarılmış olabilir.`
+    - The en-US "Some data may have been transferred" is a possibility. The Turkish turns it into a fact.
 - `dom-parser-speculation-failed` — `dom/dom/dom.ftl` — "Unbalanced tree" is rendered as "dengesiz bir araç" (an unbalanced tool).
     - Current: `dengesiz bir araç`
     - Source: `An unbalanced tree was written using document.write() causing data from the network to be reparsed. More information: { $url }`
@@ -430,27 +462,7 @@ _Also listed under their own category below._
     - Source: `title: Tokens: { $tokenLength } B. Encoded: { $decompressedLength } → { $compressedLength } B.`
     - Suggest: `Token’lar: { $tokenLength } B.`
     - Per the developer comment these are raw TLS resumption tokens; "jeton" (coin/game token) is not the security term used for TLS tokens.
-- `place-database-stats-count` — `toolkit/toolkit/about/aboutSupport.ftl` — "Sayaç" (counter/meter) → "Sayı" (en "Count" is a quantity column).
-    - Source: `Count`
-    - Suggest: `"Sayı"`
-- `processes-count` — `toolkit/toolkit/about/aboutSupport.ftl` — "Sayaç" (counter/meter) → "Sayı" (en "Count" is a quantity column).
-    - Source: `Count`
-    - Suggest: `"Sayı"`
-- `about-webauthn-auth-info-max-rpids-for-set-min-pin-length` — `toolkit/toolkit/about/aboutWebauthn.ftl` — "relying" dropped from "relying party IDs", leaving "taraf kimliği" ambiguous.
-    - Source: `Max relying party IDs for set minimum PIN length`
-- `about-webauthn-auth-info-preferred-platform-uv-attempts` — `toolkit/toolkit/about/aboutWebauthn.ftl` — parses as "platform user's verification" instead of "platform user verification".
-    - Source: `Preferred platform user verification attempts`
-- `url-classifier-content-classifier-force-third-party` — `toolkit/toolkit/about/url-classifier.ftl` — "Force" is dropped, weakening the checkbox label to "treat as third-party".
-    - Current: `Üst çerçeveye göre üçüncü taraf olarak değerlendir`
-    - Source: `Force third-party to top frame`
-    - Suggest: `Üst çerçeveye göre üçüncü taraf olmaya zorla`
-    - The developer comment states this forces third-party treatment regardless of the URLs entered; "değerlendir" loses the forcing semantics.
-- `contentanalysis-operationtype-clipboard-copy` — `toolkit/toolkit/contentanalysis/contentanalysis.ftl` — “copied content” (a noun phrase naming the operation) is rendered as the sentence “content was copied”.
-    - Current: `içerik kopyalandı`
-    - Source: `copied content`
-    - Suggest: `kopyalanan içerik`
-    - The en-US is a noun phrase describing the operation type, not a statement that copying happened.
-- _…and 15 more; see `state/` for the full list._
+- _…and 23 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -515,6 +527,11 @@ _Also listed under their own category below._
     - Source: `Debug`
     - Suggest: `Hata ayıklama`
     - This label names a message level, alongside the nouns Hata, Uyarı, Bilgi and Kayıt. "Hata ayıkla" is a command ("debug!"), so it doesn't fit as a level name. The noun form "Hata ayıklama" does.
+- `a11y-android-role-mathmlsquareroot` — `dom/dom/accessible.ftl` — "kare kök" is misspelled; the standard spelling is the single word "karekök".
+    - Current: `kare kök`
+    - Source: `square root`
+    - Suggest: `karekök`
+    - TDK spells the mathematical term "karekök" as one word.
 - `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description is given as the command "vurgula" ("highlight!") instead of a noun.
     - Current: `vurgula`
     - Source: `highlight`
@@ -714,15 +731,15 @@ _Also listed under their own category below._
 - `BadOpaqueRedirectInterceptionWithURL` — `dom/chrome/dom/dom.properties` — `BadOpaqueRedirectInterceptionWithURL` uses a straight apostrophe
     - Current: `'%S' yüklenemedi. Bir ServiceWorker, navigasyon dışı bir FetchEvent'i işlerken FetchEvent.respondWith()'e bir opaqueredirect Response aktardı.`
     - Source: `Failed to load ‘%S’. A ServiceWorker passed an opaqueredirect Response to FetchEvent.respondWith() while handling a non-navigation FetchEvent.`
-    - The tree uses ’ 962 times against 26 straight.
+    - The tree uses ’ 984 times against 26 straight.
 - `InterceptedErrorResponseWithURL` — `dom/chrome/dom/dom.properties` — `InterceptedErrorResponseWithURL` uses a straight apostrophe
     - Current: `'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()'e bir Error Response aktardı. Bu genellikle ServiceWorker'ın geçersiz bir fetch() çağrısı yaptığını gösterir.`
     - Source: `Failed to load ‘%S’. A ServiceWorker passed an Error Response to FetchEvent.respondWith(). This typically means the ServiceWorker performed an invalid fetch() call.`
-    - The tree uses ’ 962 times against 26 straight.
+    - The tree uses ’ 984 times against 26 straight.
 - `InterceptedUsedResponseWithURL` — `dom/chrome/dom/dom.properties` — `InterceptedUsedResponseWithURL` uses a straight apostrophe
     - Current: `'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()'e kullanılmış bir Response aktardı. Bir Response'un gövdesi yalnızca bir kez okunabilir. Gövdeye birden fazla kez ulaşmak için Response.clone() kullanın.`
     - Source: `Failed to load ‘%S’. A ServiceWorker passed a used Response to FetchEvent.respondWith(). The body of a Response may only be read once. Use Response.clone() to access the body multiple times.`
-    - The tree uses ’ 962 times against 26 straight.
+    - The tree uses ’ 984 times against 26 straight.
 - `PushMessageBadCryptoError` — `dom/chrome/dom/dom.properties` — Straight apostrophes are used around the scope placeholder instead of the typographic single quotes used in the source and the sibling strings.
     - Current: `'%1$S'`
     - Source: `The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. For help with encryption, please see https://developer.mozilla.org/docs/Web/API/Push_API/Using_the_Push_API#Encryption`

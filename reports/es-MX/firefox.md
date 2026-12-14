@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 374 of 16,954 |
+| **Strings reviewed this run** | 281 of 17,234 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,168 +18,153 @@ Also for es-MX: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (32)
+### 🆕 New findings (29)
 
-- `site-rules-inclusion-prompt` — `browser/browser/ipProtection.ftl` — The heading opens with an inverted question mark but has no closing question mark.
-    - Current: `¿Activar siempre la VPN al visitar { $website }`
-    - Source: `heading: Always turn on VPN for { $website }? message: Update your rules anytime in settings.`
-    - Suggest: `¿Activar siempre la VPN al visitar { $website }?`
-    - Spanish question marks come in pairs. The en-US heading is a question, and the target opens it with ¿ but never closes it with ?.
-- `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — The message says 'thanks for always using' instead of 'thanks for making it your default'.
-    - Current: `Gracias por usar siempre { -brand-short-name }`
-    - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
-    - Suggest: `Gracias por establecer { -brand-short-name } como tu navegador predeterminado`
-    - The en-US thanks the user for setting Firefox as the default browser, which is the action that unlocked the extra locations. The translation thanks them for always using it and drops the 'default browser' meaning.
-- `jump-list-task-new-window` — `browser/browser/jumpLists.ftl` — Typo: "venta" (sale) instead of "ventana" (window).
-    - Current: `una nueva venta de navegación`
-    - Source: `description: Open a new browser window. label: Open new window`
-    - Suggest: `una nueva ventana de navegación`
-    - The en-US says "browser window". "Venta" is a misspelling that turns it into a different word meaning "sale".
-- `extension-controlling-proxy-config-noicon` — `browser/browser/preferences/preferences.ftl` — "como" needs an accent here because it is the interrogative "cómo" (how).
-    - Current: `controla como`
-    - Source: `<strong>{ $name }</strong> controls how { -brand-short-name } connects to the internet.`
-    - Suggest: `controla cómo`
-    - In "controls how … connects", "how" starts an indirect question, and Spanish spelling requires the accent: "cómo".
-- `extension-controlling-privacy-containers-noicon` — `browser/browser/preferences/preferences.ftl` — Container Tabs is rendered "contenedor de pestañas" (a container of tabs), not the locale's term "pestañas contenedoras".
-    - Current: `requiere contenedor de pestañas`
-    - Source: `<strong>{ $name }</strong> requires Container Tabs.`
-    - Suggest: `requiere pestañas contenedoras`
-    - The feature is Container Tabs, and this locale calls it "pestaña contenedora" (for example in sidebar-context-menu-open-in-container-tab2). "Contenedor de pestañas" means a container that holds tabs, which is a different thing.
-- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — "Ancestor" (containing element) is rendered as "anterior" (previous).
-    - Current: `Haz clic en el elemento anterior`
-    - Source: `Click ancestor`
-    - Suggest: `Haz clic en el elemento contenedor`
-    - The developer comment says the click is handled by a container (ancestor) element. "Anterior" means the preceding element, which is a different fact.
-- `a11y-role-search-text-field` — `dom/dom/accessible.ftl` — The role name reads as the verb phrase "search for a text field" instead of naming a search text field.
-    - Current: `buscar campo de texto`
-    - Source: `search text field`
-    - Suggest: `campo de texto de búsqueda`
-    - The en-US names a text field used for searching (input type="search"). "Buscar campo de texto" is an imperative meaning "search for a text field".
-- `a11y-role-alert-dialog` — `dom/dom/accessible.ftl` — The words are reversed: "alerta de diálogo" means an alert of a dialog, not a dialog that serves as an alert.
-    - Current: `alerta de diálogo`
-    - Source: `alert dialog`
-    - Suggest: `diálogo de alerta`
-    - The ARIA role alertdialog is a dialog, so the head noun must be "diálogo".
-- `a11y-role-tooltip` — `dom/dom/accessible.ftl` — "Tooltip" is translated as "consejo" (advice/tip), which does not name the pop-up description element.
-    - Current: `consejo`
-    - Source: `tooltip`
-    - Suggest: `descripción emergente`
-    - The tooltip role is a small pop-up label that describes an element, not a piece of advice. "Consejo" names a different thing.
-- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — Spelling error: "posble" instead of "posible".
-    - Current: `si es posble`
-    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
-    - Suggest: `si es posible`
-    - "posble" is a misspelling of "posible".
-- `keyboard-key-return` — `toolkit/toolkit/global/keys.ftl` — The macOS Return key label is translated as "Volver" (go back) instead of the key name.
-    - Current: `[macos] Volver`
-    - Source: `{$sel_1 ->} [macos] Return [other] Enter`
-    - Suggest: `[macos] Retorno`
-    - The comment says this is the Enter/Return key. "Volver" means "go back" and does not name the Return key, which is usually called "Retorno" in Spanish.
-- `animation-inspector-tooltip-iteration-start` — `devtools/client/animation-inspector.ftl` — An extra "s" is appended after $time, which already carries its unit, producing output like "0.5ss".
-    - Current: `({ $time }s)`
-    - Source: `Iteration start: { $iterationStart } ({ $time })`
-    - Suggest: `({ $time })`
-    - The developer comment says $time is already formatted with animation-inspector-time-seconds (e.g. 0.5s) or is the infinity string, so adding "s" doubles the unit.
-- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description uses the verb "resaltar" instead of a noun.
-    - Current: `resaltar`
-    - Source: `highlight`
-    - Suggest: `resaltado`
-    - This is the role name for the HTML mark element, a noun like the other roles (separador, resumen, detalles). The infinitive reads as a command.
-- `animation-inspector-tooltip-end-delay` — `devtools/client/animation-inspector.ftl` — "End delay" is rendered as "Fin de retardo" (end of delay), and the term for delay doesn't match the sibling tooltip's "Retraso".
-    - Current: `Fin de retardo`
-    - Source: `End delay: { $endDelay }`
-    - Suggest: `Retraso final`
-    - "End delay" is the delay applied at the end, not the end of a delay. The neighbouring tooltip translates Delay as "Retraso".
-- `animation-inspector-tooltip-duration` — `devtools/client/animation-inspector.ftl` — The colon between the label and the value is missing.
-    - Current: `Duración { $duration }`
-    - Source: `Duration: { $duration }`
-    - Suggest: `Duración: { $duration }`
-    - The source has "Duration:" and all sibling tooltips keep the colon.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — 'Script Animation' (an animation created by script) is rendered as 'animation script'.
-    - Current: `Guión de animación`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `Animación de script`
-    - The en-US labels an animation type created through script, parallel to 'CSS Animation'. 'Guión de animación' means 'animation script', which is a different thing.
-- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — 'Script Animation' is rendered as 'animation script'.
-    - Current: `Guión de animación`
-    - Source: `Script Animation`
-    - Suggest: `Animación de script`
-    - This is the same label as the named variant. It refers to an animation created by script, not to a script for an animation.
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used instead of the em dash from the source and the locale convention.
-    - Current: `{ $name } - Animación CSS`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } — Animación CSS`
-    - The en-US uses an em dash, and the es-MX convention is em dash.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used instead of the em dash from the source and the locale convention.
-    - Current: `{ $name } - Transición CSS`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } — Transición CSS`
-    - The en-US uses an em dash, and the es-MX convention is em dash.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used instead of the em dash from the source and the locale convention.
-    - Current: `{ $name } -`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } —`
-    - The en-US uses an em dash, and the es-MX convention is em dash.
-- `debugger-editor-add-breakpoint` — `devtools/client/debugger.ftl` — 'Breakpoint' is rendered as 'punto de quiebre', while sibling strings in the same menu use 'punto de interrupción'.
-    - Current: `punto de quiebre`
-    - Source: `accesskey: B label: Add breakpoint`
-    - Suggest: `punto de interrupción`
-    - The same debugger context menu uses three different terms for 'breakpoint'. 'Punto de quiebre' is not the established debugging term.
-- `debugger-editor-remove-breakpoint` — `devtools/client/debugger.ftl` — 'Breakpoint' is rendered as 'punto de quiebre', which is inconsistent with the sibling strings.
-    - Current: `punto de quiebre`
-    - Source: `accesskey: B label: Remove breakpoint`
-    - Suggest: `punto de interrupción`
-    - The same menu uses 'punto de interrupción' in the enable and disable breakpoint strings.
-- `debugger-editor-remove-breakpoints-on-line` — `devtools/client/debugger.ftl` — 'Breakpoints' is rendered as 'puntos de ruptura', a third term in the same menu.
-    - Current: `puntos de ruptura`
-    - Source: `accesskey: X label: Remove breakpoints on line`
-    - Suggest: `puntos de interrupción`
-    - The term is inconsistent with 'punto de interrupción' used in the neighbouring enable and disable breakpoint items.
-- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — 'Guión' carries an accent that current orthography drops.
-    - Current: `Guión`
-    - Source: `Script Animation`
-    - Suggest: `Guion`
-    - Under RAE 2010 rules, 'guion' is a monosyllable and takes no accent. This applies only if the word is kept.
-- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Gender agreement error: the adjective is masculine but "ubicación" is feminine.
-    - Current: `ubicación generado`
-    - Source: `accesskey: m label: Jump to generated location`
-    - Suggest: `ubicación generada`
-    - "ubicación" is a feminine noun, so the adjective must be "generada".
-- `debugger-editor-continue-to-here` — `devtools/client/debugger.ftl` — "Continuar aquí" means "continue here", but the action resumes execution until it reaches this line.
-    - Current: `Continuar aquí`
-    - Source: `accesskey: H label: Continue to here`
-    - Suggest: `Continuar hasta aquí`
-    - The developer comment says the action resumes execution until it reaches the line. That requires "hasta aquí" ("up to here"), not "aquí".
-- `debugger-source-tree-remove-directory-root` — `devtools/client/debugger.ftl` — "Eliminar directorio raíz" reads as deleting the root directory, but the action only removes the directory-root setting.
-    - Current: `Eliminar directorio raíz`
-    - Source: `accesskey: R label: Remove directory root`
-    - Suggest: `Quitar raíz de directorio`
-    - This action undoes "Set directory root" ("Establecer raíz de directorio"). Rendering it as "directorio raíz" suggests that a directory gets deleted.
-- `network-request-list-copy-request-headers` — `devtools/client/netmonitor.ftl` — "Request Headers" is rendered as "requested headers" instead of the headers of the request.
-    - Current: `Copiar encabezados solicitados`
-    - Source: `accesskey: q label: Copy Request Headers`
-    - Suggest: `Copiar encabezados de solicitud`
-    - In en-US, "Request Headers" means the HTTP headers sent with the request. "Encabezados solicitados" means headers that were asked for, which is a different meaning. The item next to it uses "encabezados de respuesta", so "encabezados de solicitud" is the parallel form.
-- `ip-protection-autostart-checkbox` — `browser/browser/ipProtection.ftl` — "When I open" is translated as "Cuando visito" ("When I visit").
-    - Current: `Cuando visito { -brand-short-name }`
-    - Source: `label: When I open { -brand-short-name }`
-    - Suggest: `Cuando abro { -brand-short-name }`
-    - The en-US means launching the browser; "visitar" is the word for visiting a site, not opening an application.
-- `network-request-list-set-override` — `devtools/client/netmonitor.ftl` — English title case is copied into Spanish.
-    - Current: `Establecer Anulación de Red`
-    - Source: `accesskey: O label: Set Network Override`
-    - Suggest: `Establecer anulación de red`
-    - Spanish labels use sentence case, and sibling labels such as "Abrir en una nueva pestaña" already do.
-- `network-request-list-remove-override` — `devtools/client/netmonitor.ftl` — English title case is copied into Spanish.
-    - Current: `Eliminar Anulación de Red`
-    - Source: `accesskey: m label: Remove Network Override`
-    - Suggest: `Eliminar anulación de red`
-    - Spanish labels use sentence case, and sibling labels in the same menu do.
-- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — Three periods are used instead of the ellipsis character, and the label uses title case.
-    - Current: `Iniciar Análisis de Rendimiento...`
-    - Source: `accesskey: A label: Start Performance Analysis…`
-    - Suggest: `Iniciar análisis de rendimiento…`
-    - The locale convention is the single ellipsis character (…), which the en-US also uses. Spanish also uses sentence case here.
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — Interrogative "cómo" is missing its accent.
+    - Current: `no sabe como abrir`
+    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
+    - Suggest: `no sabe cómo abrir`
+    - "cómo" introduces an indirect question here ("doesn't know how to open"), so it needs the written accent.
+- `downloads-cmd-show-description-3` — `browser/browser/downloads.ftl` — "Carpeta" is capitalized in the middle of the label, which Spanish doesn't do.
+    - Current: `Mostrar en Carpeta`
+    - Source: `{$sel_1 ->} [macos] Show in Finder [other] Show in Folder`
+    - Suggest: `Mostrar en carpeta`
+    - Spanish UI labels use sentence case. "carpeta" is a common noun, not a proper name like Finder, so it shouldn't take a capital letter.
+- `perm-fullscreen-prompt-canceled` — `browser/browser/permissions.ftl` — Word order puts "DOM" in the wrong place, so the phrase reads as "entering into the DOM in fullscreen".
+    - Current: `antes de entrar en DOM a pantalla completa`
+    - Source: `Canceled pending permission requests: permission requests should not be issued before entering DOM fullscreen.`
+    - Suggest: `antes de entrar en pantalla completa DOM`
+    - en-US means entering "DOM fullscreen" mode. The sibling string perm-fullscreen-exited renders this correctly as "pantalla completa DOM", but this phrasing makes "DOM" the place being entered.
+- `a11y-android-role-combobox` — `dom/dom/accessible.ftl` — Spelling error: "deplegable" is missing an "s" and should be "desplegable".
+    - Current: `caja deplegable`
+    - Source: `combo box`
+    - Suggest: `caja desplegable`
+    - "Desplegable" is the correct spelling. The same file uses it in "lista desplegable" and "opción de caja desplegable".
+- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — The string addresses the user formally (su/Su), but the locale convention is informal tú.
+    - Current: `podría intentar robar su información. Su configuración de conexión`
+    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
+    - Suggest: `podría intentar robar tu información. Tu configuración de conexión`
+    - es-MX consistently uses the informal register (1359 vs 237), and the other neterror strings in this batch use tú (revisa, vuelve a intentarlo).
+- `neterror-short-desc-deceptive-blocked` — `toolkit/toolkit/neterror/netError.ftl` — "Deceptive site" is translated as "peligroso" (dangerous), which drops the deception meaning.
+    - Current: `como peligroso`
+    - Source: `This web page at { $hostname } has been reported as a deceptive site and has been blocked based on your security preferences.`
+    - Suggest: `como sitio engañoso`
+    - The en-US says the page was reported as a deceptive (phishing) site, not a dangerous one. The rendering is copied from the malware string.
+- `neterror-short-desc-unwanted-blocked` — `toolkit/toolkit/neterror/netError.ftl` — "Unwanted software" is translated as "software peligroso" (dangerous software).
+    - Current: `contenedor de software peligroso`
+    - Source: `The site at { $hostname } has been reported as serving unwanted software and has been blocked based on your security preferences.`
+    - Suggest: `distribuidor de software no deseado`
+    - The en-US category is unwanted software, which is a different classification from dangerous software or malware.
+- `neterror-short-desc-malware-blocked` — `toolkit/toolkit/neterror/netError.ftl` — "Sitio" is wrongly capitalised mid-sentence, and the hostname is misplaced so the site seems to have been reported "at" the host.
+    - Current: `Este Sitio web fue reportado en { $hostname } como peligroso`
+    - Source: `The site at { $hostname } has been reported as an attack site and has been blocked based on your security preferences.`
+    - Suggest: `El sitio en { $hostname } fue reportado como sitio de ataque`
+    - Spanish does not capitalise common nouns mid-sentence. The source says the site at the hostname was reported as an attack site.
+- `memory-toolbar-clear-snapshots-button` — `devtools/client/memory.ftl` — Heap snapshots are translated as "capturas de pantalla" (screenshots).
+    - Current: `Borrar todas las capturas de pantalla`
+    - Source: `title: Delete all snapshots`
+    - Suggest: `Borrar todas las instantáneas`
+    - In the memory tool, snapshots are memory heap snapshots, not screenshots. The sibling string "Take snapshot" uses "instantánea".
+- `memory-toolbar-record-call-stacks` — `devtools/client/memory.ftl` — "Record call stacks" is rendered as "Grabar ubicaciones" (record locations).
+    - Current: `Grabar ubicaciones`
+    - Source: `Record call stacks`
+    - Suggest: `Grabar pilas de llamadas`
+    - The en-US label is about recording call stacks, not locations.
+- `memory-toolbar-view-census` — `devtools/client/memory.ftl` — The Aggregate view name is translated as the verb "Agregar" (to add).
+    - Current: `(value): Agregar`
+    - Source: `(value): Aggregate title: View a summary of the snapshot’s contents by aggregating objects into groups`
+    - Suggest: `(value): Agregado`
+    - The developer comment says Aggregate is a view name that groups objects together. "Agregar" means "add".
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — "Dominator tree" is rendered as "árbol denominador" (denominator tree).
+    - Current: `árbol denominador`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `árbol dominador`
+    - The source and the developer comment refer to the dominator tree. "Denominador" is a different word.
+- `memory-toolbar-group-by-tooltip` — `devtools/client/memory.ftl` — The interrogative "cómo" is missing its accent.
+    - Current: `Cambiar como los objetos`
+    - Source: `title: Change how objects are grouped`
+    - Suggest: `Cambiar cómo los objetos`
+    - In an indirect question meaning "how", the word takes an accent: "cómo".
+- `memory-toolbar-label-by-tooltip` — `devtools/client/memory.ftl` — The interrogative "cómo" is missing its accent.
+    - Current: `Cambiar como los objetos`
+    - Source: `title: Change how objects are labeled`
+    - Suggest: `Cambiar cómo los objetos`
+    - In an indirect question meaning "how", the word takes an accent: "cómo".
+- `memory-dominator-tree-state-error-full` — `devtools/client/memory.ftl` — The singular article "un" is paired with the plural noun "errores".
+    - Current: `Hubo un errores`
+    - Source: `There was an error while processing the dominator tree`
+    - Suggest: `Hubo un error`
+    - The source says "There was an error", which is singular, and "un errores" is ungrammatical.
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — The translation says "Saving census" where the source says "Generating aggregate report".
+    - Current: `Guardando censo…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `Generando informe agregado…`
+    - The en-US now reads "Generating aggregate report…". The translation still describes a save action rather than generating a report.
+- `memory-snapshot-state-importing` — `devtools/client/memory.ftl` — Three periods are used instead of the ellipsis character.
+    - Current: `capturas...`
+    - Source: `Importing snapshot…`
+    - Suggest: `capturas…`
+    - The locale convention is the single ellipsis character (…), and the source uses it too.
+- `memory-diffing-state-taking-diff` — `devtools/client/memory.ftl` — Three periods are used instead of the ellipsis character.
+    - Current: `diferencias...`
+    - Source: `Computing difference…`
+    - Suggest: `diferencias…`
+    - The locale convention is the single ellipsis character (…).
+- `memory-diffing-state-taking-diff-full` — `devtools/client/memory.ftl` — Three periods are used instead of the ellipsis character.
+    - Current: `diferencias...`
+    - Source: `Computing difference…`
+    - Suggest: `diferencias…`
+    - The locale convention is the single ellipsis character (…).
+- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — "Shallow Size" is translated as "Permitir tamaño" ("Allow size").
+    - Current: `Permitir tamaño (Bytes)`
+    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
+    - Suggest: `Tamaño superficial (Bytes)`
+    - The source and the developer comment describe the shallow size of an object. "Permitir" means "allow", which has nothing to do with that.
+- `memory-tree-item-load-more` — `devtools/client/memory.ftl` — "Load more…" is translated as "Saber más…" ("Learn more…").
+    - Current: `Saber más…`
+    - Source: `Load more…`
+    - Suggest: `Cargar más…`
+    - The action loads more items. "Saber más" is the usual wording for a "Learn more" link.
+- `memory-heap-field-name` — `devtools/client/memory.ftl` — The column label "Group" is translated as "Nombre" ("Name").
+    - Current: `(value): Nombre`
+    - Source: `(value): Group title: The name of this group`
+    - Suggest: `(value): Grupo`
+    - The en-US label is "Group". Only the tooltip talks about the group's name.
+- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The column label "Dominator" is translated as "Etiqueta" ("Label").
+    - Current: `(value): Etiqueta`
+    - Source: `(value): Dominator title: The label for an object in memory`
+    - Suggest: `(value): Dominador`
+    - The en-US column name is "Dominator" (dominator tree). "Etiqueta" is a translation of the tooltip's wording instead.
+- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The tooltip says "en la pila" ("in the heap/stack") where the source says "in memory".
+    - Current: `un objeto en la pila`
+    - Source: `(value): Dominator title: The label for an object in memory`
+    - Suggest: `un objeto en memoria`
+    - The en-US says "The label for an object in memory", not in the heap or stack.
+- `memory-heap-field-count` — `devtools/client/memory.ftl` — The column header "Count" (a noun) is translated with the verb "Contar".
+    - Current: `(value): Contar`
+    - Source: `(value): Count title: The number of reachable objects in this group, excluding subgroups`
+    - Suggest: `(value): Conteo`
+    - The header is the noun for the number of objects, not an instruction to count.
+- `memory-heap-field-total-count` — `devtools/client/memory.ftl` — "Total Count" is translated as "Total de la cuenta" ("total of the account").
+    - Current: `Total de la cuenta`
+    - Source: `(value): Total Count title: The number of reachable objects in this group, including subgroups`
+    - Suggest: `Conteo total`
+    - Here "Count" means the number of objects. "Cuenta" reads as an account or a bill.
+- `memory-tree-item-gc-roots` — `devtools/client/memory.ftl` — "GC Raíces" keeps the English word order, which is ungrammatical in Spanish.
+    - Current: `GC Raíces`
+    - Source: `GC Roots`
+    - Suggest: `Raíces del GC`
+    - In Spanish the modifier follows the noun: "Raíces del GC". The header of the same panel already uses "raíces del GC".
+- `network-har-request-bodies-not-included` — `devtools/client/netmonitor.ftl` — "Request" is translated as the verb "Solicitar", giving "Request bodies not included" as a command.
+    - Current: `Solicitar cuerpos no incluidos.`
+    - Source: `Request bodies are not included.`
+    - Suggest: `Cuerpos de solicitud no incluidos.`
+    - The source states that request bodies are not included. The sibling string uses "Cuerpos de respuesta no incluidos".
+- `memory-heap-no-allocation-stacks` — `devtools/client/memory.ftl` — "call stacks" is translated in this message as "ubicaciones de pilas" ("stack locations").
+    - Current: `No se encontraron ubicaciones de pilas. Graba la ubicación de las pilas`
+    - Source: `No call stacks found. Record call stacks before taking a snapshot.`
+    - Suggest: `No se encontraron pilas de llamadas. Graba las pilas de llamadas`
+    - The source talks about call stacks, not locations of stacks.
 
 ### ✅ Fixed since the last run (0)
 
@@ -203,9 +188,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 348 |
-| Strings | 16,954 |
-| Missing strings | 966 |
+| Files | 351 |
+| Strings | 17,234 |
+| Missing strings | 1,002 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 4 |
 | Files with no en-US counterpart | 0 |
@@ -216,26 +201,26 @@ _Nothing retired._
 | Plural variants (dead or missing forms) | 0 |
 | Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 142 |
+| Access keys not in their label | 151 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 116 |
+| Typography deviations from this locale's own norm | 119 |
 
 ### Completeness
 
-**966 strings** are not translated yet, concentrated in:
+**1,002 strings** are not translated yet, concentrated in:
 
 - `browser/browser/newtab/newtab.ftl` — 139
-- `browser/browser/preferences/preferences.ftl` — 78
+- `browser/browser/preferences/preferences.ftl` — 92
 - `browser/browser/browser.ftl` — 71
 - `browser/browser/newtab/onboarding.ftl` — 66
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 41
 - `browser/browser/aiWindow.ftl` — 38
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 36
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 28
 - `toolkit/services/aboutSyncLog.ftl` — 25
 - `toolkit/toolkit/pdfviewer/viewer.ftl` — 23
-- `toolkit/toolkit/neterror/netError.ftl` — 20
+- `toolkit/toolkit/neterror/netError.ftl` — 22
+- `browser/browser/sidebar.ftl` — 21
 - `toolkit/toolkit/formautofill/formAutofill.ftl` — 19
-- `browser/browser/sidebar.ftl` — 17
 
 **Files absent from the locale:**
 
@@ -252,26 +237,26 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 475, `straight-double` 137, `curly-single` 79, `guillemet` 1 | **curly-double** |
+| quotes | `curly-double` 476, `straight-double` 137, `curly-single` 79, `guillemet` 1 | **curly-double** |
 | apostrophe | `typographic` 91, `straight` 37 | _mixed_ |
-| ellipsis | `char` 385, `ascii` 20 | **char** |
+| ellipsis | `char` 410, `ascii` 23 | **char** |
 | dash | `em` 54, `en` 1 | **em** |
 | nbsp | `total` 16, `narrow` 10, `before-punctuation` 12, `space-before-punctuation` 6 | _mixed_ |
-| inverted marks | `open-question` 346, `open-exclamation` 79 | **open-question** |
-| register | `informal` 1282, `formal` 216 | **informal** |
+| inverted marks | `open-question` 361, `open-exclamation` 79 | **open-question** |
+| register | `informal` 1299, `formal` 222 | **informal** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **accesskey — 142 strings** — 142 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
-    - Affected: `addressbar-locbar-clipboard-option`, `addressbar-locbar-openpage-option`, `addressbar-locbar-quickactions-option`, `appmenu-addon-post-install-pin-toolbarbutton-checkbox`, `appmenu-help-more-troubleshooting-info`, `appmenu-help-not-deceptive`, `appmenu-homepage-controlled-changes`, `appmenu-new-tab-controlled-changes`, `appmenu-tab-hide-controlled`, `appmenu-theme-installed`, `appmenu-update-available2`, `appmenu-update-manual2` …and 129 more
-- **typography — 116 strings** — 116 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `CORSPreflightDidNotSucceed3`, `CookieRejectedByPermissionManager`, `CookieRejectedInvalidCharName`, `CookieSameSiteValueInvalid2`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError` …and 104 more
+- **accesskey — 151 strings** — 151 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
+    - Affected: `addressbar-locbar-clipboard-option`, `addressbar-locbar-openpage-option`, `addressbar-locbar-quickactions-option`, `appmenu-addon-post-install-pin-toolbarbutton-checkbox`, `appmenu-help-more-troubleshooting-info`, `appmenu-help-not-deceptive`, `appmenu-homepage-controlled-changes`, `appmenu-new-tab-controlled-changes`, `appmenu-tab-hide-controlled`, `appmenu-theme-installed`, `appmenu-update-available2`, `appmenu-update-manual2` …and 138 more
+- **typography — 119 strings** — 119 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `CORSPreflightDidNotSucceed3`, `CookieRejectedByPermissionManager`, `CookieRejectedInvalidCharName`, `CookieSameSiteValueInvalid2`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError` …and 107 more
 
 ---
 
-## 3. Open findings (153)
+## 3. Open findings (182)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -286,9 +271,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 60 |
-| 3 | Degraded language (grammar, spelling, terminology) | 72 |
-| 4 | Cosmetic (typography, spacing) | 21 |
+| 2 | Wrong content (says something other than the English) | 74 |
+| 3 | Degraded language (grammar, spelling, terminology) | 83 |
+| 4 | Cosmetic (typography, spacing) | 25 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -485,6 +470,71 @@ _Also listed under their own category below._
     - Source: `Custom`
     - Suggest: `Personalizada`
     - The developer comment says this is the name of the instance entry that holds settings the user adjusted by hand. That calls for the adjective "Personalizada", agreeing with "instancia". The verb "Personalizar" reads as an action.
+- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The column label "Dominator" is translated as "Etiqueta" ("Label").
+    - Current: `(value): Etiqueta`
+    - Source: `(value): Dominator title: The label for an object in memory`
+    - Suggest: `(value): Dominador`
+    - The en-US column name is "Dominator" (dominator tree). "Etiqueta" is a translation of the tooltip's wording instead.
+- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The tooltip says "en la pila" ("in the heap/stack") where the source says "in memory".
+    - Current: `un objeto en la pila`
+    - Source: `(value): Dominator title: The label for an object in memory`
+    - Suggest: `un objeto en memoria`
+    - The en-US says "The label for an object in memory", not in the heap or stack.
+- `memory-heap-field-name` — `devtools/client/memory.ftl` — The column label "Group" is translated as "Nombre" ("Name").
+    - Current: `(value): Nombre`
+    - Source: `(value): Group title: The name of this group`
+    - Suggest: `(value): Grupo`
+    - The en-US label is "Group". Only the tooltip talks about the group's name.
+- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — "Shallow Size" is translated as "Permitir tamaño" ("Allow size").
+    - Current: `Permitir tamaño (Bytes)`
+    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
+    - Suggest: `Tamaño superficial (Bytes)`
+    - The source and the developer comment describe the shallow size of an object. "Permitir" means "allow", which has nothing to do with that.
+- `memory-heap-field-total-count` — `devtools/client/memory.ftl` — "Total Count" is translated as "Total de la cuenta" ("total of the account").
+    - Current: `Total de la cuenta`
+    - Source: `(value): Total Count title: The number of reachable objects in this group, including subgroups`
+    - Suggest: `Conteo total`
+    - Here "Count" means the number of objects. "Cuenta" reads as an account or a bill.
+- `memory-heap-no-allocation-stacks` — `devtools/client/memory.ftl` — "call stacks" is translated in this message as "ubicaciones de pilas" ("stack locations").
+    - Current: `No se encontraron ubicaciones de pilas. Graba la ubicación de las pilas`
+    - Source: `No call stacks found. Record call stacks before taking a snapshot.`
+    - Suggest: `No se encontraron pilas de llamadas. Graba las pilas de llamadas`
+    - The source talks about call stacks, not locations of stacks.
+- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — The translation says "Saving census" where the source says "Generating aggregate report".
+    - Current: `Guardando censo…`
+    - Source: `Generating aggregate report…`
+    - Suggest: `Generando informe agregado…`
+    - The en-US now reads "Generating aggregate report…". The translation still describes a save action rather than generating a report.
+- `memory-toolbar-clear-snapshots-button` — `devtools/client/memory.ftl` — Heap snapshots are translated as "capturas de pantalla" (screenshots).
+    - Current: `Borrar todas las capturas de pantalla`
+    - Source: `title: Delete all snapshots`
+    - Suggest: `Borrar todas las instantáneas`
+    - In the memory tool, snapshots are memory heap snapshots, not screenshots. The sibling string "Take snapshot" uses "instantánea".
+- `memory-toolbar-record-call-stacks` — `devtools/client/memory.ftl` — "Record call stacks" is rendered as "Grabar ubicaciones" (record locations).
+    - Current: `Grabar ubicaciones`
+    - Source: `Record call stacks`
+    - Suggest: `Grabar pilas de llamadas`
+    - The en-US label is about recording call stacks, not locations.
+- `memory-toolbar-view-census` — `devtools/client/memory.ftl` — The Aggregate view name is translated as the verb "Agregar" (to add).
+    - Current: `(value): Agregar`
+    - Source: `(value): Aggregate title: View a summary of the snapshot’s contents by aggregating objects into groups`
+    - Suggest: `(value): Agregado`
+    - The developer comment says Aggregate is a view name that groups objects together. "Agregar" means "add".
+- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — "Dominator tree" is rendered as "árbol denominador" (denominator tree).
+    - Current: `árbol denominador`
+    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
+    - Suggest: `árbol dominador`
+    - The source and the developer comment refer to the dominator tree. "Denominador" is a different word.
+- `memory-tree-item-load-more` — `devtools/client/memory.ftl` — "Load more…" is translated as "Saber más…" ("Learn more…").
+    - Current: `Saber más…`
+    - Source: `Load more…`
+    - Suggest: `Cargar más…`
+    - The action loads more items. "Saber más" is the usual wording for a "Learn more" link.
+- `network-har-request-bodies-not-included` — `devtools/client/netmonitor.ftl` — "Request" is translated as the verb "Solicitar", giving "Request bodies not included" as a command.
+    - Current: `Solicitar cuerpos no incluidos.`
+    - Source: `Request bodies are not included.`
+    - Suggest: `Cuerpos de solicitud no incluidos.`
+    - The source states that request bodies are not included. The sibling string uses "Cuerpos de respuesta no incluidos".
 - `network-request-list-copy-request-headers` — `devtools/client/netmonitor.ftl` — "Request Headers" is rendered as "requested headers" instead of the headers of the request.
     - Current: `Copiar encabezados solicitados`
     - Source: `accesskey: q label: Copy Request Headers`
@@ -535,72 +585,15 @@ _Also listed under their own category below._
     - Source: `Show/hide message details.`
     - Suggest: `Mostrar/ocultar`
     - The tooltip mixes Spanish and English. The sibling string webconsole-group-toggle uses "Mostrar/ocultar".
-- `webconsole-navigated` — `devtools/shared/webconsole.ftl` — Past-tense status message rendered as an infinitive command.
-    - Current: `Navegar a { $url }`
-    - Source: `Navigated to { $url }`
-    - Suggest: `Se navegó a { $url }`
-    - The comment says this is shown after the page has navigated; 'Navegar a' reads as an instruction ('Navigate to') rather than a report that navigation happened.
-- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — "Ancestor" (containing element) is rendered as "anterior" (previous).
-    - Current: `Haz clic en el elemento anterior`
-    - Source: `Click ancestor`
-    - Suggest: `Haz clic en el elemento contenedor`
-    - The developer comment says the click is handled by a container (ancestor) element. "Anterior" means the preceding element, which is a different fact.
-- `a11y-role-alert-dialog` — `dom/dom/accessible.ftl` — The words are reversed: "alerta de diálogo" means an alert of a dialog, not a dialog that serves as an alert.
-    - Current: `alerta de diálogo`
-    - Source: `alert dialog`
-    - Suggest: `diálogo de alerta`
-    - The ARIA role alertdialog is a dialog, so the head noun must be "diálogo".
-- `a11y-role-search-text-field` — `dom/dom/accessible.ftl` — The role name reads as the verb phrase "search for a text field" instead of naming a search text field.
-    - Current: `buscar campo de texto`
-    - Source: `search text field`
-    - Suggest: `campo de texto de búsqueda`
-    - The en-US names a text field used for searching (input type="search"). "Buscar campo de texto" is an imperative meaning "search for a text field".
-- `a11y-role-tooltip` — `dom/dom/accessible.ftl` — "Tooltip" is translated as "consejo" (advice/tip), which does not name the pop-up description element.
-    - Current: `consejo`
-    - Source: `tooltip`
-    - Suggest: `descripción emergente`
-    - The tooltip role is a small pop-up label that describes an element, not a piece of advice. "Consejo" names a different thing.
-- `dom-form-validation-date-time-range-overflow` — `dom/dom/form-validation.ftl` — "no later than" rendered as strictly "before", and the article "el" is wrong.
-    - Current: `Selecciona el valor antes de { $maximum }.`
-    - Source: `Please select a value that is no later than { $maximum }.`
-    - Suggest: `Por favor, selecciona un valor que no sea posterior a { $maximum }.`
-    - The latest allowed value is valid per the en-US. "antes de" excludes it, and "el valor" should be "un valor".
-- `dom-form-validation-date-time-range-underflow` — `dom/dom/form-validation.ftl` — "no earlier than" rendered as strictly "after", excluding the minimum.
-    - Current: `Selecciona un valor después de { $minimum }.`
-    - Source: `Please select a value that is no earlier than { $minimum }.`
-    - Suggest: `Por favor, selecciona un valor que no sea anterior a { $minimum }.`
-    - The earliest allowed value is valid per the en-US. "después de" excludes it.
-- `dom-form-validation-number-range-overflow` — `dom/dom/form-validation.ftl` — "no more than" rendered as strictly "less than", excluding the maximum itself.
-    - Current: `un valor menor que { $maximum }`
-    - Source: `Please select a value that is no more than { $maximum }.`
-    - Suggest: `un valor menor o igual que { $maximum }`
-    - The en-US allows the maximum value. "menor que" tells the user the maximum is invalid.
-- `dom-form-validation-number-range-underflow` — `dom/dom/form-validation.ftl` — "no less than" rendered as strictly "greater than", excluding the minimum itself.
-    - Current: `un valor mayor que { $minimum }`
-    - Source: `Please select a value that is no less than { $minimum }.`
-    - Suggest: `un valor mayor o igual que { $minimum }`
-    - The en-US allows the minimum value. "mayor que" tells the user the minimum is invalid.
-- `dom-manifest-id-is-invalid` — `dom/dom/manifest.ftl` — "The id member" is rendered as "El id del miembro" (the member's id).
-    - Current: `El id del miembro`
-    - Source: `The id member did not resolve to a valid URL.`
-    - Suggest: `El miembro id`
-    - In the source, "id" is the name of a manifest member. The Spanish makes it sound like an id that belongs to some member.
-- `dom-manifest-id-not-same-origin` — `dom/dom/manifest.ftl` — "The id member" is rendered as "El id del miembro" (the member's id).
-    - Current: `El id del miembro`
-    - Source: `The id member must have the same origin as the start_url member.`
-    - Suggest: `El miembro id`
-    - "id" names the manifest member, just as start_url does later in the same sentence ("el miembro start_url"). The rendering should match that pattern.
-- `theme-disabled-heading3` — `toolkit/toolkit/about/aboutAddons.ftl` — "Saved Themes" is rendered as the imperative "Guardar temas" (Save themes).
-    - Current: `Guardar temas`
-    - Source: `heading: Saved Themes`
-    - Suggest: `Temas guardados`
-    - The heading is a list of themes that have been saved. It is not an action to save themes.
-- `about-webrtc-closed-peerconnection-disclosure-show-msg` — `toolkit/toolkit/about/aboutWebrtc.ftl` — "PeerConnections" translated to "conexiones de pares" in the hide-msg variant only (comment: keep PeerConnection).
-    - Source: `Show Closed PeerConnections`
-- _…and 7 more; see `state/` for the full list._
+- _…and 22 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — Interrogative "cómo" is missing its accent.
+    - Current: `no sabe como abrir`
+    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
+    - Suggest: `no sabe cómo abrir`
+    - "cómo" introduces an indirect question here ("doesn't know how to open"), so it needs the written accent.
 - `about-private-browsing-relay-promo-link-text` — `browser/browser/aboutPrivateBrowsing.ftl` — Missing accent in "electronico".
     - Current: `correo electronico`
     - Source: `Try email masks`
@@ -616,6 +609,11 @@ _Also listed under their own category below._
     - Source: `title: Flexible Space`
     - Suggest: `Espacio flexible`
     - Spanish capitalization rules don't use title case, so 'Flexible' shouldn't be capitalized in this toolbar item title.
+- `downloads-cmd-show-description-3` — `browser/browser/downloads.ftl` — "Carpeta" is capitalized in the middle of the label, which Spanish doesn't do.
+    - Current: `Mostrar en Carpeta`
+    - Source: `{$sel_1 ->} [macos] Show in Finder [other] Show in Folder`
+    - Suggest: `Mostrar en carpeta`
+    - Spanish UI labels use sentence case. "carpeta" is a common noun, not a proper name like Finder, so it shouldn't take a capital letter.
 - `downloads-content-analysis-timeout-error` — `browser/browser/downloads.ftl` — The sentence is ungrammatical: { $agent } sits as a loose subject before "se agotó el tiempo de espera", whose subject is actually "el tiempo".
     - Current: `{ $agent } se agotó el tiempo de espera, por lo que este archivo fue bloqueado.`
     - Source: `{ $agent } timed out, so this file was blocked.`
@@ -651,6 +649,11 @@ _Also listed under their own category below._
     - Source: `Your connection to this website uses weak encryption and is not private. Other people can view your information or modify the website’s behavior.`
     - Suggest: `no es privada`
     - The subject is "Tu conexión", which is feminine.
+- `perm-fullscreen-prompt-canceled` — `browser/browser/permissions.ftl` — Word order puts "DOM" in the wrong place, so the phrase reads as "entering into the DOM in fullscreen".
+    - Current: `antes de entrar en DOM a pantalla completa`
+    - Source: `Canceled pending permission requests: permission requests should not be issued before entering DOM fullscreen.`
+    - Suggest: `antes de entrar en pantalla completa DOM`
+    - en-US means entering "DOM fullscreen" mode. The sibling string perm-fullscreen-exited renders this correctly as "pantalla completa DOM", but this phrasing makes "DOM" the place being entered.
 - `extension-controlling-proxy-config-noicon` — `browser/browser/preferences/preferences.ftl` — "como" needs an accent here because it is the interrogative "cómo" (how).
     - Current: `controla como`
     - Source: `<strong>{ $name }</strong> controls how { -brand-short-name } connects to the internet.`
@@ -678,6 +681,31 @@ _Also listed under their own category below._
     - Source: `accesskey: m label: Jump to generated location`
     - Suggest: `ubicación generada`
     - "ubicación" is a feminine noun, so the adjective must be "generada".
+- `memory-dominator-tree-state-error-full` — `devtools/client/memory.ftl` — The singular article "un" is paired with the plural noun "errores".
+    - Current: `Hubo un errores`
+    - Source: `There was an error while processing the dominator tree`
+    - Suggest: `Hubo un error`
+    - The source says "There was an error", which is singular, and "un errores" is ungrammatical.
+- `memory-heap-field-count` — `devtools/client/memory.ftl` — The column header "Count" (a noun) is translated with the verb "Contar".
+    - Current: `(value): Contar`
+    - Source: `(value): Count title: The number of reachable objects in this group, excluding subgroups`
+    - Suggest: `(value): Conteo`
+    - The header is the noun for the number of objects, not an instruction to count.
+- `memory-toolbar-group-by-tooltip` — `devtools/client/memory.ftl` — The interrogative "cómo" is missing its accent.
+    - Current: `Cambiar como los objetos`
+    - Source: `title: Change how objects are grouped`
+    - Suggest: `Cambiar cómo los objetos`
+    - In an indirect question meaning "how", the word takes an accent: "cómo".
+- `memory-toolbar-label-by-tooltip` — `devtools/client/memory.ftl` — The interrogative "cómo" is missing its accent.
+    - Current: `Cambiar como los objetos`
+    - Source: `title: Change how objects are labeled`
+    - Suggest: `Cambiar cómo los objetos`
+    - In an indirect question meaning "how", the word takes an accent: "cómo".
+- `memory-tree-item-gc-roots` — `devtools/client/memory.ftl` — "GC Raíces" keeps the English word order, which is ungrammatical in Spanish.
+    - Current: `GC Raíces`
+    - Source: `GC Roots`
+    - Suggest: `Raíces del GC`
+    - In Spanish the modifier follows the noun: "Raíces del GC". The header of the same panel already uses "raíces del GC".
 - `network-request-list-remove-override` — `devtools/client/netmonitor.ftl` — English title case is copied into Spanish.
     - Current: `Eliminar Anulación de Red`
     - Source: `accesskey: m label: Remove Network Override`
@@ -703,6 +731,11 @@ _Also listed under their own category below._
     - Source: `Console Settings`
     - Suggest: `Ajustes de la consola`
     - 'Console Settings' refers to the settings menu. The singular 'Ajuste' reads as 'adjustment' rather than 'settings'.
+- `a11y-android-role-combobox` — `dom/dom/accessible.ftl` — Spelling error: "deplegable" is missing an "s" and should be "desplegable".
+    - Current: `caja deplegable`
+    - Source: `combo box`
+    - Suggest: `caja desplegable`
+    - "Desplegable" is the correct spelling. The same file uses it in "lista desplegable" and "opción de caja desplegable".
 - `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description uses the verb "resaltar" instead of a noun.
     - Current: `resaltar`
     - Source: `highlight`
@@ -738,6 +771,11 @@ _Also listed under their own category below._
     - Source: `Probe blocking`
     - Suggest: `Sondar bloqueo`
     - en-US "Probe blocking" refers to a single probe reporting whether the request would be blocked; the plural "bloqueos" does not match, while the sibling "Sondar funcionalidad" is singular.
+- `neterror-short-desc-malware-blocked` — `toolkit/toolkit/neterror/netError.ftl` — "Sitio" is wrongly capitalised mid-sentence, and the hostname is misplaced so the site seems to have been reported "at" the host.
+    - Current: `Este Sitio web fue reportado en { $hostname } como peligroso`
+    - Source: `The site at { $hostname } has been reported as an attack site and has been blocked based on your security preferences.`
+    - Suggest: `El sitio en { $hostname } fue reportado como sitio de ataque`
+    - Spanish does not capitalise common nouns mid-sentence. The source says the site at the hostname was reported as an attack site.
 - `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — Spelling error: "posble" instead of "posible".
     - Current: `si es posble`
     - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
@@ -891,6 +929,11 @@ _Also listed under their own category below._
     - Source: `Enter line number`
     - Suggest: `Introduce el número de línea`
     - The es-MX locale mostly uses informal address (1359 informal vs 237 formal). 'Introduzca' is the formal usted imperative.
+- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — The string addresses the user formally (su/Su), but the locale convention is informal tú.
+    - Current: `podría intentar robar su información. Su configuración de conexión`
+    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
+    - Suggest: `podría intentar robar tu información. Tu configuración de conexión`
+    - es-MX consistently uses the informal register (1359 vs 237), and the other neterror strings in this batch use tú (revisa, vuelve a intentarlo).
 - `settings-pp-erased-ok` — `toolkit/toolkit/preferences/preferences.ftl` — Primary Password: "contraseña primaria" vs "principal" vs "maestra" (pippki.ftl, fips-nonempty-primary-password-required, settings-pp-erased-ok, primary-password-required-by-policy).
     - Source: `You have deleted your Primary Password. Stored passwords and certificate private keys managed by { -brand-short-name } will not be protected.`
 
@@ -966,6 +1009,21 @@ _Also listed under their own category below._
     - Source: `Duration: { $duration }`
     - Suggest: `Duración: { $duration }`
     - The source has "Duration:" and all sibling tooltips keep the colon.
+- `memory-diffing-state-taking-diff` — `devtools/client/memory.ftl` — Three periods are used instead of the ellipsis character.
+    - Current: `diferencias...`
+    - Source: `Computing difference…`
+    - Suggest: `diferencias…`
+    - The locale convention is the single ellipsis character (…).
+- `memory-diffing-state-taking-diff-full` — `devtools/client/memory.ftl` — Three periods are used instead of the ellipsis character.
+    - Current: `diferencias...`
+    - Source: `Computing difference…`
+    - Suggest: `diferencias…`
+    - The locale convention is the single ellipsis character (…).
+- `memory-snapshot-state-importing` — `devtools/client/memory.ftl` — Three periods are used instead of the ellipsis character.
+    - Current: `capturas...`
+    - Source: `Importing snapshot…`
+    - Suggest: `capturas…`
+    - The locale convention is the single ellipsis character (…), and the source uses it too.
 - `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — Three periods are used instead of the ellipsis character, and the label uses title case.
     - Current: `Iniciar Análisis de Rendimiento...`
     - Source: `accesskey: A label: Start Performance Analysis…`

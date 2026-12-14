@@ -26,9 +26,13 @@
    "text": "开启同步…",
    "full_original": ".label = 开启同步...",
    "full_text": ".label = 开启同步…",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-07",
+   "comment": "",
+   "pontoon_pk": 12516666,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/browser/browser/appmenu.ftl/?string=220640",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",

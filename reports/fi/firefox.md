@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 304 of 17,090 |
+| **Strings reviewed this run** | 285 of 17,359 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,21 +20,21 @@ Also for fi: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ### 🆕 New findings (3)
 
-- `toolbar-button-developer-without-shortcut` — `browser/browser/browser.ftl` — The tooltip ends with the stray word "englanninkielisiä" ("English-language"), which is not in the source.
-    - Current: `Avaa web-työkalut englanninkielisiä`
-    - Source: `label: Developer tooltiptext: Open Web developer tools`
-    - Suggest: `Avaa web-työkalut`
-    - The en-US says "Open Web developer tools". The extra word means "English-language (ones)", so the tooltip reads as ungrammatical nonsense and suggests the tools are in English.
-- `extension-controlling-proxy-config-noicon` — `browser/browser/preferences/preferences.ftl` — The comma required before the subordinate clause introduced by "miten" is missing.
-    - Current: `hallitsee miten`
-    - Source: `<strong>{ $name }</strong> controls how { -brand-short-name } connects to the internet.`
-    - Suggest: `hallitsee, miten`
-    - In Finnish, a subordinate clause starting with a question word ("miten") must be set off with a comma: "hallitsee, miten { -brand-short-name } yhdistää internetiin".
-- `a11y-role-math` — `dom/dom/accessible.ftl` — 'Matematiikka' is misspelled with a doubled 'a'.
-    - Current: `matemaatiikka`
-    - Source: `math`
-    - Suggest: `matematiikka`
-    - The Finnish word for mathematics is 'matematiikka'. The form 'matemaatiikka' is a spelling error, and screen readers will read it out as given.
+- `downloading-file-click-to-open-2` — `browser/browser/downloads.ftl` — The comma before the subordinate clause starting with "kun" is missing.
+    - Current: `Avaa kun valmistuu`
+    - Source: `Open when completed`
+    - Suggest: `Avaa, kun valmistuu`
+    - Standard Finnish punctuation requires a comma before a subordinate clause introduced by "kun". The meaning is correct, but the punctuation is wrong.
+- `a11y-android-role-comboboxoption` — `dom/dom/accessible.ftl` — "option" (a selectable list item) is rendered as "asetukset" (settings).
+    - Current: `monivalintakohdan asetukset`
+    - Source: `combo box option`
+    - Suggest: `monivalintakohdan vaihtoehto`
+    - The en-US role means one selectable choice in a combo box list. "Asetukset" means settings or preferences, so the role is announced as "combo box settings".
+- `a11y-android-role-menubar` — `dom/dom/accessible.ftl` — "menu bar" is rendered as just "valikko" (menu), so the bar role is lost.
+    - Current: `valikko`
+    - Source: `menu bar`
+    - Suggest: `valikkopalkki`
+    - A menu bar is a different accessibility role from a menu. With "valikko" alone, screen reader users can't tell the two apart. Other bar roles in this file use "-palkki" (työkalupalkki, vierityspalkki).
 
 ### ✅ Fixed since the last run (0)
 
@@ -48,12 +48,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `urlbar-result-menu-trending-dont-show2` — `browser/browser/browser.ftl` — Typo "suositujja" instead of "suosittuja".
-    - Current: `Älä näytä suositujja hakuja`
-    - Suggest: `Älä näytä suosittuja hakuja`
-    - "suositujja" is not a word; the partitive plural of "suosittu" is "suosittuja", as used correctly in urlbar-trending-dismissal-acknowledgment.
+_Nothing retired._
 
 ---
 
@@ -61,9 +58,9 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 351 |
-| Strings | 17,090 |
-| Missing strings | 830 |
+| Files | 354 |
+| Strings | 17,359 |
+| Missing strings | 877 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -80,18 +77,18 @@ _Nothing to re-read._
 
 ### Completeness
 
-**830 strings** are not translated yet, concentrated in:
+**877 strings** are not translated yet, concentrated in:
 
-- `dom/chrome/dom/dom.properties` — 75
+- `dom/chrome/dom/dom.properties` — 78
 - `browser/browser/aiWindow.ftl` — 63
 - `toolkit/toolkit/about/aboutGlean.ftl` — 63
 - `browser/browser/browser.ftl` — 59
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 46
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 51
 - `toolkit/toolkit/about/aboutLogging.ftl` — 43
+- `browser/browser/preferences/preferences.ftl` — 42
 - `browser/browser/newtab/newtab.ftl` — 36
 - `dom/chrome/security/csp.properties` — 35
 - `dom/chrome/security/security.properties` — 32
-- `browser/browser/preferences/preferences.ftl` — 31
 - `toolkit/toolkit/about/aboutWebauthn.ftl` — 31
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 21
 
@@ -115,12 +112,12 @@ _Nothing to re-read._
 - `devtools/client/device.properties`
 - `devtools/client/jsonview.properties`
 - `devtools/client/layout.properties`
+- `devtools/client/memory.ftl`
 - `devtools/client/memory.properties`
 - `devtools/client/perftools.ftl`
 - `devtools/client/responsive.properties`
 - `devtools/client/shared.properties`
 - `devtools/client/sourceeditor.properties`
-- `devtools/client/startup.properties`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -131,10 +128,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-double` 320, `straight-double` 116, `curly-single` 71 | _mixed_ |
-| apostrophe | `typographic` 157, `straight` 33 | **typographic** |
-| ellipsis | `char` 417, `ascii` 1 | **char** |
+| apostrophe | `typographic` 159, `straight` 33 | **typographic** |
+| ellipsis | `char` 444, `ascii` 1 | **char** |
 | dash | `em` 49, `en` 29 | _mixed_ |
-| nbsp | `total` 11, `before-punctuation` 3, `space-before-punctuation` 6 | _mixed_ |
+| nbsp | `total` 17, `before-punctuation` 3, `space-before-punctuation` 6 | _mixed_ |
 
 ---
 
@@ -144,14 +141,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (171)
+## 3. Open findings (174)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 106 |
-| 2 | Wrong content (says something other than the English) | 44 |
-| 3 | Degraded language (grammar, spelling, terminology) | 10 |
+| 2 | Wrong content (says something other than the English) | 46 |
+| 3 | Degraded language (grammar, spelling, terminology) | 11 |
 | 4 | Cosmetic (typography, spacing) | 11 |
 
 ### A. Functional, markup, variables & plurals
@@ -463,6 +460,16 @@ _Nothing reported._
     - Source: `tooltiptext: Translate this page - Beta`
     - Suggest: `Käännä tämä sivu - Beta`
     - The comment states: "here 'Beta' should not be translated, as it is a reflection of the un-localized BETA icon that is in the panel". The localized form no longer matches the untranslated BETA icon shown in the panel.
+- `a11y-android-role-comboboxoption` — `dom/dom/accessible.ftl` — "option" (a selectable list item) is rendered as "asetukset" (settings).
+    - Current: `monivalintakohdan asetukset`
+    - Source: `combo box option`
+    - Suggest: `monivalintakohdan vaihtoehto`
+    - The en-US role means one selectable choice in a combo box list. "Asetukset" means settings or preferences, so the role is announced as "combo box settings".
+- `a11y-android-role-menubar` — `dom/dom/accessible.ftl` — "menu bar" is rendered as just "valikko" (menu), so the bar role is lost.
+    - Current: `valikko`
+    - Source: `menu bar`
+    - Suggest: `valikkopalkki`
+    - A menu bar is a different accessibility role from a menu. With "valikko" alone, screen reader users can't tell the two apart. Other bar roles in this file use "-palkki" (työkalupalkki, vierityspalkki).
 - `download-cert-trust-header` — `security/manager/security/pippki/pippki.ftl` — The en-US question asking whether to trust the CA has become a Finnish statement saying the CA is trusted.
     - Current: `Varmentajaan { $caName } luotetaan seuraavissa toimissa:`
     - Source: `Do you want to trust “{ $caName }” for the following purposes?`
@@ -481,6 +488,11 @@ _Nothing reported._
     - Source: `(value): Don’t show trending searches accesskey: n`
     - Suggest: `suosittuja`
     - The partitive plural of "suosittu" ("popular", used here for "trending") is "suosittuja"; "suositujja" is not a Finnish word.
+- `downloading-file-click-to-open-2` — `browser/browser/downloads.ftl` — The comma before the subordinate clause starting with "kun" is missing.
+    - Current: `Avaa kun valmistuu`
+    - Source: `Open when completed`
+    - Suggest: `Avaa, kun valmistuu`
+    - Standard Finnish punctuation requires a comma before a subordinate clause introduced by "kun". The meaning is correct, but the punctuation is wrong.
 - `cfr-doorhanger-doh-body` — `browser/browser/newtab/asrouter.ftl` — Wrong person on the purpose clause: "suojellaksesi sinua" says the user protects the user, not that Firefox protects them.
     - Current: `kumppanipalveluun suojellaksesi sinua, kun selaat verkkoa`
     - Source: `Your privacy matters. { -brand-short-name } now securely routes your DNS requests whenever possible to a partner service to protect you while you browse.`
@@ -951,35 +963,35 @@ _Nothing reported._
 - `styleeditor-no-stylesheet-tip` — `devtools/client/styleeditor.ftl` — `styleeditor-no-stylesheet-tip` uses a straight apostrophe
     - Current: `Perhaps you'd like to <a data-l10n-name="append-new-stylesheet">append a new style sheet</a>?`
     - Source: `Perhaps you’d like to <a data-l10n-name="append-new-stylesheet">append a new style sheet</a>?`
-    - The tree uses ’ 157 times against 33 straight.
+    - The tree uses ’ 159 times against 33 straight.
 - `FullscreenDeniedContainerNotAllowed` — `dom/chrome/dom/dom.properties` — `FullscreenDeniedContainerNotAllowed` uses a straight apostrophe
     - Current: `Request for fullscreen was denied because at least one of the document's containing elements is not an iframe or does not have an "allowfullscreen" attribute.`
     - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - The tree uses ’ 157 times against 33 straight.
+    - The tree uses ’ 159 times against 33 straight.
 - `ManifestInvalidType` — `dom/chrome/dom/dom.properties` — `ManifestInvalidType` uses a straight apostrophe
     - Current: `Expected the %1$S's %2$S member to be a %3$S.`
     - Source: `Expected the %1$S’s %2$S member to be a %3$S.`
-    - The tree uses ’ 157 times against 33 straight.
+    - The tree uses ’ 159 times against 33 straight.
 - `ResponseTypeSyncXHRWarning` — `dom/chrome/dom/dom.properties` — `ResponseTypeSyncXHRWarning` uses a straight apostrophe
     - Current: `Use of XMLHttpRequest's responseType attribute is no longer supported in the synchronous mode in window context.`
     - Source: `Use of XMLHttpRequest’s responseType attribute is no longer supported in the synchronous mode in window context.`
-    - The tree uses ’ 157 times against 33 straight.
+    - The tree uses ’ 159 times against 33 straight.
 - `TargetPrincipalDoesNotMatch` — `dom/chrome/dom/dom.properties` — `TargetPrincipalDoesNotMatch` uses a straight apostrophe
     - Current: `Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('%S') does not match the recipient window's origin ('%S').`
     - Source: `Failed to execute ‘postMessage’ on ‘DOMWindow’: The target origin provided (‘%S’) does not match the recipient window’s origin (‘%S’).`
-    - The tree uses ’ 157 times against 33 straight.
+    - The tree uses ’ 159 times against 33 straight.
 - `TimeoutSyncXHRWarning` — `dom/chrome/dom/dom.properties` — `TimeoutSyncXHRWarning` uses a straight apostrophe
     - Current: `Use of XMLHttpRequest's timeout attribute is not supported in the synchronous mode in window context.`
     - Source: `Use of XMLHttpRequest’s timeout attribute is not supported in the synchronous mode in window context.`
-    - The tree uses ’ 157 times against 33 straight.
+    - The tree uses ’ 159 times against 33 straight.
 - `IneligibleResource` — `dom/chrome/security/security.properties` — `IneligibleResource` uses a straight apostrophe
     - Current: `"%1$S" is not eligible for integrity checks since it's neither CORS-enabled nor same-origin.`
     - Source: `“%1$S” is not eligible for integrity checks since it’s neither CORS-enabled nor same-origin.`
-    - The tree uses ’ 157 times against 33 straight.
+    - The tree uses ’ 159 times against 33 straight.
 - `headerFooterCustom` — `toolkit/chrome/global/printdialog.properties` — `headerFooterCustom` uses three dots where this locale uses …
     - Current: `Oma...`
     - Source: `Custom…`
-    - The tree uses … 417 times against 1 ASCII runs.
+    - The tree uses … 444 times against 1 ASCII runs.
 - `addon-category-dictionary` — `toolkit/toolkit/about/aboutAddons.ftl` — “Dictionaries” rendered as “Oikoluvut” while the rest of the page uses “sanastot”.
     - Current: `Oikoluvut`
     - Source: `Dictionaries`
@@ -993,7 +1005,7 @@ _Nothing reported._
 - `region-name-bv` — `toolkit/toolkit/intl/regionNames.ftl` — `region-name-bv` uses a straight apostrophe
     - Current: `Bouvet'nsaari`
     - Source: `Bouvet Island`
-    - The tree uses ’ 157 times against 33 straight.
+    - The tree uses ’ 159 times against 33 straight.
 - `cert-error-unknown-critical-extension` — `toolkit/toolkit/neterror/certError.ftl` — A certificate "extension" is rendered as "pääte" (suffix/file extension) instead of "laajennus".
     - Current: `ei-tuetun kriittisen päätteen`
     - Source: `{ -brand-short-name } blocked your visit to this site because the certificate provided for { $hostname } contains an unsupported critical extension.`

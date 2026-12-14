@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 449 of 17,920 |
+| **Strings reviewed this run** | 332 of 18,236 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,117 +18,116 @@ Also for sv-SE: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (21)
+### 🆕 New findings (18)
 
-- `jump-list-frequent` — `browser/browser/jumpLists.ftl` — The jump-list heading "Frequent" is translated as "recurring tabs" instead of frequently visited pages.
-    - Current: `Återkommande flikar`
-    - Source: `Frequent`
-    - Suggest: `Ofta besökta`
-    - This is the Windows jump-list "Frequent" category, which lists frequently visited pages. "Återkommande flikar" (recurring tabs) wrongly adds "tabs" and misstates what the list contains.
-- `extension-controlling-doh-noicon` — `browser/browser/preferences/preferences.ftl` — The Swedish splits the feature name, so it means "your DNS settings over HTTPS" instead of "your DNS over HTTPS settings".
-    - Current: `styr dina DNS-inställningar över HTTPS`
-    - Source: `<strong>{ $name }</strong> controls your DNS over HTTPS settings.`
-    - Suggest: `styr dina inställningar för DNS över HTTPS`
-    - The en-US means the settings for the feature named "DNS over HTTPS". The Swedish makes "över HTTPS" describe "DNS-inställningar", which suggests the DNS settings are sent or controlled over HTTPS. The other strings keep the feature name whole as "DNS över HTTPS".
-- `a11y-role-section-footer` — `dom/dom/accessible.ftl` — "sidfot sektion" puts two nouns side by side without forming a compound or linking them, which is ungrammatical in Swedish.
-    - Current: `sidfot sektion`
-    - Source: `section footer`
-    - Suggest: `sektionssidfot`
-    - The en-US "section footer" means a section's footer. In Swedish that needs a compound ("sektionssidfot") or a linking word ("sidfot för sektion"). Two separate nouns side by side is not grammatical.
-- `a11y-role-section-header` — `dom/dom/accessible.ftl` — "sidhuvud sektion" puts two nouns side by side without forming a compound or linking them, which is ungrammatical in Swedish.
-    - Current: `sidhuvud sektion`
-    - Source: `section header`
-    - Suggest: `sektionssidhuvud`
-    - The en-US "section header" means a section's header. In Swedish that needs a compound ("sektionssidhuvud") or a linking word ("sidhuvud för sektion"). Two separate nouns side by side is not grammatical.
-- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role name for the HTML mark element is rendered as the verb "markera" (to highlight) instead of a noun.
-    - Current: `markera`
-    - Source: `highlight`
-    - Suggest: `markering`
-    - The developer comment says this is the role description for the HTML mark element, so screen readers announce it as a role name and it needs a noun. "markera" is the imperative or infinitive of the verb ("highlight!") and reads like an action command.
-- `certificate-viewer-directory-name` — `toolkit/toolkit/about/certviewer.ftl` — X.500 directory name is translated as a file-system folder name.
-    - Current: `Mappnamn`
-    - Source: `Directory Name`
-    - Suggest: `Katalognamn`
-    - The developer comment says this is a name in an X.500 directory. In that sense the directory is a "katalog", not a "mapp" (a file-system folder).
-- `certificate-viewer-registered-id` — `toolkit/toolkit/about/certviewer.ftl` — Adjective does not agree with the neuter noun "ID".
-    - Current: `Registrerad ID`
-    - Source: `Registered ID`
-    - Suggest: `Registrerat ID`
-    - "ID" is neuter in Swedish (ett ID), so the adjective has to be "registrerat".
-- `about-networking-ssl-tokens-summary-certs-stored` — `toolkit/toolkit/about/aboutNetworking.ftl` — Singular participle is used for a count that is usually more than one.
-    - Current: `{ $count } lagrad`
-    - Source: `{ $count } stored ({ $bytes } B)`
-    - Suggest: `{ $count } lagrade`
-    - The string has no plural variants, so "lagrad" appears after every number (e.g. "5 lagrad"). That is ungrammatical, while "lagrade" works for any count.
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
-    - Current: `{ $name } - CSS`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } — CSS`
-    - en-US uses an em dash; sv-SE convention is em dash.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
-    - Current: `{ $name } - CSS`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } — CSS`
-    - en-US uses an em dash; sv-SE convention is em dash.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
-    - Current: `{ $name } - Skriptanimation`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } — Skriptanimation`
-    - en-US uses an em dash; sv-SE convention is em dash.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Compound is written as two words with a capitalized second part instead of a hyphenated compound.
-    - Current: `CSS Övergång`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `CSS-övergång`
-    - Swedish compounds with an abbreviation take a hyphen and lowercase noun: "CSS-övergång".
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — "CSS Animation" is left in English, unlike the sibling string "Skriptanimation".
-    - Current: `CSS Animation`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `CSS-animation`
-    - The sibling string "Script Animation" is translated as "Skriptanimation". Leaving "CSS Animation" in English is inconsistent and not correct Swedish.
-- `debugger-editor-copy-to-clipboard` — `devtools/client/debugger.ftl` — The action label is translated as a past participle ("Copied to clipboard") when it should be an imperative.
-    - Current: `Kopierad till urklipp`
-    - Source: `accesskey: C label: Copy to clipboard`
-    - Suggest: `Kopiera till urklipp`
-    - en-US "Copy to clipboard" is a menu action. "Kopierad" means "copied", which reads like a status message.
-- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The adjective comes after the noun, which is not grammatical Swedish.
-    - Current: `Hoppa till position genererad`
-    - Source: `accesskey: m label: Jump to generated location`
-    - Suggest: `Hoppa till genererad position`
-    - In Swedish an attributive adjective goes before the noun. "position genererad" is ungrammatical.
-- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The word order is ungrammatical and "original" sits after the noun.
-    - Current: `Hoppa till position original`
-    - Source: `accesskey: m label: Jump to original location`
-    - Suggest: `Hoppa till ursprunglig position`
-    - In Swedish an attributive adjective goes before the noun. "position original" is ungrammatical.
-- `debugger-editor-unignore-lines` — `devtools/client/debugger.ftl` — Lines of code are called "linjer" here, while the matching Ignore string uses the correct "rader".
-    - Current: `Ignorera inte linjer`
-    - Source: `accesskey: n label: Unignore lines`
-    - Suggest: `Ignorera inte rader`
-    - The paired string debugger-editor-ignore-lines uses "rader". "Linjer" means geometric lines, not lines of text or code.
-- `debugger-tab-pretty-print` — `devtools/client/debugger.ftl` — The label is a string of nouns ("Source code-formatting") instead of an action.
-    - Current: `Källa kodformatering`
-    - Source: `accesskey: p label: Pretty print source`
-    - Suggest: `Kodformatera källa`
-    - en-US "Pretty print source" is an imperative menu action. "Källa kodformatering" places two nouns side by side and doesn't form a grammatical phrase.
-- `markup-context-menu-show-dom-properties` — `devtools/client/inspector.ftl` — Abbreviation compound written as two words; Swedish requires a hyphen.
-    - Current: `Visa DOM egenskaper`
-    - Source: `accesskey: O label: Show DOM Properties`
-    - Suggest: `Visa DOM-egenskaper`
-    - Swedish compounds with an abbreviation take a hyphen (cf. 'CSS-väljare', 'CSS-sökväg' in the same file); 'DOM egenskaper' is a särskrivning error.
-- `markup-context-menu-screenshot-node` — `devtools/client/inspector.ftl` — The command 'Screenshot Node' is translated as the noun 'Skärmdumpsnod' ('screenshot node') instead of an action.
-    - Current: `Skärmdumpsnod`
-    - Source: `accesskey: r label: Screenshot Node`
-    - Suggest: `Ta skärmdump av nod`
-    - In en-US 'Screenshot' is a verb: the command takes a screenshot of the selected node. The compound 'Skärmdumpsnod' names a kind of node and doesn't say what the menu item does.
-- `network-request-list-copy-request-data` — `devtools/client/netmonitor.ftl` — The compound "{ $method } data" is split into two words; Swedish needs a hyphenated compound.
-    - Current: `Kopiera { $method } data`
-    - Source: `accesskey: D label: Copy { $method } Data`
-    - Suggest: `Kopiera { $method }-data`
-    - In Swedish a compound made of a code word and a noun is joined with a hyphen, so "POST data" should be "POST-data". The locale does this elsewhere, for example in "URL-parametrar" and "data-URI".
+- `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — "Avlutade" is a misspelling of "Avslutade" ("Exited"): the "s" is missing.
+    - Current: `Avlutade`
+    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
+    - Suggest: `Avslutade`
+    - en-US "Exited" translates as "Avslutade". "Avlutade" is not a Swedish word.
+- `a11y-android-role-outlineitem` — `dom/dom/accessible.ftl` — Compound noun is incorrectly split into two words (särskrivning).
+    - Current: `kontur objekt`
+    - Source: `outline item`
+    - Suggest: `konturobjekt`
+    - Swedish compounds are written as one word; "kontur objekt" is a spelling error, inconsistent with other role names like "egenskapssida" and "kolumnrubrik".
+- `a11y-android-state-required` — `dom/dom/accessible.ftl` — The state "required" is translated as "begärd", which means "requested" rather than mandatory.
+    - Current: `begärd`
+    - Source: `required`
+    - Suggest: `obligatorisk`
+    - This is the state a screen reader announces for required form fields. The en-US means "mandatory", but "begärd" means "asked for" or "requested". The usual Swedish word here is "obligatorisk" (or "krävs").
+- `a11y-android-state-partially-checked` — `dom/dom/accessible.ftl` — The checkbox state "partially checked" is translated as "delvis kontrollerad", which means "partially verified".
+    - Current: `delvis kontrollerad`
+    - Source: `partially checked`
+    - Suggest: `delvis markerad`
+    - "Checked" here means a ticked checkbox in the mixed state. "Kontrollerad" means checked in the sense of inspected or verified, so it is the wrong sense of the word. Swedish UI uses "markerad" or "ikryssad" for checkboxes.
+- `neterror-short-desc-inadequate-security` — `toolkit/toolkit/neterror/netError.ftl` — "inadequate" is translated as "lämplig" (adequate), which reverses the meaning.
+    - Current: `en lämplig nivå av säkerhet`
+    - Source: `The website tried to negotiate an inadequate level of security.`
+    - Suggest: `en otillräcklig säkerhetsnivå`
+    - The en-US says the site tried to negotiate an inadequate level of security. The Swedish says it was an adequate (appropriate) level, the opposite of the error being reported.
+- `neterror-short-desc-xfo-blocked` — `toolkit/toolkit/neterror/netError.ftl` — The compound with a foreign term is missing its hyphen.
+    - Current: `X-Frame-Options policy`
+    - Source: `This page has an X-Frame-Options policy that prevents it from being loaded in this context.`
+    - Suggest: `X-Frame-Options-policy`
+    - Swedish compounds that start with a multi-word or foreign term need a hyphen (X-Frame-Options-policy). Writing it as two separate words is a särskrivning error.
+- `neterror-short-desc-corrupted-content` — `toolkit/toolkit/neterror/netError.ftl` — "protocol violation" is rendered as "kränkning", which doesn't match the "överträdelse" used in the parallel string.
+    - Current: `en kränkning av nätverksprotokollet`
+    - Source: `The site at { $url } has experienced a network protocol violation that cannot be repaired.`
+    - Suggest: `en överträdelse av nätverksprotokollet`
+    - "Kränkning" suggests an insult or a rights violation and doesn't fit a technical protocol violation. The near-identical neterror-short-desc-network-protocol-error uses "överträdelse".
+- `memory-toolbar-view-tree-map` — `devtools/client/memory.ftl` — "account for" was mistranslated as the noun "blockkonto" (block account).
+    - Current: `större blockkonto för en större procent av minnesanvändning`
+    - Source: `(value): Tree Map title: Visualize memory usage: larger blocks account for a larger percent of memory usage`
+    - Suggest: `större block motsvarar en större andel av minnesanvändningen`
+    - The en-US says larger blocks represent a larger share of memory use. The Swedish read "account" as in a bank or user account, so the sentence makes no sense.
+- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — The compound is split into two words (särskrivning): "prestanda overhead".
+    - Current: `har en prestanda overhead`
+    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
+    - Suggest: `medför en prestandakostnad`
+    - In Swedish a noun modifying another noun must be written as one compound word. Writing them separately is a spelling error.
+- `memory-census-display-call-stack` — `devtools/client/memory.ftl` — Agreement error: the plural participle "inspelade" modifies the singular "JavaScript-stack".
+    - Current: `JavaScript-stack inspelade`
+    - Source: `title: Group items by the JavaScript stack recorded when the object was allocated`
+    - Suggest: `JavaScript-stack inspelad`
+    - The singular, common-gender noun "stack" needs the participle "inspelad". The sibling string memory-label-display-call-stack already uses "inspelad".
+- `memory-dominator-tree-state-error-full` — `devtools/client/memory.ftl` — Compound noun is incorrectly split into two words.
+    - Current: `dominator trädet`
+    - Source: `There was an error while processing the dominator tree`
+    - Suggest: `dominatorträdet`
+    - Swedish compounds must be written as one word; "dominator trädet" is a särskrivning error.
+- `memory-snapshot-state-reading` — `devtools/client/memory.ftl` — "snapshot" is rendered as "skärmbild" (screenshot), while the identical source in the -full variant uses the correct "ögonblicksbild".
+    - Current: `Behandlar skärmbild…`
+    - Source: `Reading snapshot…`
+    - Suggest: `Behandlar ögonblicksbild…`
+    - A heap/memory snapshot is not a screenshot; "skärmbild" means screenshot, and the paired string memory-snapshot-state-reading-full with the same en-US source uses "ögonblicksbild".
+- `memory-individuals-field-node` — `devtools/client/memory.ftl` — "snapshot" (heap snapshot) is translated as "skärmbilden" (screenshot).
+    - Current: `skärmbilden`
+    - Source: `(value): Node title: The individual node in the snapshot`
+    - Suggest: `ögonblicksbilden`
+    - In the memory tool, a snapshot means a heap snapshot. "Skärmbild" means a screenshot, which is a different thing.
+- `memory-tree-item-gc-roots` — `devtools/client/memory.ftl` — "GC Roots" is plural but the Swedish is singular definite and lacks the compound hyphen.
+    - Current: `GC roten`
+    - Source: `GC Roots`
+    - Suggest: `GC-rötter`
+    - The source says "Roots" (plural). "roten" means "the root", and an abbreviation joined to a noun in a Swedish compound needs a hyphen.
+- `memory-shortest-paths-header` — `devtools/client/memory.ftl` — "Retaining Paths" is rendered in the singular.
+    - Current: `Behållande sökväg`
+    - Source: `Retaining Paths (from Garbage Collector Roots)`
+    - Suggest: `Behållande sökvägar`
+    - The source is plural, and the related strings in the same file use "sökvägar".
+- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — The pronoun uses the common gender, but its antecedent "objektet" is neuter.
+    - Current: `hålls vid liv av den`
+    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
+    - Suggest: `hålls vid liv av det`
+    - The pronoun refers back to "själva objektet", which is neuter, so it must be "det".
+- `about-debugging-browser-version-too-old` — `devtools/client/aboutdebugging.ftl` — The sentence about the unsupported setup is ungrammatical.
+    - Current: `Det här är inställningen stöds inte`
+    - Source: `The connected browser has an old version ({ $runtimeVersion }). The minimum supported version is ({ $minVersion }). This is an unsupported setup and may cause DevTools to fail. Please update the connected browser. <a>Tr…`
+    - Suggest: `Den här konfigurationen stöds inte`
+    - This mixes two sentence structures ("Det här är inställningen" + "stöds inte") and doesn't parse in Swedish. The suggestion matches the wording in the sibling string.
+- `about-debugging-browser-version-too-recent` — `devtools/client/aboutdebugging.ftl` — Gender agreement error: "konfigurationen" is common gender, so it needs "Den här", not "Det här".
+    - Current: `Det här konfigurationen`
+    - Source: `The connected browser is more recent ({ $runtimeVersion }, buildID { $runtimeID }) than your { -brand-shorter-name } ({ $localVersion }, buildID { $localID }). This is an unsupported setup and may cause DevTools to fail…`
+    - Suggest: `Den här konfigurationen`
+    - "konfiguration" is a common-gender (en) noun, so the demonstrative must be "den här".
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (3)
 
-_Nothing was fixed._
+- `about-debugging-browser-version-too-old` — `devtools/client/aboutdebugging.ftl` — Ungrammatical clause: "Det här är inställningen stöds inte".
+    - Current: `Det här är inställningen stöds inte och kan göra att DevTools misslyckas.`
+    - Source: `The connected browser has an old version ({ $runtimeVersion }). The minimum supported version is ({ $minVersion }). This is an unsupported setup and may cause DevTools to fail. Please update the connected browser. <a>Tr…`
+    - Suggest: `Den här konfigurationen stöds inte och kan göra att DevTools misslyckas.`
+    - en-US "This is an unsupported setup"; the Swedish merges two clauses and is not parsable Swedish.
+- `about-debugging-browser-version-too-recent` — `devtools/client/aboutdebugging.ftl` — Gender agreement: "Det här konfigurationen" should be "Den här konfigurationen".
+    - Current: `Det här konfigurationen stöds inte`
+    - Source: `The connected browser is more recent ({ $runtimeVersion }, buildID { $runtimeID }) than your { -brand-shorter-name } ({ $localVersion }, buildID { $localID }). This is an unsupported setup and may cause DevTools to fail…`
+    - Suggest: `Den här konfigurationen stöds inte`
+    - "konfiguration" is an en-word and requires "den".
+- `about-telemetry-no-search-results` — `toolkit/toolkit/about/aboutTelemetry.ftl` — “Sorry!” rendered as an apology for wrongdoing
+    - Current: `Förlåt!`
+    - Source: `Sorry! There are no results in { $sectionName } for “{ $currentSearchText }”`
+    - Suggest: `Tyvärr!`
+    - “Förlåt” asks forgiveness for a fault; the regretful “Sorry!” of a no-results message is “Tyvärr” in Swedish, as used elsewhere in the tree (e.g. release-notes-error “Tyvärr, …”). Same in about-telemetry-no-search-results-all and about-telemetry-no-data-to-display.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -148,8 +147,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 352 |
-| Strings | 17,920 |
+| Files | 355 |
+| Strings | 18,236 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -177,7 +176,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `straight-double` 308, `curly-double` 235, `curly-single` 123 | _mixed_ |
 | apostrophe | `typographic` 126, `straight` 43 | _mixed_ |
-| ellipsis | `char` 424 | **char** |
+| ellipsis | `char` 452 | **char** |
 | dash | `em` 73, `en` 9 | **em** |
 | nbsp | `total` 9, `before-punctuation` 2, `space-before-punctuation` 7 | _mixed_ |
 
@@ -189,14 +188,23 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (340)
+## 3. Open findings (355)
 
+> **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
+
+- `neterror-short-desc-inadequate-security` — `toolkit/toolkit/neterror/netError.ftl` — "inadequate" is translated as "lämplig" (adequate), which reverses the meaning.
+    - Current: `en lämplig nivå av säkerhet`
+    - Source: `The website tried to negotiate an inadequate level of security.`
+    - Suggest: `en otillräcklig säkerhetsnivå`
+    - The en-US says the site tried to negotiate an inadequate level of security. The Swedish says it was an adequate (appropriate) level, the opposite of the error being reported.
+
+_Also listed under their own category below._
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 187 |
-| 2 | Wrong content (says something other than the English) | 116 |
-| 3 | Degraded language (grammar, spelling, terminology) | 34 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 185 |
+| 2 | Wrong content (says something other than the English) | 120 |
+| 3 | Degraded language (grammar, spelling, terminology) | 47 |
 | 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
@@ -498,7 +506,7 @@ _Nothing reported._
     - Source: `Preset for investigating networking bugs in { -brand-shorter-name }.`
     - Suggest: `Förinställd för att undersöka nätverksbuggar i { -brand-shorter-name }.`
     - The description was copied from the Media preset; en-US says "networking bugs", so the preset describes the wrong purpose.
-- _…and 68 more; see `state/` for the full list._
+- _…and 67 more; see `state/` for the full list._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
@@ -592,6 +600,16 @@ _Nothing reported._
     - Source: `accesskey: r label: Screenshot Node`
     - Suggest: `Ta skärmdump av nod`
     - In en-US 'Screenshot' is a verb: the command takes a screenshot of the selected node. The compound 'Skärmdumpsnod' names a kind of node and doesn't say what the menu item does.
+- `memory-individuals-field-node` — `devtools/client/memory.ftl` — "snapshot" (heap snapshot) is translated as "skärmbilden" (screenshot).
+    - Current: `skärmbilden`
+    - Source: `(value): Node title: The individual node in the snapshot`
+    - Suggest: `ögonblicksbilden`
+    - In the memory tool, a snapshot means a heap snapshot. "Skärmbild" means a screenshot, which is a different thing.
+- `memory-toolbar-view-tree-map` — `devtools/client/memory.ftl` — "account for" was mistranslated as the noun "blockkonto" (block account).
+    - Current: `större blockkonto för en större procent av minnesanvändning`
+    - Source: `(value): Tree Map title: Visualize memory usage: larger blocks account for a larger percent of memory usage`
+    - Suggest: `större block motsvarar en större andel av minnesanvändningen`
+    - The en-US says larger blocks represent a larger share of memory use. The Swedish read "account" as in a bank or user account, so the sentence makes no sense.
 - `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — The title reads "Parent process for the browser console" instead of "Browser Console for the parent process".
     - Current: `Överordnad process för webbläsarkonsol`
     - Source: `Parent process Browser Console`
@@ -607,6 +625,16 @@ _Nothing reported._
     - Source: `Content-Security-Policy warnings`
     - Suggest: `Content-Security-Policy`
     - The developer comment says "Content-Security-Policy" is the name of an HTTP header and should not be translated. The literal calque also hides which header the warnings are about.
+- `a11y-android-state-partially-checked` — `dom/dom/accessible.ftl` — The checkbox state "partially checked" is translated as "delvis kontrollerad", which means "partially verified".
+    - Current: `delvis kontrollerad`
+    - Source: `partially checked`
+    - Suggest: `delvis markerad`
+    - "Checked" here means a ticked checkbox in the mixed state. "Kontrollerad" means checked in the sense of inspected or verified, so it is the wrong sense of the word. Swedish UI uses "markerad" or "ikryssad" for checkboxes.
+- `a11y-android-state-required` — `dom/dom/accessible.ftl` — The state "required" is translated as "begärd", which means "requested" rather than mandatory.
+    - Current: `begärd`
+    - Source: `required`
+    - Suggest: `obligatorisk`
+    - This is the state a screen reader announces for required form fields. The en-US means "mandatory", but "begärd" means "asked for" or "requested". The usual Swedish word here is "obligatorisk" (or "krävs").
 - `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role name for the HTML mark element is rendered as the verb "markera" (to highlight) instead of a noun.
     - Current: `markera`
     - Source: `highlight`
@@ -632,6 +660,11 @@ _Nothing reported._
     - Source: `Eswatini`
     - Suggest: `Eswatini`
     - en-US region-name-sz-2019 is "Eswatini"; the id's 2019 suffix marks the rename.
+- `neterror-short-desc-inadequate-security` — `toolkit/toolkit/neterror/netError.ftl` — "inadequate" is translated as "lämplig" (adequate), which reverses the meaning.
+    - Current: `en lämplig nivå av säkerhet`
+    - Source: `The website tried to negotiate an inadequate level of security.`
+    - Suggest: `en otillräcklig säkerhetsnivå`
+    - The en-US says the site tried to negotiate an inadequate level of security. The Swedish says it was an adequate (appropriate) level, the opposite of the error being reported.
 
 ### C. Grammar, agreement & spelling
 
@@ -740,6 +773,11 @@ _Nothing reported._
     - Source: `Unlimited bandwidth until { $endDate }`
     - Suggest: `Obegränsad bandbredd till { $endDate }`
     - In standard Swedish "tills" joins a clause; before a date or other noun phrase the preposition "till" (or "fram till") is correct.
+- `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — "Avlutade" is a misspelling of "Avslutade" ("Exited"): the "s" is missing.
+    - Current: `Avlutade`
+    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
+    - Suggest: `Avslutade`
+    - en-US "Exited" translates as "Avslutade". "Avlutade" is not a Swedish word.
 - `speech-recognition-model-download-message` — `browser/browser/permissions.ftl` — Missing "att" after "så", giving subordinate word order in a main clause.
     - Current: `så ljudet aldrig lämnar din enhet`
     - Source: `{ -brand-short-name } runs speech recognition locally, so the audio never leaves your device. To set this up, a ~{ $sizeMB } MB download will start when you continue.`
@@ -800,6 +838,16 @@ _Nothing reported._
     - Source: `Firefox cannot guarantee the safety of your data on %S because it uses SSLv3, a broken security protocol.`
     - Suggest: `Firefox kan inte garantera säkerheten för dina data på %S`
     - The en-US names Firefox, as this file does throughout (and the Swedish keeps "Firefox" in every other string); replacing it with "this application" drops the product attribution.
+- `about-debugging-browser-version-too-old` — `devtools/client/aboutdebugging.ftl` — The sentence about the unsupported setup is ungrammatical.
+    - Current: `Det här är inställningen stöds inte`
+    - Source: `The connected browser has an old version ({ $runtimeVersion }). The minimum supported version is ({ $minVersion }). This is an unsupported setup and may cause DevTools to fail. Please update the connected browser. <a>Tr…`
+    - Suggest: `Den här konfigurationen stöds inte`
+    - This mixes two sentence structures ("Det här är inställningen" + "stöds inte") and doesn't parse in Swedish. The suggestion matches the wording in the sibling string.
+- `about-debugging-browser-version-too-recent` — `devtools/client/aboutdebugging.ftl` — Gender agreement error: "konfigurationen" is common gender, so it needs "Den här", not "Det här".
+    - Current: `Det här konfigurationen`
+    - Source: `The connected browser is more recent ({ $runtimeVersion }, buildID { $runtimeID }) than your { -brand-shorter-name } ({ $localVersion }, buildID { $localID }). This is an unsupported setup and may cause DevTools to fail…`
+    - Suggest: `Den här konfigurationen`
+    - "konfiguration" is a common-gender (en) noun, so the demonstrative must be "den här".
 - `accessibility-text-label-issue-document-title` — `devtools/client/accessibility.ftl` — The code-marked attribute name "title" was translated.
     - Current: `Dokument måste ha en <code>titel</code>.`
     - Source: `Documents must have a <code>title</code>. <a>Learn more</a>`
@@ -840,6 +888,36 @@ _Nothing reported._
     - Source: `accesskey: O label: Show DOM Properties`
     - Suggest: `Visa DOM-egenskaper`
     - Swedish compounds with an abbreviation take a hyphen (cf. 'CSS-väljare', 'CSS-sökväg' in the same file); 'DOM egenskaper' is a särskrivning error.
+- `memory-census-display-call-stack` — `devtools/client/memory.ftl` — Agreement error: the plural participle "inspelade" modifies the singular "JavaScript-stack".
+    - Current: `JavaScript-stack inspelade`
+    - Source: `title: Group items by the JavaScript stack recorded when the object was allocated`
+    - Suggest: `JavaScript-stack inspelad`
+    - The singular, common-gender noun "stack" needs the participle "inspelad". The sibling string memory-label-display-call-stack already uses "inspelad".
+- `memory-dominator-tree-state-error-full` — `devtools/client/memory.ftl` — Compound noun is incorrectly split into two words.
+    - Current: `dominator trädet`
+    - Source: `There was an error while processing the dominator tree`
+    - Suggest: `dominatorträdet`
+    - Swedish compounds must be written as one word; "dominator trädet" is a särskrivning error.
+- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — The pronoun uses the common gender, but its antecedent "objektet" is neuter.
+    - Current: `hålls vid liv av den`
+    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
+    - Suggest: `hålls vid liv av det`
+    - The pronoun refers back to "själva objektet", which is neuter, so it must be "det".
+- `memory-shortest-paths-header` — `devtools/client/memory.ftl` — "Retaining Paths" is rendered in the singular.
+    - Current: `Behållande sökväg`
+    - Source: `Retaining Paths (from Garbage Collector Roots)`
+    - Suggest: `Behållande sökvägar`
+    - The source is plural, and the related strings in the same file use "sökvägar".
+- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — The compound is split into two words (särskrivning): "prestanda overhead".
+    - Current: `har en prestanda overhead`
+    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
+    - Suggest: `medför en prestandakostnad`
+    - In Swedish a noun modifying another noun must be written as one compound word. Writing them separately is a spelling error.
+- `memory-tree-item-gc-roots` — `devtools/client/memory.ftl` — "GC Roots" is plural but the Swedish is singular definite and lacks the compound hyphen.
+    - Current: `GC roten`
+    - Source: `GC Roots`
+    - Suggest: `GC-rötter`
+    - The source says "Roots" (plural). "roten" means "the root", and an abbreviation joined to a noun in a Swedish compound needs a hyphen.
 - `network-request-list-copy-request-data` — `devtools/client/netmonitor.ftl` — The compound "{ $method } data" is split into two words; Swedish needs a hyphenated compound.
     - Current: `Kopiera { $method } data`
     - Source: `accesskey: D label: Copy { $method } Data`
@@ -890,52 +968,7 @@ _Nothing reported._
     - Source: `Rewriting old-style YouTube Flash embed (%S) to iframe embed (%S). Please update page to use iframe instead of embed/object, if possible.`
     - Suggest: `Omskrivning av gammal YouTube Flash-inbäddning`
     - The developer comment says do not translate 'YouTube'; the capital T is part of the trademark. Same in RewriteYouTubeEmbedPathParams.
-- `TooLargeDashedRadius` — `dom/chrome/layout/css.properties` — The CSS keyword values ‘dashed’/‘dotted’ were translated.
-    - Current: `för ‘streckad’ stil`
-    - Source: `Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.`
-    - Suggest: `för stilen ‘dashed’`
-    - The quoted tokens are CSS keyword values a developer must type; translating them makes the console message unusable for lookup. Same in TooLargeDottedRadius.
-- `errDisallowedProcessingInstructionTarget` — `dom/chrome/layout/htmlparser.properties` — Both sentences start with a lowercase letter instead of a capital.
-    - Current: `processinstruktioner med målen ”xml” och ”xml-stylesheet” är inte tillåtna. processinstruktionen behandlas som en kommentar.`
-    - Source: `Processing instruction targets “xml” and “xml-stylesheet” are not allowed. Treating the processing instruction as a comment.`
-    - Suggest: `Processinstruktioner med målen ”xml” och ”xml-stylesheet” är inte tillåtna. Processinstruktionen behandlas som en kommentar.`
-    - The en-US has two full sentences that each start with a capital letter, and so do the related Swedish parser messages next to it. Starting a sentence in lowercase, here at the start of the string and after a full stop, is a capitalization error in Swedish.
-- `BlockFileScriptWithWrongMimeType` — `dom/chrome/security/security.properties` — The do-not-translate scheme “file: URI” was translated to “fil: URI”.
-    - Current: `Laddar skript från fil: URI`
-    - Source: `Loading script from file: URI (“%1$S”) was blocked because its MIME type (“%2$S”) is not a valid JavaScript MIME type.`
-    - Suggest: `Laddar skript från file: URI`
-    - The developer comment says do not translate "file: URI"; “fil:” is not a valid scheme.
-- `a11y-role-section-footer` — `dom/dom/accessible.ftl` — "sidfot sektion" puts two nouns side by side without forming a compound or linking them, which is ungrammatical in Swedish.
-    - Current: `sidfot sektion`
-    - Source: `section footer`
-    - Suggest: `sektionssidfot`
-    - The en-US "section footer" means a section's footer. In Swedish that needs a compound ("sektionssidfot") or a linking word ("sidfot för sektion"). Two separate nouns side by side is not grammatical.
-- `a11y-role-section-header` — `dom/dom/accessible.ftl` — "sidhuvud sektion" puts two nouns side by side without forming a compound or linking them, which is ungrammatical in Swedish.
-    - Current: `sidhuvud sektion`
-    - Source: `section header`
-    - Suggest: `sektionssidhuvud`
-    - The en-US "section header" means a section's header. In Swedish that needs a compound ("sektionssidhuvud") or a linking word ("sidhuvud för sektion"). Two separate nouns side by side is not grammatical.
-- `dom-slow-addon-script-dialog-checkbox` — `dom/dom/dialogs.ftl` — The phrase "tills det nästa omladdning" is ungrammatical.
-    - Current: `tills det nästa omladdning`
-    - Source: `Prevent the extension script from running on this page until it next reloads`
-    - Suggest: `tills sidan laddas om nästa gång`
-    - The clause has no verb and "det" doesn't agree with anything. The source means "until the page next reloads".
-- `dom-manifest-image-url-is-invalid` — `dom/dom/manifest.ftl` — Adjective doesn't agree with the neuter noun "Objektet".
-    - Current: `vid index { $index } är ogiltig.`
-    - Source: `{ $memberName } item at index { $index } is invalid. The { $member } member is an invalid URL { $value }`
-    - Suggest: `vid index { $index } är ogiltigt.`
-    - "Objektet" is neuter, so the adjective must be "ogiltigt".
-- `dom-manifest-start-url-invalid` — `dom/dom/manifest.ftl` — Compound written as two words ("Start URL:en").
-    - Current: `Start URL:en`
-    - Source: `The start URL is invalid.`
-    - Suggest: `Start-URL:en`
-    - In Swedish this compound is written as one word, joined with a hyphen before the abbreviation: "start-URL".
-- `dom-manifest-start-url-outside-scope` — `dom/dom/manifest.ftl` — Compound written as two words ("Start URL:en").
-    - Current: `Start URL:en`
-    - Source: `The start URL is outside the scope, so the scope is invalid.`
-    - Suggest: `Start-URL:en`
-    - In Swedish this compound is written as one word, joined with a hyphen before the abbreviation: "start-URL".
-- _…and 13 more; see `state/` for the full list._
+- _…and 24 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1104,16 +1137,6 @@ _Nothing reported._
     - Source: `Clear all cookies and site data`
     - Suggest: `Rensa alla kakor och webbplatsdata`
     - "kakor" is plural, so the quantifier must be "alla"; the body text of the same dialog already uses "alla kakor".
-- `about-debugging-browser-version-too-old` — `devtools/client/aboutdebugging.ftl` — Ungrammatical clause: "Det här är inställningen stöds inte".
-    - Current: `Det här är inställningen stöds inte och kan göra att DevTools misslyckas.`
-    - Source: `The connected browser has an old version ({ $runtimeVersion }). The minimum supported version is ({ $minVersion }). This is an unsupported setup and may cause DevTools to fail. Please update the connected browser. <a>Tr…`
-    - Suggest: `Den här konfigurationen stöds inte och kan göra att DevTools misslyckas.`
-    - en-US "This is an unsupported setup"; the Swedish merges two clauses and is not parsable Swedish.
-- `about-debugging-browser-version-too-recent` — `devtools/client/aboutdebugging.ftl` — Gender agreement: "Det här konfigurationen" should be "Den här konfigurationen".
-    - Current: `Det här konfigurationen stöds inte`
-    - Source: `The connected browser is more recent ({ $runtimeVersion }, buildID { $runtimeID }) than your { -brand-shorter-name } ({ $localVersion }, buildID { $localID }). This is an unsupported setup and may cause DevTools to fail…`
-    - Suggest: `Den här konfigurationen stöds inte`
-    - "konfiguration" is an en-word and requires "den".
 - `accessibility-keyboard-issue-mouse-only` — `devtools/client/accessibility.ftl` — Spelling: "Klickabara" should be "Klickbara".
     - Current: `Klickabara element måste vara fokuserbara`
     - Source: `Clickable elements must be focusable and should have interactive semantics. <a>Learn more</a>`
@@ -1144,6 +1167,11 @@ _Nothing reported._
     - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
     - Suggest: `Bryt vid…`
     - In the source this string quotes “Break on…”, which is exactly the value of `watchpoints.submenu` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `memory-snapshot-state-reading` — `devtools/client/memory.ftl` — "snapshot" is rendered as "skärmbild" (screenshot), while the identical source in the -full variant uses the correct "ögonblicksbild".
+    - Current: `Behandlar skärmbild…`
+    - Source: `Reading snapshot…`
+    - Suggest: `Behandlar ögonblicksbild…`
+    - A heap/memory snapshot is not a screenshot; "skärmbild" means screenshot, and the paired string memory-snapshot-state-reading-full with the same en-US source uses "ögonblicksbild".
 - `network-menu-summary-requests-count` — `devtools/client/netmonitor.ftl` — Plural variant uses the singular noun "begäran".
     - Current: `*[other] { $requestCount } begäran`
     - Source: `{$requestCount ->} [0] No requests [one] { $requestCount } request [other] { $requestCount } requests`
@@ -1239,6 +1267,11 @@ _Nothing reported._
     - Source: `Rewriting old-style YouTube Flash embed (%S) to iframe embed (%S). Params were unsupported by iframe embeds and converted. Please update page to use iframe instead of embed/object, if possible.`
     - Suggest: `Parametrar stöds inte av iframe-inbäddning`
     - Simple misspelling of the negation.
+- `PEBadSelectorKeyframeRuleIgnored` — `dom/chrome/layout/css.properties` — Redundant “pga. av”.
+    - Current: `ignorerades pga. av ogiltig selektor`
+    - Source: `Keyframe rule ignored due to bad selector.`
+    - Suggest: `ignorerades pga. ogiltig selektor`
+    - “pga.” already contains “av”; the sibling PEBadSelectorRSIgnored is correct.
 - _…and 48 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
@@ -1298,8 +1331,11 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (50)
+### Fixed to date (53)
 
+- `about-debugging-browser-version-too-old` — `devtools/client/aboutdebugging.ftl` — fixed 2026-12-14
+- `about-debugging-browser-version-too-recent` — `devtools/client/aboutdebugging.ftl` — fixed 2026-12-14
+- `about-telemetry-no-search-results` — `toolkit/toolkit/about/aboutTelemetry.ftl` — fixed 2026-12-14
 - `ai-window-delete-all-memories-message` — `browser/browser/aiFeatures.ftl` — fixed 2026-12-02
 - `smart-window-grouped-tabs-summary` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-02
 - `appmenu-help-share-ideas` — `browser/browser/appmenu.ftl` — fixed 2026-12-02
@@ -1337,6 +1373,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `uninstall.confirmation.message` — `toolkit/chrome/global/extensions.properties` — fixed 2026-12-02
 - `context_goToLine_label` — `toolkit/chrome/global/viewSource.properties` — fixed 2026-12-02
 - `about-reader-loading` — `toolkit/toolkit/about/aboutReader.ftl` — fixed 2026-12-02
-- `about-reader-loading` — `toolkit/toolkit/about/aboutReader.ftl` — fixed 2026-12-02
-- `process-type-extension` — `toolkit/toolkit/global/processTypes.ftl` — fixed 2026-12-02
-- `pdfjs-document-properties-page-size-orientation-landscape` — `toolkit/toolkit/pdfviewer/viewer.ftl` — fixed 2026-12-02

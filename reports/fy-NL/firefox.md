@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-07 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `a2dc8d6e821d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `1bf4d2ca5683` |
-| **Previous run** | 2026-12-02 @ `4e2b4346c9a7` |
+| **Generated** | 2026-12-14 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
+| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 389 of 17,863 |
+| **Strings reviewed this run** | 374 of 18,236 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,103 +18,108 @@ Also for fy-NL: [Firefox for Android](android.md) · [Focus for Android](focus_a
 
 ## Changes in this run
 
-### 🆕 New findings (19)
+### 🆕 New findings (20)
 
-- `sidebar-bookmarks-context-menu-delete-bookmark2` — `browser/browser/sidebar.ftl` — Singular 'Delete Bookmark' is translated as plural 'Blêdwizers'.
-    - Current: `Blêdwizers fuortsmite`
-    - Source: `accesskey: D label: Delete Bookmark`
-    - Suggest: `Blêdwizer fuortsmite`
-    - The en-US source deletes a single bookmark. The plural form says something different, and the sibling 'Blêdwizer bewurkje…' uses the singular.
-- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — An em dash is used where the locale's house dash is the en dash.
-    - Current: `{ $tabGroupName } — Ynklapte ljepblêdgroep`
-    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
-    - Suggest: `{ $tabGroupName } – Ynklapte ljepblêdgroep`
-    - The fy-NL convention is the en dash, and the sibling expanded-group string uses '–'. The tooltiptext has the same em dash.
-- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — The adjective is inflected before the article-less neuter noun 'finster'.
-    - Current: `Aktuele finster`
-    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
-    - Suggest: `Aktueel finster`
-    - An article-less neuter noun takes the uninflected adjective. The sibling string uses 'Aktueel finster'.
-- `about-networking-ssl-tokens-tokens-size` — `toolkit/toolkit/about/aboutNetworking.ftl` — 'Encoded' is translated as 'Fersifere', which means 'encrypted'.
-    - Current: `Fersifere:`
-    - Source: `(value): { $compressedLength } B ({ $saved }% saved) title: Tokens: { $tokenLength } B. Encoded: { $decompressedLength } → { $compressedLength } B.`
-    - Suggest: `Kodearre:`
-    - The en-US 'Encoded' refers to token encoding/compression sizes (decompressed → compressed), not encryption; 'fersiferje' means to encrypt.
-- `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description for the mark element is rendered as a verb ('markearje') instead of a noun.
-    - Current: `markearje`
-    - Source: `highlight`
-    - Suggest: `markearring`
-    - The developer comment says this is a role description for the HTML mark element, which needs a noun like the other role names; 'markearje' is the infinitive 'to mark'.
-- `keyboard-key-right` — `toolkit/toolkit/global/keys.ftl` — The Right Arrow label wrongly capitalises 'Rjochts' in the middle of the phrase.
-    - Current: `Pylkje Rjochts`
-    - Source: `Right Arrow`
-    - Suggest: `Pylkje rjochts`
-    - Frisian doesn't capitalise direction words mid-phrase. The matching labels 'Pylkje omheech' and 'Pylkje omleech' use lowercase.
-- `keyboard-key-end` — `toolkit/toolkit/global/keys.ftl` — The End key label uses the Dutch word 'Eind' instead of the Frisian 'Ein'.
-    - Current: `Eind`
-    - Source: `End`
-    - Suggest: `Ein`
-    - The Frisian word for 'end' is 'ein'. 'Eind' is Dutch.
-- `animation-inspector-tooltip-duration` — `devtools/client/animation-inspector.ftl` — 'Djoer' (expensive) is used instead of 'Doer' (duration).
-    - Current: `Djoer:`
-    - Source: `Duration: { $duration }`
-    - Suggest: `Doer:`
-    - The en-US label is 'Duration'. In Frisian 'djoer' means 'expensive/dear' and 'doer' means duration.
-- `keyboard-key-return` — `toolkit/toolkit/global/keys.ftl` — The macOS variant says 'Enter', but the key is labelled Return on macOS.
-    - Current: `[macos] Enter`
-    - Source: `{$sel_1 ->} [macos] Return [other] Enter`
-    - Suggest: `[macos] Return`
-    - The developer comment says the key is labelled Return on macOS. The macOS variant should name the key as it is labelled.
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the locale's en dash belongs.
-    - Current: `{ $name } - CSS-animaasje`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } – CSS-animaasje`
-    - The source uses a dash as a separator. The fy-NL house dash is the en dash, not a hyphen.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the locale's en dash belongs.
-    - Current: `{ $name } - CSS-oergong`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } – CSS-oergong`
-    - The source uses a dash as a separator. The fy-NL house dash is the en dash, not a hyphen.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the locale's en dash belongs.
-    - Current: `{ $name } - Scriptanimaasje`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } – Scriptanimaasje`
-    - The source uses a dash as a separator. The fy-NL house dash is the en dash, not a hyphen.
-- `debugger-editor-remove-breakpoints-on-line` — `devtools/client/debugger.ftl` — English term 'Breakpoints' left untranslated while the surface consistently uses 'Brekpunt'.
-    - Current: `Breakpoints op rigel fuortsmite`
-    - Source: `accesskey: X label: Remove breakpoints on line`
-    - Suggest: `Brekpunten op rigel fuortsmite`
-    - Sibling strings render 'breakpoint' as 'Brekpunt' (e.g. 'Brekpunt tafoegje', 'Brekpunt fuortsmite'); the English word here is inconsistent in the same context menu.
-- `debugger-editor-enable-breakpoints-on-line` — `devtools/client/debugger.ftl` — English term 'Breakpoints' left untranslated while the surface consistently uses 'Brekpunt'.
-    - Current: `Breakpoints op rigel ynskeakelje`
-    - Source: `accesskey: o label: Enable breakpoints on line`
-    - Suggest: `Brekpunten op rigel ynskeakelje`
-    - Sibling strings render 'breakpoint' as 'Brekpunt' (e.g. 'Brekpunt ynskeakelje'); the English word here is inconsistent.
-- `debugger-editor-disable-breakpoints-on-line` — `devtools/client/debugger.ftl` — English term 'Breakpoints' left untranslated while the surface consistently uses 'Brekpunt'.
-    - Current: `Breakpoints op rigel útskeakelje`
-    - Source: `accesskey: K label: Disable breakpoints on line`
-    - Suggest: `Brekpunten op rigel útskeakelje`
-    - Sibling strings render 'breakpoint' as 'Brekpunt' (e.g. 'Brekpunt útskeakelje'); the English word here is inconsistent.
-- `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The adjective 'generearre' is wrongly joined to the noun with a hyphen.
-    - Current: `generearre-lokaasje`
-    - Source: `accesskey: m label: Jump to generated location`
-    - Suggest: `generearre lokaasje`
-    - 'generated location' is adjective + noun; in Frisian the participle adjective stands separately before the noun, not hyphenated as a compound.
-- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The adjective is uninflected and hyphenated to the noun.
-    - Current: `orizjineel-lokaasje`
-    - Source: `accesskey: m label: Jump to original location`
-    - Suggest: `orizjinele lokaasje`
-    - 'original location' is adjective + common-gender noun; Frisian requires the inflected attributive form 'orizjinele' written as a separate word.
-- `markup-context-menu-break-on-node-removal` — `devtools/client/inspector.ftl` — 'Node' is used here, but the same menu translates it as 'noade' everywhere else.
-    - Current: `Nodefuortsmiten`
-    - Source: `label: Node Removal`
-    - Suggest: `Noadefuortsmiten`
-    - In the same context menu, 'Delete Node' is 'Noade fuortsmite' and 'Screenshot Node' is 'Skermôfbylding fan noade meitsje'. 'Node' is the English spelling, not the Frisian term, so it is wrong and out of line with the rest of the menu.
-- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — The compound 'Prestaasjanalyse' is missing the final -e of 'prestaasje'.
-    - Current: `Prestaasjanalyse starte…`
-    - Source: `accesskey: A label: Start Performance Analysis…`
-    - Suggest: `Prestaasjeanalyse starte…`
-    - The Frisian noun is 'prestaasje', and the locale writes it that way elsewhere ('prestaasjes'). Joined with 'analyse' it should be 'prestaasjeanalyse'. Dropping the -e is a spelling error.
+- `browser-neterror-short-desc-net-reset` — `browser/browser/aboutNetError.ftl` — Translation says the document contains no data instead of saying the connection was reset during loading.
+    - Current: `It dokument hat gjin gegevens.`
+    - Source: `The connection to the server was reset while the page was loading.`
+    - Suggest: `De ferbining mei de server is opnij ynsteld wylst de side laden waard.`
+    - The en-US says 'The connection to the server was reset while the page was loading'. The Frisian means 'The document has no data', which is the text of a different error.
+- `browser-neterror-short-desc-net-interrupt` — `browser/browser/aboutNetError.ftl` — The clause 'wylst it laden fan de side' has no verb, so the sentence is ungrammatical.
+    - Current: `wylst it laden fan de side`
+    - Source: `The connection to { $hostAndPort } was interrupted while the page was loading.`
+    - Suggest: `wylst de side laden waard`
+    - A subordinate clause starting with 'wylst' needs a finite verb. As written, the sentence breaks off.
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — Wrong word order: the verb should come last in this subordinate clause.
+    - Current: `of is net tastien yn dizze kontekst`
+    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
+    - Suggest: `of net tastien is yn dizze kontekst`
+    - This part continues the 'omdat' subordinate clause, so the finite verb 'is' should come at the end, matching the earlier 'net assosjearre is'.
+- `sidebar-syncedtabs-context-copy-tab-group-links` — `browser/browser/sidebar.ftl` — "in group" is rendered as "nei groep" ("to group"), so the item reads as copying links to the group instead of copying the links that are in the group.
+    - Current: `Keppeling nei groep kopiearje`
+    - Source: `label: {$linkCount ->} [1] Copy link in group [other] Copy { $linkCount } links in group`
+    - Suggest: `Keppeling yn groep kopiearje`
+    - The en-US "Copy link in group" / "Copy { $linkCount } links in group" means copying the links that are in the tab group. Frisian "nei" means "to", which makes it "copy link to group". The same wording appears in the plural variants ("keppelingen nei groep kopiearje"), which should also use "yn groep".
+- `dom-connection-failure` — `dom/dom/dom.ftl` — Verb 'wurde' (plural/infinitive) does not agree with singular subject 'De ferbining'; past tense needed.
+    - Current: `wurde wegere`
+    - Source: `The connection was refused when attempting to contact { $url }.`
+    - Suggest: `waard wegere`
+    - The singular subject 'De ferbining' needs a singular finite verb. The en-US 'was refused' is past tense, so it should be 'waard wegere' (or 'is wegere').
+- `SpeculationRulesPrefetchDocumentBytesExceeded` — `dom/chrome/dom/dom.properties` — Plural subject 'ophelaksjes' takes singular verb 'giet'.
+    - Current: `(%2$S) giet`
+    - Source: `The speculation rules prefetch of “%1$S” was canceled because this page’s prefetches exceed the maximum total size (%2$S).`
+    - Suggest: `(%2$S) gean`
+    - The subject 'de yn it foar ophelaksjes' is plural (en-US 'prefetches exceed'), so the verb must be plural: 'gean'.
+- `SynologyFileStationCompatHackWarning` — `dom/chrome/dom/dom.properties` — The do-not-translate identifier application/x-moz-file was changed to start with a capital letter.
+    - Current: `Application/x-moz-file`
+    - Source: `Added application/x-moz-file to DataTransfer.types for compatibility with Synology File Station’s browser detection`
+    - Suggest: `application/x-moz-file`
+    - The developer comment says application/x-moz-file must not be translated. It is a literal MIME type identifier and should stay exactly as written, in lowercase.
+- `neterror-short-desc-connection-failure` — `toolkit/toolkit/neterror/netError.ftl` — Plural verb 'wurde' used with singular subject; should be past singular.
+    - Current: `wurde wegere`
+    - Source: `The connection was refused when attempting to contact { $hostAndPort }.`
+    - Suggest: `waard wegere`
+    - Subject 'De ferbining' is singular and the source is past tense ('was refused'); 'wurde' is plural/infinitive.
+- `neterror-short-desc-is-printing` — `toolkit/toolkit/neterror/netError.ftl` — Infinitive used instead of past participle in passive construction.
+    - Current: `kin net wizigje wurde`
+    - Source: `The document cannot change while Printing or in Print Preview.`
+    - Suggest: `kin net wizige wurde`
+    - Passive with 'wurde' requires the past participle 'wizige', not the infinitive 'wizigje'.
+- `neterror-short-desc-xfo-blocked` — `toolkit/toolkit/neterror/netError.ftl` — 'in this context' rendered as 'from this context', and the verb is a participle instead of a finite form.
+    - Current: `laden fan dizze kontekst opkeard`
+    - Source: `This page has an X-Frame-Options policy that prevents it from being loaded in this context.`
+    - Suggest: `laden yn dizze kontekst foarkomt`
+    - Source says the policy prevents loading 'in this context'; 'fan' means 'from', and 'opkeard' is a past participle where a finite present verb is required.
+- `neterror-short-desc-deceptive-blocked` — `toolkit/toolkit/neterror/netError.ftl` — Double space between 'in' and 'misliedende'.
+    - Current: `in  misliedende`
+    - Source: `This web page at { $hostname } has been reported as a deceptive site and has been blocked based on your security preferences.`
+    - Suggest: `in misliedende`
+    - Stray extra space visible to users.
+- `neterror-short-desc-corrupted-content` — `toolkit/toolkit/neterror/netError.ftl` — 'violation' rendered as 'skansearring' (damage), inconsistent with 'skeining' used for the same phrase elsewhere.
+    - Current: `skansearring fan it netwurkprotokol`
+    - Source: `The site at { $url } has experienced a network protocol violation that cannot be repaired.`
+    - Suggest: `skeining fan it netwurkprotokol`
+    - en-US 'network protocol violation' means a breach of the protocol, not damage; neterror-short-desc-network-protocol-error correctly uses 'skeining'.
+- `neterror-short-desc-malware-blocked` — `toolkit/toolkit/neterror/netError.ftl` — 'attack site' rendered as 'fertochte side' (suspicious site).
+    - Current: `fertochte side`
+    - Source: `The site at { $hostname } has been reported as an attack site and has been blocked based on your security preferences.`
+    - Suggest: `oanfalswebsite`
+    - The source reports the site as an attack site; 'fertochte' means merely suspicious, which weakens the warning.
+- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — Compound missing linking 's': 'ferbiningynstellingen'.
+    - Current: `ferbiningynstellingen`
+    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
+    - Suggest: `ferbiningsynstellingen`
+    - The neighbouring string uses the correct form 'ferbiningsynstellingen'.
+- `about-processes-column-cpu-total-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — 'estimated' rendered with the stem 'skat' instead of the participle adjective 'skatte'.
+    - Current: `in skat oandiel`
+    - Source: `(value): CPU title: % of total CPU capacity across all cores. Tabs that run together show an estimated share.`
+    - Suggest: `in skatte oandiel`
+    - An attributive 'estimated' requires the participle 'skatte'; 'skat' is the noun/verb stem.
+- `about-processes-column-memory-resident-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — 'estimated' rendered with the stem 'skat' instead of the participle adjective 'skatte'.
+    - Current: `in skat oandiel`
+    - Source: `(value): RAM title: Tabs that run together show an estimated share of their memory.`
+    - Suggest: `in skatte oandiel`
+    - An attributive 'estimated' requires the participle 'skatte'; 'skat' is the noun/verb stem.
+- `certificate-viewer-directory-name` — `toolkit/toolkit/about/certviewer.ftl` — 'Directory Name' (an X.500 directory name) is rendered as 'Mapnamme', i.e. a file-system folder name.
+    - Current: `Mapnamme`
+    - Source: `Directory Name`
+    - Suggest: `Directorynamme`
+    - The developer comment says this is a name in an X.500 directory, used as an alternative name of the certificate subject. 'Map' means a folder in the file system, so the field label names the wrong concept.
+- `notification-disable-when-closed` — `toolkit/toolkit/global/alert.ftl` — 'when Firefox is closed' is rendered as 'as … sletten wurdt' ('when … is being closed'), which describes the moment of closing instead of the period while it is closed.
+    - Current: `sletten wurdt`
+    - Source: `Don’t notify me when { -brand-short-name } is closed`
+    - Suggest: `sletten is`
+    - The comment says this option turns off notifications while the browser is closed. The passive 'wurdt' describes the act of closing, not the closed state.
+- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — Typo: 'sela' should be 'sels' (itself).
+    - Current: `De grutte fan it objekt sela`
+    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
+    - Suggest: `De grutte fan it objekt sels`
+    - The en-US says 'The size of the object itself'. The Frisian for 'itself' is 'sels', as used in the retained-size tooltip. 'sela' isn't a word.
+- `memory-dominator-tree-state-fetching-full` — `devtools/client/memory.ftl` — Noun and verb wrongly joined into 'dominatorberekkenje'.
+    - Current: `dominatorberekkenje`
+    - Source: `Computing dominator’s retained sizes…`
+    - Suggest: `dominator berekkenje`
+    - The en-US means 'Computing dominator's retained sizes'. Gluing the noun to the infinitive 'berekkenje' makes a word that doesn't exist and garbles the phrase. It needs to be 'Behâlden gruttes fan dominator berekkenje…'.
 
 ### ✅ Fixed since the last run (0)
 
@@ -138,9 +143,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 352 |
-| Strings | 17,863 |
-| Missing strings | 57 |
+| Files | 355 |
+| Strings | 18,236 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -157,21 +162,7 @@ _Nothing retired._
 
 ### Completeness
 
-**57 strings** are not translated yet, concentrated in:
-
-- `browser/browser/preferences/preferences.ftl` — 17
-- `browser/browser/newtab/newtab.ftl` — 11
-- `toolkit/toolkit/about/certviewer.ftl` — 11
-- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
-- `browser/browser/ipProtection.ftl` — 5
-- `browser/browser/originControls.ftl` — 2
-- `browser/browser/browserContext.ftl` — 1
-- `browser/browser/preferences/containers.ftl` — 1
-- `browser/browser/policies/policies-descriptions.ftl` — 1
-- `toolkit/toolkit/neterror/netError.ftl` — 1
-- `toolkit/toolkit/about/aboutLogging.ftl` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -179,9 +170,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 833, `straight-double` 26, `curly-double` 16 | **curly-single** |
-| apostrophe | `typographic` 1590 | **typographic** |
-| ellipsis | `char` 422 | **char** |
+| quotes | `curly-single` 838, `straight-double` 26, `curly-double` 16 | **curly-single** |
+| apostrophe | `typographic` 1634 | **typographic** |
+| ellipsis | `char` 452 | **char** |
 | dash | `em` 14, `en` 90 | **en** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
@@ -193,15 +184,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (38)
+## 3. Open findings (58)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 1 |
-| 2 | Wrong content (says something other than the English) | 10 |
-| 3 | Degraded language (grammar, spelling, terminology) | 18 |
-| 4 | Cosmetic (typography, spacing) | 9 |
+| 2 | Wrong content (says something other than the English) | 17 |
+| 3 | Degraded language (grammar, spelling, terminology) | 30 |
+| 4 | Cosmetic (typography, spacing) | 10 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -214,6 +205,11 @@ _Nothing reported._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `browser-neterror-short-desc-net-reset` — `browser/browser/aboutNetError.ftl` — Translation says the document contains no data instead of saying the connection was reset during loading.
+    - Current: `It dokument hat gjin gegevens.`
+    - Source: `The connection to the server was reset while the page was loading.`
+    - Suggest: `De ferbining mei de server is opnij ynsteld wylst de side laden waard.`
+    - The en-US says 'The connection to the server was reset while the page was loading'. The Frisian means 'The document has no data', which is the text of a different error.
 - `about-unloads-column-weight` — `browser/browser/aboutUnloads.ftl` — In the tooltip, "first sorted" is translated as "alteast" (at least/always) instead of "earst" (first).
     - Current: `Ljepblêden wurde alteast op dizze wearde sortearre`
     - Source: `(value): Base Weight title: Tabs are first sorted by this value, which derives from some special attributes such as playing a sound, WebRTC, etc.`
@@ -236,6 +232,11 @@ _Nothing reported._
     - Source: `accesskey: D label: Delete Bookmark`
     - Suggest: `Blêdwizer fuortsmite`
     - The en-US source deletes a single bookmark. The plural form says something different, and the sibling 'Blêdwizer bewurkje…' uses the singular.
+- `sidebar-syncedtabs-context-copy-tab-group-links` — `browser/browser/sidebar.ftl` — "in group" is rendered as "nei groep" ("to group"), so the item reads as copying links to the group instead of copying the links that are in the group.
+    - Current: `Keppeling nei groep kopiearje`
+    - Source: `label: {$linkCount ->} [1] Copy link in group [other] Copy { $linkCount } links in group`
+    - Suggest: `Keppeling yn groep kopiearje`
+    - The en-US "Copy link in group" / "Copy { $linkCount } links in group" means copying the links that are in the tab group. Frisian "nei" means "to", which makes it "copy link to group". The same wording appears in the plural variants ("keppelingen nei groep kopiearje"), which should also use "yn groep".
 - `dom-form-validation-text-too-long` — `dom/dom/form-validation.ftl` — The singular variant leaves out "or less", which the plural variant has.
     - Current: `Koartsje dizze tekst yn oant { $maxLengthText } teken (aktuele`
     - Source: `{$maxLength ->} [one] Please shorten this text to { $maxLengthText } character or less (current length: { $textLength }). [other] Please shorten this text to { $maxLengthText } characters or less (current length: { $tex…`
@@ -246,14 +247,49 @@ _Nothing reported._
     - Source: `(value): { $compressedLength } B ({ $saved }% saved) title: Tokens: { $tokenLength } B. Encoded: { $decompressedLength } → { $compressedLength } B.`
     - Suggest: `Kodearre:`
     - The en-US 'Encoded' refers to token encoding/compression sizes (decompressed → compressed), not encryption; 'fersiferje' means to encrypt.
+- `certificate-viewer-directory-name` — `toolkit/toolkit/about/certviewer.ftl` — 'Directory Name' (an X.500 directory name) is rendered as 'Mapnamme', i.e. a file-system folder name.
+    - Current: `Mapnamme`
+    - Source: `Directory Name`
+    - Suggest: `Directorynamme`
+    - The developer comment says this is a name in an X.500 directory, used as an alternative name of the certificate subject. 'Map' means a folder in the file system, so the field label names the wrong concept.
+- `notification-disable-when-closed` — `toolkit/toolkit/global/alert.ftl` — 'when Firefox is closed' is rendered as 'as … sletten wurdt' ('when … is being closed'), which describes the moment of closing instead of the period while it is closed.
+    - Current: `sletten wurdt`
+    - Source: `Don’t notify me when { -brand-short-name } is closed`
+    - Suggest: `sletten is`
+    - The comment says this option turns off notifications while the browser is closed. The passive 'wurdt' describes the act of closing, not the closed state.
 - `keyboard-key-return` — `toolkit/toolkit/global/keys.ftl` — The macOS variant says 'Enter', but the key is labelled Return on macOS.
     - Current: `[macos] Enter`
     - Source: `{$sel_1 ->} [macos] Return [other] Enter`
     - Suggest: `[macos] Return`
     - The developer comment says the key is labelled Return on macOS. The macOS variant should name the key as it is labelled.
+- `neterror-short-desc-corrupted-content` — `toolkit/toolkit/neterror/netError.ftl` — 'violation' rendered as 'skansearring' (damage), inconsistent with 'skeining' used for the same phrase elsewhere.
+    - Current: `skansearring fan it netwurkprotokol`
+    - Source: `The site at { $url } has experienced a network protocol violation that cannot be repaired.`
+    - Suggest: `skeining fan it netwurkprotokol`
+    - en-US 'network protocol violation' means a breach of the protocol, not damage; neterror-short-desc-network-protocol-error correctly uses 'skeining'.
+- `neterror-short-desc-malware-blocked` — `toolkit/toolkit/neterror/netError.ftl` — 'attack site' rendered as 'fertochte side' (suspicious site).
+    - Current: `fertochte side`
+    - Source: `The site at { $hostname } has been reported as an attack site and has been blocked based on your security preferences.`
+    - Suggest: `oanfalswebsite`
+    - The source reports the site as an attack site; 'fertochte' means merely suspicious, which weakens the warning.
+- `neterror-short-desc-xfo-blocked` — `toolkit/toolkit/neterror/netError.ftl` — 'in this context' rendered as 'from this context', and the verb is a participle instead of a finite form.
+    - Current: `laden fan dizze kontekst opkeard`
+    - Source: `This page has an X-Frame-Options policy that prevents it from being loaded in this context.`
+    - Suggest: `laden yn dizze kontekst foarkomt`
+    - Source says the policy prevents loading 'in this context'; 'fan' means 'from', and 'opkeard' is a past participle where a finite present verb is required.
 
 ### C. Grammar, agreement & spelling
 
+- `browser-neterror-short-desc-net-interrupt` — `browser/browser/aboutNetError.ftl` — The clause 'wylst it laden fan de side' has no verb, so the sentence is ungrammatical.
+    - Current: `wylst it laden fan de side`
+    - Source: `The connection to { $hostAndPort } was interrupted while the page was loading.`
+    - Suggest: `wylst de side laden waard`
+    - A subordinate clause starting with 'wylst' needs a finite verb. As written, the sentence breaks off.
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — Wrong word order: the verb should come last in this subordinate clause.
+    - Current: `of is net tastien yn dizze kontekst`
+    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
+    - Suggest: `of net tastien is yn dizze kontekst`
+    - This part continues the 'omdat' subordinate clause, so the finite verb 'is' should come at the end, matching the earlier 'net assosjearre is'.
 - `ai-smart-form-fill-other-tabs-heading` — `browser/browser/aiWindow.ftl` — The word for 'tabs' is misspelled as 'ljeplêden': the 'b' is missing.
     - Current: `Oare ljeplêden`
     - Source: `Other tabs`
@@ -297,16 +333,46 @@ _Nothing reported._
     - Source: `accesskey: m label: Jump to original location`
     - Suggest: `orizjinele lokaasje`
     - 'original location' is adjective + common-gender noun; Frisian requires the inflected attributive form 'orizjinele' written as a separate word.
+- `memory-dominator-tree-state-fetching-full` — `devtools/client/memory.ftl` — Noun and verb wrongly joined into 'dominatorberekkenje'.
+    - Current: `dominatorberekkenje`
+    - Source: `Computing dominator’s retained sizes…`
+    - Suggest: `dominator berekkenje`
+    - The en-US means 'Computing dominator's retained sizes'. Gluing the noun to the infinitive 'berekkenje' makes a word that doesn't exist and garbles the phrase. It needs to be 'Behâlden gruttes fan dominator berekkenje…'.
+- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — Typo: 'sela' should be 'sels' (itself).
+    - Current: `De grutte fan it objekt sela`
+    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
+    - Suggest: `De grutte fan it objekt sels`
+    - The en-US says 'The size of the object itself'. The Frisian for 'itself' is 'sels', as used in the retained-size tooltip. 'sela' isn't a word.
 - `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — The compound 'Prestaasjanalyse' is missing the final -e of 'prestaasje'.
     - Current: `Prestaasjanalyse starte…`
     - Source: `accesskey: A label: Start Performance Analysis…`
     - Suggest: `Prestaasjeanalyse starte…`
     - The Frisian noun is 'prestaasje', and the locale writes it that way elsewhere ('prestaasjes'). Joined with 'analyse' it should be 'prestaasjeanalyse'. Dropping the -e is a spelling error.
+- `SpeculationRulesPrefetchDocumentBytesExceeded` — `dom/chrome/dom/dom.properties` — Plural subject 'ophelaksjes' takes singular verb 'giet'.
+    - Current: `(%2$S) giet`
+    - Source: `The speculation rules prefetch of “%1$S” was canceled because this page’s prefetches exceed the maximum total size (%2$S).`
+    - Suggest: `(%2$S) gean`
+    - The subject 'de yn it foar ophelaksjes' is plural (en-US 'prefetches exceed'), so the verb must be plural: 'gean'.
 - `a11y-role-highlight` — `dom/dom/accessible.ftl` — The role description for the mark element is rendered as a verb ('markearje') instead of a noun.
     - Current: `markearje`
     - Source: `highlight`
     - Suggest: `markearring`
     - The developer comment says this is a role description for the HTML mark element, which needs a noun like the other role names; 'markearje' is the infinitive 'to mark'.
+- `dom-connection-failure` — `dom/dom/dom.ftl` — Verb 'wurde' (plural/infinitive) does not agree with singular subject 'De ferbining'; past tense needed.
+    - Current: `wurde wegere`
+    - Source: `The connection was refused when attempting to contact { $url }.`
+    - Suggest: `waard wegere`
+    - The singular subject 'De ferbining' needs a singular finite verb. The en-US 'was refused' is past tense, so it should be 'waard wegere' (or 'is wegere').
+- `about-processes-column-cpu-total-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — 'estimated' rendered with the stem 'skat' instead of the participle adjective 'skatte'.
+    - Current: `in skat oandiel`
+    - Source: `(value): CPU title: % of total CPU capacity across all cores. Tabs that run together show an estimated share.`
+    - Suggest: `in skatte oandiel`
+    - An attributive 'estimated' requires the participle 'skatte'; 'skat' is the noun/verb stem.
+- `about-processes-column-memory-resident-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — 'estimated' rendered with the stem 'skat' instead of the participle adjective 'skatte'.
+    - Current: `in skat oandiel`
+    - Source: `(value): RAM title: Tabs that run together show an estimated share of their memory.`
+    - Suggest: `in skatte oandiel`
+    - An attributive 'estimated' requires the participle 'skatte'; 'skat' is the noun/verb stem.
 - `download-ui-confirm-quit-cancel-downloads` — `toolkit/toolkit/downloads/downloadUI.ftl` — Singular verb+noun in the plural branch
     - Source: `{$downloadsCount ->} [1] If you exit now, 1 download will be canceled. Are you sure you want to exit? [other] If you exit now, { $downloadsCount } downloads will be canceled. Are you sure you want to exit?`
 - `keyboard-key-end` — `toolkit/toolkit/global/keys.ftl` — The End key label uses the Dutch word 'Eind' instead of the Frisian 'Ein'.
@@ -319,6 +385,21 @@ _Nothing reported._
     - Source: `Right Arrow`
     - Suggest: `Pylkje rjochts`
     - Frisian doesn't capitalise direction words mid-phrase. The matching labels 'Pylkje omheech' and 'Pylkje omleech' use lowercase.
+- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — Compound missing linking 's': 'ferbiningynstellingen'.
+    - Current: `ferbiningynstellingen`
+    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
+    - Suggest: `ferbiningsynstellingen`
+    - The neighbouring string uses the correct form 'ferbiningsynstellingen'.
+- `neterror-short-desc-connection-failure` — `toolkit/toolkit/neterror/netError.ftl` — Plural verb 'wurde' used with singular subject; should be past singular.
+    - Current: `wurde wegere`
+    - Source: `The connection was refused when attempting to contact { $hostAndPort }.`
+    - Suggest: `waard wegere`
+    - Subject 'De ferbining' is singular and the source is past tense ('was refused'); 'wurde' is plural/infinitive.
+- `neterror-short-desc-is-printing` — `toolkit/toolkit/neterror/netError.ftl` — Infinitive used instead of past participle in passive construction.
+    - Current: `kin net wizigje wurde`
+    - Source: `The document cannot change while Printing or in Print Preview.`
+    - Suggest: `kin net wizige wurde`
+    - Passive with 'wurde' requires the past participle 'wizige', not the infinitive 'wizigje'.
 
 ### D. Terminology, register & consistency
 
@@ -342,6 +423,11 @@ _Nothing reported._
     - Source: `label: Node Removal`
     - Suggest: `Noadefuortsmiten`
     - In the same context menu, 'Delete Node' is 'Noade fuortsmite' and 'Screenshot Node' is 'Skermôfbylding fan noade meitsje'. 'Node' is the English spelling, not the Frisian term, so it is wrong and out of line with the rest of the menu.
+- `SynologyFileStationCompatHackWarning` — `dom/chrome/dom/dom.properties` — The do-not-translate identifier application/x-moz-file was changed to start with a capital letter.
+    - Current: `Application/x-moz-file`
+    - Source: `Added application/x-moz-file to DataTransfer.types for compatibility with Synology File Station’s browser detection`
+    - Suggest: `application/x-moz-file`
+    - The developer comment says application/x-moz-file must not be translated. It is a literal MIME type identifier and should stay exactly as written, in lowercase.
 - `dom-form-validation-step-mismatch` — `dom/dom/form-validation.ftl` — "valid" is rendered as "falide", while the sibling validation messages use "jildige".
     - Current: `Selektearje in falide wearde. De twa tichtstbykommende falide weardes`
     - Source: `Please select a valid value. The two nearest valid values are { $lowValue } and { $highValue }.`
@@ -386,6 +472,11 @@ _Nothing reported._
     - Source: `{ $name } — Script Animation`
     - Suggest: `{ $name } – Scriptanimaasje`
     - The source uses a dash as a separator. The fy-NL house dash is the en dash, not a hyphen.
+- `neterror-short-desc-deceptive-blocked` — `toolkit/toolkit/neterror/netError.ftl` — Double space between 'in' and 'misliedende'.
+    - Current: `in  misliedende`
+    - Source: `This web page at { $hostname } has been reported as a deceptive site and has been blocked based on your security preferences.`
+    - Suggest: `in misliedende`
+    - Stray extra space visible to users.
 
 ---
 
