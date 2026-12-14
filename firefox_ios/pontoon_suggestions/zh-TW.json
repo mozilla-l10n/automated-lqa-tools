@@ -1094,6 +1094,33 @@
    "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox-for-ios/firefox-ios.xliff/?string=344521",
    "outcome": "dismissed",
    "note": "rejected with the translation unchanged; dismissed"
+  },
+  {
+   "date": "2026-12-14",
+   "group": "B",
+   "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+   "string_id": "NativeErrorPage.NoInternet.Description.v162",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+     "NativeErrorPage.NoInternet.Description.v162"
+    ]
+   },
+   "fids": [
+    "9255766bce78"
+   ],
+   "findings": [
+    "\"Try connecting on a different device\" is rendered as \"try connecting to another device\"."
+   ],
+   "source": "Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.",
+   "original": "您可以試著連線到其他裝置、檢查您的數據機或路由器，或將 Wi-Fi 斷線重連。",
+   "text": "您可以試著用其他裝置連線、檢查您的數據機或路由器，或將 Wi-Fi 斷線重連。",
+   "status": "pending",
+   "status_date": "2026-12-14",
+   "comment": ""
   }
  ]
 }
