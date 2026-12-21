@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "de",
-  "prose_chunks": 2355,
-  "strings": 2341
+  "prose_chunks": 2365,
+  "strings": 2351
  },
  "apostrophe": {
   "straight": 1,
@@ -33,7 +33,7 @@
   "german-double": 6
  },
  "register": {
-  "formal": 1616,
+  "formal": 1608,
   "informal": 0
  }
 }

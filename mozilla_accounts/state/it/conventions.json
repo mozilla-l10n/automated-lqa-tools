@@ -1,11 +1,11 @@
 {
  "_meta": {
   "locale": "it",
-  "prose_chunks": 2355,
-  "strings": 2341
+  "prose_chunks": 2365,
+  "strings": 2351
  },
  "apostrophe": {
-  "straight": 0,
+  "straight": 1,
   "typographic": 515
  },
  "dash": {
@@ -34,6 +34,6 @@
  },
  "register": {
   "formal": 0,
-  "informal": 411
+  "informal": 415
  }
 }

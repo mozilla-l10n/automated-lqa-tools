@@ -1,9 +1,9 @@
 {
- "input": "d6fa592cd6f3e96272ef49b457ebf435b1f73d2fad16db4bbefc00e2c633710a",
- "date": "2026-12-14",
+ "input": "cbc265048397095edf63c643d9cec3c4d9dbe1b3b7b266ea50868c62d2a64e69",
+ "date": "2026-12-21",
  "proposals": [
   {
-   "rule": "Bulleted or itemised lists follow Slovenian rules, not English ones: items may start with a lowercase letter. Do not flag a lowercase list item or suggest capitalising it. Slovenian allows either lowercase items, or items that each end with a full stop or other closing punctuation. Still flag a list that mixes the two styles, such as one capitalised item among lowercase ones, or capitalised items with no closing punctuation. Examples: the lowercase item in preference_doh_increased_protection_info_2; the storage-ideas list items \"zaupanja vredna shramba v oblaku\" and \"upravitelj gesel\".",
+   "rule": "Lowercase list items: In bulleted or enumerated lists, do not flag an item because it starts with a lowercase letter. Slovenian orthography handles list items differently from English: either every item starts lowercase, or every item ends with final punctuation. If sibling items in the same list are lowercase, do not suggest capitalizing just one of them. These are still defects: a list that mixes the two styles, such as some items capitalized and others not, and a list whose items are capitalized while others have no final punctuation. Examples: the DoH protection info items (preference_doh_increased_protection_info_2) start lowercase, which is correct. In the recovery-key storage ideas, \"zaupanja vredna shramba v oblaku\" and \"upravitelj gesel\" are both lowercase, so capitalizing only one would break consistency.",
    "support": [
     {
      "project": "android",
@@ -35,7 +35,7 @@
    ]
   },
   {
-   "rule": "Short button, toggle, menu-command and link labels may use the informal 'ti' command form (e.g. \"Obnovi podatke\", \"Shrani\", \"Deli\", \"Posodobi\") even though the locale is formal. Do not flag these as register errors. The formal form is also accepted on buttons, so do not flag that either. When prose quotes a button's label, the quote must match the label's actual translation (e.g. \"Obnovi podatke\"), not a formal version of it. Running prose, descriptions and messages addressed to the user must still use the formal 'vi' form; flag informal forms there.",
+   "rule": "Singular imperative on command labels: Do not report the 2nd-person singular imperative on short command labels (buttons, links, toggles, menu commands) as a breach of the formal register. Examples: \"Obnovi podatke\", \"Shrani\", \"Prekliči\", \"Posodobi\", \"Deli\". The formal register still applies to running text and instructions addressed to the user, such as \"Prepričajte se …\". When a sentence quotes a button, the quoted text must match the button's actual label. Do not change it into the formal form used in a heading. For example, the restore button is \"Obnovi podatke\", not the heading \"Obnovite podatke\". Do not flag a formal imperative on a button either.",
    "support": [
     {
      "project": "android",
@@ -45,15 +45,6 @@
      "kind": "model",
      "date": "2026-11-03",
      "reason": "Slovenian UI labels and toggles conventionally use the 2nd-person singular imperative (e.g. \"Shrani\", \"Prikaži\"), which is not a register violation."
-    },
-    {
-     "project": "android",
-     "string_id": "nova_onboarding_marketing_primary_button_text",
-     "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
-     "tag": "auto-suggest",
-     "kind": "model",
-     "date": "2026-11-09",
-     "reason": "Locale instructions specify that button labels use the informal singular imperative, so \"Pomagaj Firefoxu\" is correct."
     },
     {
      "project": "android",
@@ -72,15 +63,6 @@
      "kind": "model",
      "date": "2026-11-03",
      "reason": "Setting labels in sl use this imperative form (cf. \"Omogoči\"), and the suggested \"sporoči\" is the same 2nd-person singular, so there is no register mismatch."
-    },
-    {
-     "project": "android",
-     "string_id": "review_prompt_feedback_button",
-     "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
-     "tag": "auto-suggest",
-     "kind": "model",
-     "date": "2026-11-09",
-     "reason": "unreliable finding: \"Pošlji povratne informacije\" is the idiomatic Slovenian button label for leaving feedback, and the imperative is the house style for buttons."
     },
     {
      "project": "firefox",
