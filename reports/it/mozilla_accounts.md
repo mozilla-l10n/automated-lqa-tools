@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `cd1b21b12f74` |
-| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `cd1b21b12f74` |
-| **Previous run** | 2026-12-07 @ `51f712ea863a` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `27d4dfb55b9f` |
+| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `27d4dfb55b9f` |
+| **Previous run** | 2026-12-14 @ `cd1b21b12f74` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,341 |
+| **Strings reviewed this run** | 37 of 2,351 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,17 @@ Also for it: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `auth-error-226-2` — `settings.ftl` — `auth-error-226-2` uses a straight apostrophe
+    - Current: `Hai raggiunto il limite di passkey. Eliminane una per crearne un'altra.`
+    - Source: `Passkey limit reached. Delete one to create another.`
+    - The tree uses ’ 515 times against 1 straight.
+- `auth-error-226-2` — `settings.ftl` — This string uses a straight apostrophe where the locale's convention is the typographic apostrophe.
+    - Current: `un'altra`
+    - Source: `Passkey limit reached. Delete one to create another.`
+    - Suggest: `un’altra`
+    - The locale's established convention is the typographic apostrophe (’), used 514 times in the tree, but this string has a straight ASCII apostrophe.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +53,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 6 |
-| Strings | 2,341 |
+| Strings | 2,351 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -57,7 +65,7 @@ _Nothing retired._
 | Plural variants (dead or missing forms) | 0 |
 | Text quoting a UI label that no longer matches | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 0 |
+| Typography deviations from this locale's own norm | 1 |
 
 ### Completeness
 
@@ -70,10 +78,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-double` 5 | **curly-double** |
-| apostrophe | `typographic` 515 | **typographic** |
+| apostrophe | `typographic` 515, `straight` 1 | **typographic** |
 | ellipsis | `char` 19 | **char** |
 | dash | `en` 1 | **en** |
-| register | `informal` 411 | **informal** |
+| register | `informal` 415 | **informal** |
 
 ---
 
@@ -83,7 +91,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (0)
+## 3. Open findings (2)
 
 
 | Impact | Meaning | Count |
@@ -91,7 +99,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 0 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
-| 4 | Cosmetic (typography, spacing) | 0 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -111,7 +119,15 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `auth-error-226-2` — `settings.ftl` — `auth-error-226-2` uses a straight apostrophe
+    - Current: `Hai raggiunto il limite di passkey. Eliminane una per crearne un'altra.`
+    - Source: `Passkey limit reached. Delete one to create another.`
+    - The tree uses ’ 515 times against 1 straight.
+- `auth-error-226-2` — `settings.ftl` — This string uses a straight apostrophe where the locale's convention is the typographic apostrophe.
+    - Current: `un'altra`
+    - Source: `Passkey limit reached. Delete one to create another.`
+    - Suggest: `un’altra`
+    - The locale's established convention is the typographic apostrophe (’), used 514 times in the tree, but this string has a straight ASCII apostrophe.
 
 ---
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `cd1b21b12f74` |
-| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `cd1b21b12f74` |
-| **Previous run** | 2026-12-08 @ `654b5b5ba098` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `27d4dfb55b9f` |
+| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `27d4dfb55b9f` |
+| **Previous run** | 2026-12-14 @ `cd1b21b12f74` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 12 of 2,341 |
+| **Strings reviewed this run** | 39 of 2,351 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,59 +20,34 @@ Also for sl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 ### 🆕 New findings (1)
 
-- `cadReminderSecond-description-sync` — `emails.ftl` — The translation leaves "open tabs" out of the list of things Sync handles.
-    - Current: `zaznamke, gesla in ostale podatke`
-    - Source: `Sync your bookmarks, passwords, open tabs and more — everywhere you use { -brand-firefox }.`
-    - Suggest: `zaznamke, gesla, odprte zavihke in ostale podatke`
-    - The en-US lists bookmarks, passwords, open tabs and more. The Slovenian lists only bookmarks and passwords plus other data, so the open tabs feature is no longer mentioned.
+- `subscription-management-explore-vpn-description` — `payments-next.ftl` — A stray reflexive "se" makes "in se delajte" ungrammatical.
+    - Current: `in se delajte`
+    - Source: `Surf, stream and get work done on servers in over 30 countries for a secure internet connection with a new perspective.`
+    - Suggest: `in opravljajte delo`
+    - "Delati" is not reflexive. "Se delajte" is ungrammatical Slovenian for "get work done".
 
-### ✅ Fixed since the last run (9)
+### ✅ Fixed since the last run (4)
 
-- `inactiveAccountFirstWarning-impact` — `emails.ftl` — The verb "bo" is singular, but its subject "vaš račun in osebni podatki" is plural.
-    - Current: `Zaradi nedejavnosti bo vaš račun`
-    - Source: `Your account and your personal data will be permanently deleted on <strong>{ $deletionDate }</strong> because you haven’t been active.`
-    - Suggest: `Zaradi nedejavnosti bodo vaš račun`
-    - The subject joins two nouns, and "podatki" is plural, so the auxiliary must be "bodo" to match the plural participle "izbrisani". The matching string inactiveAccountSecondWarning-impact already uses "bodo".
-- `postAddRecoveryPhone-preview` — `emails.ftl` — Wrong form of the preposition: it should be "z", not "s", before a vowel.
-    - Current: `s overjanjem`
-    - Source: `Account protected by two-step authentication`
-    - Suggest: `z overjanjem`
-    - In Slovenian, "s" is used only before voiceless consonants. "overjanjem" starts with a vowel, so it needs "z".
-- `postChangeRecoveryPhone-preview` — `emails.ftl` — Wrong preposition form: "s" before a vowel-initial word must be "z".
-    - Current: `s overjanjem`
-    - Source: `Account protected by two-step authentication`
-    - Suggest: `z overjanjem`
-    - In Slovenian "s" is used only before voiceless consonants. "overjanjem" starts with a vowel, so the correct form is "z".
-- `postRemovePasskey-title` — `emails.ftl` — Common noun "Ključ" is wrongly capitalised in the middle of a sentence.
-    - Current: `svoj Ključ za dostop`
-    - Source: `You deleted your passkey`
-    - Suggest: `svoj ključ za dostop`
-    - "ključ za dostop" is a common noun and is lowercase in the other strings. A capital letter mid-sentence is a spelling error.
-- `postRemoveRecoveryPhone-preview` — `emails.ftl` — Wrong preposition form: "s" before a vowel-initial word must be "z".
-    - Current: `s overjanjem`
-    - Source: `Account protected by two-step authentication`
-    - Suggest: `z overjanjem`
-    - In Slovenian "s" is used only before voiceless consonants. "overjanjem" starts with a vowel, so the correct form is "z".
-- `recovery-subject` — `emails.ftl` — The non-reflexive possessive "vaše" is used where the subject is the addressee, and standard Slovenian requires reflexive "svoje" there.
-    - Current: `Ponastavite vaše geslo`
-    - Source: `Reset your password`
-    - Suggest: `Ponastavite svoje geslo`
-    - In Slovenian, when the owner is the grammatical subject (here the implied "vi" of the imperative), the possessive should be the reflexive "svoj". "vaše" is a normative error, and other strings in this file correctly use "svojega".
-- `se-delete-email-error-2` — `settings.ftl` — "Email" here means the secondary email address, but it was translated as "sporočila" (email message).
-    - Current: `pri brisanju tega sporočila je prišlo do težave`
-    - Source: `Sorry, there was a problem deleting this email`
-    - Suggest: `pri brisanju tega e-poštnega naslova je prišlo do težave`
-    - In the secondary-email settings (se-*), "this email" means the email address being removed, which the neighbouring se-cannot-refresh-email renders as "e-poštnega naslova". "Sporočilo" means a message, so the error describes deleting a message instead of an address.
-- `cadReminderSecond-description-sync` — `emails.ftl` — The translation leaves "open tabs" out of the list of things Sync handles.
-    - Current: `zaznamke, gesla in ostale podatke`
-    - Source: `Sync your bookmarks, passwords, open tabs and more — everywhere you use { -brand-firefox }.`
-    - Suggest: `zaznamke, gesla, odprte zavihke in ostale podatke`
-    - The en-US lists bookmarks, passwords, open tabs and more. The Slovenian lists only bookmarks and passwords plus other data, so the open tabs feature is no longer mentioned.
-- `postChangePrimary-description-2` — `emails.ftl` — The translation is cut off after "ter", so "sign-in confirmations" is missing.
-    - Current: `varnostnih obvestil ter`
-    - Source: `You have successfully changed your primary email to { $email }. This address is now your username for signing in to your { -product-mozilla-account }, as well as receiving security notifications and sign-in confirmation…`
-    - Suggest: `varnostnih obvestil ter potrditev prijave.`
-    - The en-US says the address is also used for receiving security notifications and sign-in confirmations. The Slovenian stops after "ter" ("and"), leaving an unfinished sentence that drops the sign-in confirmations.
+- `freeTrialEndingReminder-content-trial-ending` — `auth.ftl` — Sentence starts with a lowercase letter and drops 'Your'.
+    - Current: `brezplačno preskusno obdobje se bo končalo`
+    - Source: `Your free trial is scheduled to end on <strong>{ $serviceLastActiveDateOnly }</strong>.`
+    - Suggest: `Vaše brezplačno preskusno obdobje se bo končalo`
+    - This is a standalone sentence in the email. A Slovenian sentence must start with a capital letter, and the source's 'Your' is missing.
+- `freeTrialEndingReminder-content-trial-ending-plaintext` — `auth.ftl` — Sentence starts with a lowercase letter and drops 'Your'.
+    - Current: `brezplačno preskusno obdobje se bo končalo`
+    - Source: `Your free trial is scheduled to end on { $serviceLastActiveDateOnly }.`
+    - Suggest: `Vaše brezplačno preskusno obdobje se bo končalo`
+    - This is a standalone sentence. A Slovenian sentence must start with a capital letter.
+- `passkey-authentication-trouble-heading` — `settings.ftl` — "Passkey" is translated as "geslo" (password), so the heading says password sign-in failed.
+    - Current: `Prijava z geslom ni mogoča`
+    - Source: `Couldn’t sign in with a passkey`
+    - Suggest: `Prijava s ključem za dostop ni mogoča`
+    - The source and the developer comment both refer to failed passkey sign-in. Elsewhere this locale consistently translates "passkey" as "ključ za dostop". "Geslo" means password, which is a different sign-in method.
+- `passkey-authentication-trouble-link` — `settings.ftl` — "How to use passkeys" is translated as "how to use passwords".
+    - Current: `Kako uporabljati gesla`
+    - Source: `How to use passkeys`
+    - Suggest: `Kako uporabljati ključe za dostop`
+    - The link opens a support article about passkeys. "Gesla" means passwords. The rest of this file uses "ključi za dostop" for passkeys.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -82,9 +57,52 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (11)
 
-_Nothing retired._
+- `passkey-authentication-error-not-allowed` — `settings.ftl` — Passkey is translated as "geslo" (password).
+    - Current: `Prijava z geslom je spodletela`
+    - Suggest: `Prijava s ključem za dostop je spodletela`
+    - The source says passkey, not password. Other strings translate passkey as "ključ za dostop". Calling it a password misleads the user about which sign-in method failed.
+- `passkey-authentication-error-not-allowed-existing` — `settings.ftl` — Passkey setup is translated as password setup.
+    - Current: `Nastavitev gesla`
+    - Suggest: `Nastavitev ključa za dostop`
+    - "Passkey setup" is not setting up a password. The locale uses "ključ za dostop" for passkey elsewhere.
+- `passkey-authentication-error-security` — `settings.ftl` — Passkeys is translated as "Gesli" (passwords), and the case form is also wrong.
+    - Current: `Gesli na tej strani ni mogoče uporabiti`
+    - Suggest: `Ključev za dostop na tej strani ni mogoče uporabiti`
+    - The source says passkeys, not passwords. "Gesli" is also not the genitive this negated construction needs. The locale uses "ključ za dostop" elsewhere.
+- `passkey-authentication-error-timeout` — `settings.ftl` — Passkey request is translated as a password request.
+    - Current: `zahtevanje gesla`
+    - Suggest: `zahtevo za ključ za dostop`
+    - The source refers to a passkey request. "Geslo" means password, which is a different credential.
+- `passkey-registration-canceled-v2` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
+    - Current: `Nastavitev gesla`
+    - Suggest: `Nastavitev ključa za dostop`
+    - "Geslo" means password. The rest of the batch uses "ključ za dostop" for passkey.
+- `passkey-registration-error-constraint` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
+    - Current: `Nastavitev gesla ni na voljo`
+    - Suggest: `Nastavitev ključa za dostop ni na voljo`
+    - "Geslo" means password, not passkey.
+- `passkey-registration-error-could-not-complete` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
+    - Current: `Nastavitev gesla ni bila končana`
+    - Suggest: `Nastavitev ključa za dostop ni bila končana`
+    - "Geslo" means password, not passkey.
+- `passkey-registration-error-invalid-state` — `settings.ftl` — Passkey is rendered as "geslo" (password), and the two alternative actions are merged into "use it for signing in or for adding another".
+    - Current: `To geslo je že registrirano. Uporabite ga za prijavo ali dodajanje drugega gesla.`
+    - Suggest: `Ta ključ za dostop je že registriran. Uporabite ga za prijavo ali dodajte drug ključ za dostop.`
+    - en-US offers two options: use this passkey to sign in, or add a different passkey. The Slovenian talks about passwords and wrongly suggests using the existing one to add another.
+- `passkey-registration-error-not-allowed-existing` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
+    - Current: `Nastavitev gesla ni na voljo`
+    - Suggest: `Nastavitev ključa za dostop ni na voljo`
+    - "Geslo" means password, not passkey.
+- `passkey-registration-error-security` — `settings.ftl` — "Passkeys can't be set up" is rendered as "passwords can't be set up".
+    - Current: `ni mogoče nastaviti gesel`
+    - Suggest: `ni mogoče nastaviti ključev za dostop`
+    - "Gesel" means passwords, not passkeys.
+- `passkey-registration-error-unexpected` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
+    - Current: `Nastavitev gesla ni uspela`
+    - Suggest: `Nastavitev ključa za dostop ni uspela`
+    - "Geslo" means password, not passkey.
 
 ---
 
@@ -93,7 +111,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 6 |
-| Strings | 2,341 |
+| Strings | 2,351 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -121,7 +139,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | ellipsis | `char` 15 | **char** |
 | dash | `em` 1, `en` 17 | **en** |
 | nbsp | `total` 2, `space-before-punctuation` 3 | _mixed_ |
-| register | `formal` 309 | **formal** |
+| register | `formal` 311 | **formal** |
 
 ---
 
@@ -133,35 +151,33 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `mozilla_accounts/locales/sl/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- Bulleted or itemised lists follow Slovenian rules, not English ones: items may start with a lowercase letter. Do not flag a lowercase list item or suggest capitalising it. Slovenian allows either lowercase items, or items that each end with a full stop or other closing punctuation. Still flag a list that mixes the two styles, such as one capitalised item among lowercase ones, or capitalised items with no closing punctuation. Examples: the lowercase item in preference_doh_increased_protection_info_2; the storage-ideas list items "zaupanja vredna shramba v oblaku" and "upravitelj gesel".
+- Lowercase list items: In bulleted or enumerated lists, do not flag an item because it starts with a lowercase letter. Slovenian orthography handles list items differently from English: either every item starts lowercase, or every item ends with final punctuation. If sibling items in the same list are lowercase, do not suggest capitalizing just one of them. These are still defects: a list that mixes the two styles, such as some items capitalized and others not, and a list whose items are capitalized while others have no final punctuation. Examples: the DoH protection info items (preference_doh_increased_protection_info_2) start lowercase, which is correct. In the recovery-key storage ideas, "zaupanja vredna shramba v oblaku" and "upravitelj gesel" are both lowercase, so capitalizing only one would break consistency.
     _Behind it: 3 dismissals, 3 of them rejected in Pontoon._
 
     - `preference_doh_increased_protection_info_2` (android) — _rejected, reviewer's comment_: vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Glede na kontekst je v redu, da je mala začetnica. Slovenski pravopis ima malo drugačna pravila za alinejno naštevanje kot angleški. Bodisi morajo biti male začetnice, bodisi mora biti na koncu vsake alineje končno ločilo.</p>
     - `flow-recovery-key-download-storage-ideas-cloud` — _rejected, reason inferred_: The finding was likely wrong: the sibling item visible here ("upravitelj gesel") is also lowercase, so the list was already consistent and capitalizing only this item would break that.
     - `flow-recovery-key-download-storage-ideas-pwd-manager` — _rejected, reason inferred_: The finding was likely wrong: the sibling item visible here ("zaupanja vredna shramba v oblaku") is also lowercase, so the list was already consistent and capitalizing only this item would break that.
 
-- Short button, toggle, menu-command and link labels may use the informal 'ti' command form (e.g. "Obnovi podatke", "Shrani", "Deli", "Posodobi") even though the locale is formal. Do not flag these as register errors. The formal form is also accepted on buttons, so do not flag that either. When prose quotes a button's label, the quote must match the label's actual translation (e.g. "Obnovi podatke"), not a formal version of it. Running prose, descriptions and messages addressed to the user must still use the formal 'vi' form; flag informal forms there.
-    _Behind it: 8 dismissals, 2 of them rejected in Pontoon._
+- Singular imperative on command labels: Do not report the 2nd-person singular imperative on short command labels (buttons, links, toggles, menu commands) as a breach of the formal register. Examples: "Obnovi podatke", "Shrani", "Prekliči", "Posodobi", "Deli". The formal register still applies to running text and instructions addressed to the user, such as "Prepričajte se …". When a sentence quotes a button, the quoted text must match the button's actual label. Do not change it into the formal form used in a heading. For example, the restore button is "Obnovi podatke", not the heading "Obnovite podatke". Do not flag a formal imperative on a button either.
+    _Behind it: 6 dismissals, 2 of them rejected in Pontoon._
 
     - `backup-file-moz-browser-restore-step-2-1` (firefox) — _rejected, reviewer's comment_: vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Sprememba na narobe. Citirani niz (backup-folder-name) je "Obnovi podatke". https://pontoon.mozilla.org/sl/firefox/browser/browser/backupSettings.ftl/?string=324818</p>
     - `backup-file-other-browser-restore-step-3-1` (firefox) — _rejected, reason inferred_: The quoted text is probably a button label, and this locale's convention is that short button labels use the informal singular imperative, so "Obnovi podatke" likely matches the actual button rather than the "Obnovite podatke" header the finding compared it to.
     - `link_sharing_toggle_title` (android) — _model_: Slovenian UI labels and toggles conventionally use the 2nd-person singular imperative (e.g. "Shrani", "Prikaži"), which is not a register violation.
-    - `nova_onboarding_marketing_primary_button_text` (android) — _model_: Locale instructions specify that button labels use the informal singular imperative, so "Pomagaj Firefoxu" is correct.
     - `onboarding_term_of_service_line_three_link_text` (android) — _model_: Slovenian UI command labels (buttons/links) normally use the singular imperative (e.g. 'Shrani', 'Prekliči'), independent of the formal register used in prose.
     - `preference_enhanced_tracking_protection_custom_global_privacy_control` (android) — _model_: Setting labels in sl use this imperative form (cf. "Omogoči"), and the suggested "sporoči" is the same 2nd-person singular, so there is no register mismatch.
-    - `review_prompt_feedback_button` (android) — _model_: unreliable finding: "Pošlji povratne informacije" is the idiomatic Slovenian button label for leaving feedback, and the imperative is the house style for buttons.
     - `Onboarding.Modern.BrandRefresh.TermsOfUse.AgreementButtonTitle.v148` (firefox_ios) — _model_: Singular imperative is the standard Slovenian button form (cf. "Posodobi", "Dovoli"); the reviewer's own suggestion keeps "nadaljuj".
 
 ---
 
-## 3. Open findings (81)
+## 3. Open findings (65)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 1 |
-| 2 | Wrong content (says something other than the English) | 47 |
-| 3 | Degraded language (grammar, spelling, terminology) | 32 |
+| 2 | Wrong content (says something other than the English) | 34 |
+| 3 | Degraded language (grammar, spelling, terminology) | 29 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -288,81 +304,16 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `Tap the <b>app menu</b>`
     - Suggest: `meni aplikacije`
     - The source refers to Firefox's app menu, the menu of the single app. "aplikacij" is genitive plural and reads as "applications menu"; the singular "aplikacije" is needed.
-- `passkey-authentication-error-not-allowed` — `settings.ftl` — Passkey is translated as "geslo" (password).
-    - Current: `Prijava z geslom je spodletela`
-    - Source: `Sign-in with passkey failed or is unavailable. Try again or choose another method.`
-    - Suggest: `Prijava s ključem za dostop je spodletela`
-    - The source says passkey, not password. Other strings translate passkey as "ključ za dostop". Calling it a password misleads the user about which sign-in method failed.
-- `passkey-authentication-error-not-allowed-existing` — `settings.ftl` — Passkey setup is translated as password setup.
-    - Current: `Nastavitev gesla`
-    - Source: `Passkey setup isn’t available with this device. Please try again or choose another method.`
-    - Suggest: `Nastavitev ključa za dostop`
-    - "Passkey setup" is not setting up a password. The locale uses "ključ za dostop" for passkey elsewhere.
-- `passkey-authentication-error-security` — `settings.ftl` — Passkeys is translated as "Gesli" (passwords), and the case form is also wrong.
-    - Current: `Gesli na tej strani ni mogoče uporabiti`
-    - Source: `Passkeys can’t be used on this page. Check you’re on the correct secure site and try again.`
-    - Suggest: `Ključev za dostop na tej strani ni mogoče uporabiti`
-    - The source says passkeys, not passwords. "Gesli" is also not the genitive this negated construction needs. The locale uses "ključ za dostop" elsewhere.
-- `passkey-authentication-error-timeout` — `settings.ftl` — Passkey request is translated as a password request.
-    - Current: `zahtevanje gesla`
-    - Source: `Passkey request timed out. Please try again.`
-    - Suggest: `zahtevo za ključ za dostop`
-    - The source refers to a passkey request. "Geslo" means password, which is a different credential.
 - `passkey-authentication-error-timeout-v2` — `settings.ftl` — Passkey sign-in is translated as password sign-in.
     - Current: `prijavo z geslom`
     - Source: `Passkey sign-in timed out. Try again.`
     - Suggest: `prijavo s ključem za dostop`
     - The source says passkey sign-in. Signing in with a password is a different method.
-- `passkey-authentication-trouble-heading` — `settings.ftl` — Passkey is translated as "geslo" (password), so the heading reads "Couldn't sign in with a password".
-    - Current: `Prijava z geslom ni mogoča`
-    - Source: `Couldn’t sign in with a passkey`
-    - Suggest: `Prijava s ključem za dostop ni mogoča`
-    - en-US says sign-in with a passkey failed. "Geslo" means password, which is a different credential, and other strings in the batch use "ključ za dostop".
-- `passkey-authentication-trouble-link` — `settings.ftl` — "How to use passkeys" is rendered as "How to use passwords".
-    - Current: `Kako uporabljati gesla`
-    - Source: `How to use passkeys`
-    - Suggest: `Kako uporabljati ključe za dostop`
-    - "Gesla" means passwords. The link opens a SUMO article about passkeys.
 - `passkey-delete-modal-content-v3` — `settings.ftl` — The passkey being deleted is called "geslo" (password), so the dialog contradicts itself by then suggesting sign-in with a password.
     - Current: `To geslo bo odstranjeno iz vašega računa. Prijaviti se boste morali z geslom, drugim ključem ali povezanim računom.`
     - Source: `This passkey will be removed from your account. You’ll need to sign in using a password, another passkey, or linked account.`
     - Suggest: `Ta ključ za dostop bo odstranjen iz vašega računa. Prijaviti se boste morali z geslom, drugim ključem za dostop ali povezanim računom.`
     - en-US says the passkey will be removed. The Slovenian says a password will be removed, which misleads the user about what is being deleted.
-- `passkey-registration-canceled-v2` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
-    - Current: `Nastavitev gesla`
-    - Source: `Passkey setup timed out or was cancelled.`
-    - Suggest: `Nastavitev ključa za dostop`
-    - "Geslo" means password. The rest of the batch uses "ključ za dostop" for passkey.
-- `passkey-registration-error-constraint` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
-    - Current: `Nastavitev gesla ni na voljo`
-    - Source: `Passkey setup isn’t available with this device. Try another method or device.`
-    - Suggest: `Nastavitev ključa za dostop ni na voljo`
-    - "Geslo" means password, not passkey.
-- `passkey-registration-error-could-not-complete` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
-    - Current: `Nastavitev gesla ni bila končana`
-    - Source: `Passkey setup couldn’t be completed. Try a different method or device.`
-    - Suggest: `Nastavitev ključa za dostop ni bila končana`
-    - "Geslo" means password, not passkey.
-- `passkey-registration-error-invalid-state` — `settings.ftl` — Passkey is rendered as "geslo" (password), and the two alternative actions are merged into "use it for signing in or for adding another".
-    - Current: `To geslo je že registrirano. Uporabite ga za prijavo ali dodajanje drugega gesla.`
-    - Source: `This passkey is already registered. Use it to sign in or add a different passkey.`
-    - Suggest: `Ta ključ za dostop je že registriran. Uporabite ga za prijavo ali dodajte drug ključ za dostop.`
-    - en-US offers two options: use this passkey to sign in, or add a different passkey. The Slovenian talks about passwords and wrongly suggests using the existing one to add another.
-- `passkey-registration-error-not-allowed-existing` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
-    - Current: `Nastavitev gesla ni na voljo`
-    - Source: `Passkey setup isn’t available with this device. Either the device has already been registered or the setup process was cancelled.`
-    - Suggest: `Nastavitev ključa za dostop ni na voljo`
-    - "Geslo" means password, not passkey.
-- `passkey-registration-error-security` — `settings.ftl` — "Passkeys can't be set up" is rendered as "passwords can't be set up".
-    - Current: `ni mogoče nastaviti gesel`
-    - Source: `Passkeys can’t be set up on this page. Use the secure site and try again.`
-    - Suggest: `ni mogoče nastaviti ključev za dostop`
-    - "Gesel" means passwords, not passkeys.
-- `passkey-registration-error-unexpected` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
-    - Current: `Nastavitev gesla ni uspela`
-    - Source: `Passkey setup failed. Try again or choose another method.`
-    - Suggest: `Nastavitev ključa za dostop ni uspela`
-    - "Geslo" means password, not passkey.
 - `passkey-row-action-create-label` — `settings.ftl` — The screen reader label "Create passkey" is rendered as "Create password".
     - Current: `Ustvari geslo`
     - Source: `Create passkey`
@@ -393,11 +344,6 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `Passkey sync access removed after password reset`
     - Suggest: `Dostop ključa za dostop do sinhronizacije je bil po ponastavitvi gesla odstranjen`
     - Per the developer comment, after a password reset the passkeys lose their sync access and have to be set up again. "sinhronizacijo gesel" means "password sync", which is the wrong subject.
-- `recent-activity-unknown` — `settings.ftl` — "Drugačna" means "different/dissimilar", not "other" in the sense of remaining/unspecified activity.
-    - Current: `Drugačna dejavnost v računu`
-    - Source: `Other account activity`
-    - Suggest: `Druga dejavnost v računu`
-    - The source "Other account activity" is a label for any activity whose details are unknown (per the comment). Slovenian "druga" means "other". "Drugačna" means "of a different kind", which suggests the activity is unusual.
 - `signin-passkey-fallback-body` — `settings.ftl` — "Passkey" is translated as "geslo" (password), so the sentence asks for a password when using a password.
     - Current: `pri uporabi tega gesla vnesti svoje geslo`
     - Source: `To keep your data safe, you need to enter your password when you use this passkey.`
@@ -431,16 +377,6 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `Total due on { $serviceLastActiveDateOnly }`
     - Suggest: `Skupaj za plačilo dne { $serviceLastActiveDateOnly }`
     - Same broken phrase as the -charge-total string. The source means 'total amount due on <date>'.
-- `freeTrialEndingReminder-content-trial-ending` — `auth.ftl` — Sentence starts with a lowercase letter and drops 'Your'.
-    - Current: `brezplačno preskusno obdobje se bo končalo`
-    - Source: `Your free trial is scheduled to end on <strong>{ $serviceLastActiveDateOnly }</strong>.`
-    - Suggest: `Vaše brezplačno preskusno obdobje se bo končalo`
-    - This is a standalone sentence in the email. A Slovenian sentence must start with a capital letter, and the source's 'Your' is missing.
-- `freeTrialEndingReminder-content-trial-ending-plaintext` — `auth.ftl` — Sentence starts with a lowercase letter and drops 'Your'.
-    - Current: `brezplačno preskusno obdobje se bo končalo`
-    - Source: `Your free trial is scheduled to end on { $serviceLastActiveDateOnly }.`
-    - Suggest: `Vaše brezplačno preskusno obdobje se bo končalo`
-    - This is a standalone sentence. A Slovenian sentence must start with a capital letter.
 - `subscriptionCancellation-freeTrial-content` — `auth.ftl` — Wrong case with "zaračunati": the person charged takes the dative, not the accusative.
     - Current: `Vas ne bomo zaračunali.`
     - Source: `Your free trial of { $productName } has been canceled. Your access will end on { $trialEndDateOnly }. You will not be charged.`
@@ -486,6 +422,11 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `Total due`
     - Suggest: `Skupaj za plačilo`
     - "Total due" is the amount the customer owes. The masculine plural "zapadli" doesn't agree with anything in the label. "Skupaj za plačilo" or "Skupaj zapadlo" would be grammatical.
+- `subscription-management-explore-vpn-description` — `payments-next.ftl` — A stray reflexive "se" makes "in se delajte" ungrammatical.
+    - Current: `in se delajte`
+    - Source: `Surf, stream and get work done on servers in over 30 countries for a secure internet connection with a new perspective.`
+    - Suggest: `in opravljajte delo`
+    - "Delati" is not reflexive. "Se delajte" is ungrammatical Slovenian for "get work done".
 - `subscription-management-your-free-trials-aria` — `payments-next.ftl` — This heading label uses the accusative form ("Vaše brezplačne preskuse") where it needs the nominative.
     - Current: `Vaše brezplačne preskuse`
     - Source: `Your free trials`
@@ -569,11 +510,6 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `The previous rate was { $paymentAmountOld } + { $paymentTaxOld } tax per year.`
     - Suggest: `Prejšnja cena je bila`
     - Here "rate" means the price of the subscription. "Stopnja" means a level or percentage rate. The non-tax variants correctly use "cena".
-- `pair-unsupported-hint-step-close-page` — `settings.ftl` — Informal imperative "Zapri" breaks the formal address used in the other steps of the same list.
-    - Current: `Zapri to stran`
-    - Source: `Close this page`
-    - Suggest: `Zaprite to stran`
-    - This is one instruction step in a list that otherwise uses formal plural imperatives ("Tapnite", "Prijavite se"). The informal "Zapri" is inconsistent with them.
 
 ### E. Typography, punctuation & spacing
 
@@ -587,13 +523,15 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ## 4. Appendix
 
-### Dismissed by hand (5)
+### Dismissed by hand (7)
 
 - `flow-recovery-key-download-storage-ideas-cloud` — `settings.ftl` — pontoon-rejected (2026-12-11): rejected in Pontoon without comment; likely reason (inferred): The finding was likely wrong: the sibling item visible here ("upravitelj gesel") is also lowercase, so the list was already consistent and capitalizing only this item would break that.
 - `flow-recovery-key-download-storage-ideas-pwd-manager` — `settings.ftl` — pontoon-rejected (2026-12-11): rejected in Pontoon without comment; likely reason (inferred): The finding was likely wrong: the sibling item visible here ("zaupanja vredna shramba v oblaku") is also lowercase, so the list was already consistent and capitalizing only this item would break that.
 - `freeTrialEndingReminder-content-signature` — `auth.ftl` — pontoon-rejected (2026-12-11): rejected in Pontoon without comment; reason unclear
 - `get-data-trio-title-firefox-recovery-key` — `settings.ftl` — pontoon-rejected (2026-12-11): rejected in Pontoon without comment; reason unclear
+- `pair-unsupported-hint-step-close-page` — `settings.ftl` — pontoon-rejected (2026-12-19): rejected in Pontoon without comment; reason unclear
 - `paypal-payment-management-page-invalid-description` — `payments-next.ftl` — pontoon-rejected (2026-12-11): rejected in Pontoon without comment; reason unclear
+- `recent-activity-unknown` — `settings.ftl` — pontoon-rejected (2026-12-19): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/sl/dismissed.txt`. Delete the line and the finding returns._
 
@@ -615,8 +553,12 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (9)
+### Fixed to date (13)
 
+- `freeTrialEndingReminder-content-trial-ending` — `auth.ftl` — fixed 2026-12-21
+- `freeTrialEndingReminder-content-trial-ending-plaintext` — `auth.ftl` — fixed 2026-12-21
+- `passkey-authentication-trouble-heading` — `settings.ftl` — fixed 2026-12-21
+- `passkey-authentication-trouble-link` — `settings.ftl` — fixed 2026-12-21
 - `cadReminderSecond-description-sync` — `emails.ftl` — fixed 2026-12-14
 - `inactiveAccountFirstWarning-impact` — `emails.ftl` — fixed 2026-12-14
 - `postAddRecoveryPhone-preview` — `emails.ftl` — fixed 2026-12-14

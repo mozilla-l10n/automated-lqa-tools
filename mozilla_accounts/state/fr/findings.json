@@ -360,6 +360,54 @@
   "suppressed_by": ""
  },
  {
+  "category": "C",
+  "check": "llm",
+  "current": "pour garde le contrôle",
+  "dismissed_because": "",
+  "fid": "0ff9ce69f7ae",
+  "file": "payments-next.ftl",
+  "first_seen": "2026-12-21",
+  "impact": 3,
+  "last_seen": "2026-12-21",
+  "locale": "fr",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "After the preposition \"pour\" French requires an infinitive; \"garde\" is a misspelling of \"garder\".",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "b4cf5e66",
+  "string_id": "subscription-management-explore-relay-description",
+  "suggest": "pour garder le contrôle",
+  "summary": "The verb after \"pour\" should be the infinitive \"garder\", not \"garde\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "Supprimez-en un pour en créer un autre",
+  "dismissed_because": "",
+  "fid": "7048f52a46d4",
+  "file": "settings.ftl",
+  "first_seen": "2026-12-21",
+  "impact": 3,
+  "last_seen": "2026-12-21",
+  "locale": "fr",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "\"Clé d'accès\" is feminine, and the developer comment confirms that \"one\" refers to one of the user's passkeys, so the pronouns must be \"une\" / \"une autre\".",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "85129615",
+  "string_id": "auth-error-226-2",
+  "suggest": "Supprimez-en une pour en créer une autre",
+  "summary": "The pronouns \"un\" and \"un autre\" should be feminine to agree with \"clé d'accès\".",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "llm",
   "current": "Sélectionner",
