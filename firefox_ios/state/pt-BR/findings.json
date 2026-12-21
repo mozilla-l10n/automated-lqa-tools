@@ -312,6 +312,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "C",
+  "check": "llm",
+  "current": "não configurou corretamente, não foi possível criar conexão segura",
+  "dismissed_because": "",
+  "fid": "dec200579cbc",
+  "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+  "first_seen": "2026-12-21",
+  "impact": 3,
+  "last_seen": "2026-12-21",
+  "locale": "pt-BR",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The en-US source says 'hasn’t set it up properly and a secure connection can’t be created'. The pt-BR drops the conjunction and the object ('it' = the site), which leaves an ungrammatical run-on sentence.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "1a9f8366",
+  "string_id": "NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162",
+  "suggest": "não configurou o site corretamente e não é possível criar uma conexão segura",
+  "summary": "The sentence joins two clauses with only a comma, and the transitive verb 'configurou' has no object.",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "llm",
   "current": "toque em Agora não",

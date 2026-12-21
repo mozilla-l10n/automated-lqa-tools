@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "fi",
-  "prose_chunks": 1985,
-  "strings": 1985
+  "prose_chunks": 2027,
+  "strings": 2027
  },
  "apostrophe": {
   "straight": 0,
@@ -14,7 +14,7 @@
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 31
+  "char": 34
  },
  "fullwidth": {
   "punctuation": 0
@@ -30,7 +30,7 @@
   "total": 0
  },
  "quotes": {
-  "curly-double": 4,
+  "curly-double": 5,
   "straight-double": 10
  }
 }

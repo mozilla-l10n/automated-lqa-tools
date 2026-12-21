@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `1fce504a8131` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 119 of 2,107 |
+| **Strings reviewed this run** | 0 of 2,105 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,31 +18,13 @@ Also for en-CA: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155` — `en-CA/firefox-ios.xliff` — The two sentences are joined with a comma, which makes a comma splice.
-    - Current: `as you browse, you’ll see them here.`
-    - Source: `%@ blocks trackers as you browse. You’ll see them here.`
-    - Suggest: `as you browse. You’ll see them here.`
-    - en-US has two separate sentences. Joining two independent clauses with a comma is ungrammatical in English.
-- `VPN.Onboarding.LimitBody.v160` — `en-CA/firefox-ios.xliff` — The full stop at the end of this body-text sentence is missing.
-    - Current: `Start using it without signing in`
-    - Source: `Start using it without signing in.`
-    - Suggest: `Start using it without signing in.`
-    - en-US ends this full sentence with a period, and en-CA has dropped it.
+_No new findings._
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `MainMenu.TabsSection.AccessibilityLabels.NewPrivateTab.v132` — `en-CA/firefox-ios.xliff` — Capitalization changed from source sentence case to title case in an accessibility label.
-    - Current: `New Private Tab`
-    - Source: `New private tab`
-    - Suggest: `New private tab`
-    - The en-US accessibility label is "New private tab" (sentence case); en-CA has no capitalization rule requiring title case, and sibling accessibility labels in this file (e.g. "Find in page", "Switch to desktop site") keep sentence case.
-- `MainMenu.TabsSection.AccessibilityLabels.NewTab.v132` — `en-CA/firefox-ios.xliff` — Capitalization changed from source sentence case to title case in an accessibility label.
-    - Current: `New Tab`
-    - Source: `New tab`
-    - Suggest: `New tab`
-    - The en-US accessibility label is "New tab" (sentence case); other accessibility labels in this file retain sentence case, so this is an inconsistent, unneeded change.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -63,8 +45,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,107 |
-| Missing strings | 36 |
+| Strings | 2,105 |
+| Missing strings | 40 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -77,9 +59,10 @@ _Nothing retired._
 
 ### Completeness
 
-**36 strings** are not translated yet, concentrated in:
+**40 strings** are not translated yet, concentrated in:
 
-- `en-CA/firefox-ios.xliff` — 35
+- `en-CA/firefox-ios.xliff` — 37
+- `en-CA/firefox-ios.xliff` — 2
 - `en-CA/firefox-ios.xliff` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._

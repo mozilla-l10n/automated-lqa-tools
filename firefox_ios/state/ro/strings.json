@@ -1263,13 +1263,11 @@
   "TabGroups.SelectTabsPrompt.v163": "36273798 977625af 30252720",
   "TabGroups.SelectedTabsTitle.v163": "17a5fa12 121754d8 896ee6c8",
   "TabGroups.ShareGroup.v163": "8439f854 454b4ea5 0d8425ef",
-  "TabGroups.ShowSelections.v163": "29626130 d7e9d608 0c7deb4f",
   "TabGroups.SwitchTabGroups.v163": "ee044331 3348f000 3ebc0af7",
   "TabGroups.Ungroup.v163": "7f7fb304 245698c2 048d721f",
   "TabGroups.UngroupConfirmation.ConfirmButton.v163": "7f7fb304 245698c2 f513abbc",
   "TabGroups.UngroupMessage.v163": "31ff0a58 00a09423 a27c5dfa",
-  "TabGroups.UngroupTitle.v163": "56e6dee8 245128d8 38f39302",
-  "TabGroups.UngroupedTabsTitle.v163": "3c14a0a7 d6d7ad8a 374749bc"
+  "TabGroups.UngroupTitle.v163": "56e6dee8 245128d8 38f39302"
  },
  "Shared/Supporting Files/en-US.lproj/TabLocation.strings": {
   "Address.Bar.Reload.A11y.Hint.v124": "3ce8b7ac c43dd035 917cb17b",

@@ -1,5 +1,38 @@
 {
- "input": "3e35902eba24fe4c85badd33fef4eb29ea807f7dc2ec1903719bf87b04f881f9",
- "date": "2026-12-14",
- "proposals": []
+ "input": "5909ccab3b05e47d3f4c49154daa508df6fc46a843e1868319227995ddcfa1c7",
+ "date": "2026-12-21",
+ "proposals": [
+  {
+   "rule": "Bulleted lists (alinejno naštevanje): Slovenian rules for capitalising list items differ from English. If list items do not end with a final punctuation mark, they start with a lowercase letter. Do not flag a lowercase first letter in a bullet or list item, and do not ask for it to be capitalised to match the English source. Examples: \"upravitelj gesel\", \"zaupanja vredna shramba v oblaku\". What is still a defect: a list that mixes the two styles. Flag a list where some items are capitalised and others are not. Also flag a list whose items start with a capital letter but do not end with a final punctuation mark. Do not suggest capitalising just one item in a list whose items are all lowercase.",
+   "support": [
+    {
+     "project": "android",
+     "string_id": "preference_doh_increased_protection_info_2",
+     "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reviewer's comment",
+     "date": "2026-11-03",
+     "reason": "vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Glede na kontekst je v redu, da je mala začetnica. Slovenski pravopis ima malo drugačna pravila za alinejno naštevanje kot angleški. Bodisi morajo biti male začetnice, bodisi mora biti na koncu vsake alineje končno ločilo.</p>"
+    },
+    {
+     "project": "mozilla_accounts",
+     "string_id": "flow-recovery-key-download-storage-ideas-cloud",
+     "file": "settings.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-12-11",
+     "reason": "The finding was likely wrong: the sibling item visible here (\"upravitelj gesel\") is also lowercase, so the list was already consistent and capitalizing only this item would break that."
+    },
+    {
+     "project": "mozilla_accounts",
+     "string_id": "flow-recovery-key-download-storage-ideas-pwd-manager",
+     "file": "settings.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-12-11",
+     "reason": "The finding was likely wrong: the sibling item visible here (\"zaupanja vredna shramba v oblaku\") is also lowercase, so the list was already consistent and capitalizing only this item would break that."
+    }
+   ]
+  }
+ ]
 }

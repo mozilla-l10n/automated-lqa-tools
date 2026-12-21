@@ -712,9 +712,13 @@
    "source": "Tab group options",
    "original": "Options des groupes d’onglets",
    "text": "Options du groupe d’onglets",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12613467,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox-for-ios/firefox-ios.xliff/?string=346129",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

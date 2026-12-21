@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `1fce504a8131` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 1,872 |
+| **Strings reviewed this run** | 0 of 1,872 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,13 +22,9 @@ Also for hi-IN: [Firefox for Android](android.md) · [Focus for Android](focus_a
 
 _No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155` — `hi-IN/firefox-ios.xliff` — "you’ll see them here" is translated as "आप उन्हें यहां देख सकते हैं" (you can see them here), turning a future statement into a present ability.
-    - Current: `आप उन्हें यहां देख सकते हैं।`
-    - Source: `%@ blocks trackers as you browse. You’ll see them here.`
-    - Suggest: `आप उन्हें यहां देखेंगे।`
-    - The source promises the user will see blocked trackers here in the future; the translation asserts they can already see them, though none have been blocked yet.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -50,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 96 |
 | Strings | 1,872 |
-| Missing strings | 271 |
+| Missing strings | 273 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 4 |
 | Files with no en-US counterpart | 0 |
@@ -63,10 +59,10 @@ _Nothing retired._
 
 ### Completeness
 
-**271 strings** are not translated yet, concentrated in:
+**273 strings** are not translated yet, concentrated in:
 
 - `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
-- `hi-IN/firefox-ios.xliff` — 41
+- `hi-IN/firefox-ios.xliff` — 43
 - `hi-IN/firefox-ios.xliff` — 28
 - `Shared/Supporting Files/en-US.lproj/VPN.strings` — 26
 - `hi-IN/firefox-ios.xliff` — 22

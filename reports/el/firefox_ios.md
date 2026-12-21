@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `1fce504a8131` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 3 of 2,013 |
+| **Strings reviewed this run** | 90 of 2,103 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -44,11 +44,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,013 |
-| Missing strings | 130 |
+| Files | 100 |
+| Strings | 2,103 |
+| Missing strings | 42 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,17 +59,11 @@ _Nothing retired._
 
 ### Completeness
 
-**130 strings** are not translated yet, concentrated in:
+**42 strings** are not translated yet, concentrated in:
 
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
-- `el/firefox-ios.xliff` — 35
-- `el/firefox-ios.xliff` — 5
+- `el/firefox-ios.xliff` — 30
+- `el/firefox-ios.xliff` — 11
 - `el/firefox-ios.xliff` — 1
-- `el/firefox-ios.xliff` — 1
-
-**Files absent from the locale:**
-
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -79,8 +73,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 20 | **guillemet** |
-| ellipsis | `char` 33 | **char** |
+| quotes | `guillemet` 22 | **guillemet** |
+| ellipsis | `char` 41 | **char** |
 | dash | `em` 1, `en` 1 | _mixed_ |
 
 ---

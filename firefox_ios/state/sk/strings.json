@@ -4,7 +4,7 @@
   "NSCameraUsageDescription": "1bb92e97 6b7e7596 1a9424cf",
   "NSFaceIDUsageDescription": "28cb927b 3e2459c7 e1b40f02",
   "NSLocationWhenInUseUsageDescription": "29246eef 5c84661f 540a3165",
-  "NSMicrophoneUsageDescription": "b3115a9c 04e2df30 d25190db",
+  "NSMicrophoneUsageDescription": "13ce2136 04e2df30 d25190db",
   "NSPhotoLibraryAddUsageDescription": "b4535fbe 3b60f99f 2996ffd7",
   "NSSpeechRecognitionUsageDescription": "818036a3 cc2bc616 ac927cdc",
   "New Private Tab": "e43aa440 110ec2fd c9566987",
@@ -311,7 +311,7 @@
   "Menu.EnhancedTrackingProtection.Details.Trackers.SocialMedia.v129": "6cd76eec 96f8209a fc87a934",
   "Menu.EnhancedTrackingProtection.Details.Trackers.v128": "a101ce1a bfb6c1de cecb039a",
   "Menu.EnhancedTrackingProtection.Details.TrackersStandardModeFooterText.v150": "b00221cc 9a0d4fe1 ee4dfd8e",
-  "Menu.EnhancedTrackingProtection.Details.TrackersStrictModeFooterText.v150": "58b980dc 054dfbc2 68266feb",
+  "Menu.EnhancedTrackingProtection.Details.TrackersStrictModeFooterText.v150": "ec1e2c0a 054dfbc2 68266feb",
   "Menu.EnhancedTrackingProtection.Details.Verifier.v128": "77273d34 5f54e116 53e289d4",
   "Menu.EnhancedTrackingProtection.Details.ViewCertificatesTitle.v131": "d9d70dc2 adf757f1 02b5d4d3",
   "Menu.EnhancedTrackingProtection.Link.LearnMore.v150": "ae6dfa5a d9b20450 a84c9299",
@@ -631,6 +631,8 @@
   "NativeErrorPage.NoInternetConnection.TitleLabel.v131": "5d3f113c 8ec5a5c2 b2ef942a",
   "NativeErrorPage.NoResponse.Description.v162": "4bb45d2d c7e2ba37 da7a6183",
   "NativeErrorPage.NoResponse.TitleLabel.v162": "2d83cb29 6b5ad718 25832df2",
+  "NativeErrorPage.Security.Advanced.CollapsedValue.v163": "6e65e1ca 0eabf24c 2d15c8d4",
+  "NativeErrorPage.Security.Advanced.ExpandedValue.v163": "cb11c34b fcd3e1ef e300fb2f",
   "NativeErrorPage.Security.Advanced.LearnMoreLink.v162": "0cbea39b 8edf7739 cdab5ce6",
   "NativeErrorPage.Security.Advanced.ProceedButton.v162": "62f3b0fd 5f782070 87e9fe5b",
   "NativeErrorPage.Security.Advanced.Summary.v162": "592b7a98 aa4803e1 c066894b",
@@ -650,7 +652,7 @@
   "NativeErrorPage.Security.CrossOriginPolicy.Description.v162": "590c81de c3063ac4 f27d507d",
   "NativeErrorPage.Security.CrossOriginPolicy.LearnMoreLink.v162": "c61364d5 53273084 22a3fe19",
   "NativeErrorPage.Security.HSTSNotice.v162": "949e7657 d8a673d1 bb2335f9",
-  "NativeErrorPage.Security.HTTPAuthDisabled.Description.v162": "2f88b3d5 d30d1c73 2f787c44",
+  "NativeErrorPage.Security.HTTPAuthDisabled.Description.v162": "cbbc00f0 d30d1c73 2f787c44",
   "NativeErrorPage.Security.HTTPAuthDisabled.Summary.v162": "066f5ffa 34467168 1a507544",
   "NativeErrorPage.Security.NoCypherOverlap.Description.v162": "6a05f8a2 a08519d8 7a7e8063",
   "NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162": "290810e8 7f42b9ae 4aa48f8d",
@@ -1191,7 +1193,7 @@
   "SuggestedSites.X.Title.v131": "821fe59c 821fe59c 67bd335e"
  },
  "Shared/Supporting Files/en-US.lproj/Summarize.strings": {
-  "ContextualHints.Summarize.Description.v142": "9c3d370c eb9e7b8e 6b057ece"
+  "ContextualHints.Summarize.Description.v142": "a616fc0e eb9e7b8e 6b057ece"
  },
  "Shared/Supporting Files/en-US.lproj/Summarizer.strings": {
   "Summarizer.AppleBrand.Label.v142": "c7f16878 c0d389e9 3eeb9490",
@@ -1298,13 +1300,13 @@
   "TabGroups.SelectTabsPrompt.v163": "ad2fcf98 977625af 30252720",
   "TabGroups.SelectedTabsTitle.v163": "be0e2f4d 121754d8 896ee6c8",
   "TabGroups.ShareGroup.v163": "48d13c65 454b4ea5 0d8425ef",
-  "TabGroups.ShowSelections.v163": "3536bd79 d7e9d608 0c7deb4f",
+  "TabGroups.ShowSelectedTabs.v163": "a63f266c b7f44863 0c7deb4f",
   "TabGroups.SwitchTabGroups.v163": "1bf019e5 3348f000 3ebc0af7",
   "TabGroups.Ungroup.v163": "b279c08a 245698c2 048d721f",
   "TabGroups.UngroupConfirmation.ConfirmButton.v163": "b279c08a 245698c2 f513abbc",
   "TabGroups.UngroupMessage.v163": "2ac41726 00a09423 a27c5dfa",
   "TabGroups.UngroupTitle.v163": "ebf4f5a9 245128d8 38f39302",
-  "TabGroups.UngroupedTabsTitle.v163": "2f1c4b40 d6d7ad8a 374749bc"
+  "TabGroups.UngroupedTabsCountTitle.v163": "7e3cb049 bfe085f7 374749bc"
  },
  "Shared/Supporting Files/en-US.lproj/TabLocation.strings": {
   "Address.Bar.Reload.A11y.Hint.v124": "1560edbb c43dd035 917cb17b",
@@ -1566,7 +1568,7 @@
   "DefaultBrowserCard.BetterInternet.Description.v108": "fa8523a5 cc10e95d 5868aee6",
   "DefaultBrowserCard.BetterInternet.Title.v108": "8ccd9d90 530508dd ad9377c0",
   "DefaultBrowserCard.Button.v2": "ae6dfa5a 9495ddae 32fd35f9",
-  "DefaultBrowserCard.Description": "dea87b85 7e2afb13 5868aee6",
+  "DefaultBrowserCard.Description": "75cc4a72 7e2afb13 5868aee6",
   "DefaultBrowserCard.NextLevel.Description.v108": "4fff1b72 14d37ed2 5868aee6",
   "DefaultBrowserCard.NextLevel.Title.v108": "5bd57b08 0317d9a4 ad9377c0",
   "DefaultBrowserCard.PeaceOfMind.Description.v108": "25a894be 0c3adb9e 5868aee6",
@@ -1995,7 +1997,7 @@
   "Settings.DataManagement.SearchLabel": "9fdb66d1 3aa2b184 2a423d34",
   "Settings.DataManagement.SectionName": "1d83a598 91dd1023 fc64d660",
   "Settings.DataManagement.Title": "1d83a598 91dd1023 8577d707",
-  "Settings.Disconnect.Body": "8627f2a2 8a28db12 12547df2",
+  "Settings.Disconnect.Body": "49f59f4b 8a28db12 12547df2",
   "Settings.Disconnect.Button": "640b6792 1bbdec29 9bbe9eee",
   "Settings.Disconnect.CancelButton": "145c6d31 871d661d be3a148e",
   "Settings.Disconnect.DestructiveButton": "fb7177c0 a8ad4b43 9f55a52e",

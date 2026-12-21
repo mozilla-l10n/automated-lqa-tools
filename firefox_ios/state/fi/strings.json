@@ -30,6 +30,8 @@
   "AddressToolbar.SearchEngine.A11y.Label.v128": "85b6e728 20d25eb5 748f8905"
  },
  "Shared/Supporting Files/en-US.lproj/Alert.strings": {
+  "CreditCard.Alert.DeleteCard.Button.Title.v162": "9356428f d438d1ec 7629a536",
+  "CreditCard.Alert.DeleteCard.Title.v162": "c79b08d2 fa985e86 994b36e3",
   "CreditCard.SnackBar.CancelRemoveCardButton.v112": "7c6e1e9e 871d661d 112443ff",
   "CreditCard.SnackBar.RemoveCardSublabel.v112": "9bdc4cf1 04c3883d 1c0ff987",
   "CreditCard.SnackBar.RemoveCardTitle.v122": "c79b08d2 c6fd7239 14084de8",
@@ -200,6 +202,8 @@
  },
  "Shared/Supporting Files/en-US.lproj/EditAddress.strings": {
   "Addresses.EditAddress.Alert.CancelButton.v129": "7c6e1e9e 871d661d 7a51e9d5",
+  "Addresses.EditAddress.Alert.DeleteButton.v162": "9356428f d438d1ec be6a753f",
+  "Addresses.EditAddress.Alert.DeleteTitle.v162": "dbbfddf6 8eb8b882 e4e1234a",
   "Addresses.EditAddress.Alert.Message.v129": "04960609 be16377e 3156a97d",
   "Addresses.EditAddress.Alert.RemoveButton.v129": "9356428f 31282eee b77963b3",
   "Addresses.EditAddress.Alert.Title.v129": "eab54e0a f03aae38 b57407f1",
@@ -340,6 +344,7 @@
   "FirefoxHome.ScreenTitle.v144": "16d3a7ca 9e90592c a9e45512",
   "FirefoxHome.Stories.NewsAffordanceLabel.v149": "c48b48f1 e7dcae2d 81963938",
   "FirefoxHome.Stories.NewsSectionTitle.v149": "c48b48f1 e7dcae2d 880cb980",
+  "FirefoxHomepage.ContextualMenu.ChangeWallpaper.v162": "f5267f03 a0b36141 ea9ee24c",
   "FirefoxHomepage.FeltDeletion.Link.v122": "ad1d6b24 246b65ab 1ea5c7c5",
   "FirefoxHomepage.FeltPrivacyUI.Body.v122": "78ecc2e3 d4ef0e4e 8bf5c311",
   "FirefoxHomepage.FeltPrivacyUI.Link.v122": "486d0688 3899f022 a6d15bc4",
@@ -458,6 +463,7 @@
   "MainMenu.SiteProtection.Protections.Title.v153": "f742fab1 4f5e721b a20472bf",
   "MainMenu.SiteProtection.ProtectionsOff.Title.v141": "75670679 54948b66 268a02d3",
   "MainMenu.SiteProtection.ProtectionsOn.Title.v141": "a7d625ff 0f76f2fd 29145267",
+  "MainMenu.SiteProtection.VPN.Title.v162": "ba165965 ba165965 6712916c",
   "MainMenu.Submenus.Save.AccessibilityLabels.AddToHomeScreen.Subtitle.v132": "16d3a7ca 3d4475ff 8c207f52",
   "MainMenu.Submenus.Save.AccessibilityLabels.AddToHomeScreen.Title.v132": "9fb1e8da ac0715f9 c7af67f2",
   "MainMenu.Submenus.Save.AccessibilityLabels.AddToShortcuts.Subtitle.v132": "f5899616 de41b209 b0904a75",
@@ -604,6 +610,7 @@
   "NativeErrorPage.ButtonLabel.v155": "735e90ed 58226c77 afc0702c",
   "NativeErrorPage.CellularDataRestricted.Description.v156": "80f92bb7 28b1d130 7e00438c",
   "NativeErrorPage.CellularDataRestricted.TitleLabel.v156": "76eb72e9 c3c05d56 26118672",
+  "NativeErrorPage.ErrorCodeLabel.v162": "35ef4ea9 b6702033 ecb95481",
   "NativeErrorPage.GenericError.Description.v134": "f3b2dd01 fc3c9fa8 58381223",
   "NativeErrorPage.GenericError.Description.v158": "7991b9fb 08e11722 c09ef567",
   "NativeErrorPage.GenericError.Description.v158.withURL": "446ae2a4 98390610 870d0682",
@@ -613,6 +620,10 @@
   "NativeErrorPage.GoBackButton.v149": "bd799108 18c0c0cf 98bc9ca8",
   "NativeErrorPage.NoInternetConnection.Description.v131": "706b811a dd983918 6d600eb2",
   "NativeErrorPage.NoInternetConnection.TitleLabel.v131": "7401e4d9 8ec5a5c2 b2ef942a",
+  "NativeErrorPage.Security.Advanced.LearnMoreLink.v162": "004c1856 8edf7739 cdab5ce6",
+  "NativeErrorPage.Security.Advanced.ProceedButton.v162": "863cf79b 5f782070 87e9fe5b",
+  "NativeErrorPage.Security.Advanced.Summary.v162": "cd8cc0a9 aa4803e1 c066894b",
+  "NativeErrorPage.Security.Advanced.ViewCertificateButton.v162": "f61721ca d32bc610 f0b7e8bf",
   "NativeErrorPage.Wayback.Error.Checking.v155": "4fe84421 0ba5e19d cf618b22",
   "NativeErrorPage.Wayback.Error.CouldNotReach.v155": "50f27a00 eb361e1c 031d013d",
   "NativeErrorPage.Wayback.Error.Description.v154": "704e6193 49bc7212 d628fc04",
@@ -1163,6 +1174,30 @@
   "Summarizer.ToS.InfoPanel.Title.Label.v143": "3f9e8085 9a71f67d 56450cda",
   "Summarizer.ToastLabel.v149": "613c829e f011fcee 334365b2"
  },
+ "Shared/Supporting Files/en-US.lproj/TabGroups.strings": {
+  "TabGroups.CloseAllTabs.v163": "9a7efb1f 8be047fb 1306080b",
+  "TabGroups.CloseSelectionButton.v163": "cf89945e 0e7c6115 f3c7b180",
+  "TabGroups.ColorNames.Blue.v163": "0e3de8fd cd661020 b678c28b",
+  "TabGroups.ColorNames.Default.v163": "76767095 8f02fa0b d17c1000",
+  "TabGroups.ColorNames.Gray.v163": "b28386d6 42567944 4992cd5c",
+  "TabGroups.ColorNames.Green.v163": "688ddc6f 7150279f b3e357ce",
+  "TabGroups.ColorNames.Orange.v163": "fdc274fd 3169525b 63abf281",
+  "TabGroups.ColorNames.Pink.v163": "d86aab72 10091493 99a24896",
+  "TabGroups.ColorNames.Red.v163": "49173fda baad8457 03fba0d2",
+  "TabGroups.ColorNames.Yellow.v163": "a9ac937a adb7774e 0ad4acfa",
+  "TabGroups.DeleteConfirmation.ConfirmButton.v163": "9356428f d438d1ec 999af2f4",
+  "TabGroups.DeleteGroup.v163": "9356428f d438d1ec be5e7e51",
+  "TabGroups.DeleteGroupTitle.v163": "2187a972 0a5041d4 7a6965fa",
+  "TabGroups.EditGroup.v163": "7ce2156f 79ccf84c 19c88c84",
+  "TabGroups.EditTabGroupTitle.v163": "ef07c34b e8bd94ce 3a46a6f6",
+  "TabGroups.GroupName.v163": "fafebd4b 14325b51 7ad8ce9c",
+  "TabGroups.NewTabGroupMenu.v163": "e69f1702 51c4f848 16615c03",
+  "TabGroups.NewTabGroupSwitcherMenu.v163": "231658fb 3df11b76 331d93d2",
+  "TabGroups.NewTabGroupTitle.v163": "231658fb 3df11b76 9720aaff",
+  "TabGroups.SelectAll.v163": "7c02c8ef cb59223f 18c0eacb",
+  "TabGroups.SelectTabs.v163": "7e80682e 977625af 206181b2",
+  "TabGroups.SelectTabsPrompt.v163": "7e80682e 977625af 30252720"
+ },
  "Shared/Supporting Files/en-US.lproj/TabLocation.strings": {
   "Address.Bar.Reload.A11y.Hint.v124": "10ab406c c43dd035 917cb17b",
   "TabLocation.ETP.Off.NotSecure.A11y.Label.v119": "b3821d12 05596345 3d075c09",
@@ -1297,6 +1332,7 @@
   "VPN.LocationPicker.LocationUnavailableBody.v162": "091a3527 451b6bc8 513f30ad",
   "VPN.LocationPicker.LocationUnavailableButtonText.v162": "322b41af 322b41af c3ef37ac",
   "VPN.LocationPicker.LocationUnavailableTitle.v162": "d957cad7 72e60a26 f4dfe9c5",
+  "VPN.ProxyLeakGuard.LearnMoreButton.v163": "60ee9b9e 8ed49578 a0ffcf2a",
   "VPN.ReachedDataLimitPopup.AltPopupBody.v160": "ebef7d83 42e50fea 4c89c492",
   "VPN.ReachedDataLimitPopup.Body.v160": "9a56464e 78f113bb e7e25f42",
   "VPN.ReachedDataLimitPopup.CloseAllTabs.v160": "b6414896 5f9d1590 4802c44c",
@@ -1306,8 +1342,13 @@
   "VPN.ReachedDataLimitPopup.Title.v160": "cdba89d6 bdf76995 86c18226"
  },
  "Shared/Supporting Files/en-US.lproj/Wallpapers.strings": {
+  "Wallpapers.AddPhoto.A11yLabel.v162": "c8f4f319 27d97a39 7832d523",
+  "Wallpapers.DeleteCustomWallpaper.v162": "9356428f d438d1ec 98c62d33",
+  "Wallpapers.Editor.Confirm.A11yLabel.v162": "5068da41 4003dfed b306a8ea",
   "Wallpapers.EngagementSheet.Button.v161": "5493129b d7f64fa5 930ce1a6",
-  "Wallpapers.EngagementSheet.Title.v161": "6ec22c73 2b7da448 4d9b8b51"
+  "Wallpapers.EngagementSheet.Title.v161": "6ec22c73 2b7da448 4d9b8b51",
+  "Wallpapers.PhotoLoadError.Message.v162": "d4b50aeb 90fd430f 02b46d64",
+  "Wallpapers.PhotoLoadError.Title.v162": "247cc799 817a5b64 0311e829"
  },
  "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings": {
   "WebCompatReporter.AdditionalInfo.FooterText.v154": "c1f1e276 3076b2c4 d1b45d55",
@@ -1391,6 +1432,7 @@
  "Shared/en-US.lproj/ClearHistoryConfirm.strings": {
   "Cancel": "314f594a 871d661d 1f3be33e",
   "OK": "322b41af 322b41af e315af30",
+  "Settings.DataManagement.SyncedHistoryDeletion.Button.Title.v162": "9356428f d438d1ec fe5a4790",
   "This action will clear all of your private data, including history from your synced devices.": "9cb1b65b c9c0bf26 e9fff003"
  },
  "Shared/en-US.lproj/ClearPrivateData.strings": {
@@ -2066,8 +2108,10 @@
   "Delete": "9356428f d438d1ec fe7cd67a",
   "DeleteLoginAlert.DeleteButton.Cancel.v122": "7c6e1e9e 871d661d 13a233fd",
   "DeleteLoginAlert.DeleteButton.Title.v122": "9356428f 31282eee fe7cd67a",
+  "DeleteLoginAlert.DeleteButton.Title.v162": "9356428f d438d1ec cd57ab4f",
   "DeleteLoginAlert.Message.Local.v122": "17a0a20b 13bc1363 b4c31041",
   "DeleteLoginAlert.Message.Synced.v122": "d68f1be1 355bc1f4 2ba3efec",
+  "DeleteLoginAlert.Title.v162": "6be0b10e 78987e5b a4c70b76",
   "DeleteLoginsAlert.Title.v122": "6be0b10e 88d7be09 7dbc7a49",
   "Deselect All": "edc8873f f300343e 3c808496",
   "Enter Search Mode": "93ddac7c 22d25a9b ea09eed3",

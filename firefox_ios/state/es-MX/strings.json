@@ -1334,7 +1334,7 @@
   "Wallpapers.PhotoLoadError.Title.v162": "9b02eb0d 817a5b64 0311e829"
  },
  "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings": {
-  "WebCompatReporter.AdditionalInfo.FooterText.v154": "506636b8 3076b2c4 d1b45d55",
+  "WebCompatReporter.AdditionalInfo.FooterText.v154": "bd217e8d 3076b2c4 d1b45d55",
   "WebCompatReporter.AdditionalInfo.IncludeBlockedList.v154": "2dbd10ff 5b689baa 2b8ce4c8",
   "WebCompatReporter.AdditionalInfo.IncludeScreenshot.v154": "bf648b3a ab76eb6a 8fd4ff70",
   "WebCompatReporter.AdditionalInfo.LearnMore.v154": "1a3a2a12 d9b20450 3011c884",
@@ -1819,7 +1819,7 @@
   "Search.ThirdPartyEngines.OK": "062a1645 322b41af 1bd02c0a",
   "Send Feedback": "f0a0a63e 4a6dcf9a d3f997f4",
   "Send Report": "4792f12c fb67cfd7 469f987c",
-  "Send a crash report so Mozilla can fix the problem?": "347f45ff 0eab45cc 51c776a0",
+  "Send a crash report so Mozilla can fix the problem?": "05c3d64e 0eab45cc 51c776a0",
   "SendTo.Cancel.Button": "b2eb5e2b 871d661d 2bbcefa6",
   "SendTo.Close.Button": "6de89233 0e7c6115 78148c6f",
   "SendTo.DeviceList.Text": "0af9d9f2 ae039808 e133e2dc",

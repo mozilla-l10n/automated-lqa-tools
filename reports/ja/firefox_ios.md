@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 5 of 2,015 |
+| **Strings reviewed this run** | 0 of 2,015 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,13 +22,9 @@ Also for ja: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155` — `ja/firefox-ios.xliff` — Present/future statement "Firefox blocks trackers as you browse, you’ll see them here" is rendered as if trackers have already been blocked.
-    - Current: `閲覧中に %@ がブロックしたトラッカーがここに表示されます。`
-    - Source: `%@ blocks trackers as you browse. You’ll see them here.`
-    - Suggest: `%@ は閲覧中にトラッカーをブロックします。ブロックしたトラッカーはここに表示されます。`
-    - This string is shown when no trackers have been blocked yet; the past-tense Japanese implies trackers were already blocked and will be listed.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -50,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 99 |
 | Strings | 2,015 |
-| Missing strings | 128 |
+| Missing strings | 130 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -63,10 +59,10 @@ _Nothing retired._
 
 ### Completeness
 
-**128 strings** are not translated yet, concentrated in:
+**130 strings** are not translated yet, concentrated in:
 
 - `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
-- `ja/firefox-ios.xliff` — 34
+- `ja/firefox-ios.xliff` — 36
 - `ja/firefox-ios.xliff` — 5
 - `ja/firefox-ios.xliff` — 1
 

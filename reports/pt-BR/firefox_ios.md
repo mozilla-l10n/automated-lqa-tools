@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 3 of 2,107 |
+| **Strings reviewed this run** | 32 of 2,137 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for pt-BR: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162` — `pt-BR/firefox-ios.xliff` — The sentence joins two clauses with only a comma, and the transitive verb 'configurou' has no object.
+    - Current: `não configurou corretamente, não foi possível criar conexão segura`
+    - Source: `The owner of %@ hasn’t set it up properly and a secure connection can’t be created.`
+    - Suggest: `não configurou o site corretamente e não é possível criar uma conexão segura`
+    - The en-US source says 'hasn’t set it up properly and a secure connection can’t be created'. The pt-BR drops the conjunction and the object ('it' = the site), which leaves an ungrammatical run-on sentence.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,8 +49,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,107 |
-| Missing strings | 36 |
+| Strings | 2,137 |
+| Missing strings | 8 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -59,10 +63,9 @@ _Nothing retired._
 
 ### Completeness
 
-**36 strings** are not translated yet, concentrated in:
+**8 strings** are not translated yet, concentrated in:
 
-- `pt-BR/firefox-ios.xliff` — 35
-- `pt-BR/firefox-ios.xliff` — 1
+- `pt-BR/firefox-ios.xliff` — 8
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -74,9 +77,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `curly-double` 7, `curly-single` 6 | _mixed_ |
 | apostrophe | `typographic` 6 | **typographic** |
-| ellipsis | `char` 39 | **char** |
+| ellipsis | `char` 41 | **char** |
 | dash | `em` 1 | **em** |
-| register | `informal` 160 | **informal** |
+| register | `informal` 170 | **informal** |
 
 ---
 
@@ -86,14 +89,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (50)
+## 3. Open findings (51)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 32 |
-| 3 | Degraded language (grammar, spelling, terminology) | 18 |
+| 3 | Degraded language (grammar, spelling, terminology) | 19 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -290,6 +293,11 @@ _Nothing in this category._
     - Source: `The owner of %@ hasn’t set it up properly and a secure connection can’t be created.`
     - Suggest: `O proprietário de %@ não o configurou corretamente e não é possível criar uma conexão segura.`
     - The source says the owner "hasn’t set it up properly and a secure connection can’t be created"; the translation drops the object of "configurou" and joins the clauses with a comma instead of "e".
+- `NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162` — `pt-BR/firefox-ios.xliff` — The sentence joins two clauses with only a comma, and the transitive verb 'configurou' has no object.
+    - Current: `não configurou corretamente, não foi possível criar conexão segura`
+    - Source: `The owner of %@ hasn’t set it up properly and a secure connection can’t be created.`
+    - Suggest: `não configurou o site corretamente e não é possível criar uma conexão segura`
+    - The en-US source says 'hasn’t set it up properly and a secure connection can’t be created'. The pt-BR drops the conjunction and the object ('it' = the site), which leaves an ungrammatical run-on sentence.
 - `Onboarding.MultiDay.HomeScreenNotificationsPopup.Title.v159` — `pt-BR/firefox-ios.xliff` — "noticias" is missing the accent; correct spelling is "notícias".
     - Current: `Receba noticias de novos recursos de privacidade`
     - Source: `Get fresh privacy features`

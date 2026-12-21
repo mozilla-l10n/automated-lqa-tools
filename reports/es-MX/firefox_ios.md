@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `1fce504a8131` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 8 of 2,016 |
+| **Strings reviewed this run** | 2 of 2,016 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for es-MX: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `NativeErrorPage.AccountSignIn.Description.v162` — `es-MX/firefox-ios.xliff` — "contectarte" is misspelled and should be "conectarte".
-    - Current: `contectarte`
-    - Source: `The URL %1$@ used for your Mozilla account isn’t working.  You can try to sign in and return to %1$@ after.`
-    - Suggest: `conectarte`
-    - Spelling error: the Spanish verb is "conectar", so the form with the pronoun is "conectarte". The extra "t" makes it a word that doesn't exist.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -50,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 99 |
 | Strings | 2,016 |
-| Missing strings | 127 |
+| Missing strings | 129 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -63,10 +59,10 @@ _Nothing retired._
 
 ### Completeness
 
-**127 strings** are not translated yet, concentrated in:
+**129 strings** are not translated yet, concentrated in:
 
 - `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
-- `es-MX/firefox-ios.xliff` — 34
+- `es-MX/firefox-ios.xliff` — 36
 - `es-MX/firefox-ios.xliff` — 4
 - `es-MX/firefox-ios.xliff` — 1
 

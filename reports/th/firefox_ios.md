@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 100 of 2,018 |
+| **Strings reviewed this run** | 0 of 2,018 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,13 +22,9 @@ Also for th: [Firefox for Android](android.md) · [Focus for Android](focus_andr
 
 _No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `FxHomepage.Wallpaper.ButtonLabel.v99` — `th/firefox-ios.xliff` — Missing space between "Firefox" and "เปลี่ยน" runs the two parts of the label together.
-    - Current: `โลโก้ Firefoxเปลี่ยนวอลเปเปอร์`
-    - Source: `Firefox logo, change the wallpaper.`
-    - Suggest: `โลโก้ Firefox เปลี่ยนวอลเปเปอร์`
-    - The source separates 'Firefox logo' and 'change the wallpaper' with a comma. Thai uses a space as the phrase separator, but here there is none, so the brand name runs straight into the next phrase.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -50,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 100 |
 | Strings | 2,018 |
-| Missing strings | 125 |
+| Missing strings | 127 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -63,10 +59,10 @@ _Nothing retired._
 
 ### Completeness
 
-**125 strings** are not translated yet, concentrated in:
+**127 strings** are not translated yet, concentrated in:
 
+- `th/firefox-ios.xliff` — 27
 - `th/firefox-ios.xliff` — 26
-- `th/firefox-ios.xliff` — 25
 - `th/firefox-ios.xliff` — 13
 - `th/firefox-ios.xliff` — 12
 - `th/firefox-ios.xliff` — 12

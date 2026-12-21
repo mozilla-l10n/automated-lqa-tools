@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `1fce504a8131` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 3 of 1,985 |
+| **Strings reviewed this run** | 42 of 2,027 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -44,11 +44,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 1,985 |
-| Missing strings | 158 |
+| Files | 100 |
+| Strings | 2,027 |
+| Missing strings | 118 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,24 +59,20 @@ _Nothing retired._
 
 ### Completeness
 
-**158 strings** are not translated yet, concentrated in:
+**118 strings** are not translated yet, concentrated in:
 
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
-- `fi/firefox-ios.xliff` — 35
+- `fi/firefox-ios.xliff` — 66
+- `fi/firefox-ios.xliff` — 32
 - `fi/firefox-ios.xliff` — 8
-- `fi/firefox-ios.xliff` — 5
-- `fi/firefox-ios.xliff` — 3
-- `fi/firefox-ios.xliff` — 3
-- `fi/firefox-ios.xliff` — 3
-- `fi/firefox-ios.xliff` — 3
 - `fi/firefox-ios.xliff` — 2
 - `fi/firefox-ios.xliff` — 2
 - `fi/firefox-ios.xliff` — 2
 - `fi/firefox-ios.xliff` — 1
-
-**Files absent from the locale:**
-
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
+- `fi/firefox-ios.xliff` — 1
+- `fi/firefox-ios.xliff` — 1
+- `fi/firefox-ios.xliff` — 1
+- `fi/firefox-ios.xliff` — 1
+- `fi/firefox-ios.xliff` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -86,8 +82,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `straight-double` 10, `curly-double` 4 | _mixed_ |
-| ellipsis | `char` 31 | **char** |
+| quotes | `straight-double` 10, `curly-double` 5 | _mixed_ |
+| ellipsis | `char` 34 | **char** |
 | dash | `em` 2, `en` 4 | _mixed_ |
 
 ---
