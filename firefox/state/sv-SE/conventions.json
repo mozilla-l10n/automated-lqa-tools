@@ -1,20 +1,20 @@
 {
  "_meta": {
   "locale": "sv-SE",
-  "prose_chunks": 19131,
-  "strings": 18236
+  "prose_chunks": 19853,
+  "strings": 18940
  },
  "apostrophe": {
-  "straight": 43,
-  "typographic": 126
+  "straight": 50,
+  "typographic": 178
  },
  "dash": {
-  "em": 73,
+  "em": 75,
   "en": 9
  },
  "ellipsis": {
   "ascii": 0,
-  "char": 452
+  "char": 459
  },
  "fullwidth": {
   "punctuation": 0
@@ -30,8 +30,8 @@
   "total": 9
  },
  "quotes": {
-  "curly-double": 235,
-  "curly-single": 123,
-  "straight-double": 308
+  "curly-double": 272,
+  "curly-single": 174,
+  "straight-double": 344
  }
 }

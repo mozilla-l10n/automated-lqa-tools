@@ -1,9 +1,9 @@
 {
- "input": "bd016be3710d138eea423ebb7fff45016be954bf77192316e0c56ffd206e61d0",
- "date": "2026-12-07",
+ "input": "1c91b86dea91e4e90fcdbe27773e9831e1ad417133bec3034e7df98f8c9eb4fd",
+ "date": "2026-12-21",
  "proposals": [
   {
-   "rule": "知道了！ is an accepted zh-TW label for a visible \"Dismiss\" button on a prompt, message or dialog (for example on the save-payment-method prompt, the IP Protection settings message and the edit-URL dialog). Do not flag it as accepting the action or as too informal, and do not suggest 取消: that means \"Cancel\", which is a different action. Still flag a Dismiss label that is left in English or that clearly says the opposite of closing the message, such as confirming or saving.",
+   "rule": "知道了！ is an accepted zh-TW rendering of \"Dismiss\" on prompt, message and dialog buttons. Do not flag it as unclear or as sounding like acceptance, and do not suggest replacing it. In particular, never suggest 取消, which means \"Cancel\" and is a different action. Examples: mozac_feature_prompts_save_payment_method_dismiss, ip_protection_settings_message_dismiss and webcompat_reporter_edit_url_dialog_dismiss all keep 知道了！. This applies only to \"Dismiss\" button labels. A Dismiss string whose translation means something else, such as confirming or saving, is still a defect.",
    "support": [
     {
      "project": "android",

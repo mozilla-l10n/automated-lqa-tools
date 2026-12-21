@@ -817,9 +817,13 @@
    "source": "{ $name } — CSS Animation",
    "original": "{ $name } - Animation CSS",
    "text": "{ $name } — Animation CSS",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12613319,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/devtools/client/animation-inspector.ftl/?string=345961",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -843,9 +847,13 @@
    "source": "{ $name } — CSS Transition",
    "original": "{ $name } - Transition CSS",
    "text": "{ $name } — Transition CSS",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12613320,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/devtools/client/animation-inspector.ftl/?string=345962",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -869,9 +877,13 @@
    "source": "{ $name } — Script Animation",
    "original": "{ $name } - Animation générée par un script",
    "text": "{ $name } — Animation générée par un script",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12613321,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/devtools/client/animation-inspector.ftl/?string=345963",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -897,9 +909,14 @@
    "text": "i",
    "full_original": ".accesskey = i\n.label = À l’intérieur du HTML",
    "full_text": ".accesskey = i\n.label = HTML interne",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "dismissal": "markup-context-menu-paste-inner-html @ devtools/client/inspector.ftl — pontoon-rejected (2026-12-16): rejected in Pontoon without comment; likely reason (inferred): The suggestion is the same as the original accesskey \"i\", so it changed nothing; the finding is about the label wording, which isn't in this string.",
+   "pontoon_pk": 12613323,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/devtools/client/inspector.ftl/?string=346403",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-14",
@@ -925,9 +942,14 @@
    "text": "e",
    "full_original": ".accesskey = e\n.label = À l’extérieur du HTML",
    "full_text": ".accesskey = e\n.label = HTML externe",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "dismissal": "markup-context-menu-paste-outer-html @ devtools/client/inspector.ftl — pontoon-rejected (2026-12-16): rejected in Pontoon without comment; likely reason (inferred): The suggestion is the same as the original accesskey \"e\", so it changed nothing; the finding is about the label wording, which isn't in this string.",
+   "pontoon_pk": 12613324,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/devtools/client/inspector.ftl/?string=346404",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-14",
@@ -1007,9 +1029,13 @@
    "source": "Saving tree map…",
    "original": "Enregistrement carte proportionnelle…",
    "text": "Enregistrement de la carte proportionnelle…",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12613326,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/devtools/client/memory.ftl/?string=346627",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1033,9 +1059,13 @@
    "source": "`copy` command failed, object can’t be stringified: { $error }",
    "original": "Échec de la commande « copier », l’objet ne peut pas être converti en chaîne : { $error }",
    "text": "Échec de la commande « copy », l’objet ne peut pas être converti en chaîne : { $error }",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12613327,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/devtools/shared/webconsole-commands.ftl/?string=345487",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1059,9 +1089,13 @@
    "source": "Check",
    "original": "Sélectionner",
    "text": "Cocher",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12613328,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/dom/dom/accessible.ftl/?string=346043",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1085,9 +1119,13 @@
    "source": "Click ancestor",
    "original": "Cliquez sur le parent",
    "text": "Cliquer sur le parent",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12613329,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/dom/dom/accessible.ftl/?string=346054",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1137,9 +1175,13 @@
    "source": "property page",
    "original": "propriété de page",
    "text": "page de propriétés",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12613331,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/dom/dom/accessible.ftl/?string=347162",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1189,9 +1231,13 @@
    "source": "marquee",
    "original": "rectancle de sélection",
    "text": "rectangle de sélection",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12613330,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/dom/dom/accessible.ftl/?string=346079",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1293,9 +1339,14 @@
    "source": "The website tried to negotiate an inadequate level of security.",
    "original": "Le site web a essayé d’accéder à un niveau de sécurité inapproprié.",
    "text": "Le site web a essayé de négocier un niveau de sécurité inapproprié.",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "dismissal": "neterror-short-desc-inadequate-security @ toolkit/toolkit/neterror/netError.ftl — pontoon-rejected (2026-12-16): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12613338,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/toolkit/toolkit/neterror/netError.ftl/?string=347220",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-14",
@@ -1319,9 +1370,13 @@
    "source": "The page you are trying to view cannot be shown because it is contained in a file type that may not be safe to open. Please contact the website owners to inform them of this problem.",
    "original": "La page que vous essayez de voir ne peut être affichée car elle contient un type de fichier dont l’ouverture peut ne pas être sûre. Veuillez contacter les propriétaires du site web pour les informer de ce problème.",
    "text": "La page que vous essayez de voir ne peut être affichée car elle est contenue dans un type de fichier dont l’ouverture peut ne pas être sûre. Veuillez contacter les propriétaires du site web pour les informer de ce problème.",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12613337,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/toolkit/toolkit/neterror/netError.ftl/?string=347216",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

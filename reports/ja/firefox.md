@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
-| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
+| **Previous run** | 2026-12-14 @ `292f03ca723b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 276 of 18,063 |
+| **Strings reviewed this run** | 533 of 18,622 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,71 +18,126 @@ Also for ja: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (11)
+### 🆕 New findings (23)
 
-- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — Colloquial い-dropping contraction 関連付けられてない in a formal error message.
-    - Current: `関連付けられてない`
-    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
-    - Suggest: `関連付けられていない`
-    - The standard written form is 〜ていない; dropping い is casual spoken Japanese and out of place in UI error text.
-- `perm-midi-share-with-site` — `browser/browser/permissions.ftl` — The direction is reversed: the Japanese asks whether to let MIDI devices access the site.
-    - Current: `MIDI デバイスに { $host } へのアクセスを許可しますか？`
-    - Source: `Allow { $host } to access your MIDI devices?`
-    - Suggest: `{ $host } に MIDI デバイスへのアクセスを許可しますか？`
-    - The en-US asks whether to allow the site to access the user's MIDI devices. The Japanese makes the devices the ones getting access to the host.
-- `perm-midi-share-with-file` — `browser/browser/permissions.ftl` — The direction is reversed: the Japanese asks whether to let MIDI devices access the local file.
-    - Current: `MIDI デバイスにローカルファイルへのアクセスを許可しますか？`
-    - Source: `Allow this local file to access your MIDI devices?`
-    - Suggest: `このローカルファイルに MIDI デバイスへのアクセスを許可しますか？`
-    - The en-US asks whether to allow the local file to access the MIDI devices. The Japanese reverses who gets access.
-- `perm-midi-share-sysex-with-site` — `browser/browser/permissions.ftl` — The direction is reversed: the Japanese grants the MIDI devices access to the host.
-    - Current: `MIDI デバイスに { $host } へのアクセスと SysEx メッセージの送受信を許可しますか？`
-    - Source: `Allow { $host } to access your MIDI devices and send/receive SysEx messages?`
-    - Suggest: `{ $host } に MIDI デバイスへのアクセスと SysEx メッセージの送受信を許可しますか？`
-    - The en-US asks whether to allow the host to access the MIDI devices and send/receive SysEx messages. The Japanese reverses who gets access.
-- `perm-midi-share-sysex-with-file` — `browser/browser/permissions.ftl` — The direction is reversed: the Japanese grants the MIDI devices access to the local file.
-    - Current: `MIDI デバイスにローカルファイルへのアクセスと SysEx メッセージの送受信を許可しますか？`
-    - Source: `Allow this local file to access your MIDI devices and send/receive SysEx messages?`
-    - Suggest: `このローカルファイルに MIDI デバイスへのアクセスと SysEx メッセージの送受信を許可しますか？`
-    - The en-US asks whether to allow the local file to access the MIDI devices. The Japanese reverses who gets access.
-- `perm-canvas-site-prompt` — `browser/browser/permissions.ftl` — "{ $host } の" makes the canvas data belong to the site instead of letting the site use the user's data.
-    - Current: `{ $host } の HTML5 canvas 画像データの使用を許可しますか？`
-    - Source: `Allow { $host } to use your HTML5 canvas image data?`
-    - Suggest: `{ $host } に HTML5 canvas 画像データの使用を許可しますか？`
-    - The en-US asks whether to allow the host to use the user's canvas image data. With の, the Japanese reads as "allow use of the host's canvas image data".
-- `neterror-short-desc-csp-blocked` — `toolkit/toolkit/neterror/netError.ftl` — Translation says the page contains content blocked by a security policy, instead of saying the page's own content security policy prevents it from being loaded this way.
-    - Current: `このページには、セキュリティポリシーによりページへの読み込みが禁止されたコンテンツが含まれています。`
-    - Source: `This page has a content security policy that prevents it from being loaded in this way.`
-    - Suggest: `このページには、この方法での読み込みを禁止するコンテンツセキュリティポリシーが設定されています。`
-    - en-US: 'This page has a content security policy that prevents it from being loaded in this way.' The page itself is blocked by its own CSP. The Japanese describes the page as containing blocked content, which is a different error.
-- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — 'Pretending to be the site' is rendered as 'posing as a fake site', which makes no sense.
-    - Current: `何者かが偽サイトを装って`
-    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
-    - Suggest: `何者かがサイトを装って`
-    - en-US 'Someone pretending to be the site' means posing as the real site. '偽サイトを装って' means 'posing as a fake site', which is garbled.
-- `memory-toolbar-label-by-tooltip` — `devtools/client/memory.ftl` — Tooltip says 'change the label to group by' instead of 'change how objects are labeled'.
-    - Current: `グループ化するラベルを変更します`
-    - Source: `title: Change how objects are labeled`
-    - Suggest: `オブジェクトのラベル付けの方法を変更します`
-    - The en-US says 'Change how objects are labeled'. The developer comment ties this selector to labelling in the Dominators view, not grouping. The Japanese wrongly brings in grouping (グループ化).
-- `memory-label-display-type` — `devtools/client/memory.ftl` — Translation says to label objects that match broad categories, instead of labelling objects by the category they fit in.
-    - Current: `大まかなカテゴリーに一致するオブジェクトにラベル付けします`
-    - Source: `title: Label objects by the broad categories they fit in`
-    - Suggest: `オブジェクトに相応しい大まかなカテゴリーでラベル付けします`
-    - The en-US 'Label objects by the broad categories they fit in' means the category is the label. The Japanese makes the category a filter on which objects get labelled. The identical source in memory-tree-map-display-type is translated correctly.
-- `tab-groups-onboarding-auto-saved-title` — `browser/browser/newtab/onboarding.ftl` — "Find them here" is rendered as an instruction to search here rather than a statement that the saved groups can be found here.
-    - Current: `ここで検索してください。`
-    - Source: `Tab groups are auto-saved. Find them here.`
-    - Suggest: `ここから見つけられます。`
-    - en-US "Find them here" points users to the application menu button (per developer comment) as the place where saved tab groups are located; ここで検索してください means "please search here", implying a search function.
+- `csp-hostname-might-be-keyword` — `dom/dom/csp.ftl` — "Interpreting" is rendered as 割り込みます ("interrupting") instead of 解釈します.
+    - Current: `ホスト名として割り込みます`
+    - Source: `Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).`
+    - Suggest: `ホスト名として解釈します`
+    - The en-US says the value is interpreted as a hostname. 割り込む means to interrupt or cut in, which makes no sense here and is likely a mistyped 解釈.
+- `dom-fullscreen-denied-pip` — `dom/dom/dom.ftl` — The translation says the element is a Document in a Picture-in-Picture window, not that it is inside a Document Picture-in-Picture window.
+    - Current: `要素がピクチャーインピクチャーウィンドウ内の Document であるため`
+    - Source: `Request for fullscreen was denied because the element is in a Document Picture-in-Picture window.`
+    - Suggest: `要素が Document Picture-in-Picture ウィンドウ内にあるため`
+    - Per the developer comment, 'Document Picture-in-Picture' is the name of a web API, and the source says the element is in such a window. The Japanese misparses it as the element being a Document.
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — 'The document's containing elements' became 'elements contained in the document', reversing the relationship, and 'at least one of' was dropped.
+    - Current: `document に含まれる要素が iframe でないか`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `document を含む要素の少なくとも 1 つが iframe でないか`
+    - The source refers to the ancestor container elements that contain the document (e.g. iframes), and says at least one of them fails the check. The Japanese talks about elements inside the document, which is the opposite relationship.
+- `html-parser-encoding-no-decl` — `dom/dom/htmlparser.ftl` — Two of the three ways to declare the encoding (HTTP header, meta tag) are merged into one: "in the HTTP header using a meta tag".
+    - Current: `文字エンコーディングは meta タグを使用して Content-Type HTTP ヘッダー内で宣言するか`
+    - Source: `The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a byte order mar…`
+    - Suggest: `文字エンコーディングは Content-Type HTTP ヘッダー内で宣言するか、meta タグを使用して宣言するか`
+    - en-US lists three options: in the Content-Type HTTP header, using a meta tag, or using a BOM. The Japanese says to declare it in the HTTP header by using a meta tag, which is technically wrong.
+- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — Two of the three ways to declare the encoding (HTTP header, meta tag) are merged into one.
+    - Current: `文字エンコーディングは meta タグを使用して Content-Type HTTP ヘッダー内で宣言するか`
+    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
+    - Suggest: `文字エンコーディングは Content-Type HTTP ヘッダー内で宣言するか、meta タグを使用して宣言するか`
+    - en-US gives the HTTP header, a meta tag and a BOM as separate options. The Japanese says to use a meta tag inside the HTTP header.
+- `html-parser-encoding-error-frame` — `dom/dom/htmlparser.ftl` — Two of the three ways to declare the encoding (HTTP header, meta tag) are merged into one.
+    - Current: `文字エンコーディングは meta タグを使用して Content-Type HTTP ヘッダー内で宣言するか`
+    - Source: `The byte stream was erroneous according to the character encoding that was inherited from the parent document. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a by…`
+    - Suggest: `文字エンコーディングは Content-Type HTTP ヘッダー内で宣言するか、meta タグを使用して宣言するか`
+    - en-US gives the HTTP header, a meta tag and a BOM as separate options. The Japanese merges the first two.
+- `html-parser-encoding-meta-user-defined` — `dom/dom/htmlparser.ftl` — The reason for treating the declaration as windows-1252 is mistranslated: it is for compatibility with deliberately mis-encoded legacy fonts, not to display the page in old fonts on purpose.
+    - Current: `互換性のため意図的に古いフォントで表示するよう、windows-1252 として宣言したと解釈されました。`
+    - Source: `A meta tag was used to declare the character encoding as x-user-defined. This was interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts. This site should migrate…`
+    - Suggest: `意図的に誤ったエンコーディングを使用する古いフォントとの互換性のため、代わりに windows-1252 の宣言として解釈されました。`
+    - en-US: 'interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts'. The Japanese says the browser intentionally displays the page in old fonts.
+- `dom-fullscreen-denied-not-focused-tab` — `dom/dom/dom.ftl` — The Japanese says the element is not the focused tab, instead of that it is not in the focused tab.
+    - Current: `現在のフォーカスされているタブでない`
+    - Source: `Request for fullscreen was denied because requesting element is not in the currently focused tab.`
+    - Suggest: `現在フォーカスされているタブ内にない`
+    - en-US says the requesting element is not *in* the currently focused tab. 'タブでない' means 'is not the tab', which is ungrammatical here and changes the meaning.
+- `html-parser-error-unquoted-attribute-start-equals` — `dom/dom/htmlparser.ftl` — The probable cause "stray duplicate equals sign" was translated as a duplicated quote mark.
+    - Current: `誤って引用符を重複させてしまっている可能性があります。`
+    - Source: `“=” at the start of an unquoted attribute value. Probable cause: Stray duplicate equals sign.`
+    - Suggest: `誤って等号を重複させてしまっている可能性があります。`
+    - The en-US blames a stray duplicate equals sign (=), but the Japanese says a quote (引用符) was duplicated, so it points the user at the wrong cause.
+- `html-parser-error-eof-in-public-id` — `dom/dom/htmlparser.ftl` — Two particles are stacked ("がの前に"), so the sentence doesn't parse.
+    - Current: `公開識別子がの前にファイル終端に達しました。`
+    - Source: `End of file inside public identifier.`
+    - Suggest: `公開識別子の途中でファイル終端に達しました。`
+    - "End of file inside public identifier": the stray が makes the sentence ungrammatical, and "inside" should be 途中で, as in the other EOF messages.
+- `html-parser-error-eof-in-end-tag` — `dom/dom/htmlparser.ftl` — "Inside end tag" was translated as "before the end tag".
+    - Current: `終了タグの前に`
+    - Source: `End of file inside end tag. Ignoring tag.`
+    - Suggest: `終了タグの途中で`
+    - The en-US says the file ended inside an end tag. 終了タグの前に means it ended before the end tag, which is a different error.
+- `html-parser-error-eof-after-lt` — `dom/dom/htmlparser.ftl` — The translation adds "the tag is ignored", which the source doesn't say.
+    - Current: `タグは無視されます。`
+    - Source: `End of file after “<”.`
+    - The en-US is only "End of file after “<”." It has no "Ignoring tag" clause, unlike the neighbouring messages, so the added sentence makes a claim about parser behaviour that the source doesn't. The suggested fix is to delete the sentence.
+- `html-parser-error-no-space-between-doctype-system-keyword-and-quote` — `dom/dom/htmlparser.ftl` — Straight double quotes are used around SYSTEM instead of the locale's curly quotes.
+    - Current: `"SYSTEM"`
+    - Source: `No space between the doctype “SYSTEM” keyword and the quote.`
+    - Suggest: `“SYSTEM”`
+    - The ja convention is “ ” quotes, the en-US uses curly quotes, and other translated strings in this file (e.g. “<!--”) use curly quotes.
+- `html-parser-error-no-space-between-doctype-public-keyword-and-quote` — `dom/dom/htmlparser.ftl` — Straight double quotes are used around PUBLIC instead of the locale's curly quotes.
+    - Current: `"PUBLIC"`
+    - Source: `No space between the doctype “PUBLIC” keyword and the quote.`
+    - Suggest: `“PUBLIC”`
+    - The ja convention is “ ” quotes, the en-US uses curly quotes, and other translated strings in this file use curly quotes.
+- `layout-compositor-animation-warning-non-scaling-stroke` — `dom/dom/layout.ftl` — The SVG keyword “non-scaling-stroke” is misspelled as “non-scaling-strokes”.
+    - Current: `non-scaling-strokes 要素`
+    - Source: `Animations of ‘transform’ on content containing non-scaling-stroke elements cannot be run on the compositor`
+    - Suggest: `non-scaling-stroke 要素`
+    - The en-US says “non-scaling-stroke”, which is a literal SVG vector-effect value. The extra “s” misspells a code identifier that developers would search for.
+- `layout-compositor-animation-warning-has-current-color` — `dom/dom/layout.ftl` — The Japanese attaches the ‘current-color’ keyframe to the compositor instead of to the background-color animation.
+    - Current: `この ‘current-color’ キーフレームを持つコンポジターでは ‘background-color’ のアニメーションを実行できません。`
+    - Source: `Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.`
+    - Suggest: `‘current-color’ キーフレームを持つ ‘background-color’ のアニメーションは、このコンポジターでは実行できません。`
+    - The en-US means that background-color animations with a current-color keyframe cannot run on the compositor. The translation instead says “on the compositor that has the current-color keyframe”, which is technically wrong.
+- `css-import-rule-disallowed` — `dom/dom/layout.ftl` — “not yet valid” is rendered as “not yet validated/verified”, which changes what the error says.
+    - Current: `後で構築されたスタイルシート内の @import 規則はまだ検証されていません。`
+    - Source: `@import rules are not yet valid in constructed stylesheets.`
+    - Suggest: `構築されたスタイルシート内では @import 規則はまだ有効ではありません。`
+    - The en-US says @import rules are not yet allowed (valid) in constructed stylesheets. 検証されていません means they have not been checked yet, which is wrong.
+- `css-unknown-at-rule` — `dom/dom/layout.ftl` — The sentence is missing its closing 。.
+    - Current: `パースエラーが発生しました`
+    - Source: `Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.`
+    - Suggest: `パースエラーが発生しました。`
+    - Locale convention is that sentences end with 。, and every other message in this file does.
+- `accessibility-description-general` — `devtools/client/accessibility.ftl` — The Japanese says screen readers use the feature (the Inspector), but in the English it is the accessibility tree that they use.
+    - Current: `この機能はスクリーンリーダーと他の支援技術に利用されます。`
+    - Source: `Accessibility Inspector lets you examine the current page’s accessibility tree, which is used by screen readers and other assistive technologies. <a>Learn more</a>`
+    - Suggest: `アクセシビリティツリーはスクリーンリーダーや他の支援技術に利用されます。`
+    - In en-US, 'which is used by screen readers and other assistive technologies' refers to the accessibility tree, not to Accessibility Inspector. The translation makes the Inspector the thing assistive technologies use.
+- `security-create-wrapper-denied-for-origin` — `dom/dom/security.ftl` — The translation no longer says the origin is the one denied permission. It reads as if permission to access the origin is missing.
+    - Current: `{ $className } クラスのオブジェクトのラッパーを作成する <{ $origin }> へのアクセス権限がありません。`
+    - Source: `Permission denied for <{ $origin }> to create wrapper for object of class { $className }`
+    - Suggest: `<{ $origin }> には { $className } クラスのオブジェクトのラッパーを作成する権限がありません。`
+    - en-US says permission is denied FOR <origin> to create the wrapper. The Japanese '<origin> へのアクセス権限がありません' means 'there is no permission to access <origin>', which is a different subject and relation.
+- `security-external-data-error` — `dom/dom/security.ftl` — 'Used as an image' is attached to the external data, but in the English it describes the content that is trying to load it.
+    - Current: `画像として使用される外部データの読み込みは禁止されています。`
+    - Source: `Security Error: Content at { $source } attempted to load { $target }, but may not load external data when being used as an image.`
+    - Suggest: `画像として使用される場合は外部データを読み込めません。`
+    - en-US: content at $source, when being used as an image, may not load external data. The Japanese says loading external data that is used as an image is prohibited, which moves the condition onto the wrong noun.
+- `accessibility-filter-all` — `devtools/client/accessibility.ftl` — "All Issues" is translated as "all requirements" (すべての要件) instead of "all issues".
+    - Current: `すべての要件`
+    - Source: `All Issues`
+    - Suggest: `すべての問題`
+    - This filter shows accessibility problems (issues). 要件 means "requirements", which names the wrong thing. 問題 (or 課題) is the correct word for "issues".
+- `about-studies-status-disabled` — `toolkit/toolkit/about/aboutStudies.ftl` — Colloquial contraction "実行してません" is ungrammatical in UI register and reads as the agent not running studies rather than "no new studies will run".
+    - Current: `新しい調査は実行してません。`
+    - Source: `This is a list of studies that you have participated in. No new studies will run.`
+    - Suggest: `新しい調査は実行されません。`
+    - en-US "No new studies will run." calls for a passive/future statement; "してません" is a casual い-dropped contraction inconsistent with the polite UI register used elsewhere.
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `tab-groups-onboarding-auto-saved-title` — `browser/browser/newtab/onboarding.ftl` — "Find them here" is rendered as an instruction to search here rather than a statement that the saved groups can be found here.
-    - Current: `ここで検索してください。`
-    - Source: `Tab groups are auto-saved. Find them here.`
-    - Suggest: `ここから見つけられます。`
-    - en-US "Find them here" points users to the application menu button (per developer comment) as the place where saved tab groups are located; ここで検索してください means "please search here", implying a search function.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -102,10 +157,10 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 355 |
-| Strings | 18,063 |
-| Missing strings | 180 |
-| Obsolete strings | 7 |
+| Files | 365 |
+| Strings | 18,622 |
+| Missing strings | 332 |
+| Obsolete strings | 14 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
@@ -121,20 +176,20 @@ _Nothing retired._
 
 ### Completeness
 
-**180 strings** are not translated yet, concentrated in:
+**332 strings** are not translated yet, concentrated in:
 
+- `browser/browser/aiWindow.ftl` — 133
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 40
 - `browser/browser/preferences/preferences.ftl` — 35
-- `browser/browser/newtab/onboarding.ftl` — 14
+- `browser/browser/newtab/onboarding.ftl` — 16
 - `browser/browser/newtab/newtab.ftl` — 13
 - `toolkit/toolkit/about/certviewer.ftl` — 11
 - `browser/browser/ipProtection.ftl` — 7
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 6
-- `browser/browser/customkeys.ftl` — 5
+- `browser/browser/customkeys.ftl` — 6
 - `devtools/client/memory.ftl` — 5
+- `browser/browser/menubar.ftl` — 4
 - `browser/browser/sidebar.ftl` — 4
-- `browser/browser/policies/policies-descriptions.ftl` — 4
-- `browser/browser/appmenu.ftl` — 3
 
 **Files present but identical to en-US:**
 
@@ -149,12 +204,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 467, `curly-single` 182, `straight-double` 120, `corner` 5 | _mixed_ |
-| apostrophe | `typographic` 259, `straight` 11 | **typographic** |
-| ellipsis | `ascii` 445 | **ascii** |
-| dash | `em` 62, `en` 1 | **em** |
+| quotes | `curly-double` 534, `curly-single` 243, `straight-double` 210, `corner` 5 | _mixed_ |
+| apostrophe | `typographic` 324, `straight` 21 | **typographic** |
+| ellipsis | `ascii` 451 | **ascii** |
+| dash | `em` 63, `en` 1 | **em** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 5 | _mixed_ |
-| fullwidth | `punctuation` 5566 | **punctuation** |
+| fullwidth | `punctuation` 6032 | **punctuation** |
 
 ---
 
@@ -164,7 +219,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (195)
+## 3. Open findings (218)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -184,9 +239,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 11 |
-| 2 | Wrong content (says something other than the English) | 100 |
-| 3 | Degraded language (grammar, spelling, terminology) | 50 |
-| 4 | Cosmetic (typography, spacing) | 34 |
+| 2 | Wrong content (says something other than the English) | 116 |
+| 3 | Degraded language (grammar, spelling, terminology) | 54 |
+| 4 | Cosmetic (typography, spacing) | 37 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -598,7 +653,7 @@ _Also listed under their own category below._
     - Source: `accesskey: t label: Separate Tabs`
     - Suggest: `タブの分割を解除`
     - The comment says this separates the two split-view tabs back to normal display; 分割 means 'split', which describes creating the split view, not ending it.
-- _…and 51 more; see `state/` for the full list._
+- _…and 67 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -654,6 +709,26 @@ _Also listed under their own category below._
     - Current: `開きなおす`
     - Source: `accesskey: o label: {$tabCount ->} [1] Reopen Closed Tab [other] Reopen Closed Tabs`
     - Suggest: `開き直す`
+- `dom-fullscreen-denied-not-focused-tab` — `dom/dom/dom.ftl` — The Japanese says the element is not the focused tab, instead of that it is not in the focused tab.
+    - Current: `現在のフォーカスされているタブでない`
+    - Source: `Request for fullscreen was denied because requesting element is not in the currently focused tab.`
+    - Suggest: `現在フォーカスされているタブ内にない`
+    - en-US says the requesting element is not *in* the currently focused tab. 'タブでない' means 'is not the tab', which is ungrammatical here and changes the meaning.
+- `html-parser-error-eof-in-public-id` — `dom/dom/htmlparser.ftl` — Two particles are stacked ("がの前に"), so the sentence doesn't parse.
+    - Current: `公開識別子がの前にファイル終端に達しました。`
+    - Source: `End of file inside public identifier.`
+    - Suggest: `公開識別子の途中でファイル終端に達しました。`
+    - "End of file inside public identifier": the stray が makes the sentence ungrammatical, and "inside" should be 途中で, as in the other EOF messages.
+- `layout-compositor-animation-warning-non-scaling-stroke` — `dom/dom/layout.ftl` — The SVG keyword “non-scaling-stroke” is misspelled as “non-scaling-strokes”.
+    - Current: `non-scaling-strokes 要素`
+    - Source: `Animations of ‘transform’ on content containing non-scaling-stroke elements cannot be run on the compositor`
+    - Suggest: `non-scaling-stroke 要素`
+    - The en-US says “non-scaling-stroke”, which is a literal SVG vector-effect value. The extra “s” misspells a code identifier that developers would search for.
+- `about-studies-status-disabled` — `toolkit/toolkit/about/aboutStudies.ftl` — Colloquial contraction "実行してません" is ungrammatical in UI register and reads as the agent not running studies rather than "no new studies will run".
+    - Current: `新しい調査は実行してません。`
+    - Source: `This is a list of studies that you have participated in. No new studies will run.`
+    - Suggest: `新しい調査は実行されません。`
+    - en-US "No new studies will run." calls for a passive/future statement; "してません" is a casual い-dropped contraction inconsistent with the polite UI register used elsewhere.
 - `about-webauthn-logging-scope-note` — `toolkit/toolkit/about/aboutWebauthn.ftl` — The subject 「これは」 does not agree with the passive 「〜のみが記録されます」.
     - Current: `これは { -brand-short-name } ネイティブの CTAP 実装への要求のみが記録されます。`
     - Source: `This only logs requests to the native CTAP implementation of { -brand-short-name }. It does not log requests to platform WebAuthn APIs or browser extensions.`
@@ -800,6 +875,21 @@ _Also listed under their own category below._
     - Source: `Column breakpoint at line %1$S, column %2$S`
     - Suggest: `列ブレークポイント: 行 %1$S、列 %2$S`
     - The ja convention uses fullwidth punctuation; a bare ASCII comma separating clauses in Japanese text is a typography deviation.
+- `html-parser-error-no-space-between-doctype-public-keyword-and-quote` — `dom/dom/htmlparser.ftl` — Straight double quotes are used around PUBLIC instead of the locale's curly quotes.
+    - Current: `"PUBLIC"`
+    - Source: `No space between the doctype “PUBLIC” keyword and the quote.`
+    - Suggest: `“PUBLIC”`
+    - The ja convention is “ ” quotes, the en-US uses curly quotes, and other translated strings in this file use curly quotes.
+- `html-parser-error-no-space-between-doctype-system-keyword-and-quote` — `dom/dom/htmlparser.ftl` — Straight double quotes are used around SYSTEM instead of the locale's curly quotes.
+    - Current: `"SYSTEM"`
+    - Source: `No space between the doctype “SYSTEM” keyword and the quote.`
+    - Suggest: `“SYSTEM”`
+    - The ja convention is “ ” quotes, the en-US uses curly quotes, and other translated strings in this file (e.g. “<!--”) use curly quotes.
+- `css-unknown-at-rule` — `dom/dom/layout.ftl` — The sentence is missing its closing 。.
+    - Current: `パースエラーが発生しました`
+    - Source: `Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.`
+    - Suggest: `パースエラーが発生しました。`
+    - Locale convention is that sentences end with 。, and every other message in this file does.
 - `xslt-aborted` — `dom/dom/xslt.ftl` — dom/dom/xslt.ftl.
     - Source: `XSLT transformation was terminated by <xsl:message>.`
 - `console-stacktrace` — `mobile/android/mobile/android/geckoViewConsole.ftl` — two ASCII commas between Japanese-labelled fields. Verified.

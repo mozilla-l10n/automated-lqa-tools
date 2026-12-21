@@ -1159,13 +1159,13 @@
    "text": "Achtung! Einige Websites funktionieren möglicherweise nicht wie erwartet.",
    "full_original": ".heading = Achtung! Einige Websites funktionieren möglicherweise nicht wie erwartet.\n.message = Einige Websites integrieren Tracker in ihre Funktionen oder Inhalte. Wenn { -brand-short-name } diese blockiert, sieht die Website fehlerhaft aus. Versuchen Sie, \"Website-Problem beheben\" oder den Tracking-Schutz für diese Website zu deaktivieren.",
    "full_text": ".heading = Achtung! Einige Websites funktionieren möglicherweise nicht wie erwartet.\n.message = Einige Websites integrieren Tracker in ihre Funktionen oder Inhalte. Wenn { -brand-short-name } diese blockiert, sieht die Website fehlerhaft aus. Versuchen Sie, \"Problem mit der Website beheben\" oder den Tracking-Schutz für diese Website zu deaktivieren.",
-   "status": "approved",
-   "status_date": "2026-11-30",
+   "status": "rejected",
+   "status_date": "2026-12-14",
    "comment": "",
    "pontoon_pk": 12515549,
    "pontoon_url": "https://pontoon.mozilla.org/de/firefox/browser/browser/preferences/preferences.ftl/?string=330923",
-   "outcome": "approved",
-   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -1520,9 +1520,13 @@
    "source": "Extension IDs that are exempt from blocking all extensions with “*” in the extension install blocklist.",
    "original": "Erweiterungs-IDs, die vom Blockieren ausgenommen sind, alle Erweiterungen mit \"*\" in der Blockierliste für Erweiterungen.",
    "text": "Erweiterungs-IDs, die vom Blockieren aller Erweiterungen mit \"*\" in der Blockierliste für Erweiterungen ausgenommen sind.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613293,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/browser/browser/policies/policies-descriptions.ftl/?string=347129",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1546,9 +1550,13 @@
    "source": "{$pageCount ->} [one] Also delete browsing history from this container ({ $pageCount } page) [other] Also delete browsing history from this container ({ $pageCount } pages)",
    "original": "Auch Browser-Chronik aus dieser Tab-Umgebung ({ $pageCount } Seiten) löschen",
    "text": "Auch Browser-Chronik aus dieser Tab-Umgebung ({ $pageCount } Seiten) löschen",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613294,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/browser/browser/preferences/preferences.ftl/?string=345840",
+   "outcome": "adopted",
+   "note": "rejected, but the repository now has this text, through another submission"
   },
   {
    "date": "2026-12-14",
@@ -1574,9 +1582,13 @@
    "text": "{ $tabGroupName } – Tab-Gruppe",
    "full_original": ".aria-description = { $tabGroupName } – Tab-Gruppe\n.label = { $tabGroupName }\n.tooltiptext = { $tabGroupName } - aktuelles Fenster",
    "full_text": ".aria-description = { $tabGroupName } – Tab-Gruppe\n.label = { $tabGroupName }\n.tooltiptext = { $tabGroupName } – aktuelles Fenster",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613296,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/browser/browser/tabbrowser.ftl/?string=345864",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1600,9 +1612,13 @@
    "source": "{ $name } — CSS Animation",
    "original": "{ $name } - CSS-Animation",
    "text": "{ $name } – CSS-Animation",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613299,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/client/animation-inspector.ftl/?string=345961",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1626,9 +1642,13 @@
    "source": "{ $name } — CSS Transition",
    "original": "{ $name } - CSS-Transition",
    "text": "{ $name } – CSS-Transition",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613300,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/client/animation-inspector.ftl/?string=345962",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1654,9 +1674,13 @@
    "source": "No animations were found for the current element.\nPick another element from the page.",
    "original": "Keine Informationen für das aktuelle gewählte Element gefunden.\nWählen Sie ein anderes Element der Seite.",
    "text": "Keine Animationen für das aktuell gewählte Element gefunden.\nWählen Sie ein anderes Element der Seite.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613298,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/client/animation-inspector.ftl/?string=345947",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1680,9 +1704,13 @@
    "source": "{ $name } — Script Animation",
    "original": "{ $name } - Skript-Animation",
    "text": "{ $name } – Skript-Animation",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613301,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/client/animation-inspector.ftl/?string=345963",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1708,9 +1736,13 @@
    "text": "Einträge nach Typ gruppieren",
    "full_original": ".title = Einträge nach Typ sortieren",
    "full_text": ".title = Einträge nach Typ gruppieren",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613302,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/client/memory.ftl/?string=346602",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1734,9 +1766,13 @@
    "source": "Saving report…",
    "original": "Abbild speichern…",
    "text": "Bericht wird gespeichert…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613303,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/client/memory.ftl/?string=346625",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1760,9 +1796,13 @@
    "source": "Generating aggregate report…",
    "original": "Abbild wird gespeichert…",
    "text": "Zusammenfassender Bericht wird erstellt…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613304,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/client/memory.ftl/?string=346626",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1788,9 +1828,13 @@
    "text": "Individuelle Knoten in dieser Gruppe und die sie enthaltenden Pfade anzeigen",
    "full_original": ".title = Individuelle Knoten in dieser Gruppe und die sie enthaltende Pfade anzeigen",
    "full_text": ".title = Individuelle Knoten in dieser Gruppe und die sie enthaltenden Pfade anzeigen",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613305,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/client/memory.ftl/?string=346667",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1816,9 +1860,13 @@
    "text": "c",
    "full_original": ".accesskey = c\n.label = Als cURL-Adresse kopieren",
    "full_text": ".accesskey = c\n.label = Als cURL-Befehl kopieren",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613306,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/client/netmonitor.ftl/?string=345874",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1844,9 +1892,13 @@
    "text": "P",
    "full_original": ".accesskey = P\n.label = Als cURL-Adresse kopieren (POSIX)",
    "full_text": ".accesskey = P\n.label = Als cURL-Befehl kopieren (POSIX)",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613308,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/client/netmonitor.ftl/?string=345876",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1872,9 +1924,13 @@
    "text": "c",
    "full_original": ".accesskey = c\n.label = Als cURL-Adresse kopieren (Windows)",
    "full_text": ".accesskey = c\n.label = Als cURL-Befehl kopieren (Windows)",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613307,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/client/netmonitor.ftl/?string=345875",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1900,9 +1956,13 @@
    "text": "D",
    "full_original": ".accesskey = D\n.label = In Debugger öffnen",
    "full_text": ".accesskey = D\n.label = Im Debugger öffnen",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613309,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/client/netmonitor.ftl/?string=345894",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1928,9 +1988,13 @@
    "text": "N",
    "full_original": ".accesskey = N\n.label = Netzwerkanalyse starten",
    "full_text": ".accesskey = N\n.label = Leistungsanalyse starten",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613310,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/devtools/client/netmonitor.ftl/?string=345896",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1954,9 +2018,13 @@
    "source": "The speculation rules prefetch of “%1$S” was canceled because this page’s prefetches exceed the maximum total size (%2$S).",
    "original": "Der durch Spekulationsregeln ausgelöste Vorabruf von “%1$S” wurde abgebrochen, da die Antwort die maximal zulässige Größe überschreitet (%2$S).",
    "text": "Der durch Spekulationsregeln ausgelöste Vorabruf von “%1$S” wurde abgebrochen, da die Vorabrufe dieser Seite die maximal zulässige Gesamtgröße überschreiten (%2$S).",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613311,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/dom/chrome/dom/dom.properties/?string=346582",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1980,9 +2048,13 @@
    "source": "The connection was refused when attempting to contact { $url }.",
    "original": "Beim Versuch { $url } zu kontaktieren, wurde die Verbindung abgelehnt.",
    "text": "Beim Versuch, { $url } zu kontaktieren, wurde die Verbindung abgelehnt.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613313,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/dom/dom/dom.ftl/?string=347197",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -2006,9 +2078,13 @@
    "source": "Estimated. Tabs that run together can only be measured as a group, so this figure is approximate.",
    "original": "Schätzwert. Gemeinsam ausgeführte Tabs können nur als Gruppe gemessen werden, daher ist dieser Wert nur annähernd.",
    "text": "Schätzwert. Gemeinsam ausgeführte Tabs können nur als Gruppe gemessen werden, daher ist dieser Wert nur ein Näherungswert.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613314,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/toolkit/toolkit/about/aboutProcesses.ftl/?string=346419",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -2032,9 +2108,13 @@
    "source": "Don’t notify me when { -brand-short-name } is closed",
    "original": "Nicht benachrichtigen, wenn { -brand-short-name } geschlossen wird",
    "text": "Nicht benachrichtigen, wenn { -brand-short-name } geschlossen ist",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613315,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/toolkit/toolkit/global/alert.ftl/?string=346584",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -2058,9 +2138,13 @@
    "source": "This page has a content security policy that prevents it from being loaded in this way.",
    "original": "Diese Seite hat eine Inhaltsicherheitsrichtlinie (Content Security Policy), die verhindert, dass sie auf diese Art geladen wird.",
    "text": "Diese Seite hat eine Inhaltssicherheitsrichtlinie (Content Security Policy), die verhindert, dass sie auf diese Art geladen wird.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613316,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/toolkit/toolkit/neterror/netError.ftl/?string=347218",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -2084,9 +2168,13 @@
    "source": "Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.",
    "original": "Ihre Verbindung wird durch einen TLS-Proxy kontrolliert. Deinstallieren Sie diesen falls möglich oder richten Sie Ihr Gerät so ein, dass es dem Stammzertifikat des TLS-Proxies vertraut.",
    "text": "Ihre Verbindung wird durch einen TLS-Proxy kontrolliert. Deinstallieren Sie diesen falls möglich oder richten Sie Ihr Gerät so ein, dass es dem Stammzertifikat des TLS-Proxys vertraut.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613317,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox/toolkit/toolkit/neterror/nsserrors.ftl/?string=346435",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

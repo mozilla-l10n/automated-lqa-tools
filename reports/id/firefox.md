@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
-| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
+| **Previous run** | 2026-12-14 @ `292f03ca723b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 261 of 14,870 |
+| **Strings reviewed this run** | 515 of 15,373 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,88 +18,309 @@ Also for id: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (16)
+### 🆕 New findings (90)
 
-- `a11y-android-role-mathmltable` — `dom/dom/accessible.ftl` — "table" is the English spelling; the Indonesian word is "tabel".
-    - Current: `table matematika`
-    - Source: `math table`
-    - Suggest: `tabel matematika`
-    - The Indonesian word for "table" is "tabel", as in "tabel pohon" elsewhere in this file. "table" here is a spelling error.
-- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — Typo: "tersebit" should be "tersebut".
-    - Current: `situs tersebit`
-    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
-    - Suggest: `situs tersebut`
-    - "tersebit" is not an Indonesian word. The intended word is "tersebut" ("the/that"), which renders "the site".
-- `neterror-short-desc-redirect-loop` — `toolkit/toolkit/neterror/netError.ftl` — Double spaces between sentences in user-visible text.
-    - Current: `dilewati.  Laman tidak dapat dimuat.  Kemungkinan`
-    - Source: `Redirection limit for this URL exceeded. Unable to load the requested page. This may be caused by cookies that are blocked.`
-    - Suggest: `dilewati. Laman tidak dapat dimuat. Kemungkinan`
-    - The sentences are separated by two spaces instead of one. Users see this spacing in the error page text.
-- `memory-toolbar-clear-snapshots-button` — `devtools/client/memory.ftl` — Typo: "Hapuse" should be "Hapus".
-    - Current: `Hapuse semua snapshot`
-    - Source: `title: Delete all snapshots`
-    - Suggest: `Hapus semua snapshot`
-    - "Hapuse" is not an Indonesian word. The verb is "hapus", and the locale uses it correctly elsewhere (memory-snapshot-delete-button).
-- `memory-toolbar-view-tree-map` — `devtools/client/memory.ftl` — "account for" is mistranslated as the noun "akun" (account), so the tooltip makes no sense.
-    - Current: `blok akun lebih besar untuk persentase penggunaan memori yang lebih besar`
-    - Source: `(value): Tree Map title: Visualize memory usage: larger blocks account for a larger percent of memory usage`
-    - Suggest: `blok yang lebih besar mewakili persentase penggunaan memori yang lebih besar`
-    - The en-US says larger blocks represent a larger share of memory use. The translation took "account" literally as a user account.
-- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — "surface" (bring to light) is mistranslated as "ratakan" (flatten).
-    - Current: `ratakan struktur terbesar`
-    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
-    - Suggest: `tampilkan struktur terbesar`
-    - In the en-US, "surface the largest structures" means to reveal them. "Ratakan" means to flatten or level, which is a different meaning.
-- `memory-snapshot-title-loading` — `devtools/client/memory.ftl` — Misspelling: "Memroses" should be "Memproses".
-    - Current: `Memroses…`
-    - Source: `Processing…`
-    - Suggest: `Memproses…`
-    - The standard form of meN- + proses is "memproses" (the p is kept for loanwords like this).
-- `memory-snapshot-save-window-title` — `devtools/client/memory.ftl` — The "Save Snapshot" file-picker title is translated as "Ambil Snapshot" (Take Snapshot).
-    - Current: `Ambil Snapshot`
-    - Source: `Save Snapshot`
-    - Suggest: `Simpan Snapshot`
-    - The developer comment says this is the title of the file picker used to save a snapshot to disk. "Ambil" means take, the same word the locale uses for the Take snapshot button.
-- `memory-heap-field-bytes` — `devtools/client/memory.ftl` — Tooltip says "bit" where the source says bytes.
-    - Current: `Jumlah bit`
-    - Source: `(value): Bytes title: The number of bytes taken up by this group, excluding subgroups`
-    - Suggest: `Jumlah byte`
-    - en-US "The number of bytes". "bit" is a different unit, and the label beside it already uses "Byte".
-- `memory-heap-field-total-bytes` — `devtools/client/memory.ftl` — Tooltip says "bit" where the source says bytes.
-    - Current: `Jumlah bit`
-    - Source: `(value): Total Bytes title: The number of bytes taken up by this group, including subgroups`
-    - Suggest: `Jumlah byte`
-    - en-US "The number of bytes". "bit" is a different unit, and the label beside it uses "Total Byte".
-- `memory-snapshot-state-error-full` — `devtools/client/memory.ftl` — "memroses" is misspelled; the standard form is "memproses".
-    - Current: `memroses`
-    - Source: `There was an error processing this snapshot.`
-    - Suggest: `memproses`
-    - The meN- prefix plus "proses" gives "memproses" (KBBI).
-- `memory-dominator-tree-state-error-full` — `devtools/client/memory.ftl` — "memroses" is misspelled; the standard form is "memproses".
-    - Current: `memroses`
-    - Source: `There was an error while processing the dominator tree`
-    - Suggest: `memproses`
-    - The meN- prefix plus "proses" gives "memproses" (KBBI).
-- `memory-heap-no-difference` — `devtools/client/memory.ftl` — "baseline" is rendered as "berkas dasar" (base file), which doesn't match the term used elsewhere.
-    - Current: `berkas dasar`
-    - Source: `No difference between the baseline and comparison.`
-    - Suggest: `baseline`
-    - The baseline is a snapshot, not a file. The related prompts in this file use "snapshot baseline" and "baseline".
-- `memory-tree-item-view-individuals-button` — `devtools/client/memory.ftl` — "Retaining paths" is translated as "jalur pertahanan", which means "defence paths".
-    - Current: `jalur pertahanan mereka`
-    - Source: `title: View individual nodes in this group and their retaining paths`
-    - Suggest: `jalur penahan mereka`
-    - In en-US, retaining paths are the reference chains that keep an object alive. "Pertahanan" means defence or fortification, so the tooltip now talks about something unrelated.
-- `memory-shortest-paths-header` — `devtools/client/memory.ftl` — The noun phrase "Retaining Paths" is rendered as the verb phrase "Mempertahankan Jalur" ("Keep/Maintain Paths").
-    - Current: `Mempertahankan Jalur`
-    - Source: `Retaining Paths (from Garbage Collector Roots)`
-    - Suggest: `Jalur Penahan`
-    - The en-US is a section header naming paths that retain an object. The Indonesian reads as an action telling the user to keep paths.
-- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — "Retained Size" is translated as "Ukuran Sisa" ("remaining/leftover size").
-    - Current: `Ukuran Sisa`
-    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
-    - Suggest: `Ukuran Tertahan`
-    - The developer comment and the tooltip both say this is the size of the object plus the objects it keeps alive. "Sisa" means remainder, which says something different.
+- `csp-report-only-wasm-eval-violation` — `dom/dom/csp.ftl` — Report-Only message says the settings blocked WebAssembly instead of would block it.
+    - Current: `Pengaturan halaman memblokir eksekusi WebAssembly`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block WebAssembly ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'wasm-unsafe…`
+    - Suggest: `Pengaturan halaman akan memblokir eksekusi WebAssembly`
+    - en-US 'would block': Report-Only policies don't block. The other report-only strings use 'akan memblokir'.
+- `csp-report-only-trusted-types-policy-violation` — `dom/dom/csp.ftl` — Report-Only message says the settings blocked policy creation instead of would block it.
+    - Current: `Pengaturan halaman memblokir pembuatan kebijakan`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block creating a Trusted Types policy because it violates the following directive: “{ $directive }“`
+    - Suggest: `Pengaturan halaman akan memblokir pembuatan kebijakan`
+    - en-US 'would block': Report-Only policies don't block anything. 'akan' is missing.
+- `csp-ignoring-directive-from-meta` — `dom/dom/csp.ftl` — Opening quote before the directive is missing.
+    - Current: `sumber { $directive }'`
+    - Source: `Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).`
+    - Suggest: `sumber ‘{ $directive }’`
+    - The source quotes the value as ‘…’, but the translation has only a closing quote.
+- `csp-ignoring-unsafe-eval` — `dom/dom/csp.ftl` — The closing quotes use the left single quote mark instead of the right one.
+    - Current: `‘unsafe-eval‘ atau ‘wasm-unsafe-eval‘`
+    - Source: `Content-Security-Policy: Ignoring ‘unsafe-eval’ or ‘wasm-unsafe-eval’ inside “{ $directive }”.`
+    - Suggest: `‘unsafe-eval’ atau ‘wasm-unsafe-eval’`
+    - The source closes with ’. Using ‘ as a closing quote is wrong.
+- `csp-ignored-because-of-directive` — `dom/dom/csp.ftl` — 'directive' is rendered as 'petunjuk' instead of the file's consistent term 'direktif'.
+    - Current: `karena petunjuk ‘{ $directive }’`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $ignored }’ because of ‘{ $directive }’ directive.`
+    - Suggest: `karena direktif ‘{ $directive }’`
+    - Every other CSP string translates 'directive' as 'direktif'. 'petunjuk' means 'hint/instruction', which is wrong for a CSP directive.
+- `csp-ignoring-invalid-report-group` — `dom/dom/csp.ftl` — 'directive' is left in English instead of the locale's term 'direktif'.
+    - Current: `grup directive report-to`
+    - Source: `Content-Security-Policy: Ignoring report-to directive group ‘{ $group }’ with invalid token ‘{ $character }’.`
+    - Suggest: `grup direktif report-to`
+    - The rest of the file translates 'directive' as 'direktif'.
+- `csp-ignoring-duplicate-source` — `dom/dom/csp.ftl` — CSP 'source' is rendered as 'sumber daya' (resource) instead of 'sumber'.
+    - Current: `sumber daya duplikat`
+    - Source: `Content-Security-Policy: Ignoring duplicate source { $source }`
+    - Suggest: `sumber duplikat`
+    - Here 'source' means a CSP source expression. Elsewhere it is rendered 'sumber', while 'sumber daya' is used for 'resource'.
+- `csp-report-uri-not-http` — `dom/dom/csp.ftl` — 'harus sebagai URI' is ungrammatical.
+    - Current: `harus sebagai URI`
+    - Source: `Content-Security-Policy: The report URI ({ $uri }) should be an HTTP or HTTPS URI.`
+    - Suggest: `harus berupa URI`
+    - 'harus' with 'sebagai' isn't correct Indonesian for 'should be a ...'. 'harus berupa' is the natural form.
+- `dom-deprecated-add-search-provider` — `dom/dom/deprecations.ftl` — "Deprecated" is translated as "dibantah" (refuted/denied).
+    - Current: `AddSearchProvider dibantah.`
+    - Source: `AddSearchProvider is deprecated.`
+    - Suggest: `AddSearchProvider sudah usang.`
+    - "Deprecated" means obsolete or no longer recommended. Everywhere else in this file it is "sudah usang". "Dibantah" means refuted or denied.
+- `dom-deprecated-testing-method` — `dom/dom/deprecations.ftl` — "Deprecation message" is translated as "pesan bantahan" (rebuttal message).
+    - Current: `pesan bantahannya`
+    - Source: `TestingDeprecatedInterface.deprecatedMethod() is a testing-only method and this is its testing deprecation message.`
+    - Suggest: `pesan tentang keusangannya`
+    - "Deprecation" means becoming obsolete, not a rebuttal. The interface string next to it correctly uses "pesan tentang keusangannya".
+- `dom-deprecated-testing-attribute` — `dom/dom/deprecations.ftl` — "Deprecation message" is translated as "pesan bantahan" (rebuttal message).
+    - Current: `pesan bantahannya`
+    - Source: `TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.`
+    - Suggest: `pesan tentang keusangannya`
+    - "Deprecation" means becoming obsolete, not a rebuttal. The interface string next to it correctly uses "pesan tentang keusangannya".
+- `dom-deprecated-testing-attribute` — `dom/dom/deprecations.ftl` — "Attribute" is rendered as "atribusi" (attribution) instead of "atribut".
+    - Current: `adalah atribusi khusus`
+    - Source: `TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.`
+    - Suggest: `adalah atribut khusus`
+    - The source means a programming attribute, which is "atribut", as used in other strings such as dom-deprecated-window-full-screen. "Atribusi" means attribution.
+- `dom-deprecated-draw-window` — `dom/dom/deprecations.ftl` — The API identifier tabs.captureTab was changed to tab.captureTab.
+    - Current: `tab.captureTab`
+    - Source: `Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }`
+    - Suggest: `tabs.captureTab`
+    - This is a code identifier for the WebExtensions API and must stay as written. "tab.captureTab" does not exist.
+- `dom-deprecated-window-controllers` — `dom/dom/deprecations.ftl` — The identifier "Controllers" was changed to "Controller".
+    - Current: `window.controllers/Controller`
+    - Source: `window.controllers/Controllers is deprecated. Do not use it for UA detection.`
+    - Suggest: `window.controllers/Controllers`
+    - The source names the object window.controllers/Controllers. It is a code identifier and must not be changed.
+- `dom-deprecated-lenient-this` — `dom/dom/deprecations.ftl` — Straight double quotes are used around "this" instead of the curly quotes the locale uses.
+    - Current: `"this"`
+    - Source: `Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.`
+    - Suggest: `“this”`
+    - The source uses curly quotes, and the locale's convention is curly double quotes.
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — The attribute name is given as "mozallowfullscreen" instead of "allowfullscreen".
+    - Current: `"mozallowfullscreen"`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `“allowfullscreen”`
+    - The source and the developer comment both name the attribute "allowfullscreen". The old prefixed name points developers to the wrong attribute.
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — The phrase about the document's containing elements is mistranslated as "at least one document contains an element".
+    - Current: `paling tidak ada satu dokumen yang mengandung elemen yang bukan iframe`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `paling tidak ada satu elemen penampung dokumen yang bukan iframe`
+    - The source means at least one of the elements that contain the document is not an iframe. It does not mean a document contains such an element.
+- `dom-fullscreen-denied-not-input-driven` — `dom/dom/dom.ftl` — The method name has the wrong case: requestFullScreen() instead of requestFullscreen().
+    - Current: `Element.requestFullScreen()`
+    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.`
+    - Suggest: `Element.requestFullscreen()`
+    - The developer comment says not to translate "Element.requestFullscreen()". The capital S names a method that does not exist.
+- `dom-fullscreen-denied-mouse-event-only-left-button` — `dom/dom/dom.ftl` — A negation was added, so the message says the method was not called from the mouse handler.
+    - Current: `tidak dipanggil dari dalam penangan event tetikus bukan dipicu`
+    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was called from inside a mouse event handler not triggered by left mouse button.`
+    - Suggest: `dipanggil dari dalam penangan event tetikus yang tidak dipicu`
+    - The source says the method was called from inside a mouse event handler that the left button did not trigger. The translation says it was not called, which reverses the meaning.
+- `dom-fullscreen-denied-not-html-svg-or-mathml` — `dom/dom/dom.ftl` — "Requesting element" is rendered as "requested element".
+    - Current: `elemen yang diminta`
+    - Source: `Request for fullscreen was denied because requesting element is not <svg>, <math>, or an HTML element.`
+    - Suggest: `elemen yang meminta`
+    - The source says "requesting element". The sibling strings correctly use "elemen yang meminta".
+- `dom-fullscreen-denied-subdocument-fullscreen` — `dom/dom/dom.ftl` — The conjunction "karena" (because) is missing, so the sentence is ungrammatical.
+    - Current: `ditolak subdokumen`
+    - Source: `Request for fullscreen was denied because a subdocument of the document requesting fullscreen is already fullscreen.`
+    - Suggest: `ditolak karena subdokumen`
+    - The source has "because". Every sibling string uses "ditolak karena".
+- `html-parser-encoding-meta-too-late` — `dom/dom/htmlparser.ftl` — The translation says the encoding could not be expected from the content, but the source says it was guessed from the content.
+    - Current: `pengodean tidak dapat diharapkan dari konten`
+    - Source: `A meta tag attempting to declare the character encoding declaration was found too late, and the encoding was guessed from content instead. The meta tag needs to be moved to the start of the head part of the document.`
+    - Suggest: `pengodean ditebak dari konten`
+    - The source says "the encoding was guessed from content instead". The translation reverses this.
+- `html-parser-encoding-meta-too-late` — `dom/dom/htmlparser.ftl` — "Head part" is translated as "main part".
+    - Current: `awal bagian utama dokumen`
+    - Source: `A meta tag attempting to declare the character encoding declaration was found too late, and the encoding was guessed from content instead. The meta tag needs to be moved to the start of the head part of the document.`
+    - Suggest: `awal bagian kepala dokumen`
+    - "Head" means the HTML <head>, not the main part. The sibling strings use "bagian kepala".
+- `html-parser-encoding-meta-too-late-frame` — `dom/dom/htmlparser.ftl` — "Head part" is translated as "main part".
+    - Current: `awal bagian utama dokumen`
+    - Source: `A meta tag attempting to declare the character encoding declaration was found too late, and the encoding of the parent document was used instead. The meta tag needs to be moved to the start of the head part of the docum…`
+    - Suggest: `awal bagian kepala dokumen`
+    - "Head" means the HTML <head>, not the main part. The sibling strings use "bagian kepala".
+- `html-parser-encoding-no-decl` — `dom/dom/htmlparser.ftl` — The translation says the encoding could not be guessed, but the source says it was guessed from the content.
+    - Current: `sehingga pengodean tidak dapat ditebak dari konten`
+    - Source: `The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a byte order mar…`
+    - Suggest: `sehingga pengodean ditebak dari konten`
+    - The source says "so the encoding was guessed from content". The translation reverses this.
+- `html-parser-encoding-no-decl-plain` — `dom/dom/htmlparser.ftl` — The translation says the encoding could not be guessed, but the source says it was guessed from the content.
+    - Current: `sehingga pengodean tidak dapat ditebak dari konten`
+    - Source: `The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header or using a byte order mark.`
+    - Suggest: `sehingga pengodean ditebak dari konten`
+    - The source says "so the encoding was guessed from content". The translation reverses this.
+- `html-parser-encoding-meta-user-defined` — `dom/dom/htmlparser.ftl` — "Instead for compatibility with" is mistranslated as "not compatibility for".
+    - Current: `windows-1252 bukan kompatibilitas untuk huruf lawas`
+    - Source: `A meta tag was used to declare the character encoding as x-user-defined. This was interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts. This site should migrate…`
+    - Suggest: `windows-1252 demi kompatibilitas dengan huruf lawas`
+    - The source says the declaration was read as windows-1252 for compatibility with legacy fonts. "bukan" makes it read "not compatibility".
+- `html-parser-encoding-meta-replacement` — `dom/dom/htmlparser.ftl` — The adjective "berbahaya" is used where the noun "bahaya" (hazard) is needed.
+    - Current: `merupakan berbahaya skrip lintas situs`
+    - Source: `A meta tag was used to declare an encoding that is a cross-site scripting hazard. The replacement encoding was used instead.`
+    - Suggest: `merupakan bahaya skrip lintas situs`
+    - "merupakan" needs a noun to follow it. The sibling protocol-replacement string correctly uses "bahaya".
+- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — "pengkodean" is misspelled. The standard form "pengodean" is used everywhere else.
+    - Current: `pengkodean hanya`
+    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
+    - Suggest: `pengodean hanya`
+    - Under standard Indonesian spelling the k drops out after peng-. The same sentence and the rest of the file use "pengodean".
+- `html-parser-encoding-detector-reload-plain` — `dom/dom/htmlparser.ftl` — "pengkodean" is misspelled. The standard form "pengodean" is used everywhere else.
+    - Current: `pengkodean hanya`
+    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
+    - Suggest: `pengodean hanya`
+    - Under standard Indonesian spelling the k drops out after peng-. The same sentence and the rest of the file use "pengodean".
+- `html-parser-encoding-speculation-fail-meta` — `dom/dom/htmlparser.ftl` — "of head" is omitted, so the target no longer says the meta must be the first child of the head element.
+    - Current: `Meta harus menjadi anak pertama tanpa komentar`
+    - Source: `The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.`
+    - Suggest: `Meta harus menjadi anak pertama dari head tanpa komentar`
+    - The en-US says "the first child of head". The Indonesian says only "anak pertama" (first child) and never names the parent element, which is the key instruction here.
+- `html-parser-error-consecutive-hyphens` — `dom/dom/htmlparser.ftl` — A stray period after "misalnya" breaks the sentence in the middle.
+    - Current: `tetapi misalnya. “- -” dibolehkan.`
+    - Source: `Consecutive hyphens did not terminate a comment. “--” is not permitted inside a comment, but e.g. “- -” is.`
+    - Suggest: `tetapi misalnya “- -” dibolehkan.`
+    - The period belongs to the English abbreviation "e.g.". "Misalnya" is a full word and takes no period, so here it falsely ends the sentence.
+- `html-parser-maybe-error-attributes-on-end-tag` — `dom/dom/htmlparser.ftl` — "End tag" is rendered as "akhir tag" (the end of a tag) instead of "tag akhir" (closing tag).
+    - Current: `Akhir tag berisi atribut.`
+    - Source: `End tag had attributes.`
+    - Suggest: `Tag akhir berisi atribut.`
+    - "End tag" means a closing tag. "Akhir tag" means "the end of the tag". The same file uses "tag akhir" correctly in html-parser-maybe-error-slash-in-end-tag.
+- `html-parser-error-lt-slash-gt` — `dom/dom/htmlparser.ftl` — "Mistyped end tag" is rendered as "akhir tag" (the end of a tag) instead of "tag akhir".
+    - Current: `akhir tag yang salah`
+    - Source: `Saw “</>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped end tag.`
+    - Suggest: `tag akhir yang salah ketik`
+    - "End tag" is a closing tag, which is "tag akhir", as used elsewhere in this file. "Akhir tag" means the end of a tag.
+- `html-parser-error-lt-gt` — `dom/dom/htmlparser.ftl` — "Mistyped start tag" is rendered as "awal tag" (the beginning of a tag) instead of "tag awal".
+    - Current: `awal tag yang salah`
+    - Source: `Saw “<>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped start tag.`
+    - Suggest: `tag awal yang salah ketik`
+    - "Start tag" is an opening tag, which is "tag awal", matching "tag akhir" elsewhere in this file. "Awal tag" means the beginning of a tag.
+- `html-parser-error-nested-comment` — `dom/dom/htmlparser.ftl` — The literal comment opener "<!--" was changed to "<!—", with an em dash in place of the two hyphens.
+    - Current: `“<!—”`
+    - Source: `Saw “<!--” within a comment. Probable cause: Nested comment (not allowed).`
+    - Suggest: `“<!--”`
+    - The source quotes the exact token "<!--". An em dash in its place makes the message name a token the parser never saw, which misleads developers.
+- `html-parser-error-stray-start-tag` — `dom/dom/htmlparser.ftl` — Typo: "Cecetan" should be "Ceceran".
+    - Current: `Cecetan`
+    - Source: `Stray start tag “{ $name }”.`
+    - Suggest: `Ceceran`
+    - The sibling string stray-end-tag uses "Ceceran" for "Stray". "Cecetan" is a misspelling.
+- `html-parser-error-quirky-doctype-verbose` — `dom/dom/htmlparser.ftl` — "Quirks Mode" was translated as "Mode Kutip" (Quote Mode).
+    - Current: `Mode Kutip`
+    - Source: `This page is in Quirks Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”.`
+    - Suggest: `Mode Quirks`
+    - Quirks Mode is a specific browser rendering mode and has nothing to do with quotes. "Kutip" means quote, so this is the wrong technical term.
+- `html-parser-error-deep-tree` — `dom/dom/htmlparser.ftl` — "Too deep" was rendered as "too many branches", and the depth of 513 elements was dropped.
+    - Current: `Pohon dokumen terlalu banyak percabangan. Pohon tersebut akan diratakan menjadi 513 elemen.`
+    - Source: `The document tree is too deep. The tree will be flattened to be 513 elements deep.`
+    - Suggest: `Pohon dokumen terlalu dalam. Pohon tersebut akan diratakan menjadi sedalam 513 elemen.`
+    - The source is about nesting depth, not branching. The tree is flattened to a depth of 513, not to 513 elements in total.
+- `html-parser-error-eof-in-end-tag` — `dom/dom/htmlparser.ftl` — "End tag" was rendered as "akhir tag" (the end of a tag) instead of "tag akhir".
+    - Current: `di dalam akhir tag`
+    - Source: `End of file inside end tag. Ignoring tag.`
+    - Suggest: `di dalam tag akhir`
+    - Other strings use "tag akhir" for "end tag". "Akhir tag" means the end of a tag, which is a different thing.
+- `html-parser-error-stray-end-tag` — `dom/dom/htmlparser.ftl` — "End tag" was rendered as "akhir tag" instead of "tag akhir".
+    - Current: `Ceceran akhir tag`
+    - Source: `Stray end tag “{ $name }”.`
+    - Suggest: `Ceceran tag akhir`
+    - "Stray end tag" means a stray tag of the end-tag type. "akhir tag" means the end of a tag. The unclosed-elements strings use "tag akhir".
+- `html-parser-error-unclosed-elements-implied` — `dom/dom/htmlparser.ftl` — The first clause has no verb, so "implied" is not actually expressed.
+    - Current: `Tag akhir “{ $name }” secara implisit,`
+    - Source: `End tag “{ $name }” implied, but there were open elements.`
+    - Suggest: `Tag akhir “{ $name }” tersirat secara implisit,`
+    - "secara implisit" is an adverb with nothing to modify. The en-US says the end tag was implied, which needs a predicate.
+- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — The do-not-translate term “The Principal Writing Mode” is misspelled as “The Principal Writing Mod”.
+    - Current: `“The Principal Writing Mod”`
+    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
+    - Suggest: `“The Principal Writing Mode”`
+    - The developer comment says to keep “The Principal Writing Mode” as is. The final “e” has been dropped, so the term no longer matches the spec section title.
+- `layout-scroll-anchoring-disabled-in-container` — `dom/dom/layout.ftl` — The word “total” appears twice around the total distance value.
+    - Current: `total { $total } px total`
+    - Source: `Scroll anchoring was disabled in a scroll container because of too many consecutive adjustments ({ $adjustments }) with too little total distance ({ $average } px average, { $total } px total).`
+    - Suggest: `total { $total } px`
+    - “total” has already been moved in front of the value, so the trailing “total” left over from the English word order is redundant.
+- `layout-forced-layout-start` — `dom/dom/layout.ftl` — There is a double space between “tidak” and “menggunakan”.
+    - Current: `tidak  menggunakan`
+    - Source: `Layout was forced before the page was fully loaded. If stylesheets are not yet loaded this may cause a flash of unstyled content.`
+    - Suggest: `tidak menggunakan`
+    - This extra space is part of the text users read.
+- `layout-image-map-rect-bounds-error` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the locale's curly double quotes.
+    - Current: `Atribut "coords"`
+    - Source: `The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.`
+    - Suggest: `Atribut “coords”`
+    - The source and the locale convention both use curly double quotes (“ ”). This applies to the other quoted parts of the string too.
+- `layout-image-map-circle-wrong-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the locale's curly double quotes.
+    - Current: `Atribut "coords"`
+    - Source: `The “coords” attribute of the <area shape="circle"> tag is not in the “center-x,center-y,radius” format.`
+    - Suggest: `Atribut “coords”`
+    - The source and the locale convention both use curly double quotes. This applies to the other quoted parts of the string too.
+- `layout-image-map-circle-negative-radius` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the locale's curly double quotes.
+    - Current: `Atribut "coords"`
+    - Source: `The “coords” attribute of the <area shape="circle"> tag has a negative radius.`
+    - Suggest: `Atribut “coords”`
+    - The source and the locale convention both use curly double quotes.
+- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the locale's curly double quotes.
+    - Current: `Atribut "coords"`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
+    - Suggest: `Atribut “coords”`
+    - The source and the locale convention both use curly double quotes. This applies to the other quoted parts of the string too.
+- `layout-image-map-poly-odd-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the locale's curly double quotes.
+    - Current: `Atribut "coords"`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
+    - Suggest: `Atribut “coords”`
+    - The source and the locale convention both use curly double quotes. This applies to the other quoted parts of the string too.
+- `layout-compositor-animation-warning-content-too-large-area` — `dom/dom/layout.ftl` — "compositor" is translated as "penyusun huruf" (typesetter), which is the wrong meaning.
+    - Current: `penyusun huruf`
+    - Source: `Animation cannot be run on the compositor because the area of the frame ({ $frameArea }) is too large relative to the viewport (larger than { $limitArea })`
+    - Suggest: `kompositor`
+    - The compositor here is the graphics compositing layer, not a typesetter. The other strings in this file use "kompositor"/"compositor".
+- `layout-compositor-animation-warning-opacity-frame-inactive` — `dom/dom/layout.ftl` — Typo: "baigan" should be "bagian".
+    - Current: `baigan`
+    - Source: `Animation cannot be run on the compositor because the frame was not marked active for ‘opacity’ animation`
+    - Suggest: `bagian`
+    - Spelling error. The matching transform string spells it "bagian".
+- `layout-compositor-animation-warning-has-current-color` — `dom/dom/layout.ftl` — Typo: "kompsitor" should be "kompositor".
+    - Current: `kompsitor`
+    - Source: `Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.`
+    - Suggest: `kompositor`
+    - Spelling error. The sibling strings spell it "kompositor".
+- `layout-compositor-animation-warning-has-current-color` — `dom/dom/layout.ftl` — There is a double space after "Animasi".
+    - Current: `Animasi  ‘background-color’`
+    - Source: `Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.`
+    - Suggest: `Animasi ‘background-color’`
+    - A stray extra space shows up in the user-visible text.
+- `css-namespace-unexpected-token` — `dom/dom/layout.ftl` — The at-rule name "@namespace" is corrupted to "qnamespace".
+    - Current: `qnamespace`
+    - Source: `Unexpected token within @namespace: ‘{ $snippet }’.`
+    - Suggest: `@namespace`
+    - The source names the CSS at-rule @namespace. The "@" has been replaced with "q", so the keyword is wrong.
+- `layout-compositor-animation-warning-has-rendering-observer` — `dom/dom/layout.ftl` — The CSS function name "-moz-element" is split and translated as "elemen -moz-".
+    - Current: `elemen -moz-`
+    - Source: `Animation cannot be run on the compositor because the element has rendering observers (-moz-element or SVG clipping/masking)`
+    - Suggest: `-moz-element`
+    - -moz-element is a code identifier (a CSS function) and must stay as it is. Rendering it as "elemen -moz-" no longer names the keyword.
+- `css-property-inherits-missing` — `dom/dom/layout.ftl` — "inherits" is translated against the developer comment, and the meaning changes to "the @property that inherits the descriptor".
+    - Current: `Kurang @property yang mewarisi deskriptor.`
+    - Source: `@property inherits descriptor is missing.`
+    - Suggest: `Deskriptor inherits @property tidak ada.`
+    - The developer comment says not to translate "inherits", because it is the name of the descriptor. The translation reads it as a verb.
+- `css-property-inherits-invalid` — `dom/dom/layout.ftl` — "inherits" is translated as "yang mewarisi" against the developer comment, which garbles the descriptor's name.
+    - Current: `@property yang mewarisi deskriptor`
+    - Source: `@property inherits descriptor ‘{ $snippet }’ does not match specified syntax.`
+    - Suggest: `Deskriptor inherits @property`
+    - The developer comment says not to translate "inherits". It is the descriptor's name, not a verb.
+- `css-media-query-min-max-without-value` — `dom/dom/layout.ftl` — Typo "wajin" instead of "wajib".
+    - Current: `wajin`
+    - Source: `Media features with min- or max- must have a value.`
+    - Suggest: `wajib`
+    - "wajin" is not an Indonesian word; "wajib" (must) is intended.
+- `css-never-matching-host-selector` — `dom/dom/layout.ftl` — "not featureless" mistranslated as "tidak berfungsi" (does not work).
+    - Current: `tidak berfungsi`
+    - Source: `:host selector in ‘{ $snippet }’ is not featureless and will never match. Maybe you intended to use :host()?`
+    - Suggest: `tidak featureless`
+    - In CSS, "featureless" refers to a selector with no extra compound selectors attached. "tidak berfungsi" means "not functioning", which is a different claim.
+- _…and 30 more._
 
 ### ✅ Fixed since the last run (0)
 
@@ -123,9 +344,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 347 |
-| Strings | 14,870 |
-| Missing strings | 3,366 |
+| Files | 357 |
+| Strings | 15,373 |
+| Missing strings | 3,567 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 8 |
 | Files with no en-US counterpart | 0 |
@@ -138,21 +359,21 @@ _Nothing retired._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 18 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 80 |
+| Typography deviations from this locale's own norm | 92 |
 
 ### Completeness
 
-**3,366 strings** are not translated yet, concentrated in:
+**3,567 strings** are not translated yet, concentrated in:
 
 - `browser/browser/newtab/newtab.ftl` — 510
 - `browser/browser/preferences/preferences.ftl` — 509
+- `browser/browser/aiWindow.ftl` — 197
 - `browser/browser/ipProtection.ftl` — 173
-- `browser/browser/newtab/onboarding.ftl` — 166
-- `browser/browser/browser.ftl` — 89
+- `browser/browser/newtab/onboarding.ftl` — 168
 - `toolkit/toolkit/pdfviewer/viewer.ftl` — 89
+- `browser/browser/browser.ftl` — 89
 - `browser/browser/newtab/asrouter.ftl` — 87
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 68
-- `browser/browser/aiWindow.ftl` — 64
 - `toolkit/toolkit/about/aboutAddons.ftl` — 63
 - `browser/browser/featureCallout.ftl` — 62
 - `browser/browser/profiles.ftl` — 57
@@ -176,30 +397,30 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 424, `straight-double` 114, `curly-single` 79 | **curly-double** |
-| apostrophe | `typographic` 89, `straight` 41 | _mixed_ |
-| ellipsis | `char` 397, `ascii` 9 | **char** |
-| dash | `em` 54, `en` 1 | **em** |
+| quotes | `curly-double` 559, `straight-double` 131, `curly-single` 100 | **curly-double** |
+| apostrophe | `typographic` 114, `straight` 44 | _mixed_ |
+| ellipsis | `char` 402, `ascii` 9 | **char** |
+| dash | `em` 55, `en` 1 | **em** |
 | nbsp | `total` 12, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 80 strings** — 80 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `CookieBlockedAll`, `CookieBlockedByPermission`, `CookieInvalidMaxAgeAttribute`, `CookiePartitionedForeign2`, `FeaturePolicyInvalidEmptyAllowValue`, `FullscreenDeniedContainerNotAllowed`, `HTTPSOnlyFailedDowngradeAgain`, `HTTPSOnlyNoUpgradeException`, `IframeSandboxBlockedDownload`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords` …and 65 more
+- **typography — 92 strings** — 92 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `CookieBlockedAll`, `CookieBlockedByPermission`, `CookieInvalidMaxAgeAttribute`, `CookiePartitionedForeign2`, `FeaturePolicyInvalidEmptyAllowValue`, `FullscreenDeniedContainerNotAllowed`, `HTTPSOnlyFailedDowngradeAgain`, `HTTPSOnlyNoUpgradeException`, `IframeSandboxBlockedDownload`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords` …and 77 more
 
 ---
 
-## 3. Open findings (342)
+## 3. Open findings (432)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 65 |
-| 2 | Wrong content (says something other than the English) | 177 |
-| 3 | Degraded language (grammar, spelling, terminology) | 71 |
-| 4 | Cosmetic (typography, spacing) | 28 |
+| 2 | Wrong content (says something other than the English) | 218 |
+| 3 | Degraded language (grammar, spelling, terminology) | 98 |
+| 4 | Cosmetic (typography, spacing) | 50 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -482,7 +703,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Copy function`
     - Suggest: `Salin fungsi`
     - All neighbouring copy commands use "Salin <object>" (Salin teks sumber, Salin URI sumber); "Fungsi Salin" is ungrammatical for the intended action.
-- _…and 69 more; see `state/` for the full list._
+- _…and 70 more; see `state/` for the full list._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
@@ -596,6 +817,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Townland`
     - Suggest: `Townland`
     - Per the developer comment this is the Irish sublocality unit "townland", a rural land division, not a small town ("kota kecil"); it is normally kept as "Townland".
+- `site-permissions-option-allow-for-session` — `browser/browser/sitePermissions.ftl` — "Izinkan Sesi" means "Allow Session" and drops the "for (this) session" meaning.
+    - Current: `Izinkan Sesi`
+    - Source: `label: Allow for Session`
+    - Suggest: `Izinkan untuk Sesi Ini`
+    - The en-US option grants the permission only for the current session. "Izinkan Sesi" reads as allowing a session, not allowing something for the duration of the session.
+- `site-permissions-state-allowed-for-session` — `browser/browser/sitePermissions.ftl` — "Sesi Diizinkan" means "Session Allowed" rather than "Allowed for Session".
+    - Current: `Sesi Diizinkan`
+    - Source: `Allowed for Session`
+    - Suggest: `Diizinkan untuk Sesi`
+    - The en-US state means the permission is allowed for the length of the session. The Indonesian reads as if the session itself is allowed, which says something else.
 - `option-custom-radio` — `browser/installer/custom.ftl` — "Custom" setup type is translated as "Kesukaan" (favourite/liking).
     - Current: `Kesukaan`
     - Source: `(value): Custom accesskey: C`
@@ -611,6 +842,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Setup was completed successfully.`
     - Suggest: `Setup telah berhasil diselesaikan.`
     - en-US "Setup was completed successfully" means the setup process finished. "dipasang" (installed) makes Setup the thing that was installed, which is a different statement. It also doesn't match the paired string mui-text-abort-subtitle, which uses "diselesaikan".
+- `accessibility-badges-label` — `devtools/client/accessibility.ftl` — The noun label "Accessibility checks" is rendered as the command "Check accessibility".
+    - Current: `Periksa aksesibilitas`
+    - Source: `Accessibility checks`
+    - Suggest: `Pemeriksaan aksesibilitas`
+    - The developer comment says this is the accessible name of a group of badges for failed checks, so it needs a noun. "Periksa" is an imperative verb. The locale already uses "pemeriksaan" for checks in accessibility-checks-empty.
+- `accessibility-sidebar-checks-header` — `devtools/client/accessibility.ftl` — The section header "Checks" (a noun) is rendered as the imperative verb "Periksa".
+    - Current: `Periksa`
+    - Source: `Checks`
+    - Suggest: `Pemeriksaan`
+    - This header names the checks section of the sidebar, next to "Properti". "Periksa" reads as the command "Check". The locale uses "pemeriksaan" for the same concept in accessibility-checks-empty.
 - `accessibility-text-label-issue-document-title` — `devtools/client/accessibility.ftl` — The HTML element name inside <code> was translated.
     - Current: `<code>judul</code>`
     - Source: `Documents must have a <code>title</code>. <a>Learn more</a>`
@@ -716,51 +957,57 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.`
     - Suggest: `Segarkan halaman`
     - In the en-US the user is told to refresh the page. "aman" means "safe", which makes the instruction meaningless. It looks like a typo for "halaman" (page).
-- `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — "Ignoring" (a status report) is translated as the imperative "Abaikan" ("Ignore").
-    - Current: `Abaikan entryTypes`
-    - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
-    - Suggest: `Mengabaikan entryTypes`
-    - The en-US says the browser is ignoring the unsupported entry types. The imperative form tells the developer to ignore them.
-- `dom-manifest-id-is-invalid` — `dom/dom/manifest.ftl` — “resolve” is translated as “memutuskan” (to decide), which makes no sense in this context.
-    - Current: `tidak memutuskan ke URL yang valid`
-    - Source: `The id member did not resolve to a valid URL.`
-    - Suggest: `tidak menghasilkan URL yang valid`
-    - Here 'resolve to a valid URL' means the id produces or resolves into a valid URL. 'Memutuskan' means to decide or make a decision.
-- `text-action-copy-clean-link-to-highlight-2` — `toolkit/toolkit/global/textActions.ftl` — "Clean" was dropped, so the label is the same as the plain "Copy Link to Highlight" item.
-    - Current: `Salin Tautan ke Sorotan`
-    - Source: `accesskey: k label: Copy Clean Link to Highlight`
-    - Suggest: `Salin Tautan Bersih ke Sorotan`
-    - The source says "Copy Clean Link to Highlight", a variant that strips trackers. Without "Bersih", the menu shows two items with the same name that do different things.
-- `language-name-lo` — `toolkit/toolkit/intl/languageNames.ftl` — Lao is rendered "Laothia", which is not an Indonesian word or language name.
-    - Current: `Laothia`
-    - Source: `Lao`
-    - Suggest: `Laos`
-    - en-US `language-name-lo = Lao`; Indonesian uses "bahasa Laos" (cf. region-name-la = Laos). "Laothia" names nothing.
-- `language-name-sco` — `toolkit/toolkit/intl/languageNames.ftl` — The Scots language is named "Skotlandia", which is the country Scotland.
-    - Current: `Skotlandia`
-    - Source: `Scots`
-    - Suggest: `Skots`
-    - en-US `language-name-sco = Scots`. "Skotlandia" is the Indonesian name of the country, not of the Germanic language spoken there.
-- `language-name-sg` — `toolkit/toolkit/intl/languageNames.ftl` — Sango is rendered "Sangro", which is not the language name.
-    - Current: `Sangro`
-    - Source: `Sango`
-    - Suggest: `Sango`
-    - en-US `language-name-sg = Sango`, the national language of the Central African Republic; "Sangro" names an Italian river.
-- `language-name-su` — `toolkit/toolkit/intl/languageNames.ftl` — The Sundanese language is named "Sudan", which is a country, not the language.
-    - Current: `Sudan`
-    - Source: `Sundanese`
-    - Suggest: `Sunda`
-    - en-US `language-name-su = Sundanese`. In Indonesian the language is "Sunda"; "Sudan" is the African country (and is correctly used at region-name-sd).
-- `language-name-zh` — `toolkit/toolkit/intl/languageNames.ftl` — Chinese (the language) is named with the country name "Tiongkok".
-    - Current: `Tiongkok`
-    - Source: `Chinese`
-    - Suggest: `Tionghoa`
-    - en-US is `Chinese` (a language). "Tiongkok" is the country and is already used for region-name-cn; the language name in Indonesian is "Tionghoa" (or "Mandarin").
-- `region-name-sx` — `toolkit/toolkit/intl/regionNames.ftl` — Sint Maarten (SX) is labelled "Saint Martin", duplicating the name given to MF.
-    - Current: `Saint Martin`
-    - Source: `Sint Maarten`
-    - Suggest: `Sint Maarten`
-    - en-US has `region-name-mf = Saint Martin` and `region-name-sx = Sint Maarten`; the locale gives both entries the same name, so the Dutch territory is mislabelled.
+- `csp-ignoring-duplicate-source` — `dom/dom/csp.ftl` — CSP 'source' is rendered as 'sumber daya' (resource) instead of 'sumber'.
+    - Current: `sumber daya duplikat`
+    - Source: `Content-Security-Policy: Ignoring duplicate source { $source }`
+    - Suggest: `sumber duplikat`
+    - Here 'source' means a CSP source expression. Elsewhere it is rendered 'sumber', while 'sumber daya' is used for 'resource'.
+- `csp-report-only-trusted-types-policy-violation` — `dom/dom/csp.ftl` — Report-Only message says the settings blocked policy creation instead of would block it.
+    - Current: `Pengaturan halaman memblokir pembuatan kebijakan`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block creating a Trusted Types policy because it violates the following directive: “{ $directive }“`
+    - Suggest: `Pengaturan halaman akan memblokir pembuatan kebijakan`
+    - en-US 'would block': Report-Only policies don't block anything. 'akan' is missing.
+- `csp-report-only-wasm-eval-violation` — `dom/dom/csp.ftl` — Report-Only message says the settings blocked WebAssembly instead of would block it.
+    - Current: `Pengaturan halaman memblokir eksekusi WebAssembly`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block WebAssembly ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'wasm-unsafe…`
+    - Suggest: `Pengaturan halaman akan memblokir eksekusi WebAssembly`
+    - en-US 'would block': Report-Only policies don't block. The other report-only strings use 'akan memblokir'.
+- `dom-deprecated-add-search-provider` — `dom/dom/deprecations.ftl` — "Deprecated" is translated as "dibantah" (refuted/denied).
+    - Current: `AddSearchProvider dibantah.`
+    - Source: `AddSearchProvider is deprecated.`
+    - Suggest: `AddSearchProvider sudah usang.`
+    - "Deprecated" means obsolete or no longer recommended. Everywhere else in this file it is "sudah usang". "Dibantah" means refuted or denied.
+- `dom-deprecated-draw-window` — `dom/dom/deprecations.ftl` — The API identifier tabs.captureTab was changed to tab.captureTab.
+    - Current: `tab.captureTab`
+    - Source: `Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }`
+    - Suggest: `tabs.captureTab`
+    - This is a code identifier for the WebExtensions API and must stay as written. "tab.captureTab" does not exist.
+- `dom-deprecated-mathml-mo-explicit-accent` — `dom/dom/deprecations.ftl` — The MathML attribute name "accent" was translated as "aksen".
+    - Current: `Menyetel atribut aksen pada elemen mo`
+    - Source: `Setting the accent attribute on mo elements is deprecated. Use the “{ $attribute }” attribute on “{ $element }” instead.`
+    - Suggest: `Menyetel atribut accent pada elemen mo`
+    - "accent" is the literal name of the MathML attribute, just like the untranslated "mo" element. It is a code identifier, so it must not be translated or developers won't recognize it.
+- `dom-deprecated-testing-attribute` — `dom/dom/deprecations.ftl` — "Deprecation message" is translated as "pesan bantahan" (rebuttal message).
+    - Current: `pesan bantahannya`
+    - Source: `TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.`
+    - Suggest: `pesan tentang keusangannya`
+    - "Deprecation" means becoming obsolete, not a rebuttal. The interface string next to it correctly uses "pesan tentang keusangannya".
+- `dom-deprecated-testing-method` — `dom/dom/deprecations.ftl` — "Deprecation message" is translated as "pesan bantahan" (rebuttal message).
+    - Current: `pesan bantahannya`
+    - Source: `TestingDeprecatedInterface.deprecatedMethod() is a testing-only method and this is its testing deprecation message.`
+    - Suggest: `pesan tentang keusangannya`
+    - "Deprecation" means becoming obsolete, not a rebuttal. The interface string next to it correctly uses "pesan tentang keusangannya".
+- `dom-deprecated-window-controllers` — `dom/dom/deprecations.ftl` — The identifier "Controllers" was changed to "Controller".
+    - Current: `window.controllers/Controller`
+    - Source: `window.controllers/Controllers is deprecated. Do not use it for UA detection.`
+    - Suggest: `window.controllers/Controllers`
+    - The source names the object window.controllers/Controllers. It is a code identifier and must not be changed.
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — The attribute name is given as "mozallowfullscreen" instead of "allowfullscreen".
+    - Current: `"mozallowfullscreen"`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `“allowfullscreen”`
+    - The source and the developer comment both name the attribute "allowfullscreen". The old prefixed name points developers to the wrong attribute.
+- _…and 36 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -844,6 +1091,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `This file may harm your computer.`
     - Suggest: `Berkas ini mungkin dapat merusak komputer Anda.`
     - "meungkin" is not a word; the correct form "mungkin" is used throughout the rest of the file.
+- `accessibility-contrast-annotation-aa` — `devtools/client/accessibility.ftl` — The words are in English order ("WCAG AA standar"), and "teks aksesibilitas" says "accessibility text" instead of "accessible text".
+    - Current: `Memenuhi WCAG AA standar untuk teks aksesibilitas.`
+    - Source: `Meets WCAG AA standards for accessible text. <a>Learn more</a>`
+    - Suggest: `Memenuhi standar WCAG AA untuk teks yang dapat diakses.`
+    - In Indonesian the head noun comes first: "standar WCAG AA". The source says "accessible text", which the fail string correctly renders as "teks yang dapat diakses".
+- `accessibility-contrast-annotation-aaa` — `devtools/client/accessibility.ftl` — The words are in English order ("WCAG AAA standar"), and "teks aksesibilitas" says "accessibility text" instead of "accessible text".
+    - Current: `Memenuhi WCAG AAA standar untuk teks aksesibilitas.`
+    - Source: `Meets WCAG AAA standards for accessible text. <a>Learn more</a>`
+    - Suggest: `Memenuhi standar WCAG AAA untuk teks yang dapat diakses.`
+    - In Indonesian the head noun comes first: "standar WCAG AAA". The source says "accessible text".
+- `accessibility-contrast-annotation-fail` — `devtools/client/accessibility.ftl` — "standard" uses the English spelling; the Indonesian word is "standar".
+    - Current: `standard WCAG`
+    - Source: `Does not meet WCAG standards for accessible text. <a>Learn more</a>`
+    - Suggest: `standar WCAG`
+    - The standard Indonesian spelling is "standar", and the sibling strings already use it.
 - `accessibility-keyboard-issue-action` — `devtools/client/accessibility.ftl` — Misspelling of "papan ketik".
     - Current: `menggunakan papam ketik`
     - Source: `Interactive elements must be able to be activated using a keyboard. <a>Learn more</a>`
@@ -874,6 +1136,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Box Model Properties`
     - Suggest: `Properti Model Kotak`
     - In Indonesian the head noun comes first, so "box model" is "Model Kotak", as in boxmodel-title. "Kotak Model" means a box of models, and it doesn't match the section title.
+- `colorpicker-tooltip-contrast-aa` — `devtools/client/colorpicker.ftl` — The words are in English order ("WCAG AA standar"), and "teks aksesibilitas" says "accessibility text" instead of "accessible text".
+    - Current: `Memenuhi WCAG AA standar untuk teks aksesibilitas.`
+    - Source: `Meets WCAG AA standards for accessible text. Calculated against background: { $backgroundColor }`
+    - Suggest: `Memenuhi standar WCAG AA untuk teks yang dapat diakses.`
+    - In Indonesian the head noun comes first: "standar WCAG AA". The source says "accessible text".
+- `colorpicker-tooltip-contrast-aaa` — `devtools/client/colorpicker.ftl` — The words are in English order ("WCAG AAA standar"), and "teks aksesibilitas" says "accessibility text" instead of "accessible text".
+    - Current: `Memenuhi WCAG AAA standar untuk teks aksesibilitas.`
+    - Source: `Meets WCAG AAA standards for accessible text. Calculated against background: { $backgroundColor }`
+    - Suggest: `Memenuhi standar WCAG AAA untuk teks yang dapat diakses.`
+    - In Indonesian the head noun comes first: "standar WCAG AAA". The source says "accessible text".
+- `colorpicker-tooltip-contrast-fail` — `devtools/client/colorpicker.ftl` — "standard" uses the English spelling; the Indonesian word is "standar".
+    - Current: `standard WCAG`
+    - Source: `Does not meet WCAG standards for accessible text. Calculated against background: { $backgroundColor }`
+    - Suggest: `standar WCAG`
+    - The standard Indonesian spelling is "standar".
 - `pauseOnAnyXHR` — `devtools/client/debugger.properties` — Duplicated word makes the checkbox label ungrammatical.
     - Current: `Jeda di URL semua URL`
     - Source: `Pause on any URL`
@@ -939,6 +1216,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `<strong>{ $property }</strong> has no effect on this element since it doesn’t scroll.`
     - Suggest: `tidak berpengaruh pada elemen ini karena tidak menggulir`
     - en-US is "…has no effect on this element since it doesn’t scroll"; the causal "karena" present in every sibling string is missing here.
+- `accessibility-infobar-keyboard-issue-focus-visible` — `devtools/shared/highlighters.ftl` — The word "focus" is left in English instead of the Indonesian "fokus" used everywhere else in the same strings.
+    - Current: `gaya focus`
+    - Source: `Focusable element may be missing focus styling.`
+    - Suggest: `gaya fokus`
+    - The surrounding strings use "fokus" ("diberi fokus"). "focus" here is the English spelling, not a code identifier.
 - `webconsole-css-warning-elements` — `devtools/shared/webconsole.ftl` — "Element" uses the English spelling instead of the standard Indonesian "Elemen".
     - Current: `Element yang cocok`
     - Source: `Elements matching selector: { $selector }`
@@ -1029,41 +1311,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `math table`
     - Suggest: `tabel matematika`
     - The Indonesian word for "table" is "tabel", as in "tabel pohon" elsewhere in this file. "table" here is a spelling error.
-- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — Typo: "usangi" instead of "usang".
-    - Current: `sudah usangi`
-    - Source: `Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }`
-    - Suggest: `sudah usang`
-    - "usangi" is not an Indonesian word; the parallel captureEvents string correctly uses "sudah usang".
-- `about-glean-label-for-ping-names` — `toolkit/toolkit/about/aboutGlean.ftl` — Code identifier inside <code> tags translated: <code>metrik</code>.
-    - Current: `ping <code>metrik</code>.`
-    - Source: `Select from the preceding list the ping your instrumentation is in. If it’s in a <a data-l10n-name="custom-ping-link">custom ping</a>, choose that one. Otherwise, the default for <code>event</code> metrics is the <code>…`
-    - Suggest: `ping <code>metrics</code>.`
-    - The developer comment says "Do not translate strings between <code> </code> tags"; <code>metrics</code> is the literal ping name. The sibling <code>events</code> was correctly left untranslated.
-- `about-logging-preset-webcodecs-label` — `toolkit/toolkit/about/aboutLogging.ftl` — API name written "WebCodec" instead of "WebCodecs".
-    - Current: `about-logging-preset-webcodecs-label = WebCodec`
-    - Source: `WebCodecs`
-    - Suggest: `about-logging-preset-webcodecs-label = WebCodecs`
-    - WebCodecs is the spec/API name and is kept correct in the accompanying description string in the same file.
-- `about-webrtc-closed-peerconnection-disclosure-hide-msg` — `toolkit/toolkit/about/aboutWebrtc.ftl` — "PeerConnections" translated as "Koneksi Peer" while the paired show-message keeps it untranslated.
-    - Current: `about-webrtc-closed-peerconnection-disclosure-hide-msg = Sembunyikan Koneksi Peer Tertutup`
-    - Source: `Hide Closed PeerConnections`
-    - Suggest: `about-webrtc-closed-peerconnection-disclosure-hide-msg = Sembunyikan PeerConnections Tertutup`
-    - The file's developer comment states PeerConnection is a proper noun that should not normally be translated, and the matching show-message (…-show-msg) keeps "PeerConnections".
-- `-mdn-brand-name` — `toolkit/toolkit/branding/brandings.ftl` — The MDN Web Docs brand name is translated despite the do-not-translate group comment.
-    - Current: `Dokumen Web MDN`
-    - Source: `MDN Web Docs`
-    - Suggest: `MDN Web Docs`
-    - The section comment states these feature names must be treated as a brand and cannot be transliterated or translated; every other entry in the block is left in English.
-- `btp-warning-tracker-classified` — `toolkit/toolkit/global/antiTracking.ftl` — "bounce tracker" is translated even though the developer comment forbids it.
-    - Current: `pelacak pentalan`
-    - Source: `{$gracePeriodSeconds ->} [other] “{ $siteHost }” has been classified as a bounce tracker. If it does not receive user activation within the next { $gracePeriodSeconds } seconds it will have its state purged.`
-    - Suggest: `bounce tracker`
-    - The comment above the string says 'Do not translate "bounce tracker"'. The sibling string btp-warning-tracker-purged correctly keeps "bounce tracker" in English, so the two console messages are also inconsistent.
-- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — Typo: "tersebit" should be "tersebut".
-    - Current: `situs tersebit`
-    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
-    - Suggest: `situs tersebut`
-    - "tersebit" is not an Indonesian word. The intended word is "tersebut" ("the/that"), which renders "the site".
+- _…and 22 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1327,6 +1575,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Feature Policy: Skipping unsupported feature name “%S”.`
     - Suggest: `Kebijakan Fitur:`
     - Stray capital I; the two adjacent FeaturePolicy strings spell it "Kebijakan Fitur".
+- `csp-ignored-because-of-directive` — `dom/dom/csp.ftl` — 'directive' is rendered as 'petunjuk' instead of the file's consistent term 'direktif'.
+    - Current: `karena petunjuk ‘{ $directive }’`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $ignored }’ because of ‘{ $directive }’ directive.`
+    - Suggest: `karena direktif ‘{ $directive }’`
+    - Every other CSP string translates 'directive' as 'direktif'. 'petunjuk' means 'hint/instruction', which is wrong for a CSP directive.
+- `csp-ignoring-invalid-report-group` — `dom/dom/csp.ftl` — 'directive' is left in English instead of the locale's term 'direktif'.
+    - Current: `grup directive report-to`
+    - Source: `Content-Security-Policy: Ignoring report-to directive group ‘{ $group }’ with invalid token ‘{ $character }’.`
+    - Suggest: `grup direktif report-to`
+    - The rest of the file translates 'directive' as 'direktif'.
 - `SSL_ERROR_INAPPROPRIATE_FALLBACK_ALERT` — `security/manager/chrome/pipnss/nsserrors.properties` — Typo "menilah" for "menolak".
     - Current: `Server menilah handshake`
     - Source: `The server rejected the handshake because the client downgraded to a lower TLS version than the server supports.`
@@ -1337,6 +1595,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Your connection to this website uses weak encryption and is not private. Other people can view your information or modify the website’s behavior.`
     - Suggest: `menggunakan enkripsi lemah`
     - Misspelling of "lemah" in a user-facing security warning.
+- `pipnss-not-a-ca-cert` — `security/manager/security/pipnss/pipnss.ftl` — "certificate authority list" is rendered as "daftar sertifikat otoritas" (authority certificate list), which doesn't match "otoritas sertifikat" earlier in the same sentence.
+    - Current: `daftar sertifikat otoritas`
+    - Source: `This is not a certificate authority certificate, so it can’t be imported into the certificate authority list.`
+    - Suggest: `daftar otoritas sertifikat`
+    - The term "certificate authority" is translated as "otoritas sertifikat" earlier in this string and in pipnss-ca-cert-exists. Reversing the word order here changes the meaning to "authority certificates".
 - `pippki-pw-empty-warning` — `security/manager/security/pippki/pippki.ftl` — Duplicated auxiliary: "akan tidak akan dilindungi".
     - Current: `Sandi dan kunci pribadi yang Anda simpan akan tidak akan dilindungi.`
     - Source: `Your stored passwords and private keys will not be protected.`
@@ -1352,22 +1615,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `To browse the list of data collected by { -glean-brand-name } per application, please consult the <a data-l10n-name="glean-dictionary-link">{ -glean-brand-name } Dictionary</a>.`
     - Suggest: `<a data-l10n-name="glean-dictionary-link">Kamus { -glean-brand-name }</a>`
     - The term reference expands immediately after "Dictionary" with no separator, producing the run-together string "DictionaryGlean"; the parallel string about-glean-about-data-explanation renders it as "{ -glean-brand-name } Kamus".
-- `about-reader-custom-colors-background2` — `toolkit/toolkit/about/aboutReader.ftl` — Stray colon added to a color-picker label.
-    - Current: `.label = Latar Belakang:`
-    - Source: `label: Background title: Edit color`
-    - Suggest: `.label = Latar Belakang`
-    - None of the sibling labels in this group (Teks, Tautan yang dikunjungi, …) carry a colon, and the en-US source has none.
-- `intl-title` — `toolkit/toolkit/about/aboutSupport.ftl` — "Internationalization" rendered with the adjective "Internasional".
-    - Current: `intl-title = Pelokalan dan Internasional`
-    - Source: `Internationalization & Localization`
-    - Suggest: `intl-title = Internasionalisasi dan Pelokalan`
-    - The heading pairs two process nouns; "Internasional" is an adjective and does not name the counterpart of "Pelokalan".
-- `contentanalysis-slow-agent-dialog-body-file-and-more` — `toolkit/toolkit/contentanalysis/contentanalysis.ftl` — "meemrlukan" has transposed letters.
-    - Current: `Proses ini mungkin meemrlukan waktu.`
-    - Source: `{$count ->} [one] { $agent } is reviewing “{ $filename }” and { $count } additional item against your organization’s data policies. This may take a moment. [other] { $agent } is reviewing “{ $filename }” and { $count }…`
-    - Suggest: `Proses ini mungkin memerlukan waktu.`
-    - All the sibling contentanalysis-slow-agent-dialog-body-* strings spell it "memerlukan".
-- _…and 8 more; see `state/` for the full list._
+- _…and 12 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
@@ -1486,6 +1734,91 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
     - Suggest: `‘{ $okString }’`
     - The en-US uses ‘…’ and the locale's convention is typographic quotes.
+- `csp-ignoring-directive-from-meta` — `dom/dom/csp.ftl` — Opening quote before the directive is missing.
+    - Current: `sumber { $directive }'`
+    - Source: `Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).`
+    - Suggest: `sumber ‘{ $directive }’`
+    - The source quotes the value as ‘…’, but the translation has only a closing quote.
+- `csp-ignoring-unsafe-eval` — `dom/dom/csp.ftl` — The closing quotes use the left single quote mark instead of the right one.
+    - Current: `‘unsafe-eval‘ atau ‘wasm-unsafe-eval‘`
+    - Source: `Content-Security-Policy: Ignoring ‘unsafe-eval’ or ‘wasm-unsafe-eval’ inside “{ $directive }”.`
+    - Suggest: `‘unsafe-eval’ atau ‘wasm-unsafe-eval’`
+    - The source closes with ’. Using ‘ as a closing quote is wrong.
+- `dom-deprecated-lenient-this` — `dom/dom/deprecations.ftl` — Straight double quotes are used around "this" instead of the curly quotes the locale uses.
+    - Current: `"this"`
+    - Source: `Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.`
+    - Suggest: `“this”`
+    - The source uses curly quotes, and the locale's convention is curly double quotes.
+- `html-parser-error-consecutive-hyphens` — `dom/dom/htmlparser.ftl` — A stray period after "misalnya" breaks the sentence in the middle.
+    - Current: `tetapi misalnya. “- -” dibolehkan.`
+    - Source: `Consecutive hyphens did not terminate a comment. “--” is not permitted inside a comment, but e.g. “- -” is.`
+    - Suggest: `tetapi misalnya “- -” dibolehkan.`
+    - The period belongs to the English abbreviation "e.g.". "Misalnya" is a full word and takes no period, so here it falsely ends the sentence.
+- `css-attribute-selector-bad-value` — `dom/dom/layout.ftl` — Straight single quotes used instead of curly quotes around the snippet.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source and other strings in the same file use curly single quotes.
+- `css-media-query-expected-feature-name` — `dom/dom/layout.ftl` — Straight single quotes used instead of curly quotes around the snippet.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected media feature name but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source and other strings in the same file use curly single quotes.
+- `css-pseudo-class-argument-not-identifier` — `dom/dom/layout.ftl` — Straight single quotes used instead of curly quotes around the snippet.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source and other strings in the same file use curly single quotes.
+- `css-pseudo-selector-bad-name` — `dom/dom/layout.ftl` — Straight single quotes used instead of curly quotes around the snippet.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source and other strings in the same file use curly single quotes.
+- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — Straight single quotes used instead of curly quotes around the snippet.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source and other strings in the same file use curly single quotes.
+- `css-pseudo-selector-unknown` — `dom/dom/layout.ftl` — Straight single quotes used instead of curly quotes around the snippet.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown pseudo-class or pseudo-element ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source and other strings in the same file use curly single quotes.
+- `layout-compositor-animation-warning-has-current-color` — `dom/dom/layout.ftl` — There is a double space after "Animasi".
+    - Current: `Animasi  ‘background-color’`
+    - Source: `Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.`
+    - Suggest: `Animasi ‘background-color’`
+    - A stray extra space shows up in the user-visible text.
+- `layout-forced-layout-start` — `dom/dom/layout.ftl` — There is a double space between “tidak” and “menggunakan”.
+    - Current: `tidak  menggunakan`
+    - Source: `Layout was forced before the page was fully loaded. If stylesheets are not yet loaded this may cause a flash of unstyled content.`
+    - Suggest: `tidak menggunakan`
+    - This extra space is part of the text users read.
+- `layout-image-map-circle-negative-radius` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the locale's curly double quotes.
+    - Current: `Atribut "coords"`
+    - Source: `The “coords” attribute of the <area shape="circle"> tag has a negative radius.`
+    - Suggest: `Atribut “coords”`
+    - The source and the locale convention both use curly double quotes.
+- `layout-image-map-circle-wrong-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the locale's curly double quotes.
+    - Current: `Atribut "coords"`
+    - Source: `The “coords” attribute of the <area shape="circle"> tag is not in the “center-x,center-y,radius” format.`
+    - Suggest: `Atribut “coords”`
+    - The source and the locale convention both use curly double quotes. This applies to the other quoted parts of the string too.
+- `layout-image-map-poly-odd-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the locale's curly double quotes.
+    - Current: `Atribut "coords"`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
+    - Suggest: `Atribut “coords”`
+    - The source and the locale convention both use curly double quotes. This applies to the other quoted parts of the string too.
+- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the locale's curly double quotes.
+    - Current: `Atribut "coords"`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
+    - Suggest: `Atribut “coords”`
+    - The source and the locale convention both use curly double quotes. This applies to the other quoted parts of the string too.
+- `layout-image-map-rect-bounds-error` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the locale's curly double quotes.
+    - Current: `Atribut "coords"`
+    - Source: `The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.`
+    - Suggest: `Atribut “coords”`
+    - The source and the locale convention both use curly double quotes (“ ”). This applies to the other quoted parts of the string too.
 - `dom-manifest-image-repeated-purposes` — `dom/dom/manifest.ftl` — The colon before the list of repeated purposes is missing.
     - Current: `tujuan yang berulang { $purposes }`
     - Source: `{ $memberName } item at index { $index } includes repeated purpose(s): { $purposes }.`
@@ -1506,11 +1839,36 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Text copied to clipboard`
     - Suggest: `text-copied = Teks telah disalin ke papan klip`
     - The adjacent raw-data-copied string and the copy buttons in the same file all use "papan klip".
+- `create-profile-name-invalid-character` — `toolkit/toolkit/global/createProfileWizard.ftl` — This string uses straight double quotes, but the locale uses curly double quotes.
+    - Current: `"{ $character }"`
+    - Source: `The character “{ $character }” is not allowed in profile names. Please choose a different name.`
+    - Suggest: `“{ $character }”`
+    - The locale convention is curly double quotes, and the source uses them here too.
 - `webext-uninstall-confirmation-message` — `toolkit/toolkit/global/extensions.ftl` — Straight double quotes are used where the locale convention and the source use curly quotes.
     - Current: `"{ $extension }"`
     - Source: `The extension “{ $extension }” is requesting to be uninstalled. What would you like to do?`
     - Suggest: `“{ $extension }”`
     - The locale's inferred quote style is curly double quotes, and the en-US source uses “ ”.
+- `profile-selection-delete-message` — `toolkit/toolkit/global/profileSelection.ftl` — Straight double quotes instead of curly quotes.
+    - Current: `"{ $path }"`
+    - Source: `Deleting a profile will remove the profile from the list of available profiles and cannot be undone. You may also choose to delete the profile data files, including your settings, certificates and other user-related dat…`
+    - Suggest: `“{ $path }”`
+    - Locale convention is curly-double quotes, matching the source.
+- `profile-selection-invalid-name-message` — `toolkit/toolkit/global/profileSelection.ftl` — Straight double quotes instead of curly quotes.
+    - Current: `"{ $name }"`
+    - Source: `The profile name “{ $name }” is not allowed.`
+    - Suggest: `“{ $name }”`
+    - Locale convention is curly-double quotes, matching the source.
+- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — Hyphen and straight quotes used instead of the em dash and curly quotes of the source and locale convention.
+    - Current: `Profil: '{ $name }' - Path: '{ $path }'`
+    - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
+    - Suggest: `Profil: “{ $name }” — Path: “{ $path }”`
+    - Locale convention is curly-double quotes and em dash; the source uses typographic quotes and an em dash.
+- `profile-selection-rename-prompt` — `toolkit/toolkit/global/profileSelection.ftl` — Straight double quotes instead of curly quotes.
+    - Current: `"{ $name }"`
+    - Source: `Rename the profile “{ $name }” to:`
+    - Suggest: `“{ $name }”`
+    - Locale convention is curly-double quotes, matching the source.
 - `findbar-entire-word` — `toolkit/toolkit/main-window/findbar.ftl` — "Whole Words" is labelled "Seluruh Teks" while its own status string says "seluruh kata".
     - Current: `Seluruh Teks`
     - Source: `accesskey: W label: Whole Words tooltiptext: Search whole words only`
