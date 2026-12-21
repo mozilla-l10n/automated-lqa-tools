@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 39 of 2,143 |
+| **Strings reviewed this run** | 4 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,18 +18,9 @@ Also for ru: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `NativeErrorPage.Security.BadCert.DeviceClock.v162` — `ru/firefox-ios.xliff` — The pronoun «оно» has no antecedent: the subject «часы» is plural and «время» has not appeared yet.
-    - Current: `Если оно верное`
-    - Source: `Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.`
-    - Suggest: `Если время указано верно`
-    - The source's "If this is right" refers to the clock setting. In Russian the previous sentence's subject is the plural «часы», so the neuter «оно» does not agree with anything.
-- `NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162` — `ru/firefox-ios.xliff` — "on %3$@" was translated word for word as «на %3$@», which is ungrammatical before a date in Russian.
-    - Current: `до %2$@ на %3$@`
-    - Source: `%1$@ doesn’t trust this site because it looks like the certificate provided isn’t valid until %2$@ on %3$@.`
-    - Suggest: `до %2$@ %3$@`
-    - %3$@ is a date. Russian does not use «на» in front of a date in this construction. The sibling Expired.Summary string correctly uses "%2$@ %3$@" without a preposition.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -54,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,143 |
+| Strings | 2,145 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `1fce504a8131` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 53 of 2,078 |
+| **Strings reviewed this run** | 25 of 2,103 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for cs: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `TabGroups.ManageTitle.v163` — `cs/firefox-ios.xliff` — The added word "skupiny" is wrong when %@ is the default tab list rather than a tab group.
+    - Current: `Správa skupiny „%@“`
+    - Source: `Manage “%@”`
+    - Suggest: `Správa „%@“`
+    - The developer comment says %@ can be the localized label for the default tab list, such as “All Tabs (20)”. That list is not a group, so "Správa skupiny „Všechny panely (20)“" would wrongly call it a group. The source just says Manage “%@”.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,8 +49,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,078 |
-| Missing strings | 65 |
+| Strings | 2,103 |
+| Missing strings | 42 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -59,10 +63,10 @@ _Nothing retired._
 
 ### Completeness
 
-**65 strings** are not translated yet, concentrated in:
+**42 strings** are not translated yet, concentrated in:
 
-- `cs/firefox-ios.xliff` — 36
 - `cs/firefox-ios.xliff` — 26
+- `cs/firefox-ios.xliff` — 13
 - `cs/firefox-ios.xliff` — 2
 - `cs/firefox-ios.xliff` — 1
 
@@ -74,8 +78,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `german-double` 16 | **german-double** |
-| ellipsis | `char` 34 | **char** |
+| quotes | `german-double` 17 | **german-double** |
+| ellipsis | `char` 36 | **char** |
 | dash | `em` 1, `en` 4 | **en** |
 
 ---
@@ -86,7 +90,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (91)
+## 3. Open findings (92)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -106,7 +110,7 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 55 |
+| 2 | Wrong content (says something other than the English) | 56 |
 | 3 | Degraded language (grammar, spelling, terminology) | 35 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
@@ -256,6 +260,11 @@ _Nothing in this category._
     - Source: `Limited content detected. This page may be restricted or mostly visual.`
     - Suggest: `Tato stránka může být omezená nebo převážně vizuální.`
     - The en-US uses "may be"; the Czech asserts it as fact, and also misses a comma before "nebo" in the "buď … nebo" construction.
+- `TabGroups.ManageTitle.v163` — `cs/firefox-ios.xliff` — The added word "skupiny" is wrong when %@ is the default tab list rather than a tab group.
+    - Current: `Správa skupiny „%@“`
+    - Source: `Manage “%@”`
+    - Suggest: `Správa „%@“`
+    - The developer comment says %@ can be the localized label for the default tab list, such as “All Tabs (20)”. That list is not a group, so "Správa skupiny „Všechny panely (20)“" would wrongly call it a group. The source just says Manage “%@”.
 - `TabsTray.SyncTabs.SyncTabsButton.Title.v119` — `cs/firefox-ios.xliff` — "Sync Tabs" translated as just "Synchronizovat" (Synchronize), dropping the object "tabs".
     - Current: `Synchronizovat`
     - Source: `Sync Tabs`
@@ -411,12 +420,7 @@ _Nothing in this category._
     - Source: `Search with Firefox`
     - Suggest: `Vyhledat pomocí Firefoxu`
     - The source names the product performing the search; the Czech omits it entirely.
-- `You don’t have any tabs open in Firefox on your other devices.` — `cs/firefox-ios.xliff` — The Firefox brand reference is dropped from the message.
-    - Current: `Ve vašich zařízeních nejsou otevřené žádné panely.`
-    - Source: `You don’t have any tabs open in Firefox on your other devices.`
-    - Suggest: `Na vašich dalších zařízeních nemáte ve Firefoxu otevřené žádné panely.`
-    - Source says "in Firefox on your other devices"; the Czech omits both "in Firefox" and "other".
-- _…and 7 more; see `state/` for the full list._
+- _…and 8 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 

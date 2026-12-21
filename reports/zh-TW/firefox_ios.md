@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 39 of 2,143 |
+| **Strings reviewed this run** | 4 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for zh-TW: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `NativeErrorPage.NoInternet.Description.v162` — `zh-TW/firefox-ios.xliff` — "Try connecting on a different device" is rendered as "try connecting to another device".
-    - Current: `試著連線到其他裝置`
-    - Source: `Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.`
-    - Suggest: `試著用其他裝置連線`
-    - The source means trying to get online using a different device. 連線到其他裝置 means connecting to another device, which is not the troubleshooting step the source suggests.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -49,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,143 |
+| Strings | 2,145 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -86,7 +82,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `firefox_ios/locales/zh-TW/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- 知道了！ is an accepted zh-TW rendering for "Dismiss" buttons on prompts, dialogs and settings messages. Do not flag it as wrong, as sounding like acceptance, or as something to replace with 取消, which means "Cancel", a different action. Examples: mozac_feature_prompts_save_payment_method_dismiss, ip_protection_settings_message_dismiss and webcompat_reporter_edit_url_dialog_dismiss all use 知道了！. This only covers 知道了！ for Dismiss. A Dismiss translation that actually says something else, such as accepting or saving, can still be flagged.
+- On buttons that close a prompt, dialog or settings message, 知道了！ ("Got it!") is a normal, accepted zh-TW rendering of "Dismiss". Do not flag it as a mistranslation, and do not suggest 取消 ("Cancel") instead, because cancelling is a different action from dismissing. Examples: mozac_feature_prompts_save_payment_method_dismiss, ip_protection_settings_message_dismiss and webcompat_reporter_edit_url_dialog_dismiss all correctly use 知道了！. It is still a defect if the context shows that 知道了！ would be read as accepting the action the dialog offers (e.g. agreeing to save data) instead of just closing it.
     _Behind it: 3 dismissals, 2 of them rejected in Pontoon._
 
     - `ip_protection_settings_message_dismiss` (android) — _rejected, reason inferred_: The string ID points to a visible dismiss button on a settings message, not an accessibility description, and 知道了！ is a normal, valid acknowledgement label for that button, so the finding was likely wrong.
@@ -95,13 +91,13 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ---
 
-## 3. Open findings (1)
+## 3. Open findings (0)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 1 |
+| 2 | Wrong content (says something other than the English) | 0 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -111,11 +107,7 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `NativeErrorPage.NoInternet.Description.v162` — `zh-TW/firefox-ios.xliff` — "Try connecting on a different device" is rendered as "try connecting to another device".
-    - Current: `試著連線到其他裝置`
-    - Source: `Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.`
-    - Suggest: `試著用其他裝置連線`
-    - The source means trying to get online using a different device. 連線到其他裝置 means connecting to another device, which is not the troubleshooting step the source suggests.
+_Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
@@ -133,9 +125,10 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (8)
+### Dismissed by hand (9)
 
 - `FirefoxHomepage.TrackerBlocker.NoTrackersBlocked.v153` — `zh-TW/firefox-ios.xliff` — pontoon-rejected (2026-11-12): rejected in Pontoon without comment; reason unclear
+- `NativeErrorPage.NoInternet.Description.v162` — `zh-TW/firefox-ios.xliff` — pontoon-rejected (2026-12-18): rejected in Pontoon without comment; reason unclear
 - `NativeErrorPage.NoInternetConnection.Description.v131` — `zh-TW/firefox-ios.xliff` — pontoon-rejected (2026-11-08): rejected in Pontoon without comment; reason unclear
 - `Onboarding.Modern.BrandRefresh.Customization.Toolbar.Description.v148` — `zh-TW/firefox-ios.xliff` — pontoon-rejected (2026-11-08): rejected in Pontoon without comment; reason unclear
 - `Onboarding.Modern.TermsOfService.PrivacyNoticeLink.v140` — `zh-TW/firefox-ios.xliff` — pontoon-rejected (2026-11-12): rejected in Pontoon without comment; likely reason (inferred): The English source ends with a full stop too, so the reviewer probably kept the original's 。 as matching the source, and nothing provided shows the sentence the finding says it sits in.

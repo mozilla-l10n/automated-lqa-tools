@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `1fce504a8131` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 39 of 2,143 |
+| **Strings reviewed this run** | 4 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,18 +18,9 @@ Also for en-GB: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155` — `en-GB/firefox-ios.xliff` — The two sentences of the source have been merged into a comma splice.
-    - Current: `as you browse, you’ll see them here.`
-    - Source: `%@ blocks trackers as you browse. You’ll see them here.`
-    - Suggest: `as you browse. You’ll see them here.`
-    - The en-US has two separate sentences. Joining two independent clauses with only a comma is ungrammatical in en-GB.
-- `VPN.Onboarding.LimitBody.v160` — `en-GB/firefox-ios.xliff` — The closing full stop from the source is missing.
-    - Current: `Start using it without signing in`
-    - Source: `Start using it without signing in.`
-    - Suggest: `Start using it without signing in.`
-    - The en-US body text ends with a full stop, and the en-GB string has dropped it.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -54,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,143 |
+| Strings | 2,145 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |

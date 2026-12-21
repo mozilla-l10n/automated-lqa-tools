@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 4 of 2,013 |
+| **Strings reviewed this run** | 0 of 2,013 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,13 +22,9 @@ Also for pl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `NSSpeechRecognitionUsageDescription` — `pl/firefox-ios.xliff` — Permission description reworded from "This lets Firefox transcribe your audio" into a statement that Firefox uses it, altering the meaning.
-    - Current: `Firefox używa tego do zamieniania głosu na tekst.`
-    - Source: `This lets Firefox transcribe your audio.`
-    - Suggest: `Pozwoli to Firefoksowi zamieniać głos na tekst.`
-    - The source describes an enabling permission ("This lets Firefox…"), consistent with the other permission strings translated as "Pozwoli to…"; the Polish asserts that Firefox already does this.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -50,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 99 |
 | Strings | 2,013 |
-| Missing strings | 130 |
+| Missing strings | 132 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -63,10 +59,10 @@ _Nothing retired._
 
 ### Completeness
 
-**130 strings** are not translated yet, concentrated in:
+**132 strings** are not translated yet, concentrated in:
 
 - `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
-- `pl/firefox-ios.xliff` — 35
+- `pl/firefox-ios.xliff` — 37
 - `pl/firefox-ios.xliff` — 5
 - `pl/firefox-ios.xliff` — 1
 - `pl/firefox-ios.xliff` — 1

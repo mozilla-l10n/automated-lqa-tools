@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 70 of 2,132 |
+| **Strings reviewed this run** | 3 of 2,133 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,13 +22,9 @@ Also for tr: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `CreditCard.EditCard.ViewCreditCardTitle.v116` — `tr/firefox-ios.xliff` — Inconsistent sentence casing: "Kartı Görüntüle" capitalizes the second word while all sibling strings in the same file use sentence case (e.g. "Kart ekle", "Kartı kaldır").
-    - Current: `Kartı Görüntüle`
-    - Source: `View Card`
-    - Suggest: `Kartı görüntüle`
-    - Turkish does not use title case; the rest of the EditCard strings consistently use sentence case.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -49,8 +45,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,132 |
-| Missing strings | 11 |
+| Strings | 2,133 |
+| Missing strings | 12 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -63,10 +59,10 @@ _Nothing retired._
 
 ### Completeness
 
-**11 strings** are not translated yet, concentrated in:
+**12 strings** are not translated yet, concentrated in:
 
 - `tr/firefox-ios.xliff` — 8
-- `tr/firefox-ios.xliff` — 3
+- `tr/firefox-ios.xliff` — 4
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 

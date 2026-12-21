@@ -26,6 +26,30 @@
  {
   "category": "B",
   "check": "llm",
+  "current": "Raggruppato",
+  "dismissed_because": "",
+  "fid": "f0582975a560",
+  "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+  "first_seen": "2026-12-21",
+  "impact": 2,
+  "last_seen": "2026-12-21",
+  "locale": "it",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The comment says this is the VoiceOver value for a collapsed section header, so it should be the opposite of 'Espanso'. 'Raggruppato' means 'grouped' and gives VoiceOver users the wrong state.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "f7d408dc",
+  "string_id": "NativeErrorPage.Security.Advanced.CollapsedValue.v163",
+  "suggest": "Compresso",
+  "summary": "'Collapsed' (state of a collapsible section) is translated as 'Raggruppato', which means 'grouped'.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
   "current": "Dì addio ai fastidiosi elementi traccianti",
   "dismissed_because": "DRAFT: the Italian wording is the agreed rendering for this screen",
   "fid": "7a01f30cc64e",

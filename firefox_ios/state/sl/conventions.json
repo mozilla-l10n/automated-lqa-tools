@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "sl",
-  "prose_chunks": 2006,
-  "strings": 2006
+  "prose_chunks": 2018,
+  "strings": 2018
  },
  "apostrophe": {
   "straight": 0,
@@ -33,7 +33,7 @@
   "straight-double": 15
  },
  "register": {
-  "formal": 62,
+  "formal": 66,
   "informal": 2
  }
 }

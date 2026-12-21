@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 109 of 2,006 |
+| **Strings reviewed this run** | 12 of 2,018 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for sl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `NativeErrorPage.Security.BadCert.Description.v162` — `sl/firefox-ios.xliff` — "emails" is rendered as "druge vnesene podatke" (other entered data), so e-mails are dropped from the list of things at risk.
+    - Current: `podatke o bančni kartici, gesla ali druge vnesene podatke`
+    - Source: `Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.`
+    - Suggest: `podatke o bančni kartici, gesla ali e-poštna sporočila`
+    - The en-US lists credit card info, passwords or emails. The Slovenian swaps emails for a vague 'other entered data', which changes the content of the warning.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,8 +49,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,006 |
-| Missing strings | 137 |
+| Strings | 2,018 |
+| Missing strings | 127 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -59,14 +63,14 @@ _Nothing retired._
 
 ### Completeness
 
-**137 strings** are not translated yet, concentrated in:
+**127 strings** are not translated yet, concentrated in:
 
 - `sl/firefox-ios.xliff` — 35
 - `sl/firefox-ios.xliff` — 28
-- `sl/firefox-ios.xliff` — 27
-- `sl/firefox-ios.xliff` — 13
-- `sl/firefox-ios.xliff` — 10
+- `sl/firefox-ios.xliff` — 22
+- `sl/firefox-ios.xliff` — 12
 - `sl/firefox-ios.xliff` — 8
+- `sl/firefox-ios.xliff` — 6
 - `sl/firefox-ios.xliff` — 3
 - `sl/firefox-ios.xliff` — 2
 - `sl/firefox-ios.xliff` — 2
@@ -85,7 +89,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | quotes | `straight-double` 15 | **straight-double** |
 | ellipsis | `char` 32 | **char** |
 | dash | `en` 11 | **en** |
-| register | `informal` 2, `formal` 62 | **formal** |
+| register | `informal` 2, `formal` 66 | **formal** |
 
 ---
 
@@ -93,16 +97,27 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 _Nothing reported._
 
+### Proposed conventions — not applied (1)
+
+Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `firefox_ios/locales/sl/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
+
+- Bulleted lists (alinejno naštevanje): Slovenian rules for capitalising list items differ from English. If list items do not end with a final punctuation mark, they start with a lowercase letter. Do not flag a lowercase first letter in a bullet or list item, and do not ask for it to be capitalised to match the English source. Examples: "upravitelj gesel", "zaupanja vredna shramba v oblaku". What is still a defect: a list that mixes the two styles. Flag a list where some items are capitalised and others are not. Also flag a list whose items start with a capital letter but do not end with a final punctuation mark. Do not suggest capitalising just one item in a list whose items are all lowercase.
+    _Behind it: 3 dismissals, 3 of them rejected in Pontoon._
+
+    - `preference_doh_increased_protection_info_2` (android) — _rejected, reviewer's comment_: vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Glede na kontekst je v redu, da je mala začetnica. Slovenski pravopis ima malo drugačna pravila za alinejno naštevanje kot angleški. Bodisi morajo biti male začetnice, bodisi mora biti na koncu vsake alineje končno ločilo.</p>
+    - `flow-recovery-key-download-storage-ideas-cloud` (mozilla_accounts) — _rejected, reason inferred_: The finding was likely wrong: the sibling item visible here ("upravitelj gesel") is also lowercase, so the list was already consistent and capitalizing only this item would break that.
+    - `flow-recovery-key-download-storage-ideas-pwd-manager` (mozilla_accounts) — _rejected, reason inferred_: The finding was likely wrong: the sibling item visible here ("zaupanja vredna shramba v oblaku") is also lowercase, so the list was already consistent and capitalizing only this item would break that.
+
 ---
 
-## 3. Open findings (12)
+## 3. Open findings (8)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 4 |
-| 3 | Degraded language (grammar, spelling, terminology) | 8 |
+| 3 | Degraded language (grammar, spelling, terminology) | 4 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -111,16 +126,6 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `LoginsList.NoLoginsFound.Description.v122` — `sl/firefox-ios.xliff` — "All passwords you save are encrypted" is rendered as "all passwords are stored encrypted", dropping the restriction to saved passwords.
-    - Current: `Vsa gesla so shranjena v šifrirani obliki.`
-    - Source: `The passwords you save or sync to %@ will be listed here. All passwords you save are encrypted.`
-    - Suggest: `Vsa gesla, ki jih shranite, so šifrirana.`
-    - The source limits the claim to passwords the user saves; the translation asserts that all passwords are stored encrypted.
-- `Menu.EnhancedTrackingProtection.Details.Trackers.v128` — `sl/firefox-ios.xliff` — "Trackers blocked" is translated as "Zavrnjenih sledilcev" (rejected) instead of blocked.
-    - Current: `Zavrnjenih sledilcev: %@`
-    - Source: `Trackers blocked: %@`
-    - Suggest: `Blokiranih sledilcev: %@`
-    - The source says blocked; elsewhere in the same file "blocks" is translated as "blokira", so "zavrnjenih" is both inaccurate and inconsistent.
 - `ExternalLink.ExternalMailLinkConfirmation.v136` — `sl/firefox-ios.xliff` — Translation drops "open email", saying only "open the default mail application".
     - Current: `Želite odpreti privzeto aplikacijo za e-pošto?`
     - Source: `Open email in the default mail application?`
@@ -131,11 +136,11 @@ _Nothing in this category._
     - Source: `Open sms in an external application?`
     - Suggest: `Želite odpreti sporočilo SMS v zunanji aplikaciji?`
     - Source is "Open sms in an external application?"; the object of opening (the SMS) is lost.
-- `FirefoxHomepage.Shortcuts.AddShortcut.URLTextFieldPlaceholder.v153` — `sl/firefox-ios.xliff` — "Website URL" rendered as "Naslov spletne strani", omitting URL and using "spletna stran" instead of "spletno mesto".
-    - Current: `Naslov spletne strani`
-    - Source: `Website URL`
-    - Suggest: `Naslov URL spletnega mesta`
-    - The related alert description uses "naslov URL spletnega mesta" for the same concept; this placeholder is inconsistent with it.
+- `NativeErrorPage.Security.BadCert.Description.v162` — `sl/firefox-ios.xliff` — "emails" is rendered as "druge vnesene podatke" (other entered data), so e-mails are dropped from the list of things at risk.
+    - Current: `podatke o bančni kartici, gesla ali druge vnesene podatke`
+    - Source: `Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.`
+    - Suggest: `podatke o bančni kartici, gesla ali e-poštna sporočila`
+    - The en-US lists credit card info, passwords or emails. The Slovenian swaps emails for a vague 'other entered data', which changes the content of the warning.
 - `Offline Website Data` — `sl/firefox-ios.xliff` — "Offline Website Data" translated as "Podatke pri delu brez povezave", dropping "Website".
     - Current: `Podatke pri delu brez povezave`
     - Source: `Offline Website Data`
@@ -167,16 +172,6 @@ _Nothing in this category._
     - Source: `Scan QR Code`
     - Suggest: `Skeniraj kodo QR`
     - The same source term "QR code" is rendered "kode QR" elsewhere in the same file; one form should be used.
-- `Menu.EnhancedTrackingProtection.ClearData.ToastMessage.v128` — `sl/firefox-ios.xliff` — "site data" is translated as "podatki spletnega mesta" here but as "podatke strani" in the related alert/button strings on the same screen.
-    - Current: `Piškotki in podatki spletnega mesta odstranjeni`
-    - Source: `Cookies and site data removed`
-    - Suggest: `Piškotki in podatki strani odstranjeni`
-    - Terminology inconsistency within the same feature: Menu.EnhancedTrackingProtection.ClearData.AlertTitle/ButtonTitle use "podatke strani".
-- `Menu.EnhancedTrackingProtection.Details.Trackers.Analytics.v132` — `sl/firefox-ios.xliff` — "Tracking content" is rendered as "Sledilna vsebina" but the developer comment identifies analytics trackers; more importantly the label is inconsistent with the other tracker rows which use the genitive count pattern.
-    - Current: `Sledilna vsebina: %@`
-    - Source: `Tracking content: %@`
-    - Suggest: `Sledilne vsebine: %@`
-    - The other rows on the same screen (Piškotkov za sledenje..., Sledilcev prstnih odtisov..., Sledilcev družbenih omrežij...) use the genitive counting form; this row breaks the pattern on the same screen.
 
 ### E. Typography, punctuation & spacing
 
@@ -195,13 +190,18 @@ _Nothing in this category._
 
 _One line each in `locales/sl/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (38)
+### Closed by the fixer (43)
 
 - `Alerts.RestoreTabs.Message.v109` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-03, string 2112de14): "Oprostite." is the standard formal Slovenian apology equivalent to "Sorry (about that)".
 - `CreditCard.Settings.Yes.v122` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-03, string ef6a551a): The quoted text "Posodobim kartico?" is not in this string; the translation "Posodobi" correctly renders "Update".
 - `DefaultBrowserCard.PeaceOfMind.Description.v108` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-03, string 85acf892): Slovenian Mozilla products consistently render tracker blocking with 'zavračati/zavrniti' (cf. 'Zavračanje' in string 10), so 'zavrne' is the established term.
 - `Enter passcode` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string 3ec7da51): unreliable finding: "geslo" is a plausible rendering, and nothing visible shows which passcode term the file uses.
+- `FirefoxHomepage.Shortcuts.AddShortcut.URLTextFieldPlaceholder.v153` — `sl/firefox-ios.xliff` — auto-suggest (2026-12-14, string 8bce8208): unreliable finding: "Naslov spletne strani" (web page address) correctly conveys a URL for a placeholder; the change is stylistic.
+- `LoginsList.NoLoginsFound.Description.v122` — `sl/firefox-ios.xliff` — auto-suggest (2026-12-14, string 674bf90a): unreliable finding: In context the passwords are the ones the user saves; the rendering conveys the same meaning and the change is stylistic.
 - `MainMenu.Submenus.Tools.ReaderView.Off.Title.v131` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-03, string 48d8d948): The quoted text "Prijavi nedelujočo stran …" does not appear in this translation, which has no ellipsis.
+- `Menu.EnhancedTrackingProtection.ClearData.ToastMessage.v128` — `sl/firefox-ios.xliff` — auto-suggest (2026-12-14, string 3310ad39): unreliable finding: "podatki spletnega mesta" is the standard Mozilla Slovenian term for site data; the alignment would arguably go the other way, not a confirmed defect here.
+- `Menu.EnhancedTrackingProtection.Details.Trackers.Analytics.v132` — `sl/firefox-ios.xliff` — auto-suggest (2026-12-14, string 24c2cebd): unreliable finding: "Sledilna vsebina: %@" is a correct label; switching to a genitive pattern is a stylistic preference.
+- `Menu.EnhancedTrackingProtection.Details.Trackers.v128` — `sl/firefox-ios.xliff` — auto-suggest (2026-12-14, string f36bddea): unreliable finding: "zavrniti" is an established rendering of block in Slovenian Mozilla localization; not clearly a mistranslation.
 - `Menu.Share.v99` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string c33ddeac): "Deli" is the usual Slovenian Mozilla label for the Share command.
 - `NSLocationWhenInUseUsageDescription` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string 14bbba07): unreliable finding: Omitting 'you visit' does not change the practical meaning; the translation is plausibly acceptable.
 - `NativeErrorPage.BadCertDomain.AdvancedWarning2.v149` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-30, string 611e4e1a): unreliable finding: On a corporate network the support team is typically the IT department; "IT-služba" is a natural localization.
@@ -232,9 +232,6 @@ _One line each in `locales/sl/dismissed.txt`. Delete the line and the finding re
 - `TabTrayOneMonthAgoTitle.v140` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string 46df1983): unreliable finding: Same genitive form as the sibling strings, which suggests a surrounding phrase; "1 mesec" would lose "ago", so this can't be confirmed without context.
 - `TabTrayOneWeekAgoTitle.v140` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string eb7fb2fc): unreliable finding: Same genitive form as the sibling strings, which suggests a surrounding phrase; "1 teden" would lose "ago", so this can't be confirmed without context.
 - `TermsOfUse.TermsOfUseHasOpened.v142` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string c59b84b6): unreliable finding: "Stran" is a reasonable word for the sheet in a screen-reader announcement; dropping it would be a style choice.
-- `WebCompatReporter.SubOption.CaptionsMissing.v154` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string 7d9dae70): unreliable finding: The noun phrase is an acceptable label for a sub-option; changing it to a clause would only be a style choice.
-- `WebCompatReporter.SubOption.MissingItems.v154` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string 25fc0261): unreliable finding: In a web-page compatibility reporter, "strani" is a harmless clarification and doesn't change the meaning.
-- `WebCompatReporter.Toast.ReportSent.v155` — `sl/firefox-ios.xliff` — auto-suggest (2026-11-09, string ff0f6ce4): unreliable finding: The sibling strings that supposedly use "prijava" can't be checked here, and "Poročilo poslano" is a correct translation.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/sl/dismissed.txt` brings the finding back now._
 

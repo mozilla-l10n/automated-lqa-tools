@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `1fce504a8131` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 39 of 2,143 |
+| **Strings reviewed this run** | 5 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,21 @@ Also for fr: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `TabGroups.ShowSelectedTabs.v163` — `fr/firefox-ios.xliff` — The opening parenthesis before the count is missing, which leaves an unbalanced ")".
+    - Current: `sélectionnés %@)`
+    - Source: `Show Selected (%@)`
+    - Suggest: `sélectionnés (%@)`
+    - The en-US "Show Selected (%@)" puts the count in parentheses. The French keeps only the closing one, so the button would read like "… sélectionnés 3)".
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `TabGroups.Accessibility.OptionsButton.v163` — `fr/firefox-ios.xliff` — Plural "des groupes" describes options for several groups, while the button manages only the current group.
+    - Current: `Options des groupes d’onglets`
+    - Source: `Tab group options`
+    - Suggest: `Options du groupe d’onglets`
+    - The developer comment says the button opens the management menu for the current group (or ungrouped tabs), so the label should be singular; the plural suggests a menu covering all groups, unlike the separate 'Menu des groupes d’onglets' switcher.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,7 +53,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,143 |
+| Strings | 2,145 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -89,8 +97,8 @@ _Nothing reported._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 0 |
-| 3 | Degraded language (grammar, spelling, terminology) | 1 |
-| 4 | Cosmetic (typography, spacing) | 0 |
+| 3 | Degraded language (grammar, spelling, terminology) | 0 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -98,11 +106,7 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `TabGroups.Accessibility.OptionsButton.v163` — `fr/firefox-ios.xliff` — Plural "des groupes" describes options for several groups, while the button manages only the current group.
-    - Current: `Options des groupes d’onglets`
-    - Source: `Tab group options`
-    - Suggest: `Options du groupe d’onglets`
-    - The developer comment says the button opens the management menu for the current group (or ungrouped tabs), so the label should be singular; the plural suggests a menu covering all groups, unlike the separate 'Menu des groupes d’onglets' switcher.
+_Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
@@ -114,7 +118,11 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `TabGroups.ShowSelectedTabs.v163` — `fr/firefox-ios.xliff` — The opening parenthesis before the count is missing, which leaves an unbalanced ")".
+    - Current: `sélectionnés %@)`
+    - Source: `Show Selected (%@)`
+    - Suggest: `sélectionnés (%@)`
+    - The en-US "Show Selected (%@)" puts the count in parentheses. The French keeps only the closing one, so the button would read like "… sélectionnés 3)".
 
 ---
 
@@ -170,8 +178,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (24)
+### Fixed to date (25)
 
+- `TabGroups.Accessibility.OptionsButton.v163` — `fr/firefox-ios.xliff` — fixed 2026-12-21
 - `ScanQRCode.ConfirmOpenURL.Message.v129` — `fr/firefox-ios.xliff` — fixed 2026-12-02
 - `Settings.Sync.UpdateBanner.Title.v162` — `fr/firefox-ios.xliff` — fixed 2026-12-02
 - `NativeErrorPage.BadCertDomain.Description.v149` — `fr/firefox-ios.xliff` — fixed 2026-11-16

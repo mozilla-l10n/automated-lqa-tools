@@ -631,6 +631,8 @@
   "NativeErrorPage.NoInternetConnection.TitleLabel.v131": "eafa725f 8ec5a5c2 b2ef942a",
   "NativeErrorPage.NoResponse.Description.v162": "32f690cb c7e2ba37 da7a6183",
   "NativeErrorPage.NoResponse.TitleLabel.v162": "619e4129 6b5ad718 25832df2",
+  "NativeErrorPage.Security.Advanced.CollapsedValue.v163": "c571e880 0eabf24c 2d15c8d4",
+  "NativeErrorPage.Security.Advanced.ExpandedValue.v163": "69c6eee5 fcd3e1ef e300fb2f",
   "NativeErrorPage.Security.Advanced.LearnMoreLink.v162": "a9442ad0 8edf7739 cdab5ce6",
   "NativeErrorPage.Security.Advanced.ProceedButton.v162": "ba9027f3 5f782070 87e9fe5b",
   "NativeErrorPage.Security.Advanced.Summary.v162": "f1a7fedf aa4803e1 c066894b",
@@ -1298,13 +1300,13 @@
   "TabGroups.SelectTabsPrompt.v163": "3159e545 977625af 30252720",
   "TabGroups.SelectedTabsTitle.v163": "43cf30d6 121754d8 896ee6c8",
   "TabGroups.ShareGroup.v163": "15999fcc 454b4ea5 0d8425ef",
-  "TabGroups.ShowSelections.v163": "19572380 d7e9d608 0c7deb4f",
+  "TabGroups.ShowSelectedTabs.v163": "9d679b04 b7f44863 0c7deb4f",
   "TabGroups.SwitchTabGroups.v163": "5094c89a 3348f000 3ebc0af7",
   "TabGroups.Ungroup.v163": "de4c4016 245698c2 048d721f",
   "TabGroups.UngroupConfirmation.ConfirmButton.v163": "de4c4016 245698c2 f513abbc",
   "TabGroups.UngroupMessage.v163": "9af98474 00a09423 a27c5dfa",
   "TabGroups.UngroupTitle.v163": "623ea262 245128d8 38f39302",
-  "TabGroups.UngroupedTabsTitle.v163": "cb8dd153 d6d7ad8a 374749bc"
+  "TabGroups.UngroupedTabsCountTitle.v163": "fa1168df bfe085f7 374749bc"
  },
  "Shared/Supporting Files/en-US.lproj/TabLocation.strings": {
   "Address.Bar.Reload.A11y.Hint.v124": "429f49f9 c43dd035 917cb17b",

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `7721bdfc0ad9` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 53 of 2,143 |
+| **Strings reviewed this run** | 4 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,44 +20,15 @@ Also for pt-PT: [Firefox for Android](android.md) · [Firefox](firefox.md)
 
 ### 🆕 New findings (1)
 
-- `NativeErrorPage.Security.BadCert.NetworkTip.v162` — `pt-PT/firefox-ios.xliff` — The phrase "Se está uma rede empresarial" is missing the contraction "numa", so the sentence is ungrammatical.
-    - Current: `Se está uma rede empresarial`
-    - Source: `You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.`
-    - Suggest: `Se está numa rede empresarial`
-    - The source says "If you're on a corporate network". In Portuguese, "estar" needs "em" + article ("numa") here, and without it the sentence is ungrammatical.
+- `TabGroups.ShowSelectedTabs.v163` — `pt-PT/firefox-ios.xliff` — "selecionado" is singular, but the button refers to the selected tabs, which can be several.
+    - Current: `Mostrar selecionado (%@)`
+    - Source: `Show Selected (%@)`
+    - Suggest: `Mostrar selecionados (%@)`
+    - The developer comment says the button opens a panel of the selected tabs, and %@ is their count. The implied noun "separadores" is masculine plural, so the participle should be "selecionados". The singular form reads as "show the selected one" next to a count such as 3. The plural form also works when the count is 1.
 
-### ✅ Fixed since the last run (6)
+### ✅ Fixed since the last run (0)
 
-- `TabGroups.IconNames.Car.v163` — `pt-PT/firefox-ios.xliff` — The label for a single car icon is in the plural ("Automóveis" = "Cars").
-    - Current: `Automóveis`
-    - Source: `Car`
-    - Suggest: `Automóvel`
-    - The en-US "Car" is a VoiceOver label for one car icon. The other icon labels are singular (Cama, Livro, Nuvem), so the plural is the wrong grammatical number.
-- `TabGroups.IconNames.Default.v163` — `pt-PT/firefox-ios.xliff` — The English word 'stack' was left untranslated in the VoiceOver label.
-    - Current: `stack de separadores`
-    - Source: `Default, tab stack`
-    - Suggest: `pilha de separadores`
-    - 'Tab stack' describes the icon and should be in Portuguese, e.g. 'pilha de separadores'.
-- `TabGroups.IconNames.Map.v163` — `pt-PT/firefox-ios.xliff` — The icon name 'Map' (a noun) was translated as the verb 'Mapear' (to map).
-    - Current: `Mapear`
-    - Source: `Map`
-    - Suggest: `Mapa`
-    - The developer comment says this labels the map icon, so a noun is needed. 'Mapear' means 'to map'.
-- `TabGroups.IconNames.Smiley.v163` — `pt-PT/firefox-ios.xliff` — 'Face' drops the 'smiling' meaning of 'Smiley'.
-    - Current: `Face`
-    - Source: `Smiley`
-    - Suggest: `Cara sorridente`
-    - The developer comment describes a smiling face icon. 'Face' alone does not identify it for VoiceOver users.
-- `TabGroups.ShareGroup.v163` — `pt-PT/firefox-ios.xliff` — "Share Group" is translated as "Novo" ("New"), which is an unrelated action.
-    - Current: `Novo`
-    - Source: `Share Group`
-    - Suggest: `Partilhar grupo`
-    - The source and the comment describe a menu item that shares links to all tabs in the group. "Novo" means "New", so it names the wrong action.
-- `Wallpapers.Editor.Confirm.A11yLabel.v162` — `pt-PT/firefox-ios.xliff` — English-style title case: "Fundo" is capitalised, unlike the sentence case used in the rest of the locale.
-    - Current: `Definir Fundo`
-    - Source: `Set Wallpaper`
-    - Suggest: `Definir fundo`
-    - pt-PT strings use sentence case (e.g. "Nova pasta", "Ver cartão"), and the capital F copies English title case.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -78,7 +49,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,143 |
+| Strings | 2,145 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -113,7 +84,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (54)
+## 3. Open findings (55)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -129,7 +100,7 @@ _Also listed under their own category below._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 17 |
-| 3 | Degraded language (grammar, spelling, terminology) | 37 |
+| 3 | Degraded language (grammar, spelling, terminology) | 38 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -291,6 +262,11 @@ _Nothing in this category._
     - Source: `Add extra protection in %1$@ when you browse on the go.`
     - Suggest: `no %1$@`
     - "in %1$@" (e.g. "in Firefox") should be "no %1$@" in Portuguese; "nop" is not a word.
+- `TabGroups.ShowSelectedTabs.v163` — `pt-PT/firefox-ios.xliff` — "selecionado" is singular, but the button refers to the selected tabs, which can be several.
+    - Current: `Mostrar selecionado (%@)`
+    - Source: `Show Selected (%@)`
+    - Suggest: `Mostrar selecionados (%@)`
+    - The developer comment says the button opens a panel of the selected tabs, and %@ is their count. The implied noun "separadores" is masculine plural, so the participle should be "selecionados". The singular form reads as "show the selected one" next to a count such as 3. The plural form also works when the count is 1.
 - `TermsOfUse.ReviewAndAcceptText.v142` — `pt-PT/firefox-ios.xliff` — "despender" takes a direct object; "despenda de um momento" is ungrammatical.
     - Current: `despenda de um momento`
     - Source: `Please take a moment to review and accept. Learn more`

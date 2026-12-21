@@ -975,12 +975,36 @@
   },
   "rationale": "The developer comment says the button opens the management menu for the current group (or ungrouped tabs), so the label should be singular; the plural suggests a menu covering all groups, unlike the separate 'Menu des groupes d’onglets' switcher.",
   "reads_as_deliberate": false,
-  "resolved_on": "",
-  "status": "open",
+  "resolved_on": "2026-12-21",
+  "status": "fixed",
   "string_hash": "493551d2",
   "string_id": "TabGroups.Accessibility.OptionsButton.v163",
   "suggest": "Options du groupe d’onglets",
   "summary": "Plural \"des groupes\" describes options for several groups, while the button manages only the current group.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "E",
+  "check": "llm",
+  "current": "sélectionnés %@)",
+  "dismissed_because": "",
+  "fid": "e8fb122edd46",
+  "file": "Shared/Supporting Files/en-US.lproj/TabGroups.strings",
+  "first_seen": "2026-12-21",
+  "impact": 4,
+  "last_seen": "2026-12-21",
+  "locale": "fr",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The en-US \"Show Selected (%@)\" puts the count in parentheses. The French keeps only the closing one, so the button would read like \"… sélectionnés 3)\".",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "8c664102",
+  "string_id": "TabGroups.ShowSelectedTabs.v163",
+  "suggest": "sélectionnés (%@)",
+  "summary": "The opening parenthesis before the count is missing, which leaves an unbalanced \")\".",
   "suppressed_by": ""
  },
  {

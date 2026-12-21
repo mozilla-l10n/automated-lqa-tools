@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `1fce504a8131` |
-| **Previous run** | 2026-12-07 @ `b518737a9a24` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
+| **Previous run** | 2026-12-14 @ `1fce504a8131` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 132 of 2,018 |
+| **Strings reviewed this run** | 0 of 2,018 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for es-ES: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `Onboarding.MultiDay.NotificationCard.BodyText.v159` — `es-ES/firefox-ios.xliff` — "reportes de privacidad" uses the Latin American term; es-ES uses "informe".
-    - Current: `reportes de privacidad`
-    - Source: `Get %@ protection updates, tips, and your privacy report.`
-    - Suggest: `tu informe de privacidad`
-    - In Spain the usual word for "report" is "informe", and Mozilla's es-ES translations call this the "informe de privacidad". The en-US also refers to a single report ("your privacy report").
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -50,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 100 |
 | Strings | 2,018 |
-| Missing strings | 125 |
+| Missing strings | 127 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -63,10 +59,10 @@ _Nothing retired._
 
 ### Completeness
 
-**125 strings** are not translated yet, concentrated in:
+**127 strings** are not translated yet, concentrated in:
 
 - `es-ES/firefox-ios.xliff` — 85
-- `es-ES/firefox-ios.xliff` — 35
+- `es-ES/firefox-ios.xliff` — 37
 - `es-ES/firefox-ios.xliff` — 3
 - `es-ES/firefox-ios.xliff` — 2
 

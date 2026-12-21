@@ -631,6 +631,8 @@
   "NativeErrorPage.NoInternetConnection.TitleLabel.v131": "fbfbf877 8ec5a5c2 b2ef942a",
   "NativeErrorPage.NoResponse.Description.v162": "87816852 c7e2ba37 da7a6183",
   "NativeErrorPage.NoResponse.TitleLabel.v162": "e5f84be2 6b5ad718 25832df2",
+  "NativeErrorPage.Security.Advanced.CollapsedValue.v163": "eba00451 0eabf24c 2d15c8d4",
+  "NativeErrorPage.Security.Advanced.ExpandedValue.v163": "c980b642 fcd3e1ef e300fb2f",
   "NativeErrorPage.Security.Advanced.LearnMoreLink.v162": "d9eb84f5 8edf7739 cdab5ce6",
   "NativeErrorPage.Security.Advanced.ProceedButton.v162": "65897533 5f782070 87e9fe5b",
   "NativeErrorPage.Security.Advanced.Summary.v162": "7d522ca4 aa4803e1 c066894b",
@@ -1223,7 +1225,7 @@
   "TabGroups.Accessibility.GroupNameRequired.v163": "941bbf74 4b19a16f 51f03233",
   "TabGroups.Accessibility.MenuButton.v163": "affcea34 eb91f76c bd1dbdad",
   "TabGroups.Accessibility.NewTabButton.v163": "372d6881 100b75ca f324f937",
-  "TabGroups.Accessibility.OptionsButton.v163": "493551d2 f6b7e338 08cb72c2",
+  "TabGroups.Accessibility.OptionsButton.v163": "e5548885 f6b7e338 08cb72c2",
   "TabGroups.Cancel.v163": "2754ef7a 871d661d 5a521249",
   "TabGroups.CloseAllTabs.v163": "fbbbff6f 8be047fb 1306080b",
   "TabGroups.CloseSelectionButton.v163": "5a00f1df 0e7c6115 f3c7b180",
@@ -1298,13 +1300,13 @@
   "TabGroups.SelectTabsPrompt.v163": "426a604d 977625af 30252720",
   "TabGroups.SelectedTabsTitle.v163": "081659d6 121754d8 896ee6c8",
   "TabGroups.ShareGroup.v163": "481ca61c 454b4ea5 0d8425ef",
-  "TabGroups.ShowSelections.v163": "e5c73f87 d7e9d608 0c7deb4f",
+  "TabGroups.ShowSelectedTabs.v163": "8c664102 b7f44863 0c7deb4f",
   "TabGroups.SwitchTabGroups.v163": "d83809d4 3348f000 3ebc0af7",
   "TabGroups.Ungroup.v163": "1fe12bda 245698c2 048d721f",
   "TabGroups.UngroupConfirmation.ConfirmButton.v163": "1fe12bda 245698c2 f513abbc",
   "TabGroups.UngroupMessage.v163": "db284bc2 00a09423 a27c5dfa",
   "TabGroups.UngroupTitle.v163": "79a4a9f3 245128d8 38f39302",
-  "TabGroups.UngroupedTabsTitle.v163": "64ece841 d6d7ad8a 374749bc"
+  "TabGroups.UngroupedTabsCountTitle.v163": "68cc99cf bfe085f7 374749bc"
  },
  "Shared/Supporting Files/en-US.lproj/TabLocation.strings": {
   "Address.Bar.Reload.A11y.Hint.v124": "af0f34f6 c43dd035 917cb17b",

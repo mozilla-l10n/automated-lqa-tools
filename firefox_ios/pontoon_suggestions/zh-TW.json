@@ -1118,9 +1118,14 @@
    "source": "Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.",
    "original": "您可以試著連線到其他裝置、檢查您的數據機或路由器，或將 Wi-Fi 斷線重連。",
    "text": "您可以試著用其他裝置連線、檢查您的數據機或路由器，或將 Wi-Fi 斷線重連。",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "dismissal": "NativeErrorPage.NoInternet.Description.v162 @ Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings — pontoon-rejected (2026-12-18): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12613478,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox-for-ios/firefox-ios.xliff/?string=346473",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   }
  ]
 }
