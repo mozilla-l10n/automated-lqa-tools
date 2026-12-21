@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 13 of 2,686 |
+| **Strings reviewed this run** | 13 of 2,699 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for pt-PT: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md)
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `wrex_widget_onboarding_title` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — The idiom "Keep tabs on" (follow closely) was translated literally as keeping browser tabs on the team.
+    - Current: `Manter separadores em %1$s`
+    - Source: `Keep tabs on %1$s`
+    - Suggest: `Acompanhe o %1$s`
+    - "Keep tabs on X" means to follow or keep track of X. The comment says this is a sports widget title for following a team. "Manter separadores em" means "keep browser tabs on", which makes no sense here.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +49,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,686 |
+| Strings | 2,699 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -84,13 +88,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (61)
+## 3. Open findings (62)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 22 |
+| 2 | Wrong content (says something other than the English) | 23 |
 | 3 | Degraded language (grammar, spelling, terminology) | 37 |
 | 4 | Cosmetic (typography, spacing) | 2 |
 
@@ -210,6 +214,11 @@ _Nothing in this category._
     - Source: `Translating`
     - Suggest: `A traduzir`
     - The developer comment says this inactive button text indicates a translation is currently in progress; pt-PT expresses that with "A traduzir", whereas "Tradução" is just the noun.
+- `wrex_widget_onboarding_title` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — The idiom "Keep tabs on" (follow closely) was translated literally as keeping browser tabs on the team.
+    - Current: `Manter separadores em %1$s`
+    - Source: `Keep tabs on %1$s`
+    - Suggest: `Acompanhe o %1$s`
+    - "Keep tabs on X" means to follow or keep track of X. The comment says this is a sports widget title for following a team. "Manter separadores em" means "keep browser tabs on", which makes no sense here.
 
 ### C. Grammar, agreement & spelling
 

@@ -1,5 +1,38 @@
 {
- "input": "93626e6637e1aaa80ecc9c8352f642ad35a911fcec9785952239582cdf87d7d1",
- "date": "2026-12-14",
- "proposals": []
+ "input": "f71c6dbff3281ffd2bafd4b4db7ce5668f74884d42fd8c00547a602e9e747f15",
+ "date": "2026-12-21",
+ "proposals": [
+  {
+   "rule": "In bulleted/enumerated list items, a lowercase initial letter is correct Slovenian orthography (Slovenian list rules differ from English: items either start lowercase or each item ends with terminal punctuation). Do not ask to capitalize the first letter of a list item to match English, e.g. \"upravitelj gesel\", \"zaupanja vredna shramba v oblaku\". Still flag a list whose items mix patterns (some capitalized, some not), or capitalized items that lack end punctuation on each item.",
+   "support": [
+    {
+     "project": "android",
+     "string_id": "preference_doh_increased_protection_info_2",
+     "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reviewer's comment",
+     "date": "2026-11-03",
+     "reason": "vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Glede na kontekst je v redu, da je mala začetnica. Slovenski pravopis ima malo drugačna pravila za alinejno naštevanje kot angleški. Bodisi morajo biti male začetnice, bodisi mora biti na koncu vsake alineje končno ločilo.</p>"
+    },
+    {
+     "project": "mozilla_accounts",
+     "string_id": "flow-recovery-key-download-storage-ideas-cloud",
+     "file": "settings.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-12-11",
+     "reason": "The finding was likely wrong: the sibling item visible here (\"upravitelj gesel\") is also lowercase, so the list was already consistent and capitalizing only this item would break that."
+    },
+    {
+     "project": "mozilla_accounts",
+     "string_id": "flow-recovery-key-download-storage-ideas-pwd-manager",
+     "file": "settings.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-12-11",
+     "reason": "The finding was likely wrong: the sibling item visible here (\"zaupanja vredna shramba v oblaku\") is also lowercase, so the list was already consistent and capitalizing only this item would break that."
+    }
+   ]
+  }
+ ]
 }

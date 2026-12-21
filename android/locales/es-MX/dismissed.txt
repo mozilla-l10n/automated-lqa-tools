@@ -15,3 +15,5 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+mozac_feature_listentopage_playback_speed_option @ mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values/strings.xml — pontoon-rejected (2026-12-16): rejected in Pontoon without comment; likely reason (inferred): Probably a deliberate choice to use a capital X for playback speed: its sibling string also uses X and the same fix was rejected there too, though no recorded es-MX convention covers this.
+mozac_feature_listentopage_playback_speed_option_default @ mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values/strings.xml — pontoon-rejected (2026-12-16): rejected in Pontoon without comment; likely reason (inferred): Probably a deliberate choice to use a capital X for playback speed: its sibling string also uses X and the same fix was rejected there too, though no recorded es-MX convention covers this.

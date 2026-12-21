@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 9 of 2,674 |
+| **Strings reviewed this run** | 0 of 2,674 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,33 +22,9 @@ Also for ro: [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.
 
 _No new findings._
 
-### ✅ Fixed since the last run (5)
+### ✅ Fixed since the last run (0)
 
-- `mozac_feature_addons_permissions_data_collection_locationInfo_short_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ro/strings.xml` — Uses the cedilla ţ instead of the comma-below ț.
-    - Current: `locaţie`
-    - Source: `location`
-    - Suggest: `locație`
-    - Standard Romanian spelling uses the comma-below ț, and the rest of the batch does too (e.g. "îți"). The cedilla form is inconsistent with that.
-- `my_longest_fox_is` — `mozilla-mobile/fenix/app/longfox/src/main/res/values-ro/strings.xml` — There is a double space before the score placeholder.
-    - Current: `este de  %1$d`
-    - Source: `My longest fox is %1$d! #longfox %2$s`
-    - Suggest: `este de %1$d`
-    - Users see the extra space in the shared text.
-- `change_file_extension_confirm_button` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — Button label has a trailing full stop not present in the source.
-    - Current: `Da, schimbă-l.`
-    - Source: `Yes, change it`
-    - Suggest: `Da, schimbă-l`
-    - The source button label "Yes, change it" has no terminal punctuation; button labels should not end with a period.
-- `change_file_extension_description` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — A spaced hyphen is used as a dash instead of the locale's em dash.
-    - Current: `aplicație - ceea ce`
-    - Source: `This might open the file in a different app and be risky for your device.`
-    - Suggest: `aplicație — ceea ce`
-    - The ro convention is the em dash; a hyphen between spaces is used here as a sentence dash.
-- `ai_controls_banner_headline` — `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — There are two spaces before the app name placeholder, where there should be one.
-    - Current: `în  %s`
-    - Source: `You always have a choice in %s`
-    - Suggest: `în %s`
-    - The source has one space before %s. The extra space appears in the banner headline that users see.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -70,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,674 |
-| Missing strings | 12 |
+| Missing strings | 25 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -86,10 +62,10 @@ _Nothing retired._
 
 ### Completeness
 
-**12 strings** are not translated yet, concentrated in:
+**25 strings** are not translated yet, concentrated in:
 
+- `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — 18
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
-- `mozilla-mobile/fenix/app/src/main/res/values-ro/strings.xml` — 5
 
 **Files absent from the locale:**
 

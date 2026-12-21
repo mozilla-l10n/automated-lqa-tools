@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,664 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,664 |
-| Missing strings | 22 |
+| Missing strings | 35 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -62,9 +62,9 @@ _Nothing retired._
 
 ### Completeness
 
-**22 strings** are not translated yet, concentrated in:
+**35 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — 13
+- `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — 26
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-pl/strings.xml` — 2
 

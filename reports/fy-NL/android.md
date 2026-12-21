@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 16 of 2,686 |
+| **Strings reviewed this run** | 10 of 2,695 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,21 +18,21 @@ Also for fy-NL: [Firefox](firefox.md) · [Focus for Android](focus_android.md)
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `accessibility_text_size_sample_text_1` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fy-rNL/strings.xml` — `accessibility_text_size_sample_text_1` uses a straight apostrophe
-    - Current: `Dit is foarbyldtekst. Hjir wurdt mei toand hoe't tekst werjûn wurdt, wannear't jo mei dizze ynstelling de ôfmjitting fergrutsje of ferlytsje.`
-    - Source: `This is sample text. It is here to show how text will appear when you increase or decrease the size with this setting.`
-    - The tree uses ’ 114 times against 2 straight.
+_No new findings._
+
+### ✅ Fixed since the last run (2)
+
 - `accessibility_text_size_sample_text_1` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fy-rNL/strings.xml` — Straight apostrophes are used in "hoe't" and "wannear't", but the fy-NL house style is the typographic apostrophe.
     - Current: `hoe't tekst werjûn wurdt, wannear't`
     - Source: `This is sample text. It is here to show how text will appear when you increase or decrease the size with this setting.`
     - Suggest: `hoe’t tekst werjûn wurdt, wannear’t`
     - The fy-NL conventions use the typographic apostrophe (’), with 101 typographic against 8 straight. Other strings in this batch use ’, for example "dy’t".
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
+- `accessibility_text_size_sample_text_1` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fy-rNL/strings.xml` — `accessibility_text_size_sample_text_1` uses a straight apostrophe
+    - Current: `Dit is foarbyldtekst. Hjir wurdt mei toand hoe't tekst werjûn wurdt, wannear't jo mei dizze ynstelling de ôfmjitting fergrutsje of ferlytsje.`
+    - Source: `This is sample text. It is here to show how text will appear when you increase or decrease the size with this setting.`
+    - The tree uses ’ 114 times against 2 straight.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -53,8 +53,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,686 |
-| Missing strings | 0 |
+| Strings | 2,695 |
+| Missing strings | 4 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -66,11 +66,15 @@ _Nothing retired._
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 1 |
+| Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**4 strings** are not translated yet, concentrated in:
+
+- `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — 4
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -81,7 +85,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-single` 26 | **curly-single** |
-| apostrophe | `typographic` 114, `straight` 2 | **typographic** |
+| apostrophe | `typographic` 117 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `en` 6 | **en** |
 
@@ -93,15 +97,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (3)
+## 3. Open findings (0)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 1 |
+| 2 | Wrong content (says something other than the English) | 0 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
-| 4 | Cosmetic (typography, spacing) | 2 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -109,11 +113,7 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `mozac_menu_customize_item_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fy-rNL/strings.xml` — 'ferburgen yn menu' says the item is hidden in the menu rather than hidden from (removed out of) the menu.
-    - Current: `ferburgen yn menu`
-    - Source: `%1$s hidden from menu`
-    - Suggest: `ferburgen út menu`
-    - The source and comment describe the item being removed from the menu into the 'Hidden items' area; 'yn' (in) implies it stays in the menu.
+_Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
@@ -125,15 +125,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `accessibility_text_size_sample_text_1` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fy-rNL/strings.xml` — `accessibility_text_size_sample_text_1` uses a straight apostrophe
-    - Current: `Dit is foarbyldtekst. Hjir wurdt mei toand hoe't tekst werjûn wurdt, wannear't jo mei dizze ynstelling de ôfmjitting fergrutsje of ferlytsje.`
-    - Source: `This is sample text. It is here to show how text will appear when you increase or decrease the size with this setting.`
-    - The tree uses ’ 114 times against 2 straight.
-- `accessibility_text_size_sample_text_1` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fy-rNL/strings.xml` — Straight apostrophes are used in "hoe't" and "wannear't", but the fy-NL house style is the typographic apostrophe.
-    - Current: `hoe't tekst werjûn wurdt, wannear't`
-    - Source: `This is sample text. It is here to show how text will appear when you increase or decrease the size with this setting.`
-    - Suggest: `hoe’t tekst werjûn wurdt, wannear’t`
-    - The fy-NL conventions use the typographic apostrophe (’), with 101 typographic against 8 straight. Other strings in this batch use ’, for example "dy’t".
+_Nothing in this category._
 
 ---
 
@@ -153,7 +145,7 @@ _Nothing in this category._
 
 _One line each in `locales/fy-NL/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (39)
+### Closed by the fixer (40)
 
 - `about_crashes` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-13, string 790b91f0): fy-NL Firefox uses 'ungelok' for crashes (e.g. Ungelokrapporten), and per locale rules a capitalised initial never carries a diacritic.
 - `ai_controls_block_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-13, string 31958d5b): unreliable finding: 'AI troch %1$s brûke' (use AI via Firefox) conveys essentially the same meaning as AI provided by Firefox.
@@ -167,6 +159,7 @@ _One line each in `locales/fy-NL/dismissed.txt`. Delete the line and the finding
 - `mozac_feature_listentopage_notification_playback_speed_0_25` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-06, string 2e0e0701): Frisian orthography drops the circumflex on a capitalised sentence-initial 'ôf', giving 'Of'; lowercase 'ôf' elsewhere is consistent.
 - `mozac_feature_listentopage_notification_playback_speed_0_5` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-06, string 55a35ca8): Frisian orthography drops the circumflex on a capitalised sentence-initial 'ôf', giving 'Of'.
 - `mozac_feature_listentopage_notification_playback_speed_0_75` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-06, string 619c8299): Frisian orthography drops the circumflex on a capitalised sentence-initial 'ôf', giving 'Of'.
+- `mozac_menu_customize_item_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-12-14, string 836bf26e): unreliable finding: 'ferburgen yn menu' can plausibly be read as 'hidden within the menu (configuration)', so it is not clearly a reversed meaning, and the alternative 'út menu' is a matter of judgement.
 - `nova_onboarding_marketing_body_line_three` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-13, string bfbb08d4): unreliable finding: The English source is itself elliptical; the translation is a reasonable rendering of it.
 - `nova_onboarding_set_to_default_subtitle` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-13, string 01395599): unreliable finding: Blocking companies that spy on your clicks is functionally the same message; not a reversal of meaning.
 - `phone_feature_blocked_intro` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — auto-suggest (2026-11-13, string 5f2eba85): unreliable finding: An infinitive heading like "Tastean:" is a normal Frisian/Dutch way to introduce steps; the suggestion is stylistic.
@@ -207,8 +200,10 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (90)
+### Fixed to date (92)
 
+- `accessibility_text_size_sample_text_1` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-12-21
+- `accessibility_text_size_sample_text_1` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-12-21
 - `preferences_credit_cards_save_security_codes_summary` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-12-02
 - `mozac_feature_addons_permissions_browser_data_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-23
 - `browser_custom_tab_menu_handlebar_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-23
@@ -247,5 +242,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `bookmark_save_in_label` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-08
 - `close_tab_title` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-08
 - `confirm_clear_permission_site` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-08
-- `create_collection_default_name` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-08
-- `create_collection_deselect_all` — `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — fixed 2026-11-08

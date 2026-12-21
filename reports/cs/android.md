@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 2,672 |
+| **Strings reviewed this run** | 7 of 2,679 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -44,11 +44,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 43 |
-| Strings | 2,672 |
-| Missing strings | 14 |
+| Files | 44 |
+| Strings | 2,679 |
+| Missing strings | 20 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -62,14 +62,10 @@ _Nothing retired._
 
 ### Completeness
 
-**14 strings** are not translated yet, concentrated in:
+**20 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
-- `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — 7
-
-**Files absent from the locale:**
-
-- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml`
+- `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — 17
+- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-cs/strings.xml` — 3
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 

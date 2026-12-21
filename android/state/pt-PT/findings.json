@@ -1912,5 +1912,29 @@
   "suggest": "Jogos e resultados",
   "summary": "\"Matches\" in a sports context is translated as \"correspondências\" (correspondences) instead of games.",
   "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Manter separadores em %1$s",
+  "dismissed_because": "",
+  "fid": "a3cc0c5e2abc",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-21",
+  "impact": 2,
+  "last_seen": "2026-12-21",
+  "locale": "pt-PT",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "\"Keep tabs on X\" means to follow or keep track of X. The comment says this is a sports widget title for following a team. \"Manter separadores em\" means \"keep browser tabs on\", which makes no sense here.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "f037a361",
+  "string_id": "wrex_widget_onboarding_title",
+  "suggest": "Acompanhe o %1$s",
+  "summary": "The idiom \"Keep tabs on\" (follow closely) was translated literally as keeping browser tabs on the team.",
+  "suppressed_by": ""
  }
 ]
