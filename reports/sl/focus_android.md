@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `8823d7cf075d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `8823d7cf075d` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `8823d7cf075d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 252 |
+| **Strings reviewed this run** | 0 of 252 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -81,6 +81,17 @@ The count includes Firefox for Android's strings for this locale, which the same
 ## 2. Systemic items (decisions, not line items)
 
 _Nothing reported._
+
+### Proposed conventions — not applied (1)
+
+Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `focus_android/locales/sl/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
+
+- Items in a bulleted list may start with a lowercase letter. Slovenian spelling rules for lists differ from English: each item either starts with a lowercase letter or ends with a full stop or other closing punctuation. Never flag a lowercase start on a list item, and never ask to capitalise one item of a list whose sibling items are lowercase (e.g. "zaupanja vredna shramba v oblaku" next to "upravitelj gesel"). It is still a defect when items in the same list are inconsistent, for example one capitalised and the others not, or when an item starts with a capital letter but has no closing punctuation and its siblings start lowercase.
+    _Behind it: 3 dismissals, 3 of them rejected in Pontoon._
+
+    - `preference_doh_increased_protection_info_2` (android) — _rejected, reviewer's comment_: vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Glede na kontekst je v redu, da je mala začetnica. Slovenski pravopis ima malo drugačna pravila za alinejno naštevanje kot angleški. Bodisi morajo biti male začetnice, bodisi mora biti na koncu vsake alineje končno ločilo.</p>
+    - `flow-recovery-key-download-storage-ideas-cloud` (mozilla_accounts) — _rejected, reason inferred_: The finding was likely wrong: the sibling item visible here ("upravitelj gesel") is also lowercase, so the list was already consistent and capitalizing only this item would break that.
+    - `flow-recovery-key-download-storage-ideas-pwd-manager` (mozilla_accounts) — _rejected, reason inferred_: The finding was likely wrong: the sibling item visible here ("zaupanja vredna shramba v oblaku") is also lowercase, so the list was already consistent and capitalizing only this item would break that.
 
 ---
 
