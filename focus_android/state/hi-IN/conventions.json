@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "hi-IN",
-  "prose_chunks": 2862,
-  "strings": 2862
+  "prose_chunks": 2947,
+  "strings": 2947
  },
  "apostrophe": {
   "straight": 5,
@@ -30,6 +30,6 @@
   "total": 0
  },
  "quotes": {
-  "curly-double": 18
+  "curly-double": 23
  }
 }

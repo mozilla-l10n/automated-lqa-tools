@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `8823d7cf075d` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `8823d7cf075d` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `8823d7cf075d` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 244 |
+| **Strings reviewed this run** | 0 of 244 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,18 +22,9 @@ Also for uk: [Firefox for Android](android.md) · [Firefox](firefox.md)
 
 _No new findings._
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `errorpage_httpsonly_message2` — `mozilla-mobile/focus-android/app/src/main/res/values-uk/strings.xml` — Missing comma before the participial phrase "перейшовши до…".
-    - Current: `Змініть це налаштування перейшовши`
-    - Source: `%1$s tries to use an HTTPS connection whenever possible for more security. <a href="%2$s">Learn more{ </a> } { <br/> }{ <br/> } Change this setting in Settings > Privacy &amp; Security > Security.`
-    - Suggest: `Змініть це налаштування, перейшовши`
-    - Ukrainian punctuation requires a comma to set off a дієприслівниковий зворот; without it the sentence is grammatically mis-punctuated.
-- `mozac_browser_errorpages_security_bad_cert_techInfo` — `mozilla-mobile/focus-android/app/src/main/res/values-uk/strings.xml` — The final sentence has lost the full stop that ends the source sentence.
-    - Current: `посередницькі сертифікати{ </label> }`
-    - Source: `{ <label> }Someone could be trying to impersonate the site and continuing could be risky.{ </label> } { <br> }{ <br> } { <label> }%1$s does not trust { <b> }%2$s{ </b> } because its certificate issuer is unknown, the ce…`
-    - Suggest: `посередницькі сертифікати.{ </label> }`
-    - The en-US sentence ends with a period before </label>. The Ukrainian leaves it out, although the first sentence in the same string keeps its period.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
