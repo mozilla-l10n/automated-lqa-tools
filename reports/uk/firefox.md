@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
-| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
+| **Previous run** | 2026-12-14 @ `292f03ca723b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 377 of 16,543 |
+| **Strings reviewed this run** | 738 of 17,249 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,181 +18,313 @@ Also for uk: [Firefox for Android](android.md) · [Focus for Android](focus_andr
 
 ## Changes in this run
 
-### 🆕 New findings (18)
+### 🆕 New findings (86)
 
-- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — There is an extra comma before "або" where it joins two predicates of the same clause.
-    - Current: `жодною програмою, або не дозволений`
-    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
-    - Suggest: `жодною програмою або не дозволений`
-    - Ukrainian punctuation rules put no comma before a single "або" joining two predicates of the same clause ("не пов'язаний… або не дозволений…").
-- `origin-controls-state-blocked-by-mozilla` — `browser/browser/originControls.ftl` — "Не дозволено { -vendor-short-name }" reads in Ukrainian as "not allowed to Mozilla" rather than "not allowed by Mozilla".
-    - Current: `Не дозволено { -vendor-short-name } на цьому сайті`
-    - Source: `Not allowed by { -vendor-short-name } on this site`
-    - Suggest: `Заборонено компанією { -vendor-short-name } на цьому сайті`
-    - With "не дозволено", the noun that follows is read as the dative (who is not allowed), so the sentence suggests Mozilla is barred from the site. The source and the comment say Mozilla is the one restricting the extension, so the agent needs to be explicit (instrumental case or "компанією").
-- `neterror-short-desc-proxy-connect-failure` — `toolkit/toolkit/neterror/netError.ftl` — There is a comma after the opening prepositional phrase "Під час спроби…" that should not be there.
-    - Current: `проксі-сервером, з'єднання`
-    - Source: `The connection was refused when attempting to contact the proxy server you have configured. Please check your proxy settings and try again.`
-    - Suggest: `проксі-сервером з'єднання`
-    - Ukrainian does not put a comma after an opening prepositional phrase like this, because it is not a participial or adverbial-participle clause. The parallel string dom-connection-failure correctly has no comma.
-- `neterror-short-desc-net-timeout` — `toolkit/toolkit/neterror/netError.ftl` — There is a comma after the opening prepositional phrase "Під час спроби…" that should not be there.
-    - Current: `{ $hostname }, час`
-    - Source: `The operation timed out when attempting to contact { $hostname }.`
-    - Suggest: `{ $hostname } час`
-    - Ukrainian does not put a comma after an opening prepositional phrase like this. The parallel string dom-connection-failure correctly has no comma.
-- `memory-toolbar-label-by` — `devtools/client/memory.ftl` — "Label by:" is rendered as "Позначено:" ("Labeled:"), so the label no longer says it chooses a labeling criterion.
-    - Current: `Позначено:`
-    - Source: `Label by:`
-    - Suggest: `Позначати за:`
-    - The developer comment says this labels the selector that chooses how objects are labeled. The other selector, "Group by:", is correctly "Групувати за:". "Позначено:" is a past participle meaning "Labeled".
-- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — The two verbs don't match: the infinitive "Переглянути" is joined to the noun "виявлення".
-    - Current: `і виявлення найбільших структур`
-    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
-    - Suggest: `і виявити найбільші структури`
-    - The source has two parallel actions: "View the dominator tree and surface the largest structures". The Ukrainian pairs an infinitive with a verbal noun, which is ungrammatical.
-- `memory-toolbar-view-tooltip` — `devtools/client/memory.ftl` — "вигляд купи знімків" means "view of a pile of snapshots", not "view of the snapshot".
-    - Current: `вигляд купи знімків`
-    - Source: `title: Change the view of the snapshot`
-    - Suggest: `вигляд знімка купи`
-    - The source says "Change the view of the snapshot". The other strings in this file use "знімок купи" (heap snapshot). Reversing the word order turns it into "a pile of snapshots".
-- `neterror-short-desc-deceptive-blocked` — `toolkit/toolkit/neterror/netError.ftl` — There should be no comma before "як" here.
-    - Current: `відома, як шахрайська`
-    - Source: `This web page at { $hostname } has been reported as a deceptive site and has been blocked based on your security preferences.`
-    - Suggest: `відома як шахрайська`
-    - Here "як" means "as" (in the role of), and Ukrainian doesn't put a comma before it in that use. The neighbouring strings correctly write "відомий як" without a comma.
-- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — The translation says "saving census", but the source says "Generating aggregate report…".
-    - Current: `Збереження перепису…`
-    - Source: `Generating aggregate report…`
-    - Suggest: `Створення зведеного звіту…`
-    - The en-US text describes generating an aggregate report, not saving it. The Ukrainian looks like the old string that was never updated after the English changed.
-- `memory-heap-field-retained-size` — `devtools/client/memory.ftl` — "Retained Size" is translated as "Нерозподілений розмір" ("unallocated size").
-    - Current: `Нерозподілений розмір (байт)`
-    - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
-    - Suggest: `Утримуваний розмір (байт)`
-    - The developer comment says retained size includes the objects an object keeps alive. "Нерозподілений" means unallocated or undistributed, which is a different concept.
-- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — "Shallow Size" is translated as "Малий розмір" ("small size").
-    - Current: `Малий розмір (байт)`
-    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
-    - Suggest: `Власний розмір (байт)`
-    - Shallow size is the size of the object alone, as the comment and title say. "Малий" means small and does not carry that meaning.
-- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The column header "Dominator" is translated as "Мітка" ("Label").
-    - Current: `Мітка`
-    - Source: `(value): Dominator title: The label for an object in memory`
-    - Suggest: `Домінатор`
-    - The en-US column value is "Dominator". The translation renders a different word, which looks like a leftover from an older source.
-- `memory-heap-field-name` — `devtools/client/memory.ftl` — The column header "Group" is translated as "Ім'я" ("Name").
-    - Current: `Ім'я`
-    - Source: `(value): Group title: The name of this group`
-    - Suggest: `Група`
-    - The en-US value is "Group", but the translation says "Name".
-- `memory-shortest-paths-header` — `devtools/client/memory.ftl` — "Retaining Paths" is rendered as "Утримання шляхів" ("keeping of paths").
-    - Current: `Утримання шляхів з коренів GC`
-    - Source: `Retaining Paths (from Garbage Collector Roots)`
-    - Suggest: `Утримувальні шляхи (від коренів GC)`
-    - Retaining paths are the paths that keep an object in memory. "Утримання шляхів" means retaining the paths themselves, which reverses the relationship.
-- `memory-shortest-paths-select-node` — `devtools/client/memory.ftl` — "its retaining paths" is rendered as "утримання його шляхів" ("keeping of its paths").
-    - Current: `утримання його шляхів`
-    - Source: `Select an item to view its retaining paths`
-    - Suggest: `його утримувальних шляхів`
-    - Same error as in the header: the source means the paths that retain the item, not keeping the item's paths.
-- `network-throttling-profile-description` — `devtools/client/network-throttling.ftl` — The "download" and "upload" labels are rendered as past participles ("downloaded", "uploaded").
-    - Current: `завантажено { $downloadValue }{ $downloadUnit }, вивантажено { $uploadValue }{ $uploadUnit }`
-    - Source: `download { $downloadValue }{ $downloadUnit }, upload { $uploadValue }{ $uploadUnit }, latency { $latency }ms`
-    - Suggest: `завантаження { $downloadValue }{ $downloadUnit }, вивантаження { $uploadValue }{ $uploadUnit }`
-    - The source labels the profile's download and upload speeds. "завантажено/вивантажено" says that an amount has already been transferred.
-- `safeb-blocked-phishing-page-error-desc-no-override` — `browser/browser/safebrowsing/blockedSite.ftl` — "Has been reported as a deceptive site" is rendered as "is a known deceptive site", which turns a report into a statement of fact.
-    - Current: `– відомий <a data-l10n-name='error_desc_link'>шахрайський сайт</a>`
-    - Source: `<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as a deceptive site</a>. You can <a data-l10n-name='report_detection'>report a detection problem</a>.`
-    - Suggest: `– <a data-l10n-name='error_desc_link'>повідомлено як про шахрайський сайт</a>`
-    - The en-US only says the site has been reported as deceptive, and the same sentence offers a way to report a detection problem. The Ukrainian states outright that the site is a known fraudulent site, which is more certain than the source.
-- `storage-table-type-cache-hint` — `devtools/client/storage.ftl` — "Cache storage entries" is rendered as "записи кешу сховища" (storage's cache entries), which reverses the compound.
-    - Current: `записи кешу сховища`
-    - Source: `View and delete the cache storage entries by selecting a storage. <a data-l10n-name="learn-more-link">Learn more</a>`
-    - Suggest: `записи сховища кешу`
-    - The en-US refers to Cache Storage entries, and the noun order has to say "storage of caches". "кешу сховища" means "of the storage's cache" instead. Elsewhere this panel uses "сховище сеансу" and "сховище розширень" in the same storage-type pattern.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Усувати проблеми з сайтами” but the string it names, `trustpanel-fix-site-issue-button`, reads “Усунути проблему з сайтом”
+    - Current: `heading: Увага! Деякі сайти можуть не працювати належним чином. message: Деякі сайти вбудовують елементи стеження у свої функції та вміст. Коли { -brand-short-name } блокує їх, сайт здається пошкодженим. Скористайтеся ф…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Усунути проблему з сайтом`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `csp-too-many-reports` — `dom/dom/csp.ftl` — Past-tense statement "Prevented" rendered as an infinitive instruction "Запобігати".
+    - Current: `Запобігати надсиланню`
+    - Source: `Content-Security-Policy: Prevented too many CSP reports from being sent within a short period of time.`
+    - Suggest: `Запобігнуто надсиланню`
+    - The en-US reports that something was prevented. The infinitive reads as a command or a setting name ("to prevent").
+- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — "nonce" mistranslated as "current time".
+    - Current: `з недійсним поточним часом або хешем`
+    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
+    - Suggest: `без дійсного разового числа або хешу`
+    - A nonce is a one-time value, not the current time. The rest of the file renders it as "разове число". The source also says "no valid", not "invalid".
+- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — Verb is past plural, but its subject is the singular "Ключове слово" and the source means "might block".
+    - Current: `могли заблокувати`
+    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
+    - Suggest: `може заблокувати`
+    - The singular subject needs a singular verb. The en-US "might block" is a present possibility, not a past event.
+- `csp-upgrade-insecure-request` — `dom/dom/csp.ftl` — Ungrammatical purpose clause: a bare infinitive attached to a noun.
+    - Current: `'{ $url }' використовувати '{ $scheme }'`
+    - Source: `Content-Security-Policy: Upgrading insecure request ‘{ $url }’ to use ‘{ $scheme }’`
+    - Suggest: `'{ $url }' для використання '{ $scheme }'`
+    - "Оновлення запиту використовувати" is not grammatical Ukrainian. It needs "для використання" or "до".
+- `csp-report-uri-parse-error` — `dom/dom/csp.ftl` — "report URI" rendered as "report of URI" because of the word order.
+    - Current: `невдалий аналіз звіту URI`
+    - Source: `Content-Security-Policy: couldn’t parse report URI: { $uri }`
+    - Suggest: `не вдалося проаналізувати URI звіту`
+    - The URI belongs to the report (the address reports go to). "звіту URI" means "report of the URI". Elsewhere the file correctly uses "URI звіту".
+- `csp-report-only-inline-style-violation` — `dom/dom/csp.ftl` — Report-Only message says the settings do block, where the source says they would block.
+    - Current: `Налаштування сторінки блокують застосування`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline style ({ $effectiveDirective }) from being applied because it violates the following directive: “{ $directive }”. Consider using a…`
+    - Suggest: `Налаштування сторінки блокуватимуть застосування`
+    - A Report-Only policy does not block anything. The other Report-Only strings correctly use "блокуватимуть".
+- `csp-report-only-inline-script-violation` — `dom/dom/csp.ftl` — Report-Only message says the settings do block, where the source says they would block.
+    - Current: `Налаштування сторінки блокують виконання`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline script ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
+    - Suggest: `Налаштування сторінки блокуватимуть виконання`
+    - A Report-Only policy does not block anything. The other Report-Only strings correctly use "блокуватимуть".
+- `csp-report-only-event-handler-violation` — `dom/dom/csp.ftl` — Report-Only message says the settings do block, where the source says they would block.
+    - Current: `Налаштування сторінки блокують виконання`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
+    - Suggest: `Налаштування сторінки блокуватимуть виконання`
+    - A Report-Only policy does not block anything. The other Report-Only strings correctly use "блокуватимуть".
+- `csp-duplicate-directive` — `dom/dom/csp.ftl` — Missing closing comma after the parenthetical "окрім першого".
+    - Current: `окрім першого будуть`
+    - Source: `Content-Security-Policy: Duplicate { $directive } directives detected.  All but the first instance will be ignored.`
+    - Suggest: `окрім першого, будуть`
+    - Ukrainian punctuation requires commas on both sides of the phrase "окрім першого".
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — Wrong closing quote mark and a stray space before the comma.
+    - Current: `‘{ $directive }‘ ,`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
+    - Suggest: `‘{ $directive }’,`
+    - The closing quote should be ’, matching the opening ‘, and there should be no space before the comma.
+- `dom-deprecated-testing-attribute` — `dom/dom/deprecations.ftl` — "attribute" is translated as "методом" (method).
+    - Current: `є методом лише для тестування`
+    - Source: `TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.`
+    - Suggest: `є атрибутом лише для тестування`
+    - The en-US says "testing-only attribute". The translation calls it a method, apparently copied from the dom-deprecated-testing-method string.
+- `csp-unrecognized-source` — `dom/dom/csp.ftl` — CSP "source" is rendered as "ресурсу" here instead of the "джерело" used in all the other CSP strings.
+    - Current: `незнайомого ресурсу`
+    - Source: `Content-Security-Policy: Failed to parse unrecognized source { $source }`
+    - Suggest: `незнайомого джерела`
+    - In CSP, "source" is a source expression. Every other CSP message in the file translates it as "джерело". "Ресурс" (resource) is a different concept and makes the terminology inconsistent.
+- `dom-fullscreen-denied-not-input-driven` — `dom/dom/dom.ftl` — The code name Element.requestFullscreen() has been replaced with a different one, Element.mozRequestFullScreen().
+    - Current: `Element.mozRequestFullScreen()`
+    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.`
+    - Suggest: `Element.requestFullscreen()`
+    - The en-US and the developer comment both name Element.requestFullscreen() and say not to translate it. The translation names a different, deprecated API, which sends developers to the wrong method.
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — "The document's containing elements" has been mistranslated as "one of the documents which contains elements".
+    - Current: `принаймні один з документів, який містить елементи не є iframe, або не має атрибуту`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `принаймні один з елементів, що містять документ, не є iframe або не має атрибуту`
+    - The source means the elements that contain the document (its ancestor frames). The Ukrainian says one of the documents that contains elements is not an iframe, which makes no sense and states a different fact.
+- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — "Has moved document" (the element is now in a different document) has been rendered as "the element moved the document".
+    - Current: `запитаний елемент перемістив документ`
+    - Source: `Request for fullscreen was denied because requesting element has moved document.`
+    - Suggest: `запитаний елемент було переміщено в інший документ`
+    - The English means the element moved to another document. The Ukrainian says the element moved the document, which is a different action.
+- `html-parser-encoding-meta-too-late` — `dom/dom/htmlparser.ftl` — The first clause is broken: it reads "the meta tag tries to declare, the character encoding was declared too late".
+    - Current: `Метатег намагається заявити, кодування символів оголошено запізно`
+    - Source: `A meta tag attempting to declare the character encoding declaration was found too late, and the encoding was guessed from content instead. The meta tag needs to be moved to the start of the head part of the document.`
+    - Suggest: `Метатег, що намагається оголосити кодування символів, було знайдено запізно`
+    - The source says a meta tag that tries to declare the encoding was found too late. In the translation the participial phrase has fallen apart into two run-on clauses, so the grammar is broken and the meaning is distorted.
+- `html-parser-encoding-xml-decl` — `dom/dom/htmlparser.ftl` — "Non-conforming" (breaks the specification) has been translated as "недоцільно" (inadvisable), and the two separate claims have been merged into one cause and effect.
+    - Current: `Це недоцільно, оскільки ефективніше`
+    - Source: `The character encoding of an HTML document was declared using the XML declaration syntax. This is non-conforming, and declaring the encoding using a meta tag at the start of the head part is more efficient.`
+    - Suggest: `Це не відповідає специфікації, а оголошувати кодування ефективніше`
+    - The en-US says the syntax does not conform to the standard, and separately that a meta tag is more efficient. The Ukrainian says it is only inadvisable because a meta tag is more efficient, so the point that the syntax breaks the spec is lost.
+- `html-parser-encoding-meta-too-late-frame` — `dom/dom/htmlparser.ftl` — The translation says the meta tag declares that the encoding was declared too late, not that the meta tag was found too late.
+    - Current: `Метатег намагається заявити, що кодування символів оголошено запізно, і натомість`
+    - Source: `A meta tag attempting to declare the character encoding declaration was found too late, and the encoding of the parent document was used instead. The meta tag needs to be moved to the start of the head part of the docum…`
+    - Suggest: `Метатег, що намагається оголосити кодування символів, було виявлено запізно, і натомість`
+    - In the source, the meta tag that declares the encoding was found too late. The Ukrainian turns 'too late' into what the tag declares.
+- `html-parser-encoding-speculation-fail-meta` — `dom/dom/htmlparser.ftl` — 'head' and the 'non-' of 'non-ASCII' are dropped, so the advice is reversed.
+    - Current: `Мета має бути першим дочірнім елементом без коментарів ASCII.`
+    - Source: `The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.`
+    - Suggest: `Мета має бути першим дочірнім елементом head без коментарів із символами, відмінними від ASCII, перед ним.`
+    - The source says the meta should be the first child of head with no non-ASCII comments before it. The translation says 'without ASCII comments' and leaves out head.
+- `html-parser-encoding-speculation-fail-xml` — `dom/dom/htmlparser.ftl` — 'searched for a meta tag' was rendered as 'searched by a meta tag'.
+    - Current: `яка була невдало шукана метатегом`
+    - Source: `The start of the document was reparsed, because there were non-ASCII characters in the part of the document that was unsuccessfully searched for a meta tag before falling back to the XML declaration syntax. A meta tag a…`
+    - Suggest: `у якій безуспішно шукали метатег`
+    - The source means that part of the document was searched for a meta tag without success. The Ukrainian instrumental case makes the meta tag the thing doing the search.
+- `html-parser-encoding-meta-replacement` — `dom/dom/htmlparser.ftl` — 'cross-site scripting hazard' was rendered as 'dangerous for cross-site scripts'.
+    - Current: `що небезпечно для міжсайтових скриптів`
+    - Source: `A meta tag was used to declare an encoding that is a cross-site scripting hazard. The replacement encoding was used instead.`
+    - Suggest: `що створює загрозу міжсайтового скриптингу`
+    - The source means the encoding creates an XSS risk, not that it is dangerous to scripts.
+- `html-parser-encoding-protocol-replacement` — `dom/dom/htmlparser.ftl` — 'cross-site scripting hazard' was rendered as 'dangerous for cross-site scripts'.
+    - Current: `що небезпечно для міжсайтових скриптів`
+    - Source: `An encoding that is a cross-site scripting hazard was declared on the transfer protocol level. The replacement encoding was used instead.`
+    - Suggest: `що створює загрозу міжсайтового скриптингу`
+    - The source means the encoding creates an XSS risk, not that it is dangerous to scripts.
+- `html-parser-error-unquoted-attribute-start-equals` — `dom/dom/htmlparser.ftl` — 'Stray' was translated literally as 'homeless'.
+    - Current: `Бездомний подвійний знак рівності`
+    - Source: `“=” at the start of an unquoted attribute value. Probable cause: Stray duplicate equals sign.`
+    - Suggest: `Зайвий повторний знак рівності`
+    - 'Stray' here means extra or misplaced. 'Бездомний' means homeless, as in a stray animal.
+- `html-parser-encoding-no-decl` — `dom/dom/htmlparser.ftl` — With no comma, the three alternatives run together: declare in the HTTP header by using a meta tag.
+    - Current: `в заголовку Content-Type HTTP з використанням метатегу`
+    - Source: `The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a byte order mar…`
+    - Suggest: `в заголовку Content-Type HTTP, з використанням метатегу`
+    - The source gives three separate options (header, meta tag, BOM). The Ukrainian reads as two.
+- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — With no comma, the three alternatives run together: declare in the HTTP header by using a meta tag.
+    - Current: `в заголовку HTTP Content-Type з використанням метатегу`
+    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
+    - Suggest: `в заголовку HTTP Content-Type, з використанням метатегу`
+    - The source gives three separate options (header, meta tag, BOM). The Ukrainian reads as two.
+- `html-parser-encoding-error-frame` — `dom/dom/htmlparser.ftl` — With no comma, the three alternatives run together: declare in the HTTP header by using a meta tag.
+    - Current: `в заголовку HTTP Content-Type з використанням метатегу`
+    - Source: `The byte stream was erroneous according to the character encoding that was inherited from the parent document. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a by…`
+    - Suggest: `в заголовку HTTP Content-Type, з використанням метатегу`
+    - The source gives three separate options (header, meta tag, BOM). The Ukrainian reads as two.
+- `html-parser-encoding-meta-unsupported` — `dom/dom/htmlparser.ftl` — Wrong genitive form 'документу'; it should be 'документа'.
+    - Current: `Для документу HTML`
+    - Source: `An unsupported character encoding was declared for the HTML document using a meta tag. The declaration was ignored.`
+    - Suggest: `Для документа HTML`
+    - 'Документ' takes the genitive '-а', and every other string in this file uses 'документа'.
+- `html-parser-encoding-meta-unsupported` — `dom/dom/htmlparser.ftl` — 'мета-тег' is hyphenated; Ukrainian spelling and the rest of the file use 'метатег'.
+    - Current: `мета-тегу`
+    - Source: `An unsupported character encoding was declared for the HTML document using a meta tag. The declaration was ignored.`
+    - Suggest: `метатегу`
+    - The prefix 'мета-' is written joined to the word in Ukrainian, and the same file uses 'метатег' elsewhere.
+- `html-parser-encoding-meta-utf16` — `dom/dom/htmlparser.ftl` — 'мета-тег' is hyphenated; Ukrainian spelling and the rest of the file use 'метатег'.
+    - Current: `мета-тег`
+    - Source: `A meta tag was used to declare the character encoding as UTF-16. This was interpreted as an UTF-8 declaration instead.`
+    - Suggest: `метатег`
+    - The prefix 'мета-' is written joined to the word in Ukrainian, and the same file uses 'метатег' elsewhere.
+- `html-parser-encoding-meta-user-defined` — `dom/dom/htmlparser.ftl` — 'мета-тег' is hyphenated; Ukrainian spelling and the rest of the file use 'метатег'.
+    - Current: `мета-тег`
+    - Source: `A meta tag was used to declare the character encoding as x-user-defined. This was interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts. This site should migrate…`
+    - Suggest: `метатег`
+    - The prefix 'мета-' is written joined to the word in Ukrainian, and the same file uses 'метатег' elsewhere.
+- `html-parser-error-expected-public-id` — `dom/dom/htmlparser.ftl` — Missing comma before the conjunction «але».
+    - Current: `ідентифікатор але doctype`
+    - Source: `Expected a public identifier but the doctype ended.`
+    - Suggest: `ідентифікатор, але doctype`
+    - In Ukrainian, clauses joined by «але» must be separated by a comma. The parallel string html-parser-error-expected-system-id already has it.
+- `html-parser-error-unescaped-ampersand-interpreted-as-character-reference` — `dom/dom/htmlparser.ftl` — The subordinate clause «який йде після “&”» is not closed with a comma.
+    - Current: `після “&” був`
+    - Source: `The string following “&” was interpreted as a character reference. (“&” probably should have been escaped as “&amp;”.)`
+    - Suggest: `після “&”, був`
+    - A «який» clause in the middle of a sentence must be set off by commas on both sides.
+- `html-parser-error-unescaped-ampersand-interpreted-as-character-reference` — `dom/dom/htmlparser.ftl` — The parenthetical word «можливо» is not set off by commas.
+    - Current: `(“&” можливо повинен`
+    - Source: `The string following “&” was interpreted as a character reference. (“&” probably should have been escaped as “&amp;”.)`
+    - Suggest: `(“&”, можливо, повинен`
+    - Parenthetical words such as «можливо» must be separated by commas in Ukrainian.
+- `html-parser-error-no-named-character-match` — `dom/dom/htmlparser.ftl` — The parenthetical word «можливо» is not set off by commas.
+    - Current: `(“&” можливо повинен`
+    - Source: `“&” did not start a character reference. (“&” probably should have been escaped as “&amp;”.)`
+    - Suggest: `(“&”, можливо, повинен`
+    - Parenthetical words such as «можливо» must be separated by commas in Ukrainian.
+- `html-parser-error-nested-comment` — `dom/dom/htmlparser.ftl` — "Saw" is rendered as first-person «Побачили» instead of the impersonal «Виявлено» used everywhere else in this file.
+    - Current: `Побачили “<!--”`
+    - Source: `Saw “<!--” within a comment. Probable cause: Nested comment (not allowed).`
+    - Suggest: `Виявлено “<!--”`
+    - Every other "Saw …" parser message in this file uses «Виявлено». «Побачили» ("we saw") breaks that consistency and reads oddly in a parser message.
+- `html-parser-error-stray-doctype` — `dom/dom/htmlparser.ftl` — "Stray" is rendered literally as "homeless" (Бездомний) instead of misplaced/out of place.
+    - Current: `Бездомний doctype.`
+    - Source: `Stray doctype.`
+    - Suggest: `Недоречний doctype.`
+    - In this parser message, "stray" means a doctype in the wrong place. It does not mean "homeless".
+- `html-parser-error-non-space-after-frameset` — `dom/dom/htmlparser.ftl` — "Non-space" (a non-whitespace character) is translated as "no space", which reverses the meaning.
+    - Current: `Немає пробілу після “frameset”.`
+    - Source: `Non-space after “frameset”.`
+    - Suggest: `Непробільний символ після “frameset”.`
+    - The error is about non-whitespace characters being present. The Ukrainian says a space is missing.
+- `html-parser-error-non-space-in-frameset` — `dom/dom/htmlparser.ftl` — "Non-space" is translated as "no space", which reverses the meaning.
+    - Current: `Немає пробілу в “frameset”.`
+    - Source: `Non-space in “frameset”.`
+    - Suggest: `Непробільний символ у “frameset”.`
+    - The error is about non-whitespace characters being present. The Ukrainian says a space is missing.
+- `html-parser-error-non-space-in-colgroup-in-fragment` — `dom/dom/htmlparser.ftl` — "Non-space" is translated as "no space", which reverses the meaning.
+    - Current: `Немає пробілу в “colgroup”`
+    - Source: `Non-space in “colgroup” when parsing fragment.`
+    - Suggest: `Непробільний символ у “colgroup”`
+    - The error is about non-whitespace characters being present. The Ukrainian says a space is missing.
+- `html-parser-error-non-space-in-colgroup-in-fragment` — `dom/dom/htmlparser.ftl` — Misspelling: "анлізі" should be "аналізі".
+    - Current: `анлізі`
+    - Source: `Non-space in “colgroup” when parsing fragment.`
+    - Suggest: `аналізі`
+    - A letter is missing from "аналізі" (parsing).
+- `html-parser-error-start-tag-seen-without-ruby` — `dom/dom/htmlparser.ftl` — The space before the opening quote is missing.
+    - Current: `елемента“ruby”`
+    - Source: `Start tag “{ $name }” seen without a “ruby” element being open.`
+    - Suggest: `елемента “ruby”`
+    - Without the space, the word and the quoted element name run together.
+- `html-parser-error-self-closing` — `dom/dom/htmlparser.ftl` — The string ends with a doubled full stop.
+    - Current: `тегом..`
+    - Source: `Self-closing syntax (“/>”) used on a non-void HTML element. Ignoring the slash and treating as a start tag.`
+    - Suggest: `тегом.`
+    - The second full stop is a stray extra character.
+- `html-parser-error-end-tag-after-body` — `dom/dom/htmlparser.ftl` — The sentence is ungrammatical and reads as though the end tag was closed, instead of saying it was seen after body was closed.
+    - Current: `Виявлений завершальний тег після “body” було закрито.`
+    - Source: `Saw an end tag after “body” had been closed.`
+    - Suggest: `Виявлено завершальний тег після того, як “body” було закрито.`
+    - The source says an end tag was seen after "body" had been closed. As written, the Ukrainian makes the tag the subject of "було закрито".
+- `html-parser-error-start-tag-with-select-open` — `dom/dom/htmlparser.ftl` — The Ukrainian says the start tag is open, when it is "select" that is open.
+    - Current: `Відкритий початковий тег “{ $name }” з “select”.`
+    - Source: `“{ $name }” start tag with “select” open.`
+    - Suggest: `Початковий тег “{ $name }” при відкритому “select”.`
+    - The source means a start tag was seen while a select element was open. The translation attaches "open" to the wrong element.
+- `layout-scroll-linked-effect-found` — `dom/dom/layout.ftl` — Capitalized word after a semicolon mid-sentence.
+    - Current: `; Перегляньте`
+    - Source: `This site appears to use a scroll-linked positioning effect. This may not work well with asynchronous panning; see { $url } for further details and to join the discussion on related tools and features!`
+    - Suggest: `; перегляньте`
+    - After a semicolon the sentence continues, so the next word should be lowercase.
+- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — "pseudo-class" left in English inside a Ukrainian sentence.
+    - Current: `в :root CSS pseudo-class`
+    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
+    - Suggest: `в CSS-псевдокласі :root`
+    - The developer comment protects only :root and CSS. "pseudo-class" is an ordinary term and should be translated (псевдоклас).
+- `layout-forced-layout-start` — `dom/dom/layout.ftl` — "Layout" is translated as "Шаблон" (template).
+    - Current: `Шаблон було примусово застосовано`
+    - Source: `Layout was forced before the page was fully loaded. If stylesheets are not yet loaded this may cause a flash of unstyled content.`
+    - Suggest: `Компонування було примусово виконано`
+    - Here "Layout" means the page layout computation, not a template.
+- `layout-forced-layout-start` — `dom/dom/layout.ftl` — English word "flash" left untranslated mid-sentence.
+    - Current: `flash нестилізованого вмісту`
+    - Source: `Layout was forced before the page was fully loaded. If stylesheets are not yet loaded this may cause a flash of unstyled content.`
+    - Suggest: `спалах нестилізованого вмісту`
+    - "flash" is an ordinary English word inside a Ukrainian sentence. It should be translated.
+- `layout-compositor-animation-warning-content-too-large` — `dom/dom/layout.ftl` — "viewport" is translated as "точки перегляду" (point of view).
+    - Current: `відносно точки перегляду`
+    - Source: `Animation cannot be run on the compositor because the frame size ({ $frameWidth }, { $frameHeight }) is too large relative to the viewport (larger than ({ $viewportLimitWidth }, { $viewportLimitHeight })) or larger than…`
+    - Suggest: `відносно вікна перегляду`
+    - A viewport is a visible area, not a point. The neighbouring string correctly uses "вікна перегляду".
+- `layout-compositor-animation-warning-transform-svg` — `dom/dom/layout.ftl` — Misspelled word "елементаї".
+    - Current: `на елементаї`
+    - Source: `Animations of ‘transform’ on elements with SVG transforms cannot be run on the compositor`
+    - Suggest: `на елементах`
+    - Typo for the locative plural "елементах".
+- `layout-compositor-animation-warning-transform-blocked-by-important-rules` — `dom/dom/layout.ftl` — The CSS keyword !important is rendered as the ordinary phrase "важливими правилами".
+    - Current: `перепризначаються важливими правилами`
+    - Source: `Transform animation cannot be run on the compositor because transform-related properties are overridden by !important rules`
+    - Suggest: `перевизначаються правилами !important`
+    - !important is a CSS keyword and should be kept as-is. Translating it as "important rules" hides the technical meaning.
+- `css-property-syntax-expected-pipe` — `dom/dom/layout.ftl` — "pipe" (the | character) is translated as "каналу" (channel).
+    - Current: `без каналу між ними`
+    - Source: `@property syntax descriptor ‘{ $snippet }’ contains components without a pipe between them.`
+    - Suggest: `без символу «\|» між ними`
+    - In @property syntax, the pipe is the vertical bar that separates components, not a data channel.
+- `css-property-syntax-empty` — `dom/dom/layout.ftl` — "syntax descriptor" is rendered as "Синтаксис дескриптора" (the syntax of the descriptor), unlike the correct "дескриптор синтаксису" in the sibling string.
+    - Current: `Синтаксис дескриптора @property порожній`
+    - Source: `@property syntax descriptor is empty.`
+    - Suggest: `Дескриптор синтаксису @property порожній`
+    - The source refers to the @property "syntax" descriptor. css-property-syntax-missing renders this correctly as "дескриптор синтаксису".
+- `css-property-inherits-missing` — `dom/dom/layout.ftl` — The technical term “inherits” is translated as «дескриптор-спадкоємець», although the developer comment says not to translate it.
+    - Current: `Відсутній дескриптор-спадкоємець @property.`
+    - Source: `@property inherits descriptor is missing.`
+    - Suggest: `Відсутній дескриптор inherits @property.`
+    - The developer comment says not to translate “inherits” because it is a technical term. «Спадкоємець» also means “heir”, which is a different thing.
+- `css-property-inherits-invalid` — `dom/dom/layout.ftl` — The technical term “inherits” is translated as «Дескриптор-спадкоємець», although the developer comment says not to translate it.
+    - Current: `Дескриптор-спадкоємець ‘{ $snippet }’ @property`
+    - Source: `@property inherits descriptor ‘{ $snippet }’ does not match specified syntax.`
+    - Suggest: `Дескриптор inherits @property ‘{ $snippet }’`
+    - The developer comment says not to translate “inherits”; it is the name of a CSS descriptor.
+- `css-pseudo-class-argument-not-identifier` — `dom/dom/layout.ftl` — The word “parameter” was dropped, so the message asks for an identifier of the pseudo-class rather than of its parameter.
+    - Current: `Очікувався ідентифікатор псевдокласу`
+    - Source: `Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.`
+    - Suggest: `Очікувався ідентифікатор для параметра псевдокласу`
+    - The en-US says “identifier for pseudo-class parameter”. The error is about the argument, not the pseudo-class itself.
+- `css-never-matching-host-selector` — `dom/dom/layout.ftl` — “is not featureless” is translated as «має функції» (“has functions”), which is wrong.
+    - Current: `має функції й ніколи не збігатиметься`
+    - Source: `:host selector in ‘{ $snippet }’ is not featureless and will never match. Maybe you intended to use :host()?`
+    - Suggest: `не є безознаковим (має додаткові ознаки) й ніколи не збігатиметься`
+    - In CSS, “featureless” means the :host has no compound selectors attached to it. It has nothing to do with functions, so «має функції» misleads developers.
+- `accessibility-infobar-text-label-issue-document-title` — `devtools/shared/highlighters.ftl` — The document title is called a “title attribute”, but it is the <title> element.
+    - Current: `Документи повинні мати атрибут title.`
+    - Source: `Documents must have a title.`
+    - Suggest: `Документи повинні мати заголовок.`
+    - The en-US says documents must have a title, meaning the <title> element. Documents do not have a title attribute.
+- `security-external-data-error` — `dom/dom/security.ftl` — «в якості» is a non-normative calque; standard Ukrainian uses «як».
+    - Current: `при використанні в якості зображення`
+    - Source: `Security Error: Content at { $source } attempted to load { $target }, but may not load external data when being used as an image.`
+    - Suggest: `при використанні як зображення`
+    - «В якості» meaning “as” is a known calque that Ukrainian style norms treat as an error.
+- _…and 26 more._
 
-### ✅ Fixed since the last run (16)
+### ✅ Fixed since the last run (0)
 
-- `ai-window-learn-from-browsing-activity` — `browser/browser/aiFeatures.ftl` — The window mode name "Classic" is rendered as "звичайних" instead of the established "класичне".
-    - Current: `Навчатися з історії перегляду в звичайних і { -smart-window-brand-name }`
-    - Source: `label: Learn from browsing in Classic and { -smart-window-brand-name }`
-    - Suggest: `Навчатися з історії перегляду в класичних і { -smart-window-brand-name }`
-    - "Classic Window" is a named mode rendered as "Класичне вікно" throughout aiWindow.ftl (appmenuitem-new-classic-window, ai-window-toggleview-switch-classic); using "звичайних" here breaks the link to that mode in the same settings surface.
-- `main-context-menu-media-show-controls` — `browser/browser/browserContext.ftl` — "Controls" is rendered as the non-standard "керувальники" while the paired item uses "елементи керування".
-    - Current: `Показати керувальники`
-    - Source: `accesskey: C label: Show Controls`
-    - Suggest: `Показати елементи керування`
-    - main-context-menu-media-hide-controls uses "Сховати елементи керування" for the same term in the same mutually exclusive menu pair; "керувальники" is not the term used elsewhere in the tree.
-- `downloads-unblock-type-potentially-unwanted` — `browser/browser/downloads.ftl` — There is an extra comma before «як» where «як» means "as" or "in the role of".
-    - Current: `замаскований, як корисний`
-    - Source: `This file is disguised as a helpful download, but it can make unexpected changes to your programs and settings.`
-    - Suggest: `замаскований як корисний`
-    - In Ukrainian, no comma goes before «як» when it means "as" or "in the role of" rather than introducing a comparison. Here the file is disguised as a helpful download, so the comma is wrong.
-- `link-preview-first-time-setup-message` — `browser/browser/genai.ftl` — "key points" is rendered as "ключові пункти" here but "ключові тези" everywhere else in the file.
-    - Current: `Наступного разу ви побачите ключові пункти швидше.`
-    - Source: `This may take a moment. You’ll see key points more quickly next time.`
-    - Suggest: `Наступного разу ви побачите ключові тези швидше.`
-    - link-preview-key-points-header, link-preview-setup-faster-next-time (the identical en-US sentence) and the other link-preview strings all use "ключові тези" for the same feature name.
-- `safeb-blocked-phishing-page-error-desc-no-override` — `browser/browser/safebrowsing/blockedSite.ftl` — Stray space at the end of the link text produces a visible space before the sentence-final period.
-    - Current: `повідомити про невідповідність цієї інформації </a>.`
-    - Source: `<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as a deceptive site</a>. You can <a data-l10n-name='report_detection'>report a detection problem</a>.`
-    - Suggest: `повідомити про невідповідність цієї інформації</a>.`
-    - The space sits inside the rendered link label, so the user sees "…цієї інформації ." with a gap before the full stop; the parallel string safeb-blocked-phishing-page-error-desc-override has no such space.
-- `webrtc-stop-sharing-button` — `browser/browser/webrtcIndicator.ftl` — Button label ends with a full stop.
-    - Current: `Припинити спільний доступ.`
-    - Source: `Stop Sharing`
-    - Suggest: `Припинити спільний доступ`
-    - The en-US button label has no terminal punctuation, and no other button label in this file carries one.
-- `accessibility.badge.textLabel` — `devtools/client/accessibility.properties` — “text label” on the badge uses “ярлик” while the matching filter and tooltips use “мітка”.
-    - Current: `accessibility.badge.textLabel = текстовий ярлик`
-    - Source: `text label`
-    - Suggest: `accessibility.badge.textLabel = текстова мітка`
-    - In the same panel accessibility.filter.textLabel is “Текстові мітки” and accessibility-text-label-header is “Текстові мітки та імена”; “ярлик” (shortcut/tag) is a different term for the same check.
-- `heapview.noAllocationStacks` — `devtools/client/memory.properties` — “call stacks” is rendered as “алокації стеків” here but “стеки викликів” elsewhere, and the instruction becomes a noun phrase.
-    - Current: `heapview.noAllocationStacks = Не знайдено алокації стеків. Запис алокації стеків перед створенням знімку купи.`
-    - Source: `No call stacks found. Record call stacks before taking a snapshot.`
-    - Suggest: `heapview.noAllocationStacks = Стеків викликів не знайдено. Записуйте стеки викликів перед створенням знімку купи.`
-    - checkbox.recordAllocationStacks in the same panel uses “стеки викликів”; “алокації стеків” inverts the term and the second sentence loses the imperative instruction.
-- `responsive.changeDevicePixelRatio` — `devtools/client/responsive.properties` — “device pixel ratio” is rendered as “resolution”, unlike the DPR field label in the same panel.
-    - Current: `responsive.changeDevicePixelRatio = Змінити роздільну здатність точки огляду пристрою`
-    - Source: `Change device pixel ratio of the viewport`
-    - Suggest: `responsive.changeDevicePixelRatio = Змінити піксельне співвідношення (DPR) точки огляду`
-    - responsive.deviceAdderPixelRatio2 in the same tool uses “Піксельне співвідношення пристрою (DPR)”; DPR is not resolution, so the dropdown tooltip names a different setting than the field it controls.
-- `options-context-inspector` — `devtools/client/toolbox-options.ftl` — The Inspector panel is called “Ревізор” here, while the whole tree calls it “Інспектор”.
-    - Current: `options-context-inspector = Ревізор`
-    - Source: `Inspector`
-    - Suggest: `options-context-inspector = Інспектор`
-    - startup.properties (inspector.label), inspector.properties and the Settings tooltips all use “Інспектор”; “Ревізор” (auditor) names no panel the user can find.
-- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — Missing comma closing the subordinate clause after the quoted URL.
-    - Current: `що містять “{ $url }” тепер`
-    - Source: `Requests to URL containing “{ $url }” are now blocked`
-    - Suggest: `що містять “{ $url }”, тепер`
-    - Ukrainian punctuation requires the relative clause «що містять …» to be set off by commas on both sides before the main predicate «тепер блокуються».
-- `evaluationNotifcation.noOriginalVariableMapping.msg` — `devtools/shared/webconsole.properties` — The quoted checkbox name does not match the actual checkbox label in the Scopes panel.
-    - Current: `встановіть прапорець "Показати вихідні змінні" на панелі областей налагоджувача`
-    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
-    - Suggest: `встановіть прапорець "Показати оригінальні змінні" на панелі областей налагоджувача`
-    - The comment says `Show original variables` must be kept in sync with the Scopes panel checkbox, which is translated as “Показати оригінальні змінні” (debugger.properties scopes.showOriginalScopes); users are told to look for a control that does not exist under that name.
-- `shortcuts-remove-button` — `toolkit/toolkit/about/aboutAddons.ftl` — Keyboard shortcut called "ярлик" (desktop shortcut icon) instead of "комбінація клавіш".
-    - Current: `Видалити ярлик`
-    - Source: `aria-label: Remove shortcut`
-    - Suggest: `Видалити комбінацію клавіш`
-    - Every other string in this surface renders "shortcut" as "комбінація клавіш" (shortcuts-input, shortcuts-duplicate, shortcuts-system); "ярлик" means a file/desktop shortcut and is wrong here.
-- `about-glean-feedback-settings-and-ping` — `toolkit/toolkit/about/aboutGlean.ftl` — "ping" rendered as "сигнал" here while the rest of the page uses "пінг".
-    - Current: `Налаштування застосовано та сигнал відправлено!`
-    - Source: `message: Settings applied and ping sent!`
-    - Suggest: `Налаштування застосовано та пінг надіслано!`
-    - Across about:glean the term is consistently "пінг" (e.g. about-glean-no-ping-label, about-glean-ping-list-optgroup-built-in); "сигнал" names a different thing in the same surface.
-- `dialog-button-accept` — `toolkit/toolkit/global/dialog.ftl` — The OK button label seems to mix scripts: a Latin "O" followed by a Cyrillic "К".
-    - Current: `OК`
-    - Source: `label: OK`
-    - Suggest: `OK`
-    - The label seems to combine the Latin letter O with the Cyrillic letter К. Mixing scripts in one word looks the same on screen but breaks text matching and screen-reader output. The label should use one script throughout, like the en-US "OK".
-- `certificate-viewer-inc-country` — `toolkit/toolkit/about/certviewer.ftl` — "Inc. Country" rendered identically to plain "Country", erasing the distinction.
-    - Current: `Країна`
-    - Source: `Inc. Country`
-    - Suggest: `Країна реєстрації компанії`
-    - The comment explains Inc. means Incorporated; certificate-viewer-country already uses "Країна", so the two different rows become indistinguishable, unlike certificate-viewer-inc-locality which is differentiated.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -212,9 +344,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 353 |
-| Strings | 16,543 |
-| Missing strings | 1,693 |
+| Files | 363 |
+| Strings | 17,249 |
+| Missing strings | 1,691 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 2 |
 | Files with no en-US counterpart | 0 |
@@ -223,27 +355,27 @@ _Nothing retired._
 | Variable & placeholder mismatches | 1 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 2 |
+| Text quoting a UI label that no longer matches | 3 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 3 |
 | Markup & `data-l10n-name` defects | 1 |
-| Typography deviations from this locale's own norm | 86 |
+| Typography deviations from this locale's own norm | 96 |
 
 ### Completeness
 
-**1,693 strings** are not translated yet, concentrated in:
+**1,691 strings** are not translated yet, concentrated in:
 
 - `browser/browser/newtab/newtab.ftl` — 382
+- `browser/browser/aiWindow.ftl` — 212
 - `browser/browser/preferences/preferences.ftl` — 106
-- `browser/browser/newtab/onboarding.ftl` — 87
-- `browser/browser/ipProtection.ftl` — 80
-- `browser/browser/aiWindow.ftl` — 79
-- `browser/browser/browser.ftl` — 75
+- `browser/browser/newtab/onboarding.ftl` — 89
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 61
 - `toolkit/toolkit/pdfviewer/viewer.ftl` — 37
-- `browser/browser/newtab/asrouter.ftl` — 34
 - `toolkit/toolkit/neterror/netError.ftl` — 33
+- `browser/browser/ipProtection.ftl` — 33
+- `browser/browser/newtab/asrouter.ftl` — 33
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 31
+- `toolkit/toolkit/formautofill/formAutofill.ftl` — 28
 - `browser/browser/genai.ftl` — 28
 
 **Files absent from the locale:**
@@ -259,30 +391,30 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 524, `straight-double` 134, `curly-single` 113 | **curly-double** |
-| apostrophe | `typographic` 128, `straight` 805 | **straight** |
-| ellipsis | `char` 430, `ascii` 4 | **char** |
-| dash | `em` 14, `en` 107 | **en** |
-| nbsp | `total` 5, `space-before-punctuation` 7 | _mixed_ |
+| quotes | `curly-double` 672, `curly-single` 157, `straight-double` 149 | **curly-double** |
+| apostrophe | `typographic` 177, `straight` 844 | **straight** |
+| ellipsis | `char` 445, `ascii` 4 | **char** |
+| dash | `em` 14, `en` 110 | **en** |
+| nbsp | `total` 5, `space-before-punctuation` 8 | _mixed_ |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 86 strings** — 86 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `ForgotFileEnctypeWarning`, `ForgotPostWarning`, `FullscreenDeniedContainerNotAllowed`, `FullscreenDeniedPiP`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `IneligibleResource`, `LoadingMixedActiveContent2` …and 72 more
+- **typography — 96 strings** — 96 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `ForgotFileEnctypeWarning`, `ForgotPostWarning`, `FullscreenDeniedContainerNotAllowed`, `FullscreenDeniedPiP`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `IneligibleResource`, `LoadingMixedActiveContent2` …and 82 more
 
 ---
 
-## 3. Open findings (229)
+## 3. Open findings (315)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 101 |
-| 2 | Wrong content (says something other than the English) | 102 |
-| 3 | Degraded language (grammar, spelling, terminology) | 22 |
-| 4 | Cosmetic (typography, spacing) | 4 |
+| 2 | Wrong content (says something other than the English) | 147 |
+| 3 | Degraded language (grammar, spelling, terminology) | 50 |
+| 4 | Cosmetic (typography, spacing) | 17 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -600,6 +732,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Checking tabs for useful groups…`
     - Suggest: `Пошук корисних груп серед вкладок…`
     - The developer comment says the model is forming new groups from the open tabs and is explicitly not searching for tab groups that already exist. 'Перевірка наявності груп' means 'checking for the existence of groups', which is the reading the comment rules out. The word 'useful' is also missing.
+- `trustpanel-delete-site-data-button` — `browser/browser/browser.ftl` — "Site data" for the current site is rendered in the plural, "data of sites".
+    - Current: `Видалити дані сайтів`
+    - Source: `Delete site data`
+    - Suggest: `Видалити дані сайту`
+    - In the trust panel this button deletes data for the site being viewed, and the dialog it opens is titled "Видалити дані сайту для { $host }" (singular). The plural "сайтів" suggests deleting data for all sites.
+- `urlbar-result-sports-status-final` — `browser/browser/browser.ftl` — Game status "Final" (game finished) is rendered as «Фінал» (the final match of a tournament).
+    - Current: `Фінал`
+    - Source: `Final`
+    - Suggest: `Завершено`
+    - This status sits next to "Live" in a sports suggestion. Here "Final" means the game is over and the score is final. «Фінал» would make users think the game is a tournament final.
+- `ipprotection-summer-promo-offramp-subscription-upsell-description` — `browser/browser/ipProtection.ftl` — "300+ locations" is rendered as exactly 300 locations; the "more than" is lost.
+    - Current: `із 300 розташуваннями`
+    - Source: `Keep unlimited bandwidth after August 31, with 300+ locations on 5 devices to make your browsing harder to trace back to you.`
+    - Suggest: `із понад 300 розташуваннями`
+    - The en-US says 300+ (more than 300) locations, but the Ukrainian says exactly 300, which understates the offer.
 - `origin-controls-state-blocked-by-mozilla` — `browser/browser/originControls.ftl` — "Не дозволено { -vendor-short-name }" reads in Ukrainian as "not allowed to Mozilla" rather than "not allowed by Mozilla".
     - Current: `Не дозволено { -vendor-short-name } на цьому сайті`
     - Source: `Not allowed by { -vendor-short-name } on this site`
@@ -615,6 +762,41 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as a deceptive site</a>. You can <a data-l10n-name='report_detection'>report a detection problem</a>.`
     - Suggest: `– <a data-l10n-name='error_desc_link'>повідомлено як про шахрайський сайт</a>`
     - The en-US only says the site has been reported as deceptive, and the same sentence offers a way to report a detection problem. The Ukrainian states outright that the site is a known fraudulent site, which is more certain than the source.
+- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — The Mozilla Maintenance Service is translated as "a team of Mozilla specialists", so the Windows service description no longer names or describes the service.
+    - Current: `Команда фахівців Mozilla забезпечує своєчасне оновлення Firefox на вашому комп'ютері.`
+    - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
+    - Suggest: `Служба обслуговування Mozilla забезпечує наявність найновішої та найбезпечнішої версії Mozilla Firefox на вашому комп'ютері.`
+    - The en-US describes the "Mozilla Maintenance Service", a Windows service shown in the Services console (see the developer comment). The Ukrainian says a team of Mozilla specialists keeps Firefox updated, which is a different subject. It also calls the service "цю функцію" ("this feature") at the end, so the text no longer matches what users see in the Services console.
+- `accessibility-contrast-annotation-aa` — `devtools/client/accessibility.ftl` — The WCAG "AA" conformance level is dropped.
+    - Current: `Відповідає стандартам WCAG для доступного тексту.`
+    - Source: `Meets WCAG AA standards for accessible text. <a>Learn more</a>`
+    - Suggest: `Відповідає стандартам WCAG AA для доступного тексту.`
+    - The source names the AA level, and the sibling AAA string keeps "AAA".
+- `accessibility-simulation-contrast-loss` — `devtools/client/accessibility.ftl` — "Contrast loss" is rendered as "contrasting losses" instead of "loss of contrast".
+    - Current: `Контрастні втрати`
+    - Source: `Contrast loss`
+    - Suggest: `Втрата контрасту`
+    - The simulation reduces contrast. "Контрастні втрати" uses an adjective meaning "contrasting" and the plural "losses", which does not convey the meaning.
+- `colorpicker-tooltip-contrast-aa` — `devtools/client/colorpicker.ftl` — "Calculated against background" is rendered with "врозріз" (contrary to), which is the wrong sense.
+    - Current: `Розраховано врозріз тла`
+    - Source: `Meets WCAG AA standards for accessible text. Calculated against background: { $backgroundColor }`
+    - Suggest: `Розраховано відносно тла`
+    - "Against" here means relative to the background. "Врозріз" means "contrary to, in defiance of".
+- `colorpicker-tooltip-contrast-aa` — `devtools/client/colorpicker.ftl` — The WCAG "AA" conformance level is dropped.
+    - Current: `Відповідає стандартам WCAG для доступного тексту.`
+    - Source: `Meets WCAG AA standards for accessible text. Calculated against background: { $backgroundColor }`
+    - Suggest: `Відповідає стандартам WCAG AA для доступного тексту.`
+    - The source names the AA level, and the AAA string keeps its level. Without it this reads the same as a generic pass.
+- `colorpicker-tooltip-contrast-aaa` — `devtools/client/colorpicker.ftl` — "Calculated against background" is rendered with "врозріз" (contrary to), which is the wrong sense.
+    - Current: `Розраховано врозріз тла`
+    - Source: `Meets WCAG AAA standards for accessible text. Calculated against background: { $backgroundColor }`
+    - Suggest: `Розраховано відносно тла`
+    - "Against" here means relative to the background. "Врозріз" means "contrary to".
+- `colorpicker-tooltip-contrast-fail` — `devtools/client/colorpicker.ftl` — "Calculated against background" is rendered with "врозріз" (contrary to), which is the wrong sense.
+    - Current: `Розраховано врозріз тла`
+    - Source: `Does not meet WCAG standards for accessible text. Calculated against background: { $backgroundColor }`
+    - Suggest: `Розраховано відносно тла`
+    - "Against" here means relative to the background. "Врозріз" means "contrary to".
 - `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The column header "Dominator" is translated as "Мітка" ("Label").
     - Current: `Мітка`
     - Source: `(value): Dominator title: The label for an object in memory`
@@ -670,6 +852,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `View and delete the cache storage entries by selecting a storage. <a data-l10n-name="learn-more-link">Learn more</a>`
     - Suggest: `записи сховища кешу`
     - The en-US refers to Cache Storage entries, and the noun order has to say "storage of caches". "кешу сховища" means "of the storage's cache" instead. Elsewhere this panel uses "сховище сеансу" and "сховище розширень" in the same storage-type pattern.
+- `accessibility-infobar-keyboard-issue-focus-visible` — `devtools/shared/highlighters.ftl` — The English word "styling" is left untranslated inside the Ukrainian sentence.
+    - Current: `styling фокусу`
+    - Source: `Focusable element may be missing focus styling.`
+    - Suggest: `стилі фокусу`
+    - "Focus styling" should be fully translated. Mixing an English word into the sentence is a translation slip.
+- `accessibility-infobar-text-label-issue-document-title` — `devtools/shared/highlighters.ftl` — The document title is called a “title attribute”, but it is the <title> element.
+    - Current: `Документи повинні мати атрибут title.`
+    - Source: `Documents must have a title.`
+    - Suggest: `Документи повинні мати заголовок.`
+    - The en-US says documents must have a title, meaning the <title> element. Documents do not have a title attribute.
+- `accessibility-infobar-text-label-issue-heading-content` — `devtools/shared/highlighters.ftl` — "Visible text content" is translated as "visible text label".
+    - Current: `видиму текстову мітку`
+    - Source: `Headings should have visible text content.`
+    - Suggest: `видимий текстовий вміст`
+    - The source asks for headings to have visible text content, not a label. This translation copies the wording of the form-label check, which is a different check.
 - `webconsole-editor-toolbar-pretty-print-button-tooltip` — `devtools/shared/webconsole.ftl` — The tooltip reads "expression of pretty print" and does not describe the action of pretty-printing the expression.
     - Current: `Вираз структурного друку`
     - Source: `Pretty print expression`
@@ -710,51 +907,117 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `tab panel`
     - Suggest: `панель вкладки`
     - The ARIA tabpanel role is the content area tied to a single tab. 'Панель вкладок' (plural) means the tab strip, which is the tablist role, so it names the wrong control.
-- `language-name-dz` — `toolkit/toolkit/intl/languageNames.ftl` — Dzongkha is named after the country Bhutan rather than the language.
-    - Current: `Бутанська`
-    - Source: `Dzongkha`
-    - Suggest: `Дзонг-ке`
-    - The en-US is Dzongkha, a specific language; "Бутанська" means "Bhutanese", naming the country rather than the language, which no other entry in this list does.
-- `language-name-ee` — `toolkit/toolkit/intl/languageNames.ftl` — Ewe is given a name that matches no language.
-    - Current: `Ава`
-    - Source: `Ewe`
-    - Suggest: `Еве`
-    - The en-US is Ewe, rendered in Ukrainian as "еве". "Ава" corresponds to no language name and is likely a corruption.
-- `language-name-ie` — `toolkit/toolkit/intl/languageNames.ftl` — Interlingue is given the same name as Interlingua.
-    - Current: `Інтерлінгва`
-    - Source: `Interlingue`
-    - Suggest: `Інтерлінгве`
-    - language-name-ia (Interlingua) already uses "Інтерлінгва". Interlingue (Occidental) is a different constructed language, so two distinct entries collide in the language list.
-- `language-name-kn` — `toolkit/toolkit/intl/languageNames.ftl` — Kannada is named "Canadian".
-    - Current: `Канадська`
-    - Source: `Kannada`
-    - Suggest: `Каннада`
-    - "Канадська" means Canadian. The en-US is Kannada, the Dravidian language of Karnataka, which in Ukrainian is "каннада".
-- `language-name-su` — `toolkit/toolkit/intl/languageNames.ftl` — Sundanese is named "Sudanese".
-    - Current: `Суданська`
-    - Source: `Sundanese`
-    - Suggest: `Сунданська`
-    - The en-US is Sundanese (of West Java); "Суданська" names Sudan. The missing "н" turns it into a different country's adjective.
-- `language-name-tn` — `toolkit/toolkit/intl/languageNames.ftl` — Tswana is named after the whole Bantu language family.
-    - Current: `Банту`
-    - Source: `Tswana`
-    - Suggest: `Тсвана`
-    - The en-US is Tswana, a single language; "Банту" is the name of a family of hundreds of languages, so the entry names something else.
-- `region-name-dm` — `toolkit/toolkit/intl/regionNames.ftl` — Dominica rendered in the wrong form.
-    - Current: `Домінік`
-    - Source: `Dominica`
-    - Suggest: `Домініка`
-    - The en-US is Dominica, whose Ukrainian name is "Домініка"; "Домінік" is a personal name, not the country.
-- `region-name-nu` — `toolkit/toolkit/intl/regionNames.ftl` — Niue is misnamed.
-    - Current: `Нія`
-    - Source: `Niue`
-    - Suggest: `Ніуе`
-    - The en-US is Niue; the established Ukrainian name is "Ніуе". "Нія" is not a country name.
-- `region-name-xp` — `toolkit/toolkit/intl/regionNames.ftl` — Paracel Islands labelled as the Faroe Islands.
-    - Current: `Фарерські острови`
-    - Source: `Paracel Islands`
-    - Suggest: `Парасельські острови`
-    - The en-US for region-name-xp is "Paracel Islands" (South China Sea). The locale duplicates the name used for region-name-fo (Faroe Islands), so two unrelated territories carry the same name.
+- `csp-report-only-event-handler-violation` — `dom/dom/csp.ftl` — Report-Only message says the settings do block, where the source says they would block.
+    - Current: `Налаштування сторінки блокують виконання`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
+    - Suggest: `Налаштування сторінки блокуватимуть виконання`
+    - A Report-Only policy does not block anything. The other Report-Only strings correctly use "блокуватимуть".
+- `csp-report-only-inline-script-violation` — `dom/dom/csp.ftl` — Report-Only message says the settings do block, where the source says they would block.
+    - Current: `Налаштування сторінки блокують виконання`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline script ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
+    - Suggest: `Налаштування сторінки блокуватимуть виконання`
+    - A Report-Only policy does not block anything. The other Report-Only strings correctly use "блокуватимуть".
+- `csp-report-only-inline-style-violation` — `dom/dom/csp.ftl` — Report-Only message says the settings do block, where the source says they would block.
+    - Current: `Налаштування сторінки блокують застосування`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline style ({ $effectiveDirective }) from being applied because it violates the following directive: “{ $directive }”. Consider using a…`
+    - Suggest: `Налаштування сторінки блокуватимуть застосування`
+    - A Report-Only policy does not block anything. The other Report-Only strings correctly use "блокуватимуть".
+- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — "nonce" mistranslated as "current time".
+    - Current: `з недійсним поточним часом або хешем`
+    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
+    - Suggest: `без дійсного разового числа або хешу`
+    - A nonce is a one-time value, not the current time. The rest of the file renders it as "разове число". The source also says "no valid", not "invalid".
+- `csp-too-many-reports` — `dom/dom/csp.ftl` — Past-tense statement "Prevented" rendered as an infinitive instruction "Запобігати".
+    - Current: `Запобігати надсиланню`
+    - Source: `Content-Security-Policy: Prevented too many CSP reports from being sent within a short period of time.`
+    - Suggest: `Запобігнуто надсиланню`
+    - The en-US reports that something was prevented. The infinitive reads as a command or a setting name ("to prevent").
+- `dom-deprecated-testing-attribute` — `dom/dom/deprecations.ftl` — "attribute" is translated as "методом" (method).
+    - Current: `є методом лише для тестування`
+    - Source: `TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.`
+    - Suggest: `є атрибутом лише для тестування`
+    - The en-US says "testing-only attribute". The translation calls it a method, apparently copied from the dom-deprecated-testing-method string.
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — "The document's containing elements" has been mistranslated as "one of the documents which contains elements".
+    - Current: `принаймні один з документів, який містить елементи не є iframe, або не має атрибуту`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `принаймні один з елементів, що містять документ, не є iframe або не має атрибуту`
+    - The source means the elements that contain the document (its ancestor frames). The Ukrainian says one of the documents that contains elements is not an iframe, which makes no sense and states a different fact.
+- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — "Has moved document" (the element is now in a different document) has been rendered as "the element moved the document".
+    - Current: `запитаний елемент перемістив документ`
+    - Source: `Request for fullscreen was denied because requesting element has moved document.`
+    - Suggest: `запитаний елемент було переміщено в інший документ`
+    - The English means the element moved to another document. The Ukrainian says the element moved the document, which is a different action.
+- `dom-fullscreen-denied-not-input-driven` — `dom/dom/dom.ftl` — The code name Element.requestFullscreen() has been replaced with a different one, Element.mozRequestFullScreen().
+    - Current: `Element.mozRequestFullScreen()`
+    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.`
+    - Suggest: `Element.requestFullscreen()`
+    - The en-US and the developer comment both name Element.requestFullscreen() and say not to translate it. The translation names a different, deprecated API, which sends developers to the wrong method.
+- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — With no comma, the three alternatives run together: declare in the HTTP header by using a meta tag.
+    - Current: `в заголовку HTTP Content-Type з використанням метатегу`
+    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
+    - Suggest: `в заголовку HTTP Content-Type, з використанням метатегу`
+    - The source gives three separate options (header, meta tag, BOM). The Ukrainian reads as two.
+- `html-parser-encoding-error-frame` — `dom/dom/htmlparser.ftl` — With no comma, the three alternatives run together: declare in the HTTP header by using a meta tag.
+    - Current: `в заголовку HTTP Content-Type з використанням метатегу`
+    - Source: `The byte stream was erroneous according to the character encoding that was inherited from the parent document. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a by…`
+    - Suggest: `в заголовку HTTP Content-Type, з використанням метатегу`
+    - The source gives three separate options (header, meta tag, BOM). The Ukrainian reads as two.
+- `html-parser-encoding-meta-replacement` — `dom/dom/htmlparser.ftl` — 'cross-site scripting hazard' was rendered as 'dangerous for cross-site scripts'.
+    - Current: `що небезпечно для міжсайтових скриптів`
+    - Source: `A meta tag was used to declare an encoding that is a cross-site scripting hazard. The replacement encoding was used instead.`
+    - Suggest: `що створює загрозу міжсайтового скриптингу`
+    - The source means the encoding creates an XSS risk, not that it is dangerous to scripts.
+- `html-parser-encoding-meta-too-late-frame` — `dom/dom/htmlparser.ftl` — The translation says the meta tag declares that the encoding was declared too late, not that the meta tag was found too late.
+    - Current: `Метатег намагається заявити, що кодування символів оголошено запізно, і натомість`
+    - Source: `A meta tag attempting to declare the character encoding declaration was found too late, and the encoding of the parent document was used instead. The meta tag needs to be moved to the start of the head part of the docum…`
+    - Suggest: `Метатег, що намагається оголосити кодування символів, було виявлено запізно, і натомість`
+    - In the source, the meta tag that declares the encoding was found too late. The Ukrainian turns 'too late' into what the tag declares.
+- `html-parser-encoding-no-decl` — `dom/dom/htmlparser.ftl` — With no comma, the three alternatives run together: declare in the HTTP header by using a meta tag.
+    - Current: `в заголовку Content-Type HTTP з використанням метатегу`
+    - Source: `The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a byte order mar…`
+    - Suggest: `в заголовку Content-Type HTTP, з використанням метатегу`
+    - The source gives three separate options (header, meta tag, BOM). The Ukrainian reads as two.
+- `html-parser-encoding-protocol-replacement` — `dom/dom/htmlparser.ftl` — 'cross-site scripting hazard' was rendered as 'dangerous for cross-site scripts'.
+    - Current: `що небезпечно для міжсайтових скриптів`
+    - Source: `An encoding that is a cross-site scripting hazard was declared on the transfer protocol level. The replacement encoding was used instead.`
+    - Suggest: `що створює загрозу міжсайтового скриптингу`
+    - The source means the encoding creates an XSS risk, not that it is dangerous to scripts.
+- `html-parser-encoding-speculation-fail-meta` — `dom/dom/htmlparser.ftl` — 'head' and the 'non-' of 'non-ASCII' are dropped, so the advice is reversed.
+    - Current: `Мета має бути першим дочірнім елементом без коментарів ASCII.`
+    - Source: `The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.`
+    - Suggest: `Мета має бути першим дочірнім елементом head без коментарів із символами, відмінними від ASCII, перед ним.`
+    - The source says the meta should be the first child of head with no non-ASCII comments before it. The translation says 'without ASCII comments' and leaves out head.
+- `html-parser-encoding-speculation-fail-xml` — `dom/dom/htmlparser.ftl` — 'searched for a meta tag' was rendered as 'searched by a meta tag'.
+    - Current: `яка була невдало шукана метатегом`
+    - Source: `The start of the document was reparsed, because there were non-ASCII characters in the part of the document that was unsuccessfully searched for a meta tag before falling back to the XML declaration syntax. A meta tag a…`
+    - Suggest: `у якій безуспішно шукали метатег`
+    - The source means that part of the document was searched for a meta tag without success. The Ukrainian instrumental case makes the meta tag the thing doing the search.
+- `html-parser-encoding-xml-decl` — `dom/dom/htmlparser.ftl` — "Non-conforming" (breaks the specification) has been translated as "недоцільно" (inadvisable), and the two separate claims have been merged into one cause and effect.
+    - Current: `Це недоцільно, оскільки ефективніше`
+    - Source: `The character encoding of an HTML document was declared using the XML declaration syntax. This is non-conforming, and declaring the encoding using a meta tag at the start of the head part is more efficient.`
+    - Suggest: `Це не відповідає специфікації, а оголошувати кодування ефективніше`
+    - The en-US says the syntax does not conform to the standard, and separately that a meta tag is more efficient. The Ukrainian says it is only inadvisable because a meta tag is more efficient, so the point that the syntax breaks the spec is lost.
+- `html-parser-error-non-space-after-frameset` — `dom/dom/htmlparser.ftl` — "Non-space" (a non-whitespace character) is translated as "no space", which reverses the meaning.
+    - Current: `Немає пробілу після “frameset”.`
+    - Source: `Non-space after “frameset”.`
+    - Suggest: `Непробільний символ після “frameset”.`
+    - The error is about non-whitespace characters being present. The Ukrainian says a space is missing.
+- `html-parser-error-non-space-in-colgroup-in-fragment` — `dom/dom/htmlparser.ftl` — "Non-space" is translated as "no space", which reverses the meaning.
+    - Current: `Немає пробілу в “colgroup”`
+    - Source: `Non-space in “colgroup” when parsing fragment.`
+    - Suggest: `Непробільний символ у “colgroup”`
+    - The error is about non-whitespace characters being present. The Ukrainian says a space is missing.
+- `html-parser-error-non-space-in-frameset` — `dom/dom/htmlparser.ftl` — "Non-space" is translated as "no space", which reverses the meaning.
+    - Current: `Немає пробілу в “frameset”.`
+    - Source: `Non-space in “frameset”.`
+    - Suggest: `Непробільний символ у “frameset”.`
+    - The error is about non-whitespace characters being present. The Ukrainian says a space is missing.
+- `html-parser-error-start-tag-with-select-open` — `dom/dom/htmlparser.ftl` — The Ukrainian says the start tag is open, when it is "select" that is open.
+    - Current: `Відкритий початковий тег “{ $name }” з “select”.`
+    - Source: `“{ $name }” start tag with “select” open.`
+    - Suggest: `Початковий тег “{ $name }” при відкритому “select”.`
+    - The source means a start tag was seen while a select element was open. The translation attaches "open" to the wrong element.
+- _…and 20 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -773,6 +1036,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `To play video, you may need to install the required video codecs.`
     - Suggest: `відеокодеки`
     - Under Ukrainian spelling rules, compounds that start with "відео-" are written as one word ("відеокодек", "відеофайл"), so the hyphen is a spelling error.
+- `menu-share-mac-picker-multiple` — `browser/browser/browser.ftl` — The macOS app name Mail is written in lowercase, so it reads as a common noun.
+    - Current: `пошта`
+    - Source: `accesskey: M label: Messages, Mail, and More…`
+    - Suggest: `Пошта`
+    - The developer comment says "Mail" is a macOS app name and should match the macOS translation, which is «Пошта» with a capital letter.
+- `menu-share-mac-picker-single` — `browser/browser/browser.ftl` — The macOS app name Messages is written in lowercase, so it reads as a common noun.
+    - Current: `повідомлення`
+    - Source: `accesskey: M label: AirDrop, Messages, and More…`
+    - Suggest: `Повідомлення`
+    - The developer comment says "Messages" is a macOS app name and should match the macOS translation, which is «Повідомлення» with a capital letter.
 - `genai-menu-open-generic` — `browser/browser/genai.ftl` — "Open AI Chatbot" was read as the brand "OpenAI", producing "OpenAI chatbot".
     - Current: `Чат-бот Open AI`
     - Source: `label: Open AI Chatbot`
@@ -823,6 +1096,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Clean up and speed up. Go back to default settings and delete old add-ons.`
     - Suggest: `Очистіть`
     - The plural imperative of the verb очистити is "очистіть". "Очистьте" is not a valid Ukrainian form.
+- `colorpicker-tooltip-contrast-error` — `devtools/client/colorpicker.ftl` — "не прозорий" should be written as one word.
+    - Current: `Оберіть не прозорий колір.`
+    - Source: `(value): Unable to calculate title: Pick a color that is not transparent.`
+    - Suggest: `Оберіть непрозорий колір.`
+    - In Ukrainian, "не" is written together with an adjective when there is no contrast, so the correct form is "непрозорий".
 - `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — Ungrammatical phrase: the adverb "згенеровано" is used where an adjective agreeing with "розташування" is needed.
     - Current: `Перейти в розташування згенеровано`
     - Source: `accesskey: m label: Jump to generated location`
@@ -893,6 +1171,91 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `The resource from “%1$S” was not rendered due to an unknown, incorrect or missing MIME type (X-Content-Type-Options: nosniff).`
     - Suggest: `(X-Content-Type-Options: nosniff)`
     - The comment says do not translate “X-Content-Type-Options” or “nosniff”; MimeTypeMismatch2 in the same file keeps the header intact.
+- `csp-report-uri-parse-error` — `dom/dom/csp.ftl` — "report URI" rendered as "report of URI" because of the word order.
+    - Current: `невдалий аналіз звіту URI`
+    - Source: `Content-Security-Policy: couldn’t parse report URI: { $uri }`
+    - Suggest: `не вдалося проаналізувати URI звіту`
+    - The URI belongs to the report (the address reports go to). "звіту URI" means "report of the URI". Elsewhere the file correctly uses "URI звіту".
+- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — Verb is past plural, but its subject is the singular "Ключове слово" and the source means "might block".
+    - Current: `могли заблокувати`
+    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
+    - Suggest: `може заблокувати`
+    - The singular subject needs a singular verb. The en-US "might block" is a present possibility, not a past event.
+- `csp-upgrade-insecure-request` — `dom/dom/csp.ftl` — Ungrammatical purpose clause: a bare infinitive attached to a noun.
+    - Current: `'{ $url }' використовувати '{ $scheme }'`
+    - Source: `Content-Security-Policy: Upgrading insecure request ‘{ $url }’ to use ‘{ $scheme }’`
+    - Suggest: `'{ $url }' для використання '{ $scheme }'`
+    - "Оновлення запиту використовувати" is not grammatical Ukrainian. It needs "для використання" or "до".
+- `html-parser-encoding-meta-too-late` — `dom/dom/htmlparser.ftl` — The first clause is broken: it reads "the meta tag tries to declare, the character encoding was declared too late".
+    - Current: `Метатег намагається заявити, кодування символів оголошено запізно`
+    - Source: `A meta tag attempting to declare the character encoding declaration was found too late, and the encoding was guessed from content instead. The meta tag needs to be moved to the start of the head part of the document.`
+    - Suggest: `Метатег, що намагається оголосити кодування символів, було знайдено запізно`
+    - The source says a meta tag that tries to declare the encoding was found too late. In the translation the participial phrase has fallen apart into two run-on clauses, so the grammar is broken and the meaning is distorted.
+- `html-parser-encoding-meta-unsupported` — `dom/dom/htmlparser.ftl` — Wrong genitive form 'документу'; it should be 'документа'.
+    - Current: `Для документу HTML`
+    - Source: `An unsupported character encoding was declared for the HTML document using a meta tag. The declaration was ignored.`
+    - Suggest: `Для документа HTML`
+    - 'Документ' takes the genitive '-а', and every other string in this file uses 'документа'.
+- `html-parser-encoding-meta-unsupported` — `dom/dom/htmlparser.ftl` — 'мета-тег' is hyphenated; Ukrainian spelling and the rest of the file use 'метатег'.
+    - Current: `мета-тегу`
+    - Source: `An unsupported character encoding was declared for the HTML document using a meta tag. The declaration was ignored.`
+    - Suggest: `метатегу`
+    - The prefix 'мета-' is written joined to the word in Ukrainian, and the same file uses 'метатег' elsewhere.
+- `html-parser-encoding-meta-user-defined` — `dom/dom/htmlparser.ftl` — 'мета-тег' is hyphenated; Ukrainian spelling and the rest of the file use 'метатег'.
+    - Current: `мета-тег`
+    - Source: `A meta tag was used to declare the character encoding as x-user-defined. This was interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts. This site should migrate…`
+    - Suggest: `метатег`
+    - The prefix 'мета-' is written joined to the word in Ukrainian, and the same file uses 'метатег' elsewhere.
+- `html-parser-encoding-meta-utf16` — `dom/dom/htmlparser.ftl` — 'мета-тег' is hyphenated; Ukrainian spelling and the rest of the file use 'метатег'.
+    - Current: `мета-тег`
+    - Source: `A meta tag was used to declare the character encoding as UTF-16. This was interpreted as an UTF-8 declaration instead.`
+    - Suggest: `метатег`
+    - The prefix 'мета-' is written joined to the word in Ukrainian, and the same file uses 'метатег' elsewhere.
+- `html-parser-error-end-tag-after-body` — `dom/dom/htmlparser.ftl` — The sentence is ungrammatical and reads as though the end tag was closed, instead of saying it was seen after body was closed.
+    - Current: `Виявлений завершальний тег після “body” було закрито.`
+    - Source: `Saw an end tag after “body” had been closed.`
+    - Suggest: `Виявлено завершальний тег після того, як “body” було закрито.`
+    - The source says an end tag was seen after "body" had been closed. As written, the Ukrainian makes the tag the subject of "було закрито".
+- `html-parser-error-expected-public-id` — `dom/dom/htmlparser.ftl` — Missing comma before the conjunction «але».
+    - Current: `ідентифікатор але doctype`
+    - Source: `Expected a public identifier but the doctype ended.`
+    - Suggest: `ідентифікатор, але doctype`
+    - In Ukrainian, clauses joined by «але» must be separated by a comma. The parallel string html-parser-error-expected-system-id already has it.
+- `html-parser-error-no-named-character-match` — `dom/dom/htmlparser.ftl` — The parenthetical word «можливо» is not set off by commas.
+    - Current: `(“&” можливо повинен`
+    - Source: `“&” did not start a character reference. (“&” probably should have been escaped as “&amp;”.)`
+    - Suggest: `(“&”, можливо, повинен`
+    - Parenthetical words such as «можливо» must be separated by commas in Ukrainian.
+- `html-parser-error-non-space-in-colgroup-in-fragment` — `dom/dom/htmlparser.ftl` — Misspelling: "анлізі" should be "аналізі".
+    - Current: `анлізі`
+    - Source: `Non-space in “colgroup” when parsing fragment.`
+    - Suggest: `аналізі`
+    - A letter is missing from "аналізі" (parsing).
+- `html-parser-error-unescaped-ampersand-interpreted-as-character-reference` — `dom/dom/htmlparser.ftl` — The subordinate clause «який йде після “&”» is not closed with a comma.
+    - Current: `після “&” був`
+    - Source: `The string following “&” was interpreted as a character reference. (“&” probably should have been escaped as “&amp;”.)`
+    - Suggest: `після “&”, був`
+    - A «який» clause in the middle of a sentence must be set off by commas on both sides.
+- `html-parser-error-unescaped-ampersand-interpreted-as-character-reference` — `dom/dom/htmlparser.ftl` — The parenthetical word «можливо» is not set off by commas.
+    - Current: `(“&” можливо повинен`
+    - Source: `The string following “&” was interpreted as a character reference. (“&” probably should have been escaped as “&amp;”.)`
+    - Suggest: `(“&”, можливо, повинен`
+    - Parenthetical words such as «можливо» must be separated by commas in Ukrainian.
+- `layout-compositor-animation-warning-transform-svg` — `dom/dom/layout.ftl` — Misspelled word "елементаї".
+    - Current: `на елементаї`
+    - Source: `Animations of ‘transform’ on elements with SVG transforms cannot be run on the compositor`
+    - Suggest: `на елементах`
+    - Typo for the locative plural "елементах".
+- `layout-scroll-linked-effect-found` — `dom/dom/layout.ftl` — Capitalized word after a semicolon mid-sentence.
+    - Current: `; Перегляньте`
+    - Source: `This site appears to use a scroll-linked positioning effect. This may not work well with asynchronous panning; see { $url } for further details and to join the discussion on related tools and features!`
+    - Suggest: `; перегляньте`
+    - After a semicolon the sentence continues, so the next word should be lowercase.
+- `security-external-data-error` — `dom/dom/security.ftl` — «в якості» is a non-normative calque; standard Ukrainian uses «як».
+    - Current: `при використанні в якості зображення`
+    - Source: `Security Error: Content at { $source } attempted to load { $target }, but may not load external data when being used as an image.`
+    - Suggest: `при використанні як зображення`
+    - «В якості» meaning “as” is a known calque that Ukrainian style norms treat as an error.
 - `about-sync-log-search-input` — `toolkit/services/aboutSyncLog.ftl` — The preposition "в" falls between two consonants where Ukrainian requires "у".
     - Current: `Пошук в журналах`
     - Source: `aria-label: Search logs placeholder: Search logs`
@@ -938,6 +1301,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `The state of “{ $siteHost }” was recently purged because it was detected as a bounce tracker.`
     - Suggest: `"bounce tracker"`
     - The developer comment says "Do not translate 'bounce tracker'", and the sibling string btp-warning-tracker-classified correctly keeps the English term. "елемент стеження відмов" is both a translation of a DNT term and an unrecognizable coinage.
+- `profile-locked-message` — `toolkit/toolkit/global/profileStartup.ftl` — The English word "can" was left in the Ukrainian sentence, so it reads "can може".
+    - Current: `can може`
+    - Source: `{$sel_1 ->} [macos] A copy of { -brand-product-name } is already open. Only one copy of { -brand-product-name } can be open at a time. [other] { -brand-product-name } is already running, but is not responding. To use {…`
+    - Suggest: `може`
+    - The source word "can" was not removed when its Ukrainian equivalent "може" was added, so users see a stray English word.
 
 ### D. Terminology, register & consistency
 
@@ -996,6 +1364,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `3. Tap <strong>Ready to Scan</strong> and hold your phone over this code`
     - Suggest: `<strong>Сканувати</strong>`
     - The first character is U+0043 LATIN CAPITAL LETTER C, not U+0421 CYRILLIC CAPITAL LETTER ES; this is the only mixed-script word in the whole preferences partition and breaks search, spell check and font rendering of the word.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Усувати проблеми з сайтами” but the string it names, `trustpanel-fix-site-issue-button`, reads “Усунути проблему з сайтом”
+    - Current: `heading: Увага! Деякі сайти можуть не працювати належним чином. message: Деякі сайти вбудовують елементи стеження у свої функції та вміст. Коли { -brand-short-name } блокує їх, сайт здається пошкодженим. Скористайтеся ф…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Усунути проблему з сайтом`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `clearSiteDataPromptText` — `browser/chrome/browser/siteData.properties` — Dangling adverbial participle: "Вибравши…, усі файли … будуть стерті" attaches the gerund to an inanimate passive subject, which is ungrammatical in Ukrainian; the quotation marks are also straight "…" instead of the tree's “…”.
     - Current: `Вибравши "Стерти зараз", усі файли cookie та дані сайтів, які зберігаються в %S, будуть стерті.`
     - Source: `Selecting ‘Clear Now’ will clear all cookies and site data stored by %S. This may sign you out of websites and remove offline web content.`
@@ -1086,6 +1459,31 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `This site uses a deprecated version of TLS. Please upgrade to TLS 1.2 or 1.3.`
     - Suggest: `Будь ласка, оновіть TLS до версії 1.2 або 1.3.`
     - “до” appears twice, leaving an ungrammatical sentence in a user-visible console warning.
+- `csp-unrecognized-source` — `dom/dom/csp.ftl` — CSP "source" is rendered as "ресурсу" here instead of the "джерело" used in all the other CSP strings.
+    - Current: `незнайомого ресурсу`
+    - Source: `Content-Security-Policy: Failed to parse unrecognized source { $source }`
+    - Suggest: `незнайомого джерела`
+    - In CSP, "source" is a source expression. Every other CSP message in the file translates it as "джерело". "Ресурс" (resource) is a different concept and makes the terminology inconsistent.
+- `html-parser-error-nested-comment` — `dom/dom/htmlparser.ftl` — "Saw" is rendered as first-person «Побачили» instead of the impersonal «Виявлено» used everywhere else in this file.
+    - Current: `Побачили “<!--”`
+    - Source: `Saw “<!--” within a comment. Probable cause: Nested comment (not allowed).`
+    - Suggest: `Виявлено “<!--”`
+    - Every other "Saw …" parser message in this file uses «Виявлено». «Побачили» ("we saw") breaks that consistency and reads oddly in a parser message.
+- `css-property-syntax-empty` — `dom/dom/layout.ftl` — "syntax descriptor" is rendered as "Синтаксис дескриптора" (the syntax of the descriptor), unlike the correct "дескриптор синтаксису" in the sibling string.
+    - Current: `Синтаксис дескриптора @property порожній`
+    - Source: `@property syntax descriptor is empty.`
+    - Suggest: `Дескриптор синтаксису @property порожній`
+    - The source refers to the @property "syntax" descriptor. css-property-syntax-missing renders this correctly as "дескриптор синтаксису".
+- `layout-forced-layout-start` — `dom/dom/layout.ftl` — English word "flash" left untranslated mid-sentence.
+    - Current: `flash нестилізованого вмісту`
+    - Source: `Layout was forced before the page was fully loaded. If stylesheets are not yet loaded this may cause a flash of unstyled content.`
+    - Suggest: `спалах нестилізованого вмісту`
+    - "flash" is an ordinary English word inside a Ukrainian sentence. It should be translated.
+- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — "pseudo-class" left in English inside a Ukrainian sentence.
+    - Current: `в :root CSS pseudo-class`
+    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
+    - Suggest: `в CSS-псевдокласі :root`
+    - The developer comment protects only :root and CSS. "pseudo-class" is an ordinary term and should be translated (псевдоклас).
 - `xslt-nodeset-expected` — `dom/dom/xslt.ftl` — Wrong case form “типа” instead of “типу”.
     - Current: `повернути значення типа NodeSet`
     - Source: `An XPath expression was expected to return a NodeSet.`
@@ -1219,11 +1617,76 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
     - Suggest: `жодною програмою або не дозволений`
     - Ukrainian punctuation rules put no comma before a single "або" joining two predicates of the same clause ("не пов'язаний… або не дозволений…").
+- `csp-duplicate-directive` — `dom/dom/csp.ftl` — Missing closing comma after the parenthetical "окрім першого".
+    - Current: `окрім першого будуть`
+    - Source: `Content-Security-Policy: Duplicate { $directive } directives detected.  All but the first instance will be ignored.`
+    - Suggest: `окрім першого, будуть`
+    - Ukrainian punctuation requires commas on both sides of the phrase "окрім першого".
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — Wrong closing quote mark and a stray space before the comma.
+    - Current: `‘{ $directive }‘ ,`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
+    - Suggest: `‘{ $directive }’,`
+    - The closing quote should be ’, matching the opening ‘, and there should be no space before the comma.
+- `html-parser-error-self-closing` — `dom/dom/htmlparser.ftl` — The string ends with a doubled full stop.
+    - Current: `тегом..`
+    - Source: `Self-closing syntax (“/>”) used on a non-void HTML element. Ignoring the slash and treating as a start tag.`
+    - Suggest: `тегом.`
+    - The second full stop is a stray extra character.
+- `html-parser-error-start-tag-seen-without-ruby` — `dom/dom/htmlparser.ftl` — The space before the opening quote is missing.
+    - Current: `елемента“ruby”`
+    - Source: `Start tag “{ $name }” seen without a “ruby” element being open.`
+    - Suggest: `елемента “ruby”`
+    - Without the space, the word and the quoted element name run together.
+- `css-attribute-selector-unexpected-token` — `dom/dom/layout.ftl` — There is a stray space before the colon.
+    - Current: `атрибута :`
+    - Source: `Unexpected token in attribute selector: ‘{ $snippet }’.`
+    - Suggest: `атрибута:`
+    - Ukrainian does not put a space before a colon, and the en-US has none.
+- `css-class-selector-not-identifier` — `dom/dom/layout.ftl` — Straight quotes are used around the snippet instead of ‘…’, unlike the source and the rest of the file.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for class selector but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US and the other strings in this file use ‘…’ around { $snippet }.
+- `css-media-query-expected-feature-name` — `dom/dom/layout.ftl` — Straight quotes are used around the snippet instead of ‘…’.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected media feature name but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - This is inconsistent with the en-US and with the other strings in the file.
+- `css-pseudo-class-argument-not-identifier` — `dom/dom/layout.ftl` — Straight quotes are used around the snippet instead of ‘…’.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - This is inconsistent with the en-US and with the other strings in the file.
+- `css-pseudo-selector-bad-name` — `dom/dom/layout.ftl` — Straight quotes are used around the snippet instead of ‘…’.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - This is inconsistent with the en-US and with the other strings in the file.
+- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — Straight quotes are used around the snippet instead of ‘…’.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - This is inconsistent with the en-US and with the other strings in the file.
+- `css-pseudo-selector-unknown` — `dom/dom/layout.ftl` — Straight quotes are used around the snippet instead of ‘…’.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown pseudo-class or pseudo-element ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - This is inconsistent with the en-US and with the other strings in the file.
+- `pipnss-ca-cert-exists` — `security/manager/security/pipnss/pipnss.ftl` — Superfluous comma before «як» used in the sense of 'in the capacity of'.
+    - Current: `вже встановлений, як сертифікат`
+    - Source: `This certificate is already installed as a certificate authority.`
+    - Suggest: `вже встановлений як сертифікат`
+    - «як сертифікат центру сертифікації» means 'as a CA certificate' (in the role of), which Ukrainian punctuation does not separate with a comma; the comma makes it read as a comparison.
 - `app-basics-update-dir` — `toolkit/toolkit/about/aboutSupport.ftl` — Folder/Directory platform variants are swapped relative to en-US.
     - Current: `[linux] Тека оновлення`
     - Source: `{$sel_1 ->} [linux] Update Directory [other] Update Folder`
     - Suggest: `[linux] Каталог оновлення`
     - en-US has Directory on Linux and Folder elsewhere; the locale uses "тека" for Folder and "каталог" for Directory (see show-dir-label), so the two variants are reversed here.
+- `profile-locked-message` — `toolkit/toolkit/global/profileStartup.ftl` — There is a double space after "Копія".
+    - Current: `Копія  {`
+    - Source: `{$sel_1 ->} [macos] A copy of { -brand-product-name } is already open. Only one copy of { -brand-product-name } can be open at a time. [other] { -brand-product-name } is already running, but is not responding. To use {…`
+    - Suggest: `Копія {`
+    - A doubled space between words shows up in the text users read.
 - `neterror-short-desc-deceptive-blocked` — `toolkit/toolkit/neterror/netError.ftl` — There should be no comma before "як" here.
     - Current: `відома, як шахрайська`
     - Source: `This web page at { $hostname } has been reported as a deceptive site and has been blocked based on your security preferences.`

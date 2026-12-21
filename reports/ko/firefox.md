@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
-| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
+| **Previous run** | 2026-12-14 @ `292f03ca723b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 354 of 18,236 |
+| **Strings reviewed this run** | 754 of 18,940 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,118 +18,307 @@ Also for ko: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (22)
+### 🆕 New findings (95)
 
-- `perm-fullscreen-prompt-canceled` — `browser/browser/permissions.ftl` — Negative auxiliary '안 되다' is written without the required space.
-    - Current: `발행해서는 안됩니다`
-    - Source: `Canceled pending permission requests: permission requests should not be issued before entering DOM fullscreen.`
-    - Suggest: `발행해서는 안 됩니다`
-    - Under Korean spacing rules the negative adverb '안' must be separated from '되다', so it should read '안 됩니다'.
-- `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — Negative auxiliary '안 되다' is written without the required space.
-    - Current: `발행해서는 안됩니다`
-    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
-    - Suggest: `발행해서는 안 됩니다`
-    - Under Korean spacing rules the negative adverb '안' must be separated from '되다', so it should read '안 됩니다'.
-- `sidebar-syncedtabs-tab-group-unnamed` — `browser/browser/sidebar.ftl` — '이름없는' is missing the required space between the noun and '없는'.
-    - Current: `이름없는 그룹`
-    - Source: `label: Unnamed group`
-    - Suggest: `이름 없는 그룹`
-    - '이름없다' is not a single compound word in the standard dictionary, so it should be spaced as '이름 없는'.
-- `tabbrowser-confirm-repost-message` — `browser/browser/tabbrowser.ftl` — The translation is garbled: it says Firefox needs "information previously performed" and leaves out that the information must be sent, which is what would repeat the earlier action.
-    - Current: `{ -brand-short-name }가 이전에 수행했던 정보가 필요합니다. 이전에 수행했던 작업(검색 또는 주문 확인 등)을 다시 반복합니다.`
-    - Source: `To display this page, { -brand-short-name } must send information that will repeat any action (such as a search or order confirmation) that was performed earlier.`
-    - Suggest: `{ -brand-short-name }가 이전에 수행했던 작업(검색 또는 주문 확인 등)을 반복하게 되는 정보를 다시 보내야 합니다.`
-    - The en-US says Firefox must send information that will repeat an earlier action. The Korean drops "send", says nonsensically that Firefox needs information that was "performed", and turns the conditional consequence into a plain statement.
-- `SynologyFileStationCompatHackWarning` — `dom/chrome/dom/dom.properties` — Synology and File Station are transliterated into Korean, but the comment says not to translate them.
-    - Current: `시놀로지 파일 스테이션의`
-    - Source: `Added application/x-moz-file to DataTransfer.types for compatibility with Synology File Station’s browser detection`
-    - Suggest: `Synology File Station의`
-    - The localization note says: Do not translate Synology, File Station.
-- `SpeculationRulesPrefetchDocumentBytesExceeded` — `dom/chrome/dom/dom.properties` — Prefetch is spelled 프리패치 here but 프리페치 later in the same sentence and in the sibling string.
-    - Current: `이 페이지의 프리패치가`
-    - Source: `The speculation rules prefetch of “%1$S” was canceled because this page’s prefetches exceed the maximum total size (%2$S).`
-    - Suggest: `이 페이지의 프리페치가`
-    - The spelling is inconsistent. The same string and SpeculationRulesPrefetchBodyTooLarge both use 프리페치.
-- `a11y-android-role-togglebutton` — `dom/dom/accessible.ftl` — Toggle button is translated as 변환 버튼 ("conversion button") instead of a toggle or switch button.
-    - Current: `변환 버튼`
-    - Source: `toggle button`
-    - Suggest: `토글 버튼`
-    - 변환 means conversion or transformation. A toggle button switches between states, so it should be 토글 버튼 or 전환 버튼.
-- `neterror-short-desc-net-offline` — `toolkit/toolkit/neterror/netError.ftl` — "표시 할" is spaced wrongly; Korean spacing rules require "표시할".
-    - Current: `표시 할 수 없습니다`
-    - Source: `This document cannot be displayed while offline. To go online, uncheck Work Offline from the File menu.`
-    - Suggest: `표시할 수 없습니다`
-    - In standard Korean spacing, the attributive ending -ㄹ attaches to 표시하다, so it is written 표시할, followed by a space and then the dependent noun 수. The same file writes it correctly elsewhere (e.g. "표시할 수 없습니다" in unsafe-content-type).
-- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — The second sentence is garbled and ungrammatical ("의에서"), and it no longer says that grouping only applies to objects created after the option is turned on.
-    - Current: `다음 스냅샷은 할당된 스택 기록이 할당된 스택에 의에서 활성화되면 생성된 객체에 이름을 붙이거나 그룹화 할 수 있게 됩니다.`
-    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
-    - Suggest: `이후의 스냅샷은 호출 스택에 따라 객체를 그룹화하고 이름을 붙일 수 있지만, 이 옵션을 켠 후에 생성된 객체에만 적용됩니다.`
-    - The en-US says later snapshots can group and label objects by call stack, but only for objects created after this option is toggled. The Korean is broken ("할당된 스택에 의에서") and does not get that meaning across.
-- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — The verb "surface" (bring to light) is translated as the noun 표면, so the tooltip offers a meaningless "dominator tree and surface".
-    - Current: `스냅샷의 가장 큰 구조의 도미네이터 트리와 표면을 표시`
-    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
-    - Suggest: `도미네이터 트리를 표시하고 스냅샷에서 가장 큰 구조를 드러냄`
-    - In the en-US, 'surface the largest structures' means showing the largest structures. It does not refer to a 'surface' of them.
-- `memory-toolbar-pop-view-label` — `devtools/client/memory.ftl` — "Aggregates" is rendered as 집합체, but the view is called 집계 elsewhere, and "Go back" is reduced to 가기 ("go").
-    - Current: `집합체로 가기`
-    - Source: `Go back to aggregates`
-    - Suggest: `집계로 돌아가기`
-    - This button returns the user to the Aggregate view, which this locale labels 집계 (memory-toolbar-view-census). 집합체 points to a different concept, and the 'back' meaning is lost.
-- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — Translation says 'saving census' while the source says 'Generating aggregate report'.
-    - Current: `조사 저장 중…`
-    - Source: `Generating aggregate report…`
-    - Suggest: `집계 보고서 생성 중…`
-    - en-US is 'Generating aggregate report…'; the Korean describes saving, not generating an aggregate report, apparently left over from an older source string.
-- `memory-individuals-state-error-full` — `devtools/client/memory.ftl` — 'fetching' is rendered as 적용하는 ('applying').
-    - Current: `이 그룹 안의 각각을 적용하는 데 오류가 발생함`
-    - Source: `There was an error while fetching individuals in the group`
-    - Suggest: `이 그룹 안의 개별 항목을 가져오는 동안 오류가 발생함`
-    - en-US: 'There was an error while fetching individuals in the group'. 적용 means apply, not fetch.
-- `memory-individuals-state-fetching` — `devtools/client/memory.ftl` — 'Fetching…' is rendered as 붙이는 중… ('attaching').
-    - Current: `붙이는 중…`
-    - Source: `Fetching…`
-    - Suggest: `가져오는 중…`
-    - Fetching means retrieving; 붙이다 means attach/paste. Elsewhere in the file 'Fetching…' is 가져오는 중….
-- `memory-individuals-state-fetching-full` — `devtools/client/memory.ftl` — 'Fetching individuals in group…' is rendered with 붙이는 ('attaching').
-    - Current: `그룹의 각각을 붙이는 중…`
-    - Source: `Fetching individuals in group…`
-    - Suggest: `그룹의 개별 항목을 가져오는 중…`
-    - Fetching means retrieving, not attaching.
-- `memory-heap-no-allocation-stacks` — `devtools/client/memory.ftl` — 'call stacks' is rendered as 할당된 스택 ('allocated stacks').
-    - Current: `할당된 스택이 없습니다. 스냅샷을 만들기 전에 할당된 스택을 기록하세요.`
-    - Source: `No call stacks found. Record call stacks before taking a snapshot.`
-    - Suggest: `호출 스택이 없습니다. 스냅샷을 만들기 전에 호출 스택을 기록하세요.`
-    - en-US says 'No call stacks found. Record call stacks before taking a snapshot.' The Korean still uses the old 'allocation stacks' term.
-- `memory-heap-no-difference` — `devtools/client/memory.ftl` — A space is missing between 비교 and 사이에.
-    - Current: `비교사이에`
-    - Source: `No difference between the baseline and comparison.`
-    - Suggest: `비교 사이에`
-    - 사이 is a separate noun and must be spaced from the preceding noun.
-- `memory-heap-field-name` — `devtools/client/memory.ftl` — The column label "Group" is translated as "이름" (Name).
-    - Current: `이름`
-    - Source: `(value): Group title: The name of this group`
-    - Suggest: `그룹`
-    - The en-US label is "Group". The Korean still shows the label from when the English was "Name".
-- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The column label "Dominator" is translated as "라벨" (Label).
-    - Current: `라벨`
-    - Source: `(value): Dominator title: The label for an object in memory`
-    - Suggest: `지배자`
-    - The en-US value is "Dominator", the dominator column of the dominator tree. "라벨" means "Label" and is left over from an older source.
-- `memory-heap-field-total-count` — `devtools/client/memory.ftl` — "Total Count" of objects is rendered as "전체 횟수" (total number of times) rather than a count of items.
-    - Current: `전체 횟수`
-    - Source: `(value): Total Count title: The number of reachable objects in this group, including subgroups`
-    - Suggest: `전체 개수`
-    - The title says this is the number of reachable objects, so it is a count of items (개수), not of occurrences (횟수).
-- `memory-shortest-paths-header` — `devtools/client/memory.ftl` — The particle "로부터" is wrongly split as "로 부터".
-    - Current: `GC Root로 부터`
-    - Source: `Retaining Paths (from Garbage Collector Roots)`
-    - Suggest: `GC Root로부터`
-    - Under Korean spacing rules, the compound particle 로부터 is written as one word.
-- `network-har-request-bodies-not-included` — `devtools/client/netmonitor.ftl` — "Request bodies" is rendered as "요청 전문" (full text), while the matching response string uses "본문".
-    - Current: `요청 전문이 들어있지 않습니다.`
-    - Source: `Request bodies are not included.`
-    - Suggest: `요청 본문이 포함되지 않습니다.`
-    - An HTTP body is 본문, as in the paired response string. "전문" means full text or telegram, which is the wrong term here.
+- `smartwindow-tasks-form-pages` — `browser/browser/aiWindow.ftl` — `smartwindow-tasks-form-pages` (`.description`) has plural variant ['one'], which ko does not have
+    - Current: `{$maxPages ->} [one] 최대 { $maxPages }개 페이지까지 추가. [other] 최대 { $maxPages }개 페이지까지 추가.`
+    - Source: `description: {$maxPages ->} [one] Add up to { $maxPages } page. [other] Add up to { $maxPages } pages. label: Pages to watch placeholder: https://www.example.com`
+    - ko has the categories ['other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The directive is called "사이트" (site) instead of a directive.
+    - Current: `사이트를 무시합니다`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
+    - Suggest: `지시자를 무시합니다`
+    - The en-US says the directive is ignored because it has no parameters. Nothing about a site is mentioned.
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The closing quote is a left single quote instead of a right single quote.
+    - Current: `‘{ $directive }‘`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
+    - Suggest: `‘{ $directive }’`
+    - The source uses a matching pair ‘…’. Here the quote mark at the end is the opening character.
+- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — "With no valid nonce or hash" became the double negative "without an invalid nonce or hash".
+    - Current: `유효하지 않은 nonce나 hash가 없는`
+    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
+    - Suggest: `유효한 nonce나 hash가 없는`
+    - The source warns about having no valid nonce or hash. The Korean says "without an invalid" one, which reverses the condition.
+- `csp-report-only-without-reporting` — `dom/dom/csp.ftl` — The directive keywords report-uri and report-to are translated.
+    - Current: `보고-uri 지시문이나 보고 대상 지시문`
+    - Source: `Content-Security-Policy: This site ({ $origin }) has a Report-Only policy without a report-uri directive nor a report-to directive. CSP will not block and cannot report violations of this policy.`
+    - Suggest: `report-uri 지시자나 report-to 지시자`
+    - report-uri and report-to are literal CSP directive names that developers have to type exactly. Elsewhere in this file, keywords like these stay in English.
+- `csp-unsupported-directive` — `dom/dom/csp.ftl` — The copula 입니다 is wrongly separated from the noun by a space.
+    - Current: `지시자 입니다`
+    - Source: `Content-Security-Policy: Not supporting directive ‘{ $directive }’. Directive and values will be ignored.`
+    - Suggest: `지시자입니다`
+    - Korean spacing rules attach the copula 이다 to the preceding noun.
+- `csp-invalid-sandbox-flag` — `dom/dom/csp.ftl` — "Couldn't parse" is translated as "can't attach" (붙일 수 없음).
+    - Current: `를 붙일 수 없음`
+    - Source: `Content-Security-Policy: Couldn’t parse invalid sandbox flag ‘{ $flag }’`
+    - Suggest: `를 파싱할 수 없음`
+    - The en-US says the flag couldn't be parsed. 붙이다 means attach or stick. Sibling strings use 파싱할 수 없음.
+- `csp-ignoring-sandbox-in-report-only` — `dom/dom/csp.ftl` — "report-only policy" is rendered as "보고서 유일 정책" (report unique policy), which is meaningless.
+    - Current: `보고서 유일 정책`
+    - Source: `Content-Security-Policy: Ignoring sandbox directive when delivered in a report-only policy ‘{ $policy }’`
+    - Suggest: `보고 전용 정책`
+    - "report-only" means the policy only reports and doesn't enforce. 유일 means unique or sole. The sibling string csp-report-only-meta-ignored correctly uses 보고 전용.
+- `dom-deprecated-gamepad-haptic-actuators` — `dom/dom/deprecations.ftl` — The API name is misspelled as Gamepad.haptricActuator.
+    - Current: `Gamepad.haptricActuator`
+    - Source: `Gamepad.hapticActuators is non-standard and deprecated.`
+    - Suggest: `Gamepad.hapticActuators`
+    - Code identifiers must match the source exactly. The source has Gamepad.hapticActuators.
+- `dom-deprecated-moz-lock-orientation` — `dom/dom/deprecations.ftl` — The API name has the wrong case: mozlockOrientation instead of mozLockOrientation.
+    - Current: `mozlockOrientation()`
+    - Source: `mozLockOrientation() is deprecated. Use orientation.lock() instead.`
+    - Suggest: `mozLockOrientation()`
+    - JavaScript identifiers are case-sensitive, so the source name mozLockOrientation() must be kept exactly.
+- `dom-deprecated-document-release-capture` — `dom/dom/deprecations.ftl` — The recommended API is missing its 'Element.' prefix.
+    - Current: `대신 releasePointerCapture()를`
+    - Source: `Document.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }`
+    - Suggest: `대신 Element.releasePointerCapture()를`
+    - The source recommends Element.releasePointerCapture() specifically, as a replacement for Document.releaseCapture(). Dropping the interface name leaves it unclear which object the method belongs to.
+- `dom-deprecated-import-xul-into-content` — `dom/dom/deprecations.ftl` — The English word "Importing" was left at the start of the Korean sentence.
+    - Current: `Importing XUL 노드를`
+    - Source: `Importing XUL nodes into a content document is deprecated. This functionality may be removed soon.`
+    - Suggest: `XUL 노드를`
+    - The Korean sentence already says "importing" (가져오는 기능), so the English word left in front is untranslated leftover text and makes the sentence ungrammatical.
+- `dom-deprecated-css-container-rule-single-condition` — `dom/dom/deprecations.ftl` — The code name CSSContainerRule.containerQuery was changed to all lowercase.
+    - Current: `CSSContainerRule.containerquery`
+    - Source: `CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.`
+    - Suggest: `CSSContainerRule.containerQuery`
+    - JavaScript names are case-sensitive, so the name must match the source exactly: containerQuery, not containerquery.
+- `dom-deprecated-components` — `dom/dom/deprecations.ftl` — The object name "Components" was rendered as "Component".
+    - Current: `Component 객체`
+    - Source: `The Components object is deprecated. It will soon be removed.`
+    - Suggest: `Components 객체`
+    - The source refers to the Components object. That is a code name and must not be changed.
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — The Korean says "an element containing at least one document" instead of "at least one of the elements that contain the document".
+    - Current: `최소한 하나의 문서를 포함하는 요소가`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `문서를 포함하는 요소 중 최소한 하나가`
+    - In the source, "at least one" counts the containing elements. The Korean makes it count documents instead, which changes the meaning.
+- `html-parser-encoding-no-decl` — `dom/dom/htmlparser.ftl` — The three alternative declaration methods are merged into one wrong instruction (declare in the HTTP header by using a meta tag).
+    - Current: `문자 인코딩은 메타 태그를 사용하여 Content-Type HTTP 헤더 또는 바이트 순서 표시를 사용하여 선언해야 합니다.`
+    - Source: `The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a byte order mar…`
+    - Suggest: `문자 인코딩은 Content-Type HTTP 헤더나 메타 태그, 또는 바이트 순서 표시를 사용하여 선언해야 합니다.`
+    - The source lists three alternatives: HTTP header, meta tag, or BOM. The Korean says to use a meta tag to declare in the HTTP header.
+- `html-parser-encoding-error-frame` — `dom/dom/htmlparser.ftl` — The three alternative declaration methods are merged into one wrong instruction.
+    - Current: `문자 인코딩은 메타 태그를 사용하여 Content-Type HTTP 헤더 또는 바이트 순서 표시를 사용하여 선언해야 합니다.`
+    - Source: `The byte stream was erroneous according to the character encoding that was inherited from the parent document. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a by…`
+    - Suggest: `문자 인코딩은 Content-Type HTTP 헤더나 메타 태그, 또는 바이트 순서 표시를 사용하여 선언해야 합니다.`
+    - The source lists HTTP header, meta tag, or BOM as alternatives. The Korean makes the meta tag the means of declaring in the HTTP header.
+- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — The declaration methods are garbled: the Korean says to declare in the HTTP header by using a meta tag or a BOM.
+    - Current: `문자 인코딩은 메타 태그를 사용하거나 바이트 순서 표시를 사용하여 Content-Type HTTP 헤더에서 선언해야 합니다.`
+    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
+    - Suggest: `문자 인코딩은 Content-Type HTTP 헤더나 메타 태그, 또는 바이트 순서 표시를 사용하여 선언해야 합니다.`
+    - The source gives three alternatives. The Korean subordinates the meta tag and the BOM to the HTTP header.
+- `html-parser-error-lt-slash-gt` — `dom/dom/htmlparser.ftl` — The escape sequence "&lt;" was lost, so the advice says to escape "<" as "<". The particle "가" is also missing.
+    - Current: `"</>" 발견되었습니다. "<"을 "<"와 같이`
+    - Source: `Saw “</>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped end tag.`
+    - Suggest: `"</>"가 발견되었습니다. "<"을 "&lt;"와 같이`
+    - The source says to escape as "&lt;". The Korean shows "<", which makes the advice meaningless.
+- `dom-fullscreen-denied-not-focused-tab` — `dom/dom/dom.ftl` — The Korean says the element is not the focused tab, rather than not being in it.
+    - Current: `현재 포커스된 탭이 아니기 때문에`
+    - Source: `Request for fullscreen was denied because requesting element is not in the currently focused tab.`
+    - Suggest: `현재 포커스된 탭에 있지 않기 때문에`
+    - The source says the element is not in the currently focused tab.
+- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — "Has moved document" (moved to another document) is rendered as moved within/from the document.
+    - Current: `문서에서 움직였기 때문에`
+    - Source: `Request for fullscreen was denied because requesting element has moved document.`
+    - Suggest: `다른 문서로 이동했기 때문에`
+    - The source means the element changed its owner document, not that it moved inside the document.
+- `html-parser-encoding-meta-utf16` — `dom/dom/htmlparser.ftl` — Misspelled verb ending "선언하으나".
+    - Current: `선언하으나`
+    - Source: `A meta tag was used to declare the character encoding as UTF-16. This was interpreted as an UTF-8 declaration instead.`
+    - Suggest: `선언했으나`
+    - "선언하으나" is not a valid conjugation; the correct form is "선언했으나".
+- `html-parser-encoding-no-declaration-frame` — `dom/dom/htmlparser.ftl` — Missing space after the period between the two sentences.
+    - Current: `않습니다.프레임`
+    - Source: `The character encoding of a framed document was not declared. The document may appear different if viewed without the document framing it.`
+    - Suggest: `않습니다. 프레임`
+    - The two sentences run together without a space.
+- `html-parser-encoding-no-declaration-frame` — `dom/dom/htmlparser.ftl` — Spacing error: the dependent noun 수 must be written separately.
+    - Current: `다를수도`
+    - Source: `The character encoding of a framed document was not declared. The document may appear different if viewed without the document framing it.`
+    - Suggest: `다를 수도`
+    - Standard Korean spacing requires a space before the dependent noun 수.
+- `html-parser-error-no-space-between-attributes` — `dom/dom/htmlparser.ftl` — The meaning is reversed: the Korean says there is a space between attributes.
+    - Current: `속성 사이에 공백이 있습니다.`
+    - Source: `No space between attributes.`
+    - Suggest: `속성 사이에 공백이 없습니다.`
+    - The source says 'No space between attributes'. The translation dropped the negation.
+- `html-parser-error-unquoted-attribute-start-equals` — `dom/dom/htmlparser.ftl` — 'Stray duplicate equals sign' has been rendered as a duplicated wrong quote mark.
+    - Current: `잘못된 인용 부호를 중복하고 있을`
+    - Source: `“=” at the start of an unquoted attribute value. Probable cause: Stray duplicate equals sign.`
+    - Suggest: `등호(=)가 불필요하게 중복되어 있을`
+    - The source names a duplicated equals sign as the cause, not a quote mark.
+- `html-parser-error-eof-in-public-id` — `dom/dom/htmlparser.ftl` — 'Inside public identifier' has been rendered as 'before the public identifier'.
+    - Current: `공개 식별자 전에`
+    - Source: `End of file inside public identifier.`
+    - Suggest: `공개 식별자 도중에`
+    - The source says the file ends inside the public identifier, not before it.
+- `html-parser-error-eof-in-end-tag` — `dom/dom/htmlparser.ftl` — 'Inside end tag' has been rendered as 'before the end tag'.
+    - Current: `종료 태그 전에`
+    - Source: `End of file inside end tag. Ignoring tag.`
+    - Suggest: `종료 태그 도중에`
+    - The source says the file ends inside the end tag, not before it.
+- `html-parser-maybe-error-attributes-on-end-tag` — `dom/dom/htmlparser.ftl` — The particle is wrong, and it says 'attribute value' where the source says 'attributes'.
+    - Current: `속성값 가`
+    - Source: `End tag had attributes.`
+    - Suggest: `속성이`
+    - '값 가' is ungrammatical: the particle after 값 should be 이, not 가. The source also says 'attributes', not attribute values.
+- `html-parser-error-unquoted-attribute-lt` — `dom/dom/htmlparser.ftl` — The phrase '누락이라고 있을' is ungrammatical.
+    - Current: `누락이라고 있을`
+    - Source: `“<” in an unquoted attribute value. Probable cause: Missing “>” immediately before.`
+    - Suggest: `누락되어 있을`
+    - '누락이라고 있을' is broken Korean. Other strings in this file use the correct form '누락되어 있을'.
+- `html-parser-error-quote-before-attribute-name` — `dom/dom/htmlparser.ftl` — The phrase '누락이라고 있을' is ungrammatical.
+    - Current: `누락이라고 있을`
+    - Source: `Saw a quote when expecting an attribute name. Probable cause: “=” missing immediately before.`
+    - Suggest: `누락되어 있을`
+    - '누락이라고 있을' is broken Korean. It should read '누락되어 있을'.
+- `html-parser-error-processing-instruction` — `dom/dom/htmlparser.ftl` — 'Not supported' has been rendered as '기술 지원되지 않습니다', which means 'not given technical support'.
+    - Current: `기술 지원되지 않습니다`
+    - Source: `Saw “<?”. Probable cause: Attempt to use an XML processing instruction in HTML. (XML processing instructions are not supported in HTML.)`
+    - Suggest: `지원되지 않습니다`
+    - The source says XML processing instructions are not supported in HTML. '기술 지원' means customer technical support.
+- `html-parser-error-bad-char-after-lt` — `dom/dom/htmlparser.ftl` — '부정한 문자' is a Japanese calque. In Korean, 부정한 means 'dishonest' or 'immoral'.
+    - Current: `부정한 문자`
+    - Source: `Bad character after “<”. Probable cause: Unescaped “<”. Try escaping it as “&lt;”.`
+    - Suggest: `잘못된 문자`
+    - 'Bad character' means an invalid character. The Korean word 부정한 suggests something unethical.
+- `html-parser-error-bad-char-after-lt` — `dom/dom/htmlparser.ftl` — The particle is wrong: escaping 'as' &lt; needs 로, not 에.
+    - Current: `"&lt;"에 이스케이프`
+    - Source: `Bad character after “<”. Probable cause: Unescaped “<”. Try escaping it as “&lt;”.`
+    - Suggest: `"&lt;"로 이스케이프`
+    - The source means 'escape it as &lt;'. Here 에 is ungrammatical and 로 is needed; other strings in this file use 로.
+- `html-parser-error-slash-not-followed-by-gt` — `dom/dom/htmlparser.ftl` — The English word 'slash' was left in the Korean sentence.
+    - Current: `slash 직후에`
+    - Source: `A slash was not immediately followed by “>”.`
+    - Suggest: `슬래시(/) 직후에`
+    - Everywhere else in this file, ordinary words are translated into Korean. 'slash' should be 슬래시.
+- `html-parser-error-unquoted-attribute-start-lt` — `dom/dom/htmlparser.ftl` — There is no space after the period between the two sentences.
+    - Current: `있습니다.이전의`
+    - Source: `“<” at the start of an unquoted attribute value. Probable cause: Missing “>” immediately before.`
+    - Suggest: `있습니다. 이전의`
+    - In the text the user reads, two sentences run together with no space between them.
+- `html-parser-error-missing-space-before-doctype-name` — `dom/dom/htmlparser.ftl` — The message says a space is present before the doctype name when the source says one is missing.
+    - Current: `문서형 이름 전에 공백이 있습니다.`
+    - Source: `Missing space before doctype name.`
+    - Suggest: `문서형 이름 앞에 공백이 없습니다.`
+    - en-US 'Missing space' means there is no space; 공백이 있습니다 means there is a space.
+- `html-parser-error-no-space-between-doctype-system-keyword-and-quote` — `dom/dom/htmlparser.ftl` — The message says there is a space when the source says there is none.
+    - Current: `사이에 공백이 있습니다.`
+    - Source: `No space between the doctype “SYSTEM” keyword and the quote.`
+    - Suggest: `사이에 공백이 없습니다.`
+    - en-US 'No space between' means the space is missing.
+- `html-parser-error-no-space-between-public-and-system-ids` — `dom/dom/htmlparser.ftl` — The message says there is a space when the source says there is none.
+    - Current: `사이에 공백이 있습니다.`
+    - Source: `No space between the doctype public and system identifiers.`
+    - Suggest: `사이에 공백이 없습니다.`
+    - en-US 'No space between' means the space is missing.
+- `html-parser-error-no-space-between-doctype-public-keyword-and-quote` — `dom/dom/htmlparser.ftl` — The message says there is a space when the source says there is none.
+    - Current: `사이에 공백이 있습니다.`
+    - Source: `No space between the doctype “PUBLIC” keyword and the quote.`
+    - Suggest: `사이에 공백이 없습니다.`
+    - en-US 'No space between' means the space is missing.
+- `html-parser-error-stray-start-tag` — `dom/dom/htmlparser.ftl` — 'Stray' (an extra or misplaced tag) is translated as 'missing'.
+    - Current: `가 빠졌습니다.`
+    - Source: `Stray start tag “{ $name }”.`
+    - Suggest: `가 잘못된 위치에 있습니다.`
+    - A stray start tag is one that is present where it shouldn't be. 빠졌습니다 says the opposite: that it is absent.
+- `html-parser-error-stray-end-tag` — `dom/dom/htmlparser.ftl` — 'Stray' (an extra or misplaced tag) is translated as 'missing'.
+    - Current: `가 빠졌습니다.`
+    - Source: `Stray end tag “{ $name }”.`
+    - Suggest: `가 잘못된 위치에 있습니다.`
+    - A stray end tag is one that is present where it shouldn't be, not one that is missing.
+- `html-parser-error-stray-doctype` — `dom/dom/htmlparser.ftl` — 'Stray doctype' is translated as 'doctype is missing'.
+    - Current: `DOCTYPE이 빠졌습니다.`
+    - Source: `Stray doctype.`
+    - Suggest: `DOCTYPE이 잘못된 위치에 있습니다.`
+    - A stray doctype is an extra or misplaced doctype, not a missing one.
+- `html-parser-error-non-space-after-frameset` — `dom/dom/htmlparser.ftl` — 'Non-space after frameset' is translated as 'there is no space after frameset'.
+    - Current: `“frameset” 뒤에 공백이 없습니다.`
+    - Source: `Non-space after “frameset”.`
+    - Suggest: `“frameset” 뒤에 공백이 아닌 문자가 있습니다.`
+    - The error is about a non-whitespace character being present, not about a space being absent.
+- `html-parser-error-non-space-in-frameset` — `dom/dom/htmlparser.ftl` — 'Non-space in frameset' is translated as 'there is no space in frameset'.
+    - Current: `“frameset”에 공백이 없습니다.`
+    - Source: `Non-space in “frameset”.`
+    - Suggest: `“frameset”에 공백이 아닌 문자가 있습니다.`
+    - The error is about a non-whitespace character being present, not about a space being absent.
+- `html-parser-error-non-space-after-body` — `dom/dom/htmlparser.ftl` — 'Non-space character after body' is translated as 'there is no space after body'.
+    - Current: `body 뒤에 공백이 없습니다.`
+    - Source: `Non-space character after body.`
+    - Suggest: `body 뒤에 공백이 아닌 문자가 있습니다.`
+    - The error is about a non-whitespace character being present, not about a space being absent.
+- `html-parser-error-non-space-in-colgroup-in-fragment` — `dom/dom/htmlparser.ftl` — The message says 'no space in colgroup' instead of 'non-space character', and leaves out 'when parsing fragment'.
+    - Current: `“colgroup”에 공백이 없습니다.`
+    - Source: `Non-space in “colgroup” when parsing fragment.`
+    - Suggest: `프래그먼트를 파싱할 때 “colgroup”에 공백이 아닌 문자가 있습니다.`
+    - The meaning is reversed (non-space character vs. no space), and the parsing context is missing.
+- `html-parser-error-non-space-in-noscript-in-head` — `dom/dom/htmlparser.ftl` — 'Non-space character' is translated as 'there is no space'.
+    - Current: `'head'내 “noscript”내 공백이 없습니다.`
+    - Source: `Non-space character inside “noscript” inside “head”.`
+    - Suggest: `“head” 내 “noscript” 안에 공백이 아닌 문자가 있습니다.`
+    - The error is about a non-whitespace character being present inside noscript, not about a space being absent.
+- `html-parser-error-foo-between-head-and-body` — `dom/dom/htmlparser.ftl` — The message states a rule ('must be between head and body') instead of reporting that the element was found there.
+    - Current: `“head”와 “body”사이에 있어야 합니다.`
+    - Source: `“{ $name }” element between “head” and “body”.`
+    - Suggest: `“head”와 “body” 사이에 있습니다.`
+    - The source reports an element misplaced between head and body as an error. The translation says it is required to be there.
+- `html-parser-error-start-select-where-end-select-expected` — `dom/dom/htmlparser.ftl` — The message says the select start tag 'requires an end tag' instead of saying a start tag appeared where an end tag was expected.
+    - Current: `“select”시작 태그는 종료 태그가 필요합니다.`
+    - Source: `“select” start tag where end tag expected.`
+    - Suggest: `종료 태그가 있어야 할 위치에 “select” 시작 태그가 있습니다.`
+    - The meaning of the parser error is changed.
+- `html-parser-error-start-tag-with-select-open` — `dom/dom/htmlparser.ftl` — The message says the tag 'requires select first' instead of saying the tag appeared while select was open.
+    - Current: `시작 태그는 “select”가 먼저 필요합니다.`
+    - Source: `“{ $name }” start tag with “select” open.`
+    - Suggest: `“select”가 열려 있는 상태에서 시작 태그가 있습니다.`
+    - The source reports a start tag seen while select is still open. The translation describes a requirement the source doesn't state.
+- `html-parser-error-almost-standards-doctype` — `dom/dom/htmlparser.ftl` — 'Expected <!DOCTYPE html>' is translated as 'will be treated as <!DOCTYPE html>'.
+    - Current: `“<!DOCTYPE html>”로 처리합니다.`
+    - Source: `Almost standards mode doctype. Expected “<!DOCTYPE html>”.`
+    - Suggest: `“<!DOCTYPE html>”이 필요합니다.`
+    - 'Expected' means that doctype should have been there. The page is not processed as standards mode.
+- `html-parser-error-quirky-doctype` — `dom/dom/htmlparser.ftl` — 'Expected <!DOCTYPE html>' is translated as 'will be treated as <!DOCTYPE html>'.
+    - Current: `“<!DOCTYPE html>”로 처리합니다.`
+    - Source: `Quirky doctype. Expected “<!DOCTYPE html>”.`
+    - Suggest: `“<!DOCTYPE html>”이 필요합니다.`
+    - 'Expected' means that doctype should have been there. The page stays in quirks mode.
+- `html-parser-error-start-tag-without-doctype` — `dom/dom/htmlparser.ftl` — 'Expected <!DOCTYPE html>' is translated as 'will be treated as <!DOCTYPE html>'.
+    - Current: `“<!DOCTYPE html>”로 처리합니다.`
+    - Source: `Start tag seen without seeing a doctype first. Expected “<!DOCTYPE html>”.`
+    - Suggest: `“<!DOCTYPE html>”이 필요합니다.`
+    - 'Expected' means that doctype should have been there, not that the document will be processed as if it were.
+- `html-parser-error-eof-after-lt` — `dom/dom/htmlparser.ftl` — There is no space after the full stop between the two sentences.
+    - Current: `이르렀습니다.태그는`
+    - Source: `End of file after “<”.`
+    - Suggest: `이르렀습니다. 태그는`
+    - Two sentences run together with no space between them.
+- `html-parser-error-eof-after-lt` — `dom/dom/htmlparser.ftl` — The translation adds 'The tag is ignored', which is not in the source.
+    - Current: `태그는 무시됩니다.`
+    - Source: `End of file after “<”.`
+    - en-US only says 'End of file after "<"'. It says nothing about the tag being ignored.
+- `html-parser-error-duplicate-attribute` — `dom/dom/htmlparser.ftl` — The verb is wrongly split into two words.
+    - Current: `중복 하고 있습니다`
+    - Source: `Duplicate attribute.`
+    - Suggest: `중복되었습니다`
+    - The 하다 verb must be written as one word (중복하다), and the -고 있습니다 form is unnatural here.
+- `html-parser-error-end-tag-seen-without-doctype` — `dom/dom/htmlparser.ftl` — "Expected <!DOCTYPE html>" is rendered as "processes it as <!DOCTYPE html>".
+    - Current: `“<!DOCTYPE html>”로 처리합니다.`
+    - Source: `End tag seen without seeing a doctype first. Expected “<!DOCTYPE html>”.`
+    - Suggest: `“<!DOCTYPE html>”이 필요합니다.`
+    - The source says the parser expected a doctype declaration. It does not say the parser treats the document as having one.
+- `html-parser-error-no-table-row-to-close` — `dom/dom/htmlparser.ftl` — "No table row to close" is rendered as "the table row must be closed".
+    - Current: `table row가 닫혀야 합니다.`
+    - Source: `No table row to close.`
+    - Suggest: `닫을 table row가 없습니다.`
+    - The source says there is no row to close. The Korean says the opposite: that a row needs closing.
+- `html-parser-error-self-closing` — `dom/dom/htmlparser.ftl` — "non-void HTML element" is mistranslated as "non-HTML element".
+    - Current: `비 HTML요소로 사용되었습니다`
+    - Source: `Self-closing syntax (“/>”) used on a non-void HTML element. Ignoring the slash and treating as a start tag.`
+    - Suggest: `void가 아닌 HTML 요소에 사용되었습니다`
+    - The source refers to HTML elements that are not void elements. It does not refer to elements that are not HTML.
+- _…and 35 more._
 
 ### ✅ Fixed since the last run (0)
 
@@ -143,9 +332,12 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (1)
 
-_Nothing retired._
+- `SynologyFileStationCompatHackWarning` — `dom/chrome/dom/dom.properties` — Synology and File Station are transliterated into Korean, but the comment says not to translate them.
+    - Current: `시놀로지 파일 스테이션의`
+    - Suggest: `Synology File Station의`
+    - The localization note says: Do not translate Synology, File Station.
 
 ---
 
@@ -153,8 +345,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 355 |
-| Strings | 18,236 |
+| Files | 365 |
+| Strings | 18,940 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -163,7 +355,7 @@ _Nothing retired._
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
-| Plural variants (dead or missing forms) | 4 |
+| Plural variants (dead or missing forms) | 5 |
 | Text quoting a UI label that no longer matches | 1 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | _skipped for this locale_ |
@@ -180,9 +372,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 425, `straight-double` 209, `curly-single` 91 | _mixed_ |
-| apostrophe | `typographic` 91, `straight` 92 | _mixed_ |
-| ellipsis | `char` 446 | **char** |
+| quotes | `curly-double` 513, `straight-double` 283, `curly-single` 116 | _mixed_ |
+| apostrophe | `typographic` 116, `straight` 108 | _mixed_ |
+| ellipsis | `char` 453 | **char** |
 | dash | `em` 48, `en` 1 | **em** |
 | nbsp | `space-before-punctuation` 5 | **space-before-punctuation** |
 
@@ -194,15 +386,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (356)
+## 3. Open findings (450)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 150 |
-| 2 | Wrong content (says something other than the English) | 165 |
-| 3 | Degraded language (grammar, spelling, terminology) | 33 |
-| 4 | Cosmetic (typography, spacing) | 8 |
+| 2 | Wrong content (says something other than the English) | 224 |
+| 3 | Degraded language (grammar, spelling, terminology) | 59 |
+| 4 | Cosmetic (typography, spacing) | 17 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -235,6 +427,10 @@ _Nothing reported._
     - Source: `Make { -smart-window-brand-name } your default?`
     - Suggest: `기본으로 설정하시겠습니까?`
     - Smart Window is a window mode inside Firefox, not a browser. The message below it says Firefox will open in Smart Window, so 'default browser' misstates what the setting does.
+- `smartwindow-tasks-form-pages` — `browser/browser/aiWindow.ftl` — `smartwindow-tasks-form-pages` (`.description`) has plural variant ['one'], which ko does not have
+    - Current: `{$maxPages ->} [one] 최대 { $maxPages }개 페이지까지 추가. [other] 최대 { $maxPages }개 페이지까지 추가.`
+    - Source: `description: {$maxPages ->} [one] Add up to { $maxPages } page. [other] Add up to { $maxPages } pages. label: Pages to watch placeholder: https://www.example.com`
+    - ko has the categories ['other']. A variant whose category the language never produces is never selected, so the text written there never appears. Nothing is broken -- the catch-all is shown -- but the variant is dead.
 - `extension-nova-lagoon-name` — `browser/browser/appExtensionFields.ftl` — 'Lagoon' is translated as 산호초 (coral reef).
     - Current: `산호초`
     - Source: `Lagoon`
@@ -499,15 +695,15 @@ _Nothing reported._
     - Source: `Expected the %1$S’s %2$S member to be a %3$S.`
     - Suggest: `%1$S의 %2$S 멤버는 %3$S여야 합니다.`
     - en-US: 'Expected the manifest’s start_url member to be a string.'
-- `PointerLockDeniedHidden` — `dom/chrome/dom/dom.properties` — 'not visible' rendered as 'not valid'
-    - Current: `문서가 유효하지 않아서`
-    - Source: `Request for pointer lock was denied because the document is not visible.`
-    - Suggest: `문서가 보이지 않아서`
-    - en-US: 'because the document is not visible.'
-- _…and 108 more; see `state/` for the full list._
+- _…and 109 more; see `state/` for the full list._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — Label 'Notify me when' rendered as just '알림' (Notification), losing that the field defines the condition.
+    - Current: `label: 알림`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `label: 알림 조건`
+    - The en-US label introduces the condition the user types ('Notify me when …'); '알림' alone reads as a generic 'Notification' label and doesn't say the field is the trigger condition.
 - `profiler-popup-presets-benchmark-description` — `browser/browser/appmenu.ftl` — The benchmark name "Speedometer" is translated as the ordinary word "속도계" (a speedometer gauge).
     - Current: `속도계와 같은 벤치마크`
     - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
@@ -648,11 +844,6 @@ _Nothing reported._
     - Source: `Gamepad.hapticActuators is non-standard and deprecated.`
     - Suggest: `Gamepad.hapticActuators는`
     - The comment says not to translate "Gamepad.hapticActuators". The target adds an 'r' and drops the final 's', so it names an API that doesn't exist.
-- `SynologyFileStationCompatHackWarning` — `dom/chrome/dom/dom.properties` — Synology and File Station are transliterated into Korean, but the comment says not to translate them.
-    - Current: `시놀로지 파일 스테이션의`
-    - Source: `Added application/x-moz-file to DataTransfer.types for compatibility with Synology File Station’s browser detection`
-    - Suggest: `Synology File Station의`
-    - The localization note says: Do not translate Synology, File Station.
 - `errDisallowedProcessingInstructionTarget` — `dom/chrome/layout/htmlparser.properties` — "processing instruction" (XML PI) is rendered as "처리중인 명령어" (instruction being processed) and 중 is not spaced.
     - Current: `처리중인 명령어를 주석으로 취급합니다.`
     - Source: `Processing instruction targets “xml” and “xml-stylesheet” are not allowed. Treating the processing instruction as a comment.`
@@ -698,6 +889,56 @@ _Nothing reported._
     - Source: `search text field`
     - Suggest: `검색 텍스트 필드`
     - This is the role description for an input of type=search, so it should be a text field used for searching. '텍스트 필드 검색' means searching a text field.
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The directive is called "사이트" (site) instead of a directive.
+    - Current: `사이트를 무시합니다`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
+    - Suggest: `지시자를 무시합니다`
+    - The en-US says the directive is ignored because it has no parameters. Nothing about a site is mentioned.
+- `csp-ignoring-sandbox-in-report-only` — `dom/dom/csp.ftl` — "report-only policy" is rendered as "보고서 유일 정책" (report unique policy), which is meaningless.
+    - Current: `보고서 유일 정책`
+    - Source: `Content-Security-Policy: Ignoring sandbox directive when delivered in a report-only policy ‘{ $policy }’`
+    - Suggest: `보고 전용 정책`
+    - "report-only" means the policy only reports and doesn't enforce. 유일 means unique or sole. The sibling string csp-report-only-meta-ignored correctly uses 보고 전용.
+- `csp-invalid-sandbox-flag` — `dom/dom/csp.ftl` — "Couldn't parse" is translated as "can't attach" (붙일 수 없음).
+    - Current: `를 붙일 수 없음`
+    - Source: `Content-Security-Policy: Couldn’t parse invalid sandbox flag ‘{ $flag }’`
+    - Suggest: `를 파싱할 수 없음`
+    - The en-US says the flag couldn't be parsed. 붙이다 means attach or stick. Sibling strings use 파싱할 수 없음.
+- `csp-report-only-without-reporting` — `dom/dom/csp.ftl` — The directive keywords report-uri and report-to are translated.
+    - Current: `보고-uri 지시문이나 보고 대상 지시문`
+    - Source: `Content-Security-Policy: This site ({ $origin }) has a Report-Only policy without a report-uri directive nor a report-to directive. CSP will not block and cannot report violations of this policy.`
+    - Suggest: `report-uri 지시자나 report-to 지시자`
+    - report-uri and report-to are literal CSP directive names that developers have to type exactly. Elsewhere in this file, keywords like these stay in English.
+- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — "With no valid nonce or hash" became the double negative "without an invalid nonce or hash".
+    - Current: `유효하지 않은 nonce나 hash가 없는`
+    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
+    - Suggest: `유효한 nonce나 hash가 없는`
+    - The source warns about having no valid nonce or hash. The Korean says "without an invalid" one, which reverses the condition.
+- `dom-deprecated-components` — `dom/dom/deprecations.ftl` — The object name "Components" was rendered as "Component".
+    - Current: `Component 객체`
+    - Source: `The Components object is deprecated. It will soon be removed.`
+    - Suggest: `Components 객체`
+    - The source refers to the Components object. That is a code name and must not be changed.
+- `dom-deprecated-css-container-rule-single-condition` — `dom/dom/deprecations.ftl` — The code name CSSContainerRule.containerQuery was changed to all lowercase.
+    - Current: `CSSContainerRule.containerquery`
+    - Source: `CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.`
+    - Suggest: `CSSContainerRule.containerQuery`
+    - JavaScript names are case-sensitive, so the name must match the source exactly: containerQuery, not containerquery.
+- `dom-deprecated-document-release-capture` — `dom/dom/deprecations.ftl` — The recommended API is missing its 'Element.' prefix.
+    - Current: `대신 releasePointerCapture()를`
+    - Source: `Document.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }`
+    - Suggest: `대신 Element.releasePointerCapture()를`
+    - The source recommends Element.releasePointerCapture() specifically, as a replacement for Document.releaseCapture(). Dropping the interface name leaves it unclear which object the method belongs to.
+- `dom-deprecated-gamepad-haptic-actuators` — `dom/dom/deprecations.ftl` — The API name is misspelled as Gamepad.haptricActuator.
+    - Current: `Gamepad.haptricActuator`
+    - Source: `Gamepad.hapticActuators is non-standard and deprecated.`
+    - Suggest: `Gamepad.hapticActuators`
+    - Code identifiers must match the source exactly. The source has Gamepad.hapticActuators.
+- `dom-deprecated-moz-lock-orientation` — `dom/dom/deprecations.ftl` — The API name has the wrong case: mozlockOrientation instead of mozLockOrientation.
+    - Current: `mozlockOrientation()`
+    - Source: `mozLockOrientation() is deprecated. Use orientation.lock() instead.`
+    - Suggest: `mozLockOrientation()`
+    - JavaScript identifiers are case-sensitive, so the source name mozLockOrientation() must be kept exactly.
 - `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — The translation says the script runs on the extension's page, not that the extension's script runs on this page.
     - Current: `“{ $extensionName }” 확장 기능의 페이지에서 작동 중인 스크립트가`
     - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
@@ -713,6 +954,21 @@ _Nothing reported._
     - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: { $url }`
     - Suggest: `EditContext.updateCharacterBounds()`
     - The developer comment says not to translate "EditContext.updateCharacterBounds()". The API name is now wrong.
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — The Korean says "an element containing at least one document" instead of "at least one of the elements that contain the document".
+    - Current: `최소한 하나의 문서를 포함하는 요소가`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `문서를 포함하는 요소 중 최소한 하나가`
+    - In the source, "at least one" counts the containing elements. The Korean makes it count documents instead, which changes the meaning.
+- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — "Has moved document" (moved to another document) is rendered as moved within/from the document.
+    - Current: `문서에서 움직였기 때문에`
+    - Source: `Request for fullscreen was denied because requesting element has moved document.`
+    - Suggest: `다른 문서로 이동했기 때문에`
+    - The source means the element changed its owner document, not that it moved inside the document.
+- `dom-fullscreen-denied-not-focused-tab` — `dom/dom/dom.ftl` — The Korean says the element is not the focused tab, rather than not being in it.
+    - Current: `현재 포커스된 탭이 아니기 때문에`
+    - Source: `Request for fullscreen was denied because requesting element is not in the currently focused tab.`
+    - Suggest: `현재 포커스된 탭에 있지 않기 때문에`
+    - The source says the element is not in the currently focused tab.
 - `dom-svg-reference-chain-length-exceeded` — `dom/dom/dom.ftl` — The tag name and ID placeholders are swapped.
     - Current: `ID가 “{ $tagName }”인 요소에서 너무 긴 SVG <{ $id }> 참조 사슬이`
     - Source: `An SVG <{ $tagName }> reference chain which is too long was abandoned at the element with ID “{ $id }”.`
@@ -738,46 +994,12 @@ _Nothing reported._
     - Source: `Please select a valid value. The nearest valid value is { $value }.`
     - Suggest: `가장 가까운 유효한 값은`
     - The source names the nearest valid value. The Korean says a value that approximates the "most valid value", which is a different and confusing meaning.
-- `about-networking-ssl-tokens-cert-subject` — `toolkit/toolkit/about/aboutNetworking.ftl` — Certificate 'Subject' is rendered as 제목 (title) instead of the certificate term 주체.
-    - Current: `제목`
-    - Source: `Subject`
-    - Suggest: `주체`
-    - In a certificate context, Subject is the entity the certificate identifies, and it sits next to Issuer (발급자). Korean certificate UIs, including Firefox's certificate viewer, use 주체. 제목 means a title or heading.
-- `about-networking-ssl-tokens-protocol-not-decoded` — `toolkit/toolkit/about/aboutNetworking.ftl` — 'Not decoded' is rendered as 'not decrypted' (복호화).
-    - Current: `복호화되지 않음`
-    - Source: `Not decoded`
-    - Suggest: `디코딩되지 않음`
-    - The developer comment says the stored data couldn't be decoded, which is about parsing, not encryption. 복호화 means decryption.
-- `about-networking-ssl-tokens-summary-compression-saved` — `toolkit/toolkit/about/aboutNetworking.ftl` — "saved" (space saved by compression) is rendered as 저장됨, meaning "stored".
-    - Current: `{ $saved }% 저장됨`
-    - Source: `{ $saved }% saved`
-    - Suggest: `{ $saved }% 절약됨`
-    - The comment says $saved is the percentage of space saved by compression. 저장됨 means stored or persisted; the right word for space saved is 절약됨.
-- `about-webrtc-raw-local-candidate` — `toolkit/toolkit/about/aboutWebrtc.ftl` — The ICE "candidate" was translated as 후보자, which means a person who is a candidate.
-    - Current: `원시 로컬 후보자`
-    - Source: `Raw Local Candidate`
-    - Suggest: `원시 로컬 후보`
-    - In WebRTC an ICE candidate is a network address candidate, not a person. 후보자 is used for people such as election candidates, so 후보 is the right term.
-- `certificate-viewer-title` — `toolkit/toolkit/about/certviewer.ftl` — "Title" is translated as a document title (제목) instead of a person's job title.
-    - Current: `제목`
-    - Source: `Title`
-    - Suggest: `직함`
-    - The developer comment says this is a person's title within their organisation (e.g. "Manager"). 제목 means the title of a document or work; the job-title sense is 직함.
-- `-mdn-brand-name` — `toolkit/toolkit/branding/brandings.ftl` — The brand 'MDN Web Docs' is partly translated as 'MDN 웹 문서'.
-    - Current: `MDN 웹 문서`
-    - Source: `MDN Web Docs`
-    - Suggest: `MDN Web Docs`
-    - The section header says these feature names must be treated as brands and cannot be translated or transliterated.
-- `btp-warning-tracker-classified` — `toolkit/toolkit/global/antiTracking.ftl` — 'bounce tracker' is translated even though the comment says not to.
-    - Current: `바운스 추적기로 분류되었습니다`
-    - Source: `{$gracePeriodSeconds ->} [other] “{ $siteHost }” has been classified as a bounce tracker. If it does not receive user activation within the next { $gracePeriodSeconds } seconds it will have its state purged.`
-    - Suggest: `bounce tracker로 분류되었습니다`
-    - Developer comment: 'Do not translate "bounce tracker".'
-- `btp-warning-tracker-purged` — `toolkit/toolkit/global/antiTracking.ftl` — 'bounce tracker' is translated even though the comment says not to.
-    - Current: `바운스 추적기로 감지되어`
-    - Source: `The state of “{ $siteHost }” was recently purged because it was detected as a bounce tracker.`
-    - Suggest: `bounce tracker로 감지되어`
-    - Developer comment: 'Do not translate "bounce tracker".'
+- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — The declaration methods are garbled: the Korean says to declare in the HTTP header by using a meta tag or a BOM.
+    - Current: `문자 인코딩은 메타 태그를 사용하거나 바이트 순서 표시를 사용하여 Content-Type HTTP 헤더에서 선언해야 합니다.`
+    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
+    - Suggest: `문자 인코딩은 Content-Type HTTP 헤더나 메타 태그, 또는 바이트 순서 표시를 사용하여 선언해야 합니다.`
+    - The source gives three alternatives. The Korean subordinates the meta tag and the BOM to the HTTP header.
+- _…and 52 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -786,6 +1008,11 @@ _Nothing reported._
     - Source: `This add-on could not be installed because it does not match the add-on { -brand-short-name } expected.`
     - Suggest: `다르므로`
     - Typo in the connective form of 다르다 ('to differ').
+- `smartwindow-tasks-notification-created-body` — `browser/browser/aiWindow.ftl` — Missing space before the noun 외 after the hostname placeable.
+    - Current: `{ $site }외`
+    - Source: `{$extraCount ->} [one] Now watching { $site } and { $extraCount } other page. You’ll get a notification like this one when there’s a match. [other] Now watching { $site } and { $extraCount } other pages. You’ll get a no…`
+    - Suggest: `{ $site } 외`
+    - 외 is a separate word in Korean spacing rules (띄어쓰기); the rendered text reads 'example.com외'.
 - `action-log-read-page` — `browser/browser/aiWindowContent.ftl` — A completed action is rendered as a nominal/imperative form ('read page content') instead of past tense.
     - Current: `페이지 내용 읽기`
     - Source: `Read page content`
@@ -896,6 +1123,21 @@ _Nothing reported._
     - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
     - Suggest: `건너뛰려면`
     - Standard Korean spelling treats 건너뛰다 (to skip) as a single word, so it should have no space.
+- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — The final clause uses the topic marker 는 on '이 서비스' and drops Mozilla, so it reads as if the service itself strongly recommends always using it.
+    - Current: `이 서비스는 항상 사용하는 것을 강력하게 추천합니다`
+    - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
+    - Suggest: `Mozilla는 이 서비스를 계속 사용하도록 설정해 둘 것을 강력하게 권장합니다`
+    - In en-US, Mozilla is the one who strongly recommends keeping the service enabled. In the Korean, '이 서비스는' becomes the subject of '추천합니다', so the service is recommending itself. The object should be '이 서비스를', and the recommender, Mozilla, needs to be stated.
+- `accessibility-contrast-large-text` — `devtools/client/accessibility.ftl` — The tooltip sentence is ungrammatical, so the large-text criterion is garbled.
+    - Current: `글자는 굵은 14 포인트나 큰, 또는 18 포인트 이상입니다.`
+    - Source: `(value): large text title: Text is 14 point and bold or larger, or 18 point or larger.`
+    - Suggest: `글자가 굵은 14 포인트 이상이거나 18 포인트 이상입니다.`
+    - en-US says the text is 14 point and bold or larger, or 18 point or larger. "굵은 14 포인트나 큰" is a broken construction: the dangling "큰" has no noun and doesn't say "or larger", so the condition can't be read clearly.
+- `colorpicker-tooltip-contrast-large-text` — `devtools/client/colorpicker.ftl` — The tooltip sentence is ungrammatical and garbles the condition "14 point and bold or larger".
+    - Current: `글자는 굵은 14 포인트나 큰, 또는 18 포인트 이상입니다.`
+    - Source: `(value): large text title: Text is 14 point and bold or larger, or 18 point or larger.`
+    - Suggest: `굵은 14포인트 이상 또는 18포인트 이상의 글자입니다.`
+    - "굵은 14 포인트나 큰" is broken Korean: it reads roughly as "bold 14 point or big" and does not clearly say "bold and 14 point or larger" as the en-US does.
 - `debugger-editor-jump-to-generated-location` — `devtools/client/debugger.ftl` — The word for "generated" is misspelled as "성성됨", which is not a Korean word.
     - Current: `성성됨 위치로 이동`
     - Source: `accesskey: m label: Jump to generated location`
@@ -926,6 +1168,21 @@ _Nothing reported._
     - Source: `Sibling selectors after <strong>:scope</strong> will never match anything`
     - Suggest: `<strong>:scope</strong>`
     - The developer comment says ':scope should not be translated'. It is a lowercase CSS pseudo-class, so changing its case changes the identifier.
+- `accessibility-infobar-keyboard-issue-action` — `devtools/shared/highlighters.ftl` — Spacing error: '활성화 할' should be written '활성화할'.
+    - Current: `활성화 할 수`
+    - Source: `Interactive elements must be able to be activated using a keyboard.`
+    - Suggest: `활성화할 수`
+    - -하다 verbs are written as one word, so 활성화할 takes no space.
+- `accessibility-infobar-keyboard-issue-mouse-only` — `devtools/shared/highlighters.ftl` — Spacing error: '가능해야하며' needs a space before 하며.
+    - Current: `가능해야하며`
+    - Source: `Clickable elements must be focusable and should have interactive semantics.`
+    - Suggest: `가능해야 하며`
+    - Korean spelling rules put a space before the auxiliary in -어야 하다.
+- `accessibility-infobar-keyboard-issue-tabindex` — `devtools/shared/highlighters.ftl` — Spacing error: the particle 보다 must attach to the word before it.
+    - Current: `0 보다`
+    - Source: `Avoid using “tabindex” attribute greater than zero.`
+    - Suggest: `0보다`
+    - Korean spelling rules attach particles to the preceding word.
 - `screenshotFullPageDesc` — `devtools/shared/screenshot.properties` — "캡쳐" is a non-standard spelling of the loanword "캡처".
     - Current: `캡쳐`
     - Source: `Entire webpage? (true/false)`
@@ -1041,47 +1298,12 @@ _Nothing reported._
     - Source: `heading`
     - Suggest: `머리말`
     - Under the standard Korean spelling rules the word is written 머리말 without the medial ㅅ, because 말 does not trigger reinforcement here.
-- `CookieBlockedAll` — `netwerk/necko.properties` — Typo
-    - Current: `떄문에`
-    - Source: `Request to access cookie or storage on “%1$S” was blocked because we are blocking all storage access requests.`
-    - Suggest: `때문에`
-    - Misspelling.
-- `CookieBlockedForeignByETP` — `netwerk/necko.properties` — 'third-party' misspelled; ETP feature name differs from the rest of the locale
-    - Current: `모든 제3사 저장소 액세스 요청을 차단하고 있고 향상된 추적 보호가`
-    - Source: `Request to access cookie or storage on “%1$S” was blocked because we are blocking all third-party storage access requests and Enhanced Tracking Protection is enabled.`
-    - Suggest: `모든 제3자 저장소 액세스 요청을 차단하고 있고 향상된 추적 방지 기능이`
-    - 제3자 is the term used elsewhere (e.g. CookieRejectedThirdParty). '향상된 추적 보호' appears only here; the rest of the tree uses '향상된 추적 방지'.
-- `MOZILLA_PKIX_ERROR_CA_CERT_USED_AS_END_ENTITY` — `security/manager/chrome/pipnss/nsserrors.properties` — Typo
-    - Current: `있스니다`
-    - Source: `The server uses a certificate with a basic constraints extension identifying it as a certificate authority. For a properly-issued certificate, this should not be the case.`
-    - Suggest: `있습니다`
-    - Misspelling.
-- `MOZILLA_PKIX_ERROR_KEY_PINNING_FAILURE` — `security/manager/chrome/pipnss/nsserrors.properties` — Typo
-    - Current: `뮤효화`
-    - Source: `The server uses key pinning (HPKP) but no trusted certificate chain could be constructed that matches the pinset. Key pinning violations cannot be overridden.`
-    - Suggest: `무효화`
-    - Misspelling.
-- `SEC_ERROR_CERT_ADDR_MISMATCH` — `security/manager/chrome/pipnss/nsserrors.properties` — Misspelling of 'header'
-    - Current: `메시지 해더`
-    - Source: `Address in signing certificate does not match address in message headers.`
-    - Suggest: `메시지 헤더`
-    - Standard spelling is 헤더, used throughout the tree.
-- `SEC_ERROR_USER_CANCELLED` — `security/manager/chrome/pipnss/nsserrors.properties` — Wrong verb form (passive instead of active)
-    - Current: `사용자가 취소를 눌렸습니다.`
-    - Source: `The user pressed cancel.`
-    - Suggest: `사용자가 취소를 눌렀습니다.`
-    - 눌렸습니다 is passive ('was pressed'), which is ungrammatical with a subject.
-- `SSL_ERROR_EXPIRED_CERT_ALERT` — `security/manager/chrome/pipnss/nsserrors.properties` — Missing space between words
-    - Current: `상대 측에서만료된`
-    - Source: `SSL peer rejected your certificate as expired.`
-    - Suggest: `상대 측에서 만료된`
-    - The words run together.
-- `certErrorMitM2` — `security/manager/chrome/pipnss/pipnss.properties` — Missing space between words
-    - Current: `지원을받습니다`
-    - Source: `%S is backed by the non-profit Mozilla, which administers a completely open certificate authority (CA) store. The CA store helps ensure that certificate authorities are following best practices for user security.`
-    - Suggest: `지원을 받습니다`
-    - Word spacing error in user-facing text.
-- _…and 22 more; see `state/` for the full list._
+- `csp-unsupported-directive` — `dom/dom/csp.ftl` — The copula 입니다 is wrongly separated from the noun by a space.
+    - Current: `지시자 입니다`
+    - Source: `Content-Security-Policy: Not supporting directive ‘{ $directive }’. Directive and values will be ignored.`
+    - Suggest: `지시자입니다`
+    - Korean spacing rules attach the copula 이다 to the preceding noun.
+- _…and 47 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1275,6 +1497,21 @@ _Nothing reported._
     - Source: `The loading of “%2$S” in a frame is denied by “X-Frame-Options“ directive set to “%1$S“.`
     - Suggest: `“X-Frame-Options”`
     - Do-not-translate header name has been altered.
+- `html-parser-error-bad-char-after-lt` — `dom/dom/htmlparser.ftl` — '부정한 문자' is a Japanese calque. In Korean, 부정한 means 'dishonest' or 'immoral'.
+    - Current: `부정한 문자`
+    - Source: `Bad character after “<”. Probable cause: Unescaped “<”. Try escaping it as “&lt;”.`
+    - Suggest: `잘못된 문자`
+    - 'Bad character' means an invalid character. The Korean word 부정한 suggests something unethical.
+- `html-parser-error-slash-not-followed-by-gt` — `dom/dom/htmlparser.ftl` — The English word 'slash' was left in the Korean sentence.
+    - Current: `slash 직후에`
+    - Source: `A slash was not immediately followed by “>”.`
+    - Suggest: `슬래시(/) 직후에`
+    - Everywhere else in this file, ordinary words are translated into Korean. 'slash' should be 슬래시.
+- `css-keyframes-bad-name` — `dom/dom/layout.ftl` — "identifier" is rendered as 인식자 instead of the 식별자 used everywhere else.
+    - Current: `인식자`
+    - Source: `Expected identifier for name of @keyframes rule.`
+    - Suggest: `식별자`
+    - Every other string in this file translates 'identifier' as 식별자. 인식자 is not the standard term and is wrong here.
 - `certmgr-ca` — `security/manager/security/certificates/certManager.ftl` — 'certificate authorities' rendered as '인증 권한' instead of the locale's '인증 기관'
     - Current: `다음 인증 권한을 확인하는`
     - Source: `You have certificates on file that identify these certificate authorities`
@@ -1333,6 +1570,11 @@ _Nothing reported._
     - Source: `{ $name } — Script Animation`
     - Suggest: `{ $name } — 스크립트 애니메이션`
     - The source uses an em dash, and the locale convention is the em dash.
+- `frame-view-source-in-style-editor` — `devtools/client/components.ftl` — "소스보기" is missing a word space, unlike the sibling string "소스 보기".
+    - Current: `소스보기`
+    - Source: `View source in Style Editor → { $url }`
+    - Suggest: `소스 보기`
+    - Korean spacing rules separate 소스 and 보기, and the parallel Debugger string uses "디버거에서 소스 보기".
 - `memory-heap-no-difference` — `devtools/client/memory.ftl` — A space is missing between 비교 and 사이에.
     - Current: `비교사이에`
     - Source: `No difference between the baseline and comparison.`
@@ -1348,6 +1590,36 @@ _Nothing reported._
     - Source: `%1$S %2$S`
     - Suggest: `%1$S %2$S`
     - en-US '%1$S %2$S' renders as '200 OK'. Without the space the tooltip reads '200OK'. The sibling worker strings keep the space.
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The closing quote is a left single quote instead of a right single quote.
+    - Current: `‘{ $directive }‘`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
+    - Suggest: `‘{ $directive }’`
+    - The source uses a matching pair ‘…’. Here the quote mark at the end is the opening character.
+- `html-parser-encoding-no-declaration-frame` — `dom/dom/htmlparser.ftl` — Missing space after the period between the two sentences.
+    - Current: `않습니다.프레임`
+    - Source: `The character encoding of a framed document was not declared. The document may appear different if viewed without the document framing it.`
+    - Suggest: `않습니다. 프레임`
+    - The two sentences run together without a space.
+- `html-parser-error-eof-after-lt` — `dom/dom/htmlparser.ftl` — There is no space after the full stop between the two sentences.
+    - Current: `이르렀습니다.태그는`
+    - Source: `End of file after “<”.`
+    - Suggest: `이르렀습니다. 태그는`
+    - Two sentences run together with no space between them.
+- `html-parser-error-unquoted-attribute-start-lt` — `dom/dom/htmlparser.ftl` — There is no space after the period between the two sentences.
+    - Current: `있습니다.이전의`
+    - Source: `“<” at the start of an unquoted attribute value. Probable cause: Missing “>” immediately before.`
+    - Suggest: `있습니다. 이전의`
+    - In the text the user reads, two sentences run together with no space between them.
+- `css-type-selector-not-type` — `dom/dom/layout.ftl` — There is a stray space between the quoted '*' and its particle.
+    - Current: `'*' 가`
+    - Source: `Expected element name or ‘*’ but found ‘{ $snippet }’.`
+    - Suggest: `'*'가`
+    - In Korean, a particle attaches directly to the word before it, with no space.
+- `layout-compositor-animation-warning-non-scaling-stroke` — `dom/dom/layout.ftl` — Stray space inside the keyword non-scaling-stroke.
+    - Current: `non-scaling- stroke`
+    - Source: `Animations of ‘transform’ on content containing non-scaling-stroke elements cannot be run on the compositor`
+    - Suggest: `non-scaling-stroke`
+    - non-scaling-stroke is a single identifier and should not contain a space.
 
 ---
 

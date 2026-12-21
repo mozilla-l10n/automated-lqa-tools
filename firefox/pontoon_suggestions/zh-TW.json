@@ -7348,9 +7348,13 @@
    "source": "Last updated: { $date }",
    "original": "最後更新於: { DATETIME($date, day: \"numeric\", hour: \"numeric\", hourCycle: \"h23\", minute: \"numeric\", month: \"numeric\", second: \"numeric\", year: \"numeric\") }",
    "text": "最後更新於：{ DATETIME($date, day: \"numeric\", hour: \"numeric\", hourCycle: \"h23\", minute: \"numeric\", month: \"numeric\", second: \"numeric\", year: \"numeric\") }",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613412,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/aboutUnloads.ftl/?string=346504",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7374,9 +7378,13 @@
    "source": "A new { -brand-shorter-name } update is available, but it can’t be installed because another copy of { -brand-shorter-name } is running. Close it to continue the update, or choose to update anyway (the other copy may not work correctly until you restart it).",
    "original": "{ -brand-shorter-name } 已經推出，但由於有另一份 { -brand-shorter-name } 仍在執行，無法安裝。請將其關閉來完成更新，或是點擊「仍然更新」（但那一份 { -brand-shorter-name } 在重新啟動前運作可能會不正常）。",
    "text": "{ -brand-shorter-name } 已推出新的更新，但由於有另一份 { -brand-shorter-name } 仍在執行，無法安裝。請將其關閉來完成更新，或是點擊「仍然更新」（但那一份 { -brand-shorter-name } 在重新啟動前運作可能會不正常）。",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613413,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/appMenuNotifications.ftl/?string=217991",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-14",
@@ -7400,9 +7408,13 @@
    "source": "Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.",
    "original": "於分析 { -brand-shorter-name } 在 Speedometer 等基準測試中的效能，額外負荷較低。",
    "text": "用於分析 { -brand-shorter-name } 在 Speedometer 等基準測試中的效能，額外負荷較低。",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613414,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/appmenu.ftl/?string=345784",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7426,9 +7438,13 @@
    "source": "Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.",
    "original": "已離開 DOM 全螢幕模式: 不應於進入 DOM 全螢幕模式時發出權限請求。",
    "text": "已離開 DOM 全螢幕模式：不應於進入 DOM 全螢幕模式時發出權限請求。",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613416,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/permissions.ftl/?string=346529",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7454,9 +7470,13 @@
    "text": "當 { -brand-short-name } 開啟時",
    "full_original": ".label = 當 { -brand-short-name } 啟動時",
    "full_text": ".label = 當 { -brand-short-name } 開啟時",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613418,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/browser/browser/preferences/preferences.ftl/?string=346561",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7480,9 +7500,13 @@
    "source": "The connected browser is more recent ({ $runtimeVersion }, buildID { $runtimeID }) than your { -brand-shorter-name } ({ $localVersion }, buildID { $localID }). This is an unsupported setup and may cause DevTools to fail. Please update Firefox. <a>Troubleshooting</a>",
    "original": "連結的瀏覽器（版本 { $runtimeVersion }、buildID { $runtimeID }）比您的 { -brand-shorter-name }（{ $localVersion }、buildID { $localID }） 還新。這是不支援的設定，可能會造成開發者工具發生錯誤，請更新 Firefox。<a>點此進行疑難排解</a>",
    "text": "連結的瀏覽器（版本 { $runtimeVersion }、buildID { $runtimeID }）比您的 { -brand-shorter-name }（{ $localVersion }、buildID { $localID }）還新。這是不支援的設定，可能會造成開發者工具發生錯誤，請更新 Firefox。<a>點此進行疑難排解</a>",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613419,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/devtools/client/aboutdebugging.ftl/?string=197188",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7506,9 +7530,13 @@
    "source": "Dimensions: Width { $width }, height { $height }, position { $position }",
    "original": "尺寸: 寬度 { $width }，高度 { $height }，位置 { $position }",
    "text": "尺寸：寬度 { $width }，高度 { $height }，位置 { $position }",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613421,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/devtools/client/boxmodel.ftl/?string=347146",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7532,9 +7560,13 @@
    "source": "Size: Width { $width }, height { $height }",
    "original": "大小: 寬度 { $width }，高度 { $height }",
    "text": "大小：寬度 { $width }，高度 { $height }",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613420,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/devtools/client/boxmodel.ftl/?string=347145",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7558,9 +7590,13 @@
    "source": "Fetching more…",
    "original": "正在取回 subtree…",
    "text": "正在取回更多…",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613426,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/devtools/client/memory.ftl/?string=346646",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7586,9 +7622,13 @@
    "text": "總計數量",
    "full_original": "總計次數\n.title = 此群組中可接觸到的物件數量，包含子群組",
    "full_text": "總計數量\n.title = 此群組中可接觸到的物件數量，包含子群組",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613427,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/devtools/client/memory.ftl/?string=346661",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7612,9 +7652,13 @@
    "source": "There was an error processing this snapshot.",
    "original": "儲存此快照時發生錯誤。",
    "text": "處理此快照時發生錯誤。",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613425,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/devtools/client/memory.ftl/?string=346630",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7638,9 +7682,13 @@
    "source": "Generating aggregate report…",
    "original": "正在儲存記憶體普查資料…",
    "text": "正在產生彙總報告…",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613424,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/devtools/client/memory.ftl/?string=346626",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7664,9 +7712,13 @@
    "source": "Label by:",
    "original": "標籤依照:",
    "text": "標籤依照：",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613423,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/devtools/client/memory.ftl/?string=346605",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-14",
@@ -7692,9 +7744,14 @@
    "text": "Dominators",
    "full_original": "Dominators\n.title = 檢視 heap 快照的 dominator tree 並將最大的結構放到表面",
    "full_text": "Dominators\n.title = 檢視 heap 快照的 dominator tree 並顯示出最大的結構",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "dismissal": "memory-toolbar-view-dominators @ devtools/client/memory.ftl — pontoon-rejected (2026-12-18): rejected in Pontoon without comment; likely reason (inferred): The suggestion was identical to the existing value, and the 放到表面 wording the finding targets isn't in the translation shown, so the suggestion fixed nothing.",
+   "pontoon_pk": 12613422,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/devtools/client/memory.ftl/?string=346599",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-14",
@@ -7718,9 +7775,13 @@
    "source": "Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.",
    "original": "於分析 { -brand-shorter-name } 在 Speedometer 等基準測試中的效能，額外負荷較低。",
    "text": "用於分析 { -brand-shorter-name } 在 Speedometer 等基準測試中的效能，額外負荷較低。",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613428,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/devtools/client/perftools.ftl/?string=345899",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7746,9 +7807,13 @@
    "text": "V",
    "full_original": ".accesskey = V\n.label = 檢測側邊欄中的物件",
    "full_text": ".accesskey = V\n.label = 在側邊欄中檢測物件",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613429,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/devtools/shared/webconsole.ftl/?string=345614",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7772,9 +7837,13 @@
    "source": "Uncheck",
    "original": "不勾選",
    "text": "取消勾選",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613430,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/dom/dom/accessible.ftl/?string=346044",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7798,9 +7867,13 @@
    "source": "combo box list",
    "original": "複選下拉清單",
    "text": "下拉清單",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613433,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/dom/dom/accessible.ftl/?string=347177",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7824,9 +7897,13 @@
    "source": "combo box option",
    "original": "複選下拉清單項目",
    "text": "下拉清單項目",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613434,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/dom/dom/accessible.ftl/?string=347178",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7850,9 +7927,14 @@
    "source": "section footer",
    "original": "段落註腳",
    "text": "段落頁尾",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "dismissal": "a11y-role-section-footer @ dom/dom/accessible.ftl — pontoon-rejected (2026-12-18): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12613431,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/dom/dom/accessible.ftl/?string=346062",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-14",
@@ -7876,9 +7958,13 @@
    "source": "tab",
    "original": "Tab 鍵",
    "text": "分頁",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613432,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/dom/dom/accessible.ftl/?string=346066",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7902,9 +7988,13 @@
    "source": "References",
    "original": "參考資料",
    "text": "參照次數",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613435,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/toolkit/toolkit/about/aboutNetworking.ftl/?string=345915",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7928,9 +8018,13 @@
    "source": "{$references ->} [one] { $references } reference [other] { $references } references",
    "original": "{ $references } 筆參考資料",
    "text": "{ $references } 次參照",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613436,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/toolkit/toolkit/about/aboutNetworking.ftl/?string=345924",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7956,9 +8050,13 @@
    "text": "CPU",
    "full_original": "CPU\n.title = 佔所有核心 CPU 負荷的百分比。一起開啟的分頁將會依照估計比例顯示。",
    "full_text": "CPU\n.title = 佔所有核心 CPU 負荷的百分比。同時執行的分頁將會依照估計比例顯示。",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613437,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/toolkit/toolkit/about/aboutProcesses.ftl/?string=346417",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -7984,9 +8082,13 @@
    "text": "RAM",
    "full_original": "RAM\n.title = 一起開啟的分頁將會依照其記憶體估計比例顯示。",
    "full_text": "RAM\n.title = 同時執行的分頁將會依照其記憶體估計比例顯示。",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "pontoon_pk": 12613438,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/toolkit/toolkit/about/aboutProcesses.ftl/?string=346418",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

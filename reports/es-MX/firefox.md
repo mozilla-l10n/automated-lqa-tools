@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
-| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
+| **Previous run** | 2026-12-14 @ `292f03ca723b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 281 of 17,234 |
+| **Strings reviewed this run** | 692 of 17,873 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,157 +18,369 @@ Also for es-MX: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (29)
+### 🆕 New findings (101)
 
-- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — Interrogative "cómo" is missing its accent.
-    - Current: `no sabe como abrir`
-    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
-    - Suggest: `no sabe cómo abrir`
-    - "cómo" introduces an indirect question here ("doesn't know how to open"), so it needs the written accent.
-- `downloads-cmd-show-description-3` — `browser/browser/downloads.ftl` — "Carpeta" is capitalized in the middle of the label, which Spanish doesn't do.
-    - Current: `Mostrar en Carpeta`
-    - Source: `{$sel_1 ->} [macos] Show in Finder [other] Show in Folder`
-    - Suggest: `Mostrar en carpeta`
-    - Spanish UI labels use sentence case. "carpeta" is a common noun, not a proper name like Finder, so it shouldn't take a capital letter.
-- `perm-fullscreen-prompt-canceled` — `browser/browser/permissions.ftl` — Word order puts "DOM" in the wrong place, so the phrase reads as "entering into the DOM in fullscreen".
-    - Current: `antes de entrar en DOM a pantalla completa`
-    - Source: `Canceled pending permission requests: permission requests should not be issued before entering DOM fullscreen.`
-    - Suggest: `antes de entrar en pantalla completa DOM`
-    - en-US means entering "DOM fullscreen" mode. The sibling string perm-fullscreen-exited renders this correctly as "pantalla completa DOM", but this phrasing makes "DOM" the place being entered.
-- `a11y-android-role-combobox` — `dom/dom/accessible.ftl` — Spelling error: "deplegable" is missing an "s" and should be "desplegable".
-    - Current: `caja deplegable`
-    - Source: `combo box`
-    - Suggest: `caja desplegable`
-    - "Desplegable" is the correct spelling. The same file uses it in "lista desplegable" and "opción de caja desplegable".
-- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — The string addresses the user formally (su/Su), but the locale convention is informal tú.
-    - Current: `podría intentar robar su información. Su configuración de conexión`
-    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
-    - Suggest: `podría intentar robar tu información. Tu configuración de conexión`
-    - es-MX consistently uses the informal register (1359 vs 237), and the other neterror strings in this batch use tú (revisa, vuelve a intentarlo).
-- `neterror-short-desc-deceptive-blocked` — `toolkit/toolkit/neterror/netError.ftl` — "Deceptive site" is translated as "peligroso" (dangerous), which drops the deception meaning.
-    - Current: `como peligroso`
-    - Source: `This web page at { $hostname } has been reported as a deceptive site and has been blocked based on your security preferences.`
-    - Suggest: `como sitio engañoso`
-    - The en-US says the page was reported as a deceptive (phishing) site, not a dangerous one. The rendering is copied from the malware string.
-- `neterror-short-desc-unwanted-blocked` — `toolkit/toolkit/neterror/netError.ftl` — "Unwanted software" is translated as "software peligroso" (dangerous software).
-    - Current: `contenedor de software peligroso`
-    - Source: `The site at { $hostname } has been reported as serving unwanted software and has been blocked based on your security preferences.`
-    - Suggest: `distribuidor de software no deseado`
-    - The en-US category is unwanted software, which is a different classification from dangerous software or malware.
-- `neterror-short-desc-malware-blocked` — `toolkit/toolkit/neterror/netError.ftl` — "Sitio" is wrongly capitalised mid-sentence, and the hostname is misplaced so the site seems to have been reported "at" the host.
-    - Current: `Este Sitio web fue reportado en { $hostname } como peligroso`
-    - Source: `The site at { $hostname } has been reported as an attack site and has been blocked based on your security preferences.`
-    - Suggest: `El sitio en { $hostname } fue reportado como sitio de ataque`
-    - Spanish does not capitalise common nouns mid-sentence. The source says the site at the hostname was reported as an attack site.
-- `memory-toolbar-clear-snapshots-button` — `devtools/client/memory.ftl` — Heap snapshots are translated as "capturas de pantalla" (screenshots).
-    - Current: `Borrar todas las capturas de pantalla`
-    - Source: `title: Delete all snapshots`
-    - Suggest: `Borrar todas las instantáneas`
-    - In the memory tool, snapshots are memory heap snapshots, not screenshots. The sibling string "Take snapshot" uses "instantánea".
-- `memory-toolbar-record-call-stacks` — `devtools/client/memory.ftl` — "Record call stacks" is rendered as "Grabar ubicaciones" (record locations).
-    - Current: `Grabar ubicaciones`
-    - Source: `Record call stacks`
-    - Suggest: `Grabar pilas de llamadas`
-    - The en-US label is about recording call stacks, not locations.
-- `memory-toolbar-view-census` — `devtools/client/memory.ftl` — The Aggregate view name is translated as the verb "Agregar" (to add).
-    - Current: `(value): Agregar`
-    - Source: `(value): Aggregate title: View a summary of the snapshot’s contents by aggregating objects into groups`
-    - Suggest: `(value): Agregado`
-    - The developer comment says Aggregate is a view name that groups objects together. "Agregar" means "add".
-- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — "Dominator tree" is rendered as "árbol denominador" (denominator tree).
-    - Current: `árbol denominador`
-    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
-    - Suggest: `árbol dominador`
-    - The source and the developer comment refer to the dominator tree. "Denominador" is a different word.
-- `memory-toolbar-group-by-tooltip` — `devtools/client/memory.ftl` — The interrogative "cómo" is missing its accent.
-    - Current: `Cambiar como los objetos`
-    - Source: `title: Change how objects are grouped`
-    - Suggest: `Cambiar cómo los objetos`
-    - In an indirect question meaning "how", the word takes an accent: "cómo".
-- `memory-toolbar-label-by-tooltip` — `devtools/client/memory.ftl` — The interrogative "cómo" is missing its accent.
-    - Current: `Cambiar como los objetos`
-    - Source: `title: Change how objects are labeled`
-    - Suggest: `Cambiar cómo los objetos`
-    - In an indirect question meaning "how", the word takes an accent: "cómo".
-- `memory-dominator-tree-state-error-full` — `devtools/client/memory.ftl` — The singular article "un" is paired with the plural noun "errores".
-    - Current: `Hubo un errores`
-    - Source: `There was an error while processing the dominator tree`
-    - Suggest: `Hubo un error`
-    - The source says "There was an error", which is singular, and "un errores" is ungrammatical.
-- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — The translation says "Saving census" where the source says "Generating aggregate report".
-    - Current: `Guardando censo…`
-    - Source: `Generating aggregate report…`
-    - Suggest: `Generando informe agregado…`
-    - The en-US now reads "Generating aggregate report…". The translation still describes a save action rather than generating a report.
-- `memory-snapshot-state-importing` — `devtools/client/memory.ftl` — Three periods are used instead of the ellipsis character.
-    - Current: `capturas...`
-    - Source: `Importing snapshot…`
-    - Suggest: `capturas…`
-    - The locale convention is the single ellipsis character (…), and the source uses it too.
-- `memory-diffing-state-taking-diff` — `devtools/client/memory.ftl` — Three periods are used instead of the ellipsis character.
-    - Current: `diferencias...`
-    - Source: `Computing difference…`
-    - Suggest: `diferencias…`
-    - The locale convention is the single ellipsis character (…).
-- `memory-diffing-state-taking-diff-full` — `devtools/client/memory.ftl` — Three periods are used instead of the ellipsis character.
-    - Current: `diferencias...`
-    - Source: `Computing difference…`
-    - Suggest: `diferencias…`
-    - The locale convention is the single ellipsis character (…).
-- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — "Shallow Size" is translated as "Permitir tamaño" ("Allow size").
-    - Current: `Permitir tamaño (Bytes)`
-    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
-    - Suggest: `Tamaño superficial (Bytes)`
-    - The source and the developer comment describe the shallow size of an object. "Permitir" means "allow", which has nothing to do with that.
-- `memory-tree-item-load-more` — `devtools/client/memory.ftl` — "Load more…" is translated as "Saber más…" ("Learn more…").
-    - Current: `Saber más…`
-    - Source: `Load more…`
-    - Suggest: `Cargar más…`
-    - The action loads more items. "Saber más" is the usual wording for a "Learn more" link.
-- `memory-heap-field-name` — `devtools/client/memory.ftl` — The column label "Group" is translated as "Nombre" ("Name").
-    - Current: `(value): Nombre`
-    - Source: `(value): Group title: The name of this group`
-    - Suggest: `(value): Grupo`
-    - The en-US label is "Group". Only the tooltip talks about the group's name.
-- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The column label "Dominator" is translated as "Etiqueta" ("Label").
-    - Current: `(value): Etiqueta`
-    - Source: `(value): Dominator title: The label for an object in memory`
-    - Suggest: `(value): Dominador`
-    - The en-US column name is "Dominator" (dominator tree). "Etiqueta" is a translation of the tooltip's wording instead.
-- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The tooltip says "en la pila" ("in the heap/stack") where the source says "in memory".
-    - Current: `un objeto en la pila`
-    - Source: `(value): Dominator title: The label for an object in memory`
-    - Suggest: `un objeto en memoria`
-    - The en-US says "The label for an object in memory", not in the heap or stack.
-- `memory-heap-field-count` — `devtools/client/memory.ftl` — The column header "Count" (a noun) is translated with the verb "Contar".
-    - Current: `(value): Contar`
-    - Source: `(value): Count title: The number of reachable objects in this group, excluding subgroups`
-    - Suggest: `(value): Conteo`
-    - The header is the noun for the number of objects, not an instruction to count.
-- `memory-heap-field-total-count` — `devtools/client/memory.ftl` — "Total Count" is translated as "Total de la cuenta" ("total of the account").
-    - Current: `Total de la cuenta`
-    - Source: `(value): Total Count title: The number of reachable objects in this group, including subgroups`
-    - Suggest: `Conteo total`
-    - Here "Count" means the number of objects. "Cuenta" reads as an account or a bill.
-- `memory-tree-item-gc-roots` — `devtools/client/memory.ftl` — "GC Raíces" keeps the English word order, which is ungrammatical in Spanish.
-    - Current: `GC Raíces`
-    - Source: `GC Roots`
-    - Suggest: `Raíces del GC`
-    - In Spanish the modifier follows the noun: "Raíces del GC". The header of the same panel already uses "raíces del GC".
-- `network-har-request-bodies-not-included` — `devtools/client/netmonitor.ftl` — "Request" is translated as the verb "Solicitar", giving "Request bodies not included" as a command.
-    - Current: `Solicitar cuerpos no incluidos.`
-    - Source: `Request bodies are not included.`
-    - Suggest: `Cuerpos de solicitud no incluidos.`
-    - The source states that request bodies are not included. The sibling string uses "Cuerpos de respuesta no incluidos".
-- `memory-heap-no-allocation-stacks` — `devtools/client/memory.ftl` — "call stacks" is translated in this message as "ubicaciones de pilas" ("stack locations").
-    - Current: `No se encontraron ubicaciones de pilas. Graba la ubicación de las pilas`
-    - Source: `No call stacks found. Record call stacks before taking a snapshot.`
-    - Suggest: `No se encontraron pilas de llamadas. Graba las pilas de llamadas`
-    - The source talks about call stacks, not locations of stacks.
+- `csp-report-only-inline-style-violation` — `dom/dom/csp.ftl` — "would block" rendered as "debería bloquear" (should block).
+    - Current: `debería bloquear`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline style ({ $effectiveDirective }) from being applied because it violates the following directive: “{ $directive }”. Consider using a…`
+    - Suggest: `bloquearía`
+    - en-US "would block" is a conditional describing what enforcement would do; "debería" means "should". Sibling report-only strings correctly use "bloquearía".
+- `csp-report-only-inline-script-violation` — `dom/dom/csp.ftl` — "would block" rendered as "debería bloquear" (should block).
+    - Current: `debería bloquear`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline script ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
+    - Suggest: `bloquearía`
+    - en-US "would block" is conditional, not obligation; other report-only strings use "bloquearía".
+- `csp-report-only-event-handler-violation` — `dom/dom/csp.ftl` — "would block" rendered as "debería bloquear" (should block).
+    - Current: `debería bloquear`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
+    - Suggest: `bloquearía`
+    - en-US "would block" is conditional, not obligation; other report-only strings use "bloquearía".
+- `csp-report-only-event-handler-violation` — `dom/dom/csp.ftl` — "Report-Only policy" rendered in plural "Políticas".
+    - Current: `(Políticas Report-Only)`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
+    - Suggest: `(Política Report-Only)`
+    - Source is singular "policy"; all sibling strings use "Política".
+- `csp-eval-violation` — `dom/dom/csp.ftl` — CSP keyword 'unsafe-eval' was translated.
+    - Current: `'eval-insegura'`
+    - Source: `Content-Security-Policy: The page’s settings blocked a JavaScript eval ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'unsafe-eval')`
+    - Suggest: `'unsafe-eval'`
+    - 'unsafe-eval' is a literal CSP source keyword developers must type; translating it makes the message useless. Other strings keep it in English.
+- `csp-report-only-eval-violation` — `dom/dom/csp.ftl` — CSP keyword 'unsafe-eval' was translated.
+    - Current: `'evaluación insegura'`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a JavaScript eval ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'unsaf…`
+    - Suggest: `'unsafe-eval'`
+    - 'unsafe-eval' is a literal CSP keyword and must not be translated.
+- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — "with no valid nonce or hash" rendered as "with an invalid nonce or hash".
+    - Current: `con un nonce o hash no válido`
+    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
+    - Suggest: `sin un nonce o hash válido`
+    - Source warns about the absence of any valid nonce/hash; the translation describes the presence of an invalid one.
+- `csp-report-only-trusted-types-sink-violation` — `dom/dom/csp.ftl` — "injection sink" left in English while the sibling string translates it.
+    - Current: `un injection sink`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“`
+    - Suggest: `un punto de inyección`
+    - csp-trusted-types-sink-violation renders the same term as "punto de inyección"; leaving it in English here is inconsistent.
+- `csp-ignoring-unsafe-eval` — `dom/dom/csp.ftl` — Closing quote missing after 'wasm-unsafe-eval'.
+    - Current: `‘wasm-unsafe-eval dentro`
+    - Source: `Content-Security-Policy: Ignoring ‘unsafe-eval’ or ‘wasm-unsafe-eval’ inside “{ $directive }”.`
+    - Suggest: `‘wasm-unsafe-eval’ dentro`
+    - Source has the keyword fully quoted; the closing ’ was dropped.
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — Closing quote uses opening mark ‘ instead of ’.
+    - Current: `‘{ $directive }‘`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
+    - Suggest: `‘{ $directive }’`
+    - Source closes with ’; the translation uses the opening single quote on both sides.
+- `csp-upgrade-insecure-request` — `dom/dom/csp.ftl` — Straight quotes used instead of the curly quotes in source and locale convention.
+    - Current: `'{ $url }' para usar '{ $scheme }'`
+    - Source: `Content-Security-Policy: Upgrading insecure request ‘{ $url }’ to use ‘{ $scheme }’`
+    - Suggest: `‘{ $url }’ para usar ‘{ $scheme }’`
+    - Locale convention is curly quotes; source uses ‘ ’.
+- `csp-block-all-mixed-content` — `dom/dom/csp.ftl` — Straight quotes used instead of curly quotes.
+    - Current: `'{ $url }'`
+    - Source: `Content-Security-Policy: Blocking insecure request ‘{ $url }’.`
+    - Suggest: `‘{ $url }’`
+    - Locale convention is curly quotes; source uses ‘ ’.
+- `csp-unsupported-directive` — `dom/dom/csp.ftl` — Straight quotes used instead of curly quotes.
+    - Current: `'{ $directive }'`
+    - Source: `Content-Security-Policy: Not supporting directive ‘{ $directive }’. Directive and values will be ignored.`
+    - Suggest: `‘{ $directive }’`
+    - Locale convention is curly quotes; source uses ‘ ’.
+- `csp-ignoring-sources-for-directive` — `dom/dom/csp.ftl` — Straight quotes used instead of curly quotes.
+    - Current: `'{ $directive }'`
+    - Source: `Content-Security-Policy: Ignoring srcs for directive ‘{ $directive }’`
+    - Suggest: `‘{ $directive }’`
+    - Locale convention is curly quotes; source uses ‘ ’.
+- `csp-ignoring-directive-from-meta` — `dom/dom/csp.ftl` — Straight quotes used instead of curly quotes.
+    - Current: `'{ $directive }'`
+    - Source: `Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).`
+    - Suggest: `‘{ $directive }’`
+    - Locale convention is curly quotes; source uses ‘ ’.
+- `csp-ignoring-source-with-strict-dynamic` — `dom/dom/csp.ftl` — The CSP keyword 'strict-dynamic' was translated, but it is a literal keyword and must stay in English.
+    - Current: `‘estricto-dinámico’`
+    - Source: `Content-Security-Policy: Ignoring “{ $source }” within { $directive }: ‘strict-dynamic’ specified`
+    - Suggest: `‘strict-dynamic’`
+    - 'strict-dynamic' is a CSP source-expression keyword that developers must find verbatim in their policy. Translating it makes the console message misleading.
+- `csp-hostname-might-be-keyword` — `dom/dom/csp.ftl` — A new sentence starts with a lowercase 'si'.
+    - Current: `no como palabra clave. si pretendías`
+    - Source: `Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).`
+    - Suggest: `no como palabra clave. Si pretendías`
+    - A sentence that follows a period must start with a capital letter.
+- `dom-deprecated-testing-interface` — `dom/dom/deprecations.ftl` — 'interfase' is misspelled; the correct form is 'interfaz'.
+    - Current: `interfase`
+    - Source: `TestingDeprecatedInterface is a testing-only interface and this is its testing deprecation message.`
+    - Suggest: `interfaz`
+    - The standard Spanish term for 'interface' is 'interfaz'.
+- `dom-deprecated-testing-interface` — `dom/dom/deprecations.ftl` — The conjunction 'y' is missing between the two clauses.
+    - Current: `solamente para pruebas este es`
+    - Source: `TestingDeprecatedInterface is a testing-only interface and this is its testing deprecation message.`
+    - Suggest: `solamente para pruebas y este es`
+    - The source says 'and this is'. Without 'y' the two clauses run together ungrammatically, and the sibling strings do include 'y'.
+- `csp-ignored-because-of-directive` — `dom/dom/csp.ftl` — The infinitive 'Ignorar' reads as an instruction instead of reporting that the browser is ignoring the header.
+    - Current: `Content-Security-Policy: Ignorar ‘`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $ignored }’ because of ‘{ $directive }’ directive.`
+    - Suggest: `Content-Security-Policy: Ignorando ‘`
+    - The source says 'Ignoring' (a status report), and every sibling CSP message uses 'Ignorando'.
+- `dom-deprecated-lenient-this` — `dom/dom/deprecations.ftl` — Misspelling 'obejto' instead of 'objeto'.
+    - Current: `obejto`
+    - Source: `Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.`
+    - Suggest: `objeto`
+    - Spelling error.
+- `dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap` — `dom/dom/deprecations.ftl` — Missing preposition: 'está desuso' should be 'está en desuso'.
+    - Current: `está desuso`
+    - Source: `ImageBitmapRenderingContext.transferImageBitmap is deprecated and will be removed soon. Use ImageBitmapRenderingContext.transferFromImageBitmap instead.`
+    - Suggest: `está en desuso`
+    - 'Desuso' needs 'en' here. Without it the sentence is ungrammatical.
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — Translation drops the 'is not an iframe' condition and garbles the subject.
+    - Current: `al menos uno de los documentos que contiene iframes no tiene un atributo "allowfullscreen"`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `al menos uno de los elementos contenedores del documento no es un iframe o no tiene un atributo "allowfullscreen"`
+    - The source says at least one of the document's containing elements is not an iframe or lacks allowfullscreen. The target talks about 'one of the documents that contains iframes'.
+- `dom-fullscreen-denied-not-in-document` — `dom/dom/dom.ftl` — 'ya' appears twice.
+    - Current: `porque ya el elemento solicitante ya no está`
+    - Source: `Request for fullscreen was denied because requesting element is no longer in its document.`
+    - Suggest: `porque el elemento solicitante ya no está`
+    - Duplicated word.
+- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — The target says the element moved the document. The source means the element moved to another document.
+    - Current: `el elemento solicitante ha movido el documento`
+    - Source: `Request for fullscreen was denied because requesting element has moved document.`
+    - Suggest: `el elemento solicitante se ha movido de documento`
+    - 'has moved document' means the element changed documents. It does not mean the element moved the document.
+- `dom-deprecated-mouse-event-moz-pressure` — `dom/dom/deprecations.ftl` — Formal imperative 'Use' goes against the locale's informal register.
+    - Current: `Use PointerEvent.pressure`
+    - Source: `MouseEvent.mozPressure is deprecated. Use PointerEvent.pressure instead.`
+    - Suggest: `Usa PointerEvent.pressure`
+    - The locale's convention is informal (tú), and sibling strings use 'Usa'.
+- `dom-deprecated-mouse-event-moz-input-source` — `dom/dom/deprecations.ftl` — Formal imperative 'Utilice' goes against the locale's informal register.
+    - Current: `Utilice PointerEvent.pointerType`
+    - Source: `MouseEvent.mozInputSource is deprecated. Use PointerEvent.pointerType instead.`
+    - Suggest: `Utiliza PointerEvent.pointerType`
+    - The locale's convention is informal (tú).
+- `dom-deprecated-init-mouse-event` — `dom/dom/deprecations.ftl` — Formal imperative 'Utilice' goes against the locale's informal register.
+    - Current: `Utilice el constructor`
+    - Source: `initMouseEvent() is deprecated. Use the MouseEvent() constructor instead.`
+    - Suggest: `Utiliza el constructor`
+    - The locale's convention is informal (tú).
+- `dom-deprecated-init-ns-mouse-event` — `dom/dom/deprecations.ftl` — Formal imperative 'Utilice' goes against the locale's informal register.
+    - Current: `Utilice el constructor`
+    - Source: `initNSMouseEvent() is deprecated. Use the MouseEvent() constructor instead.`
+    - Suggest: `Utiliza el constructor`
+    - The locale's convention is informal (tú).
+- `dom-fullscreen-denied-not-html-svg-or-mathml` — `dom/dom/dom.ftl` — No space after the comma between <svg> and <math>.
+    - Current: `<svg>,<math>`
+    - Source: `Request for fullscreen was denied because requesting element is not <svg>, <math>, or an HTML element.`
+    - Suggest: `<svg>, <math>`
+    - The missing space is visible to the reader.
+- `dom-deprecated-idb-object-store-create-index-locale` — `dom/dom/deprecations.ftl` — A closing quote mark (’) is used as the opening quote.
+    - Current: `’locale’`
+    - Source: `The ‘locale’ option for IDBObjectStore.createIndex() is deprecated.`
+    - Suggest: `‘locale’`
+    - The source uses a matching pair ‘locale’, but the target opens with the closing mark.
+- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — "guessable" is mistranslated as "descargarse" (downloaded).
+    - Current: `solo pudo descargarse del contenido tarde`
+    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
+    - Suggest: `solo pudo deducirse tarde a partir del contenido`
+    - The source says the encoding could only be guessed from the content late. The translation says it could only be downloaded from it.
+- `html-parser-encoding-detector-reload-plain` — `dom/dom/htmlparser.ftl` — "guessable" is mistranslated as "descargarse" (downloaded).
+    - Current: `solo pudo descargarse del contenido tarde`
+    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
+    - Suggest: `solo pudo deducirse tarde a partir del contenido`
+    - The source says the encoding could only be guessed from the content late. The translation says it could only be downloaded from it.
+- `html-parser-encoding-detector-reload-plain` — `dom/dom/htmlparser.ftl` — The header is called the Content-Type HTTPS header instead of the HTTP header.
+    - Current: `encabezado Content-Type HTTPS`
+    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
+    - Suggest: `encabezado HTTP Content-Type`
+    - The source names the Content-Type HTTP header. HTTPS is a different protocol name, and the sibling strings correctly say HTTP.
+- `html-parser-error-lt-gt` — `dom/dom/htmlparser.ftl` — This string uses the formal "escápelo" (usted), but es-MX uses informal address (tú).
+    - Current: `escápelo como`
+    - Source: `Saw “<>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped start tag.`
+    - Suggest: `escápalo como`
+    - The locale convention is informal address. A sibling string in the same file, html-parser-error-bad-char-after-lt, uses the informal "Prueba a escaparlo". The formal imperative here breaks that convention.
+- `html-parser-error-start-tag-with-select-open` — `dom/dom/htmlparser.ftl` — Closing quote after “select” is an opening curly quote instead of a closing one.
+    - Current: `“select“`
+    - Source: `“{ $name }” start tag with “select” open.`
+    - Suggest: `“select”`
+    - Curly quotes must close with ”; the rest of the file uses “…” pairs correctly.
+- `html-parser-error-end-tag-seen-with-select-open` — `dom/dom/htmlparser.ftl` — Closing quote after “select” is an opening curly quote instead of a closing one.
+    - Current: `“select“`
+    - Source: `“{ $name }” end tag with “select” open.`
+    - Suggest: `“select”`
+    - Curly quotes must close with ”; the rest of the file uses “…” pairs correctly.
+- `html-parser-error-bad-start-tag-in-noscript-in-head` — `dom/dom/htmlparser.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $name }" en "noscript" en "head"`
+    - Source: `Bad start tag “{ $name }” in “noscript” in “head”.`
+    - Suggest: `“{ $name }” en “noscript” en “head”`
+    - The es-MX convention is curly double quotes; the en-US and the surrounding strings use “…”.
+- `html-parser-error-foo-seen-when-foo-open` — `dom/dom/htmlparser.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $name }"`
+    - Source: `Start tag “{ $name }” seen but an element of the same type was already open.`
+    - Suggest: `“{ $name }”`
+    - The es-MX convention is curly double quotes; the en-US and the surrounding strings use “…”.
+- `layout-forced-layout-start` — `dom/dom/layout.ftl` — Wrong tense and spelling: future indicative "cargará" used where the imperfect subjunctive "cargara" is required.
+    - Current: `se cargará completamente`
+    - Source: `Layout was forced before the page was fully loaded. If stylesheets are not yet loaded this may cause a flash of unstyled content.`
+    - Suggest: `se cargara completamente`
+    - After "antes de que" referring to the past, Spanish needs the imperfect subjunctive "cargara", which has no accent. "cargará" is the future tense.
+- `layout-image-map-poly-odd-number-of-coords` — `dom/dom/layout.ftl` — The verb "es" is missing from the parenthetical "el formato correcto …".
+    - Current: `(el formato correcto "x1,y1,x2,y2 …")`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
+    - Suggest: `(el formato correcto es "x1,y1,x2,y2 …")`
+    - The en-US says "the correct format is …". Without a verb the Spanish clause is incomplete.
+- `layout-scroll-linked-effect-found` — `dom/dom/layout.ftl` — Formal "únase" mixed with informal "mira" in one sentence, against the locale's informal register.
+    - Current: `únase a la discusión`
+    - Source: `This site appears to use a scroll-linked positioning effect. This may not work well with asynchronous panning; see { $url } for further details and to join the discussion on related tools and features!`
+    - Suggest: `únete a la discusión`
+    - es-MX uses the informal form of address, and this same sentence already says "mira".
+- `layout-image-map-rect-bounds-error` — `dom/dom/layout.ftl` — Straight double quotes used instead of the curly quotes that are the locale convention.
+    - Current: `"coords"`
+    - Source: `The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.`
+    - Suggest: `“coords”`
+    - Both the en-US and the es-MX convention use curly double quotes.
+- `layout-image-map-circle-wrong-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes used instead of the curly quotes that are the locale convention.
+    - Current: `"coords"`
+    - Source: `The “coords” attribute of the <area shape="circle"> tag is not in the “center-x,center-y,radius” format.`
+    - Suggest: `“coords”`
+    - Both the en-US and the es-MX convention use curly double quotes.
+- `layout-image-map-circle-negative-radius` — `dom/dom/layout.ftl` — Straight double quotes used instead of the curly quotes that are the locale convention.
+    - Current: `"coords"`
+    - Source: `The “coords” attribute of the <area shape="circle"> tag has a negative radius.`
+    - Suggest: `“coords”`
+    - Both the en-US and the es-MX convention use curly double quotes.
+- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes used instead of the curly quotes that are the locale convention.
+    - Current: `"coords"`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
+    - Suggest: `“coords”`
+    - Both the en-US and the es-MX convention use curly double quotes.
+- `layout-scroll-linked-effect-found` — `dom/dom/layout.ftl` — Straight double quotes used instead of the curly quotes that are the locale convention.
+    - Current: `"scroll-linked"`
+    - Source: `This site appears to use a scroll-linked positioning effect. This may not work well with asynchronous panning; see { $url } for further details and to join the discussion on related tools and features!`
+    - Suggest: `“scroll-linked”`
+    - The es-MX convention is curly double quotes.
+- `css-declaration-expected` — `dom/dom/layout.ftl` — Straight single quotes used where the source has curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected declaration but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses curly single quotes, and the locale uses curly quotes.
+- `css-unknown-property` — `dom/dom/layout.ftl` — Straight single quotes used where the source has curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown property ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses curly single quotes, and the locale uses curly quotes.
+- `css-value-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used where the source has curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Error in parsing value for ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses curly single quotes, and the locale uses curly quotes.
+- `css-unknown-at-rule` — `dom/dom/layout.ftl` — Straight single quotes used where the source has curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses curly single quotes, and the locale uses curly quotes.
+- `css-namespace-unexpected-token` — `dom/dom/layout.ftl` — Straight single quotes used where the source has curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Unexpected token within @namespace: ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses curly single quotes, and the locale uses curly quotes.
+- `css-unknown-font-face-descriptor` — `dom/dom/layout.ftl` — Straight single quotes used where the source has curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown descriptor ‘{ $snippet }’ in @font-face rule.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses curly single quotes, and the locale uses curly quotes.
+- `layout-image-map-poly-odd-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes used instead of the curly quotes that are the locale convention.
+    - Current: `"coords"`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
+    - Suggest: `“coords”`
+    - Both the en-US and the es-MX convention use curly double quotes.
+- `css-selector-dangling-combinator` — `dom/dom/layout.ftl` — "Dangling" is mistranslated as "balanceante" (swinging).
+    - Current: `Combinador balanceante`
+    - Source: `Dangling combinator.`
+    - Suggest: `Combinador suelto`
+    - Here "dangling combinator" means a combinator with nothing after it. "Balanceante" means swinging or balancing.
+- `css-property-syntax-expected-pipe` — `dom/dom/layout.ftl` — "Pipe" (the | character) is rendered literally as plumbing.
+    - Current: `sin una tubería entre ellos`
+    - Source: `@property syntax descriptor ‘{ $snippet }’ contains components without a pipe between them.`
+    - Suggest: `sin una barra vertical (\|) entre ellos`
+    - Here "pipe" is the vertical bar character, not a tube or pipe.
+- `css-property-inherits-missing` — `dom/dom/layout.ftl` — The technical term "inherits" was translated, against the developer comment.
+    - Current: `Falta el descriptor de herencia de @property.`
+    - Source: `@property inherits descriptor is missing.`
+    - Suggest: `Falta el descriptor inherits de @property.`
+    - The comment says: Do not translate “inherits”, it’s a technical term.
+- `css-property-inherits-invalid` — `dom/dom/layout.ftl` — The technical term "inherits" was translated, against the developer comment.
+    - Current: `El descriptor de herencia ‘{ $snippet }’ de @property`
+    - Source: `@property inherits descriptor ‘{ $snippet }’ does not match specified syntax.`
+    - Suggest: `El descriptor inherits ‘{ $snippet }’ de @property`
+    - The comment says: Do not translate “inherits”, it’s a technical term.
+- `css-ruleset-ignored-bad-selector` — `dom/dom/layout.ftl` — Agreement error: the participle should agree with "Juego".
+    - Current: `Juego de reglas ignoradas`
+    - Source: `Ruleset ignored due to bad selector.`
+    - Suggest: `Juego de reglas ignorado`
+    - It is the ruleset that is ignored, so the participle must agree with the masculine singular "juego".
+- `css-media-query-unexpected-operator` — `dom/dom/layout.ftl` — "Media list" is rendered as "lista mediática" (about mass media).
+    - Current: `lista mediática`
+    - Source: `Unexpected operator in media list.`
+    - Suggest: `lista de medios`
+    - "Mediática" refers to the mass media. A CSS media list is a list of media types or queries.
+- _…and 41 more._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (12)
 
-_Nothing was fixed._
+- `about-private-browsing-spotlight-basics-strict-tracking` — `browser/browser/aboutPrivateBrowsing.ftl` — Uses the formal imperative "Seleccione", but the locale uses informal "tú".
+    - Current: `Seleccione`
+    - Source: `Switch to Strict in settings for stronger tracking protections.`
+    - Suggest: `Selecciona`
+    - The locale's register is informal, and the sibling string uses "Utiliza".
+- `about-private-browsing-spotlight-basics-strict-tracking` — `browser/browser/aboutPrivateBrowsing.ftl` — Uses straight double quotes, but the locale uses curly quotes.
+    - Current: `"Estricto"`
+    - Source: `Switch to Strict in settings for stronger tracking protections.`
+    - Suggest: `“Estricto”`
+    - The locale's quote convention is curly double quotes.
+- `urlbar-searchmode-dropmarker2` — `browser/browser/browser.ftl` — Unnecessary title-case capitalization of "Motor de Búsqueda"; Spanish uses sentence case.
+    - Current: `Elige un Motor de Búsqueda`
+    - Source: `title: Pick a search engine`
+    - Suggest: `Elige un motor de búsqueda`
+    - en-US uses English title-style capitalization, but Spanish convention (and the rest of the tree) uses sentence case for common nouns like "motor de búsqueda".
+- `smartwindow-sidebar-auto-open-callout-accepted-subtitle` — `browser/browser/newtab/onboarding.ftl` — Closing quotation mark is a left curly quote instead of a right curly quote.
+    - Current: `“Preguntar“`
+    - Source: `Use Ask to open it on any page. Change this anytime in <a data-l10n-name="settings">Settings</a>.`
+    - Suggest: `“Preguntar”`
+    - The locale convention is curly double quotes; the closing mark here is the opening character “ instead of ”.
+- `delete-profile-header-2` — `browser/browser/profiles.ftl` — Closing curly quote is an opening quote instead of a closing one.
+    - Current: `¿Eliminar el perfil “{ $profilename }“?`
+    - Source: `Delete “{ $profilename }” profile?`
+    - Suggest: `¿Eliminar el perfil “{ $profilename }”?`
+    - The source uses “…”; the localized string closes with a left double quotation mark, breaking the curly-double convention.
+- `warn-min-supported-cpu-msg` — `browser/installer/custom.ftl` — There is a stray space before the period.
+    - Current: `{ $MinSupportedCPU } .`
+    - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires a processor with { $MinSupportedCPU } support. Please click the OK button for additional information.`
+    - Suggest: `{ $MinSupportedCPU }.`
+    - The space between the placeholder and the period shows up in the user-visible text. The source has none.
+- `warn-min-supported-osver-cpu-msg` — `browser/installer/custom.ftl` — There is a stray space before the period.
+    - Current: `{ $MinSupportedCPU } .`
+    - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for additional info…`
+    - Suggest: `{ $MinSupportedCPU }.`
+    - The space between the placeholder and the period shows up in the user-visible text. The source has none.
+- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes are used where the source and the locale convention use curly quotes.
+    - Current: `"{ $url }"`
+    - Source: `Requests to URL containing “{ $url }” are now blocked`
+    - Suggest: `“{ $url }”`
+    - The en-US uses curly quotes, and the locale convention is curly double quotes.
+- `download-cert-trust-header` — `security/manager/security/pippki/pippki.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $caName }"`
+    - Source: `Do you want to trust “{ $caName }” for the following purposes?`
+    - Suggest: `“{ $caName }”`
+    - The source uses curly quotes, and the es-MX convention is curly-double.
+- `newtab-privacy-message-info-8` — `browser/browser/newtab/newtab.ftl` — Double space before the brand placeable.
+    - Current: `Cuando navegas con  { -brand-short-name } apoyas`
+    - Source: `Browsing with { -brand-short-name } supports { -vendor-short-name }’s mission to build a better web.`
+    - Suggest: `Cuando navegas con { -brand-short-name } apoyas`
+    - There is an extra space between "con" and the brand name in the user-visible text.
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — Straight single quotes are used instead of the locale's curly quotes.
+    - Current: `'{ $okString }'`
+    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
+    - Suggest: `“{ $okString }”`
+    - The source uses curly quotes and the locale's convention is curly double quotes, but this string uses straight ASCII apostrophes.
+- `remote-debugging-title` — `toolkit/toolkit/about/aboutSupport.ftl` — Missing/incorrect terminal punctuation: about-httpsonly-suggestion-box-www-text (missing "."), about-webauthn-text-not-available (comma instead of "."), about-webauthn-ctap2-enroll-feedback-too-right (missing "."), about-glean-profiler-explanation (missing "."), remote-debugging-title (space before ")").
+    - Source: `Remote Debugging (Chromium Protocol)`
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -188,11 +400,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 351 |
-| Strings | 17,234 |
-| Missing strings | 1,002 |
+| Files | 362 |
+| Strings | 17,873 |
+| Missing strings | 1,067 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 4 |
+| Files absent from the locale | 3 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -203,31 +415,30 @@ _Nothing retired._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 151 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 119 |
+| Typography deviations from this locale's own norm | 131 |
 
 ### Completeness
 
-**1,002 strings** are not translated yet, concentrated in:
+**1,067 strings** are not translated yet, concentrated in:
 
-- `browser/browser/newtab/newtab.ftl` — 139
+- `browser/browser/aiWindow.ftl` — 163
+- `browser/browser/newtab/newtab.ftl` — 132
 - `browser/browser/preferences/preferences.ftl` — 92
-- `browser/browser/browser.ftl` — 71
-- `browser/browser/newtab/onboarding.ftl` — 66
+- `browser/browser/newtab/onboarding.ftl` — 54
+- `browser/browser/browser.ftl` — 45
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 41
-- `browser/browser/aiWindow.ftl` — 38
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 28
 - `toolkit/services/aboutSyncLog.ftl` — 25
 - `toolkit/toolkit/pdfviewer/viewer.ftl` — 23
 - `toolkit/toolkit/neterror/netError.ftl` — 22
-- `browser/browser/sidebar.ftl` — 21
 - `toolkit/toolkit/formautofill/formAutofill.ftl` — 19
+- `browser/browser/sidebar.ftl` — 18
 
 **Files absent from the locale:**
 
 - `browser/browser/sharePanel.ftl`
 - `browser/browser/windowLock.ftl`
 - `toolkit/toolkit/about/pdfFeaturesNotification.ftl`
-- `toolkit/toolkit/global/rosettaNotification.ftl`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -237,13 +448,13 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 476, `straight-double` 137, `curly-single` 79, `guillemet` 1 | **curly-double** |
-| apostrophe | `typographic` 91, `straight` 37 | _mixed_ |
-| ellipsis | `char` 410, `ascii` 23 | **char** |
+| quotes | `curly-double` 617, `straight-double` 156, `curly-single` 104, `guillemet` 1 | **curly-double** |
+| apostrophe | `typographic` 122, `straight` 46 | _mixed_ |
+| ellipsis | `char` 419, `ascii` 23 | **char** |
 | dash | `em` 54, `en` 1 | **em** |
 | nbsp | `total` 16, `narrow` 10, `before-punctuation` 12, `space-before-punctuation` 6 | _mixed_ |
-| inverted marks | `open-question` 361, `open-exclamation` 79 | **open-question** |
-| register | `informal` 1299, `formal` 222 | **informal** |
+| inverted marks | `open-question` 368, `open-exclamation` 80 | **open-question** |
+| register | `informal` 1326, `formal` 247 | **informal** |
 
 ---
 
@@ -251,12 +462,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 - **accesskey — 151 strings** — 151 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
     - Affected: `addressbar-locbar-clipboard-option`, `addressbar-locbar-openpage-option`, `addressbar-locbar-quickactions-option`, `appmenu-addon-post-install-pin-toolbarbutton-checkbox`, `appmenu-help-more-troubleshooting-info`, `appmenu-help-not-deceptive`, `appmenu-homepage-controlled-changes`, `appmenu-new-tab-controlled-changes`, `appmenu-tab-hide-controlled`, `appmenu-theme-installed`, `appmenu-update-available2`, `appmenu-update-manual2` …and 138 more
-- **typography — 119 strings** — 119 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `CORSPreflightDidNotSucceed3`, `CookieRejectedByPermissionManager`, `CookieRejectedInvalidCharName`, `CookieSameSiteValueInvalid2`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError` …and 107 more
+- **typography — 131 strings** — 131 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `CORSPreflightDidNotSucceed3`, `CookieRejectedByPermissionManager`, `CookieRejectedInvalidCharName`, `CookieSameSiteValueInvalid2`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError` …and 119 more
 
 ---
 
-## 3. Open findings (182)
+## 3. Open findings (270)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -271,9 +482,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 74 |
-| 3 | Degraded language (grammar, spelling, terminology) | 83 |
-| 4 | Cosmetic (typography, spacing) | 25 |
+| 2 | Wrong content (says something other than the English) | 96 |
+| 3 | Degraded language (grammar, spelling, terminology) | 121 |
+| 4 | Cosmetic (typography, spacing) | 53 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -305,6 +516,11 @@ _Also listed under their own category below._
     - Source: `Checking tabs for useful groups…`
     - Suggest: `Revisando las pestañas para formar grupos útiles…`
     - The developer comment says the model forms new groups from the open tabs and is not searching for existing tab groups. The Spanish suggests it is searching for tabs that already have groups.
+- `menu-share-mac-picker-multiple` — `browser/browser/browser.ftl` — "Mail" is translated as the generic noun "correo electrónico" instead of using the macOS app name.
+    - Current: `correo electrónico`
+    - Source: `accesskey: M label: Messages, Mail, and More…`
+    - Suggest: `Mail`
+    - The developer comment says "Messages" and "Mail" are macOS app names and should match the macOS translation of those names. On Spanish macOS the app is called "Mail", so the label should be "Mensajes, Mail y más…".
 - `safebrowsing-reported-attack-site-message` — `browser/browser/browser.ftl` — "Reported Attack Site!" is rendered as "This website is dangerous!", which drops that the site was reported as an attack site.
     - Current: `¡Este sitio web es peligroso!`
     - Source: `Reported Attack Site!`
@@ -425,6 +641,11 @@ _Also listed under their own category below._
     - Source: `Uninstall { $BrandFullNameDA }`
     - Suggest: `Desinstalar { $BrandFullNameDA }`
     - The en-US title is an action label on the confirmation page, shown before anything is removed. The progressive "Desinstalando" says uninstallation is already happening, and it repeats the separate "Uninstalling" title.
+- `accessibility-enable-disabled-by-pref` — `devtools/client/accessibility.ftl` — The second sentence says the service will be enabled via the privacy preference, whereas the source says it is turned off via that preference.
+    - Current: `Se habilitará a través de las preferencias de privacidad de servicios de accesibilidad.`
+    - Source: `Accessibility service can not be turned on. It is turned off via accessibility services privacy preference.`
+    - Suggest: `Está deshabilitado a través de las preferencias de privacidad de servicios de accesibilidad.`
+    - en-US "It is turned off via accessibility services privacy preference" explains why it cannot be enabled; the translation reverses this to "it will be enabled via" the preference.
 - `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — 'Script Animation' (an animation created by script) is rendered as 'animation script'.
     - Current: `Guión de animación`
     - Source: `{ $name } — Script Animation`
@@ -470,16 +691,16 @@ _Also listed under their own category below._
     - Source: `Custom`
     - Suggest: `Personalizada`
     - The developer comment says this is the name of the instance entry that holds settings the user adjusted by hand. That calls for the adjective "Personalizada", agreeing with "instancia". The verb "Personalizar" reads as an action.
-- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The column label "Dominator" is translated as "Etiqueta" ("Label").
-    - Current: `(value): Etiqueta`
-    - Source: `(value): Dominator title: The label for an object in memory`
-    - Suggest: `(value): Dominador`
-    - The en-US column name is "Dominator" (dominator tree). "Etiqueta" is a translation of the tooltip's wording instead.
 - `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The tooltip says "en la pila" ("in the heap/stack") where the source says "in memory".
     - Current: `un objeto en la pila`
     - Source: `(value): Dominator title: The label for an object in memory`
     - Suggest: `un objeto en memoria`
     - The en-US says "The label for an object in memory", not in the heap or stack.
+- `memory-dominator-tree-field-label` — `devtools/client/memory.ftl` — The column label "Dominator" is translated as "Etiqueta" ("Label").
+    - Current: `(value): Etiqueta`
+    - Source: `(value): Dominator title: The label for an object in memory`
+    - Suggest: `(value): Dominador`
+    - The en-US column name is "Dominator" (dominator tree). "Etiqueta" is a translation of the tooltip's wording instead.
 - `memory-heap-field-name` — `devtools/client/memory.ftl` — The column label "Group" is translated as "Nombre" ("Name").
     - Current: `(value): Nombre`
     - Source: `(value): Group title: The name of this group`
@@ -575,17 +796,7 @@ _Also listed under their own category below._
     - Source: `Log`
     - Suggest: `Registro`
     - This is the name of a console message level, alongside Warning and Info. It is not the action of logging in.
-- `webconsole-menu-open-in-network-panel` — `devtools/shared/webconsole.ftl` — The indefinite article makes it sound like some new panel, not the existing Network panel.
-    - Current: `Abrir en un panel de red`
-    - Source: `accesskey: N label: Open in Network Panel`
-    - Suggest: `Abrir en el panel de red`
-    - The command opens the request in the single Network panel of the DevTools. "un panel" wrongly suggests a new or arbitrary panel.
-- `webconsole-message-toggle-details` — `devtools/shared/webconsole.ftl` — The English word "hide" was left untranslated inside the Spanish tooltip.
-    - Current: `Mostrar/hide`
-    - Source: `Show/hide message details.`
-    - Suggest: `Mostrar/ocultar`
-    - The tooltip mixes Spanish and English. The sibling string webconsole-group-toggle uses "Mostrar/ocultar".
-- _…and 22 more; see `state/` for the full list._
+- _…and 49 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -669,6 +880,16 @@ _Also listed under their own category below._
     - Source: `Setup was not completed successfully.`
     - Suggest: `no se completó correctamente`
     - Without the accent, "completo" reads as "I complete" (or the adjective "complete") instead of "was completed". The uninstall version of this string writes "completó" correctly.
+- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — "linea" is missing its accent in "en línea".
+    - Current: `seguridad en linea`
+    - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
+    - Suggest: `seguridad en línea`
+    - "Línea" needs a written accent, so "linea" is a spelling error.
+- `accessibility-description-general` — `devtools/client/accessibility.ftl` — Gender agreement error: "usada" refers to the masculine "árbol".
+    - Current: `que es usada por`
+    - Source: `Accessibility Inspector lets you examine the current page’s accessibility tree, which is used by screen readers and other assistive technologies. <a>Learn more</a>`
+    - Suggest: `que es usado por`
+    - The relative clause modifies "el árbol de accesibilidad" (masculine), so the participle must be "usado".
 - `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — 'Guión' carries an accent that current orthography drops.
     - Current: `Guión`
     - Source: `Script Animation`
@@ -716,6 +937,11 @@ _Also listed under their own category below._
     - Source: `accesskey: O label: Set Network Override`
     - Suggest: `Establecer anulación de red`
     - Spanish labels use sentence case, and sibling labels such as "Abrir en una nueva pestaña" already do.
+- `accessibility-infobar-text-label-issue-form` — `devtools/shared/highlighters.ftl` — Typo: "estas" instead of the infinitive "estar".
+    - Current: `deben estas etiquetados`
+    - Source: `Form elements must be labeled.`
+    - Suggest: `deben estar etiquetados`
+    - The verb required after "deben" is the infinitive "estar"; "estas" is a spelling error.
 - `webconsole-commands-start-tracing-to-profiler` — `devtools/shared/webconsole-commands.ftl` — "hacía" is misspelled: the preposition "hacia" takes no accent.
     - Current: `hacía el perfilador`
     - Source: `Started tracing to the Profiler. The traces will be displayed in the profiler on stop.`
@@ -741,6 +967,36 @@ _Also listed under their own category below._
     - Source: `highlight`
     - Suggest: `resaltado`
     - This is the role name for the HTML mark element, a noun like the other roles (separador, resumen, detalles). The infinitive reads as a command.
+- `csp-hostname-might-be-keyword` — `dom/dom/csp.ftl` — A new sentence starts with a lowercase 'si'.
+    - Current: `no como palabra clave. si pretendías`
+    - Source: `Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).`
+    - Suggest: `no como palabra clave. Si pretendías`
+    - A sentence that follows a period must start with a capital letter.
+- `csp-report-only-event-handler-violation` — `dom/dom/csp.ftl` — "Report-Only policy" rendered in plural "Políticas".
+    - Current: `(Políticas Report-Only)`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
+    - Suggest: `(Política Report-Only)`
+    - Source is singular "policy"; all sibling strings use "Política".
+- `dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap` — `dom/dom/deprecations.ftl` — Missing preposition: 'está desuso' should be 'está en desuso'.
+    - Current: `está desuso`
+    - Source: `ImageBitmapRenderingContext.transferImageBitmap is deprecated and will be removed soon. Use ImageBitmapRenderingContext.transferFromImageBitmap instead.`
+    - Suggest: `está en desuso`
+    - 'Desuso' needs 'en' here. Without it the sentence is ungrammatical.
+- `dom-deprecated-lenient-this` — `dom/dom/deprecations.ftl` — Misspelling 'obejto' instead of 'objeto'.
+    - Current: `obejto`
+    - Source: `Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.`
+    - Suggest: `objeto`
+    - Spelling error.
+- `dom-deprecated-testing-interface` — `dom/dom/deprecations.ftl` — 'interfase' is misspelled; the correct form is 'interfaz'.
+    - Current: `interfase`
+    - Source: `TestingDeprecatedInterface is a testing-only interface and this is its testing deprecation message.`
+    - Suggest: `interfaz`
+    - The standard Spanish term for 'interface' is 'interfaz'.
+- `dom-deprecated-testing-interface` — `dom/dom/deprecations.ftl` — The conjunction 'y' is missing between the two clauses.
+    - Current: `solamente para pruebas este es`
+    - Source: `TestingDeprecatedInterface is a testing-only interface and this is its testing deprecation message.`
+    - Suggest: `solamente para pruebas y este es`
+    - The source says 'and this is'. Without 'y' the two clauses run together ungrammatically, and the sibling strings do include 'y'.
 - `dom-slow-script-dialog-message` — `dom/dom/dialogs.ftl` — Common noun "script" wrongly capitalized mid-sentence.
     - Current: `Algún Script`
     - Source: `A script on this page may be busy, or it may have stopped responding. You can stop the script now, or you can continue to see if the script will complete.`
@@ -756,11 +1012,66 @@ _Also listed under their own category below._
     - Source: `A call to document.write() from an asynchronously-loaded external script was ignored.`
     - Suggest: `desde un script externo cargado de forma asincrónica fue ignorada`
     - "de forma" plus an adverb is redundant and ungrammatical. The subject "Una llamada" is feminine, so the participle must be "ignorada".
+- `dom-fullscreen-denied-not-in-document` — `dom/dom/dom.ftl` — 'ya' appears twice.
+    - Current: `porque ya el elemento solicitante ya no está`
+    - Source: `Request for fullscreen was denied because requesting element is no longer in its document.`
+    - Suggest: `porque el elemento solicitante ya no está`
+    - Duplicated word.
 - `dom-performance-observer-unsupported-entry-types` — `dom/dom/dom.ftl` — Singular "no soportado" doesn't agree with the plural entryTypes list.
     - Current: `entryTypes no soportado`
     - Source: `Ignoring unsupported entryTypes: { $entryTypes }.`
     - Suggest: `entryTypes no soportados`
     - The source refers to several unsupported entry types (a comma-separated list), so the adjective must be plural.
+- `css-property-syntax-empty` — `dom/dom/layout.ftl` — The error message starts with a lowercase letter.
+    - Current: `el descriptor de sintaxis @property está vacío.`
+    - Source: `@property syntax descriptor is empty.`
+    - Suggest: `El descriptor de sintaxis @property está vacío.`
+    - A sentence must begin with a capital letter, as other messages in this file do.
+- `css-property-syntax-expected-pipe` — `dom/dom/layout.ftl` — The error message starts with a lowercase letter.
+    - Current: `el descriptor de sintaxis @property ‘{ $snippet }’ contiene componentes`
+    - Source: `@property syntax descriptor ‘{ $snippet }’ contains components without a pipe between them.`
+    - Suggest: `El descriptor de sintaxis @property ‘{ $snippet }’ contiene componentes`
+    - A sentence must begin with a capital letter.
+- `css-property-syntax-invalid-name` — `dom/dom/layout.ftl` — The error message starts with a lowercase letter.
+    - Current: `el descriptor de sintaxis @property`
+    - Source: `@property syntax descriptor ‘{ $snippet }’ contains a component name with an invalid character.`
+    - Suggest: `El descriptor de sintaxis @property`
+    - A sentence must begin with a capital letter.
+- `css-property-syntax-invalid-name-start` — `dom/dom/layout.ftl` — The error message starts with a lowercase letter.
+    - Current: `el descriptor de sintaxis @property ‘{ $snippet }’ contiene un nombre de componente que`
+    - Source: `@property syntax descriptor ‘{ $snippet }’ contains a component name that starts with an invalid character.`
+    - Suggest: `El descriptor de sintaxis @property ‘{ $snippet }’ contiene un nombre de componente que`
+    - A sentence must begin with a capital letter.
+- `css-property-syntax-unclosed-data-type-name` — `dom/dom/layout.ftl` — The error message starts with a lowercase letter.
+    - Current: `el descriptor de sintaxis @property`
+    - Source: `@property syntax descriptor ‘{ $snippet }’ contains an unclosed data type name.`
+    - Suggest: `El descriptor de sintaxis @property`
+    - A sentence must begin with a capital letter.
+- `css-property-syntax-unexpected-eof` — `dom/dom/layout.ftl` — The error message starts with a lowercase letter.
+    - Current: `el descriptor de sintaxis de @property`
+    - Source: `@property syntax descriptor ‘{ $snippet }’ is incomplete.`
+    - Suggest: `El descriptor de sintaxis de @property`
+    - A sentence must begin with a capital letter.
+- `css-property-syntax-unknown-data-type-name` — `dom/dom/layout.ftl` — The error message starts with a lowercase letter.
+    - Current: `el descriptor de sintaxis @property`
+    - Source: `@property syntax descriptor ‘{ $snippet }’ contains an unknown data type name.`
+    - Suggest: `El descriptor de sintaxis @property`
+    - A sentence must begin with a capital letter.
+- `css-ruleset-ignored-bad-selector` — `dom/dom/layout.ftl` — Agreement error: the participle should agree with "Juego".
+    - Current: `Juego de reglas ignoradas`
+    - Source: `Ruleset ignored due to bad selector.`
+    - Suggest: `Juego de reglas ignorado`
+    - It is the ruleset that is ignored, so the participle must agree with the masculine singular "juego".
+- `layout-forced-layout-start` — `dom/dom/layout.ftl` — Wrong tense and spelling: future indicative "cargará" used where the imperfect subjunctive "cargara" is required.
+    - Current: `se cargará completamente`
+    - Source: `Layout was forced before the page was fully loaded. If stylesheets are not yet loaded this may cause a flash of unstyled content.`
+    - Suggest: `se cargara completamente`
+    - After "antes de que" referring to the past, Spanish needs the imperfect subjunctive "cargara", which has no accent. "cargará" is the future tense.
+- `layout-image-map-poly-odd-number-of-coords` — `dom/dom/layout.ftl` — The verb "es" is missing from the parenthetical "el formato correcto …".
+    - Current: `(el formato correcto "x1,y1,x2,y2 …")`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
+    - Suggest: `(el formato correcto es "x1,y1,x2,y2 …")`
+    - The en-US says "the correct format is …". Without a verb the Spanish clause is incomplete.
 - `url-classifier-content-classifier-col-exception` — `toolkit/toolkit/about/url-classifier.ftl` — Column header rendered in plural although the source is singular, unlike the matching verdict string.
     - Current: `Excepciones`
     - Source: `Exception`
@@ -771,16 +1082,22 @@ _Also listed under their own category below._
     - Source: `Probe blocking`
     - Suggest: `Sondar bloqueo`
     - en-US "Probe blocking" refers to a single probe reporting whether the request would be blocked; the plural "bloqueos" does not match, while the sibling "Sondar funcionalidad" is singular.
-- `neterror-short-desc-malware-blocked` — `toolkit/toolkit/neterror/netError.ftl` — "Sitio" is wrongly capitalised mid-sentence, and the hostname is misplaced so the site seems to have been reported "at" the host.
-    - Current: `Este Sitio web fue reportado en { $hostname } como peligroso`
-    - Source: `The site at { $hostname } has been reported as an attack site and has been blocked based on your security preferences.`
-    - Suggest: `El sitio en { $hostname } fue reportado como sitio de ataque`
-    - Spanish does not capitalise common nouns mid-sentence. The source says the site at the hostname was reported as an attack site.
-- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — Spelling error: "posble" instead of "posible".
-    - Current: `si es posble`
-    - Source: `Your connection is being intercepted by a TLS proxy. Uninstall it if possible or configure your device to trust its root certificate.`
-    - Suggest: `si es posible`
-    - "posble" is a misspelling of "posible".
+- `profile-encrypted-but-pref-off-message` — `toolkit/toolkit/global/profileStartup.ftl` — Gender agreement error: "cifrados" should be "cifradas" because it modifies "bases", which is feminine.
+    - Current: `bases de datos cifrados`
+    - Source: `Your { -brand-product-name } profile has encrypted databases, but this build of { -brand-product-name } is configured to open them unencrypted. To avoid corrupting the profile, { -brand-product-name } will not start. En…`
+    - Suggest: `bases de datos cifradas`
+    - "Bases de datos" is feminine plural, so the adjective must agree. The same sentence later says "abrirlas", which is correctly feminine.
+- `profile-locked-unlocker-message` — `toolkit/toolkit/global/profileStartup.ftl` — The pronoun "se" is missing from "ya está ejecutando".
+    - Current: `ya está ejecutando, pero no responde`
+    - Source: `{$sel_1 ->} [macos] A copy of { -brand-product-name } is already open. The running copy of { -brand-product-name } will quit in order to open this one. [other] { -brand-product-name } is already running, but is not resp…`
+    - Suggest: `ya se está ejecutando, pero no responde`
+    - "Ejecutarse" needs "se" to mean "is running". Without it the verb has no object and the sentence is ungrammatical. The sibling string profile-locked-message correctly uses "ya se está ejecutando".
+- `autocomplete-generated-password-will-be-saved` — `toolkit/toolkit/main-window/autocomplete.ftl` — The verb is in the second person ("vas") but its subject is the brand name, which needs the third person.
+    - Current: `vas a guardar`
+    - Source: `{ -brand-shorter-name } will save this password for this website.`
+    - Suggest: `va a guardar`
+    - The source says "{ -brand-shorter-name } will save this password". As written, "Firefox vas a guardar" doesn't agree with its subject and reads as if it were speaking to the user.
+- _…and 2 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -794,11 +1111,6 @@ _Also listed under their own category below._
     - Source: `{ -brand-short-name } automatically asks participating sites not to sell or share your personal data.`
     - Suggest: `tus datos personales`
     - The locale's register is informal, and the neighbouring string "te alerta" uses the informal form.
-- `about-private-browsing-spotlight-basics-strict-tracking` — `browser/browser/aboutPrivateBrowsing.ftl` — Uses the formal imperative "Seleccione", but the locale uses informal "tú".
-    - Current: `Seleccione`
-    - Source: `Switch to Strict in settings for stronger tracking protections.`
-    - Suggest: `Selecciona`
-    - The locale's register is informal, and the sibling string uses "Utiliza".
 - `restart-required-fix-answer` — `browser/browser/aboutRestartRequired.ftl` — Uses the plural "Pueden" (ustedes) instead of the informal singular.
     - Current: `Pueden seguir`
     - Source: `Yes. We know this is disruptive, and we’re working on a fix to prevent it. Follow our progress in Bugzilla bug 2072739.`
@@ -824,6 +1136,11 @@ _Also listed under their own category below._
     - Source: `tooltiptext: Data Loss Prevention (DLP) by { $agentName }. Click for more info.`
     - Suggest: `Haz clic para saber más información.`
     - es-MX convention is informal address (tú); also "click" should be "clic" in Spanish.
+- `menu-share-mac-picker-single` — `browser/browser/browser.ftl` — The macOS app name 'Messages' is rendered as lowercase generic 'mensajes' instead of the app name 'Mensajes'.
+    - Current: `AirDrop, mensajes y más…`
+    - Source: `accesskey: M label: AirDrop, Messages, and More…`
+    - Suggest: `AirDrop, Mensajes y más…`
+    - The comment says Messages is a macOS app name and should match the macOS translation, which is 'Mensajes' (capitalized).
 - `genai-selection-callout-title` — `browser/browser/genai.ftl` — Formal imperative "Resalte" breaks the locale's informal register.
     - Current: `Resalte el texto`
     - Source: `Highlight text to choose an action`
@@ -907,8 +1224,58 @@ _Also listed under their own category below._
     - Source: `title: Request or response bodies which exceed the specified size will be truncated when displayed or downloaded in the Network Monitor. Set to 0 to have no limitation.`
     - Suggest: `Establece el valor en 0 para no aplicar ninguna limitación.`
     - es-MX convention is informal (tú) address; other strings in this batch use "utiliza", "Abre", "selecciona".
+- `csp-report-only-trusted-types-sink-violation` — `dom/dom/csp.ftl` — "injection sink" left in English while the sibling string translates it.
+    - Current: `un injection sink`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“`
+    - Suggest: `un punto de inyección`
+    - csp-trusted-types-sink-violation renders the same term as "punto de inyección"; leaving it in English here is inconsistent.
+- `dom-deprecated-init-mouse-event` — `dom/dom/deprecations.ftl` — Formal imperative 'Utilice' goes against the locale's informal register.
+    - Current: `Utilice el constructor`
+    - Source: `initMouseEvent() is deprecated. Use the MouseEvent() constructor instead.`
+    - Suggest: `Utiliza el constructor`
+    - The locale's convention is informal (tú).
+- `dom-deprecated-init-ns-mouse-event` — `dom/dom/deprecations.ftl` — Formal imperative 'Utilice' goes against the locale's informal register.
+    - Current: `Utilice el constructor`
+    - Source: `initNSMouseEvent() is deprecated. Use the MouseEvent() constructor instead.`
+    - Suggest: `Utiliza el constructor`
+    - The locale's convention is informal (tú).
+- `dom-deprecated-mouse-event-moz-input-source` — `dom/dom/deprecations.ftl` — Formal imperative 'Utilice' goes against the locale's informal register.
+    - Current: `Utilice PointerEvent.pointerType`
+    - Source: `MouseEvent.mozInputSource is deprecated. Use PointerEvent.pointerType instead.`
+    - Suggest: `Utiliza PointerEvent.pointerType`
+    - The locale's convention is informal (tú).
+- `dom-deprecated-mouse-event-moz-pressure` — `dom/dom/deprecations.ftl` — Formal imperative 'Use' goes against the locale's informal register.
+    - Current: `Use PointerEvent.pressure`
+    - Source: `MouseEvent.mozPressure is deprecated. Use PointerEvent.pressure instead.`
+    - Suggest: `Usa PointerEvent.pressure`
+    - The locale's convention is informal (tú), and sibling strings use 'Usa'.
+- `html-parser-error-lt-gt` — `dom/dom/htmlparser.ftl` — This string uses the formal "escápelo" (usted), but es-MX uses informal address (tú).
+    - Current: `escápelo como`
+    - Source: `Saw “<>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped start tag.`
+    - Suggest: `escápalo como`
+    - The locale convention is informal address. A sibling string in the same file, html-parser-error-bad-char-after-lt, uses the informal "Prueba a escaparlo". The formal imperative here breaks that convention.
+- `css-media-query-unexpected-token` — `dom/dom/layout.ftl` — "Token" is rendered as "Ficha", although the same file uses "Token".
+    - Current: `Ficha inesperada`
+    - Source: `Unexpected token ‘{ $snippet }’ in media list.`
+    - Suggest: `Token inesperado`
+    - css-attribute-selector-unexpected-token uses "Token inesperado". "Ficha" is a game piece and is wrong in this parser context.
+- `layout-scroll-linked-effect-found` — `dom/dom/layout.ftl` — Formal "únase" mixed with informal "mira" in one sentence, against the locale's informal register.
+    - Current: `únase a la discusión`
+    - Source: `This site appears to use a scroll-linked positioning effect. This may not work well with asynchronous panning; see { $url } for further details and to join the discussion on related tools and features!`
+    - Suggest: `únete a la discusión`
+    - es-MX uses the informal form of address, and this same sentence already says "mira".
 - `fips-nonempty-primary-password-required` — `security/manager/security/certificates/deviceManager.ftl` — Primary Password: "contraseña primaria" vs "principal" vs "maestra" (pippki.ftl, fips-nonempty-primary-password-required, settings-pp-erased-ok, primary-password-required-by-policy).
     - Source: `FIPS mode requires that you have a Primary Password set for each security device. Please set the password before trying to enable FIPS mode.`
+- `pipnss-user-cert-imported` — `security/manager/security/pipnss/pipnss.ftl` — The string mixes formal 'Su' with informal 'Deberías', and the locale uses informal address.
+    - Current: `Su certificado personal`
+    - Source: `Your personal certificate has been installed. You should keep a backup copy of this certificate.`
+    - Suggest: `Tu certificado personal`
+    - The locale convention is informal address, and the second sentence already uses tú.
+- `no-config-label` — `toolkit/crashreporter/aboutcrashes.ftl` — The formal "Debe establecer" breaks the locale's informal register.
+    - Current: `Debe establecer la preferencia`
+    - Source: `This application has not been configured to display crash reports. The preference <code>breakpad.reportURL</code> must be set.`
+    - Suggest: `Se debe establecer la preferencia`
+    - es-MX uses informal address. "Debe establecer" speaks to the user as usted, so it should be impersonal or use tú.
 - `addon-detail-rating-label` — `toolkit/toolkit/about/aboutAddons.ftl` — click: "haz clic" vs "da clic" (permissions.ftl); Subject (cert) certificate-viewer-subject-name "interesado" / certificate-viewer-subject-alt-names "sujeto" / certificate-viewer-subject-key-id "asunto"; Rating detail-rating "Clasificación" vs addon-detail-rating-label "Calificación"; Icon "Icono" vs "Ícono" (sidebar-item-session-history and siblings).
     - Source: `Rating`
 - `detail-rating` — `toolkit/toolkit/about/aboutAddons.ftl` — click: "haz clic" vs "da clic" (permissions.ftl); Subject (cert) certificate-viewer-subject-name "interesado" / certificate-viewer-subject-alt-names "sujeto" / certificate-viewer-subject-key-id "asunto"; Rating detail-rating "Clasificación" vs addon-detail-rating-label "Calificación"; Icon "Icono" vs "Ícono" (sidebar-item-session-history and siblings).
@@ -939,11 +1306,6 @@ _Also listed under their own category below._
 
 ### E. Typography, punctuation & spacing
 
-- `about-private-browsing-spotlight-basics-strict-tracking` — `browser/browser/aboutPrivateBrowsing.ftl` — Uses straight double quotes, but the locale uses curly quotes.
-    - Current: `"Estricto"`
-    - Source: `Switch to Strict in settings for stronger tracking protections.`
-    - Suggest: `“Estricto”`
-    - The locale's quote convention is curly double quotes.
 - `process-hang-addon-message` — `browser/browser/browser.ftl` — Straight double quotes used instead of the locale's curly quotes.
     - Current: `"{ $addonName }"`
     - Source: `“{ $addonName }” is slowing down { -brand-short-name }. To speed up your browser, stop that extension.`
@@ -954,41 +1316,11 @@ _Also listed under their own category below._
     - Source: `“{ $title }” is slowing down { -brand-short-name }. To speed up your browser, stop that page.`
     - Suggest: `“{ $title }”`
     - The locale convention is curly double quotes, and the en-US uses curly quotes here.
-- `urlbar-searchmode-dropmarker2` — `browser/browser/browser.ftl` — Unnecessary title-case capitalization of "Motor de Búsqueda"; Spanish uses sentence case.
-    - Current: `Elige un Motor de Búsqueda`
-    - Source: `title: Pick a search engine`
-    - Suggest: `Elige un motor de búsqueda`
-    - en-US uses English title-style capitalization, but Spanish convention (and the rest of the tree) uses sentence case for common nouns like "motor de búsqueda".
 - `site-rules-inclusion-prompt` — `browser/browser/ipProtection.ftl` — The heading opens with an inverted question mark but has no closing question mark.
     - Current: `¿Activar siempre la VPN al visitar { $website }`
     - Source: `heading: Always turn on VPN for { $website }? message: Update your rules anytime in settings.`
     - Suggest: `¿Activar siempre la VPN al visitar { $website }?`
     - Spanish question marks come in pairs. The en-US heading is a question, and the target opens it with ¿ but never closes it with ?.
-- `newtab-privacy-message-info-8` — `browser/browser/newtab/newtab.ftl` — Double space before the brand placeable.
-    - Current: `Cuando navegas con  { -brand-short-name } apoyas`
-    - Source: `Browsing with { -brand-short-name } supports { -vendor-short-name }’s mission to build a better web.`
-    - Suggest: `Cuando navegas con { -brand-short-name } apoyas`
-    - There is an extra space between "con" and the brand name in the user-visible text.
-- `smartwindow-sidebar-auto-open-callout-accepted-subtitle` — `browser/browser/newtab/onboarding.ftl` — Closing quotation mark is a left curly quote instead of a right curly quote.
-    - Current: `“Preguntar“`
-    - Source: `Use Ask to open it on any page. Change this anytime in <a data-l10n-name="settings">Settings</a>.`
-    - Suggest: `“Preguntar”`
-    - The locale convention is curly double quotes; the closing mark here is the opening character “ instead of ”.
-- `delete-profile-header-2` — `browser/browser/profiles.ftl` — Closing curly quote is an opening quote instead of a closing one.
-    - Current: `¿Eliminar el perfil “{ $profilename }“?`
-    - Source: `Delete “{ $profilename }” profile?`
-    - Suggest: `¿Eliminar el perfil “{ $profilename }”?`
-    - The source uses “…”; the localized string closes with a left double quotation mark, breaking the curly-double convention.
-- `warn-min-supported-cpu-msg` — `browser/installer/custom.ftl` — There is a stray space before the period.
-    - Current: `{ $MinSupportedCPU } .`
-    - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires a processor with { $MinSupportedCPU } support. Please click the OK button for additional information.`
-    - Suggest: `{ $MinSupportedCPU }.`
-    - The space between the placeholder and the period shows up in the user-visible text. The source has none.
-- `warn-min-supported-osver-cpu-msg` — `browser/installer/custom.ftl` — There is a stray space before the period.
-    - Current: `{ $MinSupportedCPU } .`
-    - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for additional info…`
-    - Suggest: `{ $MinSupportedCPU }.`
-    - The space between the placeholder and the period shows up in the user-visible text. The source has none.
 - `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used instead of the em dash from the source and the locale convention.
     - Current: `{ $name } - Animación CSS`
     - Source: `{ $name } — CSS Animation`
@@ -1029,28 +1361,206 @@ _Also listed under their own category below._
     - Source: `accesskey: A label: Start Performance Analysis…`
     - Suggest: `Iniciar análisis de rendimiento…`
     - The locale convention is the single ellipsis character (…), which the en-US also uses. Spanish also uses sentence case here.
-- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes are used where the source and the locale convention use curly quotes.
-    - Current: `"{ $url }"`
-    - Source: `Requests to URL containing “{ $url }” are now blocked`
-    - Suggest: `“{ $url }”`
-    - The en-US uses curly quotes, and the locale convention is curly double quotes.
 - `webconsole-commands-unblocked-url` — `devtools/shared/webconsole-commands.ftl` — Straight double quotes are used where the source and the locale convention use curly quotes.
     - Current: `"{ $url }"`
     - Source: `Removed blocking filter “{ $url }”`
     - Suggest: `“{ $url }”`
     - The en-US uses curly quotes, and the locale convention is curly double quotes.
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — Straight single quotes are used around the text to type, where the source uses curly quotes and the locale prefers curly double quotes.
-    - Current: `'{ $okString }'`
-    - Source: `Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow p…`
-    - Suggest: `“{ $okString }”`
-    - The locale convention is curly double quotes, and the en-US uses typographic ‘ ’.
-- `download-cert-trust-header` — `security/manager/security/pippki/pippki.ftl` — Straight double quotes used instead of the locale's curly double quotes.
-    - Current: `"{ $caName }"`
-    - Source: `Do you want to trust “{ $caName }” for the following purposes?`
-    - Suggest: `“{ $caName }”`
-    - The source uses curly quotes, and the es-MX convention is curly-double.
-- `remote-debugging-title` — `toolkit/toolkit/about/aboutSupport.ftl` — Missing/incorrect terminal punctuation: about-httpsonly-suggestion-box-www-text (missing "."), about-webauthn-text-not-available (comma instead of "."), about-webauthn-ctap2-enroll-feedback-too-right (missing "."), about-glean-profiler-explanation (missing "."), remote-debugging-title (space before ")").
-    - Source: `Remote Debugging (Chromium Protocol)`
+- `csp-block-all-mixed-content` — `dom/dom/csp.ftl` — Straight quotes used instead of curly quotes.
+    - Current: `'{ $url }'`
+    - Source: `Content-Security-Policy: Blocking insecure request ‘{ $url }’.`
+    - Suggest: `‘{ $url }’`
+    - Locale convention is curly quotes; source uses ‘ ’.
+- `csp-ignoring-directive-from-meta` — `dom/dom/csp.ftl` — Straight quotes used instead of curly quotes.
+    - Current: `'{ $directive }'`
+    - Source: `Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).`
+    - Suggest: `‘{ $directive }’`
+    - Locale convention is curly quotes; source uses ‘ ’.
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — Closing quote uses opening mark ‘ instead of ’.
+    - Current: `‘{ $directive }‘`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
+    - Suggest: `‘{ $directive }’`
+    - Source closes with ’; the translation uses the opening single quote on both sides.
+- `csp-ignoring-sources-for-directive` — `dom/dom/csp.ftl` — Straight quotes used instead of curly quotes.
+    - Current: `'{ $directive }'`
+    - Source: `Content-Security-Policy: Ignoring srcs for directive ‘{ $directive }’`
+    - Suggest: `‘{ $directive }’`
+    - Locale convention is curly quotes; source uses ‘ ’.
+- `csp-ignoring-unsafe-eval` — `dom/dom/csp.ftl` — Closing quote missing after 'wasm-unsafe-eval'.
+    - Current: `‘wasm-unsafe-eval dentro`
+    - Source: `Content-Security-Policy: Ignoring ‘unsafe-eval’ or ‘wasm-unsafe-eval’ inside “{ $directive }”.`
+    - Suggest: `‘wasm-unsafe-eval’ dentro`
+    - Source has the keyword fully quoted; the closing ’ was dropped.
+- `csp-unsupported-directive` — `dom/dom/csp.ftl` — Straight quotes used instead of curly quotes.
+    - Current: `'{ $directive }'`
+    - Source: `Content-Security-Policy: Not supporting directive ‘{ $directive }’. Directive and values will be ignored.`
+    - Suggest: `‘{ $directive }’`
+    - Locale convention is curly quotes; source uses ‘ ’.
+- `csp-upgrade-insecure-request` — `dom/dom/csp.ftl` — Straight quotes used instead of the curly quotes in source and locale convention.
+    - Current: `'{ $url }' para usar '{ $scheme }'`
+    - Source: `Content-Security-Policy: Upgrading insecure request ‘{ $url }’ to use ‘{ $scheme }’`
+    - Suggest: `‘{ $url }’ para usar ‘{ $scheme }’`
+    - Locale convention is curly quotes; source uses ‘ ’.
+- `dom-deprecated-idb-object-store-create-index-locale` — `dom/dom/deprecations.ftl` — A closing quote mark (’) is used as the opening quote.
+    - Current: `’locale’`
+    - Source: `The ‘locale’ option for IDBObjectStore.createIndex() is deprecated.`
+    - Suggest: `‘locale’`
+    - The source uses a matching pair ‘locale’, but the target opens with the closing mark.
+- `dom-fullscreen-denied-not-html-svg-or-mathml` — `dom/dom/dom.ftl` — No space after the comma between <svg> and <math>.
+    - Current: `<svg>,<math>`
+    - Source: `Request for fullscreen was denied because requesting element is not <svg>, <math>, or an HTML element.`
+    - Suggest: `<svg>, <math>`
+    - The missing space is visible to the reader.
+- `html-parser-error-bad-start-tag-in-noscript-in-head` — `dom/dom/htmlparser.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $name }" en "noscript" en "head"`
+    - Source: `Bad start tag “{ $name }” in “noscript” in “head”.`
+    - Suggest: `“{ $name }” en “noscript” en “head”`
+    - The es-MX convention is curly double quotes; the en-US and the surrounding strings use “…”.
+- `html-parser-error-end-tag-seen-with-select-open` — `dom/dom/htmlparser.ftl` — Closing quote after “select” is an opening curly quote instead of a closing one.
+    - Current: `“select“`
+    - Source: `“{ $name }” end tag with “select” open.`
+    - Suggest: `“select”`
+    - Curly quotes must close with ”; the rest of the file uses “…” pairs correctly.
+- `html-parser-error-foo-seen-when-foo-open` — `dom/dom/htmlparser.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $name }"`
+    - Source: `Start tag “{ $name }” seen but an element of the same type was already open.`
+    - Suggest: `“{ $name }”`
+    - The es-MX convention is curly double quotes; the en-US and the surrounding strings use “…”.
+- `html-parser-error-start-tag-with-select-open` — `dom/dom/htmlparser.ftl` — Closing quote after “select” is an opening curly quote instead of a closing one.
+    - Current: `“select“`
+    - Source: `“{ $name }” start tag with “select” open.`
+    - Suggest: `“select”`
+    - Curly quotes must close with ”; the rest of the file uses “…” pairs correctly.
+- `css-attribute-name-expected` — `dom/dom/layout.ftl` — Straight quotes are used where the source and the locale use curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for attribute name but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source uses ‘ ’ and the locale convention is curly quotes.
+- `css-class-selector-not-identifier` — `dom/dom/layout.ftl` — Straight quotes are used where the source and the locale use curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for class selector but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source uses ‘ ’ and the locale convention is curly quotes. Sibling strings in this file keep ‘ ’.
+- `css-declaration-expected` — `dom/dom/layout.ftl` — Straight single quotes used where the source has curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected declaration but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses curly single quotes, and the locale uses curly quotes.
+- `css-media-query-expected-feature-name` — `dom/dom/layout.ftl` — Straight quotes are used where the source and the locale use curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected media feature name but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source uses ‘ ’ and the locale convention is curly quotes.
+- `css-namespace-unexpected-token` — `dom/dom/layout.ftl` — Straight single quotes used where the source has curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Unexpected token within @namespace: ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses curly single quotes, and the locale uses curly quotes.
+- `css-property-syntax-invalid-name` — `dom/dom/layout.ftl` — The snippet is closed with an opening quote mark.
+    - Current: `‘{ $snippet }‘`
+    - Source: `@property syntax descriptor ‘{ $snippet }’ contains a component name with an invalid character.`
+    - Suggest: `‘{ $snippet }’`
+    - The closing quote must be ’, as in the source.
+- `css-property-syntax-unclosed-data-type-name` — `dom/dom/layout.ftl` — The snippet is closed with an opening quote mark.
+    - Current: `‘{ $snippet }‘`
+    - Source: `@property syntax descriptor ‘{ $snippet }’ contains an unclosed data type name.`
+    - Suggest: `‘{ $snippet }’`
+    - The closing quote must be ’, as in the source.
+- `css-property-syntax-unexpected-eof` — `dom/dom/layout.ftl` — The snippet is closed with an opening quote mark.
+    - Current: `‘{ $snippet }‘`
+    - Source: `@property syntax descriptor ‘{ $snippet }’ is incomplete.`
+    - Suggest: `‘{ $snippet }’`
+    - The closing quote must be ’, as in the source.
+- `css-property-syntax-unknown-data-type-name` — `dom/dom/layout.ftl` — The snippet is closed with an opening quote mark.
+    - Current: `‘{ $snippet }‘`
+    - Source: `@property syntax descriptor ‘{ $snippet }’ contains an unknown data type name.`
+    - Suggest: `‘{ $snippet }’`
+    - The closing quote must be ’, as in the source.
+- `css-type-selector-not-type` — `dom/dom/layout.ftl` — Straight quotes are used where the source and the locale use curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected element name or ‘*’ but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source uses ‘ ’ and the locale convention is curly quotes.
+- `css-unknown-at-rule` — `dom/dom/layout.ftl` — Straight single quotes used where the source has curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses curly single quotes, and the locale uses curly quotes.
+- `css-unknown-font-face-descriptor` — `dom/dom/layout.ftl` — Straight single quotes used where the source has curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown descriptor ‘{ $snippet }’ in @font-face rule.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses curly single quotes, and the locale uses curly quotes.
+- `css-unknown-namespace-prefix` — `dom/dom/layout.ftl` — Straight quotes are used where the source and the locale use curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown namespace prefix ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source uses ‘ ’ and the locale convention is curly quotes.
+- `css-unknown-property` — `dom/dom/layout.ftl` — Straight single quotes used where the source has curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown property ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses curly single quotes, and the locale uses curly quotes.
+- `css-value-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used where the source has curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Error in parsing value for ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses curly single quotes, and the locale uses curly quotes.
+- `layout-image-map-circle-negative-radius` — `dom/dom/layout.ftl` — Straight double quotes used instead of the curly quotes that are the locale convention.
+    - Current: `"coords"`
+    - Source: `The “coords” attribute of the <area shape="circle"> tag has a negative radius.`
+    - Suggest: `“coords”`
+    - Both the en-US and the es-MX convention use curly double quotes.
+- `layout-image-map-circle-wrong-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes used instead of the curly quotes that are the locale convention.
+    - Current: `"coords"`
+    - Source: `The “coords” attribute of the <area shape="circle"> tag is not in the “center-x,center-y,radius” format.`
+    - Suggest: `“coords”`
+    - Both the en-US and the es-MX convention use curly double quotes.
+- `layout-image-map-poly-odd-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes used instead of the curly quotes that are the locale convention.
+    - Current: `"coords"`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
+    - Suggest: `“coords”`
+    - Both the en-US and the es-MX convention use curly double quotes.
+- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes used instead of the curly quotes that are the locale convention.
+    - Current: `"coords"`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
+    - Suggest: `“coords”`
+    - Both the en-US and the es-MX convention use curly double quotes.
+- `layout-image-map-rect-bounds-error` — `dom/dom/layout.ftl` — Straight double quotes used instead of the curly quotes that are the locale convention.
+    - Current: `"coords"`
+    - Source: `The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.`
+    - Suggest: `“coords”`
+    - Both the en-US and the es-MX convention use curly double quotes.
+- `layout-scroll-linked-effect-found` — `dom/dom/layout.ftl` — Straight double quotes used instead of the curly quotes that are the locale convention.
+    - Current: `"scroll-linked"`
+    - Source: `This site appears to use a scroll-linked positioning effect. This may not work well with asynchronous panning; see { $url } for further details and to join the discussion on related tools and features!`
+    - Suggest: `“scroll-linked”`
+    - The es-MX convention is curly double quotes.
+- `create-profile-name-invalid-character` — `toolkit/toolkit/global/createProfileWizard.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $character }"`
+    - Source: `The character “{ $character }” is not allowed in profile names. Please choose a different name.`
+    - Suggest: `“{ $character }”`
+    - The en-US uses curly quotes and the es-MX convention is curly-double.
+- `profile-selection-delete-message` — `toolkit/toolkit/global/profileSelection.ftl` — Uses straight double quotes where the source and the locale convention use curly quotes.
+    - Current: `"{ $path }"`
+    - Source: `Deleting a profile will remove the profile from the list of available profiles and cannot be undone. You may also choose to delete the profile data files, including your settings, certificates and other user-related dat…`
+    - Suggest: `“{ $path }”`
+    - The locale's established convention is curly double quotes, and the en-US also uses them.
+- `profile-selection-invalid-name-message` — `toolkit/toolkit/global/profileSelection.ftl` — Uses straight double quotes where the source and the locale convention use curly quotes.
+    - Current: `"{ $name }"`
+    - Source: `The profile name “{ $name }” is not allowed.`
+    - Suggest: `“{ $name }”`
+    - The locale's established convention is curly double quotes, and the en-US also uses them.
+- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — Straight single quotes and a hyphen used instead of curly quotes and an em dash.
+    - Current: `Perfil: '{ $name }' - Ruta: '{ $path }'`
+    - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
+    - Suggest: `Perfil: “{ $name }” — Ruta: “{ $path }”`
+    - The en-US uses typographic quotes and an em dash. The es-MX conventions are curly-double quotes and em dashes.
+- `profile-selection-rename-prompt` — `toolkit/toolkit/global/profileSelection.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $name }"`
+    - Source: `Rename the profile “{ $name }” to:`
+    - Suggest: `“{ $name }”`
+    - The en-US uses curly quotes and the es-MX convention is curly-double.
 
 ---
 
@@ -1078,8 +1588,20 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (208)
+### Fixed to date (220)
 
+- `about-private-browsing-spotlight-basics-strict-tracking` — `browser/browser/aboutPrivateBrowsing.ftl` — fixed 2026-12-21
+- `about-private-browsing-spotlight-basics-strict-tracking` — `browser/browser/aboutPrivateBrowsing.ftl` — fixed 2026-12-21
+- `urlbar-searchmode-dropmarker2` — `browser/browser/browser.ftl` — fixed 2026-12-21
+- `newtab-privacy-message-info-8` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-21
+- `smartwindow-sidebar-auto-open-callout-accepted-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-21
+- `delete-profile-header-2` — `browser/browser/profiles.ftl` — fixed 2026-12-21
+- `warn-min-supported-cpu-msg` — `browser/installer/custom.ftl` — fixed 2026-12-21
+- `warn-min-supported-osver-cpu-msg` — `browser/installer/custom.ftl` — fixed 2026-12-21
+- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — fixed 2026-12-21
+- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — fixed 2026-12-21
+- `download-cert-trust-header` — `security/manager/security/pippki/pippki.ftl` — fixed 2026-12-21
+- `remote-debugging-title` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-21
 - `toolbar-switcher-customizable-label-v2` — `browser/browser/aiWindow.ftl` — fixed 2026-12-02
 - `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-11-23
 - `colorway-removal-notice-message` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-11-23
@@ -1108,15 +1630,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `colorways-cfr-header-today` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-08-24
 - `firefoxview-cfr-primarybutton` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-08-24
 - `fxa-adoption-primary-button-label` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-08-24
-- `root-certificate-succession-infobar-march-message` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-08-24
-- `newtab-custom-wallpaper-cta` — `browser/browser/newtab/newtab.ftl` — fixed 2026-08-24
-- `newtab-pocket-thumbs-down-tooltip` — `browser/browser/newtab/newtab.ftl` — fixed 2026-08-24
-- `newtab-section-menu-collapse-section` — `browser/browser/newtab/newtab.ftl` — fixed 2026-08-24
-- `newtab-weather-sponsored` — `browser/browser/newtab/newtab.ftl` — fixed 2026-08-24
-- `newtab-widget-timer-notification-break` — `browser/browser/newtab/newtab.ftl` — fixed 2026-08-24
-- `mr2022-onboarding-colorway-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-08-24
-- `mr2022-onboarding-existing-set-default-only-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-08-24
-- `mr2022-onboarding-gratitude-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-08-24
-- `onboarding-genai-sidebar-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-08-24
-- `media-count` — `browser/browser/pageInfo.ftl` — fixed 2026-08-24
-- `panic-button-delete-history` — `browser/browser/panicButton.ftl` — fixed 2026-08-24

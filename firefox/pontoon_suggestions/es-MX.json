@@ -26,9 +26,13 @@
    "source": "Switch to Strict in settings for stronger tracking protections.",
    "original": "Seleccione la opción \"Estricto\" en la configuración para obtener una mayor protección contra el rastreo.",
    "text": "Selecciona la opción “Estricto” en la configuración para obtener una mayor protección contra el rastreo.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12516150,
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/aboutPrivateBrowsing.ftl/?string=340640",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -54,9 +58,13 @@
    "text": "Elige un motor de búsqueda",
    "full_original": ".title = Elige un Motor de Búsqueda",
    "full_text": ".title = Elige un motor de búsqueda",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12516151,
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/browser.ftl/?string=332822",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -80,9 +88,13 @@
    "source": "Browsing with { -brand-short-name } supports { -vendor-short-name }’s mission to build a better web.",
    "original": "Cuando navegas con  { -brand-short-name } apoyas la misión de { -vendor-short-name } de construir una web mejor.",
    "text": "Cuando navegas con { -brand-short-name } apoyas la misión de { -vendor-short-name } de construir una web mejor.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12516152,
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/newtab/newtab.ftl/?string=336783",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -132,9 +144,13 @@
    "source": "Delete “{ $profilename }” profile?",
    "original": "¿Eliminar el perfil “{ $profilename }“?",
    "text": "¿Eliminar el perfil “{ $profilename }”?",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12516158,
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/profiles.ftl/?string=337232",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -158,9 +174,13 @@
    "source": "Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires a processor with { $MinSupportedCPU } support. Please click the OK button for additional information.",
    "original": "Lo sentimos, { $BrandShortName } no puede ser instalado. Esta versión de { $BrandShortName } requiere un procesador con soporte { $MinSupportedCPU } . Por favor, haz clic en el botón Aceptar para información adicional.",
    "text": "Lo sentimos, { $BrandShortName } no puede ser instalado. Esta versión de { $BrandShortName } requiere un procesador con soporte { $MinSupportedCPU }. Por favor, haz clic en el botón Aceptar para información adicional.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12516159,
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/installer/custom.ftl/?string=344800",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -184,9 +204,13 @@
    "source": "Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for additional information.",
    "original": "Lo sentimos, { $BrandShortName } no puede ser instalado. Esta versión de { $BrandShortName } requiere { $MinSupportedVer } o posterior y un procesador con soporte { $MinSupportedCPU } . Por favor, haz clic en el botón Aceptar para información adicional.",
    "text": "Lo sentimos, { $BrandShortName } no puede ser instalado. Esta versión de { $BrandShortName } requiere { $MinSupportedVer } o posterior y un procesador con soporte { $MinSupportedCPU }. Por favor, haz clic en el botón Aceptar para información adicional.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12516160,
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/installer/custom.ftl/?string=344801",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -210,9 +234,13 @@
    "source": "Requests to URL containing “{ $url }” are now blocked",
    "original": "Las solicitudes de URL que contengan \"{ $url }\" ahora están bloqueadas",
    "text": "Las solicitudes de URL que contengan “{ $url }” ahora están bloqueadas",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12516162,
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/devtools/shared/webconsole-commands.ftl/?string=345488",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -236,9 +264,13 @@
    "source": "Scam Warning: Take care when pasting things you don’t understand. This could allow attackers to steal your identity or take control of your computer. Please type ‘{ $okString }’ below (no need to press enter) to allow pasting.",
    "original": "Advertencia de fraude: Ten cuidado cuando pegues cosas que no comprendes. Esto podría permitir a los atacantes robar tu identidad o tomar el control de tu equipo. Escribe '{ $okString }' debajo (no hace falta pulsar Enter) para poder pegar.",
    "text": "Advertencia de fraude: Ten cuidado cuando pegues cosas que no comprendes. Esto podría permitir a los atacantes robar tu identidad o tomar el control de tu equipo. Escribe ‘{ $okString }’ debajo (no hace falta pulsar Enter) para poder pegar.",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12516163,
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/devtools/shared/webconsole.ftl/?string=345582",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -262,9 +294,13 @@
    "source": "Do you want to trust “{ $caName }” for the following purposes?",
    "original": "¿Quieres confiar en \"{ $caName }\" para los siguientes propósitos?",
    "text": "¿Quieres confiar en “{ $caName }” para los siguientes propósitos?",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12516164,
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/security/manager/security/pippki/pippki.ftl/?string=344065",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -288,9 +324,13 @@
    "source": "Remote Debugging (Chromium Protocol)",
    "original": "Depuración remota (protocolo de Chromium )",
    "text": "Depuración remota (protocolo de Chromium)",
-   "status": "pending",
-   "status_date": "2026-11-30",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-16",
+   "comment": "",
+   "pontoon_pk": 12516165,
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=205547",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

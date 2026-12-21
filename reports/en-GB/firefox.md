@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `292f03ca723b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `a5f12639758c` |
-| **Previous run** | 2026-12-07 @ `a2dc8d6e821d` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
+| **Previous run** | 2026-12-14 @ `292f03ca723b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 357 of 18,236 |
+| **Strings reviewed this run** | 724 of 18,940 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,213 @@ Also for en-GB: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (41)
 
-_No new findings._
+- `csp-report-invalid-uri` — `dom/dom/csp.ftl` — Straight double quotes used where the source and locale convention use curly quotes.
+    - Current: `"{ $uri }"`
+    - Source: `Content-Security-Policy: Tried to send report to invalid URI: “{ $uri }”`
+    - Suggest: `“{ $uri }”`
+    - en-US uses “…”; en-GB consistently uses curly double quotes (597 vs 58).
+- `csp-report-uri-parse-error` — `dom/dom/csp.ftl` — Straight apostrophe used where the source and locale convention use a typographic apostrophe.
+    - Current: `couldn't`
+    - Source: `Content-Security-Policy: couldn’t parse report URI: { $uri }`
+    - Suggest: `couldn’t`
+    - en-US has ’; locale overwhelmingly uses typographic apostrophes.
+- `csp-upgrade-insecure-request` — `dom/dom/csp.ftl` — Straight single quotes used instead of curly single quotes.
+    - Current: `'{ $url }' to use '{ $scheme }'`
+    - Source: `Content-Security-Policy: Upgrading insecure request ‘{ $url }’ to use ‘{ $scheme }’`
+    - Suggest: `‘{ $url }’ to use ‘{ $scheme }’`
+    - en-US uses ‘…’; locale convention is typographic quotes.
+- `csp-block-all-mixed-content` — `dom/dom/csp.ftl` — Straight single quotes used instead of curly single quotes.
+    - Current: `'{ $url }'`
+    - Source: `Content-Security-Policy: Blocking insecure request ‘{ $url }’.`
+    - Suggest: `‘{ $url }’`
+    - en-US uses ‘…’; locale convention is typographic quotes.
+- `csp-unknown-directive` — `dom/dom/csp.ftl` — Straight apostrophe and single quotes used instead of typographic ones.
+    - Current: `Couldn't process unknown directive '{ $directive }'`
+    - Source: `Content-Security-Policy: Couldn’t process unknown directive ‘{ $directive }’`
+    - Suggest: `Couldn’t process unknown directive ‘{ $directive }’`
+    - en-US uses ’ and ‘…’; locale convention is typographic.
+- `csp-unsupported-directive` — `dom/dom/csp.ftl` — Straight single quotes used instead of curly single quotes.
+    - Current: `'{ $directive }'`
+    - Source: `Content-Security-Policy: Not supporting directive ‘{ $directive }’. Directive and values will be ignored.`
+    - Suggest: `‘{ $directive }’`
+    - en-US uses ‘…’; locale convention is typographic quotes.
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — Closing quote is a left single quotation mark instead of a right one.
+    - Current: `‘{ $directive }‘`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
+    - Suggest: `‘{ $directive }’`
+    - en-US closes with ’; the en-GB uses an opening mark ‘ at the end.
+- `csp-ignoring-sources-for-directive` — `dom/dom/csp.ftl` — Straight single quotes used instead of curly single quotes.
+    - Current: `'{ $directive }'`
+    - Source: `Content-Security-Policy: Ignoring srcs for directive ‘{ $directive }’`
+    - Suggest: `‘{ $directive }’`
+    - en-US uses ‘…’; locale convention is typographic quotes.
+- `csp-ignoring-directive-from-meta` — `dom/dom/csp.ftl` — Straight single quotes used instead of curly single quotes.
+    - Current: `'{ $directive }'`
+    - Source: `Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).`
+    - Suggest: `‘{ $directive }’`
+    - en-US uses ‘…’; locale convention is typographic quotes.
+- `csp-invalid-source` — `dom/dom/csp.ftl` — Straight apostrophe used where the source and the locale use a typographic apostrophe.
+    - Current: `Couldn't`
+    - Source: `Content-Security-Policy: Couldn’t parse invalid source { $source }`
+    - Suggest: `Couldn’t`
+    - The en-US has ’ and this locale uses typographic apostrophes almost everywhere (1121 vs 56). csp-invalid-sandbox-flag in the same file correctly keeps “Couldn’t”.
+- `csp-invalid-port` — `dom/dom/csp.ftl` — Straight apostrophe used where the source and the locale use a typographic apostrophe.
+    - Current: `Couldn't`
+    - Source: `Content-Security-Policy: Couldn’t parse port in { $source }`
+    - Suggest: `Couldn’t`
+    - The en-US has ’ and the locale convention is typographic apostrophes. This is also inconsistent with csp-invalid-sandbox-flag in the same file.
+- `csp-invalid-host` — `dom/dom/csp.ftl` — Straight apostrophe used where the source and the locale use a typographic apostrophe.
+    - Current: `Couldn't`
+    - Source: `Content-Security-Policy: Couldn’t parse invalid host { $host }`
+    - Suggest: `Couldn’t`
+    - The en-US has ’ and the locale convention is typographic apostrophes. This is also inconsistent with csp-invalid-sandbox-flag in the same file.
+- `csp-hostname-might-be-keyword` — `dom/dom/csp.ftl` — Straight single quotes replace the curly single quotes around the keyword placeholder.
+    - Current: `'{ $keyword }'`
+    - Source: `Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).`
+    - Suggest: `‘{ $keyword }’`
+    - The en-US wraps the keyword in ‘ ’. The other CSP strings in this file keep the curly quotes, and the locale uses typographic quotes.
+- `dom-deprecated-lenient-this` — `dom/dom/deprecations.ftl` — Straight double quotes are used around “this” where the source and the locale convention use curly quotes.
+    - Current: `"this"`
+    - Source: `Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.`
+    - Suggest: `“this”`
+    - The en-US has “this” in curly quotes. The en-GB locale uses curly double quotes in most strings (597 curly against 58 straight).
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — A straight apostrophe and straight double quotes are used where the source and the locale convention use typographic ones.
+    - Current: `document's containing elements is not an iframe or does not have an "allowfullscreen" attribute`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute`
+    - The en-US uses ’ and “”. The en-GB locale uses typographic apostrophes and curly double quotes in most strings. The untranslated literal allowfullscreen stays unchanged; only its quote marks change.
+- `layout-image-map-rect-bounds-error` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the curly quotes found in the source and in the locale's convention.
+    - Current: `The "coords" attribute of the <area shape="rect"> tag is not in the "left,top,right,bottom" format.`
+    - Source: `The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.`
+    - Suggest: `The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.`
+    - en-US uses “ ” around the prose-quoted terms, and en-GB uses curly double quotes consistently (597 vs 58). The attribute quotes in shape="rect" are markup and must stay straight.
+- `layout-image-map-circle-wrong-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the curly quotes found in the source and in the locale's convention.
+    - Current: `The "coords" attribute of the <area shape="circle"> tag is not in the "center-x,center-y,radius" format.`
+    - Source: `The “coords” attribute of the <area shape="circle"> tag is not in the “center-x,center-y,radius” format.`
+    - Suggest: `The “coords” attribute of the <area shape="circle"> tag is not in the “center-x,center-y,radius” format.`
+    - en-US uses curly quotes around the prose-quoted terms, and en-GB uses curly double quotes consistently. The markup attribute quotes stay straight, and center-x is a literal format token that stays unchanged.
+- `layout-image-map-circle-negative-radius` — `dom/dom/layout.ftl` — Straight double quotes are used instead of curly quotes around “coords”.
+    - Current: `The "coords" attribute`
+    - Source: `The “coords” attribute of the <area shape="circle"> tag has a negative radius.`
+    - Suggest: `The “coords” attribute`
+    - en-US uses curly quotes here, and en-GB uses curly double quotes consistently.
+- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the curly quotes found in the source and in the locale's convention.
+    - Current: `The "coords" attribute of the <area shape="poly"> tag is not in the "x1,y1,x2,y2 …" format.`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
+    - Suggest: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
+    - en-US uses curly quotes around the prose-quoted terms, and en-GB uses curly double quotes consistently. The markup attribute quotes stay straight.
+- `layout-image-map-poly-odd-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the curly quotes found in the source and in the locale's convention.
+    - Current: `The "coords" attribute of the <area shape="poly"> tag is missing the last "y" coordinate (the correct format is "x1,y1,x2,y2 …").`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
+    - Suggest: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
+    - en-US uses curly quotes around the prose-quoted terms, and en-GB uses curly double quotes consistently. The markup attribute quotes stay straight.
+- `css-declaration-expected` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected declaration but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’. The straight quotes are a regression from the source.
+- `css-unknown-property` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown property ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-value-parsing-error` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Error in parsing value for ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-unknown-at-rule` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-namespace-unexpected-token` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unexpected token within @namespace: ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-unknown-font-face-descriptor` — `dom/dom/layout.ftl` — This string uses straight single quotes, while its sibling @view-transition string keeps the curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown descriptor ‘{ $snippet }’ in @font-face rule.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and css-unknown-view-transition-descriptor in the same file uses ‘…’.
+- `css-class-selector-not-identifier` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for class selector but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-type-selector-not-type` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'*' but found '{ $snippet }'`
+    - Source: `Expected element name or ‘*’ but found ‘{ $snippet }’.`
+    - Suggest: `‘*’ but found ‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-unknown-namespace-prefix` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown namespace prefix ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-attribute-name-expected` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for attribute name but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-attribute-name-or-namespace-expected` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected attribute name or namespace but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-attribute-selector-no-bar` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'\|' but found '{ $snippet }'`
+    - Source: `Expected ‘\|’ but found ‘{ $snippet }’.`
+    - Suggest: `‘\|’ but found ‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-attribute-selector-unexpected-token` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unexpected token in attribute selector: ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-attribute-selector-bad-value` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-pseudo-selector-bad-name` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-pseudo-selector-unknown` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown pseudo-class or pseudo-element ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-pseudo-class-argument-not-identifier` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-media-query-expected-feature-name` — `dom/dom/layout.ftl` — Straight single quotes are used around the placeholder where the source and the sibling strings use curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected media feature name but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses ‘{ $snippet }’, and the neighbouring en-GB strings in the same file, such as css-media-query-unexpected-token, keep the curly quotes. The locale uses typographic quotes throughout.
+- `accessibility-infobar-text-label-issue-dialog` — `devtools/shared/highlighters.ftl` — 'Dialogs' was changed to 'Dialogues', but in this devtools string it names the HTML/ARIA dialog element and role, which is a technical term.
+    - Current: `Dialogues should be labelled.`
+    - Source: `Dialogs should be labeled.`
+    - Suggest: `Dialogs should be labelled.`
+    - This accessibility audit message refers to the `dialog` element and role. In British computing usage the UI dialog is normally spelt 'dialog', and 'dialogue' means conversation, so the change over-corrects a technical term.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The example in the placeholder keeps the US spelling "Lasagna" instead of the usual British "Lasagne".
+    - Current: `Lasagna recipe appears on blog home.`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `Lasagne recipe appears on blog home.`
+    - The developer comment asks for the examples to be adapted to the locale, and the currency has already been changed to £. In British English the dish is usually spelled "lasagne", so leaving the US spelling is an incomplete adaptation.
 
 ### ✅ Fixed since the last run (0)
 
@@ -44,8 +248,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 355 |
-| Strings | 18,236 |
+| Files | 365 |
+| Strings | 18,940 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -59,7 +263,7 @@ _Nothing retired._
 | Source-language spellings left unchanged | 2 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 34 |
+| Typography deviations from this locale's own norm | 48 |
 
 ### Completeness
 
@@ -71,30 +275,30 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 571, `curly-single` 96, `straight-double` 55 | **curly-double** |
-| apostrophe | `typographic` 1121, `straight` 43 | **typographic** |
-| ellipsis | `char` 448, `ascii` 1 | **char** |
-| dash | `em` 90, `en` 4 | **em** |
+| quotes | `curly-double` 720, `curly-single` 130, `straight-double` 68 | **curly-double** |
+| apostrophe | `typographic` 1234, `straight` 53 | **typographic** |
+| ellipsis | `char` 455, `ascii` 1 | **char** |
+| dash | `em` 93, `en` 4 | **em** |
 | nbsp | `total` 5, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 34 strings** — 34 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `DontAskAgain`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `IneligibleResource`, `LenientThisWarning`, `LoadingMixedActiveContent2` …and 20 more
+- **typography — 48 strings** — 48 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `DontAskAgain`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `IneligibleResource`, `LenientThisWarning`, `LoadingMixedActiveContent2` …and 33 more
 
 ---
 
-## 3. Open findings (18)
+## 3. Open findings (59)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 5 |
 | 2 | Wrong content (says something other than the English) | 7 |
-| 3 | Degraded language (grammar, spelling, terminology) | 5 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 3 | Degraded language (grammar, spelling, terminology) | 7 |
+| 4 | Cosmetic (typography, spacing) | 40 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -159,6 +363,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ### C. Grammar, agreement & spelling
 
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The example in the placeholder keeps the US spelling "Lasagna" instead of the usual British "Lasagne".
+    - Current: `Lasagna recipe appears on blog home.`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `Lasagne recipe appears on blog home.`
+    - The developer comment asks for the examples to be adapted to the locale, and the currency has already been changed to £. In British English the dish is usually spelled "lasagne", so leaving the US spelling is an incomplete adaptation.
 - `sync-syncing-across-devices-heading-3` — `browser/browser/preferences/preferences.ftl` — "Data syncing" rendered as "Data synchronising", which is ungrammatical; the noun form "synchronisation" is required.
     - Current: `Data synchronising on this device`
     - Source: `Data syncing on this device`
@@ -191,6 +400,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Right-click on your AI chatbot in the sidebar and choose “Summarize Page”.`
     - Suggest: `Summarise page`
     - In the source this string quotes “Summarize Page”, which is exactly the value of `genai-chatbot-summarize-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `accessibility-infobar-text-label-issue-dialog` — `devtools/shared/highlighters.ftl` — 'Dialogs' was changed to 'Dialogues', but in this devtools string it names the HTML/ARIA dialog element and role, which is a technical term.
+    - Current: `Dialogues should be labelled.`
+    - Source: `Dialogs should be labeled.`
+    - Suggest: `Dialogs should be labelled.`
+    - This accessibility audit message refers to the `dialog` element and role. In British computing usage the UI dialog is normally spelt 'dialog', and 'dialogue' means conversation, so the change over-corrects a technical term.
 - `recommended-theme-1` — `toolkit/toolkit/about/aboutAddons.ftl` — Product name "Firefox Color" was spelling-adapted to "Firefox Colour", against the explicit developer comment.
     - Current: `Build your own theme with Firefox Colour.`
     - Source: `Feeling creative? <a data-l10n-name="link">Build your own theme with Firefox Color.</a>`
@@ -199,7 +413,201 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ### E. Typography, punctuation & spacing
 
-_Nothing in this category._
+- `csp-block-all-mixed-content` — `dom/dom/csp.ftl` — Straight single quotes used instead of curly single quotes.
+    - Current: `'{ $url }'`
+    - Source: `Content-Security-Policy: Blocking insecure request ‘{ $url }’.`
+    - Suggest: `‘{ $url }’`
+    - en-US uses ‘…’; locale convention is typographic quotes.
+- `csp-hostname-might-be-keyword` — `dom/dom/csp.ftl` — Straight single quotes replace the curly single quotes around the keyword placeholder.
+    - Current: `'{ $keyword }'`
+    - Source: `Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).`
+    - Suggest: `‘{ $keyword }’`
+    - The en-US wraps the keyword in ‘ ’. The other CSP strings in this file keep the curly quotes, and the locale uses typographic quotes.
+- `csp-ignoring-directive-from-meta` — `dom/dom/csp.ftl` — Straight single quotes used instead of curly single quotes.
+    - Current: `'{ $directive }'`
+    - Source: `Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).`
+    - Suggest: `‘{ $directive }’`
+    - en-US uses ‘…’; locale convention is typographic quotes.
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — Closing quote is a left single quotation mark instead of a right one.
+    - Current: `‘{ $directive }‘`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
+    - Suggest: `‘{ $directive }’`
+    - en-US closes with ’; the en-GB uses an opening mark ‘ at the end.
+- `csp-ignoring-sources-for-directive` — `dom/dom/csp.ftl` — Straight single quotes used instead of curly single quotes.
+    - Current: `'{ $directive }'`
+    - Source: `Content-Security-Policy: Ignoring srcs for directive ‘{ $directive }’`
+    - Suggest: `‘{ $directive }’`
+    - en-US uses ‘…’; locale convention is typographic quotes.
+- `csp-invalid-host` — `dom/dom/csp.ftl` — Straight apostrophe used where the source and the locale use a typographic apostrophe.
+    - Current: `Couldn't`
+    - Source: `Content-Security-Policy: Couldn’t parse invalid host { $host }`
+    - Suggest: `Couldn’t`
+    - The en-US has ’ and the locale convention is typographic apostrophes. This is also inconsistent with csp-invalid-sandbox-flag in the same file.
+- `csp-invalid-port` — `dom/dom/csp.ftl` — Straight apostrophe used where the source and the locale use a typographic apostrophe.
+    - Current: `Couldn't`
+    - Source: `Content-Security-Policy: Couldn’t parse port in { $source }`
+    - Suggest: `Couldn’t`
+    - The en-US has ’ and the locale convention is typographic apostrophes. This is also inconsistent with csp-invalid-sandbox-flag in the same file.
+- `csp-invalid-source` — `dom/dom/csp.ftl` — Straight apostrophe used where the source and the locale use a typographic apostrophe.
+    - Current: `Couldn't`
+    - Source: `Content-Security-Policy: Couldn’t parse invalid source { $source }`
+    - Suggest: `Couldn’t`
+    - The en-US has ’ and this locale uses typographic apostrophes almost everywhere (1121 vs 56). csp-invalid-sandbox-flag in the same file correctly keeps “Couldn’t”.
+- `csp-report-invalid-uri` — `dom/dom/csp.ftl` — Straight double quotes used where the source and locale convention use curly quotes.
+    - Current: `"{ $uri }"`
+    - Source: `Content-Security-Policy: Tried to send report to invalid URI: “{ $uri }”`
+    - Suggest: `“{ $uri }”`
+    - en-US uses “…”; en-GB consistently uses curly double quotes (597 vs 58).
+- `csp-report-uri-parse-error` — `dom/dom/csp.ftl` — Straight apostrophe used where the source and locale convention use a typographic apostrophe.
+    - Current: `couldn't`
+    - Source: `Content-Security-Policy: couldn’t parse report URI: { $uri }`
+    - Suggest: `couldn’t`
+    - en-US has ’; locale overwhelmingly uses typographic apostrophes.
+- `csp-unknown-directive` — `dom/dom/csp.ftl` — Straight apostrophe and single quotes used instead of typographic ones.
+    - Current: `Couldn't process unknown directive '{ $directive }'`
+    - Source: `Content-Security-Policy: Couldn’t process unknown directive ‘{ $directive }’`
+    - Suggest: `Couldn’t process unknown directive ‘{ $directive }’`
+    - en-US uses ’ and ‘…’; locale convention is typographic.
+- `csp-unsupported-directive` — `dom/dom/csp.ftl` — Straight single quotes used instead of curly single quotes.
+    - Current: `'{ $directive }'`
+    - Source: `Content-Security-Policy: Not supporting directive ‘{ $directive }’. Directive and values will be ignored.`
+    - Suggest: `‘{ $directive }’`
+    - en-US uses ‘…’; locale convention is typographic quotes.
+- `csp-upgrade-insecure-request` — `dom/dom/csp.ftl` — Straight single quotes used instead of curly single quotes.
+    - Current: `'{ $url }' to use '{ $scheme }'`
+    - Source: `Content-Security-Policy: Upgrading insecure request ‘{ $url }’ to use ‘{ $scheme }’`
+    - Suggest: `‘{ $url }’ to use ‘{ $scheme }’`
+    - en-US uses ‘…’; locale convention is typographic quotes.
+- `dom-deprecated-lenient-this` — `dom/dom/deprecations.ftl` — Straight double quotes are used around “this” where the source and the locale convention use curly quotes.
+    - Current: `"this"`
+    - Source: `Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.`
+    - Suggest: `“this”`
+    - The en-US has “this” in curly quotes. The en-GB locale uses curly double quotes in most strings (597 curly against 58 straight).
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — A straight apostrophe and straight double quotes are used where the source and the locale convention use typographic ones.
+    - Current: `document's containing elements is not an iframe or does not have an "allowfullscreen" attribute`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute`
+    - The en-US uses ’ and “”. The en-GB locale uses typographic apostrophes and curly double quotes in most strings. The untranslated literal allowfullscreen stays unchanged; only its quote marks change.
+- `css-attribute-name-expected` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for attribute name but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-attribute-name-or-namespace-expected` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected attribute name or namespace but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-attribute-selector-bad-value` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-attribute-selector-no-bar` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'\|' but found '{ $snippet }'`
+    - Source: `Expected ‘\|’ but found ‘{ $snippet }’.`
+    - Suggest: `‘\|’ but found ‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-attribute-selector-unexpected-token` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unexpected token in attribute selector: ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-class-selector-not-identifier` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for class selector but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-declaration-expected` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected declaration but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’. The straight quotes are a regression from the source.
+- `css-media-query-expected-feature-name` — `dom/dom/layout.ftl` — Straight single quotes are used around the placeholder where the source and the sibling strings use curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected media feature name but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses ‘{ $snippet }’, and the neighbouring en-GB strings in the same file, such as css-media-query-unexpected-token, keep the curly quotes. The locale uses typographic quotes throughout.
+- `css-namespace-unexpected-token` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unexpected token within @namespace: ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-pseudo-class-argument-not-identifier` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-pseudo-selector-bad-name` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-pseudo-selector-unknown` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown pseudo-class or pseudo-element ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-type-selector-not-type` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'*' but found '{ $snippet }'`
+    - Source: `Expected element name or ‘*’ but found ‘{ $snippet }’.`
+    - Suggest: `‘*’ but found ‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-unknown-at-rule` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-unknown-font-face-descriptor` — `dom/dom/layout.ftl` — This string uses straight single quotes, while its sibling @view-transition string keeps the curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown descriptor ‘{ $snippet }’ in @font-face rule.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and css-unknown-view-transition-descriptor in the same file uses ‘…’.
+- `css-unknown-namespace-prefix` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown namespace prefix ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-unknown-property` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown property ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `css-value-parsing-error` — `dom/dom/layout.ftl` — This string uses straight single quotes where the source has curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Error in parsing value for ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale uses typographic quotes, and other strings in this file keep ‘…’.
+- `layout-image-map-circle-negative-radius` — `dom/dom/layout.ftl` — Straight double quotes are used instead of curly quotes around “coords”.
+    - Current: `The "coords" attribute`
+    - Source: `The “coords” attribute of the <area shape="circle"> tag has a negative radius.`
+    - Suggest: `The “coords” attribute`
+    - en-US uses curly quotes here, and en-GB uses curly double quotes consistently.
+- `layout-image-map-circle-wrong-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the curly quotes found in the source and in the locale's convention.
+    - Current: `The "coords" attribute of the <area shape="circle"> tag is not in the "center-x,center-y,radius" format.`
+    - Source: `The “coords” attribute of the <area shape="circle"> tag is not in the “center-x,center-y,radius” format.`
+    - Suggest: `The “coords” attribute of the <area shape="circle"> tag is not in the “center-x,center-y,radius” format.`
+    - en-US uses curly quotes around the prose-quoted terms, and en-GB uses curly double quotes consistently. The markup attribute quotes stay straight, and center-x is a literal format token that stays unchanged.
+- `layout-image-map-poly-odd-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the curly quotes found in the source and in the locale's convention.
+    - Current: `The "coords" attribute of the <area shape="poly"> tag is missing the last "y" coordinate (the correct format is "x1,y1,x2,y2 …").`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
+    - Suggest: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
+    - en-US uses curly quotes around the prose-quoted terms, and en-GB uses curly double quotes consistently. The markup attribute quotes stay straight.
+- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the curly quotes found in the source and in the locale's convention.
+    - Current: `The "coords" attribute of the <area shape="poly"> tag is not in the "x1,y1,x2,y2 …" format.`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
+    - Suggest: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
+    - en-US uses curly quotes around the prose-quoted terms, and en-GB uses curly double quotes consistently. The markup attribute quotes stay straight.
+- `layout-image-map-rect-bounds-error` — `dom/dom/layout.ftl` — Straight double quotes are used instead of the curly quotes found in the source and in the locale's convention.
+    - Current: `The "coords" attribute of the <area shape="rect"> tag is not in the "left,top,right,bottom" format.`
+    - Source: `The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.`
+    - Suggest: `The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.`
+    - en-US uses “ ” around the prose-quoted terms, and en-GB uses curly double quotes consistently (597 vs 58). The attribute quotes in shape="rect" are markup and must stay straight.
 
 ---
 

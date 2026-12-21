@@ -1,5 +1,38 @@
 {
- "input": "4a988382e5706e52b73d37c50634cdce54c83d87d33c76e0ebd2201ea41ed091",
- "date": "2026-12-14",
- "proposals": []
+ "input": "75d2cb2999512f81a461646941601ae0530b4212e80959c7028134acb7a18f5f",
+ "date": "2026-12-21",
+ "proposals": [
+  {
+   "rule": "Do not flag bulleted or enumerated list items in Slovenian for starting with a lowercase letter, and do not ask for them to be capitalised to match en-US. Slovenian orthography treats lists differently from English: items either start lowercase, or each item ends with a final punctuation mark. Example: list items such as \"upravitelj gesel\" and \"zaupanja vredna shramba v oblaku\" are correct in lowercase, and so is the lowercase item in preference_doh_increased_protection_info_2. What still counts as a defect: items within one list that are inconsistent, for example capitalising just one item when its siblings are lowercase.",
+   "support": [
+    {
+     "project": "android",
+     "string_id": "preference_doh_increased_protection_info_2",
+     "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reviewer's comment",
+     "date": "2026-11-03",
+     "reason": "vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Glede na kontekst je v redu, da je mala začetnica. Slovenski pravopis ima malo drugačna pravila za alinejno naštevanje kot angleški. Bodisi morajo biti male začetnice, bodisi mora biti na koncu vsake alineje končno ločilo.</p>"
+    },
+    {
+     "project": "mozilla_accounts",
+     "string_id": "flow-recovery-key-download-storage-ideas-cloud",
+     "file": "settings.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-12-11",
+     "reason": "The finding was likely wrong: the sibling item visible here (\"upravitelj gesel\") is also lowercase, so the list was already consistent and capitalizing only this item would break that."
+    },
+    {
+     "project": "mozilla_accounts",
+     "string_id": "flow-recovery-key-download-storage-ideas-pwd-manager",
+     "file": "settings.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-12-11",
+     "reason": "The finding was likely wrong: the sibling item visible here (\"zaupanja vredna shramba v oblaku\") is also lowercase, so the list was already consistent and capitalizing only this item would break that."
+    }
+   ]
+  }
+ ]
 }
