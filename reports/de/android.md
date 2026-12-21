@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 12 of 2,686 |
+| **Strings reviewed this run** | 16 of 2,699 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for de: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `mozac_menu_customize_move_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-de/strings.xml` — The action label is translated as a past participle ("moved into") instead of an infinitive action ("move into").
+    - Current: `Nach „%1$s“ verschoben`
+    - Source: `Move into “%1$s”`
+    - Suggest: `Nach „%1$s“ verschieben`
+    - The developer comment says this is the name of an action offered to screen readers and shown in the long-press action list. "verschoben" reads as a completed-move announcement, not the action itself. The sibling action labels use the infinitive ("Aus „%1$s“ entfernen").
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,7 +49,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,686 |
+| Strings | 2,699 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -75,7 +79,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | quotes | `german-double` 33, `curly-double` 1 | **german-double** |
 | ellipsis | `char` 22 | **char** |
 | dash | `en` 9 | **en** |
-| register | `formal` 670 | **formal** |
+| register | `formal` 672 | **formal** |
 
 ---
 
@@ -85,13 +89,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (2)
+## 3. Open findings (1)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 1 |
+| 2 | Wrong content (says something other than the English) | 0 |
 | 3 | Degraded language (grammar, spelling, terminology) | 1 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -101,11 +105,7 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `mozac_menu_customize_move_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-de/strings.xml` — The action label is translated as a past participle ("moved into") instead of an infinitive action ("move into").
-    - Current: `Nach „%1$s“ verschoben`
-    - Source: `Move into “%1$s”`
-    - Suggest: `Nach „%1$s“ verschieben`
-    - The developer comment says this is the name of an action offered to screen readers and shown in the long-press action list. "verschoben" reads as a completed-move announcement, not the action itself. The sibling action labels use the infinitive ("Aus „%1$s“ entfernen").
+_Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
@@ -193,8 +193,9 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (55)
+### Fixed to date (56)
 
+- `mozac_menu_customize_move_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-de/strings.xml` — fixed 2026-12-21
 - `browser_toolbar_picture_in_picture_close` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — fixed 2026-12-02
 - `notification_erase_text_android_14` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — fixed 2026-12-02
 - `wrex_widget_match_canceled` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — fixed 2026-12-02
@@ -234,4 +235,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `debug_drawer_autofill_title` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — fixed 2026-11-03
 - `debug_drawer_logins_add_login_button` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — fixed 2026-11-03
 - `errorpage_httpsonly_message_summary` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — fixed 2026-11-03
-- `homepage_shortcuts_show_all_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — fixed 2026-11-03

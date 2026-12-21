@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 54 of 2,682 |
+| **Strings reviewed this run** | 0 of 2,682 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,41 +18,13 @@ Also for ja: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (5)
+### 🆕 New findings (0)
 
-- `mozac_menu_customize_shown_item` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ja/strings.xml` — "Position" is translated as "セクション" (section).
-    - Current: `セクション %2$d / %3$d`
-    - Source: `%1$s. Position %2$d of %3$d`
-    - Suggest: `位置 %2$d / %3$d`
-    - The source and developer comment describe the item's position among the shown items, not a section number.
-- `mozac_menu_customize_move_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ja/strings.xml` — An action label is translated as a completed announcement ("moved").
-    - Current: `“%1$s” セクションへ移動しました`
-    - Source: `Move into “%1$s”`
-    - Suggest: `“%1$s” セクションへ移動`
-    - The comment says this is the label of an action offered to screen readers and shown in a long-press action list. It is not an announcement, so the past-tense 移動しました is wrong.
-- `mozac_menu_customize_move_out_of` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ja/strings.xml` — An action label is translated as a completed announcement ("removed").
-    - Current: `“%1$s” セクションから外しました`
-    - Source: `Move out of “%1$s”`
-    - Suggest: `“%1$s” セクションから外す`
-    - This is the label of an action the user can choose, not a confirmation, so the past tense 外しました misstates it.
-- `account_error_never_synced` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — "never" is translated as "無期限" (indefinite/no expiry).
-    - Current: `無期限`
-    - Source: `never`
-    - Suggest: `なし`
-    - The string is shown after "Last sync:" when the account has never synced. 無期限 means "unlimited/no expiry", which makes no sense there.
-- `tab_groups_strip_tab_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — The placeholder holds the page title, but the translation treats it as a count of tabs ("N tabs").
-    - Current: `%1$s 個のタブ`
-    - Source: `%1$s tab`
-    - Suggest: `%1$s のタブ`
-    - The developer comment says %1$s is the page title or URL (e.g. "Homepage tab"). The counter 個 turns it into a number of tabs, so the screen reader would say something like "ホームページ 個のタブ".
+_No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `setup_checklist_subtitle_6_steps_first_step` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — Stray space before the fullwidth comma in "6 ステップ中 、1 ステップ".
-    - Current: `6 ステップ中 、1 ステップを完了しました。`
-    - Source: `Great start! You’ve completed 1 out of 6 steps.`
-    - Suggest: `6 ステップ中、1 ステップを完了しました。`
-    - A space precedes the fullwidth comma, inconsistent with the sibling strings that use "6 ステップ中、2 ステップ".
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -74,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,682 |
-| Missing strings | 4 |
+| Missing strings | 17 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -90,9 +62,9 @@ _Nothing retired._
 
 ### Completeness
 
-**4 strings** are not translated yet, concentrated in:
+**17 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — 4
+- `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — 17
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 

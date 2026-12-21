@@ -187,6 +187,11 @@
   "mozac_menu_item_new_indicator_label": "5db80f25 2270dfc6 12033a76",
   "mozac_menu_item_new_indicator_label_2": "7547c256 f4c9e098 0cfc9ac0"
  },
+ "mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml": {
+  "preference_accessibility_auto_size": "c496e31b d3b3e03c ed8de7fb",
+  "preference_accessibility_font_size_title": "1ef22cb4 07365174 43cc6e14",
+  "preference_accessibility_force_enable_zoom": "ec506c24 810a8c30 18767250"
+ },
  "mozilla-mobile/android-components/components/compose/tabstray/src/main/res/values/strings.xml": {
   "mozac_tab_counter_open_tab_tray_plural": "9a45f0f6 40912d29 c8e9a343",
   "mozac_tab_counter_open_tab_tray_single": "dc3e20d1 b0f55722 e39f6512"
@@ -1051,8 +1056,10 @@
   "bookmark_url_label": "c73efe84 c73efe84 e21bac09",
   "bookmarks_folder_description": "ac9755ee cd8f87a8 0640d01c",
   "bookmarks_multi_select_title": "6a33e5da a712f47b 244160f2",
+  "browser_close_custom_menu_preview_handlebar_content_description": "0b7e7273 587598d7 f907da0c",
   "browser_close_main_menu_handlebar_content_description": "4c32903b ebc1da77 0799764e",
   "browser_custom_tab_menu_handlebar_content_description": "45ea07f9 b08192c7 cfdf7c51",
+  "browser_custom_tab_menu_handlebar_content_description_2": "8201c957 9b2fe8ac 4d82c907",
   "browser_feature_desktop_site_off": "c013337f 4c5ca662 ac30ec29",
   "browser_feature_desktop_site_on": "a35f3a3c 201cd7a0 9e0f2a2c",
   "browser_menu_account_settings": "5f6952e1 ac551f79 44fcba86",
@@ -1113,6 +1120,8 @@
   "browser_menu_signed_in_caption": "85a59ca1 9fd148f7 a2819fea",
   "browser_menu_stop": "f8ae7698 48867ff7 9500b3a8",
   "browser_menu_summarize_page": "d6cf0baa 18290f9f ee0a50cc",
+  "browser_menu_sync_off_caption": "01eb8d00 b2594903 9082583e",
+  "browser_menu_sync_on_caption": "7e95704d ff8e21a7 538b25dd",
   "browser_menu_syncing_paused_caption": "70dfd0f8 569343d7 7cc9d7a9",
   "browser_menu_translate_page_2": "37ecc01b c514c141 43c7a974",
   "browser_menu_translated": "927b07b0 71b98291 586d4935",
@@ -2194,6 +2203,7 @@
   "preferences_tracking_protection_exceptions": "d12dd515 c68f4e7d b19d6fbf",
   "preferences_tracking_protection_exceptions_turn_on_for_all": "0f947600 f802b4bd dffa4a28",
   "preferences_translations": "b5ed09b7 f9d0cd83 16a1323b",
+  "preferences_turn_off_sync_dialog_confirm": "d1f92c4d e8d12b97 11718350",
   "preferences_usage_data_description_1": "2b87cefa c4719977 1e8bea9b",
   "privacy_notice_updated_homepage_message": "a727a931 7ccb6f41 d234697e",
   "privacy_notice_updated_homepage_message_learn_more": "c5597dcd d9b20450 1591e36f",
@@ -2487,6 +2497,7 @@
   "tab_group_three_dot_menu_share": "8b156480 2306250a b6d94881",
   "tab_group_three_dot_menu_ungroup": "bfebcf17 245698c2 4cc83adf",
   "tab_groups_strip_expand_group_content_description": "627fd0c4 e5a8c67f b898afee",
+  "tab_groups_strip_tab_content_description": "67a31e83 934c626f 78d0fe83",
   "tab_indicator_media_playing": "0cc8a1f3 0d3403fa e3341f20",
   "tab_manager_close_all_tabs_dialog_body": "fadcdd2e 5da602b6 37fd1294",
   "tab_manager_close_all_tabs_dialog_cancel": "f29fc6f9 871d661d a78e4a42",
@@ -2718,6 +2729,8 @@
   "wrex_widget_error_refresh": "90a638ea 80a73a4c f182ff7c",
   "wrex_widget_error_results_load_failed_title": "844caf73 c2ef20c2 51834a31",
   "wrex_widget_error_try_refreshing": "046589ea 7e81a7ee 9887a3b4",
+  "wrex_widget_full_calendar": "3f1ee032 627f27fc 88a03f42",
+  "wrex_widget_get_started": "46cbf312 1a4607d1 c7c37044",
   "wrex_widget_live_game_content_description": "5afd2578 1c1eb416 e1385996",
   "wrex_widget_live_score_content_description": "533423e3 dee7e0a3 125ae553",
   "wrex_widget_match_canceled": "e03d784a ad415592 40290b38",
@@ -2738,6 +2751,7 @@
   "wrex_widget_results": "7461749a ba9addbc c93629a2",
   "wrex_widget_share_title": "116e1ab5 116e1ab5 19cc5088",
   "wrex_widget_standings": "0ce2ed49 b20f6e3d 207d5df1",
-  "wrex_widget_wallpapers": "f34a72f1 2f55ec96 3ebcb6b6"
+  "wrex_widget_wallpapers": "f34a72f1 2f55ec96 3ebcb6b6",
+  "wrexham_afc_team_name": "f885a98f f885a98f 5ab443fb"
  }
 }

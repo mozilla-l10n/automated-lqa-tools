@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 82 of 2,686 |
+| **Strings reviewed this run** | 0 of 2,686 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,23 +18,9 @@ Also for vi: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (3)
+### 🆕 New findings (0)
 
-- `ip_protection_data_limit_value_styled` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — The English word "of" is left untranslated in the middle of the Vietnamese sentence.
-    - Current: `of %2$.1f GB còn lại`
-    - Source: `{ <b> }%1$.1f GB{ </b> } of %2$.1f GB left`
-    - Suggest: `còn lại trong tổng số %2$.1f GB`
-    - The source "X GB of Y GB left" was only partly translated, so the English word "of" is now mixed into the Vietnamese text and the phrase doesn't read correctly.
-- `ip_protection_onboarding_body_no_fxa` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — "sign in" is translated as "đăng ký" (sign up/register) instead of "đăng nhập".
-    - Current: `hoặc đăng ký để nhận %2$d GB`
-    - Source: `Turn it on to make your browsing more private and harder to trace. Try it with %1$d GB of free bandwidth, or sign in for %2$d GB. %3$s`
-    - Suggest: `hoặc đăng nhập để nhận %2$d GB`
-    - The source and the developer comment both say to sign in to a Mozilla account. "Đăng ký" means "register", which is a different action. The related button (ip_protection_settings_message_gpi_upsell_action) uses "Đăng nhập".
-- `account_error_never_synced` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — "không bao giờ" (will never) is used where the past sense "chưa bao giờ" (has never) is needed.
-    - Current: `không bao giờ`
-    - Source: `never`
-    - Suggest: `chưa bao giờ`
-    - The text appears after "Last sync:" to say the account has never synced so far. In Vietnamese that past sense is "chưa bao giờ". "Không bao giờ" means it will never happen.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -60,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,686 |
-| Missing strings | 0 |
+| Missing strings | 13 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -76,7 +62,11 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**13 strings** are not translated yet, concentrated in:
+
+- `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — 13
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 

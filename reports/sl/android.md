@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 53 of 2,577 |
+| **Strings reviewed this run** | 11 of 2,588 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -45,8 +45,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,577 |
-| Missing strings | 109 |
+| Strings | 2,588 |
+| Missing strings | 111 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,9 +62,9 @@ _Nothing retired._
 
 ### Completeness
 
-**109 strings** are not translated yet, concentrated in:
+**111 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — 74
+- `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — 76
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sl/strings.xml` — 11
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-sl/strings.xml` — 9
 - `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-sl/strings.xml` — 5
@@ -93,6 +93,17 @@ The count includes Focus for Android's strings for this locale, which the same t
 ## 2. Systemic items (decisions, not line items)
 
 _Nothing reported._
+
+### Proposed conventions — not applied (1)
+
+Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `android/locales/sl/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
+
+- In bulleted/enumerated list items, a lowercase initial letter is correct Slovenian orthography (Slovenian list rules differ from English: items either start lowercase or each item ends with terminal punctuation). Do not ask to capitalize the first letter of a list item to match English, e.g. "upravitelj gesel", "zaupanja vredna shramba v oblaku". Still flag a list whose items mix patterns (some capitalized, some not), or capitalized items that lack end punctuation on each item.
+    _Behind it: 3 dismissals, 3 of them rejected in Pontoon._
+
+    - `preference_doh_increased_protection_info_2` — _rejected, reviewer's comment_: vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Glede na kontekst je v redu, da je mala začetnica. Slovenski pravopis ima malo drugačna pravila za alinejno naštevanje kot angleški. Bodisi morajo biti male začetnice, bodisi mora biti na koncu vsake alineje končno ločilo.</p>
+    - `flow-recovery-key-download-storage-ideas-cloud` (mozilla_accounts) — _rejected, reason inferred_: The finding was likely wrong: the sibling item visible here ("upravitelj gesel") is also lowercase, so the list was already consistent and capitalizing only this item would break that.
+    - `flow-recovery-key-download-storage-ideas-pwd-manager` (mozilla_accounts) — _rejected, reason inferred_: The finding was likely wrong: the sibling item visible here ("zaupanja vredna shramba v oblaku") is also lowercase, so the list was already consistent and capitalizing only this item would break that.
 
 ---
 

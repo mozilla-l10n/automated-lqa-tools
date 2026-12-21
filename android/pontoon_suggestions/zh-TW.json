@@ -1959,9 +1959,14 @@
    "source": "Dismiss",
    "original": "知道了！",
    "text": "關閉",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "dismissal": "mozac_compose_base_cfr_dismiss_button_content_description @ mozilla-mobile/android-components/components/compose/base/src/main/res/values/strings.xml — pontoon-rejected (2026-12-18): rejected in Pontoon without comment; reason unclear",
+   "pontoon_pk": 12613455,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox-for-android/mozilla-mobile/android-components/components/compose/base/src/main/res/values/strings.xml/?string=345720",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-14",
@@ -1985,9 +1990,14 @@
    "source": "{ <b> }%1$.1f GB{ </b> } of %2$.1f GB left",
    "original": "可用 %2$.1f GB，<b>剩餘 %1$.1f GB</b>",
    "text": "共 %2$.1f GB，<b>剩餘 %1$.1f GB</b>",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "rejected",
+   "status_date": "2026-12-18",
+   "comment": "",
+   "dismissal": "ip_protection_data_limit_value_styled @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — pontoon-rejected (2026-12-18): rejected in Pontoon without comment; likely reason (inferred): The reviewer likely read 可用 as an accurate label for the total allowance, so changing it to 共 was only a rewording of the kind the locale's instructions say not to flag.",
+   "pontoon_pk": 12613456,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=345751",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   }
  ]
 }

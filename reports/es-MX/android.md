@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 5 of 2,670 |
+| **Strings reviewed this run** | 44 of 2,699 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,13 +22,9 @@ Also for es-MX: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 _No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `move_last_tab_and_delete_group_confirmation_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — The verb needs the reflexive "se": the tab moves ("se moverá"), it doesn't move something else.
-    - Current: `Esta pestaña moverá al grupo`
-    - Source: `This tab will move to %1$s. %2$s will be deleted because it will be empty.`
-    - Suggest: `Esta pestaña se moverá al grupo`
-    - "Mover" used without "se" means to move something else, so the sentence reads as the tab moving an unnamed object. The source means "This tab will move to %1$s", which in Spanish needs "se moverá".
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -48,11 +44,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 43 |
-| Strings | 2,670 |
-| Missing strings | 16 |
+| Files | 44 |
+| Strings | 2,699 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -66,16 +62,7 @@ _Nothing retired._
 
 ### Completeness
 
-**16 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — 9
-- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
-
-**Files absent from the locale:**
-
-- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml`
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -88,8 +75,8 @@ The count includes Focus for Android's strings for this locale, which the same t
 | quotes | `curly-double` 32 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
-| inverted marks | `open-question` 112, `open-exclamation` 29 | **open-question** |
-| register | `informal` 197, `formal` 12 | **informal** |
+| inverted marks | `open-question` 113, `open-exclamation` 29 | **open-question** |
+| register | `informal` 199, `formal` 14 | **informal** |
 
 ---
 
@@ -99,7 +86,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (133)
+## 3. Open findings (131)
 
 
 | Impact | Meaning | Count |
@@ -107,7 +94,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 76 |
 | 3 | Degraded language (grammar, spelling, terminology) | 54 |
-| 4 | Cosmetic (typography, spacing) | 3 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -680,16 +667,6 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `mozac_feature_listentopage_playback_speed_option` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — The multiplication sign × is replaced with a capital letter X.
-    - Current: `%1$sX`
-    - Source: `%1$s×`
-    - Suggest: `%1$s×`
-    - The source uses the multiplication sign × for the speed multiplier. A capital X is a different character.
-- `mozac_feature_listentopage_playback_speed_option_default` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — The multiplication sign × is replaced with a capital letter X.
-    - Current: `1X`
-    - Source: `1× (Default)`
-    - Suggest: `1×`
-    - The source uses the multiplication sign × ("1×"). The translation uses a capital letter X instead.
 - `search_bar_with_lens_widget_description` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — Comma before "y" at the end of a list, which Spanish punctuation doesn't use.
     - Current: `por imagen, y por voz`
     - Source: `Search bar with image, private and voice search`
@@ -700,9 +677,10 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (2)
 
-_Nothing dismissed._
+- `mozac_feature_listentopage_playback_speed_option` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — pontoon-rejected (2026-12-16): rejected in Pontoon without comment; likely reason (inferred): Probably a deliberate choice to use a capital X for playback speed: its sibling string also uses X and the same fix was rejected there too, though no recorded es-MX convention covers this.
+- `mozac_feature_listentopage_playback_speed_option_default` — `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-es-rMX/strings.xml` — pontoon-rejected (2026-12-16): rejected in Pontoon without comment; likely reason (inferred): Probably a deliberate choice to use a capital X for playback speed: its sibling string also uses X and the same fix was rejected there too, though no recorded es-MX convention covers this.
 
 _One line each in `locales/es-MX/dismissed.txt`. Delete the line and the finding returns._
 

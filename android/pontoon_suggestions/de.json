@@ -1830,9 +1830,13 @@
    "source": "Move into “%1$s”",
    "original": "Nach „%1$s“ verschoben",
    "text": "Nach „%1$s“ verschieben",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613442,
+   "pontoon_url": "https://pontoon.mozilla.org/de/firefox-for-android/mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml/?string=345732",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

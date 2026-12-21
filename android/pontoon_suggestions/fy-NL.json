@@ -2495,9 +2495,13 @@
    "source": "This is sample text. It is here to show how text will appear when you increase or decrease the size with this setting.",
    "original": "Dit is foarbyldtekst. Hjir wurdt mei toand hoe't tekst werjûn wurdt, wannear't jo mei dizze ynstelling de ôfmjitting fergrutsje of ferlytsje.",
    "text": "Dit is foarbyldtekst. Hjir wurdt mei toand hoe’t tekst werjûn wurdt, wannear’t jo mei dizze ynstelling de ôfmjitting fergrutsje of ferlytsje.",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": ""
+   "status": "approved",
+   "status_date": "2026-12-15",
+   "comment": "",
+   "pontoon_pk": 12613447,
+   "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox-for-android/mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml/?string=347108",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

@@ -1942,6 +1942,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "D",
+  "check": "llm",
+  "current": "Не могу скрыть",
+  "dismissed_because": "",
+  "fid": "6e087930c026",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-21",
+  "impact": 3,
+  "last_seen": "2026-12-21",
+  "locale": "ru",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The source \"Can't hide this menu button\" is impersonal. \"Не могу\" makes the app say \"I\", which is not how Russian UI messages are written.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "30069a66",
+  "string_id": "edit_menu_items_item_cannot_be_hidden",
+  "suggest": "Невозможно скрыть",
+  "summary": "The alert speaks in the first person (\"I can't\") instead of the impersonal form standard in UI messages.",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "llm",
   "current": "Создать группу, свернуть маркер перетаскивания",
@@ -3929,6 +3953,54 @@
   "string_id": "wrex_widget_matches_and_results",
   "suggest": "Матчи и результаты",
   "summary": "Sports \"Matches\" is translated as «Совпадения» (coincidences/search matches) instead of «Матчи».",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Вернуться к следующему совпадению",
+  "dismissed_because": "",
+  "fid": "b8b5b3b6a4ec",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-21",
+  "impact": 2,
+  "last_seen": "2026-12-21",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The comment says this is about the next football match after the season ends. \"Совпадение\" means a coincidence, and the infinitive does not address the user.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "9ffd9d56",
+  "string_id": "wrex_widget_offboarding_description",
+  "suggest": "Загляните позже, чтобы узнать о следующем матче",
+  "summary": "\"Match\" was translated as \"совпадение\" (coincidence) instead of a sports match.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Держать вкладки на %1$s",
+  "dismissed_because": "",
+  "fid": "56cef6576192",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-21",
+  "impact": 2,
+  "last_seen": "2026-12-21",
+  "locale": "ru",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "\"Keep tabs on\" means following or monitoring the team. \"Держать вкладки на\" is a meaningless calque about browser tabs.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "5882424a",
+  "string_id": "wrex_widget_onboarding_title",
+  "suggest": "Следите за матчами клуба %1$s",
+  "summary": "The idiom \"keep tabs on\" was translated word for word as keeping browser tabs on the team.",
   "suppressed_by": ""
  }
 ]

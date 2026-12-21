@@ -189,6 +189,12 @@
   "mozac_menu_item_new_indicator_label": "ca4627a6 2270dfc6 12033a76",
   "mozac_menu_item_new_indicator_label_2": "639c4d1f f4c9e098 0cfc9ac0"
  },
+ "mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml": {
+  "preference_accessibility_auto_size": "852b5d6c d3b3e03c ed8de7fb",
+  "preference_accessibility_font_size_title": "efd9a8b2 07365174 43cc6e14",
+  "preference_accessibility_force_enable_zoom": "c84735b4 810a8c30 18767250",
+  "preference_accessibility_force_enable_zoom_summary": "2db08d42 2930f66c 23a0fd38"
+ },
  "mozilla-mobile/android-components/components/compose/tabstray/src/main/res/values/strings.xml": {
   "mozac_tab_counter_open_tab_tray_plural": "9e256db7 40912d29",
   "mozac_tab_counter_open_tab_tray_single": "a3a31759 b0f55722"
@@ -1118,6 +1124,8 @@
   "browser_menu_signed_in_caption": "10bc0c8d 9fd148f7",
   "browser_menu_stop": "65791fe2 48867ff7",
   "browser_menu_summarize_page": "d0f8f6a7 18290f9f",
+  "browser_menu_sync_off_caption": "2fde2f6f b2594903 9082583e",
+  "browser_menu_sync_on_caption": "a778a1a1 ff8e21a7 538b25dd",
   "browser_menu_syncing_paused_caption": "0de6cb9c 569343d7",
   "browser_menu_translate_page_2": "96e4d4a7 c514c141",
   "browser_menu_translated": "4b5dd590 71b98291",
@@ -1538,6 +1546,7 @@
   "home_bookmarks_menu_item_remove": "30f2183b 31282eee",
   "home_bookmarks_show_all_content_description": "a92a47df daa58504",
   "home_bookmarks_title": "d7cc0651 11ce5543",
+  "home_screen_shortcut_app_icon": "f5273201 8556ed63 c9b0e5b7",
   "home_screen_shortcut_open_new_private_tab_2": "87f11efb cb26efa1",
   "home_screen_shortcut_open_new_tab_2": "1f0e4e78 100b75ca",
   "home_screen_shortcut_passwords": "5e4f665a 05ba3b72",

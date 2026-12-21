@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 6 of 2,678 |
+| **Strings reviewed this run** | 0 of 2,678 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for fa: [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `preference_accessibility_auto_size_summary` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fa/strings.xml` — The instruction "Disable to manage font size here" was translated as "Disable font size management here", which reverses what the user should do.
-    - Current: `مدیریت اندازه قلم را در اینجا ازکار بیندازید.`
-    - Source: `Font size will match your Android settings. Disable to manage font size here.`
-    - Suggest: `برای مدیریت اندازه قلم در اینجا، این گزینه را ازکار بیندازید.`
-    - The source tells the user to turn this setting off so they can manage font size here. The Persian tells them to disable font size management itself, so the instruction now gives the opposite action.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -50,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,678 |
-| Missing strings | 8 |
+| Missing strings | 21 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -66,9 +62,9 @@ _Nothing retired._
 
 ### Completeness
 
-**8 strings** are not translated yet, concentrated in:
+**21 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-fa/strings.xml` — 7
+- `mozilla-mobile/fenix/app/src/main/res/values-fa/strings.xml` — 20
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fa/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._

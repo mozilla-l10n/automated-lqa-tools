@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-14 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `d4b2317a6e43` |
-| **Previous run** | 2026-12-07 @ `fde05a4d3cf2` |
+| **Generated** | 2026-12-21 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
+| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 2,384 |
+| **Strings reviewed this run** | 0 of 2,384 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,26 +22,9 @@ Also for th: [Firefox iOS](firefox_ios.md) · [Focus for Android](focus_android.
 
 _No new findings._
 
-### ✅ Fixed since the last run (4)
+### ✅ Fixed since the last run (0)
 
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
-    - Current: `ที่อยู่เว็บต้องมี "https://" หรือ "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - The locale's quote convention is `curly-double` (13 occurrences).
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — Straight double quotes are used where the locale convention and the source use curly quotes.
-    - Current: `"https://" หรือ "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - Suggest: `“https://” หรือ “http://”`
-    - The th convention is curly double quotes, and the en-US uses curly quotes.
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — `preference_summary_delete_browsing_data_on_quit_2` uses straight double quotes
-    - Current: `ลบข้อมูลการเรียกดูโดยอัตโนมัติเมื่อคุณเลือก "ออก" จากเมนูหลัก`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - The locale's quote convention is `curly-double` (13 occurrences).
-- `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — Straight double quotes are used where the locale convention and the source use curly quotes.
-    - Current: `"ออก"`
-    - Source: `Automatically deletes browsing data when you select “Quit” from the main menu`
-    - Suggest: `“ออก”`
-    - The th convention is curly double quotes, and the en-US source uses “Quit” with curly quotes.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -63,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,384 |
-| Missing strings | 302 |
+| Missing strings | 315 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -79,9 +62,9 @@ _Nothing retired._
 
 ### Completeness
 
-**302 strings** are not translated yet, concentrated in:
+**315 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — 195
+- `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — 208
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-th/strings.xml` — 37
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-th/strings.xml` — 27
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-th/strings.xml` — 20
