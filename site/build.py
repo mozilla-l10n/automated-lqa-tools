@@ -50,6 +50,7 @@ sys.path.insert(0, _HERE)
 
 import config  # noqa: E402
 import bot  # noqa: E402
+import locale_page  # noqa: E402
 
 STATIC = ("index.html", "app.js", "charts.js", "style.css")
 
@@ -285,6 +286,18 @@ def build(out: str) -> dict:
                 fh.write(render(source, locale))
             manifest["locales"].setdefault(locale, []).append(project.name)
             written += 1
+
+    # Each locale's own landing page, over the products it has a report for.
+    # `index` cannot clash with a project: app.js never asks for one by it.
+    sent = bot.collect()
+    for locale, names in manifest["locales"].items():
+        page = locale_page.render(
+            locale,
+            locale_page.collect([p for p in projects if p.name in names], locale, sent),
+            manifest["projects"])
+        with open(os.path.join(out, "r", locale, "index.html"), "w", encoding="utf-8") as fh:
+            fh.write(page)
+        written += 1
 
     # The landing page. Fixed name: app.js routes `#/bot` to it.
     page, chart_data = bot.build(manifest["projects"])

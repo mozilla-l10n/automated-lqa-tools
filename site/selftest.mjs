@@ -60,7 +60,6 @@ const check=(ok,label)=>{console.log(`  ${ok?'PASS':'FAIL'}  ${label}`); if(!ok)
 const manifest = JSON.parse(fs.readFileSync(BASE + 'index.json', 'utf8'));
 const PROJECTS = Object.keys(manifest.projects).sort();
 const covered = Object.entries(manifest.locales);
-const [FULL] = covered.find(([, p]) => p.length === PROJECTS.length) || [];
 const [PARTIAL, PARTIAL_HAS] = covered.find(([, p]) => p.length < PROJECTS.length) || [];
 const MISSING = PARTIAL && PROJECTS.find((p) => !PARTIAL_HAS.includes(p));
 
@@ -76,36 +75,52 @@ check(els.project.value==='' && !els.project.disabled,
 els.project.value=PROJECTS[0]; await els.project.on.change(); await new Promise(r=>setTimeout(r,200));
 check(location.hash===`#/all/${PROJECTS[0]}`, `choosing a project opens its summary (${location.hash})`);
 
+console.log('\nLocale overview');
+const [ANY, ANY_HAS] = covered.find(([, p]) => p.length > 1);
+els.locale.value=ANY; await els.locale.on.change(); await new Promise(r=>setTimeout(r,200));
+check(location.hash===`#/${ANY}` && els.project.value==='',
+      `picking a locale opens its overview, whatever was open before (${location.hash})`);
+check(ANY_HAS.every((p) => els.report.innerHTML.includes(`href="#/${ANY}/${p}"`)),
+      'which links to every report the locale has');
+els.project.value=ANY_HAS[0]; await els.project.on.change(); await new Promise(r=>setTimeout(r,200));
+check(location.hash===`#/${ANY}/${ANY_HAS[0]}`, 'a project is one choice away');
+els.project.value=''; await els.project.on.change(); await new Promise(r=>setTimeout(r,200));
+check(location.hash===`#/${ANY}`, 'and so is the way back');
+location.hash=`#/${ANY}`; els.report.innerHTML=''; await listeners.hashchange();
+await new Promise(r=>setTimeout(r,200));
+check(els.report.innerHTML.includes('Open findings by product'), 'the overview has its own link');
+els.locale.value='all'; await els.locale.on.change(); await new Promise(r=>setTimeout(r,200));
+check(location.hash==='#/bot', 'All locales opens the landing page');
+// The number a reader follows a link for has to be the one they find there.
+const differing = covered.flatMap(([loc, ps]) => {
+  const page = fs.readFileSync(`${BASE}r/${loc}/index.html`, 'utf8');
+  return ps.filter((p) => {
+    const row = page.match(new RegExp(`href="#/${loc}/${p}">[^<]*</a></td><td class="num">([\\d,]+)<`));
+    const head = fs.readFileSync(`${BASE}r/${loc}/${p}.html`, 'utf8')
+      .match(/<h2[^>]*>3\. Open findings \(([\d,]+)\)/);
+    return !row || !head || row[1].replace(/,/g, '') !== head[1].replace(/,/g, '');
+  }).map((p) => `${loc}/${p}`);
+});
+check(!differing.length, `every open count matches its report (${differing.slice(0, 5).join(', ')})`);
+
 console.log('\nRagged coverage');
-if (!FULL || !PARTIAL) {
+if (!PARTIAL) {
   // Not a pass: with coverage this shape the fallback cannot be reached, and
   // counting it as green would read as tested when it is only unexercised.
   console.log(`  SKIP  every locale covers ${PROJECTS.length} projects, `
               + 'so there is no fallback to exercise');
 } else {
-  els.locale.value=FULL; await els.locale.on.change(); await new Promise(r=>setTimeout(r,200));
-  check(opts(els.project).length===PROJECTS.length,
-        `${FULL} offers all ${PROJECTS.length} (${opts(els.project).join(',')})`);
-  els.project.value=MISSING; await els.project.on.change(); await new Promise(r=>setTimeout(r,200));
-  check(location.hash===`#/${FULL}/${MISSING}`, `selected ${MISSING} (${location.hash})`);
-  els.locale.value=PARTIAL; await els.locale.on.change(); await new Promise(r=>setTimeout(r,300));
-  check(opts(els.project).length===PARTIAL_HAS.length,
-        `${PARTIAL} offers ${PARTIAL_HAS.length} (${opts(els.project).join(',')})`);
-  check(!location.hash.includes(MISSING), `fell back instead of 404ing (${location.hash})`);
-  check(!els.report.innerHTML.includes('No report'), 'and rendered a real report');
+  location.hash=`#/${PARTIAL}/${MISSING}`; await listeners.hashchange(); await new Promise(r=>setTimeout(r,300));
+  check(opts(els.project).length===PARTIAL_HAS.length+1,
+        `${PARTIAL} offers its ${PARTIAL_HAS.length} and the overview (${opts(els.project).join(',')})`);
+  check(location.hash===`#/${PARTIAL}`, `a project it lacks falls back to the overview (${location.hash})`);
+  check(!els.report.innerHTML.includes('No report'), 'and renders it');
 }
-
-console.log('\nKeeping the project across locales');
-const KEPT = PARTIAL_HAS ? PARTIAL_HAS[0] : PROJECTS[0];
-const OTHER = covered.find(([loc, p]) => loc !== PARTIAL && p.includes(KEPT))[0];
-els.project.value=KEPT; await els.project.on.change(); await new Promise(r=>setTimeout(r,200));
-els.locale.value=OTHER; await els.locale.on.change(); await new Promise(r=>setTimeout(r,300));
-check(els.project.value===KEPT, `${KEPT} stays selected moving to ${OTHER}`);
 
 console.log('\nHash navigation from a link inside a report');
 // Somewhere other than where the dropdowns already are, so following the
 // hash is what moves them.
-const [LINKED, LINKED_HAS] = covered.find(([loc]) => loc !== OTHER && loc !== PARTIAL);
+const [LINKED, LINKED_HAS] = covered.find(([loc]) => loc !== PARTIAL);
 const LINKED_PROJECT = LINKED_HAS[0];
 location.hash=`#/${LINKED}/${LINKED_PROJECT}`;
 await listeners.hashchange(); await new Promise(r=>setTimeout(r,400));
@@ -118,7 +133,7 @@ console.log('\nTable of contents');
 // may take an id the page itself uses: app.js finds its controls by id.
 const PAGE_IDS = ['locale', 'project', 'report', 'status', 'generated'];
 const pages = [...manifest.summaries.map((p) => `r/${p}.html`),
-  ...covered.flatMap(([loc, ps]) => ps.map((p) => `r/${loc}/${p}.html`))];
+  ...covered.flatMap(([loc, ps]) => ['index', ...ps].map((p) => `r/${loc}/${p}.html`))];
 let dangling = [], clashing = [], withToc = 0;
 for (const page of pages) {
   const body = fs.readFileSync(BASE + page, 'utf8');

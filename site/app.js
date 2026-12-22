@@ -7,6 +7,10 @@
  * to a locale that lacks the current project has to fall back rather than
  * ask for a report that does not exist.
  *
+ * Picking a locale opens its overview, `#/<locale>`: open findings in every
+ * product, with links to the reports. It is the "Overview" entry of the
+ * project list, whose value is empty.
+ *
  * The landing page, `#/bot`, is the Pontoon suggestion bot's statistics:
  * one more pre-rendered fragment, outside the locale/project grid.
  */
@@ -45,20 +49,21 @@ function fillLocales() {
   );
 }
 
-/** Rebuild the project list, keeping the current choice where it still exists. */
+/** Rebuild the project list, falling back to the overview where the locale
+ * does not have the project asked for. */
 function fillProjects(locale, preferred) {
   const available = projectsFor(locale);
   els.project.replaceChildren(
+    option("", "Overview"),
     ...available.map((p) => option(p, manifest.projects[p] || p))
   );
-  const keep = available.includes(preferred) ? preferred : available[0];
-  if (keep) els.project.value = keep;
-  els.project.disabled = available.length <= 1;
+  const keep = available.includes(preferred) ? preferred : "";
+  els.project.value = keep;
   return keep;
 }
 
 function href(locale, project) {
-  return locale === ALL ? `r/${project}.html` : `r/${locale}/${project}.html`;
+  return locale === ALL ? `r/${project}.html` : `r/${locale}/${project || "index"}.html`;
 }
 
 // Which selection the user is actually on. Every fetch was independent and
@@ -98,12 +103,13 @@ async function load(url, missing) {
   }
 }
 
-/** Parse the stable #/<locale>/<project> route used by links and browser history. */
+/** Parse the stable #/<locale>[/<project>] route used by links and browser
+ * history. #/bot has the same shape and is not a locale. */
 function readHash() {
-  const m = location.hash.match(/^#\/([^/]+)\/([^/]+)$/);
-  if (!m) return null;
+  const m = location.hash.match(/^#\/([^/]+)(?:\/([^/]+))?$/);
+  if (!m || location.hash === BOT) return null;
   try {
-    return { locale: decodeURIComponent(m[1]), project: decodeURIComponent(m[2]) };
+    return { locale: decodeURIComponent(m[1]), project: decodeURIComponent(m[2] || "") };
   } catch {
     return null;
   }
@@ -132,15 +138,10 @@ function drawCharts() {
     });
 }
 
-/** The landing page. The dropdowns offer a way into the reports from here,
- * so the project list gets a placeholder: otherwise its first entry would
- * already be selected and choosing it would fire no change. */
+/** The landing page, which is also the overview of "All locales". */
 function showBot({ push = true } = {}) {
   els.locale.value = ALL;
   fillProjects(ALL);
-  els.project.prepend(option("", "Choose a report…"));
-  els.project.value = "";
-  els.project.disabled = false;
   if (location.hash !== BOT) {
     (push ? history.pushState : history.replaceState).call(history, null, "", BOT);
   }
@@ -156,18 +157,15 @@ function apply(route, { push = true } = {}) {
     : ALL;
   els.locale.value = locale;
   const project = fillProjects(locale, route && route.project);
-  if (!project) {
-    els.report.innerHTML = `<p class="placeholder">Nothing to show for ${locale}.</p>`;
-    return;
-  }
-  const target = `#/${locale}/${project}`;
+  if (!project && locale === ALL) return showBot({ push });
+  const target = project ? `#/${locale}/${project}` : `#/${locale}`;
   if (push && location.hash !== target) {
     history.pushState(null, "", target);
   } else if (!push && location.hash !== target) {
     history.replaceState(null, "", target);
   }
   document.title = `${locale === ALL ? "All locales" : locale} · ` +
-    `${manifest.projects[project] || project} · Localization QA`;
+    `${project ? manifest.projects[project] || project : "Overview"} · Localization QA`;
   show(locale, project);
 }
 
@@ -189,7 +187,12 @@ function onReportClick(event) {
   target.focus({ preventScroll: true });
 }
 
-function onSelect() {
+// A new locale starts from its overview, not from the project last looked at.
+function onLocale() {
+  apply({ locale: els.locale.value, project: "" });
+}
+
+function onProject() {
   apply({ locale: els.locale.value, project: els.project.value });
 }
 
@@ -209,8 +212,8 @@ async function start() {
   }
   els.generated.textContent = `Last built ${manifest.generated}.`;
   fillLocales();
-  els.locale.addEventListener("change", onSelect);
-  els.project.addEventListener("change", onSelect);
+  els.locale.addEventListener("change", onLocale);
+  els.project.addEventListener("change", onProject);
   els.report.addEventListener("click", onReportClick);
   // A link inside a report (a summary row, or "Also for it:") just changes
   // the hash; treat that as navigation and keep the dropdowns in step.

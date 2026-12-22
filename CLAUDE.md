@@ -158,9 +158,10 @@ deliberate and easy to undo by accident:
   into a public page; a stripping sanitiser would delete the text the
   finding is about. Escaping shows it as text, which is what a reviewer
   needs.
-- The artifact is built from `reports/`, plus weekly counts the landing
-  page reads from `*/pontoon_suggestions/` and `*/state/*/findings.json`
-  (`site/bot.py`, `site/progress.py`). Only those counts leave `state/`:
+- The artifact is built from `reports/`, plus counts read from
+  `*/pontoon_suggestions/` and `*/state/` for the landing page
+  (`site/bot.py`, `site/progress.py`) and each locale's overview
+  (`site/locale_page.py`, at `#/<locale>`). Only counts leave `state/`:
   `firefox/state` is 24 MB and must not be published.
 
 `node site/selftest.mjs` covers the dropdown logic, which is where the real
