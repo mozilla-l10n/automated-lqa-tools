@@ -2483,6 +2483,72 @@
   },
   {
    "date": "2026-12-22",
+   "group": "B",
+   "file": "devtools/shared/highlighters.ftl",
+   "string_id": "accessibility-infobar-keyboard-issue-focusable",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/highlighters.ftl",
+    "key": [
+     "accessibility-infobar-keyboard-issue-focusable"
+    ]
+   },
+   "fids": [
+    "d5f6962f554c"
+   ],
+   "findings": [
+    "\"Focusable\" is rendered as \"osredotočeni\" (focused), which changes the requirement."
+   ],
+   "source": "Interactive elements must be focusable.",
+   "original": "Interaktivni elementi morajo biti osredotočeni.",
+   "text": "Interaktivni elementi morajo omogočati fokus.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"osredotočeni\" means \"focused\", whereas the source requires elements to be able to receive focus; changed to \"omogočati fokus\".",
+   "pontoon_pk": 12698770,
+   "posted_comment": {
+    "id": 33995,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "devtools/shared/highlighters.ftl",
+   "string_id": "accessibility-infobar-keyboard-issue-mouse-only",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/highlighters.ftl",
+    "key": [
+     "accessibility-infobar-keyboard-issue-mouse-only"
+    ]
+   },
+   "fids": [
+    "129fe0777b28"
+   ],
+   "findings": [
+    "Typo: \"meti\" instead of \"imeti\"."
+   ],
+   "source": "Clickable elements must be focusable and should have interactive semantics.",
+   "original": "Elementi, na katere je mogoče klikniti, morajo biti osredotočeni in bi morali meti interaktivno semantiko.",
+   "text": "Elementi, na katere je mogoče klikniti, morajo biti osredotočeni in bi morali imeti interaktivno semantiko.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Typo: \"meti\" corrected to \"imeti\".",
+   "pontoon_pk": 12698771,
+   "posted_comment": {
+    "id": 33996,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
    "group": "C",
    "file": "dom/dom/csp.ftl",
    "string_id": "csp-hostname-might-be-keyword",
@@ -3434,6 +3500,72 @@
    "pontoon_pk": 12698705,
    "posted_comment": {
     "id": 33943,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-net-offline",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-net-offline"
+    ]
+   },
+   "fids": [
+    "87882469c3ce"
+   ],
+   "findings": [
+    "The instruction to uncheck Work Offline in the File menu has been left out."
+   ],
+   "source": "This document cannot be displayed while offline. To go online, uncheck Work Offline from the File menu.",
+   "original": "Tega dokumenta ni mogoče prikazati, ko ste brez povezave",
+   "text": "Tega dokumenta ni mogoče prikazati, ko ste brez povezave. Za vzpostavitev povezave v meniju Datoteka počistite možnost Delo brez povezave.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation dropped the instruction on how to go back online; added the sentence about unchecking Work Offline in the File menu.",
+   "pontoon_pk": 12698773,
+   "posted_comment": {
+    "id": 33998,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-redirect-loop",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-redirect-loop"
+    ]
+   },
+   "fids": [
+    "63998fa1ac35"
+   ],
+   "findings": [
+    "The final sentence explaining that blocked cookies may be the cause has been left out."
+   ],
+   "source": "Redirection limit for this URL exceeded. Unable to load the requested page. This may be caused by cookies that are blocked.",
+   "original": "Omejitev za preusmeritev za ta naslov je bila prekoračena. Ni mogoče naložiti zahtevane strani.",
+   "text": "Omejitev za preusmeritev za ta naslov je bila prekoračena. Ni mogoče naložiti zahtevane strani. Vzrok so lahko zavrnjeni piškotki.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation was missing the last source sentence, which says blocked cookies may cause this error. This adds it at the end.",
+   "pontoon_pk": 12698772,
+   "posted_comment": {
+    "id": 33997,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }

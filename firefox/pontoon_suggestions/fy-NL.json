@@ -13667,6 +13667,336 @@
   },
   {
    "date": "2026-12-22",
+   "group": "C",
+   "file": "devtools/shared/highlighters.ftl",
+   "string_id": "accessibility-infobar-keyboard-issue-focusable",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/highlighters.ftl",
+    "key": [
+     "accessibility-infobar-keyboard-issue-focusable"
+    ]
+   },
+   "fids": [
+    "5bc4feefc8e7"
+   ],
+   "findings": [
+    "Typo: \"Ynterative\" is missing a k."
+   ],
+   "source": "Interactive elements must be focusable.",
+   "original": "Ynterative eleminten moatte in fokus krije kinne.",
+   "text": "Ynteraktive eleminten moatte in fokus krije kinne.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Typo: \"Ynterative\" is missing a k; corrected to \"Ynteraktive\".",
+   "pontoon_pk": 12698723,
+   "posted_comment": {
+    "id": 33951,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "devtools/shared/highlighters.ftl",
+   "string_id": "accessibility-infobar-text-label-issue-area",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/highlighters.ftl",
+    "key": [
+     "accessibility-infobar-text-label-issue-area"
+    ]
+   },
+   "fids": [
+    "2e878f7b524f"
+   ],
+   "findings": [
+    "The Dutch spelling \"attribuut\" is used instead of the Frisian \"attribút\"."
+   ],
+   "source": "Use “alt” attribute to label “area” elements that have the “href” attribute.",
+   "original": "Brûk it attribuut ‘alt’ om ‘area’-eleminten dy’t it attribút ‘href’ hawwe te labeljen.",
+   "text": "Brûk it attribút ‘alt’ om ‘area’-eleminten dy’t it attribút ‘href’ hawwe te labeljen.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"attribuut\" is the Dutch spelling; changed to \"attribút\", as used later in the same sentence.",
+   "pontoon_pk": 12698722,
+   "posted_comment": {
+    "id": 33950,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-block-all-mixed-content",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-block-all-mixed-content"
+    ]
+   },
+   "fids": [
+    "5755b8cf11aa"
+   ],
+   "findings": [
+    "'Blocking' is translated as 'ignored' ('negearre')."
+   ],
+   "source": "Content-Security-Policy: Blocking insecure request ‘{ $url }’.",
+   "original": "Content-Security-Policy: Unfeilige oanfraach ‘{ $url }’ wurdt negearre.",
+   "text": "Content-Security-Policy: Unfeilige oanfraach ‘{ $url }’ wurdt blokkearre.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says the insecure request is being blocked; \"negearre\" means ignored. Changed to \"blokkearre\".",
+   "pontoon_pk": 12698736,
+   "posted_comment": {
+    "id": 33964,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "D",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignored-because-of-directive",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignored-because-of-directive"
+    ]
+   },
+   "fids": [
+    "4ecbb19e78fb"
+   ],
+   "findings": [
+    "'directive' is left in English, while the file translates it as 'ynstruksje'."
+   ],
+   "source": "Content-Security-Policy: Ignoring ‘{ $ignored }’ because of ‘{ $directive }’ directive.",
+   "original": "Content-Security-Policy: ‘{ $ignored }’ wurdt negearre, troch de directive fan ‘{ $directive }’.",
+   "text": "Content-Security-Policy: ‘{ $ignored }’ wurdt negearre, troch de ynstruksje fan ‘{ $directive }’.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"directive\" was left in English; other csp.ftl strings translate it as \"ynstruksje\".",
+   "pontoon_pk": 12698737,
+   "posted_comment": {
+    "id": 33965,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-invalid-report-group",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-invalid-report-group"
+    ]
+   },
+   "fids": [
+    "ca3dde295616"
+   ],
+   "findings": [
+    "The CSP keyword 'report-to' is translated as 'Rapportearjen oan'."
+   ],
+   "source": "Content-Security-Policy: Ignoring report-to directive group ‘{ $group }’ with invalid token ‘{ $character }’.",
+   "original": "Content-Security-Policy: Rapportearjen oan-ynstruksjegroep ‘{ $group }’ mei ûnjildich token ‘{ $character }’ wurdt negearre.",
+   "text": "Content-Security-Policy: report-to-ynstruksjegroep ‘{ $group }’ mei ûnjildich token ‘{ $character }’ wurdt negearre.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'report-to' is a literal CSP directive name and should not be translated; restored it.",
+   "pontoon_pk": 12698735,
+   "posted_comment": {
+    "id": 33963,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "D",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-invalid-sandbox-flag",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-invalid-sandbox-flag"
+    ]
+   },
+   "fids": [
+    "9d9fe97debcb"
+   ],
+   "findings": [
+    "The English verb 'parse' is left in, while the rest of the file uses 'ferwurkje'."
+   ],
+   "source": "Content-Security-Policy: Couldn’t parse invalid sandbox flag ‘{ $flag }’",
+   "original": "Content-Security-Policy: Koe ûnjildige sandbox-flagge ‘{ $flag }’ net parse",
+   "text": "Content-Security-Policy: Koe ûnjildige sandbox-flagge ‘{ $flag }’ net ferwurkje",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"parse\" is not Frisian; the other \"Couldn't parse\" strings in this file use \"Koe … net ferwurkje\".",
+   "pontoon_pk": 12698738,
+   "posted_comment": {
+    "id": 33966,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-eval-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-eval-violation"
+    ]
+   },
+   "fids": [
+    "b2802d088458"
+   ],
+   "findings": [
+    "'soene' is followed by the participle 'blokkearre' instead of the infinitive."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block a JavaScript eval ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'unsafe-eval')",
+   "original": "Content-Security-Policy: (Report-Only-belied) De ynstellingen fan de side soene it útfieren fan in JavaScript-eval ({ $effectiveDirective }) blokkearre, omdat dizze de folgjende ynstruksje skeint: ‘{ $directive }’ (‘unsafe-eval’ ûntbrekt)",
+   "text": "Content-Security-Policy: (Report-Only-belied) De ynstellingen fan de side soene it útfieren fan in JavaScript-eval ({ $effectiveDirective }) blokkearje, omdat dizze de folgjende ynstruksje skeint: ‘{ $directive }’ (‘unsafe-eval’ ûntbrekt)",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "After \"soene\" the infinitive is needed: \"blokkearre\" changed to \"blokkearje\".",
+   "pontoon_pk": 12698732,
+   "posted_comment": {
+    "id": 33960,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-event-handler-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-event-handler-violation"
+    ]
+   },
+   "fids": [
+    "3e71f65d8dc3"
+   ],
+   "findings": [
+    "This report-only message says the event handler was blocked, when the source says it would be blocked."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using a hash ('sha256-{ $hash }') together with 'unsafe-hashes'.",
+   "original": "Content-Security-Policy: (Report-Only-belied) De ynstellingen fan de side hawwe de útfiering fan in barrens-handler ({ $effectiveDirective }) blokkearre, omdat dizze yn striid is mei de folgjende ynstruksje: ‘{ $directive }’. Brûk in hash (‘sha256-{ $hash }’) tegearre mei ‘unsafe-hashes’.",
+   "text": "Content-Security-Policy: (Report-Only-belied) De ynstellingen fan de side soene de útfiering fan in barrens-handler ({ $effectiveDirective }) blokkearje, omdat dizze yn striid is mei de folgjende ynstruksje: ‘{ $directive }’. Brûk in hash (‘sha256-{ $hash }’) tegearre mei ‘unsafe-hashes’.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "This is a report-only message: the source says the handler would be blocked, not that it was. Changed \"hawwe … blokkearre\" to \"soene … blokkearje\", as in the sibling report-only strings.",
+   "pontoon_pk": 12698731,
+   "posted_comment": {
+    "id": 33959,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-wasm-eval-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-wasm-eval-violation"
+    ]
+   },
+   "fids": [
+    "4868a39917d5"
+   ],
+   "findings": [
+    "This report-only message says WebAssembly was blocked, when the source says it would be blocked."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block WebAssembly ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'wasm-unsafe-eval' or 'unsafe-eval')",
+   "original": "Content-Security-Policy: (Report-Only-belied) De ynstellingen fan de side hawwe it útfieren fan WebAssembly ({ $effectiveDirective }) blokkearre, omdat it in striid is mei de folgjende ynstruksje: ‘{ $directive }’ (‘wasm-unsafe-eval’ of ‘unsafe-eval’ ûntbrekt)",
+   "text": "Content-Security-Policy: (Report-Only-belied) De ynstellingen fan de side soene it útfieren fan WebAssembly ({ $effectiveDirective }) blokkearje, omdat it in striid is mei de folgjende ynstruksje: ‘{ $directive }’ (‘wasm-unsafe-eval’ of ‘unsafe-eval’ ûntbrekt)",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "This is a report-only message: the source says WebAssembly would be blocked, not that it was. Changed \"hawwe … blokkearre\" to \"soene … blokkearje\".",
+   "pontoon_pk": 12698733,
+   "posted_comment": {
+    "id": 33961,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-without-reporting",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-without-reporting"
+    ]
+   },
+   "fids": [
+    "55978484de7a"
+   ],
+   "findings": [
+    "The CSP keyword 'report-uri' is partly translated as 'rapport-uri'."
+   ],
+   "source": "Content-Security-Policy: This site ({ $origin }) has a Report-Only policy without a report-uri directive nor a report-to directive. CSP will not block and cannot report violations of this policy.",
+   "original": "Content-Security-Policy: Dizze website ({ $origin }) hat in Report-Only-belied sûnder rapport-uri-ynstruksje of report-to-ynstruksje. CSP sil skeiningen fan dit belied net blokkearje en kin dizze net melde.",
+   "text": "Content-Security-Policy: Dizze website ({ $origin }) hat in Report-Only-belied sûnder report-uri-ynstruksje of report-to-ynstruksje. CSP sil skeiningen fan dit belied net blokkearje en kin dizze net melde.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'report-uri' is a literal CSP directive name and should not be translated, like 'report-to' in the same sentence.",
+   "pontoon_pk": 12698734,
+   "posted_comment": {
+    "id": 33962,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
    "group": "B",
    "file": "dom/dom/dom.ftl",
    "string_id": "dom-fullscreen-denied-container-not-allowed",
