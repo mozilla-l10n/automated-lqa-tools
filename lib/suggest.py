@@ -98,6 +98,9 @@ DEFAULT_SERVER = "https://pontoon.mozilla.org"
 # longest single wait honoured: four of these fit inside the job's timeout.
 UPLOAD_THROTTLE_RETRIES = 4
 UPLOAD_THROTTLE_MAX_WAIT = 900
+# Seconds before each new try of a read Pontoon answered with a 5xx. Reads
+# only: a read stores nothing, while an upload may have been stored in part.
+READ_ERROR_WAITS = (5, 15, 30)
 # Strings compared with Pontoon at once before an upload; reads only.
 VERIFY_WORKERS = 4
 # Pontoon lists at most 100 failed and 100 undefined keys per response, so a
@@ -595,21 +598,30 @@ def _pontoon_target(project, rel: str) -> tuple[str, str]:
 
 
 def _get_json(url: str, token: str | None, *, sleep=time.sleep):
-    """One read. A 429 is waited out: failing would drop the string it is for."""
+    """One read. A 429 or a 5xx is waited out: failing would drop its string."""
     req = urllib.request.Request(url, headers={"Accept": "application/json"})
     if token:
         req.add_header("Authorization", f"Bearer {token}")
-    for attempt in range(UPLOAD_THROTTLE_RETRIES + 1):
+    throttled = 0
+    error_waits = iter(READ_ERROR_WAITS)
+    while True:
         try:
             with urllib.request.urlopen(req, timeout=60) as resp:
                 return json.load(resp)
         except urllib.error.HTTPError as exc:
-            if exc.code != 429 or attempt == UPLOAD_THROTTLE_RETRIES:
+            if exc.code == 429 and throttled < UPLOAD_THROTTLE_RETRIES:
+                throttled += 1
+                wait = _retry_after(exc.headers.get("Retry-After") if exc.headers else None)
+                why = "throttled by Pontoon"
+            elif exc.code >= 500:
+                wait = next(error_waits, None)
+                why = f"HTTP {exc.code} from Pontoon"
+            else:
+                wait = None
+            if wait is None:
                 raise
-            wait = _retry_after(exc.headers.get("Retry-After") if exc.headers else None)
-            print(f"  throttled by Pontoon on a read; trying again in {wait}s")
+            print(f"  {why} on a read; trying again in {wait}s")
             sleep(wait)
-    raise AssertionError("unreachable")
 
 
 def pontoon_current(server: str, slug: str, resource: str, key: list, locale: str,
@@ -804,6 +816,11 @@ def refused(result: dict, key: list) -> str:
             or result.get("undefined_keys_count", 0) > len(undefined)):
         return "Pontoon's answer was truncated; cannot tell whether it was stored"
     return ""
+
+
+def stored_count(sent: list[dict]) -> int:
+    """How many strings of ``upload``'s submitted records Pontoon stored."""
+    return sum(not refused(r["result"], c["key"]) for r in sent for c in r["items"])
 
 
 def stored_id(result: dict, key: list) -> int | None:

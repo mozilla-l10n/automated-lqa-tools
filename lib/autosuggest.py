@@ -521,8 +521,11 @@ def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
         added = append_dismissals(dismiss.path(project, locale),
                                   [line for _, line in dismissals])
         print(f"  {added} dismissal(s) written to {dismiss.path(project, locale)}")
-    print(f"  {sum(len(r['items']) for r in sent)} of {len(found)} fix(es) "
-          f"{'sent' if args.submit else 'ready to send'}, "
+    # Stored, not attempted: an upload Pontoon refused is not a fix sent.
+    done = (suggest.stored_count(sent) if args.submit
+            else sum(len(r["items"]) for r in sent))
+    print(f"  {done} of {len(found)} fix(es) "
+          f"{'stored in Pontoon' if args.submit else 'ready to send'}, "
           f"{len(dismissals)} dismissal(s), {len(skipped)} left open")
     return errors
 

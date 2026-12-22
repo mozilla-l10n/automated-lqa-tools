@@ -636,20 +636,45 @@ def run(suite) -> None:
     check(result["error"] == 500 and len(sent) == 1 and waits == [],
           "any other failure is not sent again: Pontoon may have stored part of it")
 
-    waits, answers = [], [_http(429, "5"), _Resp(b'{"a": 1}')]
+    def _reading(answers):
+        """What a read gives or raises, its waits, and the answers left over."""
+        waits = []
 
-    def _opening(req, timeout=None):
-        a = answers.pop(0)
-        if isinstance(a, Exception):
-            raise a
-        return a
-    real_open, _ur.urlopen = _ur.urlopen, _opening
-    try:
-        got = _sg_post._get_json("https://pontoon.invalid/x", "tok", sleep=waits.append)
-    finally:
-        _ur.urlopen = real_open
+        def urlopen(req, timeout=None):
+            a = answers.pop(0)
+            if isinstance(a, Exception):
+                raise a
+            return a
+        real, _ur.urlopen = _ur.urlopen, urlopen
+        try:
+            got = _sg_post._get_json("https://pontoon.invalid/x", "tok", sleep=waits.append)
+        except _ue.HTTPError as exc:
+            got = exc.code
+        finally:
+            _ur.urlopen = real
+        return got, waits, answers
+
+    got, waits, _ = _reading([_http(429, "5"), _Resp(b'{"a": 1}')])
     check(got == {"a": 1} and waits == [5],
           "a throttled read is waited out, not taken for a string Pontoon lacks")
+    # firefox_ios de and sl each lost their only fix to one 500 on a read,
+    # in a job that ended green.
+    pauses = list(_sg_post.READ_ERROR_WAITS)
+    got, waits, _ = _reading([_http(500), _http(429, "7"), _http(502), _Resp(b'{"a": 1}')])
+    check(got == {"a": 1} and waits == [pauses[0], 7, pauses[1]],
+          "a read Pontoon answered with a 5xx is tried again: it stores nothing")
+    got, waits, _ = _reading([_http(500) for _ in range(len(pauses) + 1)])
+    check(got == 500 and waits == pauses, "and gives up after the last wait")
+    got, waits, left = _reading([_http(404), _Resp(b'{"a": 1}')])
+    check(got == 404 and waits == [] and len(left) == 1,
+          "a 404 is an answer, not tried again")
+
+    # firefox de logged "35 of 35 fix(es) sent" with 24 of them refused.
+    check(_sg_post.stored_count([
+        {"items": [{"key": ["a"]}, {"key": ["b"]}], "result": {"error": 500, "detail": ""}},
+        {"items": [{"key": ["c"]}, {"key": ["d"]}],
+         "result": {"failed_checks": [{"key": ["d"], "errors": ["x"]}]}},
+    ]) == 1, "only what Pontoon stored is counted as stored")
 
     suite.section("A group picks the strings, and each string brings all its findings")
     # fy-NL `page-info-page`: a group-E run fixed its E finding and sent
