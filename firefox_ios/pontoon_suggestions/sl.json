@@ -1093,6 +1093,40 @@
    "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=321030",
    "outcome": "moved",
    "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+   "string_id": "NativeErrorPage.Security.BadCert.Description.v162",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+     "NativeErrorPage.Security.BadCert.Description.v162"
+    ]
+   },
+   "fids": [
+    "a9c39752f846"
+   ],
+   "findings": [
+    "\"emails\" is rendered as \"druge vnesene podatke\" (other entered data), so e-mails are dropped from the list of things at risk."
+   ],
+   "source": "Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.",
+   "original": "Nekdo, ki bi se izdajal za to spletno mesto, bi lahko poskušal ukrasti vaše podatke o bančni kartici, gesla ali druge vnesene podatke.",
+   "text": "Nekdo, ki bi se izdajal za to spletno mesto, bi lahko poskušal ukrasti vaše podatke o bančni kartici, gesla ali e-poštna sporočila.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source lists emails as something at risk, but the translation said \"druge vnesene podatke\" (other entered data). I replaced it with \"e-poštna sporočila\".",
+   "pontoon_pk": 12698707,
+   "posted_comment": {
+    "id": 33945,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }
