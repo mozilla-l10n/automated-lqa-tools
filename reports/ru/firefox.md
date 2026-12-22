@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 724 of 18,940 |
+| **Strings reviewed this run** | 93 of 19,032 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,210 +18,60 @@ Also for ru: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (39)
+### 🆕 New findings (10)
 
-- `csp-obsolete-block-all-mixed-content` — `dom/dom/csp.ftl` — The CSP directive name block-all-mixed-content is translated into Russian instead of being kept as the identifier.
-    - Current: `делает блокирование всего смешанного содержимого устаревшим`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ because mixed content display upgrading makes block-all-mixed-content obsolete.`
-    - Suggest: `делает директиву block-all-mixed-content устаревшей`
-    - In the en-US, block-all-mixed-content is a literal CSP directive keyword, like the other keywords kept verbatim across this file ('unsafe-eval', report-uri, etc.). Translating it means developers can no longer recognise which directive is obsolete.
-- `csp-report-only-script-violation` — `dom/dom/csp.ftl` — «блокировать скрипт … от выполнения» copies the English 'block … from being executed' word for word and is not grammatical Russian.
-    - Current: `Настройки страницы будут блокировать скрипт ({ $effectiveDirective }) на { $source } от выполнения`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
-    - Suggest: `Настройки страницы будут блокировать выполнение скрипта ({ $effectiveDirective }) на { $source }`
-    - Russian does not use «блокировать X от выполнения». The sibling strings correctly say «блокировать выполнение скрипта».
-- `dom-deprecated-gamepad-haptic-actuators` — `dom/dom/deprecations.ftl` — The API identifier Gamepad.hapticActuators is misspelled as Gamepad.rapticActuators.
-    - Current: `Gamepad.rapticActuators`
-    - Source: `Gamepad.hapticActuators is non-standard and deprecated.`
-    - Suggest: `Gamepad.hapticActuators`
-    - The en-US names the API Gamepad.hapticActuators. This is a code identifier and must match exactly. The typo names an API that doesn't exist, so developers can't look it up.
-- `dom-deprecated-sync-xml-http-request` — `dom/dom/deprecations.ftl` — 'Detrimental' is translated as 'вредоносного' (malicious, as with malware) instead of 'вредного' (harmful).
-    - Current: `вредоносного воздействия`
-    - Source: `Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user’s experience. For more help { $url }`
-    - Suggest: `вредного воздействия`
-    - The en-US says synchronous XHR is bad for the user's experience. 'Вредоносный' means malicious, the word used for malware, which is the wrong word here. 'Вредный' or 'негативного влияния' gives the intended meaning.
-- `dom-deprecated-testing-interface` — `dom/dom/deprecations.ftl` — Uses «об его» where standard Russian uses «о» before the pronoun «его».
-    - Current: `об его устаревании`
-    - Source: `TestingDeprecatedInterface is a testing-only interface and this is its testing deprecation message.`
-    - Suggest: `о его устаревании`
-    - Standard Russian uses the preposition «о» before the pronoun «его». «Об его» is casual or old-fashioned.
-- `dom-deprecated-testing-method` — `dom/dom/deprecations.ftl` — Uses «об его» where standard Russian uses «о» before the pronoun «его».
-    - Current: `об его устаревании`
-    - Source: `TestingDeprecatedInterface.deprecatedMethod() is a testing-only method and this is its testing deprecation message.`
-    - Suggest: `о его устаревании`
-    - Standard Russian uses the preposition «о» before the pronoun «его». «Об его» is casual or old-fashioned.
-- `dom-deprecated-testing-attribute` — `dom/dom/deprecations.ftl` — Uses «об его» where standard Russian uses «о» before the pronoun «его».
-    - Current: `об его устаревании`
-    - Source: `TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.`
-    - Suggest: `о его устаревании`
-    - Standard Russian uses the preposition «о» before the pronoun «его». «Об его» is casual or old-fashioned.
-- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — The Russian says the element moved the document, but the source means the element moved to another document.
-    - Current: `запрашивающий элемент переместил документ`
-    - Source: `Request for fullscreen was denied because requesting element has moved document.`
-    - Suggest: `запрашивающий элемент был перемещён в другой документ`
-    - In en-US, "has moved document" means the element changed which document it belongs to. "переместил документ" makes the element the thing that moved the document.
-- `html-parser-encoding-meta-user-defined` — `dom/dom/htmlparser.ftl` — "вместо совместимости" means "instead of compatibility", which reverses the reason: the source says the reinterpretation was done for compatibility.
-    - Current: `Это было интерпретировано как объявление windows-1252 вместо совместимости с`
-    - Source: `A meta tag was used to declare the character encoding as x-user-defined. This was interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts. This site should migrate…`
-    - Suggest: `Вместо этого оно было интерпретировано как объявление windows-1252 для совместимости с`
-    - In en-US, "instead" goes with the reinterpretation (windows-1252 rather than x-user-defined), and "for compatibility" gives the reason. The Russian turns this into "instead of compatibility".
-- `html-parser-error-unquoted-attribute-lt` — `dom/dom/htmlparser.ftl` — "нехватает" is misspelled; the negated verb is written separately.
-    - Current: `нехватает`
-    - Source: `“<” in an unquoted attribute value. Probable cause: Missing “>” immediately before.`
-    - Suggest: `не хватает`
-    - Russian spelling: «не хватает» is written as two words.
-- `html-parser-error-unquoted-attribute-start-lt` — `dom/dom/htmlparser.ftl` — "нехватает" is misspelled; the negated verb is written separately.
-    - Current: `нехватает`
-    - Source: `“<” at the start of an unquoted attribute value. Probable cause: Missing “>” immediately before.`
-    - Suggest: `не хватает`
-    - Russian spelling: «не хватает» is written as two words.
-- `html-parser-error-bad-char-before-attribute-name-lt` — `dom/dom/htmlparser.ftl` — "нехватает" is misspelled; the negated verb is written separately.
-    - Current: `нехватает`
-    - Source: `Saw “<” when expecting an attribute name. Probable cause: Missing “>” immediately before.`
-    - Suggest: `не хватает`
-    - Russian spelling: «не хватает» is written as two words.
-- `html-parser-error-unescaped-ampersand-interpreted-as-character-reference` — `dom/dom/htmlparser.ftl` — The parenthetical word "вероятно" is not set off by commas.
-    - Current: `«&» вероятно должен`
-    - Source: `The string following “&” was interpreted as a character reference. (“&” probably should have been escaped as “&amp;”.)`
-    - Suggest: `«&», вероятно, должен`
-    - Russian punctuation requires commas around the parenthetical word «вероятно».
-- `html-parser-error-not-semicolon-terminated` — `dom/dom/htmlparser.ftl` — The parenthetical word "вероятно" is not set off by commas.
-    - Current: `«&» вероятно должен`
-    - Source: `Named character reference was not terminated by a semicolon. (Or “&” should have been escaped as “&amp;”.)`
-    - Suggest: `«&», вероятно, должен`
-    - Russian punctuation requires commas around the parenthetical word «вероятно».
-- `html-parser-error-no-named-character-match` — `dom/dom/htmlparser.ftl` — The parenthetical word "вероятно" is not set off by commas.
-    - Current: `«&» вероятно должен`
-    - Source: `“&” did not start a character reference. (“&” probably should have been escaped as “&amp;”.)`
-    - Suggest: `«&», вероятно, должен`
-    - Russian punctuation requires commas around the parenthetical word «вероятно».
-- `html-parser-error-heading-when-heading-open` — `dom/dom/htmlparser.ftl` — The verb «быть» is missing after «не может», so the sentence is ungrammatical.
-    - Current: `не может потомком`
-    - Source: `Heading cannot be a child of another heading.`
-    - Suggest: `не может быть потомком`
-    - The en-US reads 'Heading cannot be a child of another heading.' «Не может» needs the infinitive «быть» before the instrumental «потомком». Without it the sentence is ungrammatical.
-- `layout-compositor-animation-warning-non-scaling-stroke` — `dom/dom/layout.ftl` — "non-scaling-stroke elements" is rendered as elements without a stroke at scale instead of elements with a non-scaling stroke.
-    - Current: `элементы без обводки в масштабе`
-    - Source: `Animations of ‘transform’ on content containing non-scaling-stroke elements cannot be run on the compositor`
-    - Suggest: `элементы с немасштабируемой обводкой (non-scaling-stroke)`
-    - The en-US refers to elements using the SVG non-scaling-stroke (a stroke that doesn't scale). The Russian says the elements have no stroke at scale, which is a different meaning.
-- `layout-image-map-rect-bounds-error` — `dom/dom/layout.ftl` — Non-standard spelling "тэга"; the norm and the rest of the dom strings use "тег" (sibling strings use "элемента").
-    - Current: `тэга <area shape="rect">`
-    - Source: `The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.`
-    - Suggest: `элемента <area shape="rect">`
-    - The dictionary norm is "тег", which htmlparser.ftl uses throughout. The parallel image-map strings in this file use "элемента".
-- `css-property-inherits-missing` — `dom/dom/layout.ftl` — The technical term “inherits” was translated as «Наследуемый», although the developer comment says not to translate it.
-    - Current: `Наследуемый дескриптор @property отсутствует.`
-    - Source: `@property inherits descriptor is missing.`
-    - Suggest: `Дескриптор inherits правила @property отсутствует.`
-    - The developer comment says “inherits” is a technical term (the @property descriptor name) and must stay as is. «Наследуемый дескриптор» means “an inherited descriptor”, which doesn't name the inherits descriptor at all. The next string, css-property-inherits-invalid, correctly keeps «Дескриптор inherits … правила @property».
-- `accessibility-infobar-text-label-issue-document-title` — `devtools/shared/highlighters.ftl` — "Title" is rendered as the "title" attribute, but a document's title is the <title> element, not an attribute.
-    - Current: `Документы должны иметь атрибут title.`
-    - Source: `Documents must have a title.`
-    - Suggest: `Документы должны иметь заголовок.`
-    - The en-US says documents must have a title. That is the document title from the <title> element. The `title` attribute is something else, so a developer reading the Russian would be sent looking for the wrong thing.
-- `accessibility-infobar-text-label-issue-heading-content` — `devtools/shared/highlighters.ftl` — "Visible text content" is rendered as "visible text label" (видимую текстовую метку).
-    - Current: `видимую текстовую метку`
-    - Source: `Headings should have visible text content.`
-    - Suggest: `видимое текстовое содержимое`
-    - The source asks for headings to have visible text content. The Russian asks for a visible text label instead, which looks copied from the form-elements message and changes what is being checked.
-- `accessibility-enable-disabled-by-pref` — `devtools/client/accessibility.ftl` — The pronoun «Он» does not agree with the feminine noun «Служба» it refers to.
-    - Current: `Он отключена`
-    - Source: `Accessibility service can not be turned on. It is turned off via accessibility services privacy preference.`
-    - Suggest: `Она отключена`
-    - The subject of the previous sentence is «Служба» (feminine), so the pronoun must be «Она»; «Он отключена» is ungrammatical.
-- `accessibility-badge-text-label` — `devtools/client/accessibility.ftl` — The badge renders "text label" as «текстовое поле» (text field) instead of «текстовая метка».
-    - Current: `текстовое поле`
-    - Source: `(value): text label title: Does not meet WCAG standards for text alternative.`
-    - Suggest: `текстовая метка`
-    - en-US "text label" refers to the text-label accessibility check. «текстовое поле» means a text input field. The matching filter accessibility-filter-text-label correctly uses «Текстовые метки».
-- `colorpicker-tooltip-alpha-slider-title` — `devtools/client/colorpicker.ftl` — "Opacity" is rendered as «Прозрачность» (transparency), the opposite quantity.
-    - Current: `Прозрачность`
-    - Source: `Opacity`
-    - Suggest: `Непрозрачность`
-    - The en-US label is "Opacity" for the alpha slider; «Прозрачность» means transparency, which is the inverse of opacity, so the label describes the slider's scale backwards.
-- `profile-missing-message` — `toolkit/toolkit/global/profileStartup.ftl` — The brand name is in quotes, so it reads as a profile named after the product instead of "your Firefox profile".
-    - Current: `ваш профиль «{ -brand-product-name }»`
-    - Source: `Your { -brand-product-name } profile cannot be loaded. It may be missing or inaccessible.`
-    - Suggest: `ваш профиль { -brand-product-name }`
-    - en-US says "Your { -brand-product-name } profile". Putting the brand in guillemets after «профиль» makes it look like the profile's name. Sibling strings in this file write «Ваш профиль { -brand-product-name }» without quotes.
-- `profile-selection-no-profile-selected-message` — `toolkit/toolkit/global/profileSelection.ftl` — There is an unnecessary comma before a single «или» joining two parallel verbs.
-    - Current: `{ -brand-short-name }, или создайте новый`
-    - Source: `Please select a profile to begin { -brand-short-name }, or create a new profile.`
-    - Suggest: `{ -brand-short-name } или создайте новый`
-    - In Russian, a single «или» joining parallel parts of a sentence (here «Выберите… или создайте…») takes no comma.
-- `ai-smart-form-fill-address-select-toggle` — `browser/browser/aiWindow.ftl` — The Russian makes "saved" describe the selection instead of the address, so the label no longer means "toggle selection of the saved address".
-    - Current: `Переключить сохранённый выбор адресов для «{ $address }»`
-    - Source: `aria-label: Toggle saved address selection for “{ $address }”`
-    - Suggest: `Переключить выбор сохранённого адреса «{ $address }»`
-    - In the en-US, "saved" describes the address. The toggle selects or deselects one saved address. The Russian reads as "toggle the saved selection of addresses for X": the adjective is attached to the wrong noun and "address" is in the plural, which misdescribes the control to screen-reader users.
-- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — "Blog home" (the blog's home page) is rendered as «домашний блог» (a home blog).
-    - Current: `появился на домашнем блоге`
-    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
-    - Suggest: `появился на главной странице блога`
-    - In en-US, "Lasagna recipe appears on blog home" means the recipe shows up on the blog's main page. «на домашнем блоге» means "on a home/domestic blog", which is a different idea.
-- `smartwindow-tasks-page-empty-title` — `browser/browser/aiWindow.ftl` — "Watch" in the sense of monitoring is rendered as "look at/view" («Смотрите»).
-    - Current: `Смотрите то, что важно`
-    - Source: `Watch what matters`
-    - Suggest: `Следите за тем, что важно`
-    - The feature tracks prices and content on pages, so "watch" means keep track of. The page description translates it as «следить», but «Смотрите» means look at or view.
-- `smartwindow-tasks-page-group-paused` — `browser/browser/aiWindow.ftl` — The group heading uses a short-form participle that doesn't match the full adjective in the sibling heading «Активные».
-    - Current: `Приостановлены`
-    - Source: `Paused`
-    - Suggest: `Приостановленные`
-    - Both strings are headings for groups of tasks. «Активные» is a full adjective, while «Приостановлены» is a predicate form that reads as an incomplete sentence.
-- `smartwindow-tasks-details-schedule-weekly-sunday` — `browser/browser/aiWindow.ftl` — The preposition «в» is missing before the time.
-    - Current: `по воскресеньям { $time }`
-    - Source: `Check weekly on Sunday at { $time }`
-    - Suggest: `по воскресеньям в { $time }`
-    - The source says "at { $time }". Russian needs «в» before a clock time, and the daily and Thursday strings have it.
-- `smartwindow-tasks-details-schedule-weekly-monday` — `browser/browser/aiWindow.ftl` — The preposition «в» is missing before the time.
-    - Current: `в понедельник { $time }`
-    - Source: `Check weekly on Monday at { $time }`
-    - Suggest: `по понедельникам в { $time }`
-    - The source says "at { $time }" and Russian needs «в» before a clock time. «по понедельникам» also matches the weekly wording used for Sunday, Tuesday and Thursday.
-- `smartwindow-tasks-details-schedule-weekly-tuesday` — `browser/browser/aiWindow.ftl` — The preposition «в» is missing before the time.
-    - Current: `по вторникам { $time }`
-    - Source: `Check weekly on Tuesday at { $time }`
-    - Suggest: `по вторникам в { $time }`
-    - The source says "at { $time }". Russian needs «в» before a clock time.
-- `smartwindow-tasks-details-schedule-weekly-wednesday` — `browser/browser/aiWindow.ftl` — The preposition «в» is missing before the time.
-    - Current: `в среду { $time }`
-    - Source: `Check weekly on Wednesday at { $time }`
-    - Suggest: `по средам в { $time }`
-    - The source says "at { $time }" and Russian needs «в» before a clock time. «по средам» also matches the weekly wording used for the other days.
-- `smartwindow-tasks-chat-page-not-watchable` — `browser/browser/aiWindow.ftl` — "watching works on regular web pages" was mistranslated as "I watch over works on regular web pages".
-    - Current: `слежу за работами на обычных веб-страницах`
-    - Source: `I can’t watch this page — watching works on regular web pages, not { -brand-short-name }’s own screens.<br/> Open the page you want checked and type { $command } there.`
-    - Suggest: `отслеживание работает только на обычных веб-страницах`
-    - In en-US "works" is a verb (the watching feature functions on regular pages). The translation read it as the noun "работы", which makes no sense.
-- `smartwindow-tasks-chat-watching-daily` — `browser/browser/aiWindow.ftl` — Wrong tense: "когда нахожу" after the future "сообщу".
-    - Current: `когда нахожу контент`
-    - Source: `I’ll check { $monitorName } daily at { $time }. I’ll notify you when I find content matching your task. View or edit this task anytime at <a data-l10n-name="tasks">about:smartwindowtasks</a>.`
-    - Suggest: `когда найду контент`
-    - After the future "Я сообщу", the clause needs the perfective future "найду". The present "нахожу" is ungrammatical here.
-- `smartwindow-tasks-chat-watching-daily` — `browser/browser/aiWindow.ftl` — The sentence has no predicate ("можно" is missing), so it reads as a fragment.
-    - Current: `Просмотреть или изменить эту задачу в любое время`
-    - Source: `I’ll check { $monitorName } daily at { $time }. I’ll notify you when I find content matching your task. View or edit this task anytime at <a data-l10n-name="tasks">about:smartwindowtasks</a>.`
-    - Suggest: `Просмотреть или изменить эту задачу можно в любое время`
-    - A bare infinitive with no modal word is not a complete sentence here. The weekly variant correctly uses "можно".
-- `smartwindow-tasks-details-schedule-weekly-friday` — `browser/browser/aiWindow.ftl` — The preposition "в" before the time is missing.
-    - Current: `по пятницам { $time }`
-    - Source: `Check weekly on Friday at { $time }`
-    - Suggest: `по пятницам в { $time }`
-    - en-US "at { $time }". In Russian a clock time needs "в"; without it the phrase is ungrammatical.
-- `smartwindow-tasks-details-schedule-weekly-saturday` — `browser/browser/aiWindow.ftl` — The preposition "в" before the time is missing.
-    - Current: `по субботам { $time }`
-    - Source: `Check weekly on Saturday at { $time }`
-    - Suggest: `по субботам в { $time }`
-    - en-US "at { $time }". In Russian a clock time needs "в"; without it the phrase is ungrammatical.
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — `widget-composer-tip-describe` uses straight double quotes
+    - Current: `Опишите, что он должен делать и показывать, например, "Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги".`
+    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
+    - The locale's quote convention is `guillemet` (1394 occurrences).
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — `widget-composer-example-books` uses straight double quotes
+    - Current: `Сделать журнал чтения книг, который начинается с "Гордости и предубеждения" на странице 120 из 432 и заканчивая "Хоббитом" с 5 звездами. Я могу добавлять, редактировать и удалять книги, обновлять мою страницу и оцениват…`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - The locale's quote convention is `guillemet` (1394 occurrences).
+- `dom-xul-processing-instruction-not-in-prolog` — `dom/dom/dom.ftl` — The XML term "prolog" is left in English instead of being translated and declined as «пролога».
+    - Current: `за пределами prolog`
+    - Source: `<?{ $target }?> processing instruction does not have any effect outside the prolog.`
+    - Suggest: `за пределами пролога`
+    - The developer comment explains that the prolog is a concept (the part of an XML document before its root element), not a code identifier. Russian has an established term for it, «пролог». Leaving the English word here also breaks the grammar, because it needs the genitive case after «за пределами».
+- `widget-composer-disclaimer` — `browser/browser/customWidgets.ftl` — The second sentence has no subject, so «у вас работает» is ungrammatical.
+    - Current: `Убедитесь, что у вас работает так, как ожидалось.`
+    - Source: `Widgets are built with AI. Check that yours works as expected.`
+    - Suggest: `Убедитесь, что ваш виджет работает так, как ожидалось.`
+    - The en-US says 'Check that yours works as expected'. The Russian drops 'yours' (the widget), which leaves the verb with no subject.
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — Straight double quotes are used where the locale uses guillemets.
+    - Current: `"Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги"`
+    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
+    - Suggest: `«Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги»`
+    - The ru convention is guillemets.
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — 'The Hobbit finished with 5 stars' is mistranslated as the log ending with The Hobbit, and the clause mixes «который начинается» with «заканчивая».
+    - Current: `и заканчивая "Хоббитом" с 5 звездами`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - Suggest: `и «Хоббита», прочитанного и оценённого на 5 звёзд`
+    - The source means The Hobbit is a book already read and rated 5 stars, not the end of the log. The mismatched verb forms are also ungrammatical, and the straight quotes go against the guillemet convention.
+- `widget-composer-example-word` — `browser/browser/customWidgets.ftl` — 'Word of the day widget' is rendered as 'widget of the day'.
+    - Current: `Виджет дня, который`
+    - Source: `label: A word of the day prompt: Make a word of the day widget that picks a new word each day from a built-in list of 30 words and shows its meaning and an example sentence, with arrows to go back through the past week’…`
+    - Suggest: `Создай виджет «Слово дня», который`
+    - The source asks for a widget showing a word of the day. «Виджет дня» means something else, and the 'Make' instruction is dropped.
+- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — 'Your website rules' is rendered as rules of the user's own website.
+    - Current: `Правила вашего веб-сайта всегда применяются в первую очередь.`
+    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
+    - Suggest: `Ваши правила для веб-сайтов всегда применяются в первую очередь.`
+    - The source means the per-site VPN rules the user has set, not a website the user owns.
+- `widget-composer-examples-intro` — `browser/browser/customWidgets.ftl` — There is a comma before a single «или» that joins two verbs sharing one subject.
+    - Current: `Начните с этих примеров, или напишите`
+    - Source: `Start with these examples, or write your own…`
+    - Suggest: `Начните с этих примеров или напишите`
+    - In Russian punctuation, a single «или» joining two verbs is not preceded by a comma.
+- `newtab-widget-manage-custom-widgets-title` — `browser/browser/newtab/newtab.ftl` — "Custom widgets" is rendered as «Настраиваемые виджеты» ("configurable widgets"), but the same feature uses «пользовательские виджеты» everywhere else.
+    - Current: `Настраиваемые виджеты`
+    - Source: `Custom widgets`
+    - Suggest: `Пользовательские виджеты`
+    - In this feature, "custom widgets" are widgets the user created. «Настраиваемые» means configurable, which is a different concept. The neighbouring strings (newtab-widget-manage-custom-widgets-button, newtab-widget-about-title) use «пользовательские виджеты», so this section heading doesn't match the button and dialog that sit right next to it.
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `item-formdata-prefs` — `browser/browser/sanitize.ftl` — en-US "Saved form info"; "saved" attaches to the info. Current: Информация о сохранённой форме → Suggest: Сохранённые данные форм
-    - Current: `Информация о сохранённой форме`
-    - Source: `accesskey: o label: Saved form info`
-    - Suggest: `Сохранённые данные форм`
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -231,11 +81,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `more-from-moz-solo-title-2` — `browser/browser/preferences/moreFromMozilla.ftl` — en-US "AI Website Creator". Current: Создатель ИИ-веб-сайта (creator of an AI website) → Suggest: ИИ-конструктор веб-сайтов
-    - Current: `Создатель ИИ-веб-сайта`
-    - Suggest: `ИИ-конструктор веб-сайтов`
+_Nothing retired._
 
 ---
 
@@ -243,8 +91,8 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,940 |
+| Files | 366 |
+| Strings | 19,032 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -258,7 +106,7 @@ _Nothing to re-read._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 180 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 0 |
+| Typography deviations from this locale's own norm | 2 |
 
 ### Completeness
 
@@ -270,12 +118,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 1385, `straight-double` 28, `curly-single` 6, `curly-double` 1 | **guillemet** |
+| quotes | `guillemet` 1394, `straight-double` 31, `curly-single` 6, `curly-double` 1 | **guillemet** |
 | apostrophe | `typographic` 14, `straight` 20 | _mixed_ |
-| ellipsis | `char` 466 | **char** |
+| ellipsis | `char` 467 | **char** |
 | dash | `em` 155, `en` 3 | **em** |
 | nbsp | `total` 5, `before-punctuation` 2, `space-before-punctuation` 7 | _mixed_ |
-| register | `informal` 1082, `formal` 3701 | **formal** |
+| register | `informal` 1104, `formal` 3720 | **formal** |
 
 ---
 
@@ -286,7 +134,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (656)
+## 3. Open findings (666)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -301,9 +149,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 43 |
-| 2 | Wrong content (says something other than the English) | 315 |
-| 3 | Degraded language (grammar, spelling, terminology) | 283 |
-| 4 | Cosmetic (typography, spacing) | 15 |
+| 2 | Wrong content (says something other than the English) | 318 |
+| 3 | Degraded language (grammar, spelling, terminology) | 286 |
+| 4 | Cosmetic (typography, spacing) | 19 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -589,6 +437,16 @@ _Also listed under their own category below._
     - Current: `Мы сделали страницу со ссылками лёгкой для передачи.`
     - Source: `We made an easy to share page with your links. It can’t be edited or deleted and expires after 7 days.`
     - Suggest: `Мы создали страницу с вашими ссылками, которой легко поделиться.`
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — 'The Hobbit finished with 5 stars' is mistranslated as the log ending with The Hobbit, and the clause mixes «который начинается» with «заканчивая».
+    - Current: `и заканчивая "Хоббитом" с 5 звездами`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - Suggest: `и «Хоббита», прочитанного и оценённого на 5 звёзд`
+    - The source means The Hobbit is a book already read and rated 5 stars, not the end of the log. The mismatched verb forms are also ungrammatical, and the straight quotes go against the guillemet convention.
+- `widget-composer-example-word` — `browser/browser/customWidgets.ftl` — 'Word of the day widget' is rendered as 'widget of the day'.
+    - Current: `Виджет дня, который`
+    - Source: `label: A word of the day prompt: Make a word of the day widget that picks a new word each day from a built-in list of 30 words and shows its meaning and an example sentence, with arrows to go back through the past week’…`
+    - Suggest: `Создай виджет «Слово дня», который`
+    - The source asks for a widget showing a word of the day. «Виджет дня» means something else, and the 'Make' instruction is dropped.
 - `customize-mode-uidensity` — `browser/browser/customizeMode.ftl` — en-US "Density". Current: Значки (= Icons) → Suggest: Плотность (customize-mode-uidensity-link already uses "плотности окон")
     - Current: `Значки`
     - Source: `label: Density`
@@ -639,13 +497,7 @@ _Also listed under their own category below._
 - `link-preview-optin-message` — `browser/browser/genai.ftl` — "key points" as "ключевые точки" — genai.ftl — a geometric term. Affects link-preview-key-points-header, link-preview-key-points-disclaimer, link-preview-settings-key-points, link-preview-optin-message, link-preview-generation-error-missing-data-v2, link-preview-setup-faster-next-time, link-preview-first-time-setup-message (7 strings) → Suggest: ключевые моменты / основные тезисы
     - Source: `{ -brand-short-name } uses AI to read the beginning of the page and generate a few key points. To prioritize your privacy, this happens on your device.`
     - Suggest: `ключевые моменты`
-- `link-preview-settings-key-points` — `browser/browser/genai.ftl` — "key points" as "ключевые точки" — genai.ftl — a geometric term. Affects link-preview-key-points-header, link-preview-key-points-disclaimer, link-preview-settings-key-points, link-preview-optin-message, link-preview-generation-error-missing-data-v2, link-preview-setup-faster-next-time, link-preview-first-time-setup-message (7 strings) → Suggest: ключевые моменты / основные тезисы
-    - Source: `label: Allow AI to read the beginning of the page and generate key points`
-    - Suggest: `ключевые моменты`
-- `link-preview-setup-faster-next-time` — `browser/browser/genai.ftl` — "key points" as "ключевые точки" — genai.ftl — a geometric term. Affects link-preview-key-points-header, link-preview-key-points-disclaimer, link-preview-settings-key-points, link-preview-optin-message, link-preview-generation-error-missing-data-v2, link-preview-setup-faster-next-time, link-preview-first-time-setup-message (7 strings) → Suggest: ключевые моменты / основные тезисы
-    - Source: `You’ll see key points more quickly next time.`
-    - Suggest: `ключевые моменты`
-- _…and 269 more; see `state/` for the full list._
+- _…and 272 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -695,16 +547,16 @@ _Also listed under their own category below._
 - `aiwindow-firstrun-memories-subtitle` — `browser/browser/aiWindow.ftl` — Spurious comma: before a single или in elevation-more-elevated, pleaseSelect, policy-Bookmarks, safeb-blocked-phishing-page-error-desc-override, helpus-referrals, aiwindow-firstrun-memories-subtitle; before и in mr2022-onboarding-mobile-download-subtitle, newtab-wallpaper-feature-highlight-subtitle, details-notification-hard-blocked-other; after a leading prepositional phrase in abuse-report-sett…
     - Current: `или`
     - Source: `{ -smart-window-brand-name } can learn from your chats, browsing, or both to create memories. They make answers more helpful over time.`
-- `smartwindow-tasks-chat-watching-daily` — `browser/browser/aiWindow.ftl` — Wrong tense: "когда нахожу" after the future "сообщу".
-    - Current: `когда нахожу контент`
-    - Source: `I’ll check { $monitorName } daily at { $time }. I’ll notify you when I find content matching your task. View or edit this task anytime at <a data-l10n-name="tasks">about:smartwindowtasks</a>.`
-    - Suggest: `когда найду контент`
-    - After the future "Я сообщу", the clause needs the perfective future "найду". The present "нахожу" is ungrammatical here.
 - `smartwindow-tasks-chat-watching-daily` — `browser/browser/aiWindow.ftl` — The sentence has no predicate ("можно" is missing), so it reads as a fragment.
     - Current: `Просмотреть или изменить эту задачу в любое время`
     - Source: `I’ll check { $monitorName } daily at { $time }. I’ll notify you when I find content matching your task. View or edit this task anytime at <a data-l10n-name="tasks">about:smartwindowtasks</a>.`
     - Suggest: `Просмотреть или изменить эту задачу можно в любое время`
     - A bare infinitive with no modal word is not a complete sentence here. The weekly variant correctly uses "можно".
+- `smartwindow-tasks-chat-watching-daily` — `browser/browser/aiWindow.ftl` — Wrong tense: "когда нахожу" after the future "сообщу".
+    - Current: `когда нахожу контент`
+    - Source: `I’ll check { $monitorName } daily at { $time }. I’ll notify you when I find content matching your task. View or edit this task anytime at <a data-l10n-name="tasks">about:smartwindowtasks</a>.`
+    - Suggest: `когда найду контент`
+    - After the future "Я сообщу", the clause needs the perfective future "найду". The present "нахожу" is ungrammatical here.
 - `smartwindow-tasks-details-schedule-weekly-friday` — `browser/browser/aiWindow.ftl` — The preposition "в" before the time is missing.
     - Current: `по пятницам { $time }`
     - Source: `Check weekly on Friday at { $time }`
@@ -782,6 +634,11 @@ _Also listed under their own category below._
     - Current: `о утечках`
     - Source: `{$total ->} [1] This will remove the password saved to { -brand-short-name } on all your synced devices and remove any breach alerts. You cannot undo this action. [other] This will remove all passwords saved to { -brand…`
     - Suggest: `об утечках`
+- `widget-composer-disclaimer` — `browser/browser/customWidgets.ftl` — The second sentence has no subject, so «у вас работает» is ungrammatical.
+    - Current: `Убедитесь, что у вас работает так, как ожидалось.`
+    - Source: `Widgets are built with AI. Check that yours works as expected.`
+    - Suggest: `Убедитесь, что ваш виджет работает так, как ожидалось.`
+    - The en-US says 'Check that yours works as expected'. The Russian drops 'yours' (the widget), which leaves the verb with no subject.
 - `sidebar-callout-survey-keep-website-open` — `browser/browser/featureCallout.ftl` — открытыми → открытым
     - Current: `открытыми`
     - Source: `Keep a website, like email or calendar, open in the sidebar as you browse`
@@ -887,10 +744,7 @@ _Also listed under their own category below._
 - `origin-controls-state-no-access` — `browser/browser/originControls.ftl` — origin-controls-option-all-domains (.label), origin-controls-state-no-access, origin-controls-state-always-on — originControls.ftl — en-US "site(s)" rendered as страницах, while origin-controls-state-quarantined and the toolbar tooltip in the same file correctly use сайт
     - Source: `Can’t read and change data on this site`
     - Suggest: `.label`
-- `policy-Bookmarks` — `browser/browser/policies/policies-descriptions.ftl` — Spurious comma: before a single или in elevation-more-elevated, pleaseSelect, policy-Bookmarks, safeb-blocked-phishing-page-error-desc-override, helpus-referrals, aiwindow-firstrun-memories-subtitle; before и in mr2022-onboarding-mobile-download-subtitle, newtab-wallpaper-feature-highlight-subtitle, details-notification-hard-blocked-other; after a leading prepositional phrase in abuse-report-sett…
-    - Current: `или`
-    - Source: `Create bookmarks in the Bookmarks toolbar, Bookmarks menu, or a specified folder inside them.`
-- _…and 128 more; see `state/` for the full list._
+- _…and 129 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -977,6 +831,11 @@ _Also listed under their own category below._
 - `newtab-section-toast-follow` — `browser/browser/newtab/newtab.ftl` — newtab-section-toast-follow/-unfollow and newtab-section-mangage-topics-followed-topics-empty-state use читаете/отслеживаете while every button and aria-label uses подписаться/отписаться, per the dev comment
     - Source: `message: You’re now following { $topic }.`
     - Suggest: `-unfollow`
+- `newtab-widget-manage-custom-widgets-title` — `browser/browser/newtab/newtab.ftl` — "Custom widgets" is rendered as «Настраиваемые виджеты» ("configurable widgets"), but the same feature uses «пользовательские виджеты» everywhere else.
+    - Current: `Настраиваемые виджеты`
+    - Source: `Custom widgets`
+    - Suggest: `Пользовательские виджеты`
+    - In this feature, "custom widgets" are widgets the user created. «Настраиваемые» means configurable, which is a different concept. The neighbouring strings (newtab-widget-manage-custom-widgets-button, newtab-widget-about-title) use «пользовательские виджеты», so this section heading doesn't match the button and dialog that sit right next to it.
 - `create-backup-screen-2-easy-list-1` — `browser/browser/newtab/onboarding.ftl` — fx-backup-confirmation-screen-easy-setup-item-text-1 журнал vs create-backup-screen-2-easy-list-1 история
     - Source: `Bookmarks, history, settings, and more`
     - Suggest: `журнал`
@@ -1083,13 +942,28 @@ _Also listed under their own category below._
     - Source: `Take a screenshot of the viewport`
 - `storage-tree-labels-session-storage` — `devtools/client/storage.ftl` — storage-tree-labels-session-storage-class and eventsTooltip.Capturing vs eventsTooltip.Bubbling (participle vs noun)
     - Source: `Session Storage`
-- `toolbox-meatball-menu-splitconsole-label` — `devtools/client/toolbox.ftl` — toolbox-meatball-menu-splitconsole-label / -hideconsole-label use positional wording where toolbox-options.ftl uses разделённая консоль
-    - Source: `Show Split Console`
-    - Suggest: `-hideconsole-label`
-- _…and 23 more; see `state/` for the full list._
+- _…and 25 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — `widget-composer-example-books` uses straight double quotes
+    - Current: `Сделать журнал чтения книг, который начинается с "Гордости и предубеждения" на странице 120 из 432 и заканчивая "Хоббитом" с 5 звездами. Я могу добавлять, редактировать и удалять книги, обновлять мою страницу и оцениват…`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - The locale's quote convention is `guillemet` (1394 occurrences).
+- `widget-composer-examples-intro` — `browser/browser/customWidgets.ftl` — There is a comma before a single «или» that joins two verbs sharing one subject.
+    - Current: `Начните с этих примеров, или напишите`
+    - Source: `Start with these examples, or write your own…`
+    - Suggest: `Начните с этих примеров или напишите`
+    - In Russian punctuation, a single «или» joining two verbs is not preceded by a comma.
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — `widget-composer-tip-describe` uses straight double quotes
+    - Current: `Опишите, что он должен делать и показывать, например, "Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги".`
+    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
+    - The locale's quote convention is `guillemet` (1394 occurrences).
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — Straight double quotes are used where the locale uses guillemets.
+    - Current: `"Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги"`
+    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
+    - Suggest: `«Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги»`
+    - The ru convention is guillemets.
 - `genai-settings-chat-lechat-links` — `browser/browser/genai.ftl` — Locale-only double spaces: community-exp (aboutDialog.ftl), inactive-css-no-size-containment-fix and -fix-1 (tooltips.ftl), rights-intro-point-1 (aboutRights.ftl), settings-pp-not-wanted (toolkit/preferences/preferences.ftl), perftools-onboarding-message (double space after the colon), genai-settings-chat-lechat-links (genai.ftl), languages-code-format (.label, languages.ftl), CSPROTrustedTypesPo…
     - Source: `By choosing Le Chat Mistral, you agree to the Mistral AI <a data-l10n-name="link1">Terms of Service</a> and <a data-l10n-name="link2">Privacy Policy</a>.`
 - `ip-protection-not-opted-in-button` — `browser/browser/ipProtection.ftl` — nova-early-access-infobar-primary-button-class: ip-protection-not-opted-in-button and device-migration-fxa-spotlight--primary-button render "Get started" as the noun Начало работы where the siblings use Начать

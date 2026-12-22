@@ -3081,6 +3081,7 @@
  "browser/browser/ipProtection.ftl": {
   "confirmation-hint-ipprotection-navigated-to-excluded-site": "eb81f4fe c79d003f",
   "confirmation-hint-ipprotection-navigated-to-included-site": "e6d03146 0cc0e678",
+  "ip-protection-auto-on-confirmation-hint": "a2690eb2 2fefd67d",
   "ip-protection-autostart": "99588694 4246e5b1",
   "ip-protection-autostart-checkbox": "ca2138df 90030a0e",
   "ip-protection-autostart-private-checkbox": "8beea896 7b3d69d2",
@@ -13455,8 +13456,10 @@
   "dom-parser-speculation-failed": "55ce1d9b d50da2d0 72711364",
   "dom-performance-observer-no-valid-entry-types": "6a447de9 08cfcbf4 ef4b2131",
   "dom-performance-observer-unsupported-entry-types": "d13947ac e412f331 057b640c",
+  "dom-svg-attribute-parse-warning": "5bebbfad ca3a217c 4c7005a0",
   "dom-svg-reference-chain-length-exceeded": "83fbd801 773da6e1 fec833bd",
-  "dom-svg-reference-loop": "937d221b bae2e0af 2dafda89"
+  "dom-svg-reference-loop": "937d221b bae2e0af 2dafda89",
+  "dom-xul-processing-instruction-not-in-prolog": "5d74154c 700d924c 69da7ad3"
  },
  "dom/dom/form-validation.ftl": {
   "dom-form-validation-bad-input-number": "ff917bb7 84a323d8",
@@ -13679,7 +13682,15 @@
   "layout-image-map-rect-bounds-error": "d9d37b8a 00826071",
   "layout-principal-writing-mode-propagation-warning": "abd47d22 508c6244 ec58334f",
   "layout-scroll-anchoring-disabled-in-container": "486b33ec 73c9fdf6 c01d64dd",
-  "layout-scroll-linked-effect-found": "e37c68d9 efaf07d3 13c465b4"
+  "layout-scroll-linked-effect-found": "e37c68d9 efaf07d3 13c465b4",
+  "mathml-attribute-parsing-error": "3ebb0864 08e9b294 456d7072",
+  "mathml-attribute-parsing-error-no-tag": "b61ec660 86e28e2d e2390028",
+  "mathml-duplicate-mprescripts": "81e85977 352d2ea3",
+  "mathml-incorrect-child-count": "531acedd a06fd16a f6bd86a0",
+  "mathml-invalid-child": "671f4c87 36abf462 40316ee9",
+  "mathml-length-parsing-error": "2e54ef94 09871cc4 0dbb4446",
+  "mathml-no-base": "ee248dcd 62dd8116 f8c95aa9",
+  "mathml-sub-sup-mismatch": "e76dbde5 5a0ed8a8"
  },
  "dom/dom/manifest.ftl": {
   "dom-manifest-id-is-invalid": "5d800bde d638cdcd",

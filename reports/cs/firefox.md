@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 720 of 18,840 |
+| **Strings reviewed this run** | 12 of 18,851 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,283 +18,9 @@ Also for cs: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (55)
+### 🆕 New findings (0)
 
-- `csp-report-only-eval-violation` — `dom/dom/csp.ftl` — The eval is dropped and the directive is described as an "element in JavaScript".
-    - Current: `spuštění prvku „{ $effectiveDirective }“ v JavaScriptu`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a JavaScript eval ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'unsaf…`
-    - Suggest: `spuštění eval JavaScriptu ({ $effectiveDirective })`
-    - The source says a JavaScript eval would be blocked. The Czech says an element named after the directive would be blocked in JavaScript, which is wrong.
-- `csp-report-only-eval-violation` — `dom/dom/csp.ftl` — The plural subject "Tato nastavení" takes a singular verb, and "would block" is rendered as "will block".
-    - Current: `Tato nastavení stránky zablokuje`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a JavaScript eval ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'unsaf…`
-    - Suggest: `Nastavení stránky by zablokovalo`
-    - This is an agreement error. A report-only policy does not block, so the message needs the conditional, as the other report-only strings use.
-- `csp-report-only-style-violation` — `dom/dom/csp.ftl` — The plural subject takes a singular verb, and the conditional "would" is lost.
-    - Current: `Tato nastavení stránky zablokuje`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a style ({ $effectiveDirective }) at { $source } from being applied because it violates the following directive: “{ $directive }”`
-    - Suggest: `Nastavení stránky by zablokovalo`
-    - "Tato nastavení" is plural, so "zablokuje" does not agree with it. The report-only policy only would block.
-- `csp-report-only-script-violation` — `dom/dom/csp.ftl` — The plural subject takes a singular verb, and the conditional "would" is lost.
-    - Current: `Tato nastavení zablokuje`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
-    - Suggest: `Nastavení stránky by zablokovalo`
-    - This is an agreement error, and "would block" was turned into "will block".
-- `csp-report-only-worker-violation` — `dom/dom/csp.ftl` — The plural subject takes a singular verb, and the conditional "would" is lost.
-    - Current: `Tato nastavení zablokuje`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a worker script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
-    - Suggest: `Nastavení stránky by zablokovalo`
-    - This is an agreement error, and "would block" was turned into "will block".
-- `csp-report-only-generic-violation` — `dom/dom/csp.ftl` — The plural subject takes a singular verb, and the conditional "would" is lost.
-    - Current: `Tato nastavení stránky zablokuje`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block the loading of a resource ({ $effectiveDirective }) at { $source } because it violates the following directive: “{ $directive }”`
-    - Suggest: `Nastavení stránky by zablokovalo`
-    - This is an agreement error, and "would block" was turned into "will block".
-- `csp-report-only-wasm-eval-violation` — `dom/dom/csp.ftl` — "Would block" is rendered as "will block" in a report-only message.
-    - Current: `Nastavení stránky zablokuje`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block WebAssembly ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'wasm-unsafe…`
-    - Suggest: `Nastavení stránky by zablokovalo`
-    - A report-only policy does not block anything. The source uses the conditional, and so do the sibling report-only strings.
-- `csp-report-only-without-reporting` — `dom/dom/csp.ftl` — The English word "directive" is left in after the Czech "direktivy", so the word appears twice.
-    - Current: `report-uri či report-to directive`
-    - Source: `Content-Security-Policy: This site ({ $origin }) has a Report-Only policy without a report-uri directive nor a report-to directive. CSP will not block and cannot report violations of this policy.`
-    - Suggest: `report-uri či report-to`
-    - "direktivy" already translates "directive", so the trailing English word is a leftover.
-- `csp-report-only-inline-script-violation` — `dom/dom/csp.ftl` — "directive" is translated as "směrnici" instead of "direktivu", the term used in every other message in the file.
-    - Current: `následující směrnici`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline script ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
-    - Suggest: `následující direktivu`
-    - The CSP term "directive" is consistently "direktiva" in this file. "Směrnice" means a regulation or guideline, which is the wrong technical term here.
-- `csp-block-all-mixed-content` — `dom/dom/csp.ftl` — "insecure" is translated as "nebezpečné" (dangerous) instead of "nezabezpečené".
-    - Current: `nebezpečné žádosti`
-    - Source: `Content-Security-Policy: Blocking insecure request ‘{ $url }’.`
-    - Suggest: `nezabezpečeného požadavku`
-    - Here "insecure" means unencrypted (HTTP), not dangerous. The sibling string uses "nezabezpečených požadavků".
-- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — "with no valid nonce or hash" is rendered as "with an invalid nonce and hash".
-    - Current: `s neplatným nonce a hash`
-    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
-    - Suggest: `bez platného nonce nebo hashe`
-    - The source covers the case where a valid nonce or hash is missing. The Czech says both are present and invalid, and "hash" is not declined.
-- `dom-deprecated-idb-index-moz-get-all` — `dom/dom/deprecations.ftl` — The API name is misspelled as IDBIindex.getAll() when it should be IDBIndex.getAll().
-    - Current: `IDBIindex.getAll()`
-    - Source: `IDBIndex.mozGetAll() is deprecated. Use IDBIndex.getAll() instead.`
-    - Suggest: `IDBIndex.getAll()`
-    - A code identifier must match the en-US exactly. The doubled 'i' names an API that doesn't exist.
-- `dom-deprecated-idb-index-moz-get-all-keys` — `dom/dom/deprecations.ftl` — The API name is misspelled as IDBIindex.getAllKeys() when it should be IDBIndex.getAllKeys().
-    - Current: `IDBIindex.getAllKeys()`
-    - Source: `IDBIndex.mozGetAllKeys() is deprecated. Use IDBIndex.getAllKeys() instead.`
-    - Suggest: `IDBIndex.getAllKeys()`
-    - A code identifier must match the en-US exactly. The doubled 'i' names an API that doesn't exist.
-- `dom-deprecated-draw-window` — `dom/dom/deprecations.ftl` — A space has been inserted into the interface name CanvasRenderingContext2D.
-    - Current: `CanvasRenderingContext 2D`
-    - Source: `Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }`
-    - Suggest: `CanvasRenderingContext2D`
-    - Code identifiers must not be changed. The en-US reads CanvasRenderingContext2D.
-- `dom-deprecated-draw-window` — `dom/dom/deprecations.ftl` — 'Na místo toho' is a spelling error and should be written as one word, 'Namísto toho'.
-    - Current: `Na místo toho`
-    - Source: `Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }`
-    - Suggest: `Namísto toho`
-    - In the sense of 'instead', Czech writes 'namísto' as one word.
-- `dom-deprecated-mathml-mover-non-explicit-accent` — `dom/dom/deprecations.ftl` — 'operátora' uses the animate genitive, but this noun is inanimate and needs 'operátoru'.
-    - Current: `z operátora core`
-    - Source: `Inferring the accent property from the core operator is deprecated. Consider adding an explicit accent attribute to “{ $element }”.`
-    - Suggest: `z operátoru core`
-    - A mathematical operator is inanimate, so the genitive is 'operátoru'. The sibling string uses 'operátoru' correctly.
-- `csp-ignoring-duplicate-source` — `dom/dom/csp.ftl` — The string names one source but the Czech uses the plural 'zdroje … byly ignorovány'.
-    - Current: `Duplicitní zdroje { $source } byly ignorovány`
-    - Source: `Content-Security-Policy: Ignoring duplicate source { $source }`
-    - Suggest: `Duplicitní zdroj { $source } byl ignorován`
-    - The en-US says 'duplicate source' in the singular, and the variable holds a single source.
-- `csp-hostname-might-be-keyword` — `dom/dom/csp.ftl` — The keyword example is shown in double quotes, but the text tells the user to wrap it in single quotes.
-    - Current: `„{ $keyword }“ (obaleno do jednoduchých uvozovek)`
-    - Source: `Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).`
-    - Suggest: `‚{ $keyword }‘ (obaleno do jednoduchých uvozovek)`
-    - The en-US shows the keyword in single quotes on purpose, because CSP keywords must be single-quoted. Showing double quotes contradicts the instruction.
-- `csp-ignoring-invalid-token` — `dom/dom/csp.ftl` — The quotes close with an opening quote mark (‘…‘) where the en-US uses ’.
-    - Current: `‘{ $directive }‘`
-    - Source: `Content-Security-Policy: Ignoring directive ‘{ $directive }’ because the token contains invalid characters ‘{ $token }’`
-    - Suggest: `‘{ $directive }’`
-    - The en-US uses ‘…’. In the Czech both quotes use the opening mark, so the pairing is wrong.
-- `dom-deprecated-css-container-rule-single-condition` — `dom/dom/deprecations.ftl` — The API identifier CSSContainerRule.conditions was changed to the nonexistent CSSContainerRule.currents.
-    - Current: `CSSContainerRule.currents`
-    - Source: `CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.`
-    - Suggest: `CSSContainerRule.conditions`
-    - Code identifiers must be kept verbatim. The en-US points to CSSContainerRule.conditions, but the translation names a property that doesn't exist.
-- `dom-deprecated-testing-method` — `dom/dom/deprecations.ftl` — The possessive pronoun doesn't agree with the feminine noun "metoda".
-    - Current: `zpráva o jeho zastarání`
-    - Source: `TestingDeprecatedInterface.deprecatedMethod() is a testing-only method and this is its testing deprecation message.`
-    - Suggest: `zpráva o jejím zastarání`
-    - "metoda" is feminine, so the possessive must be "jejím". "jeho" was carried over from the interface/attribute strings.
-- `dom-deprecated-import-xul-into-content` — `dom/dom/deprecations.ftl` — The predicate adjective doesn't agree with the masculine subject "Import".
-    - Current: `je zastaralé`
-    - Source: `Importing XUL nodes into a content document is deprecated. This functionality may be removed soon.`
-    - Suggest: `je zastaralý`
-    - "Import" is masculine, so the adjective must be "zastaralý".
-- `dom-deprecated-offscreen-canvas-to-blob` — `dom/dom/deprecations.ftl` — There is a stray space before the final period.
-    - Current: `OffscreenCanvas.convertToBlob() .`
-    - Source: `OffscreenCanvas.toBlob() is deprecated. Use OffscreenCanvas.convertToBlob() instead.`
-    - Suggest: `OffscreenCanvas.convertToBlob().`
-    - The en-US has no space before the period, and Czech typography doesn't put one there either.
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — The translation drops the 'is not an iframe' condition and reverses the relationship: it talks about iframes inside the document instead of the elements that contain the document.
-    - Current: `nejméně jeden z „iframů“ obsažených v dokumentu nemá atribut „allowfullscreen“`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `nejméně jeden z prvků, které dokument obsahují, není iframe nebo nemá atribut „allowfullscreen“`
-    - The en-US says at least one of the document's containing elements is either not an iframe or lacks allowfullscreen. The Czech only says one of the iframes contained in the document lacks the attribute.
-- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — "has moved document" is rendered as the element having moved the document, not the element having been moved to another document.
-    - Current: `vyžadující prvek pohnul dokumentem`
-    - Source: `Request for fullscreen was denied because requesting element has moved document.`
-    - Suggest: `vyžadující prvek byl přesunut do jiného dokumentu`
-    - The en-US means the requesting element was moved into a different document. "pohnul dokumentem" means "moved the document", which is wrong.
-- `html-parser-encoding-speculation-fail-meta` — `dom/dom/htmlparser.ftl` — "was reparsed" is translated as "was repaired".
-    - Current: `Začátek dokumentu byl opraven`
-    - Source: `The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.`
-    - Suggest: `Začátek dokumentu byl zpracován znovu`
-    - The source says the start of the document was parsed again. "opraven" means "repaired". The sibling string -2022 correctly uses "zpracován znovu".
-- `html-parser-encoding-speculation-fail-xml` — `dom/dom/htmlparser.ftl` — "was reparsed" is translated as "was modified".
-    - Current: `Začátek dokumentu byl upraven`
-    - Source: `The start of the document was reparsed, because there were non-ASCII characters in the part of the document that was unsuccessfully searched for a meta tag before falling back to the XML declaration syntax. A meta tag a…`
-    - Suggest: `Začátek dokumentu byl zpracován znovu`
-    - The source says the start of the document was parsed again. "upraven" means "modified/edited", which is a different meaning.
-- `html-parser-error-lt-gt` — `dom/dom/htmlparser.ftl` — "mistyped start tag" is translated as a mistyped end tag ("koncovou značku").
-    - Current: `chybně zapsanou koncovou značku`
-    - Source: `Saw “<>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped start tag.`
-    - Suggest: `chybně zapsanou počáteční značku`
-    - The en-US says "mistyped start tag". "Koncová značka" means an end tag, as used elsewhere in this file (e.g. "Koncová značka obsahuje atributy" for "End tag had attributes"). The Czech therefore names the wrong kind of tag.
-- `html-parser-error-almost-standards-doctype-verbose` — `dom/dom/htmlparser.ftl` — Mode name left in English ("Almost Standards") although the locale translates it elsewhere as "téměř platných standardů".
-    - Current: `v režimu Almost Standards`
-    - Source: `This page is in Almost Standards Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”.`
-    - Suggest: `v režimu téměř platných standardů`
-    - The short string html-parser-error-almost-standards-doctype renders the same mode as "Režim téměř platných standardů"; the verbose message should match it.
-- `html-parser-error-no-select-in-table-scope` — `dom/dom/htmlparser.ftl` — Translation claims "select" is not allowed in a table, but the source says no "select" element is open in table scope.
-    - Current: `Prvek „select“ není povolen v prvku tabulky.`
-    - Source: `No “select” in table scope.`
-    - Suggest: `V rozsahu tabulky není otevřen žádný prvek „select“.`
-    - The parser error means no open select element was found in table scope. It does not mean select is forbidden in tables.
-- `html-parser-error-heading-when-heading-open` — `dom/dom/htmlparser.ftl` — "Heading" (h1–h6) is translated as "Záhlaví" (header) instead of "Nadpis".
-    - Current: `Záhlaví nemůže být potomkem jiného záhlaví.`
-    - Source: `Heading cannot be a child of another heading.`
-    - Suggest: `Nadpis nemůže být potomkem jiného nadpisu.`
-    - An HTML heading element is a "nadpis" in Czech. "Záhlaví" means a header, which is a different element (header).
-- `html-parser-error-non-space-in-colgroup-in-fragment` — `dom/dom/htmlparser.ftl` — The qualifier "when parsing fragment" is dropped.
-    - Current: `Nalezen neprázdný znak v prvku „colgroup“.`
-    - Source: `Non-space in “colgroup” when parsing fragment.`
-    - Suggest: `Při parsování fragmentu nalezen neprázdný znak v prvku „colgroup“.`
-    - The source limits the error to fragment parsing. Without that context, the Czech message is indistinguishable from a general colgroup error.
-- `html-parser-error-quirky-doctype-verbose` — `dom/dom/htmlparser.ftl` — "Režimu" is capitalized mid-sentence, which is wrong in Czech.
-    - Current: `v Režimu zpětné kompatibility`
-    - Source: `This page is in Quirks Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”.`
-    - Suggest: `v režimu zpětné kompatibility`
-    - Czech does not capitalize common nouns mid-sentence. The English capital comes from its title-cased mode name.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — Quotes use ” as the opening mark instead of Czech „…“.
-    - Current: `”writing-mode”, ”direction” a ”text-orientation”`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `„writing-mode“, „direction“ a „text-orientation“`
-    - Czech quotes are „…“, and the rest of the file uses them. ”…” is wrong on both sides. The same problem affects ”The Principal Writing Mode” later in the string.
-- `layout-compositor-animation-warning-transform-blocked-by-important-rules` — `dom/dom/layout.ftl` — The quotes around 'transform' are wrong: ‘ is used as both the opening and the closing mark.
-    - Current: `‘transform‘`
-    - Source: `Transform animation cannot be run on the compositor because transform-related properties are overridden by !important rules`
-    - Suggest: `„transform“`
-    - ‘transform‘ uses the same left quote mark at both ends, which is a broken pair. The sibling strings use „transform“.
-- `layout-compositor-animation-warning-has-current-color` — `dom/dom/layout.ftl` — The quotes use ’ as the opening mark.
-    - Current: `’background-color’`
-    - Source: `Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.`
-    - Suggest: `„background-color“`
-    - ’…’ is a broken pair that uses the right quote mark at both ends. The file's Czech convention is „…“. The same problem affects ’current-color’ later in the string.
-- `layout-scroll-anchoring-disabled-in-container` — `dom/dom/layout.ftl` — "scroll container" is rendered as "kontejneru procházení" (browsing) while the same sentence uses "rolování" for scroll.
-    - Current: `kontejneru procházení`
-    - Source: `Scroll anchoring was disabled in a scroll container because of too many consecutive adjustments ({ $adjustments }) with too little total distance ({ $average } px average, { $total } px total).`
-    - Suggest: `kontejneru rolování`
-    - "Procházení" means browsing, not scrolling. The same string translates scroll as "rolování", so this term is wrong and inconsistent.
-- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — The ellipsis is dropped from the polygon format, so the message suggests exactly two coordinate pairs.
-    - Current: `„x1,y1,x2,y2“`
-    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
-    - Suggest: `„x1,y1,x2,y2 …“`
-    - In the en-US "x1,y1,x2,y2 …" the ellipsis shows the list continues. Without it the stated format describes only two points, which is wrong for a polygon.
-- `layout-image-map-poly-odd-number-of-coords` — `dom/dom/layout.ftl` — The ellipsis is dropped from the polygon format, so the "correct format" shown is incomplete.
-    - Current: `Správný formát je „x1,y1,x2,y2“`
-    - Source: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
-    - Suggest: `Správný formát je „x1,y1,x2,y2 …“`
-    - The en-US gives the format as "x1,y1,x2,y2 …" to mean any number of pairs. Without the ellipsis the Czech gives a fixed format of four values.
-- `css-property-inherits-missing` — `dom/dom/layout.ftl` — The translation adds the word "syntax", so it names an "inherits syntax descriptor" instead of the inherits descriptor.
-    - Current: `@property inherits syntax deskriptor chybí.`
-    - Source: `@property inherits descriptor is missing.`
-    - Suggest: `@property inherits deskriptor chybí.`
-    - en-US says "@property inherits descriptor is missing". The extra "syntax" looks copied from the neighbouring syntax-descriptor strings, so the message names the wrong descriptor.
-- `css-property-syntax-expected-pipe` — `dom/dom/layout.ftl` — "Pipe" (the | character) is translated as "propojení" (connection).
-    - Current: `bez propojení mezi nimi`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ contains components without a pipe between them.`
-    - Suggest: `bez svislé čáry (\|) mezi nimi`
-    - In CSS syntax descriptors, a pipe is the '\|' separator. "propojení" means a link or connection, so the error message no longer says what is missing.
-- `css-attribute-selector-bad-value` — `dom/dom/layout.ftl` — "v atributu selektor" has the wrong word order and case; it should be "v selektoru atributu".
-    - Current: `v atributu selektor`
-    - Source: `Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.`
-    - Suggest: `v selektoru atributu`
-    - "attribute selector" is rendered elsewhere in the file as "selektoru atributu". As written, the phrase is ungrammatical and reads as "in attribute selector (nominative)".
-- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — "uživatelské akce pseudotřídy" means "a pseudo-class's user action", not "a user-action pseudo-class".
-    - Current: `uživatelské akce pseudotřídy`
-    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `pseudotřídy uživatelské akce`
-    - The source means a pseudo-class of the user-action kind (e.g. :hover). The Czech genitive structure reverses which noun is the head.
-- `css-property-syntax-invalid-name-start` — `dom/dom/layout.ftl` — The relative pronoun "která" agrees with "komponenty", so it says the component starts with an invalid character, not its name.
-    - Current: `název komponenty, která začíná`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ contains a component name that starts with an invalid character.`
-    - Suggest: `název komponenty, který začíná`
-    - en-US: "a component name that starts with an invalid character". The pronoun must refer to "název" (masculine), so it should be "který".
-- `css-never-matching-host-selector` — `dom/dom/layout.ftl` — "na místo" is misspelled; the preposition meaning "instead of" is written as one word, "namísto".
-    - Current: `na místo něho`
-    - Source: `:host selector in ‘{ $snippet }’ is not featureless and will never match. Maybe you intended to use :host()?`
-    - Suggest: `namísto něho`
-    - Written as two words, "na místo" means "onto the place". "Instead of" is "namísto" or "místo".
-- `accessibility-infobar-text-label-issue-interactive` — `devtools/shared/highlighters.ftl` — "Interactive" is translated as "Neaktivní" (inactive), reversing the meaning.
-    - Current: `Neaktivní prvky`
-    - Source: `Interactive elements must be labeled.`
-    - Suggest: `Interaktivní prvky`
-    - en-US says interactive elements must be labeled; the Czech says inactive elements, which is the opposite. Sibling strings correctly use "Interaktivní".
-- `accessibility-infobar-text-label-issue-form-visible` — `devtools/shared/highlighters.ftl` — Wrong agreement: "Prvky" (inanimate masculine plural) needs "měly", not "měli".
-    - Current: `by měli mít`
-    - Source: `Form elements should have a visible text label.`
-    - Suggest: `by měly mít`
-    - Past-tense/conditional plural ending for inanimate masculine nouns is -y; "měli" is reserved for animate masculine subjects.
-- `colorpicker-tooltip-alpha-slider-title` — `devtools/client/colorpicker.ftl` — "Opacity" is translated as "Průhlednost" (transparency), which is the opposite property.
-    - Current: `Průhlednost`
-    - Source: `Opacity`
-    - Suggest: `Neprůhlednost`
-    - The en-US slider controls opacity (alpha), where a higher value means less transparent. "Průhlednost" means transparency, so the label reverses how users read the slider.
-- `profile-locked-title` — `toolkit/toolkit/global/profileStartup.ftl` — "Close" is translated as "Restart", so the button text names the wrong action.
-    - Current: `Restartovat aplikaci { -brand-product-name }`
-    - Source: `Close { -brand-product-name }`
-    - Suggest: `Zavřít aplikaci { -brand-product-name }`
-    - The en-US says "Close", and the developer comment says this string is also the label of the button that closes the running copy of the application. "Restartovat" (restart) describes a different action.
-- `profile-encrypted-but-pref-off-message` — `toolkit/toolkit/global/profileStartup.ftl` — "or policy" is dropped from the instruction to enable database encryption.
-    - Current: `Povolte šifrování databáze ve svém nastavení a zkuste to znovu.`
-    - Source: `Your { -brand-product-name } profile has encrypted databases, but this build of { -brand-product-name } is configured to open them unencrypted. To avoid corrupting the profile, { -brand-product-name } will not start. En…`
-    - Suggest: `Povolte šifrování databáze ve svém nastavení nebo v zásadách a zkuste to znovu.`
-    - The source tells users to enable encryption "in your settings or policy". The Czech mentions only settings, so users whose setting is managed by a policy get an incomplete instruction.
-- `profile-selection-no-profile-selected-message` — `toolkit/toolkit/global/profileSelection.ftl` — A comma is missing before "nebo" where the relative clause ends.
-    - Current: `se kterým se má { -brand-short-name } spustit nebo vytvořte nový`
-    - Source: `Please select a profile to begin { -brand-short-name }, or create a new profile.`
-    - Suggest: `se kterým se má { -brand-short-name } spustit, nebo vytvořte nový`
-    - Czech punctuation rules require a comma to close the relative clause "se kterým se má … spustit" before the next main clause.
-- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — A hyphen is used where the source has an em dash, and the em dash is the locale's house dash.
-    - Current: `“ - Cesta`
-    - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
-    - Suggest: `“ — Cesta`
-    - The en-US uses an em dash between the two parts of the tooltip, and the em dash is the established dash convention for cs.
-- `about-networking-ssl-tokens-protocol-not-decoded` — `toolkit/toolkit/about/aboutNetworking.ftl` — "Nedekódováné" is misspelled: Czech does not put a long á before the -né ending.
-    - Current: `Nedekódováné`
-    - Source: `Not decoded`
-    - Suggest: `Nedekódováno`
-    - "Nedekódováné" is not a valid Czech word form. The correct forms are "Nedekódováno" (neuter, used as a status) or "Nedekódované" (adjective). Either way, the second-to-last vowel must be short.
-- `pipnss-not-a-ca-cert` — `security/manager/security/pipnss/pipnss.ftl` — Missing comma before "a proto", which Czech punctuation rules require.
-    - Current: `certifikační autority a proto nemůže`
-    - Source: `This is not a certificate authority certificate, so it can’t be imported into the certificate authority list.`
-    - Suggest: `certifikační autority, a proto nemůže`
-    - In Czech, "a proto" introduces a consequence. A comma always goes before the conjunction "a" in that position, so leaving it out is a punctuation error.
-- `site-permissions-name-register-protocol-handler` — `browser/browser/sitePermissions.ftl` — The Czech label means 'Ask before opening links in applications', but the permission is whether the site may ask to open app links.
-    - Current: `Ptát se před otevřením odkazů v aplikacích`
-    - Source: `Ask to open app links`
-    - Suggest: `Žádat o otevírání odkazů v aplikacích`
-    - The developer comment says the permission controls whether the site may ask to open app links (e.g. mailto:). The Czech describes asking for confirmation before opening links inside apps, which is a different behaviour.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -319,10 +45,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 365 |
-| Strings | 18,840 |
-| Missing strings | 100 |
+| Strings | 18,851 |
+| Missing strings | 181 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -337,20 +63,24 @@ _Nothing retired._
 
 ### Completeness
 
-**100 strings** are not translated yet, concentrated in:
+**181 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 45
+- `browser/browser/customWidgets.ftl` — 45
 - `browser/browser/preferences/preferences.ftl` — 21
+- `browser/browser/newtab/newtab.ftl` — 14
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 8
+- `browser/browser/sidebar.ftl` — 7
+- `browser/browser/ipProtection.ftl` — 6
+- `devtools/client/toolbox.ftl` — 4
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 4
+- `browser/browser/aiFeatures.ftl` — 4
 - `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
 - `dom/dom/layout.ftl` — 2
-- `dom/chrome/dom/dom.properties` — 2
-- `toolkit/toolkit/global/alert.ftl` — 2
-- `toolkit/toolkit/neterror/netError.ftl` — 2
-- `toolkit/toolkit/firefoxlabs/features.ftl` — 2
-- `toolkit/toolkit/about/certviewer.ftl` — 2
-- `browser/browser/sidebar.ftl` — 2
-- `browser/browser/preferences/containers.ftl` — 2
+
+**Files absent from the locale:**
+
+- `browser/browser/customWidgets.ftl`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -360,7 +90,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `german-double` 672, `curly-double` 243, `curly-single` 77, `straight-double` 42, `polish-double` 1 | _mixed_ |
+| quotes | `german-double` 678, `curly-double` 243, `curly-single` 77, `straight-double` 42, `polish-double` 1 | _mixed_ |
 | apostrophe | `typographic` 99, `straight` 13 | **typographic** |
 | ellipsis | `char` 448 | **char** |
 | dash | `em` 70, `en` 31 | _mixed_ |

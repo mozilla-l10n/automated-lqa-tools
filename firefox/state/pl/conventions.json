@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "pl",
-  "prose_chunks": 19487,
-  "strings": 18606
+  "prose_chunks": 19498,
+  "strings": 18617
  },
  "apostrophe": {
   "straight": 1,
@@ -27,12 +27,12 @@
   "before-punctuation": 39,
   "narrow": 3,
   "space-before-punctuation": 14,
-  "total": 5590
+  "total": 5593
  },
  "quotes": {
   "curly-double": 2,
   "german-double": 9,
-  "polish-double": 1883,
+  "polish-double": 1897,
   "straight-double": 36
  },
  "register": {

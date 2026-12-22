@@ -1,12 +1,12 @@
 {
  "_meta": {
   "locale": "uk",
-  "prose_chunks": 17974,
-  "strings": 17249
+  "prose_chunks": 18026,
+  "strings": 17293
  },
  "apostrophe": {
-  "straight": 844,
-  "typographic": 177
+  "straight": 845,
+  "typographic": 182
  },
  "dash": {
   "em": 14,
@@ -27,11 +27,11 @@
   "before-punctuation": 0,
   "narrow": 0,
   "space-before-punctuation": 8,
-  "total": 5
+  "total": 7
  },
  "quotes": {
   "curly-double": 672,
-  "curly-single": 157,
+  "curly-single": 162,
   "straight-double": 149
  }
 }

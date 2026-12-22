@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 707 of 18,855 |
+| **Strings reviewed this run** | 15 of 18,869 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,198 +18,13 @@ Also for tr: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (38)
+### 🆕 New findings (1)
 
-- `csp-worker-violation` — `dom/dom/csp.ftl` — The enforced-policy worker message wrongly begins with the “(Report-Only ilkesi)” label, which is not in the source.
-    - Current: `Content-Security-Policy: (Report-Only ilkesi) { $source }`
-    - Source: `Content-Security-Policy: The page’s settings blocked a worker script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
-    - Suggest: `Content-Security-Policy: { $source }`
-    - The en-US string is the non-Report-Only variant: the policy actually blocked the worker script. Adding “(Report-Only ilkesi)” makes it look like a report-only policy, which contradicts the past-tense “engelledi” and confuses the message with csp-report-only-worker-violation.
-- `dom-deprecated-idb-index-moz-get-all` — `dom/dom/deprecations.ftl` — The code identifier IDBIndex is written as IDBindex, with the wrong capitalisation, in both places.
-    - Current: `IDBindex.mozGetAll() kullanımdan kaldırılmıştır. Onun yerine IDBindex.getAll() kullanın.`
-    - Source: `IDBIndex.mozGetAll() is deprecated. Use IDBIndex.getAll() instead.`
-    - Suggest: `IDBIndex.mozGetAll() kullanımdan kaldırılmıştır. Onun yerine IDBIndex.getAll() kullanın.`
-    - API names are case-sensitive and must not be changed. The en-US says IDBIndex, and IDBindex does not exist.
-- `dom-deprecated-idb-index-moz-get-all-keys` — `dom/dom/deprecations.ftl` — The code identifier IDBIndex is written as IDBindex, with the wrong capitalisation, in both places.
-    - Current: `IDBindex.mozGetAllKeys() kullanımdan kaldırılmıştır. Onun yerine IDBindex.getAllKeys() kullanın.`
-    - Source: `IDBIndex.mozGetAllKeys() is deprecated. Use IDBIndex.getAllKeys() instead.`
-    - Suggest: `IDBIndex.mozGetAllKeys() kullanımdan kaldırılmıştır. Onun yerine IDBIndex.getAllKeys() kullanın.`
-    - API names are case-sensitive and must not be changed. The en-US says IDBIndex, and IDBindex does not exist.
-- `dom-deprecated-testing-interface` — `dom/dom/deprecations.ftl` — "interface" is translated as "öznitelik" (attribute).
-    - Current: `yalnızca test amaçlı bir özniteliktir`
-    - Source: `TestingDeprecatedInterface is a testing-only interface and this is its testing deprecation message.`
-    - Suggest: `yalnızca test amaçlı bir arayüzdür`
-    - The source calls TestingDeprecatedInterface a testing-only interface. The Turkish calls it an attribute instead.
-- `dom-deprecated-testing-attribute` — `dom/dom/deprecations.ftl` — "attribute" is translated as "yöntem" (method).
-    - Current: `yalnızca test amaçlı bir yöntemdir`
-    - Source: `TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.`
-    - Suggest: `yalnızca test amaçlı bir özniteliktir`
-    - The source says deprecatedAttribute is a testing-only attribute. The Turkish calls it a method, apparently copied from the sibling method string.
-- `dom-deprecated-css-container-rule-single-condition` — `dom/dom/deprecations.ftl` — The code identifier containerQuery was lowercased to containerquery.
-    - Current: `CSSContainerRule.containerquery`
-    - Source: `CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.`
-    - Suggest: `CSSContainerRule.containerQuery`
-    - JavaScript property names are case-sensitive. With the changed capitalization, the message names an API that does not exist.
-- `dom-deprecated-create-image-bitmap-canvas-rendering-context-2d` — `dom/dom/deprecations.ftl` — The function name createImageBitmap was capitalized to CreateImageBitmap.
-    - Current: `CreateImageBitmap içinde`
-    - Source: `Use of CanvasRenderingContext2D in createImageBitmap is deprecated.`
-    - Suggest: `createImageBitmap içinde`
-    - The API name is case-sensitive and the source uses createImageBitmap. The capital letter was probably added because the word starts the sentence.
-- `dom-deprecated-create-image-bitmap-canvas-rendering-context-2d` — `dom/dom/deprecations.ftl` — "is deprecated" is rendered as "kaldırılmıştır" (has been removed).
-    - Current: `kullanımı kaldırılmıştır`
-    - Source: `Use of CanvasRenderingContext2D in createImageBitmap is deprecated.`
-    - Suggest: `kullanımı eskimiştir`
-    - The source says this use is deprecated, not removed. On its own, "kaldırılmıştır" says the feature has been removed. The rest of the file uses "kullanımdan kaldırılmıştır" or "eskimiştir" for deprecated.
-- `dom-fullscreen-denied-not-input-driven` — `dom/dom/dom.ftl` — "user-generated" is rendered as "kullanıcı tanımlı" (user-defined).
-    - Current: `kullanıcı tanımlı olay işleyici`
-    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.`
-    - Suggest: `kullanıcı tarafından oluşturulan bir olayın işleyicisi`
-    - The source means an event handler triggered by a user action (user-generated). "Kullanıcı tanımlı" means user-defined, which gives the wrong condition for the fullscreen request.
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — "the document's containing elements" became "the elements the document contains", which reverses the relationship.
-    - Current: `belgenin içerdiği elemanlardan`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `belgeyi içeren elemanlardan`
-    - The source refers to the elements that contain the document (ancestor frames). The Turkish describes elements inside the document.
-- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — The Turkish says the element moved the document, but the source means the element moved to another document.
-    - Current: `isteği yapan eleman belgeyi taşıdı`
-    - Source: `Request for fullscreen was denied because requesting element has moved document.`
-    - Suggest: `isteği yapan eleman başka bir belgeye taşındı`
-    - "has moved document" means the requesting element now belongs to a different document. "belgeyi taşıdı" means "carried/moved the document".
-- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — The translation drops "only late", so it no longer explains why the document was reloaded.
-    - Current: `Belgenin karakter kodlaması bildirilmediği için karakter kodlaması içeriğe bakılarak tahmin edildi.`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `Belgenin karakter kodlaması bildirilmemiş ve kodlama ancak geç bir aşamada içeriğe bakılarak tahmin edilebilmiş.`
-    - The source says the encoding was guessable from content only late, and that is what caused the reload. The Turkish just repeats the no-decl message, so the reload has no stated cause.
-- `html-parser-encoding-detector-reload-plain` — `dom/dom/htmlparser.ftl` — The translation drops "only late", so it no longer explains why the document was reloaded.
-    - Current: `Belgenin karakter kodlaması bildirilmediği için karakter kodlaması içeriğe bakılarak tahmin edildi.`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `Belgenin karakter kodlaması bildirilmemiş ve kodlama ancak geç bir aşamada içeriğe bakılarak tahmin edilebilmiş.`
-    - The source says the encoding was guessable from content only late, and that is what caused the reload. The Turkish leaves this out.
-- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — A stray "başlığında" makes the last sentence ungrammatical.
-    - Current: `bayt sıra işaretiyle başlığında bildirilmesi`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `bayt sıra işaretiyle bildirilmesi`
-    - "başlığında" ("in its header") does not attach to anything and is not in the source.
-- `html-parser-encoding-detector-reload-plain` — `dom/dom/htmlparser.ftl` — A stray "başlığında" makes the last sentence ungrammatical.
-    - Current: `bayt sıra işaretiyle başlığında bildirilmesi`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `bayt sıra işaretiyle bildirilmesi`
-    - "başlığında" does not attach to anything and is not in the source.
-- `html-parser-encoding-error-frame` — `dom/dom/htmlparser.ftl` — The source gives three separate ways to declare the encoding, but the Turkish turns them into one: use a meta tag or BOM inside the HTTP header.
-    - Current: `bir meta etiketi veya bayt sıra işareti kullanılarak Content-Type HTTP üst bilgisinde bildirilmesi gerekir`
-    - Source: `The byte stream was erroneous according to the character encoding that was inherited from the parent document. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a by…`
-    - Suggest: `Content-Type HTTP üst bilgisinde, bir meta etiketiyle veya bayt sıra işaretiyle bildirilmesi gerekir`
-    - The source says the encoding goes in the Content-Type header, or in a meta tag, or in a byte order mark. A meta tag or BOM cannot go inside an HTTP header.
-- `html-parser-encoding-no-decl` — `dom/dom/htmlparser.ftl` — Without a comma, the three ways to declare the encoding read as one: a meta tag inside the HTTP header.
-    - Current: `Content-Type HTTP üst bilgisinde meta etiketiyle veya bayt sıra işaretiyle`
-    - Source: `The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a byte order mar…`
-    - Suggest: `Content-Type HTTP üst bilgisinde, bir meta etiketiyle veya bayt sıra işaretiyle`
-    - The source lists three separate options. The Turkish reads as "with a meta tag in the HTTP header".
-- `html-parser-error-unquoted-attribute-quote` — `dom/dom/htmlparser.ftl` — “Attributes running together” is translated as “attributes are working together”, which is the wrong meaning.
-    - Current: `Öznitelikler birlikte çalışıyor`
-    - Source: `Quote in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.`
-    - Suggest: `Öznitelikler arada boşluk olmadan bitişik yazılmış`
-    - In en-US, “running together” means attributes that are joined with no separator between them. “birlikte çalışıyor” means “operating/working together”, which makes no sense as a parser error cause.
-- `html-parser-error-unquoted-attribute-equals` — `dom/dom/htmlparser.ftl` — “Attributes running together” is translated as “attributes are working together”, which is the wrong meaning.
-    - Current: `Öznitelikler birlikte çalışıyor`
-    - Source: `“=” in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.`
-    - Suggest: `Öznitelikler arada boşluk olmadan bitişik yazılmış`
-    - In en-US, “running together” means attributes that are joined with no separator between them. “birlikte çalışıyor” means “operating/working together”.
-- `html-parser-error-ncr-in-c1-range` — `dom/dom/htmlparser.ftl` — “range” is translated as “dizi” (sequence/array) when it should be “aralık”.
-    - Current: `C1 kontrol dizisine`
-    - Source: `A numeric character reference expanded to the C1 controls range.`
-    - Suggest: `C1 kontrol karakterleri aralığına`
-    - The en-US refers to the C1 controls code-point range. “dizi” means sequence/array, not range.
-- `html-parser-error-not-semicolon-terminated` — `dom/dom/htmlparser.ftl` — The technical term “Named character reference” is translated as “Belirtilen” (specified) when it should be “adlandırılmış”.
-    - Current: `Belirtilen karakter referansı`
-    - Source: `Named character reference was not terminated by a semicolon. (Or “&” should have been escaped as “&amp;”.)`
-    - Suggest: `Adlandırılmış karakter referansı`
-    - “Named character reference” is an HTML term for entity references by name (e.g. &amp;). “Belirtilen” means “specified/mentioned”, which loses the technical meaning.
-- `html-parser-error-ncr-out-of-range` — `dom/dom/htmlparser.ftl` — “range” is rendered as “dizi” (array/sequence) instead of “aralık”.
-    - Current: `Unicode dizisinin dışında`
-    - Source: `Character reference outside the permissible Unicode range.`
-    - Suggest: `Unicode aralığının dışında`
-    - The en-US refers to the permissible Unicode range of code points. “dizi” means array or sequence, so the message names the wrong concept.
-- `html-parser-error-ncr-unassigned` — `dom/dom/htmlparser.ftl` — “permanently unassigned” is rendered as “whose assignment was permanently removed”.
-    - Current: `kalıcı olarak ataması kaldırılmış`
-    - Source: `Character reference expands to a permanently unassigned code point.`
-    - Suggest: `kalıcı olarak atanmamış`
-    - Unassigned code points (noncharacters) were never assigned. “ataması kaldırılmış” says an assignment existed and was revoked.
-- `html-parser-error-unclosed-elements-implied` — `dom/dom/htmlparser.ftl` — “implied” is mistranslated as “uygulandı” (applied).
-    - Current: `Bitirme etiketi “{ $name }” uygulandı`
-    - Source: `End tag “{ $name }” implied, but there were open elements.`
-    - Suggest: `Bitirme etiketi “{ $name }” örtük olarak varsayıldı`
-    - The source means the end tag was implied, not present in the markup. “uygulandı” means “was applied”, which says something different.
-- `css-keyframes-bad-name` — `dom/dom/layout.ftl` — "Expected identifier" was translated as a noun phrase ("the expected identifier") rather than as an error saying an identifier was expected.
-    - Current: `@keyframes kuralının adı için beklenen tanımlayıcı.`
-    - Source: `Expected identifier for name of @keyframes rule.`
-    - Suggest: `@keyframes kuralının adı için tanımlayıcı bekleniyordu.`
-    - The en-US is an error message saying that an identifier was expected. The Turkish only names "the expected identifier" and does not report an error. The sibling strings use "bekleniyordu".
-- `css-attribute-name-expected` — `dom/dom/layout.ftl` — Uses straight single quotes around the snippet instead of typographic ‘…’.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier for attribute name but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The source and every sibling string use ‘…’. This string alone uses straight ASCII quotes.
-- `css-pseudo-selector-bad-name` — `dom/dom/layout.ftl` — The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs.
-    - Current: `’{ $snippet }’`
-    - Source: `Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The source uses ‘…’. Here U+2019 is used as the opening quote.
-- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs.
-    - Current: `’{ $snippet }’`
-    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The source uses ‘…’. Here U+2019 is used as the opening quote.
-- `css-pseudo-selector-unknown` — `dom/dom/layout.ftl` — The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs.
-    - Current: `’{ $snippet }’`
-    - Source: `Unknown pseudo-class or pseudo-element ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The source uses ‘…’. Here U+2019 is used as the opening quote.
-- `css-pseudo-class-argument-not-identifier` — `dom/dom/layout.ftl` — The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs.
-    - Current: `’{ $snippet }’`
-    - Source: `Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The source uses ‘…’. Here U+2019 is used as the opening quote.
-- `security-check-load-uri-error` — `dom/dom/security.ftl` — "link to { $target }" is rendered as "link to somewhere else" (başka yere bağlanamaz), so the link no longer points at the target.
-    - Current: `{ $target } yükleyemez veya başka yere bağlanamaz`
-    - Source: `Security Error: Content at { $source } may not load or link to { $target }.`
-    - Suggest: `{ $target } adresini yükleyemez veya bu adrese bağlantı veremez`
-    - In the en-US, { $target } is the object of both verbs: content may not load the target or link to the target. The Turkish has the content failing to link "elsewhere", which drops the target from the second part.
-- `security-create-wrapper-denied-for-origin` — `dom/dom/security.ftl` — The origin is dropped into the sentence with no case marking or postposition, so the sentence does not parse.
-    - Current: `Wrapper oluşturulması <{ $origin }> isteği engellendi`
-    - Source: `Permission denied for <{ $origin }> to create wrapper for object of class { $className }`
-    - Suggest: `<{ $origin }> için Wrapper oluşturma izni reddedildi`
-    - The en-US says permission was denied for the origin to create a wrapper. In the Turkish, "<origin> isteği" just sits after "oluşturulması" with no grammatical link to it. The result is ungrammatical and does not say that the origin is the one being refused.
-- `create-profile-finish-text` — `toolkit/toolkit/global/createProfileWizard.ftl` — The [other] variant is missing the postposition "için", so the purpose clause is ungrammatical.
-    - Current: `oluşturmayı bitirmek Bitir düğmesine`
-    - Source: `{$sel_1 ->} [macos] Click Done to create this new profile. [other] Click Finish to create this new profile.`
-    - Suggest: `oluşturmayı bitirmek için Bitir düğmesine`
-    - "X yapmak Bitir düğmesine tıklayın" needs "için" to say "in order to"; without it the sentence is broken Turkish.
-- `create-profile-finish-text` — `toolkit/toolkit/global/createProfileWizard.ftl` — The macOS variant calls a profile "kimlik" (identity), while the other variant and the rest of the wizard use "profil".
-    - Current: `Bu yeni kimliği oluşturmak`
-    - Source: `{$sel_1 ->} [macos] Click Done to create this new profile. [other] Click Finish to create this new profile.`
-    - Suggest: `Bu yeni profili oluşturmak`
-    - The en-US says "profile" in both variants and the wizard consistently uses "profil". "kimlik" means identity and is inconsistent with that.
-- `colorpicker-tooltip-alpha-slider-title` — `devtools/client/colorpicker.ftl` — "Opacity" is translated as "Saydamlık", which means transparency, the opposite quantity.
-    - Current: `Saydamlık`
-    - Source: `Opacity`
-    - Suggest: `Opaklık`
-    - The en-US label is "Opacity". "Saydamlık" names transparency, so the slider's direction reads inverted. "Opaklık" matches the source.
-- `profile-missing-message` — `toolkit/toolkit/global/profileStartup.ftl` — “missing or inaccessible” is rendered with “ve” (and) instead of “veya” (or).
-    - Current: `Kayıp ve erişilemez durumda olabilir.`
-    - Source: `Your { -brand-product-name } profile cannot be loaded. It may be missing or inaccessible.`
-    - Suggest: `Kayıp veya erişilemez durumda olabilir.`
-    - The en-US gives two separate possible causes (missing OR inaccessible). The Turkish joins them with “ve”, so it says the profile is both missing and inaccessible.
-- `site-permissions-name-clipboard-read` — `browser/browser/sitePermissions.ftl` — "Panonuzu okuma" can be read as the negative imperative "don't read your clipboard" and breaks the "-ebilir" pattern of the sibling permission names.
-    - Current: `Panonuzu okuma`
-    - Source: `Read your clipboard`
-    - Suggest: `Panonuzu okuyabilir`
-    - The source names a granted permission ("Read your clipboard"). All sibling permission names use the "-ebilir" form, e.g. "Konumunuza erişebilir". "okuma" is either a bare noun or the negative imperative "don't read", so a user can take it to mean the opposite.
-- `newtab-wallpaper-firefox-seasonal-new-year-light` — `browser/browser/newtab/newtab.ftl` — "silüet" is misspelled; the standard Turkish spelling is "siluet".
-    - Current: `şehir silüetinin`
-    - Source: `Kit blowing a party horn as fireworks go off over a city skyline in a bright sky`
-    - Suggest: `şehir siluetinin`
-    - TDK spells the word "siluet" (from French silhouette). "silüet" is a common misspelling.
+- `dom-svg-attribute-parse-warning` — `dom/dom/dom.ftl` — The Turkish says the value is the thing parsing the attribute, when it was found while the attribute was being parsed.
+    - Current: `{ $attribute } özniteliğini ayrıştıran beklenmedik { $value } değeri.`
+    - Source: `Unexpected value { $value } parsing { $attribute } attribute.`
+    - Suggest: `{ $attribute } özniteliği ayrıştırılırken beklenmedik { $value } değeri.`
+    - en-US says 'Unexpected value X parsing Y attribute', meaning X was found while Y was being parsed. 'özniteliğini ayrıştıran ... değeri' means 'the value that parses the attribute', which makes the value the subject doing the parsing.
 
 ### ✅ Fixed since the last run (0)
 
@@ -234,10 +49,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 365 |
-| Strings | 18,855 |
-| Missing strings | 85 |
+| Strings | 18,869 |
+| Missing strings | 163 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -252,20 +67,24 @@ _Nothing retired._
 
 ### Completeness
 
-**85 strings** are not translated yet, concentrated in:
+**163 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 50
+- `browser/browser/customWidgets.ftl` — 45
+- `browser/browser/newtab/newtab.ftl` — 17
 - `browser/browser/preferences/preferences.ftl` — 8
+- `browser/browser/ipProtection.ftl` — 6
+- `browser/browser/sidebar.ftl` — 5
+- `devtools/client/toolbox.ftl` — 4
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 4
-- `devtools/client/netmonitor.ftl` — 3
+- `browser/browser/aiFeatures.ftl` — 4
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
 - `toolkit/toolkit/about/certviewer.ftl` — 3
 - `browser/browser/policies/policies-descriptions.ftl` — 3
-- `browser/browser/newtab/newtab.ftl` — 3
-- `dom/chrome/dom/dom.properties` — 2
-- `dom/dom/deprecations.ftl` — 1
-- `dom/dom/layout.ftl` — 1
-- `dom/chrome/layout/layout_errors.properties` — 1
-- `devtools/client/accessibility.ftl` — 1
+
+**Files absent from the locale:**
+
+- `browser/browser/customWidgets.ftl`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -275,8 +94,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 810, `curly-single` 222, `straight-double` 25 | **curly-double** |
-| apostrophe | `typographic` 1090, `straight` 36 | **typographic** |
+| quotes | `curly-double` 810, `curly-single` 227, `straight-double` 25 | **curly-double** |
+| apostrophe | `typographic` 1095, `straight` 36 | **typographic** |
 | ellipsis | `char` 453 | **char** |
 | dash | `em` 54, `en` 2 | **em** |
 | nbsp | `total` 6, `before-punctuation` 2, `space-before-punctuation` 5 | _mixed_ |
@@ -290,7 +109,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (207)
+## 3. Open findings (208)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -310,7 +129,7 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 3 |
-| 2 | Wrong content (says something other than the English) | 106 |
+| 2 | Wrong content (says something other than the English) | 107 |
 | 3 | Degraded language (grammar, spelling, terminology) | 88 |
 | 4 | Cosmetic (typography, spacing) | 10 |
 
@@ -612,7 +431,7 @@ _Also listed under their own category below._
     - Source: `IDBIndex.mozGetAllKeys() is deprecated. Use IDBIndex.getAllKeys() instead.`
     - Suggest: `IDBIndex.mozGetAllKeys() kullanımdan kaldırılmıştır. Onun yerine IDBIndex.getAllKeys() kullanın.`
     - API names are case-sensitive and must not be changed. The en-US says IDBIndex, and IDBindex does not exist.
-- _…and 50 more; see `state/` for the full list._
+- _…and 51 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -911,15 +730,15 @@ _Also listed under their own category below._
 - `BadOpaqueRedirectInterceptionWithURL` — `dom/chrome/dom/dom.properties` — `BadOpaqueRedirectInterceptionWithURL` uses a straight apostrophe
     - Current: `'%S' yüklenemedi. Bir ServiceWorker, navigasyon dışı bir FetchEvent'i işlerken FetchEvent.respondWith()'e bir opaqueredirect Response aktardı.`
     - Source: `Failed to load ‘%S’. A ServiceWorker passed an opaqueredirect Response to FetchEvent.respondWith() while handling a non-navigation FetchEvent.`
-    - The tree uses ’ 1090 times against 36 straight.
+    - The tree uses ’ 1095 times against 36 straight.
 - `InterceptedErrorResponseWithURL` — `dom/chrome/dom/dom.properties` — `InterceptedErrorResponseWithURL` uses a straight apostrophe
     - Current: `'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()'e bir Error Response aktardı. Bu genellikle ServiceWorker'ın geçersiz bir fetch() çağrısı yaptığını gösterir.`
     - Source: `Failed to load ‘%S’. A ServiceWorker passed an Error Response to FetchEvent.respondWith(). This typically means the ServiceWorker performed an invalid fetch() call.`
-    - The tree uses ’ 1090 times against 36 straight.
+    - The tree uses ’ 1095 times against 36 straight.
 - `InterceptedUsedResponseWithURL` — `dom/chrome/dom/dom.properties` — `InterceptedUsedResponseWithURL` uses a straight apostrophe
     - Current: `'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()'e kullanılmış bir Response aktardı. Bir Response'un gövdesi yalnızca bir kez okunabilir. Gövdeye birden fazla kez ulaşmak için Response.clone() kullanın.`
     - Source: `Failed to load ‘%S’. A ServiceWorker passed a used Response to FetchEvent.respondWith(). The body of a Response may only be read once. Use Response.clone() to access the body multiple times.`
-    - The tree uses ’ 1090 times against 36 straight.
+    - The tree uses ’ 1095 times against 36 straight.
 - `PushMessageBadCryptoError` — `dom/chrome/dom/dom.properties` — Straight apostrophes are used around the scope placeholder instead of the typographic single quotes used in the source and the sibling strings.
     - Current: `'%1$S'`
     - Source: `The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. For help with encryption, please see https://developer.mozilla.org/docs/Web/API/Push_API/Using_the_Push_API#Encryption`

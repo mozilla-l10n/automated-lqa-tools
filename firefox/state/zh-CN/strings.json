@@ -3002,6 +3002,7 @@
  },
  "browser/browser/ipProtection.ftl": {
   "confirmation-hint-ipprotection-navigated-to-excluded-site": "bfc137c9 c79d003f",
+  "ip-protection-auto-on-confirmation-hint": "ee12196e 2fefd67d",
   "ip-protection-autostart": "3e184505 4246e5b1",
   "ip-protection-autostart-checkbox": "cd5e7e5a 90030a0e",
   "ip-protection-autostart-private-checkbox": "af098312 7b3d69d2",
@@ -13282,8 +13283,10 @@
   "dom-parser-speculation-failed": "0201f047 d50da2d0 72711364",
   "dom-performance-observer-no-valid-entry-types": "b2e34bd7 08cfcbf4 ef4b2131",
   "dom-performance-observer-unsupported-entry-types": "4d77fe76 e412f331 057b640c",
+  "dom-svg-attribute-parse-warning": "411e0367 ca3a217c 4c7005a0",
   "dom-svg-reference-chain-length-exceeded": "4398b49e 773da6e1 fec833bd",
-  "dom-svg-reference-loop": "dff10031 bae2e0af 2dafda89"
+  "dom-svg-reference-loop": "dff10031 bae2e0af 2dafda89",
+  "dom-xul-processing-instruction-not-in-prolog": "5db5b299 700d924c 69da7ad3"
  },
  "dom/dom/form-validation.ftl": {
   "dom-form-validation-bad-input-number": "d477ee66 84a323d8",
@@ -13502,7 +13505,15 @@
   "layout-image-map-rect-bounds-error": "41f55eb2 00826071",
   "layout-principal-writing-mode-propagation-warning": "7ebf8169 508c6244 ec58334f",
   "layout-scroll-anchoring-disabled-in-container": "43976da4 73c9fdf6 c01d64dd",
-  "layout-scroll-linked-effect-found": "43ab8639 efaf07d3 13c465b4"
+  "layout-scroll-linked-effect-found": "43ab8639 efaf07d3 13c465b4",
+  "mathml-attribute-parsing-error": "ee289159 08e9b294 456d7072",
+  "mathml-attribute-parsing-error-no-tag": "aba8b2f3 86e28e2d e2390028",
+  "mathml-duplicate-mprescripts": "dde3354e 352d2ea3",
+  "mathml-incorrect-child-count": "d0afb878 a06fd16a f6bd86a0",
+  "mathml-invalid-child": "c3b5717a 36abf462 40316ee9",
+  "mathml-length-parsing-error": "93674f46 09871cc4 0dbb4446",
+  "mathml-no-base": "671b7462 62dd8116 f8c95aa9",
+  "mathml-sub-sup-mismatch": "d6f4dd3c 5a0ed8a8"
  },
  "dom/dom/manifest.ftl": {
   "dom-manifest-id-is-invalid": "3367b424 d638cdcd",

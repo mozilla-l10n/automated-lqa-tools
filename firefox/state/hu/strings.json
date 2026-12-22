@@ -3227,6 +3227,7 @@
  "browser/browser/ipProtection.ftl": {
   "confirmation-hint-ipprotection-navigated-to-excluded-site": "158d6f4f c79d003f",
   "confirmation-hint-ipprotection-navigated-to-included-site": "4c31c7d8 0cc0e678",
+  "ip-protection-auto-on-confirmation-hint": "9548c0c0 2fefd67d",
   "ip-protection-autostart": "d4643542 4246e5b1",
   "ip-protection-autostart-checkbox": "40a80eb8 90030a0e",
   "ip-protection-autostart-private-checkbox": "c2c62c9b 7b3d69d2",
@@ -7787,8 +7788,8 @@
   "sidebar-syncedtabs-context-copy-tab-group-links": "13352aea ea3d2bb5 e1aaf1f0",
   "sidebar-syncedtabs-context-duplicate-tab-group": "4c0d1321 a2f67a28 364830a7",
   "sidebar-syncedtabs-duplicate-tab-group-name": "6c260819 6c260819 2d7f9f7e",
-  "sidebar-syncedtabs-tab-group-unnamed": "7a5d73da ec7150e5 edd18400",
   "sidebar-syncedtabs-title": "bb055999 be622478",
+  "sidebar-tab-group-unnamed": "7a5d73da ec7150e5 6cc31cc1",
   "sidebar-vertical-tabs": "155837fc 4490a006",
   "sidebar-widget-collapse-sidebar-without-shortcut": "55520432 cbe06652",
   "sidebar-widget-collapse-sidebar2": "c4bd7934 c5a47ab9",
@@ -13713,8 +13714,10 @@
   "dom-parser-speculation-failed": "9fab5bf1 d50da2d0 72711364",
   "dom-performance-observer-no-valid-entry-types": "61124b4c 08cfcbf4 ef4b2131",
   "dom-performance-observer-unsupported-entry-types": "01e54f49 e412f331 057b640c",
+  "dom-svg-attribute-parse-warning": "ed443697 ca3a217c 4c7005a0",
   "dom-svg-reference-chain-length-exceeded": "82783bed 773da6e1 fec833bd",
-  "dom-svg-reference-loop": "902a9dc9 bae2e0af 2dafda89"
+  "dom-svg-reference-loop": "902a9dc9 bae2e0af 2dafda89",
+  "dom-xul-processing-instruction-not-in-prolog": "6cf9afbf 700d924c 69da7ad3"
  },
  "dom/dom/form-validation.ftl": {
   "dom-form-validation-bad-input-number": "3ca7ca62 84a323d8",
@@ -13940,7 +13943,15 @@
   "layout-image-map-rect-bounds-error": "7ad7bf8c 00826071",
   "layout-principal-writing-mode-propagation-warning": "7e01b43d 508c6244 ec58334f",
   "layout-scroll-anchoring-disabled-in-container": "bc5f688b 73c9fdf6 c01d64dd",
-  "layout-scroll-linked-effect-found": "e9b5db3d efaf07d3 13c465b4"
+  "layout-scroll-linked-effect-found": "e9b5db3d efaf07d3 13c465b4",
+  "mathml-attribute-parsing-error": "71c0d24d 08e9b294 456d7072",
+  "mathml-attribute-parsing-error-no-tag": "e9211291 86e28e2d e2390028",
+  "mathml-duplicate-mprescripts": "9c5b9a6a 352d2ea3",
+  "mathml-incorrect-child-count": "3a95d1a9 a06fd16a f6bd86a0",
+  "mathml-invalid-child": "6483b05b 36abf462 40316ee9",
+  "mathml-length-parsing-error": "5a2a12ba 09871cc4 0dbb4446",
+  "mathml-no-base": "b5789218 62dd8116 f8c95aa9",
+  "mathml-sub-sup-mismatch": "c9fd710e 5a0ed8a8"
  },
  "dom/dom/manifest.ftl": {
   "dom-manifest-id-is-invalid": "3033c896 d638cdcd",

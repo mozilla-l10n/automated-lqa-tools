@@ -396,7 +396,7 @@
   "file": "browser/browser/addonNotifications.ftl",
   "first_seen": "2026-08-20",
   "impact": 2,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "locale": "nl",
   "origin": {},
   "rationale": "The label is “Verdachte website rapporteren”. An access key not in the label cannot be underlined and is unreachable by keyboard.",
@@ -1636,6 +1636,30 @@
   "string_id": "contextual-manager-passwords-reveal-password-os-auth-dialog-message-macosx",
   "suggest": "",
   "summary": "contextual-manager-passwords-reveal-password-os-auth-dialog-message-macosx, contextual-manager-passwords-copy-password-os-auth-dialog-message-macosx — browser/browser/contextual-manager.ftl — same defect; …edit-password-os-auth-dialog-message-macosx in the same file is correct.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
+  "current": "Uw widget maken",
+  "dismissed_because": "",
+  "fid": "5d7ebd4e7340",
+  "file": "browser/browser/customWidgets.ftl",
+  "first_seen": "2026-12-22",
+  "impact": 3,
+  "last_seen": "2026-12-22",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The developer comment says this labels the placeholder of a widget being made, which is a status. The infinitive \"Uw widget maken\" reads like an action label in this UI (compare \"Een widget maken\" on the create button), so screen-reader users hear a command instead of progress.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "efa4385a",
+  "string_id": "widget-placeholder-building",
+  "suggest": "Uw widget wordt gemaakt",
+  "summary": "The progress label \"Creating your widget\" is rendered as a command (\"Create your widget\") instead of a status.",
   "suppressed_by": ""
  },
  {

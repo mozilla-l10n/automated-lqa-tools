@@ -1,8 +1,8 @@
 # Firefox (desktop + shared toolkit/dom strings) — l10n QA
 
-- **Generated:** 2026-12-21
+- **Generated:** 2026-12-22
 - **Locales tracked:** 30 (30 with recorded state)
-- **Findings:** 12,825 raised, 3,876 fixed (30%), 7,890 open
+- **Findings:** 12,915 raised, 3,895 fixed (30%), 7,959 open
 - **Closed by a person:** 113 dismissed, 17 suppressed by rule
 - **Closed by the fixer:** 257 — the suggestions workflow's model judged them wrong or could not confirm them; no person has decided, and each lapses when its string changes
 
@@ -139,42 +139,42 @@ The value does not render as intended: a blank string, broken markup, a variable
     - Suggest: `A(z) „{ $label }” csoport létrehozva és { $count } lap megnyitva.`
 - _…and 1476 more, in the per-locale reports linked below._
 
-### Wrong content — impact 2 (3323)
+### Wrong content — impact 2 (3341)
 
 Too many to list here; the per-locale counts are in the table below and every one of them is in `reports/<locale>/firefox.md`.
 
 | Locale | Last run | Mode | Commit | Strings | Missing | Open | Impact 1–2 | Fixed | Dismissed | Suppressed | Closed by fixer |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [ar](ar/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 14,716 | 4,224 | **440** | 348 | 0 | 0 | 0 | 7 |
-| [cs](cs/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,840 | 100 | **352** | 215 | 35 | 0 | 0 | 2 |
-| [de](de/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 19,181 | 0 | **37** | 16 | 105 | 8 | 0 | 17 |
-| [el](el/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,759 | 181 | **286** | 243 | 14 | 2 | 0 | 1 |
-| [en-CA](en-CA/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,940 | 0 | **15** | 0 | 15 | 1 | 0 | 0 |
-| [en-GB](en-GB/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,940 | 0 | **59** | 12 | 17 | 1 | 12 | 0 |
-| [es-AR](es-AR/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,870 | 70 | **452** | 207 | 147 | 0 | 0 | 18 |
-| [es-ES](es-ES/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,356 | 584 | **145** | 58 | 116 | 0 | 0 | 0 |
-| [es-MX](es-MX/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 17,873 | 1,067 | **270** | 96 | 220 | 0 | 0 | 1 |
-| [fi](fi/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 17,819 | 1,121 | **181** | 152 | 1 | 0 | 0 | 1 |
-| [fr](fr/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 19,174 | 0 | **92** | 43 | 181 | 7 | 0 | 16 |
-| [fy-NL](fy-NL/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,920 | 20 | **84** | 29 | 721 | 37 | 0 | 106 |
-| [hu](hu/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,940 | 0 | **350** | 193 | 30 | 1 | 0 | 0 |
-| [id](id/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 15,373 | 3,567 | **432** | 283 | 4 | 0 | 0 | 0 |
-| [it](it/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 19,262 | 1 | **19** | 9 | 104 | 9 | 2 | 0 |
-| [ja](ja/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,622 | 332 | **218** | 127 | 278 | 0 | 1 | 0 |
-| [ko](ko/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,940 | 0 | **450** | 374 | 17 | 0 | 0 | 1 |
-| [nl](nl/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,937 | 3 | **364** | 140 | 159 | 0 | 0 | 9 |
-| [pl](pl/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,606 | 334 | **78** | 52 | 211 | 2 | 0 | 2 |
-| [pt-BR](pt-BR/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,875 | 65 | **538** | 219 | 218 | 6 | 0 | 10 |
-| [pt-PT](pt-PT/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,748 | 192 | **476** | 349 | 28 | 1 | 0 | 2 |
-| [ru](ru/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,940 | 0 | **656** | 358 | 231 | 0 | 0 | 20 |
-| [sk](sk/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,940 | 0 | **77** | 52 | 249 | 0 | 0 | 3 |
-| [sl](sl/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 17,602 | 1,338 | **59** | 30 | 99 | 5 | 2 | 16 |
-| [sv-SE](sv-SE/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,940 | 0 | **425** | 320 | 53 | 0 | 0 | 3 |
-| [tr](tr/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,855 | 85 | **207** | 109 | 234 | 0 | 0 | 0 |
-| [uk](uk/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 17,249 | 1,691 | **315** | 248 | 20 | 3 | 0 | 2 |
-| [vi](vi/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,406 | 534 | **599** | 450 | 70 | 0 | 0 | 0 |
-| [zh-CN](zh-CN/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,430 | 510 | **172** | 56 | 54 | 0 | 0 | 4 |
-| [zh-TW](zh-TW/firefox.md) | 2026-12-21 | incremental | `5a97c93e` | 18,890 | 50 | **42** | 26 | 245 | 30 | 0 | 16 |
+| [ar](ar/firefox.md) | 2026-12-22 | incremental | `2c406293` | 14,726 | 4,306 | **441** | 349 | 0 | 0 | 0 | 7 |
+| [cs](cs/firefox.md) | 2026-12-22 | incremental | `2c406293` | 18,851 | 181 | **352** | 215 | 35 | 0 | 0 | 2 |
+| [de](de/firefox.md) | 2026-12-22 | incremental | `2c406293` | 19,210 | 0 | **44** | 18 | 105 | 8 | 0 | 17 |
+| [el](el/firefox.md) | 2026-12-22 | incremental | `2c406293` | 18,770 | 262 | **286** | 243 | 14 | 2 | 0 | 1 |
+| [en-CA](en-CA/firefox.md) | 2026-12-22 | incremental | `2c406293` | 18,951 | 81 | **15** | 0 | 15 | 1 | 0 | 0 |
+| [en-GB](en-GB/firefox.md) | 2026-12-22 | incremental | `2c406293` | 19,032 | 0 | **62** | 12 | 17 | 1 | 12 | 0 |
+| [es-AR](es-AR/firefox.md) | 2026-12-22 | incremental | `2c406293` | 18,942 | 90 | **454** | 208 | 147 | 0 | 0 | 18 |
+| [es-ES](es-ES/firefox.md) | 2026-12-22 | incremental | `2c406293` | 18,367 | 665 | **145** | 58 | 116 | 0 | 0 | 0 |
+| [es-MX](es-MX/firefox.md) | 2026-12-22 | incremental | `2c406293` | 17,967 | 1,065 | **275** | 96 | 220 | 0 | 0 | 1 |
+| [fi](fi/firefox.md) | 2026-12-22 | incremental | `2c406293` | 17,830 | 1,202 | **181** | 152 | 1 | 0 | 0 | 1 |
+| [fr](fr/firefox.md) | 2026-12-22 | incremental | `2c406293` | 19,197 | 1 | **105** | 51 | 181 | 7 | 0 | 16 |
+| [fy-NL](fy-NL/firefox.md) | 2026-12-22 | incremental | `2c406293` | 18,931 | 101 | **86** | 29 | 721 | 37 | 0 | 106 |
+| [hu](hu/firefox.md) | 2026-12-22 | incremental | `2c406293` | 18,951 | 81 | **350** | 193 | 30 | 1 | 0 | 0 |
+| [id](id/firefox.md) | 2026-12-22 | incremental | `2c406293` | 15,383 | 3,649 | **436** | 284 | 4 | 0 | 0 | 0 |
+| [it](it/firefox.md) | 2026-12-22 | incremental | `2c406293` | 19,207 | 0 | **0** | 0 | 123 | 9 | 2 | 0 |
+| [ja](ja/firefox.md) | 2026-12-22 | incremental | `2c406293` | 18,631 | 413 | **218** | 127 | 278 | 0 | 1 | 0 |
+| [ko](ko/firefox.md) | 2026-12-22 | incremental | `2c406293` | 19,032 | 0 | **456** | 376 | 17 | 0 | 0 | 1 |
+| [nl](nl/firefox.md) | 2026-12-22 | incremental | `2c406293` | 19,003 | 29 | **365** | 140 | 159 | 0 | 0 | 9 |
+| [pl](pl/firefox.md) | 2026-12-22 | incremental | `2c406293` | 18,617 | 415 | **78** | 52 | 211 | 2 | 0 | 2 |
+| [pt-BR](pt-BR/firefox.md) | 2026-12-22 | incremental | `2c406293` | 18,940 | 92 | **542** | 219 | 218 | 6 | 0 | 10 |
+| [pt-PT](pt-PT/firefox.md) | 2026-12-22 | incremental | `2c406293` | 18,759 | 273 | **480** | 349 | 28 | 1 | 0 | 2 |
+| [ru](ru/firefox.md) | 2026-12-22 | incremental | `2c406293` | 19,032 | 0 | **666** | 361 | 231 | 0 | 0 | 20 |
+| [sk](sk/firefox.md) | 2026-12-22 | incremental | `2c406293` | 18,951 | 81 | **77** | 52 | 249 | 0 | 0 | 3 |
+| [sl](sl/firefox.md) | 2026-12-22 | incremental | `2c406293` | 17,613 | 1,419 | **59** | 30 | 99 | 5 | 2 | 16 |
+| [sv-SE](sv-SE/firefox.md) | 2026-12-22 | incremental | `2c406293` | 19,031 | 1 | **439** | 324 | 53 | 0 | 0 | 3 |
+| [tr](tr/firefox.md) | 2026-12-22 | incremental | `2c406293` | 18,869 | 163 | **208** | 110 | 234 | 0 | 0 | 0 |
+| [uk](uk/firefox.md) | 2026-12-22 | incremental | `2c406293` | 17,293 | 1,739 | **316** | 248 | 20 | 3 | 0 | 2 |
+| [vi](vi/firefox.md) | 2026-12-22 | incremental | `cecab41b` | 18,417 | 615 | **604** | 453 | 70 | 0 | 0 | 0 |
+| [zh-CN](zh-CN/firefox.md) | 2026-12-22 | incremental | `cecab41b` | 18,441 | 591 | **176** | 56 | 54 | 0 | 0 | 4 |
+| [zh-TW](zh-TW/firefox.md) | 2026-12-22 | incremental | `cecab41b` | 18,901 | 131 | **43** | 27 | 245 | 30 | 0 | 16 |
 
 **Impact 1–2** is the queue that matters: broken output and wrong content. Impact 3–4 is language polish and typography.
 

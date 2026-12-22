@@ -2693,6 +2693,7 @@
  },
  "browser/browser/ipProtection.ftl": {
   "confirmation-hint-ipprotection-navigated-to-excluded-site": "1030202e c79d003f",
+  "ip-protection-auto-on-confirmation-hint": "2517877a 2fefd67d",
   "ip-protection-autostart": "3c94cdf1 4246e5b1",
   "ip-protection-autostart-checkbox": "ea09c607 90030a0e",
   "ip-protection-autostart-private-checkbox": "26534972 7b3d69d2",
@@ -12607,8 +12608,10 @@
   "dom-parser-speculation-failed": "762364fb d50da2d0 72711364",
   "dom-performance-observer-no-valid-entry-types": "abe4c082 08cfcbf4 ef4b2131",
   "dom-performance-observer-unsupported-entry-types": "350cfe27 e412f331 057b640c",
+  "dom-svg-attribute-parse-warning": "90e76d9c ca3a217c 4c7005a0",
   "dom-svg-reference-chain-length-exceeded": "fe665b51 773da6e1 fec833bd",
-  "dom-svg-reference-loop": "e2a1fbc8 bae2e0af 2dafda89"
+  "dom-svg-reference-loop": "e2a1fbc8 bae2e0af 2dafda89",
+  "dom-xul-processing-instruction-not-in-prolog": "96b5dcdb 700d924c 69da7ad3"
  },
  "dom/dom/form-validation.ftl": {
   "dom-form-validation-bad-input-number": "3593facd 84a323d8",
@@ -12820,7 +12823,15 @@
   "layout-image-map-rect-bounds-error": "8694fd6f 00826071",
   "layout-principal-writing-mode-propagation-warning": "9bb4ab42 508c6244 ec58334f",
   "layout-scroll-anchoring-disabled-in-container": "90ca21a7 73c9fdf6 c01d64dd",
-  "layout-scroll-linked-effect-found": "aa4bc9f0 efaf07d3 13c465b4"
+  "layout-scroll-linked-effect-found": "aa4bc9f0 efaf07d3 13c465b4",
+  "mathml-attribute-parsing-error": "6097a11a 08e9b294 456d7072",
+  "mathml-attribute-parsing-error-no-tag": "c5369651 86e28e2d e2390028",
+  "mathml-duplicate-mprescripts": "09eeb7d7 352d2ea3",
+  "mathml-incorrect-child-count": "6f095b1e a06fd16a f6bd86a0",
+  "mathml-invalid-child": "84bcf6af 36abf462 40316ee9",
+  "mathml-length-parsing-error": "5dd12ca8 09871cc4 0dbb4446",
+  "mathml-no-base": "253bce72 62dd8116 f8c95aa9",
+  "mathml-sub-sup-mismatch": "99c9865c 5a0ed8a8"
  },
  "dom/dom/manifest.ftl": {
   "dom-manifest-id-is-invalid": "b6beb6bc d638cdcd",

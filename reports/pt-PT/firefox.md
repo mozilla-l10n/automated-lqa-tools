@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 605 of 18,748 |
+| **Strings reviewed this run** | 12 of 18,759 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,309 +18,28 @@ Also for pt-PT: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (97)
+### 🆕 New findings (4)
 
-- `csp-report-only-inline-script-violation` — `dom/dom/csp.ftl` — The message describes applying an inline style, but it should describe running an inline script.
-    - Current: `iriam bloquear a aplicação de um estilo inline`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline script ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
-    - Suggest: `iriam bloquear a execução de um script em linha`
-    - The en-US says the page's settings would block an inline script from being executed. The translation looks copied from the inline-style message.
-- `csp-trusted-types-sink-violation` — `dom/dom/csp.ftl` — "Injection sink" is rendered as "tipo de injeção" (injection type).
-    - Current: `a atribuição de um tipo de injeção`
-    - Source: `Content-Security-Policy: The page’s settings blocked assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“`
-    - Suggest: `a atribuição a um destino de injeção`
-    - The source means assigning a value to an injection sink. The translation says assigning an injection type, which is a different concept.
-- `csp-report-only-trusted-types-sink-violation` — `dom/dom/csp.ftl` — "Injection sink" is rendered as "tipo de injeção" (injection type).
-    - Current: `a atribuição de um tipo de injeção`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“`
-    - Suggest: `a atribuição a um destino de injeção`
-    - The source means assigning a value to an injection sink, not assigning an injection type.
-- `csp-ignoring-invalid-report-group` — `dom/dom/csp.ftl` — The directive keyword report-to is translated as "de reporte para", which changes what the message means.
-    - Current: `o grupo de diretivas de reporte para ‘{ $group }’`
-    - Source: `Content-Security-Policy: Ignoring report-to directive group ‘{ $group }’ with invalid token ‘{ $character }’.`
-    - Suggest: `o grupo ‘{ $group }’ da diretiva report-to`
-    - report-to is the name of a CSP directive and should stay as is. The source means the group of the report-to directive.
-- `csp-report-uri-not-http` — `dom/dom/csp.ftl` — "Report URI" is rendered as "relatório URI" (a URI report).
-    - Current: `O relatório URI`
-    - Source: `Content-Security-Policy: The report URI ({ $uri }) should be an HTTP or HTTPS URI.`
-    - Suggest: `O URI do relatório`
-    - The subject is the URI of the report, not a report. Elsewhere in the file this is rendered as "URI do relatório".
-- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The closing quote is an opening single quote.
-    - Current: `‘{ $directive }‘`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
-    - Suggest: `‘{ $directive }’`
-    - The quote pair is mismatched. It should close with ’, as the source does.
-- `csp-unknown-directive` — `dom/dom/csp.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $directive }'`
-    - Source: `Content-Security-Policy: Couldn’t process unknown directive ‘{ $directive }’`
-    - Suggest: `‘{ $directive }’`
-    - The source uses ‘’ and the locale's convention is curly quotes.
-- `csp-unsupported-directive` — `dom/dom/csp.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $directive }'`
-    - Source: `Content-Security-Policy: Not supporting directive ‘{ $directive }’. Directive and values will be ignored.`
-    - Suggest: `‘{ $directive }’`
-    - The source uses ‘’ and the locale's convention is curly quotes.
-- `csp-ignoring-sources-for-directive` — `dom/dom/csp.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $directive }'`
-    - Source: `Content-Security-Policy: Ignoring srcs for directive ‘{ $directive }’`
-    - Suggest: `‘{ $directive }’`
-    - The source uses ‘’ and the locale's convention is curly quotes.
-- `csp-ignoring-directive-from-meta` — `dom/dom/csp.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $directive }'`
-    - Source: `Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).`
-    - Suggest: `‘{ $directive }’`
-    - The source uses ‘’ and the locale's convention is curly quotes.
-- `csp-ignoring-duplicate-source` — `dom/dom/csp.ftl` — Typo: "suplicada" instead of "duplicada".
-    - Current: `fonte suplicada`
-    - Source: `Content-Security-Policy: Ignoring duplicate source { $source }`
-    - Suggest: `fonte duplicada`
-    - en-US says "duplicate source"; "suplicada" means "begged" and is a spelling error.
-- `csp-ignoring-source-with-nonce-or-hash` — `dom/dom/csp.ftl` — Missing preposition "de" after "dentro".
-    - Current: `dentro { $directive }`
-    - Source: `Content-Security-Policy: Ignoring “{ $source }” within { $directive }: nonce-source or hash-source specified`
-    - Suggest: `dentro de { $directive }`
-    - Portuguese requires "dentro de"; the sibling string uses "dentro de { $directive }".
-- `csp-invalid-trusted-types-expression` — `dom/dom/csp.ftl` — Directive name 'trusted-types' was altered to 'types-trusted'.
-    - Current: `‘types-trusted‘`
-    - Source: `Content-Security-Policy: Received an invalid token for the ‘trusted-types‘ directive: { $token }`
-    - Suggest: `‘trusted-types‘`
-    - This is a CSP directive identifier that must stay exactly as in en-US. 'types-trusted' does not exist.
-- `csp-obsolete-block-all-mixed-content` — `dom/dom/csp.ftl` — The CSP directive name block-all-mixed-content was translated.
-    - Current: `torna obsoleto bloquear todo o conteúdo misto`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ because mixed content display upgrading makes block-all-mixed-content obsolete.`
-    - Suggest: `torna obsoleto block-all-mixed-content`
-    - block-all-mixed-content is a literal CSP directive keyword in the source and should not be translated.
-- `dom-deprecated-element-set-capture` — `dom/dom/deprecations.ftl` — Space inserted inside the code identifier Element.setCapture().
-    - Current: `Element.setCapture ()`
-    - Source: `Element.setCapture() is deprecated. Use Element.setPointerCapture() instead. For more help { $url }`
-    - Suggest: `Element.setCapture()`
-    - Method names are code and should match the en-US exactly.
-- `dom-deprecated-element-release-capture` — `dom/dom/deprecations.ftl` — Space inserted inside the code identifier Element.releaseCapture().
-    - Current: `Element.releaseCapture ()`
-    - Source: `Element.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }`
-    - Suggest: `Element.releaseCapture()`
-    - Method names are code and should match the en-US exactly.
-- `dom-deprecated-document-release-capture` — `dom/dom/deprecations.ftl` — Space inserted inside the code identifier Document.releaseCapture().
-    - Current: `Document.releaseCapture ()`
-    - Source: `Document.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }`
-    - Suggest: `Document.releaseCapture()`
-    - Method names are code and should match the en-US exactly.
-- `dom-deprecated-mathml-mover-non-explicit-accent` — `dom/dom/deprecations.ftl` — The MathML attribute name "accent" was translated as "acento".
-    - Current: `atributo de acento explícito`
-    - Source: `Inferring the accent property from the core operator is deprecated. Consider adding an explicit accent attribute to “{ $element }”.`
-    - Suggest: `atributo accent explícito`
-    - accent is a MathML attribute identifier. The same sentence and the sibling accentunder string keep the identifier untranslated.
-- `dom-deprecated-mathml-munder-non-explicit-accentunder` — `dom/dom/deprecations.ftl` — Ungrammatical subject: the progressive "A inferir" is used as a noun phrase, and "obsoleta" does not agree with it.
-    - Current: `A inferir a propriedade accentunder do operador principal está obsoleta`
-    - Source: `Inferring the accentunder property from the core operator is deprecated. Consider adding an explicit accentunder attribute to “{ $element }”.`
-    - Suggest: `Inferir a propriedade accentunder do operador principal está obsoleto`
-    - The subject is the infinitive "Inferir" (as in the sibling string), which takes masculine agreement.
-- `dom-deprecated-draw-window` — `dom/dom/deprecations.ftl` — Gender agreement error: "A utilização … está obsoleto".
-    - Current: `está obsoleto`
-    - Source: `Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }`
-    - Suggest: `está obsoleta`
-    - The subject "utilização" is feminine, so the adjective must be "obsoleta".
-- `dom-deprecated-import-xul-into-content` — `dom/dom/deprecations.ftl` — The past participle doesn't agree with the feminine subject "importação".
-    - Current: `foi descontinuado`
-    - Source: `Importing XUL nodes into a content document is deprecated. This functionality may be removed soon.`
-    - Suggest: `foi descontinuada`
-    - The subject is "A importação de nós XUL", which is feminine, so the participle must be "descontinuada".
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — The translation drops "containing", so it talks about elements inside the document instead of the elements that contain it.
-    - Current: `um dos elementos do documento`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `um dos elementos que contêm o documento`
-    - The source says "the document’s containing elements", meaning the frames that contain the document. "elementos do documento" means elements within the document, which is a different set of elements.
-- `dom-deprecated-lenient-this` — `dom/dom/deprecations.ftl` — Uses straight double quotes instead of the locale's curly double quotes.
-    - Current: `"this"`
-    - Source: `Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.`
-    - Suggest: `“this”`
-    - The source uses curly quotes, and pt-PT convention is curly double quotes.
-- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — Misspelling “tardiamenta” instead of “tardiamente”.
-    - Current: `tardiamenta`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `tardiamente`
-    - The adverb is spelled “tardiamente”.
-- `html-parser-encoding-detector-reload-plain` — `dom/dom/htmlparser.ftl` — Misspelling “tardiamenta” instead of “tardiamente”.
-    - Current: `tardiamenta`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `tardiamente`
-    - The adverb is spelled “tardiamente”.
-- `html-parser-encoding-speculation-fail-meta` — `dom/dom/htmlparser.ftl` — Impersonal “haver” is wrongly put in the plural (“haviam”).
-    - Current: `haviam caracteres`
-    - Source: `The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.`
-    - Suggest: `havia caracteres`
-    - When “haver” means “there were”, it is impersonal and stays singular.
-- `html-parser-encoding-speculation-fail-xml` — `dom/dom/htmlparser.ftl` — Impersonal “haver” is wrongly put in the plural (“haviam”).
-    - Current: `haviam caracteres`
-    - Source: `The start of the document was reparsed, because there were non-ASCII characters in the part of the document that was unsuccessfully searched for a meta tag before falling back to the XML declaration syntax. A meta tag a…`
-    - Suggest: `havia caracteres`
-    - When “haver” means “there were”, it is impersonal and stays singular.
-- `html-parser-encoding-meta-unsupported` — `dom/dom/htmlparser.ftl` — “não suportados” agrees with “caracteres” when it should agree with “codificação”.
-    - Current: `caracteres não suportados`
-    - Source: `An unsupported character encoding was declared for the HTML document using a meta tag. The declaration was ignored.`
-    - Suggest: `caracteres não suportada`
-    - The source says the encoding is unsupported, not the characters. The adjective must agree with the feminine singular “codificação”.
-- `html-parser-encoding-protocol-unsupported` — `dom/dom/htmlparser.ftl` — “não suportados” agrees with “caracteres” when it should agree with “codificação”.
-    - Current: `caracteres não suportados`
-    - Source: `An unsupported character encoding was declared on the transfer protocol level. The declaration was ignored.`
-    - Suggest: `caracteres não suportada`
-    - The source says the encoding is unsupported, not the characters. The adjective must agree with the feminine singular “codificação”.
-- `dom-fullscreen-denied-mouse-event-only-left-button` — `dom/dom/dom.ftl` — “handler” is translated as “negociador” (negotiator).
-    - Current: `negociador de eventos`
-    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was called from inside a mouse event handler not triggered by left mouse button.`
-    - Suggest: `processador de eventos`
-    - An event handler is not a negotiator. The string next to it correctly uses “processador de eventos”.
-- `dom-fullscreen-element-removed` — `dom/dom/dom.ftl` — “fullscreen element” is reduced to just “um elemento”.
-    - Current: `porque um elemento foi removido`
-    - Source: `Exited fullscreen because fullscreen element was removed from document.`
-    - Suggest: `porque o elemento em ecrã completo foi removido`
-    - The source names the specific fullscreen element. Fullscreen did not end because any element was removed.
-- `html-parser-encoding-no-decl` — `dom/dom/htmlparser.ftl` — “precisa ser” is missing the preposition that pt-PT requires.
-    - Current: `precisa ser declarada`
-    - Source: `The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a byte order mar…`
-    - Suggest: `precisa de ser declarada`
-    - In pt-PT, “precisar” takes “de” before an infinitive. The same file uses “precisa de ser movida”.
-- `html-parser-encoding-no-decl-plain` — `dom/dom/htmlparser.ftl` — “precisa ser” is missing the preposition that pt-PT requires.
-    - Current: `precisa ser declarada`
-    - Source: `The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header or using a byte order mark.`
-    - Suggest: `precisa de ser declarada`
-    - In pt-PT, “precisar” takes “de” before an infinitive.
-- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — “precisa ser” is missing the preposition that pt-PT requires.
-    - Current: `precisa ser declarada`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `precisa de ser declarada`
-    - In pt-PT, “precisar” takes “de” before an infinitive.
-- `html-parser-encoding-detector-reload-plain` — `dom/dom/htmlparser.ftl` — “precisa ser” is missing the preposition that pt-PT requires.
-    - Current: `precisa ser declarada`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `precisa de ser declarada`
-    - In pt-PT, “precisar” takes “de” before an infinitive.
-- `html-parser-encoding-error-frame` — `dom/dom/htmlparser.ftl` — “precisa ser” is missing the preposition that pt-PT requires.
-    - Current: `precisa ser declarada`
-    - Source: `The byte stream was erroneous according to the character encoding that was inherited from the parent document. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a by…`
-    - Suggest: `precisa de ser declarada`
-    - In pt-PT, “precisar” takes “de” before an infinitive.
-- `html-parser-encoding-error-frame-plain` — `dom/dom/htmlparser.ftl` — “precisa ser” is missing the preposition that pt-PT requires.
-    - Current: `precisa ser declarada`
-    - Source: `The byte stream was erroneous according to the character encoding that was inherited from the parent document. The character encoding needs to be declared in the Content-Type HTTP header or using a byte order mark.`
-    - Suggest: `precisa de ser declarada`
-    - In pt-PT, “precisar” takes “de” before an infinitive.
-- `html-parser-encoding-speculation-fail-2022` — `dom/dom/htmlparser.ftl` — “novamente reanalisado” says “again” twice.
-    - Current: `novamente reanalisado`
-    - Source: `The start of the document was reparsed, because ISO-2022-JP is an ASCII-incompatible encoding.`
-    - Suggest: `reanalisado`
-    - The prefix “re-” already means “again”, so “novamente” is redundant and the source has nothing extra to justify it.
-- `html-parser-error-premature-end-of-comment` — `dom/dom/htmlparser.ftl` — Missing preposition "para" before the infinitive.
-    - Current: `Use “-->” terminar o comentário`
-    - Source: `Premature end of comment. Use “-->” to end a comment properly.`
-    - Suggest: `Use “-->” para terminar o comentário`
-    - Source: 'Use “-->” to end a comment'; without "para" the sentence is ungrammatical.
-- `html-parser-error-unquoted-attribute-lt` — `dom/dom/htmlparser.ftl` — Translation says the character is an attribute value instead of appearing in one.
-    - Current: `“<” é um valor de atributo não citado`
-    - Source: `“<” in an unquoted attribute value. Probable cause: Missing “>” immediately before.`
-    - Suggest: `“<” num valor de atributo não citado`
-    - Source says '“<” in an unquoted attribute value'. The sibling strings correctly use "num".
-- `html-parser-error-unquoted-attribute-grave` — `dom/dom/htmlparser.ftl` — Translation says the character is an attribute value instead of appearing in one.
-    - Current: ``“`” é um valor de atributo não citado``
-    - Source: ``“`” in an unquoted attribute value. Probable cause: Using the wrong character as a quote.``
-    - Suggest: ``“`” num valor de atributo não citado``
-    - Source says '“`” in an unquoted attribute value'.
-- `html-parser-error-bad-char-before-attribute-name-lt` — `dom/dom/htmlparser.ftl` — "Attribute name" is garbled into "a atributo de um nome".
-    - Current: `ao esperar a atributo de um nome`
-    - Source: `Saw “<” when expecting an attribute name. Probable cause: Missing “>” immediately before.`
-    - Suggest: `ao esperar um nome de atributo`
-    - Source: 'when expecting an attribute name'. The current text has a gender mismatch and inverted words.
-- `html-parser-error-equals-sign-before-attribute-name` — `dom/dom/htmlparser.ftl` — "Attribute name" is garbled into "a atributo de um nome".
-    - Current: `ao esperar a atributo de um nome`
-    - Source: `Saw “=” when expecting an attribute name. Probable cause: Attribute name missing.`
-    - Suggest: `ao esperar um nome de atributo`
-    - Source: 'when expecting an attribute name'. The current text has a gender mismatch and inverted words.
-- `html-parser-error-quote-before-attribute-name` — `dom/dom/htmlparser.ftl` — Misspelling "atríbuto".
-    - Current: `atríbuto`
-    - Source: `Saw a quote when expecting an attribute name. Probable cause: “=” missing immediately before.`
-    - Suggest: `atributo`
-    - The correct spelling has no accent: "atributo".
-- `html-parser-error-lt-in-attribute-name` — `dom/dom/htmlparser.ftl` — Misspelling "atríbuto".
-    - Current: `atríbuto`
-    - Source: `“<” in attribute name. Probable cause: “>” missing immediately before.`
-    - Suggest: `atributo`
-    - The correct spelling has no accent: "atributo".
-- `html-parser-error-quote-in-attribute-name` — `dom/dom/htmlparser.ftl` — Misspelling "atríbuto".
-    - Current: `atríbuto`
-    - Source: `Quote in attribute name. Probable cause: Matching quote missing somewhere earlier.`
-    - Suggest: `atributo`
-    - The correct spelling has no accent: "atributo".
-- `html-parser-maybe-error-slash-in-end-tag` — `dom/dom/htmlparser.ftl` — "Stray" is mistranslated as "Dispersão", and the sentence is garbled.
-    - Current: `Dispersão “/” no fim do fim de uma etiqueta.`
-    - Source: `Stray “/” at the end of an end tag.`
-    - Suggest: `“/” perdido no fim de uma etiqueta de fecho.`
-    - Source: 'Stray “/” at the end of an end tag'. "Dispersão" means 'dispersion', and "no fim do fim" makes no sense.
-- `html-parser-error-eof-in-attribute-value` — `dom/dom/htmlparser.ftl` — "Attribute value" is inverted to "atributo do valor".
-    - Current: `dentro do atributo do valor`
-    - Source: `End of file reached when inside an attribute value. Ignoring tag.`
-    - Suggest: `dentro de um valor de atributo`
-    - Source: 'inside an attribute value'. The translation says 'attribute of the value'.
-- `html-parser-error-eof-without-gt` — `dom/dom/htmlparser.ftl` — "Previous" is mistranslated as "previsto" (expected).
-    - Current: `sem o fim previsto da etiqueta com “>”`
-    - Source: `Saw end of file without the previous tag ending with “>”. Ignoring tag.`
-    - Suggest: `sem que a etiqueta anterior terminasse com “>”`
-    - Source: 'without the previous tag ending with “>”'. "Previsto" means 'expected', not 'previous'.
-- `html-parser-error-disallowed-processing-instruction-target` — `dom/dom/htmlparser.ftl` — "Processing instruction targets" is misparsed as 'the processing of instruction targets', and the verb does not agree with its subject.
-    - Current: `O processamento dos destinos de instrução “xml” e “xml-stylesheet” não são permitidos.`
-    - Source: `Processing instruction targets “xml” and “xml-stylesheet” are not allowed. Treating the processing instruction as a comment.`
-    - Suggest: `Os destinos de instrução de processamento “xml” e “xml-stylesheet” não são permitidos.`
-    - The source refers to the targets of processing instructions. The singular subject "O processamento" also clashes with the plural verb "são".
-- `html-parser-error-stray-start-tag` — `dom/dom/htmlparser.ftl` — Stray start tag is translated as a stray end tag.
-    - Current: `Fim da etiqueta dispersa`
-    - Source: `Stray start tag “{ $name }”.`
-    - Suggest: `Etiqueta de início dispersa`
-    - The en-US says 'Stray start tag'. The target says end tag, which is a copy of the stray-end-tag string.
-- `html-parser-error-ncr-unassigned` — `dom/dom/htmlparser.ftl` — 'Permanently unassigned code point' is translated as 'permanent unsigned point'.
-    - Current: `um ponto permanente não assinado`
-    - Source: `Character reference expands to a permanently unassigned code point.`
-    - Suggest: `um ponto de código permanentemente não atribuído`
-    - 'Não assinado' means unsigned, not unassigned. Also, 'permanently' is wrongly turned into an adjective on 'ponto', and 'code' is dropped.
-- `html-parser-error-no-space-between-public-and-system-ids` — `dom/dom/htmlparser.ftl` — The source is misread as 'between the public doctype and the system identifiers'.
-    - Current: `entre o doctype público e os identificadores do sistema`
-    - Source: `No space between the doctype public and system identifiers.`
-    - Suggest: `entre os identificadores público e de sistema do doctype`
-    - The en-US means the space between the doctype's public identifier and its system identifier. It does not mean a space between a 'public doctype' and the system identifiers.
-- `html-parser-error-start-select-where-end-select-expected` — `dom/dom/htmlparser.ftl` — The article doesn't agree with the feminine noun.
-    - Current: `esperada um etiqueta`
-    - Source: `“select” start tag where end tag expected.`
-    - Suggest: `esperada uma etiqueta`
-    - 'Etiqueta' is feminine, so it needs 'uma'.
-- `html-parser-error-non-space-in-trailer` — `dom/dom/htmlparser.ftl` — 'Non-space character' is translated as 'no space', and the preposition before 'página' is missing.
-    - Current: `Sem espaço no trailer página.`
-    - Source: `Non-space character in page trailer.`
-    - Suggest: `Caractere que não é espaço no trailer da página.`
-    - The en-US means a character that isn't whitespace. 'Sem espaço' says a space is missing. Also, 'trailer página' is ungrammatical and needs 'da'.
-- `html-parser-error-non-space-after-frameset` — `dom/dom/htmlparser.ftl` — 'Non-space' (a character that isn't whitespace) is translated as 'no space'.
-    - Current: `Sem espaço depois de “frameset”.`
-    - Source: `Non-space after “frameset”.`
-    - Suggest: `Caractere que não é espaço depois de “frameset”.`
-    - The error is about a character other than whitespace appearing. It is not about a missing space.
-- `html-parser-error-non-space-in-frameset` — `dom/dom/htmlparser.ftl` — 'Non-space' (a character that isn't whitespace) is translated as 'no space'.
-    - Current: `Sem espaço em “frameset”.`
-    - Source: `Non-space in “frameset”.`
-    - Suggest: `Caractere que não é espaço em “frameset”.`
-    - The error is about a character other than whitespace appearing. It is not about a missing space.
-- `html-parser-error-non-space-in-noscript-in-head` — `dom/dom/htmlparser.ftl` — 'Non-space character' is translated as 'no space'.
-    - Current: `Sem espaço dentro de “noscript”`
-    - Source: `Non-space character inside “noscript” inside “head”.`
-    - Suggest: `Caractere que não é espaço dentro de “noscript”`
-    - The error is about a character other than whitespace appearing. It is not about a missing space.
-- `html-parser-error-bad-start-tag-in-noscript-in-head` — `dom/dom/htmlparser.ftl` — 'Tag' is used where the rest of this file uses 'etiqueta'.
-    - Current: `Tag de início`
-    - Source: `Bad start tag “{ $name }” in “noscript” in “head”.`
-    - Suggest: `Etiqueta de início`
-    - Every other string in htmlparser.ftl renders 'tag' as 'etiqueta' (e.g. 'Etiqueta de início' in start-tag-without-doctype).
-- `html-parser-error-foo-seen-when-foo-open` — `dom/dom/htmlparser.ftl` — 'Tag' is used where the rest of this file uses 'etiqueta'.
-    - Current: `Tag de início`
-    - Source: `Start tag “{ $name }” seen but an element of the same type was already open.`
-    - Suggest: `Etiqueta de início`
-    - Every other string in htmlparser.ftl renders 'tag' as 'etiqueta'.
-- _…and 37 more._
+- `layout-compositor-animation-warning-opacity-frame-inactive` — `dom/dom/layout.ftl` — Straight single quotes used where the source and locale convention use typographic quotes.
+    - Current: `'opacity'`
+    - Source: `Animation cannot be run on the compositor because the frame was not marked active for ‘opacity’ animation`
+    - Suggest: `‘opacity’`
+    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes; the target uses straight apostrophes.
+- `mathml-attribute-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used instead of typographic quotes.
+    - Current: `'{ $value }' para o atributo '{ $attribute }'`
+    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.`
+    - Suggest: `‘{ $value }’ para o atributo ‘{ $attribute }’`
+    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes.
+- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — Straight single quotes used instead of typographic quotes.
+    - Current: `'{ $value }' para o atributo '{ $attribute }'`
+    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
+    - Suggest: `‘{ $value }’ para o atributo ‘{ $attribute }’`
+    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes.
+- `mathml-length-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used instead of typographic quotes.
+    - Current: `'{ $value }'`
+    - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
+    - Suggest: `‘{ $value }’`
+    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes.
 
 ### ✅ Fixed since the last run (0)
 
@@ -345,10 +64,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 365 |
-| Strings | 18,748 |
-| Missing strings | 192 |
+| Strings | 18,759 |
+| Missing strings | 273 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -363,20 +82,24 @@ _Nothing retired._
 
 ### Completeness
 
-**192 strings** are not translated yet, concentrated in:
+**273 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 133
+- `browser/browser/customWidgets.ftl` — 45
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 38
+- `browser/browser/newtab/newtab.ftl` — 14
+- `browser/browser/ipProtection.ftl` — 6
+- `browser/browser/sidebar.ftl` — 5
+- `devtools/client/toolbox.ftl` — 4
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 4
+- `browser/browser/aiFeatures.ftl` — 4
 - `browser/browser/menubar.ftl` — 4
 - `devtools/client/netmonitor.ftl` — 3
 - `dom/dom/layout.ftl` — 2
-- `browser/browser/newtab/onboarding.ftl` — 2
-- `devtools/client/accessibility.ftl` — 1
-- `toolkit/toolkit/branding/brandings.ftl` — 1
-- `toolkit/toolkit/about/aboutLogging.ftl` — 1
-- `toolkit/toolkit/about/aboutStudies.ftl` — 1
-- `browser/browser/aiWindowContent.ftl` — 1
+
+**Files absent from the locale:**
+
+- `browser/browser/customWidgets.ftl`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -403,7 +126,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (476)
+## 3. Open findings (480)
 
 
 | Impact | Meaning | Count |
@@ -411,7 +134,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | 1 | Broken output (blank value, broken markup, wrong variable) | 165 |
 | 2 | Wrong content (says something other than the English) | 184 |
 | 3 | Degraded language (grammar, spelling, terminology) | 90 |
-| 4 | Cosmetic (typography, spacing) | 37 |
+| 4 | Cosmetic (typography, spacing) | 41 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -1769,6 +1492,26 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Unknown namespace prefix ‘{ $snippet }’.`
     - Suggest: `‘{ $snippet }’`
     - Both the source and the locale convention use curly quotes.
+- `layout-compositor-animation-warning-opacity-frame-inactive` — `dom/dom/layout.ftl` — Straight single quotes used where the source and locale convention use typographic quotes.
+    - Current: `'opacity'`
+    - Source: `Animation cannot be run on the compositor because the frame was not marked active for ‘opacity’ animation`
+    - Suggest: `‘opacity’`
+    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes; the target uses straight apostrophes.
+- `mathml-attribute-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used instead of typographic quotes.
+    - Current: `'{ $value }' para o atributo '{ $attribute }'`
+    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.`
+    - Suggest: `‘{ $value }’ para o atributo ‘{ $attribute }’`
+    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes.
+- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — Straight single quotes used instead of typographic quotes.
+    - Current: `'{ $value }' para o atributo '{ $attribute }'`
+    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
+    - Suggest: `‘{ $value }’ para o atributo ‘{ $attribute }’`
+    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes.
+- `mathml-length-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used instead of typographic quotes.
+    - Current: `'{ $value }'`
+    - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
+    - Suggest: `‘{ $value }’`
+    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes.
 - `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — Straight single quotes and hyphen used instead of typographic quotes and em dash.
     - Current: `Perfil: '{ $name }' - Caminho: '{ $path }'`
     - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`

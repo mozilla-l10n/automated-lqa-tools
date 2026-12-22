@@ -1,12 +1,12 @@
 {
  "_meta": {
   "locale": "ar",
-  "prose_chunks": 15356,
-  "strings": 14716
+  "prose_chunks": 15366,
+  "strings": 14726
  },
  "apostrophe": {
   "straight": 0,
-  "typographic": 77
+  "typographic": 82
  },
  "dash": {
   "em": 39,
@@ -31,7 +31,7 @@
  },
  "quotes": {
   "curly-double": 94,
-  "curly-single": 12,
+  "curly-single": 14,
   "guillemet": 5,
   "straight-double": 96
  }

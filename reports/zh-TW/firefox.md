@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `cecab41b2b34` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 718 of 18,890 |
+| **Strings reviewed this run** | 12 of 18,901 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,281 +18,17 @@ Also for zh-TW: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (31)
+### 🆕 New findings (1)
 
-- `csp-report-only-inline-style-violation` — `dom/dom/csp.ftl` — Report-Only message says the inline style was not applied, but the source says it would be blocked.
-    - Current: `由於違反了下列指示：「{ $directive }」，未讓頁面中的行內樣式（{ $effectiveDirective }）生效`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline style ({ $effectiveDirective }) from being applied because it violates the following directive: “{ $directive }”. Consider using a…`
-    - Suggest: `由於會違反下列指示：「{ $directive }」，將不會讓頁面中的行內樣式（{ $effectiveDirective }）生效`
-    - Report-Only policies do not block anything. The en-US says 'would block', and the sibling Report-Only strings use 會…將. This translation says the style was actually blocked.
-- `csp-report-only-event-handler-violation` — `dom/dom/csp.ftl` — Report-Only message says the event handler was not executed, but the source says it would be blocked.
-    - Current: `由於違反了下列指示：「{ $directive }」，未讓頁面中的事件監聽器（{ $effectiveDirective }）生效`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
-    - Suggest: `由於會違反下列指示：「{ $directive }」，將不會讓頁面中的事件監聽器（{ $effectiveDirective }）生效`
-    - The en-US says 'would block' because Report-Only does not enforce the policy. This translation says the handler was actually blocked.
-- `csp-report-only-style-violation` — `dom/dom/csp.ftl` — 'a style' at a source URL is translated as an inline style (行內樣式).
-    - Current: `的行內樣式`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a style ({ $effectiveDirective }) at { $source } from being applied because it violates the following directive: “{ $directive }”`
-    - Suggest: `的樣式`
-    - The source refers to an external style located at { $source }, not an inline one. The non-Report-Only sibling correctly uses 樣式.
-- `csp-report-only-script-violation` — `dom/dom/csp.ftl` — 'a script' at a source URL is translated as an inline script (行內指令碼).
-    - Current: `的行內指令碼`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
-    - Suggest: `的指令碼`
-    - The source refers to an external script located at { $source }. The non-Report-Only sibling correctly uses 指令碼.
-- `csp-obsolete-block-all-mixed-content` — `dom/dom/csp.ftl` — Misspelling: 混和式 should be 混合式.
-    - Current: `混和式內容`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ because mixed content display upgrading makes block-all-mixed-content obsolete.`
-    - Suggest: `混合式內容`
-    - The term for 'mixed content' is 混合式內容. 混和 is a typo.
-- `csp-report-invalid-uri` — `dom/dom/csp.ftl` — Half-width colon used instead of a full-width colon.
-    - Current: `URI:「`
-    - Source: `Content-Security-Policy: Tried to send report to invalid URI: “{ $uri }”`
-    - Suggest: `URI：「`
-    - The locale uses full-width punctuation, and sibling strings use ：.
-- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — Curly single quotes used instead of the locale's corner brackets.
-    - Current: `‘strict-dynamic’`
-    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
-    - Suggest: `「strict-dynamic」`
-    - The locale convention is corner quotes, and sibling strings render quoted keywords as 「…」.
-- `csp-invalid-require-trusted-types-for-count` — `dom/dom/csp.ftl` — The count placeholder sits in front of 收到的, which makes the sentence ungrammatical and makes the number read as the subject.
-    - Current: `「require-trusted-types-for」指令：{ $count } 收到的 token 數量無效，預期收到 1 組。`
-    - Source: `Content-Security-Policy: Received an invalid number of tokens for the ‘require-trusted-types-for‘ directive: { $count }; expected 1`
-    - Suggest: `「require-trusted-types-for」指令收到的 token 數量無效：{ $count }，預期應為 1。`
-    - The en-US says the directive received an invalid number of tokens, followed by the count, and that 1 was expected. Putting { $count } in front of 收到的 makes it read as '<number> received token count is invalid', which garbles the sentence. The suggested order matches the sibling string csp-invalid-require-trusted-types-for-value.
-- `dom-compat-hack-old-ze` — `dom/dom/deprecations.ftl` — The translation adds "browser detection mechanism", which the en-US does not mention; the source only says the iframe load timing was changed for compatibility with an old ZE editor.
-    - Current: `為了相容於舊版 ZE 富格式文字編輯器的瀏覽器偵測機制，`
-    - Source: `Altered iframe load event timing for compatibility with an old version of the ZE rich text editor`
-    - Suggest: `為了相容於舊版 ZE 富格式文字編輯器，`
-    - The en-US says "for compatibility with an old version of the ZE rich text editor" and does not mention browser detection. The phrase seems to have been copied from the Synology File Station string next to it, and it misstates why the compatibility change was made.
-- `dom-fullscreen-element-removed` — `dom/dom/dom.ftl` — "removed from document" is rendered as removed from the screen (螢幕) instead of the document.
-    - Current: `已自螢幕移除全螢幕元素`
-    - Source: `Exited fullscreen because fullscreen element was removed from document.`
-    - Suggest: `已自文件移除全螢幕元素`
-    - The en-US says the fullscreen element was removed from the document; 螢幕 means screen.
-- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — The translation says the element moved the document, rather than that the element moved to another document.
-    - Current: `請求的元素已經移動了文件`
-    - Source: `Request for fullscreen was denied because requesting element has moved document.`
-    - Suggest: `請求的元素已經移動到其他文件`
-    - "requesting element has moved document" means the element changed documents; 移動了文件 makes the document the object being moved by the element.
-- `html-parser-encoding-speculation-fail-meta` — `dom/dom/htmlparser.ftl` — "non-ASCII comments" is rendered as non-ASCII character text instead of comments.
-    - Current: `非 ASCII 字元文字`
-    - Source: `The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.`
-    - Suggest: `非 ASCII 註解`
-    - The source specifically says no non-ASCII comments should come before the meta tag. 文字 (text) loses the meaning of an HTML comment, which this locale renders as 註解 elsewhere in this batch.
-- `html-parser-error-char-ref-lacks-semicolon` — `dom/dom/htmlparser.ftl` — Uses the Mainland China term 字符 instead of the zh-TW term 字元 used throughout these strings.
-    - Current: `字符引用`
-    - Source: `Character reference was not terminated by a semicolon.`
-    - Suggest: `字元引用`
-    - zh-TW consistently uses 字元 for "character" (e.g. 字元編碼 in the same file); 字符 is the Simplified Chinese term.
-- `html-parser-error-no-digits-in-ncr` — `dom/dom/htmlparser.ftl` — Uses the Mainland China term 字符 instead of 字元, and drops "numeric".
-    - Current: `字符引用當中沒有數字`
-    - Source: `No digits in numeric character reference.`
-    - Suggest: `數值字元引用當中沒有數字`
-    - zh-TW uses 字元 for "character" elsewhere in this file. The source refers specifically to a numeric character reference.
-- `html-parser-error-lt-slash-gt` — `dom/dom/htmlparser.ftl` — A half-width colon followed by a space is used in Chinese text.
-    - Current: `可能造成的原因:`
-    - Source: `Saw “</>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped end tag.`
-    - Suggest: `可能造成的原因：`
-    - The locale's convention is full-width punctuation in Chinese text.
-- `html-parser-error-lt-slash-gt` — `dom/dom/htmlparser.ftl` — There is a space after the full-width closing parenthesis.
-    - Current: `「&lt;」） 或是`
-    - Source: `Saw “</>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped end tag.`
-    - Suggest: `「&lt;」）或是`
-    - The locale's convention is no space next to full-width punctuation.
-- `html-parser-error-eof-without-gt` — `dom/dom/htmlparser.ftl` — Translation says no earlier tag ended with ">" instead of saying the last tag before the end of the file was not closed with ">".
-    - Current: `但先前沒有標籤以「>」結束`
-    - Source: `Saw end of file without the previous tag ending with “>”. Ignoring tag.`
-    - Suggest: `但前一個標籤沒有以「>」結束`
-    - en-US "without the previous tag ending with '>'" is about one tag: the one just before the end of the file. 先前沒有標籤 means no earlier tag at all ended with ">", which is a different statement.
-- `html-parser-error-image` — `dom/dom/htmlparser.ftl` — The Chinese says a start tag was found inside "image" instead of saying a start tag named "image" was found.
-    - Current: `在「image」當中發現了起始標籤。`
-    - Source: `Saw a start tag “image”.`
-    - Suggest: `發現了「image」起始標籤。`
-    - en-US "Saw a start tag 'image'" means the tag itself is <image>. 在「image」當中 means "inside image", which describes a different error.
-- `html-parser-error-quirky-doctype` — `dom/dom/htmlparser.ftl` — There is a stray space before the full-width period.
-    - Current: `詭異的 Doctype 。`
-    - Source: `Quirky doctype. Expected “<!DOCTYPE html>”.`
-    - Suggest: `詭異的 Doctype。`
-    - The locale convention puts no space next to full-width punctuation such as 。.
-- `html-parser-error-nested-comment` — `dom/dom/htmlparser.ftl` — A half-width colon and space are used in Chinese text where the locale uses a full-width colon.
-    - Current: `可能的原因:`
-    - Source: `Saw “<!--” within a comment. Probable cause: Nested comment (not allowed).`
-    - Suggest: `可能的原因：`
-    - The locale uses full-width punctuation throughout, and this string already uses full-width 「」（）。.
-- `layout-scroll-linked-effect-found` — `dom/dom/layout.ftl` — "Scroll-linked" is rendered as linked to the scrollbar (滾動列) rather than to scrolling.
-    - Current: `與滾動列連結的定位效果`
-    - Source: `This site appears to use a scroll-linked positioning effect. This may not work well with asynchronous panning; see { $url } for further details and to join the discussion on related tools and features!`
-    - Suggest: `與捲動連結的定位效果`
-    - A scroll-linked positioning effect is driven by scrolling. 滾動列 means "scrollbar", so the message names the wrong thing. 捲動 is also the term used elsewhere in this file, for example 捲動錨點.
-- `layout-compositor-animation-warning-transform-svg` — `dom/dom/layout.ftl` — The translation drops that this concerns ‘transform’ animations on elements that have SVG transforms.
-    - Current: `元素以 SVG 變形的動畫無法在合成器上執行`
-    - Source: `Animations of ‘transform’ on elements with SVG transforms cannot be run on the compositor`
-    - Suggest: `對具有 SVG 變形的元素進行「transform」動畫，無法在合成器上執行`
-    - The English says that animating the ‘transform’ property on elements that carry SVG transforms cannot run on the compositor. The current text reads as "animations of elements done with SVG transforms", which loses the ‘transform’ property and misstates the condition.
-- `css-declaration-dropped` — `dom/dom/layout.ftl` — "Dropped" is rendered as 中斷 (interrupted) instead of discarded.
-    - Current: `中斷宣告。`
-    - Source: `Declaration dropped.`
-    - Suggest: `已捨棄宣告。`
-    - The source says the declaration was dropped (discarded/ignored), but 中斷 means interrupted or broken off.
-- `css-never-matching-host-selector` — `dom/dom/layout.ftl` — "Is not featureless" is mistranslated as 會有作用 (will have an effect), which contradicts the rest of the sentence.
-    - Current: `當中的 :host 選擇器會有作用，不會符合任何項目`
-    - Source: `:host selector in ‘{ $snippet }’ is not featureless and will never match. Maybe you intended to use :host()?`
-    - Suggest: `當中的 :host 選擇器並非無特徵（featureless），永遠不會符合任何項目`
-    - The source says the :host selector is not featureless and so will never match. The translation says it will have an effect, which is wrong and self-contradictory.
-- `css-pseudo-class-argument-not-identifier` — `dom/dom/layout.ftl` — Adds "or string", which is not in the source.
-    - Current: `應為識別符或字串`
-    - Source: `Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.`
-    - Suggest: `應為識別符`
-    - The source says only that an identifier was expected for the pseudo-class parameter. The added 或字串 changes which values the error message says are allowed.
-- `css-namespace-unexpected-token` — `dom/dom/layout.ftl` — A half-width colon is used where the locale uses full-width punctuation.
-    - Current: `token:「`
-    - Source: `Unexpected token within @namespace: ‘{ $snippet }’.`
-    - Suggest: `token：「`
-    - The locale convention is full-width punctuation in Chinese text.
-- `css-attribute-selector-unexpected-token` — `dom/dom/layout.ftl` — A half-width colon is used where the locale uses full-width punctuation.
-    - Current: `token:「`
-    - Source: `Unexpected token in attribute selector: ‘{ $snippet }’.`
-    - Suggest: `token：「`
-    - The locale convention is full-width punctuation in Chinese text.
-- `colorpicker-tooltip-alpha-slider-title` — `devtools/client/colorpicker.ftl` — There is a zero-width space (U+200B) between 透 and 明 in the Opacity slider title.
-    - Current: `透​明度`
-    - Source: `Opacity`
-    - Suggest: `透明度`
-    - An invisible character inside a word is a stray typing error. It can affect text search, copy-paste and screen-reader output, and is not part of the intended text 透明度.
-- `profile-selection-rename-prompt` — `toolkit/toolkit/global/profileSelection.ftl` — The prompt ends in a half-width colon instead of the full-width colon the locale uses.
-    - Current: `名稱改為:`
-    - Source: `Rename the profile “{ $name }” to:`
-    - Suggest: `名稱改為：`
-    - zh-TW uses full-width punctuation everywhere. A half-width ':' after Chinese text breaks that convention.
-- `create-profile-name-invalid-character` — `toolkit/toolkit/global/createProfileWizard.ftl` — The translation leaves out the second sentence, "Please choose a different name."
-    - Current: `字元「{ $character }」不能用於設定檔名稱。`
-    - Source: `The character “{ $character }” is not allowed in profile names. Please choose a different name.`
-    - Suggest: `字元「{ $character }」不能用於設定檔名稱，請換個名字。`
-    - The en-US has two sentences: the error and an instruction to choose a different name. The translation keeps only the error. The sibling string create-profile-name-exists keeps its matching instruction (請換個名字).
-- `smartwindow-tasks-notification-expired-no-match-body` — `browser/browser/aiWindow.ftl` — "Task" is rendered as 工作 here, while every other Tasks string in this feature uses 任務.
-    - Current: `此工作因連續`
-    - Source: `{$days ->} [one] This task was automatically paused after { $days } day without a match. You can resume it anytime. [other] This task was automatically paused after { $days } days without a match. You can resume it anyt…`
-    - Suggest: `此任務因連續`
-    - The same feature uses 任務 for "task" in the panel, form, buttons and page title (建立任務, 刪除任務, 任務名稱). This notification calls the same object 工作, so it doesn't match the UI where users manage the task.
+- `mathml-sub-sup-mismatch` — `dom/dom/layout.ftl` — "Incomplete" subscript/superscript pair is translated as "invalid" (無效的) instead of "incomplete".
+    - Current: `無效的 subscript/superscript 對`
+    - Source: `Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.`
+    - Suggest: `不完整的 subscript/superscript 對`
+    - The en-US says the pair is incomplete, meaning one half is missing. 無效的 means "invalid", which says the pair is malformed rather than missing a part. That changes what the error message tells the developer.
 
-### ✅ Fixed since the last run (23)
+### ✅ Fixed since the last run (0)
 
-- `about-unloads-last-updated2` — `browser/browser/aboutUnloads.ftl` — Half-width colon used after Chinese text instead of the full-width colon.
-    - Current: `最後更新於:`
-    - Source: `Last updated: { $date }`
-    - Suggest: `最後更新於：`
-    - The zh-TW convention is full-width punctuation next to Chinese characters, with no space after it. Here a half-width colon and a space follow 最後更新於.
-- `appmenu-update-other-instance-message` — `browser/browser/appMenuNotifications.ftl` — 'A new Firefox update is available' is rendered as 'Firefox has been released'.
-    - Current: `{ -brand-shorter-name } 已經推出，但由於`
-    - Source: `A new { -brand-shorter-name } update is available, but it can’t be installed because another copy of { -brand-shorter-name } is running. Close it to continue the update, or choose to update anyway (the other copy may no…`
-    - Suggest: `已推出新的 { -brand-shorter-name } 更新，但由於`
-    - The en-US is about a new update being available. The translation drops 'update' and 'new', so the message is about the product being released.
-- `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — This string uses a half-width colon followed by a space instead of the full-width colon used across zh-TW.
-    - Current: `已離開 DOM 全螢幕模式:`
-    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
-    - Suggest: `已離開 DOM 全螢幕模式：`
-    - zh-TW uses full-width punctuation, with no space next to it. The sibling string perm-fullscreen-prompt-canceled correctly uses '：'.
-- `notifications-option-when-open` — `browser/browser/preferences/preferences.ftl` — The translation 「啟動時」 usually means "at startup", not "while the browser is open".
-    - Current: `當 { -brand-short-name } 啟動時`
-    - Source: `label: When { -brand-short-name } is open`
-    - Suggest: `當 { -brand-short-name } 開啟時`
-    - The developer comment says the site can send notifications only while the browser is running. 「啟動時」 normally means the moment the program launches, so a user could think notifications arrive only at startup. 「開啟時」 or 「執行時」 says "while it is open".
-- `about-debugging-browser-version-too-recent` — `devtools/client/aboutdebugging.ftl` — There is a stray space between the full-width closing parenthesis and 還新.
-    - Current: `buildID { $localID }） 還新`
-    - Source: `The connected browser is more recent ({ $runtimeVersion }, buildID { $runtimeID }) than your { -brand-shorter-name } ({ $localVersion }, buildID { $localID }). This is an unsupported setup and may cause DevTools to fail…`
-    - Suggest: `buildID { $localID }）還新`
-    - The locale convention says there is never a space between full-width punctuation such as （） and the characters next to it.
-- `boxmodel-info-label` — `devtools/client/boxmodel.ftl` — Half-width colon followed by a space used instead of the full-width colon.
-    - Current: `尺寸: 寬度`
-    - Source: `Dimensions: Width { $width }, height { $height }, position { $position }`
-    - Suggest: `尺寸：寬度`
-    - Locale convention is full-width punctuation with no surrounding spaces; boxmodel-editable-label in the same file already uses ：.
-- `boxmodel-size-label` — `devtools/client/boxmodel.ftl` — Half-width colon followed by a space used instead of the full-width colon.
-    - Current: `大小: 寬度`
-    - Source: `Size: Width { $width }, height { $height }`
-    - Suggest: `大小：寬度`
-    - Locale convention is full-width punctuation with no surrounding spaces; boxmodel-editable-label in the same file already uses ：.
-- `memory-dominator-tree-state-incremental-fetching-full` — `devtools/client/memory.ftl` — The English word "subtree" is left untranslated inside a translated string, and it isn't in the source.
-    - Current: `正在取回 subtree…`
-    - Source: `Fetching more…`
-    - Suggest: `正在取回更多…`
-    - The en-US is "Fetching more…". The translation has untranslated English "subtree" mixed into Chinese text, which is probably left over from an older version of the source.
-- `memory-heap-field-total-count` — `devtools/client/memory.ftl` — "Total Count" is rendered as 總計次數 ("total number of times"), but the field counts objects.
-    - Current: `總計次數`
-    - Source: `(value): Total Count title: The number of reachable objects in this group, including subgroups`
-    - Suggest: `總計數量`
-    - The tooltip says this is the number of reachable objects, and the sibling field "Count" is 數量. 次數 means a count of occurrences or times, which is wrong here and doesn't match the sibling field.
-- `memory-snapshot-state-error-full` — `devtools/client/memory.ftl` — The translation says the error happened while saving the snapshot, but the source says processing.
-    - Current: `儲存此快照時發生錯誤。`
-    - Source: `There was an error processing this snapshot.`
-    - Suggest: `處理此快照時發生錯誤。`
-    - en-US 'There was an error processing this snapshot.' is about processing, not saving. 儲存 means 'save', so the error is pinned on the wrong operation.
-- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — The translation says census data is being saved, but the source says an aggregate report is being generated.
-    - Current: `正在儲存記憶體普查資料…`
-    - Source: `Generating aggregate report…`
-    - Suggest: `正在產生彙總報告…`
-    - en-US 'Generating aggregate report…' describes generating a report, not saving data. The translation appears to be left over from the old 'Saving report…' wording.
-- `memory-toolbar-label-by` — `devtools/client/memory.ftl` — The label uses a half-width ASCII colon instead of the full-width colon.
-    - Current: `標籤依照:`
-    - Source: `Label by:`
-    - Suggest: `標籤依照：`
-    - zh-TW consistently uses full-width punctuation, so this colon should be '：'.
-- `webconsole-menu-open-in-sidebar` — `devtools/shared/webconsole.ftl` — The translation means "inspect the object that is in the sidebar" instead of "inspect the object in the sidebar".
-    - Current: `檢測側邊欄中的物件`
-    - Source: `accesskey: V label: Inspect object in Sidebar`
-    - Suggest: `在側邊欄中檢測物件`
-    - In en-US, "in Sidebar" says where the inspection happens: this menu item opens the logged object in the sidebar. The zh-TW makes 側邊欄中 describe the object, which suggests the object is already in the sidebar.
-- `a11y-action-uncheck` — `dom/dom/accessible.ftl` — "Uncheck" action rendered as "do not check" instead of "clear the check".
-    - Current: `不勾選`
-    - Source: `Uncheck`
-    - Suggest: `取消勾選`
-    - The action clears a checkbox; 不勾選 reads as "don't check"/"not checked" rather than the action of unchecking.
-- `a11y-android-role-comboboxlist` — `dom/dom/accessible.ftl` — "Combo box" is rendered with 複選 (multiple-choice), which describes a different kind of control.
-    - Current: `複選下拉清單`
-    - Source: `combo box list`
-    - Suggest: `下拉清單`
-    - A combo box is a single-choice dropdown you can also type into, not a multi-select control. 複選 means multiple choice, so screen-reader users hear the wrong control type announced.
-- `a11y-android-role-comboboxoption` — `dom/dom/accessible.ftl` — "Combo box option" is rendered with 複選 (multiple-choice), which wrongly calls it a multi-select item.
-    - Current: `複選下拉清單項目`
-    - Source: `combo box option`
-    - Suggest: `下拉清單項目`
-    - Same error as comboboxlist: a combo box is not a multi-select control, so 複選 misdescribes the role.
-- `a11y-role-tab` — `dom/dom/accessible.ftl` — Role description for a tab button is translated as the keyboard Tab key.
-    - Current: `Tab 鍵`
-    - Source: `tab`
-    - Suggest: `分頁`
-    - The developer comment says this is the role description for a tab button (a UI tab), not the Tab key; 「Tab 鍵」 means the keyboard key.
-- `about-networking-ssl-tokens-cert-references` — `toolkit/toolkit/about/aboutNetworking.ftl` — Column header for a reference count is translated as 參考資料 ("reference materials").
-    - Current: `參考資料`
-    - Source: `References`
-    - Suggest: `參照次數`
-    - Per the developer comment, the column shows the number of times tokens use each certificate, i.e. a reference count; 參考資料 means bibliography/reference materials, which misdescribes the column.
-- `about-networking-ssl-tokens-summary-certs-references` — `toolkit/toolkit/about/aboutNetworking.ftl` — "references" (usage references to a stored certificate) is rendered as 參考資料, meaning reference materials.
-    - Current: `{ $references } 筆參考資料`
-    - Source: `{$references ->} [one] { $references } reference [other] { $references } references`
-    - Suggest: `{ $references } 次參照`
-    - The developer comment says this is the number of times tokens use a stored certificate, which is a reference count. 參考資料 means reference documents or a bibliography, so the label says something different from the en-US.
-- `about-processes-column-cpu-total-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — "Tabs that run together" is rendered as tabs "opened together" (一起開啟), which is a different meaning.
-    - Current: `一起開啟的分頁`
-    - Source: `(value): CPU title: % of total CPU capacity across all cores. Tabs that run together show an estimated share.`
-    - Suggest: `同時執行的分頁`
-    - The en-US means tabs running together (sharing a process), which is why they can only be measured as a group. 一起開啟 means opened at the same time. The related tooltip about-processes-tab-estimate-tooltip correctly uses 同時執行的分頁.
-- `about-processes-column-memory-resident-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — "Tabs that run together" is rendered as tabs "opened together" (一起開啟), which is a different meaning.
-    - Current: `一起開啟的分頁`
-    - Source: `(value): RAM title: Tabs that run together show an estimated share of their memory.`
-    - Suggest: `同時執行的分頁`
-    - The en-US means tabs running together (sharing a process), not tabs opened at the same time. This is also inconsistent with 同時執行的分頁 in about-processes-tab-estimate-tooltip.
-- `profiler-popup-presets-benchmark-description` — `browser/browser/appmenu.ftl` — The sentence opens with a bare 於, which is ungrammatical and looks like a dropped 用 (用於, "used for").
-    - Current: `於分析`
-    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
-    - Suggest: `用於分析`
-    - The en-US says "Preset for investigating…". In Chinese, "for (the purpose of)" needs 用於 or 適用於. A bare 於 at the start of the sentence leaves it without a predicate and reads as truncated.
-- `perftools-presets-benchmark-description` — `devtools/client/perftools.ftl` — The sentence starts with 於分析, which lacks the verb 用 and leaves the clause ungrammatical.
-    - Current: `於分析 { -brand-shorter-name }`
-    - Source: `Preset for investigating { -brand-shorter-name } performance on benchmarks such as Speedometer, with low overhead.`
-    - Suggest: `用於分析 { -brand-shorter-name }`
-    - The en-US "Preset for investigating…" means "used for analysing", which is 用於分析. On its own, 於分析 at the start of the sentence is a broken fragment.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -313,10 +49,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 365 |
-| Strings | 18,890 |
-| Missing strings | 50 |
+| Strings | 18,901 |
+| Missing strings | 131 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -331,15 +67,24 @@ _Nothing retired._
 
 ### Completeness
 
-**50 strings** are not translated yet, concentrated in:
+**131 strings** are not translated yet, concentrated in:
 
+- `browser/browser/customWidgets.ftl` — 45
 - `browser/browser/aiWindow.ftl` — 40
+- `browser/browser/newtab/newtab.ftl` — 14
+- `browser/browser/ipProtection.ftl` — 6
+- `browser/browser/sidebar.ftl` — 5
+- `devtools/client/toolbox.ftl` — 4
+- `browser/browser/aiFeatures.ftl` — 4
 - `browser/browser/menubar.ftl` — 3
 - `dom/dom/layout.ftl` — 2
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 2
 - `browser/browser/newtab/onboarding.ftl` — 2
 - `devtools/client/accessibility.ftl` — 1
-- `toolkit/toolkit/about/aboutStudies.ftl` — 1
-- `browser/browser/aiWindowContent.ftl` — 1
+
+**Files absent from the locale:**
+
+- `browser/browser/customWidgets.ftl`
 
 **Files present but identical to en-US:**
 
@@ -353,12 +98,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `corner` 1210, `straight-double` 25, `curly-single` 10, `curly-double` 6 | **corner** |
+| quotes | `corner` 1215, `straight-double` 25, `curly-single` 10, `curly-double` 6 | **corner** |
 | apostrophe | `typographic` 10, `straight` 11 | _mixed_ |
 | ellipsis | `char` 459 | **char** |
 | dash | `em` 62, `en` 1 | **em** |
 | nbsp | `total` 1, `space-before-punctuation` 5 | **space-before-punctuation** |
-| fullwidth | `punctuation` 9930 | **punctuation** |
+| fullwidth | `punctuation` 9944 | **punctuation** |
 
 ---
 
@@ -370,7 +115,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `firefox/locales/zh-TW/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- 知道了！ is an accepted zh-TW rendering of "Dismiss" on prompt, message and dialog buttons. Do not flag it as unclear or as sounding like acceptance, and do not suggest replacing it. In particular, never suggest 取消, which means "Cancel" and is a different action. Examples: mozac_feature_prompts_save_payment_method_dismiss, ip_protection_settings_message_dismiss and webcompat_reporter_edit_url_dialog_dismiss all keep 知道了！. This applies only to "Dismiss" button labels. A Dismiss string whose translation means something else, such as confirming or saving, is still a defect.
+- Do not flag 知道了！ as the label of a Dismiss button on a prompt, message or dialog. It is a normal zh-TW Mozilla rendering of "Dismiss" and does not mean accepting the prompt's action. Do not suggest 取消 instead, because that means "Cancel", which is a different action. Examples: mozac_feature_prompts_save_payment_method_dismiss, ip_protection_settings_message_dismiss, webcompat_reporter_edit_url_dialog_dismiss. This covers visible Dismiss buttons only. Still flag a Dismiss label that is left in English or that says the opposite action.
     _Behind it: 3 dismissals, 2 of them rejected in Pontoon._
 
     - `ip_protection_settings_message_dismiss` (android) — _rejected, reason inferred_: The string ID points to a visible dismiss button on a settings message, not an accessibility description, and 知道了！ is a normal, valid acknowledgement label for that button, so the finding was likely wrong.
@@ -379,13 +124,13 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ---
 
-## 3. Open findings (42)
+## 3. Open findings (43)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 3 |
-| 2 | Wrong content (says something other than the English) | 23 |
+| 2 | Wrong content (says something other than the English) | 24 |
 | 3 | Degraded language (grammar, spelling, terminology) | 6 |
 | 4 | Cosmetic (typography, spacing) | 10 |
 
@@ -504,6 +249,11 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `This site appears to use a scroll-linked positioning effect. This may not work well with asynchronous panning; see { $url } for further details and to join the discussion on related tools and features!`
     - Suggest: `與捲動連結的定位效果`
     - A scroll-linked positioning effect is driven by scrolling. 滾動列 means "scrollbar", so the message names the wrong thing. 捲動 is also the term used elsewhere in this file, for example 捲動錨點.
+- `mathml-sub-sup-mismatch` — `dom/dom/layout.ftl` — "Incomplete" subscript/superscript pair is translated as "invalid" (無效的) instead of "incomplete".
+    - Current: `無效的 subscript/superscript 對`
+    - Source: `Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.`
+    - Suggest: `不完整的 subscript/superscript 對`
+    - The en-US says the pair is incomplete, meaning one half is missing. 無效的 means "invalid", which says the pair is malformed rather than missing a part. That changes what the error message tells the developer.
 - `download-ui-confirm-private-browsing-message` — `toolkit/toolkit/downloads/downloadUI.ftl` — The singular variant uses the plural 「這些檔案」 (these files) for a single download.
     - Current: `[1] 將無法繼續下載這些檔案。`
     - Source: `{$downloadsCount ->} [1] You won’t be able to resume this download. [other] You won’t be able to resume these downloads.`
@@ -578,16 +328,16 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
     - Suggest: `「strict-dynamic」`
     - The locale convention is corner quotes, and sibling strings render quoted keywords as 「…」.
-- `html-parser-error-lt-slash-gt` — `dom/dom/htmlparser.ftl` — A half-width colon followed by a space is used in Chinese text.
-    - Current: `可能造成的原因:`
-    - Source: `Saw “</>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped end tag.`
-    - Suggest: `可能造成的原因：`
-    - The locale's convention is full-width punctuation in Chinese text.
 - `html-parser-error-lt-slash-gt` — `dom/dom/htmlparser.ftl` — There is a space after the full-width closing parenthesis.
     - Current: `「&lt;」） 或是`
     - Source: `Saw “</>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped end tag.`
     - Suggest: `「&lt;」）或是`
     - The locale's convention is no space next to full-width punctuation.
+- `html-parser-error-lt-slash-gt` — `dom/dom/htmlparser.ftl` — A half-width colon followed by a space is used in Chinese text.
+    - Current: `可能造成的原因:`
+    - Source: `Saw “</>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped end tag.`
+    - Suggest: `可能造成的原因：`
+    - The locale's convention is full-width punctuation in Chinese text.
 - `html-parser-error-nested-comment` — `dom/dom/htmlparser.ftl` — A half-width colon and space are used in Chinese text where the locale uses a full-width colon.
     - Current: `可能的原因:`
     - Source: `Saw “<!--” within a comment. Probable cause: Nested comment (not allowed).`

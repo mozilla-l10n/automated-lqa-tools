@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 300 of 14,716 |
+| **Strings reviewed this run** | 10 of 14,726 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,123 +18,13 @@ Also for ar: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (23)
+### 🆕 New findings (1)
 
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — The translation drops the 'is not an iframe' condition and says only that an iframe lacks the allowfullscreen attribute.
-    - Current: `لأن iframe واحد على الأقل في المستند ليست له خاصيّة ”allowfullscreen“`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `لأن واحدًا على الأقل من العناصر الحاوية للمستند ليس iframe أو ليست له خاصيّة ”allowfullscreen“`
-    - The source gives two reasons: a containing element is not an iframe, or it lacks allowfullscreen. The Arabic gives only the second, and it refers to an iframe in the document instead of the document's containing elements.
-- `dom-fullscreen-denied-not-html-svg-or-mathml` — `dom/dom/dom.ftl` — 'HTML' is transliterated even though the developer comment says not to translate it.
-    - Current: `عنصر إتش.تي.إم.إل`
-    - Source: `Request for fullscreen was denied because requesting element is not <svg>, <math>, or an HTML element.`
-    - Suggest: `عنصر HTML`
-    - The developer comment says: Do not translate "<svg>", "<math>", and "HTML".
-- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — The translation says the element moved the document, but the source means the element moved to a different document.
-    - Current: `لأنّ العنصر المطلوب نقل المستند`
-    - Source: `Request for fullscreen was denied because requesting element has moved document.`
-    - Suggest: `لأنّ العنصر الطالب انتقل إلى مستند آخر`
-    - 'has moved document' means the element changed documents. The Arabic makes the document the object that the element moved.
-- `dom-deprecated-navigator-get-user-media` — `dom/dom/deprecations.ftl` — The wrong preposition follows 'استُبدلت': it takes بـ (or 'حلّت محلها'), not إلى.
-    - Current: `استُبدلت navigator.mozGetUserMedia إلى navigator.mediaDevices.getUserMedia`
-    - Source: `navigator.mozGetUserMedia has been replaced by navigator.mediaDevices.getUserMedia`
-    - Suggest: `استُبدلت navigator.mozGetUserMedia بـ navigator.mediaDevices.getUserMedia`
-    - The Arabic verb استبدل/استُبدل takes the preposition بـ. With إلى the sentence is ungrammatical.
-- `html-parser-error-char-ref-lacks-semicolon` — `dom/dom/htmlparser.ftl` — After لم the verb must be jussive, so the final alif maqsura has to drop.
-    - Current: `لم يُنهى`
-    - Source: `Character reference was not terminated by a semicolon.`
-    - Suggest: `لم يُنهَ`
-    - لم puts the verb in the jussive. For a defective verb that drops the final long vowel: يُنهَ, not يُنهى.
-- `html-parser-error-ncr-in-c1-range` — `dom/dom/htmlparser.ftl` — 'numeric character reference' is translated as 'numeric attribute reference', and the sentence says the reference became the range instead of expanding into it.
-    - Current: `وسَّع مرجع الصفة الرقمي ليصير نطاق عناصر التحكم C1.`
-    - Source: `A numeric character reference expanded to the C1 controls range.`
-    - Suggest: `توسَّع مرجع محرفي رقمي إلى نطاق محارف التحكم C1.`
-    - The source refers to a numeric character reference, which the locale elsewhere calls 'المرجع المحرفي'. It is not an attribute (صفة). The reference expands into a character in the C1 range; it does not become the range.
-- `html-parser-error-unclosed-elements` — `dom/dom/htmlparser.ftl` — Negation added: the target says there were no open elements, while the source says there were open elements.
-    - Current: `ولكن لم تكن هناك عناصر مفتوحة`
-    - Source: `End tag “{ $name }” seen, but there were open elements.`
-    - Suggest: `ولكن كانت هناك عناصر مفتوحة`
-    - en-US: 'but there were open elements'. The Arabic 'لم تكن هناك' means 'there were not', which reverses the error's meaning.
-- `html-parser-error-unclosed-elements-implied` — `dom/dom/htmlparser.ftl` — Negation added: the target says there were no open elements, while the source says there were open elements.
-    - Current: `و لكن لم تكن هناك عناصر مفتوحة`
-    - Source: `End tag “{ $name }” implied, but there were open elements.`
-    - Suggest: `ولكن كانت هناك عناصر مفتوحة`
-    - en-US: 'but there were open elements'. The Arabic reverses this to 'there were no open elements'.
-- `html-parser-error-end-with-unclosed-elements` — `dom/dom/htmlparser.ftl` — Negation added: the target says there were no open elements, while the source says there were unclosed elements.
-    - Current: `ولكن لم تكن هناك عناصر مفتوحة`
-    - Source: `End tag for “{ $name }” seen, but there were unclosed elements.`
-    - Suggest: `ولكن كانت هناك عناصر غير مغلقة`
-    - en-US: 'but there were unclosed elements'. The Arabic says 'there were no open elements', which is the opposite.
-- `css-pseudo-selector-bad-name` — `dom/dom/layout.ftl` — Typo: 'seudo-class' is missing the initial 'p'.
-    - Current: `seudo-class`
-    - Source: `Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `pseudo-class`
-    - The CSS term is 'pseudo-class', as in the source and in the sibling strings.
-- `css-unknown-font-face-descriptor` — `dom/dom/layout.ftl` — There is no space between 'الواصف' and the quoted snippet.
-    - Current: `الواصف’{ $snippet }‘`
-    - Source: `Unknown descriptor ‘{ $snippet }’ in @font-face rule.`
-    - Suggest: `الواصف ’{ $snippet }‘`
-    - The word runs straight into the opening quote of the visible text.
-- `accessibility-contrast-annotation-fail` — `devtools/client/accessibility.ftl` — Dangling word "المستوى" (level) with no level following makes the sentence ungrammatical.
-    - Current: `معايير WCAG المستوى لإتاحة`
-    - Source: `Does not meet WCAG standards for accessible text. <a>Learn more</a>`
-    - Suggest: `معايير WCAG لإتاحة`
-    - The en-US failure message names no AA/AAA level; the word was copied from the pass variants and leaves an incomplete construct.
-- `colorpicker-tooltip-contrast-fail` — `devtools/client/colorpicker.ftl` — Dangling word "المستوى" (level) with no level following makes the sentence ungrammatical.
-    - Current: `معايير WCAG المستوى لإتاحة`
-    - Source: `Does not meet WCAG standards for accessible text. Calculated against background: { $backgroundColor }`
-    - Suggest: `معايير WCAG لإتاحة`
-    - The en-US failure message names no AA/AAA level; the word was copied from the pass variants and leaves an incomplete construct.
-- `accessibility-contrast-large-text` — `devtools/client/accessibility.ftl` — Misspelling "مقاص" for "مقاس" (size).
-    - Current: `مقاص النص`
-    - Source: `(value): large text title: Text is 14 point and bold or larger, or 18 point or larger.`
-    - Suggest: `مقاس النص`
-    - "مقاص" is not the word for size; the intended word is "مقاس".
-- `colorpicker-tooltip-contrast-large-text` — `devtools/client/colorpicker.ftl` — Misspelling "مقاص" for "مقاس" (size).
-    - Current: `مقاص النص`
-    - Source: `(value): large text title: Text is 14 point and bold or larger, or 18 point or larger.`
-    - Suggest: `مقاس النص`
-    - "مقاص" is not the word for size; the intended word is "مقاس".
-- `app-error-boundary-reload-panel-info` — `devtools/client/components.ftl` — Misspelling "لمحُ" for "لمحو" (to clear).
-    - Current: `لمحُ هذا الخطأ`
-    - Source: `Close and reopen the toolbox to clear this error.`
-    - Suggest: `لمحو هذا الخطأ`
-    - The verbal noun of محا is محو; "لمحُ" is a misspelling.
-- `search-modifier-regexp` — `devtools/client/components.ftl` — Object of the imperative is not in the accusative case.
-    - Current: `استخدم تعبير نمطي`
-    - Source: `Use Regular Expression`
-    - Suggest: `استخدم تعبيرًا نمطيًا`
-    - "تعبير نمطي" is the direct object of "استخدم" and must take the accusative "تعبيرًا نمطيًا".
-- `profile-selection-no-profile-selected-message` — `toolkit/toolkit/global/profileSelection.ftl` — Misspelled verbal noun: "لبدأ" should be "لبدء".
-    - Current: `لبدأ`
-    - Source: `Please select a profile to begin { -brand-short-name }, or create a new profile.`
-    - Suggest: `لبدء`
-    - The masdar 'beginning/starting' after the preposition لـ is spelled بدء; بدأ is the past-tense verb.
-- `profile-locked-message` — `toolkit/toolkit/global/profileStartup.ftl` — Object of تستعمل lacks accusative case: "ملف شخصي آخر" should be "ملفًا شخصيًا آخر".
-    - Current: `تستعمل ملف شخصي آخر`
-    - Source: `{$sel_1 ->} [macos] A copy of { -brand-product-name } is already open. Only one copy of { -brand-product-name } can be open at a time. [other] { -brand-product-name } is already running, but is not responding. To use {…`
-    - Suggest: `تستعمل ملفًا شخصيًا آخر`
-    - The indefinite noun phrase is the direct object of the verb and must be in the accusative (with alif tanween), as the locale does elsewhere (ملفّا شخصيا).
-- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — Hyphen used as separator instead of the em dash used in the source and locale convention.
-    - Current: `‘ - المسار`
-    - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
-    - Suggest: `‘ — المسار`
-    - en-US uses an em dash between name and path; the locale's inferred dash convention is em dash.
-- `pipnss-fips140-token-description` — `security/manager/security/pipnss/pipnss.ftl` — Missing space between the word and the opening parenthesis.
-    - Current: `برمجي(FIPS)`
-    - Source: `Software Security Device (FIPS)`
-    - Suggest: `برمجي (FIPS)`
-    - The en-US has a space before "(FIPS)" ("Software Security Device (FIPS)"). In the Arabic, the parenthesis runs straight into the word, so the space a user would see is missing.
-- `site-permissions-name-serial` — `browser/browser/sitePermissions.ftl` — "Access serial ports" is rendered as a noun phrase meaning "serial access ports" instead of the permission action.
-    - Current: `منافذ الوصول التسلسلي`
-    - Source: `Access serial ports`
-    - Suggest: `الوصول إلى المنافذ التسلسلية`
-    - The source names a permission: access serial ports. The Arabic reads "ports of serial access", which is a different thing. It also does not match the other permission names, which are verbal nouns ("الوصول إلى أجهزة MIDI").
-- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — The brand "Mozilla" is transliterated as "موزيلا" in "Mozilla Firefox", although the same string keeps it as "Mozilla" elsewhere.
-    - Current: `موزيلا Firefox`
-    - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
-    - Suggest: `Mozilla Firefox`
-    - Brand names stay in Latin script, and the same string writes "Mozilla" twice. This one occurrence is inconsistent with them.
+- `dom-svg-attribute-parse-warning` — `dom/dom/dom.ftl` — The phrase "parsing { $attribute } attribute" is translated as "the parsing attribute { $attribute }", which turns the action into a kind of attribute.
+    - Current: `لصفة التحليل { $attribute }`
+    - Source: `Unexpected value { $value } parsing { $attribute } attribute.`
+    - Suggest: `أثناء تحليل الصفة { $attribute }`
+    - The en-US means the unexpected value turned up while the attribute { $attribute } was being parsed. "لصفة التحليل" reads as "for the attribute of parsing", so it names a nonexistent "parsing attribute" instead of describing the parse of the named attribute.
 
 ### ✅ Fixed since the last run (0)
 
@@ -159,10 +49,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 358 |
-| Strings | 14,716 |
-| Missing strings | 4,224 |
+| Strings | 14,726 |
+| Missing strings | 4,306 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 7 |
+| Files absent from the locale | 8 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -177,15 +67,15 @@ _Nothing retired._
 
 ### Completeness
 
-**4,224 strings** are not translated yet, concentrated in:
+**4,306 strings** are not translated yet, concentrated in:
 
-- `browser/browser/newtab/newtab.ftl` — 369
+- `browser/browser/newtab/newtab.ftl` — 383
 - `browser/browser/aiWindow.ftl` — 342
 - `dom/chrome/dom/dom.properties` — 220
+- `browser/browser/ipProtection.ftl` — 101
 - `dom/dom/htmlparser.ftl` — 98
 - `dom/chrome/layout/htmlparser.properties` — 98
 - `devtools/client/tooltips.ftl` — 98
-- `browser/browser/ipProtection.ftl` — 95
 - `devtools/client/netmonitor.properties` — 92
 - `dom/chrome/security/security.properties` — 85
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 84
@@ -195,6 +85,7 @@ _Nothing retired._
 **Files absent from the locale:**
 
 - `browser/browser/autoTabGrouping.ftl`
+- `browser/browser/customWidgets.ftl`
 - `browser/browser/windowLock.ftl`
 - `dom/chrome/layout/xul.properties`
 - `dom/dom/csp.ftl`
@@ -210,8 +101,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `straight-double` 96, `curly-double` 94, `curly-single` 12, `guillemet` 5 | _mixed_ |
-| apostrophe | `typographic` 77 | **typographic** |
+| quotes | `straight-double` 96, `curly-double` 94, `curly-single` 14, `guillemet` 5 | _mixed_ |
+| apostrophe | `typographic` 82 | **typographic** |
 | ellipsis | `char` 416, `ascii` 14 | **char** |
 | dash | `em` 39 | **em** |
 | nbsp | `total` 179, `space-before-punctuation` 3 | **total** |
@@ -224,13 +115,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (440)
+## 3. Open findings (441)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 193 |
-| 2 | Wrong content (says something other than the English) | 155 |
+| 2 | Wrong content (says something other than the English) | 156 |
 | 3 | Degraded language (grammar, spelling, terminology) | 71 |
 | 4 | Cosmetic (typography, spacing) | 21 |
 
@@ -681,6 +572,11 @@ _Nothing reported._
     - Source: `Empty string passed to getElementById().`
     - Suggest: `سلسلة نصية فارغة`
     - The message is about an empty string argument passed to getElementById(). سطر means a line of text.
+- `dom-svg-attribute-parse-warning` — `dom/dom/dom.ftl` — The phrase "parsing { $attribute } attribute" is translated as "the parsing attribute { $attribute }", which turns the action into a kind of attribute.
+    - Current: `لصفة التحليل { $attribute }`
+    - Source: `Unexpected value { $value } parsing { $attribute } attribute.`
+    - Suggest: `أثناء تحليل الصفة { $attribute }`
+    - The en-US means the unexpected value turned up while the attribute { $attribute } was being parsed. "لصفة التحليل" reads as "for the attribute of parsing", so it names a nonexistent "parsing attribute" instead of describing the parse of the named attribute.
 - `html-parser-error-end-with-unclosed-elements` — `dom/dom/htmlparser.ftl` — Negation added: the target says there were no open elements, while the source says there were unclosed elements.
     - Current: `ولكن لم تكن هناك عناصر مفتوحة`
     - Source: `End tag for “{ $name }” seen, but there were unclosed elements.`
