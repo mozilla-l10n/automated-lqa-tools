@@ -2175,6 +2175,377 @@
    "pontoon_url": "https://pontoon.mozilla.org/de/firefox/toolkit/toolkit/neterror/nsserrors.ftl/?string=346435",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-22",
+   "group": "D",
+   "file": "browser/browser/aiFeatures.ftl",
+   "string_id": "preferences-ai-controls-custom-widgets-group",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiFeatures.ftl",
+    "key": [
+     "preferences-ai-controls-custom-widgets-group"
+    ]
+   },
+   "fids": [
+    "581278748d8d"
+   ],
+   "findings": [
+    "\"Widgets\" is rendered as the vague \"Elemente\" here, while the next sentence and every other string in the feature use \"Widgets\"."
+   ],
+   "source": "description: Create widgets to add to your homepage or sidebar. For your privacy, Mozilla can’t access your widgets.\nlabel: Custom widgets",
+   "original": "Erstellen Sie Elemente, die Sie zu Ihrer Startseite oder Sidebar hinzufügen können. Aus Datenschutzgründen kann Mozilla nicht auf Ihre Widgets zugreifen.",
+   "text": "Erstellen Sie Widgets, die Sie zu Ihrer Startseite oder Sidebar hinzufügen können. Aus Datenschutzgründen kann Mozilla nicht auf Ihre Widgets zugreifen.",
+   "full_original": ".description = Erstellen Sie Elemente, die Sie zu Ihrer Startseite oder Sidebar hinzufügen können. Aus Datenschutzgründen kann Mozilla nicht auf Ihre Widgets zugreifen.\n.label = Benutzerdefinierte Widgets",
+   "full_text": ".description = Erstellen Sie Widgets, die Sie zu Ihrer Startseite oder Sidebar hinzufügen können. Aus Datenschutzgründen kann Mozilla nicht auf Ihre Widgets zugreifen.\n.label = Benutzerdefinierte Widgets",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says \"widgets\", and the next sentence and the label use \"Widgets\". I replaced the vague \"Elemente\" with \"Widgets\" so the terms match.",
+   "pontoon_pk": 12698497,
+   "posted_comment": {
+    "id": 33806,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "D",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-form-error-invalid-url",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-form-error-invalid-url"
+    ]
+   },
+   "fids": [
+    "1598c74275b2"
+   ],
+   "findings": [
+    "This error message uses informal \"du\", but the locale's convention is formal \"Sie\"."
+   ],
+   "source": "Enter a valid URL.",
+   "original": "Gib eine gültige URL ein.",
+   "text": "Geben Sie eine gültige URL ein.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "This uses informal address, but the locale uses formal \"Sie\" almost everywhere, including the other error messages in this form. I changed it to \"Geben Sie\".",
+   "pontoon_pk": 12698499,
+   "posted_comment": {
+    "id": 33808,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-notification-match-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-notification-match-body"
+    ]
+   },
+   "fids": [
+    "5696696af1a9"
+   ],
+   "findings": [
+    "The match notification says the match was found with the page itself, instead of on the page."
+   ],
+   "source": "{$pageCount ->} [1] { -smart-window-brand-name } found a match on a page you’re watching. [other] { -smart-window-brand-name } found a match on pages you’re watching.",
+   "original": "{ -smart-window-brand-name } hat eine Übereinstimmung mit Seiten gefunden, die Sie beobachten.",
+   "text": "{ -smart-window-brand-name } hat eine Übereinstimmung auf Seiten gefunden, die Sie beobachten.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source means a match was found on a watched page, not a match with the page itself. In all variants I changed \"mit\" to \"auf\".",
+   "pontoon_pk": 12698498,
+   "posted_comment": {
+    "id": 33807,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "dynamic-shortcut-tooltip-bookmarks-menu",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "dynamic-shortcut-tooltip-bookmarks-menu"
+    ]
+   },
+   "fids": [
+    "f76d605aa856"
+   ],
+   "findings": [
+    "\"Show your bookmarks\" is translated as \"Lesezeichen verwalten\" (manage bookmarks)."
+   ],
+   "source": "Show your bookmarks ({ $shortcut })",
+   "original": "Lesezeichen verwalten ({ $shortcut })",
+   "text": "Lesezeichen anzeigen ({ $shortcut })",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says \"Show your bookmarks\", but \"verwalten\" means \"manage\". I changed it to \"anzeigen\".",
+   "pontoon_pk": 12698500,
+   "posted_comment": {
+    "id": 33809,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "browser/browser/customWidgets.ftl",
+   "string_id": "widget-composer-example-books",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/customWidgets.ftl",
+    "key": [
+     "widget-composer-example-books"
+    ]
+   },
+   "fids": [
+    "3d3f72c06860"
+   ],
+   "findings": [
+    "\"The Hobbit finished with 5 stars\" is rendered as the log ending with The Hobbit, and the clause has the wrong word order."
+   ],
+   "source": "label: A book reading log\nprompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished books.",
+   "original": "Ein Buchlese-Protokoll",
+   "text": "Ein Buchlese-Protokoll",
+   "full_original": ".label = Ein Buchlese-Protokoll\n.prompt = Schreiben Sie ein Buchlese-Protokoll, das mit \"Stolz und Vorurteil\" auf Seite 120 von 432 beginnt und \"Der Hobbit\" endet mit 5 Sternen. Ich kann Bücher hinzufügen, bearbeiten und entfernen, meine Seite aktualisieren und fertige Bücher bewerten.",
+   "full_text": ".label = Ein Buchlese-Protokoll\n.prompt = Schreiben Sie ein Buchlese-Protokoll, das mit \"Stolz und Vorurteil\" auf Seite 120 von 432 beginnt und \"Der Hobbit\" als gelesen mit 5 Sternen enthält. Ich kann Bücher hinzufügen, bearbeiten und entfernen, meine Seite aktualisieren und fertige Bücher bewerten.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says The Hobbit has been read and rated 5 stars, not that the log ends with it. The verb was also in the wrong place for a relative clause. I reworded only that clause.",
+   "pontoon_pk": 12698502,
+   "posted_comment": {
+    "id": 33811,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "BC",
+   "file": "browser/browser/customWidgets.ftl",
+   "string_id": "widget-composer-example-plants",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/customWidgets.ftl",
+    "key": [
+     "widget-composer-example-plants"
+    ]
+   },
+   "fids": [
+    "0b0302656b45",
+    "478c514afe03"
+   ],
+   "findings": [
+    "\"check off\" is translated as \"abwählen\" (deselect) instead of \"abhaken\".",
+    "The Swiss spelling with \"ss\" is used instead of German \"ß\" in the forms of \"gießen\"."
+   ],
+   "source": "label: A plant watering schedule\nprompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants and check off the ones I water.",
+   "original": "Ein Blumengiessplan",
+   "text": "Ein Blumengießplan",
+   "full_original": ".label = Ein Blumengiessplan\n.prompt = Erstellen Sie einen Giessplan, der mit drei heute fälligen Blumen beginnt: eine Monstera alle 7 Tage, Basilikum alle 2 Tage und ein Kaktus alle 3 Wochen. Ich kann Blumen hinzufügen, bearbeiten und entfernen und die, die ich giesse, abwählen.",
+   "full_text": ".label = Ein Blumengießplan\n.prompt = Erstellen Sie einen Gießplan, der mit drei heute fälligen Blumen beginnt: eine Monstera alle 7 Tage, Basilikum alle 2 Tage und ein Kaktus alle 3 Wochen. Ich kann Blumen hinzufügen, bearbeiten und entfernen und die, die ich gieße, abhaken.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"Check off\" means marking a plant as done, but \"abwählen\" means deselecting, so I changed it to \"abhaken\". I also changed the Swiss \"ss\" spellings to \"ß\" in Blumengießplan, Gießplan and gieße.",
+   "pontoon_pk": 12698501,
+   "posted_comment": {
+    "id": 33810,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "browser/browser/customWidgets.ftl",
+   "string_id": "widget-studio-sign-in-calendar-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/customWidgets.ftl",
+    "key": [
+     "widget-studio-sign-in-calendar-title"
+    ]
+   },
+   "fids": [
+    "09b2a173d2cc"
+   ],
+   "findings": [
+    "The label starts with a lowercase letter."
+   ],
+   "source": "{$days ->} [one] Morning workout streak: { $days } day [other] Morning workout streak: { $days } days",
+   "original": "morgendliche Trainings-Serie: { $days } Tage",
+   "text": "Morgendliche Trainings-Serie: { $days } Tage",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The title started with a lowercase letter. I capitalized it in both plural variants.",
+   "pontoon_pk": 12698503,
+   "posted_comment": {
+    "id": 33812,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "devtools/client/accessibility.ftl",
+   "string_id": "accessibility-badges-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/accessibility.ftl",
+    "key": [
+     "accessibility-badges-label"
+    ]
+   },
+   "fids": [
+    "98b0a3b5c985"
+   ],
+   "findings": [
+    "The compound is missing its linking \"s\"."
+   ],
+   "source": "Accessibility checks",
+   "original": "Barrierefreiheit-Überprüfungen",
+   "text": "Barrierefreiheits-Überprüfungen",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The compound was missing the linking \"s\" after \"-heit\". This file already uses it in \"Barrierefreiheitsbaum\".",
+   "pontoon_pk": 12698505,
+   "posted_comment": {
+    "id": 33814,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "devtools/client/accessibility.ftl",
+   "string_id": "accessibility-simulation-contrast-loss",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/accessibility.ftl",
+    "key": [
+     "accessibility-simulation-contrast-loss"
+    ]
+   },
+   "fids": [
+    "e4bd535763fc"
+   ],
+   "findings": [
+    "The menu item starts with a lowercase letter."
+   ],
+   "source": "Contrast loss",
+   "original": "verringerter Kontrast",
+   "text": "Verringerter Kontrast",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "This menu item starts with a lowercase letter, unlike the other simulation items; capitalised the first word.",
+   "pontoon_pk": 12698504,
+   "posted_comment": {
+    "id": 33813,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-sync-xml-http-request",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-sync-xml-http-request"
+    ]
+   },
+   "fids": [
+    "fe4d2a9eeb33"
+   ],
+   "findings": [
+    "The plural subject \"Synchrone XMLHttpRequests\" doesn't agree with the singular verb \"sollte\" or the singular pronoun \"es\"."
+   ],
+   "source": "Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user’s experience. For more help { $url }",
+   "original": "Synchrone XMLHttpRequests am Haupt-Thread sollte nicht mehr verwendet werden, weil es nachteilige Effekte für das Erlebnis der Endbenutzer hat. Für weitere Hilfe siehe { $url }",
+   "text": "Synchroner XMLHttpRequest am Haupt-Thread sollte nicht mehr verwendet werden, weil es nachteilige Effekte für das Erlebnis der Endbenutzer hat. Für weitere Hilfe siehe { $url }",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The plural subject did not agree with the singular verb \"sollte\"; made the subject singular as in the source.",
+   "pontoon_pk": 12698520,
+   "posted_comment": {
+    "id": 33820,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-not-input-driven",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-not-input-driven"
+    ]
+   },
+   "fids": [
+    "aa8618cfe9b9"
+   ],
+   "findings": [
+    "The do-not-translate identifier Element.requestFullscreen() was replaced with the old prefixed Element.mozRequestFullScreen()."
+   ],
+   "source": "Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.",
+   "original": "Anfrage für Vollbildmodus wurde abgelehnt, weil Element.mozRequestFullScreen() nicht aus einem kurz laufenden Benutzer-generierten Ereignis-Handler aufgerufen wurde.",
+   "text": "Anfrage für Vollbildmodus wurde abgelehnt, weil Element.requestFullscreen() nicht aus einem kurz laufenden Benutzer-generierten Ereignis-Handler aufgerufen wurde.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation names the obsolete Element.mozRequestFullScreen() instead of Element.requestFullscreen() from the source, which must stay untranslated.",
+   "pontoon_pk": 12698524,
+   "posted_comment": {
+    "id": 33822,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

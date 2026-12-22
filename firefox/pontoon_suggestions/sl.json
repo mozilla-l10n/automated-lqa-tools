@@ -2348,6 +2348,1095 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "browser/browser/aboutNetError.ftl",
+   "string_id": "browser-neterror-short-desc-net-interrupt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutNetError.ftl",
+    "key": [
+     "browser-neterror-short-desc-net-interrupt"
+    ]
+   },
+   "fids": [
+    "594122ea926f"
+   ],
+   "findings": [
+    "The translation says the connection was \"destroyed\" and adds a sentence about partial data transfer, instead of saying the connection was interrupted while the page was loading."
+   ],
+   "source": "The connection to { $hostAndPort } was interrupted while the page was loading.",
+   "original": "Povezava s stranjo { $hostAndPort } se je nepričakovano uničila. Nekaj podatkov pa se je morda vendarle preneslo.",
+   "text": "Povezava s stranjo { $hostAndPort } je bila med nalaganjem strani prekinjena.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation said the connection was unexpectedly destroyed and added a sentence about partial data transfer; the source only says the connection was interrupted while the page was loading. The text after the host is replaced accordingly.",
+   "pontoon_pk": 12698632,
+   "posted_comment": {
+    "id": 33883,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "browser/browser/sitePermissions.ftl",
+   "string_id": "site-permissions-name-geo",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sitePermissions.ftl",
+    "key": [
+     "site-permissions-name-geo"
+    ]
+   },
+   "fids": [
+    "7c4b4a43af42"
+   ],
+   "findings": [
+    "\"Objavi položaj\" means \"Publish location\", not \"Access your location\"."
+   ],
+   "source": "Access your location",
+   "original": "Objavi položaj",
+   "text": "Dostop do vašega položaja",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"Objavi položaj\" means \"publish location\", but this permission is about the site accessing the user's location; the edit uses \"Dostop do vašega položaja\", like the other access permissions.",
+   "pontoon_pk": 12698634,
+   "posted_comment": {
+    "id": 33885,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "D",
+   "file": "browser/browser/sitePermissions.ftl",
+   "string_id": "site-permissions-name-speaker",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sitePermissions.ftl",
+    "key": [
+     "site-permissions-name-speaker"
+    ]
+   },
+   "fids": [
+    "72f352496106"
+   ],
+   "findings": [
+    "This permission name uses the formal imperative \"Izberite\", while the other permission names use the informal form."
+   ],
+   "source": "Select speakers",
+   "original": "Izberite zvočnike",
+   "text": "Izberi zvočnike",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The other permission names in this list use the informal imperative (\"Uporabi kamero\", \"Deli zaslon\"), so \"Izberite\" is changed to \"Izberi\".",
+   "pontoon_pk": 12698633,
+   "posted_comment": {
+    "id": 33884,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "devtools/client/boxmodel.ftl",
+   "string_id": "boxmodel-offset-parent-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/boxmodel.ftl",
+    "key": [
+     "boxmodel-offset-parent-title"
+    ]
+   },
+   "fids": [
+    "71b325a71217"
+   ],
+   "findings": [
+    "\"Offset parent\" (the element the selected element is positioned relative to) is rendered as \"the offset of the parent element relative to the selected one\"."
+   ],
+   "source": "Offset parent of the selected element",
+   "original": "Odmik nadrejenega elementa izbranemu",
+   "text": "Nadrejeni element za odmik izbranega elementa",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"Offset parent\" is the ancestor element the selected element is positioned relative to, not an offset distance; the tooltip now names that element.",
+   "pontoon_pk": 12698635,
+   "posted_comment": {
+    "id": 33886,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-hostname-might-be-keyword",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-hostname-might-be-keyword"
+    ]
+   },
+   "fids": [
+    "d688ca450044"
+   ],
+   "findings": [
+    "The \"kot\" phrases are in the nominative but should agree with the genitive object of \"Upoštevanje\"."
+   ],
+   "source": "Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).",
+   "original": "Content-Security-Policy: Upoštevanje { $hostname } kot ime gostitelja, ne kot ključna beseda. Če želite ključno besedo, uporabite '{ $keyword }' (ovito v enojne narekovaje).",
+   "text": "Content-Security-Policy: Upoštevanje { $hostname } kot imena gostitelja, ne kot ključne besede. Če želite ključno besedo, uporabite '{ $keyword }' (ovito v enojne narekovaje).",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "After the verbal noun \"Upoštevanje\", the \"kot\" phrases should be in the genitive. Changed to \"kot imena gostitelja, ne kot ključne besede\".",
+   "pontoon_pk": 12698644,
+   "posted_comment": {
+    "id": 33891,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-directive-without-values",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-directive-without-values"
+    ]
+   },
+   "fids": [
+    "d67bf928d5f2"
+   ],
+   "findings": [
+    "The closing quote is the opening mark ‘ instead of ’."
+   ],
+   "source": "Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.",
+   "original": "Content-Security-Policy: ‘{ $directive }‘ prezrt, ker ne vsebuje parametrov.",
+   "text": "Content-Security-Policy: ‘{ $directive }’ prezrt, ker ne vsebuje parametrov.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The closing quote after the directive was an opening mark (‘). Replaced it with the closing mark (’), as in the source.",
+   "pontoon_pk": 12698643,
+   "posted_comment": {
+    "id": 33890,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-without-reporting",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-without-reporting"
+    ]
+   },
+   "fids": [
+    "af979fe7e3ef"
+   ],
+   "findings": [
+    "\"Violations of this policy\" is rendered as \"zlorab\" (abuses) instead of \"kršitev\"."
+   ],
+   "source": "Content-Security-Policy: This site ({ $origin }) has a Report-Only policy without a report-uri directive nor a report-to directive. CSP will not block and cannot report violations of this policy.",
+   "original": "Content-Security-Policy: Ta stran ({ $origin }) ima nastavljeno politiko Report-Only brez direktive report-uri ali direktive report-to. CSP ne bo zavračal in sporočal zlorab te politike.",
+   "text": "Content-Security-Policy: Ta stran ({ $origin }) ima nastavljeno politiko Report-Only brez direktive report-uri ali direktive report-to. CSP ne bo zavračal in sporočal kršitev te politike.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"zlorab\" means abuses, but the source says violations. Changed to \"kršitev\", which matches the \"krši\" wording used elsewhere in this file.",
+   "pontoon_pk": 12698642,
+   "posted_comment": {
+    "id": 33889,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-trusted-types-policy-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-trusted-types-policy-violation"
+    ]
+   },
+   "fids": [
+    "0b0647369c9b"
+   ],
+   "findings": [
+    "\"Stvaritev\" (a creation or work) is the wrong noun for the act of creating a policy."
+   ],
+   "source": "Content-Security-Policy: The page’s settings blocked creating a Trusted Types policy because it violates the following directive: “{ $directive }“",
+   "original": "Content-Security-Policy: Nastavitve strani so prepovedale stvaritev pravilnika Trusted Types, ker krši naslednje navodilo: “{ $directive }“",
+   "text": "Content-Security-Policy: Nastavitve strani so prepovedale ustvarjanje pravilnika Trusted Types, ker krši naslednje navodilo: “{ $directive }“",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"stvaritev\" means a finished creation or work, not the act of creating. Changed to \"ustvarjanje\".",
+   "pontoon_pk": 12698641,
+   "posted_comment": {
+    "id": 33888,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-draw-window",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-draw-window"
+    ]
+   },
+   "fids": [
+    "f863b2634172"
+   ],
+   "findings": [
+    "The second sentence has no verb, so the instruction to use tabs.captureTab is incomplete."
+   ],
+   "source": "Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }",
+   "original": "Uporaba metode drawWindow iz CanvasRenderingContext2D je zastarela. Namesto nje extensions API tabs.captureTab { $url }",
+   "text": "Uporaba metode drawWindow iz CanvasRenderingContext2D je zastarela. Namesto nje uporabite extensions API tabs.captureTab { $url }",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The second sentence had no verb. Added \"uporabite\" (use) so it reads as the instruction in the source.",
+   "pontoon_pk": 12698654,
+   "posted_comment": {
+    "id": 33900,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-idb-object-store-create-index-locale",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-idb-object-store-create-index-locale"
+    ]
+   },
+   "fids": [
+    "020ef463e249"
+   ],
+   "findings": [
+    "The closing quote is an opening single quote mark."
+   ],
+   "source": "The ‘locale’ option for IDBObjectStore.createIndex() is deprecated.",
+   "original": "Možnost ‘locale‘ za IDBObjectStore.createIndex() je zastarela.",
+   "text": "Možnost ‘locale’ za IDBObjectStore.createIndex() je zastarela.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The closing quote after \"locale\" was an opening mark (‘). Replaced it with the closing mark (’), as in the source.",
+   "pontoon_pk": 12698658,
+   "posted_comment": {
+    "id": 33904,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-init-mouse-event",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-init-mouse-event"
+    ]
+   },
+   "fids": [
+    "c863bb2a99c0"
+   ],
+   "findings": [
+    "Misspelling \"kontruktor\" instead of \"konstruktor\"."
+   ],
+   "source": "initMouseEvent() is deprecated. Use the MouseEvent() constructor instead.",
+   "original": "initMouseEvent() je zastarel. Uporabite kontruktor MouseEvent().",
+   "text": "initMouseEvent() je zastarel. Uporabite konstruktor MouseEvent().",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Typo: \"kontruktor\" corrected to \"konstruktor\".",
+   "pontoon_pk": 12698656,
+   "posted_comment": {
+    "id": 33902,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-init-ns-mouse-event",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-init-ns-mouse-event"
+    ]
+   },
+   "fids": [
+    "42acd1cffd6e"
+   ],
+   "findings": [
+    "Misspelling \"kontruktor\" instead of \"konstruktor\"."
+   ],
+   "source": "initNSMouseEvent() is deprecated. Use the MouseEvent() constructor instead.",
+   "original": "initNSMouseEvent() je zastarel. Uporabite kontruktor MouseEvent().",
+   "text": "initNSMouseEvent() je zastarel. Uporabite konstruktor MouseEvent().",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Typo: \"kontruktor\" corrected to \"konstruktor\".",
+   "pontoon_pk": 12698657,
+   "posted_comment": {
+    "id": 33903,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-navigator-get-user-media",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-navigator-get-user-media"
+    ]
+   },
+   "fids": [
+    "363ecca8ecaf"
+   ],
+   "findings": [
+    "The default subject-verb-object reading says mozGetUserMedia replaced getUserMedia, which reverses the direction of replacement."
+   ],
+   "source": "navigator.mozGetUserMedia has been replaced by navigator.mediaDevices.getUserMedia",
+   "original": "navigator.mozGetUserMedia je zamenjal navigator.mediaDevices.getUserMedia",
+   "text": "navigator.mozGetUserMedia je bil zamenjan z navigator.mediaDevices.getUserMedia",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The active sentence reads as if mozGetUserMedia replaced mediaDevices.getUserMedia, which is the wrong way round. The edit makes it passive (\"je bil zamenjan z\") so the direction is clear.",
+   "pontoon_pk": 12698655,
+   "posted_comment": {
+    "id": 33901,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-moved-document",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-moved-document"
+    ]
+   },
+   "fids": [
+    "0b1b7ad20943"
+   ],
+   "findings": [
+    "The target says the element moved the document, but the element actually moved to a different document."
+   ],
+   "source": "Request for fullscreen was denied because requesting element has moved document.",
+   "original": "Zahteva za celoten zaslon je bila zavrnjena, ker je zahtevajoči element premaknil dokument.",
+   "text": "Zahteva za celoten zaslon je bila zavrnjena, ker je bil zahtevajoči element premaknjen v drug dokument.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation says the element moved the document. The source means the element was moved to a different document.",
+   "pontoon_pk": 12698662,
+   "posted_comment": {
+    "id": 33907,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-not-focused-tab",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-not-focused-tab"
+    ]
+   },
+   "fids": [
+    "09210361f545"
+   ],
+   "findings": [
+    "The phrase contains a stray reflexive \"se\"."
+   ],
+   "source": "Request for fullscreen was denied because requesting element is not in the currently focused tab.",
+   "original": "Zahteva za celoten zaslon je bila zavrnjena, ker zahtevajoči element ni v trenutno osredotočenem se zavihku.",
+   "text": "Zahteva za celoten zaslon je bila zavrnjena, ker zahtevajoči element ni v trenutno osredotočenem zavihku.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Removed a stray reflexive \"se\" after \"osredotočenem\".",
+   "pontoon_pk": 12698663,
+   "posted_comment": {
+    "id": 33908,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-not-input-driven",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-not-input-driven"
+    ]
+   },
+   "fids": [
+    "3d5d5b41595e"
+   ],
+   "findings": [
+    "The code identifier Element.requestFullscreen() was replaced with the obsolete Element.mozRequestFullScreen()."
+   ],
+   "source": "Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.",
+   "original": "Zahteva za celoten zaslon je bila zavrnjena, ker Element.mozRequestFullScreen() ni bil klican znotraj uporabnikovega kratkotrajnega upravljavca dogodkov.",
+   "text": "Zahteva za celoten zaslon je bila zavrnjena, ker Element.requestFullscreen() ni bil klican znotraj uporabnikovega kratkotrajnega upravljavca dogodkov.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation names the obsolete Element.mozRequestFullScreen() but the source refers to Element.requestFullscreen(), which must stay as-is.",
+   "pontoon_pk": 12698661,
+   "posted_comment": {
+    "id": 33906,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-detector-reload",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-detector-reload"
+    ]
+   },
+   "fids": [
+    "712e85b6f2c0"
+   ],
+   "findings": [
+    "A missing comma makes the three declaration methods read as two."
+   ],
+   "source": "The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a byte order mark.",
+   "original": "Kodiranje znakov v dokumentu ni določeno, iz vsebine pa ga je bilo mogoče ugibati šele pozneje, zato se je dokument znova naložil. Kodiranje znakov je treba navesti v glavi HTTP Content-Type z metaoznako ali z oznako za vrstni red bajtov.",
+   "text": "Kodiranje znakov v dokumentu ni določeno, iz vsebine pa ga je bilo mogoče ugibati šele pozneje, zato se je dokument znova naložil. Kodiranje znakov je treba navesti v glavi HTTP Content-Type, z metaoznako ali z oznako za vrstni red bajtov.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Added a comma after \"Content-Type\" so the three declaration methods (HTTP header, meta tag, byte order mark) read as separate options.",
+   "pontoon_pk": 12698672,
+   "posted_comment": {
+    "id": 33915,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-meta-replacement",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-meta-replacement"
+    ]
+   },
+   "fids": [
+    "3f8e42c40efc"
+   ],
+   "findings": [
+    "\"The replacement encoding was used\" is rendered as a replacement tag being used."
+   ],
+   "source": "A meta tag was used to declare an encoding that is a cross-site scripting hazard. The replacement encoding was used instead.",
+   "original": "Kodiranje določa metaoznaka, ki ustvarja ranljivost za napade XSS. Namesto nje je bila uporabljena nadomestna oznaka.",
+   "text": "Kodiranje določa metaoznaka, ki ustvarja ranljivost za napade XSS. Namesto njega je bilo uporabljeno nadomestno kodiranje.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says the replacement encoding was used, but the translation says a replacement tag was used.",
+   "pontoon_pk": 12698671,
+   "posted_comment": {
+    "id": 33914,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-meta-unsupported",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-meta-unsupported"
+    ]
+   },
+   "fids": [
+    "dfde590cc297"
+   ],
+   "findings": [
+    "The sentence \"The declaration was ignored.\" is missing."
+   ],
+   "source": "An unsupported character encoding was declared for the HTML document using a meta tag. The declaration was ignored.",
+   "original": "Kodiranje znakov dokumenta HTML, definirano s pomočjo oznake meta, ni podprto.",
+   "text": "Kodiranje znakov dokumenta HTML, definirano s pomočjo oznake meta, ni podprto. Najava je prezrta.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The sentence \"The declaration was ignored.\" was missing. Added it with the wording the sibling protocol-level string uses.",
+   "pontoon_pk": 12698669,
+   "posted_comment": {
+    "id": 33912,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-meta-user-defined",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-meta-user-defined"
+    ]
+   },
+   "fids": [
+    "c04f3dae6853"
+   ],
+   "findings": [
+    "\"intentionally\" is mistranslated as \"international\" (mednarodnimi)."
+   ],
+   "source": "A meta tag was used to declare the character encoding as x-user-defined. This was interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts. This site should migrate to Unicode.",
+   "original": "V oznaki meta je bilo najavljeno kodiranje znakov x-user-defined. Najava je bila obravnavana kot windows-1252 zaradi združljivosti z napačno kodiranimi mednarodnimi starejšimi pisavami. Na strani priporočamo uporabo Unicode.",
+   "text": "V oznaki meta je bilo najavljeno kodiranje znakov x-user-defined. Najava je bila obravnavana kot windows-1252 zaradi združljivosti z namerno napačno kodiranimi starejšimi pisavami. Na strani priporočamo uporabo Unicode.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"intentionally mis-encoded\" had been translated as \"international\" (mednarodnimi). Replaced it with \"namerno napačno kodiranimi\".",
+   "pontoon_pk": 12698670,
+   "posted_comment": {
+    "id": 33913,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-no-decl",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-no-decl"
+    ]
+   },
+   "fids": [
+    "ea410add4ca1"
+   ],
+   "findings": [
+    "A missing comma makes the three declaration methods read as two (the header \"with a meta tag\")."
+   ],
+   "source": "The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a byte order mark.",
+   "original": "Kodiranje znakov v dokumentu ni določeno, zato je bilo uganjeno iz vsebine. Kodiranje znakov je treba navesti v glavi HTTP Content-Type z metaoznako ali z oznako za vrstni red bajtov.",
+   "text": "Kodiranje znakov v dokumentu ni določeno, zato je bilo uganjeno iz vsebine. Kodiranje znakov je treba navesti v glavi HTTP Content-Type, z metaoznako ali z oznako za vrstni red bajtov.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Added a comma after \"Content-Type\" so the three declaration methods (HTTP header, meta tag, byte order mark) read as separate options.",
+   "pontoon_pk": 12698668,
+   "posted_comment": {
+    "id": 33911,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-bad-char-after-lt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-bad-char-after-lt"
+    ]
+   },
+   "fids": [
+    "e42287e74d3b"
+   ],
+   "findings": [
+    "This error message uses the informal imperative \"Poskušaj\", but the locale addresses users formally."
+   ],
+   "source": "Bad character after “<”. Probable cause: Unescaped “<”. Try escaping it as “&lt;”.",
+   "original": "Napačen znak za “<”. Verjeten vzrok: neubežan “<”. Poskušaj ubežati z “&lt;”.",
+   "text": "Napačen znak za “<”. Verjeten vzrok: neubežan “<”. Poskusite ubežati z “&lt;”.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Changed the informal \"Poskušaj\" to the formal \"Poskusite\". This matches the sibling parser error messages, which use the formal \"ubežite\".",
+   "pontoon_pk": 12698674,
+   "posted_comment": {
+    "id": 33917,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-deep-tree",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-deep-tree"
+    ]
+   },
+   "fids": [
+    "4344c96fc4ee"
+   ],
+   "findings": [
+    "\"513 elements deep\" is rendered as flattened \"to 513 elements\", which drops the depth."
+   ],
+   "source": "The document tree is too deep. The tree will be flattened to be 513 elements deep.",
+   "original": "Drevo dokumenta je pregloboko. Drevo bo izravnano na 513 elementov.",
+   "text": "Drevo dokumenta je pregloboko. Drevo bo izravnano na globino 513 elementov.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The current wording says the tree is reduced to 513 elements in total. The source limits its depth, so I added \"globino\" (to a depth of 513).",
+   "pontoon_pk": 12698675,
+   "posted_comment": {
+    "id": 33918,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-no-digits-in-ncr",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-no-digits-in-ncr"
+    ]
+   },
+   "fids": [
+    "e872739bc493"
+   ],
+   "findings": [
+    "\"Numeric character reference\" is translated as \"reference to a number\" (sklic na število)."
+   ],
+   "source": "No digits in numeric character reference.",
+   "original": "V sklicu na število ni števk.",
+   "text": "V številskem znakovnem sklicu ni števk.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"Sklic na število\" means a reference to a number, not a numeric character reference. I replaced it with \"številskem znakovnem sklicu\", which matches the \"znakovni sklic\" wording used by other strings in this file.",
+   "pontoon_pk": 12698673,
+   "posted_comment": {
+    "id": 33916,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-non-space-in-table",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-non-space-in-table"
+    ]
+   },
+   "fids": [
+    "34779fde17b3"
+   ],
+   "findings": [
+    "The genitive of \"tabela\" is wrong: \"table\" is the genitive of \"tabla\" (board), not of \"tabela\"."
+   ],
+   "source": "Misplaced non-space characters inside a table.",
+   "original": "Ne-presledki na napačnem mestu znotraj table.",
+   "text": "Ne-presledki na napačnem mestu znotraj tabele.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"table\" is the genitive of \"tabla\" (board). I changed it to \"tabele\", the genitive of \"tabela\", which this file uses elsewhere.",
+   "pontoon_pk": 12698677,
+   "posted_comment": {
+    "id": 33923,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-start-tag-without-doctype",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-start-tag-without-doctype"
+    ]
+   },
+   "fids": [
+    "65331a516d3b"
+   ],
+   "findings": [
+    "The conjunction \"preden\" is used where the preposition \"pred\" is required."
+   ],
+   "source": "Start tag seen without seeing a doctype first. Expected “<!DOCTYPE html>”.",
+   "original": "Začetna oznaka preden doctypeom. Pričakovan “<!DOCTYPE html>”.",
+   "text": "Začetna oznaka pred doctypeom. Pričakovan “<!DOCTYPE html>”.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"preden\" is a conjunction that introduces a clause. A noun in the instrumental case needs the preposition \"pred\", so I replaced it.",
+   "pontoon_pk": 12698676,
+   "posted_comment": {
+    "id": 33920,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-name-or-namespace-expected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-name-or-namespace-expected"
+    ]
+   },
+   "fids": [
+    "4decba088f7d"
+   ],
+   "findings": [
+    "The translation leaves out \"or namespace\", so the message names only one of the two expected items."
+   ],
+   "source": "Expected attribute name or namespace but found ‘{ $snippet }’.",
+   "original": "Pričakovano ime atributa, vendar najden '{ $snippet }'.",
+   "text": "Pričakovano ime atributa ali imenski prostor, vendar najden '{ $snippet }'.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation left out \"or namespace\". I added \"ali imenski prostor\".",
+   "pontoon_pk": 12698691,
+   "posted_comment": {
+    "id": 33932,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-class-selector-not-identifier",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-class-selector-not-identifier"
+    ]
+   },
+   "fids": [
+    "ae417ebd57eb"
+   ],
+   "findings": [
+    "Wrong case after \"za\": the genitive \"izbirnika\" is used where the accusative \"izbirnik\" is needed."
+   ],
+   "source": "Expected identifier for class selector but found ‘{ $snippet }’.",
+   "original": "Pričakovan določevalec za izbirnika razreda, vendar najden '{ $snippet }'.",
+   "text": "Pričakovan določevalec za izbirnik razreda, vendar najden '{ $snippet }'.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"Za\" in the sense of \"for\" takes the accusative. For the inanimate \"izbirnik\" that is \"izbirnik\", not \"izbirnika\".",
+   "pontoon_pk": 12698690,
+   "posted_comment": {
+    "id": 33931,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-media-query-unexpected-operator",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-media-query-unexpected-operator"
+    ]
+   },
+   "fids": [
+    "7f4530becb8d"
+   ],
+   "findings": [
+    "\"operater\" (a person who operates something) is used instead of the syntax term \"operator\"."
+   ],
+   "source": "Unexpected operator in media list.",
+   "original": "Nepričakovan operater v seznamu vsebin.",
+   "text": "Nepričakovan operator v seznamu vsebin.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"Operater\" means a person operating something. The syntax term is \"operator\".",
+   "pontoon_pk": 12698692,
+   "posted_comment": {
+    "id": 33933,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-compositor-animation-warning-transform-frame-inactive",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-compositor-animation-warning-transform-frame-inactive"
+    ]
+   },
+   "fids": [
+    "818dae255ce4"
+   ],
+   "findings": [
+    "\"Frame\" (a layout frame) is translated as \"sličica\" (an animation frame or thumbnail), while the related strings use \"okvir\"."
+   ],
+   "source": "Animation cannot be run on the compositor because the frame was not marked active for ‘transform’ animation",
+   "original": "Animacije ni mogoče zagnati v sestavljalniku, ker sličica ni bila označena kot aktivna za animacijo ‘transform’",
+   "text": "Animacije ni mogoče zagnati v sestavljalniku, ker okvir ni bil označen kot aktiven za animacijo ‘transform’",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"Frame\" here means the layout frame, which the related compositor warnings translate as \"okvir\". \"Sličica\" means a picture or animation frame. I swapped the noun and made the participle and adjective agree with it.",
+   "pontoon_pk": 12698689,
+   "posted_comment": {
+    "id": 33930,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-compositor-animation-warning-transform-svg",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-compositor-animation-warning-transform-svg"
+    ]
+   },
+   "fids": [
+    "46b6b1af2fb2"
+   ],
+   "findings": [
+    "\"SVG transforms\" is translated as \"prehodi SVG\" (SVG transitions), which names a different CSS/SVG concept."
+   ],
+   "source": "Animations of ‘transform’ on elements with SVG transforms cannot be run on the compositor",
+   "original": "Animacij ‘transform’ na gradnikih s prehodi SVG ni mogoče zagnati v sestavljalniku",
+   "text": "Animacij ‘transform’ na gradnikih s preoblikovanji SVG ni mogoče zagnati v sestavljalniku",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"Prehodi\" means transitions, but the source refers to SVG transforms. I replaced it with \"preoblikovanji\".",
+   "pontoon_pk": 12698688,
+   "posted_comment": {
+    "id": 33929,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "security/manager/security/pipnss/pipnss.ftl",
+   "string_id": "pipnss-fips140-token-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/pipnss/pipnss.ftl",
+    "key": [
+     "pipnss-fips140-token-description"
+    ]
+   },
+   "fids": [
+    "3b84c6b48018"
+   ],
+   "findings": [
+    "\"Software\" is dropped from the device name, unlike the non-FIPS counterpart."
+   ],
+   "source": "Software Security Device (FIPS)",
+   "original": "Varnostna naprava (FIPS)",
+   "text": "Programska varnostna naprava (FIPS)",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation left out \"Software\". I added \"Programska\", matching the non-FIPS string \"Programska varnostna naprava\".",
+   "pontoon_pk": 12698702,
+   "posted_comment": {
+    "id": 33941,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-delete-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-delete-message"
+    ]
+   },
+   "fids": [
+    "292edf7245a6"
+   ],
+   "findings": [
+    "Wrong preposition: \"iz seznama\" should be \"s seznama\"."
+   ],
+   "source": "Deleting a profile will remove the profile from the list of available profiles and cannot be undone.\nYou may also choose to delete the profile data files, including your settings, certificates and other user-related data. This option will delete the folder “{ $path }” and cannot be undone.\nWould you like to delete the profile data files?",
+   "original": "Brisanje profila bo odstranilo profil iz seznama vseh profilov in ga ni mogoče razveljaviti.\nIzbrišete lahko tudi podatkovne datoteke profila, ki vključujejo vaše nastavitve, digitalna potrdila in druge uporabniške podatke. Ta izbira bo izbrisala mapo \"{ $path }\" in je ni mogoče razveljaviti.\nAli želite izbrisati podatkovne datoteke profila?",
+   "text": "Brisanje profila bo odstranilo profil s seznama vseh profilov in ga ni mogoče razveljaviti.\nIzbrišete lahko tudi podatkovne datoteke profila, ki vključujejo vaše nastavitve, digitalna potrdila in druge uporabniške podatke. Ta izbira bo izbrisala mapo \"{ $path }\" in je ni mogoče razveljaviti.\nAli želite izbrisati podatkovne datoteke profila?",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "In standard Slovenian \"seznam\" takes na/s, so removing something from a list is \"s seznama\", not \"iz seznama\".",
+   "pontoon_pk": 12698705,
+   "posted_comment": {
+    "id": 33943,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

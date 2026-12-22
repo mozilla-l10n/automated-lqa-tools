@@ -13396,6 +13396,1666 @@
    "pontoon_url": "https://pontoon.mozilla.org/fy-NL/firefox/toolkit/toolkit/neterror/netError.ftl/?string=347219",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "browser/browser/aboutNetError.ftl",
+   "string_id": "browser-neterror-short-desc-net-reset",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutNetError.ftl",
+    "key": [
+     "browser-neterror-short-desc-net-reset"
+    ]
+   },
+   "fids": [
+    "493a53187310"
+   ],
+   "findings": [
+    "The subordinate clause after 'wylst' has no finite verb, so the sentence is ungrammatical."
+   ],
+   "source": "The connection to the server was reset while the page was loading.",
+   "original": "De ferbining mei de server waard opnij ynsteld wylst it laden fan de side.",
+   "text": "De ferbining mei de server waard opnij ynsteld wylst de side laden waard.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The clause after 'wylst' had no verb ('while the loading of the page'); it now reads 'wylst de side laden waard' (while the page was loading).",
+   "pontoon_pk": 12698506,
+   "posted_comment": {
+    "id": 33815,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-chat-limit-reached",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-chat-limit-reached"
+    ]
+   },
+   "fids": [
+    "f0b4698fd229"
+   ],
+   "findings": [
+    "There is a double space between 'taak' and 'dy’t' in both plural variants."
+   ],
+   "source": "{$count ->} [one] You’ve got { $count } active watch task, which is the current limit. To create a new task, go to <a data-l10n-name=\"tasks\">about:smartwindowtasks</a> and delete one you no longer need. [other] You’ve got { $count } active watch tasks, which is the current limit. To create a new task, go to <a data-l10n-name=\"tasks\">about:smartwindowtasks</a> and delete one you no longer need.",
+   "original": "Jo hawwe { $count } aktive folchtaken, wat de hjoeddeistige limyt is. Gean nei <a data-l10n-name=\"tasks\">about:smartwindowtasks</a> om in taak  dy’t jo net mear brûke fuort te smiten en in nije taak oan te meitsjen.",
+   "text": "Jo hawwe { $count } aktive folchtaken, wat de hjoeddeistige limyt is. Gean nei <a data-l10n-name=\"tasks\">about:smartwindowtasks</a> om in taak dy’t jo net mear brûke fuort te smiten en in nije taak oan te meitsjen.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Removed a double space between 'taak' and 'dy’t' in both plural variants.",
+   "pontoon_pk": 12698516,
+   "posted_comment": {
+    "id": 33817,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-delete-dialog-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-delete-dialog-title"
+    ]
+   },
+   "fids": [
+    "8aad5b23c7ff"
+   ],
+   "findings": [
+    "The demonstrative doesn't agree with 'taak', which is a common-gender noun ('de taak')."
+   ],
+   "source": "Delete this task?",
+   "original": "Dit taak fuortsmite?",
+   "text": "Dizze taak fuortsmite?",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'Taak' is a de-word, so the demonstrative should be 'Dizze', as in other strings in this file.",
+   "pontoon_pk": 12698517,
+   "posted_comment": {
+    "id": 33818,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-history-error-timeout",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-history-error-timeout"
+    ]
+   },
+   "fids": [
+    "9ebef201741b"
+   ],
+   "findings": [
+    "The article doesn't agree with 'tiid', which is a common-gender noun ('de tiid')."
+   ],
+   "source": "The page took too long to respond. This task will try again at its next scheduled time.",
+   "original": "It duorre te lang eardat de side reagearre. Dizze taak sil it op it folgjende plande tiid opnij probearje.",
+   "text": "It duorre te lang eardat de side reagearre. Dizze taak sil it op de folgjende plande tiid opnij probearje.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'Tiid' takes 'de'; the parallel network-error string already says 'op de folgjende plande tiid'.",
+   "pontoon_pk": 12698518,
+   "posted_comment": {
+    "id": 33819,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-page-empty-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-page-empty-description"
+    ]
+   },
+   "fids": [
+    "59ebfe176bd8",
+    "c19386be356b"
+   ],
+   "findings": [
+    "This string uses a straight apostrophe in “dy't”, but the locale uses the typographic one.",
+    "`smartwindow-tasks-page-empty-description` uses a straight apostrophe"
+   ],
+   "source": "Create a task to track prices or content on pages you choose. You’ll get notified when { -smart-window-brand-name } finds a match.",
+   "original": "Meitsje in taak oan om prizen of ynhâld op siden dy't jo kieze te folgjen. Jo krije in melding as { -smart-window-brand-name } in oerienkomst fynt.",
+   "text": "Meitsje in taak oan om prizen of ynhâld op siden dy’t jo kieze te folgjen. Jo krije in melding as { -smart-window-brand-name } in oerienkomst fynt.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Replaced the straight apostrophe in 'dy't' with the typographic one used throughout the locale (as in smartwindow-tasks-page-description).",
+   "pontoon_pk": 12698515,
+   "posted_comment": {
+    "id": 33816,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "browser/browser/sitePermissions.ftl",
+   "string_id": "site-permissions-name-desktop-notification",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sitePermissions.ftl",
+    "key": [
+     "site-permissions-name-desktop-notification"
+    ]
+   },
+   "fids": [
+    "05cdabf82f55"
+   ],
+   "findings": [
+    "'ferstoere' (disturb) is used instead of 'ferstjoere' (send)."
+   ],
+   "source": "Send notifications",
+   "original": "Notifikaasjes ferstoere",
+   "text": "Notifikaasjes ferstjoere",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'ferstoere' means 'disturb'; the source says 'Send', which is 'ferstjoere'.",
+   "pontoon_pk": 12698523,
+   "posted_comment": {
+    "id": 33821,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "devtools/client/accessibility.ftl",
+   "string_id": "accessibility-display-tabbing-order",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/accessibility.ftl",
+    "key": [
+     "accessibility-display-tabbing-order"
+    ]
+   },
+   "fids": [
+    "1d1348a39686"
+   ],
+   "findings": [
+    "Typo: 'yndeksx' has a stray trailing 'x'."
+   ],
+   "source": "(value): Show Tabbing Order\ntitle: Show tabbing order of elements and their tabbing index.",
+   "original": "Tabulaasjefolchoarder toane",
+   "text": "Tabulaasjefolchoarder toane",
+   "full_original": "Tabulaasjefolchoarder toane\n.title = De tabulaasjefolchoarder fan eleminten en harren tabulaasje-yndeksx toane.",
+   "full_text": "Tabulaasjefolchoarder toane\n.title = De tabulaasjefolchoarder fan eleminten en harren tabulaasje-yndeks toane.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Typo: removed the stray 'x' from 'yndeksx'.",
+   "pontoon_pk": 12698530,
+   "posted_comment": {
+    "id": 33824,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "devtools/client/accessibility.ftl",
+   "string_id": "accessibility-enable-disabled-by-pref",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/accessibility.ftl",
+    "key": [
+     "accessibility-enable-disabled-by-pref"
+    ]
+   },
+   "fids": [
+    "29cba7d801f4"
+   ],
+   "findings": [
+    "\"Can not be turned on\" is translated as \"cannot be turned off\" (útskeakele)."
+   ],
+   "source": "Accessibility service can not be turned on. It is turned off via accessibility services privacy preference.",
+   "original": "Tagonklikheidstsjinst kin net útskeakele wurde. It wurdt útskeakele fia de privacyopsje tagonklikheidstsjinst.",
+   "text": "Tagonklikheidstsjinst kin net ynskeakele wurde. It wurdt útskeakele fia de privacyopsje tagonklikheidstsjinst.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The first sentence said the service cannot be turned off; the source says it cannot be turned on, so 'útskeakele' is changed to 'ynskeakele' there.",
+   "pontoon_pk": 12698529,
+   "posted_comment": {
+    "id": 33823,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-container-not-allowed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-container-not-allowed"
+    ]
+   },
+   "fids": [
+    "160fc9f45d12"
+   ],
+   "findings": [
+    "'containing elements' is rendered as just 'elements of the document', which loses the meaning of the elements that contain it."
+   ],
+   "source": "Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.",
+   "original": "Fersyk foar folslein skerm is wegere, omdat op syn minst ien fan de eleminten fan it dokumint gjin iframe is of gjin ‘allowfullscreen’-attribút hat.",
+   "text": "Fersyk foar folslein skerm is wegere, omdat op syn minst ien fan de befetsjende eleminten fan it dokumint gjin iframe is of gjin ‘allowfullscreen’-attribút hat.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'containing elements' was rendered as just 'elements'; added 'befetsjende' to keep the meaning.",
+   "pontoon_pk": 12698581,
+   "posted_comment": {
+    "id": 33837,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-disabled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-disabled"
+    ]
+   },
+   "fids": [
+    "3bbfdb04ee95"
+   ],
+   "findings": [
+    "API name misspelled as 'Fullscreean'."
+   ],
+   "source": "Request for fullscreen was denied because Fullscreen API is disabled by user preference.",
+   "original": "Fersyk foar folslein skerm is wegere, omdat Fullscreean-API útskeakele is troch de brûkersfoarkarren.",
+   "text": "Fersyk foar folslein skerm is wegere, omdat Fullscreen-API útskeakele is troch de brûkersfoarkarren.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Typo in the API name: 'Fullscreean' corrected to 'Fullscreen'.",
+   "pontoon_pk": 12698580,
+   "posted_comment": {
+    "id": 33836,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-not-html-svg-or-mathml",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-not-html-svg-or-mathml"
+    ]
+   },
+   "fids": [
+    "4aac7732a1a2"
+   ],
+   "findings": [
+    "\"HTML element\" is translated as \"HTML document\"."
+   ],
+   "source": "Request for fullscreen was denied because requesting element is not <svg>, <math>, or an HTML element.",
+   "original": "Fersyk foar folslein skerm is wegere, omdat fersikende elemint net in <svg>-, <math>- of HTML-dokumint is.",
+   "text": "Fersyk foar folslein skerm is wegere, omdat fersikende elemint net in <svg>-, <math>- of HTML-elemint is.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says 'HTML element'; 'HTML-dokumint' changed to 'HTML-elemint'.",
+   "pontoon_pk": 12698583,
+   "posted_comment": {
+    "id": 33839,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-not-input-driven",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-not-input-driven"
+    ]
+   },
+   "fids": [
+    "a429320637d0"
+   ],
+   "findings": [
+    "Wrong API identifier: Element.mozRequestFullScreen() instead of Element.requestFullscreen()."
+   ],
+   "source": "Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.",
+   "original": "Fersyk foar folslein skerm is wegere, omdat Element.mozRequestFullScreen() net oanroppen is fan in koartwurkjende troch de brûker generearre eventferwurker út.",
+   "text": "Fersyk foar folslein skerm is wegere, omdat Element.requestFullscreen() net oanroppen is fan in koartwurkjende troch de brûker generearre eventferwurker út.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation named the old method Element.mozRequestFullScreen(); restored Element.requestFullscreen() as in the source.",
+   "pontoon_pk": 12698582,
+   "posted_comment": {
+    "id": 33838,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-exit-window-focus",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-exit-window-focus"
+    ]
+   },
+   "fids": [
+    "56942bbcbd0b"
+   ],
+   "findings": [
+    "The infinitive is used where the past participle is needed."
+   ],
+   "source": "Exited fullscreen because a window was focused.",
+   "original": "Folslein skerm ferlitte, omdat in finster yn fokus wie.",
+   "text": "Folslein skerm ferlitten, omdat in finster yn fokus wie.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "“Exited” needs the past participle “ferlitten”, not the infinitive “ferlitte”. The sibling string dom-fullscreen-element-removed also uses “ferlitten”.",
+   "pontoon_pk": 12698584,
+   "posted_comment": {
+    "id": 33840,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-svg-attribute-parse-warning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-svg-attribute-parse-warning"
+    ]
+   },
+   "fids": [
+    "78f1bdf3140b"
+   ],
+   "findings": [
+    "'attribuut' is the Dutch spelling; the Frisian word is 'attribút'."
+   ],
+   "source": "Unexpected value { $value } parsing { $attribute } attribute.",
+   "original": "Unferwachte wearde { $value } by it parsen fan it { $attribute } attribuut.",
+   "text": "Unferwachte wearde { $value } by it parsen fan it { $attribute } attribút.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "“attribuut” is the Dutch spelling. The Frisian form is “attribút”, which the MathML layout strings also use.",
+   "pontoon_pk": 12698579,
+   "posted_comment": {
+    "id": 33835,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-meta-user-defined",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-meta-user-defined"
+    ]
+   },
+   "fids": [
+    "1be7847a5abe"
+   ],
+   "findings": [
+    "\"komptabiliteit\" (accounting) is used instead of \"kompatibiliteit\" (compatibility)."
+   ],
+   "source": "A meta tag was used to declare the character encoding as x-user-defined. This was interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts. This site should migrate to Unicode.",
+   "original": "In meta-tag is brûkt om de karakterûntsifering te deklarearjen as x-user-defined. Dit is yn stee derfan ynterpretearre as in windows-1252 deklaraasje foar komptabiliteit mei mei opsetsin mis-kodearre ferâldere lettertypen. Dizze website soe migrearje moatte nei Unicode.",
+   "text": "In meta-tag is brûkt om de karakterûntsifering te deklarearjen as x-user-defined. Dit is yn stee derfan ynterpretearre as in windows-1252 deklaraasje foar kompatibiliteit mei mei opsetsin mis-kodearre ferâldere lettertypen. Dizze website soe migrearje moatte nei Unicode.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "“komptabiliteit” means bookkeeping. The source means compatibility, so the word is now “kompatibiliteit”.",
+   "pontoon_pk": 12698591,
+   "posted_comment": {
+    "id": 33846,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-speculation-fail-meta",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-speculation-fail-meta"
+    ]
+   },
+   "fids": [
+    "8e906be526bf"
+   ],
+   "findings": [
+    "\"first child of head\" is rendered as \"first level under the parent document\"."
+   ],
+   "source": "The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.",
+   "original": "It begjin fan it dokumint is opnij ûntlede, omdat der net-ASCII-tekens foar de metatag stiene dy’t de set deklarearren. De meta soe it earste nivo ûnder it boppelizzende dokumint wêze moatte sûnder eardere net-ASCII-opmerkingen.",
+   "text": "It begjin fan it dokumint is opnij ûntlede, omdat der net-ASCII-tekens foar de metatag stiene dy’t de set deklarearren. De meta soe it earste ûnderlizzende elemint fan head wêze moatte sûnder eardere net-ASCII-opmerkingen.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says the meta tag should be the first child of the head element. The old text said “first level under the parent document”, so the phrase now refers to head.",
+   "pontoon_pk": 12698592,
+   "posted_comment": {
+    "id": 33847,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-almost-standards-doctype-verbose",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-almost-standards-doctype-verbose"
+    ]
+   },
+   "fids": [
+    "b40cd1486429"
+   ],
+   "findings": [
+    "\"standertdmodus\" is misspelled."
+   ],
+   "source": "This page is in Almost Standards Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”.",
+   "original": "Dizze side is hast yn de standertdmodus. De sideyndieling kin beynfloede wurde. Brûk foar de standertmodus ‘<!DOCTYPE html>’.",
+   "text": "Dizze side is hast yn de standertmodus. De sideyndieling kin beynfloede wurde. Brûk foar de standertmodus ‘<!DOCTYPE html>’.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Fixes a typo: “standertdmodus” becomes “standertmodus”, the spelling used later in the same string.",
+   "pontoon_pk": 12698601,
+   "posted_comment": {
+    "id": 33857,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-duplicate-attribute",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-duplicate-attribute"
+    ]
+   },
+   "fids": [
+    "5046ba0cf41d"
+   ],
+   "findings": [
+    "\"Duplicate\" was translated as the verb 'to duplicate', so the error reads as an instruction."
+   ],
+   "source": "Duplicate attribute.",
+   "original": "Attribút duplisearje.",
+   "text": "Dûbel attribút.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "“Attribút duplisearje” reads as an instruction to duplicate the attribute. The error actually reports a duplicate attribute, so it now reads “Dûbel attribút.”",
+   "pontoon_pk": 12698599,
+   "posted_comment": {
+    "id": 33855,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-eof-after-lt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-eof-after-lt"
+    ]
+   },
+   "fids": [
+    "a02f504f21e9"
+   ],
+   "findings": [
+    "There is a double space before the quoted ‘<’."
+   ],
+   "source": "End of file after “<”.",
+   "original": "Ein fan bestân nei  ‘<’.",
+   "text": "Ein fan bestân nei ‘<’.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Removes a doubled space before the quoted ‘<’.",
+   "pontoon_pk": 12698598,
+   "posted_comment": {
+    "id": 33854,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-equals-sign-before-attribute-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-equals-sign-before-attribute-name"
+    ]
+   },
+   "fids": [
+    "f3db3bd4c863"
+   ],
+   "findings": [
+    "Typo: 'attibútnamme' is missing an 'r'."
+   ],
+   "source": "Saw “=” when expecting an attribute name. Probable cause: Attribute name missing.",
+   "original": "‘=’ sjoen wêr attribútnamme ferwachte. Wierskynlike oarsaak: attibútnamme ûntbrekt.",
+   "text": "‘=’ sjoen wêr attribútnamme ferwachte. Wierskynlike oarsaak: attribútnamme ûntbrekt.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Fixes a typo: “attibútnamme” becomes “attribútnamme”, as spelled earlier in the same string.",
+   "pontoon_pk": 12698596,
+   "posted_comment": {
+    "id": 33851,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-heading-when-heading-open",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-heading-when-heading-open"
+    ]
+   },
+   "fids": [
+    "53996ac179f9"
+   ],
+   "findings": [
+    "The ordinary English word \"Heading\" was left untranslated."
+   ],
+   "source": "Heading cannot be a child of another heading.",
+   "original": "Heading kin gjin bern wêze fan in oare heading.",
+   "text": "In kop kin gjin bern wêze fan in oare kop.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "“heading” is an ordinary word here, not a tag name, and was left in English. It is now translated as “kop”, in line with how the file translates terms like begjintag and elemint.",
+   "pontoon_pk": 12698603,
+   "posted_comment": {
+    "id": 33859,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-lt-in-attribute-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-lt-in-attribute-name"
+    ]
+   },
+   "fids": [
+    "cbc7eec61860"
+   ],
+   "findings": [
+    "Stray space before the full stop."
+   ],
+   "source": "“<” in attribute name. Probable cause: “>” missing immediately before.",
+   "original": "‘<’ yn attribútnamme . Wierskynlike oarsaak: ‘>’ daliks derfoar ûntbrekt.",
+   "text": "‘<’ yn attribútnamme. Wierskynlike oarsaak: ‘>’ daliks derfoar ûntbrekt.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Removes a stray space before the full stop.",
+   "pontoon_pk": 12698597,
+   "posted_comment": {
+    "id": 33852,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-nested-comment",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-nested-comment"
+    ]
+   },
+   "fids": [
+    "7dc31e5d548c"
+   ],
+   "findings": [
+    "This string uses curly double quotes instead of the locale's curly single quotes."
+   ],
+   "source": "Saw “<!--” within a comment. Probable cause: Nested comment (not allowed).",
+   "original": "Der stiet “<!--” binnen in opmerking. Wierskynlike oarsaak: neste opmerking (net tastien).",
+   "text": "Der stiet ‘<!--’ binnen in opmerking. Wierskynlike oarsaak: neste opmerking (net tastien).",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The quote marks were copied from the English as curly double quotes. They are now curly single quotes, which fy-NL uses almost everywhere, including the related comment errors in this file.",
+   "pontoon_pk": 12698600,
+   "posted_comment": {
+    "id": 33856,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-premature-end-of-comment",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-premature-end-of-comment"
+    ]
+   },
+   "fids": [
+    "b7944c1ea687"
+   ],
+   "findings": [
+    "The noun \"Gebrûk\" is used where the imperative verb is needed."
+   ],
+   "source": "Premature end of comment. Use “-->” to end a comment properly.",
+   "original": "Foarbarich ein fan opmerking. Gebrûk ‘-->’ om in opmerking korrekt te beëinigjen.",
+   "text": "Foarbarich ein fan opmerking. Brûk ‘-->’ om in opmerking korrekt te beëinigjen.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'Gebrûk' is the noun 'use'. This instruction needs the imperative 'Brûk'.",
+   "pontoon_pk": 12698593,
+   "posted_comment": {
+    "id": 33848,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-start-select-where-end-select-expected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-start-select-where-end-select-expected"
+    ]
+   },
+   "fids": [
+    "57a355db5f48"
+   ],
+   "findings": [
+    "The interrogative \"wêr\" is used where the relative form \"wêr't\" is needed, and the clause has no verb."
+   ],
+   "source": "“select” start tag where end tag expected.",
+   "original": "‘select’-begjintag wêr eintag ferwachte.",
+   "text": "‘select’-begjintag wêr't eintag ferwachte.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "A relative clause with 'where' needs 'wêr't', not the question word 'wêr'.",
+   "pontoon_pk": 12698602,
+   "posted_comment": {
+    "id": 33858,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-start-tag-in-table-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-start-tag-in-table-body"
+    ]
+   },
+   "fids": [
+    "08646653226a"
+   ],
+   "findings": [
+    "\"begjint\" (begins) is used instead of \"begjintag\" (start tag)."
+   ],
+   "source": "“{ $name }” start tag in table body.",
+   "original": "‘{ $name }’-begjint yn tabelbody.",
+   "text": "‘{ $name }’-begjintag yn tabelbody.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'begjint' means 'begins'. The source says 'start tag', so it should be 'begjintag', as in the other messages.",
+   "pontoon_pk": 12698604,
+   "posted_comment": {
+    "id": 33860,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-unquoted-attribute-equals",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-unquoted-attribute-equals"
+    ]
+   },
+   "fids": [
+    "cf8b903360f3"
+   ],
+   "findings": [
+    "'Attributes running together' is mistranslated as 'attributes working at the same time'."
+   ],
+   "source": "“=” in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.",
+   "original": "‘=’ yn in attribútwearde sûnder oanhellingstekens. Wierskynlike oarsaken: attributen wurkje tagelyk of in URL-sykstring yn in attribútwearde sûnder oanhellingstekens.",
+   "text": "‘=’ yn in attribútwearde sûnder oanhellingstekens. Wierskynlike oarsaken: attributen rinne yn inoar oer of in URL-sykstring yn in attribútwearde sûnder oanhellingstekens.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'attributen wurkje tagelyk' means 'attributes work at the same time'. The source means attributes run into each other with no separator.",
+   "pontoon_pk": 12698595,
+   "posted_comment": {
+    "id": 33850,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-unquoted-attribute-quote",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-unquoted-attribute-quote"
+    ]
+   },
+   "fids": [
+    "78304d48dd11"
+   ],
+   "findings": [
+    "'Attributes running together' is mistranslated as 'attributes working at the same time'."
+   ],
+   "source": "Quote in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.",
+   "original": "Oanhellingsteken yn in attribútwearde sûnder oanhellingstekens. Wierskynlike oarsaken: attributen wurkje tagelyk of in URL-sykstring yn in attribútwearde sûnder oanhellingstekens.",
+   "text": "Oanhellingsteken yn in attribútwearde sûnder oanhellingstekens. Wierskynlike oarsaken: attributen rinne yn inoar oer of in URL-sykstring yn in attribútwearde sûnder oanhellingstekens.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'attributen wurkje tagelyk' means 'attributes work at the same time'. The source means attributes run into each other with no separator.",
+   "pontoon_pk": 12698594,
+   "posted_comment": {
+    "id": 33849,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-selector-unexpected-token",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-selector-unexpected-token"
+    ]
+   },
+   "fids": [
+    "659984df4fd9"
+   ],
+   "findings": [
+    "'selector' is written with the English spelling instead of 'selektor'."
+   ],
+   "source": "Unexpected token in attribute selector: ‘{ $snippet }’.",
+   "original": "Unferwacht teken yn attribuutselector: ‘{ $snippet }’.",
+   "text": "Unferwacht teken yn attribuutselektor: ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'selector' is the English spelling. Other messages in this file use 'selektor'.",
+   "pontoon_pk": 12698617,
+   "posted_comment": {
+    "id": 33871,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-keyframes-bad-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-keyframes-bad-name"
+    ]
+   },
+   "fids": [
+    "7f88d5a58130"
+   ],
+   "findings": [
+    "The sentence starts with a lowercase letter."
+   ],
+   "source": "Expected identifier for name of @keyframes rule.",
+   "original": "identifikator foar namme fan @keyframes-rige ferwacht.",
+   "text": "Identifikator foar namme fan @keyframes-rige ferwacht.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The sentence started with a lowercase letter. It is now capitalised.",
+   "pontoon_pk": 12698616,
+   "posted_comment": {
+    "id": 33870,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-media-query-unexpected-operator",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-media-query-unexpected-operator"
+    ]
+   },
+   "fids": [
+    "eccf9c69e2c6"
+   ],
+   "findings": [
+    "'Unfewachte' is missing an 'r'."
+   ],
+   "source": "Unexpected operator in media list.",
+   "original": "Unfewachte operator yn medialist.",
+   "text": "Unferwachte operator yn medialist.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Typo: 'Unfewachte' is missing an 'r' (Unferwachte).",
+   "pontoon_pk": 12698620,
+   "posted_comment": {
+    "id": 33874,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-media-query-unexpected-token",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-media-query-unexpected-token"
+    ]
+   },
+   "fids": [
+    "5ea4da379436"
+   ],
+   "findings": [
+    "'Unfewachte' is missing an 'r'."
+   ],
+   "source": "Unexpected token ‘{ $snippet }’ in media list.",
+   "original": "Unfewachte token ‘{ $snippet }’ yn medialist.",
+   "text": "Unferwachte token ‘{ $snippet }’ yn medialist.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Typo: 'Unfewachte' is missing an 'r' (Unferwachte).",
+   "pontoon_pk": 12698621,
+   "posted_comment": {
+    "id": 33875,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-class-argument-not-identifier",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-class-argument-not-identifier"
+    ]
+   },
+   "fids": [
+    "fded374b0597"
+   ],
+   "findings": [
+    "'wer' is missing its accent and 'ydentifikator' is misspelled."
+   ],
+   "source": "Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.",
+   "original": "‘{ $snippet }’ fûn wer ydentifikator foar parameter foar pseudo-klasse ferwacht.",
+   "text": "‘{ $snippet }’ fûn wêr ydentifikator foar parameter foar pseudo-klasse ferwacht.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'wer' means 'again'. The sentence pattern needs 'wêr', as in the sibling strings ('fûn wêr … ferwachte'). This edit only changes 'wer' to 'wêr'.",
+   "pontoon_pk": 12698619,
+   "posted_comment": {
+    "id": 33873,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-selector-end-or-user-action",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-selector-end-or-user-action"
+    ]
+   },
+   "fids": [
+    "884259f234a0"
+   ],
+   "findings": [
+    "'selector' is written with the English spelling instead of 'selektor'."
+   ],
+   "source": "Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.",
+   "original": "‘{ $snippet }’ fûn wêr ein fan selector of in brûkeraksje pseudo-klasse nei pseudo-elemint ferwachte.",
+   "text": "‘{ $snippet }’ fûn wêr ein fan selektor of in brûkeraksje pseudo-klasse nei pseudo-elemint ferwachte.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'selector' is the English spelling. The Frisian form 'selektor' is used elsewhere in this file.",
+   "pontoon_pk": 12698618,
+   "posted_comment": {
+    "id": 33872,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-property",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-property"
+    ]
+   },
+   "fids": [
+    "302bd46c7f97"
+   ],
+   "findings": [
+    "Opening quote is a right single quotation mark instead of a left one."
+   ],
+   "source": "Unknown property ‘{ $snippet }’.",
+   "original": "Unbekende eigenskip ’{ $snippet }’.",
+   "text": "Unbekende eigenskip ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The opening quote was a right single quotation mark (’). It is now a left one (‘), matching the closing quote and the other strings.",
+   "pontoon_pk": 12698615,
+   "posted_comment": {
+    "id": 33869,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-compositor-animation-warning-content-too-large",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-compositor-animation-warning-content-too-large"
+    ]
+   },
+   "fids": [
+    "51fe4129413d"
+   ],
+   "findings": [
+    "Stray space after the opening bracket and a missing closing bracket."
+   ],
+   "source": "Animation cannot be run on the compositor because the frame size ({ $frameWidth }, { $frameHeight }) is too large relative to the viewport (larger than ({ $viewportLimitWidth }, { $viewportLimitHeight })) or larger than the maximum allowed value ({ $absoluteLimitWidth }, { $absoluteLimitHeight })",
+   "original": "Animaasje kin net op de compositor útfierd wurde, omdat de framegrutte ({ NUMBER($frameWidth, useGrouping: \"false\") }, { NUMBER($frameHeight, useGrouping: \"false\") }) relatyf ta de viewport te grut is ( grutter as ({ NUMBER($viewportLimitWidth, useGrouping: \"false\") }, { NUMBER($viewportLimitHeight, useGrouping: \"false\") }) of grutter as de maksimaal tastiene wearde ({ NUMBER($absoluteLimitWidth, useGrouping: \"false\") }, { NUMBER($absoluteLimitHeight, useGrouping: \"false\") })",
+   "text": "Animaasje kin net op de compositor útfierd wurde, omdat de framegrutte ({ NUMBER($frameWidth, useGrouping: \"false\") }, { NUMBER($frameHeight, useGrouping: \"false\") }) relatyf ta de viewport te grut is (grutter as ({ NUMBER($viewportLimitWidth, useGrouping: \"false\") }, { NUMBER($viewportLimitHeight, useGrouping: \"false\") })) of grutter as de maksimaal tastiene wearde ({ NUMBER($absoluteLimitWidth, useGrouping: \"false\") }, { NUMBER($absoluteLimitHeight, useGrouping: \"false\") })",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Removed the stray space after the opening bracket and added the missing closing bracket after the viewport limit values, as in the source '))'.",
+   "pontoon_pk": 12698612,
+   "posted_comment": {
+    "id": 33866,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-compositor-animation-warning-transform-blocked-by-important-rules",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-compositor-animation-warning-transform-blocked-by-important-rules"
+    ]
+   },
+   "fids": [
+    "90033009e2e6"
+   ],
+   "findings": [
+    "\"rules\" is translated as \"rigels\" (lines) instead of \"regels\" (rules)."
+   ],
+   "source": "Transform animation cannot be run on the compositor because transform-related properties are overridden by !important rules",
+   "original": "Transformearringsanimaasje kin net op de compositor útfierd wurde, omdat transformaasje-relatearre eigenskippen troch !important-rigels ûnderdrukt wurde",
+   "text": "Transformearringsanimaasje kin net op de compositor útfierd wurde, omdat transformaasje-relatearre eigenskippen troch !important-regels ûnderdrukt wurde",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'rigels' means lines of text. CSS !important rules are 'regels'.",
+   "pontoon_pk": 12698614,
+   "posted_comment": {
+    "id": 33868,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-compositor-animation-warning-transform-svg",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-compositor-animation-warning-transform-svg"
+    ]
+   },
+   "fids": [
+    "f4783dc50273"
+   ],
+   "findings": [
+    "Dutch form \"transformaties\" instead of Frisian \"transformaasjes\"."
+   ],
+   "source": "Animations of ‘transform’ on elements with SVG transforms cannot be run on the compositor",
+   "original": "Animaasjes fan ‘transform’ op eleminten mei SVG-transformaties kinne net op de compositor útfierd wurde",
+   "text": "Animaasjes fan ‘transform’ op eleminten mei SVG-transformaasjes kinne net op de compositor útfierd wurde",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'transformaties' is Dutch. The Frisian form is 'transformaasjes', like 'Animaasjes' in the same string.",
+   "pontoon_pk": 12698613,
+   "posted_comment": {
+    "id": 33867,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-circle-negative-radius",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-circle-negative-radius"
+    ]
+   },
+   "fids": [
+    "151f753d0f0c"
+   ],
+   "findings": [
+    "Dutch spelling \"attribuut\" instead of Frisian \"attribút\"."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"circle\"> tag has a negative radius.",
+   "original": "It ‘coords’-attribuut fan de <area shape=\"circle\">-tag hat in negative straal.",
+   "text": "It ‘coords’-attribút fan de <area shape=\"circle\">-tag hat in negative straal.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'attribuut' is the Dutch spelling. Other strings in this file use 'attribút'.",
+   "pontoon_pk": 12698608,
+   "posted_comment": {
+    "id": 33862,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-circle-wrong-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-circle-wrong-number-of-coords"
+    ]
+   },
+   "fids": [
+    "3e702cb3aa4c"
+   ],
+   "findings": [
+    "\"center-x\" is translated as \"sintrearre-x\" (centred-x) instead of the coordinate of the centre."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"circle\"> tag is not in the “center-x,center-y,radius” format.",
+   "original": "It ‘coords’-attribút fan de <area shape=\"circle\">-tag is net yn ‘sintrearre-x, sintrearre-y, straal’-yndieling.",
+   "text": "It ‘coords’-attribút fan de <area shape=\"circle\">-tag is net yn ‘sintrum-x, sintrum-y, straal’-yndieling.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'sintrearre' means 'centred'. Here center-x and center-y are the coordinates of the circle's centre, so this uses 'sintrum-x, sintrum-y'.",
+   "pontoon_pk": 12698607,
+   "posted_comment": {
+    "id": 33861,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-poly-odd-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-poly-odd-number-of-coords"
+    ]
+   },
+   "fids": [
+    "953f3b15730a"
+   ],
+   "findings": [
+    "Dutch spelling \"attribuut\" instead of Frisian \"attribút\"."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"poly\"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).",
+   "original": "It ‘coords’-attribuut fan de <area shape=\"poly\">-tag mist de lêste ‘y’-koördinaat (de krekte yndieling is ‘x1, y1, x2, y2 …’).",
+   "text": "It ‘coords’-attribút fan de <area shape=\"poly\">-tag mist de lêste ‘y’-koördinaat (de krekte yndieling is ‘x1, y1, x2, y2 …’).",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'attribuut' is the Dutch spelling. Other strings in this file use 'attribút'.",
+   "pontoon_pk": 12698610,
+   "posted_comment": {
+    "id": 33864,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-poly-wrong-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-poly-wrong-number-of-coords"
+    ]
+   },
+   "fids": [
+    "15e00bfdf294",
+    "32985ff4c1bf"
+   ],
+   "findings": [
+    "Wrong article: \"yndieling\" takes \"de\", not \"it\".",
+    "Dutch spelling \"attribuut\" instead of Frisian \"attribút\"."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"poly\"> tag is not in the “x1,y1,x2,y2 …” format.",
+   "original": "It ‘coords’-attribuut fan de <area shape=\"poly\">-tag is net yn it ‘x1, y1, x2, y2 …’-yndieling.",
+   "text": "It ‘coords’-attribút fan de <area shape=\"poly\">-tag is net yn de ‘x1, y1, x2, y2 …’-yndieling.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'yndieling' takes the article 'de', not 'it'. 'attribuut' is changed to the Frisian 'attribút', which other strings in this file use.",
+   "pontoon_pk": 12698609,
+   "posted_comment": {
+    "id": 33863,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "BC",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-principal-writing-mode-propagation-warning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-principal-writing-mode-propagation-warning"
+    ]
+   },
+   "fids": [
+    "67542a30c190",
+    "9e4c67e6f900"
+   ],
+   "findings": [
+    "The CSS property name \"writing-mode\" lost its hyphen.",
+    "The property name \"text-orientation\" is misspelled."
+   ],
+   "source": "When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html> element’s own values. Consider setting these properties on the :root CSS pseudo-class. For more information see “The Principal Writing Mode” in { $url }",
+   "original": "By it renderjen fan it elemint <html> wurde de brûkte wearden fan CSS-eigenskippen ‘writing mode’, ‘direction’ en ‘text-orientiation’ op it elemint <html> oernommen út de berekkene wearden fan it elemint <body>, en net út de eigen wearden fan it elemint <html>. Oerweagje dizze eigenskippen yn te stellen op de :root CSS pseudoklasse. Sjoch ‘The Principal Writing Mode’ op { $url } foar mear ynformaasje.",
+   "text": "By it renderjen fan it elemint <html> wurde de brûkte wearden fan CSS-eigenskippen ‘writing-mode’, ‘direction’ en ‘text-orientation’ op it elemint <html> oernommen út de berekkene wearden fan it elemint <body>, en net út de eigen wearden fan it elemint <html>. Oerweagje dizze eigenskippen yn te stellen op de :root CSS pseudoklasse. Sjoch ‘The Principal Writing Mode’ op { $url } foar mear ynformaasje.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Two CSS property names didn't match the source: 'writing mode' had lost its hyphen and 'text-orientiation' was misspelled. Both are now spelled exactly as in the source.",
+   "pontoon_pk": 12698611,
+   "posted_comment": {
+    "id": 33865,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-length-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-length-parsing-error"
+    ]
+   },
+   "fids": [
+    "ce7cdd735803"
+   ],
+   "findings": [
+    "The preposition 'fan' is missing between 'ferwurkjen' and its object."
+   ],
+   "source": "Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.",
+   "original": "Flater yn ferwurkjen MathML-attribútwearde ‘{ $value }’ as lingte.  Attribút negearre.",
+   "text": "Flater yn ferwurkjen fan MathML-attribútwearde ‘{ $value }’ as lingte.  Attribút negearre.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The preposition 'fan' was missing after 'ferwurkjen'. The sibling strings use 'Flater yn ferwurkjen fan …'.",
+   "pontoon_pk": 12698622,
+   "posted_comment": {
+    "id": 33876,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/security.ftl",
+   "string_id": "security-check-load-uri-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/security.ftl",
+    "key": [
+     "security-check-load-uri-error"
+    ]
+   },
+   "fids": [
+    "45686f403f87"
+   ],
+   "findings": [
+    "\"May not\" (not permitted) is rendered as \"miskien net\" (perhaps not)."
+   ],
+   "source": "Security Error: Content at { $source } may not load or link to { $target }.",
+   "original": "Befeiligingsflater: ynhâld op { $source } laadt of ferwiist miskien net nei { $target }.",
+   "text": "Befeiligingsflater: ynhâld op { $source } mei net lade of ferwize nei { $target }.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'may not' here means 'is not allowed to', but 'miskien net' says 'perhaps not'. The new wording is 'mei net lade of ferwize nei'.",
+   "pontoon_pk": 12698624,
+   "posted_comment": {
+    "id": 33877,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/security.ftl",
+   "string_id": "security-check-same-origin-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/security.ftl",
+    "key": [
+     "security-check-same-origin-error"
+    ]
+   },
+   "fids": [
+    "333728544975"
+   ],
+   "findings": [
+    "\"May not\" (not permitted) is rendered as \"miskien\" (perhaps)."
+   ],
+   "source": "Security Error: Content at { $source } may not load data from { $target }.",
+   "original": "Befeiligingsflater: ynhâld op { $source } laadt miskien gjin gegevens fan { $target }.",
+   "text": "Befeiligingsflater: ynhâld op { $source } mei gjin gegevens lade fan { $target }.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "'may not' here means 'is not allowed to', but 'miskien' says 'perhaps'. The new wording is 'mei gjin gegevens lade fan'.",
+   "pontoon_pk": 12698625,
+   "posted_comment": {
+    "id": 33878,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "security/manager/security/pipnss/pipnss.ftl",
+   "string_id": "pipnss-fips140-slot-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/pipnss/pipnss.ftl",
+    "key": [
+     "pipnss-fips140-slot-description"
+    ]
+   },
+   "fids": [
+    "697ac5e09cfd"
+   ],
+   "findings": [
+    "Plural 'Services' is rendered with singular 'tsjinst'."
+   ],
+   "source": "FIPS 140 Cryptographic, Key and Certificate Services",
+   "original": "FIPS 140 kryptografyske, kaai en sertifikaat tsjinst",
+   "text": "FIPS 140 kryptografyske, kaai en sertifikaat tsjinsten",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source has the plural 'Services', so 'tsjinst' is now 'tsjinsten', as in pipnss-slot-description.",
+   "pontoon_pk": 12698626,
+   "posted_comment": {
+    "id": 33879,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-list-item",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-list-item"
+    ]
+   },
+   "fids": [
+    "ac8ba41091d4"
+   ],
+   "findings": [
+    "A plain hyphen is used where the source has a dash; the locale's house dash is the en dash."
+   ],
+   "source": "tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’",
+   "original": "Profyl: ‘{ $name }’ - Paad: ‘{ $path }’",
+   "text": "Profyl: ‘{ $name }’ – Paad: ‘{ $path }’",
+   "full_original": ".tooltiptext = Profyl: ‘{ $name }’ - Paad: ‘{ $path }’",
+   "full_text": ".tooltiptext = Profyl: ‘{ $name }’ – Paad: ‘{ $path }’",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "A hyphen was used as the separator. It is now an en dash, the dash fy-NL uses most.",
+   "pontoon_pk": 12698627,
+   "posted_comment": {
+    "id": 33880,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "toolkit/toolkit/global/profileStartup.ftl",
+   "string_id": "profile-locked-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileStartup.ftl",
+    "key": [
+     "profile-locked-title"
+    ]
+   },
+   "fids": [
+    "85492e2c28c5"
+   ],
+   "findings": [
+    "\"Close { -brand-product-name }\" is translated as \"Restart { -brand-product-name }\"."
+   ],
+   "source": "Close { -brand-product-name }",
+   "original": "Start { -brand-product-name } opnij",
+   "text": "{ -brand-product-name } slute",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says 'Close', but the translation said 'restart'. It now reads '{ -brand-product-name } slute'.",
+   "pontoon_pk": 12698628,
+   "posted_comment": {
+    "id": 33881,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "toolkit/toolkit/global/profileStartup.ftl",
+   "string_id": "profile-missing-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileStartup.ftl",
+    "key": [
+     "profile-missing-message"
+    ]
+   },
+   "fids": [
+    "b45fb427b2ad"
+   ],
+   "findings": [
+    "The infinitive should be \"wurde\", not the plural form \"wurden\"."
+   ],
+   "source": "Your { -brand-product-name } profile cannot be loaded. It may be missing or inaccessible.",
+   "original": "Jo { -brand-product-name }-profyl kin net laden wurden. It is net oanwezich of net tagonklik.",
+   "text": "Jo { -brand-product-name }-profyl kin net laden wurde. It is net oanwezich of net tagonklik.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "After the modal verb 'kin', the infinitive is 'wurde', not 'wurden'.",
+   "pontoon_pk": 12698629,
+   "posted_comment": {
+    "id": 33882,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }
