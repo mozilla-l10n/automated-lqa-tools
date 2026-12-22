@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `8823d7cf075d` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 252 |
+| **Strings reviewed this run** | 0 of 252 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,17 +22,9 @@ Also for sk: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 _No new findings._
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `certificate_details_verified_by_label` — `mozilla-mobile/focus-android/app/src/main/res/values-sk/strings.xml` — The feminine pronoun "ju" does not agree with the masculine "certifikát" it refers to.
-    - Current: `Overil ju:`
-    - Source: `Verified by:`
-    - Suggest: `Overil:`
-    - The label names the certificate authority that verified the certificate. "Certifikát" is masculine, so "ju" (feminine accusative) is the wrong form; it should be "ho". A bare "Overil:" also avoids the problem. The neighbouring nouns do not explain "ju" either: "pripojenie" is neuter.
-- `preference_https_only_title` — `mozilla-mobile/focus-android/app/src/main/res/values-sk/strings.xml` — `preference_https_only_title` uses straight double quotes
-    - Current: `Režim "Len HTTPS"`
-    - Source: `HTTPS-Only Mode`
-    - The locale's quote convention is `curly-double` (19 occurrences).
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 

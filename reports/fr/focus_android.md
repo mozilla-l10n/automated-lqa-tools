@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `8823d7cf075d` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 252 |
 
@@ -72,17 +72,29 @@ The count includes Firefox for Android's strings for this locale, which the same
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `guillemet` 33 | **guillemet** |
-| apostrophe | `typographic` 698 | **typographic** |
+| apostrophe | `typographic` 708 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
-| nbsp | `total` 251, `before-punctuation` 164, `space-before-punctuation` 62 | _mixed_ |
-| register | `formal` 455 | **formal** |
+| nbsp | `total` 256, `before-punctuation` 169, `space-before-punctuation` 62 | _mixed_ |
+| register | `formal` 463 | **formal** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
 _Nothing reported._
+
+### Proposed conventions — not applied (1)
+
+Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `focus_android/locales/fr/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
+
+- Some strings hold only an access key: a single letter like "M", "i", "e" or "C" for a menu label that sits in another string. Do not raise findings about the label's wording on these strings, and do not suggest the same letter that is already there as a fix. If the wording is wrong, raise it on the string that holds the label. Examples: main-context-menu-bookmark-link-3 (access key "M"; the finding was about "this page" in the label), markup-context-menu-paste-inner-html ("i"), text-action-copy-clean-link-to-highlight-2 ("C"). This rule only covers wording findings raised on the wrong string; it does not say that every access key value is correct.
+    _Behind it: 4 dismissals, 4 of them rejected in Pontoon._
+
+    - `main-context-menu-bookmark-link-3` (firefox) — _rejected, reason inferred_: The suggestion is identical to the original accesskey “M”, so it fixes nothing, and the finding is about the label’s wording (“this page”), which this accesskey-only string doesn’t contain.
+    - `markup-context-menu-paste-inner-html` (firefox) — _rejected, reason inferred_: The suggestion is the same as the original accesskey "i", so it changed nothing; the finding is about the label wording, which isn't in this string.
+    - `markup-context-menu-paste-outer-html` (firefox) — _rejected, reason inferred_: The suggestion is the same as the original accesskey "e", so it changed nothing; the finding is about the label wording, which isn't in this string.
+    - `text-action-copy-clean-link-to-highlight-2` (firefox) — _rejected, reason inferred_: The suggestion was the same as the original ("C"), so it changed nothing; the finding is about the wording of the label, not this accesskey value.
 
 ---
 
