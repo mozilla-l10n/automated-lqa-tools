@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 18 of 2,699 |
+| **Strings reviewed this run** | 18 of 2,717 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,25 +22,9 @@ Also for sk: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 _No new findings._
 
-### ✅ Fixed since the last run (4)
+### ✅ Fixed since the last run (0)
 
-- `mozac_browser_errorpages_httpsonly_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-sk/strings.xml` — `mozac_browser_errorpages_httpsonly_message` uses straight double quotes
-    - Current: `Webové stránky prehliadate v režime "Len HTTPS", ale zabezpečená verzia stránky { <em> }%1$s{ </em> } nie je k dispozícii.`
-    - Source: `You’ve enabled HTTPS-Only Mode for enhanced security, and a HTTPS version of { <em> }%1$s{ </em> } is not available.`
-    - The locale's quote convention is `curly-double` (19 occurrences).
-- `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — `add_login_hostname_invalid_text_3` uses straight double quotes
-    - Current: `Webová adresa musí obsahovať "https://" alebo "http://"`
-    - Source: `Web address must contain “https://” or “http://”`
-    - The locale's quote convention is `curly-double` (19 occurrences).
-- `expanded_tab_group_header_description` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — In the singular variant, the noun after "obsahujúca" is in the nominative instead of the accusative.
-    - Current: `obsahujúca %2$d karta`
-    - Source: `{$quantity ->} [one] %1$s tab group with %2$d tab, color %3$s [other] %1$s tab group with %2$d tabs, color %3$s`
-    - Suggest: `obsahujúca %2$d kartu`
-    - The participle "obsahujúca" needs an accusative object, so the singular must be "kartu". The few and other variants ("karty", "kariet") are already correct.
-- `preferences_https_only_title` — `mozilla-mobile/fenix/app/src/main/res/values-sk/strings.xml` — `preferences_https_only_title` uses straight double quotes
-    - Current: `Režim "Len HTTPS"`
-    - Source: `HTTPS-Only Mode`
-    - The locale's quote convention is `curly-double` (19 occurrences).
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -61,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,699 |
+| Strings | 2,717 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 9 of 2,695 |
+| **Strings reviewed this run** | 22 of 2,717 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for nl: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `delete_history_prompt_body_3` — `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — "synced with other devices" is rendered as "gesynchroniseerd vanaf andere apparaten" (synced from other devices), which narrows the scope of what gets deleted.
+    - Current: `inclusief geschiedenis gesynchroniseerd vanaf andere apparaten`
+    - Source: `This deletes history from %s, including history synced with other devices.`
+    - Suggest: `, inclusief geschiedenis die met andere apparaten is gesynchroniseerd`
+    - The source says the history is synced *with* other devices, and the developer comment says it is also deleted on the user's other synced devices. "vanaf" means *from*, so the Dutch only covers history that arrived from other devices.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,8 +49,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,695 |
-| Missing strings | 4 |
+| Strings | 2,717 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,11 +66,7 @@ _Nothing retired._
 
 ### Completeness
 
-**4 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — 4
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -80,7 +80,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | apostrophe | `typographic` 55 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `en` 6 | **en** |
-| register | `formal` 442 | **formal** |
+| register | `formal` 451 | **formal** |
 
 ---
 
@@ -90,13 +90,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (3)
+## 3. Open findings (4)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 1 |
+| 2 | Wrong content (says something other than the English) | 2 |
 | 3 | Degraded language (grammar, spelling, terminology) | 2 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -106,6 +106,11 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `delete_history_prompt_body_3` — `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — "synced with other devices" is rendered as "gesynchroniseerd vanaf andere apparaten" (synced from other devices), which narrows the scope of what gets deleted.
+    - Current: `inclusief geschiedenis gesynchroniseerd vanaf andere apparaten`
+    - Source: `This deletes history from %s, including history synced with other devices.`
+    - Suggest: `, inclusief geschiedenis die met andere apparaten is gesynchroniseerd`
+    - The source says the history is synced *with* other devices, and the developer comment says it is also deleted on the user's other synced devices. "vanaf" means *from*, so the Dutch only covers history that arrived from other devices.
 - `preferences_enable_sync_summary_sync_disabled_2` — `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — The Dutch says saved data is used inside the account, not that the data saved in the account is being used.
     - Current: `Opgeslagen gegevens worden in uw account gebruikt.`
     - Source: `Using saved data in your account.`

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 16 of 2,699 |
+| **Strings reviewed this run** | 18 of 2,717 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,13 +22,9 @@ Also for de: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 _No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `mozac_menu_customize_move_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-de/strings.xml` — The action label is translated as a past participle ("moved into") instead of an infinitive action ("move into").
-    - Current: `Nach „%1$s“ verschoben`
-    - Source: `Move into “%1$s”`
-    - Suggest: `Nach „%1$s“ verschieben`
-    - The developer comment says this is the name of an action offered to screen readers and shown in the long-press action list. "verschoben" reads as a completed-move announcement, not the action itself. The sibling action labels use the infinitive ("Aus „%1$s“ entfernen").
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -49,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,699 |
+| Strings | 2,717 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -79,7 +75,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | quotes | `german-double` 33, `curly-double` 1 | **german-double** |
 | ellipsis | `char` 22 | **char** |
 | dash | `en` 9 | **en** |
-| register | `formal` 672 | **formal** |
+| register | `formal` 677 | **formal** |
 
 ---
 

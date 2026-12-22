@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,384 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,384 |
-| Missing strings | 315 |
+| Missing strings | 333 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -62,17 +62,17 @@ _Nothing retired._
 
 ### Completeness
 
-**315 strings** are not translated yet, concentrated in:
+**333 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — 208
+- `mozilla-mobile/fenix/app/src/main/res/values-th/strings.xml` — 224
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-th/strings.xml` — 37
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-th/strings.xml` — 27
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-th/strings.xml` — 20
+- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-th/strings.xml` — 21
 - `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-th/strings.xml` — 8
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
 - `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-th/strings.xml` — 5
+- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-th/strings.xml` — 2
 - `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-th/strings.xml` — 2
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-th/strings.xml` — 1
 
 **Files absent from the locale:**
 

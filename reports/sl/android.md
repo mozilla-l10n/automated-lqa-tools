@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 2,588 |
+| **Strings reviewed this run** | 9 of 2,597 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -45,8 +45,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,588 |
-| Missing strings | 111 |
+| Strings | 2,597 |
+| Missing strings | 120 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,15 +62,14 @@ _Nothing retired._
 
 ### Completeness
 
-**111 strings** are not translated yet, concentrated in:
+**120 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — 76
-- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sl/strings.xml` — 11
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-sl/strings.xml` — 9
+- `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — 92
+- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-sl/strings.xml` — 10
 - `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-sl/strings.xml` — 5
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-sl/strings.xml` — 5
+- `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sl/strings.xml` — 4
 - `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sl/strings.xml` — 3
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-sl/strings.xml` — 1
 - `mozilla-mobile/android-components/components/compose/awesomebar/src/main/res/values-sl/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
@@ -83,7 +82,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `straight-double` 20, `curly-double` 2 | **straight-double** |
+| quotes | `straight-double` 25, `curly-double` 2 | **straight-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `en` 5 | **en** |
 | register | `informal` 4, `formal` 81 | **formal** |

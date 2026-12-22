@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 13 of 2,699 |
+| **Strings reviewed this run** | 18 of 2,717 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,23 +18,9 @@ Also for ru: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (3)
+### 🆕 New findings (0)
 
-- `wrex_widget_onboarding_title` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — The idiom "keep tabs on" was translated word for word as keeping browser tabs on the team.
-    - Current: `Держать вкладки на %1$s`
-    - Source: `Keep tabs on %1$s`
-    - Suggest: `Следите за матчами клуба %1$s`
-    - "Keep tabs on" means following or monitoring the team. "Держать вкладки на" is a meaningless calque about browser tabs.
-- `wrex_widget_offboarding_description` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "Match" was translated as "совпадение" (coincidence) instead of a sports match.
-    - Current: `Вернуться к следующему совпадению`
-    - Source: `Check back for the next match`
-    - Suggest: `Загляните позже, чтобы узнать о следующем матче`
-    - The comment says this is about the next football match after the season ends. "Совпадение" means a coincidence, and the infinitive does not address the user.
-- `edit_menu_items_item_cannot_be_hidden` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — The alert speaks in the first person ("I can't") instead of the impersonal form standard in UI messages.
-    - Current: `Не могу скрыть`
-    - Source: `Can’t hide this menu button`
-    - Suggest: `Невозможно скрыть`
-    - The source "Can't hide this menu button" is impersonal. "Не могу" makes the app say "I", which is not how Russian UI messages are written.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -59,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,699 |
+| Strings | 2,717 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -89,7 +75,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | quotes | `guillemet` 54 | **guillemet** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 9 | **em** |
-| register | `informal` 165, `formal` 478 | _mixed_ |
+| register | `informal` 167, `formal` 483 | _mixed_ |
 
 ---
 

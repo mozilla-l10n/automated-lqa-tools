@@ -530,6 +530,30 @@
  {
   "category": "B",
   "check": "llm",
+  "current": "inclusief geschiedenis gesynchroniseerd vanaf andere apparaten",
+  "dismissed_because": "",
+  "fid": "f4b6b76d21fa",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-22",
+  "impact": 2,
+  "last_seen": "2026-12-22",
+  "locale": "nl",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The source says the history is synced *with* other devices, and the developer comment says it is also deleted on the user's other synced devices. \"vanaf\" means *from*, so the Dutch only covers history that arrived from other devices.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "fe4692e5",
+  "string_id": "delete_history_prompt_body_3",
+  "suggest": ", inclusief geschiedenis die met andere apparaten is gesynchroniseerd",
+  "summary": "\"synced with other devices\" is rendered as \"gesynchroniseerd vanaf andere apparaten\" (synced from other devices), which narrows the scope of what gets deleted.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
   "current": "Terug bladeren",
   "dismissed_because": "auto-suggest (2026-11-09, string e6ea73b4): unreliable finding: 'Terug bladeren' is used consistently across all the back-button strings in this locale, so it looks deliberate rather than wrong.",
   "fid": "18670e1634c8",
