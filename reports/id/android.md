@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,555 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,555 |
-| Missing strings | 144 |
+| Missing strings | 162 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -62,15 +62,15 @@ _Nothing retired._
 
 ### Completeness
 
-**144 strings** are not translated yet, concentrated in:
+**162 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — 92
+- `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — 108
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-in/strings.xml` — 22
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-in/strings.xml` — 20
+- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-in/strings.xml` — 21
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
+- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-in/strings.xml` — 2
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-in/strings.xml` — 1
 - `mozilla-mobile/android-components/components/feature/importer/src/main/res/values-in/strings.xml` — 1
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-in/strings.xml` — 1
 
 **Files absent from the locale:**
 

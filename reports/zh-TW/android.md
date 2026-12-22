@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 13 of 2,699 |
+| **Strings reviewed this run** | 18 of 2,717 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -45,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,699 |
+| Strings | 2,717 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -74,7 +74,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 |---|---|---|
 | quotes | `corner` 44 | **corner** |
 | ellipsis | `char` 21 | **char** |
-| fullwidth | `punctuation` 1125 | **punctuation** |
+| fullwidth | `punctuation` 1146 | **punctuation** |
 
 ---
 
@@ -86,7 +86,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `android/locales/zh-TW/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- For a visible Dismiss button on a prompt, dialog or message, 知道了！ is an accepted zh-TW rendering. Do not flag it as wrong or as implying acceptance, and do not suggest 取消 ("Cancel"), which is a different action. Examples: ip_protection_settings_message_dismiss, webcompat_reporter_edit_url_dialog_dismiss, mozac_feature_prompts_save_payment_method_dismiss. This rule covers only Dismiss/acknowledge buttons. It does not cover a button whose source is Cancel, Accept or Save, where 知道了！ would change the meaning.
+- Labelling a visible "Dismiss" button on a prompt, message or dialog 知道了！ is an accepted zh-TW rendering. Do not flag it as wrong, as reading like acceptance, or as needing to become 取消 (取消 means "Cancel", a different action). Examples: mozac_feature_prompts_save_payment_method_dismiss, ip_protection_settings_message_dismiss and webcompat_reporter_edit_url_dialog_dismiss all correctly use 知道了！. It is still a defect if the string is not a dismiss/acknowledge control, for example an accessibility description that has to say what the control does, or if the wording would confirm an action the user did not take.
     _Behind it: 3 dismissals, 2 of them rejected in Pontoon._
 
     - `ip_protection_settings_message_dismiss` — _rejected, reason inferred_: The string ID points to a visible dismiss button on a settings message, not an accessibility description, and 知道了！ is a normal, valid acknowledgement label for that button, so the finding was likely wrong.

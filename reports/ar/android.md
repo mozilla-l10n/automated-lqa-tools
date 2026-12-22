@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,338 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 42 |
 | Strings | 2,338 |
-| Missing strings | 361 |
+| Missing strings | 379 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 2 |
 | Files with no en-US counterpart | 0 |
@@ -62,20 +62,20 @@ _Nothing retired._
 
 ### Completeness
 
-**361 strings** are not translated yet, concentrated in:
+**379 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — 238
+- `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — 254
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ar/strings.xml` — 33
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values/strings.xml` — 31
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-ar/strings.xml` — 20
+- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-ar/strings.xml` — 21
 - `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-ar/strings.xml` — 9
 - `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ar/strings.xml` — 9
 - `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ar/strings.xml` — 7
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
 - `mozilla-mobile/android-components/components/compose/awesomebar/src/main/res/values-ar/strings.xml` — 4
+- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-ar/strings.xml` — 2
 - `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-ar/strings.xml` — 1
 - `mozilla-mobile/android-components/components/feature/ipprotection/src/main/res/values-ar/strings.xml` — 1
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-ar/strings.xml` — 1
 
 **Files absent from the locale:**
 

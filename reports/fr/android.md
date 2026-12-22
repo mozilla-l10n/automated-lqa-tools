@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 13 of 2,699 |
+| **Strings reviewed this run** | 18 of 2,717 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -45,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,699 |
+| Strings | 2,717 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -73,17 +73,29 @@ The count includes Focus for Android's strings for this locale, which the same t
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `guillemet` 33 | **guillemet** |
-| apostrophe | `typographic` 698 | **typographic** |
+| apostrophe | `typographic` 708 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
-| nbsp | `total` 251, `before-punctuation` 164, `space-before-punctuation` 62 | _mixed_ |
-| register | `formal` 455 | **formal** |
+| nbsp | `total` 256, `before-punctuation` 169, `space-before-punctuation` 62 | _mixed_ |
+| register | `formal` 463 | **formal** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
 _Nothing reported._
+
+### Proposed conventions — not applied (1)
+
+Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `android/locales/fr/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
+
+- Access-key strings (IDs or attributes holding only the shortcut letter) contain no label text. Do not raise findings about the menu item's wording (e.g. "this page", word choice in the label) on these strings, and never propose a 'fix' identical to the current access key. Examples: main-context-menu-bookmark-link-3 ("M" suggested as "M"), markup-context-menu-paste-inner-html ("i" → "i"), text-action-copy-clean-link-to-highlight-2 ("C" → "C"). Report wording problems on the label string itself. Problems with the access-key value itself are not covered by this rule and should still be reported.
+    _Behind it: 4 dismissals, 4 of them rejected in Pontoon._
+
+    - `main-context-menu-bookmark-link-3` (firefox) — _rejected, reason inferred_: The suggestion is identical to the original accesskey “M”, so it fixes nothing, and the finding is about the label’s wording (“this page”), which this accesskey-only string doesn’t contain.
+    - `markup-context-menu-paste-inner-html` (firefox) — _rejected, reason inferred_: The suggestion is the same as the original accesskey "i", so it changed nothing; the finding is about the label wording, which isn't in this string.
+    - `markup-context-menu-paste-outer-html` (firefox) — _rejected, reason inferred_: The suggestion is the same as the original accesskey "e", so it changed nothing; the finding is about the label wording, which isn't in this string.
+    - `text-action-copy-clean-link-to-highlight-2` (firefox) — _rejected, reason inferred_: The suggestion was the same as the original ("C"), so it changed nothing; the finding is about the wording of the label, not this accesskey value.
 
 ---
 

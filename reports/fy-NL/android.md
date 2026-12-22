@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `d4b2317a6e43` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 10 of 2,695 |
+| **Strings reviewed this run** | 0 of 2,695 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,17 +22,9 @@ Also for fy-NL: [Firefox](firefox.md) · [Focus for Android](focus_android.md)
 
 _No new findings._
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `accessibility_text_size_sample_text_1` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fy-rNL/strings.xml` — Straight apostrophes are used in "hoe't" and "wannear't", but the fy-NL house style is the typographic apostrophe.
-    - Current: `hoe't tekst werjûn wurdt, wannear't`
-    - Source: `This is sample text. It is here to show how text will appear when you increase or decrease the size with this setting.`
-    - Suggest: `hoe’t tekst werjûn wurdt, wannear’t`
-    - The fy-NL conventions use the typographic apostrophe (’), with 101 typographic against 8 straight. Other strings in this batch use ’, for example "dy’t".
-- `accessibility_text_size_sample_text_1` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fy-rNL/strings.xml` — `accessibility_text_size_sample_text_1` uses a straight apostrophe
-    - Current: `Dit is foarbyldtekst. Hjir wurdt mei toand hoe't tekst werjûn wurdt, wannear't jo mei dizze ynstelling de ôfmjitting fergrutsje of ferlytsje.`
-    - Source: `This is sample text. It is here to show how text will appear when you increase or decrease the size with this setting.`
-    - The tree uses ’ 114 times against 2 straight.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -54,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,695 |
-| Missing strings | 4 |
+| Missing strings | 22 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -70,9 +62,11 @@ _Nothing retired._
 
 ### Completeness
 
-**4 strings** are not translated yet, concentrated in:
+**22 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — 4
+- `mozilla-mobile/fenix/app/src/main/res/values-fy-rNL/strings.xml` — 20
+- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-fy-rNL/strings.xml` — 1
+- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-fy-rNL/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
