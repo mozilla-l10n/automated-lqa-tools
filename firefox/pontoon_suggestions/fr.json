@@ -1436,6 +1436,39 @@
   },
   {
    "date": "2026-12-22",
+   "group": "C",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-panel-result-match",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-panel-result-match"
+    ]
+   },
+   "fids": [
+    "e296c8190e62"
+   ],
+   "findings": [
+    "The singular status \"Match\" is rendered in the plural, \"Correspondances\"."
+   ],
+   "source": "Match",
+   "original": "Correspondances",
+   "text": "Correspondance",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source \"Match\" is a singular status for one result; changed the plural \"Correspondances\" to \"Correspondance\".",
+   "pontoon_pk": 12698811,
+   "posted_comment": {
+    "id": 34000,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
    "group": "B",
    "file": "devtools/client/memory.ftl",
    "string_id": "memory-heap-field-count",
@@ -2294,6 +2327,39 @@
    "pontoon_pk": 12698590,
    "posted_comment": {
     "id": 33845,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "security/manager/security/pippki/pippki.ftl",
+   "string_id": "pippki-get-pkcs12-password-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/pippki/pippki.ftl",
+    "key": [
+     "pippki-get-pkcs12-password-message"
+    ]
+   },
+   "fids": [
+    "e94b36202794"
+   ],
+   "findings": [
+    "The prompt is garbled and doesn't say this is the password used to encrypt the certificate backup."
+   ],
+   "source": "Please enter the password that was used to encrypt this certificate backup:",
+   "original": "Veuillez saisir le mot de passe portable de sécurité protégeant ce certificat de sécurité et la clé privée :",
+   "text": "Veuillez saisir le mot de passe utilisé pour chiffrer cette sauvegarde de certificat :",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The current text (\"mot de passe portable de sécurité… et la clé privée\") is garbled and does not match the source, which asks for the password used to encrypt this certificate backup; replaced it with \"mot de passe utilisé pour chiffrer cette sauvegarde de certificat\".",
+   "pontoon_pk": 12698812,
+   "posted_comment": {
+    "id": 34001,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
