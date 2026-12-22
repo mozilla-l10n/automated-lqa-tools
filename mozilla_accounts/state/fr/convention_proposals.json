@@ -1,5 +1,47 @@
 {
- "input": "e0cb544a0347a5ab46fae96705b1f69d232cc4fe9e8ef182502ea262a96295ad",
- "date": "2026-12-21",
- "proposals": []
+ "input": "bba0e2b7641feb7c2bb5f6d6e9303e4f367330532fb489640c43a40eca449af6",
+ "date": "2026-12-22",
+ "proposals": [
+  {
+   "rule": "Access-key strings (IDs whose value is a single letter, e.g. ending in `.accesskey`) hold only the key character, not the label text. Do not raise findings on them about the label's wording (for example \"this page\" or \"HTML\"). Raise those findings on the label string instead. Never suggest a \"fix\" that is the same as the current access key. Examples: main-context-menu-bookmark-link-3 (« M »), markup-context-menu-paste-inner-html (« i »), text-action-copy-clean-link-to-highlight-2 (« C »).",
+   "support": [
+    {
+     "project": "firefox",
+     "string_id": "main-context-menu-bookmark-link-3",
+     "file": "browser/browser/browserContext.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-11-30",
+     "reason": "The suggestion is identical to the original accesskey “M”, so it fixes nothing, and the finding is about the label’s wording (“this page”), which this accesskey-only string doesn’t contain."
+    },
+    {
+     "project": "firefox",
+     "string_id": "markup-context-menu-paste-inner-html",
+     "file": "devtools/client/inspector.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-12-16",
+     "reason": "The suggestion is the same as the original accesskey \"i\", so it changed nothing; the finding is about the label wording, which isn't in this string."
+    },
+    {
+     "project": "firefox",
+     "string_id": "markup-context-menu-paste-outer-html",
+     "file": "devtools/client/inspector.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-12-16",
+     "reason": "The suggestion is the same as the original accesskey \"e\", so it changed nothing; the finding is about the label wording, which isn't in this string."
+    },
+    {
+     "project": "firefox",
+     "string_id": "text-action-copy-clean-link-to-highlight-2",
+     "file": "toolkit/toolkit/global/textActions.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reason inferred",
+     "date": "2026-11-09",
+     "reason": "The suggestion was the same as the original (\"C\"), so it changed nothing; the finding is about the wording of the label, not this accesskey value."
+    }
+   ]
+  }
+ ]
 }

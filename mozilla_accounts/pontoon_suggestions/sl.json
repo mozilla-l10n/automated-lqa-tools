@@ -24,11 +24,13 @@
    "source": "At present, we see that the account was never confirmed. Since this step was not completed, we are not sure if this was an authorized subscription. As a result, the { -product-mozilla-account } registered to this email address was deleted and your subscription was canceled with all charges reimbursed.",
    "original": "Trenutno vidimo, da račun ni bil nikoli potrjen. Ker ta korak ni bil opravljen, nismo prepričani, ali ste to naročnino resnično nakazali vi. Zato je bil { -product-mozilla-account }, registriran na ta e-poštni naslov, izbrisan, naročnina pa preklicana, pri čemer so bili vsi stroški povrnjeni.",
    "text": "Trenutno vidimo, da račun ni bil nikoli potrjen. Ker ta korak ni bil opravljen, nismo prepričani, ali ste to naročnino resnično odobrili vi. Zato je bil { -product-mozilla-account }, registriran na ta e-poštni naslov, izbrisan, naročnina pa preklicana, pri čemer so bili vsi stroški povrnjeni.",
-   "status": "pending",
-   "status_date": "2026-12-08",
+   "status": "approved",
+   "status_date": "2026-12-22",
    "comment": "",
    "pontoon_pk": 12586719,
-   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/auth.ftl/?string=285587"
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/auth.ftl/?string=285587",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -383,11 +385,13 @@
    "source": "List Price",
    "original": "Cenik",
    "text": "Redna cena",
-   "status": "pending",
-   "status_date": "2026-12-08",
+   "status": "approved",
+   "status_date": "2026-12-22",
    "comment": "",
    "pontoon_pk": 12586731,
-   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/payments-next.ftl/?string=314215"
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/payments-next.ftl/?string=314215",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -535,11 +539,13 @@
    "source": "Enable two-step authentication <span>to continue to account settings</span>",
    "original": "Omogočite overjanje v dveh korakih <span>za nadaljevanje na nastavitve računa</span>",
    "text": "Omogočite overjanje v dveh korakih <span>za nadaljevanje v nastavitve računa</span>",
-   "status": "pending",
-   "status_date": "2026-12-08",
+   "status": "approved",
+   "status_date": "2026-12-22",
    "comment": "",
    "pontoon_pk": 12586736,
-   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/settings.ftl/?string=275010"
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/settings.ftl/?string=275010",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",
@@ -563,11 +569,13 @@
    "source": "Ready",
    "original": "V stanju pripravljenosti.",
    "text": "Pripravljeno",
-   "status": "pending",
-   "status_date": "2026-12-08",
+   "status": "approved",
+   "status_date": "2026-12-22",
    "comment": "",
    "pontoon_pk": 12586737,
-   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/settings.ftl/?string=268415"
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/settings.ftl/?string=268415",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-08",

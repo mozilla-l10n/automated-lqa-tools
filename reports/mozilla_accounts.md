@@ -1,8 +1,8 @@
 # Mozilla accounts (sign-in, settings, emails, subscriptions) — l10n QA
 
-- **Generated:** 2026-12-21
+- **Generated:** 2026-12-22
 - **Locales tracked:** 4 (4 with recorded state)
-- **Findings:** 232 raised, 134 fixed (57%), 74 open
+- **Findings:** 232 raised, 138 fixed (59%), 70 open
 - **Closed by a person:** 9 dismissed, 0 suppressed by rule
 - **Closed by the fixer:** 4 — the suggestions workflow's model judged them wrong or could not confirm them; no person has decided, and each lapses when its string changes
 
@@ -24,16 +24,16 @@ The value does not render as intended: a blank string, broken markup, a variable
     - `terms-privacy-agreement-mozilla-2` calls `-product-mozilla-accounts` with ['capitalization'], but that term selects on ['sklon', 'zacetnica']
     - Current: `{ -product-mozilla-accounts }: <mozillaAccountsTos>pogoji uporabe</mozillaAccountsTos> in <mozillaAccountsPrivacy>obvestilo o zasebnosti</mozillaAccountsPrivacy>`
 
-### Wrong content — impact 2 (37)
+### Wrong content — impact 2 (35)
 
 Too many to list here; the per-locale counts are in the table below and every one of them is in `reports/<locale>/mozilla_accounts.md`.
 
 | Locale | Last run | Mode | Commit | Strings | Missing | Open | Impact 1–2 | Fixed | Dismissed | Suppressed | Closed by fixer |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [de](de/mozilla_accounts.md) | 2026-12-21 | incremental | `27d4dfb5` | 2,351 | 0 | **3** | 2 | 89 | 1 | 0 | 0 |
-| [fr](fr/mozilla_accounts.md) | 2026-12-21 | incremental | `27d4dfb5` | 2,351 | 0 | **4** | 1 | 24 | 0 | 0 | 0 |
-| [it](it/mozilla_accounts.md) | 2026-12-21 | incremental | `27d4dfb5` | 2,351 | 0 | **2** | 0 | 8 | 1 | 0 | 1 |
-| [sl](sl/mozilla_accounts.md) | 2026-12-21 | incremental | `27d4dfb5` | 2,351 | 0 | **65** | 35 | 13 | 7 | 0 | 3 |
+| [de](de/mozilla_accounts.md) | 2026-12-22 | incremental | `5fec1622` | 2,351 | 0 | **3** | 2 | 89 | 1 | 0 | 0 |
+| [fr](fr/mozilla_accounts.md) | 2026-12-22 | incremental | `5fec1622` | 2,351 | 0 | **4** | 1 | 24 | 0 | 0 | 0 |
+| [it](it/mozilla_accounts.md) | 2026-12-22 | incremental | `5fec1622` | 2,351 | 0 | **2** | 0 | 8 | 1 | 0 | 1 |
+| [sl](sl/mozilla_accounts.md) | 2026-12-22 | incremental | `5fec1622` | 2,351 | 0 | **61** | 33 | 17 | 7 | 0 | 3 |
 
 **Impact 1–2** is the queue that matters: broken output and wrong content. Impact 3–4 is language polish and typography.
 

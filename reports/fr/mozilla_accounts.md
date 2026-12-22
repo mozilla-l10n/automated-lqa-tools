@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `27d4dfb55b9f` |
-| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `27d4dfb55b9f` |
-| **Previous run** | 2026-12-14 @ `cd1b21b12f74` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
+| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
+| **Previous run** | 2026-12-21 @ `27d4dfb55b9f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 37 of 2,351 |
+| **Strings reviewed this run** | 0 of 2,351 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,18 +18,9 @@ Also for fr: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `subscription-management-explore-relay-description` — `payments-next.ftl` — The verb after "pour" should be the infinitive "garder", not "garde".
-    - Current: `pour garde le contrôle`
-    - Source: `Protect your real email address to help control your inbox.`
-    - Suggest: `pour garder le contrôle`
-    - After the preposition "pour" French requires an infinitive; "garde" is a misspelling of "garder".
-- `auth-error-226-2` — `settings.ftl` — The pronouns "un" and "un autre" should be feminine to agree with "clé d'accès".
-    - Current: `Supprimez-en un pour en créer un autre`
-    - Source: `Passkey limit reached. Delete one to create another.`
-    - Suggest: `Supprimez-en une pour en créer une autre`
-    - "Clé d'accès" is feminine, and the developer comment confirms that "one" refers to one of the user's passkeys, so the pronouns must be "une" / "une autre".
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -90,6 +81,18 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 ## 2. Systemic items (decisions, not line items)
 
 _Nothing reported._
+
+### Proposed conventions — not applied (1)
+
+Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `mozilla_accounts/locales/fr/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
+
+- Access-key strings (IDs whose value is a single letter, e.g. ending in `.accesskey`) hold only the key character, not the label text. Do not raise findings on them about the label's wording (for example "this page" or "HTML"). Raise those findings on the label string instead. Never suggest a "fix" that is the same as the current access key. Examples: main-context-menu-bookmark-link-3 (« M »), markup-context-menu-paste-inner-html (« i »), text-action-copy-clean-link-to-highlight-2 (« C »).
+    _Behind it: 4 dismissals, 4 of them rejected in Pontoon._
+
+    - `main-context-menu-bookmark-link-3` (firefox) — _rejected, reason inferred_: The suggestion is identical to the original accesskey “M”, so it fixes nothing, and the finding is about the label’s wording (“this page”), which this accesskey-only string doesn’t contain.
+    - `markup-context-menu-paste-inner-html` (firefox) — _rejected, reason inferred_: The suggestion is the same as the original accesskey "i", so it changed nothing; the finding is about the label wording, which isn't in this string.
+    - `markup-context-menu-paste-outer-html` (firefox) — _rejected, reason inferred_: The suggestion is the same as the original accesskey "e", so it changed nothing; the finding is about the label wording, which isn't in this string.
+    - `text-action-copy-clean-link-to-highlight-2` (firefox) — _rejected, reason inferred_: The suggestion was the same as the original ("C"), so it changed nothing; the finding is about the wording of the label, not this accesskey value.
 
 ---
 
