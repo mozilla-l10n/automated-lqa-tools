@@ -323,12 +323,16 @@ jobs:
       - name: Collect the records
         # Even after a failure: whatever was submitted before it is published
         # and must be tracked.
+        #
+        # Under a directory per attempt, made here: download-artifact only adds
+        # one of its own when several artifacts match, and with a single one
+        # the records sat where `absorb` did not look.
         if: ${{ always() }}
         run: |
-          mkdir -p out
+          mkdir -p "out/$GITHUB_RUN_ATTEMPT"
           git ls-files --modified --others --exclude-standard -- \
               '*/pontoon_suggestions/*.json' '*/locales/*/dismissed.txt' \
-            | while IFS= read -r f; do cp --parents "$f" out/; done
+            | while IFS= read -r f; do cp --parents "$f" "out/$GITHUB_RUN_ATTEMPT/"; done
 
       - name: Upload them
         if: ${{ always() }}
@@ -377,8 +381,9 @@ jobs:
       - name: Collect the records
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          # A directory per attempt; `absorb` puts them together.
+          # Each holds a directory for its attempt; `absorb` puts them together.
           pattern: suggestions-*
+          merge-multiple: true
           path: incoming
 
       - name: Switch to the suggestions branch

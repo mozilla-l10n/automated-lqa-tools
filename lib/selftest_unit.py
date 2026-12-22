@@ -187,6 +187,20 @@ def _split(check) -> None:
             finally:
                 tracker.at = at
             check(len(uploads) == before, "what another ref records as sent is not sent again")
+
+            # The records one level too high, as a lone artifact was unpacked.
+            def absorb(source):
+                with contextlib.redirect_stdout(log):
+                    return au.cmd_absorb(SimpleNamespace(project="firefox", sources=[source]))
+            empty = os.path.join(tmp, "empty")
+            os.makedirs(empty)
+            try:
+                absorb(os.path.join(tmp, "firefox"))
+                refused = False
+            except SystemExit:
+                refused = True
+            check(refused and absorb(empty) == 0,
+                  "absorbing a directory laid out wrong fails; an empty one is nothing to do")
         finally:
             for m, n, old in saved:
                 setattr(m, n, old)

@@ -713,6 +713,12 @@ def cmd_run(args) -> int:
 def cmd_absorb(args) -> int:
     """Fold trackers and dismissals from other trees into this one."""
     for src in args.sources:
+        # Files, but none where records go: the wrong directory. Passing over
+        # it once left two published suggestions recorded nowhere.
+        if any(files for _, _, files in os.walk(src)) and not (
+                glob.glob(os.path.join(src, "*", tracker.TRACKER_DIR, "*.json"))
+                or glob.glob(os.path.join(src, "*", "locales", "*", "dismissed.txt"))):
+            sys.exit(f"{src} has files but no records: is it laid out like the repository?")
         for path in sorted(glob.glob(os.path.join(src, args.project or "*", tracker.TRACKER_DIR, "*.json"))):
             rel = os.path.relpath(path, src)
             dest = os.path.join(config.REPO_ROOT, rel)
