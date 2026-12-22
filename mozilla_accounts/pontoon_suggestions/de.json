@@ -2422,6 +2422,39 @@
    "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=341211",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "settings.ftl",
+   "string_id": "passkey-row-max-limit-banner",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "passkey-row-max-limit-banner"
+    ]
+   },
+   "fids": [
+    "b38e06f1ebd0"
+   ],
+   "findings": [
+    "The [other] variant says \"einen Passkeys\", where the singular accusative \"einen Passkey\" is required."
+   ],
+   "source": "{$count ->} [other] You’ve used all { $count } passkeys. Delete a passkey to create a new one.",
+   "original": "Sie haben alle { $count } Passkeys verwendet. Löschen Sie einen Passkeys, um einen neuen zu erstellen.",
+   "text": "Sie haben alle { $count } Passkeys verwendet. Löschen Sie einen Passkey, um einen neuen zu erstellen.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "In the [other] variant, \"einen Passkeys\" mixes a singular article with a plural noun; changed to \"einen Passkey\" as in the [one] variant.",
+   "pontoon_pk": 12698708,
+   "posted_comment": {
+    "id": 33946,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

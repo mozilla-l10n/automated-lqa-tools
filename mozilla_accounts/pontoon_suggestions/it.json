@@ -272,6 +272,41 @@
    "pontoon_url": "https://pontoon.mozilla.org/it/mozilla-accounts/settings.ftl/?string=345078",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "settings.ftl",
+   "string_id": "auth-error-226-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "settings.ftl",
+    "key": [
+     "auth-error-226-2"
+    ]
+   },
+   "fids": [
+    "36fe0b2357b1",
+    "d3adf7621b6e"
+   ],
+   "findings": [
+    "This string uses a straight apostrophe where the locale's convention is the typographic apostrophe.",
+    "`auth-error-226-2` uses a straight apostrophe"
+   ],
+   "source": "Passkey limit reached. Delete one to create another.",
+   "original": "Hai raggiunto il limite di passkey. Eliminane una per crearne un'altra.",
+   "text": "Hai raggiunto il limite di passkey. Eliminane una per crearne un’altra.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Replaced the straight apostrophe in \"un'altra\" with the typographic apostrophe (’). The Italian tree uses the typographic one 515 times and the straight one only here.",
+   "pontoon_pk": 12698711,
+   "posted_comment": {
+    "id": 33948,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }
