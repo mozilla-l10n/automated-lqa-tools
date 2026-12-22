@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `4430b5598a85` |
-| **Previous run** | 2026-12-14 @ `8823d7cf075d` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
+| **Previous run** | 2026-12-21 @ `4430b5598a85` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 252 |
 
@@ -72,7 +72,7 @@ The count includes Firefox for Android's strings for this locale, which the same
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-double` 24, `curly-single` 1 | **curly-double** |
-| apostrophe | `typographic` 181 | **typographic** |
+| apostrophe | `typographic` 183 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 3 | **em** |
 
