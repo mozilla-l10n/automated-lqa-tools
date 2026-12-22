@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `27d4dfb55b9f` |
-| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `27d4dfb55b9f` |
-| **Previous run** | 2026-12-14 @ `cd1b21b12f74` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
+| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
+| **Previous run** | 2026-12-21 @ `27d4dfb55b9f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 37 of 2,351 |
+| **Strings reviewed this run** | 0 of 2,351 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,9 @@ Also for it: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `auth-error-226-2` — `settings.ftl` — `auth-error-226-2` uses a straight apostrophe
-    - Current: `Hai raggiunto il limite di passkey. Eliminane una per crearne un'altra.`
-    - Source: `Passkey limit reached. Delete one to create another.`
-    - The tree uses ’ 515 times against 1 straight.
-- `auth-error-226-2` — `settings.ftl` — This string uses a straight apostrophe where the locale's convention is the typographic apostrophe.
-    - Current: `un'altra`
-    - Source: `Passkey limit reached. Delete one to create another.`
-    - Suggest: `un’altra`
-    - The locale's established convention is the typographic apostrophe (’), used 514 times in the tree, but this string has a straight ASCII apostrophe.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -119,15 +111,15 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `auth-error-226-2` — `settings.ftl` — `auth-error-226-2` uses a straight apostrophe
-    - Current: `Hai raggiunto il limite di passkey. Eliminane una per crearne un'altra.`
-    - Source: `Passkey limit reached. Delete one to create another.`
-    - The tree uses ’ 515 times against 1 straight.
 - `auth-error-226-2` — `settings.ftl` — This string uses a straight apostrophe where the locale's convention is the typographic apostrophe.
     - Current: `un'altra`
     - Source: `Passkey limit reached. Delete one to create another.`
     - Suggest: `un’altra`
     - The locale's established convention is the typographic apostrophe (’), used 514 times in the tree, but this string has a straight ASCII apostrophe.
+- `auth-error-226-2` — `settings.ftl` — `auth-error-226-2` uses a straight apostrophe
+    - Current: `Hai raggiunto il limite di passkey. Eliminane una per crearne un'altra.`
+    - Source: `Passkey limit reached. Delete one to create another.`
+    - The tree uses ’ 515 times against 1 straight.
 
 ---
 

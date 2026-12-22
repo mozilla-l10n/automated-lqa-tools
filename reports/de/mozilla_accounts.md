@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `27d4dfb55b9f` |
-| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `27d4dfb55b9f` |
-| **Previous run** | 2026-12-14 @ `cd1b21b12f74` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
+| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
+| **Previous run** | 2026-12-21 @ `27d4dfb55b9f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 97 of 2,351 |
+| **Strings reviewed this run** | 0 of 2,351 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,32 +18,13 @@ Also for de: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `passkey-row-max-limit-banner` — `settings.ftl` — The [other] variant says "einen Passkeys", where the singular accusative "einen Passkey" is required.
-    - Current: `Löschen Sie einen Passkeys, um einen neuen zu erstellen.`
-    - Source: `{$count ->} [other] You’ve used all { $count } passkeys. Delete a passkey to create a new one.`
-    - Suggest: `Löschen Sie einen Passkey, um einen neuen zu erstellen.`
-    - The en-US says "Delete a passkey", which is singular. In German, the article "einen" has to go with the singular noun "Passkey", and the [one] variant already has it right. The [other] variant is the one users actually see, since the default limit is 10, and it is ungrammatical.
+_No new findings._
 
-### ✅ Fixed since the last run (4)
+### ✅ Fixed since the last run (0)
 
-- `free-trial-start-message-halfyearly` — `payments-next.ftl` — `free-trial-start-message-halfyearly` drops ['firstPrice'], which en-US passes
-    - Current: `Heute ist keine Zahlung erforderlich. Nach dem Ende der kostenlosen Testversion am { $endDate } werden Ihnen { $amount } pro 6 Monate berechnet.`
-    - Source: `No payment required today. You will be charged { $firstPrice }/6 months after the free trial ends on { $endDate }.`
-    - The string renders, but the value en-US shows the user -- a count, a name, a size -- never appears.
-- `free-trial-start-message-halfyearly` — `payments-next.ftl` — `free-trial-start-message-halfyearly` references ['amount'], which en-US does not pass
-    - Current: `Heute ist keine Zahlung erforderlich. Nach dem Ende der kostenlosen Testversion am { $endDate } werden Ihnen { $amount } pro 6 Monate berechnet.`
-    - Source: `No payment required today. You will be charged { $firstPrice }/6 months after the free trial ends on { $endDate }.`
-    - A variable the code does not pass renders as an empty string, so the sentence loses the value it was built around.
-- `free-trial-start-message-yearly` — `payments-next.ftl` — `free-trial-start-message-yearly` references ['amount'], which en-US does not pass
-    - Current: `Heute ist keine Zahlung erforderlich. Nach dem Ende der kostenlosen Testversion am { $endDate } werden Ihnen { $amount } pro Jahr berechnet.`
-    - Source: `No payment required today. You will be charged { $firstPrice }/year after the free trial ends on { $endDate }.`
-    - A variable the code does not pass renders as an empty string, so the sentence loses the value it was built around.
-- `free-trial-start-message-yearly` — `payments-next.ftl` — `free-trial-start-message-yearly` drops ['firstPrice'], which en-US passes
-    - Current: `Heute ist keine Zahlung erforderlich. Nach dem Ende der kostenlosen Testversion am { $endDate } werden Ihnen { $amount } pro Jahr berechnet.`
-    - Source: `No payment required today. You will be charged { $firstPrice }/year after the free trial ends on { $endDate }.`
-    - The string renders, but the value en-US shows the user -- a count, a name, a size -- never appears.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `27d4dfb55b9f` |
-| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `27d4dfb55b9f` |
-| **Previous run** | 2026-12-14 @ `cd1b21b12f74` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
+| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
+| **Previous run** | 2026-12-21 @ `27d4dfb55b9f` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 39 of 2,351 |
+| **Strings reviewed this run** | 4 of 2,351 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,36 +18,32 @@ Also for sl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `subscription-management-explore-vpn-description` — `payments-next.ftl` — A stray reflexive "se" makes "in se delajte" ungrammatical.
-    - Current: `in se delajte`
-    - Source: `Surf, stream and get work done on servers in over 30 countries for a secure internet connection with a new perspective.`
-    - Suggest: `in opravljajte delo`
-    - "Delati" is not reflexive. "Se delajte" is ungrammatical Slovenian for "get work done".
+_No new findings._
 
 ### ✅ Fixed since the last run (4)
 
-- `freeTrialEndingReminder-content-trial-ending` — `auth.ftl` — Sentence starts with a lowercase letter and drops 'Your'.
-    - Current: `brezplačno preskusno obdobje se bo končalo`
-    - Source: `Your free trial is scheduled to end on <strong>{ $serviceLastActiveDateOnly }</strong>.`
-    - Suggest: `Vaše brezplačno preskusno obdobje se bo končalo`
-    - This is a standalone sentence in the email. A Slovenian sentence must start with a capital letter, and the source's 'Your' is missing.
-- `freeTrialEndingReminder-content-trial-ending-plaintext` — `auth.ftl` — Sentence starts with a lowercase letter and drops 'Your'.
-    - Current: `brezplačno preskusno obdobje se bo končalo`
-    - Source: `Your free trial is scheduled to end on { $serviceLastActiveDateOnly }.`
-    - Suggest: `Vaše brezplačno preskusno obdobje se bo končalo`
-    - This is a standalone sentence. A Slovenian sentence must start with a capital letter.
-- `passkey-authentication-trouble-heading` — `settings.ftl` — "Passkey" is translated as "geslo" (password), so the heading says password sign-in failed.
-    - Current: `Prijava z geslom ni mogoča`
-    - Source: `Couldn’t sign in with a passkey`
-    - Suggest: `Prijava s ključem za dostop ni mogoča`
-    - The source and the developer comment both refer to failed passkey sign-in. Elsewhere this locale consistently translates "passkey" as "ključ za dostop". "Geslo" means password, which is a different sign-in method.
-- `passkey-authentication-trouble-link` — `settings.ftl` — "How to use passkeys" is translated as "how to use passwords".
-    - Current: `Kako uporabljati gesla`
-    - Source: `How to use passkeys`
-    - Suggest: `Kako uporabljati ključe za dostop`
-    - The link opens a support article about passkeys. "Gesla" means passwords. The rest of this file uses "ključi za dostop" for passkeys.
+- `fraudulentAccountDeletion-content-part2-v2` — `auth.ftl` — 'nakazali' (transferred money) is the wrong verb for 'authorized'.
+    - Current: `ali ste to naročnino resnično nakazali vi`
+    - Source: `At present, we see that the account was never confirmed. Since this step was not completed, we are not sure if this was an authorized subscription. As a result, the { -product-mozilla-account } registered to this email…`
+    - Suggest: `ali ste to naročnino resnično odobrili vi`
+    - The source says Mozilla is unsure whether the subscription was authorized. 'nakazati' means to make a money transfer, which does not express authorization.
+- `next-plan-details-list-price` — `payments-next.ftl` — "List Price" is translated as "Cenik", which means "price list", not the regular price of the plan.
+    - Current: `Cenik`
+    - Source: `List Price`
+    - Suggest: `Redna cena`
+    - The en-US label means the standard (non-discounted) price of the plan. "Cenik" in Slovenian means a price list or tariff document, so the label names the wrong thing.
+- `inline-totp-setup-enable-two-step-authentication-default-header-2` — `settings.ftl` — Wrong preposition: 'nadaljevanje na nastavitve' should be 'nadaljevanje v nastavitve'.
+    - Current: `za nadaljevanje na nastavitve računa`
+    - Source: `Enable two-step authentication <span>to continue to account settings</span>`
+    - Suggest: `za nadaljevanje v nastavitve računa`
+    - Going into account settings takes 'v' in Slovenian. The matching headers in this batch (no-qr-default, show-qr-default) correctly use 'v nastavitve računa'.
+- `inline-totp-setup-ready-button` — `settings.ftl` — Button label 'Ready' is translated as 'in standby state' instead of a confirmation that the user is ready.
+    - Current: `V stanju pripravljenosti.`
+    - Source: `Ready`
+    - Suggest: `Pripravljen`
+    - The en-US 'Ready' is a button the user clicks once they are ready to proceed. 'V stanju pripravljenosti' means 'in standby mode', which describes a device state.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -57,52 +53,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (11)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `passkey-authentication-error-not-allowed` — `settings.ftl` — Passkey is translated as "geslo" (password).
-    - Current: `Prijava z geslom je spodletela`
-    - Suggest: `Prijava s ključem za dostop je spodletela`
-    - The source says passkey, not password. Other strings translate passkey as "ključ za dostop". Calling it a password misleads the user about which sign-in method failed.
-- `passkey-authentication-error-not-allowed-existing` — `settings.ftl` — Passkey setup is translated as password setup.
-    - Current: `Nastavitev gesla`
-    - Suggest: `Nastavitev ključa za dostop`
-    - "Passkey setup" is not setting up a password. The locale uses "ključ za dostop" for passkey elsewhere.
-- `passkey-authentication-error-security` — `settings.ftl` — Passkeys is translated as "Gesli" (passwords), and the case form is also wrong.
-    - Current: `Gesli na tej strani ni mogoče uporabiti`
-    - Suggest: `Ključev za dostop na tej strani ni mogoče uporabiti`
-    - The source says passkeys, not passwords. "Gesli" is also not the genitive this negated construction needs. The locale uses "ključ za dostop" elsewhere.
-- `passkey-authentication-error-timeout` — `settings.ftl` — Passkey request is translated as a password request.
-    - Current: `zahtevanje gesla`
-    - Suggest: `zahtevo za ključ za dostop`
-    - The source refers to a passkey request. "Geslo" means password, which is a different credential.
-- `passkey-registration-canceled-v2` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
-    - Current: `Nastavitev gesla`
-    - Suggest: `Nastavitev ključa za dostop`
-    - "Geslo" means password. The rest of the batch uses "ključ za dostop" for passkey.
-- `passkey-registration-error-constraint` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
-    - Current: `Nastavitev gesla ni na voljo`
-    - Suggest: `Nastavitev ključa za dostop ni na voljo`
-    - "Geslo" means password, not passkey.
-- `passkey-registration-error-could-not-complete` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
-    - Current: `Nastavitev gesla ni bila končana`
-    - Suggest: `Nastavitev ključa za dostop ni bila končana`
-    - "Geslo" means password, not passkey.
-- `passkey-registration-error-invalid-state` — `settings.ftl` — Passkey is rendered as "geslo" (password), and the two alternative actions are merged into "use it for signing in or for adding another".
-    - Current: `To geslo je že registrirano. Uporabite ga za prijavo ali dodajanje drugega gesla.`
-    - Suggest: `Ta ključ za dostop je že registriran. Uporabite ga za prijavo ali dodajte drug ključ za dostop.`
-    - en-US offers two options: use this passkey to sign in, or add a different passkey. The Slovenian talks about passwords and wrongly suggests using the existing one to add another.
-- `passkey-registration-error-not-allowed-existing` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
-    - Current: `Nastavitev gesla ni na voljo`
-    - Suggest: `Nastavitev ključa za dostop ni na voljo`
-    - "Geslo" means password, not passkey.
-- `passkey-registration-error-security` — `settings.ftl` — "Passkeys can't be set up" is rendered as "passwords can't be set up".
-    - Current: `ni mogoče nastaviti gesel`
-    - Suggest: `ni mogoče nastaviti ključev za dostop`
-    - "Gesel" means passwords, not passkeys.
-- `passkey-registration-error-unexpected` — `settings.ftl` — "Passkey setup" is rendered as "password setup".
-    - Current: `Nastavitev gesla ni uspela`
-    - Suggest: `Nastavitev ključa za dostop ni uspela`
-    - "Geslo" means password, not passkey.
+_Nothing retired._
 
 ---
 
@@ -170,14 +123,14 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ---
 
-## 3. Open findings (65)
+## 3. Open findings (61)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 1 |
-| 2 | Wrong content (says something other than the English) | 34 |
-| 3 | Degraded language (grammar, spelling, terminology) | 29 |
+| 2 | Wrong content (says something other than the English) | 32 |
+| 3 | Degraded language (grammar, spelling, terminology) | 27 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -189,11 +142,6 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `fraudulentAccountDeletion-content-part2-v2` — `auth.ftl` — 'nakazali' (transferred money) is the wrong verb for 'authorized'.
-    - Current: `ali ste to naročnino resnično nakazali vi`
-    - Source: `At present, we see that the account was never confirmed. Since this step was not completed, we are not sure if this was an authorized subscription. As a result, the { -product-mozilla-account } registered to this email…`
-    - Suggest: `ali ste to naročnino resnično odobrili vi`
-    - The source says Mozilla is unsure whether the subscription was authorized. 'nakazati' means to make a money transfer, which does not express authorization.
 - `subscriptionCancellation-freeTrial-content` — `auth.ftl` — "v višini" (in the amount of) wrongly turns the product name into an amount.
     - Current: `brezplačen preskus v višini { $productName }`
     - Source: `Your free trial of { $productName } has been canceled. Your access will end on { $trialEndDateOnly }. You will not be charged.`
@@ -229,11 +177,6 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `You can turn your subscription back on anytime before it ends.`
     - Suggest: `Naročnino lahko kadarkoli znova vklopite, dokler se ne konča.`
     - The en-US says the subscription can be turned back on any time before it ends. "še preden" means "even/already before", which suggests it can also be done after it ends, so the time limit is lost. The translation also leaves out "back" (znova).
-- `next-plan-details-list-price` — `payments-next.ftl` — "List Price" is translated as "Cenik", which means "price list", not the regular price of the plan.
-    - Current: `Cenik`
-    - Source: `List Price`
-    - Suggest: `Redna cena`
-    - The en-US label means the standard (non-discounted) price of the plan. "Cenik" in Slovenian means a price list or tariff document, so the label names the wrong thing.
 - `auth-error-233` — `settings.ftl` — "Passkey" is translated as "geslo" (password) instead of "ključ za dostop".
     - Current: `Če želite ustvariti geslo`
     - Source: `To create a passkey, set up a screen lock, PIN, fingerprint, or face recognition on your device or security key. Then try again.`
@@ -294,11 +237,6 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `This passkey is enabled for sync sign-in`
     - Suggest: `Ta ključ za dostop je omogočen za prijavo s sinhronizacijo`
     - Per the comment, "sync sign-in" means signing in with the ability to sync data without a password. The translation says the sign-in itself gets synchronized, and it calls the passkey a password.
-- `inline-totp-setup-ready-button` — `settings.ftl` — Button label 'Ready' is translated as 'in standby state' instead of a confirmation that the user is ready.
-    - Current: `V stanju pripravljenosti.`
-    - Source: `Ready`
-    - Suggest: `Pripravljen`
-    - The en-US 'Ready' is a button the user clicks once they are ready to proceed. 'V stanju pripravljenosti' means 'in standby mode', which describes a device state.
 - `pair-unsupported-hint-step-app-menu` — `settings.ftl` — "meni aplikacij" (genitive plural) means "menu of applications" rather than the app menu of the Firefox app.
     - Current: `meni aplikacij`
     - Source: `Tap the <b>app menu</b>`
@@ -452,11 +390,6 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `{$count ->} [one] { $count } code remaining [other] { $count } codes remaining`
     - Suggest: `[two] Ostajata še { $count } kodi [few] Ostajajo še { $count } kode`
     - Slovenian uses the dual for 2 ("ostajata … kodi") and the nominative plural for 3–4 ("ostajajo … kode"). "Ostaja še 2 kod" is ungrammatical.
-- `inline-totp-setup-enable-two-step-authentication-default-header-2` — `settings.ftl` — Wrong preposition: 'nadaljevanje na nastavitve' should be 'nadaljevanje v nastavitve'.
-    - Current: `za nadaljevanje na nastavitve računa`
-    - Source: `Enable two-step authentication <span>to continue to account settings</span>`
-    - Suggest: `za nadaljevanje v nastavitve računa`
-    - Going into account settings takes 'v' in Slovenian. The matching headers in this batch (no-qr-default, show-qr-default) correctly use 'v nastavitve računa'.
 - `page-2fa-change-qr-instruction` — `settings.ftl` — Universal quantifier with negation ("vse ... ne bodo") reads as 'not all old connections will work' instead of 'no old connection will work'.
     - Current: `vse stare povezave ne bodo več delovale`
     - Source: `<strong>Step 1:</strong> Scan this QR code using any authenticator app, like Duo or Google Authenticator. This creates a new connection, any old connections won’t work anymore.`
@@ -553,8 +486,12 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (13)
+### Fixed to date (17)
 
+- `fraudulentAccountDeletion-content-part2-v2` — `auth.ftl` — fixed 2026-12-22
+- `next-plan-details-list-price` — `payments-next.ftl` — fixed 2026-12-22
+- `inline-totp-setup-enable-two-step-authentication-default-header-2` — `settings.ftl` — fixed 2026-12-22
+- `inline-totp-setup-ready-button` — `settings.ftl` — fixed 2026-12-22
 - `freeTrialEndingReminder-content-trial-ending` — `auth.ftl` — fixed 2026-12-21
 - `freeTrialEndingReminder-content-trial-ending-plaintext` — `auth.ftl` — fixed 2026-12-21
 - `passkey-authentication-trouble-heading` — `settings.ftl` — fixed 2026-12-21
