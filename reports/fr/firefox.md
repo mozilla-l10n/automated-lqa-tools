@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 732 of 19,174 |
+| **Strings reviewed this run** | 92 of 19,197 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,361 +18,82 @@ Also for fr: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (80)
+### 🆕 New findings (14)
 
-- `smartwindow-tasks-form-pages` — `browser/browser/aiWindow.ftl` — `smartwindow-tasks-form-pages` uses a straight apostrophe
-    - Current: `{$maxPages ->} [one] Ajoutez jusqu'à { $maxPages } page. [other] Ajoutez jusqu’à { $maxPages } pages.`
-    - Source: `description: {$maxPages ->} [one] Add up to { $maxPages } page. [other] Add up to { $maxPages } pages. label: Pages to watch placeholder: https://www.example.com`
-    - The tree uses ’ 6082 times against 17 straight.
-- `csp-report-invalid-uri` — `dom/dom/csp.ftl` — “de l’URI invalide” says the report came from the URI instead of being sent to it.
-    - Current: `Tentative d’envoi du rapport de l’URI invalide`
-    - Source: `Content-Security-Policy: Tried to send report to invalid URI: “{ $uri }”`
-    - Suggest: `Tentative d’envoi du rapport à l’URI invalide`
-    - The en-US says “Tried to send report to invalid URI”, and the developer comment confirms $uri is the URI the report was sent to. The French preposition “de” makes it the report’s origin.
-- `csp-report-only-without-reporting` — `dom/dom/csp.ftl` — The French says CSP will not block the policy, but the source says CSP will not block violations of the policy.
-    - Current: `CSP ne bloquera pas cette politique et ne pourra pas rapporter ses violations.`
-    - Source: `Content-Security-Policy: This site ({ $origin }) has a Report-Only policy without a report-uri directive nor a report-to directive. CSP will not block and cannot report violations of this policy.`
-    - Suggest: `CSP ne bloquera pas les violations de cette politique et ne pourra pas les signaler.`
-    - “CSP will not block and cannot report violations of this policy”: both verbs take “violations” as their object. The French makes “cette politique” the thing that is not blocked.
-- `csp-ignoring-directive-from-meta` — `dom/dom/csp.ftl` — The participles in the parenthesis do not agree with the feminine subject “la source”.
-    - Current: `(Non pris en charge lorsque transmis par un élément « meta »)`
-    - Source: `Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).`
-    - Suggest: `(non prise en charge lorsque transmise par un élément « meta »)`
-    - The parenthesis describes “La source « { $directive } »”, which is feminine, so “pris” and “transmis” need to be feminine.
-- `csp-ignoring-sandbox-in-report-only` — `dom/dom/csp.ftl` — The full report-only policy is labelled as the name of the sandbox directive.
-    - Current: `La directive « { $policy } » du bac à sable est ignorée lorsqu’elle est transmise selon une politique « report-only ».`
-    - Source: `Content-Security-Policy: Ignoring sandbox directive when delivered in a report-only policy ‘{ $policy }’`
-    - Suggest: `La directive sandbox est ignorée lorsqu’elle est transmise dans une politique « report-only » « { $policy } ».`
-    - In the source, the sandbox directive is ignored because it came in the report-only policy '{ $policy }'. The comment says $policy is the full policy. The French presents the policy as if it were the directive being ignored.
-- `csp-unrecognized-source` — `dom/dom/csp.ftl` — "non-reconnue" is spelled with a hyphen, which French does not use when "non" comes before an adjective or participle.
-    - Current: `non-reconnue`
-    - Source: `Content-Security-Policy: Failed to parse unrecognized source { $source }`
-    - Suggest: `non reconnue`
-    - When "non" modifies an adjective or past participle, French writes it as a separate word with no hyphen (non reconnu, non standard). The same file already writes "non standard" that way.
-- `dom-deprecated-motion-event` — `dom/dom/deprecations.ftl` — "deprecated" is translated as "no longer permitted".
-    - Current: `n’est plus permise`
-    - Source: `Use of the motion sensor is deprecated.`
-    - Suggest: `est obsolète`
-    - en-US says the use is deprecated, not forbidden. The French says it is no longer allowed. Other strings in this file use "est obsolète".
-- `dom-deprecated-orientation-event` — `dom/dom/deprecations.ftl` — "deprecated" is translated as "no longer permitted".
-    - Current: `n’est plus permise`
-    - Source: `Use of the orientation sensor is deprecated.`
-    - Suggest: `est obsolète`
-    - en-US says the use is deprecated, not forbidden. The French says it is no longer allowed.
-- `dom-deprecated-proximity-event` — `dom/dom/deprecations.ftl` — "deprecated" is translated as "no longer permitted".
-    - Current: `n’est plus permise`
-    - Source: `Use of the proximity sensor is deprecated.`
-    - Suggest: `est obsolète`
-    - en-US says the use is deprecated, not forbidden. The French says it is no longer allowed.
-- `dom-deprecated-ambient-light-event` — `dom/dom/deprecations.ftl` — "deprecated" is translated as "no longer permitted".
-    - Current: `n’est plus permise`
-    - Source: `Use of the ambient light sensor is deprecated.`
-    - Suggest: `est obsolète`
-    - en-US says the use is deprecated, not forbidden. The French says it is no longer allowed.
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — "the document’s containing elements" is rendered as elements contained in the document, which reverses the relationship.
-    - Current: `l’un des éléments contenus dans le document`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `l’un des éléments contenant le document`
-    - The source means the ancestor elements that contain the document, such as iframes. The French says the elements inside the document.
-- `dom-fullscreen-denied-not-input-driven` — `dom/dom/dom.ftl` — The do-not-translate identifier Element.requestFullscreen() is changed to requestFullScreen().
-    - Current: `Element.requestFullScreen()`
-    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.`
-    - Suggest: `Element.requestFullscreen()`
-    - The developer comment says not to translate Element.requestFullscreen(). The capital S gives a method name that does not exist.
-- `dom-fullscreen-denied-not-input-driven` — `dom/dom/dom.ftl` — "short running" is dropped from the event handler condition.
-    - Current: `à l’intérieur d’un gestionnaire d’évènement généré par l’utilisateur`
-    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.`
-    - Suggest: `à l’intérieur d’un gestionnaire d’évènement de courte durée généré par l’utilisateur`
-    - en-US says the call must come from a short running user-generated event handler. The French drops the condition that the handler be short.
-- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — The translation says the element moved the document, not that the element moved to another document.
-    - Current: `a déplacé le document`
-    - Source: `Request for fullscreen was denied because requesting element has moved document.`
-    - Suggest: `a changé de document`
-    - In en-US, "requesting element has moved document" means the element was moved into a different document. The French says the element moved the document, which is a different fact.
-- `html-parser-encoding-error` — `dom/dom/htmlparser.ftl` — The adverb "peut-être" is missing its hyphen.
-    - Current: `était peut être incorrecte`
-    - Source: `The byte stream was erroneous according to the character encoding that was declared. The character encoding declaration may be incorrect.`
-    - Suggest: `était peut-être incorrecte`
-    - Here the meaning is "maybe", which is spelled "peut-être" with a hyphen. "peut être" without the hyphen is ungrammatical after "était".
-- `html-parser-error-expected-public-id` — `dom/dom/htmlparser.ftl` — The article before “doctype” is missing, so “mais doctype a été fermé” is ungrammatical.
-    - Current: `mais doctype a été fermé`
-    - Source: `Expected a public identifier but the doctype ended.`
-    - Suggest: `mais le doctype a été fermé`
-    - In French, a full clause with a conjugated verb needs a determiner before its subject noun. The en-US reads “but the doctype ended”, and the French drops “le”.
-- `html-parser-error-unclosed-elements` — `dom/dom/htmlparser.ftl` — The French says no element was open, but the source says there were open elements.
-    - Current: `mais aucun élément n’était ouvert`
-    - Source: `End tag “{ $name }” seen, but there were open elements.`
-    - Suggest: `mais des éléments étaient ouverts`
-    - en-US: 'but there were open elements'. The French reverses this to 'but no element was open'.
-- `html-parser-error-unclosed-elements-implied` — `dom/dom/htmlparser.ftl` — The French says no element was open, but the source says there were open elements.
-    - Current: `mais aucun élément n’était ouvert`
-    - Source: `End tag “{ $name }” implied, but there were open elements.`
-    - Suggest: `mais des éléments étaient ouverts`
-    - en-US: 'but there were open elements'. The French reverses the meaning.
-- `html-parser-error-unclosed-elements-cell` — `dom/dom/htmlparser.ftl` — The French says no element was open, but the source says there were open elements.
-    - Current: `mais aucun élément n’était ouvert`
-    - Source: `A table cell was implicitly closed, but there were open elements.`
-    - Suggest: `mais des éléments étaient ouverts`
-    - en-US: 'but there were open elements'. The French reverses the meaning.
-- `html-parser-error-heading-when-heading-open` — `dom/dom/htmlparser.ftl` — 'another heading' is rendered as 'another type'.
-    - Current: `l’enfant d’un autre type`
-    - Source: `Heading cannot be a child of another heading.`
-    - Suggest: `l’enfant d’un autre titre`
-    - en-US: 'Heading cannot be a child of another heading'. The French says 'of another type', which is a different and unclear meaning.
-- `html-parser-error-no-space-between-public-and-system-ids` — `dom/dom/htmlparser.ftl` — The English word 'system' is left untranslated, unlike the other strings that use 'identifiant système'.
-    - Current: `identifiants public et system`
-    - Source: `No space between the doctype public and system identifiers.`
-    - Suggest: `identifiants public et système`
-    - Here 'system identifier' is a descriptive term, not a keyword (the keywords are quoted in uppercase elsewhere). Other strings in this batch render it as 'identifiant système'.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — The CSS property name “writing-mode” is rendered as « write-mode », which is a different, non-existent property.
-    - Current: `« write-mode »`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `« writing-mode »`
-    - The developer comment says not to translate “writing-mode” because it is a technical term. The target changed it to “write-mode”, which names a property that does not exist.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — The spec section title “The Principal Writing Mode” is translated even though the developer comment says not to.
-    - Current: `« Le mode d’écriture principal »`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `« The Principal Writing Mode »`
-    - The developer comment lists “The Principal Writing Mode” as a technical term that must not be translated. It names a section in the English specification at { $url }, so the French title will not match anything the reader finds there.
-- `css-selector-dangling-combinator` — `dom/dom/layout.ftl` — “Dangling combinator” is translated as “blocking combinator”.
-    - Current: `Combinateur bloquant`
-    - Source: `Dangling combinator.`
-    - Suggest: `Combinateur orphelin`
-    - “Dangling” means a combinator with nothing after it (left hanging). “Bloquant” means “blocking”, which gives the error a different meaning.
-- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — The participle “attendu” does not agree with the feminine nouns “Fin” and “pseudo-classe”.
-    - Current: `pseudo-classe d’action utilisateur attendu après`
-    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `pseudo-classe d’action utilisateur attendue après`
-    - Both alternatives (“Fin de sélecteur” and “pseudo-classe”) are feminine, so the participle should be feminine: “attendue”.
-- `accessibility-infobar-keyboard-issue-focusable` — `devtools/shared/highlighters.ftl` — The French sentence has an extra « être » before « pouvoir », which makes it ungrammatical.
-    - Current: `doivent être pouvoir obtenir le focus`
-    - Source: `Interactive elements must be focusable.`
-    - Suggest: `doivent pouvoir obtenir le focus`
-    - « doivent être pouvoir » is ungrammatical. The en-US says "must be focusable", and the other strings render that with « pouvoir obtenir le focus » with no « être » before it.
-- `css-media-query-expected-feature-name` — `dom/dom/layout.ftl` — The past participle « attendue » should be masculine to agree with « Nom ».
-    - Current: `Nom de fonctionnalité média attendue`
-    - Source: `Expected media feature name but found ‘{ $snippet }’.`
-    - Suggest: `Nom de fonctionnalité média attendu`
-    - The en-US says "Expected media feature name", so the thing that is expected is the name. « attendu » must agree with the masculine noun « Nom », not with « fonctionnalité ».
-- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — The tooltip uses a plain hyphen where the source has an em dash, against the locale's em-dash convention.
-    - Current: `» - Chemin`
-    - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
-    - Suggest: `» — Chemin`
-    - The en-US separates the two parts with an em dash (—), and the fr locale has settled on the em dash. A hyphen with spaces on either side is not correct French typography for this separator.
-- `smartwindow-tasks-notification-snooze` — `browser/browser/aiWindow.ftl` — "Snooze" is rendered as "Répétition" (repetition), which is a noun and has the wrong meaning for a button that postpones a notification.
-    - Current: `Répétition`
-    - Source: `Snooze`
-    - Suggest: `Reporter`
-    - Snooze means postponing the notification, not repeating it.
-- `smartwindow-tasks-form-time-label` — `browser/browser/aiWindow.ftl` — The label "Time to check" is translated as "It's time to check" instead of "check time".
-    - Current: `C’est le moment de vérifier`
-    - Source: `Time to check`
-    - Suggest: `Heure de vérification`
-    - This form field label is for the time of day when the check runs. It is not a prompt telling the user to check.
-- `smartwindow-tasks-notification-created-single-body` — `browser/browser/aiWindow.ftl` — "Now watching" is rendered with a bare infinitive ("Surveiller … en ce moment"), so the sentence no longer says that monitoring has started.
-    - Current: `Surveiller { $site } en ce moment.`
-    - Source: `Now watching { $site }. You’ll get a notification like this one when there’s a match.`
-    - Suggest: `Surveillance de { $site } en cours.`
-    - The source states that monitoring has begun, but the infinitive reads as a label or an instruction.
-- `smartwindow-tasks-notification-created-body` — `browser/browser/aiWindow.ftl` — "Now watching" is rendered as the imperative "Surveillez" ("Watch!"), which tells the user to do the watching.
-    - Current: `Surveillez actuellement { $site } et { $extraCount } autre page.`
-    - Source: `{$extraCount ->} [one] Now watching { $site } and { $extraCount } other page. You’ll get a notification like this one when there’s a match. [other] Now watching { $site } and { $extraCount } other pages. You’ll get a no…`
-    - Suggest: `Surveillance de { $site } et { $extraCount } autre page en cours.`
-    - The source says the task is now monitoring the pages. The imperative wrongly addresses the user.
-- `smartwindow-tasks-notification-created-body` — `browser/browser/aiWindow.ftl` — The plural variant also uses the imperative "Surveillez", which tells the user to watch the pages.
-    - Current: `Surveillez { $site } et { $extraCount } autres pages en ce moment.`
-    - Source: `{$extraCount ->} [one] Now watching { $site } and { $extraCount } other page. You’ll get a notification like this one when there’s a match. [other] Now watching { $site } and { $extraCount } other pages. You’ll get a no…`
-    - Suggest: `Surveillance de { $site } et { $extraCount } autres pages en cours.`
-    - The source says the task is now monitoring the pages. It is not an instruction to the user.
-- `smartwindow-tasks-notification-expired-no-match-body` — `browser/browser/aiWindow.ftl` — The pronoun "le" refers to "tâche", which is feminine, so it should be "la".
-    - Current: `Vous pouvez le reprendre à tout moment.`
-    - Source: `{$days ->} [one] This task was automatically paused after { $days } day without a match. You can resume it anytime. [other] This task was automatically paused after { $days } days without a match. You can resume it anyt…`
-    - Suggest: `Vous pouvez la reprendre à tout moment.`
-    - The pronoun must agree in gender with its antecedent, "cette tâche" (feminine).
-- `smartwindow-tasks-notification-expired-max-age-body` — `browser/browser/aiWindow.ftl` — The pronoun "le" refers to "tâche", which is feminine, so it should be "la".
-    - Current: `Vous pouvez le reprendre à tout moment.`
-    - Source: `{$days ->} [one] This task was automatically paused after { $days } day. You can resume it anytime. [other] This task was automatically paused after { $days } days. You can resume it anytime.`
-    - Suggest: `Vous pouvez la reprendre à tout moment.`
-    - The pronoun must agree in gender with its antecedent, "cette tâche" (feminine).
-- `smartwindow-tasks-notification-expired-max-age-body` — `browser/browser/aiWindow.ftl` — The singular [one] variant uses the plural "jours".
-    - Current: `au bout de { $days } jours. Vous`
-    - Source: `{$days ->} [one] This task was automatically paused after { $days } day. You can resume it anytime. [other] This task was automatically paused after { $days } days. You can resume it anytime.`
-    - Suggest: `au bout de { $days } jour. Vous`
-    - The [one] variant needs the singular noun, as in the source and in the sibling string.
-- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The product model in the example is "67NC" instead of "670NC".
-    - Current: `JBL Tune 67NC`
-    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
-    - Suggest: `JBL Tune 670NC`
-    - The en-US example names the JBL Tune 670NC. The model number has lost a digit.
-- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The placeholder puts "Exemples :" and both examples on one line, but the comment asks for each on its own line.
-    - Current: `Exemples : casque JBL Tune 67NC neuf à moins de 50 € (non reconditionné). La recette`
-    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
-    - Suggest: `Exemples : casque JBL Tune 670NC neuf à moins de 50 € (non reconditionné). La recette`
-    - The developer comment says the line breaks are kept on display and must be preserved.
-- `smartwindow-tasks-form-pages` — `browser/browser/aiWindow.ftl` — The [one] variant uses a straight apostrophe instead of the typographic one.
-    - Current: `jusqu'à`
-    - Source: `description: {$maxPages ->} [one] Add up to { $maxPages } page. [other] Add up to { $maxPages } pages. label: Pages to watch placeholder: https://www.example.com`
-    - Suggest: `jusqu’à`
-    - This locale uses ’ as its apostrophe, and the [other] variant already does.
-- `smartwindow-tasks-form-pages` — `browser/browser/aiWindow.ftl` — "Watch" is rendered as "regarder" (look at) here, while the rest of the feature uses "surveiller" (monitor).
-    - Current: `Pages à regarder`
-    - Source: `description: {$maxPages ->} [one] Add up to { $maxPages } page. [other] Add up to { $maxPages } pages. label: Pages to watch placeholder: https://www.example.com`
-    - Suggest: `Pages à surveiller`
-    - "Watch" in the sense of monitoring is "surveiller" everywhere else, for example "Surveiller cette page". "Regarder" means looking at something.
-- `smartwindow-tasks-panel-result-match` — `browser/browser/aiWindow.ftl` — The singular status "Match" is rendered in the plural, "Correspondances".
-    - Current: `Correspondances`
-    - Source: `Match`
-    - Suggest: `Correspondance`
-    - The comment describes a single result, "condition was met", and the sibling strings use the singular.
-- `smartwindow-tasks-page-unavailable-title` — `browser/browser/aiWindow.ftl` — The sentence doesn't work grammatically: the brand name is stuck in front of « aucune tâche disponible » with nothing linking them.
-    - Current: `{ -smart-window-brand-name } aucune tâche disponible dans votre région`
-    - Source: `{ -smart-window-brand-name } tasks aren’t available in your region`
-    - Suggest: `Les tâches de { -smart-window-brand-name } ne sont pas disponibles dans votre région`
-    - The en-US says the brand's tasks aren't available. The French puts the brand name next to an unrelated noun phrase, so the title doesn't read as a sentence.
-- `smartwindow-tasks-page-blocked-title` — `browser/browser/aiWindow.ftl` — The sentence has no article or preposition linking the brand name to « tâches ».
-    - Current: `{ -smart-window-brand-name } tâches sont bloquées`
-    - Source: `{ -smart-window-brand-name } tasks are blocked in AI controls`
-    - Suggest: `Les tâches de { -smart-window-brand-name } sont bloquées`
-    - French needs « Les tâches de X ». As written, the subject of the sentence is incomplete.
-- `smartwindow-tasks-form-error-max-urls` — `browser/browser/aiWindow.ftl` — The singular variant says « { $maxUrls } de pages », which is wrong in both number and construction.
-    - Current: `{ $maxUrls } de pages`
-    - Source: `{$maxUrls ->} [one] You can watch up to { $maxUrls } page. Delete it to add another. [other] You can watch up to { $maxUrls } pages. Delete one to add another.`
-    - Suggest: `{ $maxUrls } page`
-    - The [one] variant should read « 1 page », but « 1 de pages » is ungrammatical.
-- `smartwindow-tasks-form-error-max-urls` — `browser/browser/aiWindow.ftl` — The pronouns that refer to « page » are masculine, but « page » is feminine.
-    - Current: `Supprimez-le pour en ajouter un autre.`
-    - Source: `{$maxUrls ->} [one] You can watch up to { $maxUrls } page. Delete it to add another. [other] You can watch up to { $maxUrls } pages. Delete one to add another.`
-    - Suggest: `Supprimez-la pour en ajouter une autre.`
-    - « page » is feminine, so the pronouns must agree: « la », « une autre ». The [other] variant has the same problem: « Supprimez-en un pour en ajouter un autre » should be « Supprimez-en une pour en ajouter une autre ».
-- `smartwindow-tasks-form-error-max-urls` — `browser/browser/aiWindow.ftl` — « Watch » is translated as « regarder » here, but the feature uses « surveiller » for monitoring elsewhere.
-    - Current: `Vous pouvez regarder jusqu’à`
-    - Source: `{$maxUrls ->} [one] You can watch up to { $maxUrls } page. Delete it to add another. [other] You can watch up to { $maxUrls } pages. Delete one to add another.`
-    - Suggest: `Vous pouvez surveiller jusqu’à`
-    - « Watch » here means monitoring pages, and the other strings in this feature use « surveiller ». « Regarder » means to look at, which is not the same thing.
-- `smartwindow-tasks-error-active-limit` — `browser/browser/aiWindow.ftl` — The pronouns that refer to « tâche » are masculine, but « tâche » is feminine.
-    - Current: `supprimez-en un pour en ajouter ou en reprendre un autre`
-    - Source: `You’ve reached the limit of active tasks. Pause or delete one to add or resume another.`
-    - Suggest: `supprimez-en une pour en ajouter ou en reprendre une autre`
-    - « tâche » is feminine, so the pronouns must be « une » and « une autre ».
-- `smartwindow-tasks-details-pages` — `browser/browser/aiWindow.ftl` — « Watch » is translated as « regarder » instead of « surveiller ».
-    - Current: `Pages à regarder`
-    - Source: `Pages to watch`
-    - Suggest: `Pages à surveiller`
-    - This feature is about monitoring pages, and the other strings use « surveiller » (for example « Ajoutez au moins une page à surveiller »).
-- `smartwindow-tasks-details-schedule-daily` — `browser/browser/aiWindow.ftl` — « Check » is translated as « Chèque », which means a bank cheque.
-    - Current: `Chèque quotidien à`
-    - Source: `Check daily at { $time }`
-    - Suggest: `Vérification quotidienne à`
-    - « Check » here means verifying the page. « Chèque » is the payment instrument, so the French says something completely different.
-- `smartwindow-tasks-details-schedule-weekly-sunday` — `browser/browser/aiWindow.ftl` — « Check » is translated as « Chèque », which means a bank cheque.
-    - Current: `Chèque hebdomadaire`
-    - Source: `Check weekly on Sunday at { $time }`
-    - Suggest: `Vérification hebdomadaire`
-    - « Check » means verifying the page, not a bank cheque.
-- `smartwindow-tasks-details-schedule-weekly-monday` — `browser/browser/aiWindow.ftl` — « Check » is translated as « Chèque », which means a bank cheque.
-    - Current: `Chèque hebdomadaire`
-    - Source: `Check weekly on Monday at { $time }`
-    - Suggest: `Vérification hebdomadaire`
-    - « Check » means verifying the page, not a bank cheque.
-- `smartwindow-tasks-details-schedule-weekly-tuesday` — `browser/browser/aiWindow.ftl` — « Check » is translated as « Chèque », which means a bank cheque.
-    - Current: `Chèque hebdomadaire`
-    - Source: `Check weekly on Tuesday at { $time }`
-    - Suggest: `Vérification hebdomadaire`
-    - « Check » means verifying the page, not a bank cheque.
-- `smartwindow-tasks-details-schedule-weekly-wednesday` — `browser/browser/aiWindow.ftl` — « Check » is translated as « Chèque », which means a bank cheque.
-    - Current: `Chèque hebdomadaire`
-    - Source: `Check weekly on Wednesday at { $time }`
-    - Suggest: `Vérification hebdomadaire`
-    - « Check » means verifying the page, not a bank cheque.
-- `smartwindow-tasks-details-schedule-weekly-thursday` — `browser/browser/aiWindow.ftl` — « Check » is translated as « Chèque », which means a bank cheque.
-    - Current: `Chèque hebdomadaire`
-    - Source: `Check weekly on Thursday at { $time }`
-    - Suggest: `Vérification hebdomadaire`
-    - « Check » means verifying the page, not a bank cheque.
-- `smartwindow-tasks-details-schedule-weekly-friday` — `browser/browser/aiWindow.ftl` — "Check" is rendered as "Chèque", which means a bank cheque, not a verification.
-    - Current: `Chèque hebdomadaire`
-    - Source: `Check weekly on Friday at { $time }`
-    - Suggest: `Vérification hebdomadaire`
-    - In the source, "Check weekly" means a weekly verification of the page. "Chèque" is a payment instrument.
-- `smartwindow-tasks-details-schedule-weekly-saturday` — `browser/browser/aiWindow.ftl` — "Check" is rendered as "Chèque", which means a bank cheque, not a verification.
-    - Current: `Chèque hebdomadaire`
-    - Source: `Check weekly on Saturday at { $time }`
-    - Suggest: `Vérification hebdomadaire`
-    - In the source, "Check weekly" means a weekly verification of the page. "Chèque" is a payment instrument.
-- `smartwindow-tasks-chat-limit-reached` — `browser/browser/aiWindow.ftl` — The singular variant calls the watch tasks "tâches espionnes" (spy tasks) and uses the plural for a count of one.
-    - Current: `{ $count } tâches espionnes actives`
-    - Source: `{$count ->} [one] You’ve got { $count } active watch task, which is the current limit. To create a new task, go to <a data-l10n-name="tasks">about:smartwindowtasks</a> and delete one you no longer need. [other] You’ve g…`
-    - Suggest: `{ $count } tâche de surveillance active`
-    - The source says "active watch task". "Espionnes" makes the product describe its own feature as spying, which the source never says. The [one] variant also needs the singular.
-- `smartwindow-tasks-chat-limit-reached` — `browser/browser/aiWindow.ftl` — "Watch tasks" is rendered as "tâches surveillées", which means tasks that are being watched.
-    - Current: `{ $count } tâches surveillées actives`
-    - Source: `{$count ->} [one] You’ve got { $count } active watch task, which is the current limit. To create a new task, go to <a data-l10n-name="tasks">about:smartwindowtasks</a> and delete one you no longer need. [other] You’ve g…`
-    - Suggest: `{ $count } tâches de surveillance actives`
-    - In the source, a watch task is a task that watches a page. "Tâches surveillées" turns that around and makes the tasks the thing being watched.
-- `smartwindow-tasks-chat-page-not-watchable` — `browser/browser/aiWindow.ftl` — "Watching works on regular web pages" is rendered as "I watch artworks on normal web pages".
-    - Current: `Je ne peux pas regarder cette page. Je regarde des œuvres sur des pages web normales`
-    - Source: `I can’t watch this page — watching works on regular web pages, not { -brand-short-name }’s own screens.<br/> Open the page you want checked and type { $command } there.`
-    - Suggest: `Je ne peux pas surveiller cette page : la surveillance fonctionne sur les pages web normales`
-    - "Works" in the source is a verb ("functions"), but it was translated as "œuvres" (artworks). "Watch" here means monitor (surveiller), not view (regarder).
-- `smartwindow-tasks-chat-canceled` — `browser/browser/aiWindow.ftl` — The question is ungrammatical: "aider" can't take "autre chose que" as its object this way.
-    - Current: `Y a-t-il autre chose que je puisse vous aider ?`
-    - Source: `Canceled. Is there anything else I can assist you with?`
-    - Suggest: `Puis-je vous aider pour autre chose ?`
-    - "Aider quelqu’un à/pour quelque chose" needs a preposition, so the relative clause is broken.
-- _…and 20 more._
+- `widget-studio-move-to-sidebar-button` — `browser/browser/customWidgets.ftl` — “Sidebar” is rendered as « panneau latéral » here but as « barre latérale » elsewhere in the same feature.
+    - Current: `Déplacer vers le panneau latéral`
+    - Source: `aria-label: Move “{ $name }” to sidebar label: Move to sidebar`
+    - Suggest: `Déplacer vers la barre latérale`
+    - The group heading (widget-studio-group-sidebar) and the AI controls description use « barre latérale », which is the established Firefox fr term for sidebar. Using « panneau latéral » gives the same destination two names in one surface.
+- `widget-studio-card-menu-move-to-sidebar` — `browser/browser/customWidgets.ftl` — “Sidebar” is rendered as « panneau latéral », which conflicts with « barre latérale » in the same feature.
+    - Current: `Déplacer vers le panneau latéral`
+    - Source: `Move to Sidebar`
+    - Suggest: `Déplacer vers la barre latérale`
+    - This is the same inconsistency: « Dans la barre latérale » in the group heading and « barre latérale » in the settings description are the established Firefox fr term.
+- `mathml-sub-sup-mismatch` — `dom/dom/layout.ftl` — The English words “subscript/superscript” were left untranslated.
+    - Current: `la paire subscript/superscript est incomplète`
+    - Source: `Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.`
+    - Suggest: `la paire indice/exposant est incomplète`
+    - These are ordinary English words, not MathML element names, and French has standard equivalents: indice and exposant.
+- `toolbox-onboarding-page-accept-button` — `devtools/client/toolbox.ftl` — The button label uses an imperative instead of the infinitive Firefox fr uses for buttons.
+    - Current: `Acceptez le risque et ouvrez les outils de développement`
+    - Source: `Accept the risk and open Developer Tools`
+    - Suggest: `Accepter le risque et ouvrir les outils de développement`
+    - Firefox fr writes action buttons in the infinitive (e.g. « Accepter le risque et poursuivre »), and the checkbox in this same dialog already uses the infinitive « M’avertir… ».
+- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — The label translates "plant" as "factory" and "watering" as "water", so it doesn't make sense.
+    - Current: `Un programme d’eau d’usine`
+    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
+    - Suggest: `Un calendrier d’arrosage des plantes`
+    - en-US: 'A plant watering schedule'. « Usine » means an industrial plant (factory), not a plant you grow.
+- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — The example prompt is badly mistranslated: trees and flowers instead of plants, basilica instead of basil, and « aronde » isn't a word.
+    - Current: `Établissez un programme d’arbres qui commence avec trois fleurs aujourd’hui : un monstère tous les 7 jours, du basilique tous les 2 jours et un cactée toutes les 3 semaines. Je peux ajouter, modifier et enlever des plan…`
+    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
+    - Suggest: `Créez un calendrier d’arrosage qui commence avec trois plantes à arroser aujourd’hui : un monstera tous les 7 jours, du basilic tous les 2 jours et un cactus toutes les 3 semaines. Je peux ajouter, modifier et supprimer…`
+    - en-US describes a watering schedule for three plants due today. « basilique » means a basilica, « un cactée » has the wrong gender, and « aronde » doesn't exist.
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — The book titles are mistranslated, and "finished" became « court » (runs).
+    - Current: `Oreilles et préjugés à la page 120 sur 432 et Le Bilboz court avec 5 étoiles`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - Suggest: `Orgueil et préjugés à la page 120 sur 432 et Le Hobbit terminé avec 5 étoiles`
+    - en-US 'Pride and Prejudice' is « Orgueil et préjugés » in French, and 'The Hobbit finished with 5 stars' means the book was finished and rated 5 stars.
+- `widget-studio-sign-in-calendar-title` — `browser/browser/customWidgets.ftl` — The plural variant says « Séance » (session) instead of « Série » (streak).
+    - Current: `Séance d’entraînement du matin : { $days } jours`
+    - Source: `{$days ->} [one] Morning workout streak: { $days } day [other] Morning workout streak: { $days } days`
+    - Suggest: `Série d’entraînements du matin : { $days } jours`
+    - en-US means 'streak' in both variants. The singular variant uses « Série » correctly, but the plural one changes the meaning.
+- `widget-composer-tip` — `browser/browser/customWidgets.ftl` — The heading drops the idea that more details make widgets better.
+    - Current: `Plus de détails pour les widgets`
+    - Source: `heading: More details make better widgets`
+    - Suggest: `Plus de détails pour de meilleurs widgets`
+    - en-US: 'More details make better widgets'. The French only says 'more details for widgets'.
+- `widget-placeholder-building` — `browser/browser/customWidgets.ftl` — The aria-label reads as an action ("Create the widget") when it should describe a widget being created.
+    - Current: `Créer le widget`
+    - Source: `aria-label: Creating your widget`
+    - Suggest: `Création de votre widget`
+    - The developer comment says this labels the placeholder of a widget that is being made ('Creating your widget'). It isn't a command.
+- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — 'Your website rules' became "the rules of your website" when it means the user's rules for websites.
+    - Current: `Les règles de votre site web`
+    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
+    - Suggest: `Vos règles pour les sites web`
+    - These are the per-site VPN rules the user set, as opposed to browser rules. The user doesn't own a website.
+- `ip-protection-auto-on-promo-success` — `browser/browser/ipProtection.ftl` — The past participle is feminine, but it refers to the setting (« paramètre », masculine).
+    - Current: `Enregistrée.`
+    - Source: `heading: Saved. VPN will turn on whenever you start { -brand-short-name } message: Change this anytime in settings.`
+    - Suggest: `Enregistré.`
+    - It refers to the setting just saved (see « Utiliser ce paramètre »), so it should be masculine.
+- `custom-widgets-notification-failed` — `browser/browser/customWidgets.ftl` — « Ouvrez des widgets personnalisés » means opening some widgets, when it should mean opening the Custom Widgets sidebar.
+    - Current: `Ouvrez des widgets personnalisés`
+    - Source: `body: Open custom widgets to see what happened. title: Your widget couldn’t be created`
+    - Suggest: `Ouvrez Widgets personnalisés`
+    - en-US refers to the Custom Widgets feature or panel. The indefinite « des » turns that into 'some custom widgets'.
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — The example in quotes mixes an imperative (« Suivez ») with an infinitive (« Afficher »).
+    - Current: `Suivez mes lectures, en commençant par Dracula. Afficher`
+    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
+    - Suggest: `Suivez mes lectures, en commençant par Dracula. Affichez`
+    - Both sentences of the example prompt are imperatives in en-US, so they should use the same verb form.
 
-### ✅ Fixed since the last run (10)
+### ✅ Fixed since the last run (0)
 
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source has an em dash.
-    - Current: `{ $name } - Animation CSS`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } — Animation CSS`
-    - The source uses an em dash, and the locale's convention is the em dash.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source has an em dash.
-    - Current: `{ $name } - Transition CSS`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } — Transition CSS`
-    - The source uses an em dash, and the locale's convention is the em dash.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source has an em dash.
-    - Current: `{ $name } - Animation générée par un script`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } — Animation générée par un script`
-    - The source uses an em dash, and the locale's convention is the em dash.
-- `memory-snapshot-state-saving-tree-map` — `devtools/client/memory.ftl` — The article "de la" is missing between "Enregistrement" and "carte proportionnelle".
-    - Current: `Enregistrement carte proportionnelle…`
-    - Source: `Saving tree map…`
-    - Suggest: `Enregistrement de la carte proportionnelle…`
-    - Without "de la", the French is ungrammatical. The -full variant of the same string uses the correct form.
-- `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — The function name `copy` was translated as « copier », but the developer comment says it must not be translated.
-    - Current: `Échec de la commande « copier »`
-    - Source: `` `copy` command failed, object can’t be stringified: { $error } ``
-    - Suggest: `Échec de la commande « copy »`
-    - The developer comment says “copy” is a function name and should not be translated. Users type copy() in the console, so the French name points them to a command that doesn't exist.
-- `a11y-action-check` — `dom/dom/accessible.ftl` — "Check" is rendered as "Sélectionner", the same word used for the separate Select action.
-    - Current: `Sélectionner`
-    - Source: `Check`
-    - Suggest: `Cocher`
-    - Check (ticking a checkbox) and Select are different accessibility actions. Both now read "Sélectionner", so screen reader users cannot tell them apart. The usual term for checking a box is "Cocher".
-- `a11y-action-click-ancestor` — `dom/dom/accessible.ftl` — The imperative "Cliquez" breaks the infinitive form used by all the other action names.
-    - Current: `Cliquez sur le parent`
-    - Source: `Click ancestor`
-    - Suggest: `Cliquer sur le parent`
-    - Every other action name uses the infinitive (Cliquer, Ouvrir, Fermer…). This one switches to a command addressed to the user.
-- `a11y-android-role-propertypage` — `dom/dom/accessible.ftl` — “property page” is rendered as “propriété de page” (“page property”), which names a different thing.
-    - Current: `propriété de page`
-    - Source: `property page`
-    - Suggest: `page de propriétés`
-    - The en-US role is a page of properties (a property sheet page). The French inverts the compound and names a property of a page.
-- `a11y-role-marquee` — `dom/dom/accessible.ftl` — Spelling error: "rectancle" instead of "rectangle".
-    - Current: `rectancle de sélection`
-    - Source: `marquee`
-    - Suggest: `rectangle de sélection`
-    - "Rectancle" is not a French word; the correct spelling is "rectangle".
-- `neterror-short-desc-unsafe-content-type` — `toolkit/toolkit/neterror/netError.ftl` — The French says the page contains a file type, but the source says the page is contained in a file type.
-    - Current: `car elle contient un type de fichier`
-    - Source: `The page you are trying to view cannot be shown because it is contained in a file type that may not be safe to open. Please contact the website owners to inform them of this problem.`
-    - Suggest: `car elle est contenue dans un type de fichier`
-    - The en-US "it is contained in a file type that may not be safe" means the page itself is delivered as that file type. "Elle contient" reverses the relationship.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -382,9 +103,11 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (0)
+### 🗑 Retired — the string no longer exists upstream (1)
 
-_Nothing retired._
+- `felt-error-warning-download-attempt-failed-contact-admin` — `browser/browser/enterprise/felt.ftl` — `felt-error-warning-download-attempt-failed-contact-admin` uses a straight apostrophe
+    - Current: `La dernière mise à jour n'a pas pu être téléchargée. Si le problème persiste, contactez votre administrateur pour obtenir de l’aide.`
+    - The tree uses ’ 6082 times against 17 straight.
 
 ---
 
@@ -392,12 +115,12 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 375 |
-| Strings | 19,174 |
-| Missing strings | 0 |
+| Files | 374 |
+| Strings | 19,197 |
+| Missing strings | 1 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
-| Files with no en-US counterpart | 10 |
+| Files with no en-US counterpart | 8 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
@@ -407,26 +130,28 @@ _Nothing retired._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 5 |
+| Typography deviations from this locale's own norm | 4 |
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**1 strings** are not translated yet, concentrated in:
+
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 1
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Files with no en-US counterpart
 
 - `browser/branding/enterprise/brand.ftl`
 - `browser/branding/enterprise/brand.properties`
 - `browser/browser/enterprise/enterprise-policies-descriptions.ftl`
-- `browser/browser/enterprise/enterprise.ftl`
-- `browser/browser/enterprise/felt.ftl`
 - `browser/chrome/overrides/enterprise.properties`
 - `dom/chrome/enterprise.properties`
 - `toolkit/crashreporter/crashreporter-enterprise.ftl`
 - `toolkit/toolkit/enterprise/enterprise.ftl`
 - `toolkit/toolkit/enterprise/felt.ftl`
 
-_234 strings. These files exist in the locale tree but not in the en-US reference — they are maintained elsewhere. The model review is a comparison against en-US, so it skips them entirely; only the checks that need no reference ran. Nothing reported from these files means nothing was looked for, not that they are clean._
+_166 strings. These files exist in the locale tree but not in the en-US reference — they are maintained elsewhere. The model review is a comparison against en-US, so it skips them entirely; only the checks that need no reference ran. Nothing reported from these files means nothing was looked for, not that they are clean._
 
 ### Conventions detected in this locale
 
@@ -434,12 +159,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 1373, `straight-double` 31, `curly-double` 4, `curly-single` 1 | **guillemet** |
-| apostrophe | `typographic` 6082, `straight` 17 | **typographic** |
-| ellipsis | `char` 467 | **char** |
-| dash | `em` 53, `en` 9 | **em** |
-| nbsp | `total` 5112, `before-punctuation` 2061 | _mixed_ |
-| register | `formal` 3165 | **formal** |
+| quotes | `guillemet` 1384, `straight-double` 31, `curly-double` 4, `curly-single` 1 | **guillemet** |
+| apostrophe | `typographic` 6098, `straight` 16 | **typographic** |
+| ellipsis | `char` 463 | **char** |
+| dash | `em` 52, `en` 9 | **em** |
+| nbsp | `total` 5135, `before-punctuation` 2065, `space-before-punctuation` 1 | _mixed_ |
+| register | `formal` 3143 | **formal** |
 
 ---
 
@@ -461,7 +186,7 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ---
 
-## 3. Open findings (92)
+## 3. Open findings (105)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -476,9 +201,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 43 |
-| 3 | Degraded language (grammar, spelling, terminology) | 44 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 2 | Wrong content (says something other than the English) | 51 |
+| 3 | Degraded language (grammar, spelling, terminology) | 50 |
+| 4 | Cosmetic (typography, spacing) | 4 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -590,6 +315,46 @@ _Also listed under their own category below._
     - Source: `{$total ->} [1] Delete [other] Delete all`
     - Suggest: `[one] Supprimer`
     - The en-US deliberately uses “Delete” for one password and “Delete all” for several. The French uses “Delete all” in both cases.
+- `custom-widgets-notification-failed` — `browser/browser/customWidgets.ftl` — « Ouvrez des widgets personnalisés » means opening some widgets, when it should mean opening the Custom Widgets sidebar.
+    - Current: `Ouvrez des widgets personnalisés`
+    - Source: `body: Open custom widgets to see what happened. title: Your widget couldn’t be created`
+    - Suggest: `Ouvrez Widgets personnalisés`
+    - en-US refers to the Custom Widgets feature or panel. The indefinite « des » turns that into 'some custom widgets'.
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — The book titles are mistranslated, and "finished" became « court » (runs).
+    - Current: `Oreilles et préjugés à la page 120 sur 432 et Le Bilboz court avec 5 étoiles`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - Suggest: `Orgueil et préjugés à la page 120 sur 432 et Le Hobbit terminé avec 5 étoiles`
+    - en-US 'Pride and Prejudice' is « Orgueil et préjugés » in French, and 'The Hobbit finished with 5 stars' means the book was finished and rated 5 stars.
+- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — The label translates "plant" as "factory" and "watering" as "water", so it doesn't make sense.
+    - Current: `Un programme d’eau d’usine`
+    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
+    - Suggest: `Un calendrier d’arrosage des plantes`
+    - en-US: 'A plant watering schedule'. « Usine » means an industrial plant (factory), not a plant you grow.
+- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — The example prompt is badly mistranslated: trees and flowers instead of plants, basilica instead of basil, and « aronde » isn't a word.
+    - Current: `Établissez un programme d’arbres qui commence avec trois fleurs aujourd’hui : un monstère tous les 7 jours, du basilique tous les 2 jours et un cactée toutes les 3 semaines. Je peux ajouter, modifier et enlever des plan…`
+    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
+    - Suggest: `Créez un calendrier d’arrosage qui commence avec trois plantes à arroser aujourd’hui : un monstera tous les 7 jours, du basilic tous les 2 jours et un cactus toutes les 3 semaines. Je peux ajouter, modifier et supprimer…`
+    - en-US describes a watering schedule for three plants due today. « basilique » means a basilica, « un cactée » has the wrong gender, and « aronde » doesn't exist.
+- `widget-composer-tip` — `browser/browser/customWidgets.ftl` — The heading drops the idea that more details make widgets better.
+    - Current: `Plus de détails pour les widgets`
+    - Source: `heading: More details make better widgets`
+    - Suggest: `Plus de détails pour de meilleurs widgets`
+    - en-US: 'More details make better widgets'. The French only says 'more details for widgets'.
+- `widget-placeholder-building` — `browser/browser/customWidgets.ftl` — The aria-label reads as an action ("Create the widget") when it should describe a widget being created.
+    - Current: `Créer le widget`
+    - Source: `aria-label: Creating your widget`
+    - Suggest: `Création de votre widget`
+    - The developer comment says this labels the placeholder of a widget that is being made ('Creating your widget'). It isn't a command.
+- `widget-studio-sign-in-calendar-title` — `browser/browser/customWidgets.ftl` — The plural variant says « Séance » (session) instead of « Série » (streak).
+    - Current: `Séance d’entraînement du matin : { $days } jours`
+    - Source: `{$days ->} [one] Morning workout streak: { $days } day [other] Morning workout streak: { $days } days`
+    - Suggest: `Série d’entraînements du matin : { $days } jours`
+    - en-US means 'streak' in both variants. The singular variant uses « Série » correctly, but the plural one changes the meaning.
+- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — 'Your website rules' became "the rules of your website" when it means the user's rules for websites.
+    - Current: `Les règles de votre site web`
+    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
+    - Suggest: `Vos règles pour les sites web`
+    - These are the per-site VPN rules the user set, as opposed to browser rules. The user doesn't own a website.
 - `markup-context-menu-use-in-console` — `devtools/client/inspector.ftl` — "Use in Console" is translated as "Open in Console", which names a different action.
     - Current: `Ouvrir dans la console`
     - Source: `accesskey: U label: Use in Console`
@@ -813,16 +578,16 @@ _Also listed under their own category below._
     - Source: `{ -smart-window-brand-name } is temporarily handling too many requests. This task will try again at its next scheduled time.`
     - Suggest: `Cette tâche réessaiera`
     - "Sera" followed by an infinitive isn't valid French. The source means "will try again".
-- `smartwindow-tasks-notification-expired-max-age-body` — `browser/browser/aiWindow.ftl` — The pronoun "le" refers to "tâche", which is feminine, so it should be "la".
-    - Current: `Vous pouvez le reprendre à tout moment.`
-    - Source: `{$days ->} [one] This task was automatically paused after { $days } day. You can resume it anytime. [other] This task was automatically paused after { $days } days. You can resume it anytime.`
-    - Suggest: `Vous pouvez la reprendre à tout moment.`
-    - The pronoun must agree in gender with its antecedent, "cette tâche" (feminine).
 - `smartwindow-tasks-notification-expired-max-age-body` — `browser/browser/aiWindow.ftl` — The singular [one] variant uses the plural "jours".
     - Current: `au bout de { $days } jours. Vous`
     - Source: `{$days ->} [one] This task was automatically paused after { $days } day. You can resume it anytime. [other] This task was automatically paused after { $days } days. You can resume it anytime.`
     - Suggest: `au bout de { $days } jour. Vous`
     - The [one] variant needs the singular noun, as in the source and in the sibling string.
+- `smartwindow-tasks-notification-expired-max-age-body` — `browser/browser/aiWindow.ftl` — The pronoun "le" refers to "tâche", which is feminine, so it should be "la".
+    - Current: `Vous pouvez le reprendre à tout moment.`
+    - Source: `{$days ->} [one] This task was automatically paused after { $days } day. You can resume it anytime. [other] This task was automatically paused after { $days } days. You can resume it anytime.`
+    - Suggest: `Vous pouvez la reprendre à tout moment.`
+    - The pronoun must agree in gender with its antecedent, "cette tâche" (feminine).
 - `smartwindow-tasks-notification-expired-no-match-body` — `browser/browser/aiWindow.ftl` — The pronoun "le" refers to "tâche", which is feminine, so it should be "la".
     - Current: `Vous pouvez le reprendre à tout moment.`
     - Source: `{$days ->} [one] This task was automatically paused after { $days } day without a match. You can resume it anytime. [other] This task was automatically paused after { $days } days without a match. You can resume it anyt…`
@@ -843,6 +608,16 @@ _Also listed under their own category below._
     - Source: `Match`
     - Suggest: `Correspondance`
     - The comment describes a single result, "condition was met", and the sibling strings use the singular.
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — The example in quotes mixes an imperative (« Suivez ») with an infinitive (« Afficher »).
+    - Current: `Suivez mes lectures, en commençant par Dracula. Afficher`
+    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
+    - Suggest: `Suivez mes lectures, en commençant par Dracula. Affichez`
+    - Both sentences of the example prompt are imperatives in en-US, so they should use the same verb form.
+- `ip-protection-auto-on-promo-success` — `browser/browser/ipProtection.ftl` — The past participle is feminine, but it refers to the setting (« paramètre », masculine).
+    - Current: `Enregistrée.`
+    - Source: `heading: Saved. VPN will turn on whenever you start { -brand-short-name } message: Change this anytime in settings.`
+    - Suggest: `Enregistré.`
+    - It refers to the setting just saved (see « Utiliser ce paramètre »), so it should be masculine.
 - `onboarding-animations-play-button` — `browser/browser/newtab/onboarding.ftl` — The indefinite article "des" means "play some animations" instead of playing the page's animations.
     - Current: `Lire des animations`
     - Source: `label: Play animations`
@@ -901,16 +676,36 @@ _Also listed under their own category below._
     - Source: `description: {$maxPages ->} [one] Add up to { $maxPages } page. [other] Add up to { $maxPages } pages. label: Pages to watch placeholder: https://www.example.com`
     - Suggest: `Pages à surveiller`
     - "Watch" in the sense of monitoring is "surveiller" everywhere else, for example "Surveiller cette page". "Regarder" means looking at something.
+- `widget-studio-card-menu-move-to-sidebar` — `browser/browser/customWidgets.ftl` — “Sidebar” is rendered as « panneau latéral », which conflicts with « barre latérale » in the same feature.
+    - Current: `Déplacer vers le panneau latéral`
+    - Source: `Move to Sidebar`
+    - Suggest: `Déplacer vers la barre latérale`
+    - This is the same inconsistency: « Dans la barre latérale » in the group heading and « barre latérale » in the settings description are the established Firefox fr term.
+- `widget-studio-move-to-sidebar-button` — `browser/browser/customWidgets.ftl` — “Sidebar” is rendered as « panneau latéral » here but as « barre latérale » elsewhere in the same feature.
+    - Current: `Déplacer vers le panneau latéral`
+    - Source: `aria-label: Move “{ $name }” to sidebar label: Move to sidebar`
+    - Suggest: `Déplacer vers la barre latérale`
+    - The group heading (widget-studio-group-sidebar) and the AI controls description use « barre latérale », which is the established Firefox fr term for sidebar. Using « panneau latéral » gives the same destination two names in one surface.
 - `menu-edit-find-next` — `browser/browser/menubar.ftl` — “Find Next” is rendered with “prochain” instead of the expected “suivant” for the next item in a sequence.
     - Current: `Rechercher le prochain`
     - Source: `label: Find Next`
     - Suggest: `Rechercher le suivant`
     - In French, “prochain” refers mainly to time, while “suivant” is the word for the next match in a sequence. “Suivant” also pairs with the next label, “Rechercher le précédent”.
+- `toolbox-onboarding-page-accept-button` — `devtools/client/toolbox.ftl` — The button label uses an imperative instead of the infinitive Firefox fr uses for buttons.
+    - Current: `Acceptez le risque et ouvrez les outils de développement`
+    - Source: `Accept the risk and open Developer Tools`
+    - Suggest: `Accepter le risque et ouvrir les outils de développement`
+    - Firefox fr writes action buttons in the infinitive (e.g. « Accepter le risque et poursuivre »), and the checkbox in this same dialog already uses the infinitive « M’avertir… ».
 - `html-parser-error-no-space-between-public-and-system-ids` — `dom/dom/htmlparser.ftl` — The English word 'system' is left untranslated, unlike the other strings that use 'identifiant système'.
     - Current: `identifiants public et system`
     - Source: `No space between the doctype public and system identifiers.`
     - Suggest: `identifiants public et système`
     - Here 'system identifier' is a descriptive term, not a keyword (the keywords are quoted in uppercase elsewhere). Other strings in this batch render it as 'identifiant système'.
+- `mathml-sub-sup-mismatch` — `dom/dom/layout.ftl` — The English words “subscript/superscript” were left untranslated.
+    - Current: `la paire subscript/superscript est incomplète`
+    - Source: `Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.`
+    - Suggest: `la paire indice/exposant est incomplète`
+    - These are ordinary English words, not MathML element names, and French has standard equivalents: indice and exposant.
 - `keyboard-key-down` — `toolkit/toolkit/global/keys.ftl` — "Down Arrow" is rendered as "Bas", while the left and right keys keep "Flèche".
     - Current: `Bas`
     - Source: `Down Arrow`
@@ -932,18 +727,15 @@ _Also listed under their own category below._
 - `smartwindow-tasks-form-pages` — `browser/browser/aiWindow.ftl` — `smartwindow-tasks-form-pages` uses a straight apostrophe
     - Current: `{$maxPages ->} [one] Ajoutez jusqu'à { $maxPages } page. [other] Ajoutez jusqu’à { $maxPages } pages.`
     - Source: `description: {$maxPages ->} [one] Add up to { $maxPages } page. [other] Add up to { $maxPages } pages. label: Pages to watch placeholder: https://www.example.com`
-    - The tree uses ’ 6082 times against 17 straight.
+    - The tree uses ’ 6098 times against 16 straight.
 - `smartwindow-tasks-form-pages` — `browser/browser/aiWindow.ftl` — The [one] variant uses a straight apostrophe instead of the typographic one.
     - Current: `jusqu'à`
     - Source: `description: {$maxPages ->} [one] Add up to { $maxPages } page. [other] Add up to { $maxPages } pages. label: Pages to watch placeholder: https://www.example.com`
     - Suggest: `jusqu’à`
     - This locale uses ’ as its apostrophe, and the [other] variant already does.
-- `felt-error-warning-download-attempt-failed-contact-admin` — `browser/browser/enterprise/felt.ftl` — `felt-error-warning-download-attempt-failed-contact-admin` uses a straight apostrophe
-    - Current: `La dernière mise à jour n'a pas pu être téléchargée. Si le problème persiste, contactez votre administrateur pour obtenir de l’aide.`
-    - The tree uses ’ 6082 times against 17 straight.
 - `felt-error-warning-download-attempt-failed-contact-admin` — `toolkit/toolkit/enterprise/felt.ftl` — `felt-error-warning-download-attempt-failed-contact-admin` uses a straight apostrophe
     - Current: `La dernière mise à jour n'a pas pu être téléchargée. Si le problème persiste, contactez votre administrateur pour obtenir de l’aide.`
-    - The tree uses ’ 6082 times against 17 straight.
+    - The tree uses ’ 6098 times against 16 straight.
 - `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — The tooltip uses a plain hyphen where the source has an em dash, against the locale's em-dash convention.
     - Current: `» - Chemin`
     - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`

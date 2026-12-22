@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 814 of 18,940 |
+| **Strings reviewed this run** | 12 of 18,951 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,527 +18,13 @@ Also for sk: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (43)
+### 🆕 New findings (0)
 
-- `csp-report-uri-parse-error` — `dom/dom/csp.ftl` — "couldn't parse report URI" is translated as "couldn't process the report", so the URI isn't mentioned.
-    - Current: `Nebolo možné spracovať správu:`
-    - Source: `Content-Security-Policy: couldn’t parse report URI: { $uri }`
-    - Suggest: `Nebolo možné spracovať URI správy:`
-    - The en-US and the developer comment are about the report URI failing to parse, not the report itself.
-- `csp-ignoring-invalid-report-group` — `dom/dom/csp.ftl` — "report-to directive group" is translated as "skupina príkazov" (group of commands), and report-to is dropped.
-    - Current: `Ignoruje sa skupina príkazov ‘{ $group }’`
-    - Source: `Content-Security-Policy: Ignoring report-to directive group ‘{ $group }’ with invalid token ‘{ $character }’.`
-    - Suggest: `Ignoruje sa skupina ‘{ $group }’ direktívy report-to`
-    - The source names the report-to directive. "Príkazy" means commands and is not the term used for directives elsewhere in this file.
-- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — "with no valid nonce or hash" is translated as "with an invalid nonce and hash".
-    - Current: `s neplatným nonce a hash`
-    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
-    - Suggest: `bez platného nonce alebo hashu`
-    - The source covers the case where there is no valid nonce or hash, including when they are absent. The translation only describes having an invalid nonce and an invalid hash.
-- `csp-upgrade-insecure-request` — `dom/dom/csp.ftl` — "insecure request" is translated as "nebezpečná" (dangerous), not "nezabezpečená" (unsecured).
-    - Current: `Mení sa nebezpečná požiadavka`
-    - Source: `Content-Security-Policy: Upgrading insecure request ‘{ $url }’ to use ‘{ $scheme }’`
-    - Suggest: `Mení sa nezabezpečená požiadavka`
-    - "Insecure" means not secured, as in csp-block-all-mixed-content ("nezabezpečená požiadavka"). "Nebezpečná" means dangerous, which is a different claim.
-- `csp-report-invalid-uri` — `dom/dom/csp.ftl` — Straight double quotes are used where the locale convention is curly double quotes.
-    - Current: `"{ $uri }"`
-    - Source: `Content-Security-Policy: Tried to send report to invalid URI: “{ $uri }”`
-    - Suggest: `“{ $uri }”`
-    - The locale convention is curly double quotes, and the source uses “ ”.
-- `csp-report-only-generic-violation` — `dom/dom/csp.ftl` — The closing quotation mark is an opening-style “ instead of ”.
-    - Current: `“{ $directive }“`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block the loading of a resource ({ $effectiveDirective }) at { $source } because it violates the following directive: “{ $directive }”`
-    - Suggest: `“{ $directive }”`
-    - The source closes with ” and so does the matching non-report-only string. This one ends with the wrong mark.
-- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The closing single quote is ‘ instead of ’.
-    - Current: `‘{ $directive }‘`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
-    - Suggest: `‘{ $directive }’`
-    - The source closes with ’. The translation uses an opening-style quote at both ends.
-- `dom-deprecated-window-controllers` — `dom/dom/deprecations.ftl` — The feminine pronoun "ju" doesn't agree with anything; the subject "Používanie" is neuter and the API names have no gender.
-    - Current: `Nepoužívajte ju na detekciu UA.`
-    - Source: `window.controllers/Controllers is deprecated. Do not use it for UA detection.`
-    - Suggest: `Nepoužívajte ho na detekciu UA.`
-    - The second sentence refers back to window.controllers/Controllers (en-US "it"). "ju" is feminine accusative, but nothing in the first sentence is feminine. This is an agreement error.
-- `dom-fullscreen-denied-mouse-event-only-left-button` — `dom/dom/dom.ftl` — The adverb "zvnútra" is wrongly written as two words.
-    - Current: `z vnútra`
-    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was called from inside a mouse event handler not triggered by left mouse button.`
-    - Suggest: `zvnútra`
-    - In Slovak the adverb meaning "from inside" is written as one word, "zvnútra".
-- `dom-deprecated-testing-method` — `dom/dom/deprecations.ftl` — A space was added inside the code identifier deprecatedMethod().
-    - Current: `deprecatedMethod ()`
-    - Source: `TestingDeprecatedInterface.deprecatedMethod() is a testing-only method and this is its testing deprecation message.`
-    - Suggest: `deprecatedMethod()`
-    - The en-US gives the method call as TestingDeprecatedInterface.deprecatedMethod() with no space. A code identifier should be copied exactly.
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — The translation drops "containing", so it says any element of the document instead of the elements that contain the document.
-    - Current: `minimálne jeden prvok dokumentu nie je iframe`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `minimálne jeden z prvkov obsahujúcich dokument nie je iframe`
-    - The en-US says "one of the document's containing elements", meaning the frames that contain the document. "jeden prvok dokumentu" means any element inside the document, which is a different and misleading condition.
-- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — The translation says the element moved the document, but the source means the element moved to another document.
-    - Current: `prvok, ktorý o to požiadal, presunul dokument`
-    - Source: `Request for fullscreen was denied because requesting element has moved document.`
-    - Suggest: `prvok, ktorý o to požiadal, bol presunutý do iného dokumentu`
-    - The en-US 'requesting element has moved document' means the element now belongs to a different document. The sk says the element moved the document, which is a different statement.
-- `dom-fullscreen-exit-window-focus` — `dom/dom/dom.ftl` — The word 'preto' ('therefore') is used where 'pretože' ('because') is needed, so cause and effect are reversed.
-    - Current: `bol ukončený, preto v popredí`
-    - Source: `Exited fullscreen because a window was focused.`
-    - Suggest: `bol ukončený, pretože v popredí`
-    - The source says fullscreen ended because a window was focused. With 'preto' the sk says fullscreen ended, therefore a window is in the foreground.
-- `html-parser-encoding-speculation-fail-meta` — `dom/dom/htmlparser.ftl` — 'Reparsed' is translated as 'upravený' ('modified') instead of 'parsed again'.
-    - Current: `Začiatok dokumentu bol upravený`
-    - Source: `The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.`
-    - Suggest: `Začiatok dokumentu bol spracovaný znova`
-    - The start of the document is parsed again, not modified. The sibling string speculation-fail-2022 correctly uses 'spracovaný znova'.
-- `html-parser-encoding-speculation-fail-xml` — `dom/dom/htmlparser.ftl` — 'Reparsed' is translated as 'upravený' ('modified') instead of 'parsed again'.
-    - Current: `Začiatok dokumentu bol upravený`
-    - Source: `The start of the document was reparsed, because there were non-ASCII characters in the part of the document that was unsuccessfully searched for a meta tag before falling back to the XML declaration syntax. A meta tag a…`
-    - Suggest: `Začiatok dokumentu bol spracovaný znova`
-    - The start of the document is parsed again, not modified. The sibling string speculation-fail-2022 correctly uses 'spracovaný znova'.
-- `html-parser-encoding-no-decl` — `dom/dom/htmlparser.ftl` — A comma is missing, so the three alternatives read as 'in the HTTP header by means of a meta tag'.
-    - Current: `v hlavičke HTTP Content-Type pomocou značky meta`
-    - Source: `The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a byte order mar…`
-    - Suggest: `v hlavičke HTTP Content-Type, pomocou značky meta`
-    - The source lists three separate ways to declare the encoding: the HTTP header, a meta tag, or a BOM. Without the comma, the sk merges the first two.
-- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — A comma is missing, so the three alternatives read as 'in the HTTP header by means of a meta tag'.
-    - Current: `v hlavičke HTTP Content-Type pomocou značky meta`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `v hlavičke HTTP Content-Type, pomocou značky meta`
-    - The source lists three separate ways to declare the encoding: the HTTP header, a meta tag, or a BOM. Without the comma, the sk merges the first two.
-- `html-parser-encoding-error-frame` — `dom/dom/htmlparser.ftl` — A comma is missing, so the three alternatives read as 'in the HTTP header by means of a meta tag'.
-    - Current: `v hlavičke HTTP Content-Type pomocou značky meta`
-    - Source: `The byte stream was erroneous according to the character encoding that was inherited from the parent document. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a by…`
-    - Suggest: `v hlavičke HTTP Content-Type, pomocou značky meta`
-    - The source lists three separate ways to declare the encoding: the HTTP header, a meta tag, or a BOM. Without the comma, the sk merges the first two.
-- `html-parser-error-not-semicolon-terminated` — `dom/dom/htmlparser.ftl` — "Semicolon" is translated as "dvojbodka" (colon) instead of "bodkočiarka".
-    - Current: `ukončená dvojbodkou`
-    - Source: `Named character reference was not terminated by a semicolon. (Or “&” should have been escaped as “&amp;”.)`
-    - Suggest: `ukončená bodkočiarkou`
-    - The en-US says the reference was not terminated by a semicolon (;). "Dvojbodka" is a colon (:), so the message names the wrong character.
-- `html-parser-error-unquoted-attribute-start-lt` — `dom/dom/htmlparser.ftl` — The adjective "uzatvárací" is used where the participle "uzatvárajúci" is needed.
-    - Current: `uzatvárací túto značku`
-    - Source: `“<” at the start of an unquoted attribute value. Probable cause: Missing “>” immediately before.`
-    - Suggest: `uzatvárajúci túto značku`
-    - "Uzatvárací" is a plain adjective and cannot take an object such as "túto značku". It needs the participle "uzatvárajúci", which the sibling string html-parser-error-unquoted-attribute-lt already uses.
-- `html-parser-error-unquoted-attribute-start-equals` — `dom/dom/htmlparser.ftl` — "Duplicate" is left out, and straight single quotes are used instead of the curly-double quotes used everywhere else.
-    - Current: `zatúlaný znak 'rovná sa'`
-    - Source: `“=” at the start of an unquoted attribute value. Probable cause: Stray duplicate equals sign.`
-    - Suggest: `zatúlaný duplicitný znak “=”`
-    - The en-US gives the cause as a stray duplicate equals sign. The translation drops "duplicate", which makes the cause less precise. It also wraps the term in straight single quotes, unlike the “=” notation used in the rest of the file.
-- `html-parser-error-heading-when-heading-open` — `dom/dom/htmlparser.ftl` — “Heading” is translated as “Hlavička” (header) instead of “Nadpis” (heading).
-    - Current: `Hlavička nemôže byť potomkom inej hlavičky.`
-    - Source: `Heading cannot be a child of another heading.`
-    - Suggest: `Nadpis nemôže byť potomkom iného nadpisu.`
-    - The error is about heading elements (h1–h6). “Hlavička” means header or head, which is a different HTML concept.
-- `html-parser-error-no-select-in-table-scope` — `dom/dom/htmlparser.ftl` — The translation says “select” is not allowed in a table, but the source says no “select” element is open in table scope.
-    - Current: `Prvok “select” nie je povolený v prvku tabuľky.`
-    - Source: `No “select” in table scope.`
-    - Suggest: `V rozsahu tabuľky sa nenachádza žiadny prvok “select”.`
-    - The en-US reports that the parser found no open select element in table scope. The sk turns this into a rule that select is forbidden inside tables, which is a different error.
-- `html-parser-error-deep-tree` — `dom/dom/htmlparser.ftl` — The translation drops “deep”, so it says the tree will be reduced to 513 elements instead of flattened to a depth of 513 elements.
-    - Current: `Bude zúžený na 513 prvkov.`
-    - Source: `The document tree is too deep. The tree will be flattened to be 513 elements deep.`
-    - Suggest: `Bude sploštený na hĺbku 513 prvkov.`
-    - The source limits the nesting depth to 513 levels. The sk reads as if the total number of elements becomes 513.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — Closing quote after “The Principal Writing Mode” is an opening curly quote instead of a closing one.
-    - Current: `“The Principal Writing Mode“`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `“The Principal Writing Mode”`
-    - Every other quotation in the string uses “…”; here the closing mark is “ instead of ”.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — Double space between “CSS” and “writing-mode” in the displayed text.
-    - Current: `CSS  “writing-mode”`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `CSS “writing-mode”`
-    - Users see the extra space in the console message. The source has a single space here.
-- `layout-compositor-animation-warning-non-scaling-stroke` — `dom/dom/layout.ftl` — “non-scaling-stroke elements” is rendered as “elements without scaling”, which drops the stroke.
-    - Current: `prvky bez zmeny mierky`
-    - Source: `Animations of ‘transform’ on content containing non-scaling-stroke elements cannot be run on the compositor`
-    - Suggest: `prvky s ťahom bez zmeny mierky (non-scaling-stroke)`
-    - The source refers to elements that use a non-scaling stroke (vector-effect: non-scaling-stroke), not to elements that don't scale. The translation names a different condition.
-- `layout-image-map-rect-bounds-error` — `dom/dom/layout.ftl` — Uses straight double quotes where the locale uses curly double quotes.
-    - Current: `Atribút "coords" príkazu <area shape="rect"> nie je vo formáte "left,top,right,bottom".`
-    - Source: `The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.`
-    - Suggest: `Atribút “coords” príkazu <area shape="rect"> nie je vo formáte “left,top,right,bottom”.`
-    - The locale convention is curly double quotes, and the sibling strings in this file use “…”. The attribute value inside the HTML tag keeps its straight quotes.
-- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — Uses straight double quotes where the locale uses curly double quotes.
-    - Current: `Atribút "coords" príkazu <area shape="poly"> nie je v požadovanom formáte "x1,y1,x2,y2 …".`
-    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
-    - Suggest: `Atribút “coords” príkazu <area shape="poly"> nie je v požadovanom formáte “x1,y1,x2,y2 …”.`
-    - The locale convention is curly double quotes, and the sibling strings in this file use “…”.
-- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — The closing quote after the snippet placeholder is missing.
-    - Current: `'{ $snippet }.`
-    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `'{ $snippet }'.`
-    - The source puts the snippet in quotes. The translation opens a quote but never closes it, unlike every sibling string.
-- `css-attribute-selector-bad-value` — `dom/dom/layout.ftl` — 'v atribúte selektor' is ungrammatical and reverses the noun relationship; it should be 'v selektore atribútu'.
-    - Current: `v atribúte selektor`
-    - Source: `Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.`
-    - Suggest: `v selektore atribútu`
-    - The source says 'in attribute selector'. The Slovak puts 'selektor' in the nominative after a locative noun, which is grammatically wrong. Sibling strings use 'v selektore atribútu'.
-- `security-check-load-uri-error` — `dom/dom/security.ftl` — The impersonal 'nemožno načítať' makes the content the thing that can't be loaded, when the source says the content may not load the target.
-    - Current: `nemožno načítať alebo odkazovať na`
-    - Source: `Security Error: Content at { $source } may not load or link to { $target }.`
-    - Suggest: `nemôže načítať alebo odkazovať na`
-    - en-US: 'Content at { $source } may not load or link to { $target }' – the content is the subject doing the loading. 'Obsah … nemožno načítať' reads as 'the content cannot be loaded'. The sibling string security-check-same-origin-error correctly uses 'nemôže načítať'.
-- `accessibility-infobar-text-label-issue-figure` — `devtools/shared/highlighters.ftl` — 'Figures' (HTML figure elements) is translated as 'Čísla' (numbers).
-    - Current: `Čísla s voliteľnými titulkami`
-    - Source: `Figures with optional captions should be labeled.`
-    - Suggest: `Obrázky s voliteľnými popismi`
-    - The check is about HTML <figure> elements with optional captions (figcaption), not numbers. Also, 'titulky' usually means subtitles, not captions.
-- `css-media-query-expected-feature-name` — `dom/dom/layout.ftl` — Straight single quotes around the snippet, where the source and the sibling CSS messages use ‘ ’.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected media feature name but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The source uses typographic quotes ‘…’, and so does the neighbouring string css-media-query-unexpected-token. This one uses straight ASCII quotes.
-- `accessibility-enable-disabled-by-pref` — `devtools/client/accessibility.ftl` — Wrong preposition: a preference located in settings is "v nastaveniach", not "na nastaveniach".
-    - Current: `predvoľby na nastaveniach súkromia`
-    - Source: `Accessibility service can not be turned on. It is turned off via accessibility services privacy preference.`
-    - Suggest: `predvoľby v nastaveniach súkromia`
-    - In Slovak, something inside the settings is expressed with "v" + locative ("v nastaveniach"); "na nastaveniach" is ungrammatical in this context.
-- `profile-locked-title` — `toolkit/toolkit/global/profileStartup.ftl` — "Close" is translated as "Restart" in the title and button label that close the running application.
-    - Current: `Reštartovať { -brand-product-name }`
-    - Source: `Close { -brand-product-name }`
-    - Suggest: `Zavrieť { -brand-product-name }`
-    - The en-US says "Close { -brand-product-name }". The developer comment says this string is also the label of the button that closes the running copy of the application. "Reštartovať" means "Restart", so the button is labelled with the wrong action.
-- `smartwindow-tasks-panel-empty-description` — `browser/browser/aiWindow.ftl` — The plural "zmeny" doesn't agree with the singular feminine pronoun "ju" later in the sentence.
-    - Current: `Opíšte zmeny, ktoré chcete sledovať`
-    - Source: `Describe a change to watch for on pages you choose. { -smart-window-brand-name } will notify you when it finds it.`
-    - Suggest: `Opíšte zmenu, ktorú chcete sledovať`
-    - The en-US says "Describe a change" (singular), and the Slovak sentence later uses "ju" (singular feminine) to refer back to it. The plural "zmeny, ktoré" creates a number-agreement error.
-- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The placeholder runs "Príklady:" and both examples together on one line, but the developer comment asks for each on its own line.
-    - Current: `Príklady: Nové slúchadlá JBL Tune 670NC do 50 dolárov (nerepasované). Recept na lasagne sa nachádza na domovskej stránke blogu.`
-    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
-    - Suggest: `Príklady: Nové slúchadlá JBL Tune 670NC do 50 dolárov (nerepasované). Recept na lasagne sa nachádza na domovskej stránke blogu.`
-    - The developer comment says the placeholder's line breaks are kept on display and that "Examples:" and each example must be on separate lines. The en-US has three lines, but the sk text has none of these line breaks, so the examples will run together.
-- `smartwindow-tasks-page-blocked-title` — `browser/browser/aiWindow.ftl` — The translation leaves out "tasks", so it says the Smart Window itself is blocked instead of its tasks.
-    - Current: `{ -smart-window-brand-name } sú blokované`
-    - Source: `{ -smart-window-brand-name } tasks are blocked in AI controls`
-    - Suggest: `Úlohy v { -smart-window-brand-name } sú blokované`
-    - The en-US says "{ -smart-window-brand-name } tasks are blocked in AI controls". The sk drops "Úlohy" (tasks), so it now says the whole feature is blocked. The other strings in this file render the phrase as "Úlohy v { -smart-window-brand-name }".
-- `smartwindow-tasks-form-error-max-urls` — `browser/browser/aiWindow.ftl` — "Watch" (monitor) is translated as "pozrieť si" (view/look at), which gives the limit message a different meaning.
-    - Current: `Môžete si pozrieť maximálne`
-    - Source: `{$maxUrls ->} [one] You can watch up to { $maxUrls } page. Delete it to add another. [other] You can watch up to { $maxUrls } pages. Delete one to add another.`
-    - Suggest: `Môžete sledovať maximálne`
-    - Here "watch up to N pages" means monitoring pages. The rest of the feature uses "sledovať" for this. "Môžete si pozrieť" means "you can view/look at", which misstates what the limit applies to. The same wording appears in all plural variants.
-- `xpath-bad-bang` — `dom/dom/xslt.ftl` — Straight single quotes used around ‘!’ instead of typographic quotes.
-    - Current: `'!'`
-    - Source: `XPath parse failure: ‘!’ unexpected, negation is not():`
-    - Suggest: `‘!’`
-    - The en-US uses typographic quotes ‘!’ and the sk locale predominantly uses curly quotes; straight apostrophes deviate from the convention.
-- `whypaused-assert` — `devtools/shared/debugger-paused-reasons.ftl` — Wrong case after the preposition "na": the accusative "aserciu" is used where the locative "asercii" is needed.
-    - Current: `Pozastavené na aserciu`
-    - Source: `Paused on assertion`
-    - Suggest: `Pozastavené na asercii`
-    - "Paused on assertion" describes a location (where execution stopped). Here "na" needs the locative "na asercii", like "pozastavené na zarážke". The accusative "na aserciu" is ungrammatical in this context.
-- `onboarding-many-tabs-subtitle` — `browser/browser/newtab/onboarding.ftl` — The opening question uses an infinitive ("Nechať otvorených veľa kariet?"), so it reads as an offer to leave tabs open instead of asking whether the user keeps many tabs open.
-    - Current: `Nechať otvorených veľa kariet?`
-    - Source: `Keep a lot of tabs open? Try your tabs on the side for a more streamlined view. Or keep it classic with tabs on the top. Switch anytime.`
-    - Suggest: `Máte otvorených veľa kariet?`
-    - The en-US "Keep a lot of tabs open?" is short for "Do you keep a lot of tabs open?" and asks about the user's habit. The Slovak infinitive question means "Should many tabs be left open?", which is a different question.
+_No new findings._
 
-### ✅ Fixed since the last run (92)
+### ✅ Fixed since the last run (0)
 
-- `fxa-signout-dialog-body-aiwindow` — `browser/browser/aiWindow.ftl` — “Open { -smart-window-brand-name }” (meaning any Smart Windows that are open) became “by opening Smart Window”, and the verb has no clear subject.
-    - Current: `Otvorením { -smart-window-brand-name } sa prepnú na klasické okná.`
-    - Source: `Synced data will remain in your account. Open { -smart-window-brand-name } will switch to Classic Windows.`
-    - Suggest: `Otvorené okná { -smart-window-brand-name } sa prepnú na klasické okná.`
-    - The source says that Smart Windows that are currently open will switch to Classic Windows when the user signs out. The translation instead says that opening a Smart Window causes some unstated things to switch.
-- `popup-warning-exceeded-with-redirect-message` — `browser/browser/browser.ftl` — The [one] variant leaves out "viac ako" (more than), so it states the wrong number of blocked pop-ups.
-    - Current: `[one] { -brand-short-name } zabránil tejto stránke v otvorení { $popupCount } vyskakovacieho okna a presmerovania.`
-    - Source: `{$popupCount ->} [other] { -brand-short-name } prevented this site from opening more than { $popupCount } pop-up windows and redirecting.`
-    - Suggest: `[one] { -brand-short-name } zabránil tejto stránke v otvorení viac ako { $popupCount } vyskakovacieho okna a presmerovania.`
-    - The source says the site was prevented from opening "more than { $popupCount }" pop-ups. The [few] and [other] variants keep "viac ako", but the [one] variant drops it and says exactly that many.
-- `ipp-activator-breakage-turn-off-warning` — `browser/browser/ipProtection.ftl` — The “turn off” warning was translated as the “sign in” variant, adding an instruction the source does not give.
-    - Current: `Skúste sa prihlásiť alebo vypnúť VPN počas používania tejto webovej stránky.`
-    - Source: `<strong>This website may not work with a VPN.</strong> Try turning VPN off while you use this website.`
-    - Suggest: `Skúste vypnúť VPN počas používania tejto webovej stránky.`
-    - en-US for this id is only “Try turning VPN off while you use this website.”; the sign-in suggestion belongs to ipp-activator-breakage-sign-in-warning, so both sk strings are now identical.
-- `ipprotection-summer-promo-offramp-generic-description-default-browser-users-no-upgrade` — `browser/browser/ipProtection.ftl` — "more than 20 locations" is rendered as "až 20 ďalších lokalít" (up to 20 additional locations).
-    - Current: `až 20 ďalších lokalít`
-    - Source: `Use your { $maxUsage } GB and more than 20 locations for extra privacy to make your browsing harder to trace back to you.`
-    - Suggest: `viac ako 20 lokalít`
-    - The en-US says the user gets more than 20 locations. The Slovak says "up to 20 additional locations", which gives a different number: an upper limit of 20, or 20 on top of some other set, instead of more than 20 in total.
-- `toolbar-button-mini-window` — `browser/browser/miniWindow.ftl` — "Miniatúrne" is wrongly capitalized mid-phrase, and every other Mini Window string uses lowercase.
-    - Current: `Použiť Miniatúrne okno`
-    - Source: `label: Mini Window tooltiptext: Use Mini Window`
-    - Suggest: `Použiť miniatúrne okno`
-    - Slovak doesn't capitalize common nouns or adjectives in the middle of a phrase. The rest of the file uses lowercase "miniatúrne okno".
-- `cfr-doorhanger-doh-body` — `browser/browser/newtab/asrouter.ftl` — The hedge "whenever possible" is dropped, turning a conditional routing claim into an unconditional one.
-    - Current: `teraz posiela vaše požiadavky DNS na partnerskú službu v záujme vašej ochrany zabezpečene`
-    - Source: `Your privacy matters. { -brand-short-name } now securely routes your DNS requests whenever possible to a partner service to protect you while you browse.`
-    - Suggest: `teraz vždy, keď je to možné, bezpečne posiela vaše požiadavky DNS partnerskej službe, aby vás chránil pri prehliadaní`
-    - The en-US says requests are routed securely "whenever possible"; without that limit the sk asserts that all DNS requests always go to the partner service.
-- `home-prefs-support-firefox-header-srd` — `browser/browser/newtab/newtab.ftl` — "Support Firefox" (a call to support the product) is rendered as "Support for Firefox", i.e. technical assistance.
-    - Current: `Podpora pre { -brand-product-name(case: "acc") }`
-    - Source: `label: Support { -brand-product-name }`
-    - Suggest: `Podporiť { -brand-product-name }`
-    - The section carries the sponsors/mission message, so "Support" is a verb; the matching newtab-promo-card-title in the same file correctly uses "Podporiť".
-- `newtab-custom-close-menu-button` — `browser/browser/newtab/newtab.ftl` — The screen-reader label for "Close menu" reads as "the menu named Close".
-    - Current: `Ponuka Zavrieť`
-    - Source: `aria-label: Close menu title: Close`
-    - Suggest: `Zavrieť ponuku`
-    - In the en-US the .aria-label is the action "Close menu" (verb + object); the sk inverts it into a noun phrase naming a menu called "Close".
-- `newtab-sports-widget-follow-teams-title` — `browser/browser/newtab/newtab.ftl` — The translation drops "up to": it tells users to follow exactly N teams, not at most N.
-    - Current: `Sledujte { $number } tímov`
-    - Source: `{$number ->} [other] Follow up to { $number } teams`
-    - Suggest: `Sledujte až { $number } tímov`
-    - The source says "Follow up to { $number } teams", and the developer comment confirms $number is the maximum number of teams the user can follow. The Slovak reads as "Follow N teams". The same fix (add "až" or "najviac") applies to the one and few variants.
-- `newtab-sports-widget-world-cup-champions` — `browser/browser/newtab/newtab.ftl` — "2026 World Cup Champions" is rendered as just the name of the tournament, dropping "Champions".
-    - Current: `Majstrovstvá sveta vo futbale 2026`
-    - Source: `2026 World Cup Champions`
-    - Suggest: `Majstri sveta vo futbale 2026`
-    - The string labels the winning team on a result card; the sk says only "2026 FIFA World Cup". The sibling short label is correctly "Šampióni 2026".
-- `newtab-widget-lists-celebration-subhead` — `browser/browser/newtab/newtab.ftl` — "All clear" (a celebration that nothing is left to do) is rendered as the command "Clear everything".
-    - Current: `Vymazať všetko`
-    - Source: `All clear`
-    - Suggest: `Všetko hotovo`
-    - The string is a celebration subhead shown under "Dobrá práca" after the list is finished, not an action; "Vymazať všetko" reads as a button that deletes the list.
-- `onboarding-focused-tabs-subtitle` — `browser/browser/newtab/onboarding.ftl` — "tabs on the top" is translated as "bookmarks on the top".
-    - Current: `Alebo to ponechajte klasické so záložkami navrchu.`
-    - Source: `For a streamlined view that can help you stay focused, try your tabs on the side. Or keep it classic with tabs on the top. Switch anytime.`
-    - Suggest: `Alebo to ponechajte klasické s kartami navrchu.`
-    - Same defect as in onboarding-many-tabs-subtitle: the tab-layout choice is described with "záložky" (bookmarks) instead of "karty" (tabs).
-- `onboarding-many-tabs-subtitle` — `browser/browser/newtab/onboarding.ftl` — "tabs on the top" is translated as "bookmarks on the top".
-    - Current: `Alebo to ponechajte klasické so záložkami navrchu.`
-    - Source: `Keep a lot of tabs open? Try your tabs on the side for a more streamlined view. Or keep it classic with tabs on the top. Switch anytime.`
-    - Suggest: `Alebo to ponechajte klasické s kartami navrchu.`
-    - The screen chooses between tabs on the side and tabs on top; "záložky" means bookmarks. The adjacent label onboarding-new-horizontal-tabs-label correctly uses "Karty v hornej časti".
-- `panic-button-delete-history` — `browser/browser/panicButton.ftl` — "Delete Recent History" drops "recent", claiming the browsing history is cleared.
-    - Current: `vymažete <strong>históriu</strong> prehliadania`
-    - Source: `Delete Recent <strong>History</strong>`
-    - Suggest: `vymažete nedávnu <strong>históriu</strong> prehliadania`
-    - The parallel item panic-button-delete-cookies keeps "nedávno vytvorené"; here the time-limited scope is dropped, so the line states the whole browsing history will be deleted.
-- `fonts-langgroup-other` — `browser/browser/preferences/fonts.ftl` — “Other Writing Systems” rendered as “Other font types”, naming the wrong thing in a list of scripts/languages.
-    - Current: `Iné typy písma`
-    - Source: `label: Other Writing Systems`
-    - Suggest: `Iné systémy písma`
-    - This entry is the last item of the language/script group list (Arabic, Armenian, … Tibetan, Unified Canadian Syllabary). “Iné typy písma” means “other font types”, which is a different category from a writing system, and conflicts with the purpose of the dropdown (choosing fonts *for* a script).
-- `autofill-address-neighborhood` — `browser/browser/preferences/formAutofill.ftl` — “Neighborhood” as an administrative sublocality rendered as “Susedstvo”.
-    - Current: `Susedstvo`
-    - Source: `Neighborhood`
-    - Suggest: `Štvrť`
-    - The developer comment says this is a sublocality (civil entity below a locality) used in Iran and Mexico; Slovak “susedstvo” denotes neighbourliness/vicinity, not a named city district, which is “štvrť”.
-- `more-from-moz-mozilla-monitor-card` — `browser/browser/preferences/moreFromMozilla.ftl` — “Find out where your personal info has been exposed online” becomes “find out whether your data was in a breach”.
-    - Current: `zistite, či boli vaše osobné údaje súčasťou úniku údajov`
-    - Source: `description: Find out where your personal info has been exposed online with a free scan. label: { -mozmonitor-brand-name }`
-    - Suggest: `zistite, kde boli vaše osobné údaje zverejnené online`
-    - The source promises to show *where* the data was exposed; the Slovak reduces it to a yes/no answer about a breach, describing a different service output.
-- `more-from-moz-thunderbird-card` — `browser/browser/preferences/moreFromMozilla.ftl` — Card description adds a sentence about filtering and organizing that the source does not contain.
-    - Current: `Filtrujte a usporiadajte ich tak, ako chcete.`
-    - Source: `description: Access your email, calendars, and contacts in one fast app. label: { -thunderbird-brand-name }`
-    - Suggest: `(odstrániť – zdroj uvádza len „Access your email, calendars, and contacts in one fast app.“)`
-    - en-US description is a single sentence; the extra sentence asserts a product capability that the string does not claim.
-- `preferences-doh-overview-custom` — `browser/browser/preferences/preferences.ftl` — Custom DoH description asserts the DNS is not controlled by your provider instead of saying you control the provider and fallback.
-    - Current: `Vždy sa použije zabezpečené DNS, ktoré nie je kontrolované vaším poskytovateľom.`
-    - Source: `description: Always use secure DNS with control over your provider and fallback behavior. label: Custom`
-    - Suggest: `Vždy sa použije zabezpečené DNS s možnosťou zvoliť si poskytovateľa a záložné správanie.`
-    - en-US: “Always use secure DNS with control over your provider and fallback behavior.” The Slovak drops the user-control point and instead makes a claim about who does not control the resolver, which is a different statement about how the mode behaves.
-- `preferences-doh-radio-custom` — `browser/browser/preferences/preferences.ftl` — Same wrong description on the Custom DoH radio option.
-    - Current: `Vždy sa použije zabezpečené DNS, ktoré nie je kontrolované vaším poskytovateľom`
-    - Source: `description: Always use secure DNS with control over your provider and fallback behavior label: Custom`
-    - Suggest: `Vždy sa použije zabezpečené DNS s možnosťou zvoliť si poskytovateľa a záložné správanie`
-    - en-US: “Always use secure DNS with control over your provider and fallback behavior”. The Slovak states the provider does not control the DNS, which is not what the source says and misdescribes the setting.
-- `preferences-web-appearance-link` — `browser/browser/preferences/preferences.ftl` — Points users to the Add-ons Manager window instead of “Extensions & Themes”.
-    - Current: `môžete spravovať v okne Správcu doplnkov`
-    - Source: `label: Manage { -brand-short-name } themes in Extensions & Themes`
-    - Suggest: `môžete spravovať v časti Rozšírenia a témy`
-    - en-US says “Manage { -brand-short-name } themes in Extensions & Themes”, which is the name used elsewhere in this file (addons-button-label2 = Rozšírenia a témy vzhľadu); naming a different UI surface misdirects the user.
-- `update-setting-write-failure-message2` — `browser/browser/preferences/preferences.ftl` — "Full control to this file" is weakened to "correct permissions", the file is no longer mentioned, and the sentence ends with a stray comma.
-    - Current: `udelením správnych oprávnení pre skupinu Používatelia,`
-    - Source: `{ -brand-short-name } encountered an error and didn’t save this change. Note that changing this update setting requires permission to write to the file below. You or a system administrator may be able to resolve the err…`
-    - Suggest: `udelením úplného prístupu k tomuto súboru skupine Používatelia.`
-    - The en-US gives a specific instruction: grant the Users group full control of this file. The Slovak only says to grant "correct permissions" to the group, which is vague and drops the file. The sentence also ends with a comma where it should end with a period.
-- `protection-report-page-summary` — `browser/browser/protections.ftl` — The hedged "can protect" is rendered as a flat assertion that Firefox is protecting the user, even though this string is shown only when all protections are off.
-    - Current: `{ -brand-short-name } chráni vaše súkromie počas prehliadania.`
-    - Source: `{ -brand-short-name } can protect your privacy behind the scenes while you browse. This is a personalized summary of those protections, including tools to take control of your online security.`
-    - Suggest: `{ -brand-short-name } dokáže chrániť vaše súkromie počas prehliadania.`
-    - The developer comment states explicitly: "This message shows when all privacy protections are turned off, which is why we use the word 'can'". The sk text is word-for-word identical to protection-report-page-summary-default, so the deliberate distinction between "can protect" (nothing on) and "protects" (actively protecting) is lost and the product claims protection it is not performing.
-- `protections-panel-smartblock-desc-label` — `browser/browser/protectionsPanel.ftl` — "blocks tracking content" is rendered as "blocks the tracking of content".
-    - Current: `blokuje sledovanie obsahu`
-    - Source: `{ -brand-short-name } blocks tracking content while you’re on this site unless you allow it.`
-    - Suggest: `blokuje sledovací obsah`
-    - "sledovanie obsahu" reverses the head of the phrase (tracking of content) instead of naming the blocked object, tracking content, which the same file renders as "Sledovací obsah".
-- `sidebar-syncedtabs-context-copy-tab-group-links` — `browser/browser/sidebar.ftl` — The singular variants say "copy link into the group" instead of "copy the link in the group".
-    - Current: `Kopírovať odkaz do skupiny`
-    - Source: `label: {$linkCount ->} [1] Copy link in group [other] Copy { $linkCount } links in group`
-    - Suggest: `Kopírovať odkaz v skupine`
-    - The en-US "Copy link in group" copies the link that belongs to the tab group. "do skupiny" means "into the group", which describes the opposite direction. The few/other variants correctly use "v skupine".
-- `protections-blocking-cookies-trackers` — `browser/browser/siteProtections.ftl` — "Cross-Site Tracking Cookies Blocked" is rendered as "third-party trackers blocked", dropping "cookies".
-    - Current: `Sledovacie prvky tretích strán boli zablokované`
-    - Source: `title: Cross-Site Tracking Cookies Blocked`
-    - Suggest: `Sledovacie cookies tretích strán boli zablokované`
-    - This is the heading of the cookies sub-view; the same file renders the identical en term correctly as "Sledovacie cookies tretích strán" (content-blocking-cookies-blocking-trackers-label). As written it names trackers in general and is indistinguishable from the tracking-content category. The same loss affects protections-not-blocking-cross-site-tracking-cookies.
-- `protections-blocking-tracking-content` — `browser/browser/siteProtections.ftl` — "Tracking Content Blocked" is rendered as "trackers blocked" rather than "tracking content".
-    - Current: `Sledovacie prvky boli zablokované`
-    - Source: `title: Tracking Content Blocked`
-    - Suggest: `Sledovací obsah bol zablokovaný`
-    - "Tracking Content" is consistently "Sledovací obsah" in this surface (protections-panel-content-blocking-tracking-protection, tracker-tab-title); rendering it as the generic "sledovacie prvky" collides with the other categories in the same panel. protections-not-blocking-tracking-content has the same problem.
-- `tabbrowser-tab-label-tab-split-view-right` — `browser/browser/tabbrowser.ftl` — The noun phrase "Split view right" is rendered with the verb "Rozdeliť" (to split).
-    - Current: `Rozdeliť zobrazenie vpravo`
-    - Source: `{ $label }, Split view right`
-    - Suggest: `Rozdelené zobrazenie vpravo`
-    - This tooltip labels the right tab of a split view, exactly parallel to tabbrowser-tab-label-tab-split-view-left, which correctly reads "Rozdelené zobrazenie vľavo". As written it reads as a command to split the view.
-- `webrtc-share-screen-warning` — `browser/browser/webrtcIndicator.ftl` — "browse as you" is rendered as "track your browsing", changing what a deceptive site is said to be able to do.
-    - Current: `Zdieľanie môže umožniť klamlivým stránkam sledovať vaše prehliadanie a ukradnúť vaše osobné údaje.`
-    - Source: `Only share screens with sites you trust. Sharing can allow deceptive sites to browse as you and steal your private data.`
-    - Suggest: `Zdieľanie môže umožniť klamlivým stránkam prehliadať web vo vašom mene a ukradnúť vaše osobné údaje.`
-    - "browse as you" means impersonating the user in their session, not observing their browsing; the sk understates the described risk. webrtc-share-browser-warning repeats the same clause.
-- `contextMenuSearch` — `browser/chrome/browser/browser.properties` — Straight ASCII quotes where the rest of the file uses typographic quotes
-    - Current: `Vyhľadať "%2$S" na webe pomocou %1$S`
-    - Source: `Search %1$S for “%2$S”`
-    - Suggest: `Vyhľadať „%2$S“ na webe pomocou %1$S`
-    - The parallel string gnomeSearchProviderSearchWeb in the same file uses “%S”, and the en-US source uses curly quotes here too.
-- `safebrowsing.reportedAttackSite` — `browser/chrome/browser/browser.properties` — "Reported Attack Site!" and "Reported Harmful Site!" both rendered identically
-    - Current: `Nahlásená škodlivá stránka!`
-    - Source: `Reported Attack Site!`
-    - Suggest: `Nahlásená útočiaca stránka!`
-    - safebrowsing.reportedAttackSite and safebrowsing.reportedHarmfulSite are two distinct en-US warnings but have exactly the same sk text, so the attack-site warning no longer says what the source says (cf. the same confusion in safebrowsing.notAnAttackButton.label).
-- `unblockTypeMalware` — `browser/chrome/browser/downloads/downloads.properties` — "will harm your computer" weakened to "may harm your computer"
-    - Current: `ktorý môže poškodiť váš počítač`
-    - Source: `This file contains a virus or other malware that will harm your computer.`
-    - Suggest: `ktorý poškodí váš počítač`
-    - The en-US states the malware will harm the computer; the sk only says it may, which also erases the deliberate contrast with blockedPotentiallyUnwanted ("may harm your computer" / "môže poškodiť váš počítač").
-- `dialogTitleEdit` — `browser/chrome/browser/places/bookmarkProperties.properties` — Straight ASCII quotes where the file and locale use typographic quotes
-    - Current: `Vlastnosti "%S"`
-    - Source: `Properties for “%S”`
-    - Suggest: `Vlastnosti „%S“`
-    - The adjacent dialogTitleEditBookmark uses curly quotes (“%S”), as does the en-US source here; the straight quotes in this string are inconsistent within the same dialog family.
-- `malwareBlocked` — `browser/chrome/overrides/appstrings.properties` — "attack site" rendered as "deceptive site", making it identical to deceptiveBlocked
-    - Current: `Stránka %S bola označená ako podvodná a na základe nastavení zabezpečenia bola zablokovaná.`
-    - Source: `The site at %S has been reported as an attack site and has been blocked based on your security preferences.`
-    - Suggest: `Stránka %S bola nahlásená ako útočiaca stránka a na základe nastavení zabezpečenia bola zablokovaná.`
-    - en-US distinguishes "reported as an attack site" (malwareBlocked) from "reported as a deceptive site" (deceptiveBlocked); the sk text for both is word-for-word the same, so the malware/attack warning tells the user something different from what the source says.
-- `unsafeContentType` — `browser/chrome/overrides/appstrings.properties` — "a file type that may not be safe to open" narrowed to "an archive file"
-    - Current: `pretože sa nachádza v archívnom súbore, ktorého otvorenie nemusí byť bezpečné`
-    - Source: `The page you are trying to view cannot be shown because it is contained in a file type that may not be safe to open. Please contact the website owners to inform them of this problem.`
-    - Suggest: `pretože je obsiahnutá v type súboru, ktorého otvorenie nemusí byť bezpečné`
-    - The en-US makes a general statement about an unsafe file type; the sk asserts specifically that the content is inside an archive, which is a different (and often untrue) fact about why the page was blocked.
-- `STATUS_UNINSTALL_MAIN` — `browser/installer/custom.properties` — Non-standard verb form "Odinštalováva sa".
-    - Current: `Odinštalováva sa $BrandShortName…`
-    - Source: `Uninstalling $BrandShortName…`
-    - Suggest: `Odinštalúva sa $BrandShortName…`
-    - The Slovak imperfective of "odinštalovať" is "odinštalúvať" (odinštalúva sa); "odinštalováva" follows the Czech pattern.
-- `about-debugging-browser-version-too-recent` — `devtools/client/aboutdebugging.ftl` — "DevTools" is rendered as "ladenie" (debugging) instead of the developer tools term used in the sibling string.
-    - Current: `môže spôsobiť, že ladenie prestane fungovať`
-    - Source: `The connected browser is more recent ({ $runtimeVersion }, buildID { $runtimeID }) than your { -brand-shorter-name } ({ $localVersion }, buildID { $localID }). This is an unsupported setup and may cause DevTools to fail…`
-    - Suggest: `môže spôsobiť nefunkčnosť nástrojov pre vývojárov`
-    - The en-US says the setup may cause DevTools to fail. The parallel string about-debugging-browser-version-too-old renders this as "nástrojov pre vývojárov". "ladenie" names the activity (debugging), not the tool set, which makes the two messages inconsistent.
-- `accessibility-keyboard-issue-focusable` — `devtools/client/accessibility.ftl` — “Interactive elements must be focusable” narrowed to form elements.
-    - Current: `Prvky formulára musia byť dosiahnuteľné klávesnicou.`
-    - Source: `Interactive elements must be focusable. <a>Learn more</a>`
-    - Suggest: `Interaktívne prvky musia byť dosiahnuteľné klávesnicou.`
-    - The en-US says “Interactive elements”; the same string in devtools/shared/accessibility.properties is correctly “Interaktívne prvky”, so this one states a narrower, wrong rule.
-- `accessibility-text-label-issue-figure` — `devtools/client/accessibility.ftl` — “Figures” (HTML <figure> elements) rendered as “Čísla” (numbers).
-    - Current: `Čísla s voliteľnými titulkami by mali byť označené štítkom.`
-    - Source: `Figures with optional captions should be labeled. <a>Learn more</a>`
-    - Suggest: `Obrázky (figure) s voliteľnými popismi by mali byť označené štítkom.`
-    - The en-US refers to <figure> elements; “Čísla” means numerals, so the accessibility check names the wrong thing entirely.
-- `accessibility.role` — `devtools/client/accessibility.properties` — Accessibility “Role” column header rendered as “Postavenie” (status/standing).
-    - Current: `Postavenie`
-    - Source: `Role`
-    - Suggest: `Rola`
-    - The comment says the column represents the accessible element role (ARIA role); “Postavenie” means position/standing and does not convey the role concept.
-- `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animácie" (the script of an animation) instead of an animation driven by a script.
-    - Current: `Skript animácie`
-    - Source: `Script Animation`
-    - Suggest: `Skriptová animácia`
-    - en-US labels an animation created by a script. The Slovak names a script belonging to an animation, which is the wrong head noun.
-- `timeline.scriptanimation.nameLabel` — `devtools/client/animationinspector.properties` — “Script Animation” rendered as “animation's script” (reversed head noun).
-    - Current: `%S - skript animácie`
-    - Source: `%S — Script Animation`
-    - Suggest: `%S – skriptová animácia`
-    - The label names an animation generated by a script; “skript animácie” names the script of an animation, labelling the wrong object in the timeline tooltip (same in timeline.scriptanimation.unnamedLabel).
-- `boxmodel.offsetParent.title` — `devtools/client/boxmodel.properties` — “Offset parent of the selected element” rendered as “offset of the parent”.
-    - Current: `Posunutie rodiča vybratého prvku`
-    - Source: `Offset parent of the selected element`
-    - Suggest: `Posunutý rodič (offsetParent) vybratého prvku`
-    - The tooltip labels a DOM node that *is* the offset parent; the sk reads as the offset belonging to the parent, inverting what the previewed node is.
-- `scopes.block` — `devtools/client/debugger.properties` — “Block” (a block of code) translated as the verb “to block”.
-    - Current: `Blokovať`
-    - Source: `Block`
-    - Suggest: `Blok`
-    - The developer comment says it refers to a block of code in the Scopes pane; “Blokovať” is the imperative verb “block (something)”, which reads as an action in a scope list.
-- `labelDragTooltipText` — `devtools/client/filterwidget.properties` — Drag directions and increase/decrease pairing reversed.
-    - Current: `Hodnotu zväčšíte/zmenšíte posúvaním doľava/doprava`
-    - Source: `Drag left or right to decrease or increase the value`
-    - Suggest: `Hodnotu zmenšíte/zväčšíte posúvaním doľava/doprava`
-    - en-US: drag left to decrease, right to increase. The sk pairs left with increase and right with decrease, so the instruction tells the user the wrong direction.
-- `colorpicker-tooltip-alpha-slider-title` — `devtools/client/inspector.ftl` — “Opacity” rendered as “Priehľadnosť” (transparency), the inverse quantity.
-    - Current: `Priehľadnosť`
-    - Source: `Opacity`
-    - Suggest: `Nepriehľadnosť`
-    - The alpha slider shows opacity; transparency is its inverse, so the slider's higher values are described backwards.
-- `inspector-emulation-panel-reduced-motion-no-preference` — `devtools/client/inspector.ftl` — Added negation: “Enable no preference …” became “Do not enable …”.
-    - Current: `Nepovoliť žiadnu preferenciu pre emuláciu redukovaného pohybu`
-    - Source: `(value): No preference aria-label: Enable no preference for reduced motion emulation`
-    - Suggest: `Povoliť emuláciu možnosti „žiadna preferencia“ pre redukovaný pohyb`
-    - This aria-label is for the radio button that enables the “no preference” emulation value; the sk says the option does not enable anything, reversing what the control does.
-- `inspector.breadcrumbs.label` — `devtools/client/inspector.properties` — “Breadcrumbs” rendered as “consistent navigation”.
-    - Current: `Konzistentná navigácia`
-    - Source: `Breadcrumbs`
-    - Suggest: `Navigačná cesta (drobčeková navigácia)`
-    - This aria-label names the breadcrumb trail container; “Konzistentná navigácia” means “consistent navigation” and does not identify the widget for screen-reader users.
-- `memory-diffing-prompt-select-comparison` — `devtools/client/memory.ftl` — Wrong preposition "zo" (from) instead of "so" (with) for comparing with the baseline.
-    - Current: `zo základným`
-    - Source: `Select the snapshot to compare to the baseline`
-    - Suggest: `so základným`
-    - "porovnať s(o) niečím" requires the instrumental preposition "so"; "zo" takes the genitive and means "from", making the phrase ungrammatical.
-- `memory-heap-field-bytes` — `devtools/client/memory.ftl` — Wrong number: "s výnimkou podskupiny" should be the plural genitive "podskupín".
-    - Current: `s výnimkou podskupiny`
-    - Source: `(value): Bytes title: The number of bytes taken up by this group, excluding subgroups`
-    - Suggest: `s výnimkou podskupín`
-    - en-US says "excluding subgroups", which is plural. The sibling strings use "podskupín" correctly.
-- `memory-label-display-type` — `devtools/client/memory.ftl` — "broad categories" rendered as "rozšírenej kategórie" (extended/widespread category).
-    - Current: `rozšírenej kategórie`
-    - Source: `title: Label objects by the broad categories they fit in`
-    - Suggest: `všeobecnej kategórie`
-    - "Broad" here means general/coarse; "rozšírená" means extended or widespread, which does not convey the meaning.
-- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — Translation says "Saving census…" while source says "Generating aggregate report…".
-    - Current: `Ukladanie súpisu…`
-    - Source: `Generating aggregate report…`
-    - Suggest: `Generovanie súhrnnej správy…`
-    - The en-US was changed to "Generating aggregate report…"; the Slovak still describes saving a census, which is a different action.
-- `memory-toolbar-record-call-stacks` — `devtools/client/memory.ftl` — "Record call stacks" is translated as "record allocations on the stack".
-    - Current: `Zaznamenávať alokácie na zásobníku`
-    - Source: `Record call stacks`
-    - Suggest: `Zaznamenávať zásobníky volaní`
-    - The source is about recording the call stack at the moment an object is allocated. "alokácie na zásobníku" means stack allocations, which is a different concept.
-- `memory-toolbar-view-census` — `devtools/client/memory.ftl` — The Aggregate view name is translated as the verb "Agregovať" (to aggregate) instead of a name for the view.
-    - Current: `Agregovať`
-    - Source: `(value): Aggregate title: View a summary of the snapshot’s contents by aggregating objects into groups`
-    - Suggest: `Agregované`
-    - The developer comment says this is the name of one of the views (Tree Map, Aggregate, Dominators) offered in a selector. The verb form turns the view name into an action.
-- `memory-toolbar-view-dominators` — `devtools/client/memory.ftl` — "Surface" (a verb meaning show) is translated as the adverb "povrchovo" (superficially).
-    - Current: `povrchovo najväčšie štruktúry`
-    - Source: `(value): Dominators title: View the dominator tree and surface the largest structures in the snapshot`
-    - Suggest: `zobrazí najväčšie štruktúry`
-    - The en-US means the view brings the largest structures to the top. The sk says "superficially largest structures", which makes no sense.
-- `charts.cacheDisabled` — `devtools/client/netmonitor.properties` — “Empty cache” rendered as “saved to cache”.
-    - Current: `Uložené do vyrovnávacej pamäte`
-    - Source: `Empty cache`
-    - Suggest: `Prázdna vyrovnávacia pamäť`
-    - In the performance-analysis chart this label marks the empty-cache case; rendering it as “stored to cache” makes both chart labels claim caching and mislabels the measurement.
-- `netmonitor.search.toolbar.inputPlaceholder` — `devtools/client/netmonitor.properties` — “Find in resources…” rendered as “search in addresses”.
-    - Current: `Hľadať v adresách…`
-    - Source: `Find in resources…`
-    - Suggest: `Hľadať v zdrojoch…`
-    - The search panel searches request/response resource contents, not URLs; the placeholder tells the user it only matches addresses.
-- `storage-table-empty-text` — `devtools/client/storage.ftl` — “for selected host” rendered as “for the current page”.
-    - Current: `Pre aktuálnu stránku nie sú dostupné žiadne údaje`
-    - Source: `No data present for selected host`
-    - Suggest: `Pre vybraný server nie sú dostupné žiadne údaje`
-    - The hint concerns the host selected in the storage tree (rendered as “server” in the neighbouring hints), not the current page.
-- `storage-table-type-localstorage-hint` — `devtools/client/storage.ftl` — “local storage” rendered as “Miestne úložisko” while the tree label uses “Lokálne úložisko”.
-    - Current: `Miestne úložisko môžete zobraziť a upraviť zvolením servera.`
-    - Source: `View and edit the local storage by selecting a host. <a data-l10n-name="learn-more-link">Learn more</a>`
-    - Suggest: `Lokálne úložisko môžete zobraziť a upraviť zvolením servera.`
-    - storage-tree-labels-local-storage and startup.properties use “Lokálne úložisko”; the hint for the same storage type uses a different term in the same panel.
-- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — `toolbox-local-mode-notice` quotes “Lokálneho režimu” but the string it names, `options-local-mode-label`, reads “Lokálny režim”
-    - Current: `Tento dokument je možné načítať aj z “{ $url }” pomocou “Lokálneho režimu” vo Vývojárskych nástrojoch, ktorý je možné povoliť v paneli nastavení.`
-    - Source: `This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.`
-    - Suggest: `Lokálny režim`
-    - In the source this string quotes “Local Mode”, which is exactly the value of `options-local-mode-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- _…and 32 more._
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -559,10 +45,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 365 |
-| Strings | 18,940 |
-| Missing strings | 0 |
+| Strings | 18,951 |
+| Missing strings | 81 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -577,7 +63,22 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**81 strings** are not translated yet, concentrated in:
+
+- `browser/browser/customWidgets.ftl` — 45
+- `browser/browser/newtab/newtab.ftl` — 14
+- `browser/browser/ipProtection.ftl` — 6
+- `browser/browser/sidebar.ftl` — 5
+- `devtools/client/toolbox.ftl` — 4
+- `browser/browser/aiFeatures.ftl` — 4
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 2
+- `devtools/client/debugger.ftl` — 1
+
+**Files absent from the locale:**
+
+- `browser/browser/customWidgets.ftl`
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -586,7 +87,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-double` 706, `curly-single` 116, `straight-double` 78, `german-double` 11 | **curly-double** |
-| apostrophe | `typographic` 130, `straight` 68 | _mixed_ |
+| apostrophe | `typographic` 130, `straight` 69 | _mixed_ |
 | ellipsis | `char` 457 | **char** |
 | dash | `em` 32, `en` 74 | _mixed_ |
 | nbsp | `total` 152, `before-punctuation` 11, `space-before-punctuation` 7 | **total** |

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 720 of 18,937 |
+| **Strings reviewed this run** | 107 of 19,003 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,131 +18,17 @@ Also for nl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (23)
+### 🆕 New findings (1)
 
-- `csp-block-all-mixed-content` — `dom/dom/csp.ftl` — "Blocking" is translated as "wordt genegeerd" (is being ignored).
-    - Current: `wordt genegeerd`
-    - Source: `Content-Security-Policy: Blocking insecure request ‘{ $url }’.`
-    - Suggest: `wordt geblokkeerd`
-    - The en-US says the insecure request is blocked. The Dutch says it is ignored, which is a different action.
-- `csp-trusted-types-sink-violation` — `dom/dom/csp.ftl` — Spelling error: "injectisink" is missing an e.
-    - Current: `injectisink`
-    - Source: `Content-Security-Policy: The page’s settings blocked assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“`
-    - Suggest: `injectiesink`
-    - The Dutch word is 'injectie', so the compound should be 'injectiesink'.
-- `csp-report-only-trusted-types-sink-violation` — `dom/dom/csp.ftl` — Spelling error: "injectisink" is missing an e.
-    - Current: `injectisink`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“`
-    - Suggest: `injectiesink`
-    - The Dutch word is 'injectie', so the compound should be 'injectiesink'.
-- `csp-ignoring-invalid-report-group` — `dom/dom/csp.ftl` — The CSP directive keyword report-to was translated as "Rapporteren aan".
-    - Current: `Rapporteren aan-instructiegroep`
-    - Source: `Content-Security-Policy: Ignoring report-to directive group ‘{ $group }’ with invalid token ‘{ $character }’.`
-    - Suggest: `Report-to-instructiegroep`
-    - report-to is a literal CSP directive name. Elsewhere in this file it stays untranslated (e.g. 'report-to-instructie').
-- `csp-report-only-trusted-types-policy-violation` — `dom/dom/csp.ftl` — "Report-Only policy" is rendered as "Alleen-rapportagebeleid", while every sibling string uses "Report-Only-beleid".
-    - Current: `(Alleen-rapportagebeleid)`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block creating a Trusted Types policy because it violates the following directive: “{ $directive }“`
-    - Suggest: `(Report-Only-beleid)`
-    - Report-Only is the CSP policy mode name and is kept as "Report-Only-beleid" in all the other strings in this file.
-- `csp-obsolete-block-all-mixed-content` — `dom/dom/csp.ftl` — The directive name block-all-mixed-content was turned into a Dutch description.
-    - Current: `het blokkeren van alle gemengde inhoud overbodig maakt`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ because mixed content display upgrading makes block-all-mixed-content obsolete.`
-    - Suggest: `block-all-mixed-content overbodig maakt`
-    - block-all-mixed-content is a literal CSP directive name. Directive names are kept literal elsewhere in the file.
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — The phrase "document’s containing elements" (the elements that contain the document) is translated as elements of/inside the document.
-    - Current: `minstens een van de elementen van het document`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `minstens één van de elementen die het document bevatten`
-    - The en-US refers to the ancestor container elements (iframes) that hold the document. "de elementen van het document" means elements belonging to the document itself, so it points the developer to the wrong place.
-- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — The Dutch says the element moved the document, but the English means the element moved to another document.
-    - Current: `het verzoekende element het document heeft verplaatst`
-    - Source: `Request for fullscreen was denied because requesting element has moved document.`
-    - Suggest: `het verzoekende element naar een ander document is verplaatst`
-    - 'Requesting element has moved document' means the element was moved to a different document. In the Dutch, the element is the one doing the moving and the document is what gets moved.
-- `html-parser-encoding-speculation-fail-meta` — `dom/dom/htmlparser.ftl` — 'First child of head' is translated as 'first level under the parent document', which names the wrong element.
-    - Current: `het eerste niveau onder het bovenliggende document`
-    - Source: `The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.`
-    - Suggest: `het eerste onderliggende element van head`
-    - In the source, 'head' is the HTML <head> element, and the related strings render it as 'kopgedeelte'. The Dutch talks about a parent document instead, which is a different thing and gives a wrong instruction.
-- `html-parser-encoding-speculation-fail-meta` — `dom/dom/htmlparser.ftl` — The relative clause about the meta tag uses a plural verb.
-    - Current: `die de set declareerden`
-    - Source: `The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.`
-    - Suggest: `die de set declareerde`
-    - The clause refers to 'de metatag' (singular), the tag that declared the encoding. The plural verb wrongly attaches it to 'niet-ASCII-tekens'.
-- `html-parser-error-unquoted-attribute-quote` — `dom/dom/htmlparser.ftl` — 'Attributes running together' is mistranslated as 'attributen werken tegelijk' (attributes work at the same time).
-    - Current: `attributen werken tegelijk`
-    - Source: `Quote in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.`
-    - Suggest: `attributen lopen in elkaar over`
-    - In en-US, 'running together' means the attributes merge into each other because there is no separator between them. 'Werken tegelijk' means 'operate simultaneously', so it misstates the likely cause of the error.
-- `html-parser-error-unquoted-attribute-equals` — `dom/dom/htmlparser.ftl` — 'Attributes running together' is mistranslated as 'attributen werken tegelijk' (attributes work at the same time).
-    - Current: `attributen werken tegelijk`
-    - Source: `“=” in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.`
-    - Suggest: `attributen lopen in elkaar over`
-    - In en-US, 'running together' means the attributes merge into each other because there is no separator between them. 'Werken tegelijk' means 'operate simultaneously', so it misstates the likely cause of the error.
-- `html-parser-error-no-space-between-public-and-system-ids` — `dom/dom/htmlparser.ftl` — The literal word order breaks the Dutch: "het documenttype public en systeemidentificatoren" does not say that the public and system identifiers both belong to the doctype.
-    - Current: `tussen het documenttype public en systeemidentificatoren`
-    - Source: `No space between the doctype public and system identifiers.`
-    - Suggest: `tussen de openbare en de systeemidentificator van het documenttype`
-    - The en-US means the space between the doctype's public identifier and its system identifier. The Dutch copies the English order and leaves "public" dangling after "documenttype", so the sentence is ungrammatical and hard to parse.
-- `html-parser-error-start-tag-in-table-body` — `dom/dom/htmlparser.ftl` — “begint” is a truncated form of “begintag”, leaving the message garbled.
-    - Current: `‘{ $name }’-begint in tabelbody.`
-    - Source: `“{ $name }” start tag in table body.`
-    - Suggest: `‘{ $name }’-begintag in tabelbody.`
-    - en-US says “start tag”. Everywhere else in the file this is “begintag”. “begint” is the verb “starts” and makes no sense here.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — The CSS property name “writing-mode” has been altered to “writing mode”, without the hyphen.
-    - Current: `‘writing mode’`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `‘writing-mode’`
-    - The developer comment says not to translate “writing-mode” because it is a technical term. The CSS property name has a hyphen, and without it the name is wrong.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — The CSS property name “text-orientation” is misspelled as “text-orientiation”.
-    - Current: `‘text-orientiation’`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `‘text-orientation’`
-    - The developer comment says to keep “text-orientation” as is, because it is a CSS property name. The misspelling names a property that does not exist.
-- `css-keyframes-bad-name` — `dom/dom/layout.ftl` — The sentence starts with a lowercase letter.
-    - Current: `identificator voor naam`
-    - Source: `Expected identifier for name of @keyframes rule.`
-    - Suggest: `Identificator voor naam`
-    - This message is a full sentence and should start with a capital letter, like the en-US ('Expected…') and the other messages in this file.
-- `css-border-radius-too-large-dashed` — `dom/dom/layout.ftl` — Compound with quoted word lacks the required hyphen: ‘dashed’ stijl.
-    - Current: `‘dashed’ stijl`
-    - Source: `Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.`
-    - Suggest: `‘dashed’-stijl`
-    - In Dutch a quoted element forming a compound with the following noun is joined with a hyphen, as done elsewhere in this locale (‘fieldset’-elementen, ‘iframe’-inhoud).
-- `css-border-radius-too-large-dotted` — `dom/dom/layout.ftl` — Compound with quoted word lacks the required hyphen: ‘dotted’ stijl.
-    - Current: `‘dotted’ stijl`
-    - Source: `Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.`
-    - Suggest: `‘dotted’-stijl`
-    - In Dutch a quoted element forming a compound with the following noun is joined with a hyphen, as done elsewhere in this locale (‘fieldset’-elementen, ‘iframe’-inhoud).
-- `smartwindow-tasks-notification-created-body` — `browser/browser/aiWindow.ftl` — The singular verb 'wordt' doesn't agree with the compound subject '{ $site } en … andere pagina'.
-    - Current: `{ $site } en { $extraCount } andere pagina wordt nu gevolgd`
-    - Source: `{$extraCount ->} [one] Now watching { $site } and { $extraCount } other page. You’ll get a notification like this one when there’s a match. [other] Now watching { $site } and { $extraCount } other pages. You’ll get a no…`
-    - Suggest: `{ $site } en { $extraCount } andere pagina worden nu gevolgd`
-    - Two subjects joined by 'en' need the plural verb 'worden' in Dutch, just as the [other] variant already has it.
-- `smartwindow-tasks-notification-match-body` — `browser/browser/aiWindow.ftl` — 'Watching' (monitoring) is translated as 'bekijkt' (looking at) instead of the feature's term 'volgen'.
-    - Current: `op een pagina die u bekijkt`
-    - Source: `{$pageCount ->} [1] { -smart-window-brand-name } found a match on a page you’re watching. [other] { -smart-window-brand-name } found a match on pages you’re watching.`
-    - Suggest: `op een pagina die u volgt`
-    - The developer comment defines a monitor as a task that watches a page. The rest of the feature renders this as 'volgen' (e.g. 'wordt nu gevolgd', 'Te volgen pagina’s'). 'bekijkt' suggests the user is looking at the page right now. The same fix applies to the [one] and [other] variants ('die u volgt').
-- `smartwindow-tasks-form-error-max-urls` — `browser/browser/aiWindow.ftl` — Here "watch" (monitor a page) is translated as "bekijken" (view), but the other task strings use "volgen".
-    - Current: `U kunt maximaal { $maxUrls } pagina bekijken`
-    - Source: `{$maxUrls ->} [one] You can watch up to { $maxUrls } page. Delete it to add another. [other] You can watch up to { $maxUrls } pages. Delete one to add another.`
-    - Suggest: `U kunt maximaal { $maxUrls } pagina volgen`
-    - In this feature, "watch" means monitoring pages for changes. The rest of the feature uses "volgen" for this ("Voeg ten minste één pagina toe om te volgen", "prijzen en inhoud volgen"). "Bekijken" means "look at / view", which suggests a limit on how many pages you can view. The same fix applies to the [other] variant ("pagina’s volgen").
-- `dom-deprecated-mathml-mo-explicit-accent` — `dom/dom/deprecations.ftl` — “Deprecated” is rendered as “no longer supported”, which says the feature has already stopped working.
-    - Current: `wordt niet meer ondersteund`
-    - Source: `Setting the accent attribute on mo elements is deprecated. Use the “{ $attribute }” attribute on “{ $element }” instead.`
-    - Suggest: `wordt afgeraden`
-    - en-US “is deprecated” means discouraged and slated for removal but still working; “wordt niet meer ondersteund” means it is no longer supported, a different fact for developers reading the console. My recollection is that nl usually renders “deprecated” as “wordt afgeraden” in this file, but I could not check the rest of the file.
+- `widget-placeholder-building` — `browser/browser/customWidgets.ftl` — The progress label "Creating your widget" is rendered as a command ("Create your widget") instead of a status.
+    - Current: `Uw widget maken`
+    - Source: `aria-label: Creating your widget`
+    - Suggest: `Uw widget wordt gemaakt`
+    - The developer comment says this labels the placeholder of a widget being made, which is a status. The infinitive "Uw widget maken" reads like an action label in this UI (compare "Een widget maken" on the create button), so screen-reader users hear a command instead of progress.
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `certificate-viewer-directory-name` — `toolkit/toolkit/about/certviewer.ftl` — "Mapnaam" (folder name) mistranslates the X.500 directory name field.
-    - Current: `Mapnaam`
-    - Source: `Directory Name`
-    - Suggest: `Directorynaam`
-    - The developer comment says this is a name in an X.500 directory, used as an alternative name of the certificate subject. "Map" is a file-system folder, so the label names the wrong thing.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -152,12 +38,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `SynologyFileStationCompatHackWarning` — `dom/chrome/dom/dom.properties` — The do-not-translate MIME type identifier was capitalised to ‘Application/x-moz-file’.
-    - Current: `Application/x-moz-file aan DataTransfer.types toegevoegd`
-    - Suggest: `application/x-moz-file aan DataTransfer.types toegevoegd`
-    - The developer comment says application/x-moz-file must not be translated. It is a literal MIME type identifier, so writing it with a capital letter because it starts the sentence alters the identifier. The en-US keeps it lowercase even at the start of the sentence.
+_Nothing retired._
 
 ---
 
@@ -165,9 +48,9 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,937 |
-| Missing strings | 3 |
+| Files | 366 |
+| Strings | 19,003 |
+| Missing strings | 29 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -184,10 +67,15 @@ _Nothing to re-read._
 
 ### Completeness
 
-**3 strings** are not translated yet, concentrated in:
+**29 strings** are not translated yet, concentrated in:
 
-- `dom/dom/layout.ftl` — 2
-- `browser/browser/aiWindowContent.ftl` — 1
+- `browser/browser/customWidgets.ftl` — 21
+- `devtools/client/toolbox.ftl` — 3
+- `devtools/client/debugger.ftl` — 1
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 1
+- `browser/browser/aiFeatures.ftl` — 1
+- `browser/browser/ipProtection.ftl` — 1
+- `browser/browser/newtab/newtab.ftl` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -197,12 +85,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 1098, `straight-double` 25, `curly-double` 10 | **curly-single** |
-| apostrophe | `typographic` 1355 | **typographic** |
+| quotes | `curly-single` 1107, `straight-double` 25, `curly-double` 10 | **curly-single** |
+| apostrophe | `typographic` 1364 | **typographic** |
 | ellipsis | `char` 455 | **char** |
 | dash | `en` 125 | **en** |
 | nbsp | `total` 4, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
-| register | `formal` 3062 | **formal** |
+| register | `formal` 3070 | **formal** |
 
 ---
 
@@ -212,14 +100,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (364)
+## 3. Open findings (365)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 9 |
 | 2 | Wrong content (says something other than the English) | 131 |
-| 3 | Degraded language (grammar, spelling, terminology) | 223 |
+| 3 | Degraded language (grammar, spelling, terminology) | 224 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -262,6 +150,11 @@ _Nothing reported._
     - Source: `Final`
     - Suggest: `Afgelopen`
     - In this sports status string, en-US ‘Final’ means the game has finished (final score). Dutch ‘Finale’ names a championship final match, so users would read it as the match type, not that the game is over.
+- `widget-placeholder-building` — `browser/browser/customWidgets.ftl` — The progress label "Creating your widget" is rendered as a command ("Create your widget") instead of a status.
+    - Current: `Uw widget maken`
+    - Source: `aria-label: Creating your widget`
+    - Suggest: `Uw widget wordt gemaakt`
+    - The developer comment says this labels the placeholder of a widget being made, which is a status. The infinitive "Uw widget maken" reads like an action label in this UI (compare "Een widget maken" on the create button), so screen-reader users hear a command instead of progress.
 - `customkeys-conflict-unusable-body` — `browser/browser/customkeys.ftl` — customkeys-conflict-unusable-title, customkeys-conflict-unusable-body — customkeys.ftl — "key" is a keyboard key, not a cryptographic key. Current: "Sleutel kan niet worden gebruikt" / "Deze sleutel wordt al gebruikt door…" → Suggest: "Toets kan niet worden gebruikt" / "Deze toets wordt al gebruikt door…" (cf. customkeys-conflict-confirm, which correctly uses "toets")
     - Source: `This key is already used by “{ $conflict }” and cannot be used.`
 - `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — customkeys-conflict-unusable-title, customkeys-conflict-unusable-body — customkeys.ftl — "key" is a keyboard key, not a cryptographic key. Current: "Sleutel kan niet worden gebruikt" / "Deze sleutel wordt al gebruikt door…" → Suggest: "Toets kan niet worden gebruikt" / "Deze toets wordt al gebruikt door…" (cf. customkeys-conflict-confirm, which correctly uses "toets")
@@ -437,10 +330,7 @@ _Nothing reported._
 - `options-enable-custom-formatters-label` — `devtools/client/toolbox-options.ftl` — options-enable-custom-formatters-label, options-enable-custom-formatters-tooltip — client/toolbox-options.ftl — formatters are functions, not elements. Current: "Aangepaste opmaakelementen" → Suggest: "Aangepaste formatters"
     - Source: `Enable custom formatters`
     - Suggest: `"Aangepaste formatters"`
-- `options-enable-custom-formatters-tooltip` — `devtools/client/toolbox-options.ftl` — options-enable-custom-formatters-label, options-enable-custom-formatters-tooltip — client/toolbox-options.ftl — formatters are functions, not elements. Current: "Aangepaste opmaakelementen" → Suggest: "Aangepaste formatters"
-    - Source: `title: Turning this option on will allow sites to define custom formatters for DOM objects`
-    - Suggest: `"Aangepaste formatters"`
-- _…and 79 more; see `state/` for the full list._
+- _…and 80 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 

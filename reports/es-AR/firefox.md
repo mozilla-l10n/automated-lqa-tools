@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 708 of 18,870 |
+| **Strings reviewed this run** | 73 of 18,942 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,309 +18,18 @@ Also for es-AR: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (83)
+### 🆕 New findings (2)
 
-- `csp-report-only-inline-style-violation` — `dom/dom/csp.ftl` — "would block" is rendered as "debería bloquear" (should block) instead of the conditional.
-    - Current: `debería bloquear`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline style ({ $effectiveDirective }) from being applied because it violates the following directive: “{ $directive }”. Consider using a…`
-    - Suggest: `bloquearía`
-    - In Report-Only mode the policy would block but doesn't. "Debería" means "should", which changes the meaning. The sibling strings use "bloquearía".
-- `csp-report-only-inline-script-violation` — `dom/dom/csp.ftl` — "would block" is rendered as "debería bloquear" (should block) instead of the conditional.
-    - Current: `debería bloquear`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline script ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
-    - Suggest: `bloquearía`
-    - The en-US means a hypothetical ("would"), not an obligation. The other Report-Only strings use "bloquearía".
-- `csp-report-only-event-handler-violation` — `dom/dom/csp.ftl` — "would block" is rendered as "debería bloquear" (should block) instead of the conditional.
-    - Current: `debería bloquear`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
-    - Suggest: `bloquearía`
-    - The en-US means a hypothetical ("would"), not an obligation. The other Report-Only strings use "bloquearía".
-- `csp-report-only-event-handler-violation` — `dom/dom/csp.ftl` — The label uses the plural "Políticas" where the source and every sibling string use the singular.
-    - Current: `(Políticas Report-Only)`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
-    - Suggest: `(Política Report-Only)`
-    - The source says "(Report-Only policy)" in the singular, and every other string renders it as "(Política Report-Only)".
-- `csp-ignoring-unsafe-eval` — `dom/dom/csp.ftl` — The infinitive "Ignorar" is used instead of the gerund, so the status message reads as an instruction.
-    - Current: `Ignorar 'unsafe-eval'`
-    - Source: `Content-Security-Policy: Ignoring ‘unsafe-eval’ or ‘wasm-unsafe-eval’ inside “{ $directive }”.`
-    - Suggest: `Ignorando 'unsafe-eval'`
-    - The en-US "Ignoring" reports what the browser is doing. The related strings use "Ignorando".
-- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The closing quote is a left single quotation mark instead of a right one.
-    - Current: `‘{ $directive }‘`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
-    - Suggest: `‘{ $directive }’`
-    - The source closes with ’, and a left quote (‘) used as a closing quote is wrong.
-- `csp-ignoring-strict-dynamic` — `dom/dom/csp.ftl` — Typo "Ingorando" for "Ignorando".
-    - Current: `Ingorando`
-    - Source: `Content-Security-Policy: Ignoring source “{ $source }” (Only supported within script-src).`
-    - Suggest: `Ignorando`
-    - Misspelling of the gerund of "ignorar"; the rest of the file uses "Ignorando".
-- `csp-unrecognized-source` — `dom/dom/csp.ftl` — The text was left in English and also has a typo, "unrecoginzied", that isn't in the source.
-    - Current: `unrecoginzied`
-    - Source: `Content-Security-Policy: Failed to parse unrecognized source { $source }`
-    - Suggest: `unrecognized`
-    - The en-US reads "unrecognized". The misspelling was introduced on the locale side.
-- `csp-ignoring-source-with-strict-dynamic` — `dom/dom/csp.ftl` — The CSP keyword 'strict-dynamic' was translated, and "specified" was dropped.
-    - Current: `'estricto-dinámico'`
-    - Source: `Content-Security-Policy: Ignoring “{ $source }” within { $directive }: ‘strict-dynamic’ specified`
-    - Suggest: `se especificó 'strict-dynamic'`
-    - 'strict-dynamic' is a literal CSP source keyword and must stay as is. The source also says the keyword was specified, and the translation drops that.
-- `csp-invalid-require-trusted-types-for-count` — `dom/dom/csp.ftl` — The directive name is misspelled as 'required-trusted-types-for'.
-    - Current: `‘required-trusted-types-for‘`
-    - Source: `Content-Security-Policy: Received an invalid number of tokens for the ‘require-trusted-types-for‘ directive: { $count }; expected 1`
-    - Suggest: `‘require-trusted-types-for‘`
-    - The CSP directive is literally named require-trusted-types-for, so the wrong name misleads developers.
-- `csp-invalid-require-trusted-types-for-value` — `dom/dom/csp.ftl` — The directive name is misspelled as 'required-trusted-types-for'.
-    - Current: `‘required-trusted-types-for‘`
-    - Source: `Content-Security-Policy: Received an invalid token for the ‘require-trusted-types-for‘ directive: { $token }; expected ‘script‘`
-    - Suggest: `‘require-trusted-types-for‘`
-    - The CSP directive is literally named require-trusted-types-for, so the wrong name misleads developers.
-- `dom-deprecated-draw-window` — `dom/dom/deprecations.ftl` — Part of the API identifier tabs.captureTab was translated as "pestañas".
-    - Current: `las pestañas.captureTab extensions API`
-    - Source: `Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }`
-    - Suggest: `la API de extensiones tabs.captureTab`
-    - tabs.captureTab is a code identifier and must not be translated.
-- `dom-deprecated-draw-window` — `dom/dom/deprecations.ftl` — "en lugar de { $url }" means "instead of the URL".
-    - Current: `en lugar de { $url }`
-    - Source: `Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }`
-    - Suggest: `en su lugar. { $url }`
-    - In the source, "instead" means use the API instead of drawWindow, and the URL is a reference link. It is not the thing being replaced.
-- `dom-deprecated-element-set-capture` — `dom/dom/deprecations.ftl` — A space was added before the parentheses in the method names.
-    - Current: `Element.setCapture () está en desuso. Utilice Element.setPointerCapture ()`
-    - Source: `Element.setCapture() is deprecated. Use Element.setPointerCapture() instead. For more help { $url }`
-    - Suggest: `Element.setCapture() está en desuso. Utilice Element.setPointerCapture()`
-    - Code identifiers should match the source exactly, as Element.setCapture().
-- `dom-deprecated-element-release-capture` — `dom/dom/deprecations.ftl` — A space was added before the parentheses in the method names.
-    - Current: `Element.releaseCapture () está en desuso. Utilice Element.releasePointerCapture ()`
-    - Source: `Element.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }`
-    - Suggest: `Element.releaseCapture() está en desuso. Utilice Element.releasePointerCapture()`
-    - Code identifiers should match the source exactly.
-- `dom-deprecated-document-release-capture` — `dom/dom/deprecations.ftl` — A space was added before the parentheses in the method name.
-    - Current: `Document.releaseCapture ()`
-    - Source: `Document.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }`
-    - Suggest: `Document.releaseCapture()`
-    - Code identifiers should match the source exactly.
-- `dom-deprecated-testing-attribute` — `dom/dom/deprecations.ftl` — The identifier deprecatedAttribute was replaced with deprecatedMethod.
-    - Current: `TestingDeprecatedInterface.deprecatedMethod es un atributo`
-    - Source: `TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.`
-    - Suggest: `TestingDeprecatedInterface.deprecatedAttribute es un atributo`
-    - The en-US names TestingDeprecatedInterface.deprecatedAttribute. The target names the method from the previous string instead, so it points to the wrong API member.
-- `dom-deprecated-moz-fullscreen-error` — `dom/dom/deprecations.ftl` — The handler name onmozfullscreenerror was replaced with onmozfullscreenchange.
-    - Current: `onmozfullscreenchange está en desuso.`
-    - Source: `onmozfullscreenerror is deprecated.`
-    - Suggest: `onmozfullscreenerror está en desuso.`
-    - The en-US is about onmozfullscreenerror. The target copies the handler name from the previous string, so the warning names the wrong API.
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — The English word "attribute" is left over after "atributo" and repeats it.
-    - Current: `atributo "allowfullscreen" attribute`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `atributo "allowfullscreen"`
-    - Only "allowfullscreen" is marked do-not-translate. The trailing "attribute" is a leftover English word that repeats "atributo".
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — "fullscreen" is left in English, while every other fullscreen message uses "pantalla completa".
-    - Current: `El pedido para fullscreen`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `El pedido de pantalla completa`
-    - The developer comment only protects "iframe" and "allowfullscreen". The other dom-fullscreen-denied strings all translate the term as "pantalla completa".
-- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — The translation says the element moved the document, not that the element moved to another document.
-    - Current: `ha movido el documento`
-    - Source: `Request for fullscreen was denied because requesting element has moved document.`
-    - Suggest: `se ha movido a otro documento`
-    - en-US 'has moved document' means the element itself changed documents; 'ha movido el documento' says the element moved the document.
-- `html-parser-encoding-no-declaration-frame` — `dom/dom/htmlparser.ftl` — Typo 'decarada'.
-    - Current: `decarada`
-    - Source: `The character encoding of a framed document was not declared. The document may appear different if viewed without the document framing it.`
-    - Suggest: `declarada`
-    - Misspelling of 'declarada'.
-- `html-parser-encoding-xml-decl` — `dom/dom/htmlparser.ftl` — Typo '!a' instead of 'la'.
-    - Current: `!a sintaxis`
-    - Source: `The character encoding of an HTML document was declared using the XML declaration syntax. This is non-conforming, and declaring the encoding using a meta tag at the start of the head part is more efficient.`
-    - Suggest: `la sintaxis`
-    - Stray '!' replaces the 'l' of the article.
-- `html-parser-encoding-speculation-fail-meta` — `dom/dom/htmlparser.ftl` — Typo 'metaetiqueda'.
-    - Current: `metaetiqueda`
-    - Source: `The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.`
-    - Suggest: `metaetiqueta`
-    - Misspelling of 'metaetiqueta', which is used earlier in the same string.
-- `html-parser-encoding-speculation-fail-meta` — `dom/dom/htmlparser.ftl` — Misspelling 'cabezera'.
-    - Current: `cabezera`
-    - Source: `The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.`
-    - Suggest: `cabecera`
-    - The correct spelling is 'cabecera'.
-- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — The demonstrative pronoun 'esto' never takes an accent.
-    - Current: `Ésto`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `Esto`
-    - 'Esto' is a neuter pronoun and is never accented, per RAE.
-- `html-parser-encoding-detector-reload-plain` — `dom/dom/htmlparser.ftl` — The demonstrative pronoun 'esto' never takes an accent.
-    - Current: `Ésto`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `Esto`
-    - 'Esto' is a neuter pronoun and is never accented, per RAE.
-- `html-parser-encoding-meta-user-defined` — `dom/dom/htmlparser.ftl` — The English word 'tag' is left in after 'etiqueta meta', which is redundant.
-    - Current: `etiqueta meta tag`
-    - Source: `A meta tag was used to declare the character encoding as x-user-defined. This was interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts. This site should migrate…`
-    - Suggest: `etiqueta meta`
-    - 'tag' repeats 'etiqueta'. The other strings use just 'etiqueta meta'.
-- `html-parser-error-consecutive-hyphens` — `dom/dom/htmlparser.ftl` — The affirmative 'sí' is missing its accent.
-    - Current: `pero si por ej.`
-    - Source: `Consecutive hyphens did not terminate a comment. “--” is not permitted inside a comment, but e.g. “- -” is.`
-    - Suggest: `pero sí por ej.`
-    - Here it is the affirmative adverb ('but "- -" is'), which requires the accent.
-- `html-parser-error-lt-slash-gt` — `dom/dom/htmlparser.ftl` — Gender agreement error: 'un etiqueta'.
-    - Current: `un etiqueta`
-    - Source: `Saw “</>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped end tag.`
-    - Suggest: `una etiqueta`
-    - 'etiqueta' is feminine.
-- `html-parser-error-char-ref-lacks-semicolon` — `dom/dom/htmlparser.ftl` — 'carácter' is missing its accent.
-    - Current: `referencia a caracter`
-    - Source: `Character reference was not terminated by a semicolon.`
-    - Suggest: `referencia a carácter`
-    - The correct spelling is 'carácter', with an accent.
-- `html-parser-error-no-digits-in-ncr` — `dom/dom/htmlparser.ftl` — 'carácter' is missing its accent.
-    - Current: `referencia a caracter numérica`
-    - Source: `No digits in numeric character reference.`
-    - Suggest: `referencia a carácter numérica`
-    - The correct spelling is 'carácter', with an accent.
-- `dom-fullscreen-element-removed` — `dom/dom/dom.ftl` — 'fullscreen' is left in English, but the locale translates it as 'pantalla completa' everywhere else.
-    - Current: `el elemento fullscreen`
-    - Source: `Exited fullscreen because fullscreen element was removed from document.`
-    - Suggest: `el elemento en pantalla completa`
-    - Every other fullscreen string in this file uses 'pantalla completa'.
-- `html-parser-error-not-semicolon-terminated` — `dom/dom/htmlparser.ftl` — The negation is missing, so the message says the reference was ended by a semicolon instead of not being ended by one.
-    - Current: `se terminó con un punto y coma`
-    - Source: `Named character reference was not terminated by a semicolon. (Or “&” should have been escaped as “&amp;”.)`
-    - Suggest: `no se terminó con un punto y coma`
-    - The English says 'was not terminated by a semicolon'. The Spanish leaves out 'no', which flips the meaning.
-- `html-parser-error-not-semicolon-terminated` — `dom/dom/htmlparser.ftl` — The article is doubled: 'El el'.
-    - Current: `(El el “&”`
-    - Source: `Named character reference was not terminated by a semicolon. (Or “&” should have been escaped as “&amp;”.)`
-    - Suggest: `(O el “&”`
-    - 'El el' is a doubled article. The English reads 'Or “&” should have been…', so it should start with 'O el'.
-- `html-parser-error-lt-gt` — `dom/dom/htmlparser.ftl` — Typo: 'escarparlo' should be 'escaparlo'.
-    - Current: `puede escarparlo`
-    - Source: `Saw “<>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped start tag.`
-    - Suggest: `puede escaparlo`
-    - The word should be 'escapar' (to escape). 'Escarpar' is a different, unrelated word.
-- `html-parser-error-unclosed-elements` — `dom/dom/htmlparser.ftl` — Meaning reversed: says there were no open elements, while the source says there were.
-    - Current: `pero no había elementos abiertos`
-    - Source: `End tag “{ $name }” seen, but there were open elements.`
-    - Suggest: `pero había elementos abiertos`
-    - en-US: 'but there were open elements'. The translation adds a negation that reverses the error message.
-- `html-parser-error-almost-standards-doctype-verbose` — `dom/dom/htmlparser.ftl` — The code literal has a space added, so the recommended doctype is invalid.
-    - Current: `“<! DOCTYPE html>”`
-    - Source: `This page is in Almost Standards Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”.`
-    - Suggest: `“<!DOCTYPE html>”`
-    - The source recommends the exact literal <!DOCTYPE html>. '<! DOCTYPE html>' is not a valid doctype.
-- `html-parser-error-quirky-doctype-verbose` — `dom/dom/htmlparser.ftl` — The code literal has a space added, so the recommended doctype is invalid.
-    - Current: `“<! DOCTYPE html>”`
-    - Source: `This page is in Quirks Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”.`
-    - Suggest: `“<!DOCTYPE html>”`
-    - The source recommends the exact literal <!DOCTYPE html>. '<! DOCTYPE html>' is not a valid doctype.
-- `html-parser-error-non-space-in-frameset` — `dom/dom/htmlparser.ftl` — The English preposition 'in' was left in the Spanish sentence.
-    - Current: `no-espacio in “frameset”`
-    - Source: `Non-space in “frameset”.`
-    - Suggest: `no-espacio en “frameset”`
-    - 'in' is English. In Spanish the preposition is 'en'.
-- `html-parser-error-no-space-between-public-and-system-ids` — `dom/dom/htmlparser.ftl` — Spelling error: 'identficadores'.
-    - Current: `identficadores`
-    - Source: `No space between the doctype public and system identifiers.`
-    - Suggest: `identificadores`
-    - The word is missing an 'i'.
-- `html-parser-error-bad-start-tag-in-noscript-in-head` — `dom/dom/htmlparser.ftl` — Gender agreement error: 'incorrecto' modifies the feminine noun 'etiqueta'.
-    - Current: `Etiqueta de inicio incorrecto`
-    - Source: `Bad start tag “{ $name }” in “noscript” in “head”.`
-    - Suggest: `Etiqueta de inicio incorrecta`
-    - The adjective must agree with 'etiqueta', which is feminine.
-- `html-parser-error-foo-seen-when-foo-open` — `dom/dom/htmlparser.ftl` — Incorrect accent on 'vió'.
-    - Current: `Se vió`
-    - Source: `Start tag “{ $name }” seen but an element of the same type was already open.`
-    - Suggest: `Se vio`
-    - Under current RAE spelling rules, 'vio' is a monosyllable and takes no accent.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — CSS property names were translated, even though the developer comment says not to.
-    - Current: `"modo de escritura", "dirección" y "orientación de texto"`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `“writing-mode”, “direction” y “text-orientation”`
-    - The comment explicitly says not to translate “writing-mode”, “direction” and “text-orientation” because they are CSS identifiers. Translated, they no longer name real properties.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — The :root pseudo-class was translated and garbled into "pseudoclase: raíz CSS".
-    - Current: `la pseudoclase: raíz CSS`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `la pseudoclase CSS :root`
-    - The comment says :root must not be translated. The rendering also splits the colon away from the identifier, so it no longer reads as a selector.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — The section title “The Principal Writing Mode” was translated, even though the developer comment says not to.
-    - Current: `"El modo de escritura principal"`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `“The Principal Writing Mode”`
-    - The comment lists “The Principal Writing Mode” as a term to leave in English, because it is the name of a section in the linked specification.
-- `layout-compositor-animation-warning-has-current-color` — `dom/dom/layout.ftl` — The CSS identifiers ‘background-color’ and ‘current-color’ were translated.
-    - Current: `Las animaciones de "color de fondo" no se pueden ejecutar en el compositor con el punto de control de "color actual".`
-    - Source: `Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.`
-    - Suggest: `Las animaciones de ‘background-color’ no se pueden ejecutar en el compositor con el fotograma clave ‘current-color’.`
-    - These are CSS identifiers, quoted as code in the source, just as ‘transform’ and ‘opacity’ are kept untranslated in the strings next to this one. Translated, they no longer match the CSS a developer would look for.
-- `layout-compositor-animation-warning-transform-blocked-by-important-rules` — `dom/dom/layout.ftl` — The CSS keyword "!important" was turned into the ordinary phrase "reglas importantes".
-    - Current: `mediante reglas importantes`
-    - Source: `Transform animation cannot be run on the compositor because transform-related properties are overridden by !important rules`
-    - Suggest: `mediante reglas !important`
-    - The source refers to the CSS !important keyword. "reglas importantes" just means "important rules" and loses the technical meaning.
-- `html-parser-error-unclosed-children-in-ruby` — `dom/dom/htmlparser.ftl` — The plural "children" was translated as a singular.
-    - Current: `Hijo sin cerrar en “ruby”.`
-    - Source: `Unclosed children in “ruby”.`
-    - Suggest: `Hijos sin cerrar en “ruby”.`
-    - The source says "Unclosed children" (plural), but the translation refers to a single unclosed child.
-- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — Uses an ASCII ellipsis instead of the ellipsis character.
-    - Current: `x1,y1,x2,y2 ...`
-    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
-    - Suggest: `x1,y1,x2,y2 …`
-    - The locale's convention is the single ellipsis character, and the source and the matching string next to it both use "…".
-- `css-property-syntax-expected-pipe` — `dom/dom/layout.ftl` — "pipe" (the | character) is mistranslated as "conexión".
-    - Current: `sin una conexión entre ellos`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ contains components without a pipe between them.`
-    - Suggest: `sin una barra vertical (\|) entre ellos`
-    - In CSS syntax descriptors, a pipe is the '\|' separator. "Conexión" (connection) doesn't tell the developer which character is missing.
-- `css-property-syntax-invalid-name` — `dom/dom/layout.ftl` — Copied from the previous string: it says the name starts with an invalid character, but the source says it contains one.
-    - Current: `que comienza con un carácter inválido`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ contains a component name with an invalid character.`
-    - Suggest: `con un carácter inválido`
-    - en-US: "contains a component name with an invalid character". The 'starts with' meaning belongs to css-property-syntax-invalid-name-start.
-- `css-property-syntax-unclosed-data-type-name` — `dom/dom/layout.ftl` — "unclosed" is translated as "desconocido" (unknown).
-    - Current: `un nombre de tipo de datos desconocido`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ contains an unclosed data type name.`
-    - Suggest: `un nombre de tipo de datos sin cerrar`
-    - en-US: "contains an unclosed data type name". The translation repeats the message of css-property-syntax-unknown-data-type-name.
-- `css-pseudo-selector-bad-name` — `dom/dom/layout.ftl` — Part of the sentence was left in English.
-    - Current: `identifier for pseudo-class or pseudo-element`
-    - Source: `Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `identificador para pseudoclase o pseudoelemento`
-    - The rest of the string is in Spanish. The middle phrase was never translated, so the sentence mixes Spanish and English.
-- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — The 'or' between the two options is missing, and "pseudo-class"/"pseudo-element" were left in English.
-    - Current: `el fin de un selector una pseudo-class de acción del usuario después de pseudo-element`
-    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `el fin de un selector o una pseudoclase de acción del usuario después de un pseudoelemento`
-    - en-US: "Expected end of selector or a user action pseudo-class". Without 'o', the sentence no longer offers a choice between the two, and the English terms are left inside a Spanish sentence.
-- `security-create-wrapper-denied` — `dom/dom/security.ftl` — "objeto o clase" says "object or class" instead of "object of class".
-    - Current: `objeto o clase`
-    - Source: `Permission denied to create wrapper for object of class { $className }`
-    - Suggest: `objeto de clase`
-    - The source says 'object of class { $className }'. The sibling string correctly uses 'objeto de clase'.
-- `accessibility-infobar-text-label-issue-frame` — `devtools/shared/highlighters.ftl` — The HTML element name "frame" was translated as "marco".
-    - Current: `“marco”`
-    - Source: `“frame” elements must be labeled.`
-    - Suggest: `“frame”`
-    - 'frame' is an HTML element identifier that must stay as it is, like the other element names in these strings ('area', 'fieldset', 'iframe').
-- `accessibility-infobar-text-label-issue-iframe` — `devtools/shared/highlighters.ftl` — The HTML attribute name "title" was translated as "título".
-    - Current: `"título"`
-    - Source: `Use “title” attribute to describe “iframe” content.`
-    - Suggest: `“title”`
-    - 'title' is a literal HTML attribute name. Developers can't use "título". Other strings keep attribute names such as 'alt' and 'href'. The suggestion also uses the curly quotes found in the neighbouring strings.
-- `accessibility-enable-disabled-by-pref` — `devtools/client/accessibility.ftl` — "Se desactivará" (will be turned off) misstates the current state; the source says it is already turned off.
-    - Current: `Se desactivará a través`
-    - Source: `Accessibility service can not be turned on. It is turned off via accessibility services privacy preference.`
-    - Suggest: `Está desactivado a través`
-    - The source says 'It is turned off via ... preference', explaining why the service can't be enabled now. The future tense suggests something that hasn't happened yet.
-- `accessibility-description-general` — `devtools/client/accessibility.ftl` — Gender agreement error: "usada" refers to the masculine "árbol".
-    - Current: `que es usada por`
-    - Source: `Accessibility Inspector lets you examine the current page’s accessibility tree, which is used by screen readers and other assistive technologies. <a>Learn more</a>`
-    - Suggest: `que es usado por`
-    - The antecedent of the relative clause is 'el árbol de accesibilidad' (masculine), not 'la página'.
-- _…and 23 more._
+- `widget-studio-sidebar-empty-description` — `browser/browser/customWidgets.ftl` — The main verb ("fill") is missing, so the sentence doesn't make sense.
+    - Current: `Se puede con widgets`
+    - Source: `Fill it with widgets you can use while you browse.`
+    - Suggest: `Se puede llenar con widgets`
+    - en-US "Fill it with widgets you can use while you browse"; the es-AR leaves out the verb "llenar", so the sentence says nothing.
+- `dom-xul-processing-instruction-not-in-prolog` — `dom/dom/dom.ftl` — The instruction code is placed in front of a full clause and isn't grammatically part of the sentence.
+    - Current: `<?{ $target }?> la instrucción de procesamiento no tiene`
+    - Source: `<?{ $target }?> processing instruction does not have any effect outside the prolog.`
+    - Suggest: `La instrucción de procesamiento <?{ $target }?> no tiene`
+    - In en-US "<?x?> processing instruction" works as a noun modifier; in Spanish the code has to follow "La instrucción de procesamiento", otherwise the sentence is ungrammatical.
 
 ### ✅ Fixed since the last run (0)
 
@@ -344,9 +53,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,870 |
-| Missing strings | 70 |
+| Files | 366 |
+| Strings | 18,942 |
+| Missing strings | 90 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -363,20 +72,20 @@ _Nothing retired._
 
 ### Completeness
 
-**70 strings** are not translated yet, concentrated in:
+**90 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 23
-- `browser/browser/newtab/newtab.ftl` — 10
+- `browser/browser/customWidgets.ftl` — 16
+- `browser/browser/newtab/newtab.ftl` — 12
 - `toolkit/toolkit/about/url-classifier.ftl` — 6
 - `browser/browser/newtab/onboarding.ftl` — 5
 - `dom/chrome/dom/dom.properties` — 3
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
 - `browser/browser/featureCallout.ftl` — 3
 - `browser/browser/preferences/preferences.ftl` — 3
 - `toolkit/toolkit/about/aboutLogging.ftl` — 2
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 2
 - `dom/dom/deprecations.ftl` — 1
-- `dom/dom/layout.ftl` — 1
-- `dom/chrome/layout/layout_errors.properties` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -386,12 +95,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 627, `straight-double` 172, `curly-single` 116 | **curly-double** |
+| quotes | `curly-double` 632, `straight-double` 172, `curly-single` 116 | **curly-double** |
 | apostrophe | `typographic` 133, `straight` 79 | _mixed_ |
-| ellipsis | `char` 455, `ascii` 2 | **char** |
+| ellipsis | `char` 456, `ascii` 2 | **char** |
 | dash | `em` 69, `en` 1 | **em** |
 | nbsp | `total` 5, `before-punctuation` 3, `space-before-punctuation` 8 | _mixed_ |
-| inverted marks | `open-question` 389, `open-exclamation` 75 | **open-question** |
+| inverted marks | `open-question` 391, `open-exclamation` 75 | **open-question** |
 
 ---
 
@@ -402,14 +111,14 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (452)
+## 3. Open findings (454)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 47 |
-| 2 | Wrong content (says something other than the English) | 160 |
-| 3 | Degraded language (grammar, spelling, terminology) | 188 |
+| 2 | Wrong content (says something other than the English) | 161 |
+| 3 | Degraded language (grammar, spelling, terminology) | 189 |
 | 4 | Cosmetic (typography, spacing) | 52 |
 
 ### A. Functional, markup, variables & plurals
@@ -761,6 +470,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Select this shortcut to find what you need faster.`
     - Suggest: `Seleccione este atajo para encontrar más rápido lo que necesita.`
     - The comment says users are typing a search engine domain in the urlbar and select the offered shortcut; adding "de teclado" invents a keyboard shortcut not in the source.
+- `widget-studio-sidebar-empty-description` — `browser/browser/customWidgets.ftl` — The main verb ("fill") is missing, so the sentence doesn't make sense.
+    - Current: `Se puede con widgets`
+    - Source: `Fill it with widgets you can use while you browse.`
+    - Suggest: `Se puede llenar con widgets`
+    - en-US "Fill it with widgets you can use while you browse"; the es-AR leaves out the verb "llenar", so the sentence says nothing.
 - `site-rules-status-heading` — `browser/browser/ipProtection.ftl` — "Your rule" translated as "Regla personalizada" (custom rule), changing the meaning.
     - Current: `Regla personalizada`
     - Source: `Your rule`
@@ -1011,12 +725,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Content-Security-Policy: Received an invalid number of tokens for the ‘require-trusted-types-for‘ directive: { $count }; expected 1`
     - Suggest: `‘require-trusted-types-for‘`
     - The CSP directive is literally named require-trusted-types-for, so the wrong name misleads developers.
-- `csp-invalid-require-trusted-types-for-value` — `dom/dom/csp.ftl` — The directive name is misspelled as 'required-trusted-types-for'.
-    - Current: `‘required-trusted-types-for‘`
-    - Source: `Content-Security-Policy: Received an invalid token for the ‘require-trusted-types-for‘ directive: { $token }; expected ‘script‘`
-    - Suggest: `‘require-trusted-types-for‘`
-    - The CSP directive is literally named require-trusted-types-for, so the wrong name misleads developers.
-- _…and 51 more; see `state/` for the full list._
+- _…and 52 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -1320,7 +1029,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Selecting ‘Clear Now’ will clear all cookies and site data stored by %S. This may sign you out of websites and remove offline web content.`
     - Suggest: `Esto puede desconectarlo de sitios web`
     - en-US "This may sign you out of websites" refers to the whole preceding action, which requires the neuter demonstrative "Esto"; "Este" would have to agree with a masculine noun.
-- _…and 106 more; see `state/` for the full list._
+- _…and 107 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 

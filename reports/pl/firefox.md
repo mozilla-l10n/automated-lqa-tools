@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 569 of 18,606 |
+| **Strings reviewed this run** | 11 of 18,617 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,108 +18,9 @@ Also for pl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (20)
+### 🆕 New findings (0)
 
-- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — 'strict-dynamic' is called a directive ("Dyrektywa") although the source calls it a keyword.
-    - Current: `Dyrektywa „strict-dynamic” w „{ $directive }”`
-    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
-    - Suggest: `Słowo kluczowe „strict-dynamic” w „{ $directive }”`
-    - The en-US says "Keyword 'strict-dynamic' within { $directive }". strict-dynamic is a keyword used inside a directive, not a directive itself. As translated, the message reads "directive X in directive Y", which is technically wrong.
-- `csp-ignoring-sources-for-directive` — `dom/dom/csp.ftl` — "srcs" (the directive's sources) is translated as "src attributes".
-    - Current: `Ignorowanie atrybutów src dla dyrektywy`
-    - Source: `Content-Security-Policy: Ignoring srcs for directive ‘{ $directive }’`
-    - Suggest: `Ignorowanie źródeł dla dyrektywy`
-    - In CSP, "srcs" is short for the sources listed in a directive. It has nothing to do with HTML src attributes, so the translation points developers at the wrong thing.
-- `csp-obsolete-block-all-mixed-content` — `dom/dom/csp.ftl` — The directive name block-all-mixed-content is translated into a Polish phrase instead of being kept as the identifier.
-    - Current: `zastępuje blokowanie wszystkich mieszanych treści`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ because mixed content display upgrading makes block-all-mixed-content obsolete.`
-    - Suggest: `sprawia, że dyrektywa „block-all-mixed-content” jest przestarzała`
-    - In the source, block-all-mixed-content is the literal CSP directive name, a code identifier. Translating it means developers can no longer recognise the directive. The other strings in this file keep directive keywords untranslated.
-- `dom-fullscreen-denied-not-input-driven` — `dom/dom/dom.ftl` — The method name is changed from Element.requestFullscreen() to Element.mozRequestFullscreen().
-    - Current: `„Element.mozRequestFullscreen()”`
-    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.`
-    - Suggest: `„Element.requestFullscreen()”`
-    - The source and the developer comment both name Element.requestFullscreen(), and the comment says not to translate it. The Polish gives a different, prefixed method name, which would mislead developers.
-- `dom-fullscreen-denied-mouse-event-only-left-button` — `dom/dom/dom.ftl` — The method name is changed from Element.requestFullscreen() to Element.mozRequestFullscreen().
-    - Current: `„Element.mozRequestFullscreen()”`
-    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was called from inside a mouse event handler not triggered by left mouse button.`
-    - Suggest: `„Element.requestFullscreen()”`
-    - The developer comment says not to translate Element.requestFullscreen(). The Polish names a different method, Element.mozRequestFullscreen().
-- `dom-deprecated-create-image-bitmap-canvas-rendering-context-2d` — `dom/dom/deprecations.ftl` — The Polish says the whole interface and method are deprecated, when only using CanvasRenderingContext2D in createImageBitmap is deprecated.
-    - Current: `Interfejs „CanvasRenderingContext2D” i metoda „createImageBitmap” są przestarzałe.`
-    - Source: `Use of CanvasRenderingContext2D in createImageBitmap is deprecated.`
-    - Suggest: `Używanie „CanvasRenderingContext2D” w „createImageBitmap” jest przestarzałe.`
-    - The source deprecates only one specific use: passing CanvasRenderingContext2D to createImageBitmap. The Polish claims that both APIs are deprecated in full.
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — "iframe" is translated as "ramką", although the developer comment says not to translate it.
-    - Current: `nie jest ramką`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `nie jest elementem „iframe”`
-    - The developer comment says: Do not translate "iframe" and "allowfullscreen".
-- `html-parser-error-non-space-in-trailer` — `dom/dom/htmlparser.ftl` — "Page trailer" (the end of the page) is translated as "na początku strony" (at the beginning of the page).
-    - Current: `na początku strony`
-    - Source: `Non-space character in page trailer.`
-    - Suggest: `na końcu strony`
-    - The en-US "page trailer" means the content after the end of the document, not the beginning. The Polish error message points developers to the wrong part of the page.
-- `layout-compositor-animation-warning-content-too-large-area` — `dom/dom/layout.ftl` — Closing quotation mark is “ (U+201C) instead of ” (U+201D).
-    - Current: `„viewport“`
-    - Source: `Animation cannot be run on the compositor because the area of the frame ({ $frameArea }) is too large relative to the viewport (larger than { $limitArea })`
-    - Suggest: `„viewport”`
-    - Locale convention is „…” with U+201D as the closing quote.
-- `layout-compositor-animation-warning-content-too-large` — `dom/dom/layout.ftl` — Closing quotation mark is “ (U+201C) instead of ” (U+201D).
-    - Current: `„viewport“`
-    - Source: `Animation cannot be run on the compositor because the frame size ({ $frameWidth }, { $frameHeight }) is too large relative to the viewport (larger than ({ $viewportLimitWidth }, { $viewportLimitHeight })) or larger than…`
-    - Suggest: `„viewport”`
-    - Locale convention is „…” with U+201D as the closing quote.
-- `layout-scroll-anchoring-disabled-in-container` — `dom/dom/layout.ftl` — "consecutive adjustments" is rendered as "wielokrotnych korekcji" (repeated or multiple adjustments) rather than consecutive ones.
-    - Current: `zbyt wielu wielokrotnych korekcji`
-    - Source: `Scroll anchoring was disabled in a scroll container because of too many consecutive adjustments ({ $adjustments }) with too little total distance ({ $average } px average, { $total } px total).`
-    - Suggest: `zbyt wielu kolejnych korekcji`
-    - The source says the adjustments happen one after another. "Wielokrotnych" means repeated or multiple, which changes the meaning and is redundant next to "zbyt wielu".
-- `css-selector-dangling-combinator` — `dom/dom/layout.ftl` — "Dangling combinator" is translated as "invalid functional selector", which is a different error.
-    - Current: `Nieprawidłowy selektor funkcyjny.`
-    - Source: `Dangling combinator.`
-    - Suggest: `Wiszący kombinator.`
-    - The en-US error is about a combinator (>, +, ~, space) with nothing after it. The Polish describes an invalid functional selector, which is a different error and misleads developers.
-- `css-property-inherits-missing` — `dom/dom/layout.ftl` — The technical term "inherits" is translated even though the developer comment says not to.
-    - Current: `Brakuje deskryptora dziedziczenia @property.`
-    - Source: `@property inherits descriptor is missing.`
-    - Suggest: `Brakuje deskryptora „inherits” @property.`
-    - The developer comment says: Do not translate "inherits", it's a technical term (the name of the CSS descriptor).
-- `css-property-inherits-invalid` — `dom/dom/layout.ftl` — The technical term "inherits" is translated even though the developer comment says not to.
-    - Current: `Deskryptor dziedziczenia @property`
-    - Source: `@property inherits descriptor ‘{ $snippet }’ does not match specified syntax.`
-    - Suggest: `Deskryptor „inherits” @property`
-    - The developer comment says: Do not translate "inherits", it's a technical term (the name of the CSS descriptor).
-- `css-media-query-unexpected-token` — `dom/dom/layout.ftl` — "Token" is rendered as "wartość" (value), which differs from the rest of the file and changes the meaning.
-    - Current: `Nieoczekiwana wartość`
-    - Source: `Unexpected token ‘{ $snippet }’ in media list.`
-    - Suggest: `Nieoczekiwany token`
-    - A token is not a value. Other strings in this file (css-namespace-unexpected-token, css-attribute-selector-unexpected-token) consistently use "token".
-- `accessibility-enable-disabled-by-pref` — `devtools/client/accessibility.ftl` — The Polish says the accessibility service cannot be turned off, but the source says it cannot be turned on.
-    - Current: `Usług dostępności nie można wyłączyć.`
-    - Source: `Accessibility service can not be turned on. It is turned off via accessibility services privacy preference.`
-    - Suggest: `Usług dostępności nie można włączyć.`
-    - en-US "can not be turned on". The developer comment confirms the features can't be turned on because of a privacy preference. "wyłączyć" means "turn off", which reverses the message.
-- `security-check-load-uri-error` — `dom/dom/security.ftl` — The passive wording makes the content at $source the thing that cannot be loaded, not the thing that may not load or link to $target.
-    - Current: `nie może zostać wczytana lub powiązana z „{ $target }”`
-    - Source: `Security Error: Content at { $source } may not load or link to { $target }.`
-    - Suggest: `nie może wczytywać „{ $target }” ani do niego odsyłać`
-    - en-US: content at the source "may not load or link to" the target, so the source content is the one doing the loading. The Polish says the source content cannot be loaded or linked with the target, so the wrong party is named.
-- `security-external-data-error` — `dom/dom/security.ftl` — "gdy są one używane jako obraz" refers to the external data, but it is the content at $source that is being used as an image.
-    - Current: `gdy są one używane jako obraz`
-    - Source: `Security Error: Content at { $source } attempted to load { $target }, but may not load external data when being used as an image.`
-    - Suggest: `gdy jest ona używana jako obraz`
-    - en-US "may not load external data when being used as an image": the subject being used as an image is the content at the source. The plural "są one" attaches it to "dane" (the external data) instead.
-- `profile-missing-message` — `toolkit/toolkit/global/profileStartup.ftl` — The brand name is quoted as if it were the profile's name, instead of saying the profile belongs to the program.
-    - Current: `Nie udało się wczytać profilu „{ -brand-product-name }”.`
-    - Source: `Your { -brand-product-name } profile cannot be loaded. It may be missing or inaccessible.`
-    - Suggest: `Nie udało się wczytać profilu programu { -brand-product-name }.`
-    - The en-US "Your { -brand-product-name } profile" means the user's profile of the program. Putting the brand in quotation marks makes it read like a profile named "Firefox". The other strings in this file say "profil programu { -brand-product-name }".
-- `dynamic-shortcut-tooltip-new-window` — `browser/browser/browser.ftl` — Tooltip says "Open in a new window" instead of "Open a new window".
-    - Current: `Otwórz w nowym oknie`
-    - Source: `Open a new window ({ $shortcut })`
-    - Suggest: `Otwórz nowe okno`
-    - The en-US "Open a new window" describes opening a new window. "Otwórz w nowym oknie" means opening something inside a new window, as you would for a link. That's a different action.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -144,10 +45,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 365 |
-| Strings | 18,606 |
-| Missing strings | 334 |
+| Strings | 18,617 |
+| Missing strings | 415 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -162,20 +63,24 @@ _Nothing retired._
 
 ### Completeness
 
-**334 strings** are not translated yet, concentrated in:
+**415 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 133
+- `browser/browser/customWidgets.ftl` — 45
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 40
 - `browser/browser/preferences/preferences.ftl` — 35
+- `browser/browser/newtab/newtab.ftl` — 27
 - `browser/browser/newtab/onboarding.ftl` — 16
-- `browser/browser/newtab/newtab.ftl` — 13
+- `browser/browser/ipProtection.ftl` — 13
 - `toolkit/toolkit/about/certviewer.ftl` — 11
-- `browser/browser/ipProtection.ftl` — 7
+- `browser/browser/sidebar.ftl` — 9
 - `devtools/client/memory.ftl` — 6
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 6
 - `browser/browser/customkeys.ftl` — 6
-- `browser/browser/menubar.ftl` — 4
-- `browser/browser/sidebar.ftl` — 4
+
+**Files absent from the locale:**
+
+- `browser/browser/customWidgets.ftl`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -185,11 +90,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `polish-double` 1883, `straight-double` 36, `german-double` 9, `curly-double` 2 | **polish-double** |
+| quotes | `polish-double` 1897, `straight-double` 36, `german-double` 9, `curly-double` 2 | **polish-double** |
 | apostrophe | `straight` 1 | **straight** |
 | ellipsis | `char` 458 | **char** |
 | dash | `em` 141, `en` 14 | **em** |
-| nbsp | `total` 5590, `narrow` 3, `before-punctuation` 39, `space-before-punctuation` 14 | **total** |
+| nbsp | `total` 5593, `narrow` 3, `before-punctuation` 39, `space-before-punctuation` 14 | **total** |
 | register | `informal` 85 | **informal** |
 
 ---

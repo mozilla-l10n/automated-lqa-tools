@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 474 of 17,819 |
+| **Strings reviewed this run** | 11 of 17,830 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,61 +18,13 @@ Also for fi: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (9)
+### 🆕 New findings (0)
 
-- `html-parser-encoding-meta-unsupported` — `dom/dom/htmlparser.ftl` — Before a noun, the negative modifier must be written "ei-tuettu", with a hyphen.
-    - Current: `ei tuettu merkistökoodaus`
-    - Source: `An unsupported character encoding was declared for the HTML document using a meta tag. The declaration was ignored.`
-    - Suggest: `ei-tuettu merkistökoodaus`
-    - When an ei- negation sits before a noun, standard Finnish spelling hyphenates it (e.g. ei-toivottu). Without the hyphen it reads as two separate words.
-- `html-parser-encoding-protocol-unsupported` — `dom/dom/htmlparser.ftl` — Before a noun, the negative modifier must be written "Ei-tuettu", with a hyphen.
-    - Current: `Ei tuettu merkistökoodaus`
-    - Source: `An unsupported character encoding was declared on the transfer protocol level. The declaration was ignored.`
-    - Suggest: `Ei-tuettu merkistökoodaus`
-    - When an ei- negation sits before a noun, standard Finnish spelling hyphenates it (e.g. ei-toivottu).
-- `html-parser-encoding-no-declaration-frame` — `dom/dom/htmlparser.ftl` — There is no comma before the subordinate clause that starts with "jos".
-    - Current: `erilaiselta jos se`
-    - Source: `The character encoding of a framed document was not declared. The document may appear different if viewed without the document framing it.`
-    - Suggest: `erilaiselta, jos se`
-    - Finnish punctuation rules require a comma before a subordinate clause introduced by a conjunction such as "jos".
-- `security-external-data-error` — `dom/dom/security.ftl` — Missing comma before the subordinate clause introduced by "kun".
-    - Current: `dataa kun sitä käytetään kuvana`
-    - Source: `Security Error: Content at { $source } attempted to load { $target }, but may not load external data when being used as an image.`
-    - Suggest: `dataa, kun sitä käytetään kuvana`
-    - Finnish punctuation rules require a comma before a subordinate clause beginning with the conjunction "kun".
-- `pipnss-fips140-slot-description` — `security/manager/security/pipnss/pipnss.ftl` — "avain" is missing the hyphen it needs in this list of compound words that share the ending "palvelu".
-    - Current: `salakirjoitus-, avain ja varmennuspalvelu`
-    - Source: `FIPS 140 Cryptographic, Key and Certificate Services`
-    - Suggest: `salakirjoitus-, avain- ja varmennuspalvelu`
-    - In Finnish, when several compounds share a last part, each shortened word except the last one takes a hyphen. "salakirjoitus-" already has one, but "avain" does not, so as written it reads as a separate word ("key") instead of the start of "avainpalvelu".
-- `urlbar-result-menu-trending-dont-show3` — `browser/browser/browser.ftl` — Misspelling "suositujja" in place of "suosittuja".
-    - Current: `suositujja`
-    - Source: `(value): Don’t show trending searches accesskey: o`
-    - Suggest: `suosittuja`
-    - The correct partitive plural of "suosittu" is "suosittuja". This is a typo.
-- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — The verb "pitää" appears twice in a row.
-    - Current: `pitää pitää`
-    - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
-    - Suggest: `pitää`
-    - The word is accidentally duplicated, so the sentence reads "tärkeää pitää pitää Firefox".
-- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — "ajantasalla" should be written as two words.
-    - Current: `ajantasalla`
-    - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
-    - Suggest: `ajan tasalla`
-    - Standard Finnish spelling for 'up to date' is "ajan tasalla". The adjective form "ajantasainen" is the only one written as one word.
-- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — "Mozilla huoltopalvelu" needs either the genitive or a hyphen.
-    - Current: `Mozilla huoltopalvelu`
-    - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
-    - Suggest: `Mozillan huoltopalvelu`
-    - In Finnish a proper-noun modifier cannot stand unhyphenated before a common noun. It needs the genitive ("Mozillan huoltopalvelu") or a hyphenated compound ("Mozilla-huoltopalvelu").
+_No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `urlbar-result-menu-trending-dont-show3` — `browser/browser/browser.ftl` — Misspelling "suositujja" in place of "suosittuja".
-    - Current: `suositujja`
-    - Source: `(value): Don’t show trending searches accesskey: o`
-    - Suggest: `suosittuja`
-    - The correct partitive plural of "suosittu" is "suosittuja". This is a typo.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -93,10 +45,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 363 |
-| Strings | 17,819 |
-| Missing strings | 1,121 |
+| Strings | 17,830 |
+| Missing strings | 1,202 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 2 |
+| Files absent from the locale | 3 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -111,7 +63,7 @@ _Nothing retired._
 
 ### Completeness
 
-**1,121 strings** are not translated yet, concentrated in:
+**1,202 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 196
 - `dom/chrome/dom/dom.properties` — 77
@@ -119,15 +71,16 @@ _Nothing retired._
 - `browser/browser/browser.ftl` — 59
 - `dom/dom/csp.ftl` — 57
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 51
+- `browser/browser/newtab/newtab.ftl` — 50
+- `browser/browser/customWidgets.ftl` — 45
 - `toolkit/toolkit/about/aboutLogging.ftl` — 44
 - `browser/browser/preferences/preferences.ftl` — 42
-- `browser/browser/newtab/newtab.ftl` — 36
 - `dom/chrome/security/csp.properties` — 35
 - `dom/chrome/security/security.properties` — 32
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 31
 
 **Files absent from the locale:**
 
+- `browser/browser/customWidgets.ftl`
 - `browser/browser/windowLock.ftl`
 - `dom/dom/csp.ftl`
 
@@ -599,11 +552,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Select the Start Menu folder in which you would like to create the program’s shortcuts. You can also enter a name to create a new folder.`
     - Suggest: `pikakuvakkeet tallennetaan, tai kirjoita`
     - In Finnish, a relative clause ("johon … tallennetaan") must be closed with a comma when the main clause continues with "tai kirjoita…". Without the comma, "tai kirjoita" reads as part of the relative clause.
-- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — The verb "pitää" appears twice in a row.
-    - Current: `pitää pitää`
-    - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
-    - Suggest: `pitää`
-    - The word is accidentally duplicated, so the sentence reads "tärkeää pitää pitää Firefox".
 - `updater-maintenance-service-description` — `browser/updater/updater.ftl` — "ajantasalla" should be written as two words.
     - Current: `ajantasalla`
     - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
@@ -614,6 +562,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
     - Suggest: `Mozillan huoltopalvelu`
     - In Finnish a proper-noun modifier cannot stand unhyphenated before a common noun. It needs the genitive ("Mozillan huoltopalvelu") or a hyphenated compound ("Mozilla-huoltopalvelu").
+- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — The verb "pitää" appears twice in a row.
+    - Current: `pitää pitää`
+    - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
+    - Suggest: `pitää`
+    - The word is accidentally duplicated, so the sentence reads "tärkeää pitää pitää Firefox".
 - `a11y-role-math` — `dom/dom/accessible.ftl` — 'Matematiikka' is misspelled with a doubled 'a'.
     - Current: `matemaatiikka`
     - Source: `math`

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 553 of 17,602 |
+| **Strings reviewed this run** | 11 of 17,613 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,246 +18,13 @@ Also for sl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (34)
+### 🆕 New findings (0)
 
-- `csp-report-only-without-reporting` — `dom/dom/csp.ftl` — "Violations of this policy" is rendered as "zlorab" (abuses) instead of "kršitev".
-    - Current: `sporočal zlorab te politike`
-    - Source: `Content-Security-Policy: This site ({ $origin }) has a Report-Only policy without a report-uri directive nor a report-to directive. CSP will not block and cannot report violations of this policy.`
-    - Suggest: `sporočal kršitev te politike`
-    - The en-US says the policy is violated, not abused. Every other string in the file uses "krši" for this. "Zloraba" means misuse or abuse, which is a different concept.
-- `csp-hostname-might-be-keyword` — `dom/dom/csp.ftl` — The "kot" phrases are in the nominative but should agree with the genitive object of "Upoštevanje".
-    - Current: `kot ime gostitelja, ne kot ključna beseda`
-    - Source: `Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).`
-    - Suggest: `kot imena gostitelja, ne kot ključne besede`
-    - "Upoštevanje" is a verbal noun, so its object ({ $hostname }) is in the genitive, and the appositive "kot" phrases have to match it. Leaving them in the nominative is a case agreement error.
-- `csp-trusted-types-policy-violation` — `dom/dom/csp.ftl` — "Stvaritev" (a creation or work) is the wrong noun for the act of creating a policy.
-    - Current: `prepovedale stvaritev pravilnika`
-    - Source: `Content-Security-Policy: The page’s settings blocked creating a Trusted Types policy because it violates the following directive: “{ $directive }“`
-    - Suggest: `prepovedale ustvarjanje pravilnika`
-    - The en-US "creating" is the action. "Stvaritev" means a finished creation or artwork, so it reads wrong here. "Ustvarjanje" names the action.
-- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The closing quote is the opening mark ‘ instead of ’.
-    - Current: `‘{ $directive }‘`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
-    - Suggest: `‘{ $directive }’`
-    - The source closes with ’, and every other curly-single pair in the file closes with ’ too.
-- `dom-deprecated-init-mouse-event` — `dom/dom/deprecations.ftl` — Misspelling "kontruktor" instead of "konstruktor".
-    - Current: `kontruktor`
-    - Source: `initMouseEvent() is deprecated. Use the MouseEvent() constructor instead.`
-    - Suggest: `konstruktor`
-    - The Slovenian word for constructor is "konstruktor". The letter s is missing.
-- `dom-deprecated-init-ns-mouse-event` — `dom/dom/deprecations.ftl` — Misspelling "kontruktor" instead of "konstruktor".
-    - Current: `kontruktor`
-    - Source: `initNSMouseEvent() is deprecated. Use the MouseEvent() constructor instead.`
-    - Suggest: `konstruktor`
-    - The Slovenian word for constructor is "konstruktor". The letter s is missing.
-- `dom-deprecated-draw-window` — `dom/dom/deprecations.ftl` — The second sentence has no verb, so the instruction to use tabs.captureTab is incomplete.
-    - Current: `Namesto nje extensions API tabs.captureTab`
-    - Source: `Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }`
-    - Suggest: `Namesto nje uporabite API razširitev tabs.captureTab`
-    - The source says "Use tabs.captureTab extensions API instead". The Slovenian drops the imperative "uporabite" (use), which leaves an ungrammatical fragment.
-- `dom-deprecated-navigator-get-user-media` — `dom/dom/deprecations.ftl` — The default subject-verb-object reading says mozGetUserMedia replaced getUserMedia, which reverses the direction of replacement.
-    - Current: `navigator.mozGetUserMedia je zamenjal navigator.mediaDevices.getUserMedia`
-    - Source: `navigator.mozGetUserMedia has been replaced by navigator.mediaDevices.getUserMedia`
-    - Suggest: `navigator.mozGetUserMedia je bil zamenjan z navigator.mediaDevices.getUserMedia`
-    - The en-US says the old moz API has been replaced by the new one. The nominative and accusative forms are identical here, so the Slovenian active sentence reads as the old API doing the replacing. A passive construction makes the direction clear.
-- `dom-fullscreen-denied-not-input-driven` — `dom/dom/dom.ftl` — The code identifier Element.requestFullscreen() was replaced with the obsolete Element.mozRequestFullScreen().
-    - Current: `Element.mozRequestFullScreen()`
-    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.`
-    - Suggest: `Element.requestFullscreen()`
-    - The developer comment says not to translate Element.requestFullscreen(). The target names a different, legacy API.
-- `dom-fullscreen-denied-not-focused-tab` — `dom/dom/dom.ftl` — The phrase contains a stray reflexive "se".
-    - Current: `trenutno osredotočenem se zavihku`
-    - Source: `Request for fullscreen was denied because requesting element is not in the currently focused tab.`
-    - Suggest: `trenutno osredotočenem zavihku`
-    - The participle "osredotočenem" takes no reflexive here, so "se" is ungrammatical.
-- `dom-deprecated-idb-object-store-create-index-locale` — `dom/dom/deprecations.ftl` — The closing quote is an opening single quote mark.
-    - Current: `‘locale‘`
-    - Source: `The ‘locale’ option for IDBObjectStore.createIndex() is deprecated.`
-    - Suggest: `‘locale’`
-    - The quote pair is mismatched. The source uses ‘locale’.
-- `html-parser-encoding-meta-user-defined` — `dom/dom/htmlparser.ftl` — "intentionally" is mistranslated as "international" (mednarodnimi).
-    - Current: `napačno kodiranimi mednarodnimi starejšimi pisavami`
-    - Source: `A meta tag was used to declare the character encoding as x-user-defined. This was interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts. This site should migrate…`
-    - Suggest: `namerno napačno kodiranimi starejšimi pisavami`
-    - The source says "intentionally mis-encoded legacy fonts" and says nothing about international fonts.
-- `html-parser-encoding-meta-replacement` — `dom/dom/htmlparser.ftl` — "The replacement encoding was used" is rendered as a replacement tag being used.
-    - Current: `Namesto nje je bila uporabljena nadomestna oznaka.`
-    - Source: `A meta tag was used to declare an encoding that is a cross-site scripting hazard. The replacement encoding was used instead.`
-    - Suggest: `Namesto njega je bilo uporabljeno nadomestno kodiranje.`
-    - The source refers to the "replacement" encoding, not to a tag.
-- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — The target says the element moved the document, but the element actually moved to a different document.
-    - Current: `je zahtevajoči element premaknil dokument`
-    - Source: `Request for fullscreen was denied because requesting element has moved document.`
-    - Suggest: `je bil zahtevajoči element premaknjen v drug dokument`
-    - "has moved document" means the element changed documents. It did not move a document.
-- `html-parser-encoding-meta-unsupported` — `dom/dom/htmlparser.ftl` — The sentence "The declaration was ignored." is missing.
-    - Current: `Kodiranje znakov dokumenta HTML, definirano s pomočjo oznake meta, ni podprto.`
-    - Source: `An unsupported character encoding was declared for the HTML document using a meta tag. The declaration was ignored.`
-    - Suggest: `Kodiranje znakov dokumenta HTML, definirano s pomočjo oznake meta, ni podprto. Najava je prezrta.`
-    - The source says the declaration was ignored. The sibling string for the protocol level includes this sentence.
-- `html-parser-encoding-no-decl` — `dom/dom/htmlparser.ftl` — A missing comma makes the three declaration methods read as two (the header "with a meta tag").
-    - Current: `v glavi HTTP Content-Type z metaoznako ali`
-    - Source: `The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a byte order mar…`
-    - Suggest: `v glavi HTTP Content-Type, z metaoznako ali`
-    - The source lists three separate methods: the HTTP header, a meta tag, or a BOM.
-- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — A missing comma makes the three declaration methods read as two.
-    - Current: `v glavi HTTP Content-Type z metaoznako ali`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `v glavi HTTP Content-Type, z metaoznako ali`
-    - The source lists three separate methods: the HTTP header, a meta tag, or a BOM.
-- `html-parser-error-bad-char-after-lt` — `dom/dom/htmlparser.ftl` — This error message uses the informal imperative "Poskušaj", but the locale addresses users formally.
-    - Current: `Poskušaj ubežati z “&lt;”.`
-    - Source: `Bad character after “<”. Probable cause: Unescaped “<”. Try escaping it as “&lt;”.`
-    - Suggest: `Poskusite ubežati z “&lt;”.`
-    - The locale convention is the formal register. This is an explanatory sentence, not a short command label, and the sibling strings (html-parser-error-lt-gt, html-parser-error-lt-slash-gt) use the formal "ubežite".
-- `html-parser-error-no-digits-in-ncr` — `dom/dom/htmlparser.ftl` — "Numeric character reference" is translated as "reference to a number" (sklic na število).
-    - Current: `V sklicu na število ni števk.`
-    - Source: `No digits in numeric character reference.`
-    - Suggest: `V številskem znakovnem sklicu ni števk.`
-    - The en-US means a numeric character reference (&#...;). The other strings in this file call it "(numerični) znakovni sklic". "Sklic na število" means a reference to a number, which is a different thing.
-- `html-parser-error-start-tag-without-doctype` — `dom/dom/htmlparser.ftl` — The conjunction "preden" is used where the preposition "pred" is required.
-    - Current: `Začetna oznaka preden doctypeom.`
-    - Source: `Start tag seen without seeing a doctype first. Expected “<!DOCTYPE html>”.`
-    - Suggest: `Začetna oznaka pred doctypeom.`
-    - "preden" introduces a clause; before a noun in the instrumental case Slovenian uses the preposition "pred" (pred doctypeom).
-- `html-parser-error-deep-tree` — `dom/dom/htmlparser.ftl` — "513 elements deep" is rendered as flattened "to 513 elements", which drops the depth.
-    - Current: `Drevo bo izravnano na 513 elementov.`
-    - Source: `The document tree is too deep. The tree will be flattened to be 513 elements deep.`
-    - Suggest: `Drevo bo izravnano na globino 513 elementov.`
-    - The en-US limits the tree's depth to 513 levels. The Slovenian reads as if the tree is reduced to 513 elements in total.
-- `layout-compositor-animation-warning-transform-svg` — `dom/dom/layout.ftl` — "SVG transforms" is translated as "prehodi SVG" (SVG transitions), which names a different CSS/SVG concept.
-    - Current: `s prehodi SVG`
-    - Source: `Animations of ‘transform’ on elements with SVG transforms cannot be run on the compositor`
-    - Suggest: `s preoblikovanji SVG`
-    - The source refers to SVG transforms, which are geometric transformations. "Prehodi" means transitions, which is a different feature, so the warning names the wrong cause.
-- `layout-compositor-animation-warning-transform-frame-inactive` — `dom/dom/layout.ftl` — "Frame" (a layout frame) is translated as "sličica" (an animation frame or thumbnail), while the related strings use "okvir".
-    - Current: `ker sličica ni bila označena`
-    - Source: `Animation cannot be run on the compositor because the frame was not marked active for ‘transform’ animation`
-    - Suggest: `ker okvir ni bil označen`
-    - In these compositor warnings, "frame" means the layout frame. The sibling strings correctly render it as "okvir". "Sličica" means a picture or animation frame, which misleads the reader.
-- `html-parser-error-non-space-in-table` — `dom/dom/htmlparser.ftl` — The genitive of "tabela" is wrong: "table" is the genitive of "tabla" (board), not of "tabela".
-    - Current: `znotraj table`
-    - Source: `Misplaced non-space characters inside a table.`
-    - Suggest: `znotraj tabele`
-    - The source says "inside a table". Elsewhere in this file the locale uses "tabela", for example "v telesu tabele", so the correct form is "tabele".
-- `css-attribute-name-or-namespace-expected` — `dom/dom/layout.ftl` — The translation leaves out "or namespace", so the message names only one of the two expected items.
-    - Current: `Pričakovano ime atributa, vendar`
-    - Source: `Expected attribute name or namespace but found ‘{ $snippet }’.`
-    - Suggest: `Pričakovano ime atributa ali imenski prostor, vendar`
-    - en-US: "Expected attribute name or namespace but found…". The Slovenian mentions only the attribute name.
-- `css-class-selector-not-identifier` — `dom/dom/layout.ftl` — Wrong case after "za": the genitive "izbirnika" is used where the accusative "izbirnik" is needed.
-    - Current: `za izbirnika razreda`
-    - Source: `Expected identifier for class selector but found ‘{ $snippet }’.`
-    - Suggest: `za izbirnik razreda`
-    - When "za" means "for", it takes the accusative. For the inanimate noun "izbirnik" that form is "izbirnik", as in the parallel string "za ime atributa".
-- `accessibility-infobar-keyboard-issue-mouse-only` — `devtools/shared/highlighters.ftl` — Typo: "meti" instead of "imeti".
-    - Current: `bi morali meti`
-    - Source: `Clickable elements must be focusable and should have interactive semantics.`
-    - Suggest: `bi morali imeti`
-    - "meti" is a misspelling of the infinitive "imeti" (to have).
-- `css-media-query-unexpected-operator` — `dom/dom/layout.ftl` — "operater" (a person who operates something) is used instead of the syntax term "operator".
-    - Current: `Nepričakovan operater`
-    - Source: `Unexpected operator in media list.`
-    - Suggest: `Nepričakovan operator`
-    - In Slovenian, "operator" is the symbol or operation in an expression. "Operater" means a human operator.
-- `accessibility-infobar-keyboard-issue-focusable` — `devtools/shared/highlighters.ftl` — "Focusable" is rendered as "osredotočeni" (focused), which changes the requirement.
-    - Current: `morajo biti osredotočeni`
-    - Source: `Interactive elements must be focusable.`
-    - Suggest: `morajo omogočati fokus`
-    - The source requires that elements can receive focus. The translation says they must be focused, which is a different statement.
-- `profile-selection-delete-message` — `toolkit/toolkit/global/profileSelection.ftl` — Wrong preposition: "iz seznama" should be "s seznama".
-    - Current: `iz seznama`
-    - Source: `Deleting a profile will remove the profile from the list of available profiles and cannot be undone. You may also choose to delete the profile data files, including your settings, certificates and other user-related dat…`
-    - Suggest: `s seznama`
-    - In standard Slovenian, "seznam" takes the na/s prepositions, so removing something from a list is "odstraniti s seznama", not "iz seznama".
-- `pipnss-fips140-token-description` — `security/manager/security/pipnss/pipnss.ftl` — "Software" is dropped from the device name, unlike the non-FIPS counterpart.
-    - Current: `Varnostna naprava (FIPS)`
-    - Source: `Software Security Device (FIPS)`
-    - Suggest: `Programska varnostna naprava (FIPS)`
-    - en-US is "Software Security Device (FIPS)". The non-FIPS string pipnss-private-token-description renders "Software Security Device" as "Programska varnostna naprava". Here the qualifier is missing, so the label no longer says this is the software (not hardware) security device.
-- `site-permissions-name-geo` — `browser/browser/sitePermissions.ftl` — "Objavi položaj" means "Publish location", not "Access your location".
-    - Current: `Objavi položaj`
-    - Source: `Access your location`
-    - Suggest: `Dostop do vašega položaja`
-    - The en-US names a permission for the site to access the user's location. "Objavi" (publish/announce) describes a different action. The other access permissions in this list use "Dostop do …".
-- `site-permissions-name-speaker` — `browser/browser/sitePermissions.ftl` — This permission name uses the formal imperative "Izberite", while the other permission names use the informal form.
-    - Current: `Izberite zvočnike`
-    - Source: `Select speakers`
-    - Suggest: `Izberi zvočnike`
-    - The neighbouring permission names in the same list use the informal 2nd-person imperative: "Uporabi kamero", "Namesti dodatke" and "Deli zaslon". This one breaks the pattern.
-- `memory-snapshot-title-loading` — `devtools/client/memory.ftl` — The ellipsis is written as three ASCII dots instead of the ellipsis character the locale uses.
-    - Current: `Obdelovanje ...`
-    - Source: `Processing…`
-    - Suggest: `Obdelovanje …`
-    - The sl convention is the single ellipsis character (420 vs 40), and the neighbouring strings in this file use " …" (e.g. "Uvažanje posnetka …").
+_No new findings._
 
-### ✅ Fixed since the last run (13)
+### ✅ Fixed since the last run (0)
 
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen-minus stands where the source has a dash; the locale convention is the en dash.
-    - Current: `{ $name } - Animacija CSS`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } – Animacija CSS`
-    - The en-US uses an em dash as a separator. The sl convention is the en dash, not a hyphen.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen-minus stands where the source has a dash; the locale convention is the en dash.
-    - Current: `{ $name } - Prehod CSS`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } – Prehod CSS`
-    - The en-US uses an em dash as a separator. The sl convention is the en dash, not a hyphen.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen-minus stands where the source has a dash; the locale convention is the en dash.
-    - Current: `{ $name } - skriptna animacija`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } – skriptna animacija`
-    - The en-US uses an em dash as a separator. The sl convention is the en dash, not a hyphen.
-- `memory-diffing-state-taking-diff` — `devtools/client/memory.ftl` — Three ASCII dots instead of the ellipsis character.
-    - Current: `Računanje razlike ...`
-    - Source: `Computing difference…`
-    - Suggest: `Računanje razlike …`
-    - The locale convention is the ellipsis character.
-- `memory-diffing-state-taking-diff-full` — `devtools/client/memory.ftl` — Three ASCII dots instead of the ellipsis character.
-    - Current: `Računanje razlike ...`
-    - Source: `Computing difference…`
-    - Suggest: `Računanje razlike …`
-    - The locale convention is the ellipsis character.
-- `memory-individuals-state-error-full` — `devtools/client/memory.ftl` — The preposition "med" needs the instrumental case, but the noun after it is in the accusative or nominative.
-    - Current: `Med pridobivanje posameznikov`
-    - Source: `There was an error while fetching individuals in the group`
-    - Suggest: `Med pridobivanjem posameznikov`
-    - In Slovenian, "med" (meaning "during") takes the instrumental case: "med pridobivanjem". The sibling string has it right: "Med obdelavo drevesa".
-- `memory-label-display-call-stack` — `devtools/client/memory.ftl` — Wrong preposition 'od dodelitvi' instead of 'ob dodelitvi'.
-    - Current: `zabeležen od dodelitvi`
-    - Source: `title: Label objects by the JavaScript stack recorded when it was allocated`
-    - Suggest: `zabeležen ob dodelitvi`
-    - The source says the stack recorded *when* the object was allocated. The Slovenian for that is 'ob' with the locative. 'od dodelitvi' is ungrammatical.
-- `memory-snapshot-state-importing` — `devtools/client/memory.ftl` — Three ASCII dots instead of the ellipsis character.
-    - Current: `Uvoz posnetka ...`
-    - Source: `Importing snapshot…`
-    - Suggest: `Uvoz posnetka …`
-    - The locale convention is the ellipsis character.
-- `memory-snapshot-title-loading` — `devtools/client/memory.ftl` — The ellipsis is written as three ASCII dots instead of the ellipsis character the locale uses.
-    - Current: `Obdelovanje ...`
-    - Source: `Processing…`
-    - Suggest: `Obdelovanje …`
-    - The sl convention is the single ellipsis character (420 vs 40), and the neighbouring strings in this file use " …" (e.g. "Uvažanje posnetka …").
-- `memory-toolbar-label-by-tooltip` — `devtools/client/memory.ftl` — Typo: "Spremni" instead of "Spremeni".
-    - Current: `Spremni način`
-    - Source: `title: Change how objects are labeled`
-    - Suggest: `Spremeni način`
-    - The word "Spremni" is misspelled. The correct imperative is "Spremeni", which the sibling tooltips also use.
-- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — The label ends with a space and three ASCII dots instead of the ellipsis character.
-    - Current: `učinkovitosti ...`
-    - Source: `accesskey: A label: Start Performance Analysis…`
-    - Suggest: `učinkovitosti …`
-    - The en-US uses the ellipsis character (…), and the locale convention is the ellipsis character (420 uses against 40 ASCII). The ASCII dots after a space differ from both.
-- `a11y-role-tab` — `dom/dom/accessible.ftl` — The role for a tab button is translated as "tabulator" (the Tab key or a tab stop) instead of "zavihek".
-    - Current: `tabulator`
-    - Source: `tab`
-    - Suggest: `zavihek`
-    - The developer comment says this describes a tab button, i.e. a UI tab. Slovenian, and this locale throughout, uses "zavihek" for that. "Tabulator" refers to the Tab key or a tab stop.
-- `memory-snapshot-title-loading` — `devtools/client/memory.ftl` — The ellipsis is written as three ASCII dots instead of the ellipsis character the locale uses.
-    - Current: `Obdelovanje ...`
-    - Source: `Processing…`
-    - Suggest: `Obdelovanje …`
-    - The sl convention is the single ellipsis character (420 vs 40), and the neighbouring strings in this file use " …" (e.g. "Uvažanje posnetka …").
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -278,10 +45,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 363 |
-| Strings | 17,602 |
-| Missing strings | 1,338 |
+| Strings | 17,613 |
+| Missing strings | 1,419 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 2 |
+| Files absent from the locale | 3 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -296,24 +63,25 @@ _Nothing retired._
 
 ### Completeness
 
-**1,338 strings** are not translated yet, concentrated in:
+**1,419 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 323
-- `browser/browser/ipProtection.ftl` — 96
+- `browser/browser/ipProtection.ftl` — 102
 - `browser/browser/preferences/preferences.ftl` — 81
+- `browser/browser/newtab/newtab.ftl` — 69
 - `browser/browser/aiWindowContent.ftl` — 61
 - `toolkit/toolkit/about/aboutWebauthn.ftl` — 57
 - `dom/chrome/dom/dom.properties` — 55
-- `browser/browser/newtab/newtab.ftl` — 55
 - `browser/browser/browser.ftl` — 48
+- `browser/browser/customWidgets.ftl` — 45
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 44
 - `browser/browser/newtab/onboarding.ftl` — 40
-- `toolkit/toolkit/about/aboutProcesses.ftl` — 36
-- `browser/browser/aiFeatures.ftl` — 33
+- `browser/browser/aiFeatures.ftl` — 37
 
 **Files absent from the locale:**
 
 - `browser/browser/autoTabGrouping.ftl`
+- `browser/browser/customWidgets.ftl`
 - `browser/browser/windowLock.ftl`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._

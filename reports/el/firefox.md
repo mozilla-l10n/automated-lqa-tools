@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 720 of 18,759 |
+| **Strings reviewed this run** | 12 of 18,770 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,253 +18,9 @@ Also for el: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (49)
+### 🆕 New findings (0)
 
-- `csp-duplicate-directive` — `dom/dom/csp.ftl` — "Directives" is translated as «κατάλογοι» (directories or lists) instead of «οδηγίες».
-    - Current: `Ανιχνεύθηκαν διπλοί κατάλογοι «{ $directive }». Θα αγνοηθούν όλοι εκτός από τον πρώτο.`
-    - Source: `Content-Security-Policy: Duplicate { $directive } directives detected.  All but the first instance will be ignored.`
-    - Suggest: `Ανιχνεύθηκαν διπλές οδηγίες «{ $directive }». Θα αγνοηθούν όλες εκτός από την πρώτη.`
-    - The en-US says the CSP directives are duplicated. «κατάλογοι» means directories or lists, and every other string in the file translates directive as «οδηγία».
-- `csp-report-uri-not-http` — `dom/dom/csp.ftl` — "The report URI" is rendered as «Η αναφορά URI» (the URI report), which flips the head noun.
-    - Current: `Η αναφορά URI ({ $uri }) θα έπρεπε να είναι`
-    - Source: `Content-Security-Policy: The report URI ({ $uri }) should be an HTTP or HTTPS URI.`
-    - Suggest: `Το URI αναφοράς ({ $uri }) θα έπρεπε να είναι`
-    - The subject of the sentence is the URI that reports are sent to, not a report. The parse-error string just above it correctly uses «URI αναφοράς».
-- `csp-invalid-source` — `dom/dom/csp.ftl` — "Couldn't parse" is translated as "couldn't receive/download" («λήψη»).
-    - Current: `Δεν ήταν δυνατή η λήψη μη έγκυρης πηγής`
-    - Source: `Content-Security-Policy: Couldn’t parse invalid source { $source }`
-    - Suggest: `Δεν ήταν δυνατή η ανάλυση μη έγκυρης πηγής`
-    - en-US says parse. «λήψη» means receiving or downloading. The sibling string csp-unrecognized-source correctly uses «ανάλυσης».
-- `csp-invalid-port` — `dom/dom/csp.ftl` — "Couldn't parse port" is translated as "couldn't receive port".
-    - Current: `Δεν ήταν δυνατή η λήψη θύρας`
-    - Source: `Content-Security-Policy: Couldn’t parse port in { $source }`
-    - Suggest: `Δεν ήταν δυνατή η ανάλυση θύρας`
-    - en-US says parse. «λήψη» means receiving or downloading, not parsing.
-- `csp-invalid-host` — `dom/dom/csp.ftl` — "Couldn't parse invalid host" is translated as "couldn't receive invalid host".
-    - Current: `Δεν ήταν δυνατή η λήψη μη έγκυρου host`
-    - Source: `Content-Security-Policy: Couldn’t parse invalid host { $host }`
-    - Suggest: `Δεν ήταν δυνατή η ανάλυση μη έγκυρου host`
-    - en-US says parse. «λήψη» means receiving or downloading, not parsing.
-- `csp-invalid-sandbox-flag` — `dom/dom/csp.ftl` — "Couldn't parse invalid sandbox flag" is translated as "couldn't receive".
-    - Current: `Δεν ήταν δυνατή η λήψη μη έγκυρης σημαίας sandbox`
-    - Source: `Content-Security-Policy: Couldn’t parse invalid sandbox flag ‘{ $flag }’`
-    - Suggest: `Δεν ήταν δυνατή η ανάλυση μη έγκυρης σημαίας sandbox`
-    - en-US says parse. «λήψη» means receiving or downloading, not parsing.
-- `csp-invalid-require-trusted-types-for-count` — `dom/dom/csp.ftl` — Malformed single quotes are copied from the source instead of guillemets, and there is a space before the colon.
-    - Current: `‘require-trusted-types-for‘ :`
-    - Source: `Content-Security-Policy: Received an invalid number of tokens for the ‘require-trusted-types-for‘ directive: { $count }; expected 1`
-    - Suggest: `«require-trusted-types-for»:`
-    - The locale's quote convention is guillemets, and csp-invalid-trusted-types-expression already uses «…». The space before the colon is a visible typo.
-- `csp-invalid-require-trusted-types-for-value` — `dom/dom/csp.ftl` — Malformed single quotes are copied from the source instead of guillemets.
-    - Current: `‘require-trusted-types-for‘`
-    - Source: `Content-Security-Policy: Received an invalid token for the ‘require-trusted-types-for‘ directive: { $token }; expected ‘script‘`
-    - Suggest: `«require-trusted-types-for»`
-    - The locale's quote convention is guillemets, and the sibling string csp-invalid-trusted-types-expression uses «trusted-types».
-- `dom-compat-hack-ckeditor4` — `dom/dom/deprecations.ftl` — "browser detection" rendered as «εντοπισμό περιήγησης» (browsing detection), missing «προγράμματος».
-    - Current: `εντοπισμό περιήγησης`
-    - Source: `Altered iframe load event timing for compatibility with CKEditor 4’s browser detection`
-    - Suggest: `εντοπισμό προγράμματος περιήγησης`
-    - en-US says browser detection; «περιήγησης» alone means 'browsing'. The parallel GWT string correctly uses «προγράμματος περιήγησης».
-- `dom-deprecated-create-image-bitmap-canvas-rendering-context-2d` — `dom/dom/deprecations.ftl` — "is deprecated" rendered as «έχει καταργηθεί» (has been removed), inconsistent with «παρωχημένο» used elsewhere in the file.
-    - Current: `έχει καταργηθεί`
-    - Source: `Use of CanvasRenderingContext2D in createImageBitmap is deprecated.`
-    - Suggest: `είναι παρωχημένη`
-    - In this file «καταργηθεί» renders 'removed' (e.g. «θα καταργηθεί στο μέλλον») while 'deprecated' is «παρωχημένο»; «έχει καταργηθεί» tells developers the feature is already removed.
-- `dom-deprecated-moz-request-full-screen` — `dom/dom/deprecations.ftl` — "is deprecated" rendered as «έχει καταργηθεί» (has been removed).
-    - Current: `έχει καταργηθεί`
-    - Source: `mozRequestFullScreen() is deprecated.`
-    - Suggest: `είναι παρωχημένο`
-    - Elsewhere in the file 'deprecated' is «παρωχημένο» and «καταργηθεί» means 'removed'; this states the method is already removed.
-- `dom-deprecated-moz-fullscreen-change` — `dom/dom/deprecations.ftl` — "is deprecated" rendered as «έχει καταργηθεί» (has been removed).
-    - Current: `έχει καταργηθεί`
-    - Source: `onmozfullscreenchange is deprecated.`
-    - Suggest: `είναι παρωχημένο`
-    - Inconsistent with «παρωχημένο» for 'deprecated' in the same file; «καταργηθεί» is used for 'removed'.
-- `dom-deprecated-moz-fullscreen-error` — `dom/dom/deprecations.ftl` — "is deprecated" rendered as «έχει καταργηθεί» (has been removed).
-    - Current: `έχει καταργηθεί`
-    - Source: `onmozfullscreenerror is deprecated.`
-    - Suggest: `είναι παρωχημένο`
-    - Inconsistent with «παρωχημένο» for 'deprecated' in the same file; «καταργηθεί» is used for 'removed'.
-- `dom-deprecated-add-search-provider` — `dom/dom/deprecations.ftl` — "is deprecated" rendered as «έχει καταργηθεί» (has been removed).
-    - Current: `έχει καταργηθεί`
-    - Source: `AddSearchProvider is deprecated.`
-    - Suggest: `είναι παρωχημένο`
-    - Inconsistent with «παρωχημένο» for 'deprecated' in the same file; «καταργηθεί» is used for 'removed'.
-- `dom-deprecated-motion-event` — `dom/dom/deprecations.ftl` — "is deprecated" rendered as «έχει καταργηθεί» (has been removed).
-    - Current: `έχει καταργηθεί`
-    - Source: `Use of the motion sensor is deprecated.`
-    - Suggest: `είναι παρωχημένη`
-    - Inconsistent with «παρωχημένο» for 'deprecated' in the same file; «καταργηθεί» is used for 'removed'.
-- `dom-deprecated-orientation-event` — `dom/dom/deprecations.ftl` — "is deprecated" rendered as «έχει καταργηθεί» (has been removed).
-    - Current: `έχει καταργηθεί`
-    - Source: `Use of the orientation sensor is deprecated.`
-    - Suggest: `είναι παρωχημένη`
-    - Inconsistent with «παρωχημένο» for 'deprecated' in the same file; «καταργηθεί» is used for 'removed'.
-- `dom-deprecated-proximity-event` — `dom/dom/deprecations.ftl` — "is deprecated" rendered as «έχει καταργηθεί» (has been removed).
-    - Current: `έχει καταργηθεί`
-    - Source: `Use of the proximity sensor is deprecated.`
-    - Suggest: `είναι παρωχημένη`
-    - Inconsistent with «παρωχημένο» for 'deprecated' in the same file; «καταργηθεί» is used for 'removed'.
-- `dom-deprecated-ambient-light-event` — `dom/dom/deprecations.ftl` — "is deprecated" rendered as «έχει καταργηθεί» (has been removed).
-    - Current: `έχει καταργηθεί`
-    - Source: `Use of the ambient light sensor is deprecated.`
-    - Suggest: `είναι παρωχημένη`
-    - Inconsistent with «παρωχημένο» for 'deprecated' in the same file; «καταργηθεί» is used for 'removed'.
-- `dom-fullscreen-denied-not-in-document` — `dom/dom/dom.ftl` — Missing enclitic accent: «έγγραφο του» should be «έγγραφό του».
-    - Current: `στο έγγραφο του`
-    - Source: `Request for fullscreen was denied because requesting element is no longer in its document.`
-    - Suggest: `στο έγγραφό του`
-    - A proparoxytone noun followed by an enclitic possessive takes a second accent in Greek. Without it, the phrase reads ambiguously.
-- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — The translation says the element moved the document, when the element actually moved to a different document.
-    - Current: `έχει μετακινήσει το έγγραφο`
-    - Source: `Request for fullscreen was denied because requesting element has moved document.`
-    - Suggest: `έχει μετακινηθεί σε άλλο έγγραφο`
-    - 'has moved document' means the element was moved into another document. The Greek makes the element the agent that moved the document.
-- `html-parser-encoding-speculation-fail-meta` — `dom/dom/htmlparser.ftl` — 'encoding' is translated as «κρυπτογράφηση» (encryption).
-    - Current: `δήλωσε την κρυπτογράφηση`
-    - Source: `The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.`
-    - Suggest: `δήλωσε την κωδικοποίηση`
-    - The source is about character encoding, which every sibling string renders as «κωδικοποίηση». «κρυπτογράφηση» means encryption.
-- `html-parser-encoding-meta-utf16` — `dom/dom/htmlparser.ftl` — Stray space before the period after UTF-16.
-    - Current: `UTF-16 .`
-    - Source: `A meta tag was used to declare the character encoding as UTF-16. This was interpreted as an UTF-8 declaration instead.`
-    - Suggest: `UTF-16.`
-    - Greek does not put a space before a full stop.
-- `dom-fullscreen-denied-subdocument-fullscreen` — `dom/dom/dom.ftl` — Misspelled compound «υπό-έγγραφο»: it is hyphenated and the prefix carries an accent.
-    - Current: `υπό-έγγραφο`
-    - Source: `Request for fullscreen was denied because a subdocument of the document requesting fullscreen is already fullscreen.`
-    - Suggest: `υποέγγραφο`
-    - In Greek, the prefix υπο- joins the noun as one word, with no hyphen and no accent on the prefix.
-- `html-parser-encoding-no-decl` — `dom/dom/htmlparser.ftl` — A missing comma merges the three declaration methods, so the Greek says to declare the encoding in the header using a meta tag or BOM.
-    - Current: `«Content-Type HTTP» με μεταετικέτα ή σήμα σειράς byte`
-    - Source: `The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a byte order mar…`
-    - Suggest: `«Content-Type HTTP», με μεταετικέτα ή με σήμα σειράς byte`
-    - The source lists three alternatives: the HTTP header, a meta tag, or a byte order mark. The sibling string html-parser-encoding-error-frame renders this correctly with a comma.
-- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — A missing comma merges the three declaration methods, so the Greek says to declare the encoding in the header using a meta tag or BOM.
-    - Current: `«Content-Type HTTP» με μεταετικέτα ή σήμα σειράς byte`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `«Content-Type HTTP», με μεταετικέτα ή με σήμα σειράς byte`
-    - The source lists three alternatives: the HTTP header, a meta tag, or a byte order mark. The sibling string html-parser-encoding-error-frame renders this correctly with a comma.
-- `html-parser-encoding-protocol-replacement` — `dom/dom/htmlparser.ftl` — 'replacement encoding' is translated as «εναλλακτική κωδικοποίηση» (alternative encoding), not as the specific replacement encoding.
-    - Current: `Χρησιμοποιήθηκε εναλλακτική κωδικοποίηση.`
-    - Source: `An encoding that is a cross-site scripting hazard was declared on the transfer protocol level. The replacement encoding was used instead.`
-    - Suggest: `Χρησιμοποιήθηκε η κωδικοποίηση αντικατάστασης.`
-    - 'replacement' is the name of a specific encoding in the Encoding Standard. The sibling string html-parser-encoding-meta-replacement correctly uses «κωδικοποίηση αντικατάστασης».
-- `html-parser-error-unquoted-attribute-quote` — `dom/dom/htmlparser.ftl` — "Attributes running together" is translated as attributes being executed together.
-    - Current: `Οι ιδιότητες εκτελούνται μαζί`
-    - Source: `Quote in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.`
-    - Suggest: `Οι ιδιότητες είναι κολλημένες μεταξύ τους`
-    - In the source, "running together" means attributes merged with no separation between them. «εκτελούνται» means "are executed", which makes no sense in a parser error.
-- `html-parser-error-unquoted-attribute-equals` — `dom/dom/htmlparser.ftl` — "Attributes running together" is translated as attributes being executed together.
-    - Current: `Οι ιδιότητες εκτελούνται μαζί`
-    - Source: `“=” in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.`
-    - Suggest: `Οι ιδιότητες είναι κολλημένες μεταξύ τους`
-    - In the source, "running together" means attributes merged with no separation between them. «εκτελούνται» means "are executed".
-- `html-parser-error-unquoted-attribute-equals` — `dom/dom/htmlparser.ftl` — "query string" is rendered as «συμβολοσειρά αιτήματος» (request string), unlike the sibling string's «συμβολοσειρά ερωτήματος».
-    - Current: `συμβολοσειρά αιτήματος URL`
-    - Source: `“=” in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.`
-    - Suggest: `συμβολοσειρά ερωτήματος URL`
-    - A URL query string is an «ερώτημα», not an «αίτημα» (request). The identical sentence in html-parser-error-unquoted-attribute-quote uses «ερωτήματος».
-- `html-parser-error-foo-seen-when-foo-open` — `dom/dom/htmlparser.ftl` — "Seen" is translated as «Προβλήθηκε» ("was displayed") instead of "was found".
-    - Current: `Προβλήθηκε ετικέτα έναρξης`
-    - Source: `Start tag “{ $name }” seen but an element of the same type was already open.`
-    - Suggest: `Βρέθηκε ετικέτα έναρξης`
-    - In the en-US, "seen" means the parser came across the tag. «Προβλήθηκε» means "was displayed/screened". The other parser messages in this file correctly use «Βρέθηκε» for "seen".
-- `layout-compositor-animation-warning-transform-svg` — `dom/dom/layout.ftl` — The phrase "on the compositor" is missing, so the message now says the animations cannot be run at all.
-    - Current: `Δεν είναι δυνατή η εκτέλεση των εφέ κίνησης του «transform» σε στοιχεία με μεταμορφώσεις SVG`
-    - Source: `Animations of ‘transform’ on elements with SVG transforms cannot be run on the compositor`
-    - Suggest: `Δεν είναι δυνατή η εκτέλεση των εφέ κίνησης του «transform» σε στοιχεία με μεταμορφώσεις SVG στον συνθέτη`
-    - The en-US says these animations cannot be run on the compositor, not that they cannot run. All the sibling strings keep this qualifier.
-- `layout-compositor-animation-warning-content-too-large` — `dom/dom/layout.ftl` — "Compositor" is rendered as «συμμείκτη» (mixer) instead of the «συνθέτη» used in the sibling strings.
-    - Current: `στον συμμείκτη`
-    - Source: `Animation cannot be run on the compositor because the frame size ({ $frameWidth }, { $frameHeight }) is too large relative to the viewport (larger than ({ $viewportLimitWidth }, { $viewportLimitHeight })) or larger than…`
-    - Suggest: `στον συνθέτη`
-    - The sibling compositor-warning strings use «συνθέτης». «Συμμείκτης» means mixer and does not fit this technical term.
-- `layout-compositor-animation-warning-has-current-color` — `dom/dom/layout.ftl` — The quotes are curly single quotes instead of the locale's guillemets.
-    - Current: `‘background-color’`
-    - Source: `Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.`
-    - Suggest: `«background-color»`
-    - The locale convention is guillemets, and the sibling strings write ‘transform’ as «transform». The same fix applies to ‘current-color’.
-- `css-ruleset-ignored-bad-selector` — `dom/dom/layout.ftl` — "bad selector" is translated as "bad choice" (κακής επιλογής) instead of the selector term.
-    - Current: `λόγω κακής επιλογής`
-    - Source: `Ruleset ignored due to bad selector.`
-    - Suggest: `λόγω μη έγκυρου επιλογέα`
-    - The source refers to a CSS selector, which the rest of the file renders as "επιλογέας". "επιλογή" means choice or selection.
-- `css-selector-expected` — `dom/dom/layout.ftl` — "Selector" is rendered as "διαλογέας" (sorter), while every other string uses "επιλογέας".
-    - Current: `Αναμένεται διαλογέας.`
-    - Source: `Selector expected.`
-    - Suggest: `Αναμένεται επιλογέας.`
-    - "διαλογέας" means sorter. The established term for a CSS selector in this file is "επιλογέας".
-- `css-selector-dangling-combinator` — `dom/dom/layout.ftl` — "Dangling combinator" is translated as "vacillating combination".
-    - Current: `Αμφιταλαντευόμενος συνδυασμός`
-    - Source: `Dangling combinator.`
-    - Suggest: `Μετέωρος συνδυαστής`
-    - "Dangling" means left hanging or incomplete, not vacillating ("αμφιταλαντευόμενος"). The CSS term is a combinator ("συνδυαστής"), not a combination.
-- `css-value-parsing-error` — `dom/dom/layout.ftl` — "value" is rendered as "αξία" (worth) instead of "τιμή".
-    - Current: `της αξίας`
-    - Source: `Error in parsing value for ‘{ $snippet }’.`
-    - Suggest: `της τιμής`
-    - A property value in CSS is a "τιμή", which other strings in this file also use. "αξία" means value in the sense of worth.
-- `css-property-syntax-expected-pipe` — `dom/dom/layout.ftl` — The pipe character is dropped and the message says only "without a connection between them".
-    - Current: `χωρίς σύνδεση μεταξύ τους`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ contains components without a pipe between them.`
-    - Suggest: `χωρίς κάθετο (\|) μεταξύ τους`
-    - The source says the components have no pipe between them. "σύνδεση" (connection) does not tell the developer which character is missing.
-- `security-check-load-uri-error` — `dom/dom/security.ftl` — "may not" (is not permitted to) is translated as "possibly will not".
-    - Current: `ενδέχεται να μην φορτώσει ή να μην οδηγήσει στο`
-    - Source: `Security Error: Content at { $source } may not load or link to { $target }.`
-    - Suggest: `δεν επιτρέπεται να φορτώσει ή να συνδέσει στο`
-    - In this security error, "may not" means the content is forbidden from loading. "ενδέχεται να μην" says it might not happen, which is a different meaning.
-- `security-check-same-origin-error` — `dom/dom/security.ftl` — "may not" (is not permitted to) is translated as "possibly does not".
-    - Current: `ενδέχεται να μην φορτώνει δεδομένα`
-    - Source: `Security Error: Content at { $source } may not load data from { $target }.`
-    - Suggest: `δεν επιτρέπεται να φορτώσει δεδομένα`
-    - In this same-origin security error, "may not" expresses a prohibition, not a possibility.
-- `security-external-data-error` — `dom/dom/security.ftl` — "may not" (prohibition) is translated as a possibility, and "when being used as an image" is made to refer to the data instead of the content.
-    - Current: `αλλά ενδέχεται να μην είναι δυνατή η φόρτωση εξωτερικών δεδομένων όταν χρησιμοποιούνται ως εικόνα`
-    - Source: `Security Error: Content at { $source } attempted to load { $target }, but may not load external data when being used as an image.`
-    - Suggest: `αλλά δεν επιτρέπεται να φορτώνει εξωτερικά δεδομένα όταν χρησιμοποιείται ως εικόνα`
-    - The source says content used as an image is not allowed to load external data. The Greek says loading might not be possible, and its plural verb refers to the data.
-- `security-create-wrapper-denied` — `dom/dom/security.ftl` — Part of the sentence is left in English, giving a mixed Greek/English string.
-    - Current: `wrapper for object of class { $className }`
-    - Source: `Permission denied to create wrapper for object of class { $className }`
-    - Suggest: `wrapper για το αντικείμενο της κλάσης { $className }`
-    - "for object of class" was left untranslated in the middle of a Greek sentence. The sibling string translates it as "για το αντικείμενο της κλάσης".
-- `accessibility-infobar-text-label-issue-figure` — `devtools/shared/highlighters.ftl` — "Figures" (the HTML figure element) is translated as "numbers".
-    - Current: `Οι αριθμοί με προαιρετικές λεζάντες`
-    - Source: `Figures with optional captions should be labeled.`
-    - Suggest: `Οι εικόνες με προαιρετικές λεζάντες`
-    - Here "figure" means the illustration/figure element with a caption, not a numeral. "αριθμοί" means numbers.
-- `profile-locked-message` — `toolkit/toolkit/global/profileStartup.ftl` — Typo: "να" is used where the indefinite article "ένα" is needed before "διαφορετικό προφίλ".
-    - Current: `να χρησιμοποιήσετε να διαφορετικό προφίλ`
-    - Source: `{$sel_1 ->} [macos] A copy of { -brand-product-name } is already open. Only one copy of { -brand-product-name } can be open at a time. [other] { -brand-product-name } is already running, but is not responding. To use {…`
-    - Suggest: `να χρησιμοποιήσετε ένα διαφορετικό προφίλ`
-    - The en-US says "use a different profile". The second "να" should be the article "ένα". As written, the Greek sentence is ungrammatical.
-- `about-studies-study-status-complete` — `toolkit/toolkit/about/aboutStudies.ftl` — "Complete" (status of a finished study) is rendered as «Ολόκληρο», which means "whole/entire".
-    - Current: `Ολόκληρο`
-    - Source: `Complete`
-    - Suggest: `Ολοκληρώθηκε`
-    - The developer comment says this is shown for a study that is already complete, i.e. finished. «Ολόκληρο» means whole or intact, which is a different meaning.
-- `about-networking-ssl-tokens-cert-subject` — `toolkit/toolkit/about/aboutNetworking.ftl` — Certificate "Subject" is translated as «Θέμα» (topic), not the certificate term «Υποκείμενο».
-    - Current: `Θέμα`
-    - Source: `Subject`
-    - Suggest: `Υποκείμενο`
-    - In this certificate section, Subject means the entity the certificate identifies. In Greek that is «Υποκείμενο». «Θέμα» means topic, as in an email subject line.
-- `pipnss-user-cert-imported` — `security/manager/security/pipnss/pipnss.ftl` — "has been installed" is rendered as "has already been installed", which wrongly suggests the certificate was installed before.
-    - Current: `έχει ήδη εγκατασταθεί`
-    - Source: `Your personal certificate has been installed. You should keep a backup copy of this certificate.`
-    - Suggest: `έχει εγκατασταθεί`
-    - The en-US confirms that the install just succeeded. Adding «ήδη» (already) makes it read like the 'already installed' error message instead of a success confirmation.
-- `dynamic-shortcut-tooltip-new-tab-always-container` — `browser/browser/browser.ftl` — "Container" is rendered as bare «ενότητα» instead of the locale's established term «θεματική ενότητα».
-    - Current: `Επιλέξτε ενότητα`
-    - Source: `Select container to open a new tab`
-    - Suggest: `Επιλέξτε θεματική ενότητα`
-    - Elsewhere in this batch the locale translates container as «Θεματική ενότητα» (fxviewtabrow-container-indicator) and «θεματική καρτέλα». Bare «ενότητα» only means "section", so it no longer clearly refers to containers.
-- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — "ασφάλεια σας" needs a second accent before the enclitic pronoun: "ασφάλειά σας".
-    - Current: `για την ασφάλεια σας στο διαδίκτυο`
-    - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
-    - Suggest: `για την ασφάλειά σας στο διαδίκτυο`
-    - "ασφάλεια" is stressed on the third syllable from the end. Greek spelling rules say such a word takes a second accent on its last syllable when an unstressed pronoun like "σας" follows it. Without it, the text reads as a spelling error.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -289,10 +45,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 365 |
-| Strings | 18,759 |
-| Missing strings | 181 |
+| Strings | 18,770 |
+| Missing strings | 262 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -307,20 +63,24 @@ _Nothing retired._
 
 ### Completeness
 
-**181 strings** are not translated yet, concentrated in:
+**262 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 87
+- `browser/browser/customWidgets.ftl` — 45
+- `browser/browser/newtab/newtab.ftl` — 26
 - `browser/browser/preferences/preferences.ftl` — 22
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 15
-- `browser/browser/newtab/newtab.ftl` — 12
 - `browser/browser/newtab/onboarding.ftl` — 9
+- `browser/browser/ipProtection.ftl` — 7
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 6
-- `browser/browser/policies/policies-descriptions.ftl` — 4
-- `dom/dom/layout.ftl` — 3
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
-- `dom/chrome/dom/dom.properties` — 2
-- `devtools/client/perftools.ftl` — 2
-- `toolkit/toolkit/neterror/netError.ftl` — 2
+- `browser/browser/sidebar.ftl` — 6
+- `devtools/client/toolbox.ftl` — 4
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 4
+- `browser/browser/aiFeatures.ftl` — 4
+
+**Files absent from the locale:**
+
+- `browser/browser/customWidgets.ftl`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -330,11 +90,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 1343, `curly-single` 120, `straight-double` 25, `curly-double` 2 | **guillemet** |
+| quotes | `guillemet` 1350, `curly-single` 120, `straight-double` 25, `curly-double` 2 | **guillemet** |
 | apostrophe | `typographic` 128, `straight` 5 | **typographic** |
 | ellipsis | `char` 456 | **char** |
 | dash | `em` 72, `en` 2 | **em** |
-| nbsp | `total` 15, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
+| nbsp | `total` 21, `before-punctuation` 2, `space-before-punctuation` 6 | **total** |
 
 ---
 

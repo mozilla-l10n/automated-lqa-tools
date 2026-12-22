@@ -2439,6 +2439,7 @@
  },
  "browser/browser/ipProtection.ftl": {
   "confirmation-hint-ipprotection-navigated-to-excluded-site": "f0445955 c79d003f",
+  "ip-protection-auto-on-confirmation-hint": "5ac8bd24 2fefd67d",
   "ip-protection-autostart": "3a1e3b21 4246e5b1",
   "ip-protection-autostart-checkbox": "6b0b17e8 90030a0e",
   "ip-protection-autostart-private-checkbox": "fe07049f 7b3d69d2",
@@ -10512,7 +10513,8 @@
   "dom-fullscreen-denied-subdocument-fullscreen": "274d7045 770315ec",
   "dom-fullscreen-element-removed": "1ee73c8c 1940e427",
   "dom-fullscreen-exit-window-focus": "9abf3471 049488cf",
-  "dom-get-element-by-id-empty-param": "30fa4ab0 af90a599"
+  "dom-get-element-by-id-empty-param": "30fa4ab0 af90a599",
+  "dom-svg-attribute-parse-warning": "cffe1232 ca3a217c 4c7005a0"
  },
  "dom/dom/form-validation.ftl": {
   "dom-form-validation-bad-input-number": "95aa88d5 84a323d8",
@@ -10604,7 +10606,15 @@
   "layout-image-map-circle-wrong-number-of-coords": "fbb0f767 0a1f6eba",
   "layout-image-map-poly-odd-number-of-coords": "4162f398 83b507cc",
   "layout-image-map-poly-wrong-number-of-coords": "b90d0865 ee793d8f",
-  "layout-image-map-rect-bounds-error": "90004c5c 00826071"
+  "layout-image-map-rect-bounds-error": "90004c5c 00826071",
+  "mathml-attribute-parsing-error": "4e0133f4 08e9b294 456d7072",
+  "mathml-attribute-parsing-error-no-tag": "9c94b7cd 86e28e2d e2390028",
+  "mathml-duplicate-mprescripts": "ee0fe831 352d2ea3",
+  "mathml-incorrect-child-count": "cab2b975 a06fd16a f6bd86a0",
+  "mathml-invalid-child": "d2a54f62 36abf462 40316ee9",
+  "mathml-length-parsing-error": "0195f7ef 09871cc4 0dbb4446",
+  "mathml-no-base": "01a40da0 62dd8116 f8c95aa9",
+  "mathml-sub-sup-mismatch": "0f7929f5 5a0ed8a8"
  },
  "dom/dom/manifest.ftl": {
   "dom-manifest-invalid-css-color": "1c4506b7 984b0df9 dca5dd8a",

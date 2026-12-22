@@ -1,12 +1,12 @@
 {
  "_meta": {
   "locale": "fy-NL",
-  "prose_chunks": 19833,
-  "strings": 18920
+  "prose_chunks": 19844,
+  "strings": 18931
  },
  "apostrophe": {
   "straight": 1,
-  "typographic": 1922
+  "typographic": 1927
  },
  "dash": {
   "em": 12,
@@ -31,7 +31,7 @@
  },
  "quotes": {
   "curly-double": 17,
-  "curly-single": 1085,
+  "curly-single": 1090,
   "straight-double": 26
  }
 }

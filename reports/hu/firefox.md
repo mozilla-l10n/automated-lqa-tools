@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 723 of 18,940 |
+| **Strings reviewed this run** | 12 of 18,951 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,241 +18,13 @@ Also for hu: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (45)
+### 🆕 New findings (0)
 
-- `csp-report-only-style-violation` — `dom/dom/csp.ftl` — Double space after "itt:" before the source variable.
-    - Current: `itt:  { $source }`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a style ({ $effectiveDirective }) at { $source } from being applied because it violates the following directive: “{ $directive }”`
-    - Suggest: `itt: { $source }`
-    - A doubled space appears in the visible message text; every sibling string uses a single space here.
-- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — Double space between "nélküli" and the quoted keyword.
-    - Current: `nélküli  „strict-dynamic”`
-    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
-    - Suggest: `nélküli „strict-dynamic”`
-    - A doubled space appears in the text the user reads.
-- `csp-ignoring-strict-dynamic` — `dom/dom/csp.ftl` — script-src is called an attribute („attribútumban”), but it is a CSP directive.
-    - Current: `Csak script-src attribútumban támogatott`
-    - Source: `Content-Security-Policy: Ignoring source “{ $source }” (Only supported within script-src).`
-    - Suggest: `Csak script-src direktívában támogatott`
-    - script-src is a Content-Security-Policy directive, not an attribute. The other strings in this file use „direktíva” for these.
-- `dom-deprecated-svg-use-inline-event-handler` — `dom/dom/deprecations.ftl` — "not interoperable" is translated as "don't work with each other", which loses the meaning of inconsistent behaviour across browsers.
-    - Current: `nem működnek egymással`
-    - Source: `Inline event handlers on elements cloned by an SVG <use> element are not interoperable. See { $url }`
-    - Suggest: `nem működnek egységesen a böngészők között`
-    - In web-platform usage, "interoperable" means the feature behaves the same way across browsers. „nem működnek egymással” says the handlers don't work with one another, which is a different claim.
-- `dom-deprecated-css-container-rule-single-condition` — `dom/dom/deprecations.ftl` — The API identifier CSSContainerRule is misspelled as CSSSContainerRule (extra S) in the first sentence.
-    - Current: `A CSSSContainerRule.containerName`
-    - Source: `CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.`
-    - Suggest: `A CSSContainerRule.containerName`
-    - This is a code identifier that must match en-US exactly. The extra S points to a nonexistent API.
-- `dom-deprecated-css-container-rule-single-condition` — `dom/dom/deprecations.ftl` — The API identifier CSSContainerRule is misspelled as CSSSContainerRule (extra S) in the second sentence.
-    - Current: `helyette a CSSSContainerRule.conditions`
-    - Source: `CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.`
-    - Suggest: `helyette a CSSContainerRule.conditions`
-    - This is a code identifier that must match en-US exactly. The extra S points to a nonexistent API.
-- `dom-compat-hack-synology-file-station` — `dom/dom/deprecations.ftl` — DataTransfer.types is called a file ("fájlhoz"), but it is a list of types.
-    - Current: `a DataTransfer.types fájlhoz`
-    - Source: `Added application/x-moz-file to DataTransfer.types for compatibility with Synology File Station’s browser detection`
-    - Suggest: `a DataTransfer.types listához`
-    - The en-US says the MIME type was added to DataTransfer.types, which is a list of types, not a file.
-- `dom-fullscreen-denied-html-dialog` — `dom/dom/dom.ftl` — "requesting element" is translated as "the requested element".
-    - Current: `mert a kért elem`
-    - Source: `Request for fullscreen was denied because requesting element is a <dialog> element.`
-    - Suggest: `mert a kérő elem`
-    - en-US refers to the element that makes the fullscreen request. "kért" means requested, which reverses the role.
-- `dom-fullscreen-denied-pip` — `dom/dom/dom.ftl` — "Document Picture-in-Picture" is reduced to plain picture-in-picture, which loses the name of the specific web API.
-    - Current: `kép a képben módú ablakban`
-    - Source: `Request for fullscreen was denied because the element is in a Document Picture-in-Picture window.`
-    - Suggest: `Document Picture-in-Picture ablakban`
-    - The developer comment says Document Picture-in-Picture is the name of a distinct web API. Generic "kép a képben" reads as the video PiP feature.
-- `dom-deprecated-rtc-peer-connection-get-streams` — `dom/dom/deprecations.ftl` — There is a double space between "az" and "RTCPeerConnection" in the visible text.
-    - Current: `az  RTCPeerConnection`
-    - Source: `RTCPeerConnection.getLocalStreams/getRemoteStreams are deprecated. Use RTCPeerConnection.getSenders/getReceivers instead.`
-    - Suggest: `az RTCPeerConnection`
-    - The duplicated space is visible to users.
-- `dom-deprecated-ambient-light-event` — `dom/dom/deprecations.ftl` — "fényérzékelő" is a compound noun and should be written as one word.
-    - Current: `környezeti fény érzékelő`
-    - Source: `Use of the ambient light sensor is deprecated.`
-    - Suggest: `környezeti fényérzékelő`
-    - Hungarian spelling rules write compound nouns like fényérzékelő as one word. Compare "mozgásérzékelő" and "közelségérzékelő" in neighbouring strings.
-- `html-parser-encoding-xml-decl` — `dom/dom/htmlparser.ftl` — Misspelled verbal noun "deklarása" instead of "deklarálása".
-    - Current: `történő deklarása hatékonyabb`
-    - Source: `The character encoding of an HTML document was declared using the XML declaration syntax. This is non-conforming, and declaring the encoding using a meta tag at the start of the head part is more efficient.`
-    - Suggest: `történő deklarálása hatékonyabb`
-    - The noun formed from "deklarál" is "deklarálás". The possessive form is "deklarálása". "deklarása" is not a word.
-- `html-parser-encoding-meta-too-late-frame` — `dom/dom/htmlparser.ftl` — Says the encoding was guessed from the parent document, but the source says the parent document's encoding was used.
-    - Current: `a kódolás a szülődokumentumból lett kitalálva`
-    - Source: `A meta tag attempting to declare the character encoding declaration was found too late, and the encoding of the parent document was used instead. The meta tag needs to be moved to the start of the head part of the docum…`
-    - Suggest: `a szülődokumentum kódolása lett használva helyette`
-    - en-US: "the encoding of the parent document was used instead". Nothing was guessed. The encoding was inherited.
-- `html-parser-encoding-no-decl` — `dom/dom/htmlparser.ftl` — The three alternative ways to declare the encoding become one: declare it in the HTTP header by using a meta tag or a BOM.
-    - Current: `A karakterkódolást a Content-Type HTTP fejlécben kell deklarálni, meta címke vagy bájtsorrendjel használatával.`
-    - Source: `The character encoding of the document was not declared, so the encoding was guessed from content. The character encoding needs to be declared in the Content-Type HTTP header, using a meta tag, or using a byte order mar…`
-    - Suggest: `A karakterkódolást a Content-Type HTTP fejlécben, meta címke vagy bájtsorrendjel használatával kell deklarálni.`
-    - en-US lists three alternatives: the HTTP header, a meta tag, or a byte order mark. In the Hungarian, the header reads as required and the other two as the way to do it.
-- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — Same problem: the three alternative ways to declare the encoding are merged, so the HTTP header reads as required.
-    - Current: `A karakterkódolást a Content-Type HTTP fejlécben kell deklarálni, meta címke vagy bájtsorrendjel használatával.`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `A karakterkódolást a Content-Type HTTP fejlécben, meta címke vagy bájtsorrendjel használatával kell deklarálni.`
-    - en-US gives the header, a meta tag, or a BOM as alternatives. The Hungarian makes the header required.
-- `html-parser-error-unquoted-attribute-lt` — `dom/dom/htmlparser.ftl` — "Unquoted attribute value" is rendered as "unquoted attribute", dropping "value" and diverging from the sibling strings.
-    - Current: `egy idézőjelek nélküli attribútumban`
-    - Source: `“<” in an unquoted attribute value. Probable cause: Missing “>” immediately before.`
-    - Suggest: `egy idézőjelek nélküli attribútumértékben`
-    - The en-US says the "<" is in an unquoted attribute value. Every related string here translates this as "attribútumérték", but this one says "attribútumban" (in an attribute), which names a different part of the markup.
-- `html-parser-error-non-space-after-body` — `dom/dom/htmlparser.ftl` — "tözs" is a misspelling of "törzs" (body).
-    - Current: `a tözs után`
-    - Source: `Non-space character after body.`
-    - Suggest: `a törzs után`
-    - The en-US "body" is "törzs" in Hungarian. "tözs" is missing the "r" and is not a Hungarian word.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — “The Principal Writing Mode” was translated even though the developer comment says not to translate it.
-    - Current: `„A fő írásmód”`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `„The Principal Writing Mode”`
-    - The developer comment lists “The Principal Writing Mode” as a technical term that must not be translated. It is the title of the section in the specification.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — „tulajdonságainak” appears twice, which makes the sentence ungrammatical.
-    - Current: `a <html> elem CSS tulajdonságainak „writing-mode”, „direction” és „text-orientation” tulajdonságainak értékeit`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `a <html> elem „writing-mode”, „direction” és „text-orientation” CSS-tulajdonságainak értékeit`
-    - The noun is repeated in the same possessive chain, so the sentence does not read correctly.
-- `layout-compositor-animation-warning-content-too-large` — `dom/dom/layout.ftl` — “frame size” is translated as „keret területe” (frame area).
-    - Current: `a keret területe ({ $frameWidth }, { $frameHeight })`
-    - Source: `Animation cannot be run on the compositor because the frame size ({ $frameWidth }, { $frameHeight }) is too large relative to the viewport (larger than ({ $viewportLimitWidth }, { $viewportLimitHeight })) or larger than…`
-    - Suggest: `a keret mérete ({ $frameWidth }, { $frameHeight })`
-    - The source says “frame size”, given as width and height. The text is copied from the sibling string about area.
-- `layout-compositor-animation-warning-content-too-large` — `dom/dom/layout.ftl` — The comma required before „mint” in a comparison is missing.
-    - Current: `(nagyobb mint ({ $viewportLimitWidth }`
-    - Source: `Animation cannot be run on the compositor because the frame size ({ $frameWidth }, { $frameHeight }) is too large relative to the viewport (larger than ({ $viewportLimitWidth }, { $viewportLimitHeight })) or larger than…`
-    - Suggest: `(nagyobb, mint ({ $viewportLimitWidth }`
-    - Hungarian punctuation rules require a comma before „mint” when it introduces a comparison.
-- `layout-compositor-animation-warning-content-too-large-area` — `dom/dom/layout.ftl` — The comma required before „mint” in a comparison is missing.
-    - Current: `(nagyobb mint { $limitArea })`
-    - Source: `Animation cannot be run on the compositor because the area of the frame ({ $frameArea }) is too large relative to the viewport (larger than { $limitArea })`
-    - Suggest: `(nagyobb, mint { $limitArea })`
-    - Hungarian punctuation rules require a comma before „mint” when it introduces a comparison.
-- `layout-compositor-animation-warning-has-rendering-observer` — `dom/dom/layout.ftl` — There is a double space before the parenthesis.
-    - Current: `vannak  (-moz-element`
-    - Source: `Animation cannot be run on the compositor because the element has rendering observers (-moz-element or SVG clipping/masking)`
-    - Suggest: `vannak (-moz-element`
-    - The extra space appears in the text the user reads.
-- `css-type-selector-not-type` — `dom/dom/layout.ftl` — Doubled closing quotation mark after the snippet placeholder.
-    - Current: `„{ $snippet }”” található`
-    - Source: `Expected element name or ‘*’ but found ‘{ $snippet }’.`
-    - Suggest: `„{ $snippet }” található`
-    - The source has a single pair of quotes around the snippet; the translation shows an extra closing quote to the user.
-- `css-keyframes-bad-name` — `dom/dom/layout.ftl` — The translation states that the expected identifier is the name of the @keyframes rule, rather than reporting that an identifier was expected for the name.
-    - Current: `A várt azonosító a @keyframes szabály neve.`
-    - Source: `Expected identifier for name of @keyframes rule.`
-    - Suggest: `Azonosító szükséges a @keyframes szabály nevéhez.`
-    - en-US is an error saying an identifier was expected as the @keyframes rule name; the Hungarian reads as a declarative statement ('The expected identifier is the name of the @keyframes rule'), losing the error meaning.
-- `css-property-syntax-expected-pipe` — `dom/dom/layout.ftl` — 'pipe' (the | character) is rendered as 'csővezeték' (pipeline).
-    - Current: `csővezetékkel elválasztva`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ contains components without a pipe between them.`
-    - Suggest: `függőleges vonallal („\|”) elválasztva`
-    - In this CSS syntax message 'pipe' means the '\|' separator character, not a pipeline; 'csővezeték' names the wrong thing.
-- `security-check-load-uri-error` — `dom/dom/security.ftl` — The verb "hivatkozik" takes the -ra/-re case, so using it with a direct object ("hivatkozhatja { $target }-t") is ungrammatical.
-    - Current: `nem töltheti be vagy hivatkozhatja { $target }-t`
-    - Source: `Security Error: Content at { $source } may not load or link to { $target }.`
-    - Suggest: `nem töltheti be a következőt, és nem is hivatkozhat rá: { $target }`
-    - In Hungarian, "hivatkozik" takes the -ra/-re case ("refers to something"), not the accusative. The en-US says "may not load or link to { $target }", and the current wording joins the two verbs in a way that is grammatically wrong for the second one.
-- `accessibility-enable-disabled-by-pref` — `devtools/client/accessibility.ftl` — Truncated word form "akadálymentesít" instead of the adjective "akadálymentesítési".
-    - Current: `akadálymentesít szolgáltatások`
-    - Source: `Accessibility service can not be turned on. It is turned off via accessibility services privacy preference.`
-    - Suggest: `akadálymentesítési szolgáltatások`
-    - "akadálymentesít" is a bare verb stem; the attributive form "akadálymentesítési" (as used earlier in the same string) is required.
-- `accessibility-select-in-tree-tooltip` — `devtools/client/accessibility.ftl` — "Akadálymentesítés fában" lacks the adjectival suffix and is inconsistent with "Akadálymentesítési fa" used for the tree label.
-    - Current: `az Akadálymentesítés fában`
-    - Source: `Click to select the node in the Accessibility Tree`
-    - Suggest: `az Akadálymentesítési fában`
-    - The tree is named "Akadálymentesítési fa" (accessibility-tree-label); the noun form "Akadálymentesítés fa" is ungrammatical as a compound modifier.
-- `accessibility-contrast-large-text` — `devtools/client/accessibility.ftl` — Predicate "legalább 18 pont" lacks the adjectival -os suffix, breaking parallelism with "14 pontos".
-    - Current: `vagy legalább 18 pont.`
-    - Source: `(value): large text title: Text is 14 point and bold or larger, or 18 point or larger.`
-    - Suggest: `vagy legalább 18 pontos.`
-    - The text "is 18 point or larger" requires the adjective "18 pontos", matching "14 pontos" earlier in the sentence.
-- `accessibility-checks-empty` — `devtools/client/accessibility.ftl` — "node" is rendered as "pont" here but as "csomópont" in the other node strings in this panel.
-    - Current: `ennél a pontnál`
-    - Source: `No checks for this node.`
-    - Suggest: `ennél a csomópontnál`
-    - The surrounding strings consistently translate DOM/tree node as "csomópont"; "pont" (point) is the wrong term here.
-- `autocomplete-generated-password-will-be-saved` — `toolkit/toolkit/main-window/autocomplete.ftl` — "this password" is rendered as "your passwords" (plural, possessive) instead of the single generated password.
-    - Current: `elmenti a jelszavait ehhez a webhelyhez`
-    - Source: `{ -brand-shorter-name } will save this password for this website.`
-    - Suggest: `elmenti ezt a jelszót ehhez a webhelyhez`
-    - The en-US refers to the one generated password shown above. The Hungarian says Firefox saves "your passwords" for the site, which describes something different.
-- `profile-selection-delete-message` — `toolkit/toolkit/global/profileSelection.ftl` — The list of deleted data adds mail ("levelezés"), which the source does not mention, and drops "other user-related data".
-    - Current: `úgymint a levelezés, beállítások és tanúsítványok törlését is`
-    - Source: `Deleting a profile will remove the profile from the list of available profiles and cannot be undone. You may also choose to delete the profile data files, including your settings, certificates and other user-related dat…`
-    - Suggest: `úgymint a beállítások, tanúsítványok és egyéb felhasználói adatok törlését is`
-    - The en-US lists "settings, certificates and other user-related data". The Hungarian lists mail (apparently left over from Thunderbird) and leaves out the catch-all, so it misstates what will be deleted.
-- `create-profile-finish-text` — `toolkit/toolkit/global/createProfileWizard.ftl` — The macOS variant leaves the button name "Done" in English, while the other variant uses the localized button label.
-    - Current: `kattintson a Done gombra`
-    - Source: `{$sel_1 ->} [macos] Click Done to create this new profile. [other] Click Finish to create this new profile.`
-    - Suggest: `kattintson a Kész gombra`
-    - The text refers to a wizard button whose label is localized, so the instruction should use the Hungarian label, just as the other variant uses "Befejezés".
-- `profile-selection-deletion-failed-message` — `toolkit/toolkit/global/profileSelection.ftl` — A comma is missing before the conjunction "hogy".
-    - Current: `mert lehet hogy használatban van`
-    - Source: `Profile couldn’t be deleted as it may be in use.`
-    - Suggest: `mert lehet, hogy használatban van`
-    - Hungarian spelling rules require a comma before the subordinating "hogy" in "lehet, hogy".
-- `about-studies-study-status-complete` — `toolkit/toolkit/about/aboutStudies.ftl` — The status label 'Complete' for a finished study is translated as 'Teljes', which means 'full/whole', not 'completed'.
-    - Current: `Teljes`
-    - Source: `Complete`
-    - Suggest: `Befejezett`
-    - The developer comment says this is shown for a study that is already complete, so it means finished. The related heading is translated as 'Befejezett tanulmányok', but 'Teljes' means 'entire/full'.
-- `smartwindow-tasks-details-condition` — `browser/browser/aiWindow.ftl` — "Értesítést kérése" is ungrammatical: an object-case noun can't be combined with the noun "kérése".
-    - Current: `Értesítést kérése`
-    - Source: `Notify me when`
-    - Suggest: `Értesítés kérése`
-    - The label means 'Notify me when'. "Értesítést kérése" mixes the object form "értesítést" (a notification, as the thing requested) with the noun "kérése" (the request for), which isn't valid Hungarian. It should be "Értesítés kérése" or "Értesítést kérek, ha".
-- `smartwindow-tasks-page-description` — `browser/browser/aiWindow.ftl` — "watch" (keep track of) is translated as "megtekintheti" (can view) instead of a word meaning monitor.
-    - Current: `megtekintheti`
-    - Source: `{ -smart-window-brand-name } can watch prices and content on pages you choose. You’ll get notified when it finds a match.`
-    - Suggest: `figyelheti`
-    - In the en-US, 'watch prices and content' means tracking them over time. "Megtekint" means to view or look at something once. The rest of the feature uses "figyel", for example "Figyelendő oldalak".
-- `smartwindow-tasks-history-error-model` — `browser/browser/aiWindow.ftl` — There is no space between the article "Az" and the brand name.
-    - Current: `Az{ -smart-window-brand-name }`
-    - Source: `{ -smart-window-brand-name } couldn’t reach the service that reads pages. Nothing was compared. This task will try again at its next scheduled time.`
-    - Suggest: `Az { -smart-window-brand-name }`
-    - The article and the brand name run together in the displayed text. Every sibling string uses "Az { -smart-window-brand-name }" with a space.
-- `smartwindow-tasks-delete-dialog-message` — `browser/browser/aiWindow.ftl` — "Watching" is rendered as "megtekintés" (viewing) instead of the feature's term, "figyelés".
-    - Current: `A megtekintés ideiglenes leállításához`
-    - Source: `{ -smart-window-brand-name } won’t watch these pages anymore. To stop watching temporarily, pause instead.`
-    - Suggest: `A figyelés ideiglenes leállításához`
-    - "stop watching" here means pausing the page-monitoring task. "Megtekintés" means viewing a page, which is the wrong concept. The rest of the surface uses "figyelés" for watching.
-- `smartwindow-tasks-history-error-content-extraction` — `browser/browser/aiWindow.ftl` — An em dash is used where the locale's house dash is the spaced en dash.
-    - Current: `Az oldal nem olvasható — lehet`
-    - Source: `This page couldn’t be read — it may have moved or been deleted. Check the address saved on this task.`
-    - Suggest: `Az oldal nem olvasható – lehet`
-    - The hu conventions use the en dash (164 vs 2). The sibling string smartwindow-tasks-chat-page-not-watchable also uses " – ".
-- `smartwindow-tasks-history-error-auth` — `browser/browser/aiWindow.ftl` — The article "A" is used before the Smart Window brand name, but every other string uses "Az".
-    - Current: `A { -smart-window-brand-name } használatához`
-    - Source: `{ -smart-window-brand-name } needs you to sign in to your { -mozilla-account-brand-name }, so nothing was compared. Once you sign in, the next check should work.`
-    - Suggest: `Az { -smart-window-brand-name } használatához`
-    - All the other strings put "Az" before -smart-window-brand-name, which shows the brand name starts with a vowel. "A" is therefore the wrong article form.
-- `urlbar-result-menu-dont-show-flight-status` — `browser/browser/browser.ftl` — The verb lacks its required preverb "meg", so the sentence is ungrammatical.
-    - Current: `Ne jelenítsen járatállapot-javaslatokat`
-    - Source: `(value): Don’t show flight status suggestions accesskey: o`
-    - Suggest: `Ne jelenítsen meg járatállapot-javaslatokat`
-    - The verb is "megjelenít"; "jelenít" alone is not used. In the negative imperative the preverb follows the verb: "Ne jelenítsen meg…".
-- `site-permissions-name-midi` — `browser/browser/sitePermissions.ftl` — A compound made of an abbreviation and a noun should be hyphenated.
-    - Current: `MIDI eszközök`
-    - Source: `Access MIDI devices`
-    - Suggest: `MIDI-eszközök`
-    - Hungarian orthography hyphenates an acronym joined to a common noun in a compound (e.g. MIDI-eszköz).
-- `site-permissions-name-midi-sysex` — `browser/browser/sitePermissions.ftl` — A compound made of an abbreviation and a noun should be hyphenated.
-    - Current: `MIDI eszközök`
-    - Source: `Access MIDI devices with SysEx support`
-    - Suggest: `MIDI-eszközök`
-    - Hungarian orthography hyphenates an acronym joined to a common noun in a compound (e.g. MIDI-eszköz).
+_No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `urlbar-result-menu-dont-show-flight-status` — `browser/browser/browser.ftl` — The verb lacks its required preverb "meg", so the sentence is ungrammatical.
-    - Current: `Ne jelenítsen járatállapot-javaslatokat`
-    - Source: `(value): Don’t show flight status suggestions accesskey: o`
-    - Suggest: `Ne jelenítsen meg járatállapot-javaslatokat`
-    - The verb is "megjelenít"; "jelenít" alone is not used. In the negative imperative the preverb follows the verb: "Ne jelenítsen meg…".
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -262,12 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `SynologyFileStationCompatHackWarning` — `dom/chrome/dom/dom.properties` — The translation calls DataTransfer.types a file ("fájlhoz"), but it is a property.
-    - Current: `a DataTransfer.types fájlhoz`
-    - Suggest: `a DataTransfer.types tulajdonsághoz`
-    - The en-US says the type was added to DataTransfer.types, which is an API property. It is not a file, so "fájlhoz" is wrong.
+_Nothing retired._
 
 ---
 
@@ -276,10 +45,10 @@ _Nothing to re-read._
 | Check | Result |
 |---|---|
 | Files | 365 |
-| Strings | 18,940 |
-| Missing strings | 0 |
+| Strings | 18,951 |
+| Missing strings | 81 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -294,7 +63,22 @@ _Nothing to re-read._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**81 strings** are not translated yet, concentrated in:
+
+- `browser/browser/customWidgets.ftl` — 45
+- `browser/browser/newtab/newtab.ftl` — 14
+- `browser/browser/ipProtection.ftl` — 6
+- `browser/browser/sidebar.ftl` — 5
+- `devtools/client/toolbox.ftl` — 4
+- `browser/browser/aiFeatures.ftl` — 4
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 2
+- `devtools/client/debugger.ftl` — 1
+
+**Files absent from the locale:**
+
+- `browser/browser/customWidgets.ftl`
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -302,7 +86,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `polish-double` 1085, `straight-double` 31, `german-double` 2, `curly-single` 1 | **polish-double** |
+| quotes | `polish-double` 1090, `straight-double` 31, `german-double` 2, `curly-single` 1 | **polish-double** |
 | apostrophe | `typographic` 1, `straight` 1 | _mixed_ |
 | ellipsis | `char` 459 | **char** |
 | dash | `em` 3, `en` 145 | **en** |
@@ -871,15 +655,15 @@ _Also listed under their own category below._
     - Source: `Added application/x-moz-file to DataTransfer.types for compatibility with Synology File Station’s browser detection`
     - Suggest: `a DataTransfer.types listához`
     - The en-US says the MIME type was added to DataTransfer.types, which is a list of types, not a file.
-- `dom-deprecated-css-container-rule-single-condition` — `dom/dom/deprecations.ftl` — The API identifier CSSContainerRule is misspelled as CSSSContainerRule (extra S) in the first sentence.
-    - Current: `A CSSSContainerRule.containerName`
-    - Source: `CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.`
-    - Suggest: `A CSSContainerRule.containerName`
-    - This is a code identifier that must match en-US exactly. The extra S points to a nonexistent API.
 - `dom-deprecated-css-container-rule-single-condition` — `dom/dom/deprecations.ftl` — The API identifier CSSContainerRule is misspelled as CSSSContainerRule (extra S) in the second sentence.
     - Current: `helyette a CSSSContainerRule.conditions`
     - Source: `CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.`
     - Suggest: `helyette a CSSContainerRule.conditions`
+    - This is a code identifier that must match en-US exactly. The extra S points to a nonexistent API.
+- `dom-deprecated-css-container-rule-single-condition` — `dom/dom/deprecations.ftl` — The API identifier CSSContainerRule is misspelled as CSSSContainerRule (extra S) in the first sentence.
+    - Current: `A CSSSContainerRule.containerName`
+    - Source: `CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.`
+    - Suggest: `A CSSContainerRule.containerName`
     - This is a code identifier that must match en-US exactly. The extra S points to a nonexistent API.
 - `dom-deprecated-svg-use-inline-event-handler` — `dom/dom/deprecations.ftl` — "not interoperable" is translated as "don't work with each other", which loses the meaning of inconsistent behaviour across browsers.
     - Current: `nem működnek egymással`
@@ -1591,11 +1375,11 @@ _Also listed under their own category below._
 - `GTK2Conflict2` — `dom/chrome/dom/dom.properties` — `GTK2Conflict2` uses straight double quotes
     - Current: `A billentyűesemény nem érhető el GTK2 alatt: key="%S" modifiers="%S" id="%S"`
     - Source: `Key event not available on GTK2: key=“%S” modifiers=“%S” id=“%S”`
-    - The locale's quote convention is `polish-double` (1085 occurrences).
+    - The locale's quote convention is `polish-double` (1090 occurrences).
 - `WinConflict2` — `dom/chrome/dom/dom.properties` — `WinConflict2` uses straight double quotes
     - Current: `A billentyűesemény nem érhető el egyes billentyűzetkiosztások esetén: key="%S" modifiers="%S" id="%S"`
     - Source: `Key event not available on some keyboard layouts: key=“%S” modifiers=“%S” id=“%S”`
-    - The locale's quote convention is `polish-double` (1085 occurrences).
+    - The locale's quote convention is `polish-double` (1090 occurrences).
 - `csp-report-only-style-violation` — `dom/dom/csp.ftl` — Double space after "itt:" before the source variable.
     - Current: `itt:  { $source }`
     - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a style ({ $effectiveDirective }) at { $source } from being applied because it violates the following directive: “{ $directive }”`

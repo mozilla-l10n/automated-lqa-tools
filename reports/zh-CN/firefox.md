@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `cecab41b2b34` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 585 of 18,430 |
+| **Strings reviewed this run** | 11 of 18,441 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,193 +18,28 @@ Also for zh-CN: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (37)
+### 🆕 New findings (4)
 
-- `csp-trusted-types-sink-violation` — `dom/dom/csp.ftl` — "Assigning to an injection sink" is rendered as "allocating an injection pool" (分配注入池).
-    - Current: `页面设置已阻止分配注入池的操作`
-    - Source: `Content-Security-Policy: The page’s settings blocked assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“`
-    - Suggest: `页面设置已阻止向注入接收点赋值的操作`
-    - In the source, a sink is the endpoint that receives a value and "assigning" means assigning a value. 池 means "pool" and 分配 means "allocate", so the message describes a different operation.
-- `csp-report-only-trusted-types-sink-violation` — `dom/dom/csp.ftl` — "Assigning to an injection sink" is rendered as "allocating an injection pool" (分配注入池).
-    - Current: `页面设置将阻止分配注入池的操作`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“`
-    - Suggest: `页面设置将阻止向注入接收点赋值的操作`
-    - Same problem as the non-Report-Only string: 分配注入池 means "allocate an injection pool", not "assign to an injection sink".
-- `csp-ignoring-sources-for-directive` — `dom/dom/csp.ftl` — "Ignoring srcs for directive X" is rendered as "ignoring src according to directive X".
-    - Current: `将根据指令 ‘{ $directive }’ 忽略 src`
-    - Source: `Content-Security-Policy: Ignoring srcs for directive ‘{ $directive }’`
-    - Suggest: `将忽略指令“{ $directive }”的 src`
-    - The source says the directive's own sources are ignored. 根据 ("according to") makes it sound as if the directive tells the browser to ignore something.
-- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The closing quote is an opening single quote (‘…‘).
-    - Current: `‘{ $directive }‘`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
-    - Suggest: `“{ $directive }”`
-    - The quotes don't pair up, and the locale's convention is curly double quotes.
-- `dom-deprecated-mathml-math-variant` — `dom/dom/deprecations.ftl` — “on MathML elements” is rendered so that the attribute value reads as the name of a MathML element.
-    - Current: `MathML 元素“mathvariant='{ $value }'”已弃用`
-    - Source: `“mathvariant='{ $value }'” on MathML elements is deprecated and will be removed at a future date.`
-    - Suggest: `MathML 元素上的“mathvariant='{ $value }'”已弃用`
-    - The en-US says the mathvariant attribute value used on MathML elements is deprecated. Without 上的 the Chinese reads as a MathML element called “mathvariant='…'”.
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — Straight ASCII double quotes used around allowfullscreen instead of the locale's curly double quotes.
-    - Current: `"allowfullscreen"`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `“allowfullscreen”`
-    - zh-CN convention is curly double quotes “ ”; the en-US uses typographic quotes too.
-- `dom-deprecated-window-full-screen` — `dom/dom/deprecations.ftl` — The ordinary English word "attribute" was left untranslated in an otherwise Chinese sentence.
-    - Current: `Window.fullScreen attribute 已弃用`
-    - Source: `Window.fullScreen attribute is deprecated and will be removed in the future.`
-    - Suggest: `Window.fullScreen 属性已弃用`
-    - "attribute" is a plain descriptive word, not part of the API identifier. The locale translates it as 属性 elsewhere, for example in the allowfullscreen string.
-- `html-parser-encoding-detector-reload` — `dom/dom/htmlparser.ftl` — The phrase "only late" is missing from the translation, so the message no longer explains why the document was reloaded.
-    - Current: `因此编码是凭内容猜测出来的。这会导致文档被重新加载。`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `且直到较晚才能从内容中猜测出编码。这导致文档被重新加载。`
-    - en-US says the encoding was guessable from content only late, and that is what caused the reload. The Chinese copies the plain 'guessed from content' wording from html-parser-encoding-no-decl, so the cause of the reload is lost.
-- `html-parser-encoding-detector-reload-plain` — `dom/dom/htmlparser.ftl` — The phrase "only late" is missing from the translation, so the message no longer explains why the document was reloaded.
-    - Current: `因此编码是凭内容猜测出来的。这会导致文档被重新加载。`
-    - Source: `The character encoding of the document was not declared, and the encoding was guessable from content only late. This caused the document to be reloaded. The character encoding needs to be declared in the Content-Type HT…`
-    - Suggest: `且直到较晚才能从内容中猜测出编码。这导致文档被重新加载。`
-    - en-US says the encoding was guessable from content only late, and that is what caused the reload. The Chinese leaves out the 'late' part, so the cause of the reload is lost.
-- `html-parser-error-premature-end-of-comment` — `dom/dom/htmlparser.ftl` — There are extra spaces around the fullwidth-quoted “-->”.
-    - Current: `请使用 “-->” 结束注释`
-    - Source: `Premature end of comment. Use “-->” to end a comment properly.`
-    - Suggest: `请使用“-->”结束注释`
-    - Fullwidth curly quotes in Chinese text take no surrounding spaces. The sibling parser messages write it without spaces, e.g. “</”之后.
-- `html-parser-error-processing-instruction` — `dom/dom/htmlparser.ftl` — The quoted character sequence lost its "<": the message shows only "?" instead of "<?".
-    - Current: `发现“?”`
-    - Source: `Saw “<?”. Probable cause: Attempt to use an XML processing instruction in HTML. (XML processing instructions are not supported in HTML.)`
-    - Suggest: `发现“<?”`
-    - The en-US reports "Saw “<?”". That sequence is what marks an XML processing instruction. Showing only "?" tells the developer about the wrong characters, so the error message is misleading.
-- `html-parser-error-unclosed-elements` — `dom/dom/htmlparser.ftl` — Translation says the end tag itself is an open element instead of saying other elements were still open.
-    - Current: `但那是开放元素`
-    - Source: `End tag “{ $name }” seen, but there were open elements.`
-    - Suggest: `但仍有未关闭的元素`
-    - en-US: 'but there were open elements'. '那是开放元素' means 'but that is an open element', which is a different fact.
-- `html-parser-error-image` — `dom/dom/htmlparser.ftl` — Translation says a start tag was found inside 'image' rather than that the start tag 'image' was seen.
-    - Current: `在“image”当中发现了起始标签。`
-    - Source: `Saw a start tag “image”.`
-    - Suggest: `发现了起始标签“image”。`
-    - en-US: 'Saw a start tag "image"'. The tag is named image; nothing appears inside it.
-- `html-parser-error-non-space-after-frameset` — `dom/dom/htmlparser.ftl` — Uses the Taiwan term 字元 instead of the zh-CN term 字符.
-    - Current: `非空白字元`
-    - Source: `Non-space after “frameset”.`
-    - Suggest: `非空白字符`
-    - 字元 is Traditional-Chinese/Taiwan usage. zh-CN uses 字符, and the same file also uses 非空白符号.
-- `html-parser-error-non-space-in-frameset` — `dom/dom/htmlparser.ftl` — Uses the Taiwan term 字元 instead of the zh-CN term 字符.
-    - Current: `非空白字元`
-    - Source: `Non-space in “frameset”.`
-    - Suggest: `非空白字符`
-    - 字元 is Taiwan usage. zh-CN uses 字符.
-- `html-parser-error-non-space-after-body` — `dom/dom/htmlparser.ftl` — Uses the Taiwan term 字元 instead of the zh-CN term 字符.
-    - Current: `非空白字元`
-    - Source: `Non-space character after body.`
-    - Suggest: `非空白字符`
-    - 字元 is Taiwan usage. zh-CN uses 字符.
-- `html-parser-error-non-space-in-colgroup-in-fragment` — `dom/dom/htmlparser.ftl` — Uses the Taiwan terms 剖析 and 字元 instead of the zh-CN terms 解析 and 字符.
-    - Current: `剖析片段时在“colgroup”当中发现非空白字元`
-    - Source: `Non-space in “colgroup” when parsing fragment.`
-    - Suggest: `解析片段时在“colgroup”当中发现非空白字符`
-    - 剖析 and 字元 are Taiwan usage. zh-CN uses 解析 for parsing and 字符 for character.
-- `html-parser-error-non-space-in-noscript-in-head` — `dom/dom/htmlparser.ftl` — Uses the Taiwan term 字元 instead of the zh-CN term 字符.
-    - Current: `非空白字元`
-    - Source: `Non-space character inside “noscript” inside “head”.`
-    - Suggest: `非空白字符`
-    - 字元 is Taiwan usage. zh-CN uses 字符.
-- `html-parser-error-foo-seen-when-foo-open` — `dom/dom/htmlparser.ftl` — Uses the Taiwan term 型别 instead of the zh-CN term 类型.
-    - Current: `相同型别`
-    - Source: `Start tag “{ $name }” seen but an element of the same type was already open.`
-    - Suggest: `相同类型`
-    - 型别 is Taiwan usage. zh-CN uses 类型.
-- `html-parser-error-form-when-form-open` — `dom/dom/htmlparser.ftl` — Uses the Taiwan term 巢状 instead of 嵌套, which this file already uses for 'nested'.
-    - Current: `巢状表单`
-    - Source: `Saw a “form” start tag, but there was already an active “form” element. Nested forms are not allowed. Ignoring the tag.`
-    - Suggest: `嵌套表单`
-    - 巢状 is Taiwan usage. html-parser-error-nested-comment in the same file renders 'nested' as 嵌套.
-- `layout-image-map-poly-odd-number-of-coords` — `dom/dom/layout.ftl` — Uses the non-standard variant "座标" instead of the Simplified Chinese "坐标".
-    - Current: `座标值`
-    - Source: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
-    - Suggest: `坐标值`
-    - "座标" is the Taiwan usage. The standard zh-CN term for coordinate is "坐标".
-- `layout-image-map-poly-odd-number-of-coords` — `dom/dom/layout.ftl` — Stray space before a fullwidth parenthesis.
-    - Current: `座标值 （`
-    - Source: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
-    - Suggest: `座标值（`
-    - Fullwidth punctuation already carries its own spacing, so the extra space is wrong in Chinese typography.
-- `layout-image-map-rect-bounds-error` — `dom/dom/layout.ftl` — Uses straight double quotes instead of the locale's curly quotes.
-    - Current: `"coords" 属性未遵循 "left,top,right,bottom" 格式`
-    - Source: `The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.`
-    - Suggest: `“coords”属性未遵循“left,top,right,bottom”格式`
-    - The zh-CN convention is curly double quotes “ ”, and the en-US source uses curly quotes here too.
-- `layout-image-map-circle-wrong-number-of-coords` — `dom/dom/layout.ftl` — Uses straight double quotes instead of the locale's curly quotes.
-    - Current: `"coords" 属性未遵循 "center-x,center-y,radius" 格式`
-    - Source: `The “coords” attribute of the <area shape="circle"> tag is not in the “center-x,center-y,radius” format.`
-    - Suggest: `“coords”属性未遵循“center-x,center-y,radius”格式`
-    - The zh-CN convention is curly double quotes “ ”, and the en-US source uses curly quotes here too.
-- `layout-image-map-circle-negative-radius` — `dom/dom/layout.ftl` — Uses straight double quotes instead of the locale's curly quotes.
-    - Current: `"coords" 属性`
-    - Source: `The “coords” attribute of the <area shape="circle"> tag has a negative radius.`
-    - Suggest: `“coords”属性`
-    - The zh-CN convention is curly double quotes “ ”, and the en-US source uses curly quotes here too.
-- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — Uses straight double quotes instead of the locale's curly quotes.
-    - Current: `"coords" 属性未遵循 "x1,y1,x2,y2 …" 格式`
-    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
-    - Suggest: `“coords”属性未遵循“x1,y1,x2,y2 …”格式`
-    - The zh-CN convention is curly double quotes “ ”, and the en-US source uses curly quotes here too.
-- `css-declaration-expected` — `dom/dom/layout.ftl` — Uses straight single quotes around the snippet instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected declaration but found ‘{ $snippet }’.`
-    - Suggest: `“{ $snippet }”`
-    - The en-US source uses typographic quotes ‘ ’, and the zh-CN convention is curly double quotes.
-- `css-unknown-property` — `dom/dom/layout.ftl` — Uses straight single quotes around the snippet instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Unknown property ‘{ $snippet }’.`
-    - Suggest: `“{ $snippet }”`
-    - The en-US source uses typographic quotes ‘ ’, and the zh-CN convention is curly double quotes.
-- `css-value-parsing-error` — `dom/dom/layout.ftl` — Uses straight single quotes around the snippet instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Error in parsing value for ‘{ $snippet }’.`
-    - Suggest: `“{ $snippet }”`
-    - The en-US source uses typographic quotes ‘ ’, and the zh-CN convention is curly double quotes.
-- `css-unknown-at-rule` — `dom/dom/layout.ftl` — Uses straight single quotes around the snippet instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.`
-    - Suggest: `“{ $snippet }”`
-    - The en-US source uses typographic quotes ‘ ’, and the zh-CN convention is curly double quotes.
-- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — The translation leaves out the alternative "or a user action pseudo-class" and rewords the error so it no longer matches the source.
-    - Current: `在伪元素后找到多余符号，但该元素预期为选择器的结束部分： '{ $snippet }'.`
-    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `伪元素后预期为选择器结束或用户操作伪类，但却得到 '{ $snippet }'。`
-    - The source expects either the end of the selector or a user-action pseudo-class after the pseudo-element. The translation mentions only the end of the selector, so a developer reading the message gets incomplete information.
-- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — The sentence ends with an ASCII period instead of a fullwidth one.
-    - Current: `'{ $snippet }'.`
-    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `'{ $snippet }'。`
-    - The locale convention is fullwidth punctuation (。), and the other strings in this file end with 。.
-- `css-selector-dangling-combinator` — `dom/dom/layout.ftl` — "Dangling combinator" is translated as "ambiguous combination" (二义性组合).
-    - Current: `二义性组合。`
-    - Source: `Dangling combinator.`
-    - Suggest: `悬空的组合符。`
-    - A dangling combinator is a CSS combinator with no selector after it. It has nothing to do with ambiguity, so 二义性 (ambiguity) gives the wrong meaning.
-- `security-external-data-error` — `dom/dom/security.ftl` — "May not load" (not permitted) is translated as "possibly cannot load" (可能无法加载).
-    - Current: `可能无法加载外部数据`
-    - Source: `Security Error: Content at { $source } attempted to load { $target }, but may not load external data when being used as an image.`
-    - Suggest: `不可以加载外部数据`
-    - The source says loading external data is forbidden when the content is used as an image. 可能无法 says it might fail, which describes possibility rather than a prohibition. The sibling strings correctly use 不可以.
-- `accessibility-checks-empty` — `devtools/client/accessibility.ftl` — "不检查此节点" means "do not check this node" instead of "there are no checks for this node".
-    - Current: `不检查此节点。`
-    - Source: `No checks for this node.`
-    - Suggest: `此节点没有检查项。`
-    - Per the developer comment, this message appears when the selected node has no accessibility issues. The translation reads as an instruction, or as a statement that the node is not checked, instead of reporting that there are no check results to show.
-- `profile-selection-delete-message` — `toolkit/toolkit/global/profileSelection.ftl` — The folder path is wrapped in straight ASCII double quotes instead of the locale's curly double quotes.
-    - Current: `"{ $path }"`
-    - Source: `Deleting a profile will remove the profile from the list of available profiles and cannot be undone. You may also choose to delete the profile data files, including your settings, certificates and other user-related dat…`
-    - Suggest: `“{ $path }”`
-    - zh-CN uses curly double quotes “ ” (979 vs 46), and the maintainers specify fullwidth punctuation with “ ”. The en-US source also uses curly quotes here.
-- `pipnss-fips140-slot-description` — `security/manager/security/pipnss/pipnss.ftl` — A fullwidth comma separates the items in this list, where Chinese uses the enumeration comma (顿号).
-    - Current: `密码，密钥和证书服务`
-    - Source: `FIPS 140 Cryptographic, Key and Certificate Services`
-    - Suggest: `密码、密钥和证书服务`
-    - The en-US lists three parallel things: Cryptographic, Key and Certificate Services. Standard Chinese punctuation separates items like these with 、, not ，.
+- `dom-svg-attribute-parse-warning` — `dom/dom/dom.ftl` — The string has a typo (是 for 时) and a repeated 的.
+    - Current: `属性是遇到预期外的的值`
+    - Source: `Unexpected value { $value } parsing { $attribute } attribute.`
+    - Suggest: `属性时遇到预期外的值`
+    - 'Parsing … attribute' should read 解析…属性时 (when parsing). '是' is a homophone typo, and '的的' repeats the word.
+- `mathml-attribute-parsing-error` — `dom/dom/layout.ftl` — Uses straight ASCII single quotes where zh-CN uses fullwidth curly quotes.
+    - Current: `'{ $attribute }' 属性的值 '{ $value }'`
+    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.`
+    - Suggest: `“{ $attribute }”属性的值“{ $value }”`
+    - The locale convention is fullwidth curly double quotes, and the source uses curly quotes.
+- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — Uses straight ASCII single quotes where zh-CN uses fullwidth curly quotes.
+    - Current: `'{ $attribute }' 属性的值 '{ $value }'`
+    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
+    - Suggest: `“{ $attribute }”属性的值“{ $value }”`
+    - The locale convention is fullwidth curly double quotes, and the source uses curly quotes.
+- `mathml-length-parsing-error` — `dom/dom/layout.ftl` — Uses straight ASCII single quotes where zh-CN uses fullwidth curly quotes.
+    - Current: `'{ $value }'`
+    - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
+    - Suggest: `“{ $value }”`
+    - The locale convention is fullwidth curly double quotes, and the source uses curly quotes.
 
 ### ✅ Fixed since the last run (0)
 
@@ -229,10 +64,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 365 |
-| Strings | 18,430 |
-| Missing strings | 510 |
+| Strings | 18,441 |
+| Missing strings | 591 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -247,20 +82,24 @@ _Nothing retired._
 
 ### Completeness
 
-**510 strings** are not translated yet, concentrated in:
+**591 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 195
-- `browser/browser/ipProtection.ftl` — 65
+- `browser/browser/ipProtection.ftl` — 71
+- `browser/browser/customWidgets.ftl` — 45
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 40
 - `browser/browser/preferences/preferences.ftl` — 29
 - `devtools/client/toolbox-options.ftl` — 18
 - `browser/browser/newtab/onboarding.ftl` — 16
 - `dom/chrome/dom/dom.properties` — 15
+- `browser/browser/newtab/newtab.ftl` — 15
 - `browser/browser/autoTabGrouping.ftl` — 13
+- `browser/browser/sidebar.ftl` — 9
 - `devtools/client/debugger.properties` — 6
-- `toolkit/toolkit/about/aboutProcesses.ftl` — 6
-- `browser/browser/customkeys.ftl` — 6
-- `devtools/client/memory.ftl` — 5
+
+**Files absent from the locale:**
+
+- `browser/browser/customWidgets.ftl`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -274,7 +113,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | apostrophe | `typographic` 59, `straight` 22 | _mixed_ |
 | ellipsis | `char` 431, `ascii` 11 | **char** |
 | dash | `em` 61, `en` 2 | **em** |
-| fullwidth | `punctuation` 10000 | **punctuation** |
+| fullwidth | `punctuation` 10019 | **punctuation** |
 | register | `informal` 28, `formal` 1663 | **formal** |
 
 ---
@@ -286,15 +125,15 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (172)
+## 3. Open findings (176)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 4 |
 | 2 | Wrong content (says something other than the English) | 52 |
-| 3 | Degraded language (grammar, spelling, terminology) | 35 |
-| 4 | Cosmetic (typography, spacing) | 81 |
+| 3 | Degraded language (grammar, spelling, terminology) | 36 |
+| 4 | Cosmetic (typography, spacing) | 84 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -637,6 +476,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `(value): Search in New Tab accesskey: w`
     - Suggest: `在新标签页中搜索`
     - en-US "Search in New Tab". "新建" plus "新标签页" says "new" twice ("create new new tab search"). The sibling labels do not have this redundancy.
+- `dom-svg-attribute-parse-warning` — `dom/dom/dom.ftl` — The string has a typo (是 for 时) and a repeated 的.
+    - Current: `属性是遇到预期外的的值`
+    - Source: `Unexpected value { $value } parsing { $attribute } attribute.`
+    - Suggest: `属性时遇到预期外的值`
+    - 'Parsing … attribute' should read 解析…属性时 (when parsing). '是' is a homophone typo, and '的的' repeats the word.
 - `layout-image-map-poly-odd-number-of-coords` — `dom/dom/layout.ftl` — Uses the non-standard variant "座标" instead of the Simplified Chinese "坐标".
     - Current: `座标值`
     - Source: `The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).`
@@ -1003,6 +847,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.`
     - Suggest: `“coords”属性未遵循“left,top,right,bottom”格式`
     - The zh-CN convention is curly double quotes “ ”, and the en-US source uses curly quotes here too.
+- `mathml-attribute-parsing-error` — `dom/dom/layout.ftl` — Uses straight ASCII single quotes where zh-CN uses fullwidth curly quotes.
+    - Current: `'{ $attribute }' 属性的值 '{ $value }'`
+    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.`
+    - Suggest: `“{ $attribute }”属性的值“{ $value }”`
+    - The locale convention is fullwidth curly double quotes, and the source uses curly quotes.
+- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — Uses straight ASCII single quotes where zh-CN uses fullwidth curly quotes.
+    - Current: `'{ $attribute }' 属性的值 '{ $value }'`
+    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
+    - Suggest: `“{ $attribute }”属性的值“{ $value }”`
+    - The locale convention is fullwidth curly double quotes, and the source uses curly quotes.
+- `mathml-length-parsing-error` — `dom/dom/layout.ftl` — Uses straight ASCII single quotes where zh-CN uses fullwidth curly quotes.
+    - Current: `'{ $value }'`
+    - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
+    - Suggest: `“{ $value }”`
+    - The locale convention is fullwidth curly double quotes, and the source uses curly quotes.
 - `xpath-bad-argument-count` — `dom/dom/xslt.ftl` — CJK↔Latin spacing (missing space around Latin/acronyms, inconsistent with same file): devmgr-button-enable-fips/-disable-fips/load-device-modname-default + devinfo-hwversion/-fwversion (deviceManager.ftl, e.g. 启用FIPS → 启用 FIPS), xpath-bad-argument-count/-bad-extension-function (xslt.ftl), ipprotection-come-back-title (ipProtection.ftl, 内置VPN → 内置 VPN), about-webrtc-aec-logging-unavailable-sandbox…
     - Source: `An XPath function was called with the wrong number of arguments.`
 - `CookieSameSiteValueInvalid2` — `netwerk/necko.properties` — `CookieSameSiteValueInvalid2` uses straight double quotes
@@ -1011,14 +870,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - The locale's quote convention is `curly-double` (930 occurrences).
 - `devinfo-hwversion` — `security/manager/security/certificates/deviceManager.ftl` — CJK↔Latin spacing (missing space around Latin/acronyms, inconsistent with same file): devmgr-button-enable-fips/-disable-fips/load-device-modname-default + devinfo-hwversion/-fwversion (deviceManager.ftl, e.g. 启用FIPS → 启用 FIPS), xpath-bad-argument-count/-bad-extension-function (xslt.ftl), ipprotection-come-back-title (ipProtection.ftl, 内置VPN → 内置 VPN), about-webrtc-aec-logging-unavailable-sandbox…
     - Source: `label: HW Version`
-- `devmgr-button-enable-fips` — `security/manager/security/certificates/deviceManager.ftl` — CJK↔Latin spacing (missing space around Latin/acronyms, inconsistent with same file): devmgr-button-enable-fips/-disable-fips/load-device-modname-default + devinfo-hwversion/-fwversion (deviceManager.ftl, e.g. 启用FIPS → 启用 FIPS), xpath-bad-argument-count/-bad-extension-function (xslt.ftl), ipprotection-come-back-title (ipProtection.ftl, 内置VPN → 内置 VPN), about-webrtc-aec-logging-unavailable-sandbox…
-    - Source: `accesskey: F label: Enable FIPS`
-- `load-device-modname-default` — `security/manager/security/certificates/deviceManager.ftl` — CJK↔Latin spacing (missing space around Latin/acronyms, inconsistent with same file): devmgr-button-enable-fips/-disable-fips/load-device-modname-default + devinfo-hwversion/-fwversion (deviceManager.ftl, e.g. 启用FIPS → 启用 FIPS), xpath-bad-argument-count/-bad-extension-function (xslt.ftl), ipprotection-come-back-title (ipProtection.ftl, 内置VPN → 内置 VPN), about-webrtc-aec-logging-unavailable-sandbox…
-    - Source: `value: New PKCS#11 Module`
-- `load-module-help-root-certs-module-name` — `security/manager/security/certificates/deviceManager.ftl` — Reversed / mismatched curly quotes (opening/closing swapped or mixed): load-module-help-root-certs-module-name (deviceManager.ftl, ”Root Certs“), amo-picker-subtitle (onboarding.ftl, ”小程序“), unified-extensions-item-open-menu (unifiedExtensions.ftl, ”{ $extensionName }”), profiles-delete-profile-confirm (aboutProfiles.ftl, curly “ opened, straight " closed) → use “…”.
-    - Source: `value: ‘Root Certs‘ is reserved and cannot be used as the module name.`
-    - Suggest: `use “…”.`
-- _…and 11 more; see `state/` for the full list._
+- _…and 14 more; see `state/` for the full list._
 
 ---
 

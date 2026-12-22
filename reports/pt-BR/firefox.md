@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 803 of 18,875 |
+| **Strings reviewed this run** | 66 of 18,940 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,169 +18,31 @@ Also for pt-BR: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (31)
+### 🆕 New findings (4)
 
-- `csp-report-uri-not-http` — `dom/dom/csp.ftl` — The verb "ser" is missing after "deve", which makes the sentence ungrammatical.
-    - Current: `deve uma URI HTTP ou HTTPS`
-    - Source: `Content-Security-Policy: The report URI ({ $uri }) should be an HTTP or HTTPS URI.`
-    - Suggest: `deve ser uma URI HTTP ou HTTPS`
-    - "should be an HTTP or HTTPS URI" needs "deve ser"; "deve uma URI" means "owes a URI" or is just broken.
-- `csp-unsupported-directive` — `dom/dom/csp.ftl` — "Directiva" is the European Portuguese spelling, not pt-BR.
-    - Current: `Directiva não suportada`
-    - Source: `Content-Security-Policy: Not supporting directive ‘{ $directive }’. Directive and values will be ignored.`
-    - Suggest: `Diretiva não suportada`
-    - pt-BR spells it "diretiva", and the same string and the rest of the file already use that spelling.
-- `csp-report-only-trusted-types-policy-violation` — `dom/dom/csp.ftl` — There is a double space between "Trusted Types" and "porque" in the displayed text.
-    - Current: `Trusted Types  porque`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block creating a Trusted Types policy because it violates the following directive: “{ $directive }“`
-    - Suggest: `Trusted Types porque`
-    - The extra space shows up in the message users read; the matching non-Report-Only string has a single space.
-- `csp-ignored-because-of-directive` — `dom/dom/csp.ftl` — "directiva" is the European Portuguese spelling; pt-BR uses "diretiva".
-    - Current: `directiva`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $ignored }’ because of ‘{ $directive }’ directive.`
-    - Suggest: `diretiva`
-    - pt-BR spelling is "diretiva". The other strings in this file already use "diretiva".
-- `csp-ignoring-strict-dynamic` — `dom/dom/csp.ftl` — "source" is translated as "código" (code), and "Ignoring" as the imperative "Ignorar".
-    - Current: `Ignorar código`
-    - Source: `Content-Security-Policy: Ignoring source “{ $source }” (Only supported within script-src).`
-    - Suggest: `Ignorando origem`
-    - In CSP, "source" means a source expression or origin, not code. Sibling strings render it as "origem" or "fonte" and use "Ignorando" for "Ignoring".
-- `dom-deprecated-css-container-rule-single-condition` — `dom/dom/deprecations.ftl` — A space was added inside the code identifier CSSContainerRule.conditions.
-    - Current: `CSSContainerRule. conditions`
-    - Source: `CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.`
-    - Suggest: `CSSContainerRule.conditions`
-    - The en-US names the API property CSSContainerRule.conditions. The added space breaks the identifier that developers need to look up.
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — "Containing elements" is rendered as elements that make up the document rather than elements that contain it.
-    - Current: `dos elementos que compõem o documento`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `dos elementos que contêm o documento`
-    - The source refers to the document's ancestor container elements (iframes) that must allow fullscreen. "Que compõem" means elements that form the document's content, which misstates the reason for the denial.
-- `html-parser-encoding-meta-user-defined` — `dom/dom/htmlparser.ftl` — "legacy fonts" was translated as "fontes legais" (legal or cool fonts) instead of legacy fonts.
-    - Current: `fontes legais`
-    - Source: `A meta tag was used to declare the character encoding as x-user-defined. This was interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts. This site should migrate…`
-    - Suggest: `fontes legadas`
-    - Here "legacy" means old or obsolete, but "legais" means legal or cool in pt-BR. That is a false-friend mistranslation.
-- `html-parser-error-lt-slash-gt` — `dom/dom/htmlparser.ftl` — The adjective does not agree with the feminine noun "tag".
-    - Current: `tag de fechamento incorreto`
-    - Source: `Saw “</>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped end tag.`
-    - Suggest: `tag de fechamento incorreta`
-    - "Tag" is feminine in pt-BR ("a tag"), so the adjective has to be "incorreta".
-- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — The translation says the element moved the document, but the source means the element moved to a different document.
-    - Current: `o elemento que requisitou moveu o documento`
-    - Source: `Request for fullscreen was denied because requesting element has moved document.`
-    - Suggest: `o elemento que requisitou mudou de documento`
-    - In the source, "requesting element has moved document" means the element was moved into another document. The pt-BR makes the element the one that moved the document.
-- `html-parser-error-ncr-surrogate` — `dom/dom/htmlparser.ftl` — Uses the European Portuguese spelling "carácter" instead of the pt-BR "caractere".
-    - Current: `Referência do carácter`
-    - Source: `Character reference expands to a surrogate.`
-    - Suggest: `Referência a caractere`
-    - pt-BR spells it "caractere", and the rest of this file does too (e.g. "Uma referência a caractere numérico").
-- `html-parser-error-lt-gt` — `dom/dom/htmlparser.ftl` — Gender agreement error: "tag" is feminine, so the adjective should be "incorreta".
-    - Current: `tag de início incorreto`
-    - Source: `Saw “<>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped start tag.`
-    - Suggest: `tag de início incorreta`
-    - Elsewhere the locale treats "tag" as feminine ("a tag anterior fosse fechada"), so the masculine adjective is ungrammatical.
-- `html-parser-error-quote-before-attribute-name` — `dom/dom/htmlparser.ftl` — Number agreement error: "aspas" is plural, so the participle should be "Encontradas".
-    - Current: `Encontrada aspas`
-    - Source: `Saw a quote when expecting an attribute name. Probable cause: “=” missing immediately before.`
-    - Suggest: `Encontradas aspas`
-    - "aspas" is a feminine plural noun, so the participle must agree in number.
-- `html-parser-error-quote-in-attribute-name` — `dom/dom/htmlparser.ftl` — Number agreement error: singular article "da" used with the plural "aspas".
-    - Current: `falta da aspas correspondente`
-    - Source: `Quote in attribute name. Probable cause: Matching quote missing somewhere earlier.`
-    - Suggest: `falta das aspas correspondentes`
-    - "aspas" is plural, so both the article and the adjective must be plural as well.
-- `html-parser-error-bad-start-tag-in-noscript-in-head` — `dom/dom/htmlparser.ftl` — The adjective "incorreto" does not agree with the feminine noun "tag".
-    - Current: `incorreto`
-    - Source: `Bad start tag “{ $name }” in “noscript” in “head”.`
-    - Suggest: `incorreta`
-    - In pt-BR "tag" is feminine. This file uses it that way throughout, e.g. "uma tag de fechamento" and "encontrada". So the adjective describing it must be feminine: "Tag de início … incorreta".
-- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — The English word "attribute" was left in after the translated "atributo", so the word appears twice.
-    - Current: `O atributo “coords” attribute do tag`
-    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
-    - Suggest: `O atributo “coords” do tag`
-    - The en-US says 'The “coords” attribute of the…'. The Portuguese already has 'O atributo', so the extra English 'attribute' is a leftover that breaks the sentence.
-- `layout-compositor-animation-warning-opacity-frame-inactive` — `dom/dom/layout.ftl` — Straight single quotes are used around 'opacity' where the source and the related strings use curly ones.
-    - Current: `'opacity'`
-    - Source: `Animation cannot be run on the compositor because the frame was not marked active for ‘opacity’ animation`
-    - Suggest: `‘opacity’`
-    - The en-US uses ‘opacity’ with typographic quotes. The sibling string for transform keeps ‘transform’ with curly quotes in the translation, but this one does not.
-- `layout-compositor-animation-warning-has-current-color` — `dom/dom/layout.ftl` — Straight single quotes are used around 'current-color', while ‘background-color’ in the same sentence has curly ones.
-    - Current: `'current-color'`
-    - Source: `Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.`
-    - Suggest: `‘current-color’`
-    - The en-US uses ‘current-color’ with typographic quotes. In the same sentence the translation keeps curly quotes for ‘background-color’, so the two are inconsistent.
-- `css-attribute-selector-unexpected-token` — `dom/dom/layout.ftl` — There are two spaces between the colon and the quoted snippet, so users see a double space.
-    - Current: `atributo:  ‘`
-    - Source: `Unexpected token in attribute selector: ‘{ $snippet }’.`
-    - Suggest: `atributo: ‘`
-    - The en-US has a single space after the colon, and the extra space shows up in the message text.
-- `accessibility-pref-scroll-into-view` — `devtools/client/accessibility.ftl` — "Scroll into view" is translated word for word as "Deslizar dentro da visão" ("slide inside the vision"), which doesn't say that the node is scrolled until it is visible.
-    - Current: `Deslizar dentro da visão`
-    - Source: `label: Scroll into view title: Automatically scroll selected node into view`
-    - Suggest: `Rolar até ficar visível`
-    - The checkbox scrolls the selected node into the visible area (per the developer comment). "dentro da visão" is an unidiomatic literal rendering of "into view" that leaves the meaning unclear. The usual phrasing is "rolar até ficar visível". The title attribute has the same problem and should become "Rolar automaticamente até o node selecionado ficar visível".
-- `profile-missing-message` — `toolkit/toolkit/global/profileStartup.ftl` — The verbs don't match: the infinitive "existir" is followed by the indicative "está" after "pode".
-    - Current: `Ele pode não existir ou está inacessível.`
-    - Source: `Your { -brand-product-name } profile cannot be loaded. It may be missing or inaccessible.`
-    - Suggest: `Ele pode não existir ou estar inacessível.`
-    - The en-US "It may be missing or inaccessible" keeps both conditions under "may". In Portuguese both verbs need to be infinitives governed by "pode".
-- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — The tooltip uses straight single quotes where the locale uses curly double quotes.
-    - Current: `Perfil '{ $name }' localizado em: '{ $path }'`
-    - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
-    - Suggest: `Perfil “{ $name }” localizado em: “{ $path }”`
-    - The locale's convention is curly double quotes, and the en-US source uses typographic quotes, not straight ones.
-- `autocomplete-generated-password-will-be-saved` — `toolkit/toolkit/main-window/autocomplete.ftl` — The translation says the password is saved "with your account of this site" instead of "for this website".
-    - Current: `salvará a senha com sua conta deste site.`
-    - Source: `{ -brand-shorter-name } will save this password for this website.`
-    - Suggest: `salvará esta senha para este site.`
-    - The source says Firefox will save this password for this website. The translation adds a "your account" idea and drops "this" password, so it reads awkwardly and the meaning drifts.
-- `about-processes-column-memory-resident-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — "Share" (a portion) was translated as "compartilhamento" (the act of sharing).
-    - Current: `mostram uma estimativa de compartilhamento de memória.`
-    - Source: `(value): RAM title: Tabs that run together show an estimated share of their memory.`
-    - Suggest: `mostram uma parcela estimada de sua memória.`
-    - In the source, "estimated share of their memory" means an approximate portion of memory. The translation says "an estimate of memory sharing", which is a different meaning.
-- `about-networking-ssl-tokens-cert-subject` — `toolkit/toolkit/about/aboutNetworking.ftl` — The certificate field "Subject" was translated as "Assunto", which means the subject of an email or topic.
-    - Current: `Assunto`
-    - Source: `Subject`
-    - Suggest: `Titular`
-    - In a certificate, Subject is the entity the certificate is issued to. pt-BR certificate UI uses "Titular", not "Assunto".
-- `about-networking-ssl-tokens-tokens-size` — `toolkit/toolkit/about/aboutNetworking.ftl` — "Saved" (space saved by compression) was translated as "salvo" (saved as in stored).
-    - Current: `% salvo)`
-    - Source: `(value): { $compressedLength } B ({ $saved }% saved) title: Tokens: { $tokenLength } B. Encoded: { $decompressedLength } → { $compressedLength } B.`
-    - Suggest: `% economizado)`
-    - The developer comment says $saved is the percentage of space saved by compression. "Salvo" means stored or saved to disk; the right sense is "economizado".
-- `autocomplete-login-from-this-website` — `toolkit/toolkit/main-window/autocomplete.ftl` — This standalone label starts with a lowercase letter.
-    - Current: `deste site`
-    - Source: `From this website`
-    - Suggest: `Deste site`
-    - It is shown on its own below a saved login. The source is capitalized, and the other labels in the popup start with a capital letter.
-- `pipnss-private-slot-description` — `security/manager/security/pipnss/pipnss.ftl` — Number agreement error: the adjective "privada" is singular but modifies the plural noun "Chaves".
-    - Current: `Chaves privada do PSM`
-    - Source: `PSM Private Keys`
-    - Suggest: `Chaves privadas do PSM`
-    - "Private Keys" is plural; in Portuguese the adjective must agree with the noun, giving "Chaves privadas".
-- `certificate-viewer-title` — `toolkit/toolkit/about/certviewer.ftl` — Translated as "Título", but this field is a person's job title, which Portuguese calls "Cargo".
-    - Current: `Título`
-    - Source: `Title`
-    - Suggest: `Cargo`
-    - The developer comment says this is the title of a person within their organisation (e.g. "Manager"). In pt-BR that is "Cargo"; "Título" means a heading or an academic/honorific title.
-- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — Example price keeps a bare dollar sign instead of the Brazilian real, contrary to the developer comment's instruction to use local currency.
-    - Current: `por menos de $500`
-    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
-    - Suggest: `por menos de R$ 500`
-    - The comment asks localizers to use a local currency and price; "$500" reads as US dollars in pt-BR, where the local symbol is R$.
-- `smartwindow-tasks-panel-create-at-limit` — `browser/browser/aiWindow.ftl` — "Pause" is rendered as "Interrompa" (stop), inconsistent with "pausada" used for the same action elsewhere in the feature.
-    - Current: `Interrompa ou exclua uma`
-    - Source: `(value): Create Task title: You’ve reached the limit of active tasks. Pause or delete one to add another.`
-    - Suggest: `Pause ou exclua uma`
-    - The comment states paused tasks don't count toward the limit; the rest of the feature uses "pausar/pausada" and "Retomar", so "Interrompa" misleads users about which action frees a slot.
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — `widget-composer-tip-describe` uses straight double quotes
+    - Current: `Descreva o que ele deve fazer e mostrar, por exemplo "Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas".`
+    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
+    - The locale's quote convention is `curly-double` (842 occurrences).
+- `mathml-incorrect-child-count` — `dom/dom/layout.ftl` — "tag" is given masculine agreement ("do tag") but in pt-BR it is feminine.
+    - Current: `filhos do tag`
+    - Source: `Invalid markup: Incorrect number of children for <{ $tagName }/> tag.`
+    - Suggest: `filhos da tag`
+    - In Brazilian Portuguese, a markup "tag" is normally feminine ("a tag HTML"), so the contraction should be "da", not "do".
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — The book title "Pride and Prejudice" is misspelled as "Orgulho e Preconceiro".
+    - Current: `Orgulho e Preconceiro`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - Suggest: `Orgulho e Preconceito`
+    - The Portuguese word is "Preconceito", and the published Brazilian title of the novel is "Orgulho e Preconceito".
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — The example prompt is quoted with straight double quotes instead of the locale's curly quotes.
+    - Current: `"Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas"`
+    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
+    - Suggest: `“Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas”`
+    - The pt-BR convention is curly double quotes, and the en-US source also uses curly quotes.
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `appmenu-tab-hide-controlled` — `browser/browser/appMenuNotifications.ftl` — "hidden tabs": abas ocultadas (appmenu-tab-hide-controlled) vs abas ocultas (all-tabs-menu-hidden-tabs)
-    - Current: `abas ocultadas`
-    - Source: `buttonaccesskey: K buttonlabel: Keep Tabs Hidden label: Access Your Hidden Tabs secondarybuttonaccesskey: x secondarybuttonlabel: Disable Extension`
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -200,9 +62,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,875 |
-| Missing strings | 65 |
+| Files | 366 |
+| Strings | 18,940 |
+| Missing strings | 92 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -215,24 +77,24 @@ _Nothing retired._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 6 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 3 |
+| Typography deviations from this locale's own norm | 4 |
 
 ### Completeness
 
-**65 strings** are not translated yet, concentrated in:
+**92 strings** are not translated yet, concentrated in:
 
+- `browser/browser/newtab/newtab.ftl` — 24
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 18
 - `browser/browser/preferences/preferences.ftl` — 11
-- `browser/browser/newtab/newtab.ftl` — 10
-- `browser/browser/aiWindow.ftl` — 7
+- `browser/browser/sidebar.ftl` — 5
+- `devtools/client/toolbox.ftl` — 4
+- `browser/browser/aiFeatures.ftl` — 4
 - `browser/browser/policies/policies-descriptions.ftl` — 4
 - `dom/dom/layout.ftl` — 3
+- `browser/browser/aiWindow.ftl` — 3
 - `dom/chrome/dom/dom.properties` — 2
-- `browser/browser/newtab/onboarding.ftl` — 2
-- `dom/dom/deprecations.ftl` — 1
-- `dom/chrome/layout/layout_errors.properties` — 1
-- `toolkit/toolkit/about/aboutLogging.ftl` — 1
-- `toolkit/toolkit/about/aboutProcesses.ftl` — 1
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 2
+- `browser/browser/ipProtection.ftl` — 2
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -242,12 +104,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 838, `curly-single` 176, `straight-double` 30 | **curly-double** |
+| quotes | `curly-double` 842, `curly-single` 176, `straight-double` 31 | **curly-double** |
 | apostrophe | `typographic` 193, `straight` 116 | _mixed_ |
-| ellipsis | `char` 453 | **char** |
+| ellipsis | `char` 454 | **char** |
 | dash | `em` 59, `en` 1 | **em** |
 | nbsp | `total` 10, `narrow` 10, `before-punctuation` 5, `space-before-punctuation` 6 | _mixed_ |
-| register | `informal` 1684 | **informal** |
+| register | `informal` 1700 | **informal** |
 
 ---
 
@@ -257,15 +119,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (538)
+## 3. Open findings (542)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 11 |
 | 2 | Wrong content (says something other than the English) | 208 |
-| 3 | Degraded language (grammar, spelling, terminology) | 302 |
-| 4 | Cosmetic (typography, spacing) | 17 |
+| 3 | Degraded language (grammar, spelling, terminology) | 304 |
+| 4 | Cosmetic (typography, spacing) | 19 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -698,6 +560,11 @@ _Nothing reported._
     - Current: `Isto não pode ser defeito.`
     - Source: `You can’t undo this.`
     - Suggest: `desfeito`
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — The book title "Pride and Prejudice" is misspelled as "Orgulho e Preconceiro".
+    - Current: `Orgulho e Preconceiro`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - Suggest: `Orgulho e Preconceito`
+    - The Portuguese word is "Preconceito", and the published Brazilian title of the novel is "Orgulho e Preconceito".
 - `customkeys-file-focus-search` — `browser/browser/customkeys.ftl` — duplicated article: Foco na a barra de pesquisa → Foco na barra de pesquisa
     - Current: `Foco na a barra de pesquisa`
     - Source: `Focus the Search Bar`
@@ -806,12 +673,7 @@ _Nothing reported._
     - Current: `métodos de pagamentos`
     - Source: `Passwords and payments not included`
     - Suggest: `métodos de pagamento`
-- `hnt-card-wallpaper-body` — `browser/browser/newtab/onboarding.ftl` — The preposition "em" is missing from the idiom "se sentir em casa".
-    - Current: `se sentir casa`
-    - Source: `Make this screen feel like home with a background you love.`
-    - Suggest: `se sentir em casa`
-    - The idiom for "feel like home" is "sentir-se em casa". Without "em", the sentence is ungrammatical.
-- _…and 125 more; see `state/` for the full list._
+- _…and 127 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1004,18 +866,27 @@ _Nothing reported._
 
 ### E. Typography, punctuation & spacing
 
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — `widget-composer-tip-describe` uses straight double quotes
+    - Current: `Descreva o que ele deve fazer e mostrar, por exemplo "Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas".`
+    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
+    - The locale's quote convention is `curly-double` (842 occurrences).
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — The example prompt is quoted with straight double quotes instead of the locale's curly quotes.
+    - Current: `"Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas"`
+    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
+    - Suggest: `“Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas”`
+    - The pt-BR convention is curly double quotes, and the en-US source also uses curly quotes.
 - `webrtc-indicator-menuitem-sharing-browser-with` — `browser/browser/webrtcIndicator.ftl` — `webrtc-indicator-menuitem-sharing-browser-with` uses straight double quotes
     - Current: `Compartilhando uma aba com "{ $streamTitle }"`
     - Source: `label: Sharing a Tab with “{ $streamTitle }”`
-    - The locale's quote convention is `curly-double` (838 occurrences).
+    - The locale's quote convention is `curly-double` (842 occurrences).
 - `IneligibleResource` — `dom/chrome/security/security.properties` — `IneligibleResource` uses straight double quotes
     - Current: `"%1$S" não é elegível para verificações de integridade, pois não é ativado por CORS nem é same-origin.`
     - Source: `“%1$S” is not eligible for integrity checks since it’s neither CORS-enabled nor same-origin.`
-    - The locale's quote convention is `curly-double` (838 occurrences).
+    - The locale's quote convention is `curly-double` (842 occurrences).
 - `UnsupportedHashAlg` — `dom/chrome/security/security.properties` — `UnsupportedHashAlg` uses straight double quotes
     - Current: `Algoritmo hash não suportado no atributo 'integrity': "%1$S"`
     - Source: `Unsupported hash algorithm in the integrity attribute: “%1$S”`
-    - The locale's quote convention is `curly-double` (838 occurrences).
+    - The locale's quote convention is `curly-double` (842 occurrences).
 - `csp-report-only-trusted-types-policy-violation` — `dom/dom/csp.ftl` — There is a double space between "Trusted Types" and "porque" in the displayed text.
     - Current: `Trusted Types  porque`
     - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block creating a Trusted Types policy because it violates the following directive: “{ $directive }“`

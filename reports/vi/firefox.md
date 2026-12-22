@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `5a97c93e7c1b` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `3a1edb37dd02` |
-| **Previous run** | 2026-12-14 @ `292f03ca723b` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `cecab41b2b34` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
+| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 520 of 18,406 |
+| **Strings reviewed this run** | 28 of 18,417 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,309 +18,33 @@ Also for vi: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (79)
+### 🆕 New findings (5)
 
-- `csp-hostname-might-be-keyword` — `dom/dom/csp.ftl` — "Interpreting" is translated as "Giải thích" (explaining) instead of "interpreting/treating as".
-    - Current: `Giải thích { $hostname } dưới dạng tên máy chủ`
-    - Source: `Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).`
-    - Suggest: `Diễn giải { $hostname } là tên máy chủ`
-    - The source says the browser is interpreting (treating) the value as a hostname. "Giải thích" means "to explain", which changes the meaning.
-- `csp-hostname-might-be-keyword` — `dom/dom/csp.ftl` — "Single quotes" is rendered as "trích dẫn đơn" (a single citation) instead of the punctuation mark.
-    - Current: `được gói trong các trích dẫn đơn`
-    - Source: `Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).`
-    - Suggest: `đặt trong dấu nháy đơn`
-    - The source means single quote characters ('). "Trích dẫn" means a quotation or citation of text, so the instruction reads wrongly.
-- `csp-unrecognized-source` — `dom/dom/csp.ftl` — "Parse" is rendered as "phân tách" (split/separate), while every other string here uses "phân tích".
-    - Current: `Lỗi phân tách nguồn`
-    - Source: `Content-Security-Policy: Failed to parse unrecognized source { $source }`
-    - Suggest: `Lỗi phân tích nguồn`
-    - "Phân tách" means to split apart, not to parse. The other parse messages in this file (csp-invalid-source, csp-invalid-port, csp-invalid-host, csp-report-uri-parse-error) all use "phân tích".
-- `csp-report-invalid-uri` — `dom/dom/csp.ftl` — Straight double quotes are used where the source and the locale convention use curly quotes.
-    - Current: `"{ $uri }"`
-    - Source: `Content-Security-Policy: Tried to send report to invalid URI: “{ $uri }”`
-    - Suggest: `“{ $uri }”`
-    - The en-US uses “ ”, and the vi convention is curly-double quotes.
-- `csp-unknown-directive` — `dom/dom/csp.ftl` — Straight single quotes are used where the source and the sibling strings use curly single quotes.
-    - Current: `'{ $directive }'`
-    - Source: `Content-Security-Policy: Couldn’t process unknown directive ‘{ $directive }’`
-    - Suggest: `‘{ $directive }’`
-    - The en-US uses ‘ ’, and the other strings in this file keep the curly single quotes.
-- `csp-ignoring-sandbox-in-report-only` — `dom/dom/csp.ftl` — The qualifier "report-only" is missing, so the message no longer says when the sandbox directive is ignored.
-    - Current: `khi gửi với chính sách ‘{ $policy }’`
-    - Source: `Content-Security-Policy: Ignoring sandbox directive when delivered in a report-only policy ‘{ $policy }’`
-    - Suggest: `khi được gửi trong chính sách chỉ báo cáo (report-only) ‘{ $policy }’`
-    - The en-US says the sandbox directive is ignored only in a report-only policy. Without that, the Vietnamese suggests it is ignored in any delivered policy.
-- `dom-deprecated-lenient-this` — `dom/dom/deprecations.ftl` — "set" (the property setter) is translated as "tập hợp", which means a collection.
-    - Current: `Bỏ qua nhận hoặc tập hợp các thuộc tính`
-    - Source: `Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.`
-    - Suggest: `Bỏ qua thao tác get hoặc set thuộc tính`
-    - In the en-US, "get or set of property" refers to the getter and setter operations. "tập hợp" means "set" in the sense of a collection, which makes the sentence meaningless.
-- `csp-invalid-sandbox-flag` — `dom/dom/csp.ftl` — "flag" is rendered with the verb "gắn cờ" (to flag) instead of the noun "cờ".
-    - Current: `gắn cờ hộp cát không hợp lệ`
-    - Source: `Content-Security-Policy: Couldn’t parse invalid sandbox flag ‘{ $flag }’`
-    - Suggest: `cờ hộp cát không hợp lệ`
-    - The en-US "sandbox flag" is a noun. "gắn cờ" means "to flag/mark", so the phrase does not parse correctly.
-- `dom-deprecated-init-mouse-event` — `dom/dom/deprecations.ftl` — Typo "dừng" (stop) instead of "dùng" (use).
-    - Current: `không còn được dừng nữa`
-    - Source: `initMouseEvent() is deprecated. Use the MouseEvent() constructor instead.`
-    - Suggest: `không còn được dùng nữa`
-    - Source says 'is deprecated'; "dừng" makes it read 'no longer stopped'. Sibling string uses "dùng".
-- `html-parser-encoding-protocol-unsupported` — `dom/dom/htmlparser.ftl` — Missing diacritic in "dữ liêu".
-    - Current: `dữ liêu`
-    - Source: `An unsupported character encoding was declared on the transfer protocol level. The declaration was ignored.`
-    - Suggest: `dữ liệu`
-    - Correct spelling is "dữ liệu".
-- `html-parser-encoding-meta-utf16` — `dom/dom/htmlparser.ftl` — Misspelling "sự dụng" for "sử dụng".
-    - Current: `được sự dụng`
-    - Source: `A meta tag was used to declare the character encoding as UTF-16. This was interpreted as an UTF-8 declaration instead.`
-    - Suggest: `được sử dụng`
-    - "sử dụng" (use) is the correct word.
-- `dom-fullscreen-denied-not-in-document` — `dom/dom/dom.ftl` — Garbled rendering: says the request no longer asks for the element, instead of the requesting element no longer being in its document.
-    - Current: `vì không còn yêu cầu yếu tố trong tài liệu của nó`
-    - Source: `Request for fullscreen was denied because requesting element is no longer in its document.`
-    - Suggest: `vì phần tử yêu cầu không còn nằm trong tài liệu của nó`
-    - Source: 'requesting element is no longer in its document'. Also "yếu tố" (factor) is wrong for an HTML element; "phần tử" is used elsewhere.
-- `dom-fullscreen-denied-moved-document` — `dom/dom/dom.ftl` — Rendering says 'request element moved the document' instead of the requesting element having moved to another document.
-    - Current: `vì yêu cầu yếu tố đã di chuyển tài liệu`
-    - Source: `Request for fullscreen was denied because requesting element has moved document.`
-    - Suggest: `vì phần tử yêu cầu đã chuyển sang tài liệu khác`
-    - Source means the requesting element has changed document; the Vietnamese makes the element the mover of the document and uses "yếu tố" instead of "phần tử".
-- `html-parser-encoding-meta-user-defined` — `dom/dom/htmlparser.ftl` — "thay vì sự tương thích" says 'instead of compatibility', reversing 'for compatibility'.
-    - Current: `thay vì sự tương thích với các phông chữ truyền thống sai định dạng`
-    - Source: `A meta tag was used to declare the character encoding as x-user-defined. This was interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts. This site should migrate…`
-    - Suggest: `để tương thích với các phông chữ cũ bị cố ý mã hóa sai`
-    - Source: interpreted as windows-1252 instead, for compatibility with intentionally mis-encoded legacy fonts. The Vietnamese turns the purpose into its opposite.
-- `dom-deprecated-idb-object-store-create-index-locale` — `dom/dom/deprecations.ftl` — Code option name ‘locale’ translated as ‘ngôn ngữ’.
-    - Current: `Tùy chọn ‘ngôn ngữ’`
-    - Source: `The ‘locale’ option for IDBObjectStore.createIndex() is deprecated.`
-    - Suggest: `Tùy chọn ‘locale’`
-    - ‘locale’ is the literal option identifier of IDBObjectStore.createIndex(); translating it misleads developers.
-- `dom-fullscreen-denied-not-focused-tab` — `dom/dom/dom.ftl` — HTML element rendered as "yếu tố" (factor) instead of "phần tử".
-    - Current: `yếu tố yêu cầu`
-    - Source: `Request for fullscreen was denied because requesting element is not in the currently focused tab.`
-    - Suggest: `phần tử yêu cầu`
-    - Other strings in this file use "phần tử" for element; "yếu tố" is the wrong term for a DOM element.
-- `dom-fullscreen-element-removed` — `dom/dom/dom.ftl` — HTML element rendered as "yếu tố" instead of "phần tử".
-    - Current: `yếu tố toàn màn hình`
-    - Source: `Exited fullscreen because fullscreen element was removed from document.`
-    - Suggest: `phần tử toàn màn hình`
-    - Inconsistent with "phần tử" used for element in sibling strings; "yếu tố" means factor.
-- `dom-deprecated-svg-deselect-all` — `dom/dom/deprecations.ftl` — "đã bị loại bỏ" (has been removed) used for 'is deprecated'.
-    - Current: `đã bị loại bỏ`
-    - Source: `SVGSVGElement.deselectAll is deprecated as it duplicates functionality from the Selection API.`
-    - Suggest: `không còn được dùng nữa`
-    - Deprecated features still exist; other strings render deprecated as "đã dừng phát triển"/"không còn được dùng nữa".
-- `html-parser-error-gt-in-system-id` — `dom/dom/htmlparser.ftl` — The “>” character the message is about has been dropped, so the text no longer says which character is the problem.
-    - Current: `thuộc về định danh hệ thống.`
-    - Source: `“>” in system identifier.`
-    - Suggest: `“>” thuộc về định danh hệ thống.`
-    - The en-US reads “>” in system identifier. Without the character, the error message makes no sense.
-- `html-parser-error-unquoted-attribute-equals` — `dom/dom/htmlparser.ftl` — The opening quote and the = sign are jumbled into the word “Ký tự”, so the text reads garbled.
-    - Current: `“=Ký tự " xuất hiện`
-    - Source: `“=” in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.`
-    - Suggest: `Ký tự “=” xuất hiện`
-    - The en-US names the “=” character. Here the quotes and the character are out of place.
-- `html-parser-error-bad-char-after-lt` — `dom/dom/htmlparser.ftl` — “Escaping it as &lt;” is translated as “end with &lt;”.
-    - Current: `Hãy thử kết thúc với “&lt;”.`
-    - Source: `Bad character after “<”. Probable cause: Unescaped “<”. Try escaping it as “&lt;”.`
-    - Suggest: `Hãy thử thoát nó thành “&lt;”.`
-    - The en-US says “escape”. The other strings in this file render that as “thoát”, but here it became “kết thúc” (end).
-- `html-parser-error-no-named-character-match` — `dom/dom/htmlparser.ftl` — “bắt đâu” is misspelled; it should be “bắt đầu”.
-    - Current: `bắt đâu`
-    - Source: `“&” did not start a character reference. (“&” probably should have been escaped as “&amp;”.)`
-    - Suggest: `bắt đầu`
-    - Wrong tone mark on “đầu”.
-- `html-parser-error-lt-in-attribute-name` — `dom/dom/htmlparser.ftl` — “đấu” is misspelled; it should be “dấu” (sign).
-    - Current: `Thiếu mất đấu`
-    - Source: `“<” in attribute name. Probable cause: “>” missing immediately before.`
-    - Suggest: `Thiếu mất dấu`
-    - “đấu” (to fight) has been typed instead of “dấu” (mark).
-- `html-parser-error-bogus-doctype` — `dom/dom/htmlparser.ftl` — “Bogus doctype” is rendered as “doctype does not exist”.
-    - Current: `Doctype không tồn tại.`
-    - Source: `Bogus doctype.`
-    - Suggest: `Doctype không hợp lệ.`
-    - “Bogus” means the doctype is malformed or invalid, not missing.
-- `html-parser-error-consecutive-hyphens` — `dom/dom/htmlparser.ftl` — The English abbreviation “e.g.” is left in the middle of a Vietnamese sentence.
-    - Current: `nhưng e.g. “- -” được phép`
-    - Source: `Consecutive hyphens did not terminate a comment. “--” is not permitted inside a comment, but e.g. “- -” is.`
-    - Suggest: `nhưng chẳng hạn “- -” thì được phép`
-    - “e.g.” is not Vietnamese. It should be translated as “chẳng hạn” or “ví dụ”.
-- `html-parser-error-unquoted-attribute-lt` — `dom/dom/htmlparser.ftl` — The text says “<” is itself an unquoted value, not that it appears inside an unquoted attribute value.
-    - Current: `"<" là một giá trị chưa được quoted`
-    - Source: `“<” in an unquoted attribute value. Probable cause: Missing “>” immediately before.`
-    - Suggest: `“<” xuất hiện trong giá trị thuộc tính không có dấu nháy`
-    - The en-US reads “<” in an unquoted attribute value. The translation misstates the error.
-- `html-parser-error-unquoted-attribute-grave` — `dom/dom/htmlparser.ftl` — The text says “`” is itself an unquoted value, not that it appears inside an unquoted attribute value.
-    - Current: ``"`" là một giá trị chưa được quoted``
-    - Source: ``“`” in an unquoted attribute value. Probable cause: Using the wrong character as a quote.``
-    - Suggest: ``“`” xuất hiện trong giá trị thuộc tính không có dấu nháy``
-    - The en-US reads “`” in an unquoted attribute value. The translation misstates the error.
-- `html-parser-error-expected-system-id` — `dom/dom/htmlparser.ftl` — Misspelling "định dang" for "định danh" (identifier).
-    - Current: `định dang hệ thống`
-    - Source: `Expected a system identifier but the doctype ended.`
-    - Suggest: `định danh hệ thống`
-    - "Identifier" is "định danh"; "định dang" is a typo, and the other strings in this file use "định danh hệ thống".
-- `html-parser-error-no-space-between-public-and-system-ids` — `dom/dom/htmlparser.ftl` — Misspelling "định dang" for "định danh" (identifier).
-    - Current: `định dang hệ thống`
-    - Source: `No space between the doctype public and system identifiers.`
-    - Suggest: `định danh hệ thống`
-    - Same typo: "identifier" should be "định danh".
-- `html-parser-error-ncr-zero` — `dom/dom/htmlparser.ftl` — Missing "thành": "biến đổi số 0" means "transforms the number 0" instead of "expands to zero".
-    - Current: `biến đổi số 0`
-    - Source: `Character reference expands to zero.`
-    - Suggest: `biến đổi thành số 0`
-    - The source says the reference expands to zero. The sibling string uses "biến đổi thành", and without it the sentence has the wrong meaning.
-- `html-parser-error-deep-tree` — `dom/dom/htmlparser.ftl` — "elements" is rendered as "yếu tố" (factor) instead of the term "phần tử" used elsewhere in this file.
-    - Current: `513 yếu tố`
-    - Source: `The document tree is too deep. The tree will be flattened to be 513 elements deep.`
-    - Suggest: `513 phần tử`
-    - Every other string in this file translates HTML elements as "phần tử"; "yếu tố" means "factor" and is wrong here.
-- `html-parser-error-almost-standards-doctype` — `dom/dom/htmlparser.ftl` — Misspelling "đặt chuẩn" for "đạt chuẩn".
-    - Current: `gần đặt chuẩn`
-    - Source: `Almost standards mode doctype. Expected “<!DOCTYPE html>”.`
-    - Suggest: `gần đạt chuẩn`
-    - "Meeting the standard" is "đạt chuẩn"; "đặt" (to place) is a spelling error.
-- `html-parser-error-almost-standards-doctype-verbose` — `dom/dom/htmlparser.ftl` — The named "Almost Standards Mode" is translated as "almost in standards mode".
-    - Current: `Trang này gần như đang ở chế độ tiêu chuẩn.`
-    - Source: `This page is in Almost Standards Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”.`
-    - Suggest: `Trang này đang ở chế độ gần chuẩn (Almost Standards Mode).`
-    - Almost Standards Mode is a specific rendering mode. The Vietnamese tells the reader the page is nearly in standards mode, which is a different statement.
-- `html-parser-error-quirky-doctype` — `dom/dom/htmlparser.ftl` — "Quirky" is rendered as the insulting "què quặt" (crippled), which doesn't match the "chế độ Quirks" term in the verbose string.
-    - Current: `Doctype què quặt.`
-    - Source: `Quirky doctype. Expected “<!DOCTYPE html>”.`
-    - Suggest: `Doctype ở chế độ Quirks.`
-    - "Quirky" here refers to Quirks Mode, which the verbose string calls "chế độ Quirks". "què quặt" means crippled or lame and is both wrong and insulting.
-- `html-parser-error-start-tag-with-select-open` — `dom/dom/htmlparser.ftl` — Broken word order: it reads as "name starts tag with select open".
-    - Current: `“{ $name }” bắt đầu thẻ với “select” mở.`
-    - Source: `“{ $name }” start tag with “select” open.`
-    - Suggest: `Thẻ bắt đầu “{ $name }” khi “select” đang mở.`
-    - The source means a start tag for the named element while select is open. The Vietnamese grammar makes the name the subject of "bắt đầu".
-- `html-parser-error-eof-without-gt` — `dom/dom/htmlparser.ftl` — Straight double quotes instead of the locale's curly quotes.
-    - Current: `">"`
-    - Source: `Saw end of file without the previous tag ending with “>”. Ignoring tag.`
-    - Suggest: `“>”`
-    - The source and the vi convention both use curly double quotes.
-- `html-parser-error-no-space-between-doctype-system-keyword-and-quote` — `dom/dom/htmlparser.ftl` — Straight double quotes instead of the locale's curly quotes.
-    - Current: `"SYSTEM"`
-    - Source: `No space between the doctype “SYSTEM” keyword and the quote.`
-    - Suggest: `“SYSTEM”`
-    - The source and the vi convention both use curly double quotes.
-- `html-parser-error-no-space-between-doctype-public-keyword-and-quote` — `dom/dom/htmlparser.ftl` — Straight double quotes instead of the locale's curly quotes.
-    - Current: `"PUBLIC"`
-    - Source: `No space between the doctype “PUBLIC” keyword and the quote.`
-    - Suggest: `“PUBLIC”`
-    - The source and the vi convention both use curly double quotes.
-- `html-parser-error-end-tag-did-not-match-current-open-element` — `dom/dom/htmlparser.ftl` — The source says "End tag", but the Vietnamese says "Thẻ mở đầu" (start tag).
-    - Current: `Thẻ mở đầu “{ $name }” không khớp`
-    - Source: `End tag “{ $name }” did not match the name of the current open element (“{ $otherName }”).`
-    - Suggest: `Thẻ kết thúc “{ $name }” không khớp`
-    - The en-US says "End tag … did not match". "Thẻ mở đầu" means start tag, which is the opposite. Elsewhere in this file, end tag is translated as "Thẻ kết thúc".
-- `layout-forced-layout-start` — `dom/dom/layout.ftl` — "Flash of unstyled content" was translated as "content that has not been edited", and the "flash" part was dropped.
-    - Current: `có thể gây ra nội dung không được chỉnh sửa`
-    - Source: `Layout was forced before the page was fully loaded. If stylesheets are not yet loaded this may cause a flash of unstyled content.`
-    - Suggest: `có thể gây ra hiện tượng nháy nội dung chưa được áp dụng kiểu`
-    - "Unstyled" means no stylesheet has been applied yet, not unedited. The source describes content briefly showing without styles. "Không được chỉnh sửa" means "not edited", so the explanation in the warning is wrong.
-- `layout-compositor-animation-warning-has-rendering-observer` — `dom/dom/layout.ftl` — "rendering observers" is rendered with the words in the wrong order, so it reads as "renders observers".
-    - Current: `có kết xuất trình quan sát`
-    - Source: `Animation cannot be run on the compositor because the element has rendering observers (-moz-element or SVG clipping/masking)`
-    - Suggest: `có trình quan sát kết xuất`
-    - In Vietnamese the head noun comes first, so "rendering observer" is "trình quan sát kết xuất". "có kết xuất trình quan sát" says the element renders observers.
-- `layout-compositor-animation-warning-maybe-anchor-or-ancestor-of` — `dom/dom/layout.ftl` — "compositor", "animations" and other terms are left in English, while the strings around it already translate them.
-    - Current: `Không thể chạy animations của potential anchor và các ancestors của nó trên compositor`
-    - Source: `Animations of a potential anchor and their ancestors cannot be run on the compositor`
-    - Suggest: `Không thể chạy hoạt ảnh của phần tử neo tiềm năng và các phần tử tổ tiên của nó trên bộ tổng hợp`
-    - The other compositor warnings use "bộ tổng hợp" and "hoạt ảnh"/"hình động". This one is a half-English mix.
-- `css-never-matching-host-selector` — `dom/dom/layout.ftl` — "is not featureless" is translated as "is not useful".
-    - Current: `không hữu dụng`
-    - Source: `:host selector in ‘{ $snippet }’ is not featureless and will never match. Maybe you intended to use :host()?`
-    - Suggest: `không phải là featureless (có kèm bộ chọn khác)`
-    - The source means the :host selector has other selector features attached to it. "không hữu dụng" means "not useful", which is a different statement.
-- `css-selector-dangling-combinator` — `dom/dom/layout.ftl` — "Dangling" is left in English and the phrase does not say "dangling combinator".
-    - Current: `Kết hợp Dangling`
-    - Source: `Dangling combinator.`
-    - Suggest: `Bộ kết hợp bị treo.`
-    - Leaving "Dangling" in English makes the error message unclear. "Kết hợp" on its own means "combine", not "combinator".
-- `css-class-selector-not-identifier` — `dom/dom/layout.ftl` — "class selector" is written in English word order, so it reads as "class of a selector".
-    - Current: `lớp selector`
-    - Source: `Expected identifier for class selector but found ‘{ $snippet }’.`
-    - Suggest: `selector lớp`
-    - Vietnamese puts the head noun first. "lớp selector" means "class of a selector", not "class selector".
-- `css-attribute-selector-unexpected-token` — `dom/dom/layout.ftl` — "attribute selector" is written in English word order, so it reads as "attribute of a selector".
-    - Current: `thuộc tính selector`
-    - Source: `Unexpected token in attribute selector: ‘{ $snippet }’.`
-    - Suggest: `bộ chọn thuộc tính`
-    - "thuộc tính selector" means "the selector's attribute". The head noun has to come first.
-- `css-unknown-property` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Unknown property ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-value-parsing-error` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Error in parsing value for ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-unknown-at-rule` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-namespace-unexpected-token` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Unexpected token within @namespace: ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-class-selector-not-identifier` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier for class selector but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-type-selector-not-type` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'*' nhưng lại thấy '{ $snippet }'`
-    - Source: `Expected element name or ‘*’ but found ‘{ $snippet }’.`
-    - Suggest: `‘*’ nhưng lại thấy ‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-unknown-namespace-prefix` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Unknown namespace prefix ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-attribute-name-expected` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier for attribute name but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-attribute-name-or-namespace-expected` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected attribute name or namespace but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-attribute-selector-no-bar` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `Cần '\|' nhưng lại thấy '{ $snippet }'`
-    - Source: `Expected ‘\|’ but found ‘{ $snippet }’.`
-    - Suggest: `Cần ‘\|’ nhưng lại thấy ‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-attribute-selector-unexpected-token` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Unexpected token in attribute selector: ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-attribute-selector-bad-value` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-pseudo-selector-bad-name` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `security-check-load-uri-error` — `dom/dom/security.ftl` — "may not load" (not permitted) is rendered as "có thể không tải" (might not load).
-    - Current: `có thể không tải hoặc liên kết đến`
-    - Source: `Security Error: Content at { $source } may not load or link to { $target }.`
-    - Suggest: `không được phép tải hoặc liên kết đến`
-    - The en-US "may not" here means the load is forbidden. The Vietnamese says it possibly won't load, which is a different meaning.
-- _…and 19 more._
+- `mathml-length-parsing-error` — `dom/dom/layout.ftl` — Translation garbles the message: "chẳng hạn như lỗi độ dài" means "such as a length error", not "as length".
+    - Current: `Lỗi phân tích '{ $value }' giá trị thuộc tính MathML chẳng hạn như lỗi độ dài.`
+    - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
+    - Suggest: `Lỗi phân tích giá trị thuộc tính MathML ‘{ $value }’ dưới dạng độ dài.`
+    - The source says the attribute value could not be parsed as a length. The Vietnamese says there was an error parsing the value "such as a length error", which means something else.
+- `mathml-invalid-child` — `dom/dom/layout.ftl` — "is not allowed as a child of" is rendered as "is not a child of".
+    - Current: `không phải là con của`
+    - Source: `Invalid markup: <{ $childTag }> is not allowed as a child of <{ $parentTag }>.`
+    - Suggest: `không được phép là con của`
+    - The error is that the element is a child of the parent but isn't allowed to be. The Vietnamese says it is not a child at all.
+- `mathml-sub-sup-mismatch` — `dom/dom/layout.ftl` — "Incomplete subscript/superscript pair" is rendered as "not enough subscript/superscript pairs".
+    - Current: `Không đủ cặp subscript/superscript`
+    - Source: `Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.`
+    - Suggest: `Cặp subscript/superscript không hoàn chỉnh`
+    - The source means a single pair is missing one of its parts. "Không đủ cặp" says there are too few pairs.
+- `dom-svg-attribute-parse-warning` — `dom/dom/dom.ftl` — A missing "khi" makes the value the subject of "đang phân tích" (is parsing).
+    - Current: `{ $value } đang phân tích thuộc tính`
+    - Source: `Unexpected value { $value } parsing { $attribute } attribute.`
+    - Suggest: `{ $value } khi phân tích thuộc tính`
+    - The source means the unexpected value was found while parsing the attribute. As written, the sentence says the value is parsing the attribute.
+- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — Straight single quotes are used where the source and the sibling string use curly quotes.
+    - Current: `'{ $value }' cho thuộc tính '{ $attribute }'`
+    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
+    - Suggest: `‘{ $value }’ cho thuộc tính ‘{ $attribute }’`
+    - The source uses ‘ ’, the sibling mathml-attribute-parsing-error keeps ‘ ’, and the locale convention is typographic quotes.
 
 ### ✅ Fixed since the last run (0)
 
@@ -345,10 +69,10 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 365 |
-| Strings | 18,406 |
-| Missing strings | 534 |
+| Strings | 18,417 |
+| Missing strings | 615 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 0 |
+| Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -363,10 +87,11 @@ _Nothing retired._
 
 ### Completeness
 
-**534 strings** are not translated yet, concentrated in:
+**615 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 133
 - `devtools/client/debugger.properties` — 57
+- `browser/browser/customWidgets.ftl` — 45
 - `toolkit/toolkit/about/aboutWebauthn.ftl` — 42
 - `dom/chrome/dom/dom.properties` — 31
 - `devtools/client/tooltips.ftl` — 28
@@ -374,9 +99,12 @@ _Nothing retired._
 - `dom/chrome/layout/htmlparser.properties` — 19
 - `toolkit/toolkit/about/aboutWebrtc.ftl` — 17
 - `toolkit/toolkit/about/url-classifier.ftl` — 16
+- `browser/browser/newtab/newtab.ftl` — 14
 - `dom/dom/csp.ftl` — 11
-- `dom/chrome/security/csp.properties` — 11
-- `devtools/client/perftools.ftl` — 11
+
+**Files absent from the locale:**
+
+- `browser/browser/customWidgets.ftl`
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -386,8 +114,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 691, `curly-single` 192, `straight-double` 90 | **curly-double** |
-| apostrophe | `typographic` 194, `straight` 11 | **typographic** |
+| quotes | `curly-double` 691, `curly-single` 194, `straight-double` 90 | **curly-double** |
+| apostrophe | `typographic` 196, `straight` 11 | **typographic** |
 | ellipsis | `char` 431, `ascii` 18 | **char** |
 | dash | `em` 74, `en` 3 | **em** |
 | nbsp | `space-before-punctuation` 6 | **space-before-punctuation** |
@@ -403,7 +131,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (599)
+## 3. Open findings (604)
 
 > **Reads as a deliberate edit (4).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -433,9 +161,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 191 |
-| 2 | Wrong content (says something other than the English) | 259 |
-| 3 | Degraded language (grammar, spelling, terminology) | 110 |
-| 4 | Cosmetic (typography, spacing) | 39 |
+| 2 | Wrong content (says something other than the English) | 262 |
+| 3 | Degraded language (grammar, spelling, terminology) | 111 |
+| 4 | Cosmetic (typography, spacing) | 40 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -1043,7 +771,7 @@ _Also listed under their own category below._
     - Source: `TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.`
     - Suggest: `TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.`
     - Developer comment: "Do not translate this message. It's just testing only."
-- _…and 130 more; see `state/` for the full list._
+- _…and 133 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -1347,7 +1075,7 @@ _Also listed under their own category below._
     - Source: `Almost standards mode doctype. Expected “<!DOCTYPE html>”.`
     - Suggest: `gần đạt chuẩn`
     - 'Almost standards' means nearly meeting the standard, which is 'đạt chuẩn'. 'đặt' (to place) is a spelling error here.
-- _…and 52 more; see `state/` for the full list._
+- _…and 53 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -1815,6 +1543,11 @@ _Also listed under their own category below._
     - Source: `Error in parsing value for ‘{ $snippet }’.`
     - Suggest: `‘{ $snippet }’`
     - The locale convention is typographic quotes, and the source uses ‘ ’.
+- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — Straight single quotes are used where the source and the sibling string use curly quotes.
+    - Current: `'{ $value }' cho thuộc tính '{ $attribute }'`
+    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
+    - Suggest: `‘{ $value }’ cho thuộc tính ‘{ $attribute }’`
+    - The source uses ‘ ’, the sibling mathml-attribute-parsing-error keeps ‘ ’, and the locale convention is typographic quotes.
 - `user-context-color-violet` — `toolkit/toolkit/global/contextual-identity.ftl` — Violet and Purple have the same label, so the two swatches look identical
     - Current: `Tím`
     - Source: `label: Violet`
