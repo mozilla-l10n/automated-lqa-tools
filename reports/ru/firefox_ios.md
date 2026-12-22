@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 4 of 2,145 |
+| **Strings reviewed this run** | 0 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 

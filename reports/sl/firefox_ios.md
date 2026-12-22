@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 12 of 2,018 |
+| **Strings reviewed this run** | 7 of 2,023 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,22 @@ Also for sl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `NativeErrorPage.Security.BadCert.Description.v162` — `sl/firefox-ios.xliff` — "emails" is rendered as "druge vnesene podatke" (other entered data), so e-mails are dropped from the list of things at risk.
-    - Current: `podatke o bančni kartici, gesla ali druge vnesene podatke`
-    - Source: `Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.`
-    - Suggest: `podatke o bančni kartici, gesla ali e-poštna sporočila`
-    - The en-US lists credit card info, passwords or emails. The Slovenian swaps emails for a vague 'other entered data', which changes the content of the warning.
+_No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `ExternalLink.ExternalSmsLinkConfirmation.v136` — `sl/firefox-ios.xliff` — Translation drops "open sms", saying only "open an external messaging application".
+    - Current: `Želite odpreti zunanjo aplikacijo za sporočila?`
+    - Source: `Open sms in an external application?`
+    - Suggest: `Želite odpreti sporočilo SMS v zunanji aplikaciji?`
+    - Source is "Open sms in an external application?"; the object of opening (the SMS) is lost.
+- `MainMenu.HeaderBanner.Subtitle.v142` — `sl/firefox-ios.xliff` — "Kadarkoli" should be written as two words ("kadar koli") and the plural "seconds" is rendered as singular.
+    - Current: `Vzame vam sekundo. Kadarkoli lahko spremenite.`
+    - Source: `Takes seconds. Change anytime.`
+    - Suggest: `Vzame le nekaj sekund. Kadar koli lahko spremenite.`
+    - en-US says "Takes seconds" (plural, a few seconds); the Slovenian says "takes you a second". Also, Slovenian orthography requires "kadar koli" as two words.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -49,8 +54,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,018 |
-| Missing strings | 127 |
+| Strings | 2,023 |
+| Missing strings | 122 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -63,11 +68,11 @@ _Nothing retired._
 
 ### Completeness
 
-**127 strings** are not translated yet, concentrated in:
+**122 strings** are not translated yet, concentrated in:
 
 - `sl/firefox-ios.xliff` — 35
 - `sl/firefox-ios.xliff` — 28
-- `sl/firefox-ios.xliff` — 22
+- `sl/firefox-ios.xliff` — 18
 - `sl/firefox-ios.xliff` — 12
 - `sl/firefox-ios.xliff` — 8
 - `sl/firefox-ios.xliff` — 6
@@ -89,7 +94,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | quotes | `straight-double` 15 | **straight-double** |
 | ellipsis | `char` 32 | **char** |
 | dash | `en` 11 | **en** |
-| register | `informal` 2, `formal` 66 | **formal** |
+| register | `informal` 2, `formal` 68 | **formal** |
 
 ---
 
@@ -101,7 +106,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `firefox_ios/locales/sl/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- Bulleted lists (alinejno naštevanje): Slovenian rules for capitalising list items differ from English. If list items do not end with a final punctuation mark, they start with a lowercase letter. Do not flag a lowercase first letter in a bullet or list item, and do not ask for it to be capitalised to match the English source. Examples: "upravitelj gesel", "zaupanja vredna shramba v oblaku". What is still a defect: a list that mixes the two styles. Flag a list where some items are capitalised and others are not. Also flag a list whose items start with a capital letter but do not end with a final punctuation mark. Do not suggest capitalising just one item in a list whose items are all lowercase.
+- Bulleted list items (alineje) follow Slovenian rules, not English ones. An item may start with a lowercase letter even when the en-US item is capitalized, so don't ask for a capital letter on that basis. Per the reviewer's stated rule, a list is correct if its items start lowercase, or if every item ends with final punctuation. Also keep capitalization consistent across the items of one list: don't suggest capitalizing just one item when its siblings are lowercase. These remain defects: a list where items start with a capital letter but don't end with final punctuation, and a list that mixes lowercase and capitalized items. Examples: the recovery-key storage ideas "zaupanja vredna shramba v oblaku" and "upravitelj gesel" are both correctly lowercase; a lowercase item in preference_doh_increased_protection_info_2 was accepted by the reviewer.
     _Behind it: 3 dismissals, 3 of them rejected in Pontoon._
 
     - `preference_doh_increased_protection_info_2` (android) — _rejected, reviewer's comment_: vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Glede na kontekst je v redu, da je mala začetnica. Slovenski pravopis ima malo drugačna pravila za alinejno naštevanje kot angleški. Bodisi morajo biti male začetnice, bodisi mora biti na koncu vsake alineje končno ločilo.</p>
@@ -110,14 +115,14 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ---
 
-## 3. Open findings (8)
+## 3. Open findings (3)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 4 |
-| 3 | Degraded language (grammar, spelling, terminology) | 4 |
+| 2 | Wrong content (says something other than the English) | 2 |
+| 3 | Degraded language (grammar, spelling, terminology) | 1 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -126,16 +131,6 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `ExternalLink.ExternalMailLinkConfirmation.v136` — `sl/firefox-ios.xliff` — Translation drops "open email", saying only "open the default mail application".
-    - Current: `Želite odpreti privzeto aplikacijo za e-pošto?`
-    - Source: `Open email in the default mail application?`
-    - Suggest: `Želite odpreti e-pošto v privzeti aplikaciji za e-pošto?`
-    - Source is "Open email in the default mail application?"; the object of opening (the email) is lost.
-- `ExternalLink.ExternalSmsLinkConfirmation.v136` — `sl/firefox-ios.xliff` — Translation drops "open sms", saying only "open an external messaging application".
-    - Current: `Želite odpreti zunanjo aplikacijo za sporočila?`
-    - Source: `Open sms in an external application?`
-    - Suggest: `Želite odpreti sporočilo SMS v zunanji aplikaciji?`
-    - Source is "Open sms in an external application?"; the object of opening (the SMS) is lost.
 - `NativeErrorPage.Security.BadCert.Description.v162` — `sl/firefox-ios.xliff` — "emails" is rendered as "druge vnesene podatke" (other entered data), so e-mails are dropped from the list of things at risk.
     - Current: `podatke o bančni kartici, gesla ali druge vnesene podatke`
     - Source: `Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.`
@@ -149,16 +144,6 @@ _Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
-- `Settings.AppIconSelection.Accessibility.AppIconSelectionHint.v136` — `sl/firefox-ios.xliff` — The placeholder (app name, e.g. Firefox) is given a Slovenian genitive suffix glued to it, producing "ikono Firefoxa" via "%@a" which mangles the brand name for other values.
-    - Current: `Izberite ikono %@a`
-    - Source: `Select the %@ app icon`
-    - Suggest: `Izberite ikono aplikacije %@`
-    - Appending the case ending directly to the placeholder alters the brand name string and breaks for any app name not ending in a consonant.
-- `MainMenu.HeaderBanner.Subtitle.v142` — `sl/firefox-ios.xliff` — "Kadarkoli" should be written as two words ("kadar koli") and the plural "seconds" is rendered as singular.
-    - Current: `Vzame vam sekundo. Kadarkoli lahko spremenite.`
-    - Source: `Takes seconds. Change anytime.`
-    - Suggest: `Vzame le nekaj sekund. Kadar koli lahko spremenite.`
-    - en-US says "Takes seconds" (plural, a few seconds); the Slovenian says "takes you a second". Also, Slovenian orthography requires "kadar koli" as two words.
 - `VPN.ReachedDataLimitPopup.ClosedXTabs.v160` — `sl/firefox-ios.xliff` — Fixed genitive plural "zavihkov zaprtih" is ungrammatical for counts 2–4 (the comment's own example is 3).
     - Current: `%1$@ zavihkov zaprtih`
     - Source: `Closed %1$@ Tabs`
@@ -167,11 +152,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `Scan QR Code` — `sl/firefox-ios.xliff` — QR code term inconsistent with "kode QR" used in NSCameraUsageDescription.
-    - Current: `Skeniraj QR-kodo`
-    - Source: `Scan QR Code`
-    - Suggest: `Skeniraj kodo QR`
-    - The same source term "QR code" is rendered "kode QR" elsewhere in the same file; one form should be used.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -181,11 +162,14 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (4)
+### Dismissed by hand (7)
 
+- `ExternalLink.ExternalMailLinkConfirmation.v136` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-12-22): rejected in Pontoon without comment; likely reason (inferred): The suggestion repeats "e-pošto" twice in one short question, so the reviewer likely found it clumsy and judged the original's looser wording acceptable.
 - `FxA.FirefoxAccount` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-11-03): rejected in Pontoon without comment; likely reason (inferred): The original capitalizes "Račun", so it likely treats "Firefox Račun" as a fixed product name, and the reviewer probably kept that brand form instead of reordering it into an ordinary noun phrase.
 - `Onboarding.IntroDescriptionPart1.v114` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; likely reason (inferred): Inference: the original was probably already acceptable. "For good" in the English source is a deliberate double meaning, and its usual idiomatic sense is "permanently", so "Za vedno" is a valid reading and the finding was wrong to treat it as a mistranslation.
+- `Scan QR Code` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-12-22): rejected in Pontoon without comment; reason unclear
 - `SendTo.NoDevicesFound.Message` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-11-15): rejected in Pontoon without comment; reason unclear
+- `Settings.AppIconSelection.Accessibility.AppIconSelectionHint.v136` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-12-22): rejected in Pontoon without comment; reason unclear
 - `Settings.Studies.Title.v148` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-11-04): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/sl/dismissed.txt`. Delete the line and the finding returns._
@@ -245,8 +229,10 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (26)
+### Fixed to date (28)
 
+- `ExternalLink.ExternalSmsLinkConfirmation.v136` — `sl/firefox-ios.xliff` — fixed 2026-12-22
+- `MainMenu.HeaderBanner.Subtitle.v142` — `sl/firefox-ios.xliff` — fixed 2026-12-22
 - `Onboarding.Modern.Sync.Description.v145` — `sl/firefox-ios.xliff` — fixed 2026-12-02
 - `ErrorPages.CertWarning.Title` — `sl/firefox-ios.xliff` — fixed 2026-11-16
 - `ScanQRCode.PermissionError.Message.v100` — `sl/firefox-ios.xliff` — fixed 2026-11-16

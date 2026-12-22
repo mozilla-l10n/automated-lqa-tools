@@ -1,9 +1,9 @@
 # Firefox for iOS — l10n QA
 
-- **Generated:** 2026-12-21
+- **Generated:** 2026-12-22
 - **Locales tracked:** 34 (34 with recorded state)
-- **Findings:** 3,895 raised, 451 fixed (11%), 2,004 open
-- **Closed by a person:** 69 dismissed, 54 suppressed by rule
+- **Findings:** 3,895 raised, 454 fixed (11%), 1,998 open
+- **Closed by a person:** 72 dismissed, 54 suppressed by rule
 - **Closed by the fixer:** 107 — the suggestions workflow's model judged them wrong or could not confirm them; no person has decided, and each lapses when its string changes
 
 Counts come from `state/`, not from the rendered reports, so they always reflect what the pipeline recorded.
@@ -87,46 +87,46 @@ The translation makes the product assert something the en-US never said. Nothing
 
 _Nothing open at impact 1._
 
-### Wrong content — impact 2 (952)
+### Wrong content — impact 2 (949)
 
 Too many to list here; the per-locale counts are in the table below and every one of them is in `reports/<locale>/firefox_ios.md`.
 
 | Locale | Last run | Mode | Commit | Strings | Missing | Open | Impact 1–2 | Fixed | Dismissed | Suppressed | Closed by fixer |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [ar](ar/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 1,243 | 902 | **51** | 12 | 0 | 0 | 0 | 0 |
-| [cs](cs/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,103 | 42 | **92** | 56 | 4 | 1 | 0 | 0 |
-| [da](da/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 1,944 | 201 | **34** | 7 | 3 | 0 | 0 | 0 |
-| [de](de/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,145 | 0 | **2** | 1 | 54 | 7 | 0 | 26 |
-| [el](el/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,103 | 42 | **44** | 7 | 6 | 0 | 0 | 0 |
-| [en-CA](en-CA/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,105 | 40 | **2** | 0 | 18 | 0 | 0 | 0 |
-| [en-GB](en-GB/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,145 | 0 | **9** | 4 | 4 | 0 | 52 | 2 |
-| [es-AR](es-AR/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,145 | 0 | **100** | 42 | 4 | 0 | 0 | 0 |
-| [es-ES](es-ES/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,018 | 127 | **57** | 31 | 1 | 2 | 0 | 0 |
-| [es-MX](es-MX/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,016 | 129 | **118** | 65 | 10 | 1 | 0 | 0 |
-| [fa](fa/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,105 | 40 | **398** | 204 | 72 | 0 | 0 | 0 |
-| [fi](fi/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,027 | 118 | **42** | 19 | 0 | 0 | 0 | 0 |
-| [fr](fr/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,145 | 0 | **1** | 0 | 25 | 5 | 0 | 25 |
-| [hi-IN](hi-IN/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 1,872 | 273 | **14** | 11 | 80 | 0 | 0 | 0 |
-| [hu](hu/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,145 | 0 | **84** | 38 | 2 | 1 | 0 | 2 |
-| [id](id/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 1,981 | 164 | **93** | 34 | 0 | 0 | 0 | 0 |
-| [it](it/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,145 | 0 | **1** | 1 | 23 | 22 | 2 | 0 |
-| [ja](ja/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,015 | 130 | **100** | 58 | 1 | 1 | 0 | 5 |
-| [ko](ko/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,018 | 127 | **97** | 43 | 0 | 0 | 0 | 0 |
-| [nb-NO](nb-NO/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,145 | 0 | **33** | 5 | 0 | 0 | 0 | 0 |
-| [nl](nl/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,143 | 2 | **52** | 23 | 1 | 0 | 0 | 0 |
-| [pl](pl/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,013 | 132 | **42** | 27 | 21 | 4 | 0 | 0 |
-| [pt-BR](pt-BR/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,137 | 8 | **51** | 32 | 3 | 2 | 0 | 0 |
-| [pt-PT](pt-PT/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,145 | 0 | **55** | 17 | 16 | 6 | 0 | 0 |
-| [ro](ro/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,105 | 40 | **42** | 22 | 2 | 0 | 0 | 0 |
-| [ru](ru/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,145 | 0 | **92** | 40 | 3 | 0 | 0 | 0 |
-| [sk](sk/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,145 | 0 | **1** | 0 | 37 | 0 | 0 | 0 |
-| [sl](sl/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,018 | 127 | **8** | 4 | 26 | 4 | 0 | 43 |
-| [sv-SE](sv-SE/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,145 | 0 | **52** | 18 | 0 | 0 | 0 | 1 |
-| [th](th/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,018 | 127 | **32** | 19 | 1 | 4 | 0 | 0 |
-| [tr](tr/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,133 | 12 | **79** | 44 | 1 | 0 | 0 | 2 |
-| [vi](vi/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,014 | 131 | **64** | 33 | 5 | 0 | 0 | 0 |
-| [zh-CN](zh-CN/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 1,905 | 240 | **62** | 35 | 1 | 0 | 0 | 0 |
-| [zh-TW](zh-TW/firefox_ios.md) | 2026-12-21 | incremental | `6705272e` | 2,145 | 0 | **0** | 0 | 27 | 9 | 0 | 1 |
+| [ar](ar/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 1,243 | 902 | **51** | 12 | 0 | 0 | 0 | 0 |
+| [cs](cs/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,103 | 42 | **92** | 56 | 4 | 1 | 0 | 0 |
+| [da](da/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 1,944 | 201 | **34** | 7 | 3 | 0 | 0 | 0 |
+| [de](de/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,145 | 0 | **2** | 1 | 54 | 7 | 0 | 26 |
+| [el](el/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,103 | 42 | **44** | 7 | 6 | 0 | 0 | 0 |
+| [en-CA](en-CA/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,105 | 40 | **2** | 0 | 18 | 0 | 0 | 0 |
+| [en-GB](en-GB/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,145 | 0 | **9** | 4 | 4 | 0 | 52 | 2 |
+| [es-AR](es-AR/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,145 | 0 | **100** | 42 | 4 | 0 | 0 | 0 |
+| [es-ES](es-ES/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,018 | 127 | **57** | 31 | 1 | 2 | 0 | 0 |
+| [es-MX](es-MX/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,016 | 129 | **118** | 65 | 10 | 1 | 0 | 0 |
+| [fa](fa/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,105 | 40 | **398** | 204 | 72 | 0 | 0 | 0 |
+| [fi](fi/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,027 | 118 | **42** | 19 | 0 | 0 | 0 | 0 |
+| [fr](fr/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,145 | 0 | **1** | 0 | 25 | 5 | 0 | 25 |
+| [hi-IN](hi-IN/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 1,872 | 273 | **14** | 11 | 80 | 0 | 0 | 0 |
+| [hu](hu/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,145 | 0 | **84** | 38 | 2 | 1 | 0 | 2 |
+| [id](id/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 1,981 | 164 | **93** | 34 | 0 | 0 | 0 | 0 |
+| [it](it/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,145 | 0 | **0** | 0 | 24 | 22 | 2 | 0 |
+| [ja](ja/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,015 | 130 | **100** | 58 | 1 | 1 | 0 | 5 |
+| [ko](ko/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,018 | 127 | **97** | 43 | 0 | 0 | 0 | 0 |
+| [nb-NO](nb-NO/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,145 | 0 | **33** | 5 | 0 | 0 | 0 | 0 |
+| [nl](nl/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,145 | 0 | **52** | 23 | 1 | 0 | 0 | 0 |
+| [pl](pl/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,013 | 132 | **42** | 27 | 21 | 4 | 0 | 0 |
+| [pt-BR](pt-BR/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,137 | 8 | **51** | 32 | 3 | 2 | 0 | 0 |
+| [pt-PT](pt-PT/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,145 | 0 | **55** | 17 | 16 | 6 | 0 | 0 |
+| [ro](ro/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,105 | 40 | **42** | 22 | 2 | 0 | 0 | 0 |
+| [ru](ru/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,145 | 0 | **92** | 40 | 3 | 0 | 0 | 0 |
+| [sk](sk/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,145 | 0 | **1** | 0 | 37 | 0 | 0 | 0 |
+| [sl](sl/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,023 | 122 | **3** | 2 | 28 | 7 | 0 | 43 |
+| [sv-SE](sv-SE/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,145 | 0 | **52** | 18 | 0 | 0 | 0 | 1 |
+| [th](th/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,018 | 127 | **32** | 19 | 1 | 4 | 0 | 0 |
+| [tr](tr/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,138 | 7 | **79** | 44 | 1 | 0 | 0 | 2 |
+| [vi](vi/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,014 | 131 | **64** | 33 | 5 | 0 | 0 | 0 |
+| [zh-CN](zh-CN/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 1,905 | 240 | **62** | 35 | 1 | 0 | 0 | 0 |
+| [zh-TW](zh-TW/firefox_ios.md) | 2026-12-22 | incremental | `d17bb0c9` | 2,145 | 0 | **0** | 0 | 27 | 9 | 0 | 1 |
 
 **Impact 1–2** is the queue that matters: broken output and wrong content. Impact 3–4 is language polish and typography.
 

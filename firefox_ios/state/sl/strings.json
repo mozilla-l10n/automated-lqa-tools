@@ -328,7 +328,7 @@
   "ExternalLink.ExternalInvalidLinkMessage.v136": "86995e90 9ca34317 cc9dca2b",
   "ExternalLink.ExternalMailLinkConfirmation.v136": "249cad3f da6e4fa1 efd2856a",
   "ExternalLink.ExternalOpenMessage.v136": "da87dee3 a338ebf3 998082ae",
-  "ExternalLink.ExternalSmsLinkConfirmation.v136": "112fc9f7 bc105275 2d0a7110"
+  "ExternalLink.ExternalSmsLinkConfirmation.v136": "e77341cf bc105275 2d0a7110"
  },
  "Shared/Supporting Files/en-US.lproj/FirefoxHomepage.strings": {
   "FirefoxHome.PrivacyNotice.Body.v148": "e23f1878 e9082260 fade0257",
@@ -433,7 +433,7 @@
   "MainMenu.BookmarkPage.Title.v141": "e0ac33c0 06171684 a33aa4d5",
   "MainMenu.DesktopSiteOff.Title.v142": "0ce9536b 4c5ca662 8c1f5e90",
   "MainMenu.DesktopSiteOn.Title.v142": "753a6470 201cd7a0 64abd766",
-  "MainMenu.HeaderBanner.Subtitle.v142": "0472f076 56e70b3f 8b033537",
+  "MainMenu.HeaderBanner.Subtitle.v142": "e1e98938 56e70b3f 8b033537",
   "MainMenu.HeaderBanner.Title.v142": "b1d3d340 aa94dfc3 21d08584",
   "MainMenu.PanelLinkSection.AccessibilityLabels.Bookmarks.v132": "0bde1a0f 11ce5543 5d5252f2",
   "MainMenu.PanelLinkSection.AccessibilityLabels.Downloads.v132": "d6357d49 df1b11f5 f987b48b",
@@ -624,9 +624,13 @@
   "NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162": "88ff23b3 0a539227 3656b174",
   "NativeErrorPage.Security.BadCert.Description.v162": "c0838891 1703bd43 e05a8338",
   "NativeErrorPage.Security.BadCert.DeviceClock.v162": "dda949d4 c5e27b3b a2e58847",
+  "NativeErrorPage.Security.BadCert.Expired.Summary.v162": "88182020 447ac117 92a69c49",
+  "NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162": "305d8e5e 1e4aa971 7b836a6d",
   "NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162": "7307e4a7 fc3c9fa8 a3dde75d",
+  "NativeErrorPage.Security.BadCert.NetworkTip.v162": "986e9e8c 2af7ba24 28ea636d",
   "NativeErrorPage.Security.BadCert.NotValidForSite.v162": "15fc0a10 1cd2dd5a 718fce13",
   "NativeErrorPage.Security.BadCert.NotYetValid.Summary.v162": "c50f2505 e4b3bf4a e8134138",
+  "NativeErrorPage.Security.NoCypherOverlap.HSTSNotice.v162": "cba3d0dc 7f42b9ae 4aa48f8d",
   "NativeErrorPage.Security.TitleLabel.v162": "7f457440 00f52cc1 3ec860eb",
   "NativeErrorPage.TryAgainButton.v162": "6b9cdc54 58226c77 8b8176d5",
   "NativeErrorPage.Wayback.Error.Checking.v155": "c04ec25c 0ba5e19d cf618b22",
@@ -1426,6 +1430,7 @@
   "Cancel": "a0d733a1 871d661d 1f3be33e",
   "OK": "eab6c12f 322b41af e315af30",
   "Settings.DataManagement.SyncedHistoryDeletion.Button.Title.v162": "6d7a9b08 d438d1ec fe5a4790",
+  "Settings.DataManagement.SyncedHistoryDeletion.Message.v162": "742f285f dd78c166 278b18e1",
   "This action will clear all of your private data, including history from your synced devices.": "9bf93a2e c9c0bf26 e9fff003"
  },
  "Shared/en-US.lproj/ClearPrivateData.strings": {
