@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **Previous run** | 2026-12-14 @ `1fce504a8131` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 5 of 2,145 |
+| **Strings reviewed this run** | 0 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,21 +18,13 @@ Also for fr: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `TabGroups.ShowSelectedTabs.v163` — `fr/firefox-ios.xliff` — The opening parenthesis before the count is missing, which leaves an unbalanced ")".
-    - Current: `sélectionnés %@)`
-    - Source: `Show Selected (%@)`
-    - Suggest: `sélectionnés (%@)`
-    - The en-US "Show Selected (%@)" puts the count in parentheses. The French keeps only the closing one, so the button would read like "… sélectionnés 3)".
+_No new findings._
 
-### ✅ Fixed since the last run (1)
+### ✅ Fixed since the last run (0)
 
-- `TabGroups.Accessibility.OptionsButton.v163` — `fr/firefox-ios.xliff` — Plural "des groupes" describes options for several groups, while the button manages only the current group.
-    - Current: `Options des groupes d’onglets`
-    - Source: `Tab group options`
-    - Suggest: `Options du groupe d’onglets`
-    - The developer comment says the button opens the management menu for the current group (or ungrouped tabs), so the label should be singular; the plural suggests a menu covering all groups, unlike the separate 'Menu des groupes d’onglets' switcher.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -87,6 +79,18 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 ## 2. Systemic items (decisions, not line items)
 
 _Nothing reported._
+
+### Proposed conventions — not applied (1)
+
+Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `firefox_ios/locales/fr/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
+
+- Access-key strings (where the value is just one letter, e.g. IDs ending in an access-key attribute or a separate accesskey entry) contain no label text. Do not raise findings about the wording of the related label (for example "this page" or "inner/outer HTML") on these strings, and never suggest a fix that is the same as the current letter. Examples: main-context-menu-bookmark-link-3 ("M"), markup-context-menu-paste-inner-html ("i"), markup-context-menu-paste-outer-html ("e"), text-action-copy-clean-link-to-highlight-2 ("C"). Raise any label-wording problem on the label string itself.
+    _Behind it: 4 dismissals, 4 of them rejected in Pontoon._
+
+    - `main-context-menu-bookmark-link-3` (firefox) — _rejected, reason inferred_: The suggestion is identical to the original accesskey “M”, so it fixes nothing, and the finding is about the label’s wording (“this page”), which this accesskey-only string doesn’t contain.
+    - `markup-context-menu-paste-inner-html` (firefox) — _rejected, reason inferred_: The suggestion is the same as the original accesskey "i", so it changed nothing; the finding is about the label wording, which isn't in this string.
+    - `markup-context-menu-paste-outer-html` (firefox) — _rejected, reason inferred_: The suggestion is the same as the original accesskey "e", so it changed nothing; the finding is about the label wording, which isn't in this string.
+    - `text-action-copy-clean-link-to-highlight-2` (firefox) — _rejected, reason inferred_: The suggestion was the same as the original ("C"), so it changed nothing; the finding is about the wording of the label, not this accesskey value.
 
 ---
 

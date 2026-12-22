@@ -959,11 +959,14 @@
    "source": "Scan QR Code",
    "original": "Skeniraj QR-kodo",
    "text": "Skeniraj kodo QR",
-   "status": "pending",
-   "status_date": "2026-12-14",
+   "status": "rejected",
+   "status_date": "2026-12-22",
    "comment": "",
    "pontoon_pk": 12613473,
-   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=248051"
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=248051",
+   "dismissal": "Scan QR Code @ Client/en-US.lproj/InfoPlist.strings — pontoon-rejected (2026-12-22): rejected in Pontoon without comment; reason unclear",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-14",
@@ -988,11 +991,14 @@
    "source": "Select the %@ app icon",
    "original": "Izberite ikono %@a",
    "text": "Izberite ikono %@",
-   "status": "pending",
-   "status_date": "2026-12-14",
+   "status": "rejected",
+   "status_date": "2026-12-22",
    "comment": "",
    "pontoon_pk": 12613474,
-   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=315928"
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=315928",
+   "dismissal": "Settings.AppIconSelection.Accessibility.AppIconSelectionHint.v136 @ Shared/Supporting Files/en-US.lproj/AppIconSelection.strings — pontoon-rejected (2026-12-22): rejected in Pontoon without comment; reason unclear",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-14",
@@ -1017,11 +1023,14 @@
    "source": "Open email in the default mail application?",
    "original": "Želite odpreti privzeto aplikacijo za e-pošto?",
    "text": "Želite odpreti e-pošto v privzeti aplikaciji za e-pošto?",
-   "status": "pending",
-   "status_date": "2026-12-14",
+   "status": "rejected",
+   "status_date": "2026-12-22",
    "comment": "",
    "pontoon_pk": 12613475,
-   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=315281"
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=315281",
+   "dismissal": "ExternalLink.ExternalMailLinkConfirmation.v136 @ Shared/Supporting Files/en-US.lproj/ExternalLink.strings — pontoon-rejected (2026-12-22): rejected in Pontoon without comment; likely reason (inferred): The suggestion repeats \"e-pošto\" twice in one short question, so the reviewer likely found it clumsy and judged the original's looser wording acceptable.",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-14",
@@ -1046,11 +1055,13 @@
    "source": "Open sms in an external application?",
    "original": "Želite odpreti zunanjo aplikacijo za sporočila?",
    "text": "Želite odpreti sporočilo SMS v zunanji aplikaciji?",
-   "status": "pending",
-   "status_date": "2026-12-14",
+   "status": "approved",
+   "status_date": "2026-12-22",
    "comment": "",
    "pontoon_pk": 12613476,
-   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=315283"
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=315283",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1075,11 +1086,13 @@
    "source": "Takes seconds. Change anytime.",
    "original": "Vzame vam sekundo. Kadarkoli lahko spremenite.",
    "text": "Vzame le nekaj sekund. Kadar koli lahko spremenite.",
-   "status": "pending",
-   "status_date": "2026-12-14",
+   "status": "rejected",
+   "status_date": "2026-12-22",
    "comment": "",
    "pontoon_pk": 12613477,
-   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=321030"
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=321030",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   }
  ]
 }

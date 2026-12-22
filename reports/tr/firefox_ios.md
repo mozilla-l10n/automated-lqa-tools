@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 3 of 2,133 |
+| **Strings reviewed this run** | 5 of 2,138 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -45,8 +45,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,133 |
-| Missing strings | 12 |
+| Strings | 2,138 |
+| Missing strings | 7 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -59,10 +59,10 @@ _Nothing retired._
 
 ### Completeness
 
-**12 strings** are not translated yet, concentrated in:
+**7 strings** are not translated yet, concentrated in:
 
-- `tr/firefox-ios.xliff` — 8
 - `tr/firefox-ios.xliff` — 4
+- `tr/firefox-ios.xliff` — 3
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -73,7 +73,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-single` 10, `curly-double` 8 | _mixed_ |
-| apostrophe | `typographic` 108 | **typographic** |
+| apostrophe | `typographic` 109 | **typographic** |
 | ellipsis | `char` 41 | **char** |
 | register | `formal` 5 | **formal** |
 

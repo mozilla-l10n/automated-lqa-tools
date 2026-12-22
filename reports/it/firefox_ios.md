@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 4 of 2,145 |
+| **Strings reviewed this run** | 1 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,17 @@ Also for it: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
+
+_No new findings._
+
+### ✅ Fixed since the last run (1)
 
 - `NativeErrorPage.Security.Advanced.CollapsedValue.v163` — `it/firefox-ios.xliff` — 'Collapsed' (state of a collapsible section) is translated as 'Raggruppato', which means 'grouped'.
     - Current: `Raggruppato`
     - Source: `Collapsed`
     - Suggest: `Compresso`
     - The comment says this is the VoiceOver value for a collapsed section header, so it should be the opposite of 'Espanso'. 'Raggruppato' means 'grouped' and gives VoiceOver users the wrong state.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -85,13 +85,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (1)
+## 3. Open findings (0)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 1 |
+| 2 | Wrong content (says something other than the English) | 0 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -101,11 +101,7 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `NativeErrorPage.Security.Advanced.CollapsedValue.v163` — `it/firefox-ios.xliff` — 'Collapsed' (state of a collapsible section) is translated as 'Raggruppato', which means 'grouped'.
-    - Current: `Raggruppato`
-    - Source: `Collapsed`
-    - Suggest: `Compresso`
-    - The comment says this is the VoiceOver value for a collapsed section header, so it should be the opposite of 'Espanso'. 'Raggruppato' means 'grouped' and gives VoiceOver users the wrong state.
+_Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
@@ -171,8 +167,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (23)
+### Fixed to date (24)
 
+- `NativeErrorPage.Security.Advanced.CollapsedValue.v163` — `it/firefox-ios.xliff` — fixed 2026-12-22
 - `QuickAnswers.ContentView.NewQuestionButton.v161` — `it/firefox-ios.xliff` — fixed 2026-11-08
 - `QuickAnswers.ContentView.NewQuestionButton.v161` — `it/firefox-ios.xliff` — fixed 2026-11-08
 - `VPN.Settings.DataLimit.AccessibilityValue.v161` — `it/firefox-ios.xliff` — fixed 2026-11-05

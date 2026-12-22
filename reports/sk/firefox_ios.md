@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 10 of 2,145 |
+| **Strings reviewed this run** | 0 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,38 +22,9 @@ Also for sk: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (6)
+### ✅ Fixed since the last run (0)
 
-- `NSMicrophoneUsageDescription` — `sk/firefox-ios.xliff` — The translation leaves out that Firefox uploads the recorded audio; it only mentions recording.
-    - Current: `na nahrávanie zvuku`
-    - Source: `Firefox uses your microphone to record and upload audio.`
-    - Suggest: `na nahrávanie a nahrávanie zvuku na server`
-    - The en-US says Firefox uses the microphone 'to record and upload audio'. The sk drops 'upload'. In a privacy permission description, this tells the user the audio is only recorded and not sent anywhere.
-- `Menu.EnhancedTrackingProtection.Details.TrackersStrictModeFooterText.v150` — `sk/firefox-ios.xliff` — Strict mode is described as blocking "common" trackers rather than "more" trackers, and the hedge "may see" became a certain outcome.
-    - Current: `blokuje bežné sledovacie prvky ešte pred načítaním stránky, čo vedie k`
-    - Source: `Strict blocks more trackers by stopping them before a page loads, so you may see a lower tracker count. %@`
-    - Suggest: `blokuje viac sledovacích prvkov tým, že ich zastaví ešte pred načítaním stránky, takže môžete vidieť`
-    - The source says Strict blocks MORE trackers by stopping them before the page loads, so the user MAY see a lower count. The translation says Strict blocks "bežné" (common) trackers, which repeats the Standard footer and loses the contrast between the two modes. It also states the lower count as a certainty.
-- `NativeErrorPage.Security.HTTPAuthDisabled.Description.v162` — `sk/firefox-ios.xliff` — The last item in the list is in the accusative case, but the other items after "ako je" are in the nominative.
-    - Current: `heslo alebo e‑mailovú adresu`
-    - Source: `Someone pretending to be the site could try to steal things like your username, password, or email.`
-    - Suggest: `heslo alebo e‑mailová adresa`
-    - After "veci, ako je …", every item in the list must be in the nominative. "vaše používateľské meno" and "heslo" are nominative, but "e‑mailovú adresu" is accusative. That breaks agreement within the list.
-- `ContextualHints.Summarize.Description.v142` — `sk/firefox-ios.xliff` — Case error: the genitive after "obsah" requires "tejto stránky", not "tejto stránku".
-    - Current: `obsah tejto stránku`
-    - Source: `Tap to summarize this page. Touch and hold for Reader View.`
-    - Suggest: `obsah tejto stránky`
-    - "stránku" is accusative; the noun depends on "obsah" and must be genitive ("stránky") to agree with "tejto".
-- `DefaultBrowserCard.Description` — `sk/firefox-ios.xliff` — Translation says websites, emails and messages themselves open in Firefox, dropping 'links from'.
-    - Current: `automatické otváranie webových stránok, e‑mailov a správ vo Firefoxe`
-    - Source: `Set links from websites, emails, and Messages to open automatically in Firefox.`
-    - Suggest: `automatické otváranie odkazov z webových stránok, e‑mailov a správ vo Firefoxe`
-    - Source is about links from websites, emails and Messages opening in Firefox; the sk claims emails and messages open in Firefox.
-- `Settings.Disconnect.Body` — `sk/firefox-ios.xliff` — "Browsing data on this device" is narrowed to "browsing history" and "on this device" is dropped.
-    - Current: `neodstráni žiadnu históriu prehliadania`
-    - Source: `Firefox will stop syncing with your account, but won’t delete any of your browsing data on this device.`
-    - Suggest: `neodstráni žiadne údaje prehliadania v tomto zariadení`
-    - The source promises that none of the browsing data on this device is deleted. The translation only says history won't be deleted, so it leaves out the other local data (bookmarks, passwords and so on) and the 'on this device' scope.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 

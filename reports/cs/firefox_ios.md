@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **Previous run** | 2026-12-14 @ `1fce504a8131` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 25 of 2,103 |
+| **Strings reviewed this run** | 0 of 2,103 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for cs: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `TabGroups.ManageTitle.v163` — `cs/firefox-ios.xliff` — The added word "skupiny" is wrong when %@ is the default tab list rather than a tab group.
-    - Current: `Správa skupiny „%@“`
-    - Source: `Manage “%@”`
-    - Suggest: `Správa „%@“`
-    - The developer comment says %@ can be the localized label for the default tab list, such as “All Tabs (20)”. That list is not a group, so "Správa skupiny „Všechny panely (20)“" would wrongly call it a group. The source just says Manage “%@”.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 

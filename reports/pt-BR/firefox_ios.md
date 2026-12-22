@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-21 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6705272e6a6e` |
-| **Previous run** | 2026-12-14 @ `7721bdfc0ad9` |
+| **Generated** | 2026-12-22 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
+| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 32 of 2,137 |
+| **Strings reviewed this run** | 0 of 2,137 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for pt-BR: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162` — `pt-BR/firefox-ios.xliff` — The sentence joins two clauses with only a comma, and the transitive verb 'configurou' has no object.
-    - Current: `não configurou corretamente, não foi possível criar conexão segura`
-    - Source: `The owner of %@ hasn’t set it up properly and a secure connection can’t be created.`
-    - Suggest: `não configurou o site corretamente e não é possível criar uma conexão segura`
-    - The en-US source says 'hasn’t set it up properly and a secure connection can’t be created'. The pt-BR drops the conjunction and the object ('it' = the site), which leaves an ungrammatical run-on sentence.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
