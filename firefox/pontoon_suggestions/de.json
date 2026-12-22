@@ -2483,6 +2483,241 @@
   },
   {
    "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-sources-for-directive",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-sources-for-directive"
+    ]
+   },
+   "fids": [
+    "c5317956116f"
+   ],
+   "findings": [
+    "Opening quote before the directive name is missing."
+   ],
+   "source": "Content-Security-Policy: Ignoring srcs for directive ‘{ $directive }’",
+   "original": "Content-Security-Policy: srcs für Direktive { $directive }' werden ignoriert",
+   "text": "Content-Security-Policy: srcs für Direktive '{ $directive }' werden ignoriert",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The directive name had a closing quote but no opening one; this adds the missing opening quote.",
+   "pontoon_pk": 12698729,
+   "posted_comment": {
+    "id": 33957,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-generic-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-generic-violation"
+    ]
+   },
+   "fids": [
+    "98736987f069"
+   ],
+   "findings": [
+    "Modal 'würden' is combined with participle 'blockiert' instead of infinitive."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block the loading of a resource ({ $effectiveDirective }) at { $source } because it violates the following directive: “{ $directive }”",
+   "original": "Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite würden das Laden einer Ressource ({ $effectiveDirective }) auf { $source } blockiert, da sie gegen folgende Direktive verstößt: \"{ $directive }\"",
+   "text": "Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite würden das Laden einer Ressource ({ $effectiveDirective }) auf { $source } blockieren, da sie gegen folgende Direktive verstößt: \"{ $directive }\"",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"würden … blockiert\" is ungrammatical; \"würden\" needs the infinitive \"blockieren\".",
+   "pontoon_pk": 12698728,
+   "posted_comment": {
+    "id": 33956,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "BC",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-script-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-script-violation"
+    ]
+   },
+   "fids": [
+    "430e4f7eb972",
+    "b14a066c0c82"
+   ],
+   "findings": [
+    "Report-only message states the script was blocked instead of would be blocked.",
+    "Pronoun 'er' does not agree with neuter 'Script'."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block a script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”",
+   "original": "Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite haben die Ausführung eines Scripts ({ $effectiveDirective }) auf { $source } blockiert, da er gegen folgende Direktive verstößt: \"{ $directive }\"",
+   "text": "Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite würden die Ausführung eines Scripts ({ $effectiveDirective }) auf { $source } blockieren, da es gegen folgende Direktive verstößt: \"{ $directive }\"",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "This is a report-only message, so it should say the settings would block the script (\"würden … blockieren\"), not that they did. Also, the pronoun for the neuter \"Script\" is \"es\".",
+   "pontoon_pk": 12698726,
+   "posted_comment": {
+    "id": 33954,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-style-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-style-violation"
+    ]
+   },
+   "fids": [
+    "2ca15b7050d6"
+   ],
+   "findings": [
+    "Report-only message says a style was blocked (past) and calls it an inline style, unlike the source."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block a style ({ $effectiveDirective }) at { $source } from being applied because it violates the following directive: “{ $directive }”",
+   "original": "Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite haben die Anwendung eines Inline-Styles ({ $effectiveDirective }) auf { $source } blockiert, da er gegen folgende Direktive verstößt: \"{ $directive }\"",
+   "text": "Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite würden die Anwendung eines Styles ({ $effectiveDirective }) auf { $source } blockieren, da er gegen folgende Direktive verstößt: \"{ $directive }\"",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "This is a report-only message, so it should say the settings would block the style (\"würden … blockieren\"). The source also says just \"style\", not \"inline style\".",
+   "pontoon_pk": 12698725,
+   "posted_comment": {
+    "id": 33953,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-trusted-types-sink-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-trusted-types-sink-violation"
+    ]
+   },
+   "fids": [
+    "4ef83d385cf8"
+   ],
+   "findings": [
+    "Report-only message states the assignment was blocked instead of would be blocked."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“",
+   "original": "Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite haben das Zuweisen einer Injektions-Senke blockiert, da sie gegen die folgende Direktive verstößt: \"require-trusted-types-for 'script'\"",
+   "text": "Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite würden das Zuweisen einer Injektions-Senke blockieren, da sie gegen die folgende Direktive verstößt: \"require-trusted-types-for 'script'\"",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "This is a report-only message, so it should say the settings would block the assignment (\"würden … blockieren\"), not that they did.",
+   "pontoon_pk": 12698724,
+   "posted_comment": {
+    "id": 33952,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "BC",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-worker-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-worker-violation"
+    ]
+   },
+   "fids": [
+    "a15c48c1d93d",
+    "2d518c9a9fb8"
+   ],
+   "findings": [
+    "Report-only message states the worker script was blocked instead of would be blocked.",
+    "Pronoun 'er' does not agree with neuter 'Worker-Script'."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block a worker script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”",
+   "original": "Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite haben die Ausführung eines Worker-Scripts ({ $effectiveDirective }) auf { $source } blockiert, da er gegen folgende Direktive verstößt: \"{ $directive }\"",
+   "text": "Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite würden die Ausführung eines Worker-Scripts ({ $effectiveDirective }) auf { $source } blockieren, da es gegen folgende Direktive verstößt: \"{ $directive }\"",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "This is a report-only message, so it should say the settings would block the worker script (\"würden … blockieren\"). Also, the pronoun for the neuter \"Worker-Script\" is \"es\".",
+   "pontoon_pk": 12698727,
+   "posted_comment": {
+    "id": 33955,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-strict-dynamic-without-hash-or-nonce",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-strict-dynamic-without-hash-or-nonce"
+    ]
+   },
+   "fids": [
+    "91bf750d6835"
+   ],
+   "findings": [
+    "'ohne' takes the accusative, not the dative/genitive."
+   ],
+   "source": "Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading",
+   "original": "Content-Security-Policy: Schlüsselwort 'strict-dynamic' innerhalb von \"{ $directive }\" ohne gültiger Nonce oder Hash kann das Laden aller Skripte blockieren",
+   "text": "Content-Security-Policy: Schlüsselwort 'strict-dynamic' innerhalb von \"{ $directive }\" ohne gültige Nonce oder Hash kann das Laden aller Skripte blockieren",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"ohne\" takes the accusative, so the adjective must be \"gültige\", not \"gültiger\".",
+   "pontoon_pk": 12698730,
+   "posted_comment": {
+    "id": 33958,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
    "group": "C",
    "file": "dom/dom/deprecations.ftl",
    "string_id": "dom-deprecated-sync-xml-http-request",
@@ -2543,6 +2778,571 @@
    "pontoon_pk": 12698524,
    "posted_comment": {
     "id": 33822,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-meta-unsupported",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-meta-unsupported"
+    ]
+   },
+   "fids": [
+    "e99bfde50b27"
+   ],
+   "findings": [
+    "\"unsupported\" was translated as \"ungültige\" (invalid)."
+   ],
+   "source": "An unsupported character encoding was declared for the HTML document using a meta tag. The declaration was ignored.",
+   "original": "Eine ungültige Zeichenkodierung wurde für das HTML-Dokument mittels eines Meta-Tags deklariert. Die Deklaration wurde ignoriert.",
+   "text": "Eine nicht unterstützte Zeichenkodierung wurde für das HTML-Dokument mittels eines Meta-Tags deklariert. Die Deklaration wurde ignoriert.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says the encoding is unsupported, not invalid, so \"ungültige\" is changed to \"nicht unterstützte\".",
+   "pontoon_pk": 12698739,
+   "posted_comment": {
+    "id": 33967,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-protocol-unsupported",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-protocol-unsupported"
+    ]
+   },
+   "fids": [
+    "65ef0dea3b73"
+   ],
+   "findings": [
+    "\"unsupported\" was translated as \"ungültige\" (invalid)."
+   ],
+   "source": "An unsupported character encoding was declared on the transfer protocol level. The declaration was ignored.",
+   "original": "Eine ungültige Zeichenkodierung wurde auf der Transferprotokoll-Ebene deklariert. Die Deklaration wurde ignoriert.",
+   "text": "Eine nicht unterstützte Zeichenkodierung wurde auf der Transferprotokoll-Ebene deklariert. Die Deklaration wurde ignoriert.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says \"unsupported\", but \"ungültige\" means \"invalid\". Changed it to \"nicht unterstützte\".",
+   "pontoon_pk": 12698740,
+   "posted_comment": {
+    "id": 33968,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-bad-char-before-attribute-name-lt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-bad-char-before-attribute-name-lt"
+    ]
+   },
+   "fids": [
+    "d740612ac089"
+   ],
+   "findings": [
+    "\"attribute name\" is mistranslated as \"Attribut-Wert\" (attribute value)."
+   ],
+   "source": "Saw “<” when expecting an attribute name. Probable cause: Missing “>” immediately before.",
+   "original": "“<” wurde entdeckt, wo ein Attribut-Wert erwartet wurde. Wahrscheinliche Ursache: “>” fehlt direkt davor.",
+   "text": "“<” wurde entdeckt, wo ein Attributname erwartet wurde. Wahrscheinliche Ursache: “>” fehlt direkt davor.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source expects an attribute name, but \"Attribut-Wert\" means attribute value. Changed it to \"Attributname\".",
+   "pontoon_pk": 12698741,
+   "posted_comment": {
+    "id": 33969,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-lt-gt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-lt-gt"
+    ]
+   },
+   "fids": [
+    "0ded195eeadf"
+   ],
+   "findings": [
+    "Spelling error: \"gechriebenes\" should be \"geschriebenes\"."
+   ],
+   "source": "Saw “<>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped start tag.",
+   "original": "“<>” wurde gesehen. Wahrscheinliche Ursache: Unkodierte “<” (kodieren Sie sie als “&lt;”) oder falsch gechriebenes Start-Tag.",
+   "text": "“<>” wurde gesehen. Wahrscheinliche Ursache: Unkodierte “<” (kodieren Sie sie als “&lt;”) oder falsch geschriebenes Start-Tag.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Fixed the typo \"gechriebenes\" to \"geschriebenes\".",
+   "pontoon_pk": 12698742,
+   "posted_comment": {
+    "id": 33970,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-ncr-in-c1-range",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-ncr-in-c1-range"
+    ]
+   },
+   "fids": [
+    "1a57f5961379"
+   ],
+   "findings": [
+    "Double space between two words of the message text."
+   ],
+   "source": "A numeric character reference expanded to the C1 controls range.",
+   "original": "Eine numerische Zeichenreferenz  wird auf den C1-Kontrollzeichenbereich aufgelöst.",
+   "text": "Eine numerische Zeichenreferenz wird auf den C1-Kontrollzeichenbereich aufgelöst.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Removed a double space between \"Zeichenreferenz\" and \"wird\".",
+   "pontoon_pk": 12698745,
+   "posted_comment": {
+    "id": 33973,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-ncr-out-of-range",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-ncr-out-of-range"
+    ]
+   },
+   "fids": [
+    "bb0ccc1341df"
+   ],
+   "findings": [
+    "The noun after the hyphen in this compound should be capitalized."
+   ],
+   "source": "Character reference outside the permissible Unicode range.",
+   "original": "Zeichenreferenz außerhalb des erlaubten Unicode-bereichs.",
+   "text": "Zeichenreferenz außerhalb des erlaubten Unicode-Bereichs.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "In a hyphenated compound the noun after the hyphen keeps its capital letter, so this is now \"Unicode-Bereichs\".",
+   "pontoon_pk": 12698746,
+   "posted_comment": {
+    "id": 33974,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-no-space-between-doctype-public-keyword-and-quote",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-no-space-between-doctype-public-keyword-and-quote"
+    ]
+   },
+   "fids": [
+    "eb79c32ef4b2"
+   ],
+   "findings": [
+    "\"quote\" here means the quotation mark, not a quotation (\"Zitat\")."
+   ],
+   "source": "No space between the doctype “PUBLIC” keyword and the quote.",
+   "original": "Kein Leerzeichen zwischen dem Schlüsselwort “PUBLIC” des Doctypes und dem Zitat.",
+   "text": "Kein Leerzeichen zwischen dem Schlüsselwort “PUBLIC” des Doctypes und dem Anführungszeichen.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Here \"quote\" means the quotation mark, not a quoted passage, so \"Zitat\" is now \"Anführungszeichen\".",
+   "pontoon_pk": 12698748,
+   "posted_comment": {
+    "id": 33976,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-no-space-between-doctype-system-keyword-and-quote",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-no-space-between-doctype-system-keyword-and-quote"
+    ]
+   },
+   "fids": [
+    "a11dea174567"
+   ],
+   "findings": [
+    "\"quote\" here means the quotation mark, not a quotation (\"Zitat\")."
+   ],
+   "source": "No space between the doctype “SYSTEM” keyword and the quote.",
+   "original": "Kein Leerzeichen zwischen dem Schlüsselwort “SYSTEM” des Doctypes und dem Zitat.",
+   "text": "Kein Leerzeichen zwischen dem Schlüsselwort “SYSTEM” des Doctypes und dem Anführungszeichen.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Here \"quote\" means the quotation mark, not a quoted passage, so \"Zitat\" is now \"Anführungszeichen\".",
+   "pontoon_pk": 12698747,
+   "posted_comment": {
+    "id": 33975,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-not-semicolon-terminated",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-not-semicolon-terminated"
+    ]
+   },
+   "fids": [
+    "0c1940f62558"
+   ],
+   "findings": [
+    "Wrong gender: the adjective should be feminine to match \"Zeichenreferenz\"."
+   ],
+   "source": "Named character reference was not terminated by a semicolon. (Or “&” should have been escaped as “&amp;”.)",
+   "original": "Benanntes Zeichenreferenz wurde nicht mit einem Strichpunkt beendet. (Oder “&” hätte als “&amp;” kodiert werden sollen.)",
+   "text": "Benannte Zeichenreferenz wurde nicht mit einem Strichpunkt beendet. (Oder “&” hätte als “&amp;” kodiert werden sollen.)",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"Zeichenreferenz\" is feminine, so the adjective is corrected to \"Benannte\".",
+   "pontoon_pk": 12698744,
+   "posted_comment": {
+    "id": 33972,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-self-closing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-self-closing"
+    ]
+   },
+   "fids": [
+    "7f8d73a9bc91"
+   ],
+   "findings": [
+    "Typo \"Ayntax\" instead of \"Syntax\"."
+   ],
+   "source": "Self-closing syntax (“/>”) used on a non-void HTML element. Ignoring the slash and treating as a start tag.",
+   "original": "Selbstschließende Ayntax (“/>”) auf einem nicht-leeren HTML-Element verwendet. Der Schrägstrich wird ignoriert und es wird als Start-Tag verwendet.",
+   "text": "Selbstschließende Syntax (“/>”) auf einem nicht-leeren HTML-Element verwendet. Der Schrägstrich wird ignoriert und es wird als Start-Tag verwendet.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Fixed the typo \"Ayntax\" to \"Syntax\".",
+   "pontoon_pk": 12698751,
+   "posted_comment": {
+    "id": 33979,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-table-seen-while-table-open",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-table-seen-while-table-open"
+    ]
+   },
+   "fids": [
+    "23a23c1976d4"
+   ],
+   "findings": [
+    "Two typos: \"dir\" for \"die\" and \"verherige\" for \"vorherige\"."
+   ],
+   "source": "Start tag for “table” seen but the previous “table” is still open.",
+   "original": "Start-Tag für “table” wurde entdeckt, aber dir verherige “table” ist noch immer offen.",
+   "text": "Start-Tag für “table” wurde entdeckt, aber die vorherige “table” ist noch immer offen.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Fixed two typos: \"dir verherige\" is now \"die vorherige\".",
+   "pontoon_pk": 12698750,
+   "posted_comment": {
+    "id": 33978,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-unclosed-elements",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-unclosed-elements"
+    ]
+   },
+   "fids": [
+    "841c9a2d81ad"
+   ],
+   "findings": [
+    "The German says no elements were open, but the English says there were open elements."
+   ],
+   "source": "End tag “{ $name }” seen, but there were open elements.",
+   "original": "End-Tag “{ $name }” wurde entdeckt, aber keine Elemente waren offen.",
+   "text": "End-Tag “{ $name }” wurde entdeckt, aber es gab offene Elemente.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation said no elements were open, but the source says there were open elements. Changed to \"aber es gab offene Elemente\".",
+   "pontoon_pk": 12698749,
+   "posted_comment": {
+    "id": 33977,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-unescaped-ampersand-interpreted-as-character-reference",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-unescaped-ampersand-interpreted-as-character-reference"
+    ]
+   },
+   "fids": [
+    "32cb5d70fac1",
+    "35d7452015be"
+   ],
+   "findings": [
+    "Wrong verb construction: \"hätte … kodiert worden sein\" is ungrammatical.",
+    "Spelling error: \"Zechenkette\" should be \"Zeichenkette\"."
+   ],
+   "source": "The string following “&” was interpreted as a character reference. (“&” probably should have been escaped as “&amp;”.)",
+   "original": "Die Zechenkette nach “&” wurde als Zeichenreferenz interpretiert. (“&” hätte wahrscheinlich als “&amp;” kodiert worden sein.)",
+   "text": "Die Zeichenkette nach “&” wurde als Zeichenreferenz interpretiert. (“&” hätte wahrscheinlich als “&amp;” kodiert werden sollen.)",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Fixed the typo \"Zechenkette\" to \"Zeichenkette\" and the ungrammatical \"kodiert worden sein\" to \"kodiert werden sollen\".",
+   "pontoon_pk": 12698743,
+   "posted_comment": {
+    "id": 33971,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-no-base",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-no-base"
+    ]
+   },
+   "fids": [
+    "f479cc01d42e"
+   ],
+   "findings": [
+    "Double space between \"Base-Element\" and \"in\" in visible text."
+   ],
+   "source": "Invalid markup: Expected exactly one Base element in <mmultiscripts/>.  Found none.",
+   "original": "Ungültiges Markup: Genau ein Base-Element  in <mmultiscripts/> erwartet. Keines gefunden.",
+   "text": "Ungültiges Markup: Genau ein Base-Element in <mmultiscripts/> erwartet. Keines gefunden.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Removed a stray double space between \"Base-Element\" and \"in\".",
+   "pontoon_pk": 12698752,
+   "posted_comment": {
+    "id": 33980,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "toolkit/toolkit/firefoxlabs/features.ftl",
+   "string_id": "experimental-features-custom-widgets-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/firefoxlabs/features.ftl",
+    "key": [
+     "experimental-features-custom-widgets-description"
+    ]
+   },
+   "fids": [
+    "2f8c14710c7c"
+   ],
+   "findings": [
+    "The examples after \"z. B.\" refer to the accusative object of \"was Sie möchten\" and should be in the accusative."
+   ],
+   "source": "Build widgets for your homepage or sidebar by simply describing what you want, like a habit tracker or word counter. For your privacy, Mozilla can’t access your widgets.<br/><a data-l10n-name=\"learn-more\">Learn more</a><br/><a data-l10n-name=\"connect\">Share feedback</a>",
+   "original": "Erstellen Sie Widgets für Ihre Startseite oder Sidebar, indem Sie einfach beschreiben, was Sie möchten, z. B. ein Gewohnheitstracker oder ein Wortzähler. Aus Datenschutzgründen kann Mozilla nicht auf Ihre Widgets zugreifen.<br/><a data-l10n-name=\"learn-more\">Weitere Informationen</a><br/><a data-l10n-name=\"connect\">Feedback teilen</a>",
+   "text": "Erstellen Sie Widgets für Ihre Startseite oder Sidebar, indem Sie einfach beschreiben, was Sie möchten, z. B. einen Gewohnheitstracker oder einen Wortzähler. Aus Datenschutzgründen kann Mozilla nicht auf Ihre Widgets zugreifen.<br/><a data-l10n-name=\"learn-more\">Weitere Informationen</a><br/><a data-l10n-name=\"connect\">Feedback teilen</a>",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The examples are things the user describes, so they need the accusative: \"einen Gewohnheitstracker oder einen Wortzähler\".",
+   "pontoon_pk": 12698754,
+   "posted_comment": {
+    "id": 33981,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-list-item",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-list-item"
+    ]
+   },
+   "fids": [
+    "67de3dda0cc5"
+   ],
+   "findings": [
+    "A hyphen is used as the separator dash instead of an en dash."
+   ],
+   "source": "tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’",
+   "original": "Profil: \"{ $name }\" - Pfad: \"{ $path }\"",
+   "text": "Profil: \"{ $name }\" – Pfad: \"{ $path }\"",
+   "full_original": ".tooltiptext = Profil: \"{ $name }\" - Pfad: \"{ $path }\"",
+   "full_text": ".tooltiptext = Profil: \"{ $name }\" – Pfad: \"{ $path }\"",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen separator with an en dash, matching the dash in the source and the en dash used across the German translation.",
+   "pontoon_pk": 12698756,
+   "posted_comment": {
+    "id": 33983,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "toolkit/toolkit/global/profileStartup.ftl",
+   "string_id": "profile-missing-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileStartup.ftl",
+    "key": [
+     "profile-missing-message"
+    ]
+   },
+   "fids": [
+    "c1bd3ed9aac3"
+   ],
+   "findings": [
+    "The brand name is shown in quotes as though it were the profile's name, not as the product the profile belongs to."
+   ],
+   "source": "Your { -brand-product-name } profile cannot be loaded. It may be missing or inaccessible.",
+   "original": "Ihr Profil \"{ -brand-product-name }\" kann nicht geladen werden. Es ist möglicherweise nicht vorhanden oder ein Zugriff ist nicht möglich.",
+   "text": "Ihr { -brand-product-name }-Profil kann nicht geladen werden. Es ist möglicherweise nicht vorhanden oder ein Zugriff ist nicht möglich.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"Ihr Profil \"Firefox\"\" reads as a profile named Firefox. Changed to \"Ihr { -brand-product-name }-Profil\", the form other strings use.",
+   "pontoon_pk": 12698758,
+   "posted_comment": {
+    "id": 33985,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }

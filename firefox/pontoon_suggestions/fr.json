@@ -1437,6 +1437,371 @@
   {
    "date": "2026-12-22",
    "group": "B",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-heap-field-count",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-heap-field-count"
+    ]
+   },
+   "fids": [
+    "6c63934e3535"
+   ],
+   "findings": [
+    "The column label \"Count\" is translated as \"Somme\" (sum) instead of \"Nombre\" (count)."
+   ],
+   "source": "(value): Count\ntitle: The number of reachable objects in this group, excluding subgroups",
+   "original": "Somme",
+   "text": "Nombre",
+   "full_original": "Somme\n.title = Le nombre d’objets dans le groupe, en excluant les sous-groupes",
+   "full_text": "Nombre\n.title = Le nombre d’objets dans le groupe, en excluant les sous-groupes",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"Somme\" means a sum. This column shows how many objects there are, as the tooltip says, so it is now \"Nombre\".",
+   "pontoon_pk": 12698755,
+   "posted_comment": {
+    "id": 33982,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "devtools/shared/highlighters.ftl",
+   "string_id": "accessibility-infobar-keyboard-issue-focusable",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/highlighters.ftl",
+    "key": [
+     "accessibility-infobar-keyboard-issue-focusable"
+    ]
+   },
+   "fids": [
+    "a3623f74f05e"
+   ],
+   "findings": [
+    "The French sentence has an extra « être » before « pouvoir », which makes it ungrammatical."
+   ],
+   "source": "Interactive elements must be focusable.",
+   "original": "Les éléments interactifs doivent être pouvoir obtenir le focus.",
+   "text": "Les éléments interactifs doivent pouvoir obtenir le focus.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The extra \"être\" in \"doivent être pouvoir\" made the sentence ungrammatical, so the edit removes it.",
+   "pontoon_pk": 12698757,
+   "posted_comment": {
+    "id": 33984,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/accessible.ftl",
+   "string_id": "a11y-role-marquee",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/accessible.ftl",
+    "key": [
+     "a11y-role-marquee"
+    ]
+   },
+   "fids": [
+    "eebd0a80f97a"
+   ],
+   "findings": [
+    "The accessibility role \"marquee\" (scrolling text) is translated as a selection rectangle."
+   ],
+   "source": "marquee",
+   "original": "rectangle de sélection",
+   "text": "texte défilant",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The accessibility role \"marquee\" means scrolling text, not a selection rectangle, so screen readers would announce the wrong role. It now reads \"texte défilant\".",
+   "pontoon_pk": 12698759,
+   "posted_comment": {
+    "id": 33986,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-directive-from-meta",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-directive-from-meta"
+    ]
+   },
+   "fids": [
+    "5376e7fd6d14"
+   ],
+   "findings": [
+    "The participles in the parenthesis do not agree with the feminine subject “la source”."
+   ],
+   "source": "Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).",
+   "original": "Content-Security-Policy : La source « { $directive } » a été ignorée (Non pris en charge lorsque transmis par un élément « meta »).",
+   "text": "Content-Security-Policy : La source « { $directive } » a été ignorée (Non prise en charge lorsque transmise par un élément « meta »).",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The participles describe \"la source\", which is feminine, so they now agree: \"prise\" and \"transmise\".",
+   "pontoon_pk": 12698762,
+   "posted_comment": {
+    "id": 33989,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-invalid-uri",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-invalid-uri"
+    ]
+   },
+   "fids": [
+    "679d0e64bb1c"
+   ],
+   "findings": [
+    "“de l’URI invalide” says the report came from the URI instead of being sent to it."
+   ],
+   "source": "Content-Security-Policy: Tried to send report to invalid URI: “{ $uri }”",
+   "original": "Content-Security-Policy : Tentative d’envoi du rapport de l’URI invalide : « { $uri } »",
+   "text": "Content-Security-Policy : Tentative d’envoi du rapport à l’URI invalide : « { $uri } »",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "“rapport de l’URI” reads as a report coming from the URI; the source says the report is sent to it, so “de” becomes “à”.",
+   "pontoon_pk": 12698760,
+   "posted_comment": {
+    "id": 33987,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-without-reporting",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-without-reporting"
+    ]
+   },
+   "fids": [
+    "78426bfb1e5c"
+   ],
+   "findings": [
+    "The French says CSP will not block the policy, but the source says CSP will not block violations of the policy."
+   ],
+   "source": "Content-Security-Policy: This site ({ $origin }) has a Report-Only policy without a report-uri directive nor a report-to directive. CSP will not block and cannot report violations of this policy.",
+   "original": "Content-Security-Policy : Ce site ({ $origin }) possède une politique Report-Only sans directive report-uri ni report-to. CSP ne bloquera pas cette politique et ne pourra pas rapporter ses violations.",
+   "text": "Content-Security-Policy : Ce site ({ $origin }) possède une politique Report-Only sans directive report-uri ni report-to. CSP ne bloquera pas les violations de cette politique et ne pourra pas les rapporter.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The French said CSP will not block the policy itself; in the source it is the violations of the policy that are neither blocked nor reported. The clause is reworded so both verbs apply to the violations.",
+   "pontoon_pk": 12698761,
+   "posted_comment": {
+    "id": 33988,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-unrecognized-source",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-unrecognized-source"
+    ]
+   },
+   "fids": [
+    "66f67f7d426a"
+   ],
+   "findings": [
+    "\"non-reconnue\" is spelled with a hyphen, which French does not use when \"non\" comes before an adjective or participle."
+   ],
+   "source": "Content-Security-Policy: Failed to parse unrecognized source { $source }",
+   "original": "Content-Security-Policy : Impossible d’analyser la source non-reconnue { $source }",
+   "text": "Content-Security-Policy : Impossible d’analyser la source non reconnue { $source }",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "“non” before a participle is written without a hyphen; the same file already writes “non standard”.",
+   "pontoon_pk": 12698763,
+   "posted_comment": {
+    "id": 33990,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-ambient-light-event",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-ambient-light-event"
+    ]
+   },
+   "fids": [
+    "e5f7b39d5656"
+   ],
+   "findings": [
+    "\"deprecated\" is translated as \"no longer permitted\"."
+   ],
+   "source": "Use of the ambient light sensor is deprecated.",
+   "original": "L’utilisation du capteur de lumière ambiante n’est plus permise.",
+   "text": "L’utilisation du capteur de lumière ambiante est obsolète.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "“Deprecated” was rendered as “no longer permitted”; it means obsolete, not forbidden. Replaced with “est obsolète”, as used elsewhere in this file.",
+   "pontoon_pk": 12698767,
+   "posted_comment": {
+    "id": 33994,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-motion-event",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-motion-event"
+    ]
+   },
+   "fids": [
+    "e5ca37dd7aa5"
+   ],
+   "findings": [
+    "\"deprecated\" is translated as \"no longer permitted\"."
+   ],
+   "source": "Use of the motion sensor is deprecated.",
+   "original": "L’utilisation du détecteur de mouvement n’est plus permise.",
+   "text": "L’utilisation du détecteur de mouvement est obsolète.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "“Deprecated” was rendered as “no longer permitted”; it means obsolete, not forbidden. Replaced with “est obsolète”, as used elsewhere in this file.",
+   "pontoon_pk": 12698764,
+   "posted_comment": {
+    "id": 33991,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-orientation-event",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-orientation-event"
+    ]
+   },
+   "fids": [
+    "1c7ae4dca223"
+   ],
+   "findings": [
+    "\"deprecated\" is translated as \"no longer permitted\"."
+   ],
+   "source": "Use of the orientation sensor is deprecated.",
+   "original": "L’utilisation du capteur d’orientation n’est plus permise.",
+   "text": "L’utilisation du capteur d’orientation est obsolète.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "“Deprecated” was rendered as “no longer permitted”; it means obsolete, not forbidden. Replaced with “est obsolète”, as used elsewhere in this file.",
+   "pontoon_pk": 12698765,
+   "posted_comment": {
+    "id": 33992,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-proximity-event",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-proximity-event"
+    ]
+   },
+   "fids": [
+    "c23a2a608985"
+   ],
+   "findings": [
+    "\"deprecated\" is translated as \"no longer permitted\"."
+   ],
+   "source": "Use of the proximity sensor is deprecated.",
+   "original": "L’utilisation du capteur de proximité n’est plus permise.",
+   "text": "L’utilisation du capteur de proximité est obsolète.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "“Deprecated” was rendered as “no longer permitted”; it means obsolete, not forbidden. Replaced with “est obsolète”, as used elsewhere in this file.",
+   "pontoon_pk": 12698766,
+   "posted_comment": {
+    "id": 33993,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
    "file": "dom/dom/dom.ftl",
    "string_id": "dom-fullscreen-denied-container-not-allowed",
    "pontoon": {
