@@ -26,7 +26,9 @@
    "text": "Trenutno vidimo, da račun ni bil nikoli potrjen. Ker ta korak ni bil opravljen, nismo prepričani, ali ste to naročnino resnično odobrili vi. Zato je bil { -product-mozilla-account }, registriran na ta e-poštni naslov, izbrisan, naročnina pa preklicana, pri čemer so bili vsi stroški povrnjeni.",
    "status": "pending",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586719,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/auth.ftl/?string=285587"
   },
   {
    "date": "2026-12-08",
@@ -383,7 +385,9 @@
    "text": "Redna cena",
    "status": "pending",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586731,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/payments-next.ftl/?string=314215"
   },
   {
    "date": "2026-12-08",
@@ -533,7 +537,9 @@
    "text": "Omogočite overjanje v dveh korakih <span>za nadaljevanje v nastavitve računa</span>",
    "status": "pending",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586736,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/settings.ftl/?string=275010"
   },
   {
    "date": "2026-12-08",
@@ -559,7 +565,9 @@
    "text": "Pripravljeno",
    "status": "pending",
    "status_date": "2026-12-08",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12586737,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/mozilla-accounts/settings.ftl/?string=268415"
   },
   {
    "date": "2026-12-08",

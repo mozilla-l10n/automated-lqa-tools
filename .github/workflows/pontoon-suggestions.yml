@@ -158,9 +158,10 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      # Serial on purpose: Pontoon's upload quota belongs to the token, and
-      # parallel jobs would share it while each paced itself as if alone.
-      max-parallel: 1
+      # The jobs share the token's Pontoon quota. A refusal is waited out and
+      # sent again (`suggest._post`), so going over it costs time, not
+      # suggestions. Lower this if the logs fill with "throttled by Pontoon".
+      max-parallel: 3
       matrix:
         include: ${{ fromJson(needs.plan.outputs.jobs) }}
     env:

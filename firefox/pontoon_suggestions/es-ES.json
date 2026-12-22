@@ -28,7 +28,15 @@
    "text": "Seleccionar “Limpiar ahora” limpiará todas las cookies y datos de sitios guardados por { -brand-short-name }. Esto puede desconectarle de sitios web y eliminar el contenido web sin conexión.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516140,
+   "pontoon_url": "https://pontoon.mozilla.org/es-ES/firefox/browser/browser/preferences/siteDataSettings.ftl/?string=341516",
+   "reviewer_note": "\"datos del sitio\" means data for a single site, but this prompt clears data stored for all sites, so the suggestion uses \"datos de sitios\". It also swaps the straight single quotes around 'Limpiar ahora' for curly double quotes (“Limpiar ahora”).",
+   "posted_comment": {
+    "id": 33677,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -54,7 +62,15 @@
    "text": "El temporizador “{ $name }” ya existe.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516142,
+   "pontoon_url": "https://pontoon.mozilla.org/es-ES/firefox/devtools/shared/webconsole.ftl/?string=345576",
+   "reviewer_note": "The placeholder is wrapped in straight double quotes. The suggestion uses curly quotes instead (“{ $name }”), as the source does.",
+   "posted_comment": {
+    "id": 33678,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -80,7 +96,15 @@
    "text": "El temporizador “{ $name }” no existe.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516143,
+   "pontoon_url": "https://pontoon.mozilla.org/es-ES/firefox/devtools/shared/webconsole.ftl/?string=345577",
+   "reviewer_note": "The placeholder is wrapped in straight double quotes. The suggestion uses curly quotes instead (“{ $name }”), as the source does.",
+   "posted_comment": {
+    "id": 33679,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -106,7 +130,15 @@
    "text": "El uso de captureEvents() está desaprobado. Para actualizar su código, use el método addEventListener() de DOM2. Para más información visite { $url }",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516145,
+   "pontoon_url": "https://pontoon.mozilla.org/es-ES/firefox/dom/dom/deprecations.ftl/?string=345675",
+   "reviewer_note": "There are two spaces between \"visite\" and the URL. The suggestion cuts them down to one.",
+   "posted_comment": {
+    "id": 33680,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -132,7 +164,15 @@
    "text": "El uso de releaseEvents() está desaprobado. Para actualizar su código, use el método removeEventListener() de DOM2. Para más información visite { $url }",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516146,
+   "pontoon_url": "https://pontoon.mozilla.org/es-ES/firefox/dom/dom/deprecations.ftl/?string=345676",
+   "reviewer_note": "There are two spaces between \"visite\" and the URL. The suggestion cuts them down to one.",
+   "posted_comment": {
+    "id": 33681,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

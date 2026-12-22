@@ -60,7 +60,15 @@
    "full_text": ".accesskey = S\n.label = 视频截图…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516667,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/browser/browser/browserContext.ftl/?string=220968",
+   "reviewer_note": "The label ends in three ASCII periods \"...\". The suggestion replaces them with the single ellipsis character \"…\", which is what the source uses.",
+   "posted_comment": {
+    "id": 33750,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -86,7 +94,15 @@
    "text": "Cookie 和网站数据，清除后可能会退出网站登录",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516668,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/browser/browser/clearDataForSite.ftl/?string=317557",
+   "reviewer_note": "This list item ends with \"。\" but the other items in the same list don't. The suggestion drops the trailing full stop so the items match.",
+   "posted_comment": {
+    "id": 33751,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -112,7 +128,15 @@
    "text": "{ -relay-brand-name } 无法生成新马甲。HTTP 错误代码：{ $status }。",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516669,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/browser/browser/firefoxRelay.ftl/?string=267215",
+   "reviewer_note": "There is a stray space after \"。\" before \"HTTP\". The suggestion removes it.",
+   "posted_comment": {
+    "id": 33752,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -138,7 +162,15 @@
    "text": "继续试用内置 VPN",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516672,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/browser/browser/ipProtection.ftl/?string=335694",
+   "reviewer_note": "No space separates the Chinese text from \"VPN\" (\"内置VPN\"), unlike the rest of the file. The suggestion adds one: \"内置 VPN\".",
+   "posted_comment": {
+    "id": 33753,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -164,7 +196,15 @@
    "text": "立即同步书签…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516674,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/browser/browser/newtab/asrouter.ftl/?string=198318",
+   "reviewer_note": "The text ends in three ASCII periods \"...\". The suggestion replaces them with the single ellipsis character \"…\", which is what the source uses.",
+   "posted_comment": {
+    "id": 33754,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -190,7 +230,15 @@
    "text": "扩展就像浏览器中的“小程序”，可帮助您保管密码、下载视频、查找优惠信息、拦截恼人广告、改变浏览器外观等等。",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516675,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/browser/browser/newtab/onboarding.ftl/?string=309311",
+   "reviewer_note": "The quotes around \"小程序\" are reversed: the closing mark comes first and the opening mark last. The suggestion swaps them so it reads “小程序”.",
+   "posted_comment": {
+    "id": 33755,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -248,7 +296,15 @@
    "text": "因为 Speech Dispatcher 需要更新，您无法使用语音合成。",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516677,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/browser/browser/speechDispatcher.ftl/?string=281051",
+   "reviewer_note": "The sentence ends with a fullwidth comma \"，\" instead of a full stop. The suggestion changes it to \"。\".",
+   "posted_comment": {
+    "id": 33756,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -276,7 +332,15 @@
    "full_text": ".aria-label = 打开“{ $extensionName }”的菜单",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516678,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/browser/browser/unifiedExtensions.ftl/?string=263763",
+   "reviewer_note": "The quote before the variable is a closing mark, so both quotes are ” and they don't pair. The suggestion uses “ to open, giving “{ $extensionName }”.",
+   "posted_comment": {
+    "id": 33757,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -302,7 +366,15 @@
    "text": "选择您喜欢的安装方式，然后点击［下一步］。",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516680,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/browser/installer/custom.ftl/?string=344817",
+   "reviewer_note": "There is a stray space before the fullwidth full stop after \"［下一步］\". The suggestion removes it.",
+   "posted_comment": {
+    "id": 33758,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -328,7 +400,15 @@
    "text": "要改为翻新 { $BrandShortName } 吗？",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516679,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/browser/installer/custom.ftl/?string=344808",
+   "reviewer_note": "There is a stray space between \"吗\" and the fullwidth question mark. The suggestion removes it.",
+   "posted_comment": {
+    "id": 33759,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -354,7 +434,15 @@
    "text": "提取：写文件错误{ \" \" }",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516683,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/browser/installer/override.ftl/?string=344931",
+   "reviewer_note": "There is an extra space after the fullwidth colon in \"提取：\". The suggestion removes it.",
+   "posted_comment": {
+    "id": 33760,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -380,7 +468,15 @@
    "text": "请在安装 { $BrandFullNameDA } 前仔细阅读协议条款。 如果您接受该条款，请选择下面第一个选项。 { $ClickInstructions }",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516682,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/browser/installer/override.ftl/?string=344900",
+   "reviewer_note": "A half-width period \".\" follows the fullwidth full stop in \"协议条款。.\". The suggestion removes the half-width period. The space after \"。\" is left as it was.",
+   "posted_comment": {
+    "id": 33761,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -406,7 +502,15 @@
    "text": "正在更新…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516685,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/devtools/client/aboutdebugging.ftl/?string=196776",
+   "reviewer_note": "The text ends in three ASCII periods \"...\". The suggestion replaces them with the single ellipsis character \"…\", which is what the source uses.",
+   "posted_comment": {
+    "id": 33762,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -432,7 +536,15 @@
    "text": "正在连接…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516684,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/devtools/client/aboutdebugging.ftl/?string=197373",
+   "reviewer_note": "The text ends in three ASCII periods \"...\". The suggestion replaces them with the single ellipsis character \"…\", which is what the source uses.",
+   "posted_comment": {
+    "id": 33763,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -460,7 +572,15 @@
    "full_text": ".title = 开启此选项后，将绑定 F12 键用于打开或关闭开发者工具箱",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516686,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/devtools/client/toolbox-options.ftl/?string=280747",
+   "reviewer_note": "There is a stray space after the fullwidth comma in \"开启此选项后，\". The suggestion removes it.",
+   "posted_comment": {
+    "id": 33764,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -486,7 +606,15 @@
    "text": "IDBObjectStore.mozGetAll() 已弃用，请改用 IDBObjectStore.getAll()。",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516687,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/dom/chrome/dom/dom.properties/?string=337877",
+   "reviewer_note": "There is a stray space between \"getAll()\" and the final fullwidth full stop. The suggestion removes it.",
+   "posted_comment": {
+    "id": 33765,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -512,7 +640,15 @@
    "text": "IDBObjectStore.mozGetAll() 已弃用，请改用 IDBObjectStore.getAll()。",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516689,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/dom/dom/deprecations.ftl/?string=345677",
+   "reviewer_note": "There is a stray space between \"getAll()\" and the final fullwidth full stop. The suggestion removes it.",
+   "posted_comment": {
+    "id": 33766,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -538,7 +674,15 @@
    "text": "脚本：{ $location }",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516690,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/dom/dom/dialogs.ftl/?string=345681",
+   "reviewer_note": "There is an extra space after the fullwidth colon in \"脚本：\". The suggestion removes it.",
+   "posted_comment": {
+    "id": 33767,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -564,7 +708,15 @@
    "text": "忽略不支持的 entryTypes：{ $entryTypes }。",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516691,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/dom/dom/dom.ftl/?string=345692",
+   "reviewer_note": "The text uses a half-width colon and space after \"entryTypes\" instead of the fullwidth colon used in Chinese. The suggestion changes it to \"entryTypes：\".",
+   "posted_comment": {
+    "id": 33768,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -590,7 +742,15 @@
    "text": "某个 XPath 函数调用参数个数错误。",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516692,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/dom/dom/xslt.ftl/?string=317653",
+   "reviewer_note": "No space separates \"某个\" from \"XPath\", unlike the rest of the file. The suggestion adds one: \"某个 XPath\".",
+   "posted_comment": {
+    "id": 33769,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -618,7 +778,15 @@
    "full_text": ".label = HW 版本",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516696,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/security/manager/security/certificates/deviceManager.ftl/?string=192613",
+   "reviewer_note": "Adds a space between the Latin \"HW\" and \"版本\". This matches the CJK–Latin spacing used elsewhere in the same file, for example \"启用 FIPS\".",
+   "posted_comment": {
+    "id": 33770,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -646,7 +814,15 @@
    "full_text": ".accesskey = F\n.label = 启用 FIPS",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516694,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/security/manager/security/certificates/deviceManager.ftl/?string=192628",
+   "reviewer_note": "Adds a space between \"启用\" and the Latin acronym \"FIPS\". Other strings in the same file already put a space between Chinese and Latin text.",
+   "posted_comment": {
+    "id": 33771,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -674,7 +850,15 @@
    "full_text": ".value = 新建 PKCS#11 模块",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516695,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/security/manager/security/certificates/deviceManager.ftl/?string=192633",
+   "reviewer_note": "Adds spaces on both sides of \"PKCS#11\" so it is separated from the Chinese text around it. This follows the spacing used elsewhere in the same file.",
+   "posted_comment": {
+    "id": 33772,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -702,7 +886,15 @@
    "full_text": ".value = “Root Certs”已被保留，不能用作模块名称。",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516697,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/security/manager/security/certificates/deviceManager.ftl/?string=192606",
+   "reviewer_note": "The current curly quotes are swapped: it opens with ” and closes with “. The suggestion uses them in the right order: “Root Certs”.",
+   "posted_comment": {
+    "id": 33773,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -728,7 +920,15 @@
    "text": "Mozilla 之书，6:27",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516698,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/toolkit/toolkit/about/aboutMozilla.ftl/?string=213858",
+   "reviewer_note": "Changes the half-width comma and the space after it to a full-width Chinese comma: \"Mozilla 之书，6:27\".",
+   "posted_comment": {
+    "id": 33774,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -754,7 +954,15 @@
    "text": "删除配置文件时可以只从可用配置文件列表中将这个配置除去，此操作无法撤销。\n您也可选择将这个配置的数据文件一并彻底删除，包括您的设置、证书和其他个人文件等。这将删除“{ $dir }”文件夹，且无法撤销。\n您想彻底删除此配置文件吗？",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516699,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/toolkit/toolkit/about/aboutProfiles.ftl/?string=190967",
+   "reviewer_note": "The quotes around { $dir } don't match: a curly “ opens and a straight ASCII \" closes. The suggestion closes with a curly ” to give “{ $dir }”.",
+   "posted_comment": {
+    "id": 33775,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -780,7 +988,15 @@
    "text": "正在打印…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516701,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/toolkit/toolkit/printing/printUI.ftl/?string=217804",
+   "reviewer_note": "Replaces three ASCII periods \"...\" with a single ellipsis character \"…\", as the source does.",
+   "posted_comment": {
+    "id": 33776,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -806,7 +1022,15 @@
    "text": "使用系统对话框打印…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516700,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox/toolkit/toolkit/printing/printUI.ftl/?string=213743",
+   "reviewer_note": "Replaces three ASCII periods \"...\" with a single ellipsis character \"…\", as the source does.",
+   "posted_comment": {
+    "id": 33777,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

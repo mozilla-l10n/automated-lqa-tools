@@ -30,7 +30,15 @@
    "text": "انقر هنا لحذف كل شيء — التأريخ وملفات تعريف الارتباط وكل شيء — وابدأ من جديد في لسان جديد.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516824,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/focus-for-android/mozilla-mobile/focus-android/app/src/main/res/values/strings.xml/?string=248077",
+   "reviewer_note": "\"وابدأ بانتعاشة\" translates \"start fresh\" word for word as \"start with a refreshment\". The suggestion changes it to \"وابدأ من جديد\". It also replaces \"التاريخ\" (usually \"date\") with \"التأريخ\", which matches the other strings, and swaps the hyphens for em dashes like the source has.",
+   "posted_comment": {
+    "id": 33803,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -56,7 +64,15 @@
    "text": "تحاول موزيلا ألا تجمع أكثر مما تحتاجه لإتاحة %1$s وتحسينه للجميع.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516823,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/focus-for-android/mozilla-mobile/focus-android/app/src/main/res/values/strings.xml/?string=223989",
+   "reviewer_note": "The conjunction و is written apart from the next word (\"و تحسينه\"). The suggestion attaches it: \"وتحسينه\".",
+   "posted_comment": {
+    "id": 33804,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -82,7 +98,15 @@
    "text": "التّعقّب، والكعكات، واختيار البيانات",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516822,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/focus-for-android/mozilla-mobile/focus-android/app/src/main/res/values/strings.xml/?string=223966",
+   "reviewer_note": "The conjunction و is written apart from the words after it (\"و الكعكات\", \"و اختيار\"). The suggestion attaches it: \"والكعكات\", \"واختيار\".",
+   "posted_comment": {
+    "id": 33805,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

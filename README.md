@@ -120,7 +120,12 @@ and only when every open finding on that string got the same verdict.
 
 Each stored suggestion is recorded in `<project>/pontoon_suggestions/<locale>.json`
 with `status` (`pending`, `approved`, `rejected`), `status_date` and an
-optional `comment`. The skill's `suggest.py upload --submit` writes the same
+optional `comment` from the reviewer. It also has the translation's ID in
+Pontoon (`pontoon_pk`) and the comment we post on the suggestion to say why it
+was made (`reviewer_note`; `posted_comment` once it is there).
+[`lib/pontoon_comment.py`](lib/pontoon_comment.py) lists pending suggestions
+without that comment, `--draft` writes the missing ones and `--submit` posts
+them. The skill's `suggest.py upload --submit` writes the same
 file, and `suggest.py backfill` rebuilt it from the submissions made before
 it existed. A finding is suggested for once, whatever came of it, and a string
 with a suggestion still pending is left alone; a string can be suggested

@@ -39,7 +39,6 @@ from __future__ import annotations
 
 import argparse
 import datetime
-import glob
 import importlib.util
 import json
 import os
@@ -106,8 +105,7 @@ def _gh_json(*args: str):
 
 
 def projects() -> list:
-    paths = sorted(glob.glob(os.path.join(config.REPO_ROOT, "*", "config.yaml")))
-    return [config.load(os.path.basename(os.path.dirname(p))) for p in paths]
+    return [config.load(name) for name in config.project_names()]
 
 
 def branch(project) -> str:
@@ -242,7 +240,7 @@ _BASE_MOVED = "Base branch was modified"
 
 
 def wait_and_merge(branch: str, head: str, timeout: float = 1500,
-                   every: float = 20, view=None, sleep=time.sleep,
+                   every: float = 10, view=None, sleep=time.sleep,
                    now=time.monotonic) -> str:
     """Squash-merge ``branch``'s pull request once every check on ``head`` passed.
 

@@ -85,6 +85,9 @@ from llm_incremental import _call, _close, language_of  # noqa: E402
 
 PONTOON_TAG = "pontoon-rejected"
 DEFAULT_USER = "l10n-qa-bot"
+# Pontoon answers for an account under the name chosen in its profile, but names
+# the author of a comment by the internal username behind it.
+INTERNAL_USERNAMES = {DEFAULT_USER: "V44eFCZ5-QJsScR8gBcqjr9g-aQ"}
 DEFAULT_DAYS = 14
 # Pontoon refuses a range spanning more than this many days.
 MAX_DAYS = 30
@@ -133,13 +136,16 @@ def fetch(server: str, user: str, slug: str, locale: str, start, end,
 def match(record: dict, results: list[dict]) -> dict | None:
     """The Pontoon translation that is this suggestion, or None.
 
-    The text has to be equal as well as the entity: a later suggestion with
+    By ID when the record has one. Without it the text has to be equal as well as the entity: a later suggestion with
     different text on the same string is a different suggestion. Compared
     with the feed's ``preview``, which is Pontoon's simple preview -- the
     form `suggest.pontoon_preview` gives the record -- and not with
     ``value``: that is the whole message in moz-l10n's JSON model, which
     nothing here holds.
     """
+    if record.get("pontoon_pk"):
+        return next((r for r in results
+                     if r["translation_pk"] == record["pontoon_pk"]), None)
     p = record["pontoon"]
     entity = entity_of(p["key"])
     found = [r for r in results
@@ -158,7 +164,31 @@ def match(record: dict, results: list[dict]) -> dict | None:
         r.get("rejected_date"), r.get("unrejected_date")))))
 
 
-def answer(record: dict, result: dict | None) -> dict | None:
+def same_account(username: str | None, user: str) -> bool:
+    return username is not None and username in (user, INTERNAL_USERNAMES.get(user))
+
+
+def is_ours(comment: dict, user: str) -> bool:
+    """Whether ``user``, the account that sends the suggestions, wrote it.
+
+    By author and not by text: a comment whose record was lost must still not
+    read as a reviewer's.
+    """
+    return same_account((comment.get("author") or {}).get("username"), user)
+
+
+def _sent_after(record: dict) -> str:
+    return (datetime.date.fromisoformat(record["date"])
+            - datetime.timedelta(days=1)).isoformat()
+
+
+def since_sent(record: dict, result: dict) -> list[dict]:
+    """The comments on ``result`` made since ``record`` was sent."""
+    return [c for c in result.get("comments") or []
+            if (c.get("date") or "9999")[:10] >= _sent_after(record)]
+
+
+def answer(record: dict, result: dict | None, user: str = DEFAULT_USER) -> dict | None:
     """``result`` as an answer to ``record``, or None if it cannot be one.
 
     A restored translation keeps the dates and comments of its earlier life,
@@ -166,16 +196,17 @@ def answer(record: dict, result: dict | None) -> dict | None:
     text. A review dated before the suggestion was sent answered something
     else, and a comment from then explains something else. One day of slack:
     the record's date is the runner's, Pontoon's is UTC.
+
+    Our own comment (`pontoon_comment`) is left out: taken for the reviewer's,
+    it would be recorded as the reason for rejecting what it argues for.
     """
     if result is None:
         return None
-    sent = (datetime.date.fromisoformat(record["date"])
-            - datetime.timedelta(days=1)).isoformat()
     status = result["status"]
-    if status in ANSWERED and (result.get(f"{status}_date") or result["date"])[:10] < sent:
+    if status in ANSWERED and (result.get(f"{status}_date") or result["date"])[:10] < _sent_after(record):
         return None
-    return dict(result, comments=[c for c in result.get("comments") or []
-                                  if (c.get("date") or "9999")[:10] >= sent])
+    return dict(result, comments=[c for c in since_sent(record, result)
+                                  if not is_ours(c, user)])
 
 
 # --- deciding --------------------------------------------------------------------
@@ -346,10 +377,15 @@ def reconcile(project, locale: str, *, l10n_dir: str, source_dir: str,
         results[(server, slug)] = fetch(server, user, slug, locale, start, end,
                                         token, get=get)
 
-    decided = []
+    decided, identified = [], False
     for record in records:
         server, slug = record["pontoon"]["server"], record["pontoon"]["project"]
-        found = answer(record, match(record, results[(server, slug)]))
+        matched = match(record, results[(server, slug)])
+        if matched and not record.get("pontoon_pk"):
+            record["pontoon_pk"] = matched["translation_pk"]
+            record["pontoon_url"] = matched.get("url", "")
+            identified = True
+        found = answer(record, matched, user)
         now = current(record)
         change = decide(record, found, now,
                         open_by_string.get((record["file"], record["string_id"]), set()))
@@ -402,7 +438,7 @@ def reconcile(project, locale: str, *, l10n_dir: str, source_dir: str,
     if write:
         removed = dismiss.remove(path, to_remove)
         added = dismiss.append(path, to_add)
-        if decided:
+        if decided or identified:
             tracker.save(tpath, data)
         if removed or added:
             log(f"  {os.path.relpath(path, config.REPO_ROOT)}: "

@@ -7,6 +7,7 @@ second project means adding a sibling directory, not touching this module.
 
 from __future__ import annotations
 
+import glob
 import os
 from dataclasses import dataclass
 from fnmatch import fnmatch
@@ -172,6 +173,12 @@ class Project:
             return ""
         with open(path, encoding="utf-8") as fh:
             return fh.read()
+
+
+def project_names() -> list[str]:
+    """Every project: the directories with a ``config.yaml``."""
+    return sorted(os.path.basename(os.path.dirname(p))
+                  for p in glob.glob(os.path.join(REPO_ROOT, "*", "config.yaml")))
 
 
 def load(project: str = "firefox", root: str | None = None) -> Project:

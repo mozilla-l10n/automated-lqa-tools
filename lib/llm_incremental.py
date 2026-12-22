@@ -13,8 +13,10 @@ all is caught by ``collect`` and the batch is not counted as reviewed.
 
 from __future__ import annotations
 
+import concurrent.futures
 import json
 import os
+import threading
 import time
 from dataclasses import dataclass, field
 
@@ -32,6 +34,11 @@ LANGUAGE_NAMES = {
     "ko": "Korean", "hu": "Hungarian", "fi": "Finnish", "da": "Danish",
     "el": "Greek", "uk": "Ukrainian", "vi": "Vietnamese", "id": "Indonesian",
 }
+
+
+# Batches asked at once for one locale. The workflows run several locales at
+# a time on the same API key, so this multiplies by their `max-parallel`.
+REVIEW_WORKERS = 3
 
 
 class Usage:
@@ -188,7 +195,11 @@ def review(project, locale, keys, l10n, source, log=print) -> tuple[list[Finding
     returned and kept: 2,900 strings is dozens of batches, and throwing away
     an hour of completed review because the last call timed out is both
     wasteful and, since the snapshot only advances for strings actually
-    read, unnecessary. The next run resumes at the first unread string.
+    read, unnecessary. The next run picks up the strings left unread.
+
+    Batches are asked `REVIEW_WORKERS` at a time and their answers handled in
+    order, so the result does not depend on which came back first. After a
+    failure no new batch starts; the ones already on their way are kept.
     """
     usage = Usage()
     progress = Progress()
@@ -233,23 +244,41 @@ def review(project, locale, keys, l10n, source, log=print) -> tuple[list[Finding
     keys = list(keys)
     batches = [keys[i : i + batch_size] for i in range(0, len(keys), batch_size)]
     out: list[Finding] = []
-    for index, batch_keys in enumerate(batches, 1):
+    failed = threading.Event()
+
+    def ask(index, batch_keys):
+        """The reply, "" if nothing in the batch needs one, None if not asked."""
         body = render_batch(batch_keys, l10n, source, keep_identical)
         if not body.strip():
+            return ""
+        if failed.is_set():
+            return None
+        log(f"    batch {index}/{len(batches)} ({len(batch_keys)} strings)")
+        try:
+            return _call(client, model, system, body, tool, max_tokens,
+                         effort=cfg.get("effort"))
+        except Exception:
+            failed.set()
+            raise
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=REVIEW_WORKERS) as pool:
+        replies = [pool.submit(ask, i, b) for i, b in enumerate(batches, 1)]
+    for index, (batch_keys, reply) in enumerate(zip(batches, replies), 1):
+        try:
+            response = reply.result()
+        except Exception as exc:  # noqa: BLE001 - keep what has been reviewed
+            why = f"stopped at batch {index} of {len(batches)}: {exc}"
+            progress.stopped = progress.stopped or why
+            log(f"    {why}")
+            continue
+        if response is None:
+            continue
+        if response == "":
             # Nothing in the batch needed the model -- every string in it is
             # identical to its source. Seen, as it always was.
             progress.reviewed.update(batch_keys)
             progress.trusted.update(batch_keys)
             continue
-        log(f"    batch {index}/{len(batches)} ({len(batch_keys)} strings)")
-        try:
-            response = _call(client, model, system, body, tool, max_tokens,
-                             effort=cfg.get("effort"))
-        except Exception as exc:  # noqa: BLE001 - keep what has been reviewed
-            progress.stopped = f"stopped at batch {index} of {len(batches)}: {exc}"
-            log(f"    {progress.stopped}")
-            log(f"    keeping {len(progress.reviewed):,} string(s) already reviewed")
-            break
         usage.add(response)
         found, malformed, ok = collect(response.content, locale, l10n)
         out.extend(found)
@@ -267,6 +296,8 @@ def review(project, locale, keys, l10n, source, log=print) -> tuple[list[Finding
             log("      the reply carried no readable findings list "
                 f"(stop_reason: {getattr(response, 'stop_reason', None)}); "
                 "this batch is not counted as reviewed and will be retried")
+    if progress.stopped:
+        log(f"    keeping {len(progress.reviewed):,} string(s) already reviewed")
     return out, usage, progress
 
 

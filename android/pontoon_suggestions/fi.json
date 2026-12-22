@@ -26,7 +26,15 @@
    "text": "Lisäosan %1$s asennuksen poistaminen epäonnistui",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516735,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox-for-android/mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml/?string=207399",
+   "reviewer_note": "The current translation has no space between \"Lisäosan\" and the add-on name placeholder, so it shows as \"Lisäosan<name>\". The suggestion adds the space.",
+   "posted_comment": {
+    "id": 33596,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -52,7 +60,15 @@
    "text": "Jatka siitä, mihin jäit",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516736,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=327908",
+   "reviewer_note": "The current translation has no comma before the relative clause \"mihin jäit\". The suggestion adds it: \"Jatka siitä, mihin jäit\".",
+   "posted_comment": {
+    "id": 33597,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -78,7 +94,15 @@
    "text": "Jos sallittu, yksityiset välilehdet ovat näkyvissä, kun useita sovelluksia on avoinna",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516737,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=215020",
+   "reviewer_note": "The current translation has no comma before the subordinate clause that starts with \"kun\". The suggestion adds it: \"näkyvissä, kun useita sovelluksia\".",
+   "posted_comment": {
+    "id": 33598,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -104,7 +128,15 @@
    "text": "Valitse, mitä synkronoidaan",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516738,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=197469",
+   "reviewer_note": "The current translation has no comma before the subordinate clause \"mitä synkronoidaan\". The suggestion adds it: \"Valitse, mitä synkronoidaan\".",
+   "posted_comment": {
+    "id": 33599,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -130,7 +162,15 @@
    "text": "Hallitse, mitä kaikille yhdistetyille laitteillesi synkronoidaan",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516739,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=340969",
+   "reviewer_note": "The current translation has no comma before the subordinate clause that starts with \"mitä\". The suggestion adds it: \"Hallitse, mitä…\".",
+   "posted_comment": {
+    "id": 33600,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

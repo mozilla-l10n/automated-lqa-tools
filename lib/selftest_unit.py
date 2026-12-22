@@ -636,6 +636,21 @@ def run(suite) -> None:
     check(result["error"] == 500 and len(sent) == 1 and waits == [],
           "any other failure is not sent again: Pontoon may have stored part of it")
 
+    waits, answers = [], [_http(429, "5"), _Resp(b'{"a": 1}')]
+
+    def _opening(req, timeout=None):
+        a = answers.pop(0)
+        if isinstance(a, Exception):
+            raise a
+        return a
+    real_open, _ur.urlopen = _ur.urlopen, _opening
+    try:
+        got = _sg_post._get_json("https://pontoon.invalid/x", "tok", sleep=waits.append)
+    finally:
+        _ur.urlopen = real_open
+    check(got == {"a": 1} and waits == [5],
+          "a throttled read is waited out, not taken for a string Pontoon lacks")
+
     suite.section("A group picks the strings, and each string brings all its findings")
     # fy-NL `page-info-page`: a group-E run fixed its E finding and sent
     # that, and its C finding ('syd' for 'side') was never in front of the
@@ -953,6 +968,161 @@ def run(suite) -> None:
     check(pr.decide(dict(rec, status="rejected", outcome="dismissed"),
                     res("rejected"), "vecchio", {"f1"}) is None,
           "an outcome already recorded is not decided again")
+
+    # Our comment argues for the suggestion. Read as the reviewer's, it would
+    # become the reason it was rejected, in dismissed.txt and in the proposals.
+    # The author is the internal username, as Pontoon returned it for the first
+    # one posted (Focus fi `about_content`, 2026-12-22), not `l10n-qa-bot`.
+    mine = {"author": {"username": "V44eFCZ5-QJsScR8gBcqjr9g-aQ"}, "date": "2026-10-10T00:00:05Z",
+            "content": "<p>Double space.</p>"}
+    alone = pr.decide(rec, pr.answer(rec, res("rejected", comments=[mine])), "vecchio", {"f1"})
+    check(alone["comment"] == "" and alone["needs_reason"],
+          "our own comment on a rejected suggestion is not the reviewer's reason")
+    both = pr.answer(rec, res("rejected", comments=[mine, new]))
+    check(pr.comment_text(both) == "y: no", "and a reviewer's reply to it still is")
+    by_id = dict(rec, pontoon_pk=7)
+    check(pr.match(by_id, [res("rejected"), dict(res("approved", preview="altro"),
+                                                 translation_pk=7)])["translation_pk"] == 7
+          and pr.match(by_id, [res("rejected")]) is None,
+          "with an ID, the ID decides, not the text")
+
+    suite.section("Batches asked together are handled as if asked in turn")
+    import threading
+    import time as _time
+
+    class _Msg:
+        content, usage, stop_reason = [], None, "end_turn"
+
+    def reviewing(answer_for, n=6):
+        keys = [("a", f"s{i}") for i in range(n)]
+        corpus = {k: k for k in keys}
+        asked, lock = [], threading.Lock()
+
+        def call(client, model, system, body, *a, **kw):
+            with lock:
+                asked.append(body)
+            return answer_for(body)
+
+        class _P:
+            llm = {"model": "m", "batch_size": 1}
+            supports_agent_baseline = False
+
+            def is_variant(self, locale):
+                return False
+        fakes = {"_call": call, "_schema": lambda p: {}, "system_prompt": lambda *a: "",
+                 "render_batch": lambda ks, *a: ks[0][1],
+                 "collect": lambda content, *a: (list(content), 0, True)}
+        saved = {k: getattr(llm, k) for k in fakes}
+        key = os.environ.get("ANTHROPIC_API_KEY")
+        os.environ["ANTHROPIC_API_KEY"] = "unit-test"
+        real_add, llm.Usage.add = llm.Usage.add, lambda self, r: None
+        try:
+            for k, v in fakes.items():
+                setattr(llm, k, v)
+            out, _, progress = llm.review(_P(), "it", keys, corpus, corpus, log=lambda *_: None)
+        finally:
+            for k, v in saved.items():
+                setattr(llm, k, v)
+            llm.Usage.add = real_add
+            if key is None:
+                del os.environ["ANTHROPIC_API_KEY"]
+            else:
+                os.environ["ANTHROPIC_API_KEY"] = key
+        return out, progress, asked
+
+    def slow_first(body):
+        m = _Msg()
+        m.content = [body]
+        _time.sleep(0.05 if body == "s0" else 0)
+        return m
+    out, progress, _ = reviewing(slow_first)
+    check(out == [f"s{i}" for i in range(6)] and len(progress.reviewed) == 6
+          and not progress.stopped, "findings keep batch order whichever answer comes first")
+
+    def broken(body):
+        if body == "s1":
+            raise RuntimeError("down")
+        _time.sleep(0.05)
+        return slow_first(body)
+    out, progress, asked = reviewing(broken, n=12)
+    check(("a", "s1") not in progress.reviewed and "batch 2 of 12" in progress.stopped
+          and len(asked) < 12 and {k[1] for k in progress.reviewed} == set(asked) - {"s1"},
+          "a failure starts no new batch, keeps those in flight, and marks only answered ones read")
+
+    suite.section("A comment follows its suggestion, once, and never costs it")
+    import json
+
+    import pontoon_comment as pc
+    answered = {"created": 1, "restored": 1, "unchanged": 1,
+                "translations": [{"key": ["a", "s"], "id": 7}, {"key": ["t"], "id": 8}]}
+    check(suggest.stored_id(answered, ("a", "s")) == 7
+          and suggest.stored_id(answered, ["s"]) is None
+          and suggest.stored_id({"error": 500}, ["s"]) is None,
+          "the ID is the one for the whole key; an unchanged string has none")
+
+    def noted(**kw):
+        return dict(rec, pontoon_pk=7, reviewer_note="Double space.", **kw)
+
+    def sending(records, answers, **kw):
+        bodies, saves = [], []
+
+        def post(url, body, ctype, token, log=None):
+            bodies.append((url, json.loads(body)))
+            a = answers.pop(0)
+            if isinstance(a, Exception):
+                raise a
+            return a
+        left = pc.send(records, "t", lambda: saves.append(1), post=post,
+                       log=lambda *_: None, **kw)
+        return left, bodies, saves
+
+    ok = {"id": 3, "author": {"username": pr.DEFAULT_USER}, "date": "2026-10-10T00:00:05Z"}
+    one = noted()
+    left, bodies, saves = sending([one], [ok])
+    internal = dict(ok, author=mine["author"])
+    check(sending([noted(), noted()], [internal, internal], user=pr.DEFAULT_USER)[0] == 0,
+          "the bot's internal username is the bot, not another account")
+    check(left == 0 and len(saves) == 1 and bodies == [(
+        "https://p/api/v2/translation-comment/",
+        {"translation": 7, "content": "Double space.", "notify": False})]
+          and one["posted_comment"] == {"id": 3, "author": pr.DEFAULT_USER, "date": "2026-10-10"},
+          "a comment is posted on the stored translation without notifying, and recorded")
+    check(sending([one], [])[1] == [], "and is not posted twice")
+    check(sending([dict(rec, reviewer_note="x"), dict(rec, pontoon_pk=7),
+                   dict(noted(), status="approved")], [])[1] == [],
+          "nothing is posted without an ID, without a note, or once it is reviewed")
+    two = [noted(), noted()]
+    left, bodies, _ = sending(two, [{"error": 404, "detail": ""}, ok])
+    check(left == 1 and len(bodies) == 2 and "posted_comment" not in two[0],
+          "a refused comment is counted and the next one still goes out")
+    left, bodies, _ = sending([noted(), noted()], [TimeoutError("slow")])
+    check(left == 2 and len(bodies) == 1,
+          "a timeout is not fatal, and stops the rest rather than repeating it")
+    wrong = noted()
+    try:
+        sending([wrong, noted()], [dict(ok, author={"username": "someone"}), ok],
+                user=pr.DEFAULT_USER)
+        stopped = False
+    except SystemExit:
+        stopped = True
+    check(stopped and wrong["posted_comment"]["author"] == "someone",
+          "another account's token stops at the first comment, which stays recorded")
+
+    fresh, seen_, reviewed, gone = (dict(rec), dict(rec, string_id="b"),
+                                    dict(rec, string_id="c"), dict(rec, string_id="d"))
+    for r, k in ((seen_, "b"), (reviewed, "c"), (gone, "d")):
+        r["pontoon"] = dict(rec["pontoon"], key=[k])
+    wanting, _ = pc.catch_up([fresh, seen_, reviewed, gone], [
+        res("unreviewed"),
+        dict(res("unreviewed", comments=[mine], entity="b"), translation_pk=2),
+        dict(res("rejected", entity="c"), translation_pk=3)], pr.DEFAULT_USER)
+    check(wanting == [fresh] and fresh["pontoon_pk"] == 1,
+          "catching up fills in the ID and wants a comment on what is unreviewed")
+    check(seen_["posted_comment"]["date"] == "2026-10-10",
+          "our comment found in Pontoon is recorded, not repeated")
+    check(reviewed["pontoon_pk"] == 3 and reviewed["status"] == "pending",
+          "a reviewed one gets its ID only: recording the review is not done here")
+    check("pontoon_pk" not in gone, "and one Pontoon does not list is left as it was")
 
     span = pr.windows(datetime.date(2026, 8, 1), datetime.date(2026, 10, 30))
     check(len(span) == 3 and all((b - a).days <= pr.MAX_DAYS for a, b in span)

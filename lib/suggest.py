@@ -16,6 +16,10 @@ Three steps, each a subcommand, run in order:
     gave for fixing it anyway -- typically the same defect spotted in a
     neighbour the reviewer missed. Without it, ``diff`` refuses the edit.
 
+``note``
+    Records the comment posted on a string's suggestion, telling the reviewer
+    why it was made (`pontoon_comment`).
+
 ``diff``
     Compares the copies with the clone and lists every string that changed,
     with the finding it addresses. Fails on an edit that does not parse,
@@ -39,6 +43,7 @@ for the locale, and land unreviewed: nothing is approved or rejected.
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import datetime
 import glob
 import json
@@ -82,24 +87,40 @@ from moz.l10n.model import (  # noqa: E402
 from moz.l10n.resource import parse_resource, serialize_resource  # noqa: E402
 
 DEFAULT_SERVER = "https://pontoon.mozilla.org"
-# Pontoon throttles uploads per user: 30 a minute and 180 an hour
-# (`upload_burst` / `upload_sustained` in pontoon/settings/base.py, the
-# defaults production runs). The pause keeps well under the minute limit.
-# The hourly one is not paced for: a full run has gone past 180 in an hour
-# without a refusal, because Pontoon counts in a per-process cache. When it
-# does refuse, the answer is a 429 with Retry-After, and `_post` waits that
-# long and sends the same file again: a 429 means nothing was stored, so a
-# second send cannot duplicate anything. A call refused by the hourly limit
-# still uses one of the minute's, which is why the pause stays.
-UPLOAD_PAUSE_SECONDS = 2.5
+# Pontoon throttles per user: 30 uploads a minute and 180 an hour, 60 comments
+# a minute and 600 an hour (`*_burst` / `*_sustained` in
+# pontoon/settings/base.py, the defaults production runs). Nothing is paced for
+# that: a refusal is a 429 with Retry-After, and `_post` waits that long and
+# sends the same thing again. A 429 means nothing was stored, so a second send
+# cannot duplicate anything. If the logs fill with "throttled by Pontoon", lower
+# `max-parallel` in pontoon-suggestions.yml first.
 # Throttled sends of one file before it is given up as `NOT STORED`, and the
 # longest single wait honoured: four of these fit inside the job's timeout.
 UPLOAD_THROTTLE_RETRIES = 4
 UPLOAD_THROTTLE_MAX_WAIT = 900
+# Strings compared with Pontoon at once before an upload; reads only.
+VERIFY_WORKERS = 4
 # Pontoon lists at most 100 failed and 100 undefined keys per response, so a
 # larger upload could reject strings it never names. Kept at that size, every
 # refusal is listed and `refused` can answer for each string.
 UPLOAD_MAX_STRINGS = 100
+
+
+# Shown to the model as JSON escapes: raw, they are invisible in the prompt
+# and the model is told to write them back the same way.
+_INVISIBLE = {
+    " ": "\\u00a0", " ": "\\u202f", " ": "\\u2009",
+    "​": "\\u200b", "‌": "\\u200c", "‍": "\\u200d",
+    "‎": "\\u200e", "‏": "\\u200f", "⁠": "\\u2060",
+}
+
+
+def shown(value) -> str:
+    """``value`` as JSON for a prompt, invisible characters escaped."""
+    text = json.dumps(value, ensure_ascii=False, indent=1)
+    for char, escape in _INVISIBLE.items():
+        text = text.replace(char, escape)
+    return text
 
 
 # --- paths -------------------------------------------------------------------
@@ -508,6 +529,31 @@ def cmd_include(args) -> int:
     return 0
 
 
+# --- note --------------------------------------------------------------------
+
+def _note_key(file: str, string_id: str) -> str:
+    return f"{string_id} @ {file}"
+
+
+def cmd_note(args) -> int:
+    project = config.load(args.project)
+    wdir = work_dir(project, args.locale, args.category.upper())
+    worklist = _load_worklist(wdir)
+    keys = {(w["file"], w["string_id"])
+            for w in worklist["findings"] + worklist.get("extras", [])
+            if w["string_id"] == args.string_id and args.file in (None, w["file"])}
+    if len(keys) != 1:
+        sys.exit(f"{args.string_id}: {len(keys)} matches in the worklist"
+                 + ("; pass --file" if len(keys) > 1 else ""))
+    if not args.text.strip():
+        sys.exit("--text is empty")
+    worklist.setdefault("notes", {})[_note_key(*keys.pop())] = args.text.strip()
+    with open(os.path.join(wdir, "worklist.json"), "w", encoding="utf-8") as fh:
+        json.dump({k: v for k, v in worklist.items() if k != "_dir"}, fh,
+                  ensure_ascii=False, indent=1)
+    return 0
+
+
 # --- diff --------------------------------------------------------------------
 
 def _print_changes(found: list[dict], errors: list[str]) -> None:
@@ -548,12 +594,22 @@ def _pontoon_target(project, rel: str) -> tuple[str, str]:
     sys.exit(f"no Pontoon project in {project.name}/config.yaml matches {rel}")
 
 
-def _get_json(url: str, token: str | None):
+def _get_json(url: str, token: str | None, *, sleep=time.sleep):
+    """One read. A 429 is waited out: failing would drop the string it is for."""
     req = urllib.request.Request(url, headers={"Accept": "application/json"})
     if token:
         req.add_header("Authorization", f"Bearer {token}")
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return json.load(resp)
+    for attempt in range(UPLOAD_THROTTLE_RETRIES + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as exc:
+            if exc.code != 429 or attempt == UPLOAD_THROTTLE_RETRIES:
+                raise
+            wait = _retry_after(exc.headers.get("Retry-After") if exc.headers else None)
+            print(f"  throttled by Pontoon on a read; trying again in {wait}s")
+            sleep(wait)
+    raise AssertionError("unreachable")
 
 
 def pontoon_current(server: str, slug: str, resource: str, key: list, locale: str,
@@ -667,6 +723,7 @@ def upload(project, locale: str, wdir: str, found: list[dict], *, server: str,
     skipped = []
     records = [s for t in (tracker.open_for(project, locale)[1], *known)
                for s in t["suggestions"]]
+    wanted = []
     for c in found:
         why = tracker.blocked(
             records, (c["file"], c["string_id"]), c["fids"],
@@ -676,11 +733,13 @@ def upload(project, locale: str, wdir: str, found: list[dict], *, server: str,
             skipped.append((c, f"{why}; listed in "
                                f"{os.path.relpath(tracker.path(project, locale))}"))
             continue
-        slug, resource = _pontoon_target(project, c["file"])
-        if verify:
-            current, why = pontoon_current(
-                server, slug, resource, c["key"], locale, token
-            )
+        wanted.append((c, *_pontoon_target(project, c["file"])))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=VERIFY_WORKERS) as pool:
+        reads = [pool.submit(pontoon_current, server, slug, resource, c["key"], locale, token)
+                 if verify else None for c, slug, resource in wanted]
+    for (c, slug, resource), read in zip(wanted, reads):
+        if read:
+            current, why = read.result()
             if current is None:
                 skipped.append((c, why))
                 continue
@@ -716,9 +775,6 @@ def upload(project, locale: str, wdir: str, found: list[dict], *, server: str,
         sent.append(record)
         if not submit:
             continue
-        # Paused before every call, not between them: a caller uploading
-        # several locales in a row shares the same quota.
-        time.sleep(UPLOAD_PAUSE_SECONDS)
         body, ctype = _multipart(
             {"project": slug, "locale": locale, "resource": resource},
             filename, content.encode("utf-8"),
@@ -750,6 +806,18 @@ def refused(result: dict, key: list) -> str:
     return ""
 
 
+def stored_id(result: dict, key: list) -> int | None:
+    """The ID of the translation Pontoon created or restored for ``key``.
+
+    None when it wrote nothing: an ``unchanged`` string already had this text
+    as a translation, which may be anybody's.
+    """
+    for t in result.get("translations", []):
+        if list(t["key"]) == list(key):
+            return t["id"]
+    return None
+
+
 def _tracker_entry(worklist: dict, c: dict, record: dict, *, server: str,
                    date: str) -> dict:
     """The tracker record for change ``c``, sent in upload ``record``."""
@@ -766,6 +834,8 @@ def _tracker_entry(worklist: dict, c: dict, record: dict, *, server: str,
         source=(works or extras)[0]["source"] if works or extras else "",
         original=c["old"], text=c["new"],
         full_original=c.get("full_old", ""), full_text=c.get("full_new", ""),
+        reviewer_note=worklist.get("notes", {}).get(_note_key(*fkey), ""),
+        pontoon_pk=stored_id(record.get("result", {}), c["key"]),
     )
 
 
@@ -791,15 +861,25 @@ def cmd_upload(args) -> int:
     tpath, recorded = tracker.open_for(project, args.locale)
     today = datetime.date.today().isoformat()
 
+    import pontoon_comment  # it imports this module
+
+    bare = [c["string_id"] for c in found
+            if not worklist.get("notes", {}).get(_note_key(c["file"], c["string_id"]))]
+    if bare:
+        print(f"NO COMMENT WRITTEN for {', '.join(bare)}; add one with `note`")
+
     def on_sent(record: dict) -> None:
+        stored = []
         for c in record["items"]:
             why = refused(record["result"], c["key"])
             if why:
                 print(f"  NOT STORED {c['string_id']}: {why}")
                 continue
-            tracker.add(recorded, _tracker_entry(
-                worklist, c, record, server=args.server, date=today))
+            new = _tracker_entry(worklist, c, record, server=args.server, date=today)
+            if tracker.add(recorded, new):
+                stored.append(new)
         tracker.save(tpath, recorded)
+        pontoon_comment.send(stored, token, lambda: tracker.save(tpath, recorded))
 
     sent = upload(project, args.locale, wdir, found, server=args.server,
                   token=token, submit=args.submit, verify=not args.no_verify,
@@ -937,7 +1017,7 @@ def main() -> int:
         "backfill", help="record suggestions already submitted, from work/suggestions")
     backfill.add_argument("--write", action="store_true",
                           help="save the records; without it, only report")
-    for name in ("prepare", "include", "diff", "upload"):
+    for name in ("prepare", "include", "note", "diff", "upload"):
         p = sub.add_parser(name)
         p.add_argument("--project", required=True)
         p.add_argument("--locale", required=True)
@@ -952,6 +1032,11 @@ def main() -> int:
             p.add_argument("--file", help="reference path, if the id is not unique")
             p.add_argument("--reason", required=True,
                            help="why it is being fixed without a finding")
+        if name == "note":
+            p.add_argument("--string-id", required=True)
+            p.add_argument("--file", help="reference path, if the id is not unique")
+            p.add_argument("--text", required=True,
+                           help="comment for the Pontoon reviewer: what is wrong and what changed")
         if name == "upload":
             p.add_argument("--server", default=DEFAULT_SERVER)
             p.add_argument("--submit", action="store_true",
@@ -959,7 +1044,7 @@ def main() -> int:
             p.add_argument("--no-verify", action="store_true",
                            help="skip comparing each string with Pontoon first")
     args = ap.parse_args()
-    return {"prepare": cmd_prepare, "include": cmd_include, "diff": cmd_diff,
+    return {"prepare": cmd_prepare, "include": cmd_include, "note": cmd_note, "diff": cmd_diff,
             "upload": cmd_upload, "backfill": cmd_backfill}[args.command](args)
 
 

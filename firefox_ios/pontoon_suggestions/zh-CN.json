@@ -27,7 +27,15 @@
    "text": "3. 选择 *%@*",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516935,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox-for-ios/firefox-ios.xliff/?string=279537",
+   "reviewer_note": "The current translation has no space after the list number \"3.\", unlike the first and second labels. The suggestion adds the space.",
+   "posted_comment": {
+    "id": 33798,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -54,7 +62,15 @@
    "text": "关闭早于特定时间的标签页…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516936,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox-for-ios/firefox-ios.xliff/?string=317800",
+   "reviewer_note": "The current translation drops the trailing ellipsis from the source menu title. The suggestion adds \"…\" back at the end.",
+   "posted_comment": {
+    "id": 33799,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -81,7 +97,15 @@
    "text": "我们的赞助商与您的隐私",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516932,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox-for-ios/firefox-ios.xliff/?string=243954",
+   "reviewer_note": "The current translation uses a fullwidth ampersand \"＆\" where Chinese would normally use a conjunction. The suggestion replaces it with \"与\".",
+   "posted_comment": {
+    "id": 33800,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -108,7 +132,15 @@
    "text": "地址无效，因此 Firefox 无法打开该页面。",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516933,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox-for-ios/firefox-ios.xliff/?string=159349",
+   "reviewer_note": "The current translation has no space between the Chinese text and the Latin brand name \"Firefox\". The suggestion adds a space before \"Firefox\", so the spacing matches the space after it.",
+   "posted_comment": {
+    "id": 33801,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -135,7 +167,15 @@
    "text": "您的密码受到面容 ID、触控 ID 或设备密码保护。",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516934,
+   "pontoon_url": "https://pontoon.mozilla.org/zh-CN/firefox-for-ios/firefox-ios.xliff/?string=246172",
+   "reviewer_note": "The current translation has no space between \"触控 ID\" and \"或设备密码\". The suggestion adds one, so the spacing is the same as in \"面容 ID\".",
+   "posted_comment": {
+    "id": 33802,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

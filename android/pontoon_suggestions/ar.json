@@ -26,7 +26,15 @@
    "text": "%1$s، %2$d من %3$d",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516710,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox-for-android/mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml/?string=300192",
+   "reviewer_note": "The current translation has an extra comma between the position number and \"من\" (of). The suggestion removes it, so it reads \"%2$d من %3$d\" like the source.",
+   "posted_comment": {
+    "id": 33588,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -52,7 +60,15 @@
    "text": "في %1$s",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516711,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox-for-android/mozilla-mobile/android-components/components/feature/downloads/src/main/res/values/strings.xml/?string=317795",
+   "reviewer_note": "The current translation has no space between \"في\" and the placeholder, so the word runs into the time value. The suggestion adds a space.",
+   "posted_comment": {
+    "id": 33589,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -78,7 +94,15 @@
    "text": "إغلاق التبويب \"%s\"",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516713,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=204937",
+   "reviewer_note": "The current translation puts curly quotes (” “) around the tab title, but the locale convention is straight double quotes. The suggestion swaps them for straight quotes.",
+   "posted_comment": {
+    "id": 33590,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -104,7 +128,15 @@
    "text": "%1$s / %2$s • قيد الانتظار",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516714,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=320500",
+   "reviewer_note": "The current translation has no space after the slash between the two sizes. The suggestion adds one to match the source format \"%1$s / %2$s\".",
+   "posted_comment": {
+    "id": 33591,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -130,7 +162,15 @@
    "text": "هل أنت متأكد من أنك تريد تعطيل الإصلاحات؟",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516715,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=323417",
+   "reviewer_note": "The current translation has a double space between \"تريد\" and \"تعطيل\". The suggestion changes it to a single space.",
+   "posted_comment": {
+    "id": 33592,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

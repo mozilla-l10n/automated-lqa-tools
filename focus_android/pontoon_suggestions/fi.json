@@ -26,7 +26,15 @@
    "text": "<p>%1$s asettaa sinut ohjaimiin.</p>\n<p>Käytä sitä yksityiseen selaamiseen:\n<ul>\n<li>Hae ja selaa suoraan sovelluksessa</li>\n<li>Estä seuranta (tai muokkaa asetuksia salliaksesi seuraimet)</li>\n<li>Poista evästeet ja haku- sekä selaushistoria</li>\n</ul> </p>\n<p>%1$s on Mozillan kehittämä. Tehtävämme on edesauttaa tervettä, avointa Internetiä.<br/>\n<a href=\"%2$s\">Lue lisää</a></p>",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516827,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/focus-for-android/mozilla-mobile/focus-android/app/src/main/res/values/strings.xml/?string=224023",
+   "reviewer_note": "The mission sentence \"Tehtävämme on edesauttaa tervettä, avointa Internetiä\" has no full stop before the <br/>, but the source ends it with one. The suggestion adds the missing period after \"Internetiä\".",
+   "posted_comment": {
+    "id": 33587,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

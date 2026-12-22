@@ -1203,7 +1203,15 @@
    "text": "Partagez avec les partenaires en technologies marketing de Mozilla la façon dont vous avez découvert Firefox et le fait que vous l’utilisez.",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613444,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=315223",
+   "reviewer_note": "The current text means \"tell the story of your discovery of Firefox and explain that you use it with Mozilla's marketing partners\". That turns a data-sharing setting into storytelling and attaches \"with the partners\" to \"use it\". The suggestion says \"Partagez avec les partenaires…\" so the partners are who the information is shared with, matching the source.",
+   "posted_comment": {
+    "id": 33601,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

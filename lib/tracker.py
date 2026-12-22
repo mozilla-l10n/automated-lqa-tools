@@ -22,10 +22,16 @@ Only suggestions Pontoon actually stored are recorded, each with its review
 ``status`` (``pending`` until Pontoon answers), the ``status_date`` it last
 changed and an optional ``comment``, typically why it was rejected.
 
+``pontoon_pk`` is the ID of the translation in Pontoon, from the answer to
+the upload. ``reviewer_note`` is what we tell the reviewer about the
+suggestion, and ``posted_comment`` (``id``, ``author``, ``date``) says it was
+posted there; see ``pontoon_comment.py``. ``comment`` is the other direction,
+what the reviewer told us.
+
 ``pontoon_review.py`` moves ``status`` on, from Pontoon's own record of the
 review, and adds what it did about it: ``outcome`` (``approved``,
 ``adopted``, ``moved``, ``kept``, ``dismissed`` or ``obsolete``), a ``note``
-saying why, ``pontoon_pk``/``pontoon_url``, and for a dismissal the
+saying why, ``pontoon_url``, a ``pontoon_pk`` the upload did not give, and for a dismissal the
 ``dismissal`` line it wrote. Records written before that have none of these
 fields; read them with ``.get``.
 """
@@ -37,7 +43,6 @@ import os
 import subprocess
 
 TRACKER_DIR = "pontoon_suggestions"
-STATUSES = ("pending", "approved", "rejected")
 
 
 def path(project, locale: str) -> str:
@@ -102,7 +107,8 @@ def blocked(records: list[dict], key: tuple, fids, *, now: tuple | None = None,
 def entry(*, date: str, group: str, file: str, string_id: str, server: str,
           slug: str, resource: str, key: list, fids: list[str],
           findings: list[str], source: str, original: str, text: str,
-          full_original: str = "", full_text: str = "") -> dict:
+          full_original: str = "", full_text: str = "",
+          reviewer_note: str = "", pontoon_pk: int | None = None) -> dict:
     full = ({"full_original": full_original, "full_text": full_text}
             if (full_original or original, full_text or text) != (original, text)
             else {})
@@ -122,6 +128,8 @@ def entry(*, date: str, group: str, file: str, string_id: str, server: str,
         "status": "pending",
         "status_date": date,
         "comment": "",
+        **({"reviewer_note": reviewer_note} if reviewer_note else {}),
+        **({"pontoon_pk": pontoon_pk} if pontoon_pk else {}),
     }
 
 

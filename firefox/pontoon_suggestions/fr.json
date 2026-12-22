@@ -977,7 +977,15 @@
    "full_text": ".accesskey = O\n.label = Utiliser dans la console",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613322,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/devtools/client/inspector.ftl/?string=346381",
+   "reviewer_note": "The source says \"Use in Console\", but \"Ouvrir dans la console\" means \"Open in Console\", which is a different action. The suggestion changes it to \"Utiliser dans la console\" and keeps the access key O.",
+   "posted_comment": {
+    "id": 33706,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1005,7 +1013,15 @@
    "full_text": ".title = Nommer les éléments selon les grandes catégories auxquelles ils appartiennent",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613325,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/devtools/client/memory.ftl/?string=346607",
+   "reviewer_note": "\"Label objects\" was translated as \"Regrouper les éléments\", which means \"group items\". The suggestion uses \"Nommer\" so the text is about labelling the objects by category, not grouping them.",
+   "posted_comment": {
+    "id": 33707,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1151,7 +1167,15 @@
    "text": "encadré",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613333,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/dom/dom/accessible.ftl/?string=347186",
+   "reviewer_note": "This is the MathML \"enclosed\" role (menclose), but \"entre parenthèses\" names a different notation. The suggestion changes it to \"encadré\".",
+   "posted_comment": {
+    "id": 33708,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1207,7 +1231,15 @@
    "text": "bouton fléché",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613332,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/dom/dom/accessible.ftl/?string=347164",
+   "reviewer_note": "\"Bouton à deux positions\" describes a two-position toggle, not a spin button. The suggestion changes it to \"bouton fléché\".",
+   "posted_comment": {
+    "id": 33709,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1263,7 +1295,15 @@
    "text": "Flèche bas",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613335,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/toolkit/toolkit/global/keys.ftl/?string=346443",
+   "reviewer_note": "The left and right arrow keys keep \"Flèche\" in their names, but this one is just \"Bas\". The suggestion changes it to \"Flèche bas\" to match them.",
+   "posted_comment": {
+    "id": 33710,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1289,7 +1329,15 @@
    "text": "Inser",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613336,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/toolkit/toolkit/global/keys.ftl/?string=346454",
+   "reviewer_note": "The current text is the English \"Insert\". The suggestion uses \"Inser\", the label on French keyboards.",
+   "posted_comment": {
+    "id": 33711,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1315,7 +1363,15 @@
    "text": "Flèche haut",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613334,
+   "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/toolkit/toolkit/global/keys.ftl/?string=346442",
+   "reviewer_note": "The left and right arrow keys keep \"Flèche\" in their names, but this one is just \"Haut\". The suggestion changes it to \"Flèche haut\" to match them.",
+   "posted_comment": {
+    "id": 33712,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",

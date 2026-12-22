@@ -27,7 +27,15 @@
    "text": "Valitse, mitä näytetään kotisivuna.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516876,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox-for-ios/firefox-ios.xliff/?string=243959",
+   "reviewer_note": "Finnish needs a comma before the subordinate clause that starts with \"mitä\". The suggestion adds it: \"Valitse, mitä näytetään kotisivuna.\"",
+   "posted_comment": {
+    "id": 33785,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -54,7 +62,15 @@
    "text": "Valitse, mitä Firefoxin kotisivulla on.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516877,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox-for-ios/firefox-ios.xliff/?string=243957",
+   "reviewer_note": "Finnish needs a comma before the subordinate clause that starts with \"mitä\". The suggestion adds it: \"Valitse, mitä Firefoxin kotisivulla on.\"",
+   "posted_comment": {
+    "id": 33786,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

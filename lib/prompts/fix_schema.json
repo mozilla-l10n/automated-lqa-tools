@@ -57,9 +57,13 @@
                 },
                 "required": ["fid", "verdict", "reason"]
               }
+            },
+            "comment": {
+              "type": "string",
+              "description": "Comment for the Pontoon reviewer about the edits made. Empty when nothing is fixed."
             }
           },
-          "required": ["ref", "edits", "findings"]
+          "required": ["ref", "edits", "findings", "comment"]
         }
       }
     },

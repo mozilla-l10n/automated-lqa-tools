@@ -116,7 +116,15 @@
    "text": "La dirección web debe contener “https://” o “http://”",
    "status": "pending",
    "status_date": "2026-10-12",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12281761,
+   "pontoon_url": "https://pontoon.mozilla.org/es-ES/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=232144",
+   "reviewer_note": "The current translation puts straight double quotes (\") around \"https://\" and \"http://\". The source uses curly quotes, and the suggestion swaps in curly ones (“ ”) to match.",
+   "posted_comment": {
+    "id": 33593,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-10-12",
@@ -142,7 +150,15 @@
    "text": "Selecciona un idioma para administrar las preferencias de “traducir siempre” y “no traducir nunca”.",
    "status": "pending",
    "status_date": "2026-10-12",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12281762,
+   "pontoon_url": "https://pontoon.mozilla.org/es-ES/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=292106",
+   "reviewer_note": "The curly quotes are backwards: each phrase opens with ” and closes with “. The suggestion puts them the right way round: “traducir siempre” and “no traducir nunca”.",
+   "posted_comment": {
+    "id": 33594,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-10-12",
@@ -198,7 +214,15 @@
    "text": "Autocompletar en otras aplicaciones",
    "status": "pending",
    "status_date": "2026-10-12",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12281760,
+   "pontoon_url": "https://pontoon.mozilla.org/es-ES/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=228801",
+   "reviewer_note": "The current translation ends with a period, but the source title doesn't have one. The suggestion removes it.",
+   "posted_comment": {
+    "id": 33595,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

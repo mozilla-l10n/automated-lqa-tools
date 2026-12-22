@@ -27,7 +27,15 @@
    "text": "تم حذف «%@»",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516846,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox-for-ios/firefox-ios.xliff/?string=309601",
+   "reviewer_note": "The placeholder is wrapped in curly double quotes “…”, but Arabic uses guillemets. The suggestion changes them to «%@».",
+   "posted_comment": {
+    "id": 33778,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -54,7 +62,15 @@
    "text": "حُفظ في «العلامات المرجعية»",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516847,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox-for-ios/firefox-ios.xliff/?string=314270",
+   "reviewer_note": "The folder name is wrapped in curly double quotes “…”, but Arabic uses guillemets. The suggestion changes them to «العلامات المرجعية».",
+   "posted_comment": {
+    "id": 33779,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -81,7 +97,15 @@
    "text": "حُفظ في «%@»",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516848,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox-for-ios/firefox-ios.xliff/?string=314271",
+   "reviewer_note": "The placeholder is wrapped in curly double quotes “…”, but Arabic uses guillemets. The suggestion changes them to «%@».",
+   "posted_comment": {
+    "id": 33780,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -108,7 +132,15 @@
    "text": "2. انقر «تطبيق المتصفح الافتراضي»",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516843,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox-for-ios/firefox-ios.xliff/?string=220038",
+   "reviewer_note": "The option name is wrapped in curly double quotes (”…“), but Arabic uses guillemets. The suggestion changes them to «تطبيق المتصفح الافتراضي».",
+   "posted_comment": {
+    "id": 33781,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -135,7 +167,15 @@
    "text": "انتقل إلى «إعدادات الجهاز» > «Firefox». ثم اسمح لـ Firefox بالوصول إلى الكاميرا.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516844,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox-for-ios/firefox-ios.xliff/?string=243267",
+   "reviewer_note": "The quote marks don't match: the first name uses ‘…’ and the second uses the reversed ’…‘. The suggestion puts both names in guillemets: «إعدادات الجهاز» > «Firefox».",
+   "posted_comment": {
+    "id": 33782,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -162,7 +202,15 @@
    "text": "أزل الصفحة — %@",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516845,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox-for-ios/firefox-ios.xliff/?string=152655",
+   "reviewer_note": "A plain hyphen \"-\" stands where the source and Arabic conventions use an em dash. The suggestion replaces it with \"—\".",
+   "posted_comment": {
+    "id": 33783,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -189,7 +237,15 @@
    "text": "هل أردت حقًا «الانتقال إلى الرابط المنسوخ»؟",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516849,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox-for-ios/firefox-ios.xliff/?string=220676",
+   "reviewer_note": "The quoted command name uses curly double quotes (”…“), but Arabic uses guillemets. The suggestion changes them to «الانتقال إلى الرابط المنسوخ».",
+   "posted_comment": {
+    "id": 33784,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

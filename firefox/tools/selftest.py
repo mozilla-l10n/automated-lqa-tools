@@ -567,7 +567,9 @@ def run(l10n_dir, source_dir, project) -> int:
     # A batch that fails after its retries used to discard every batch
     # before it. It ends the pass now, but what was read is kept -- and,
     # just as importantly, only what was read counts as reviewed.
-    calls = {"n": 0}
+    # Batches overlap, so the one that fails is picked by its string and not
+    # by its turn, and later ones may or may not have been asked by then.
+    answered = set()
 
     class _Response:
         content = [_Block({"findings": [real]})]
@@ -575,10 +577,11 @@ def run(l10n_dir, source_dir, project) -> int:
         class usage:
             input_tokens = output_tokens = 1
 
-    def _flaky(*a, **kw):
-        calls["n"] += 1
-        if calls["n"] > 2:
+    def _flaky(client, model, system, body, *a, **kw):
+        asked = next(k for k in keys if f"vecchio {k[1]}" in body)
+        if asked == keys[2]:
             raise RuntimeError("LLM call failed after 4 attempts: timeout")
+        answered.add(asked)
         return _Response()
 
     saved_call, saved_key = _llm._call, os.environ.get("ANTHROPIC_API_KEY")
@@ -587,7 +590,7 @@ def run(l10n_dir, source_dir, project) -> int:
     os.environ["ANTHROPIC_API_KEY"] = "test"
     try:
         keys = [("a.ftl", "s")] * 0 + [(f"f{i}.ftl", f"s{i}") for i in range(5)]
-        fake_tree = {k: _Msg() for k in keys}
+        fake_tree = {k: _Msg(f"vecchio {k[1]}") for k in keys}
         fake_tree[("a.ftl", "s")] = _Msg()  # what the fake response reports
         fake_src = {k: _Msg("old") for k in keys}
         project.data["llm"] = dict(project.data.get("llm", {}), batch_size=1)
@@ -601,8 +604,9 @@ def run(l10n_dir, source_dir, project) -> int:
         else:
             os.environ["ANTHROPIC_API_KEY"] = saved_key
 
-    check(len(found) == 2, "the findings from before the failure are kept")
-    check(prog.reviewed == set(keys[:2]),
+    check(found and len(found) == len(answered),
+          "the findings from the batches that were answered are kept")
+    check(prog.reviewed == answered and keys[2] not in prog.reviewed,
           "and only the strings actually read count as reviewed, so the "
           "snapshot cannot mark the rest as seen")
     check("batch 3 of 5" in prog.stopped,

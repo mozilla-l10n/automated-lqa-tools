@@ -84,6 +84,18 @@ For each finding, edit the string in the copy under `files/`:
   `name=`/id when the fragment is not unique in the file. When showing such
   strings to the user, render them as `<ZWNJ>` and so on.
 
+Then write the comment that is posted on each suggestion, for the reviewer:
+
+```bash
+.venv/bin/python lib/suggest.py note --project android --locale fa --category E \
+    --string-id <id> --text "..."
+```
+
+One or two short sentences in English: what is wrong with the current
+translation and, unless obvious, what the edit does about it. The reviewer
+sees only the source, the translation and the suggestion, so do not mention
+findings, ids or other strings. Show the comments to the user with the diff.
+
 ## 3. Check
 
 ```bash
@@ -128,7 +140,9 @@ PONTOON_TOKEN=... .venv/bin/python lib/suggest.py upload --project android \
 Each response reports `created`, `restored` (a previously rejected identical
 suggestion was revived), `unchanged`, `failed_checks` (rejected by Pontoon's
 checks; report each) and `undefined_keys`. A log is appended to
-`uploaded.json` in the work directory, and every suggestion Pontoon stored is
+`uploaded.json` in the work directory. Comments are posted right after, and one
+that fails (`NO COMMENT`) does not affect its suggestion: `lib/pontoon_comment.py
+--submit` posts it later. Every suggestion Pontoon stored is
 recorded in `<project>/pontoon_suggestions/<locale>.json` (status `pending`).
 That file is the shared record: tell the user to commit it. Re-running is
 harmless, since identical suggestions come back as `unchanged`.

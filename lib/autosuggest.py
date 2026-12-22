@@ -12,7 +12,9 @@ gives each finding one verdict:
     change the string, leave every placeholder and markup element in place
     and parse -- and sent to Pontoon as a suggestion through ``suggest.py``'s
     upload, which first drops any string Pontoon has moved past since the
-    clone was pulled. Each suggestion Pontoon stores is recorded in
+    clone was pulled. The model also writes a comment telling the reviewer
+    why, posted on the suggestion (`pontoon_comment`). Each suggestion
+    Pontoon stores is recorded in
     ``<project>/pontoon_suggestions/<locale>.json`` with its review status,
     ``pending`` until somebody updates it.
 
@@ -71,6 +73,7 @@ import local_secrets  # noqa: E402
 import dismiss  # noqa: E402
 import findings as findings_mod  # noqa: E402
 import layout  # noqa: E402
+import pontoon_comment  # noqa: E402
 import suggest  # noqa: E402
 import tracker  # noqa: E402
 from llm_incremental import _call, _close, language_of  # noqa: E402
@@ -78,21 +81,12 @@ from llm_incremental import _call, _close, language_of  # noqa: E402
 from moz.l10n.model import PatternMessage  # noqa: E402
 from moz.l10n.resource import serialize_resource  # noqa: E402
 
-PROJECTS = ("android", "firefox", "firefox_ios", "focus_android", "mozilla_accounts")
+PROJECTS = tuple(config.project_names())
 BATCH_SIZE = 10
-# Model batches for one locale are asked concurrently. Only the Anthropic API
-# sees this: the answers are handled in batch order afterwards, and Pontoon is
-# read and written exactly as before, serially and paced. `_call` retries 429s.
+# Model batches for one locale are asked concurrently. The answers are
+# handled in batch order afterwards, and Pontoon is written to serially. `_call` retries 429s.
 MODEL_WORKERS = 4
 DISMISS_TAG = dismiss.FIXER_TAG
-
-# Shown to the model as JSON escapes: raw, they are invisible in the prompt
-# and the model is told to write them back the same way.
-_INVISIBLE = {
-    " ": "\\u00a0", " ": "\\u202f", " ": "\\u2009",
-    "​": "\\u200b", "‌": "\\u200c", "‍": "\\u200d",
-    "‎": "\\u200e", "‏": "\\u200f", "⁠": "\\u2060",
-}
 
 
 # --- dismissals --------------------------------------------------------------
@@ -184,17 +178,10 @@ _NAMES = {
 
 # --- the model ---------------------------------------------------------------
 
-def _shown(value):
-    text = json.dumps(value, ensure_ascii=False, indent=1)
-    for char, escape in _INVISIBLE.items():
-        text = text.replace(char, escape)
-    return text
-
-
 def render_batch(items: list[dict]) -> str:
     blocks = []
     for ref, item in enumerate(items, 1):
-        blocks.append(f"### String {ref}\n\n```json\n" + _shown({
+        blocks.append(f"### String {ref}\n\n```json\n" + suggest.shown({
             "ref": ref,
             "file": item["file"],
             "string_id": item["string_id"],
@@ -457,6 +444,9 @@ def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
                     skipped.append((item, f"edit refused: {why}"))
                     continue
                 item["fix_fids"] = to_fix
+                item["note"] = answer.get("comment", "").strip()
+                if not item["note"]:
+                    print(f"  no comment written for {item['string_id']}")
                 fixed.append(item)
             others = [f for f in open_findings if f.key == (item["file"], item["string_id"])
                       and f.fid not in fids]
@@ -497,6 +487,7 @@ def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
     def record(sent: dict) -> None:
         nonlocal errors
         result = sent["result"]
+        stored = []
         for c in sent["items"]:
             why = suggest.refused(result, c["key"])
             if why:
@@ -505,15 +496,20 @@ def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
                 continue
             item = source_of[(c["file"], c["string_id"])]
             used = [f for f in item["findings"] if f.fid in item["fix_fids"]]
-            tracker.add(record_data, tracker.entry(
+            stored.append(tracker.entry(
                 date=today, group="".join(sorted({f.category for f in used})),
                 file=c["file"], string_id=c["string_id"], server=args.server,
                 slug=sent["project"], resource=sent["resource"], key=c["key"],
                 fids=[f.fid for f in used], findings=[f.summary for f in used],
                 source=item["source"], original=c["old"], text=c["new"],
                 full_original=c.get("full_old", ""), full_text=c.get("full_new", ""),
+                reviewer_note=item["note"], pontoon_pk=suggest.stored_id(result, c["key"]),
             ))
+        stored = [s for s in stored if tracker.add(record_data, s)]
+        # What was sent is on disk before anything else can go wrong.
         tracker.save(tpath, record_data)
+        # A comment that fails is not an error of the run: the suggestion is in.
+        pontoon_comment.send(stored, token, lambda: tracker.save(tpath, record_data))
 
     sent = []
     if found:
@@ -687,7 +683,9 @@ def cmd_summary(args) -> int:
     for locale, entries in suggestions.items():
         items = [[f"- {_code(s['string_id'])} ({s['group']}): " + "; ".join(s["findings"]),
                   f"  - before: {_code(s['original'])}",
-                  f"  - after: {_code(s['text'])}"] for s in entries]
+                  f"  - after: {_code(s['text'])}",
+                  *([f"  - comment: {_code(s['reviewer_note'])}"]
+                    if s.get("reviewer_note") else [])] for s in entries]
         groups.append((locale, f"{project.name}/{tracker.TRACKER_DIR}/{locale}.json", items))
     sections.append(("Submitted suggestions", groups))
 

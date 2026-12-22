@@ -1483,7 +1483,15 @@
    "text": "Dovolite { $host }, da strani { $thirdParty } omogoči dostop do vaše lokacije?",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613384,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/browser/permissions.ftl/?string=346510",
+   "reviewer_note": "The current text makes { $thirdParty } the one that grants location access, but the source has { $host } giving permission to { $thirdParty }. Adding \"strani\" puts { $thirdParty } in the dative (\"da strani { $thirdParty } omogoči\"), so it becomes the one receiving access.",
+   "posted_comment": {
+    "id": 33735,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1569,7 +1577,15 @@
    "text": "{ $rate }×",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613388,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/animation-inspector.ftl/?string=345969",
+   "reviewer_note": "The current translation uses the letter \"x\". The suggestion uses the multiplication sign \"×\", as the source does.",
+   "posted_comment": {
+    "id": 33736,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1627,7 +1643,15 @@
    "full_text": ".accesskey = S\n.label = Skoči na ustvarjeno mesto",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613389,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/debugger.ftl/?string=346006",
+   "reviewer_note": "In \"mesto ustvarjeno\" the adjective comes after the noun, which sounds unnatural in a UI label. The suggestion reorders it to \"ustvarjeno mesto\".",
+   "posted_comment": {
+    "id": 33737,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1655,7 +1679,15 @@
    "full_text": ".accesskey = S\n.label = Skoči na izvirno mesto",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613390,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/debugger.ftl/?string=346007",
+   "reviewer_note": "In \"mesto izvirno\" the adjective comes after the noun, which sounds unnatural in a UI label. The suggestion reorders it to \"izvirno mesto\".",
+   "posted_comment": {
+    "id": 33738,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1683,7 +1715,15 @@
    "full_text": ".label = Sprememba atributa",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613392,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/inspector.ftl/?string=346414",
+   "reviewer_note": "This label names a breakpoint event, but \"Spremeni atribut\" is a command (\"Change attribute\"). The suggestion uses the noun phrase \"Sprememba atributa\".",
+   "posted_comment": {
+    "id": 33739,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1711,7 +1751,15 @@
    "full_text": ".label = Sprememba poddrevesa",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613391,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/inspector.ftl/?string=346413",
+   "reviewer_note": "This label names a breakpoint event, but \"Spremeni poddrevo\" is a command (\"Change subtree\"). The suggestion uses the noun phrase \"Sprememba poddrevesa\".",
+   "posted_comment": {
+    "id": 33740,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1799,7 +1847,15 @@
    "full_text": "Skupno število\n.title = Število dosegljivih objektov v tej skupini vključno s podskupinami",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613403,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/memory.ftl/?string=346661",
+   "reviewer_note": "Here \"objects\" is translated as \"predmetov\", but the matching strings use the technical term \"objektov\". The suggestion makes this string consistent with them.",
+   "posted_comment": {
+    "id": 33741,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1889,7 +1945,15 @@
    "full_text": ".title = Označi objekte po širši kategoriji, v katero spadajo",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613395,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/memory.ftl/?string=346607",
+   "reviewer_note": "\"razširjeni kategoriji\" means \"extended category\", not \"broad category\". The suggestion uses \"širši kategoriji\".",
+   "posted_comment": {
+    "id": 33742,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1945,7 +2009,15 @@
    "text": "Ustvarjanje skupnega poročila …",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613399,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/memory.ftl/?string=346626",
+   "reviewer_note": "\"Shranjevanje popisa\" means \"Saving census\", but the source says \"Generating aggregate report\". The suggestion translates the source: \"Ustvarjanje skupnega poročila …\".",
+   "posted_comment": {
+    "id": 33743,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -2035,7 +2107,15 @@
    "full_text": ".title = Zajemi posnetek",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613393,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/memory.ftl/?string=346590",
+   "reviewer_note": "\"Zajemi podatke\" means \"capture data\", while \"snapshot\" is translated as \"posnetek\" everywhere else. The suggestion uses \"Zajemi posnetek\".",
+   "posted_comment": {
+    "id": 33744,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -2093,7 +2173,15 @@
    "text": "Odznači",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613405,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/accessible.ftl/?string=346044",
+   "reviewer_note": "\"Prekliči\" means \"Cancel\", not \"Uncheck\". The suggestion uses \"Odznači\".",
+   "posted_comment": {
+    "id": 33745,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -2119,7 +2207,15 @@
    "text": "navigacija",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613406,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/accessible.ftl/?string=346060",
+   "reviewer_note": "The navigation landmark is translated as \"meni\" (menu). The suggestion uses \"navigacija\".",
+   "posted_comment": {
+    "id": 33746,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -2145,7 +2241,15 @@
    "text": "poudarek",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613408,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/accessible.ftl/?string=346087",
+   "reviewer_note": "This is the role name for the HTML mark element, but \"označi\" is an imperative verb (\"mark!\"). The suggestion uses the noun \"poudarek\".",
+   "posted_comment": {
+    "id": 33747,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -2201,7 +2305,15 @@
    "text": "Povezava s stranjo { $url } se je nepričakovano prekinila. Nekaj podatkov pa se je morda vendarle preneslo.",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613409,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/dom.ftl/?string=347198",
+   "reviewer_note": "\"uničila\" means \"was destroyed\", which is the wrong verb for a connection that ended. The suggestion uses \"prekinila\".",
+   "posted_comment": {
+    "id": 33748,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-12-14",
@@ -2227,7 +2339,15 @@
    "text": "Povezava s stranjo { $hostAndPort } se je nepričakovano prekinila. Nekaj podatkov pa se je morda vendarle preneslo.",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613410,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/toolkit/toolkit/neterror/netError.ftl/?string=347239",
+   "reviewer_note": "\"uničila\" means \"was destroyed\", which is the wrong verb for a connection that ended. The suggestion uses \"prekinila\".",
+   "posted_comment": {
+    "id": 33749,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

@@ -27,7 +27,15 @@
    "text": "Buka ‘Pengaturan’ perangkat > ‘Firefox’. Izinkan Firefox untuk mengakses kamera.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516885,
+   "pontoon_url": "https://pontoon.mozilla.org/id/firefox-for-ios/firefox-ios.xliff/?string=243267",
+   "reviewer_note": "The closing quotes after ‘Pengaturan‘ and ‘Firefox‘ are left (opening) single quotes. The suggestion changes them to right single quotes (’) so they match the source.",
+   "posted_comment": {
+    "id": 33787,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -54,7 +62,15 @@
    "text": "Ketika menekan-lama tautan",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516886,
+   "pontoon_url": "https://pontoon.mozilla.org/id/firefox-for-ios/firefox-ios.xliff/?string=306740",
+   "reviewer_note": "The source is in sentence case (\"When long-pressing links\"), but the translation capitalizes every word. The suggestion lowercases \"menekan-lama tautan\".",
+   "posted_comment": {
+    "id": 33788,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -81,7 +97,15 @@
    "text": "Hapus halaman — %@",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516887,
+   "pontoon_url": "https://pontoon.mozilla.org/id/firefox-for-ios/firefox-ios.xliff/?string=152655",
+   "reviewer_note": "The source uses an em dash (—) before the placeholder, but the translation has a plain hyphen. The suggestion restores the em dash.",
+   "posted_comment": {
+    "id": 33789,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -108,7 +132,15 @@
    "text": "Hanya untuk mengonfirmasi, Anda ingin melakukan ‘Buka Tautan Tersalin’?",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516888,
+   "pontoon_url": "https://pontoon.mozilla.org/id/firefox-for-ios/firefox-ios.xliff/?string=220676",
+   "reviewer_note": "The closing quote after \"Tersalin\" is a left single quote (‘) instead of a right single quote (’). The suggestion fixes it to match the source.",
+   "posted_comment": {
+    "id": 33790,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -135,7 +167,15 @@
    "text": "Hanya untuk mengonfirmasi, Anda ingin melakukan ‘Bersihkan Tab Pribadi’?",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516889,
+   "pontoon_url": "https://pontoon.mozilla.org/id/firefox-for-ios/firefox-ios.xliff/?string=220662",
+   "reviewer_note": "The closing quote after \"Pribadi\" is a left single quote (‘) instead of a right single quote (’). The suggestion fixes it to match the source.",
+   "posted_comment": {
+    "id": 33791,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -162,7 +202,15 @@
    "text": "Hanya untuk mengonfirmasi, Anda ingin melakukan ‘Pencarian Pribadi Baru’?",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516890,
+   "pontoon_url": "https://pontoon.mozilla.org/id/firefox-for-ios/firefox-ios.xliff/?string=220679",
+   "reviewer_note": "The closing quote after \"Baru\" is a left single quote (‘) instead of a right single quote (’). The suggestion fixes it to match the source.",
+   "posted_comment": {
+    "id": 33792,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -189,7 +237,15 @@
    "text": "Hanya untuk mengonfirmasi, Anda ingin melakukan ‘Pencarian Baru’?",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516891,
+   "pontoon_url": "https://pontoon.mozilla.org/id/firefox-for-ios/firefox-ios.xliff/?string=220677",
+   "reviewer_note": "The closing quote after \"Baru\" is a left single quote (‘) instead of a right single quote (’). The suggestion fixes it to match the source.",
+   "posted_comment": {
+    "id": 33793,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -216,7 +272,15 @@
    "text": "Ada ${count} opsi yang cocok dengan ‘Buka Tautan Tersalin’.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 8358795,
+   "pontoon_url": "https://pontoon.mozilla.org/id/firefox-for-ios/firefox-ios.xliff/?string=220665",
+   "reviewer_note": "The closing quote after \"Tersalin\" is a left single quote (‘) instead of the right single quote (’) used in the source. The suggestion fixes it.",
+   "posted_comment": {
+    "id": 33794,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -243,7 +307,15 @@
    "text": "Ada ${count} opsi yang cocok dengan ‘Bersihkan Tab Pribadi’.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516892,
+   "pontoon_url": "https://pontoon.mozilla.org/id/firefox-for-ios/firefox-ios.xliff/?string=220678",
+   "reviewer_note": "The closing quote after \"Pribadi\" is a left single quote (‘) instead of the right single quote (’) used in the source. The suggestion fixes it.",
+   "posted_comment": {
+    "id": 33795,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -270,7 +342,15 @@
    "text": "Ada ${count} opsi yang cocok dengan ‘Pencarian Pribadi Baru’.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 8358797,
+   "pontoon_url": "https://pontoon.mozilla.org/id/firefox-for-ios/firefox-ios.xliff/?string=220670",
+   "reviewer_note": "The closing quote after \"Baru\" is a left single quote (‘) instead of the right single quote (’) used in the source. The suggestion fixes it.",
+   "posted_comment": {
+    "id": 33796,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

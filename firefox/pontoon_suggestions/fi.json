@@ -28,7 +28,15 @@
    "full_text": ".label = Yritä uudelleen",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516168,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/browser/browser/aiWindowContent.ftl/?string=336440",
+   "reviewer_note": "The button says \"Yritä uudestaan\", but the instruction text tells the user to look for a different wording. The suggestion changes it to \"Yritä uudelleen\".",
+   "posted_comment": {
+    "id": 33682,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -54,7 +62,15 @@
    "text": "Siirry tiedostovalitsimessa polkuun <code>{ $permissionsPath }</code> ja valitse “Valitse”",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516169,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/browser/browser/migrationWizard.ftl/?string=341731",
+   "reviewer_note": "The text shown here is the same before and after. The issue is in the macOS variant, which uses straight double quotes while this variant uses curly quotes “ ”. The change is meant to make the quotes in the two variants match.",
+   "posted_comment": {
+    "id": 33683,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -82,7 +98,15 @@
    "full_text": ".label = Pienoisohjelmat",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516170,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/browser/browser/newtab/newtab.ftl/?string=335443",
+   "reviewer_note": "\"Widgets\" is left as \"Widgetit\" here, but the rest of this surface uses \"Pienoisohjelmat\". The suggestion uses \"Pienoisohjelmat\".",
+   "posted_comment": {
+    "id": 33684,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -108,7 +132,15 @@
    "text": "Lisää oikotie",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516171,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/browser/browser/newtab/newtab.ftl/?string=301629",
+   "reviewer_note": "\"Shortcut\" is translated as \"pikavalinta\" here, but the nearby Top Sites strings use \"oikotie\". The suggestion changes this to \"Lisää oikotie\".",
+   "posted_comment": {
+    "id": 33685,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -136,7 +168,15 @@
    "text": "Skannaa QR-koodi ladataksesi { -brand-product-name }in mobiililaitteelle. Kun olet asentanut sen, valitse \"Synkronoi mobiililaitteeseen\" käyttääksesi salasanoja, kirjanmerkkejä ja muuta liikkeellä ollessasi.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516173,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/browser/browser/newtab/onboarding.ftl/?string=315341",
+   "reviewer_note": "The quoted label \"Synkronoi matkapuhelimeen\" doesn't match the button it refers to (sync-to-mobile-button-label), which reads \"Synkronoi mobiililaitteeseen\". The suggestion quotes the button's actual label.",
+   "posted_comment": {
+    "id": 33686,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -164,7 +204,15 @@
    "full_text": ".accesskey = A\n.label = Avaa kaikki välilehtiin",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516174,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/browser/browser/places.ftl/?string=209447",
+   "reviewer_note": "The label leaves out \"all\" (\"Avaa välilehtiin\"), unlike the matching Synced Tabs string. The suggestion adds it: \"Avaa kaikki välilehtiin\".",
+   "posted_comment": {
+    "id": 33687,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -190,7 +238,15 @@
    "text": "Edessä olevalla sivustolla voi olla haitallisia ohjelmia",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516175,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/browser/browser/safebrowsing/blockedSite.ftl/?string=197195",
+   "reviewer_note": "\"haittaohjelmia\" means malware. This makes the title the same as the malware page title and contradicts the body text. The suggestion uses \"haitallisia ohjelmia\" (harmful programs).",
+   "posted_comment": {
+    "id": 33688,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -218,7 +274,15 @@
    "full_text": ".label = Sivupaneelit\n.tooltiptext = Laajenna sivupaneeli ({ $shortcut })",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516176,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/browser/browser/sidebar.ftl/?string=313985",
+   "reviewer_note": "The tooltip says \"sivupalkki\", but the rest of this surface, including this widget's own label, uses \"sivupaneeli\". The suggestion changes the tooltip to \"Laajenna sivupaneeli\".",
+   "posted_comment": {
+    "id": 33689,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -244,7 +308,15 @@
    "text": "Hae hakukoneella:",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516177,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/browser/chrome/browser/search.properties/?string=90242",
+   "reviewer_note": "\"Hae palvelulla:\" doesn't match the paired string, which uses \"hakukoneella\", and goes against the developer comment. The suggestion changes it to \"Hae hakukoneella:\".",
+   "posted_comment": {
+    "id": 33690,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -270,7 +342,15 @@
    "text": "Tällä sivulla on sisällön turvallisuuskäytäntö, joka estää sen sisällyttämisen toiseen sivuun tällä tavalla.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516178,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/browser/chrome/overrides/appstrings.properties/?string=78860",
+   "reviewer_note": "\"tietosuojakäytäntö\" means privacy policy, but the source is about a content security policy. The suggestion uses \"sisällön turvallisuuskäytäntö\".",
+   "posted_comment": {
+    "id": 33691,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -296,7 +376,15 @@
    "text": "{ $BrandFullNameDA } asennetaan seuraavaan kansioon. Jos haluat asentaa sen johonkin toiseen kansioon, valitse Selaa ja valitse toinen kansio. { $ClickInstructions }",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516179,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/browser/installer/override.ftl/?string=344903",
+   "reviewer_note": "There is an extra comma before \"ja\" in \"valitse Selaa, ja valitse toinen kansio\", where \"ja\" joins two commands. The suggestion removes it.",
+   "posted_comment": {
+    "id": 33692,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -322,7 +410,15 @@
    "text": "Perhaps you’d like to <a data-l10n-name=\"append-new-stylesheet\">append a new style sheet</a>?",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516180,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/devtools/client/styleeditor.ftl/?string=208095",
+   "reviewer_note": "In \"you'd\" the current text uses a straight apostrophe where the source has a typographic one (’). The suggestion swaps it for ’.",
+   "posted_comment": {
+    "id": 33693,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -348,7 +444,15 @@
    "text": "Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an \"allowfullscreen\" attribute.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516182,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/dom/chrome/dom/dom.properties/?string=149775",
+   "reviewer_note": "In \"document's\" the current text uses a straight apostrophe where the source has a typographic one (’). The suggestion swaps it for ’ and leaves the straight double quotes around \"allowfullscreen\" as they are.",
+   "posted_comment": {
+    "id": 33694,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -374,7 +478,15 @@
    "text": "Expected the %1$S’s %2$S member to be a %3$S.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516185,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/dom/chrome/dom/dom.properties/?string=149667",
+   "reviewer_note": "In \"%1$S's\" the current text uses a straight apostrophe where the source has a typographic one (’). The suggestion swaps it for ’.",
+   "posted_comment": {
+    "id": 33695,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -400,7 +512,15 @@
    "text": "Use of XMLHttpRequest’s responseType attribute is no longer supported in the synchronous mode in window context.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516183,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/dom/chrome/dom/dom.properties/?string=69664",
+   "reviewer_note": "In \"XMLHttpRequest's\" the current text uses a straight apostrophe where the source has a typographic one (’). The suggestion swaps it for ’.",
+   "posted_comment": {
+    "id": 33696,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -426,7 +546,15 @@
    "text": "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('%S') does not match the recipient window’s origin ('%S').",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516186,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/dom/chrome/dom/dom.properties/?string=149817",
+   "reviewer_note": "In \"window's\" the current text uses a straight apostrophe where the source has a typographic one (’). The suggestion changes only that apostrophe to ’. The straight single quotes around 'postMessage', 'DOMWindow' and '%S' stay as they are.",
+   "posted_comment": {
+    "id": 33697,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -452,7 +580,15 @@
    "text": "Use of XMLHttpRequest’s timeout attribute is not supported in the synchronous mode in window context.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516184,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/dom/chrome/dom/dom.properties/?string=69666",
+   "reviewer_note": "In \"XMLHttpRequest's\" the current text uses a straight apostrophe where the source has a typographic one (’). The suggestion swaps it for ’.",
+   "posted_comment": {
+    "id": 33698,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -478,7 +614,15 @@
    "text": "\"%1$S\" is not eligible for integrity checks since it’s neither CORS-enabled nor same-origin.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516187,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/dom/chrome/security/security.properties/?string=99179",
+   "reviewer_note": "In \"it's\" the current text uses a straight apostrophe where the source has a typographic one (’). The suggestion swaps it for ’ and leaves the straight double quotes around \"%1$S\" as they are.",
+   "posted_comment": {
+    "id": 33699,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -504,7 +648,15 @@
    "text": "Oma…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516188,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/toolkit/chrome/global/printdialog.properties/?string=80934",
+   "reviewer_note": "\"Oma...\" uses three periods where Finnish uses the ellipsis character (…). The suggestion replaces them with ….",
+   "posted_comment": {
+    "id": 33700,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -530,7 +682,15 @@
    "text": "Sanastot",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516189,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/toolkit/toolkit/about/aboutAddons.ftl/?string=209188",
+   "reviewer_note": "\"Dictionaries\" is translated as \"Oikoluvut\" here, but the rest of the page uses \"sanastot\". The suggestion changes it to \"Sanastot\".",
+   "posted_comment": {
+    "id": 33701,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -556,7 +716,15 @@
    "text": "Pudotetut ruudut:",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516190,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/toolkit/toolkit/about/aboutWebrtc.ftl/?string=219851",
+   "reviewer_note": "Video frames are called \"kehykset\" here, but other strings on the same page call them \"ruudut\". The suggestion changes this to \"Pudotetut ruudut:\" so the terms match.",
+   "posted_comment": {
+    "id": 33702,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -582,7 +750,15 @@
    "text": "Bouvet’nsaari",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516191,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/toolkit/toolkit/intl/regionNames.ftl/?string=194703",
+   "reviewer_note": "The current text uses a straight apostrophe (') in \"Bouvet'nsaari\". The suggestion replaces it with a typographic apostrophe (’).",
+   "posted_comment": {
+    "id": 33703,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -608,7 +784,15 @@
    "text": "{ -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annettu varmenne sisältää ei-tuetun kriittisen laajennuksen.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516192,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/toolkit/toolkit/neterror/certError.ftl/?string=318977",
+   "reviewer_note": "\"pääte\" means a suffix or file extension. That is the wrong sense for a certificate extension, so the suggestion uses \"laajennuksen\" instead.",
+   "posted_comment": {
+    "id": 33704,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -634,7 +818,15 @@
    "text": "Jos et tunne <b>{ $mitm }</b>-ohjelmaa, kyseessä voi olla hyökkäys eikä sivustolle tulisi jatkaa.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516193,
+   "pontoon_url": "https://pontoon.mozilla.org/fi/firefox/toolkit/toolkit/neterror/netError.ftl/?string=261907",
+   "reviewer_note": "\"huijaus\" means a scam or hoax, but the source says \"attack\". The suggestion uses \"hyökkäys\", which the matching -sts version of this string already uses.",
+   "posted_comment": {
+    "id": 33705,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

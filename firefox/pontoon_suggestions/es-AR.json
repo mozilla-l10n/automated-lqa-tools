@@ -26,7 +26,15 @@
    "text": "La tecla no puede ser usada",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516093,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/customkeys.ftl/?string=337250",
+   "reviewer_note": "Here \"Key\" means a keyboard key, but «clave» means a password or cipher key. The suggestion uses «tecla», which matches the rest of the file.",
+   "posted_comment": {
+    "id": 33647,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -52,7 +60,15 @@
    "text": "Los sitios que lo tengan permitido ahora pueden enviar notificaciones incluso cuando { -brand-short-name } está cerrado. <a data-l10n-name=\"learn-more\">Conocer más</a>",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516095,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/featureCallout.ftl/?string=345279",
+   "reviewer_note": "The comma after «permitido» wrongly separates the subject «Los sitios que lo tengan permitido» from its verb «pueden». The suggestion removes it.",
+   "posted_comment": {
+    "id": 33648,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -78,7 +94,15 @@
    "text": "La protección de su privacidad está en el corazón de lo que hacemos. Es por eso que puede controlar la actividad que { -brand-short-name } recuerda, en su <a data-l10n-name=\"history-settings-url\">configuración del historial</a>.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516097,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/firefoxView.ftl/?string=282151",
+   "reviewer_note": "The string opens with usted («su privacidad») but then switches to tú with «puedes … tu», and the rest of the page uses usted. The suggestion changes these to «puede … su».",
+   "posted_comment": {
+    "id": 33649,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -104,7 +128,15 @@
    "text": "Seleccione una ubicación de la VPN y agregue protección a todas las apps en hasta 5 dispositivos, ya sea que esté en casa o con una red Wi-Fi pública.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516102,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/ipProtection.ftl/?string=329450",
+   "reviewer_note": "The sentence mixes forms of address: «Selecciona» (tú) and then «agregue»/«esté» (usted). The suggestion changes it to «Seleccione» so the whole sentence uses usted.",
+   "posted_comment": {
+    "id": 33650,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -130,7 +162,15 @@
    "text": "¿Le gusta la VPN integrada? Consiga aún más protección fuera de { -brand-product-name } con { -mozilla-vpn-brand-name }.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516101,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/ipProtection.ftl/?string=329449",
+   "reviewer_note": "The string mixes forms of address: «¿Te gusta…?» (tú) and then «Consiga» (usted). The suggestion changes it to «¿Le gusta…?» so both use usted.",
+   "posted_comment": {
+    "id": 33651,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -156,7 +196,15 @@
    "text": "¿Tiene planes de viaje? Lleve su privacidad con usted.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516099,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/ipProtection.ftl/?string=335689",
+   "reviewer_note": "This title uses voseo («¿Tenés…? Llevá … con vos») but its paired description uses usted. The suggestion rewrites it as «¿Tiene planes de viaje? Lleve su privacidad con usted.»",
+   "posted_comment": {
+    "id": 33652,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -182,7 +230,15 @@
    "text": "Pruebe la VPN integrada, ahora sitio por sitio",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516100,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/ipProtection.ftl/?string=340842",
+   "reviewer_note": "The translation ends this title with a period that the source doesn't have. The suggestion removes it.",
+   "posted_comment": {
+    "id": 33653,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -208,7 +264,15 @@
    "text": "Temas",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516104,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/newtab/newtab.ftl/?string=315002",
+   "reviewer_note": "\"Topics\" is translated as «Tópicos» here, but the same panel uses «temas». The suggestion changes it to «Temas».",
+   "posted_comment": {
+    "id": 33654,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -236,7 +300,15 @@
    "full_text": ".value = Conexión no cifrada",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516106,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/pageInfo.ftl/?string=344036",
+   "reviewer_note": "This status label ends with a period, but the source and the sibling labels don't. The suggestion removes it.",
+   "posted_comment": {
+    "id": 33655,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -262,7 +334,15 @@
    "text": "Permitir el inicio de sesión único de Windows para Microsoft, cuentas de trabajo y cuentas escolares.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516107,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/policies/policies-descriptions.ftl/?string=227570",
+   "reviewer_note": "«un solo inicio de sesión» reads as \"only one sign-in\" rather than single sign-on, and it doesn't match the next policy. The suggestion uses «el inicio de sesión único».",
+   "posted_comment": {
+    "id": 33656,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -288,7 +368,15 @@
    "text": "Puede especificar qué sitios web tienen deshabilitada la protección de rastreo aumentada. Ingrese la dirección exacta del sitio que desea administrar y luego haga clic en Agregar excepción.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516109,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/preferences/permissions.ftl/?string=266505",
+   "reviewer_note": "\"Enhanced Tracking Protection\" is translated two different ways in this dialog. The suggestion changes «avanzada» to «aumentada» so this string uses the same term as the rest of the dialog.",
+   "posted_comment": {
+    "id": 33657,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -314,7 +402,15 @@
    "text": "Los siguientes sitios web solicitaron permiso para acceder a sus dispositivos de realidad virtual. Puede especificar cuáles son los sitios web que tienen permitido el acceso a sus dispositivos de realidad virtual. También puede bloquear futuras solicitudes de acceso a sus dispositivos de realidad virtual.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516110,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/preferences/permissions.ftl/?string=206122",
+   "reviewer_note": "This string uses voseo («tus», «Podés») while the rest of the file uses usted. The suggestion changes these to «sus» and «Puede», and also adds the missing accent in «cuáles».",
+   "posted_comment": {
+    "id": 33658,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -340,7 +436,15 @@
    "text": "La protección total de cookies contiene cookies para el sitio en el que está, así que los rastreadores no pueden usarlas para seguirlo entre sitios.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516112,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/preferences/preferences.ftl/?string=234067",
+   "reviewer_note": "This string addresses the user informally («estás», «seguirte») while the file uses usted. The suggestion changes these to «está» and «seguirlo».",
+   "posted_comment": {
+    "id": 33659,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -368,7 +472,15 @@
    "full_text": ".accesskey = S\n.label = Presuntos detectores de huellas digitales",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516113,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/preferences/preferences.ftl/?string=282897",
+   "reviewer_note": "Everywhere else, fingerprinters are called «huellas digitales», not «huellas dactilares». The suggestion changes this label to match.",
+   "posted_comment": {
+    "id": 33660,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -396,7 +508,15 @@
    "full_text": ".accesskey = b\n.label = Cambiar la contraseña primaria…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516111,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/preferences/preferences.ftl/?string=213679",
+   "reviewer_note": "«contraseña maestra» is the old term for \"Primary Password\" and duplicates the legacy string. The suggestion uses «contraseña primaria». The access key is unchanged.",
+   "posted_comment": {
+    "id": 33661,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -422,7 +542,15 @@
    "text": "También puede omitir el modo de resolución de problemas y en cambio refrescar { -brand-short-name }.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516115,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/safeMode.ftl/?string=220814",
+   "reviewer_note": "This string uses tú («puedes»), while the file and the rest of the tree address the user with usted. The suggestion changes it to «puede».",
+   "posted_comment": {
+    "id": 33662,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -448,7 +576,15 @@
    "text": "Bienvenido al asistente de instalación de { $BrandFullNameDA }",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516116,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/installer/mui.ftl/?string=344823",
+   "reviewer_note": "There's a double space between «de» and «instalación». The suggestion replaces it with a single space.",
+   "posted_comment": {
+    "id": 33663,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -476,7 +612,15 @@
    "text": "El comando `copy` falló, el objeto no se puede convertir en cadena: { $error }",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516117,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/devtools/shared/webconsole-commands.ftl/?string=345487",
+   "reviewer_note": "«covertir» is misspelled, and there's no space between the colon and the error placeholder. The suggestion fixes the spelling to «convertir» and adds the space.",
+   "posted_comment": {
+    "id": 33664,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -502,7 +646,15 @@
    "text": "El atributo \"coords\" del tag <area shape=\"poly\"> no tiene el formato \"x1,y1,x2,y2 …\".",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516119,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/chrome/layout/layout_errors.properties/?string=70088",
+   "reviewer_note": "The translation uses three periods (...) where the source and this locale use the ellipsis character (…). The suggestion replaces them with the ellipsis character.",
+   "posted_comment": {
+    "id": 33665,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -530,7 +682,15 @@
    "text": "El elemento { $memberName } en el índice { $index } incluye propósito/s repetidos: { $purposes }.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516122,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/manifest.ftl/?string=344116",
+   "reviewer_note": "«no admitidos» means \"unsupported\", but the source says \"repeated\". Also, both variables are missing a space before them, so the words run together. The suggestion uses «repetidos» and adds the spaces before { $memberName } and { $index }.",
+   "posted_comment": {
+    "id": 33666,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -556,7 +716,15 @@
    "text": "El elemento { $memberName } en el índice { $index } carece de un propósito utilizable. Va a ser ignorado.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516121,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/manifest.ftl/?string=344114",
+   "reviewer_note": "There is no space before { $memberName } or { $index }, so these words run into the inserted values. The suggestion adds a space after \"elemento\" and after \"índice\".",
+   "posted_comment": {
+    "id": 33667,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -582,7 +750,15 @@
    "text": "Utiliza mosaicos (contenido)",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516124,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=193944",
+   "reviewer_note": "\"Baldosas\" means floor tiles. The neighboring uses-tiling string translates \"Tiling\" as \"mosaicos\", so the suggestion uses \"mosaicos\" here too.",
+   "posted_comment": {
+    "id": 33668,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -608,7 +784,15 @@
    "text": "Nombre del sujeto",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516126,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/about/certviewer.ftl/?string=204023",
+   "reviewer_note": "\"Asunto\" is the subject of an email. The certificate subject is called \"sujeto\" in certificate-viewer-subject-alt-names, so the suggestion uses \"Nombre del sujeto\".",
+   "posted_comment": {
+    "id": 33669,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -636,7 +820,15 @@
    "full_text": ".label = Púrpura",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516127,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/global/contextual-identity.ftl/?string=335283",
+   "reviewer_note": "\"Purple\" and \"Violet\" are both translated as \"Violeta\", so the two container colors look the same. The suggestion changes Purple to \"Púrpura\".",
+   "posted_comment": {
+    "id": 33670,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -662,7 +854,15 @@
    "text": "Descargar y ejecutar modelos de IA en su dispositivo",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516128,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/global/extensionPermissions.ftl/?string=313559",
+   "reviewer_note": "\"tu dispositivo\" uses the informal tú form, while the surrounding strings use usted. The suggestion changes it to \"su dispositivo\".",
+   "posted_comment": {
+    "id": 33671,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -688,7 +888,15 @@
    "text": "Tendrá que elegir una aplicación.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516129,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/global/handlerDialog.ftl/?string=216025",
+   "reviewer_note": "\"Tendrás\" uses the informal tú form, while the surrounding strings use usted. The suggestion changes it to \"Tendrá\".",
+   "posted_comment": {
+    "id": 33672,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -714,7 +922,15 @@
    "text": "El reloj de su computadora está puesto a las { DATETIME($now, dateStyle: \"medium\") }. Asegúrese de que su computadora esté ajustada a la fecha, hora y zona horaria correctas en la configuración de su sistema, y luego actualice <b>{ $hostname }</b>.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516131,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/neterror/netError.ftl/?string=261704",
+   "reviewer_note": "The sentence says \"su computadora\" and \"Asegúrese\" but then uses the informal \"tu sistema\". The suggestion changes it to \"su sistema\" so the whole sentence uses usted.",
+   "posted_comment": {
+    "id": 33673,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -740,7 +956,15 @@
    "text": "Ayuda a asegurarse de que todas las imágenes tengan texto alternativo.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516133,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/pdfviewer/viewer.ftl/?string=309353",
+   "reviewer_note": "The informal \"Te\" is mixed with the usted form \"asegurarse\". The suggestion removes \"Te\" and starts the sentence with \"Ayuda a asegurarse…\".",
+   "posted_comment": {
+    "id": 33674,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -766,7 +990,15 @@
    "text": "El número de página “desde” debe ser menor que el número “hasta”.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516136,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/printing/printUI.ftl/?string=214816",
+   "reviewer_note": "The closing quote after \"hasta\" is an opening curly quote (“). The suggestion replaces it with the closing quote (”).",
+   "posted_comment": {
+    "id": 33675,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -792,7 +1024,15 @@
    "text": "Doblar por el borde largo",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12516135,
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/printing/printUI.ftl/?string=220545",
+   "reviewer_note": "\"Edge\" is translated as \"margen\" here but as \"borde\" in the next two-sided printing string. The suggestion uses \"borde\" here too.",
+   "posted_comment": {
+    "id": 33676,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

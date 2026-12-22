@@ -28,7 +28,15 @@
    "full_text": ".accesskey = ك\n.label = شارك الأفكار والتعليقات…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515938,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/appmenu.ftl/?string=242899",
+   "reviewer_note": "The label ends in three ASCII periods, but this locale uses the single ellipsis character (…). The suggestion replaces them with ….",
+   "posted_comment": {
+    "id": 33611,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -54,7 +62,15 @@
    "text": "برمجية libavcodec قد تكون ضعيفة أمنيًا أو غير مدعومة، ويجب تحديثها لتشغيل الڤديو.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515940,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/browser.ftl/?string=342522",
+   "reviewer_note": "There is a no-break space after the conjunction \"و\". In Arabic, \"و\" is written joined to the next word. The suggestion removes the space, giving \"ويجب\".",
+   "posted_comment": {
+    "id": 33612,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -82,7 +98,15 @@
    "full_text": ".accesskey = ل\n.label = الرسائل والبريد والمزيد…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515939,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/browser.ftl/?string=341143",
+   "reviewer_note": "The label ends in three ASCII periods, but this locale uses the single ellipsis character (…). The suggestion replaces them with ….",
+   "posted_comment": {
+    "id": 33613,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -110,7 +134,15 @@
    "full_text": ".label = احفظ التحديد باسم…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515942,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/browserContext.ftl/?string=331282",
+   "reviewer_note": "The label ends in three ASCII periods, but this locale uses the single ellipsis character (…). The suggestion replaces them with ….",
+   "posted_comment": {
+    "id": 33614,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -140,7 +172,15 @@
    "full_text": ".accesskey = ا\n.label = احفظ التحديد باسم…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515941,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/browserContext.ftl/?string=344576",
+   "reviewer_note": "The label ends in three ASCII periods, but this locale uses the single ellipsis character (…). The suggestion replaces them with ….",
+   "posted_comment": {
+    "id": 33615,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -168,7 +208,15 @@
    "full_text": ".label = يولّد الصفحة…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515943,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/contentSharing.ftl/?string=334447",
+   "reviewer_note": "The label ends in three ASCII periods, but this locale uses the single ellipsis character (…). The suggestion replaces them with ….",
+   "posted_comment": {
+    "id": 33616,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -194,7 +242,15 @@
    "text": "يمكنك الوصول إلى الألسنة المفتوحة من أي جهاز. بالإضافة إلى مزامنة العلامات وكلمات السر والمزيد.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515944,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/featureCallout.ftl/?string=248379",
+   "reviewer_note": "\"Bookmarks\" is translated as \"الإشارات المرجعية\", a term no other string uses. The suggestion changes it to \"العلامات\".",
+   "posted_comment": {
+    "id": 33617,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -222,7 +278,15 @@
    "full_text": "اكتم اللسان\n.accesskey = م",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515946,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/fxviewTabList.ftl/?string=301631",
+   "reviewer_note": "\"Mute Tab\" is translated with two different verbs in the same part of the interface. The suggestion changes \"أصمت\" to \"اكتم\" so they match.",
+   "posted_comment": {
+    "id": 33618,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -248,7 +312,15 @@
    "text": "انقر بزر الفأرة الأيمن على زر التألق في الشريط الجانبي واختر “لخص الصفحة”. في المرة الأولى، ستختار أيضًا روبوت محادثة يعمل بالذكاء الاصطناعي.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515949,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/genai.ftl/?string=320930",
+   "reviewer_note": "There is a stray straight quotation mark (\") after the closing curly quote of “لخص الصفحة”. The suggestion removes it.",
+   "posted_comment": {
+    "id": 33619,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -276,7 +348,15 @@
    "full_text": "يتصل VPN…\n.aria-label = يتصل VPN…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515951,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/ipProtection.ftl/?string=334205",
+   "reviewer_note": "Both the value and the aria-label end in three ASCII periods, but this locale uses the single ellipsis character (…). The suggestion replaces them with … in both.",
+   "posted_comment": {
+    "id": 33620,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -304,7 +384,15 @@
    "full_text": ".accesskey = ل\n.label = ولّد رمز QR…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515952,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/menubar.ftl/?string=331374",
+   "reviewer_note": "The label ends in three ASCII periods, but this locale uses the single ellipsis character (…). The suggestion replaces them with ….",
+   "posted_comment": {
+    "id": 33621,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -332,7 +420,15 @@
    "full_text": ".accesskey = ق\n.label = شارك الأفكار والانطباعات…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515953,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/menubar.ftl/?string=242902",
+   "reviewer_note": "The label ends in three ASCII periods, but this locale uses the single ellipsis character (…). The suggestion replaces them with ….",
+   "posted_comment": {
+    "id": 33622,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -358,7 +454,15 @@
    "text": "مرحبًا بك مجددًا في المتصفح الرئيسي الوحيد المدعوم من مؤسسة غير ربحية. نتخذ إجراءات إضافية لحماية بياناتك أينما كنت.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515954,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/newtab/asrouter.ftl/?string=331665",
+   "reviewer_note": "The text starts by addressing the user in the singular (\"بك\") and then switches to the plural (\"بياناتكم أينما كنتم\"). The suggestion uses the singular throughout: \"بياناتك أينما كنت\".",
+   "posted_comment": {
+    "id": 33623,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -384,7 +488,15 @@
    "text": "جارٍ تثبيت حزمة اللغة لـ{ $negotiatedLanguage }…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515956,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/newtab/onboarding.ftl/?string=242909",
+   "reviewer_note": "The text ends in three ASCII periods, but this locale uses the single ellipsis character (…). The suggestion replaces them with ….",
+   "posted_comment": {
+    "id": 33624,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -410,7 +522,15 @@
    "text": "جارٍ الحصول على اللغات المتاحة…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515955,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/newtab/onboarding.ftl/?string=242888",
+   "reviewer_note": "The text ends in three ASCII periods, but this locale uses the single ellipsis character (…). The suggestion replaces them with ….",
+   "posted_comment": {
+    "id": 33625,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -436,7 +556,15 @@
    "text": "تحذف <strong>التأريخ</strong> الحديث",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515958,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/panicButton.ftl/?string=197439",
+   "reviewer_note": "\"History\" is translated as \"السجل\", but this locale uses \"التأريخ\" for it. The suggestion swaps in \"التأريخ\" inside the <strong> tags.",
+   "posted_comment": {
+    "id": 33626,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -462,7 +590,15 @@
    "text": "لن يستخدم { -brand-short-name } DNS آمن في هذه المواقع و نطاقاتها الفرعية.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515960,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/preferences/permissions.ftl/?string=278564",
+   "reviewer_note": "\"Subdomains\" is translated with \"مجالات\", but the same dialog uses \"النطاق\" for domain. The suggestion changes it to \"نطاقاتها الفرعية\".",
+   "posted_comment": {
+    "id": 33627,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -490,7 +626,15 @@
    "full_text": ".description = أنت لا تُزامن أي شيء… حتى الآن. ابدأ المزامنة للحصول على جميع بياناتك على جميع أجهزتك.\n.label = أدر البيانات المتزامنة",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515961,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/preferences/preferences.ftl/?string=332108",
+   "reviewer_note": "The description uses three ASCII periods after \"أي شيء\", but this locale uses the single ellipsis character (…). The suggestion replaces them with ….",
+   "posted_comment": {
+    "id": 33628,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -518,7 +662,15 @@
    "full_text": ".description = لم تُزامِن أي شيء… حتى الآن. اختر ما تريد مُزامنته على هذا الجهاز.\n.label = أدِر البيانات المتزامنة",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515962,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/preferences/preferences.ftl/?string=341172",
+   "reviewer_note": "The description uses three ASCII periods after \"أي شيء\", but this locale uses the single ellipsis character (…). The suggestion replaces them with ….",
+   "posted_comment": {
+    "id": 33629,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -544,7 +696,15 @@
    "text": "تتيح لنا تقارير الأعطال تشخيص مشكلات المتصفح وإصلاحها. وقد تتضمن التقارير بيانات شخصية أو حساسة.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515963,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/preonboarding.ftl/?string=315055",
+   "reviewer_note": "This description calls crash reports \"تقارير الإنهيار\", but its own label uses \"تقارير الأعطال\", and \"الإنهيار\" is also misspelled. The suggestion uses \"تقارير الأعطال\" to match the label.",
+   "posted_comment": {
+    "id": 33630,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -572,7 +732,15 @@
    "full_text": ".title = طبّق السمة الرمادية",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515965,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/profiles.ftl/?string=323053",
+   "reviewer_note": "\"theme\" is translated as المظهر here, but every sibling tooltip uses السمة. The suggestion changes it to \"السمة الرمادية\" to match.",
+   "posted_comment": {
+    "id": 33631,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -598,7 +766,15 @@
    "text": "أُبلغ عن أن <span data-l10n-name='sitename'>{ $sitename }</span> <a data-l10n-name='error_desc_link'>يحتوي برمجيات ضارة</a>. يمكنك <a data-l10n-name='ignore_warning_link'>تجاهل المخاطر</a> و زيارة هذا الموقع غير الآمن.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515967,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/safebrowsing/blockedSite.ftl/?string=197156",
+   "reviewer_note": "\"harmful software\" is translated as برمجيات خبيثة, which is the same wording as the malware string. The suggestion uses \"برمجيات ضارة\" so the two warnings read differently.",
+   "posted_comment": {
+    "id": 33632,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -624,7 +800,15 @@
    "text": "يحسب…",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515969,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/sanitize.ftl/?string=328665",
+   "reviewer_note": "The string ends with three dots, but this locale uses the ellipsis character (…). The suggestion swaps them.",
+   "posted_comment": {
+    "id": 33633,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -650,7 +834,15 @@
    "text": "أغلق روبوت محادثة الذكاء الاصطناعي ({ $shortcut })",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515970,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/sidebar.ftl/?string=315108",
+   "reviewer_note": "\"AI\" is left in Latin script, while the matching open-chatbot tooltip translates it. The suggestion uses \"روبوت محادثة الذكاء الاصطناعي\".",
+   "posted_comment": {
+    "id": 33634,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -678,7 +870,15 @@
    "full_text": ".heading = التأريخ",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515971,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/sidebar.ftl/?string=309356",
+   "reviewer_note": "The bare \"تاريخ\" can be read as \"date\", and the same panel uses \"التأريخ\" for History. The suggestion uses \"التأريخ\".",
+   "posted_comment": {
+    "id": 33635,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -704,7 +904,15 @@
    "text": "أنشئ مجموعة ألسنة",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515973,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/tabbrowser.ftl/?string=310779",
+   "reviewer_note": "\"مجموعة لسان\" reads as a group of a single tab, and other strings use \"مجموعة ألسنة\". The suggestion uses the plural form.",
+   "posted_comment": {
+    "id": 33636,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -730,7 +938,15 @@
    "text": "<strong>تحديث</strong>: لقد أضفنا { -brand-short-name } <a data-l10n-name=\"terms-of-use-link\"> شروط الاستخدام</a> الخاصة بنا وحدثنا <a data-l10n-name=\"privacy-notice-link\">إشعار الخصوصية</a> الخاصة بنا. يُرجى تخصيص بعض الوقت لمراجعتها والموافقة عليها.",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515975,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/browser/browser/termsofuse.ftl/?string=321064",
+   "reviewer_note": "This infobar calls the Privacy Notice \"سياسة الخصوصية\" (Privacy Policy), but the sibling strings use \"إشعار الخصوصية\". The suggestion switches to \"إشعار الخصوصية\" and leaves \"الخاصة\" after it unchanged, so check that agreement too.",
+   "posted_comment": {
+    "id": 33637,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -756,7 +972,15 @@
    "text": "نفّذ في المِعراض",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515977,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/devtools/client/debugger.properties/?string=176146",
+   "reviewer_note": "\"console\" is translated as الطرفية (terminal), but the rest of the devtools strings use المِعراض. The suggestion uses \"المِعراض\".",
+   "posted_comment": {
+    "id": 33638,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -782,7 +1006,15 @@
    "text": "حرر الصفة ”%S“",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515978,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/devtools/client/inspector.properties/?string=153943",
+   "reviewer_note": "\"Attribute\" is translated as الخاصية (property), but the same submenu calls attributes صفات. The suggestion uses \"الصفة\".",
+   "posted_comment": {
+    "id": 33639,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -808,7 +1040,15 @@
    "text": "وكيل المستخدم: %1$S",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 7036004,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/devtools/client/responsive.properties/?string=205986",
+   "reviewer_note": "\"User agent\" is \"عميل المستخدم\" here but \"وكيل المستخدم\" elsewhere in the same panel. The suggestion uses \"وكيل المستخدم\".",
+   "posted_comment": {
+    "id": 33640,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -834,7 +1074,15 @@
    "text": "تعذر تحديث الكعكة: \"{ $errorString }\".",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515981,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/devtools/client/storage.ftl/?string=320720",
+   "reviewer_note": "\"Cookie\" is translated as ملف تعريف الارتباط, but the rest of the Storage panel uses كعكة. The suggestion uses \"الكعكة\".",
+   "posted_comment": {
+    "id": 33641,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -860,7 +1108,15 @@
    "text": "شهادتي: %1$S",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515982,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/devtools/shared/debugger.properties/?string=81790",
+   "reviewer_note": "The space comes before the colon instead of after it (\"شهادتي :\"). The suggestion moves it so it reads \"شهادتي: \".",
+   "posted_comment": {
+    "id": 33642,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -886,7 +1142,15 @@
    "text": "عطّل سكربت في هذه الصفحة API التابعة لسجل معراض الوِب (console.log, console.info, console.warn, console.error).",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515983,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/devtools/shared/webconsole.properties/?string=332117",
+   "reviewer_note": "\"Web Console\" is translated as \"مرقاب الوب\" (web monitor) instead of the established \"معراض الوِب\". The suggestion uses \"معراض الوِب\".",
+   "posted_comment": {
+    "id": 33643,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -912,7 +1176,15 @@
    "text": "من <strong>كتاب Mozilla،</strong> ٦:‏٢٧",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515985,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/toolkit/toolkit/about/aboutMozilla.ftl/?string=213849",
+   "reviewer_note": "The page title keeps \"Mozilla\" in Latin script, but this attribution line just below it transliterates it as \"موزيلا\". The suggestion uses \"Mozilla\" to match the title.",
+   "posted_comment": {
+    "id": 33644,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -938,7 +1210,15 @@
    "text": "أجبر تغيير رقم التعريف الشخصي",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515987,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/toolkit/toolkit/about/aboutWebauthn.ftl/?string=288367",
+   "reviewer_note": "PIN is written as \"رمز PIN\" here, while every other field on the page says \"رقم التعريف الشخصي\". The suggestion uses that term.",
+   "posted_comment": {
+    "id": 33645,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   },
   {
    "date": "2026-11-30",
@@ -964,7 +1244,15 @@
    "text": "اكتشف { -brand-short-name } موقعا غير آمن. عُطّل الملء الآلي للاستمارات مؤقتا",
    "status": "pending",
    "status_date": "2026-11-30",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12515988,
+   "pontoon_url": "https://pontoon.mozilla.org/ar/firefox/toolkit/toolkit/formautofill/formAutofill.ftl/?string=316293",
+   "reviewer_note": "\"Form Autofill\" is translated as \"الملء الآمن\" (secure filling) instead of the feature name used elsewhere. The suggestion changes it to \"الملء الآلي للاستمارات\".",
+   "posted_comment": {
+    "id": 33646,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

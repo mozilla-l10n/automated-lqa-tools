@@ -56,6 +56,22 @@ Rules for edits:
 6. A string with no `fix` verdict gets no edits. A string with several `fix`
    verdicts gets the edits for all of them.
 
+A string you fix also gets a `comment`, posted in Pontoon next to the
+suggestion. The reviewer sees the source, the current translation and your
+suggestion, and nothing else: not the findings, and not this conversation.
+
+- One or two short sentences, in English, plain text: what is wrong with the
+  current translation and, unless it is obvious, what the edit does about it.
+  Describe the edit you made, not what a finding proposed.
+- Give the evidence a finding states when it helps the reviewer decide, such
+  as how a term is translated elsewhere. Never add evidence of your own.
+- A finding may list several strings. Write only about this one.
+- Name invisible characters in words ("a no-break space"), not as escapes.
+- No greeting, no request to accept, no finding ids or groups, no mention of
+  "the finding" or of a tool.
+
+Leave `comment` empty when nothing is fixed.
+
 Call `report_fixes` exactly once, covering every string and every finding
 you were given.
 

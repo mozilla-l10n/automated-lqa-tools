@@ -212,6 +212,18 @@ could only dismiss would hide findings nobody can fix there. It is manual
 only; never schedule it. Its fixer is a plain API request too, and
 every edit goes through `suggest.changes` before anything is sent.
 
+Each suggestion carries a comment telling the reviewer why it was made
+(`lib/pontoon_comment.py`), written for that by the fixer along with its edit
+and stored as `reviewer_note`. The finding's summary is never posted in its
+place: it can name several strings, and it describes the defect rather than
+the change. The comment goes on the translation ID the upload returned
+(`pontoon_pk`), restored translations included, from the account that
+submitted. `pontoon_review` must keep leaving that account's comments out: on
+a rejected suggestion ours would otherwise become the reviewer's reason, in
+`dismissed.txt` and in the convention proposals. A comment that fails never
+fails the upload; `pontoon_comment.py --submit` posts what is missing, asking
+Pontoon first so none is posted twice.
+
 The fixer closes a string's findings when it judges them `false_positive`
 or `unreliable` (it cannot confirm a defect). `skip` is reserved for a
 real defect too large for a small edit, and stays open: a skip used to

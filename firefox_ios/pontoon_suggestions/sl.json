@@ -961,7 +961,9 @@
    "text": "Skeniraj kodo QR",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613473,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=248051"
   },
   {
    "date": "2026-12-14",
@@ -988,7 +990,9 @@
    "text": "Izberite ikono %@",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613474,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=315928"
   },
   {
    "date": "2026-12-14",
@@ -1015,7 +1019,9 @@
    "text": "Želite odpreti e-pošto v privzeti aplikaciji za e-pošto?",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613475,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=315281"
   },
   {
    "date": "2026-12-14",
@@ -1042,7 +1048,9 @@
    "text": "Želite odpreti sporočilo SMS v zunanji aplikaciji?",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613476,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=315283"
   },
   {
    "date": "2026-12-14",
@@ -1069,7 +1077,9 @@
    "text": "Vzame le nekaj sekund. Kadar koli lahko spremenite.",
    "status": "pending",
    "status_date": "2026-12-14",
-   "comment": ""
+   "comment": "",
+   "pontoon_pk": 12613477,
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=321030"
   }
  ]
 }

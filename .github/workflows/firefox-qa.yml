@@ -84,7 +84,7 @@ jobs:
       # One locale per job so a single failure cannot take the rest down, and
       # so a slow baseline does not block the incremental runs.
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 8
       matrix:
         locale: ${{ fromJson(needs.plan.outputs.locales) }}
     steps:
@@ -98,11 +98,19 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Install the Claude CLI
-        # Used by the from-scratch baseline path. Installed unconditionally
-        # because mode=auto silently picks baseline for any locale with no
-        # stored state -- which is exactly what adding a locale does.
+        # Used by the from-scratch baseline path only: asked for, or picked by
+        # mode=auto for a locale whose snapshot is missing or empty
+        # (`run.pick_mode`), which is what adding a locale does.
         if: ${{ !inputs.no_llm }}
-        run: npm install -g @anthropic-ai/claude-code
+        env:
+          MODE: ${{ inputs.mode || 'auto' }}
+          SNAPSHOT: firefox/state/${{ matrix.locale }}/strings.json
+        run: |
+          if [ "$MODE" = baseline ] || { [ "$MODE" = auto ] && ! grep -qs '": {' "$SNAPSHOT"; }; then
+            npm install -g @anthropic-ai/claude-code
+          else
+            echo "incremental run; not needed"
+          fi
 
       - name: Cache the upstream clones
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
