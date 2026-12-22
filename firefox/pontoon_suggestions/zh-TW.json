@@ -8089,6 +8089,965 @@
    "pontoon_url": "https://pontoon.mozilla.org/zh-TW/firefox/toolkit/toolkit/about/aboutProcesses.ftl/?string=346418",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-22",
+   "group": "D",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-notification-expired-no-match-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-notification-expired-no-match-body"
+    ]
+   },
+   "fids": [
+    "482e9fb42a9b"
+   ],
+   "findings": [
+    "\"Task\" is rendered as 工作 here, while every other Tasks string in this feature uses 任務."
+   ],
+   "source": "{$days ->} [one] This task was automatically paused after { $days } day without a match. You can resume it anytime. [other] This task was automatically paused after { $days } days without a match. You can resume it anytime.",
+   "original": "此工作因連續 { $days } 天未找到符合條件的項目而自動暫停，您可以隨時恢復執行。",
+   "text": "此任務因連續 { $days } 天未找到符合條件的項目而自動暫停，您可以隨時恢復執行。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"Task\" is rendered as 工作 here, while the rest of this feature (建立任務, 刪除任務, 任務名稱) uses 任務; changed to 任務 for consistency.",
+   "pontoon_pk": 12698640,
+   "posted_comment": {
+    "id": 33887,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-invalid-require-trusted-types-for-count",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-invalid-require-trusted-types-for-count"
+    ]
+   },
+   "fids": [
+    "503e20965084"
+   ],
+   "findings": [
+    "The count placeholder sits in front of 收到的, which makes the sentence ungrammatical and makes the number read as the subject."
+   ],
+   "source": "Content-Security-Policy: Received an invalid number of tokens for the ‘require-trusted-types-for‘ directive: { $count }; expected 1",
+   "original": "Content-Security-Policy: 「require-trusted-types-for」指令：{ $count } 收到的 token 數量無效，預期收到 1 組。",
+   "text": "Content-Security-Policy: 「require-trusted-types-for」指令收到的 token 數量無效：{ $count }，預期收到 1 組。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The count was placed before 收到的, making the sentence ungrammatical; reordered so it reads 指令收到的 token 數量無效：{ $count }，預期收到 1 組。",
+   "pontoon_pk": 12698653,
+   "posted_comment": {
+    "id": 33899,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-obsolete-block-all-mixed-content",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-obsolete-block-all-mixed-content"
+    ]
+   },
+   "fids": [
+    "661fef57f70d"
+   ],
+   "findings": [
+    "Misspelling: 混和式 should be 混合式."
+   ],
+   "source": "Content-Security-Policy: Ignoring ‘{ $directive }’ because mixed content display upgrading makes block-all-mixed-content obsolete.",
+   "original": "Content-Security-Policy: 由於升級混和式內容顯示，會造成 block-all-mixed-content 無效，忽略「{ $directive }」。",
+   "text": "Content-Security-Policy: 由於升級混合式內容顯示，會造成 block-all-mixed-content 無效，忽略「{ $directive }」。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "混和式 is a typo for 混合式 (mixed content).",
+   "pontoon_pk": 12698652,
+   "posted_comment": {
+    "id": 33898,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-invalid-uri",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-invalid-uri"
+    ]
+   },
+   "fids": [
+    "835cd15b6e4c"
+   ],
+   "findings": [
+    "Half-width colon used instead of a full-width colon."
+   ],
+   "source": "Content-Security-Policy: Tried to send report to invalid URI: “{ $uri }”",
+   "original": "Content-Security-Policy: 嘗試傳送報表至無效 URI:「{ $uri }」",
+   "text": "Content-Security-Policy: 嘗試傳送報表至無效 URI：「{ $uri }」",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Replaced the half-width colon before 「 with a full-width colon, matching sibling CSP strings.",
+   "pontoon_pk": 12698650,
+   "posted_comment": {
+    "id": 33896,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-event-handler-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-event-handler-violation"
+    ]
+   },
+   "fids": [
+    "6ebf8fed52ed"
+   ],
+   "findings": [
+    "Report-Only message says the event handler was not executed, but the source says it would be blocked."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using a hash ('sha256-{ $hash }') together with 'unsafe-hashes'.",
+   "original": "Content-Security-Policy: （Report-Only 政策）由於違反了下列指示：「{ $directive }」，未讓頁面中的事件監聽器（{ $effectiveDirective }）生效。請考慮使用 Hash（「sha256-{ $hash }」）與「unsafe-hashes」。",
+   "text": "Content-Security-Policy: （Report-Only 政策）由於會違反下列指示：「{ $directive }」，將不會讓頁面中的事件監聽器（{ $effectiveDirective }）生效。請考慮使用 Hash（「sha256-{ $hash }」）與「unsafe-hashes」。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Report-Only policies don't enforce anything, and the source says 'would block'. The wording now uses 會…將不會, as other Report-Only strings do.",
+   "pontoon_pk": 12698647,
+   "posted_comment": {
+    "id": 33893,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-inline-style-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-inline-style-violation"
+    ]
+   },
+   "fids": [
+    "7cf71cb1e101"
+   ],
+   "findings": [
+    "Report-Only message says the inline style was not applied, but the source says it would be blocked."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline style ({ $effectiveDirective }) from being applied because it violates the following directive: “{ $directive }”. Consider using a hash ('sha256-{ $hash }', requires 'unsafe-hashes' for style attributes) or a nonce.",
+   "original": "Content-Security-Policy: （Report-Only 政策）由於違反了下列指示：「{ $directive }」，未讓頁面中的行內樣式（{ $effectiveDirective }）生效。請考慮使用 Hash（「sha256-{ $hash }」，且必須對樣式屬性設定「unsafe-hashes」）或 nonce。",
+   "text": "Content-Security-Policy: （Report-Only 政策）由於會違反下列指示：「{ $directive }」，將不會讓頁面中的行內樣式（{ $effectiveDirective }）生效。請考慮使用 Hash（「sha256-{ $hash }」，且必須對樣式屬性設定「unsafe-hashes」）或 nonce。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Report-Only policies don't enforce anything, and the source says 'would block'. The wording now uses 會…將不會, as other Report-Only strings do.",
+   "pontoon_pk": 12698646,
+   "posted_comment": {
+    "id": 33892,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-script-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-script-violation"
+    ]
+   },
+   "fids": [
+    "a602d859cdb7"
+   ],
+   "findings": [
+    "'a script' at a source URL is translated as an inline script (行內指令碼)."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block a script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”",
+   "original": "Content-Security-Policy: （Report-Only 政策）由於會違反下列指示：「{ $directive }」，位於 { $source } 的行內指令碼（{ $effectiveDirective }）將無法執行",
+   "text": "Content-Security-Policy: （Report-Only 政策）由於會違反下列指示：「{ $directive }」，位於 { $source } 的指令碼（{ $effectiveDirective }）將無法執行",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source means a script loaded from { $source }, not an inline script, so I removed 行內.",
+   "pontoon_pk": 12698649,
+   "posted_comment": {
+    "id": 33895,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-style-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-style-violation"
+    ]
+   },
+   "fids": [
+    "485187e37db7"
+   ],
+   "findings": [
+    "'a style' at a source URL is translated as an inline style (行內樣式)."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block a style ({ $effectiveDirective }) at { $source } from being applied because it violates the following directive: “{ $directive }”",
+   "original": "Content-Security-Policy: （Report-Only 政策）由於會違反下列指示：「{ $directive }」，位於 { $source } 的行內樣式（{ $effectiveDirective }）將無法套用",
+   "text": "Content-Security-Policy: （Report-Only 政策）由於會違反下列指示：「{ $directive }」，位於 { $source } 的樣式（{ $effectiveDirective }）將無法套用",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source means a style loaded from { $source }, not an inline style, so I removed 行內.",
+   "pontoon_pk": 12698648,
+   "posted_comment": {
+    "id": 33894,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-strict-dynamic-without-hash-or-nonce",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-strict-dynamic-without-hash-or-nonce"
+    ]
+   },
+   "fids": [
+    "98c5b8c9281a"
+   ],
+   "findings": [
+    "Curly single quotes used instead of the locale's corner brackets."
+   ],
+   "source": "Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading",
+   "original": "Content-Security-Policy: 「{ $directive }」當中不含有效 nonce 或雜湊的 ‘strict-dynamic’ 關鍵字可能會封鎖所有指令碼載入",
+   "text": "Content-Security-Policy: 「{ $directive }」當中不含有效 nonce 或雜湊的「strict-dynamic」關鍵字可能會封鎖所有指令碼載入",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Replaced the curly single quotes with corner brackets, which this string already uses for the directive. I also dropped the spaces next to them.",
+   "pontoon_pk": 12698651,
+   "posted_comment": {
+    "id": 33897,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-compat-hack-old-ze",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-compat-hack-old-ze"
+    ]
+   },
+   "fids": [
+    "7a8b06e74e35"
+   ],
+   "findings": [
+    "The translation adds \"browser detection mechanism\", which the en-US does not mention; the source only says the iframe load timing was changed for compatibility with an old ZE editor."
+   ],
+   "source": "Altered iframe load event timing for compatibility with an old version of the ZE rich text editor",
+   "original": "為了相容於舊版 ZE 富格式文字編輯器的瀏覽器偵測機制，已修改 iFrame 的載入事件觸發時間",
+   "text": "為了相容於舊版 ZE 富格式文字編輯器，已修改 iFrame 的載入事件觸發時間",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says nothing about a browser detection mechanism, so I removed that phrase.",
+   "pontoon_pk": 12698660,
+   "posted_comment": {
+    "id": 33905,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-moved-document",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-moved-document"
+    ]
+   },
+   "fids": [
+    "60470e7c2282"
+   ],
+   "findings": [
+    "The translation says the element moved the document, rather than that the element moved to another document."
+   ],
+   "source": "Request for fullscreen was denied because requesting element has moved document.",
+   "original": "已拒絕進入全螢幕模式的要求，因為請求的元素已經移動了文件。",
+   "text": "已拒絕進入全螢幕模式的要求，因為請求的元素已經移動到其他文件。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation said the element moved the document. It now says the element moved to another document.",
+   "pontoon_pk": 12698666,
+   "posted_comment": {
+    "id": 33909,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-element-removed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-element-removed"
+    ]
+   },
+   "fids": [
+    "a5967cff8949"
+   ],
+   "findings": [
+    "\"removed from document\" is rendered as removed from the screen (螢幕) instead of the document."
+   ],
+   "source": "Exited fullscreen because fullscreen element was removed from document.",
+   "original": "因為已自螢幕移除全螢幕元素，已結束全螢幕模式。",
+   "text": "因為已自文件移除全螢幕元素，已結束全螢幕模式。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says the element was removed from the document, not the screen. I changed 螢幕 to 文件.",
+   "pontoon_pk": 12698667,
+   "posted_comment": {
+    "id": 33910,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-speculation-fail-meta",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-speculation-fail-meta"
+    ]
+   },
+   "fids": [
+    "5a45b9dc6e38"
+   ],
+   "findings": [
+    "\"non-ASCII comments\" is rendered as non-ASCII character text instead of comments."
+   ],
+   "source": "The start of the document was reparsed, because there were non-ASCII characters before the meta tag that declared the encoding. The meta should be the first child of head without non-ASCII comments before.",
+   "original": "由於在進行宣告字元編碼的 <meta> 標籤出現前出現了非 ASCII 字元，已重新剖析文件的開頭。<meta> 標籤應為 <head> 標籤的第一個子元素，且在其之前不應有非 ASCII 字元文字出現。",
+   "text": "由於在進行宣告字元編碼的 <meta> 標籤出現前出現了非 ASCII 字元，已重新剖析文件的開頭。<meta> 標籤應為 <head> 標籤的第一個子元素，且在其之前不應有非 ASCII 註解出現。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says no non-ASCII comments should come before the meta tag, but 字元文字 means character text. I changed it to 註解 (comments).",
+   "pontoon_pk": 12698679,
+   "posted_comment": {
+    "id": 33919,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-char-ref-lacks-semicolon",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-char-ref-lacks-semicolon"
+    ]
+   },
+   "fids": [
+    "d078a2c55c58"
+   ],
+   "findings": [
+    "Uses the Mainland China term 字符 instead of the zh-TW term 字元 used throughout these strings."
+   ],
+   "source": "Character reference was not terminated by a semicolon.",
+   "original": "字符引用未由分號結束。",
+   "text": "字元引用未由分號結束。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "字符 is the Mainland China term. I changed it to 字元, which matches 字元編碼 elsewhere in this file.",
+   "pontoon_pk": 12698681,
+   "posted_comment": {
+    "id": 33922,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-eof-without-gt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-eof-without-gt"
+    ]
+   },
+   "fids": [
+    "19f753e4f22a"
+   ],
+   "findings": [
+    "Translation says no earlier tag ended with \">\" instead of saying the last tag before the end of the file was not closed with \">\"."
+   ],
+   "source": "Saw end of file without the previous tag ending with “>”. Ignoring tag.",
+   "original": "發現檔案結束符號，但先前沒有標籤以「>」結束。忽略該標籤。",
+   "text": "發現檔案結束符號，但前一個標籤沒有以「>」結束。忽略該標籤。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The current text says that no earlier tag ended with \">\". The source means the one tag right before the end of the file was not closed with \">\", so I reworded it to say that.",
+   "pontoon_pk": 12698683,
+   "posted_comment": {
+    "id": 33925,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-image",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-image"
+    ]
+   },
+   "fids": [
+    "4e2a058c79c4"
+   ],
+   "findings": [
+    "The Chinese says a start tag was found inside \"image\" instead of saying a start tag named \"image\" was found."
+   ],
+   "source": "Saw a start tag “image”.",
+   "original": "在「image」當中發現了起始標籤。",
+   "text": "發現了「image」起始標籤。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The current text says a start tag was found inside \"image\". The source means the start tag itself is \"image\", so I reworded it to say that.",
+   "pontoon_pk": 12698686,
+   "posted_comment": {
+    "id": 33928,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-lt-slash-gt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-lt-slash-gt"
+    ]
+   },
+   "fids": [
+    "4a19307aa5a2",
+    "97ee7c6dd62e"
+   ],
+   "findings": [
+    "There is a space after the full-width closing parenthesis.",
+    "A half-width colon followed by a space is used in Chinese text."
+   ],
+   "source": "Saw “</>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped end tag.",
+   "original": "發現「</>」。可能造成的原因: 未跳脫的「<」（應該要跳脫成「&lt;」） 或是打錯了的結尾標籤。",
+   "text": "發現「</>」。可能造成的原因：未跳脫的「<」（應該要跳脫成「&lt;」）或是打錯了的結尾標籤。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "I removed the space after the full-width closing parenthesis. I also replaced the half-width colon and the space after it with a full-width colon.",
+   "pontoon_pk": 12698680,
+   "posted_comment": {
+    "id": 33921,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-nested-comment",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-nested-comment"
+    ]
+   },
+   "fids": [
+    "91e34e0af87c"
+   ],
+   "findings": [
+    "A half-width colon and space are used in Chinese text where the locale uses a full-width colon."
+   ],
+   "source": "Saw “<!--” within a comment. Probable cause: Nested comment (not allowed).",
+   "original": "在註解中發現「<!--」。可能的原因: 巢狀註解（不允許）。",
+   "text": "在註解中發現「<!--」。可能的原因：巢狀註解（不允許）。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "I replaced the half-width colon and the space after it with a full-width colon, to match the rest of the string.",
+   "pontoon_pk": 12698684,
+   "posted_comment": {
+    "id": 33926,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-no-digits-in-ncr",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-no-digits-in-ncr"
+    ]
+   },
+   "fids": [
+    "956e8995d476"
+   ],
+   "findings": [
+    "Uses the Mainland China term 字符 instead of 字元, and drops \"numeric\"."
+   ],
+   "source": "No digits in numeric character reference.",
+   "original": "字符引用當中沒有數字。",
+   "text": "數值字元引用當中沒有數字。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "I changed the Mainland term 字符 to 字元, which this file uses elsewhere. I also added 數值 for \"numeric\", which was missing.",
+   "pontoon_pk": 12698682,
+   "posted_comment": {
+    "id": 33924,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-quirky-doctype",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-quirky-doctype"
+    ]
+   },
+   "fids": [
+    "4d51318442e7"
+   ],
+   "findings": [
+    "There is a stray space before the full-width period."
+   ],
+   "source": "Quirky doctype. Expected “<!DOCTYPE html>”.",
+   "original": "詭異的 Doctype 。原本預期應為「<!DOCTYPE html>」。",
+   "text": "詭異的 Doctype。原本預期應為「<!DOCTYPE html>」。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "I removed the stray space before the full-width period.",
+   "pontoon_pk": 12698685,
+   "posted_comment": {
+    "id": 33927,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-selector-unexpected-token",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-selector-unexpected-token"
+    ]
+   },
+   "fids": [
+    "4db8200c36c2"
+   ],
+   "findings": [
+    "A half-width colon is used where the locale uses full-width punctuation."
+   ],
+   "source": "Unexpected token in attribute selector: ‘{ $snippet }’.",
+   "original": "屬性選擇器中有未預期的 token:「{ $snippet }」。",
+   "text": "屬性選擇器中有未預期的 token：「{ $snippet }」。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "I replaced the half-width colon with a full-width colon.",
+   "pontoon_pk": 12698696,
+   "posted_comment": {
+    "id": 33937,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-declaration-dropped",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-declaration-dropped"
+    ]
+   },
+   "fids": [
+    "d6eb920c7c17"
+   ],
+   "findings": [
+    "\"Dropped\" is rendered as 中斷 (interrupted) instead of discarded."
+   ],
+   "source": "Declaration dropped.",
+   "original": "中斷宣告。",
+   "text": "已捨棄宣告。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "中斷 means \"interrupted\", but here the CSS declaration is discarded. Changed to 已捨棄宣告.",
+   "pontoon_pk": 12698694,
+   "posted_comment": {
+    "id": 33935,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-namespace-unexpected-token",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-namespace-unexpected-token"
+    ]
+   },
+   "fids": [
+    "1f09824d0897"
+   ],
+   "findings": [
+    "A half-width colon is used where the locale uses full-width punctuation."
+   ],
+   "source": "Unexpected token within @namespace: ‘{ $snippet }’.",
+   "original": "在 @namespace 中找到未預期的 token:「{ $snippet }」。",
+   "text": "在 @namespace 中找到未預期的 token：「{ $snippet }」。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Replaced the half-width colon with a full-width one to match the rest of the locale.",
+   "pontoon_pk": 12698695,
+   "posted_comment": {
+    "id": 33936,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-never-matching-host-selector",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-never-matching-host-selector"
+    ]
+   },
+   "fids": [
+    "69b996e22f19"
+   ],
+   "findings": [
+    "\"Is not featureless\" is mistranslated as 會有作用 (will have an effect), which contradicts the rest of the sentence."
+   ],
+   "source": ":host selector in ‘{ $snippet }’ is not featureless and will never match. Maybe you intended to use :host()?",
+   "original": "「{ $snippet }」當中的 :host 選擇器會有作用，不會符合任何項目。也許您要用的是 :host()？",
+   "text": "「{ $snippet }」當中的 :host 選擇器並非無特徵，永遠不會符合任何項目。也許您要用的是 :host()？",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "會有作用 (\"will have an effect\") does not mean \"is not featureless\" and contradicts the rest of the sentence. Changed it to 並非無特徵 and added 永遠 for \"never\".",
+   "pontoon_pk": 12698698,
+   "posted_comment": {
+    "id": 33939,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-class-argument-not-identifier",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-class-argument-not-identifier"
+    ]
+   },
+   "fids": [
+    "6d1b521b7f1f"
+   ],
+   "findings": [
+    "Adds \"or string\", which is not in the source."
+   ],
+   "source": "Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.",
+   "original": "Pseudo-class 的參數應為識別符或字串，卻出現了「{ $snippet }」。",
+   "text": "Pseudo-class 的參數應為識別符，卻出現了「{ $snippet }」。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "Removed 或字串 (\"or string\"). The source only says an identifier was expected.",
+   "pontoon_pk": 12698697,
+   "posted_comment": {
+    "id": 33938,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-scroll-linked-effect-found",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-scroll-linked-effect-found"
+    ]
+   },
+   "fids": [
+    "fa54f3c24c56"
+   ],
+   "findings": [
+    "\"Scroll-linked\" is rendered as linked to the scrollbar (滾動列) rather than to scrolling."
+   ],
+   "source": "This site appears to use a scroll-linked positioning effect. This may not work well with asynchronous panning; see { $url } for further details and to join the discussion on related tools and features!",
+   "original": "此網站使用與滾動列連結的定位效果，可能無法與異步平移效果一同使用，請參考 { $url } 當中的詳細資訊，並與我們一起討論相關的工具與功能！",
+   "text": "此網站使用與捲動連結的定位效果，可能無法與異步平移效果一同使用，請參考 { $url } 當中的詳細資訊，並與我們一起討論相關的工具與功能！",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "滾動列 means \"scrollbar\", but the effect is linked to scrolling. Changed to 捲動, the term used elsewhere in this file (e.g. 捲動錨點).",
+   "pontoon_pk": 12698693,
+   "posted_comment": {
+    "id": 33934,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-sub-sup-mismatch",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-sub-sup-mismatch"
+    ]
+   },
+   "fids": [
+    "138715cad97a"
+   ],
+   "findings": [
+    "\"Incomplete\" subscript/superscript pair is translated as \"invalid\" (無效的) instead of \"incomplete\"."
+   ],
+   "source": "Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.",
+   "original": "無效標記: <mmultiscripts/> 中有無效的 subscript/superscript 對。",
+   "text": "無效標記: <mmultiscripts/> 中有不完整的 subscript/superscript 對。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says the subscript/superscript pair is incomplete, not invalid. Changed 無效的 to 不完整的.",
+   "pontoon_pk": 12698699,
+   "posted_comment": {
+    "id": 33940,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "toolkit/toolkit/global/createProfileWizard.ftl",
+   "string_id": "create-profile-name-invalid-character",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/createProfileWizard.ftl",
+    "key": [
+     "create-profile-name-invalid-character"
+    ]
+   },
+   "fids": [
+    "0f178b963b97"
+   ],
+   "findings": [
+    "The translation leaves out the second sentence, \"Please choose a different name.\""
+   ],
+   "source": "The character “{ $character }” is not allowed in profile names. Please choose a different name.",
+   "original": "字元「{ $character }」不能用於設定檔名稱。",
+   "text": "字元「{ $character }」不能用於設定檔名稱，請換個名字。",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation left out the second sentence, \"Please choose a different name.\" This edit adds it as 請換個名字, the wording the sibling string create-profile-name-exists uses.",
+   "pontoon_pk": 12698704,
+   "posted_comment": {
+    "id": 33942,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-rename-prompt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-rename-prompt"
+    ]
+   },
+   "fids": [
+    "ce375b17b249"
+   ],
+   "findings": [
+    "The prompt ends in a half-width colon instead of the full-width colon the locale uses."
+   ],
+   "source": "Rename the profile “{ $name }” to:",
+   "original": "把設定檔「{ $name }」名稱改為:",
+   "text": "把設定檔「{ $name }」名稱改為：",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The prompt ended with a half-width colon after Chinese text. This edit changes it to the full-width colon the locale uses.",
+   "pontoon_pk": 12698706,
+   "posted_comment": {
+    "id": 33944,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }

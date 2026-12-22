@@ -1433,6 +1433,540 @@
    "pontoon_url": "https://pontoon.mozilla.org/fr/firefox/toolkit/toolkit/neterror/netError.ftl/?string=347216",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-container-not-allowed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-container-not-allowed"
+    ]
+   },
+   "fids": [
+    "a4e777772821"
+   ],
+   "findings": [
+    "\"the document’s containing elements\" is rendered as elements contained in the document, which reverses the relationship."
+   ],
+   "source": "Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.",
+   "original": "La requête d’accès au plein écran a été refusée, car au moins l’un des éléments contenus dans le document n’est pas un iframe ou ne possède pas l’attribut « allowfullscreen ».",
+   "text": "La requête d’accès au plein écran a été refusée, car au moins l’un des éléments contenant le document n’est pas un iframe ou ne possède pas l’attribut « allowfullscreen ».",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source refers to the elements that contain the document (e.g. iframes), not elements inside it; changed to \"éléments contenant le document\".",
+   "pontoon_pk": 12698548,
+   "posted_comment": {
+    "id": 33825,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-moved-document",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-moved-document"
+    ]
+   },
+   "fids": [
+    "df8053f45378"
+   ],
+   "findings": [
+    "The translation says the element moved the document, not that the element moved to another document."
+   ],
+   "source": "Request for fullscreen was denied because requesting element has moved document.",
+   "original": "La requête d’accès au plein écran a été refusée, car l’élément à l’origine de la requête a déplacé le document.",
+   "text": "La requête d’accès au plein écran a été refusée, car l’élément à l’origine de la requête a changé de document.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"has moved document\" means the element was moved to a different document, not that it moved the document; changed to \"a changé de document\".",
+   "pontoon_pk": 12698550,
+   "posted_comment": {
+    "id": 33827,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-not-input-driven",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-not-input-driven"
+    ]
+   },
+   "fids": [
+    "3c3ed8267022",
+    "f741ec8dbdbd"
+   ],
+   "findings": [
+    "The do-not-translate identifier Element.requestFullscreen() is changed to requestFullScreen().",
+    "\"short running\" is dropped from the event handler condition."
+   ],
+   "source": "Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.",
+   "original": "La requête d’accès au plein écran a été refusée, car Element.requestFullScreen() n’a pas été appelée à l’intérieur d’un gestionnaire d’évènement généré par l’utilisateur.",
+   "text": "La requête d’accès au plein écran a été refusée, car Element.requestFullscreen() n’a pas été appelée à l’intérieur d’un gestionnaire d’évènement de courte durée généré par l’utilisateur.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The method name had a capital S (requestFullScreen), but the real API is requestFullscreen(). The source's \"short running\" was also missing, so I added \"de courte durée\".",
+   "pontoon_pk": 12698549,
+   "posted_comment": {
+    "id": 33826,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-error"
+    ]
+   },
+   "fids": [
+    "9e9821bfb281"
+   ],
+   "findings": [
+    "The adverb \"peut-être\" is missing its hyphen."
+   ],
+   "source": "The byte stream was erroneous according to the character encoding that was declared. The character encoding declaration may be incorrect.",
+   "original": "Le flux d’octets était en erreur par rapport à l’encodage de caractères déclaré. La déclaration d’encodage des caractères était peut être incorrecte.",
+   "text": "Le flux d’octets était en erreur par rapport à l’encodage de caractères déclaré. La déclaration d’encodage des caractères était peut-être incorrecte.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"peut être\" here means \"maybe\", so it needs the hyphen: \"peut-être\".",
+   "pontoon_pk": 12698567,
+   "posted_comment": {
+    "id": 33828,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-expected-public-id",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-expected-public-id"
+    ]
+   },
+   "fids": [
+    "09c42f463720"
+   ],
+   "findings": [
+    "The article before “doctype” is missing, so “mais doctype a été fermé” is ungrammatical."
+   ],
+   "source": "Expected a public identifier but the doctype ended.",
+   "original": "Identifiant public attendu mais doctype a été fermé.",
+   "text": "Identifiant public attendu mais le doctype a été fermé.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "I added the missing article: \"mais le doctype a été fermé\".",
+   "pontoon_pk": 12698568,
+   "posted_comment": {
+    "id": 33829,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-heading-when-heading-open",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-heading-when-heading-open"
+    ]
+   },
+   "fids": [
+    "8773e555c362"
+   ],
+   "findings": [
+    "'another heading' is rendered as 'another type'."
+   ],
+   "source": "Heading cannot be a child of another heading.",
+   "original": "Un titre ne peut pas être l’enfant d’un autre type.",
+   "text": "Un titre ne peut pas être l’enfant d’un autre titre.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The source says a heading cannot be the child of another heading, but the translation said \"of another type\". Changed to \"d’un autre titre\".",
+   "pontoon_pk": 12698573,
+   "posted_comment": {
+    "id": 33834,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-no-space-between-public-and-system-ids",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-no-space-between-public-and-system-ids"
+    ]
+   },
+   "fids": [
+    "3dbca0d21022"
+   ],
+   "findings": [
+    "The English word 'system' is left untranslated, unlike the other strings that use 'identifiant système'."
+   ],
+   "source": "No space between the doctype public and system identifiers.",
+   "original": "Pas d’espace entre les identifiants public et system du doctype.",
+   "text": "Pas d’espace entre les identifiants public et système du doctype.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"system\" was left in English. Other strings translate this as \"identifiant système\".",
+   "pontoon_pk": 12698569,
+   "posted_comment": {
+    "id": 33830,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-unclosed-elements",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-unclosed-elements"
+    ]
+   },
+   "fids": [
+    "a59d7f7c7952"
+   ],
+   "findings": [
+    "The French says no element was open, but the source says there were open elements."
+   ],
+   "source": "End tag “{ $name }” seen, but there were open elements.",
+   "original": "Balise de fin « { $name } » rencontrée, mais aucun élément n’était ouvert.",
+   "text": "Balise de fin « { $name } » rencontrée, mais des éléments étaient ouverts.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation said no element was open, which is the reverse of the source (\"there were open elements\").",
+   "pontoon_pk": 12698570,
+   "posted_comment": {
+    "id": 33831,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-unclosed-elements-cell",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-unclosed-elements-cell"
+    ]
+   },
+   "fids": [
+    "af8449d56ad0"
+   ],
+   "findings": [
+    "The French says no element was open, but the source says there were open elements."
+   ],
+   "source": "A table cell was implicitly closed, but there were open elements.",
+   "original": "Une cellule de tableau a été implicitement fermée, mais aucun élément n’était ouvert.",
+   "text": "Une cellule de tableau a été implicitement fermée, mais des éléments étaient ouverts.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation said no element was open, which is the reverse of the source (\"there were open elements\").",
+   "pontoon_pk": 12698572,
+   "posted_comment": {
+    "id": 33833,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-unclosed-elements-implied",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-unclosed-elements-implied"
+    ]
+   },
+   "fids": [
+    "75c2ee7c2b17"
+   ],
+   "findings": [
+    "The French says no element was open, but the source says there were open elements."
+   ],
+   "source": "End tag “{ $name }” implied, but there were open elements.",
+   "original": "Balise de fin « { $name } » implicite, mais aucun élément n’était ouvert.",
+   "text": "Balise de fin « { $name } » implicite, mais des éléments étaient ouverts.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The translation said no element was open, which is the reverse of the source (\"there were open elements\").",
+   "pontoon_pk": 12698571,
+   "posted_comment": {
+    "id": 33832,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-media-query-expected-feature-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-media-query-expected-feature-name"
+    ]
+   },
+   "fids": [
+    "df98c2650297"
+   ],
+   "findings": [
+    "The past participle « attendue » should be masculine to agree with « Nom »."
+   ],
+   "source": "Expected media feature name but found ‘{ $snippet }’.",
+   "original": "Nom de fonctionnalité média attendue, mais « { $snippet } » trouvé.",
+   "text": "Nom de fonctionnalité média attendu, mais « { $snippet } » trouvé.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The thing expected is the \"Nom\" (masculine), so the participle should be \"attendu\".",
+   "pontoon_pk": 12698589,
+   "posted_comment": {
+    "id": 33844,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-selector-end-or-user-action",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-selector-end-or-user-action"
+    ]
+   },
+   "fids": [
+    "ab23d8a70009"
+   ],
+   "findings": [
+    "The participle “attendu” does not agree with the feminine nouns “Fin” and “pseudo-classe”."
+   ],
+   "source": "Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.",
+   "original": "Fin de sélecteur ou pseudo-classe d’action utilisateur attendu après un pseudo-élément mais « { $snippet } » trouvé.",
+   "text": "Fin de sélecteur ou pseudo-classe d’action utilisateur attendue après un pseudo-élément mais « { $snippet } » trouvé.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"Fin\" and \"pseudo-classe\" are both feminine, so the participle should be \"attendue\".",
+   "pontoon_pk": 12698588,
+   "posted_comment": {
+    "id": 33843,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-selector-dangling-combinator",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-selector-dangling-combinator"
+    ]
+   },
+   "fids": [
+    "ad08c3ee789c"
+   ],
+   "findings": [
+    "“Dangling combinator” is translated as “blocking combinator”."
+   ],
+   "source": "Dangling combinator.",
+   "original": "Combinateur bloquant.",
+   "text": "Combinateur orphelin.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "“Bloquant” means blocking; a dangling combinator is one with nothing after it, so “orphelin” is used instead.",
+   "pontoon_pk": 12698587,
+   "posted_comment": {
+    "id": 33842,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "B",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-principal-writing-mode-propagation-warning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-principal-writing-mode-propagation-warning"
+    ]
+   },
+   "fids": [
+    "c6ba002a897f",
+    "c9c59062ef5f"
+   ],
+   "findings": [
+    "The CSS property name “writing-mode” is rendered as « write-mode », which is a different, non-existent property.",
+    "The spec section title “The Principal Writing Mode” is translated even though the developer comment says not to."
+   ],
+   "source": "When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html> element’s own values. Consider setting these properties on the :root CSS pseudo-class. For more information see “The Principal Writing Mode” in { $url }",
+   "original": "Lors du rendu de l’élément <html>, les valeurs utilisées des propriétés CSS « write-mode », « direction » et « text-orientation » sur l’élément <html> sont extraites des valeurs calculées de l’élément <body>, et non à partir des valeurs propres à l’élément <html>. Envisagez de définir ces propriétés sur la pseudo-classe CSS :root. Pour plus d’informations, voir « Le mode d’écriture principal » dans { $url }",
+   "text": "Lors du rendu de l’élément <html>, les valeurs utilisées des propriétés CSS « writing-mode », « direction » et « text-orientation » sur l’élément <html> sont extraites des valeurs calculées de l’élément <body>, et non à partir des valeurs propres à l’élément <html>. Envisagez de définir ces propriétés sur la pseudo-classe CSS :root. Pour plus d’informations, voir « The Principal Writing Mode » dans { $url }",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The CSS property name was changed to “write-mode”, which does not exist; restored “writing-mode”. The spec section title is restored in English so it matches the English page at the linked URL.",
+   "pontoon_pk": 12698586,
+   "posted_comment": {
+    "id": 33841,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "D",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-sub-sup-mismatch",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-sub-sup-mismatch"
+    ]
+   },
+   "fids": [
+    "632ad126a3ae"
+   ],
+   "findings": [
+    "The English words “subscript/superscript” were left untranslated."
+   ],
+   "source": "Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.",
+   "original": "Balisage non valide : la paire subscript/superscript est incomplète dans <mmultiscripts/>.",
+   "text": "Balisage non valide : la paire indice/exposant est incomplète dans <mmultiscripts/>.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "“subscript/superscript” were left in English although they are ordinary words here, not MathML element names; translated as “indice/exposant”.",
+   "pontoon_pk": 12698590,
+   "posted_comment": {
+    "id": 33845,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-list-item",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-list-item"
+    ]
+   },
+   "fids": [
+    "442e3bb7fb39"
+   ],
+   "findings": [
+    "The tooltip uses a plain hyphen where the source has an em dash, against the locale's em-dash convention."
+   ],
+   "source": "tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’",
+   "original": "Profil : « { $name } » - Chemin : « { $path } »",
+   "text": "Profil : « { $name } » — Chemin : « { $path } »",
+   "full_original": ".tooltiptext = Profil : « { $name } » - Chemin : « { $path } »",
+   "full_text": ".tooltiptext = Profil : « { $name } » — Chemin : « { $path } »",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "The separator was a hyphen; replaced with an em dash as in the source and the rest of the locale.",
+   "pontoon_pk": 12698605,
+   "posted_comment": {
+    "id": 33853,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }
