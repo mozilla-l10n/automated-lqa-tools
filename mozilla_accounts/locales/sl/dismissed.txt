@@ -25,3 +25,4 @@ flow-recovery-key-download-storage-ideas-pwd-manager @ settings.ftl — pontoon-
 get-data-trio-title-firefox-recovery-key @ settings.ftl — pontoon-rejected (2026-12-11): rejected in Pontoon without comment; reason unclear
 recent-activity-unknown @ settings.ftl — pontoon-rejected (2026-12-19): rejected in Pontoon without comment; reason unclear
 pair-unsupported-hint-step-close-page @ settings.ftl — pontoon-rejected (2026-12-19): rejected in Pontoon without comment; reason unclear
+purchase-details-total-due-label @ payments-next.ftl — auto-suggest (2026-12-22, string 7fa4499a): unreliable finding: "zapadli" can be read as the masculine singular form used when the adjective is definite, referring to an implied "znesek", so the label is plausibly grammatical.

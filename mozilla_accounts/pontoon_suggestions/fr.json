@@ -693,6 +693,39 @@
    "pontoon_url": "https://pontoon.mozilla.org/fr/mozilla-accounts/settings.ftl/?string=254651",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-22",
+   "group": "C",
+   "file": "payments-next.ftl",
+   "string_id": "subscription-management-explore-relay-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "mozilla-accounts",
+    "resource": "payments-next.ftl",
+    "key": [
+     "subscription-management-explore-relay-description"
+    ]
+   },
+   "fids": [
+    "0ff9ce69f7ae"
+   ],
+   "findings": [
+    "The verb after \"pour\" should be the infinitive \"garder\", not \"garde\"."
+   ],
+   "source": "Protect your real email address to help control your inbox.",
+   "original": "Protégez votre véritable adresse e-mail pour garde le contrôle de votre boîte de réception.",
+   "text": "Protégez votre véritable adresse e-mail pour garder le contrôle de votre boîte de réception.",
+   "status": "pending",
+   "status_date": "2026-12-22",
+   "comment": "",
+   "reviewer_note": "\"garde\" after \"pour\" must be the infinitive \"garder\".",
+   "pontoon_pk": 12698710,
+   "posted_comment": {
+    "id": 33947,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-22"
+   }
   }
  ]
 }
