@@ -26,3 +26,4 @@ get-data-trio-title-firefox-recovery-key @ settings.ftl — pontoon-rejected (20
 recent-activity-unknown @ settings.ftl — pontoon-rejected (2026-12-19): rejected in Pontoon without comment; reason unclear
 pair-unsupported-hint-step-close-page @ settings.ftl — pontoon-rejected (2026-12-19): rejected in Pontoon without comment; reason unclear
 purchase-details-total-due-label @ payments-next.ftl — auto-suggest (2026-12-22, string 7fa4499a): unreliable finding: "zapadli" can be read as the masculine singular form used when the adjective is definite, referring to an implied "znesek", so the label is plausibly grammatical.
+page-2fa-change-qr-instruction @ settings.ftl — auto-suggest (2026-12-22, string d52ee045): unreliable finding: In natural Slovenian "vse stare povezave ne bodo več delovale" is commonly read as all old connections ceasing to work, so the claimed ambiguity is doubtful.
