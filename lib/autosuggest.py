@@ -40,13 +40,26 @@ gives each finding one verdict:
     rewording, a moved placeholder. Nothing is recorded; the finding stays
     open for a person, and is offered again when its group next runs.
 
+Before the model is asked, each string is looked up in Pontoon, and one whose
+fix could not be sent -- no approved translation there, or a newer one than
+the clone's -- is left for another time.
+
+There are two halves, `prepare` (the model, the edits, their verification)
+and `send_plan` (Pontoon). ``run`` does both for a locale, which is what one
+wants by hand. The workflow separates them: ``run --save DIR`` leaves a plan
+per locale, from as many jobs at once as we like, and a single ``send`` takes
+the plans one after the other. Pontoon recounts a whole project on every
+upload, so two uploads to one project at the same time deadlock there. A plan
+also holds the exact text to send: sending it again after a failure repeats
+the same suggestion instead of asking the model for another.
+
 Without ``--submit`` nothing is sent and nothing in the repository is
 written: the edits are shown, and the partial files are left under
 ``work/autosuggest/``. With it, suggestions are published under the
 ``PONTOON_TOKEN`` owner's account, which cannot be undone from here.
 
 ``absorb`` folds the tracker records and dismissals produced elsewhere (the
-workflow's per-locale jobs) into this tree, adding and never removing.
+workflow's send job) into this tree, adding and never removing.
 ``summary`` writes the pull request body: what this tree records that a base
 ref does not, dismissals first, because those are what a person must read.
 """
@@ -84,7 +97,7 @@ from moz.l10n.resource import serialize_resource  # noqa: E402
 PROJECTS = tuple(config.project_names())
 BATCH_SIZE = 10
 # Model batches for one locale are asked concurrently. The answers are
-# handled in batch order afterwards, and Pontoon is written to serially. `_call` retries 429s.
+# handled in batch order afterwards. `_call` retries 429s.
 MODEL_WORKERS = 4
 DISMISS_TAG = dismiss.FIXER_TAG
 
@@ -319,17 +332,60 @@ def workload(project, locale: str, groups: list[str], known: list[dict]):
     return open_findings, tpath, record_data, select(open_findings, groups, records, dismissed)
 
 
-def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
-               source_dir: str, args, client, known: list[dict]) -> int:
-    """Fix, verify and (with --submit) send one locale. Returns an error count."""
+PLAN = "plan.json"
+
+
+def plan_dir(root: str, project, locale: str) -> str:
+    return os.path.join(root, project.name, locale)
+
+
+def known_records(project, locale: str, refs: list[str]) -> list[dict]:
+    """The locale's records at each git ref: what other branches say was sent."""
+    return [tracker.at(project, locale, ref) for ref in refs]
+
+
+def unsendable(project, locale: str, items: list[dict], server: str,
+               token: str | None) -> list[tuple[dict, str]]:
+    """``(item, why)`` for each string whose fix Pontoon could not take now.
+
+    Asked before the model is: 93 fixes written in one run, for fr and sl,
+    could not be sent because their strings had no approved translation in
+    Pontoon, and the same ones were written again on the next. ``upload``
+    still compares each string right before sending it.
+    """
+    def why(item) -> str:
+        current, problem = suggest.pontoon_current(
+            server, *suggest._pontoon_target(project, item["file"]),
+            item["key"], locale, token)
+        if current is None:
+            return problem
+        return suggest.check_against_pontoon(
+            {"old": item["shown"], "new": item["shown"]}, current)
+
+    # An entry Pontoon does not import has nothing to compare; its findings
+    # can still be judged false.
+    asked = [i for i in items if i["key"]]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=suggest.VERIFY_WORKERS) as pool:
+        return [(i, w) for i, w in zip(asked, pool.map(why, asked)) if w]
+
+
+def prepare(project, locale: str, groups: list[str], l10n_dir: str,
+            source_dir: str, args, client, known: list[dict],
+            wdir: str) -> tuple[dict | None, int]:
+    """Ask for the fixes of one locale and verify them: ``(plan, errors)``.
+
+    The plan is everything `send_plan` needs, as JSON, with the edited files
+    beside it in ``wdir``. None when there is nothing to send or dismiss.
+    Nothing is written to Pontoon or to the repository.
+    """
     today = datetime.date.today().isoformat()
     print(f"\n== {project.name} {locale} ({', '.join(groups)})")
     if project.pontoon_readonly(locale):
         # Before the model is asked anything: a run that could only dismiss
         # would hide findings for a locale nobody can fix through Pontoon.
         print(f"  read-only in Pontoon ({project.name}/config.yaml); skipped")
-        return 0
-    open_findings, tpath, record_data, (candidates, held, added) = workload(
+        return None, 0
+    open_findings, _, _, (candidates, held, added) = workload(
         project, locale, groups, known)
     if held:
         print(f"  {held} already suggested or dismissed")
@@ -338,11 +394,10 @@ def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
               "handled with them")
     if not candidates:
         print("  nothing to do")
-        return 0
+        return None, 0
 
     trees = layout.load(project, locale, l10n_dir, source_dir)
     localized_of = suggest._localized_resolver(project, trees, l10n_dir)
-    wdir = os.path.join(config.REPO_ROOT, "work", "autosuggest", project.name, locale)
     shutil.rmtree(wdir, ignore_errors=True)
 
     by_string: dict[tuple, list] = {}
@@ -368,7 +423,7 @@ def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
     if unusable:
         print(f"  {len(unusable)} string(s) left out: {', '.join(unusable)}")
     if not items:
-        return 0
+        return None, 0
 
     # Parsed copies of each localized file, edited in memory.
     resources = {}
@@ -384,8 +439,24 @@ def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
         for k, entry in entries.items():
             rel = rels[0] if len(rels) == 1 else "/".join(k[:-1])
             if suggest._finding_key(project, rel, k) == (item["file"], item["string_id"]):
-                return entry
-        return None
+                return k, entry
+        return None, None
+
+    for item in items:
+        key, entry = locate(item)
+        item["key"] = list(key) if key else None
+        if key:
+            fmt = resources[item["localized"]][0].format
+            item["shown"] = suggest.pontoon_preview(fmt, entry)
+    waiting = unsendable(project, locale, items, args.server,
+                         os.environ.get("PONTOON_TOKEN"))
+    for item, why in waiting:
+        print(f"NOT ASKED {item['string_id']}: {why}")
+    left_out = {id(item) for item, _ in waiting}
+    items = [i for i in items if id(i) not in left_out]
+    if not items:
+        print(f"  nothing to ask about: {len(waiting)} string(s) cannot be sent now")
+        return None, 0
 
     # Every group the findings in front of the model belong to, not only the
     # ones asked for: a string brings all its open findings with it.
@@ -420,7 +491,7 @@ def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
                 continue
             to_fix = [fid for fid, v in verdicts.items() if v["verdict"] == "fix"]
             if to_fix:
-                entry = locate(item)
+                _, entry = locate(item)
                 if entry is None:
                     skipped.append((item, "Pontoon does not import this entry"))
                     continue
@@ -474,15 +545,48 @@ def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
     suggest._print_changes(found, problems)
     if problems:
         print("  refusing to upload this locale: the edits failed verification")
-        return errors + 1
+        return None, errors + 1
 
     for item, line in dismissals:
         print(f"DISMISS {line}")
     for item, why in skipped:
         print(f"LEAVE {item['string_id']}: {why}")
 
-    token = os.environ.get("PONTOON_TOKEN")
-    source_of = {(i["file"], i["string_id"]): i for i in fixed}
+    print(f"  {len(found)} fix(es), {len(dismissals)} dismissal(s), "
+          f"{len(skipped)} left open, {len(waiting)} not asked about")
+    if not found and not dismissals:
+        return None, errors
+    strings = []
+    for i in fixed:
+        used = [f for f in i["findings"] if f.fid in i["fix_fids"]]
+        strings.append({
+            "file": i["file"], "string_id": i["string_id"], "source": i["source"],
+            "note": i["note"], "group": "".join(sorted({f.category for f in used})),
+            "fids": [f.fid for f in used], "findings": [f.summary for f in used],
+        })
+    return {"project": project.name, "locale": locale, "found": found,
+            "strings": strings, "dismissals": [line for _, line in dismissals]}, errors
+
+
+def save_plan(wdir: str, plan: dict) -> None:
+    with open(os.path.join(wdir, PLAN), "w", encoding="utf-8") as fh:
+        json.dump(plan, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
+
+
+def send_plan(project, plan: dict, wdir: str, *, server: str, token: str | None,
+              submit: bool, known: list[dict]) -> int:
+    """Send one locale's plan and record it. Returns an error count."""
+    locale, found = plan["locale"], plan["found"]
+    today = datetime.date.today().isoformat()
+    tpath, record_data = tracker.open_for(project, locale)
+    source_of = {(i["file"], i["string_id"]): i for i in plan["strings"]}
+    errors = 0
+
+    if submit:
+        # First: they need nothing from Pontoon, so nothing there can lose them.
+        added = append_dismissals(dismiss.path(project, locale), plan["dismissals"])
+        print(f"  {added} dismissal(s) written to {dismiss.path(project, locale)}")
 
     def record(sent: dict) -> None:
         nonlocal errors
@@ -495,12 +599,11 @@ def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
                 errors += 1
                 continue
             item = source_of[(c["file"], c["string_id"])]
-            used = [f for f in item["findings"] if f.fid in item["fix_fids"]]
             stored.append(tracker.entry(
-                date=today, group="".join(sorted({f.category for f in used})),
-                file=c["file"], string_id=c["string_id"], server=args.server,
+                date=today, group=item["group"],
+                file=c["file"], string_id=c["string_id"], server=server,
                 slug=sent["project"], resource=sent["resource"], key=c["key"],
-                fids=[f.fid for f in used], findings=[f.summary for f in used],
+                fids=item["fids"], findings=item["findings"],
                 source=item["source"], original=c["old"], text=c["new"],
                 full_original=c.get("full_old", ""), full_text=c.get("full_new", ""),
                 reviewer_note=item["note"], pontoon_pk=suggest.stored_id(result, c["key"]),
@@ -513,21 +616,41 @@ def run_locale(project, locale: str, groups: list[str], l10n_dir: str,
 
     sent = []
     if found:
-        sent = suggest.upload(project, locale, wdir, found, server=args.server,
-                              token=token, submit=args.submit,
-                              on_sent=record if args.submit else None,
+        sent = suggest.upload(project, locale, wdir, found, server=server,
+                              token=token, submit=submit,
+                              on_sent=record if submit else None,
                               known=tuple(known))
-    if args.submit:
-        added = append_dismissals(dismiss.path(project, locale),
-                                  [line for _, line in dismissals])
-        print(f"  {added} dismissal(s) written to {dismiss.path(project, locale)}")
     # Stored, not attempted: an upload Pontoon refused is not a fix sent.
-    done = (suggest.stored_count(sent) if args.submit
-            else sum(len(r["items"]) for r in sent))
+    done = suggest.stored_count(sent) if submit else sum(len(r["items"]) for r in sent)
     print(f"  {done} of {len(found)} fix(es) "
-          f"{'stored in Pontoon' if args.submit else 'ready to send'}, "
-          f"{len(dismissals)} dismissal(s), {len(skipped)} left open")
+          f"{'stored in Pontoon' if submit else 'ready to send'}, "
+          f"{len(plan['dismissals'])} dismissal(s)")
     return errors
+
+
+def cmd_send(args) -> int:
+    """Send every plan under ``--plans``, one after the other."""
+    token = os.environ.get("PONTOON_TOKEN")
+    if args.submit and not token:
+        sys.exit("set PONTOON_TOKEN to a Personal Access Token from your Pontoon settings")
+    paths = sorted(glob.glob(os.path.join(args.plans, "*", "*", PLAN)))
+    print(f"{len(paths)} plan(s) in {args.plans}")
+    errors = 0
+    for path in paths:
+        with open(path, encoding="utf-8") as fh:
+            plan = json.load(fh)
+        project, locale = config.load(plan["project"]), plan["locale"]
+        print(f"\n== {project.name} {locale}")
+        try:
+            errors += send_plan(project, plan, os.path.dirname(path), server=args.server,
+                                token=token, submit=args.submit,
+                                known=known_records(project, locale, args.known_ref or []))
+        except Exception as exc:  # noqa: BLE001 - the other locales still go
+            print(f"  stopped, on to the next locale: {type(exc).__name__}: {exc}")
+            errors += 1
+    if not args.submit:
+        print("\ndry run: nothing sent and nothing written; pass --submit to send")
+    return 1 if errors else 0
 
 
 def cmd_run(args) -> int:
@@ -547,7 +670,6 @@ def cmd_run(args) -> int:
         sys.exit("set PONTOON_TOKEN to a Personal Access Token from your Pontoon settings")
     if not os.environ.get("ANTHROPIC_API_KEY"):
         sys.exit("fixing findings needs ANTHROPIC_API_KEY")
-    known = [tracker.load(p) for p in args.known or []]
     client = anthropic.Anthropic()
 
     requested = None if args.locales.lower() == "all" else [
@@ -564,10 +686,24 @@ def cmd_run(args) -> int:
                 print(f"{name}: not configured for "
                       f"{', '.join(x for x in requested if x not in project.locales)}")
         for locale in locales:
-            errors += run_locale(project, locale, groups, l10n_dirs[name],
-                                 source_dirs.get(name, l10n_dirs[name]), args,
-                                 client, known)
-    if not args.submit:
+            wdir = plan_dir(args.save or os.path.join(config.REPO_ROOT, "work", "autosuggest"),
+                            project, locale)
+            known = known_records(project, locale, args.known_ref or [])
+            plan, failed = prepare(project, locale, groups, l10n_dirs[name],
+                                   source_dirs.get(name, l10n_dirs[name]), args,
+                                   client, known, wdir)
+            errors += failed
+            if plan is None:
+                continue
+            if args.save:
+                save_plan(wdir, plan)
+            else:
+                errors += send_plan(project, plan, wdir, server=args.server,
+                                    token=os.environ.get("PONTOON_TOKEN"),
+                                    submit=args.submit, known=known)
+    if args.save:
+        print(f"\nnothing sent; plans are in {args.save}, for `send --plans`")
+    elif not args.submit:
         print("\ndry run: nothing sent and nothing written; pass --submit to send")
     return 1 if errors else 0
 
@@ -577,7 +713,7 @@ def cmd_run(args) -> int:
 def cmd_absorb(args) -> int:
     """Fold trackers and dismissals from other trees into this one."""
     for src in args.sources:
-        for path in sorted(glob.glob(os.path.join(src, "*", tracker.TRACKER_DIR, "*.json"))):
+        for path in sorted(glob.glob(os.path.join(src, args.project or "*", tracker.TRACKER_DIR, "*.json"))):
             rel = os.path.relpath(path, src)
             dest = os.path.join(config.REPO_ROOT, rel)
             incoming, current = tracker.load(path), tracker.load(dest)
@@ -587,7 +723,7 @@ def cmd_absorb(args) -> int:
             if new:
                 tracker.save(dest, current)
             print(f"{rel}: {len(new)} new suggestion(s)")
-        for path in sorted(glob.glob(os.path.join(src, "*", "locales", "*", "dismissed.txt"))):
+        for path in sorted(glob.glob(os.path.join(src, args.project or "*", "locales", "*", "dismissed.txt"))):
             rel = os.path.relpath(path, src)
             with open(path, encoding="utf-8") as fh:
                 lines = [line.rstrip("\n") for line in fh
@@ -744,15 +880,26 @@ def main() -> int:
                      help="the clone; with --project all, repeat as project=PATH")
     run.add_argument("--source-dir", action="append",
                      help="the en-US clone where it differs (firefox); project=PATH form too")
-    run.add_argument("--known", action="append",
-                     help="another tracker file whose strings count as already suggested")
+    run.add_argument("--known-ref", action="append",
+                     help="a git ref whose records count as already suggested; repeatable")
     run.add_argument("--batch-size", type=int, default=BATCH_SIZE)
     run.add_argument("--model-workers", type=int, default=MODEL_WORKERS,
                      help="model batches asked at once for a locale; Pontoon calls stay serial")
     run.add_argument("--server", default=suggest.DEFAULT_SERVER)
-    run.add_argument("--submit", action="store_true",
-                     help="really submit and record; without it, a dry run")
+    mode = run.add_mutually_exclusive_group()
+    mode.add_argument("--submit", action="store_true",
+                      help="really submit and record; without it, a dry run")
+    mode.add_argument("--save", metavar="DIR",
+                      help="send nothing; leave a plan per locale here for `send`")
+    send = sub.add_parser("send", help="send the plans `run --save` left, one by one")
+    send.add_argument("--plans", required=True, metavar="DIR")
+    send.add_argument("--known-ref", action="append",
+                      help="a git ref whose records count as already suggested; repeatable")
+    send.add_argument("--server", default=suggest.DEFAULT_SERVER)
+    send.add_argument("--submit", action="store_true",
+                      help="really submit and record; without it, a dry run")
     absorb = sub.add_parser("absorb", help="merge trackers and dismissals from other trees")
+    absorb.add_argument("--project", choices=PROJECTS, help="only this project's records")
     absorb.add_argument("sources", nargs="+", help="directories laid out like the repository")
     summary = sub.add_parser("summary", help="pull request body for what --base lacks")
     summary.add_argument("--project", required=True, choices=PROJECTS)
@@ -760,7 +907,7 @@ def main() -> int:
     summary.add_argument("--link-base",
                          help="URL that repository paths are appended to, for omitted items")
     args = ap.parse_args()
-    return {"run": cmd_run, "absorb": cmd_absorb, "summary": cmd_summary}[args.command](args)
+    return {"run": cmd_run, "send": cmd_send, "absorb": cmd_absorb, "summary": cmd_summary}[args.command](args)
 
 
 if __name__ == "__main__":

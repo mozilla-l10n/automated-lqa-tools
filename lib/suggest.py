@@ -92,15 +92,18 @@ DEFAULT_SERVER = "https://pontoon.mozilla.org"
 # pontoon/settings/base.py, the defaults production runs). Nothing is paced for
 # that: a refusal is a 429 with Retry-After, and `_post` waits that long and
 # sends the same thing again. A 429 means nothing was stored, so a second send
-# cannot duplicate anything. If the logs fill with "throttled by Pontoon", lower
-# `max-parallel` in pontoon-suggestions.yml first.
+# cannot duplicate anything.
 # Throttled sends of one file before it is given up as `NOT STORED`, and the
 # longest single wait honoured: four of these fit inside the job's timeout.
 UPLOAD_THROTTLE_RETRIES = 4
 UPLOAD_THROTTLE_MAX_WAIT = 900
-# Seconds before each new try of a read Pontoon answered with a 5xx. Reads
-# only: a read stores nothing, while an upload may have been stored in part.
+# Seconds before each new try of a read Pontoon answered with a 5xx.
 READ_ERROR_WAITS = (5, 15, 30)
+# The same for an upload of suggestions. Two uploads to one project can deadlock
+# in Pontoon, which answers the loser with a 500. Sending the same file again is
+# safe: the import is one transaction, and a text it did store comes back as
+# `unchanged`. Never for a comment, which would be posted twice.
+UPLOAD_ERROR_WAITS = (10, 30, 60)
 # Strings compared with Pontoon at once before an upload; reads only.
 VERIFY_WORKERS = 4
 # Pontoon lists at most 100 failed and 100 undefined keys per response, so a
@@ -635,8 +638,8 @@ def pontoon_current(server: str, slug: str, resource: str, key: list, locale: st
         data = _get_json(url, token)
     except urllib.error.HTTPError as exc:
         return None, f"HTTP {exc.code} reading the entity"
-    except urllib.error.URLError as exc:
-        return None, f"cannot reach Pontoon: {exc.reason}"
+    except OSError as exc:  # URLError, or a timeout reading the answer
+        return None, f"cannot reach Pontoon: {getattr(exc, 'reason', exc)}"
     if data.get("key") != key:
         return None, f"Pontoon returned a different entity {data.get('key')}"
     for t in data.get("translations", []):
@@ -684,13 +687,16 @@ def _retry_after(value) -> int:
 
 
 def _post(url: str, body: bytes, ctype: str, token: str | None, *, log=print,
-          sleep=time.sleep) -> dict:
-    """Pontoon's answer to one upload, or ``{"error": ..., "detail": ...}``.
+          sleep=time.sleep, error_waits: tuple = ()) -> dict:
+    """Pontoon's answer to one request, or ``{"error": ..., "detail": ...}``.
 
-    Only a 429 is sent again. Any other failure may have come after Pontoon
-    stored some of the file, and is reported as it is.
+    A 429 is sent again. A 5xx is only sent again after each of
+    ``error_waits``: it may have come after Pontoon stored the content, so a
+    caller passes them only where a second send cannot duplicate anything.
     """
-    for attempt in range(UPLOAD_THROTTLE_RETRIES + 1):
+    throttled = 0
+    error_waits = iter(error_waits)
+    while True:
         req = urllib.request.Request(
             url, data=body, method="POST",
             headers={"Authorization": f"Bearer {token}", "Content-Type": ctype,
@@ -701,15 +707,18 @@ def _post(url: str, body: bytes, ctype: str, token: str | None, *, log=print,
                 return json.load(resp)
         except urllib.error.HTTPError as exc:
             detail = exc.read().decode("utf-8", "replace")
-            if exc.code != 429 or attempt == UPLOAD_THROTTLE_RETRIES:
+            if exc.code == 429 and throttled < UPLOAD_THROTTLE_RETRIES:
+                throttled += 1
+                wait = _retry_after(exc.headers.get("Retry-After") if exc.headers else None)
+                log(f"  throttled by Pontoon; sending again in {wait}s "
+                    f"({throttled} of {UPLOAD_THROTTLE_RETRIES})")
+            elif exc.code >= 500 and (wait := next(error_waits, None)) is not None:
+                log(f"  HTTP {exc.code} from Pontoon; sending again in {wait}s")
+            else:
                 return {"error": exc.code, "detail": detail}
-            wait = _retry_after(exc.headers.get("Retry-After") if exc.headers else None)
-            log(f"  throttled by Pontoon; sending again in {wait}s "
-                f"({attempt + 1} of {UPLOAD_THROTTLE_RETRIES})")
             sleep(wait)
-        except urllib.error.URLError as exc:
-            return {"error": "unreachable", "detail": str(exc.reason)}
-    raise AssertionError("unreachable")
+        except OSError as exc:  # URLError, or a timeout reading the answer
+            return {"error": "unreachable", "detail": str(getattr(exc, "reason", exc))}
 
 
 def upload(project, locale: str, wdir: str, found: list[dict], *, server: str,
@@ -792,7 +801,7 @@ def upload(project, locale: str, wdir: str, found: list[dict], *, server: str,
             filename, content.encode("utf-8"),
         )
         result = _post(f"{server}/api/v2/upload/suggestions/", body, ctype, token,
-                       log=log)
+                       log=log, error_waits=UPLOAD_ERROR_WAITS)
         log(f"  {json.dumps(result, ensure_ascii=False)}")
         record["result"] = result
         if on_sent:

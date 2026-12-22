@@ -57,6 +57,145 @@ def _pattern_with_option(form):
     )
 
 
+def _split(check) -> None:
+    """`autosuggest`: prepare -> plan on disk -> send, on a throwaway project."""
+    import contextlib
+    import io
+    import tempfile
+    from types import SimpleNamespace
+
+    import autosuggest as au
+    import dismiss
+    import suggest
+    import tracker
+
+    with tempfile.TemporaryDirectory() as tmp:
+        project = config.Project(name="firefox", root=os.path.join(tmp, "firefox"), data={
+            "locales": ["xx", "yy"], "extensions": [".ftl"], "layout": "mirrored",
+            "repos": {"l10n": {"locale_path": "{locale}"}},
+            "pontoon": {"projects": [{"slug": "firefox"}]},
+        })
+        ids = ("fixed", "wrong", "unapproved", "moved")
+        for tree, text in (("src", "Text"), ("l10n/xx", "Txet"), ("l10n/yy", "Txet")):
+            os.makedirs(os.path.join(tmp, tree))
+            with open(os.path.join(tmp, tree, "a.ftl"), "w", encoding="utf-8") as fh:
+                fh.write("".join(f"{i} = {text} {i}\n" for i in ids))
+        for loc in ("xx", "yy"):
+            fm.save(project, loc, [_f(locale=loc, string_id=i, category="C", check="llm",
+                                      summary=f"typo in {i}") for i in ids])
+
+        in_pontoon = {"fixed": "Txet fixed", "wrong": "Txet wrong", "moved": "Text moved"}
+        asked, uploads, answers = [], [], []
+
+        def ask(client, proj, system, items):
+            asked.extend(i["string_id"] for i in items)
+            out = {}
+            for ref, i in enumerate(items, 1):
+                fix = i["string_id"] == "fixed"
+                out[ref] = {
+                    "comment": "typo", "edits": [{"find": "Txet", "replace": "Text",
+                                                  "occurrences": 1}] if fix else [],
+                    "findings": [{"fid": f.fid, "verdict": "fix" if fix else "false_positive",
+                                  "reason": "fine"} for f in i["findings"]]}
+            return out
+
+        def post(url, body, ctype, token, **kw):
+            if "comment" in url:
+                return {"id": 1, "author": {"username": "bot"}, "date": "2026-01-01"}
+            uploads.append(body)
+            a = answers.pop(0) if answers else {"translations": [{"key": ["fixed"], "id": 7}]}
+            if isinstance(a, Exception):
+                raise a
+            return a
+
+        patched = [
+            (au, "ask", ask), (au, "system_prompt", lambda *a: ""),
+            (suggest, "_post", post),
+            (au.config, "load", lambda name, root=None: project),
+            (suggest, "pontoon_current", lambda server, slug, res, key, *a: (
+                (in_pontoon[key[-1]], "") if key[-1] in in_pontoon
+                else (None, "no approved translation in Pontoon"))),
+        ]
+        # `send` binds `suggest._post` as its default when it is defined.
+        send_comments = au.pontoon_comment.send
+        patched.append((au.pontoon_comment, "send",
+                        lambda *a, **kw: send_comments(*a, **{**kw, "post": post})))
+        saved = [(m, n, getattr(m, n)) for m, n, _ in patched]
+        token = os.environ.get("PONTOON_TOKEN")
+        plans = os.path.join(tmp, "plans")
+        args = SimpleNamespace(server="https://pontoon.invalid", batch_size=10, model_workers=1)
+        send_args = SimpleNamespace(server=args.server, plans=plans, known_ref=None, submit=True)
+        log = io.StringIO()
+
+        def make(loc):
+            wdir = au.plan_dir(plans, project, loc)
+            plan, errors = au.prepare(project, loc, ["C"], os.path.join(tmp, "l10n"),
+                                      os.path.join(tmp, "src"), args, None, [], wdir)
+            au.save_plan(wdir, plan)
+            return plan, errors
+
+        try:
+            for m, n, new in patched:
+                setattr(m, n, new)
+            os.environ["PONTOON_TOKEN"] = "tok"
+            with contextlib.redirect_stdout(log):
+                plan, errors = make("xx")
+            check(errors == 0 and sorted(asked) == ["fixed", "wrong"],
+                  "a string Pontoon has no approved text for, or a newer one, is not asked about")
+            check("NOT ASKED unapproved: no approved translation" in log.getvalue()
+                  and "NOT ASKED moved: Pontoon has moved on" in log.getvalue(),
+                  "and the log says which and why")
+            check([c["string_id"] for c in plan["found"]] == ["fixed"]
+                  and len(plan["dismissals"]) == 1 and not uploads
+                  and not os.path.exists(tracker.path(project, "xx"))
+                  and not os.path.exists(dismiss.path(project, "xx")),
+                  "fixing sends nothing and records nothing")
+
+            with contextlib.redirect_stdout(log):
+                make("yy")
+                # xx dies in a way nothing expected; yy must still go.
+                answers[:] = [RuntimeError("boom")]
+                code = au.cmd_send(send_args)
+            got = {loc: tracker.load(tracker.path(project, loc))["suggestions"]
+                   for loc in ("xx", "yy")}
+            check(code == 1 and got["xx"] == [] and len(got["yy"]) == 1,
+                  "one locale failing does not keep the next from being sent")
+            check(os.path.exists(dismiss.path(project, "xx")),
+                  "and its dismissals are kept: they need nothing from Pontoon")
+            record = got["yy"][0]
+            check((record["string_id"], record["text"], record["pontoon_pk"], record["group"],
+                   record["findings"], record["reviewer_note"], record["posted_comment"]["id"])
+                  == ("fixed", "Text fixed", 7, "C", ["typo in fixed"], "typo", 1),
+                  "a record made from a plan is complete, and its comment is posted")
+
+            calls, before = len(asked), len(uploads)
+            with contextlib.redirect_stdout(log):
+                code = au.cmd_send(send_args)
+            again = tracker.load(tracker.path(project, "xx"))["suggestions"]
+            check(code == 0 and len(uploads) == before + 1 and len(again) == 1
+                  and b"fixed = Text fixed" in uploads[-1] and len(asked) == calls,
+                  "sending the plans again sends only what is not recorded, the same text")
+
+            # The same, with the record only on another ref.
+            os.remove(tracker.path(project, "yy"))
+            at = tracker.at
+            tracker.at = lambda proj, loc, ref: {"suggestions": got[loc]}
+            try:
+                before = len(uploads)
+                with contextlib.redirect_stdout(log):
+                    au.cmd_send(SimpleNamespace(**{**vars(send_args), "known_ref": ["x"]}))
+            finally:
+                tracker.at = at
+            check(len(uploads) == before, "what another ref records as sent is not sent again")
+        finally:
+            for m, n, old in saved:
+                setattr(m, n, old)
+            if token is None:
+                os.environ.pop("PONTOON_TOKEN", None)
+            else:
+                os.environ["PONTOON_TOKEN"] = token
+
+
 def run(suite) -> None:
     check = suite.check
 
@@ -581,7 +720,7 @@ def run(suite) -> None:
     check(set(autosuggest.CLOSING) | {"fix", "skip"} == set(enum),
           "every verdict the model may give is handled, and nothing else")
 
-    suite.section("A throttled upload waits and is sent again; nothing else is")
+    suite.section("A throttled request waits and is sent again; a 5xx only for an upload")
     # Pontoon allows 180 uploads an hour per user; a full run has sent 288
     # in one. A refusal used to end as NOT STORED, the fix unpublished.
     import email.message as _em
@@ -604,7 +743,7 @@ def run(suite) -> None:
         def __exit__(self, *a):
             return False
 
-    def _posting(answers):
+    def _posting(answers, **kw):
         sent, waits = [], []
 
         def urlopen(req, timeout=None):
@@ -617,7 +756,7 @@ def run(suite) -> None:
         _ur.urlopen = urlopen
         try:
             result = _sg_post._post("https://pontoon.invalid/up", b"body", "t", "tok", log=lambda *_: None,
-                                    sleep=waits.append)
+                                    sleep=waits.append, **kw)
         finally:
             _ur.urlopen = real
         return result, sent, waits
@@ -634,7 +773,20 @@ def run(suite) -> None:
           "and gives up after the retries, reported as before")
     result, sent, waits = _posting([_http(500), {"ok": 1}])
     check(result["error"] == 500 and len(sent) == 1 and waits == [],
-          "any other failure is not sent again: Pontoon may have stored part of it")
+          "a 500 is not sent again by default: a comment would be posted twice")
+    # Uploads to one project from parallel jobs deadlocked in Pontoon: 16 of
+    # them ended as NOT STORED in one run.
+    ups = list(_sg_post.UPLOAD_ERROR_WAITS)
+    result, sent, waits = _posting([_http(500), _http(429, "7"), _http(503), {"ok": 1}],
+                                   error_waits=_sg_post.UPLOAD_ERROR_WAITS)
+    check(result == {"created": 1} and sent == [b"body"] * 4 and waits == [ups[0], 7, ups[1]],
+          "an upload answered with a 5xx sends the same file again")
+    result, sent, waits = _posting([_http(500) for _ in range(len(ups) + 1)],
+                                   error_waits=_sg_post.UPLOAD_ERROR_WAITS)
+    check(result["error"] == 500 and waits == ups, "and is reported once the waits run out")
+    result, sent, waits = _posting([_http(403), {"ok": 1}],
+                                   error_waits=_sg_post.UPLOAD_ERROR_WAITS)
+    check(result["error"] == 403 and len(sent) == 1, "a refusal is an answer, not sent again")
 
     def _reading(answers):
         """What a read gives or raises, its waits, and the answers left over."""
@@ -675,6 +827,9 @@ def run(suite) -> None:
         {"items": [{"key": ["c"]}, {"key": ["d"]}],
          "result": {"failed_checks": [{"key": ["d"], "errors": ["x"]}]}},
     ]) == 1, "only what Pontoon stored is counted as stored")
+
+    suite.section("Fixing leaves a plan; sending it is a separate, repeatable step")
+    _split(check)
 
     suite.section("A group picks the strings, and each string brings all its findings")
     # fy-NL `page-info-page`: a group-E run fixed its E finding and sent

@@ -10,6 +10,16 @@ name: Pontoon suggestions
 # themselves are published when the run happens; Pontoon reviewers accept or
 # reject them there.
 #
+# `fix` asks the model, one job per locale and several at once, and leaves a
+# plan as an artifact; it has no Pontoon token. `send` is one job, and takes the
+# plans one after the other: Pontoon recounts a whole project on every upload,
+# and two uploads to the same project at the same time deadlock there (16 of
+# them answered HTTP 500 in one run, when each locale's job did its own).
+#
+# "Re-run failed jobs" is safe. `send` repeats the texts already in the plans,
+# which Pontoon reports as unchanged, and first leaves out every string that
+# `main` or an open pull request records as sent.
+#
 # Locales read-only in Pontoon (`pontoon.readonly_locales` in a project's
 # config.yaml) are skipped in the plan: nothing could be sent for them, and a
 # run that could only dismiss would hide findings nobody can fix there. So are
@@ -148,7 +158,7 @@ jobs:
           REQUESTED: ${{ inputs.locales }}
           GROUPS: ${{ inputs.group }}
 
-  suggest:
+  fix:
     needs: plan
     if: ${{ needs.plan.outputs.jobs != '[]' }}
     runs-on: ubuntu-latest
@@ -158,16 +168,14 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      # The jobs share the token's Pontoon quota. A refusal is waited out and
-      # sent again (`suggest._post`), so going over it costs time, not
-      # suggestions. Lower this if the logs fill with "throttled by Pontoon".
+      # Only the model and reads of Pontoon: nothing here can collide.
       max-parallel: 3
       matrix:
         include: ${{ fromJson(needs.plan.outputs.jobs) }}
     env:
       PROJECT: ${{ matrix.project }}
       LOCALE: ${{ matrix.locale }}
-      BRANCH: l10n-suggestions/${{ matrix.project }}
+      BASE: ${{ github.ref_name }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -180,9 +188,9 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Check out the strings
-        # Fresh, shallow and blobless every time: `upload` compares each
-        # string with Pontoon and drops any the clone is behind on, so a
-        # stale clone only loses suggestions.
+        # Fresh, shallow and blobless every time: each string is compared with
+        # Pontoon and dropped if the clone is behind on it, so a stale clone
+        # only loses suggestions.
         run: |
           set -euo pipefail
           case "$PROJECT" in
@@ -213,50 +221,122 @@ jobs:
           esac
           [ -d work/source ] || ln -s l10n work/source
 
-      - name: Read what an open pull request already records
-        # This job reads `main`. Suggestions from an earlier run still waiting
-        # in an open pull request are not there yet, and without this they
-        # would be asked about and submitted again.
+      - name: Read what is already recorded elsewhere
+        # The checkout is the commit the run started from. `main` may have moved
+        # since, on a re-run above all, and an earlier run's suggestions may be
+        # waiting in an open pull request. Without this they would be sent again.
         run: |
           set -euo pipefail
-          tracker="$PROJECT/pontoon_suggestions/$LOCALE.json"
-          if gh pr view "$BRANCH" --json state --jq .state 2>/dev/null | grep -qx OPEN \
-             && git fetch --depth 1 origin "$BRANCH" 2>/dev/null \
-             && git show "FETCH_HEAD:$tracker" > /tmp/known.json 2>/dev/null; then
-            echo "KNOWN=--known /tmp/known.json" >> "$GITHUB_ENV"
-            echo "also skipping what the open pull request on $BRANCH records"
-          fi
+          git fetch --depth 1 origin "+$BASE:refs/remotes/known/base"
+          known="--known-ref refs/remotes/known/base"
+          for project in "$PROJECT"; do
+            branch="l10n-suggestions/$project"
+            if gh pr view "$branch" --json state --jq .state 2>/dev/null | grep -qx OPEN; then
+              git fetch --depth 1 origin "+$branch:refs/remotes/known/$project"
+              known="$known --known-ref refs/remotes/known/$project"
+            fi
+          done
+          echo "KNOWN=$known" >> "$GITHUB_ENV"
 
-      - name: Fix and submit
+      - name: Fix
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          PONTOON_TOKEN: ${{ secrets.PONTOON_TOKEN }}
           GROUP: ${{ needs.plan.outputs.groups }}
-          SUBMIT: ${{ !inputs.dry_run && '--submit' || '' }}
+          SAVE: ${{ !inputs.dry_run && '--save plans' || '' }}
           # Log timestamps are when a line was printed, not when a buffer
           # filled: what the step's time goes on stays readable.
           PYTHONUNBUFFERED: '1'
         run: |
           python lib/autosuggest.py run --project "$PROJECT" --locales "$LOCALE" \
             --group "$GROUP" --l10n-dir work/l10n --source-dir work/source \
-            ${KNOWN:-} $SUBMIT < /dev/null
+            $KNOWN $SAVE < /dev/null
+
+      - name: Hand over the plan
+        # Even after a failure: one model batch failing leaves the others good.
+        if: ${{ always() && !inputs.dry_run }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: fixes-${{ matrix.project }}-${{ matrix.locale }}
+          path: plans/
+          if-no-files-found: ignore
+          # A re-run of this job replaces its plan.
+          overwrite: true
+          retention-days: 30
+
+  send:
+    needs: [plan, fix]
+    # Whatever became of single locales, but never after a cancellation: this
+    # is the job that publishes.
+    if: ${{ !cancelled() && !inputs.dry_run && needs.plan.result == 'success'
+            && needs.plan.outputs.jobs != '[]' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
+    # Pontoon takes 180 uploads an hour, and a refusal is waited out.
+    timeout-minutes: 340
+    env:
+      BASE: ${{ github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Collect the plans
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: fixes-*
+          merge-multiple: true
+          path: plans
+
+      - name: Read what is already recorded elsewhere
+        # The checkout is the commit the run started from. `main` may have moved
+        # since, on a re-run above all, and an earlier run's suggestions may be
+        # waiting in an open pull request. Without this they would be sent again.
+        run: |
+          set -euo pipefail
+          git fetch --depth 1 origin "+$BASE:refs/remotes/known/base"
+          known="--known-ref refs/remotes/known/base"
+          for project in firefox android focus_android firefox_ios mozilla_accounts; do
+            branch="l10n-suggestions/$project"
+            if gh pr view "$branch" --json state --jq .state 2>/dev/null | grep -qx OPEN; then
+              git fetch --depth 1 origin "+$branch:refs/remotes/known/$project"
+              known="$known --known-ref refs/remotes/known/$project"
+            fi
+          done
+          echo "KNOWN=$known" >> "$GITHUB_ENV"
+
+      - name: Send them, one at a time
+        # Shorter than the job, so that the records below are still collected.
+        timeout-minutes: 320
+        env:
+          PONTOON_TOKEN: ${{ secrets.PONTOON_TOKEN }}
+          PYTHONUNBUFFERED: '1'
+        run: python lib/autosuggest.py send --plans plans $KNOWN --submit < /dev/null
 
       - name: Collect the records
         # Even after a failure: whatever was submitted before it is published
         # and must be tracked.
-        if: ${{ always() && !inputs.dry_run }}
+        if: ${{ always() }}
         run: |
           mkdir -p out
-          for f in "$PROJECT/pontoon_suggestions/$LOCALE.json" \
-                   "$PROJECT/locales/$LOCALE/dismissed.txt"; do
-            if [ -f "$f" ]; then cp --parents "$f" out/; fi
-          done
+          git ls-files --modified --others --exclude-standard -- \
+              '*/pontoon_suggestions/*.json' '*/locales/*/dismissed.txt' \
+            | while IFS= read -r f; do cp --parents "$f" out/; done
 
       - name: Upload them
-        if: ${{ always() && !inputs.dry_run }}
+        if: ${{ always() }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: suggestions-${{ matrix.project }}-${{ matrix.locale }}
+          # One per attempt: a re-run must not replace what an earlier attempt
+          # recorded, which may be nowhere else.
+          name: suggestions-${{ github.run_attempt }}
           path: out/
           if-no-files-found: ignore
           # The only copy of what was sent until `propose` lands it: long
@@ -264,7 +344,7 @@ jobs:
           retention-days: 30
 
   propose:
-    needs: [plan, suggest]
+    needs: [plan, send]
     if: ${{ always() && !inputs.dry_run && needs.plan.result == 'success'
             && needs.plan.outputs.projects != '[]' }}
     runs-on: ubuntu-latest
@@ -294,11 +374,11 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
 
-      - name: Collect this project's records
+      - name: Collect the records
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          pattern: suggestions-${{ matrix.project }}-*
-          merge-multiple: true
+          # A directory per attempt; `absorb` puts them together.
+          pattern: suggestions-*
           path: incoming
 
       - name: Switch to the suggestions branch
@@ -333,7 +413,8 @@ jobs:
         id: apply
         run: |
           set -euo pipefail
-          python lib/autosuggest.py absorb previous $( [ -d incoming ] && echo incoming ) \
+          shopt -s nullglob
+          python lib/autosuggest.py absorb --project "$PROJECT" previous incoming/*/ \
             | tee /tmp/absorbed.txt
           rm -rf previous incoming
           # Only what exists: a run that only dismissed has no tracker
@@ -404,7 +485,7 @@ jobs:
             echo "### $PROJECT: records not landed"
             echo
             echo "The suggestions are in Pontoon; what was sent is recorded only in this"
-            echo "run's \`suggestions-$PROJECT-*\` artifacts. Re-run the failed jobs before"
+            echo "run's \`suggestions-*\` artifacts. Re-run the failed jobs before"
             echo "starting another suggestions run, or it will not know they were sent:"
             echo
             echo '```'

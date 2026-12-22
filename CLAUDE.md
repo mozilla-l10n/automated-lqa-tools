@@ -213,6 +213,15 @@ could only dismiss would hide findings nobody can fix there. It is manual
 only; never schedule it. Its fixer is a plain API request too, and
 every edit goes through `suggest.changes` before anything is sent.
 
+Asking the model and sending are separate jobs, and must stay so. `fix` runs
+once per locale, in parallel, without a Pontoon token, and saves a plan
+(`run --save`); `send` is a single job that takes the plans one by one.
+Pontoon's `update_stats` rewrites the counts of every locale in a project on
+each upload, so two uploads to a project at once deadlock and one gets a 500.
+Uploads are sent again after a 5xx, because the import is a single transaction
+and a repeated text comes back `unchanged`; comments never are, since a second
+one would be posted.
+
 Each suggestion carries a comment telling the reviewer why it was made
 (`lib/pontoon_comment.py`), written for that by the fixer along with its edit
 and stored as `reviewer_note`. The finding's summary is never posted in its
