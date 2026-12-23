@@ -1,0 +1,39 @@
+{
+ "project": "android",
+ "locale": "en-CA",
+ "suggestions": [
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "wrex_widget_remove_widget",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "wrex_widget_remove_widget"
+    ]
+   },
+   "fids": [
+    "407c7caf3cad"
+   ],
+   "findings": [
+    "The menu item uses title case (\"Remove Widget\") where the en-US source and Android menu style use sentence case."
+   ],
+   "source": "Remove widget",
+   "original": "Remove Widget",
+   "text": "Remove widget",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed \"Widget\" to lowercase so this item uses sentence case, matching the source and other menu items like \"Move up\" and \"Move down\".",
+   "pontoon_pk": 12705288,
+   "posted_comment": {
+    "id": 34034,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  }
+ ]
+}

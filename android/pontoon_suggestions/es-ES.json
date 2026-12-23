@@ -223,6 +223,1062 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_permissions_data_collection_personallyIdentifyingInfo_long_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_permissions_data_collection_personallyIdentifyingInfo_long_description"
+    ]
+   },
+   "fids": [
+    "769436665e74"
+   ],
+   "findings": [
+    "Uses formal \"identificarle\" although the locale convention is the informal register."
+   ],
+   "source": "Share personally identifying information with extension developer",
+   "original": "Compartir información que puede identificarle personalmente con el desarrollador de la extensión",
+   "text": "Compartir información que puede identificarte personalmente con el desarrollador de la extensión",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"identificarle\" uses formal address, but es-ES uses the informal tú form. Changed it to \"identificarte\".",
+   "pontoon_pk": 12705324,
+   "posted_comment": {
+    "id": 34067,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_permissions_data_collection_personallyIdentifyingInfo_short_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_permissions_data_collection_personallyIdentifyingInfo_short_description"
+    ]
+   },
+   "fids": [
+    "c5f018f843ce"
+   ],
+   "findings": [
+    "Uses formal \"identificarle\" although the locale convention is the informal register."
+   ],
+   "source": "personally identifying information",
+   "original": "información que puede identificarle personalmente",
+   "text": "información que puede identificarte personalmente",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"identificarle\" uses formal address, but es-ES uses the informal tú form. Changed it to \"identificarte\".",
+   "pontoon_pk": 12705323,
+   "posted_comment": {
+    "id": 34066,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_permissions_dialog_heading_required_data_collection",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_permissions_dialog_heading_required_data_collection"
+    ]
+   },
+   "fids": [
+    "a25969bf620b"
+   ],
+   "findings": [
+    "\"Data collection\" is rendered as \"Recolección de datos\" while the parallel heading and other strings use \"recopilación de datos\"."
+   ],
+   "source": "Required data collection:",
+   "original": "Recolección de datos requerida:",
+   "text": "Recopilación de datos requerida:",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Recolección de datos\" is inconsistent with the other headings on this dialog, which use \"recopilación de datos\" (e.g. \"Nueva recopilación de datos:\").",
+   "pontoon_pk": 12705325,
+   "posted_comment": {
+    "id": 34068,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_user_rating_count_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_user_rating_count_2"
+    ]
+   },
+   "fids": [
+    "d6c802acdb99"
+   ],
+   "findings": [
+    "\"Reviews\" for add-on ratings is rendered as \"Revisiones\" instead of the established \"Reseñas\"."
+   ],
+   "source": "Reviews: %1$s",
+   "original": "Revisiones: %1$s",
+   "text": "Reseñas: %1$s",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Revisiones\" means inspections/revisions; here \"Reviews\" refers to user reviews of the add-on, so \"Reseñas\" is used.",
+   "pontoon_pk": 12705326,
+   "posted_comment": {
+    "id": 34069,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/app-links/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_applinks_normal_confirm_dialog_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/app-links/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_applinks_normal_confirm_dialog_message"
+    ]
+   },
+   "fids": [
+    "9ca1aea586e4"
+   ],
+   "findings": [
+    "Formal address used where the locale convention is informal (tú)."
+   ],
+   "source": "Would you like to leave %s to view this content?",
+   "original": "¿Quiere dejar %s para ver este contenido?",
+   "text": "¿Quieres dejar %s para ver este contenido?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Quiere\" uses formal address, but es-ES uses the informal tú form. Changed it to \"Quieres\".",
+   "pontoon_pk": 12705327,
+   "posted_comment": {
+    "id": 34070,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/downloads/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_downloads_button_pause",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/downloads/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_downloads_button_pause"
+    ]
+   },
+   "fids": [
+    "01e59ec588f2"
+   ],
+   "findings": [
+    "Button label uses the noun \"Pausa\" instead of the verb form used for the other download action buttons."
+   ],
+   "source": "Pause",
+   "original": "Pausa",
+   "text": "Pausar",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is a button that pauses the download. The other download buttons use verbs (Cancelar, Abrir, Continuar, Reintentar), so the noun \"Pausa\" becomes \"Pausar\".",
+   "pontoon_pk": 6859926,
+   "posted_comment": {
+    "id": 34071,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/downloads/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_downloads_cancel_active_private_downloads_warning_content_body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/downloads/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_downloads_cancel_active_private_downloads_warning_content_body"
+    ]
+   },
+   "fids": [
+    "79222aefe11a"
+   ],
+   "findings": [
+    "Mixes formal \"cierra\" (usted) with informal \"estás/quieres\" in the same string; es-ES convention is informal throughout."
+   ],
+   "source": "If you close all Private tabs now, %1$s download will be canceled. Are you sure you want to leave Private Browsing?",
+   "original": "Si cierra todas las pestañas privadas ahora, la descarga de %1$s se cancelará. ¿Estás seguro de que quieres abandonar la navegación privada?",
+   "text": "Si cierras todas las pestañas privadas ahora, la descarga de %1$s se cancelará. ¿Estás seguro de que quieres abandonar la navegación privada?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The first clause uses formal \"cierra\", while the question uses informal \"estás/quieres\". Changed it to \"cierras\" so the whole string uses the informal register.",
+   "pontoon_pk": 12705328,
+   "posted_comment": {
+    "id": 34072,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompt_folder_upload_confirm_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompt_folder_upload_confirm_message"
+    ]
+   },
+   "fids": [
+    "c05e9a47ae05"
+   ],
+   "findings": [
+    "Formal address (\"Asegúrese\") used where the locale convention is informal (tú)."
+   ],
+   "source": "Make sure you trust this site before you upload from “%1$s”.",
+   "original": "Asegúrese de que confía en este sitio antes de subir desde “%1$s”.",
+   "text": "Asegúrate de que confías en este sitio antes de subir desde “%1$s”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Asegúrese de que confía\" uses formal address, but es-ES uses the informal tú form. Changed it to \"Asegúrate de que confías\".",
+   "pontoon_pk": 12705334,
+   "posted_comment": {
+    "id": 34077,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompts_apr",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompts_apr"
+    ]
+   },
+   "fids": [
+    "24b069bac523"
+   ],
+   "findings": [
+    "Short month abbreviation rendered as the full month name, inconsistent with other months (e.g. \"Dic\")."
+   ],
+   "source": "Apr",
+   "original": "Abril",
+   "text": "Abr",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source is the short month name (\"Apr\"), and the other months are abbreviated (e.g. \"Dic\"). Changed it to \"Abr\".",
+   "pontoon_pk": 12705332,
+   "posted_comment": {
+    "id": 34075,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompts_aug",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompts_aug"
+    ]
+   },
+   "fids": [
+    "276a3a6862b9"
+   ],
+   "findings": [
+    "Short month abbreviation rendered as the full month name, inconsistent with other months (e.g. \"Dic\")."
+   ],
+   "source": "Aug",
+   "original": "Agosto",
+   "text": "Ago",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source is the abbreviated month for the month chooser, but the full name was used. Changed to the abbreviation \"Ago\", like other months (e.g. \"Dic\").",
+   "pontoon_pk": 12705333,
+   "posted_comment": {
+    "id": 34076,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompts_edit_credit_card_security_code_error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompts_edit_credit_card_security_code_error"
+    ]
+   },
+   "fids": [
+    "d2e5916c47c7"
+   ],
+   "findings": [
+    "The formal imperative \"Introduzca\" breaks the locale's informal form of address."
+   ],
+   "source": "Enter a 3 or 4 digit security code",
+   "original": "Introduzca un código de seguridad de 3 o 4 dígitos",
+   "text": "Introduce un código de seguridad de 3 o 4 dígitos",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Formal \"Introduzca\" changed to informal \"Introduce\" to match the informal address used across the es-ES localization.",
+   "pontoon_pk": 12457094,
+   "posted_comment": {
+    "id": 34078,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompts_feb",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompts_feb"
+    ]
+   },
+   "fids": [
+    "a4cf69cb54ee"
+   ],
+   "findings": [
+    "Short month abbreviation \"Feb\" is rendered as the full month name."
+   ],
+   "source": "Feb",
+   "original": "Febrero",
+   "text": "Feb",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source is the abbreviated month for the month chooser, but the full name was used. Changed to \"Feb\".",
+   "pontoon_pk": 12705331,
+   "posted_comment": {
+    "id": 34074,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompts_jan",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompts_jan"
+    ]
+   },
+   "fids": [
+    "8efd70f14daa"
+   ],
+   "findings": [
+    "Short month abbreviation \"Jan\" is rendered as the full month name."
+   ],
+   "source": "Jan",
+   "original": "Enero",
+   "text": "Ene",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source is the abbreviated month for the month chooser, but the full name was used. Changed to \"Ene\".",
+   "pontoon_pk": 12705330,
+   "posted_comment": {
+    "id": 34073,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/sitepermissions/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_sitepermissions_local_network_access_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/sitepermissions/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_sitepermissions_local_network_access_title"
+    ]
+   },
+   "fids": [
+    "d58b5472b7c6"
+   ],
+   "findings": [
+    "Formal address \"su red local\" breaks the locale's informal register used in the surrounding permission dialogs."
+   ],
+   "source": "Allow %1$s to access apps and services on devices connected to your local network?",
+   "original": "¿Permitir que %1$s acceda a aplicaciones y servicios en dispositivos conectados a su red local?",
+   "text": "¿Permitir que %1$s acceda a aplicaciones y servicios en dispositivos conectados a tu red local?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Formal \"su red local\" changed to informal \"tu red local\", matching the informal address used in other permission prompts (e.g. \"tu ubicación\").",
+   "pontoon_pk": 12705335,
+   "posted_comment": {
+    "id": 34079,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_summarize_feedback_bad_click_label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_summarize_feedback_bad_click_label"
+    ]
+   },
+   "fids": [
+    "6a675653ed42"
+   ],
+   "findings": [
+    "The accessibility click label uses an imperative form instead of the infinitive used in the parallel \"good\" string and recommended by the developer comment."
+   ],
+   "source": "rate summary as bad",
+   "original": "califica el resumen como malo",
+   "text": "calificar el resumen como malo",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the imperative to the infinitive \"calificar\" to match the \"good\" label (\"calificar el resumen como bueno\") and to read correctly after \"Toca dos veces para…\".",
+   "pontoon_pk": 12705336,
+   "posted_comment": {
+    "id": 34080,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "add_login_save_new_login_button_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "add_login_save_new_login_button_content_description"
+    ]
+   },
+   "fids": [
+    "ed7487d3bd0b"
+   ],
+   "findings": [
+    "\"login\" rendered as \"cuenta\" instead of the password terminology used elsewhere in this screen."
+   ],
+   "source": "Save new login",
+   "original": "Guardar nueva cuenta",
+   "text": "Guardar nueva contraseña",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"cuenta\" means account. The add-login screen uses \"contraseña\" for login (e.g. \"Añadir contraseña\"), so it was changed to \"Guardar nueva contraseña\".",
+   "pontoon_pk": 12705350,
+   "posted_comment": {
+    "id": 34094,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "add_tab",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "add_tab"
+    ]
+   },
+   "fids": [
+    "d0f6d2d6ed98"
+   ],
+   "findings": [
+    "\"Add\" translated as \"Agregar\" while the parallel string add_private_tab and other add strings use \"Añadir\"."
+   ],
+   "source": "Add tab",
+   "original": "Agregar pestaña",
+   "text": "Añadir pestaña",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Agregar\" is the Latin American form; es-ES and the sibling string \"Añadir pestaña privada\" use \"Añadir\".",
+   "pontoon_pk": 12705341,
+   "posted_comment": {
+    "id": 34085,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "bookmark_add_folder",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "bookmark_add_folder"
+    ]
+   },
+   "fids": [
+    "ec2d1125ad07"
+   ],
+   "findings": [
+    "\"Agregar\" is inconsistent with the es-ES term \"Añadir\" used in the sibling bookmark strings."
+   ],
+   "source": "Add folder",
+   "original": "Agregar carpeta",
+   "text": "Añadir carpeta",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Agregar\" is inconsistent with the sibling bookmark strings, which use the es-ES verb \"Añadir\".",
+   "pontoon_pk": 12705346,
+   "posted_comment": {
+    "id": 34090,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "bookmark_delete_folders_confirmation_dialog",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "bookmark_delete_folders_confirmation_dialog"
+    ]
+   },
+   "fids": [
+    "7e889f6dae8c"
+   ],
+   "findings": [
+    "English word \"items\" left untranslated instead of \"elementos\"."
+   ],
+   "source": "Are you sure you want to delete the selected items?",
+   "original": "¿Seguro que quieres eliminar los items seleccionados?",
+   "text": "¿Seguro que quieres eliminar los elementos seleccionados?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"items\" is an untranslated English word; replaced with \"elementos\".",
+   "pontoon_pk": 12705345,
+   "posted_comment": {
+    "id": 34089,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "browser_menu_add_to_homescreen",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "browser_menu_add_to_homescreen"
+    ]
+   },
+   "fids": [
+    "e00cd984aa4e"
+   ],
+   "findings": [
+    "\"Add to Home screen\" uses \"Agregar\" and capitalised \"Inicio\", inconsistent with the neighbouring string that uses \"Añadir ... pantalla de inicio\"."
+   ],
+   "source": "Add to Home screen",
+   "original": "Agregar a la pantalla de Inicio",
+   "text": "Añadir a la pantalla de inicio",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Aligned with the adjacent menu item \"Añadir app a la pantalla de inicio\": es-ES verb \"Añadir\" and lowercase \"inicio\".",
+   "pontoon_pk": 12705337,
+   "posted_comment": {
+    "id": 34081,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "debug_drawer_override_region",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "debug_drawer_override_region"
+    ]
+   },
+   "fids": [
+    "e53e672239aa"
+   ],
+   "findings": [
+    "\"home region\" rendered as \"región de inicio\" here but \"región de origen\" in the related labels."
+   ],
+   "source": "Override home and current region",
+   "original": "Reemplazar la región de inicio y la actual",
+   "text": "Reemplazar la región de origen y la actual",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"home region\" is translated as \"región de origen\" in the related debug drawer labels; made this string consistent.",
+   "pontoon_pk": 12705353,
+   "posted_comment": {
+    "id": 34097,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "debug_drawer_regin_tools_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "debug_drawer_regin_tools_description"
+    ]
+   },
+   "fids": [
+    "beb38a2cddd8"
+   ],
+   "findings": [
+    "\"home region\" rendered as \"región de inicio\" instead of the \"región de origen\" used elsewhere."
+   ],
+   "source": "Temporarily overrides the home and current region values for testing.",
+   "original": "Temporalmente reemplaza los valores de la región de inicio y actual para la prueba.",
+   "text": "Temporalmente reemplaza los valores de la región de origen y actual para la prueba.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"home region\" is \"Región de origen\" in the related debug drawer labels; changed only that term for consistency.",
+   "pontoon_pk": 12705352,
+   "posted_comment": {
+    "id": 34096,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "download_pause_action",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "download_pause_action"
+    ]
+   },
+   "fids": [
+    "81810931cf83"
+   ],
+   "findings": [
+    "\"Pause\" (action button) translated as the noun \"Pausa\" while the parallel actions use verbs."
+   ],
+   "source": "Pause",
+   "original": "Pausa",
+   "text": "Pausar",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is an action button; the sibling actions use verbs (\"Continuar\", \"Reintentar\"), so the noun \"Pausa\" becomes \"Pausar\".",
+   "pontoon_pk": 12705342,
+   "posted_comment": {
+    "id": 34086,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "onboarding_preferences_dialog_usage_data_description_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "onboarding_preferences_dialog_usage_data_description_2"
+    ]
+   },
+   "fids": [
+    "3bf62020723a"
+   ],
+   "findings": [
+    "Formal address \"usa\" used instead of the locale's informal register."
+   ],
+   "source": "Data about your device, hardware configuration, and how you use Firefox helps improve features, performance, and stability for everyone.",
+   "original": "Datos sobre el dispositivo, la configuración de hardware y cómo usa Firefox ayudan a mejorar las características, el rendimiento y la estabilidad para todos los usuarios.",
+   "text": "Datos sobre el dispositivo, la configuración de hardware y cómo usas Firefox ayudan a mejorar las características, el rendimiento y la estabilidad para todos los usuarios.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"usa\" is formal address; es-ES uses the informal register, as in the surrounding onboarding strings.",
+   "pontoon_pk": 12705338,
+   "posted_comment": {
+    "id": 34082,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_enhanced_tracking_protection_allow_list_dialog_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_enhanced_tracking_protection_allow_list_dialog_message"
+    ]
+   },
+   "fids": [
+    "8af854849bc2"
+   ],
+   "findings": [
+    "Formal address (\"desactiva\" with usted) breaks the informal register used elsewhere in the batch."
+   ],
+   "source": "This setting helps fix the most common site problems. If you turn it off, some sites may not work, and %1$s won’t be able to help troubleshoot those issues.",
+   "original": "Esta configuración ayuda a solucionar los problemas más comunes del sitio. Si la desactiva, es posible que algunos sitios no funcionen y %1$s no podrá ayudar a solucionar esos problemas.",
+   "text": "Esta configuración ayuda a solucionar los problemas más comunes del sitio. Si la desactivas, es posible que algunos sitios no funcionen y %1$s no podrá ayudar a solucionar esos problemas.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Si la desactiva\" addresses the user formally; changed to the informal \"desactivas\" used across es-ES.",
+   "pontoon_pk": 12705349,
+   "posted_comment": {
+    "id": 34093,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_delete_browsing_data",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_delete_browsing_data"
+    ]
+   },
+   "fids": [
+    "82b3ce84fb4b"
+   ],
+   "findings": [
+    "\"Delete browsing data\" is translated inconsistently as \"Eliminar datos del navegador\" here but \"Eliminar datos de navegación\" in the button and on-quit strings."
+   ],
+   "source": "Delete browsing data",
+   "original": "Eliminar datos del navegador",
+   "text": "Eliminar datos de navegación",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Browsing data\" is rendered \"datos de navegación\" in the related delete button and on-quit strings; aligned this one.",
+   "pontoon_pk": 12705347,
+   "posted_comment": {
+    "id": 34091,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_delete_browsing_data_snackbar",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_delete_browsing_data_snackbar"
+    ]
+   },
+   "fids": [
+    "21d1ca88c0b5"
+   ],
+   "findings": [
+    "\"Browsing data deleted\" uses \"datos del navegador\", inconsistent with \"datos de navegación\" used elsewhere for browsing data."
+   ],
+   "source": "Browsing data deleted",
+   "original": "Se han eliminado los datos del navegador",
+   "text": "Se han eliminado los datos de navegación",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Browsing data\" is rendered \"datos de navegación\" in the related delete-browsing-data strings; aligned this one.",
+   "pontoon_pk": 12705348,
+   "posted_comment": {
+    "id": 34092,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_toolbar_select_shortcut",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_toolbar_select_shortcut"
+    ]
+   },
+   "fids": [
+    "4baf16924236"
+   ],
+   "findings": [
+    "Formal address \"Seleccione\" breaks the locale's informal register."
+   ],
+   "source": "Select a shortcut",
+   "original": "Seleccione un acceso directo",
+   "text": "Selecciona un acceso directo",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Seleccione\" is the formal form; changed to the informal \"Selecciona\" used across es-ES.",
+   "pontoon_pk": 12705340,
+   "posted_comment": {
+    "id": 34084,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "saved_logins_add_new_login_button_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "saved_logins_add_new_login_button_content_description"
+    ]
+   },
+   "fids": [
+    "ad65b1c908a6"
+   ],
+   "findings": [
+    "\"login\" rendered as \"cuenta\", inconsistent with \"inicio de sesión\" used elsewhere in the same surface."
+   ],
+   "source": "Add new login",
+   "original": "Añadir nueva cuenta",
+   "text": "Añadir nuevo inicio de sesión",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Login\" is translated \"inicio de sesión\" in other saved-login strings (e.g. the duplicate login message); \"cuenta\" means account.",
+   "pontoon_pk": 12705351,
+   "posted_comment": {
+    "id": 34095,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "search_bar_with_lens_widget_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "search_bar_with_lens_widget_description"
+    ]
+   },
+   "fids": [
+    "da277ada9c3d"
+   ],
+   "findings": [
+    "Comma before the final \"y\" in a list, which is incorrect in Spanish."
+   ],
+   "source": "Search bar with image, private and voice search",
+   "original": "Barra de búsqueda con búsqueda privada, por imagen, y por voz",
+   "text": "Barra de búsqueda con búsqueda privada, por imagen y por voz",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the comma before the final \"y\"; Spanish doesn't use one there in a simple list.",
+   "pontoon_pk": 12705339,
+   "posted_comment": {
+    "id": 34083,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "unsubmitted_crash_requested_by_devs_dialog_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "unsubmitted_crash_requested_by_devs_dialog_title"
+    ]
+   },
+   "fids": [
+    "dda322ae8001"
+   ],
+   "findings": [
+    "Uses the formal \"Tiene\" instead of the locale's established informal address."
+   ],
+   "source": "You have an unsent crash report related to crashes being investigated. Sending it will help us improve %1$s. Closing this notification will ignore this report.",
+   "original": "Tiene un informe de fallos sin enviar relacionado con fallos que se están investigando. Enviarlo nos ayudará a mejorar %1$s. Cerrar esta notificación ignorará este informe.",
+   "text": "Tienes un informe de fallos sin enviar relacionado con fallos que se están investigando. Enviarlo nos ayudará a mejorar %1$s. Cerrar esta notificación ignorará este informe.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Tiene\" addresses the user formally; changed to the informal \"Tienes\" used across es-ES.",
+   "pontoon_pk": 12705343,
+   "posted_comment": {
+    "id": 34087,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "unsubmitted_crashes_requested_by_devs_dialog_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "unsubmitted_crashes_requested_by_devs_dialog_title"
+    ]
+   },
+   "fids": [
+    "b3c00e8073b2"
+   ],
+   "findings": [
+    "Uses the formal \"Tiene\" instead of the locale's established informal address."
+   ],
+   "source": "You have unsent crash reports (%1$d) related to crashes being investigated. Sending them will help us improve %2$s. Closing this notification will ignore these reports.",
+   "original": "Tiene informes de fallos sin enviar (%1$d) relacionados con fallos que se están investigando. Enviarlos nos ayudará a mejorar %2$s. Cerrar esta notificación ignorará estos informes.",
+   "text": "Tienes informes de fallos sin enviar (%1$d) relacionados con fallos que se están investigando. Enviarlos nos ayudará a mejorar %2$s. Cerrar esta notificación ignorará estos informes.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Tiene\" addresses the user formally; changed to the informal \"Tienes\" used across es-ES.",
+   "pontoon_pk": 12705344,
+   "posted_comment": {
+    "id": 34088,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

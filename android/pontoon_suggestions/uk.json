@@ -279,6 +279,204 @@
    "pontoon_url": "https://pontoon.mozilla.org/uk/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=339472",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompts_suggest_strong_password_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompts_suggest_strong_password_2"
+    ]
+   },
+   "fids": [
+    "982e101962a9"
+   ],
+   "findings": [
+    "The header is translated as a general instruction to the user (\"Використовуйте\") instead of the action label (\"Використати\") used by the related strong-password strings."
+   ],
+   "source": "Use strong password",
+   "original": "Використовуйте надійний пароль",
+   "text": "Використати надійний пароль",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is the header of a prompt that fills in a suggested password, so it should name the action (\"Використати\") rather than give advice. The related strings already use \"Використати надійний пароль?\".",
+   "pontoon_pk": 12705493,
+   "posted_comment": {
+    "id": 34228,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ai_controls_block_ai_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ai_controls_block_ai_description"
+    ]
+   },
+   "fids": [
+    "21f00bb689b9"
+   ],
+   "findings": [
+    "\"AI enhancements\" is rendered as \"покращень ШІ\" here, while every other string on the AI controls surface uses \"вдосконалення ШІ\"."
+   ],
+   "source": "Blocking means you won’t see new or current AI enhancements in %s, or pop-ups about them.",
+   "original": "Блокування означає, що ви не бачитимете нових або поточних покращень ШІ у %s, а також спливних повідомлень про них.",
+   "text": "Блокування означає, що ви не бачитимете нових або поточних вдосконалень ШІ у %s, а також спливних повідомлень про них.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other AI controls strings (toggle title, dialog, banner) translate \"AI enhancements\" as \"вдосконалення ШІ\". This changes \"покращень\" to \"вдосконалень\" to match.",
+   "pontoon_pk": 12705495,
+   "posted_comment": {
+    "id": 34229,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "collections_migration_homepage_banner_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "collections_migration_homepage_banner_title"
+    ]
+   },
+   "fids": [
+    "3cc332f48ccd"
+   ],
+   "findings": [
+    "\"Collections\" is rendered as \"Колекції\" here, while the established term on the same home surface is \"Збірки\"."
+   ],
+   "source": "Collections are now groups",
+   "original": "Колекції тепер стали групами",
+   "text": "Збірки тепер стали групами",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Elsewhere, including the home screen collections header, \"Collections\" is translated as \"Збірки\". This replaces \"Колекції\" to match.",
+   "pontoon_pk": 12705499,
+   "posted_comment": {
+    "id": 34233,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "credit_cards_name_on_card_validation_error_message_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "credit_cards_name_on_card_validation_error_message_2"
+    ]
+   },
+   "fids": [
+    "9db0367bcea0"
+   ],
+   "findings": [
+    "Cardholder name is rendered as \"назву\" (name of an object) instead of \"ім’я\", which doesn't match the field header \"Ім’я на картці\"."
+   ],
+   "source": "Add a name",
+   "original": "Додайте назву",
+   "text": "Додайте ім’я",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This error belongs to the \"Name on Card\" field, which is a person's name. \"назва\" is used for the names of things, and the field header says \"Ім’я на картці\".",
+   "pontoon_pk": 12705496,
+   "posted_comment": {
+    "id": 34230,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "protection_panel_etp_toggle_disabled_description_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "protection_panel_etp_toggle_disabled_description_2"
+    ]
+   },
+   "fids": [
+    "e33f46f7b057"
+   ],
+   "findings": [
+    "\"Tracking protection\" is rendered as \"захист від відстеження\", while the toggle label on the same panel uses \"захист від стеження\"."
+   ],
+   "source": "Turning on tracking protection is recommended.",
+   "original": "Рекомендовано ввімкнути захист від відстеження.",
+   "text": "Рекомендовано ввімкнути захист від стеження.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The toggle label on the same panel says \"Розширений захист від стеження\". This uses \"стеження\" here too, for consistency.",
+   "pontoon_pk": 12705498,
+   "posted_comment": {
+    "id": 34232,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "translation_settings_always_download",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "translation_settings_always_download"
+    ]
+   },
+   "fids": [
+    "7f9e761bf450"
+   ],
+   "findings": [
+    "\"Data saving mode\" is rendered as «режим збереження даних» here but as «режим заощадження даних» in the related download dialog."
+   ],
+   "source": "Always download languages in data saving mode",
+   "original": "Завжди завантажувати мови в режимі збереження даних",
+   "text": "Завжди завантажувати мови в режимі заощадження даних",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The related download dialog calls this mode \"режим заощадження даних\", and \"збереження даних\" can also be read as \"storing data\". This uses \"заощадження\" here as well.",
+   "pontoon_pk": 12705497,
+   "posted_comment": {
+    "id": 34231,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

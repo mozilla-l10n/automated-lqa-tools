@@ -211,6 +211,171 @@
    "pontoon_url": "https://pontoon.mozilla.org/cs/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=323452",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/media/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_media_sharing_camera_and_microphone_text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/media/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_media_sharing_camera_and_microphone_text"
+    ]
+   },
+   "fids": [
+    "873ca9bb920a"
+   ],
+   "findings": [
+    "\"camera\" is rendered as \"fotoaparát\" here while the related notification title string uses \"kamera\", an inconsistency on the same surface."
+   ],
+   "source": "Tap to open the tab that’s using your microphone and camera.",
+   "original": "Klepnutím otevřete panel, který používá váš mikrofon a fotoaparát.",
+   "text": "Klepnutím otevřete panel, který používá váš mikrofon a kameru.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Camera\" is translated as \"fotoaparát\" here, while the related media-sharing strings use \"kamera\". Changed to \"kameru\" for consistency.",
+   "pontoon_pk": 12705278,
+   "posted_comment": {
+    "id": 34025,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompts_manage_logins_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompts_manage_logins_2"
+    ]
+   },
+   "fids": [
+    "e88779b2c4ac"
+   ],
+   "findings": [
+    "\"Manage passwords\" is rendered as \"Správa přihlašovacích údajů\" (manage logins/credentials), inconsistent with the other password strings in the same prompt."
+   ],
+   "source": "Manage passwords",
+   "original": "Správa přihlašovacích údajů",
+   "text": "Správa hesel",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source now says \"passwords\", and sibling prompt strings use \"hesla\" (e.g. \"Uložená hesla\"). Changed \"přihlašovacích údajů\" to \"hesel\".",
+   "pontoon_pk": 12705280,
+   "posted_comment": {
+    "id": 34026,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_summarize_feedback_bad_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_summarize_feedback_bad_content_description"
+    ]
+   },
+   "fids": [
+    "ff64841257d5"
+   ],
+   "findings": [
+    "\"summary\" is rendered as \"shrnutí\" here but as \"souhrn\" in every other string on the same surface."
+   ],
+   "source": "Bad summary",
+   "original": "Špatné shrnutí",
+   "text": "Špatný souhrn",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other summarize feedback strings use \"souhrn\" for \"summary\". Changed \"shrnutí\" to \"souhrn\" and adjusted the adjective to match.",
+   "pontoon_pk": 12705282,
+   "posted_comment": {
+    "id": 34028,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml",
+   "string_id": "mozac_summarize_shake_consent_off_device_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_summarize_shake_consent_off_device_title"
+    ]
+   },
+   "fids": [
+    "ab224f8f8a13"
+   ],
+   "findings": [
+    "\"shake\" is translated as \"protřepáním\" (shaking a liquid/bottle), inconsistent with \"zatřesením\" used in the other shake strings."
+   ],
+   "source": "Summarize with a shake?",
+   "original": "Shrnout protřepáním?",
+   "text": "Shrnout zatřesením?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Protřepáním\" means shaking a bottle or liquid. The other shake-gesture strings use \"zatřesením\", so it was changed to that.",
+   "pontoon_pk": 12705281,
+   "posted_comment": {
+    "id": 34027,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ip_protection_location_unavailable",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ip_protection_location_unavailable"
+    ]
+   },
+   "fids": [
+    "784ba4cfd122"
+   ],
+   "findings": [
+    "\"Location\" is rendered inconsistently within one string as \"Poloha\" and \"umístění\"."
+   ],
+   "source": "Location unavailable. Choose another location.",
+   "original": "Poloha není dostupná. Zvolte jiné umístění.",
+   "text": "Umístění není dostupné. Zvolte jiné umístění.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Location\" was translated as both \"Poloha\" and \"umístění\" in the same string. The first one now uses \"Umístění\" too, matching the other VPN location strings.",
+   "pontoon_pk": 12705283,
+   "posted_comment": {
+    "id": 34029,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

@@ -155,6 +155,336 @@
    "pontoon_url": "https://pontoon.mozilla.org/ja/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=317216",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_security_bad_hsts_cert_advanced",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_security_bad_hsts_cert_advanced"
+    ]
+   },
+   "fids": [
+    "b2a6e335d964"
+   ],
+   "findings": [
+    "“Advanced…” is rendered as 詳細情報 here but 詳細設定 in the parallel bad_cert string, and uses ASCII dots instead of the ellipsis character."
+   ],
+   "source": "Advanced…",
+   "original": "詳細情報...",
+   "text": "詳細設定...",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The same \"Advanced…\" button on the parallel certificate error page is translated 詳細設定; changed 詳細情報 to match. The ASCII dots are kept, as both styles are used in ja.",
+   "pontoon_pk": 12705411,
+   "posted_comment": {
+    "id": 34151,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/downloads/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_downloads_notification_channel",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/downloads/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_downloads_notification_channel"
+    ]
+   },
+   "fids": [
+    "395fd4d31b9b"
+   ],
+   "findings": [
+    "Notification channel name \"Downloads\" rendered as \"ダウンロード一覧\" (downloads list) instead of the standard \"ダウンロード\"."
+   ],
+   "source": "Downloads",
+   "original": "ダウンロード一覧",
+   "text": "ダウンロード",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is the name of the notification channel for downloads, not a list screen, so 一覧 (list) is dropped.",
+   "pontoon_pk": 12705412,
+   "posted_comment": {
+    "id": 34152,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ai_controls_block_ai_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ai_controls_block_ai_title"
+    ]
+   },
+   "fids": [
+    "2ffea7202c76"
+   ],
+   "findings": [
+    "\"AI enhancements\" is rendered as 「AI 支援」 here but as 「AI 機能強化」 in the sibling description and banner strings."
+   ],
+   "source": "Block AI enhancements",
+   "original": "AI 支援をブロックする",
+   "text": "AI 機能強化をブロックする",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The description and banner strings on the same screen translate \"AI enhancements\" as AI 機能強化; aligned this title with them.",
+   "pontoon_pk": 12705413,
+   "posted_comment": {
+    "id": 34153,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "confirm_clear_permission_site",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "confirm_clear_permission_site"
+    ]
+   },
+   "fids": [
+    "017868077952"
+   ],
+   "findings": [
+    "\"clear\" is rendered as 削除 here but 消去 in the parallel confirm_clear_permissions_* strings."
+   ],
+   "source": "Are you sure that you want to clear this permission for this site?",
+   "original": "このサイトのこの許可設定を削除してもよろしいですか？",
+   "text": "このサイトのこの許可設定を消去してもよろしいですか？",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The related \"clear permissions\" confirmation strings use 消去 for \"clear\"; changed 削除 to match.",
+   "pontoon_pk": 12705416,
+   "posted_comment": {
+    "id": 34156,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "debug_drawer_override_current_region_label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "debug_drawer_override_current_region_label"
+    ]
+   },
+   "fids": [
+    "3ef544122e8a"
+   ],
+   "findings": [
+    "A text field label is rendered as a sentence with a verb ending, unlike the source noun-phrase label."
+   ],
+   "source": "Override current region",
+   "original": "現在のリージョンを上書きします",
+   "text": "現在のリージョンを上書き",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is a text field label, so the sentence ending します is dropped to match the noun form used in sibling strings.",
+   "pontoon_pk": 12705420,
+   "posted_comment": {
+    "id": 34160,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "debug_drawer_override_home_region_label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "debug_drawer_override_home_region_label"
+    ]
+   },
+   "fids": [
+    "55d47359b89a"
+   ],
+   "findings": [
+    "A text field label is rendered as a sentence with a verb ending, unlike the source noun-phrase label."
+   ],
+   "source": "Override home region",
+   "original": "ホームリージョンを上書きします",
+   "text": "ホームリージョンを上書き",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is a text field label, so the sentence ending します is dropped to match the noun form used in sibling strings.",
+   "pontoon_pk": 12705419,
+   "posted_comment": {
+    "id": 34159,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "debug_drawer_regin_tools_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "debug_drawer_regin_tools_description"
+    ]
+   },
+   "fids": [
+    "8c300d31778b"
+   ],
+   "findings": [
+    "\"region\" is rendered as \"地域\" here but as \"リージョン\" in every other Region Tools string."
+   ],
+   "source": "Temporarily overrides the home and current region values for testing.",
+   "original": "テストのためホームと現在の地域値を一時的に上書きします。",
+   "text": "テストのためホームと現在のリージョンの値を一時的に上書きします。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other Region Tools strings translate \"region\" as リージョン; changed 地域値 to リージョンの値 for consistency.",
+   "pontoon_pk": 12705418,
+   "posted_comment": {
+    "id": 34158,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "help_catch_trackers",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "help_catch_trackers"
+    ]
+   },
+   "fids": [
+    "cc22081f91e5"
+   ],
+   "findings": [
+    "\"trackers\" is rendered as 追跡者 instead of the established term トラッカー used for tracking blocking in Firefox."
+   ],
+   "source": "Help catch trackers",
+   "original": "追跡者を捕まえよう",
+   "text": "トラッカーを捕まえよう",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Trackers\" is translated トラッカー elsewhere in the product; 追跡者 suggests a person following someone.",
+   "pontoon_pk": 12705415,
+   "posted_comment": {
+    "id": 34155,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "likert_scale_option_5",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "likert_scale_option_5"
+    ]
+   },
+   "fids": [
+    "d71bf43e5617"
+   ],
+   "findings": [
+    "\"Very satisfied\" and \"Very dissatisfied\" use inconsistent renderings of \"Very\" within the same likert scale."
+   ],
+   "source": "Very dissatisfied",
+   "original": "非常に不満",
+   "text": "とても不満",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The opposite end of the scale, \"Very satisfied\", is translated とても満足; changed 非常に to とても so both ends match.",
+   "pontoon_pk": 12705417,
+   "posted_comment": {
+    "id": 34157,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_privacy_report",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_privacy_report"
+    ]
+   },
+   "fids": [
+    "ca8b0b62edb4"
+   ],
+   "findings": [
+    "\"Privacy report\" is rendered as プライバシー報告 here but プライバシーレポート in the related title string on the same screen."
+   ],
+   "source": "Privacy report",
+   "original": "プライバシー報告",
+   "text": "プライバシーレポート",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The related title string on the same screen (preferences_privacy_report_title) calls this feature プライバシーレポート. This edit uses the same name here.",
+   "pontoon_pk": 12705414,
+   "posted_comment": {
+    "id": 34154,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

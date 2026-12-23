@@ -16,3 +16,6 @@
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
 mozac_feature_pwa_copy_success @ mozilla-mobile/android-components/components/feature/pwa/src/main/res/values/strings.xml — pontoon-rejected (2026-10-15): rejected in Pontoon without comment; single-sentence toasts may omit the closing period in pl (see conventions.md)
+ai_controls_block_ai_title @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — auto-suggest (2026-12-23, string 747b4f01): unreliable finding: "SI" is a standard Polish abbreviation for AI suited to a short toggle title, and the claimed inconsistency with neighbouring strings cannot be verified from what is shown.
+review_prompt_rate_header @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — auto-suggest (2026-12-23, string 83e73aef): unreliable finding: The current wording is grammatical and mirrors the playful source; the proposed rewrite is a stylistic preference rather than a demonstrable error.
+setup_checklist_subtitle_6_steps_fifth_step @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — auto-suggest (2026-12-23, string 9e894984): unreliable finding: Capitalising "Cię" is a Polish courtesy convention compatible with informal address, not a formal-register marker, and no measured rule shows the locale forbids it.

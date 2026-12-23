@@ -211,6 +211,899 @@
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=212510",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "BD",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_offline_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_offline_message"
+    ]
+   },
+   "fids": [
+    "94431ae14800",
+    "ecbf70fad4af"
+   ],
+   "findings": [
+    "Button name in the message does not match the actual button label \"Probar de nuevo\".",
+    "`mozac_browser_errorpages_offline_message` quotes “Intentar de nuevo” but the string it names, `mozac_browser_errorpages_page_refresh`, reads “Probar de nuevo”"
+   ],
+   "source": "{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> }\n{ <ul> }\n{ <li> }Is the device connected to an active network?{ </li> }\n{ <li> }Press “Try Again” to switch to online mode and reload the page.{ </li> }\n{ </ul> }",
+   "original": "<p>El navegador está funcionando en el modo sin conexión y no puede conectarse al ítem solicitado.</p><ul><li>¿El dispositivo está conectado a una red activa?</li><li>Presioná “Intentar de nuevo” para volver al modo con conexión y recargar la página.</li></ul>",
+   "text": "<p>El navegador está funcionando en el modo sin conexión y no puede conectarse al ítem solicitado.</p><ul><li>¿El dispositivo está conectado a una red activa?</li><li>Presioná “Probar de nuevo” para volver al modo con conexión y recargar la página.</li></ul>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The message quotes the button as “Intentar de nuevo”, but the button itself (mozac_browser_errorpages_page_refresh) reads “Probar de nuevo”; the quoted label now matches.",
+   "pontoon_pk": 12705293,
+   "posted_comment": {
+    "id": 34039,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_permissions_trial_ml_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_permissions_trial_ml_description"
+    ]
+   },
+   "fids": [
+    "33a8a790a195"
+   ],
+   "findings": [
+    "Permission description rendered as an imperative command to the user instead of an infinitive describing what the add-on can do."
+   ],
+   "source": "Download and run AI models on your device",
+   "original": "Descargá y ejecutá modelos de IA en tu dispositivo",
+   "text": "Descargar y ejecutar modelos de IA en tu dispositivo",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Permission descriptions describe what the extension can do and use infinitives (like the _for_update variant, “Descargar y ejecutar…”); the voseo imperative read as an instruction to the user.",
+   "pontoon_pk": 12705294,
+   "posted_comment": {
+    "id": 34040,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/autofill/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_autofill_confirmation_authenticity",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/autofill/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_autofill_confirmation_authenticity"
+    ]
+   },
+   "fids": [
+    "32039ac97126"
+   ],
+   "findings": [
+    "Uses \"Desea\" (usted) instead of the voseo/tuteo register used throughout es-AR strings."
+   ],
+   "source": "%1$s could not verify the authenticity of the application. Do you want to proceed with autofilling the selected credentials?",
+   "original": "%1$s no pudo verificar la autenticidad de la aplicación. ¿Desea continuar autocompletando las credenciales seleccionadas?",
+   "text": "%1$s no pudo verificar la autenticidad de la aplicación. ¿Querés continuar autocompletando las credenciales seleccionadas?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“Desea” is the formal usted form; changed to voseo “Querés” to match the locale's form of address.",
+   "pontoon_pk": 12705295,
+   "posted_comment": {
+    "id": 34041,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompts_choose_a_color",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompts_choose_a_color"
+    ]
+   },
+   "fids": [
+    "24b15019e71c"
+   ],
+   "findings": [
+    "Uses \"usted\" imperative instead of the voseo register used throughout es-AR."
+   ],
+   "source": "Choose a color",
+   "original": "Elija un color",
+   "text": "Elegí un color",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“Elija” is the usted imperative; changed to the voseo form “Elegí” used throughout es-AR.",
+   "pontoon_pk": 12705296,
+   "posted_comment": {
+    "id": 34042,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompts_jan",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompts_jan"
+    ]
+   },
+   "fids": [
+    "574bef70120b"
+   ],
+   "findings": [
+    "The short form for January in Spanish is \"Ene\", not \"En\"."
+   ],
+   "source": "Jan",
+   "original": "En",
+   "text": "Ene",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The standard three-letter abbreviation for “enero” is “Ene”, consistent with the other month abbreviations.",
+   "pontoon_pk": 12705297,
+   "posted_comment": {
+    "id": 34043,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml",
+   "string_id": "mozac_lib_gathering_crash_data_in_progress",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_lib_gathering_crash_data_in_progress"
+    ]
+   },
+   "fids": [
+    "b00074ec26f1"
+   ],
+   "findings": [
+    "\"crash\" rendered as \"colgada\", inconsistent with \"fallo(s)\" used in all other crash strings in the same file."
+   ],
+   "source": "Gathering crash data",
+   "original": "Recopilando datos de la colgada",
+   "text": "Recopilando datos del fallo",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other crash strings in this file translate “crash” as “fallo”; “colgada” is inconsistent and colloquial.",
+   "pontoon_pk": 12705298,
+   "posted_comment": {
+    "id": 34044,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "addons_does_not_require_permissions",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "addons_does_not_require_permissions"
+    ]
+   },
+   "fids": [
+    "214db1211d7c"
+   ],
+   "findings": [
+    "\"extension\" is rendered as \"complemento\" (add-on) instead of \"extensión\", inconsistent with the other extension strings in this batch."
+   ],
+   "source": "This extension doesn’t require any permissions.",
+   "original": "Este complemento no requiere ningún permiso.",
+   "text": "Esta extensión no requiere ningún permiso.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source says “extension”, which is translated as “extensión” elsewhere; “complemento” corresponds to “add-on”.",
+   "pontoon_pk": 12705305,
+   "posted_comment": {
+    "id": 34050,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "addons_permissions_allow_for_all_sites_subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "addons_permissions_allow_for_all_sites_subtitle"
+    ]
+   },
+   "fids": [
+    "cf776a93ebcb"
+   ],
+   "findings": [
+    "Uses tuteo forms (\"confías\", \"puedes\") instead of the voseo/es-AR form of address used elsewhere in the locale."
+   ],
+   "source": "If you trust this extension, you can give it permission on every website.",
+   "original": "Si confías en esta extensión, puedes darle permisos en todos los sitios web.",
+   "text": "Si confiás en esta extensión, podés darle permisos en todos los sitios web.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“confías” and “puedes” are tuteo forms; changed to the voseo “confiás” and “podés” used in es-AR.",
+   "pontoon_pk": 12705304,
+   "posted_comment": {
+    "id": 34049,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ai_controls_block_dialog_body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ai_controls_block_dialog_body"
+    ]
+   },
+   "fids": [
+    "48908cff37e1"
+   ],
+   "findings": [
+    "Register switches from impersonal to voseo within the same string."
+   ],
+   "source": "You won’t see new or current AI enhancements in %1$s, or pop-ups about them. Afterwards, you can unblock anything you want to keep using.\n\nBlocking also affects extensions that use AI provided by %1$s.",
+   "original": "No se verán mejoras de IA nuevas o actuales en %1$s, ni ventanas emergentes sobre ellas. Después, se podrá desbloquear todo lo que quieras seguir usando.\n\nEl bloqueo también afecta a las extensiones que usan IA provista por %1$s.",
+   "text": "No se verán mejoras de IA nuevas o actuales en %1$s, ni ventanas emergentes sobre ellas. Después, vas a poder desbloquear todo lo que quieras seguir usando.\n\nEl bloqueo también afecta a las extensiones que usan IA provista por %1$s.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sentence mixed impersonal “se podrá” with the voseo “quieras”; it now addresses the user directly with “vas a poder”.",
+   "pontoon_pk": 12705300,
+   "posted_comment": {
+    "id": 34045,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "connection_security_panel_qualified_certificate",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "connection_security_panel_qualified_certificate"
+    ]
+   },
+   "fids": [
+    "828b5966e0c6"
+   ],
+   "findings": [
+    "\"Regulation (EU)\" rendered as \"Regulación (EU)\" instead of the standard Spanish \"Reglamento (UE)\"."
+   ],
+   "source": "Qualified as specified in Regulation (EU) 2024/1183.",
+   "original": "Calificado según lo especificado en la Regulación (EU) 2024/1183.",
+   "text": "Calificado según lo especificado en el Reglamento (UE) 2024/1183.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The official Spanish name for an EU Regulation is “Reglamento (UE)”; “Regulación (EU)” is a calque with the English abbreviation.",
+   "pontoon_pk": 12705320,
+   "posted_comment": {
+    "id": 34065,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "errorpage_httpsonly_message_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "errorpage_httpsonly_message_summary"
+    ]
+   },
+   "fids": [
+    "4874f497178b"
+   ],
+   "findings": [
+    "Uses the formal \"usted\" form instead of the voseo/tuteo register used throughout the es-AR locale."
+   ],
+   "source": "However, it’s also possible that an attacker is involved. If you continue to the website, you should not enter any sensitive info. If you continue, HTTPS-Only mode will be turned off temporarily for the site.",
+   "original": "Sin embargo, también es posible que un atacante esté involucrado. Si continúa al sitio web, no debe ingresar ninguna información sensible. Si continúa, el modo solo HTTPS se desactivará temporalmente para el sitio.",
+   "text": "Sin embargo, también es posible que un atacante esté involucrado. Si continuás al sitio web, no debés ingresar ninguna información sensible. Si continuás, el modo solo HTTPS se desactivará temporalmente para el sitio.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The verbs used the formal usted form. I changed them to voseo (continuás, debés) to match how es-AR addresses the user.",
+   "pontoon_pk": 12705302,
+   "posted_comment": {
+    "id": 34047,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "experiments_snackbar",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "experiments_snackbar"
+    ]
+   },
+   "fids": [
+    "1252699236b6"
+   ],
+   "findings": [
+    "English term \"telemetry\" left untranslated in an otherwise Spanish sentence."
+   ],
+   "source": "Enable telemetry to send data.",
+   "original": "Habilitar telemetry para enviar datos.",
+   "text": "Habilitar la telemetría para enviar datos.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"telemetry\" was left in English. It is now translated as \"la telemetría\".",
+   "pontoon_pk": 12705318,
+   "posted_comment": {
+    "id": 34063,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ip_protection_data_limit_reached_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ip_protection_data_limit_reached_description"
+    ]
+   },
+   "fids": [
+    "dfad88999541"
+   ],
+   "findings": [
+    "Uses formal/third-person \"su\" instead of the voseo second person used consistently elsewhere in es-AR."
+   ],
+   "source": "You’ve used all %1$d GB of your VPN data. Access resets next month.",
+   "original": "Se usaron los %1$d GB de datos de su VPN. El acceso se restablecerá el próximo mes.",
+   "text": "Usaste los %1$d GB de datos de tu VPN. El acceso se restablecerá el próximo mes.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The string used an impersonal construction with the formal \"su\". I changed it to the informal second person (Usaste, tu), as used elsewhere in es-AR.",
+   "pontoon_pk": 12705314,
+   "posted_comment": {
+    "id": 34059,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ip_protection_settings_message_gpi_reset_upsell_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ip_protection_settings_message_gpi_reset_upsell_message"
+    ]
+   },
+   "fids": [
+    "842c18ac55f6"
+   ],
+   "findings": [
+    "Uses the formal usted imperative instead of es-AR voseo."
+   ],
+   "source": "Turn on VPN for an extra privacy boost, free every month.",
+   "original": "Active la VPN para mejorar la privacidad, gratis todos los meses.",
+   "text": "Activá la VPN para mejorar la privacidad, gratis todos los meses.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Active\" is the formal usted imperative. I changed it to the voseo form \"Activá\".",
+   "pontoon_pk": 12705312,
+   "posted_comment": {
+    "id": 34057,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ip_protection_settings_message_gpi_upsell_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ip_protection_settings_message_gpi_upsell_title"
+    ]
+   },
+   "fids": [
+    "36905cae629d"
+   ],
+   "findings": [
+    "Uses the formal usted imperative instead of es-AR voseo."
+   ],
+   "source": "Boost your VPN data limit to %1$s GB",
+   "original": "Aumente el límite de datos de la VPN a %1$s GB",
+   "text": "Aumentá el límite de datos de la VPN a %1$s GB",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Aumente\" is the formal usted imperative. I changed it to the voseo form \"Aumentá\".",
+   "pontoon_pk": 12705313,
+   "posted_comment": {
+    "id": 34058,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "nova_onboarding_sync_pairing_body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "nova_onboarding_sync_pairing_body"
+    ]
+   },
+   "fids": [
+    "f94f07b131a3"
+   ],
+   "findings": [
+    "Uses formal usted (\"Vaya… su computadora\") instead of the voseo that es-AR uses to address the user."
+   ],
+   "source": "No QR code? Go to { <b> }firefox.com/pair{ </b> } on your computer.",
+   "original": "¿Sin código QR? Vaya a <b>firefox.com/pair</b> en su computadora.",
+   "text": "¿Sin código QR? Andá a <b>firefox.com/pair</b> en tu computadora.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The string used the formal usted form (Vaya, su). I changed it to voseo (Andá, tu).",
+   "pontoon_pk": 12705301,
+   "posted_comment": {
+    "id": 34046,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "phone_feature_blocked_step_settings",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "phone_feature_blocked_step_settings"
+    ]
+   },
+   "fids": [
+    "321a0feae79c"
+   ],
+   "findings": [
+    "Uses the tuteo/usted form \"Vaya\" instead of the voseo form used in the surrounding steps."
+   ],
+   "source": "1. Go to Android Settings",
+   "original": "1. Vaya a los ajustes de Android",
+   "text": "1. Andá a los ajustes de Android",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Vaya\" is the formal usted imperative. I changed it to \"Andá\" so it matches the voseo in the other steps (Tocá, Cambiá).",
+   "pontoon_pk": 12705315,
+   "posted_comment": {
+    "id": 34060,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_accessibility_auto_size_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_accessibility_auto_size_summary"
+    ]
+   },
+   "fids": [
+    "a19ac4e1fb68"
+   ],
+   "findings": [
+    "Uses peninsular \"aquí\" alongside voseo, inconsistent with es-AR \"acá\"."
+   ],
+   "source": "Font size will match your Android settings. Disable to manage font size here.",
+   "original": "El tamaño de fuente va a coincidir con la configuración de Android. Desactivá aquí para administrar el tamaño de la fuente.",
+   "text": "El tamaño de fuente va a coincidir con la configuración de Android. Desactivá acá para administrar el tamaño de la fuente.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"aquí\" sits oddly next to the voseo \"Desactivá\". I changed it to \"acá\", which is the usual Argentine form.",
+   "pontoon_pk": 12705307,
+   "posted_comment": {
+    "id": 34052,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_doh_default_protection_info_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_doh_default_protection_info_2"
+    ]
+   },
+   "fids": [
+    "aa0dfa524ddc"
+   ],
+   "findings": [
+    "Imperative \"Usá\" breaks the infinitive pattern of the other bullet points in the same list."
+   ],
+   "source": "Use your default DNS resolver if there is a problem with the secure DNS provider",
+   "original": "Usá la resolución de DNS predeterminada si hay un problema con el proveedor de DNS seguro",
+   "text": "Usar la resolución de DNS predeterminada si hay un problema con el proveedor de DNS seguro",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other bullets in this list use the infinitive (\"Usar\", \"Desactivar\"). I changed \"Usá\" to \"Usar\" so this item matches them.",
+   "pontoon_pk": 12705309,
+   "posted_comment": {
+    "id": 34054,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_doh_default_protection_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_doh_default_protection_summary"
+    ]
+   },
+   "fids": [
+    "fd3a699f3d17"
+   ],
+   "findings": [
+    "Uses formal \"su privacidad\" where es-AR addresses the user with \"tu\"."
+   ],
+   "source": "%1$s decides when to use secure DNS to protect your privacy.",
+   "original": "%1$s decide cuándo usar DNS seguro para proteger su privacidad.",
+   "text": "%1$s decide cuándo usar DNS seguro para proteger tu privacidad.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"su privacidad\" is the formal usted form; es-AR addresses the user informally, so it is changed to \"tu privacidad\".",
+   "pontoon_pk": 12705308,
+   "posted_comment": {
+    "id": 34053,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_downloads_folder_permission_lost",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_downloads_folder_permission_lost"
+    ]
+   },
+   "fids": [
+    "ded43517bc99"
+   ],
+   "findings": [
+    "Uses \"usted\" form instead of the voseo register used elsewhere in es-AR."
+   ],
+   "source": "You don’t have permission to use this folder. Try choosing a different one.",
+   "original": "No tiene permiso para usar esta carpeta. Pruebe elegir una diferente.",
+   "text": "No tenés permiso para usar esta carpeta. Probá elegir una diferente.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The string uses formal usted forms; changed to voseo (\"tenés\", \"Probá\") to match the rest of es-AR.",
+   "pontoon_pk": 12705303,
+   "posted_comment": {
+    "id": 34048,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_email_masks_suggest_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_email_masks_suggest_summary"
+    ]
+   },
+   "fids": [
+    "bb7891d9d324"
+   ],
+   "findings": [
+    "Uses the \"usted\" form (\"Oculte su\") instead of the voseo/tuteo register used throughout es-AR strings."
+   ],
+   "source": "Hide your real email to protect your inbox from spam. Some sites don’t support email masks.",
+   "original": "Oculte su correo electrónico real para proteger la bandeja de entrada del spam. Algunos sitios no soportan máscaras de correo electrónico.",
+   "text": "Ocultá tu correo electrónico real para proteger la bandeja de entrada del spam. Algunos sitios no soportan máscaras de correo electrónico.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Oculte su\" is the formal usted form; changed to the voseo \"Ocultá tu\" used throughout es-AR.",
+   "pontoon_pk": 12705311,
+   "posted_comment": {
+    "id": 34056,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "protection_panel_etp_toggle_label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "protection_panel_etp_toggle_label"
+    ]
+   },
+   "fids": [
+    "4244e5e86ae2"
+   ],
+   "findings": [
+    "\"Enhanced Tracking Protection\" is rendered with a non-standard term instead of the established \"Protección contra rastreo mejorada\"."
+   ],
+   "source": "Enhanced Tracking Protection",
+   "original": "Protección de rastreo aumentada",
+   "text": "Protección contra rastreo mejorada",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Enhanced Tracking Protection is established as \"Protección contra rastreo mejorada\"; surrounding strings already use \"protección contra rastreo\".",
+   "pontoon_pk": 12705319,
+   "posted_comment": {
+    "id": 34064,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "restart_warning_dialog_button_positive_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "restart_warning_dialog_button_positive_2"
+    ]
+   },
+   "fids": [
+    "6bdf0d929930"
+   ],
+   "findings": [
+    "\"icono\" is inconsistent with \"ícono\" used in the surrounding icon-change strings."
+   ],
+   "source": "Change icon",
+   "original": "Cambiar icono",
+   "text": "Cambiar ícono",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The related icon-change strings (restart_warning_dialog_title, restart_and_shortcuts_removal_warning_dialog_body) spell it \"ícono\".",
+   "pontoon_pk": 12705306,
+   "posted_comment": {
+    "id": 34051,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "saved_login_clear_hostname",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "saved_login_clear_hostname"
+    ]
+   },
+   "fids": [
+    "1d16444ee35c"
+   ],
+   "findings": [
+    "\"Clear\" rendered as \"Eliminar\" while all sibling Clear-field strings use \"Borrar\"."
+   ],
+   "source": "Clear hostname",
+   "original": "Eliminar nombre de host",
+   "text": "Borrar nombre de host",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sibling strings for clearing the username, password and search text all translate \"Clear\" as \"Borrar\".",
+   "pontoon_pk": 12705310,
+   "posted_comment": {
+    "id": 34055,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "shortcut_url_hint",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "shortcut_url_hint"
+    ]
+   },
+   "fids": [
+    "fdecc770a9b2"
+   ],
+   "findings": [
+    "\"Shortcut\" is rendered as \"acceso directo\" here while the neighbouring shortcut strings use \"atajo\"."
+   ],
+   "source": "Shortcut URL",
+   "original": "URL del acceso directo",
+   "text": "URL del atajo",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "shortcut_name_hint, shortcut_max_limit_title and shortcut_max_limit_content translate \"shortcut\" as \"atajo\"; aligned this string to match.",
+   "pontoon_pk": 12705317,
+   "posted_comment": {
+    "id": 34062,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "synced_tabs_collapse_group",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "synced_tabs_collapse_group"
+    ]
+   },
+   "fids": [
+    "dd1c46fae06b"
+   ],
+   "findings": [
+    "\"Collapse\" is rendered as \"Ocultar\" (hide) instead of \"Contraer\", inconsistent with the paired \"Expandir\" string."
+   ],
+   "source": "Collapse group of synced tabs",
+   "original": "Ocultar grupo de pestañas sincronizadas",
+   "text": "Contraer grupo de pestañas sincronizadas",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Ocultar\" means hide; the counterpart string uses \"Expandir\", so \"Collapse\" is rendered as \"Contraer\".",
+   "pontoon_pk": 12705316,
+   "posted_comment": {
+    "id": 34061,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

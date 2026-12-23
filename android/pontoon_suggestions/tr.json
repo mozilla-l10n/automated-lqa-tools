@@ -91,6 +91,171 @@
    "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=203369",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml",
+   "string_id": "preference_accessibility_force_enable_zoom_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml",
+    "key": [
+     "preference_accessibility_force_enable_zoom_summary"
+    ]
+   },
+   "fids": [
+    "cc55960767f6"
+   ],
+   "findings": [
+    "The summary speaks to the user with the informal imperative \"etkinleştir\", but the locale's register is formal."
+   ],
+   "source": "Enable to allow pinch and zoom, even on websites that prevent this gesture.",
+   "original": "Sıkıştırma ve yakınlaştırma hareketine izin vermeyen sitelerde bu hareketi etkinleştir.",
+   "text": "Sıkıştırma ve yakınlaştırma hareketine izin vermeyen sitelerde bu hareketi etkinleştirin.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This summary sentence uses the informal \"etkinleştir\". Sibling summaries on the same screen use formal imperatives such as \"büyütün veya küçültün\", so I changed it to \"etkinleştirin\".",
+   "pontoon_pk": 12705487,
+   "posted_comment": {
+    "id": 34223,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_permissions_management_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_permissions_management_description"
+    ]
+   },
+   "fids": [
+    "0dbf8d8d2296"
+   ],
+   "findings": [
+    "\"extension\" is rendered as \"eklenti\" (add-on) here but as \"uzantı\" in the parallel _for_update string and elsewhere in the file."
+   ],
+   "source": "Monitor extension usage and manage themes",
+   "original": "Eklenti kullanımını izleme ve temaları yönetme",
+   "text": "Uzantı kullanımını izleme ve temaları yönetme",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Extension\" is translated \"Uzantı\" in the identical string used for updates, while \"eklenti\" means add-on. I changed it to \"Uzantı\" to match.",
+   "pontoon_pk": 12705488,
+   "posted_comment": {
+    "id": 34224,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompt_folder_upload_confirm_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompt_folder_upload_confirm_title"
+    ]
+   },
+   "fids": [
+    "8fcf93ff3916"
+   ],
+   "findings": [
+    "\"Upload\" is rendered as \"gönderilsin\" in the dialog title but as \"Karşıya yükle\" in the confirm button and message of the same dialog."
+   ],
+   "source": "Upload files?",
+   "original": "Dosyalar gönderilsin mi?",
+   "text": "Dosyalar karşıya yüklensin mi?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The message and confirm button of this dialog translate \"upload\" as \"karşıya yükle\". I changed the title to \"karşıya yüklensin\" so the dialog uses one term.",
+   "pontoon_pk": 12705489,
+   "posted_comment": {
+    "id": 34225,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "browser_menu_read_or_listen",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "browser_menu_read_or_listen"
+    ]
+   },
+   "fids": [
+    "941817125c64"
+   ],
+   "findings": [
+    "\"Reader view\" is translated as \"Okuyucu görüntüleme\" here but as \"Okuyucu görünümü\" in the reader view panel strings."
+   ],
+   "source": "Reader view, read or listen to page",
+   "original": "Okuyucu görüntüleme, sayfayı okuma ve dinleme",
+   "text": "Okuyucu görünümü, sayfayı okuma ve dinleme",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The reader view panel calls this feature \"Okuyucu görünümü\". \"Görüntüleme\" means the act of viewing, not the view mode, so I changed it to match the panel.",
+   "pontoon_pk": 12705492,
+   "posted_comment": {
+    "id": 34227,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "deleting_browsing_data_in_progress",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "deleting_browsing_data_in_progress"
+    ]
+   },
+   "fids": [
+    "811736b5dc3d"
+   ],
+   "findings": [
+    "\"browsing data\" is rendered as \"Göz atma verileri\" here while the same term is translated \"gezinti verileri\" in the related delete-browsing-data dialog string."
+   ],
+   "source": "Deleting browsing data…",
+   "original": "Göz atma verileri siliniyor…",
+   "text": "Gezinti verileri siliniyor…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The related delete-browsing-data dialog translates \"browsing data\" as \"gezinti verileri\". I changed this to \"Gezinti verileri\" to match.",
+   "pontoon_pk": 12705491,
+   "posted_comment": {
+    "id": 34226,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

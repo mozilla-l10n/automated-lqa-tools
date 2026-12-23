@@ -61,6 +61,138 @@
    "pontoon_url": "https://pontoon.mozilla.org/el/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=323175",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+   "string_id": "mozac_menu_customize_drag_items_to_reorder",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_menu_customize_drag_items_to_reorder"
+    ]
+   },
+   "fids": [
+    "2c0463363f45"
+   ],
+   "findings": [
+    "\"Items\" is rendered as \"εικονίδια\" (icons), unlike the \"στοιχεία\" used for menu items elsewhere on the same customize screen."
+   ],
+   "source": "Drag items to reorder",
+   "original": "Σύρετε τα εικονίδια για να τα αναδιατάξετε",
+   "text": "Σύρετε τα στοιχεία για να τα αναδιατάξετε",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Items\" here means menu items, which the other strings on this screen call «στοιχεία» (e.g. «Κρυμμένα στοιχεία»). «εικονίδια» means icons, so I replaced it.",
+   "pontoon_pk": 12705284,
+   "posted_comment": {
+    "id": 34030,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_permissions_proxy_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_permissions_proxy_description"
+    ]
+   },
+   "fids": [
+    "697f1e45f8e5"
+   ],
+   "findings": [
+    "«Proxy» is rendered as «διαμεσολαβητή» here but as «διακομιστή μεσολάβησης» in the update variant of the same permission."
+   ],
+   "source": "Control browser proxy settings",
+   "original": "Έλεγχος ρυθμίσεων διαμεσολαβητή προγράμματος περιήγησης",
+   "text": "Έλεγχος ρυθμίσεων διακομιστή μεσολάβησης προγράμματος περιήγησης",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The update version of this permission translates \"proxy\" as «διακομιστή μεσολάβησης», the standard term. This string now uses the same term instead of «διαμεσολαβητή».",
+   "pontoon_pk": 12705285,
+   "posted_comment": {
+    "id": 34031,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "credit_cards_warning_dialog_message_3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "credit_cards_warning_dialog_message_3"
+    ]
+   },
+   "fids": [
+    "c2a1a96c5631"
+   ],
+   "findings": [
+    "\"saved payment methods\" is rendered as \"saved cards\", which doesn't match the dialog title and the related prompts."
+   ],
+   "source": "Set up a device lock pattern, PIN, or password to protect your saved payment methods from being accessed if someone else has your device.",
+   "original": "Ορίστε ένα μοτίβο κλειδώματος της συσκευής, ένα ΡΙΝ ή έναν κωδικό πρόσβασης για την προστασία των αποθηκευμένων καρτών σας, σε περίπτωση που κάποιος τρίτος αποκτήσει πρόσβαση στη συσκευή σας.",
+   "text": "Ορίστε ένα μοτίβο κλειδώματος της συσκευής, ένα ΡΙΝ ή έναν κωδικό πρόσβασης για την προστασία των αποθηκευμένων μεθόδων πληρωμής σας, σε περίπτωση που κάποιος τρίτος αποκτήσει πρόσβαση στη συσκευή σας.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The current English says \"saved payment methods\", and the dialog title uses «μεθόδων πληρωμής». I replaced «καρτών» (cards), which comes from the older English wording.",
+   "pontoon_pk": 12705287,
+   "posted_comment": {
+    "id": 34033,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_feature_desktop_mode_default",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_feature_desktop_mode_default"
+    ]
+   },
+   "fids": [
+    "9cef74b2cc14"
+   ],
+   "findings": [
+    "\"Request\" is translated as \"απαίτηση\" (demand/requirement) instead of \"αίτημα\"."
+   ],
+   "source": "Always request desktop site",
+   "original": "Πάντα απαίτηση έκδοσης υπολογιστή",
+   "text": "Πάντα αίτημα έκδοσης υπολογιστή",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«απαίτηση» means a demand or requirement. Here the source means requesting the desktop version of a site, so I changed it to «αίτημα».",
+   "pontoon_pk": 12705286,
+   "posted_comment": {
+    "id": 34032,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

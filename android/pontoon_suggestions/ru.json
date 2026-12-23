@@ -123,6 +123,303 @@
    "pontoon_url": "https://pontoon.mozilla.org/ru/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=203369",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompt_folder_upload_confirm_positive_button_text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompt_folder_upload_confirm_positive_button_text"
+    ]
+   },
+   "fids": [
+    "01b418ec9a09"
+   ],
+   "findings": [
+    "\"Upload\" is rendered as \"Закачать\", inconsistent with the dialog title/message which use \"Загрузить\"."
+   ],
+   "source": "Upload",
+   "original": "Закачать",
+   "text": "Загрузить",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The title and message of this dialog say «Загрузить файлы?» and «загружать», so the button now uses «Загрузить» instead of the colloquial «Закачать».",
+   "pontoon_pk": 12705462,
+   "posted_comment": {
+    "id": 34199,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_summarize_feedback_bad_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_summarize_feedback_bad_content_description"
+    ]
+   },
+   "fids": [
+    "8b19da0be74b"
+   ],
+   "findings": [
+    "\"Bad summary\" rendered as \"Некорректное резюме\" (incorrect summary), inconsistent with the paired click label \"плохое\"."
+   ],
+   "source": "Bad summary",
+   "original": "Некорректное резюме",
+   "text": "Плохое резюме",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«Некорректное» means factually incorrect, but the source is \"Bad summary\", the opposite of «Хорошее резюме». The related click label says «плохое», so the edit uses «Плохое».",
+   "pontoon_pk": 12705463,
+   "posted_comment": {
+    "id": 34200,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "collections_migration_homepage_banner_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "collections_migration_homepage_banner_title"
+    ]
+   },
+   "fids": [
+    "7c3ea7b9e017"
+   ],
+   "findings": [
+    "\"Collections\" is translated as \"Подборки\" here, while all other collection strings in the same feature use \"Сборники\"."
+   ],
+   "source": "Collections are now groups",
+   "original": "Подборки теперь группы",
+   "text": "Сборники теперь группы",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Every other string for this feature, such as the collections header and the create collection strings, translates \"Collections\" as «Сборники», so this one now does too.",
+   "pontoon_pk": 12705470,
+   "posted_comment": {
+    "id": 34207,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ip_protection_get_started",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ip_protection_get_started"
+    ]
+   },
+   "fids": [
+    "2b51bbcf8d95"
+   ],
+   "findings": [
+    "Button label translated as a noun phrase instead of a call to action."
+   ],
+   "source": "Get started",
+   "original": "Начало работы",
+   "text": "Начать",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is a button label, and \"Начало работы\" reads as a heading. Changed it to the action \"Начать\".",
+   "pontoon_pk": 12705468,
+   "posted_comment": {
+    "id": 34205,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ip_protection_menu_try_vpn_cta",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ip_protection_menu_try_vpn_cta"
+    ]
+   },
+   "fids": [
+    "aba88147a2a5"
+   ],
+   "findings": [
+    "Badge label is expanded into a full imperative sentence with a redundant pronoun, far longer than the source badge."
+   ],
+   "source": "Try it free",
+   "original": "Попробуйте его бесплатно",
+   "text": "Попробуйте бесплатно",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is a short badge label. Removed \"его\", which has nothing to refer to here.",
+   "pontoon_pk": 12705467,
+   "posted_comment": {
+    "id": 34204,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "likert_scale_option_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "likert_scale_option_2"
+    ]
+   },
+   "fids": [
+    "7be32b861011"
+   ],
+   "findings": [
+    "Likert scale options mix impersonal (\"Полностью удовлетворяет\") and personal masculine forms (\"Доволен\"), which is inconsistent and gendered."
+   ],
+   "source": "Satisfied",
+   "original": "Доволен",
+   "text": "Удовлетворяет",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Доволен\" assumes the user is male and doesn't match the impersonal \"Полностью удовлетворяет\" form in the other scale options. Changed it to \"Удовлетворяет\".",
+   "pontoon_pk": 12705469,
+   "posted_comment": {
+    "id": 34206,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_doh_provider_custom_dialog_textfield",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_doh_provider_custom_dialog_textfield"
+    ]
+   },
+   "fids": [
+    "05cd817be6ee"
+   ],
+   "findings": [
+    "\"Provider\" is translated as \"Провайдер\" while the neighbouring DoH strings use \"поставщик\"."
+   ],
+   "source": "Provider",
+   "original": "Провайдер",
+   "text": "Поставщик",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The custom DNS over HTTPS dialog title and the related strings translate \"provider\" as \"поставщик\". Changed it here to match.",
+   "pontoon_pk": 12705466,
+   "posted_comment": {
+    "id": 34203,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_privacy_report_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_privacy_report_title"
+    ]
+   },
+   "fids": [
+    "4fd7d99784f8"
+   ],
+   "findings": [
+    "\"Privacy report\" is rendered inconsistently: \"Отчёт о конфиденциальности\" in the category header but \"отчёт о приватности\" in the title."
+   ],
+   "source": "Enable privacy report",
+   "original": "Включить отчёт о приватности",
+   "text": "Включить отчёт о конфиденциальности",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The category header for the same feature on this settings screen says \"Отчёт о конфиденциальности\". Changed it here to match.",
+   "pontoon_pk": 12705465,
+   "posted_comment": {
+    "id": 34202,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_show_recent_search_suggestions",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_show_recent_search_suggestions"
+    ]
+   },
+   "fids": [
+    "e5ed693e466b"
+   ],
+   "findings": [
+    "Toggle preference title uses perfective imperative \"Показать\" instead of the imperfective used in the sibling toggles."
+   ],
+   "source": "Show recent searches",
+   "original": "Показать недавние запросы",
+   "text": "Показывать недавние запросы",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is an on/off setting, and the switches next to it use \"Показывать\". \"Показать\" sounds like a one-time action.",
+   "pontoon_pk": 12705464,
+   "posted_comment": {
+    "id": 34201,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

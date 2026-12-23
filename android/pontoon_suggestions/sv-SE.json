@@ -1,0 +1,206 @@
+{
+ "project": "android",
+ "locale": "sv-SE",
+ "suggestions": [
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+   "string_id": "mozac_menu_customize_move_into",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_menu_customize_move_into"
+    ]
+   },
+   "fids": [
+    "2fad46a3859b"
+   ],
+   "findings": [
+    "English-style opening quotation mark “ used instead of the Swedish ”."
+   ],
+   "source": "Move into “%1$s”",
+   "original": "Flytta till “%1$s”",
+   "text": "Flytta till ”%1$s”",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The opening quotation mark was the English-style “; Swedish uses ” on both sides, as the related move announcements on this menu already do.",
+   "pontoon_pk": 12705471,
+   "posted_comment": {
+    "id": 34208,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+   "string_id": "mozac_menu_customize_move_out_of",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_menu_customize_move_out_of"
+    ]
+   },
+   "fids": [
+    "395b3640353c"
+   ],
+   "findings": [
+    "English-style opening quotation mark “ used instead of the Swedish ”."
+   ],
+   "source": "Move out of “%1$s”",
+   "original": "Flytta från “%1$s”",
+   "text": "Flytta från ”%1$s”",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The opening quotation mark was the English-style “; Swedish uses ” on both sides, as the related move announcements on this menu already do.",
+   "pontoon_pk": 12705472,
+   "posted_comment": {
+    "id": 34209,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_permissions_notifications_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_permissions_notifications_description"
+    ]
+   },
+   "fids": [
+    "7e49d921a10b"
+   ],
+   "findings": [
+    "\"Notifications\" is rendered as \"meddelanden\" here but as \"aviseringar\" in the update variant of the same permission."
+   ],
+   "source": "Display notifications to you",
+   "original": "Visa meddelanden till dig",
+   "text": "Visa aviseringar till dig",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Notifications are called \"aviseringar\" in the update variant of this same permission; \"meddelanden\" means messages and is used for the native messaging permission.",
+   "pontoon_pk": 12705473,
+   "posted_comment": {
+    "id": 34210,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "browser_menu_read_close",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "browser_menu_read_close"
+    ]
+   },
+   "fids": [
+    "ca0ba0d358c2"
+   ],
+   "findings": [
+    "Reader view is \"läsarvy\" here but \"Läsvy\" in the matching menu item browser_menu_read."
+   ],
+   "source": "Close reader view",
+   "original": "Stäng läsarvy",
+   "text": "Stäng läsvy",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The matching menu entry for opening reader view uses \"Läsvy\"; this aligns the close entry with it.",
+   "pontoon_pk": 12705474,
+   "posted_comment": {
+    "id": 34211,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "nova_onboarding_sync_pairing_scan_button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "nova_onboarding_sync_pairing_scan_button"
+    ]
+   },
+   "fids": [
+    "2670fbd2a561"
+   ],
+   "findings": [
+    "'parningskod' is inconsistent with 'parkopplingen' used in the title on the same pairing card."
+   ],
+   "source": "Scan pairing code",
+   "original": "Skanna parningskod",
+   "text": "Skanna parkopplingskod",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The title on the same pairing card uses \"parkoppling\"; \"parning\" usually means mating, so this now reads \"parkopplingskod\".",
+   "pontoon_pk": 12705475,
+   "posted_comment": {
+    "id": 34212,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CD",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_accessibility_auto_size_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_accessibility_auto_size_summary"
+    ]
+   },
+   "fids": [
+    "1d8bae4c23b1",
+    "ea360a6e273d"
+   ],
+   "findings": [
+    "\"Inaktivera att hantera\" is missing \"för\", so it is not grammatical.",
+    "Font size is called \"Teckensnittstorlek\" here (also missing the joining s), but \"teckenstorlek\" later in the same string and in the title."
+   ],
+   "source": "Font size will match your Android settings. Disable to manage font size here.",
+   "original": "Teckensnittstorlek matchar dina Android-inställningar. Inaktivera att hantera teckenstorlek här.",
+   "text": "Teckenstorlek matchar dina Android-inställningar. Inaktivera för att hantera teckenstorlek här.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing \"för\" in the purpose clause, and changed the misspelled \"Teckensnittstorlek\" to \"Teckenstorlek\", matching the rest of the string and the title.",
+   "pontoon_pk": 12705476,
+   "posted_comment": {
+    "id": 34213,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  }
+ ]
+}
