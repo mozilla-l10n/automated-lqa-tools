@@ -331,6 +331,2783 @@
    "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=205547",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutPrivateBrowsing.ftl",
+   "string_id": "about-private-browsing-spotlight-basics-activity-seen",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutPrivateBrowsing.ftl",
+    "key": [
+     "about-private-browsing-spotlight-basics-activity-seen"
+    ]
+   },
+   "fids": [
+    "9024cb9de36a"
+   ],
+   "findings": [
+    "Uses the formal possessive \"su\", but the locale uses informal \"tú\"."
+   ],
+   "source": "Some activity may still be seen by sites, search engines, internet providers, or your employer.",
+   "original": "Es posible que algunos sitios web, motores de búsqueda, proveedores de internet o su empleador sigan viendo cierta actividad.",
+   "text": "Es posible que algunos sitios web, motores de búsqueda, proveedores de internet o tu empleador sigan viendo cierta actividad.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The formal possessive \"su\" doesn't match the informal register used across the locale. Changed it to \"tu\".",
+   "pontoon_pk": 12706164,
+   "posted_comment": {
+    "id": 34839,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutPrivateBrowsing.ftl",
+   "string_id": "about-private-browsing-spotlight-basics-no-sell-data",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutPrivateBrowsing.ftl",
+    "key": [
+     "about-private-browsing-spotlight-basics-no-sell-data"
+    ]
+   },
+   "fids": [
+    "556b36764051"
+   ],
+   "findings": [
+    "Uses the formal possessive \"sus\", but the locale uses informal \"tú\"."
+   ],
+   "source": "{ -brand-short-name } automatically asks participating sites not to sell or share your personal data.",
+   "original": "{ -brand-short-name } solicita automáticamente a los sitios participantes que no vendan ni compartan sus datos personales.",
+   "text": "{ -brand-short-name } solicita automáticamente a los sitios participantes que no vendan ni compartan tus datos personales.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The formal possessive \"sus\" doesn't match the informal register used across the locale. Changed it to \"tus\".",
+   "pontoon_pk": 12706165,
+   "posted_comment": {
+    "id": 34840,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutRestartRequired.ftl",
+   "string_id": "restart-required-fix-answer",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutRestartRequired.ftl",
+    "key": [
+     "restart-required-fix-answer"
+    ]
+   },
+   "fids": [
+    "996047532906"
+   ],
+   "findings": [
+    "Uses the plural \"Pueden\" (ustedes) instead of the informal singular."
+   ],
+   "source": "Yes. We know this is disruptive, and we’re working on a fix to prevent it. Follow our progress in Bugzilla bug 2072739.",
+   "original": "Sí. Sabemos que esto causa inconvenientes y estamos trabajando en una solución para evitarlo. Pueden seguir nuestro progreso en el error 2072739 de Bugzilla.",
+   "text": "Sí. Sabemos que esto causa inconvenientes y estamos trabajando en una solución para evitarlo. Puedes seguir nuestro progreso en el error 2072739 de Bugzilla.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Pueden\" speaks to the user as a group, but the locale addresses the user as informal tú. Changed it to \"Puedes\".",
+   "pontoon_pk": 12706167,
+   "posted_comment": {
+    "id": 34842,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutRestartRequired.ftl",
+   "string_id": "restart-required-intro2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutRestartRequired.ftl",
+    "key": [
+     "restart-required-intro2"
+    ]
+   },
+   "fids": [
+    "4a79aba7d829"
+   ],
+   "findings": [
+    "Uses the formal imperative \"Reinícielo\", but the locale uses informal \"tú\"."
+   ],
+   "source": "{ -brand-short-name } needs to finish an update. Restart to keep things secure and smooth.",
+   "original": "{ -brand-short-name } necesita finalizar una actualización. Reinícielo para mantener la seguridad y el buen funcionamiento.",
+   "text": "{ -brand-short-name } necesita finalizar una actualización. Reinícialo para mantener la seguridad y el buen funcionamiento.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The formal imperative \"Reinícielo\" doesn't match the locale's informal register. Changed it to \"Reinícialo\".",
+   "pontoon_pk": 12706166,
+   "posted_comment": {
+    "id": 34841,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/appMenuNotifications.ftl",
+   "string_id": "appmenu-tab-hide-controlled-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appMenuNotifications.ftl",
+    "key": [
+     "appmenu-tab-hide-controlled-message"
+    ]
+   },
+   "fids": [
+    "144c73cd99a8"
+   ],
+   "findings": [
+    "Formal \"sus pestañas\" mixed with informal \"tus pestañas\" in the same string."
+   ],
+   "source": "An extension, <img data-l10n-name=\"addon-icon\"/> { $addonName }, is hiding some of your tabs. You can still access all of your tabs from <img data-l10n-name=\"all-tabs-icon\"/>.",
+   "original": "Una extensión, <img data-l10n-name=\"addon-icon\"/> { $addonName }, está ocultando algunas de sus pestañas. Todavía puedes acceder a todas tus pestañas desde <img data-l10n-name=\"all-tabs-icon\"/>.",
+   "text": "Una extensión, <img data-l10n-name=\"addon-icon\"/> { $addonName }, está ocultando algunas de tus pestañas. Todavía puedes acceder a todas tus pestañas desde <img data-l10n-name=\"all-tabs-icon\"/>.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The first sentence uses formal \"sus\" but the second uses informal \"puedes\" and \"tus\". Changed it to \"tus\" for consistency.",
+   "pontoon_pk": 12706168,
+   "posted_comment": {
+    "id": 34843,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/autoTabGrouping.ftl",
+   "string_id": "smartwindow-group-tabs-empty",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/autoTabGrouping.ftl",
+    "key": [
+     "smartwindow-group-tabs-empty"
+    ]
+   },
+   "fids": [
+    "2ade37db290f"
+   ],
+   "findings": [
+    "Uses the formal 'Vuelva' where the locale uses informal address."
+   ],
+   "source": "No tab groups to suggest right now. Check again later.",
+   "original": "No hay grupos de pestañas para sugerir en este momento. Vuelva a intentarlo más tarde.",
+   "text": "No hay grupos de pestañas para sugerir en este momento. Vuelve a intentarlo más tarde.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The formal imperative \"Vuelva\" doesn't match the locale's informal register. Changed it to \"Vuelve\".",
+   "pontoon_pk": 12706169,
+   "posted_comment": {
+    "id": 34844,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "content-analysis-indicator-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "content-analysis-indicator-tooltip"
+    ]
+   },
+   "fids": [
+    "ff593d0cd097"
+   ],
+   "findings": [
+    "Formal address (\"Haga\") used where the locale convention is informal, and \"click\" is left untranslated/misspelled."
+   ],
+   "source": "tooltiptext: Data Loss Prevention (DLP) by { $agentName }. Click for more info.",
+   "original": "Prevención de pérdida de datos (DLP) por { $agentName }. Haga click para saber más información.",
+   "text": "Prevención de pérdida de datos (DLP) por { $agentName }. Haz clic para saber más información.",
+   "full_original": ".tooltiptext = Prevención de pérdida de datos (DLP) por { $agentName }. Haga click para saber más información.",
+   "full_text": ".tooltiptext = Prevención de pérdida de datos (DLP) por { $agentName }. Haz clic para saber más información.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the formal \"Haga\" to informal \"Haz\" to match the locale, and the English spelling \"click\" to the Spanish \"clic\".",
+   "pontoon_pk": 12706171,
+   "posted_comment": {
+    "id": 34846,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "menu-share-mac-picker-single",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "menu-share-mac-picker-single"
+    ]
+   },
+   "fids": [
+    "a684cad94ae9"
+   ],
+   "findings": [
+    "The macOS app name 'Messages' is rendered as lowercase generic 'mensajes' instead of the app name 'Mensajes'."
+   ],
+   "source": "accesskey: M\nlabel: AirDrop, Messages, and More…",
+   "original": "A",
+   "text": "A",
+   "full_original": ".accesskey = A\n.label = AirDrop, mensajes y más…",
+   "full_text": ".accesskey = A\n.label = AirDrop, Mensajes y más…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Messages\" here is the name of the macOS app, which Spanish macOS calls \"Mensajes\", capitalised. Capitalised it.",
+   "pontoon_pk": 12706170,
+   "posted_comment": {
+    "id": 34845,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/genai.ftl",
+   "string_id": "genai-selection-callout-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/genai.ftl",
+    "key": [
+     "genai-selection-callout-title"
+    ]
+   },
+   "fids": [
+    "683776e0384a"
+   ],
+   "findings": [
+    "Formal imperative \"Resalte\" breaks the locale's informal register."
+   ],
+   "source": "Highlight text to choose an action",
+   "original": "Resalte el texto para elegir una acción",
+   "text": "Resalta el texto para elegir una acción",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Resalte\" is the formal (usted) form, while the locale uses informal address; changed to \"Resalta\".",
+   "pontoon_pk": 12706172,
+   "posted_comment": {
+    "id": 34847,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/menubar.ftl",
+   "string_id": "menu-edit-find-selection",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/menubar.ftl",
+    "key": [
+     "menu-edit-find-selection"
+    ]
+   },
+   "fids": [
+    "4bd873242f95"
+   ],
+   "findings": [
+    "Menu label uses an imperative (\"Utiliza\") instead of the infinitive used for menu commands."
+   ],
+   "source": "accesskey: S\nlabel: Use Selection for Find",
+   "original": "S",
+   "text": "S",
+   "full_original": ".accesskey = S\n.label = Utiliza la selección para buscar",
+   "full_text": ".accesskey = S\n.label = Usar la selección para buscar",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Menu commands in this locale use the infinitive (e.g. \"Abrir en una nueva ventana privada\"); changed the imperative \"Utiliza\" to \"Usar\".",
+   "pontoon_pk": 12706173,
+   "posted_comment": {
+    "id": 34848,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-widget-lists-input-menu-move-down",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-widget-lists-input-menu-move-down"
+    ]
+   },
+   "fids": [
+    "557bad6cafde"
+   ],
+   "findings": [
+    "\"Descender\" doesn't match its paired item \"Mover hacia arriba\" and reads as \"go down\" rather than \"move this item down\"."
+   ],
+   "source": "Move Down",
+   "original": "Descender",
+   "text": "Mover hacia abajo",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The paired item Move Up is translated \"Mover hacia arriba\"; changed \"Descender\" to the matching \"Mover hacia abajo\".",
+   "pontoon_pk": 12706174,
+   "posted_comment": {
+    "id": 34849,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "desktop-to-mobile-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "desktop-to-mobile-subtitle"
+    ]
+   },
+   "fids": [
+    "63e5b1f84608"
+   ],
+   "findings": [
+    "`desktop-to-mobile-subtitle` quotes “Sincronizar con el móvil” but the string it names, `sync-to-mobile-button-label`, reads “Sincronización con el móvil”"
+   ],
+   "source": "Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.",
+   "original": "Escanea el código QR para descargar { -brand-product-name } para móvil. Una vez instalado, seleccione \"Sincronizar con el móvil\" para acceder a sus contraseñas, marcadores y mucho más sobre la marcha.",
+   "text": "Escanea el código QR para descargar { -brand-product-name } para móvil. Una vez instalado, seleccione \"Sincronización con el móvil\" para acceder a sus contraseñas, marcadores y mucho más sobre la marcha.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted text names the button whose label is \"Sincronización con el móvil\"; updated the quote to match it (alternatively the button label could be changed instead).",
+   "pontoon_pk": 12706175,
+   "posted_comment": {
+    "id": 34850,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "content-blocking-fingerprinters",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "content-blocking-fingerprinters"
+    ]
+   },
+   "fids": [
+    "f26b878a64b8"
+   ],
+   "findings": [
+    "Fingerprinters: \"Huellas dactilares\" (content-blocking-fingerprinters, content-blocking-fingerprinters-label) vs \"Detectores de huellas digitales\" (content-blocking-known-and-suspected-fingerprinters, content-blocking-known-fingerprinters-label)."
+   ],
+   "source": "Fingerprinters",
+   "original": "Huellas dactilares",
+   "text": "Detectores de huellas digitales",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Huellas dactilares\" means fingerprints, not fingerprinters; changed to \"Detectores de huellas digitales\" as used in the related known/suspected fingerprinters strings.",
+   "pontoon_pk": 12706177,
+   "posted_comment": {
+    "id": 34852,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "extension-controlling-privacy-containers-noicon",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "extension-controlling-privacy-containers-noicon"
+    ]
+   },
+   "fids": [
+    "9605cfdab8c7"
+   ],
+   "findings": [
+    "Container Tabs is rendered \"contenedor de pestañas\" (a container of tabs), not the locale's term \"pestañas contenedoras\"."
+   ],
+   "source": "<strong>{ $name }</strong> requires Container Tabs.",
+   "original": "<strong>{ $name }</strong> requiere contenedor de pestañas.",
+   "text": "<strong>{ $name }</strong> requiere pestañas contenedoras.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Contenedor de pestañas\" means a container holding tabs; the feature is called \"pestaña contenedora\" elsewhere (e.g. sidebar-context-menu-open-in-container-tab2), so changed to \"pestañas contenedoras\".",
+   "pontoon_pk": 12706176,
+   "posted_comment": {
+    "id": 34851,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/webProtocolHandler.ftl",
+   "string_id": "protocolhandler-add-handler-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/webProtocolHandler.ftl",
+    "key": [
+     "protocolhandler-add-handler-button"
+    ]
+   },
+   "fids": [
+    "6e09a882fe4f"
+   ],
+   "findings": [
+    "The button says 'Añadir' while its own prompt says 'Agregar' for the same 'Add' action."
+   ],
+   "source": "accesskey: A\nlabel: Add application",
+   "original": "A",
+   "text": "A",
+   "full_original": ".accesskey = A\n.label = Añadir aplicación",
+   "full_text": ".accesskey = A\n.label = Agregar aplicación",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The prompt this button answers (protocolhandler-add-handler-message) uses \"Agregar\"; changed \"Añadir\" to \"Agregar\" for consistency.",
+   "pontoon_pk": 12706178,
+   "posted_comment": {
+    "id": 34853,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "option-custom-desc",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "option-custom-desc"
+    ]
+   },
+   "fids": [
+    "9c9fe064d47e"
+   ],
+   "findings": [
+    "Uses the formal \"Puede\", but the locale convention is informal address."
+   ],
+   "source": "You may choose individual options to be installed. Recommended for experienced users.",
+   "original": "Puede elegir las opciones a instalar en forma individual. Recomendado para usuarios con experiencia.",
+   "text": "Puedes elegir las opciones a instalar en forma individual. Recomendado para usuarios con experiencia.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Puede\" is formal address; the locale and the surrounding installer strings use informal tú, so this changes it to \"Puedes\".",
+   "pontoon_pk": 12706179,
+   "posted_comment": {
+    "id": 34854,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/mui.ftl",
+   "string_id": "mui-innertext-startmenu-top",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/mui.ftl",
+    "key": [
+     "mui-innertext-startmenu-top"
+    ]
+   },
+   "fids": [
+    "fd5ffe7fc0be"
+   ],
+   "findings": [
+    "\"Menú inicio\" is capitalized differently from \"menú Inicio\" in the nearby strings."
+   ],
+   "source": "Select the Start Menu folder in which you would like to create the program’s shortcuts. You can also enter a name to create a new folder.",
+   "original": "Selecciona la carpeta del Menú inicio que alojará los accesos directos. También puedes ingresar un nombre para crear una nueva.",
+   "text": "Selecciona la carpeta del menú Inicio que alojará los accesos directos. También puedes ingresar un nombre para crear una nueva.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Capitalization changed to \"menú Inicio\" to match the Start menu title/subtitle strings and the Windows name.",
+   "pontoon_pk": 12706180,
+   "posted_comment": {
+    "id": 34855,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/mui.ftl",
+   "string_id": "mui-untext-uninstalling-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/mui.ftl",
+    "key": [
+     "mui-untext-uninstalling-subtitle"
+    ]
+   },
+   "fids": [
+    "449b608da759"
+   ],
+   "findings": [
+    "This string uses the formal \"Espere\", but the locale addresses users informally."
+   ],
+   "source": "Please wait while { $BrandFullNameDA } is being uninstalled.",
+   "original": "Espere mientras { $BrandFullNameDA } se desinstala.",
+   "text": "Espera mientras { $BrandFullNameDA } se desinstala.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Espere\" is formal; changed to informal \"Espera\", matching the corresponding install string.",
+   "pontoon_pk": 12706181,
+   "posted_comment": {
+    "id": 34856,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-animation-name"
+    ]
+   },
+   "fids": [
+    "6fbfd0cc4f68"
+   ],
+   "findings": [
+    "A hyphen is used instead of the em dash from the source and the locale convention."
+   ],
+   "source": "{ $name } — CSS Animation",
+   "original": "{ $name } - Animación CSS",
+   "text": "{ $name } — Animación CSS",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen with an em dash, as in the source.",
+   "pontoon_pk": 12706184,
+   "posted_comment": {
+    "id": 34859,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-transition-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-transition-name"
+    ]
+   },
+   "fids": [
+    "b36dce282f3b"
+   ],
+   "findings": [
+    "A hyphen is used instead of the em dash from the source and the locale convention."
+   ],
+   "source": "{ $name } — CSS Transition",
+   "original": "{ $name } - Transición CSS",
+   "text": "{ $name } — Transición CSS",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen with an em dash, as in the source.",
+   "pontoon_pk": 12706185,
+   "posted_comment": {
+    "id": 34860,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "BE",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-script-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-script-animation-name"
+    ]
+   },
+   "fids": [
+    "cb86b8b801ee",
+    "85e2a5906d56"
+   ],
+   "findings": [
+    "'Script Animation' (an animation created by script) is rendered as 'animation script'.",
+    "A hyphen is used instead of the em dash from the source and the locale convention."
+   ],
+   "source": "{ $name } — Script Animation",
+   "original": "{ $name } - Guión de animación",
+   "text": "{ $name } — Animación de script",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Guión de animación\" means \"animation script\"; changed to \"Animación de script\" (parallel to \"Animación CSS\") and replaced the hyphen with an em dash as in the source.",
+   "pontoon_pk": 12706186,
+   "posted_comment": {
+    "id": 34861,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-tooltip-duration",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-tooltip-duration"
+    ]
+   },
+   "fids": [
+    "f3feca51a790"
+   ],
+   "findings": [
+    "The colon between the label and the value is missing."
+   ],
+   "source": "Duration: { $duration }",
+   "original": "Duración { $duration }",
+   "text": "Duración: { $duration }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing colon after the label, as in the source and sibling tooltips.",
+   "pontoon_pk": 12706182,
+   "posted_comment": {
+    "id": 34857,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-tooltip-end-delay",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-tooltip-end-delay"
+    ]
+   },
+   "fids": [
+    "61ced882969d"
+   ],
+   "findings": [
+    "\"End delay\" is rendered as \"Fin de retardo\" (end of delay), and the term for delay doesn't match the sibling tooltip's \"Retraso\"."
+   ],
+   "source": "End delay: { $endDelay }",
+   "original": "Fin de retardo: { $endDelay }",
+   "text": "Retraso final: { $endDelay }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Fin de retardo\" means \"end of the delay\"; changed to \"Retraso final\", which also matches the sibling tooltip's \"Retraso\".",
+   "pontoon_pk": 12706183,
+   "posted_comment": {
+    "id": 34858,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.ftl",
+   "string_id": "debugger-editor-add-breakpoint",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.ftl",
+    "key": [
+     "debugger-editor-add-breakpoint"
+    ]
+   },
+   "fids": [
+    "6b0a07888f7d"
+   ],
+   "findings": [
+    "'Breakpoint' is rendered as 'punto de quiebre', while sibling strings in the same menu use 'punto de interrupción'."
+   ],
+   "source": "accesskey: B\nlabel: Add breakpoint",
+   "original": "B",
+   "text": "B",
+   "full_original": ".accesskey = B\n.label = Agregar punto de quiebre",
+   "full_text": ".accesskey = B\n.label = Agregar punto de interrupción",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed \"punto de quiebre\" to \"punto de interrupción\", the term used by the other strings in the same debugger context menu.",
+   "pontoon_pk": 12706187,
+   "posted_comment": {
+    "id": 34862,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.ftl",
+   "string_id": "debugger-editor-remove-breakpoint",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.ftl",
+    "key": [
+     "debugger-editor-remove-breakpoint"
+    ]
+   },
+   "fids": [
+    "8daab3e344fa"
+   ],
+   "findings": [
+    "'Breakpoint' is rendered as 'punto de quiebre', which is inconsistent with the sibling strings."
+   ],
+   "source": "accesskey: B\nlabel: Remove breakpoint",
+   "original": "B",
+   "text": "B",
+   "full_original": ".accesskey = B\n.label = Eliminar punto de quiebre",
+   "full_text": ".accesskey = B\n.label = Eliminar punto de interrupción",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Breakpoint' is translated as 'punto de quiebre' here, while the neighbouring enable/disable breakpoint items use 'punto de interrupción'. Changed it to match.",
+   "pontoon_pk": 12706188,
+   "posted_comment": {
+    "id": 34863,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.ftl",
+   "string_id": "debugger-editor-remove-breakpoints-on-line",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.ftl",
+    "key": [
+     "debugger-editor-remove-breakpoints-on-line"
+    ]
+   },
+   "fids": [
+    "744e7c0848b1"
+   ],
+   "findings": [
+    "'Breakpoints' is rendered as 'puntos de ruptura', a third term in the same menu."
+   ],
+   "source": "accesskey: X\nlabel: Remove breakpoints on line",
+   "original": "X",
+   "text": "X",
+   "full_original": ".accesskey = X\n.label = Eliminar los puntos de ruptura en la línea",
+   "full_text": ".accesskey = X\n.label = Eliminar los puntos de interrupción en la línea",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Breakpoints' is translated as 'puntos de ruptura', which doesn't match 'punto de interrupción' in the neighbouring breakpoint items. Changed it to match.",
+   "pontoon_pk": 12706189,
+   "posted_comment": {
+    "id": 34864,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "noDomMutationBreakpoints.notice",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "noDomMutationBreakpoints.notice"
+    ]
+   },
+   "fids": [
+    "a9d6b5bcc018"
+   ],
+   "findings": [
+    "`noDomMutationBreakpoints.notice` quotes “Interrumpir en……” but the string it names, `watchpoints.submenu`, reads “Interrumpir en…”"
+   ],
+   "source": "Right click an element in the Inspector and select “Break on…” to add a breakpoint",
+   "original": "Haz clic derecho en un elemento del Inspector y selecciona “Interrumpir en……” para agregar un punto de interrupción",
+   "text": "Haz clic derecho en un elemento del Inspector y selecciona “Interrumpir en…” para agregar un punto de interrupción",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted menu label has a doubled ellipsis. Reduced it to a single one so it matches the actual menu label “Interrumpir en…”.",
+   "pontoon_pk": 12706190,
+   "posted_comment": {
+    "id": 34865,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-diffing-state-taking-diff",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-diffing-state-taking-diff"
+    ]
+   },
+   "fids": [
+    "c52117f98944"
+   ],
+   "findings": [
+    "Three periods are used instead of the ellipsis character."
+   ],
+   "source": "Computing difference…",
+   "original": "Calculando las diferencias...",
+   "text": "Calculando las diferencias…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the three periods with the ellipsis character, as the source and the locale use.",
+   "pontoon_pk": 12706192,
+   "posted_comment": {
+    "id": 34867,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-diffing-state-taking-diff-full",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-diffing-state-taking-diff-full"
+    ]
+   },
+   "fids": [
+    "fb503c79ed21"
+   ],
+   "findings": [
+    "Three periods are used instead of the ellipsis character."
+   ],
+   "source": "Computing difference…",
+   "original": "Calculando las diferencias...",
+   "text": "Calculando las diferencias…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the three periods with the ellipsis character, as the source and the locale use.",
+   "pontoon_pk": 12706193,
+   "posted_comment": {
+    "id": 34868,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-snapshot-state-importing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-snapshot-state-importing"
+    ]
+   },
+   "fids": [
+    "061793d28468"
+   ],
+   "findings": [
+    "Three periods are used instead of the ellipsis character."
+   ],
+   "source": "Importing snapshot…",
+   "original": "Importando capturas...",
+   "text": "Importando capturas…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the three periods with the ellipsis character, as the source and the locale use.",
+   "pontoon_pk": 12706191,
+   "posted_comment": {
+    "id": 34866,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/netmonitor.ftl",
+   "string_id": "network-request-list-start-performance-analysis",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.ftl",
+    "key": [
+     "network-request-list-start-performance-analysis"
+    ]
+   },
+   "fids": [
+    "2a0bd69ae428"
+   ],
+   "findings": [
+    "Three periods are used instead of the ellipsis character, and the label uses title case."
+   ],
+   "source": "accesskey: A\nlabel: Start Performance Analysis…",
+   "original": "A",
+   "text": "A",
+   "full_original": ".accesskey = A\n.label = Iniciar Análisis de Rendimiento...",
+   "full_text": ".accesskey = A\n.label = Iniciar análisis de rendimiento…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the three periods with the ellipsis character and changed the English-style title case to sentence case, which is usual in Spanish.",
+   "pontoon_pk": 12706194,
+   "posted_comment": {
+    "id": 34869,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/toolbox-options.ftl",
+   "string_id": "options-netmonitor-body-limit-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/toolbox-options.ftl",
+    "key": [
+     "options-netmonitor-body-limit-tooltip"
+    ]
+   },
+   "fids": [
+    "4941fe8ef520"
+   ],
+   "findings": [
+    "Formal \"Establezca\" used where the locale convention is informal address."
+   ],
+   "source": "title: Request or response bodies which exceed the specified size will be truncated when displayed or downloaded in the Network Monitor. Set to 0 to have no limitation.",
+   "original": "Los cuerpos de solicitud o respuesta que superen el tamaño especificado se truncarán al visualizarse o descargarse en el Monitor de red. Establezca el valor en 0 para no aplicar ninguna limitación.",
+   "text": "Los cuerpos de solicitud o respuesta que superen el tamaño especificado se truncarán al visualizarse o descargarse en el Monitor de red. Establece el valor en 0 para no aplicar ninguna limitación.",
+   "full_original": ".title = Los cuerpos de solicitud o respuesta que superen el tamaño especificado se truncarán al visualizarse o descargarse en el Monitor de red. Establezca el valor en 0 para no aplicar ninguna limitación.",
+   "full_text": ".title = Los cuerpos de solicitud o respuesta que superen el tamaño especificado se truncarán al visualizarse o descargarse en el Monitor de red. Establece el valor en 0 para no aplicar ninguna limitación.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Establezca' is formal address, but the locale mostly uses informal address. Changed it to 'Establece'.",
+   "pontoon_pk": 12706195,
+   "posted_comment": {
+    "id": 34870,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-block-all-mixed-content",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-block-all-mixed-content"
+    ]
+   },
+   "fids": [
+    "978e2877b2cb"
+   ],
+   "findings": [
+    "Straight quotes used instead of curly quotes."
+   ],
+   "source": "Content-Security-Policy: Blocking insecure request ‘{ $url }’.",
+   "original": "Content-Security-Policy: Bloqueando solicitud insegura '{ $url }'.",
+   "text": "Content-Security-Policy: Bloqueando solicitud insegura ‘{ $url }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the URL with curly ‘ ’, as in the source.",
+   "pontoon_pk": 12706197,
+   "posted_comment": {
+    "id": 34872,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-directive-from-meta",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-directive-from-meta"
+    ]
+   },
+   "fids": [
+    "9ca5daa08f35"
+   ],
+   "findings": [
+    "Straight quotes used instead of curly quotes."
+   ],
+   "source": "Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).",
+   "original": "Content-Security-Policy: Origen '{ $directive }' ignorado (no se permite cuando se indica a través del elemento meta).",
+   "text": "Content-Security-Policy: Origen ‘{ $directive }’ ignorado (no se permite cuando se indica a través del elemento meta).",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The directive name was in straight quotes; changed to curly single quotes ‘ ’ as in the source.",
+   "pontoon_pk": 12706200,
+   "posted_comment": {
+    "id": 34875,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-directive-without-values",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-directive-without-values"
+    ]
+   },
+   "fids": [
+    "01c264588ae0"
+   ],
+   "findings": [
+    "Closing quote uses opening mark ‘ instead of ’."
+   ],
+   "source": "Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.",
+   "original": "Content-Security-Policy: Ignorando ‘{ $directive }‘ ya que no contiene ningún parámetro.",
+   "text": "Content-Security-Policy: Ignorando ‘{ $directive }’ ya que no contiene ningún parámetro.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The closing quote after the directive was an opening mark (‘); changed it to ’.",
+   "pontoon_pk": 12706199,
+   "posted_comment": {
+    "id": 34874,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-unsafe-eval",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-unsafe-eval"
+    ]
+   },
+   "fids": [
+    "676a96984327"
+   ],
+   "findings": [
+    "Closing quote missing after 'wasm-unsafe-eval'."
+   ],
+   "source": "Content-Security-Policy: Ignoring ‘unsafe-eval’ or ‘wasm-unsafe-eval’ inside “{ $directive }”.",
+   "original": "Content-Security-Policy: Ignorando ‘unsafe-eval’ o ‘wasm-unsafe-eval dentro de “{ $directive }”.",
+   "text": "Content-Security-Policy: Ignorando ‘unsafe-eval’ o ‘wasm-unsafe-eval’ dentro de “{ $directive }”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing closing quote after ‘wasm-unsafe-eval’.",
+   "pontoon_pk": 12706201,
+   "posted_comment": {
+    "id": 34876,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-trusted-types-sink-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-trusted-types-sink-violation"
+    ]
+   },
+   "fids": [
+    "3eaaff672310"
+   ],
+   "findings": [
+    "\"injection sink\" left in English while the sibling string translates it."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“",
+   "original": "Content-Security-Policy: (Política Report-Only) La configuración de la página bloquearía la asignación a un injection sink porque viola la siguiente directiva: “require-trusted-types-for ’script’“",
+   "text": "Content-Security-Policy: (Política Report-Only) La configuración de la página bloquearía la asignación a un punto de inyección porque viola la siguiente directiva: “require-trusted-types-for ’script’“",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"injection sink\" was left in English; the related string csp-trusted-types-sink-violation translates it as \"punto de inyección\", so the same term is used here.",
+   "pontoon_pk": 12706196,
+   "posted_comment": {
+    "id": 34871,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-unsupported-directive",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-unsupported-directive"
+    ]
+   },
+   "fids": [
+    "261f4c3321ef"
+   ],
+   "findings": [
+    "Straight quotes used instead of curly quotes."
+   ],
+   "source": "Content-Security-Policy: Not supporting directive ‘{ $directive }’. Directive and values will be ignored.",
+   "original": "Content-Security-Policy: La directiva '{ $directive }' no está implementada. Se ignorarán la directiva y los valores.",
+   "text": "Content-Security-Policy: La directiva ‘{ $directive }’ no está implementada. Se ignorarán la directiva y los valores.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The directive name was in straight quotes; changed to curly single quotes ‘ ’ as in the source.",
+   "pontoon_pk": 12706198,
+   "posted_comment": {
+    "id": 34873,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-idb-object-store-create-index-locale",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-idb-object-store-create-index-locale"
+    ]
+   },
+   "fids": [
+    "3973545f9b49"
+   ],
+   "findings": [
+    "A closing quote mark (’) is used as the opening quote."
+   ],
+   "source": "The ‘locale’ option for IDBObjectStore.createIndex() is deprecated.",
+   "original": "La opción ’locale’ para IDBObjectStore.createIndex() está en desuso.",
+   "text": "La opción ‘locale’ para IDBObjectStore.createIndex() está en desuso.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The opening quote before locale was a closing mark (’); changed it to ‘.",
+   "pontoon_pk": 12706204,
+   "posted_comment": {
+    "id": 34879,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-mouse-event-moz-input-source",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-mouse-event-moz-input-source"
+    ]
+   },
+   "fids": [
+    "213cd35d26ee"
+   ],
+   "findings": [
+    "Formal imperative 'Utilice' goes against the locale's informal register."
+   ],
+   "source": "MouseEvent.mozInputSource is deprecated. Use PointerEvent.pointerType instead.",
+   "original": "MouseEvent.mozInputSource está en desuso. Utilice PointerEvent.pointerType en su lugar.",
+   "text": "MouseEvent.mozInputSource está en desuso. Utiliza PointerEvent.pointerType en su lugar.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The formal imperative \"Utilice\" doesn't match the informal (tú) register used across es-MX, so it is changed to \"Utiliza\".",
+   "pontoon_pk": 12706203,
+   "posted_comment": {
+    "id": 34878,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-mouse-event-moz-pressure",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-mouse-event-moz-pressure"
+    ]
+   },
+   "fids": [
+    "f72addd31128"
+   ],
+   "findings": [
+    "Formal imperative 'Use' goes against the locale's informal register."
+   ],
+   "source": "MouseEvent.mozPressure is deprecated. Use PointerEvent.pressure instead.",
+   "original": "MouseEvent.mozPressure está obsoleto. Use PointerEvent.pressure en su lugar.",
+   "text": "MouseEvent.mozPressure está obsoleto. Usa PointerEvent.pressure en su lugar.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The formal imperative \"Use\" doesn't match the informal register, and sibling strings use \"Usa\", so it is changed to \"Usa\".",
+   "pontoon_pk": 12706202,
+   "posted_comment": {
+    "id": 34877,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-not-html-svg-or-mathml",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-not-html-svg-or-mathml"
+    ]
+   },
+   "fids": [
+    "a16bb3f88219"
+   ],
+   "findings": [
+    "No space after the comma between <svg> and <math>."
+   ],
+   "source": "Request for fullscreen was denied because requesting element is not <svg>, <math>, or an HTML element.",
+   "original": "El pedido de pantalla completa fue denegado porque el elemento solicitante no es un elemento <svg>,<math> o HTML.",
+   "text": "El pedido de pantalla completa fue denegado porque el elemento solicitante no es un elemento <svg>, <math> o HTML.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Adds the missing space after the comma between <svg> and <math>.",
+   "pontoon_pk": 12706205,
+   "posted_comment": {
+    "id": 34880,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-bad-start-tag-in-noscript-in-head",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-bad-start-tag-in-noscript-in-head"
+    ]
+   },
+   "fids": [
+    "3b78aa91aba2"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "Bad start tag “{ $name }” in “noscript” in “head”.",
+   "original": "Etiqueta de inicio incorrecta \"{ $name }\" en \"noscript\" en \"head\".",
+   "text": "Etiqueta de inicio incorrecta “{ $name }” en “noscript” en “head”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight double quotes with curly quotes “…”, which is what the source and the rest of the locale use.",
+   "pontoon_pk": 12706208,
+   "posted_comment": {
+    "id": 34883,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-end-tag-seen-with-select-open",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-end-tag-seen-with-select-open"
+    ]
+   },
+   "fids": [
+    "138b8e2b8429"
+   ],
+   "findings": [
+    "Closing quote after “select” is an opening curly quote instead of a closing one."
+   ],
+   "source": "“{ $name }” end tag with “select” open.",
+   "original": "Etiqueta de cierre “{ $name }” con “select“ abierto.",
+   "text": "Etiqueta de cierre “{ $name }” con “select” abierto.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quote after \"select\" was an opening quote mark. It is now the closing quote ”.",
+   "pontoon_pk": 12706210,
+   "posted_comment": {
+    "id": 34885,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-foo-seen-when-foo-open",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-foo-seen-when-foo-open"
+    ]
+   },
+   "fids": [
+    "332568e5b2bb"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "Start tag “{ $name }” seen but an element of the same type was already open.",
+   "original": "Se vio una etiqueta de inicio \"{ $name }\" pero un elemento del mismo tipo ya estaba abierto.",
+   "text": "Se vio una etiqueta de inicio “{ $name }” pero un elemento del mismo tipo ya estaba abierto.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight double quotes with curly quotes “…”, which is what the source and the rest of the locale use.",
+   "pontoon_pk": 12706209,
+   "posted_comment": {
+    "id": 34884,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-lt-gt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-lt-gt"
+    ]
+   },
+   "fids": [
+    "5d4f749f7cd0"
+   ],
+   "findings": [
+    "This string uses the formal \"escápelo\" (usted), but es-MX uses informal address (tú)."
+   ],
+   "source": "Saw “<>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped start tag.",
+   "original": "Se ha encontrado “<>”. Causas probables: “<” no escapado (escápelo como “&lt;”) o etiqueta de inicio mal escrita.",
+   "text": "Se ha encontrado “<>”. Causas probables: “<” no escapado (escápalo como “&lt;”) o etiqueta de inicio mal escrita.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"escápelo\" is the formal (usted) form. It is changed to the informal \"escápalo\", matching sibling strings such as \"Prueba a escaparlo\".",
+   "pontoon_pk": 12706206,
+   "posted_comment": {
+    "id": 34881,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-start-tag-with-select-open",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-start-tag-with-select-open"
+    ]
+   },
+   "fids": [
+    "e3695fe32acd"
+   ],
+   "findings": [
+    "Closing quote after “select” is an opening curly quote instead of a closing one."
+   ],
+   "source": "“{ $name }” start tag with “select” open.",
+   "original": "Etiqueta de inicio “{ $name }” con “select“ abierto.",
+   "text": "Etiqueta de inicio “{ $name }” con “select” abierto.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quote after \"select\" was an opening quote mark. It is now the closing quote ”.",
+   "pontoon_pk": 12706207,
+   "posted_comment": {
+    "id": 34882,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-name-expected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-name-expected"
+    ]
+   },
+   "fids": [
+    "433c2a48c651"
+   ],
+   "findings": [
+    "Straight quotes are used where the source and the locale use curly quotes."
+   ],
+   "source": "Expected identifier for attribute name but found ‘{ $snippet }’.",
+   "original": "Se esperaba un identificador para el nombre del atributo, pero se encontró '{ $snippet }'.",
+   "text": "Se esperaba un identificador para el nombre del atributo, pero se encontró ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight single quotes around the snippet with curly single quotes ‘ ’, as in the source.",
+   "pontoon_pk": 12706230,
+   "posted_comment": {
+    "id": 34905,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-class-selector-not-identifier",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-class-selector-not-identifier"
+    ]
+   },
+   "fids": [
+    "36528b4509d2"
+   ],
+   "findings": [
+    "Straight quotes are used where the source and the locale use curly quotes."
+   ],
+   "source": "Expected identifier for class selector but found ‘{ $snippet }’.",
+   "original": "Se esperaba un identificador para el selector de la clase, pero se encontró '{ $snippet }'.",
+   "text": "Se esperaba un identificador para el selector de la clase, pero se encontró ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight single quotes around the snippet with curly single quotes ‘ ’, as in the source and sibling strings.",
+   "pontoon_pk": 12706227,
+   "posted_comment": {
+    "id": 34902,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-declaration-expected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-declaration-expected"
+    ]
+   },
+   "fids": [
+    "b5b98be29d59"
+   ],
+   "findings": [
+    "Straight single quotes used where the source has curly quotes."
+   ],
+   "source": "Expected declaration but found ‘{ $snippet }’.",
+   "original": "Se esperaba una declaración, pero se encontró '{ $snippet }'.",
+   "text": "Se esperaba una declaración, pero se encontró ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The snippet was wrapped in straight quotes; replaced them with curly single quotes as in the source.",
+   "pontoon_pk": 12706217,
+   "posted_comment": {
+    "id": 34892,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-media-query-expected-feature-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-media-query-expected-feature-name"
+    ]
+   },
+   "fids": [
+    "976207a51da9"
+   ],
+   "findings": [
+    "Straight quotes are used where the source and the locale use curly quotes."
+   ],
+   "source": "Expected media feature name but found ‘{ $snippet }’.",
+   "original": "Se esperaba el nombre de una propiedad de medios pero se encontró '{ $snippet }'.",
+   "text": "Se esperaba el nombre de una propiedad de medios pero se encontró ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The snippet was wrapped in straight quotes; replaced them with curly single quotes as in the source.",
+   "pontoon_pk": 12706232,
+   "posted_comment": {
+    "id": 34907,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "BD",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-media-query-unexpected-token",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-media-query-unexpected-token"
+    ]
+   },
+   "fids": [
+    "2477e59daa8f",
+    "0110d5f7647f"
+   ],
+   "findings": [
+    "\"Media list\" is rendered as \"lista mediática\" (about mass media).",
+    "\"Token\" is rendered as \"Ficha\", although the same file uses \"Token\"."
+   ],
+   "source": "Unexpected token ‘{ $snippet }’ in media list.",
+   "original": "Ficha inesperada ‘{ $snippet }’ en la lista mediática.",
+   "text": "Token inesperado ‘{ $snippet }’ en la lista de medios.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"lista mediática\" means a mass-media list; changed to \"lista de medios\". \"Ficha inesperada\" changed to \"Token inesperado\", matching css-attribute-selector-unexpected-token in the same file.",
+   "pontoon_pk": 12706231,
+   "posted_comment": {
+    "id": 34906,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-namespace-unexpected-token",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-namespace-unexpected-token"
+    ]
+   },
+   "fids": [
+    "9bccaf1fd896"
+   ],
+   "findings": [
+    "Straight single quotes used where the source has curly quotes."
+   ],
+   "source": "Unexpected token within @namespace: ‘{ $snippet }’.",
+   "original": "Token inesperado dentro de @namespace: '{ $snippet }'.",
+   "text": "Token inesperado dentro de @namespace: ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The snippet was wrapped in straight quotes; replaced them with curly single quotes as in the source.",
+   "pontoon_pk": 12706221,
+   "posted_comment": {
+    "id": 34896,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CE",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-property-syntax-invalid-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-property-syntax-invalid-name"
+    ]
+   },
+   "fids": [
+    "d4dc85a92554",
+    "9e001634fe16"
+   ],
+   "findings": [
+    "The error message starts with a lowercase letter.",
+    "The snippet is closed with an opening quote mark."
+   ],
+   "source": "@property syntax descriptor ‘{ $snippet }’ contains a component name with an invalid character.",
+   "original": "el descriptor de sintaxis @property ‘{ $snippet }‘ contiene un nombre de componente con un carácter no válido.",
+   "text": "El descriptor de sintaxis @property ‘{ $snippet }’ contiene un nombre de componente con un carácter no válido.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Capitalized the start of the sentence and changed the closing quote after the snippet from an opening mark (‘) to a closing mark (’).",
+   "pontoon_pk": 12706223,
+   "posted_comment": {
+    "id": 34898,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CE",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-property-syntax-unclosed-data-type-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-property-syntax-unclosed-data-type-name"
+    ]
+   },
+   "fids": [
+    "97db7dde3d1f",
+    "d08eb937ee7c"
+   ],
+   "findings": [
+    "The error message starts with a lowercase letter.",
+    "The snippet is closed with an opening quote mark."
+   ],
+   "source": "@property syntax descriptor ‘{ $snippet }’ contains an unclosed data type name.",
+   "original": "el descriptor de sintaxis @property ‘{ $snippet }‘ contiene un nombre de tipo de datos abierto.",
+   "text": "El descriptor de sintaxis @property ‘{ $snippet }’ contiene un nombre de tipo de datos abierto.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Capitalized the start of the sentence and changed the closing quote after the snippet from an opening mark (‘) to a closing mark (’).",
+   "pontoon_pk": 12706224,
+   "posted_comment": {
+    "id": 34899,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CE",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-property-syntax-unexpected-eof",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-property-syntax-unexpected-eof"
+    ]
+   },
+   "fids": [
+    "2f9a08f24961",
+    "9e1ffd0d4987"
+   ],
+   "findings": [
+    "The error message starts with a lowercase letter.",
+    "The snippet is closed with an opening quote mark."
+   ],
+   "source": "@property syntax descriptor ‘{ $snippet }’ is incomplete.",
+   "original": "el descriptor de sintaxis de @property ‘{ $snippet }‘ está incompleto.",
+   "text": "El descriptor de sintaxis de @property ‘{ $snippet }’ está incompleto.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Capitalized the start of the sentence and changed the closing quote after the snippet from an opening mark (‘) to a closing mark (’).",
+   "pontoon_pk": 12706225,
+   "posted_comment": {
+    "id": 34900,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CE",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-property-syntax-unknown-data-type-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-property-syntax-unknown-data-type-name"
+    ]
+   },
+   "fids": [
+    "86a1b3b90829",
+    "b3798ab22c32"
+   ],
+   "findings": [
+    "The error message starts with a lowercase letter.",
+    "The snippet is closed with an opening quote mark."
+   ],
+   "source": "@property syntax descriptor ‘{ $snippet }’ contains an unknown data type name.",
+   "original": "el descriptor de sintaxis @property ‘{ $snippet }‘ contiene un nombre de tipo de datos desconocido.",
+   "text": "El descriptor de sintaxis @property ‘{ $snippet }’ contiene un nombre de tipo de datos desconocido.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Capitalized the start of the sentence and changed the closing quote after the snippet from an opening mark (‘) to a closing mark (’).",
+   "pontoon_pk": 12706226,
+   "posted_comment": {
+    "id": 34901,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-type-selector-not-type",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-type-selector-not-type"
+    ]
+   },
+   "fids": [
+    "2ed70b1a1033"
+   ],
+   "findings": [
+    "Straight quotes are used where the source and the locale use curly quotes."
+   ],
+   "source": "Expected element name or ‘*’ but found ‘{ $snippet }’.",
+   "original": "Se esperaba nombre de elemento o '*', pero se encontró '{ $snippet }'.",
+   "text": "Se esperaba nombre de elemento o ‘*’, pero se encontró ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight quotes replaced with curly single quotes around both '*' and the snippet, as in the source.",
+   "pontoon_pk": 12706228,
+   "posted_comment": {
+    "id": 34903,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-at-rule",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-at-rule"
+    ]
+   },
+   "fids": [
+    "ddb2e787ea05"
+   ],
+   "findings": [
+    "Straight single quotes used where the source has curly quotes."
+   ],
+   "source": "Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.",
+   "original": "No se reconoce la regla at o error al leer regla at '{ $snippet }'.",
+   "text": "No se reconoce la regla at o error al leer regla at ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The snippet was wrapped in straight quotes; replaced them with curly single quotes as in the source.",
+   "pontoon_pk": 12706220,
+   "posted_comment": {
+    "id": 34895,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-font-face-descriptor",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-font-face-descriptor"
+    ]
+   },
+   "fids": [
+    "d0f2383c8d27"
+   ],
+   "findings": [
+    "Straight single quotes used where the source has curly quotes."
+   ],
+   "source": "Unknown descriptor ‘{ $snippet }’ in @font-face rule.",
+   "original": "Descriptor no identificado '{ $snippet }' en regla @font-face.",
+   "text": "Descriptor no identificado ‘{ $snippet }’ en regla @font-face.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes around the snippet replaced with curly ones, matching the source.",
+   "pontoon_pk": 12706222,
+   "posted_comment": {
+    "id": 34897,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-namespace-prefix",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-namespace-prefix"
+    ]
+   },
+   "fids": [
+    "b87757a5af33"
+   ],
+   "findings": [
+    "Straight quotes are used where the source and the locale use curly quotes."
+   ],
+   "source": "Unknown namespace prefix ‘{ $snippet }’.",
+   "original": "Prefijo de espacio de nombre desconocido '{ $snippet }'.",
+   "text": "Prefijo de espacio de nombre desconocido ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes around the snippet replaced with curly ones, matching the source.",
+   "pontoon_pk": 12706229,
+   "posted_comment": {
+    "id": 34904,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-property",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-property"
+    ]
+   },
+   "fids": [
+    "c9655e3019bf"
+   ],
+   "findings": [
+    "Straight single quotes used where the source has curly quotes."
+   ],
+   "source": "Unknown property ‘{ $snippet }’.",
+   "original": "Propiedad desconocida '{ $snippet }'.",
+   "text": "Propiedad desconocida ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes around the snippet replaced with curly ones, matching the source.",
+   "pontoon_pk": 12706218,
+   "posted_comment": {
+    "id": 34893,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-value-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-value-parsing-error"
+    ]
+   },
+   "fids": [
+    "498b76a92a21"
+   ],
+   "findings": [
+    "Straight single quotes used where the source has curly quotes."
+   ],
+   "source": "Error in parsing value for ‘{ $snippet }’.",
+   "original": "Error al analizar el valor para '{ $snippet }'.",
+   "text": "Error al analizar el valor para ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes around the snippet replaced with curly ones, matching the source.",
+   "pontoon_pk": 12706219,
+   "posted_comment": {
+    "id": 34894,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-circle-negative-radius",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-circle-negative-radius"
+    ]
+   },
+   "fids": [
+    "ccda1f9b40eb"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the curly quotes that are the locale convention."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"circle\"> tag has a negative radius.",
+   "original": "El atributo \"coords\" de la etiqueta <area shape=\"circle\"> tiene un radio negativo.",
+   "text": "El atributo “coords” de la etiqueta <area shape=\"circle\"> tiene un radio negativo.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight quotes around “coords” replaced with curly ones, as in the source; the quotes inside the HTML tag are left unchanged.",
+   "pontoon_pk": 12706213,
+   "posted_comment": {
+    "id": 34888,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-circle-wrong-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-circle-wrong-number-of-coords"
+    ]
+   },
+   "fids": [
+    "d63124fe2ee1"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the curly quotes that are the locale convention."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"circle\"> tag is not in the “center-x,center-y,radius” format.",
+   "original": "El atributo \"coords\" de la etiqueta <area shape=\"circle\"> no está en el formato \"centro-x,centro-y,radio\".",
+   "text": "El atributo “coords” de la etiqueta <area shape=\"circle\"> no está en el formato “centro-x,centro-y,radio”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight quotes in the prose replaced with curly ones, as in the source; the quotes inside the HTML tag are left unchanged.",
+   "pontoon_pk": 12706212,
+   "posted_comment": {
+    "id": 34887,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CE",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-poly-odd-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-poly-odd-number-of-coords"
+    ]
+   },
+   "fids": [
+    "a8dd646b8499",
+    "da5c5b98483d"
+   ],
+   "findings": [
+    "The verb \"es\" is missing from the parenthetical \"el formato correcto …\".",
+    "Straight double quotes used instead of the curly quotes that are the locale convention."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"poly\"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).",
+   "original": "Al atributo \"coords\" de la etiqueta <area shape=\"poly\"> le falta la última coordenada \"y\" (el formato correcto \"x1,y1,x2,y2 …\").",
+   "text": "Al atributo “coords” de la etiqueta <area shape=\"poly\"> le falta la última coordenada “y” (el formato correcto es “x1,y1,x2,y2 …”).",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing verb “es” in the parenthetical (“the correct format is”), and replaced straight quotes in the prose with curly ones as in the source; the HTML tag is unchanged.",
+   "pontoon_pk": 12706215,
+   "posted_comment": {
+    "id": 34890,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-poly-wrong-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-poly-wrong-number-of-coords"
+    ]
+   },
+   "fids": [
+    "59eea0a9e0ba"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the curly quotes that are the locale convention."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"poly\"> tag is not in the “x1,y1,x2,y2 …” format.",
+   "original": "El atributo \"coords\" de la etiqueta <area shape=\"poly\"> no está en el formato \"x1,y1,x2,y2 …\".",
+   "text": "El atributo “coords” de la etiqueta <area shape=\"poly\"> no está en el formato “x1,y1,x2,y2 …”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight quotes in the prose replaced with curly ones, as in the source; the quotes inside the HTML tag are left unchanged.",
+   "pontoon_pk": 12706214,
+   "posted_comment": {
+    "id": 34889,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-rect-bounds-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-rect-bounds-error"
+    ]
+   },
+   "fids": [
+    "cdf8c40d7765"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the curly quotes that are the locale convention."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"rect\"> tag is not in the “left,top,right,bottom” format.",
+   "original": "El atributo \"coords\" de la etiqueta <area shape=\"rect\"> no está en el formato \"izquierda, arriba, derecha, abajo\".",
+   "text": "El atributo “coords” de la etiqueta <area shape=\"rect\"> no está en el formato “izquierda, arriba, derecha, abajo”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight quotes in the prose replaced with curly ones, as in the source; the quotes inside the HTML tag are left unchanged.",
+   "pontoon_pk": 12706211,
+   "posted_comment": {
+    "id": 34886,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "DE",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-scroll-linked-effect-found",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-scroll-linked-effect-found"
+    ]
+   },
+   "fids": [
+    "7b8e9fa21c82",
+    "5601b97ea57f"
+   ],
+   "findings": [
+    "Formal \"únase\" mixed with informal \"mira\" in one sentence, against the locale's informal register.",
+    "Straight double quotes used instead of the curly quotes that are the locale convention."
+   ],
+   "source": "This site appears to use a scroll-linked positioning effect. This may not work well with asynchronous panning; see { $url } for further details and to join the discussion on related tools and features!",
+   "original": "Este sitio parece usar un efecto de posicionamiento \"scroll-linked\". Puede que no funcione bien con desplazamiento asíncrono; mira { $url } para más detalles y únase a la discusión sobre herramientas y funcionalidades relacionadas.",
+   "text": "Este sitio parece usar un efecto de posicionamiento “scroll-linked”. Puede que no funcione bien con desplazamiento asíncrono; mira { $url } para más detalles y únete a la discusión sobre herramientas y funcionalidades relacionadas.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Formal “únase” changed to informal “únete” to match “mira” in the same sentence; straight quotes around “scroll-linked” replaced with curly ones.",
+   "pontoon_pk": 12706216,
+   "posted_comment": {
+    "id": 34891,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-attribute-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-attribute-parsing-error"
+    ]
+   },
+   "fids": [
+    "997110f5158b"
+   ],
+   "findings": [
+    "Straight single quotes used where the source and locale convention use typographic quotes."
+   ],
+   "source": "Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.",
+   "original": "Error al analizar el valor '{ $value }' para el atributo '{ $attribute }' de <{ $tagName }/>. Se ha ignorado el atributo.",
+   "text": "Error al analizar el valor “{ $value }” para el atributo “{ $attribute }” de <{ $tagName }/>. Se ha ignorado el atributo.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source uses typographic quotes but the translation had straight ASCII quotes; replaced them with curly double quotes, the locale's predominant style.",
+   "pontoon_pk": 12706233,
+   "posted_comment": {
+    "id": 34908,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-attribute-parsing-error-no-tag",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-attribute-parsing-error-no-tag"
+    ]
+   },
+   "fids": [
+    "dc4c86ffbc73"
+   ],
+   "findings": [
+    "Straight single quotes used where the source and locale convention use typographic quotes."
+   ],
+   "source": "Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.",
+   "original": "Error al analizar el valor '{ $value }' para el atributo '{ $attribute }'. Se ha ignorado el atributo.",
+   "text": "Error al analizar el valor “{ $value }” para el atributo “{ $attribute }”. Se ha ignorado el atributo.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source uses typographic quotes but the translation had straight ASCII quotes; replaced them with curly double quotes, the locale's predominant style.",
+   "pontoon_pk": 12706234,
+   "posted_comment": {
+    "id": 34909,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-length-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-length-parsing-error"
+    ]
+   },
+   "fids": [
+    "72d1b4ffebf5"
+   ],
+   "findings": [
+    "Straight single quotes used where the source and locale convention use typographic quotes."
+   ],
+   "source": "Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.",
+   "original": "Error al analizar el valor de atributo de MathML '{ $value }' como longitud. Se ha ignorado el atributo.",
+   "text": "Error al analizar el valor de atributo de MathML “{ $value }” como longitud. Se ha ignorado el atributo.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source uses typographic quotes but the translation had straight ASCII quotes; replaced them with curly double quotes, the locale's predominant style.",
+   "pontoon_pk": 12706235,
+   "posted_comment": {
+    "id": 34910,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/pipnss/pipnss.ftl",
+   "string_id": "pipnss-user-cert-imported",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/pipnss/pipnss.ftl",
+    "key": [
+     "pipnss-user-cert-imported"
+    ]
+   },
+   "fids": [
+    "9f7a52293a4d"
+   ],
+   "findings": [
+    "The string mixes formal 'Su' with informal 'Deberías', and the locale uses informal address."
+   ],
+   "source": "Your personal certificate has been installed. You should keep a backup copy of this certificate.",
+   "original": "Su certificado personal ha sido instalado. Deberías conservar una copia de seguridad de este certificado.",
+   "text": "Tu certificado personal ha sido instalado. Deberías conservar una copia de seguridad de este certificado.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The string mixed formal \"Su\" with informal \"Deberías\"; changed to \"Tu\" to match the informal register used in the second sentence and across the locale.",
+   "pontoon_pk": 12706236,
+   "posted_comment": {
+    "id": 34911,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/crashreporter/aboutcrashes.ftl",
+   "string_id": "no-config-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/crashreporter/aboutcrashes.ftl",
+    "key": [
+     "no-config-label"
+    ]
+   },
+   "fids": [
+    "25229e1f60f3"
+   ],
+   "findings": [
+    "The formal \"Debe establecer\" breaks the locale's informal register."
+   ],
+   "source": "This application has not been configured to display crash reports. The preference <code>breakpad.reportURL</code> must be set.",
+   "original": "Esta aplicación no está configurada para mostrar los informes de fallos. Debe establecer la preferencia <code>breakpad.reportURL</code>.",
+   "text": "Esta aplicación no está configurada para mostrar los informes de fallos. Debes establecer la preferencia <code>breakpad.reportURL</code>.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Debe establecer\" addresses the user formally (usted); changed to informal \"Debes establecer\" to match the locale's register.",
+   "pontoon_pk": 12706237,
+   "posted_comment": {
+    "id": 34912,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "detail-rating",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "detail-rating"
+    ]
+   },
+   "fids": [
+    "b650db832caa"
+   ],
+   "findings": [
+    "click: \"haz clic\" vs \"da clic\" (permissions.ftl); Subject (cert) certificate-viewer-subject-name \"interesado\" / certificate-viewer-subject-alt-names \"sujeto\" / certificate-viewer-subject-key-id \"asunto\"; Rating detail-rating \"Clasificación\" vs addon-detail-rating-label \"Calificación\"; Icon \"Icono\" vs \"Ícono\" (sidebar-item-session-history and siblings)."
+   ],
+   "source": "value: Rating",
+   "original": "Clasificación",
+   "text": "Calificación",
+   "full_original": ".value = Clasificación",
+   "full_text": ".value = Calificación",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Clasificación\" means classification; changed to \"Calificación\" to match the other \"Rating\" string (addon-detail-rating-label) in the same file.",
+   "pontoon_pk": 12706238,
+   "posted_comment": {
+    "id": 34913,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/certviewer.ftl",
+   "string_id": "certificate-viewer-subject-key-id",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/certviewer.ftl",
+    "key": [
+     "certificate-viewer-subject-key-id"
+    ]
+   },
+   "fids": [
+    "8c7ca4966798"
+   ],
+   "findings": [
+    "click: \"haz clic\" vs \"da clic\" (permissions.ftl); Subject (cert) certificate-viewer-subject-name \"interesado\" / certificate-viewer-subject-alt-names \"sujeto\" / certificate-viewer-subject-key-id \"asunto\"; Rating detail-rating \"Clasificación\" vs addon-detail-rating-label \"Calificación\"; Icon \"Icono\" vs \"Ícono\" (sidebar-item-session-history and siblings)."
+   ],
+   "source": "Subject Key ID",
+   "original": "ID de clave de asunto",
+   "text": "ID de clave del sujeto",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"asunto\" is the email-subject sense; in certificates the Subject is the entity, rendered \"sujeto\" in \"Nombres alternativos del sujeto\". Changed to \"del sujeto\" for consistency.",
+   "pontoon_pk": 12706239,
+   "posted_comment": {
+    "id": 34914,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/contextual-identity.ftl",
+   "string_id": "user-context-shopping2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/contextual-identity.ftl",
+    "key": [
+     "user-context-shopping2"
+    ]
+   },
+   "fids": [
+    "347964dd8021"
+   ],
+   "findings": [
+    "\"Shopping\" as a container label is rendered with the verb \"Comprar\" instead of a noun like \"Compras\"."
+   ],
+   "source": "label: Shopping",
+   "original": "Comprar",
+   "text": "Compras",
+   "full_original": ".label = Comprar",
+   "full_text": ".label = Compras",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The container label uses the verb \"Comprar\"; the sibling labels (Trabajo, Banca) are nouns, so this changes it to \"Compras\".",
+   "pontoon_pk": 12706240,
+   "posted_comment": {
+    "id": 34915,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/createProfileWizard.ftl",
+   "string_id": "create-profile-name-invalid-character",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/createProfileWizard.ftl",
+    "key": [
+     "create-profile-name-invalid-character"
+    ]
+   },
+   "fids": [
+    "1145bc34db22"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "The character “{ $character }” is not allowed in profile names. Please choose a different name.",
+   "original": "El carácter \"{ $character }\" no está permitido en los nombres de perfil. Selecciona otro nombre.",
+   "text": "El carácter “{ $character }” no está permitido en los nombres de perfil. Selecciona otro nombre.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight double quotes around the character with curly quotes, as in the source and the locale's usual convention.",
+   "pontoon_pk": 12706241,
+   "posted_comment": {
+    "id": 34916,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-delete-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-delete-message"
+    ]
+   },
+   "fids": [
+    "4ee7069b12c1"
+   ],
+   "findings": [
+    "Uses straight double quotes where the source and the locale convention use curly quotes."
+   ],
+   "source": "Deleting a profile will remove the profile from the list of available profiles and cannot be undone.\nYou may also choose to delete the profile data files, including your settings, certificates and other user-related data. This option will delete the folder “{ $path }” and cannot be undone.\nWould you like to delete the profile data files?",
+   "original": "Al eliminar un perfil se quitará de la lista de perfiles y no podrás recuperarlo.\nTambién puedes elegir eliminar los archivos de datos del perfil, incluyendo tu configuración, certificados y otros datos. Esta opción eliminará la carpeta \"{ $path }\" sin posibilidad de recuperarla.\n¿Realmente quieres eliminar los archivos de este perfil?",
+   "text": "Al eliminar un perfil se quitará de la lista de perfiles y no podrás recuperarlo.\nTambién puedes elegir eliminar los archivos de datos del perfil, incluyendo tu configuración, certificados y otros datos. Esta opción eliminará la carpeta “{ $path }” sin posibilidad de recuperarla.\n¿Realmente quieres eliminar los archivos de este perfil?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight double quotes around the folder path with curly quotes, as in the source and the locale's usual convention.",
+   "pontoon_pk": 12706244,
+   "posted_comment": {
+    "id": 34919,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-invalid-name-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-invalid-name-message"
+    ]
+   },
+   "fids": [
+    "85f14466d830"
+   ],
+   "findings": [
+    "Uses straight double quotes where the source and the locale convention use curly quotes."
+   ],
+   "source": "The profile name “{ $name }” is not allowed.",
+   "original": "No se permite el nombre de perfil \"{ $name }\".",
+   "text": "No se permite el nombre de perfil “{ $name }”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight double quotes around the profile name with curly quotes, as in the source and the locale's usual convention.",
+   "pontoon_pk": 12706243,
+   "posted_comment": {
+    "id": 34918,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-rename-prompt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-rename-prompt"
+    ]
+   },
+   "fids": [
+    "6dd79edac0e3"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "Rename the profile “{ $name }” to:",
+   "original": "Renombrar el perfil \"{ $name }\" a:",
+   "text": "Renombrar el perfil “{ $name }” a:",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight double quotes around the profile name with curly quotes, as in the source and the locale's usual convention.",
+   "pontoon_pk": 12706242,
+   "posted_comment": {
+    "id": 34917,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/viewSource.ftl",
+   "string_id": "view-source-go-to-line-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/viewSource.ftl",
+    "key": [
+     "view-source-go-to-line-text"
+    ]
+   },
+   "fids": [
+    "bbebe55c3fb7"
+   ],
+   "findings": [
+    "Uses the formal imperative 'Introduzca', which doesn't match the locale's informal form of address."
+   ],
+   "source": "Enter line number",
+   "original": "Introduzca número de línea",
+   "text": "Introduce número de línea",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Introduzca\" is the formal (usted) form; the locale uses informal address, so it is changed to \"Introduce\".",
+   "pontoon_pk": 12706245,
+   "posted_comment": {
+    "id": 34920,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-basic-http-auth-disabled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-basic-http-auth-disabled"
+    ]
+   },
+   "fids": [
+    "0842540ad56a"
+   ],
+   "findings": [
+    "The string addresses the user formally (su/Su), but the locale convention is informal tú."
+   ],
+   "source": "Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.",
+   "original": "Alguien haciéndose pasar por el sitio podría intentar robar su información. Su configuración de conexión también podría estar configurada incorrectamente.",
+   "text": "Alguien haciéndose pasar por el sitio podría intentar robar tu información. Tu configuración de conexión también podría estar configurada incorrectamente.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The string addresses the user formally (su/Su); changed to tu/Tu to match the informal address used across the locale and other error pages.",
+   "pontoon_pk": 12706246,
+   "posted_comment": {
+    "id": 34921,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

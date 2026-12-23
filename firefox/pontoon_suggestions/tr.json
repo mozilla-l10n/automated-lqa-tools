@@ -857,6 +857,1045 @@
    "pontoon_url": "https://pontoon.mozilla.org/tr/firefox/toolkit/toolkit/firefoxlabs/features.ftl/?string=316197",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-clock-widget-custom-timezone-input",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-clock-widget-custom-timezone-input"
+    ]
+   },
+   "fids": [
+    "b18e1abe51e0"
+   ],
+   "findings": [
+    "\"UTC offset\" translated as \"UTC farklılığına\" instead of the standard \"UTC farkı/kayması\"."
+   ],
+   "source": "aria-label: Time zone\nlabel: Time zone\nplaceholder: Search by city, time zone, or UTC offset",
+   "original": "Saat dilimi",
+   "text": "Saat dilimi",
+   "full_original": ".aria-label = Saat dilimi\n.label = Saat dilimi\n.placeholder = Şehre, saat dilimine veya UTC farklılığına göre ara",
+   "full_text": ".aria-label = Saat dilimi\n.label = Saat dilimi\n.placeholder = Şehre, saat dilimine veya UTC farkına göre ara",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Farklılık\" means dissimilarity, not a time offset; changed to \"UTC farkına\", the usual term for UTC offset.",
+   "pontoon_pk": 12707148,
+   "posted_comment": {
+    "id": 35663,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-clock-widget-input-nickname",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-clock-widget-input-nickname"
+    ]
+   },
+   "fids": [
+    "6b7c49a5a17a"
+   ],
+   "findings": [
+    "\".label = Ad\" for en \"Nickname\"; newtab-clock-widget-edit-item-with-nickname uses \"takma adı\", and plain \"Ad\" collides with a real name field (the dev comment warns about this)."
+   ],
+   "source": "aria-label: Nickname (optional)\nlabel: Nickname (optional)\nplaceholder: Add a nickname",
+   "original": "Ad (isteğe bağlı)",
+   "text": "Takma ad (isteğe bağlı)",
+   "full_original": ".aria-label = Ad (isteğe bağlı)\n.label = Ad (isteğe bağlı)\n.placeholder = Ad ekle",
+   "full_text": ".aria-label = Takma ad (isteğe bağlı)\n.label = Takma ad (isteğe bağlı)\n.placeholder = Takma ad ekle",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Ad\" reads as a real name field. Changed to \"Takma ad\" to match the clock widget's edit-item string, which uses \"takma adı\".",
+   "pontoon_pk": 12707147,
+   "posted_comment": {
+    "id": 35662,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-sports-widget-match-aria-label-upcoming-suspended",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-sports-widget-match-aria-label-upcoming-suspended"
+    ]
+   },
+   "fids": [
+    "d79caf350852"
+   ],
+   "findings": [
+    "\"ara verildi\" vs the status string newtab-sports-widget-suspended \"Askıya alındı\"."
+   ],
+   "source": "aria-label: { $homeTeam } vs. { $awayTeam }, suspended",
+   "original": "{ $homeTeam } - { $awayTeam }, ara verildi",
+   "text": "{ $homeTeam } - { $awayTeam }, askıya alındı",
+   "full_original": ".aria-label = { $homeTeam } - { $awayTeam }, ara verildi",
+   "full_text": ".aria-label = { $homeTeam } - { $awayTeam }, askıya alındı",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed \"ara verildi\" to \"askıya alındı\" to match the sports widget status label \"Askıya alındı\".",
+   "pontoon_pk": 12707146,
+   "posted_comment": {
+    "id": 35661,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "desktop-to-mobile-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "desktop-to-mobile-subtitle"
+    ]
+   },
+   "fids": [
+    "717427916afd"
+   ],
+   "findings": [
+    "`desktop-to-mobile-subtitle` quotes “Mobil cihazla eşitle” but the string it names, `sync-to-mobile-button-label`, reads “Mobil cihazla eşitleyin”"
+   ],
+   "source": "Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.",
+   "original": "{ -brand-product-name } uygulamasını mobil cihazınıza indirmek için QR kodunu okutun. İndirdikten sonra parolalarınıza, yer imlerinize ve diğer bilgilerinize erişmek için “Mobil cihazla eşitle” seçeneğini seçin.",
+   "text": "{ -brand-product-name } uygulamasını mobil cihazınıza indirmek için QR kodunu okutun. İndirdikten sonra parolalarınıza, yer imlerinize ve diğer bilgilerinize erişmek için “Mobil cihazla eşitleyin” seçeneğini seçin.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted button name now matches the actual button label, “Mobil cihazla eşitleyin”.",
+   "pontoon_pk": 12707151,
+   "posted_comment": {
+    "id": 35664,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-etp-level-warning-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-etp-level-warning-message"
+    ]
+   },
+   "fids": [
+    "b63aae1d2b76"
+   ],
+   "findings": [
+    "`preferences-etp-level-warning-message` quotes “Site sorununu düzelt” but the string it names, `trustpanel-fix-site-issue-button`, reads “Site sorununu gider”"
+   ],
+   "source": "heading: Heads up! Some sites may not work as expected.\nmessage: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or turning off tracking protection on that site.",
+   "original": "Dikkat! Bazı siteler beklenildiği gibi çalışmayabilir.",
+   "text": "Dikkat! Bazı siteler beklenildiği gibi çalışmayabilir.",
+   "full_original": ".heading = Dikkat! Bazı siteler beklenildiği gibi çalışmayabilir.\n.message = Bazı siteler özelliklerine veya içeriklerine takip kodları yerleştirir. { -brand-short-name } bunları engellediğinde site bozuk görünebilir. “Site sorununu düzelt” seçeneğini kullanmayı veya o sitede izlenme korumasını kapatmayı deneyin.",
+   "full_text": ".heading = Dikkat! Bazı siteler beklenildiği gibi çalışmayabilir.\n.message = Bazı siteler özelliklerine veya içeriklerine takip kodları yerleştirir. { -brand-short-name } bunları engellediğinde site bozuk görünebilir. “Site sorununu gider” seçeneğini kullanmayı veya o sitede izlenme korumasını kapatmayı deneyin.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted button name now matches the actual button label, “Site sorununu gider”.",
+   "pontoon_pk": 12707153,
+   "posted_comment": {
+    "id": 35666,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "remove-engine-remove",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "remove-engine-remove"
+    ]
+   },
+   "fids": [
+    "3a44ab16e9f3"
+   ],
+   "findings": [
+    "\"Sil\" vs the triggering control search-remove-engine \"Kaldır\"."
+   ],
+   "source": "Remove",
+   "original": "Sil",
+   "text": "Kaldır",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The button that triggers this dialog says \"Kaldır\". Changed \"Sil\" to \"Kaldır\" for consistency.",
+   "pontoon_pk": 12707152,
+   "posted_comment": {
+    "id": 35665,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "summary-upgrade-click",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "summary-upgrade-click"
+    ]
+   },
+   "fids": [
+    "d0f025ad3699"
+   ],
+   "findings": [
+    "The instruction names a \"Güncelle\" button, but the button it refers to is labelled \"Yükselt\"."
+   ],
+   "source": "Click Upgrade to continue.",
+   "original": "Devam etmek için Güncelle düğmesine tıklayın.",
+   "text": "Devam etmek için Yükselt düğmesine tıklayın.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The instruction names a \"Güncelle\" button, but the upgrade button on the summary page (upgrade-button) is translated \"Yükselt\". The edit uses that label instead.",
+   "pontoon_pk": 12707154,
+   "posted_comment": {
+    "id": 35667,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/override.ftl",
+   "string_id": "nsis-click-install",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/override.ftl",
+    "key": [
+     "nsis-click-install"
+    ]
+   },
+   "fids": [
+    "631faf2143d2"
+   ],
+   "findings": [
+    "The instruction tells users to press a \"Kur\" button, but the Install button is labelled \"Yükle\"."
+   ],
+   "source": "Click Install to start the installation.",
+   "original": "Kurulumu başlatmak için Kur düğmesine basın.",
+   "text": "Kurulumu başlatmak için Yükle düğmesine basın.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The instruction tells users to press a \"Kur\" button, but the Install button (nsis-install-btn) is translated \"Yükle\". The edit uses that label instead.",
+   "pontoon_pk": 12707155,
+   "posted_comment": {
+    "id": 35668,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/debugger.ftl",
+   "string_id": "debugger-editor-jump-to-original-location",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.ftl",
+    "key": [
+     "debugger-editor-jump-to-original-location"
+    ]
+   },
+   "fids": [
+    "d61a41de2e90"
+   ],
+   "findings": [
+    "The label starts with a lowercase letter, unlike the other menu labels."
+   ],
+   "source": "accesskey: m\nlabel: Jump to original location",
+   "original": "o",
+   "text": "o",
+   "full_original": ".accesskey = o\n.label = orijinal konumuna git",
+   "full_text": ".accesskey = o\n.label = Orijinal konumuna git",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The menu label started with a lowercase letter, unlike the other context-menu labels. The edit capitalises the first letter.",
+   "pontoon_pk": 12707156,
+   "posted_comment": {
+    "id": 35669,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/styleeditor.ftl",
+   "string_id": "styleeditor-stylesheet-all-filtered",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/styleeditor.ftl",
+    "key": [
+     "styleeditor-stylesheet-all-filtered"
+    ]
+   },
+   "fids": [
+    "9a7cde45f4bc"
+   ],
+   "findings": [
+    "\"stil dosyası\" vs \"stil sayfası\" for stylesheet in adjacent strings."
+   ],
+   "source": "No matching style sheet has been found.",
+   "original": "Eşleşen stil dosyası bulunamadı.",
+   "text": "Eşleşen stil sayfası bulunamadı.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This string used \"stil dosyası\" for stylesheet, while the nearby style editor strings use \"stil sayfası\". The edit makes it consistent with them.",
+   "pontoon_pk": 12707157,
+   "posted_comment": {
+    "id": 35670,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "BadOpaqueRedirectInterceptionWithURL",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "BadOpaqueRedirectInterceptionWithURL"
+    ]
+   },
+   "fids": [
+    "f6d70591bc88"
+   ],
+   "findings": [
+    "`BadOpaqueRedirectInterceptionWithURL` uses a straight apostrophe"
+   ],
+   "source": "Failed to load ‘%S’. A ServiceWorker passed an opaqueredirect Response to FetchEvent.respondWith() while handling a non-navigation FetchEvent.",
+   "original": "'%S' yüklenemedi. Bir ServiceWorker, navigasyon dışı bir FetchEvent'i işlerken FetchEvent.respondWith()'e bir opaqueredirect Response aktardı.",
+   "text": "'%S' yüklenemedi. Bir ServiceWorker, navigasyon dışı bir FetchEvent’i işlerken FetchEvent.respondWith()’e bir opaqueredirect Response aktardı.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The suffix apostrophes were straight (') and are now typographic (’), which the locale uses 1095 times against 36. The straight quotes around the URL are left as a matching pair.",
+   "pontoon_pk": 12707161,
+   "posted_comment": {
+    "id": 35673,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "InterceptedErrorResponseWithURL",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "InterceptedErrorResponseWithURL"
+    ]
+   },
+   "fids": [
+    "3c0a1cb6a7f3"
+   ],
+   "findings": [
+    "`InterceptedErrorResponseWithURL` uses a straight apostrophe"
+   ],
+   "source": "Failed to load ‘%S’. A ServiceWorker passed an Error Response to FetchEvent.respondWith(). This typically means the ServiceWorker performed an invalid fetch() call.",
+   "original": "'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()'e bir Error Response aktardı. Bu genellikle ServiceWorker'ın geçersiz bir fetch() çağrısı yaptığını gösterir.",
+   "text": "'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()’e bir Error Response aktardı. Bu genellikle ServiceWorker’ın geçersiz bir fetch() çağrısı yaptığını gösterir.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The suffix apostrophes were straight (') and are now typographic (’), which the locale uses 1095 times against 36. The straight quotes around the URL are left as a matching pair.",
+   "pontoon_pk": 12707159,
+   "posted_comment": {
+    "id": 35671,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "InterceptedUsedResponseWithURL",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "InterceptedUsedResponseWithURL"
+    ]
+   },
+   "fids": [
+    "bdc5ad868a2e"
+   ],
+   "findings": [
+    "`InterceptedUsedResponseWithURL` uses a straight apostrophe"
+   ],
+   "source": "Failed to load ‘%S’. A ServiceWorker passed a used Response to FetchEvent.respondWith(). The body of a Response may only be read once. Use Response.clone() to access the body multiple times.",
+   "original": "'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()'e kullanılmış bir Response aktardı. Bir Response'un gövdesi yalnızca bir kez okunabilir. Gövdeye birden fazla kez ulaşmak için Response.clone() kullanın.",
+   "text": "'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()’e kullanılmış bir Response aktardı. Bir Response’un gövdesi yalnızca bir kez okunabilir. Gövdeye birden fazla kez ulaşmak için Response.clone() kullanın.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The suffix apostrophes were straight (') and are now typographic (’), which the locale uses 1095 times against 36. The straight quotes around the URL are left as a matching pair.",
+   "pontoon_pk": 12707160,
+   "posted_comment": {
+    "id": 35672,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-name-expected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-name-expected"
+    ]
+   },
+   "fids": [
+    "ba21acb57319"
+   ],
+   "findings": [
+    "Uses straight single quotes around the snippet instead of typographic ‘…’."
+   ],
+   "source": "Expected identifier for attribute name but found ‘{ $snippet }’.",
+   "original": "Öznitelik adı için tanımlayıcı bekleniyordu ama '{ $snippet }' bulundu.",
+   "text": "Öznitelik adı için tanımlayıcı bekleniyordu ama ‘{ $snippet }’ bulundu.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The straight quotes around the snippet are replaced with ‘…’, matching the source.",
+   "pontoon_pk": 12707163,
+   "posted_comment": {
+    "id": 35674,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-class-argument-not-identifier",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-class-argument-not-identifier"
+    ]
+   },
+   "fids": [
+    "c44c127a7ea3"
+   ],
+   "findings": [
+    "The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs."
+   ],
+   "source": "Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.",
+   "original": "Sözde sınıf parametresi için tanımlayıcı bekleniyordu ama ’{ $snippet }’ bulundu.",
+   "text": "Sözde sınıf parametresi için tanımlayıcı bekleniyordu ama ‘{ $snippet }’ bulundu.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quote before the snippet was a closing mark (’) and is now the opening mark (‘), as in the source.",
+   "pontoon_pk": 12707167,
+   "posted_comment": {
+    "id": 35678,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-selector-bad-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-selector-bad-name"
+    ]
+   },
+   "fids": [
+    "b01b53fb951b"
+   ],
+   "findings": [
+    "The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs."
+   ],
+   "source": "Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.",
+   "original": "Sözde sınıf veya sözde eleman tanımlayıcısı bekleniyordu ama ’{ $snippet }’ bulundu.",
+   "text": "Sözde sınıf veya sözde eleman tanımlayıcısı bekleniyordu ama ‘{ $snippet }’ bulundu.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quote before the snippet was a closing mark (’); changed it to the opening mark ‘ so the pair matches the source.",
+   "pontoon_pk": 12707164,
+   "posted_comment": {
+    "id": 35675,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-selector-end-or-user-action",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-selector-end-or-user-action"
+    ]
+   },
+   "fids": [
+    "3418919948f4"
+   ],
+   "findings": [
+    "The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs."
+   ],
+   "source": "Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.",
+   "original": "Sözde eleman sonrasında seçici sonu veya kullanıcı eylemi sözde sınıfı bekleniyordu ama ’{ $snippet }’ bulundu.",
+   "text": "Sözde eleman sonrasında seçici sonu veya kullanıcı eylemi sözde sınıfı bekleniyordu ama ‘{ $snippet }’ bulundu.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quote before the snippet was a closing mark (’); changed it to the opening mark ‘ so the pair matches the source.",
+   "pontoon_pk": 12707165,
+   "posted_comment": {
+    "id": 35676,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-selector-unknown",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-selector-unknown"
+    ]
+   },
+   "fids": [
+    "105b4ab31aa8"
+   ],
+   "findings": [
+    "The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs."
+   ],
+   "source": "Unknown pseudo-class or pseudo-element ‘{ $snippet }’.",
+   "original": "Bilinmeyen sözde sınıf veya sözde eleman ’{ $snippet }’.",
+   "text": "Bilinmeyen sözde sınıf veya sözde eleman ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quote before the snippet was a closing mark (’); changed it to the opening mark ‘ so the pair matches the source.",
+   "pontoon_pk": 12707166,
+   "posted_comment": {
+    "id": 35677,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/certManager.ftl",
+   "string_id": "add-exception-valid-long",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/certManager.ftl",
+    "key": [
+     "add-exception-valid-long"
+    ]
+   },
+   "fids": [
+    "5cc4d40476f4"
+   ],
+   "findings": [
+    "\"identification\" translated as \"tanımlama bilgisi\", which is the established Turkish term for \"cookie\"."
+   ],
+   "source": "This site provides valid, verified identification.  There is no need to add an exception.",
+   "original": "Bu site geçerli ve doğrulanmış tanımlama bilgisi sunuyor.  İstisna eklemeye gerek yok.",
+   "text": "Bu site geçerli ve doğrulanmış kimlik bilgileri sunuyor.  İstisna eklemeye gerek yok.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"tanımlama bilgisi\" is the established term for \"cookie\"; the source means the site's identity, so it is now \"kimlik bilgileri\".",
+   "pontoon_pk": 12707169,
+   "posted_comment": {
+    "id": 35679,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/pippki/pippki.ftl",
+   "string_id": "protected-auth-prompt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/pippki/pippki.ftl",
+    "key": [
+     "protected-auth-prompt"
+    ]
+   },
+   "fids": [
+    "df7e2bd44a15"
+   ],
+   "findings": [
+    "\"güvenlik cihazı\" vs \"güvenlik aygıtı\" used in devmgr-window, unable-to-toggle-fips, pkcs12-dup-data, certmgr-token-name, change-password-token."
+   ],
+   "source": "Please authenticate to the security device ({ $tokenName }). How to do so depends on the device (for example, using a fingerprint reader or entering a code with a keypad).",
+   "original": "Lütfen güvenlik cihazınızda ({ $tokenName }) kimliğinizi doğrulayın. Bunun nasıl yapılacağı cihaza bağlıdır. (Örneğin parmak izi okuyucu kullanmanız veya tuş takımıyla bir kod girmeniz gerekebilir.)",
+   "text": "Lütfen güvenlik aygıtınızda ({ $tokenName }) kimliğinizi doğrulayın. Bunun nasıl yapılacağı aygıta bağlıdır. (Örneğin parmak izi okuyucu kullanmanız veya tuş takımıyla bir kod girmeniz gerekebilir.)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Security device is \"güvenlik aygıtı\" elsewhere (devmgr-window, certmgr-token-name, change-password-token); replaced \"cihaz\" with \"aygıt\" for consistency.",
+   "pontoon_pk": 12707170,
+   "posted_comment": {
+    "id": 35680,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutTelemetry.ftl",
+   "string_id": "about-telemetry-slow-sql-main",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutTelemetry.ftl",
+    "key": [
+     "about-telemetry-slow-sql-main"
+    ]
+   },
+   "fids": [
+    "3d79c6f012ff"
+   ],
+   "findings": [
+    "\"(işlem) parçacığı\" for thread; bare \"parçacık\" means particle. The locale's term elsewhere (aboutProcesses.ftl) is \"iş parçacığı\"."
+   ],
+   "source": "Slow SQL Statements on Main Thread",
+   "original": "Ana parçacıkta yavaş SQL deyimleri",
+   "text": "Ana iş parçacığında yavaş SQL deyimleri",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Bare \"parçacık\" means \"particle\"; changed to \"iş parçacığı\", the term used for thread in aboutProcesses.ftl.",
+   "pontoon_pk": 12707171,
+   "posted_comment": {
+    "id": 35681,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutTelemetry.ftl",
+   "string_id": "about-telemetry-slow-sql-other",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutTelemetry.ftl",
+    "key": [
+     "about-telemetry-slow-sql-other"
+    ]
+   },
+   "fids": [
+    "79d370de100b"
+   ],
+   "findings": [
+    "\"(işlem) parçacığı\" for thread; bare \"parçacık\" means particle. The locale's term elsewhere (aboutProcesses.ftl) is \"iş parçacığı\"."
+   ],
+   "source": "Slow SQL Statements on Helper Threads",
+   "original": "Yardımcı parçacıklarda yavaş SQL deyimleri",
+   "text": "Yardımcı iş parçacıklarında yavaş SQL deyimleri",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Bare \"parçacık\" means \"particle\"; changed to \"iş parçacıkları\", the term used for threads in aboutProcesses.ftl.",
+   "pontoon_pk": 12707172,
+   "posted_comment": {
+    "id": 35682,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutTelemetry.ftl",
+   "string_id": "about-telemetry-slow-sql-statement",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutTelemetry.ftl",
+    "key": [
+     "about-telemetry-slow-sql-statement"
+    ]
+   },
+   "fids": [
+    "bb01396144c0"
+   ],
+   "findings": [
+    "\"İfade\" vs the section heading about-telemetry-slow-sql-section \"Deyimleri\"."
+   ],
+   "source": "Statement",
+   "original": "İfade",
+   "text": "Deyim",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The slow SQL section heading calls these \"Deyimleri\", so I changed the column header from \"İfade\" to \"Deyim\" to match.",
+   "pontoon_pk": 6322125,
+   "posted_comment": {
+    "id": 35683,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CD",
+   "file": "toolkit/toolkit/global/createProfileWizard.ftl",
+   "string_id": "create-profile-finish-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/createProfileWizard.ftl",
+    "key": [
+     "create-profile-finish-text"
+    ]
+   },
+   "fids": [
+    "45b3f1ede337",
+    "787c57401292"
+   ],
+   "findings": [
+    "The [other] variant is missing the postposition \"için\", so the purpose clause is ungrammatical.",
+    "The macOS variant calls a profile \"kimlik\" (identity), while the other variant and the rest of the wizard use \"profil\"."
+   ],
+   "source": "{$sel_1 ->} [macos] Click Done to create this new profile. [other] Click Finish to create this new profile.",
+   "original": "Bu yeni profili oluşturmayı bitirmek Bitir düğmesine tıklayın.",
+   "text": "Bu yeni profili oluşturmayı bitirmek için Bitir düğmesine tıklayın.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The non-macOS variant was missing \"için\", so the sentence was ungrammatical. The macOS variant said \"kimlik\" (identity) where the source and the other variant say profile, so I changed it to \"profili\".",
+   "pontoon_pk": 12707174,
+   "posted_comment": {
+    "id": 35684,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/main-window/autocomplete.ftl",
+   "string_id": "autocomplete-delete-payment-method-entry",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/main-window/autocomplete.ftl",
+    "key": [
+     "autocomplete-delete-payment-method-entry"
+    ]
+   },
+   "fids": [
+    "16afcf5cd6a3"
+   ],
+   "findings": [
+    "\"Delete\" is rendered as \"kaldır\" (remove) here while the parallel address and generic delete strings use \"sil\"."
+   ],
+   "source": "Delete payment method { $entry }",
+   "original": "{ $entry } ödeme yöntemini kaldır",
+   "text": "{ $entry } ödeme yöntemini sil",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The parallel address and generic delete strings translate \"Delete\" as \"sil\", so I changed \"kaldır\" to \"sil\" here as well.",
+   "pontoon_pk": 12707176,
+   "posted_comment": {
+    "id": 35685,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-editor-alt-text-button-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-editor-alt-text-button-label"
+    ]
+   },
+   "fids": [
+    "c6887f5bfd3e"
+   ],
+   "findings": [
+    "\"Alternatif metin\" in 4 strings vs \"Alt metin\" in ~20."
+   ],
+   "source": "Alt text",
+   "original": "Alternatif metin",
+   "text": "Alt metin",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "About 20 other strings use \"Alt metin\" for alt text, against 4 that use \"Alternatif metin\", so I changed this one to match.",
+   "pontoon_pk": 12707178,
+   "posted_comment": {
+    "id": 35686,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-editor-alt-text-settings-create-model-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-editor-alt-text-settings-create-model-description"
+    ]
+   },
+   "fids": [
+    "e03fa1275d59"
+   ],
+   "findings": [
+    "\"Görme engelli kişilere\" narrows en \"people who can't see the image\"; pdfjs-editor-alt-text-dialog-description renders the same source correctly."
+   ],
+   "source": "Suggests descriptions to help people who can’t see the image or when the image doesn’t load.",
+   "original": "Görme engelli kişilere gösterilecek veya resmin yüklenemediği durumlarda gösterilecek açıklamalar önerir.",
+   "text": "Resmi göremeyen kişilere gösterilecek veya resmin yüklenemediği durumlarda gösterilecek açıklamalar önerir.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Görme engelli kişilere\" narrows the source's \"people who can't see the image\", so I changed it to \"Resmi göremeyen kişilere\".",
+   "pontoon_pk": 12707180,
+   "posted_comment": {
+    "id": 35688,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-editor-new-alt-text-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-editor-new-alt-text-description"
+    ]
+   },
+   "fids": [
+    "8821da6e16e0"
+   ],
+   "findings": [
+    "\"Görme engelli kişilere\" narrows en \"people who can't see the image\"; pdfjs-editor-alt-text-dialog-description renders the same source correctly."
+   ],
+   "source": "Short description for people who can’t see the image or when the image doesn’t load.",
+   "original": "Görme engelli kişilere gösterilecek veya resmin yüklenemediği durumlarda gösterilecek kısa açıklama.",
+   "text": "Resmi göremeyen kişilere gösterilecek veya resmin yüklenemediği durumlarda gösterilecek kısa açıklama.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Görme engelli kişilere\" narrows the source's \"people who can't see the image\", so I changed it to \"Resmi göremeyen kişilere\".",
+   "pontoon_pk": 12707179,
+   "posted_comment": {
+    "id": 35687,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/printing/printDialogs.ftl",
+   "string_id": "margin-group-label-inches",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/printing/printDialogs.ftl",
+    "key": [
+     "margin-group-label-inches"
+    ]
+   },
+   "fids": [
+    "bd511075fdfe"
+   ],
+   "findings": [
+    "\"Kenarlar\" (edges) vs printui-margins \"Kenar boşlukları\"."
+   ],
+   "source": "value: Margins (inches)",
+   "original": "Kenarlar (inç)",
+   "text": "Kenar boşlukları (inç)",
+   "full_original": ".value = Kenarlar (inç)",
+   "full_text": ".value = Kenar boşlukları (inç)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Kenarlar\" means \"edges\", not \"margins\". I changed it to \"Kenar boşlukları\", the term the print UI margins label (printui-margins) uses.",
+   "pontoon_pk": 12707181,
+   "posted_comment": {
+    "id": 35689,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/printing/printDialogs.ftl",
+   "string_id": "margin-group-label-metric",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/printing/printDialogs.ftl",
+    "key": [
+     "margin-group-label-metric"
+    ]
+   },
+   "fids": [
+    "f1bc1c5e6cf4"
+   ],
+   "findings": [
+    "\"Kenarlar\" (edges) vs printui-margins \"Kenar boşlukları\"."
+   ],
+   "source": "value: Margins (millimeters)",
+   "original": "Kenarlar (milimetre)",
+   "text": "Kenar boşlukları (milimetre)",
+   "full_original": ".value = Kenarlar (milimetre)",
+   "full_text": ".value = Kenar boşlukları (milimetre)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Kenarlar\" means \"edges\", not \"margins\". I changed it to \"Kenar boşlukları\", the term the print UI margins label (printui-margins) uses.",
+   "pontoon_pk": 12707182,
+   "posted_comment": {
+    "id": 35690,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/printing/printUI.ftl",
+   "string_id": "printui-sheets-count",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/printing/printUI.ftl",
+    "key": [
+     "printui-sheets-count"
+    ]
+   },
+   "fids": [
+    "77622c77378e"
+   ],
+   "findings": [
+    "\"{ $sheetCount } sayfa\" for en \"sheets of paper\", while \"sayfa\" is already page; printui-pages-per-sheet uses \"yaprak\"."
+   ],
+   "source": "{$sheetCount ->} [one] { $sheetCount } sheet of paper [other] { $sheetCount } sheets of paper",
+   "original": "{ $sheetCount } sayfa",
+   "text": "{ $sheetCount } yaprak",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"sayfa\" means \"page\", but this string counts sheets of paper, which the print dialog shows separately from pages. I changed it to \"yaprak\", as in the pages-per-sheet string (printui-pages-per-sheet).",
+   "pontoon_pk": 7703713,
+   "posted_comment": {
+    "id": 35691,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

@@ -1253,6 +1253,4420 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutLogins.ftl",
+   "string_id": "about-logins-import-report-row-description-modified2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutLogins.ftl",
+    "key": [
+     "about-logins-import-report-row-description-modified2"
+    ]
+   },
+   "fids": [
+    "104c8f061ef9"
+   ],
+   "findings": [
+    "Gender disagreement: feminine verb and adjective with the masculine noun “الولوج”."
+   ],
+   "source": "Existing entry updated",
+   "original": "حُدّثت الولوج الموجودة",
+   "text": "حُدّث الولوج الموجود",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“الولوج” is masculine, but the verb and adjective were feminine. Both are now masculine so they agree with the noun.",
+   "pontoon_pk": 12705779,
+   "posted_comment": {
+    "id": 34452,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutLogins.ftl",
+   "string_id": "about-logins-intro-import3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutLogins.ftl",
+    "key": [
+     "about-logins-intro-import3"
+    ]
+   },
+   "fids": [
+    "4e543132a8f3"
+   ],
+   "findings": [
+    "Misspelled hamza in “لإضافة”."
+   ],
+   "source": "Select the plus sign button above to add a password now. You can also <a data-l10n-name=\"import-browser-link\">import passwords from another browser</a> or <a data-l10n-name=\"import-file-link\">from a file</a>.",
+   "original": "اختر زر علامة الزائد أعلى هذا النص لاضافة كلمة سر الآن. يمكنك أيضًا <a data-l10n-name=\"import-browser-link\">استيراد كلمات السر من متصفح آخر</a> أو <a data-l10n-name=\"import-file-link\">من ملف</a>.",
+   "text": "اختر زر علامة الزائد أعلى هذا النص لإضافة كلمة سر الآن. يمكنك أيضًا <a data-l10n-name=\"import-browser-link\">استيراد كلمات السر من متصفح آخر</a> أو <a data-l10n-name=\"import-file-link\">من ملف</a>.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling fix: “لاضافة” was missing its hamza and is now “لإضافة”.",
+   "pontoon_pk": 12705778,
+   "posted_comment": {
+    "id": 34451,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutUnloads.ftl",
+   "string_id": "about-unloads-intro",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutUnloads.ftl",
+    "key": [
+     "about-unloads-intro"
+    ]
+   },
+   "fids": [
+    "521e3bc9cf09"
+   ],
+   "findings": [
+    "“انهيار” misspelled with hamzat qatʿ, and the tab reference disagrees in gender."
+   ],
+   "source": "{ -brand-short-name } has a feature that automatically unloads tabs\nto prevent the application from crashing due to insufficient memory\nwhen the system’s available memory is low. The next tab to be unloaded is\nchosen based on multiple attributes. This page shows how\n{ -brand-short-name } prioritizes tabs and which tab will be unloaded\nwhen tab unloading is triggered. You can trigger tab unloading manually\nby clicking the <em>Unload</em> button below.",
+   "original": "يحتوي { -brand-short-name } على ميزة إلغاء تحميل الألسنة تلقائيًا\nلمنع إنهيار التطبيق بسبب نقص الذاكرة\nعندما تكون الذاكرة المتاحة في النظام منخفضة. يتم اختيار اللسان التالي المراد إلغاء تحميلها\nبناءً على عدة خصائص. توضح هذه الصفحة كيف\nيُعطي { -brand-short-name } الأولوية لألسنة، وأي لسان سيتم إلغاء تحميله\nعند بدء عملية إلغاء تحميل لألسنة. يمكنك بدء عملية إلغاء تحميل لألسنة يدويًا\nبالنقر على زر \"ألغِ التحميل\" أدناه.",
+   "text": "يحتوي { -brand-short-name } على ميزة إلغاء تحميل الألسنة تلقائيًا\nلمنع انهيار التطبيق بسبب نقص الذاكرة\nعندما تكون الذاكرة المتاحة في النظام منخفضة. يتم اختيار اللسان التالي المراد إلغاء تحميله\nبناءً على عدة خصائص. توضح هذه الصفحة كيف\nيُعطي { -brand-short-name } الأولوية لألسنة، وأي لسان سيتم إلغاء تحميله\nعند بدء عملية إلغاء تحميل لألسنة. يمكنك بدء عملية إلغاء تحميل لألسنة يدويًا\nبالنقر على زر \"ألغِ التحميل\" أدناه.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“إنهيار” is now spelled “انهيار” (hamzat wasl). Also, “تحميلها” is now “تحميله” so the pronoun agrees with the masculine “اللسان”.",
+   "pontoon_pk": 12705780,
+   "posted_comment": {
+    "id": 34453,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/addonNotifications.ftl",
+   "string_id": "addon-install-error-admin-install-only",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/addonNotifications.ftl",
+    "key": [
+     "addon-install-error-admin-install-only"
+    ]
+   },
+   "fids": [
+    "10335595396e"
+   ],
+   "findings": [
+    "“باستخدام” misspelled with hamzat qatʿ."
+   ],
+   "source": "You cannot install { $addonName } as an end user, it can only be installed by an organization using enterprise policies.",
+   "original": "لا يمكنك تثبيت { $addonName } كمستخدم، حيث لا يمكن تثبيتها إلا بواسطة مُنظَّمة بإستخدام سياسات المؤسّسات.",
+   "text": "لا يمكنك تثبيت { $addonName } كمستخدم، حيث لا يمكن تثبيتها إلا بواسطة مُنظَّمة باستخدام سياسات المؤسّسات.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling fix: “استخدام” takes hamzat wasl, so “بإستخدام” is now “باستخدام”.",
+   "pontoon_pk": 12705783,
+   "posted_comment": {
+    "id": 34456,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/addonNotifications.ftl",
+   "string_id": "addon-install-error-network-failure",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/addonNotifications.ftl",
+    "key": [
+     "addon-install-error-network-failure"
+    ]
+   },
+   "fids": [
+    "5750dc9bd14b"
+   ],
+   "findings": [
+    "The sentence ends with a dangling preposition, leaving it incomplete."
+   ],
+   "source": "The add-on could not be downloaded because of a connection failure.",
+   "original": "تعذر تنزيل الإضافة بسبب فشل في الاتصال مع.",
+   "text": "تعذر تنزيل الإضافة بسبب فشل في الاتصال.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the stray “مع” at the end of the sentence, which made it read as unfinished.",
+   "pontoon_pk": 12705782,
+   "posted_comment": {
+    "id": 34455,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/addonNotifications.ftl",
+   "string_id": "site-permission-install-first-prompt-midi-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/addonNotifications.ftl",
+    "key": [
+     "site-permission-install-first-prompt-midi-header"
+    ]
+   },
+   "fids": [
+    "5000c82fb1f7"
+   ],
+   "findings": [
+    "The MIDI expansion is a garbled word sequence."
+   ],
+   "source": "This site is requesting access to your MIDI (Musical Instrument Digital Interface) devices. Device access can be enabled by installing an add-on.",
+   "original": "يطلب هذا الموقع الوصول إلى أجهزة MIDI لديك (الآلة الموسيقية الواجهة الرقمية). يمكن تفعيل وصول الجهاز بتثبيت الإضافات.",
+   "text": "يطلب هذا الموقع الوصول إلى أجهزة MIDI لديك (الواجهة الرقمية للآلات الموسيقية). يمكن تفعيل وصول الجهاز بتثبيت الإضافات.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The MIDI expansion was two unconnected noun phrases. It now reads “الواجهة الرقمية للآلات الموسيقية” (Musical Instrument Digital Interface).",
+   "pontoon_pk": 12705781,
+   "posted_comment": {
+    "id": 34454,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiWindowContent.ftl",
+   "string_id": "smart-window-confirm-open-tabs",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindowContent.ftl",
+    "key": [
+     "smart-window-confirm-open-tabs"
+    ]
+   },
+   "fids": [
+    "17452ee96341"
+   ],
+   "findings": [
+    "Dual object in the nominative instead of the accusative after an imperative verb."
+   ],
+   "source": "{$count ->} [one] Open { $count } tab [other] Open { $count } tabs",
+   "original": "افتح { $count } لسان",
+   "text": "افتح { $count } لسان",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Grammar fix: as the object of “افتح”, the dual has to be accusative, so “لسانان” is now “لسانين”.",
+   "pontoon_pk": 12705784,
+   "posted_comment": {
+    "id": 34457,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiWindowContent.ftl",
+   "string_id": "smart-window-opened-tabs-summary-group",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindowContent.ftl",
+    "key": [
+     "smart-window-opened-tabs-summary-group"
+    ]
+   },
+   "fids": [
+    "7c21f05f7daf"
+   ],
+   "findings": [
+    "Masculine verb with the feminine noun “مجموعة”."
+   ],
+   "source": "{$count ->} [other] Created the group “{ $label }” and opened { $count } tabs.",
+   "original": "أُنشئ مجموعة “{ $label }” وفُتح { $count } لسان",
+   "text": "أُنشئت مجموعة “{ $label }” وفُتح { $count } لسان",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“مجموعة” is feminine, so the verb is now “أُنشئت” instead of “أُنشئ”. This is changed in all six plural variants.",
+   "pontoon_pk": 12705785,
+   "posted_comment": {
+    "id": 34458,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/appMenuNotifications.ftl",
+   "string_id": "appmenu-update-restart2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appMenuNotifications.ftl",
+    "key": [
+     "appmenu-update-restart2"
+    ]
+   },
+   "fids": [
+    "1530fb639712"
+   ],
+   "findings": [
+    "Typo in the Dismiss label (letters transposed)."
+   ],
+   "source": "buttonaccesskey: U\nbuttonlabel: Update and restart\nlabel: Update available\nsecondarybuttonaccesskey: m\nsecondarybuttonlabel: Dismiss",
+   "original": "ع",
+   "text": "ع",
+   "full_original": ".buttonaccesskey = ع\n.buttonlabel = نزّله وأعِد التشغيل\n.label = يتوفّر تحديث\n.secondarybuttonaccesskey = ه\n.secondarybuttonlabel = أهِمل",
+   "full_text": ".buttonaccesskey = ع\n.buttonlabel = نزّله وأعِد التشغيل\n.label = يتوفّر تحديث\n.secondarybuttonaccesskey = ه\n.secondarybuttonlabel = أهمِل",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The kasra was on the wrong letter. It's now “أهمِل”, the form the other Dismiss labels in this file use.",
+   "pontoon_pk": 12705786,
+   "posted_comment": {
+    "id": 34459,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/appmenu.ftl",
+   "string_id": "appmenu-nova-switch-device-promo",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appmenu.ftl",
+    "key": [
+     "appmenu-nova-switch-device-promo"
+    ]
+   },
+   "fids": [
+    "557228062dbc"
+   ],
+   "findings": [
+    "Accusative ending on a noun governed by a preposition."
+   ],
+   "source": "message: Getting a new device soon? Take { -brand-short-name } with you!",
+   "original": "هل ستحصل على جهازًا جديدًا قريبًا؟ خذ معك { -brand-short-name }!",
+   "text": "هل ستحصل على جهاز جديد قريبًا؟ خذ معك { -brand-short-name }!",
+   "full_original": ".message = هل ستحصل على جهازًا جديدًا قريبًا؟ خذ معك { -brand-short-name }!",
+   "full_text": ".message = هل ستحصل على جهاز جديد قريبًا؟ خذ معك { -brand-short-name }!",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "After the preposition “على” the noun phrase takes the genitive, so “جهازًا جديدًا” is now “جهاز جديد”.",
+   "pontoon_pk": 12705787,
+   "posted_comment": {
+    "id": 34460,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/appmenu.ftl",
+   "string_id": "fxa-menu-create-profile-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appmenu.ftl",
+    "key": [
+     "fxa-menu-create-profile-description"
+    ]
+   },
+   "fids": [
+    "6422a876f034"
+   ],
+   "findings": [
+    "Malformed “كلمات السرك” (definite article plus possessive suffix) and missing preposition after “احتفظ”."
+   ],
+   "source": "Keep your bookmarks, passwords, and history separate for work and personal browsing.",
+   "original": "احتفظ علاماتك وكلمات السرك وتأريخ تصفحك بشكل منفصل بين تصفح العمل والتصفح الشخصي.",
+   "text": "احتفظ بعلاماتك وكلمات سرك وتأريخ تصفحك بشكل منفصل بين تصفح العمل والتصفح الشخصي.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“احتفظ” needs the preposition بـ (بعلاماتك), and “السرك” wrongly combines the definite article with a possessive suffix; corrected to “كلمات سرك”.",
+   "pontoon_pk": 12705788,
+   "posted_comment": {
+    "id": 34461,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/backgroundtasks/defaultagent.ftl",
+   "string_id": "default-browser-notification-privacy-header-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backgroundtasks/defaultagent.ftl",
+    "key": [
+     "default-browser-notification-privacy-header-text"
+    ]
+   },
+   "fids": [
+    "e3fff4068b12"
+   ],
+   "findings": [
+    "Imperative of بقي misspelled «ابقى» instead of «ابقَ»"
+   ],
+   "source": "Stay with { -brand-short-name }?",
+   "original": "ابقى مع { -brand-short-name }؟",
+   "text": "ابقَ مع { -brand-short-name }؟",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The imperative of بقي is “ابقَ”; “ابقى” with a final alif maqsura is a spelling error.",
+   "pontoon_pk": 12705789,
+   "posted_comment": {
+    "id": 34462,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/backupSettings.ftl",
+   "string_id": "backup-folder-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backupSettings.ftl",
+    "key": [
+     "backup-folder-name"
+    ]
+   },
+   "fids": [
+    "b53a363716b4"
+   ],
+   "findings": [
+    "“استعِدة” is not a word; the backup folder gets a misspelled name."
+   ],
+   "source": "Restore { -brand-product-name }",
+   "original": "استعِدة { -brand-product-name }",
+   "text": "استعادة { -brand-product-name }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“استعِدة” is not a word; it has been changed to the noun “استعادة”. This string is used as the name of the backup folder.",
+   "pontoon_pk": 11520920,
+   "posted_comment": {
+    "id": 34463,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/backupSettings.ftl",
+   "string_id": "backup-service-error-unsupported-version",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backupSettings.ftl",
+    "key": [
+     "backup-service-error-unsupported-version"
+    ]
+   },
+   "fids": [
+    "5147f79e1ae7"
+   ],
+   "findings": [
+    "“اخترته” spelled with hamzat qatʿ and “آخر” written as “أخر”."
+   ],
+   "source": "heading: This file isn’t working\nmessage: The file you chose isn’t compatible with this version of { -brand-short-name }. Choose a different file and try again.",
+   "original": "هذا الملف لا يعمل",
+   "text": "هذا الملف لا يعمل",
+   "full_original": ".heading = هذا الملف لا يعمل\n.message = الملف الذي أخترته لا يتوافق مع نسخة { -brand-short-name }. اختر ملف أخر وحاول مجددًا.",
+   "full_text": ".heading = هذا الملف لا يعمل\n.message = الملف الذي اخترته لا يتوافق مع نسخة { -brand-short-name }. اختر ملفًا آخر وحاول مجددًا.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“اخترته” takes hamzat wasl, not أ, and “other” is spelled “آخر” with madda. The object is now “ملفًا” in the accusative.",
+   "pontoon_pk": 12705792,
+   "posted_comment": {
+    "id": 34466,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/backupSettings.ftl",
+   "string_id": "change-backup-encryption-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backupSettings.ftl",
+    "key": [
+     "change-backup-encryption-header"
+    ]
+   },
+   "fids": [
+    "3883aea6cfcc"
+   ],
+   "findings": [
+    "Broken genitive construction: a definite noun followed by another definite noun."
+   ],
+   "source": "Change backup password",
+   "original": "غيِّر كلمة السر النسخ الاحتياطي",
+   "text": "غيِّر كلمة سر النسخ الاحتياطي",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Broken iḍāfa: “السر” cannot carry the definite article when followed by “النسخ الاحتياطي”; it is now “كلمة سر النسخ الاحتياطي”.",
+   "pontoon_pk": 12705793,
+   "posted_comment": {
+    "id": 34467,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/backupSettings.ftl",
+   "string_id": "restore-from-backup-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backupSettings.ftl",
+    "key": [
+     "restore-from-backup-header"
+    ]
+   },
+   "fids": [
+    "002f758bcf0b"
+   ],
+   "findings": [
+    "Same non-word “استعِدة” in the restore dialog heading."
+   ],
+   "source": "Restore your data",
+   "original": "استعِدة بياناتك",
+   "text": "استعِد بياناتك",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“استعِدة” is not a valid word; it has been changed to the imperative “استعِد”.",
+   "pontoon_pk": 12705791,
+   "posted_comment": {
+    "id": 34465,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/backupSettings.ftl",
+   "string_id": "settings-data-toggle-encryption-label2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backupSettings.ftl",
+    "key": [
+     "settings-data-toggle-encryption-label2"
+    ]
+   },
+   "fids": [
+    "85ee6feb879a"
+   ],
+   "findings": [
+    "“بياناتك” is missing its first letter."
+   ],
+   "source": "description: Back up your passwords and payment methods, plus keep all your data safe with encryption.\nlabel: Back up your sensitive data",
+   "original": "انسخ كلمات السر وطُرق الدفع احتياطيًا، وحافظ على أمان جميع بياناتك باستخدام التعمية.",
+   "text": "انسخ كلمات السر وطُرق الدفع احتياطيًا، وحافظ على أمان جميع بياناتك باستخدام التعمية.",
+   "full_original": ".description = انسخ كلمات السر وطُرق الدفع احتياطيًا، وحافظ على أمان جميع بياناتك باستخدام التعمية.\n.label = انسخ احتياطيًا ياناتك الحساسة",
+   "full_text": ".description = انسخ كلمات السر وطُرق الدفع احتياطيًا، وحافظ على أمان جميع بياناتك باستخدام التعمية.\n.label = انسخ احتياطيًا بياناتك الحساسة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo in the label: “ياناتك” was missing its first letter and is now “بياناتك”.",
+   "pontoon_pk": 12705790,
+   "posted_comment": {
+    "id": 34464,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "firefox-relay-offer-legal-notice",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "firefox-relay-offer-legal-notice"
+    ]
+   },
+   "fids": [
+    "90cecde2e938"
+   ],
+   "findings": [
+    "Missing space before the quoted button name, and the link wraps the wrong words."
+   ],
+   "source": "By clicking “Use email mask”, you agree to the <label data-l10n-name=\"tos-url\">Terms of Service</label> and <label data-l10n-name=\"privacy-url\">Privacy Notice</label>.",
+   "original": "بالنقر على\"أستخدم قناع البريد\"، أنت توافق على شروط <label data-l10n-name=\"tos-url\"> للخدمة </label> و <label data-l10n-name=\"privacy-url\">تنويه الخصوصية </label>.",
+   "text": "بالنقر على \"أستخدم قناع البريد\"، أنت توافق على <label data-l10n-name=\"tos-url\">شروط الخدمة</label> و <label data-l10n-name=\"privacy-url\">تنويه الخصوصية </label>.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing space before the quoted button name. The Terms of Service link now holds “شروط الخدمة” instead of just “للخدمة”.",
+   "pontoon_pk": 12705798,
+   "posted_comment": {
+    "id": 34472,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "picture-in-picture-panel-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "picture-in-picture-panel-header"
+    ]
+   },
+   "fids": [
+    "0b1e4e274daa"
+   ],
+   "findings": [
+    "“فيديو” is misspelled “فديو” while the adjacent string spells it correctly."
+   ],
+   "source": "Picture-in-Picture",
+   "original": "فديو معترِض",
+   "text": "فيديو معترِض",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“فديو” is misspelled; the panel body in the same panel writes “الفيديو”.",
+   "pontoon_pk": 12705796,
+   "posted_comment": {
+    "id": 34470,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "quickactions-cmd-addons3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "quickactions-cmd-addons3"
+    ]
+   },
+   "fids": [
+    "7a19b56b866b"
+   ],
+   "findings": [
+    "Keyword list spells “الامتدادات/امتداد” with hamzat qatʿ."
+   ],
+   "source": "extensions, themes, addons, add-ons",
+   "original": "الإضافات, اﻹمتدادات, إمتداد, extensions, themes, addons, add-ons",
+   "text": "الإضافات, الامتدادات, امتداد, extensions, themes, addons, add-ons",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“امتداد” takes hamzat wasl. The keywords were written with إ, and the rest of the tree writes “الامتدادات”.",
+   "pontoon_pk": 12705794,
+   "posted_comment": {
+    "id": 34468,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "reset-pbm-panel-heading2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "reset-pbm-panel-heading2"
+    ]
+   },
+   "fids": [
+    "c8468d0df39b"
+   ],
+   "findings": [
+    "An imperative verb coordinated with a verbal noun."
+   ],
+   "source": "Clear data and start a fresh private session?",
+   "original": "امحُ البيانات وبدء جلسة خاصة جديدة؟",
+   "text": "أتريد محو البيانات وبدء جلسة خاصة جديدة؟",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The imperative \"امحُ\" did not match the verbal noun \"بدء\", and the source is a question. It now reads \"أتريد محو البيانات وبدء…؟\".",
+   "pontoon_pk": 12705797,
+   "posted_comment": {
+    "id": 34471,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "sharing-warning-window",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "sharing-warning-window"
+    ]
+   },
+   "fids": [
+    "6129113a4fcd"
+   ],
+   "findings": [
+    "Subject in the accusative/genitive instead of the nominative."
+   ],
+   "source": "You are sharing { -brand-short-name }. Other people can see when you switch to a new tab.",
+   "original": "أنت تُشارك { -brand-short-name }. يقدر الآخرين على رؤيتك حين تنتقل إلى لسان جديد.",
+   "text": "أنت تُشارك { -brand-short-name }. يقدر الآخرون على رؤيتك حين تنتقل إلى لسان جديد.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"الآخرين\" is the subject of \"يقدر\", so it has to be nominative: \"الآخرون\".",
+   "pontoon_pk": 12705795,
+   "posted_comment": {
+    "id": 34469,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "trustpanel-tracking-content-not-blocking-tab-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "trustpanel-tracking-content-not-blocking-tab-header"
+    ]
+   },
+   "fids": [
+    "b78bff61c130"
+   ],
+   "findings": [
+    "“سمح” is missing the preposition it requires."
+   ],
+   "source": "{$count ->} [one] { -brand-product-name } allowed { $count } tracker [other] { -brand-product-name } allowed { $count } trackers",
+   "original": "{ -brand-product-name } سمح { $count } متعقِّب",
+   "text": "{ -brand-product-name } سمح بـ{ $count } متعقِّب",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"سمح\" needs the preposition \"بـ\" before the count. It is added in every plural form, matching the parallel strings in the same panel.",
+   "pontoon_pk": 12705799,
+   "posted_comment": {
+    "id": 34473,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/contextual-manager.ftl",
+   "string_id": "contextual-manager-passwords-breached-origin-heading-and-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/contextual-manager.ftl",
+    "key": [
+     "contextual-manager-passwords-breached-origin-heading-and-message"
+    ]
+   },
+   "fids": [
+    "90780b5cd47b"
+   ],
+   "findings": [
+    "“أو” written without its hamza."
+   ],
+   "source": "heading: Password change recommended\nmessage: Passwords from this website were reported stolen or leaked. Change your password to protect your account.",
+   "original": "يوصى بتغيير كلمة السر",
+   "text": "يوصى بتغيير كلمة السر",
+   "full_original": ".heading = يوصى بتغيير كلمة السر\n.message = بُلِّغ أن كلمات السر في هذا الموقع سُرقت او سُربت. غيّر كلمة السر حتى تحمي حسابك.",
+   "full_text": ".heading = يوصى بتغيير كلمة السر\n.message = بُلِّغ أن كلمات السر في هذا الموقع سُرقت أو سُربت. غيّر كلمة السر حتى تحمي حسابك.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"او\" is missing its hamza; the conjunction is \"أو\".",
+   "pontoon_pk": 12705800,
+   "posted_comment": {
+    "id": 34474,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/customkeys.ftl",
+   "string_id": "customkeys-dev-profiler-toggle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/customkeys.ftl",
+    "key": [
+     "customkeys-dev-profiler-toggle"
+    ]
+   },
+   "fids": [
+    "ced4d56b96d7"
+   ],
+   "findings": [
+    "“ابدأ” misspelled as “ابدء”."
+   ],
+   "source": "Start/Stop the Performance Profiler",
+   "original": "ابدء/أوقف محلّل الأداء",
+   "text": "ابدأ/أوقف محلّل الأداء",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling: the imperative is \"ابدأ\", not \"ابدء\".",
+   "pontoon_pk": 12705801,
+   "posted_comment": {
+    "id": 34475,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/defaultBrowserNotification.ftl",
+   "string_id": "default-browser-guidance-notification-body-instruction-win10",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/defaultBrowserNotification.ftl",
+    "key": [
+     "default-browser-guidance-notification-body-instruction-win10"
+    ]
+   },
+   "fids": [
+    "626476adcbd5"
+   ],
+   "findings": [
+    "`default-browser-guidance-notification-body-instruction-win10` quotes “مستعرض الويب” but the string it names, `desktop-entry-generic-name`, reads “متصفح الوِب”"
+   ],
+   "source": "Step 1: Go to Settings > Default apps\nStep 2: Scroll down to “Web browser”\nStep 3: Select and choose { -brand-short-name }",
+   "original": "الخطوة 1: انتقل إلى الإعدادات > التطبيقات الافتراضية\nالخطوة 2: انتقل لأسفل إلى \"مستعرض الويب\"\nالخطوة 3: حدد واختر { -brand-short-name }",
+   "text": "الخطوة 1: انتقل إلى الإعدادات > التطبيقات الافتراضية\nالخطوة 2: انتقل لأسفل إلى \"متصفح الوِب\"\nالخطوة 3: حدد واختر { -brand-short-name }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted label \"Web browser\" is translated as \"متصفح الوِب\" in desktop-entry-generic-name. The quote now uses that wording so it matches the label users see.",
+   "pontoon_pk": 12705802,
+   "posted_comment": {
+    "id": 34476,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "callout-pdfjs-edit-body-b",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "callout-pdfjs-edit-body-b"
+    ]
+   },
+   "fids": [
+    "039b49b256b8"
+   ],
+   "findings": [
+    "“دوّن” misspelled as “دوّين”."
+   ],
+   "source": "Skip the search for free online editors. Fill out forms, add comments, or take notes directly in { -brand-short-name }.",
+   "original": "تخطي البحث عن المحررين المجانيين على الإنترنت. املأ النماذج أو أضِف التعليقات أو دوّين الملاحظات مباشرةً في { -brand-short-name }.",
+   "text": "تخطي البحث عن المحررين المجانيين على الإنترنت. املأ النماذج أو أضِف التعليقات أو دوّن الملاحظات مباشرةً في { -brand-short-name }.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling: the imperative is \"دوّن\", not \"دوّين\".",
+   "pontoon_pk": 12705803,
+   "posted_comment": {
+    "id": 34477,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "fxa-adoption-passwords-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "fxa-adoption-passwords-title"
+    ]
+   },
+   "fids": [
+    "eea2de403279"
+   ],
+   "findings": [
+    "Masculine verb with the feminine subject “كلمة السر”."
+   ],
+   "source": "Password saved. Let’s back it up.",
+   "original": "حُفظ كلمة السر. لنقم بعمل نسخة احتياطية منها.",
+   "text": "حُفظت كلمة السر. لنقم بعمل نسخة احتياطية منها.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"كلمة السر\" is feminine, so the verb must be \"حُفظت\". confirmationHints.ftl uses the same form.",
+   "pontoon_pk": 12705804,
+   "posted_comment": {
+    "id": 34478,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "sidebar-callout-survey-saved-websites-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "sidebar-callout-survey-saved-websites-2"
+    ]
+   },
+   "fids": [
+    "ac64706152b4"
+   ],
+   "findings": [
+    "Definite adjective with an indefinite noun."
+   ],
+   "source": "Quick access to your bookmarks",
+   "original": "وصول السريع إلى علاماتك",
+   "text": "الوصول السريع إلى علاماتك",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The noun has to be definite to agree with the adjective \"السريع\": \"الوصول السريع\".",
+   "pontoon_pk": 12705806,
+   "posted_comment": {
+    "id": 34480,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "windows-10-eos-sync-new-device-subtitle-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "windows-10-eos-sync-new-device-subtitle-2"
+    ]
+   },
+   "fids": [
+    "0dce3932b609"
+   ],
+   "findings": [
+    "Malformed “كلمات السرك”."
+   ],
+   "source": "No matter how often you use { -brand-short-name }, syncing protects your bookmarks, passwords, and settings.",
+   "original": "بغض النظر عن عدد مرات استخدامك لـ { -brand-short-name }، فإن المزامنة تحمي علاماتك وكلمات السرك وإعداداتك.",
+   "text": "بغض النظر عن عدد مرات استخدامك لـ { -brand-short-name }، فإن المزامنة تحمي علاماتك وكلمات سرك وإعداداتك.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"السرك\" puts a possessive suffix on a word that already has the definite article. It now reads \"كلمات سرك\".",
+   "pontoon_pk": 12705805,
+   "posted_comment": {
+    "id": 34479,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/firefoxRelay.ftl",
+   "string_id": "firefox-relay-opt-in-subtitle-b",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/firefoxRelay.ftl",
+    "key": [
+     "firefox-relay-opt-in-subtitle-b"
+    ]
+   },
+   "fids": [
+    "328c8f6ad5e9"
+   ],
+   "findings": [
+    "“احمِ” written with hamzat qatʿ."
+   ],
+   "source": "Protect your inbox from spam",
+   "original": "إحمِ صندوق بريدك الإلكتروني من الرسائل العشوائية",
+   "text": "احمِ صندوق بريدك الإلكتروني من الرسائل العشوائية",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The imperative “احمِ” is written with hamzat qatʿ; it should be “احمِ”, as in firefox-relay-opt-in-title-1 in the same file.",
+   "pontoon_pk": 12705807,
+   "posted_comment": {
+    "id": 34481,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/firefoxView.ftl",
+   "string_id": "firefoxview-choose-browser-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/firefoxView.ftl",
+    "key": [
+     "firefoxview-choose-browser-button"
+    ]
+   },
+   "fids": [
+    "d36cda290941"
+   ],
+   "findings": [
+    "“اختر” spelled with hamzat qatʿ."
+   ],
+   "source": "(value): Choose browser\ntitle: Choose browser",
+   "original": "أختر متصفح",
+   "text": "اختر متصفح",
+   "full_original": "أختر متصفح\n.title = أختر متصفح",
+   "full_text": "اختر متصفح\n.title = اختر متصفح",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The imperative “اختر” is written with hamzat qatʿ (أختر) in both the label and the tooltip; corrected to “اختر”, as used elsewhere.",
+   "pontoon_pk": 12705810,
+   "posted_comment": {
+    "id": 34484,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/firefoxView.ftl",
+   "string_id": "firefoxview-import-history-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/firefoxView.ftl",
+    "key": [
+     "firefoxview-import-history-header"
+    ]
+   },
+   "fids": [
+    "6a89b286ddd5"
+   ],
+   "findings": [
+    "The preposition “من” is duplicated."
+   ],
+   "source": "Import history from another browser",
+   "original": "استورِد من التأريخ من متصفح آخر…",
+   "text": "استورِد التأريخ من متصفح آخر…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The preposition “من” before “التأريخ” is extra; removed so history is the direct object of the verb.",
+   "pontoon_pk": 12705811,
+   "posted_comment": {
+    "id": 34485,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/firefoxView.ftl",
+   "string_id": "firefoxview-syncedtabs-loading-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/firefoxView.ftl",
+    "key": [
+     "firefoxview-syncedtabs-loading-header"
+    ]
+   },
+   "fids": [
+    "9d088467eb32"
+   ],
+   "findings": [
+    "“جارٍ” misspelled with tanwīn fatḥ on the wrong letter."
+   ],
+   "source": "Sync in progress",
+   "original": "جارً المزامنة",
+   "text": "جارٍ المزامنة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“جارً” is misspelled; the correct form is “جارٍ”.",
+   "pontoon_pk": 12705808,
+   "posted_comment": {
+    "id": 34482,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/firefoxView.ftl",
+   "string_id": "firefoxview-tabpickup-fxa-admin-disabled-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/firefoxView.ftl",
+    "key": [
+     "firefoxview-tabpickup-fxa-admin-disabled-header"
+    ]
+   },
+   "fids": [
+    "19f7d7b8811e"
+   ],
+   "findings": [
+    "Passive verb vocalisation used with an explicit agent."
+   ],
+   "source": "Your organization has disabled sync",
+   "original": "عُطّلت منظّمتك المزامنة",
+   "text": "عطّلت منظّمتك المزامنة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The damma on “عُطّلت” makes the verb passive; removed so it reads as active (“your organization has disabled”).",
+   "pontoon_pk": 12705809,
+   "posted_comment": {
+    "id": 34483,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/genai.ftl",
+   "string_id": "genai-menu-ask-generic-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/genai.ftl",
+    "key": [
+     "genai-menu-ask-generic-2"
+    ]
+   },
+   "fids": [
+    "d2e1d39500ac"
+   ],
+   "findings": [
+    "“آلي” written without the madda."
+   ],
+   "source": "accesskey: z\nlabel: Ask AI Chatbot",
+   "original": "أ",
+   "text": "أ",
+   "full_original": ".accesskey = أ\n.label = اسأل ألي دردشة AI",
+   "full_text": ".accesskey = أ\n.label = اسأل آلي دردشة AI",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“آلي” is written without the madda; corrected, matching “آلي محادثة” elsewhere in the file.",
+   "pontoon_pk": 12705813,
+   "posted_comment": {
+    "id": 34487,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/genai.ftl",
+   "string_id": "genai-menu-remove-generic",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/genai.ftl",
+    "key": [
+     "genai-menu-remove-generic"
+    ]
+   },
+   "fids": [
+    "f41695665296"
+   ],
+   "findings": [
+    "“الاصطناعي” misspelled and the phrase is left unlinked."
+   ],
+   "source": "label: Remove AI Chatbot",
+   "original": "أزِل روبوت المحادثة الذكاء الاصناعي",
+   "text": "أزِل روبوت المحادثة بالذكاء الاصطناعي",
+   "full_original": ".label = أزِل روبوت المحادثة الذكاء الاصناعي",
+   "full_text": ".label = أزِل روبوت المحادثة بالذكاء الاصطناعي",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“الاصناعي” is missing the ṭāʾ and the two nouns were not linked; corrected to “روبوت المحادثة بالذكاء الاصطناعي”.",
+   "pontoon_pk": 12705812,
+   "posted_comment": {
+    "id": 34486,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "ipprotection-experiment-badge",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "ipprotection-experiment-badge"
+    ]
+   },
+   "fids": [
+    "336e3bd4c750"
+   ],
+   "findings": [
+    "Definiteness mismatch in the beta badge."
+   ],
+   "source": "label: BETA",
+   "original": "نسخة التجريبية",
+   "text": "النسخة التجريبية",
+   "full_original": ".label = نسخة التجريبية",
+   "full_text": ".label = النسخة التجريبية",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "An indefinite noun was paired with a definite adjective; changed to “النسخة التجريبية”.",
+   "pontoon_pk": 12705814,
+   "posted_comment": {
+    "id": 34488,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/migrationWizard.ftl",
+   "string_id": "migration-passwords-from-file-no-valid-data",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/migrationWizard.ftl",
+    "key": [
+     "migration-passwords-from-file-no-valid-data"
+    ]
+   },
+   "fids": [
+    "d752b8fe74d7"
+   ],
+   "findings": [
+    "Imperative “choose” written with hamzat qaṭʿ (أختر) instead of اختر."
+   ],
+   "source": "The file doesn’t include any valid password data. Pick another file.",
+   "original": "لا يحتوي الملف على أي بيانات صحيحة لكلمة السر. أختر ملفا آخر.",
+   "text": "لا يحتوي الملف على أي بيانات صحيحة لكلمة السر. اختر ملفا آخر.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The imperative “اختر” is written with hamzat qatʿ (أختر); corrected, as written elsewhere in the same file.",
+   "pontoon_pk": 12705815,
+   "posted_comment": {
+    "id": 34489,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "fxa-menu-message-backup-sync-secondary-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "fxa-menu-message-backup-sync-secondary-text"
+    ]
+   },
+   "fids": [
+    "701a4b106a13"
+   ],
+   "findings": [
+    "Wrong pronoun: “تستخدمه { -brand-short-name }” instead of “تستخدم فيه”."
+   ],
+   "source": "Sync backs up most of your data so you can access it everywhere you use { -brand-short-name }.",
+   "original": "المزامنة تعمل نُسخة احتياطية لمعظم بياناتك حتى تتمكن من الوصول إليها في أي مكان تستخدمه { -brand-short-name }.",
+   "text": "المزامنة تعمل نُسخة احتياطية لمعظم بياناتك حتى تتمكن من الوصول إليها في أي مكان تستخدم فيه { -brand-short-name }.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The object pronoun in “تستخدمه” duplicates the brand name; changed to “تستخدم فيه”, as in the parallel string fxa-menu-message-sync-devices-secondary-text.",
+   "pontoon_pk": 12705817,
+   "posted_comment": {
+    "id": 34491,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "mr2022-background-update-toast-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "mr2022-background-update-toast-title"
+    ]
+   },
+   "fids": [
+    "248c2d6a8665"
+   ],
+   "findings": [
+    "“اقل” is missing its hamza."
+   ],
+   "source": "New { -brand-short-name }. More private. Fewer trackers. No compromises.",
+   "original": "{ -brand-short-name } جديد. خصوصية أفضل. متعقبات اقل. لا تنازلات.",
+   "text": "{ -brand-short-name } جديد. خصوصية أفضل. متعقبات أقل. لا تنازلات.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"اقل\" is missing its hamza; corrected to \"أقل\".",
+   "pontoon_pk": 12705816,
+   "posted_comment": {
+    "id": 34490,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-custom-web-notifications-toggle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-custom-web-notifications-toggle"
+    ]
+   },
+   "fids": [
+    "89c4eaa793e7"
+   ],
+   "findings": [
+    "“إختصاراتهم” has the wrong hamza and the wrong pronoun for non-human plural."
+   ],
+   "source": "description: Show notifications from your sites on their shortcuts\nlabel: Web notifications",
+   "original": "أظهر إشعارات من مواقعك على إختصاراتهم",
+   "text": "أظهر إشعارات من مواقعك على اختصاراتها",
+   "full_original": ".description = أظهر إشعارات من مواقعك على إختصاراتهم\n.label = إشعارات الوِب",
+   "full_text": ".description = أظهر إشعارات من مواقعك على اختصاراتها\n.label = إشعارات الوِب",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"إختصاراتهم\" has a wrong hamza and a human-plural pronoun for sites; corrected to \"اختصاراتها\".",
+   "pontoon_pk": 12705818,
+   "posted_comment": {
+    "id": 34492,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-report-ads-reason-not-interested",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-report-ads-reason-not-interested"
+    ]
+   },
+   "fids": [
+    "63a4c41009c8"
+   ],
+   "findings": [
+    "Missing accusative ending after ليس."
+   ],
+   "source": "label: I’m not interested",
+   "original": "أنا لست مهتم",
+   "text": "أنا لست مهتمًا",
+   "full_original": ".label = أنا لست مهتم",
+   "full_text": ".label = أنا لست مهتمًا",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The predicate of ليس must be accusative; changed \"مهتم\" to \"مهتمًا\".",
+   "pontoon_pk": 12705822,
+   "posted_comment": {
+    "id": 34496,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-report-content-spam-misleading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-report-content-spam-misleading"
+    ]
+   },
+   "fids": [
+    "0cc66f637080"
+   ],
+   "findings": [
+    "Definite article on the second coordinate makes the phrase ungrammatical."
+   ],
+   "source": "label: Spam or misleading",
+   "original": "سخام أو المضلل",
+   "text": "سخام أو مضلل",
+   "full_original": ".label = سخام أو المضلل",
+   "full_text": ".label = سخام أو مضلل",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The definite article on \"المضلل\" clashes with the indefinite \"سخام\"; removed it to give \"مضلل\".",
+   "pontoon_pk": 12705823,
+   "posted_comment": {
+    "id": 34497,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-wallpaper-light-green",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-wallpaper-light-green"
+    ]
+   },
+   "fids": [
+    "a24f20f653f5"
+   ],
+   "findings": [
+    "“اخضر” is missing its hamza."
+   ],
+   "source": "Light green",
+   "original": "اخضر فاتح",
+   "text": "أخضر فاتح",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"اخضر\" is missing its hamza; corrected to \"أخضر\" as in the Green wallpaper string.",
+   "pontoon_pk": 12705821,
+   "posted_comment": {
+    "id": 34495,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-wallpaper-light-mountain",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-wallpaper-light-mountain"
+    ]
+   },
+   "fids": [
+    "b45c48387134"
+   ],
+   "findings": [
+    "“ابيض” is missing its hamza."
+   ],
+   "source": "White mountain",
+   "original": "جبل ابيض",
+   "text": "جبل أبيض",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"ابيض\" is missing its hamza; corrected to \"أبيض\".",
+   "pontoon_pk": 12705819,
+   "posted_comment": {
+    "id": 34493,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-wallpaper-light-purple",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-wallpaper-light-purple"
+    ]
+   },
+   "fids": [
+    "a6a7130a2c6b"
+   ],
+   "findings": [
+    "“ارجواني” is missing its hamza."
+   ],
+   "source": "Light purple",
+   "original": "ارجواني فاتح",
+   "text": "أرجواني فاتح",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"ارجواني\" is missing its hamza; corrected to \"أرجواني\" as in \"أرجواني داكن\".",
+   "pontoon_pk": 12705820,
+   "posted_comment": {
+    "id": 34494,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "mr2022-onboarding-set-default-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "mr2022-onboarding-set-default-title"
+    ]
+   },
+   "fids": [
+    "e9b0a683e767"
+   ],
+   "findings": [
+    "“أجعل” is misspelled; the imperative is “اجعل”."
+   ],
+   "source": "Make { -brand-short-name } your go-to browser",
+   "original": "أجعل { -brand-short-name } متصفحك الأساسي",
+   "text": "اجعل { -brand-short-name } متصفحك الأساسي",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"أجعل\" is the first-person form; the imperative is \"اجعل\".",
+   "pontoon_pk": 12705825,
+   "posted_comment": {
+    "id": 34499,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "onboarding-infrequent-import-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "onboarding-infrequent-import-subtitle"
+    ]
+   },
+   "fids": [
+    "90e631d43b02"
+   ],
+   "findings": [
+    "“إستيراد” uses the wrong hamza."
+   ],
+   "source": "Whether you’re settling in or just stopping by, remember you can import your bookmarks, passwords, and more.",
+   "original": "سواء كنت تصفي أو فقط تتوقف، تذكر أنك تستطيع إستيراد العلامات، كلمات سرك، و غيرها المزيد.",
+   "text": "سواء كنت تصفي أو فقط تتوقف، تذكر أنك تستطيع استيراد العلامات، كلمات سرك، و غيرها المزيد.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"إستيراد\" should be written with hamzat wasl: \"استيراد\".",
+   "pontoon_pk": 12705826,
+   "posted_comment": {
+    "id": 34500,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "return-to-amo-extension-install-complete-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "return-to-amo-extension-install-complete-label"
+    ]
+   },
+   "fids": [
+    "a3d9a89f1ed4"
+   ],
+   "findings": [
+    "Feminine verb with the masculine noun الامتداد."
+   ],
+   "source": "Extension installed",
+   "original": "ثُبتت الامتداد",
+   "text": "ثُبّت الامتداد",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"الامتداد\" is masculine, so the feminine verb \"ثُبتت\" is changed to \"ثُبّت\".",
+   "pontoon_pk": 12705824,
+   "posted_comment": {
+    "id": 34498,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "browser/browser/permissions.ftl",
+   "string_id": "perm-storage-access-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/permissions.ftl",
+    "key": [
+     "perm-storage-access-message"
+    ]
+   },
+   "fids": [
+    "b2bfc673d263"
+   ],
+   "findings": [
+    "A stray Latin \"s\" follows the host placeholder and will show up in the displayed text."
+   ],
+   "source": "Allow { $host } to use its cookies on { $embeddingHost }?",
+   "original": "أتسمح بأن يستعمل { $host }s كعكاته على { $embeddingHost }؟",
+   "text": "أتسمح بأن يستعمل { $host } كعكاته على { $embeddingHost }؟",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "A stray Latin \"s\" was attached to the host name placeholder and would be displayed to users; removed it.",
+   "pontoon_pk": 12705827,
+   "posted_comment": {
+    "id": 34501,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-DisableFirefoxStudies",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-DisableFirefoxStudies"
+    ]
+   },
+   "fids": [
+    "82cb58c246c7"
+   ],
+   "findings": [
+    "“الدارسات” is a typo for “الدراسات” (studies)."
+   ],
+   "source": "Prevent { -brand-short-name } from running studies.",
+   "original": "منع { -brand-short-name } من تشغيل الدارسات.",
+   "text": "منع { -brand-short-name } من تشغيل الدراسات.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: الدارسات (female students) corrected to الدراسات (studies).",
+   "pontoon_pk": 12705828,
+   "posted_comment": {
+    "id": 34502,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "delete-profile-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "delete-profile-description"
+    ]
+   },
+   "fids": [
+    "0384078ad274"
+   ],
+   "findings": [
+    "Garbled sentence: “the command will lead { -brand-short-name } to delete…”."
+   ],
+   "source": "{ -brand-short-name } will permanently delete the following data from this device:",
+   "original": "سيؤدي الأمر { -brand-short-name } إلى حذف البيانات التالية بشكل دائم من هذا الجهاز:",
+   "text": "سيحذف { -brand-short-name } البيانات التالية بشكل دائم من هذا الجهاز:",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sentence was ungrammatical (\"the command will lead Firefox to delete\"); changed it to say the brand will delete the data directly.",
+   "pontoon_pk": 12705830,
+   "posted_comment": {
+    "id": 34504,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "multiprofile-data-collection-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "multiprofile-data-collection-message"
+    ]
+   },
+   "fids": [
+    "ceaa1dd87072"
+   ],
+   "findings": [
+    "Broken construct “ملفات الشخصية” instead of “الملفات الشخصية”."
+   ],
+   "source": "<strong>Data collection settings changed.</strong> The changes made in another profile apply to all profiles on this device.",
+   "original": "<strong>غُيّرت إعدادات جمع البيانات.</strong> تنطبق التغييرات التي اُجريت في ملف شخصي آخر على جميع ملفات الشخصية الموجودة على هذا الجهاز.",
+   "text": "<strong>غُيّرت إعدادات جمع البيانات.</strong> تنطبق التغييرات التي اُجريت في ملف شخصي آخر على جميع الملفات الشخصية الموجودة على هذا الجهاز.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Broken construct ملفات الشخصية corrected to الملفات الشخصية, as used elsewhere in the file.",
+   "pontoon_pk": 12705832,
+   "posted_comment": {
+    "id": 34506,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "profile-window-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "profile-window-body"
+    ]
+   },
+   "fids": [
+    "e0a8d99fb28c"
+   ],
+   "findings": [
+    "Agreement error: ملفات شخصي (plural noun with masculine singular adjective)."
+   ],
+   "source": "Keep your work and personal browsing, including things like passwords and bookmarks, totally separate. Or create profiles for everyone who uses this device.",
+   "original": "افصل تمامًا بين تصفحك للعمل وتصفحك الشخصي، بما في ذلك كلمات السر والعلامات. أو أنشئ ملفات شخصي لكل من يستخدم هذا الجهاز.",
+   "text": "افصل تمامًا بين تصفحك للعمل وتصفحك الشخصي، بما في ذلك كلمات السر والعلامات. أو أنشئ ملفات شخصية لكل من يستخدم هذا الجهاز.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Agreement error: ملفات شخصي corrected to ملفات شخصية.",
+   "pontoon_pk": 12705829,
+   "posted_comment": {
+    "id": 34503,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "profiles-green-theme-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "profiles-green-theme-title"
+    ]
+   },
+   "fids": [
+    "379b2144ced2"
+   ],
+   "findings": [
+    "“green” misspelled (الخصراء instead of الخضراء)."
+   ],
+   "source": "title: Apply green theme",
+   "original": "طبّق السمة الخصراء",
+   "text": "طبّق السمة الخضراء",
+   "full_original": ".title = طبّق السمة الخصراء",
+   "full_text": ".title = طبّق السمة الخضراء",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling: الخصراء corrected to الخضراء (green).",
+   "pontoon_pk": 12705831,
+   "posted_comment": {
+    "id": 34505,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/protections.ftl",
+   "string_id": "protection-report-page-summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protections.ftl",
+    "key": [
+     "protection-report-page-summary"
+    ]
+   },
+   "fids": [
+    "c056086aec6e"
+   ],
+   "findings": [
+    "Ungrammatical يمكنه followed by an explicit subject."
+   ],
+   "source": "{ -brand-short-name } can protect your privacy behind the scenes while you browse. This is a personalized summary of those protections, including tools to take control of your online security.",
+   "original": "يمكنه { -brand-short-name } حماية خصوصيتك وأنت تتصفّح خفيةً. إليك ملخّصًا عن معلومات الحماية أُعدّ لك خصيصًا. يشمل الملخص ما يلزم لتتحكّم بأمنك على الشبكة.",
+   "text": "يمكن لـ{ -brand-short-name } حماية خصوصيتك وأنت تتصفّح خفيةً. إليك ملخّصًا عن معلومات الحماية أُعدّ لك خصيصًا. يشمل الملخص ما يلزم لتتحكّم بأمنك على الشبكة.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "يمكنه followed by the brand name doubled the subject; changed to يمكن لـ before the brand name.",
+   "pontoon_pk": 12705833,
+   "posted_comment": {
+    "id": 34507,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/protectionsPanel.ftl",
+   "string_id": "smartblock-placeholder-desc",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protectionsPanel.ftl",
+    "key": [
+     "smartblock-placeholder-desc"
+    ]
+   },
+   "fids": [
+    "18a78b53f2a8"
+   ],
+   "findings": [
+    "Verb/subject agreement: منع with the feminine plural إعدادات."
+   ],
+   "source": "Your { -brand-short-name } settings blocked this content from tracking you across sites or being used for ads.",
+   "original": "لقد منع إعدادات { -brand-short-name } هذا المحتوى من تتبعك عبر المواقع أو استخدامه للإعلانات.",
+   "text": "لقد منعت إعدادات { -brand-short-name } هذا المحتوى من تتبعك عبر المواقع أو استخدامه للإعلانات.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Verb agreement: منع corrected to منعت to agree with إعدادات.",
+   "pontoon_pk": 12705834,
+   "posted_comment": {
+    "id": 34508,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/safebrowsing/blockedSite.ftl",
+   "string_id": "safeb-blocked-unwanted-page-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/safebrowsing/blockedSite.ftl",
+    "key": [
+     "safeb-blocked-unwanted-page-title"
+    ]
+   },
+   "fids": [
+    "f34a13ab2eb6"
+   ],
+   "findings": [
+    "Number/gender disagreement: singular noun with plural feminine adjective"
+   ],
+   "source": "The site ahead may contain harmful programs",
+   "original": "قد يحتوي هذا الموقع برنامج ضارة",
+   "text": "قد يحتوي هذا الموقع برامج ضارة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Singular برنامج did not agree with ضارة and the source is plural; changed to برامج ضارة.",
+   "pontoon_pk": 12705835,
+   "posted_comment": {
+    "id": 34509,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/sanitize.ftl",
+   "string_id": "clear-data-settings-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sanitize.ftl",
+    "key": [
+     "clear-data-settings-label"
+    ]
+   },
+   "fids": [
+    "db84acf1612e"
+   ],
+   "findings": [
+    "Ungrammatical “عندما إغلاقه” (عندما + noun)."
+   ],
+   "source": "When closed, { -brand-short-name } should automatically clear all",
+   "original": "على { -brand-short-name } مسح كل شيء تلقائيا عندما إغلاقه",
+   "text": "على { -brand-short-name } مسح كل شيء تلقائيا عند إغلاقه",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"عندما إغلاقه\" is ungrammatical because عندما cannot take a verbal noun. Changed it to \"عند إغلاقه\", the same wording sanitize-on-shutdown-description uses.",
+   "pontoon_pk": 12705836,
+   "posted_comment": {
+    "id": 34510,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/sanitize.ftl",
+   "string_id": "item-formdata-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sanitize.ftl",
+    "key": [
+     "item-formdata-description"
+    ]
+   },
+   "fids": [
+    "46a4289f6b2d"
+   ],
+   "findings": [
+    "Misspelled verb يمحُ."
+   ],
+   "source": "Clears things like names, emails, and other items you enter in forms",
+   "original": "يمحُ بيانات مثل الأسماء وعناوين البريد الإلكتروني وغيرها من العناصر التي تدخلها في الاستمارات",
+   "text": "يمحو بيانات مثل الأسماء وعناوين البريد الإلكتروني وغيرها من العناصر التي تدخلها في الاستمارات",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The present-tense verb is misspelled as يمحُ. Corrected it to يمحو.",
+   "pontoon_pk": 12705838,
+   "posted_comment": {
+    "id": 34512,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/sanitize.ftl",
+   "string_id": "item-formdata-prefs",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sanitize.ftl",
+    "key": [
+     "item-formdata-prefs"
+    ]
+   },
+   "fids": [
+    "ed2ee57a74ca"
+   ],
+   "findings": [
+    "Misspelling: الاستماراة."
+   ],
+   "source": "accesskey: o\nlabel: Saved form info",
+   "original": "ل",
+   "text": "ل",
+   "full_original": ".accesskey = ل\n.label = معلومات الاستماراة المحفوظة",
+   "full_text": ".accesskey = ل\n.label = معلومات الاستمارة المحفوظة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed a typo: removed the extra alif from الاستماراة, which is now الاستمارة.",
+   "pontoon_pk": 12705837,
+   "posted_comment": {
+    "id": 34511,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/sharePanel.ftl",
+   "string_id": "share-panel-os-share-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sharePanel.ftl",
+    "key": [
+     "share-panel-os-share-2"
+    ]
+   },
+   "fids": [
+    "08c1a2feade9"
+   ],
+   "findings": [
+    "The Windows variant uses a verbal noun, while the other variants of the same menu item use the imperative."
+   ],
+   "source": "label: {$sel_1 ->} [windows] Share with Windows… [macos] Share with Mac… [other] Share with…",
+   "original": "شارِك مع…",
+   "text": "شارِك مع…",
+   "full_original": ".label = شارِك مع…",
+   "full_text": ".label = شارِك مع…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Windows variant used the noun مشاركة while the other variants of this label use the imperative. Changed it to شارِك so all platforms read the same.",
+   "pontoon_pk": 12705839,
+   "posted_comment": {
+    "id": 34513,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/sidebar.ftl",
+   "string_id": "expand-sidebar-on-hover",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sidebar.ftl",
+    "key": [
+     "expand-sidebar-on-hover"
+    ]
+   },
+   "fids": [
+    "168e37dbecde"
+   ],
+   "findings": [
+    "عن written for عند (“on hover”)."
+   ],
+   "source": "label: Expand sidebar on hover",
+   "original": "توسيع الشريط عن مرور مؤشر الفأرة",
+   "text": "توسيع الشريط عند مرور مؤشر الفأرة",
+   "full_original": ".label = توسيع الشريط عن مرور مؤشر الفأرة",
+   "full_text": ".label = توسيع الشريط عند مرور مؤشر الفأرة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The preposition عن was used by mistake for عند (\"on hover\"). Corrected it.",
+   "pontoon_pk": 12705840,
+   "posted_comment": {
+    "id": 34514,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/sitePermissions.ftl",
+   "string_id": "site-permissions-unblock-redirect",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sitePermissions.ftl",
+    "key": [
+     "site-permissions-unblock-redirect"
+    ]
+   },
+   "fids": [
+    "3c393316d2b0"
+   ],
+   "findings": [
+    "Imperative “unblock” written إلغِ instead of ألغِ."
+   ],
+   "source": "Unblock third-party redirect…",
+   "original": "إلغِ حظر إعادة التوجيه من جهات خارجية…",
+   "text": "ألغِ حظر إعادة التوجيه من جهات خارجية…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The imperative is spelled with the hamza below the alif (إلغِ). The correct form is ألغِ, which is how it is spelled elsewhere, for example in tab-group-editor-action-ungroup.",
+   "pontoon_pk": 12705841,
+   "posted_comment": {
+    "id": 34515,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/sync.ftl",
+   "string_id": "fxa-menu-send-to-mobile-connect-device",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sync.ftl",
+    "key": [
+     "fxa-menu-send-to-mobile-connect-device"
+    ]
+   },
+   "fids": [
+    "cccdeb7ad556"
+   ],
+   "findings": [
+    "“Connect” written صلّ (which reads as “pray”) instead of صِلْ."
+   ],
+   "source": "Connect a device to send tabs",
+   "original": "صلّ جهاز لإرسال ألسنة",
+   "text": "صِلْ جهاز لإرسال ألسنة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "With a shadda, صلّ reads as \"pray\". Changed it to صِلْ (connect), matching fxa-menu-connect-another-device.",
+   "pontoon_pk": 12705842,
+   "posted_comment": {
+    "id": 34516,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/sync.ftl",
+   "string_id": "sync-setup-verify-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sync.ftl",
+    "key": [
+     "sync-setup-verify-description"
+    ]
+   },
+   "fids": [
+    "9e3bc6b1c8a4"
+   ],
+   "findings": [
+    "Past-tense “a different user was signed in” rendered with the imperative لِج."
+   ],
+   "source": "A different user was previously signed in to sync on this computer. Signing in will merge this browser’s bookmarks, passwords and other settings with { $email }",
+   "original": "لِج مستخدم آخر مسبقًا للمزامنة على هذا الحاسوب. سيؤدي الولوج إلى دمج علامات هذا المتصفح وكلمات السر والإعدادات الأخرى مع { $email }",
+   "text": "وَلَج مستخدم آخر مسبقًا للمزامنة على هذا الحاسوب. سيؤدي الولوج إلى دمج علامات هذا المتصفح وكلمات السر والإعدادات الأخرى مع { $email }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sentence began with the imperative لِج (\"sign in\") instead of reporting that another user had signed in. Changed it to the past tense وَلَج.",
+   "pontoon_pk": 12705843,
+   "posted_comment": {
+    "id": 34517,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/syncedTabs.ftl",
+   "string_id": "synced-tabs-context-open-in-window",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/syncedTabs.ftl",
+    "key": [
+     "synced-tabs-context-open-in-window"
+    ]
+   },
+   "fids": [
+    "dcf7dd6bccb4"
+   ],
+   "findings": [
+    "نافذه misspelled (hāʾ for tāʾ marbūṭa)."
+   ],
+   "source": "accesskey: N\nlabel: Open in New Window",
+   "original": "ح",
+   "text": "ح",
+   "full_original": ".accesskey = ح\n.label = افتح في نافذه جديدة",
+   "full_text": ".accesskey = ح\n.label = افتح في نافذة جديدة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed a typo: نافذه should end in tāʾ marbūṭa (نافذة), as it does everywhere else.",
+   "pontoon_pk": 12705844,
+   "posted_comment": {
+    "id": 34518,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/tabbrowser.ftl",
+   "string_id": "split-view-menuitem-close-both-tabs",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/tabbrowser.ftl",
+    "key": [
+     "split-view-menuitem-close-both-tabs"
+    ]
+   },
+   "fids": [
+    "d8a1324a1b59"
+   ],
+   "findings": [
+    "كلا used with a plural instead of the dual."
+   ],
+   "source": "label: Close Both Tabs",
+   "original": "أغلق كلا الألسنة",
+   "text": "أغلق كلا اللسانين",
+   "full_original": ".label = أغلق كلا الألسنة",
+   "full_text": ".label = أغلق كلا اللسانين",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "كلا must be followed by a dual noun. The plural الألسنة is replaced with the dual اللسانين (both tabs).",
+   "pontoon_pk": 12705847,
+   "posted_comment": {
+    "id": 34521,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/tabbrowser.ftl",
+   "string_id": "tab-context-move-split-view-to-new-group",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/tabbrowser.ftl",
+    "key": [
+     "tab-context-move-split-view-to-new-group"
+    ]
+   },
+   "fids": [
+    "1b91431fdf81"
+   ],
+   "findings": [
+    "Typo منفسم for منقسم in the zero variant."
+   ],
+   "source": "accesskey: G\nlabel: {$splitViewCount ->} [1] Add Split View to New Group [other] Add Split Views to New Group",
+   "original": "ض",
+   "text": "ض",
+   "full_original": ".accesskey = ض\n.label = أضف العروض المنقسمة لمجموعة جديدة",
+   "full_text": ".accesskey = ض\n.label = أضف العروض المنقسمة لمجموعة جديدة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The zero variant has the typo منفسم. It is corrected to منقسم, as in the other variants.",
+   "pontoon_pk": 12705845,
+   "posted_comment": {
+    "id": 34519,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/tabbrowser.ftl",
+   "string_id": "tab-group-editor-action-copy-links",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/tabbrowser.ftl",
+    "key": [
+     "tab-group-editor-action-copy-links"
+    ]
+   },
+   "fids": [
+    "66ff3bee2ee3"
+   ],
+   "findings": [
+    "Typo راوابط for روابط in the zero variant."
+   ],
+   "source": "label: {$linkCount ->} [1] Copy link in group [other] Copy { $linkCount } links in group",
+   "original": "انسخ { $linkCount } رابط في المجموعة",
+   "text": "انسخ { $linkCount } رابط في المجموعة",
+   "full_original": ".label = انسخ { $linkCount } رابط في المجموعة",
+   "full_text": ".label = انسخ { $linkCount } رابط في المجموعة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The zero variant has the typo راوابط. It is corrected to روابط.",
+   "pontoon_pk": 12705846,
+   "posted_comment": {
+    "id": 34520,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/translations.ftl",
+   "string_id": "select-translations-panel-translation-complete-announcement",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/translations.ftl",
+    "key": [
+     "select-translations-panel-translation-complete-announcement"
+    ]
+   },
+   "fids": [
+    "75752a764ea4"
+   ],
+   "findings": [
+    "Gender agreement: اكتمل with the feminine الترجمة."
+   ],
+   "source": "Translation complete",
+   "original": "اكتمل الترجمة",
+   "text": "اكتملت الترجمة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "الترجمة is feminine, so the verb needs to be اكتملت, not اكتمل.",
+   "pontoon_pk": 12705848,
+   "posted_comment": {
+    "id": 34522,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/unifiedExtensions.ftl",
+   "string_id": "unified-extensions-mb-blocklist-warning-single2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/unifiedExtensions.ftl",
+    "key": [
+     "unified-extensions-mb-blocklist-warning-single2"
+    ]
+   },
+   "fids": [
+    "dbf0aff5d12f"
+   ],
+   "findings": [
+    "Typo الامتداداة."
+   ],
+   "source": "heading: { $extensionName } disabled\nmessage: This extension is restricted and has been disabled.\nYou can enable it in settings, but this may be risky.",
+   "original": "{ $extensionName } معطّل",
+   "text": "{ $extensionName } معطّل",
+   "full_original": ".heading = { $extensionName } معطّل\n.message = هذه الامتداداة مقيدة ومعطّلة.\nيمكنك تفعيلها من الإعدادات، ولكن قد ينطوي ذلك على مخاطرة.",
+   "full_text": ".heading = { $extensionName } معطّل\n.message = هذه الامتدادة مقيدة ومعطّلة.\nيمكنك تفعيلها من الإعدادات، ولكن قد ينطوي ذلك على مخاطرة.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "الامتداداة has an extra alif. It is changed to الامتدادة, the spelling used in the next message.",
+   "pontoon_pk": 12705849,
+   "posted_comment": {
+    "id": 34523,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "DE",
+   "file": "browser/browser/unifiedExtensions.ftl",
+   "string_id": "unified-extensions-notice-safe-mode",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/unifiedExtensions.ftl",
+    "key": [
+     "unified-extensions-notice-safe-mode"
+    ]
+   },
+   "fids": [
+    "b0dca9bd3c35",
+    "63d9d969b230"
+   ],
+   "findings": [
+    "Misspelled الإمتدادت and non-agreeing verb عُطِّل.",
+    "“Troubleshoot Mode” rendered differently from the locale's established name."
+   ],
+   "source": "message: All extensions have been disabled by Troubleshoot Mode.",
+   "original": "عُطِّل جميع الإمتدادت بواسطة وضع استكشاف الأخطاء وإصلاحها.",
+   "text": "عُطِّل جميع الامتدادات بواسطة وضع مواجهة الأعطال.",
+   "full_original": ".message = عُطِّل جميع الإمتدادت بواسطة وضع استكشاف الأخطاء وإصلاحها.",
+   "full_text": ".message = عُطِّل جميع الامتدادات بواسطة وضع مواجهة الأعطال.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "الإمتدادت is corrected to الامتدادات. Troubleshoot Mode is changed to وضع مواجهة الأعطال, which is reportedly the name used in menubar.ftl and safeMode.ftl.",
+   "pontoon_pk": 12705850,
+   "posted_comment": {
+    "id": 34524,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/webrtcIndicator.ftl",
+   "string_id": "webrtc-share-browser-warning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/webrtcIndicator.ftl",
+    "key": [
+     "webrtc-share-browser-warning"
+    ]
+   },
+   "fids": [
+    "2f14356bd577"
+   ],
+   "findings": [
+    "Missing possessive suffix: بيانات الخاصة."
+   ],
+   "source": "Only share { -brand-short-name } with sites you trust. Sharing can allow deceptive sites to browse as you and steal your private data.",
+   "original": "لا تشارك { -brand-short-name } إلا مع المواقع التي تثق فيها. يمكن للمشاركة أن تسمح للمواقع المخادعة أن تتصفح باسمك و تسرق بيانات الخاصة.",
+   "text": "لا تشارك { -brand-short-name } إلا مع المواقع التي تثق فيها. يمكن للمشاركة أن تسمح للمواقع المخادعة أن تتصفح باسمك و تسرق بياناتك الخاصة.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Your private data\" is missing the possessive suffix. بيانات الخاصة becomes بياناتك الخاصة, as in the screen-sharing warning.",
+   "pontoon_pk": 12705851,
+   "posted_comment": {
+    "id": 34525,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/browser.properties",
+   "string_id": "serial.shareWithSite",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/browser.properties",
+    "key": [
+     "serial.shareWithSite"
+    ]
+   },
+   "fids": [
+    "2d8615faa0a5"
+   ],
+   "findings": [
+    "“your serial ports” rendered as “the ports of your serial”"
+   ],
+   "source": "Allow %S to access your serial ports?",
+   "original": "سماح لـ %S بالوصول إلى منافذ تسلسلك؟",
+   "text": "سماح لـ %S بالوصول إلى منافذك التسلسلية؟",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "منافذ تسلسلك reads as \"the ports of your serial\". It is changed to منافذك التسلسلية, matching the adjective form المنافذ التسلسلية used in sitePermissions.",
+   "pontoon_pk": 12705852,
+   "posted_comment": {
+    "id": 34526,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/browser.properties",
+   "string_id": "storageAccess4.message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/browser.properties",
+    "key": [
+     "storageAccess4.message"
+    ]
+   },
+   "fids": [
+    "02425307add1"
+   ],
+   "findings": [
+    "Stray “s” glued to the %1$S placeholder output"
+   ],
+   "source": "Allow %1$S to use its cookies on %2$S?",
+   "original": "أتسمح بأن يستعمل %1$Ss كعكاته على %2$S؟",
+   "text": "أتسمح بأن يستعمل %1$S كعكاته على %2$S؟",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "A stray Latin \"s\" after the first placeholder would be attached to the site name. It is removed.",
+   "pontoon_pk": 12705853,
+   "posted_comment": {
+    "id": 34527,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/siteData.properties",
+   "string_id": "clearSiteDataPromptText",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/siteData.properties",
+    "key": [
+     "clearSiteDataPromptText"
+    ]
+   },
+   "fids": [
+    "adbd5ee953ad"
+   ],
+   "findings": [
+    "Typo: «مل» instead of «كل» (all)"
+   ],
+   "source": "Selecting ‘Clear Now’ will clear all cookies and site data stored by %S. This may sign you out of websites and remove offline web content.",
+   "original": "اختيار ’امسح الآن‘ يمسح مل الكعكات و بيانات الموقع التي يحفظها %S. قد يعني هذا خروجك من المواقع و حذف بيانات العمل دون اتصال.",
+   "text": "اختيار ’امسح الآن‘ يمسح كل الكعكات و بيانات الموقع التي يحفظها %S. قد يعني هذا خروجك من المواقع و حذف بيانات العمل دون اتصال.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "مل is a typo for كل (\"all\"). It is corrected.",
+   "pontoon_pk": 12705854,
+   "posted_comment": {
+    "id": 34528,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/custom.properties",
+   "string_id": "REG_APP_DESC",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.properties",
+    "key": [
+     "REG_APP_DESC"
+    ]
+   },
+   "fids": [
+    "74c9385af877"
+   ],
+   "findings": [
+    "“سها” is a typo for “سهلا”."
+   ],
+   "source": "$BrandShortName delivers safe, easy web browsing. A familiar user interface, enhanced security features including protection from online identity theft, and integrated search let you get the most out of the web.",
+   "original": "يوفر $BrandShortName تصفحا سها وآمنا للوِب. واجهة استخدام مألوفة، خصائص أمان محسّنة تشمل الحماية من سرقة الهويّة على الإنترنت، وبحث مضمّن يعطيك أقصى استفادة من الوِب.",
+   "text": "يوفر $BrandShortName تصفحا سهلا وآمنا للوِب. واجهة استخدام مألوفة، خصائص أمان محسّنة تشمل الحماية من سرقة الهويّة على الإنترنت، وبحث مضمّن يعطيك أقصى استفادة من الوِب.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: سها should be سهلا (\"easy\").",
+   "pontoon_pk": 12705855,
+   "posted_comment": {
+    "id": 34529,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/custom.properties",
+   "string_id": "SUMMARY_PAGE_SUBTITLE",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.properties",
+    "key": [
+     "SUMMARY_PAGE_SUBTITLE"
+    ]
+   },
+   "fids": [
+    "a1e5bc98679d"
+   ],
+   "findings": [
+    "“لبدأ” should be “لبدء”."
+   ],
+   "source": "Ready to start installing $BrandShortName",
+   "original": "جاهز لبدأ تثبيت $BrandShortName",
+   "text": "جاهز لبدء تثبيت $BrandShortName",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "After the preposition ل the verbal noun بدء is needed, not the verb بدأ.",
+   "pontoon_pk": 12705856,
+   "posted_comment": {
+    "id": 34530,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/nsisstrings.properties",
+   "string_id": "STUB_BLURB_FIRST2_DEVEDITION",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/nsisstrings.properties",
+    "key": [
+     "STUB_BLURB_FIRST2_DEVEDITION"
+    ]
+   },
+   "fids": [
+    "2753ad105068"
+   ],
+   "findings": [
+    "Stray preposition: “لبناء لشبكة”."
+   ],
+   "source": "Get ready to build for the open web",
+   "original": "استعد لبناء لشبكة مفتوحة",
+   "text": "استعد للبناء لشبكة مفتوحة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "لبناء is in construct form but has no noun after it, so the phrase is ungrammatical. Changed it to للبناء (\"for building\").",
+   "pontoon_pk": 12705857,
+   "posted_comment": {
+    "id": 34531,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/override.properties",
+   "string_id": "Byte",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/override.properties",
+    "key": [
+     "Byte"
+    ]
+   },
+   "fids": [
+    "86b3650980b0"
+   ],
+   "findings": [
+    "“بابت” is a misspelling of بايت (byte)."
+   ],
+   "source": "B",
+   "original": "بابت",
+   "text": "بايت",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Misspelling: بابت should be بايت (byte).",
+   "pontoon_pk": 12705859,
+   "posted_comment": {
+    "id": 34533,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/override.properties",
+   "string_id": "ErrorDecompressing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/override.properties",
+    "key": [
+     "ErrorDecompressing"
+    ]
+   },
+   "fids": [
+    "23c3efa81d61"
+   ],
+   "findings": [
+    "“خطأ عن فك ضغط” should be “خطأ عند فك ضغط”."
+   ],
+   "source": "Error decompressing data! Corrupted installer?",
+   "original": "خطأ عن فك ضغط البيانات! منصِّب تالف؟",
+   "text": "خطأ عند فك ضغط البيانات! منصِّب تالف؟",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Wrong preposition: عن should be عند (\"when\"), as in the similar error string ErrorRegistering.",
+   "pontoon_pk": 12705858,
+   "posted_comment": {
+    "id": 34532,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/updater/updater.ftl",
+   "string_id": "updater-maintenance-service-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/updater/updater.ftl",
+    "key": [
+     "updater-maintenance-service-description"
+    ]
+   },
+   "fids": [
+    "d0cc71eeb4d5"
+   ],
+   "findings": [
+    "The brand \"Mozilla\" is transliterated as \"موزيلا\" in \"Mozilla Firefox\", although the same string keeps it as \"Mozilla\" elsewhere."
+   ],
+   "source": "The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly recommends that you keep this service enabled.",
+   "original": "تضمن «خدمة إدامة Mozilla» حصولك على آخر و آمن نسخة من موزيلا Firefox. إبقاء Firefox مُحدّثا مهم جدا لإبقائك آمنًا على الإنترنت، و تنصح Mozilla بشدة أن تُبقي تلك الخدمة مُفعّلة.",
+   "text": "تضمن «خدمة إدامة Mozilla» حصولك على آخر و آمن نسخة من Mozilla Firefox. إبقاء Firefox مُحدّثا مهم جدا لإبقائك آمنًا على الإنترنت، و تنصح Mozilla بشدة أن تُبقي تلك الخدمة مُفعّلة.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Elsewhere in this string the brand Mozilla is kept in Latin script, so the transliteration موزيلا was changed to match.",
+   "pontoon_pk": 12705860,
+   "posted_comment": {
+    "id": 34534,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/aboutdebugging.ftl",
+   "string_id": "about-debugging-sidebar-item-connect-button-connection-not-responding",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/aboutdebugging.ftl",
+    "key": [
+     "about-debugging-sidebar-item-connect-button-connection-not-responding"
+    ]
+   },
+   "fids": [
+    "2c31d4f1e164"
+   ],
+   "findings": [
+    "Misspelled verb: طالِح is not a word (intended طالِع “check/look at”)."
+   ],
+   "source": "Connection still pending, check for messages on the target browser",
+   "original": "ما زال الاتصال جارٍ، طالِح الرسائل في المتصفح الهدف",
+   "text": "ما زال الاتصال جارٍ، طالِع الرسائل في المتصفح الهدف",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: طالِح should be طالِع (\"check\"), the verb used elsewhere in the devtools strings.",
+   "pontoon_pk": 12705861,
+   "posted_comment": {
+    "id": 34535,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/accessibility.ftl",
+   "string_id": "accessibility-keyboard-issue-tabindex",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/accessibility.ftl",
+    "key": [
+     "accessibility-keyboard-issue-tabindex"
+    ]
+   },
+   "fids": [
+    "52c9b3f5e502"
+   ],
+   "findings": [
+    "Misspelled verb تجّب for تجنّب (“avoid”)."
+   ],
+   "source": "Avoid using <code>tabindex</code> attribute greater than zero. <a>Learn more</a>",
+   "original": "تجّب استعمال صفة <code>tabindex</code> تزيد عن الصفر. <a>اطّلع على المزيد</a>",
+   "text": "تجنّب استعمال صفة <code>tabindex</code> تزيد عن الصفر. <a>اطّلع على المزيد</a>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Misspelling: تجّب should be تجنّب (\"avoid\"), as in the matching string in accessibility.properties.",
+   "pontoon_pk": 12705863,
+   "posted_comment": {
+    "id": 34537,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/accessibility.ftl",
+   "string_id": "accessibility-text-label-issue-iframe",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/accessibility.ftl",
+    "key": [
+     "accessibility-text-label-issue-iframe"
+    ]
+   },
+   "fids": [
+    "a4adc9cc3e4b"
+   ],
+   "findings": [
+    "Missing space between محتوى and the following element name."
+   ],
+   "source": "Use <code>title</code> attribute to describe <span>iframe</span> content. <a>Learn more</a>",
+   "original": "استعمل صفة <code>title</code> لوصف محتوى<span>iframe</span>. <a>اطّلع على المزيد</a>",
+   "text": "استعمل صفة <code>title</code> لوصف محتوى <span>iframe</span>. <a>اطّلع على المزيد</a>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing space between محتوى and the iframe element name, which otherwise show up joined.",
+   "pontoon_pk": 12705862,
+   "posted_comment": {
+    "id": 34536,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/accessibility.properties",
+   "string_id": "accessibility.contrast.annotation.FAIL",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/accessibility.properties",
+    "key": [
+     "accessibility.contrast.annotation.FAIL"
+    ]
+   },
+   "fids": [
+    "ad230ae60491"
+   ],
+   "findings": [
+    "Stray المستوى (“the level”) with no level name, leftover from the AA/AAA strings."
+   ],
+   "source": "Does not meet WCAG standards for accessible text. %S",
+   "original": "لا يتبع معايير WCAG المستوى لإتاحة النصوص. %S",
+   "text": "لا يتبع معايير WCAG لإتاحة النصوص. %S",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the stray word المستوى (\"the level\"). The source names no level here, so the word was left hanging.",
+   "pontoon_pk": 12705865,
+   "posted_comment": {
+    "id": 34539,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/accessibility.properties",
+   "string_id": "accessibility.contrast.large.title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/accessibility.properties",
+    "key": [
+     "accessibility.contrast.large.title"
+    ]
+   },
+   "fids": [
+    "93c1a7d1bb81"
+   ],
+   "findings": [
+    "Misspelled مقاص for مقاس (“size”)."
+   ],
+   "source": "Text is 14 point and bold or larger, or 18 point or larger.",
+   "original": "مقاص النص 14 نقطة وبالنمط العريض أو أكبر، أو 18 نقطة أو أكبر.",
+   "text": "مقاس النص 14 نقطة وبالنمط العريض أو أكبر، أو 18 نقطة أو أكبر.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "مقاص is a misspelling; corrected to مقاس, the form used in other strings such as the flexbox item sizing ones.",
+   "pontoon_pk": 12705864,
+   "posted_comment": {
+    "id": 34538,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-animation-name"
+    ]
+   },
+   "fids": [
+    "e99726eff7d1"
+   ],
+   "findings": [
+    "A hyphen is used where the source and the locale convention use an em dash."
+   ],
+   "source": "{ $name } — CSS Animation",
+   "original": "{ $name } - رسمة CSS متحركة",
+   "text": "{ $name } — رسمة CSS متحركة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen with an em dash, matching the source and the dash used elsewhere in Arabic.",
+   "pontoon_pk": 12705866,
+   "posted_comment": {
+    "id": 34540,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-transition-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-transition-name"
+    ]
+   },
+   "fids": [
+    "648eaf36991f"
+   ],
+   "findings": [
+    "A hyphen is used where the source and the locale convention use an em dash."
+   ],
+   "source": "{ $name } — CSS Transition",
+   "original": "{ $name } - انتقال CSS",
+   "text": "{ $name } — انتقال CSS",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen with an em dash, matching the source and the dash used elsewhere in Arabic.",
+   "pontoon_pk": 12705867,
+   "posted_comment": {
+    "id": 34541,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/components.properties",
+   "string_id": "appErrorBoundary.reloadPanelInfo",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/components.properties",
+    "key": [
+     "appErrorBoundary.reloadPanelInfo"
+    ]
+   },
+   "fids": [
+    "6470d7c56d50"
+   ],
+   "findings": [
+    "Malformed verbal noun لمحُ (should be لمحو)."
+   ],
+   "source": "Close and reopen the toolbox to clear this error.",
+   "original": "أغلق صندوق الأدوات ثم أعد فتحه لمحُ هذا الخطأ.",
+   "text": "أغلق صندوق الأدوات ثم أعد فتحه لمحو هذا الخطأ.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "لمحُ is not a valid form; corrected to لمحو (to clear).",
+   "pontoon_pk": 12705868,
+   "posted_comment": {
+    "id": 34542,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "collapseSources",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "collapseSources"
+    ]
+   },
+   "fids": [
+    "7abc80e51520"
+   ],
+   "findings": [
+    "Dual noun in the wrong case after a transitive verb (لوحتا instead of لوحتي)."
+   ],
+   "source": "Collapse Sources and Outline panes",
+   "original": "اطوِ لوحتا المصادر والمخطّط",
+   "text": "اطوِ لوحتَي المصادر والمخطّط",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "As the object of اطوِ the dual must be لوحتَي, not the nominative لوحتا.",
+   "pontoon_pk": 12705869,
+   "posted_comment": {
+    "id": 34543,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "expandSources",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "expandSources"
+    ]
+   },
+   "fids": [
+    "b31b2bfac8da"
+   ],
+   "findings": [
+    "Dual noun in the wrong case after a transitive verb (لوحتا instead of لوحتي)."
+   ],
+   "source": "Expand Sources and Outline panes",
+   "original": "وسّع لوحتا المصادر والمخطّط",
+   "text": "وسّع لوحتَي المصادر والمخطّط",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "As the object of وسّع the dual must be لوحتَي, not the nominative لوحتا.",
+   "pontoon_pk": 12705870,
+   "posted_comment": {
+    "id": 34544,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "pauseOnCaughtExceptionsItem",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "pauseOnCaughtExceptionsItem"
+    ]
+   },
+   "fids": [
+    "6bdad8152743"
+   ],
+   "findings": [
+    "Preposition typo عن for عند (“pause on”)."
+   ],
+   "source": "Pause on caught exceptions",
+   "original": "ألبِث عن الاستثناءات المُلتقطة",
+   "text": "ألبِث عند الاستثناءات المُلتقطة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "عن changes the meaning; corrected to عند as in the other “pause on” strings.",
+   "pontoon_pk": 12705871,
+   "posted_comment": {
+    "id": 34545,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/inspector.ftl",
+   "string_id": "markup-context-menu-edit-as-mathml",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.ftl",
+    "key": [
+     "markup-context-menu-edit-as-mathml"
+    ]
+   },
+   "fids": [
+    "ab5b0710e788"
+   ],
+   "findings": [
+    "The space in this label is in the wrong place, so the tatweel (ـ) stands alone and is joined directly to \"MathML\"."
+   ],
+   "source": "accesskey: E\nlabel: Edit As MathML",
+   "original": "ح",
+   "text": "ح",
+   "full_original": ".accesskey = ح\n.label = حرّر ك ـ‍MathML",
+   "full_text": ".accesskey = ح\n.label = حرّر كـ MathML",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The tatweel was detached from ك and glued to MathML; moved the space so it reads كـ MathML, like the SVG label.",
+   "pontoon_pk": 12705872,
+   "posted_comment": {
+    "id": 34546,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/layout.properties",
+   "string_id": "flexbox.itemSizing.setToShrink",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/layout.properties",
+    "key": [
+     "flexbox.itemSizing.setToShrink"
+    ]
+   },
+   "fids": [
+    "3c9ed2aa23ba"
+   ],
+   "findings": [
+    "Missing ي in the subjunctive verb (لتقلّص instead of ليتقلّص)."
+   ],
+   "source": "Item was set to shrink.",
+   "original": "ضُبط العنصر لتقلّص.",
+   "text": "ضُبط العنصر ليتقلّص.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Missing ي in the verb; corrected to ليتقلّص as in the related not-set-to-shrink string.",
+   "pontoon_pk": 12705873,
+   "posted_comment": {
+    "id": 34547,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/styleeditor.ftl",
+   "string_id": "styleeditor-no-stylesheet-tip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/styleeditor.ftl",
+    "key": [
+     "styleeditor-no-stylesheet-tip"
+    ]
+   },
+   "fids": [
+    "0bd3bec59bb3"
+   ],
+   "findings": [
+    "Missing space between the link text and the following word."
+   ],
+   "source": "Perhaps you’d like to <a data-l10n-name=\"append-new-stylesheet\">append a new style sheet</a>?",
+   "original": "أترغب في <a data-l10n-name=\"append-new-stylesheet\">إلحاق صفحة طُرز</a>بها؟",
+   "text": "أترغب في <a data-l10n-name=\"append-new-stylesheet\">إلحاق صفحة طُرز</a> بها؟",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added a space after the link so طُرز and بها are not rendered joined.",
+   "pontoon_pk": 12705874,
+   "posted_comment": {
+    "id": 34548,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/styleeditor.properties",
+   "string_id": "error-load",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/styleeditor.properties",
+    "key": [
+     "error-load"
+    ]
+   },
+   "fids": [
+    "6a62933448e2"
+   ],
+   "findings": [
+    "Shadda on the wrong letter: تعّذر instead of تعذّر."
+   ],
+   "source": "Style sheet could not be loaded.",
+   "original": "تعّذر تحميل صفحة الطُرز.",
+   "text": "تعذّر تحميل صفحة الطُرز.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The shadda is on the wrong letter. The verb is spelled تعذّر, as in other strings such as storage-idb-delete-error.",
+   "pontoon_pk": 12705875,
+   "posted_comment": {
+    "id": 34549,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/styleeditor.properties",
+   "string_id": "error-save",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/styleeditor.properties",
+    "key": [
+     "error-save"
+    ]
+   },
+   "fids": [
+    "81e2a3936eee"
+   ],
+   "findings": [
+    "Shadda on the wrong letter: تعّذر instead of تعذّر."
+   ],
+   "source": "Style sheet could not be saved.",
+   "original": "تعّذر حفظ صفحة الطُرز.",
+   "text": "تعذّر حفظ صفحة الطُرز.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The shadda is on the wrong letter. The verb is spelled تعذّر, as elsewhere in the tree.",
+   "pontoon_pk": 12705876,
+   "posted_comment": {
+    "id": 34550,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-not-display-block-on-floated-fix",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-not-display-block-on-floated-fix"
+    ]
+   },
+   "fids": [
+    "3d94a26bcc5a"
+   ],
+   "findings": [
+    "Missing space between إضافة and the following code span."
+   ],
+   "source": "Try removing <strong>float</strong> or adding <strong>display:block</strong>. { learn-more }",
+   "original": "جرّب إمّا إزالة <strong>float</strong> أو إضافة<strong>display:block</strong>. { learn-more }",
+   "text": "جرّب إمّا إزالة <strong>float</strong> أو إضافة <strong>display:block</strong>. { learn-more }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "There is no space between إضافة and the code span that follows. This edit adds one.",
+   "pontoon_pk": 12705877,
+   "posted_comment": {
+    "id": 34551,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-font-face-descriptor",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-font-face-descriptor"
+    ]
+   },
+   "fids": [
+    "fad6445a2835"
+   ],
+   "findings": [
+    "There is no space between 'الواصف' and the quoted snippet."
+   ],
+   "source": "Unknown descriptor ‘{ $snippet }’ in @font-face rule.",
+   "original": "الواصف’{ $snippet }‘ في قاعدة ‪@font-face‬ غير معروف.",
+   "text": "الواصف ’{ $snippet }‘ في قاعدة ‪@font-face‬ غير معروف.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "There is no space between الواصف and the quoted snippet. This edit adds one.",
+   "pontoon_pk": 12705878,
+   "posted_comment": {
+    "id": 34552,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "security/manager/security/pipnss/pipnss.ftl",
+   "string_id": "pipnss-fips140-token-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/pipnss/pipnss.ftl",
+    "key": [
+     "pipnss-fips140-token-description"
+    ]
+   },
+   "fids": [
+    "e73768a7a4e5"
+   ],
+   "findings": [
+    "Missing space between the word and the opening parenthesis."
+   ],
+   "source": "Software Security Device (FIPS)",
+   "original": "جهاز أمن برمجي(FIPS)",
+   "text": "جهاز أمن برمجي (FIPS)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "There is no space between برمجي and (FIPS). This edit adds one, as in the source.",
+   "pontoon_pk": 12705879,
+   "posted_comment": {
+    "id": 34553,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/chrome/mozapps/profile/profileSelection.properties",
+   "string_id": "pleaseSelect",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/chrome/mozapps/profile/profileSelection.properties",
+    "key": [
+     "pleaseSelect"
+    ]
+   },
+   "fids": [
+    "e68bf94b2dc5"
+   ],
+   "findings": [
+    "\"to begin\" is misspelled."
+   ],
+   "source": "Please select a profile to begin %S, or create a new profile.",
+   "original": "رجاءً اختر ملفّا شخصيا لبدأ %S، أو أنشئ ملفّا شخصيا جديدا.",
+   "text": "رجاءً اختر ملفّا شخصيا لبدء %S، أو أنشئ ملفّا شخصيا جديدا.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "After لـ the verbal noun is spelled بدء, not بدأ.",
+   "pontoon_pk": 12705880,
+   "posted_comment": {
+    "id": 34554,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/crashreporter/crashreporter.ftl",
+   "string_id": "crashreporter-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/crashreporter/crashreporter.ftl",
+    "key": [
+     "crashreporter-error"
+    ]
+   },
+   "fids": [
+    "429e4b9c33d9"
+   ],
+   "findings": [
+    "\"the crash\" is written with a broken ligature character instead of الانهيار, and the conjunction in \"had a problem and crashed\" is missing."
+   ],
+   "source": "{ -brand-short-name } had a problem and crashed. Unfortunately, the crash reporter is unable to submit a report for this crash.",
+   "original": "واجه { -brand-short-name } مشكلةً انهار. للأسف، لا يستطيع مُبلّغ ﻹنهيار إرسال تقرير عن هذا ﻹنهيار.",
+   "text": "واجه { -brand-short-name } مشكلةً وانهار. للأسف، لا يستطيع مُبلّغ الانهيار إرسال تقرير عن هذا الانهيار.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The word الانهيار was written with a single display-form character (ﻹ) where the letters الا should be. Both occurrences are fixed, and the missing و in \"had a problem and crashed\" is added.",
+   "pontoon_pk": 12705881,
+   "posted_comment": {
+    "id": 34555,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "detail-contributions-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "detail-contributions-button"
+    ]
+   },
+   "fids": [
+    "d4728d1bfe97"
+   ],
+   "findings": [
+    "Typo in the tooltip: \"بتطويل\" (lengthening) instead of \"بتطوير\" (development)."
+   ],
+   "source": "(value): Contribute\naccesskey: C\ntitle: Contribute to the development of this add-on",
+   "original": "ساهِم",
+   "text": "ساهِم",
+   "full_original": "ساهِم\n.accesskey = س\n.title = ساهِم بتطويل هذه الإضافة",
+   "full_text": "ساهِم\n.accesskey = س\n.title = ساهِم بتطوير هذه الإضافة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo in the tooltip: \"بتطويل\" (lengthening) should be \"بتطوير\" (development).",
+   "pontoon_pk": 12705882,
+   "posted_comment": {
+    "id": 34556,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "details-notification-hard-blocked-other",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "details-notification-hard-blocked-other"
+    ]
+   },
+   "fids": [
+    "28a81f0ac23b"
+   ],
+   "findings": [
+    "Gender agreement: the pronoun in \"انتهاكه\" is masculine while the subject \"هذه الإضافة\" is feminine."
+   ],
+   "source": "message: This add-on is blocked for violating Mozilla’s policies and has been disabled.",
+   "original": "حُظرت هذه الإضافة بسبب انتهاكه لسياسات Mozilla وعُطّلت.",
+   "text": "حُظرت هذه الإضافة بسبب انتهاكها لسياسات Mozilla وعُطّلت.",
+   "full_original": ".message = حُظرت هذه الإضافة بسبب انتهاكه لسياسات Mozilla وعُطّلت.",
+   "full_text": ".message = حُظرت هذه الإضافة بسبب انتهاكها لسياسات Mozilla وعُطّلت.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The pronoun in \"انتهاكه\" is masculine but refers to the feminine \"الإضافة\". Changed it to \"انتهاكها\".",
+   "pontoon_pk": 12705885,
+   "posted_comment": {
+    "id": 34559,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "discopane-intro3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "discopane-intro3"
+    ]
+   },
+   "fids": [
+    "156a0a10d61e"
+   ],
+   "findings": [
+    "Spelling: \"الإمتدادات\" with hamzat qaṭʿ instead of \"الامتدادات\"."
+   ],
+   "source": "Extensions and themes let you customize { -brand-product-name }. They can boost privacy,\nenhance productivity, improve media, change the way { -brand-product-name } looks, and\nso much more. These small software programs are often developed by a third party. Here’s\na selection Firefox <a data-l10n-name=\"learn-more-trigger\">recommends</a> for\nexceptional security, performance, and functionality.",
+   "original": "تتيح لك الإمتدادات والسمات تخصيص { -brand-product-name }. فهي تعزز الخصوصية،\nوتزيد الإنتاجية، وتحسن جودة الوسائط، وتغير مظهر { -brand-product-name }،\nوغير ذلك الكثير.\nغالبًا ما تُطوِّر هذه البرامج الصغيرة بواسطة جهات خارجية. إليك\nمجموعة مختارة يوصي بها فايرفوكس <a data-l10n-name=\"learn-more-trigger\">لأمان وأداء ووظائف استثنائية.</a>",
+   "text": "تتيح لك الامتدادات والسمات تخصيص { -brand-product-name }. فهي تعزز الخصوصية،\nوتزيد الإنتاجية، وتحسن جودة الوسائط، وتغير مظهر { -brand-product-name }،\nوغير ذلك الكثير.\nغالبًا ما تُطوِّر هذه البرامج الصغيرة بواسطة جهات خارجية. إليك\nمجموعة مختارة يوصي بها فايرفوكس <a data-l10n-name=\"learn-more-trigger\">لأمان وأداء ووظائف استثنائية.</a>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"الإمتدادات\" is misspelled with a hamza. It is spelled \"الامتدادات\" everywhere else in this file.",
+   "pontoon_pk": 12705884,
+   "posted_comment": {
+    "id": 34558,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "extensions-warning-imported-addons2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "extensions-warning-imported-addons2"
+    ]
+   },
+   "fids": [
+    "2cbe65b880f4"
+   ],
+   "findings": [
+    "Wrong imperative form \"إنهي\" (misspelled / feminine) where the locale uses the masculine imperative \"أنهِ\"."
+   ],
+   "source": "message: Please finalize the installation of extensions that were imported to { -brand-short-name }.",
+   "original": "رجاءً إنهي تثبيت الامتدادات التي استوردت إلى { -brand-short-name }.",
+   "text": "رجاءً أنهِ تثبيت الامتدادات التي استوردت إلى { -brand-short-name }.",
+   "full_original": ".message = رجاءً إنهي تثبيت الامتدادات التي استوردت إلى { -brand-short-name }.",
+   "full_text": ".message = رجاءً أنهِ تثبيت الامتدادات التي استوردت إلى { -brand-short-name }.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"إنهي\" has the wrong hamza and uses the feminine form. Changed it to the masculine imperative \"أنهِ\", the form used for the user elsewhere in the file.",
+   "pontoon_pk": 12705883,
+   "posted_comment": {
+    "id": 34557,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutPDF.ftl",
+   "string_id": "about-pdf-dropzone-invalid-file",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutPDF.ftl",
+    "key": [
+     "about-pdf-dropzone-invalid-file"
+    ]
+   },
+   "fids": [
+    "7f17f2548ab6"
+   ],
+   "findings": [
+    "Missing definite article after the preposition: \"لاستمرار\" should be \"للاستمرار\"."
+   ],
+   "source": "This file isn’t supported. Choose a PDF to continue.",
+   "original": "هذا الملف غير مدعوم. اختر ملف PDF لاستمرار.",
+   "text": "هذا الملف غير مدعوم. اختر ملف PDF للاستمرار.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The definite article is missing: \"لاستمرار\" should be \"للاستمرار\".",
+   "pontoon_pk": 12705886,
+   "posted_comment": {
+    "id": 34560,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutProfiles.ftl",
+   "string_id": "profiles-localdir",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutProfiles.ftl",
+    "key": [
+     "profiles-localdir"
+    ]
+   },
+   "fids": [
+    "69fb2bed09aa"
+   ],
+   "findings": [
+    "Spelling: \"الملجد\" instead of \"المجلد\" (folder)."
+   ],
+   "source": "Local Directory",
+   "original": "الملجد المحلي",
+   "text": "المجلد المحلي",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Two letters are swapped: \"الملجد\" should be \"المجلد\", as spelled in profiles-rootdir.",
+   "pontoon_pk": 12705888,
+   "posted_comment": {
+    "id": 34562,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutProfiles.ftl",
+   "string_id": "profiles-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutProfiles.ftl",
+    "key": [
+     "profiles-subtitle"
+    ]
+   },
+   "fids": [
+    "00339336bd52"
+   ],
+   "findings": [
+    "Spelling: \"إداراة\" instead of \"إدارة\"."
+   ],
+   "source": "This page helps you to manage your profiles. Each profile is a separate world which contains separate history, bookmarks, settings and add-ons.",
+   "original": "تساعدك هذه الصفحة في إداراة لاحاتك. كل لاحة هي عالم بذاته يحتوي تأريخًا و علامات و إضافات منفصلة.",
+   "text": "تساعدك هذه الصفحة في إدارة لاحاتك. كل لاحة هي عالم بذاته يحتوي تأريخًا و علامات و إضافات منفصلة.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling: \"إداراة\" has an extra alif. The correct word is \"إدارة\".",
+   "pontoon_pk": 12705887,
+   "posted_comment": {
+    "id": 34561,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutThirdParty.ftl",
+   "string_id": "third-party-icon-warning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutThirdParty.ftl",
+    "key": [
+     "third-party-icon-warning"
+    ]
+   },
+   "fids": [
+    "1c1b944f83ab"
+   ],
+   "findings": [
+    "Spelling: \"إنهار\" written with hamzat qaṭʿ instead of \"انهار\"."
+   ],
+   "source": "alt: { -brand-short-name } crashed in code from this module\ntitle: { -brand-short-name } crashed in code from this module",
+   "original": "إنهار { -brand-short-name } برمجيا بسبب هذه الوحدة",
+   "text": "انهار { -brand-short-name } برمجيا بسبب هذه الوحدة",
+   "full_original": ".alt = إنهار { -brand-short-name } برمجيا بسبب هذه الوحدة\n.title = إنهار { -brand-short-name } برمجيا بسبب هذه الوحدة",
+   "full_text": ".alt = انهار { -brand-short-name } برمجيا بسبب هذه الوحدة\n.title = انهار { -brand-short-name } برمجيا بسبب هذه الوحدة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"إنهار\" should be written without the hamza (\"انهار\"), because it is a form VII verb. Fixed in both the alt text and the title.",
+   "pontoon_pk": 12705889,
+   "posted_comment": {
+    "id": 34563,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebauthn.ftl",
+   "string_id": "about-webauthn-results-cancelled-by-user-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebauthn.ftl",
+    "key": [
+     "about-webauthn-results-cancelled-by-user-error"
+    ]
+   },
+   "fids": [
+    "b8085a919839"
+   ],
+   "findings": [
+    "Gender agreement: masculine verb \"ألغِيَ\" with the feminine subject \"العملية\"."
+   ],
+   "source": "Error: Operation has been canceled by the user.",
+   "original": "خطأ: ألغِيَ العملية من قبل المستخدم.",
+   "text": "خطأ: أُلغيت العملية من قبل المستخدم.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The verb \"ألغِيَ\" is masculine but its subject \"العملية\" is feminine. Changed the verb to \"أُلغيت\".",
+   "pontoon_pk": 12705890,
+   "posted_comment": {
+    "id": 34564,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+   "string_id": "contentanalysis-block-dialog-body-download-file",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+    "key": [
+     "contentanalysis-block-dialog-body-download-file"
+    ]
+   },
+   "fids": [
+    "1b0c51ed4bad"
+   ],
+   "findings": [
+    "\"your administrator\" is garbled into a non-word."
+   ],
+   "source": "Under your organization’s data protection policies, you’re not permitted to download the file “{ $filename }”. Contact your administrator for more info.",
+   "original": "وفقًا لسياسات حماية البيانات الخاصة بمنظّمتك، لا يُسمح لك بتنزيل الملف \"{ $filename }\". تواصل مع ديرك النظام لمزيد من المعلومات.",
+   "text": "وفقًا لسياسات حماية البيانات الخاصة بمنظّمتك، لا يُسمح لك بتنزيل الملف \"{ $filename }\". تواصل مع مسؤول النظام لمزيد من المعلومات.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"ديرك\" is a garbled word. Replaced it with \"مسؤول النظام\", which the parallel string contentanalysis-block-dialog-body-print uses.",
+   "pontoon_pk": 12705891,
+   "posted_comment": {
+    "id": 34565,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+   "string_id": "contentanalysis-block-dialog-body-print",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+    "key": [
+     "contentanalysis-block-dialog-body-print"
+    ]
+   },
+   "fids": [
+    "cdc3b361e3d3"
+   ],
+   "findings": [
+    "\"document\" is misspelled."
+   ],
+   "source": "Under your organization’s data protection policies, you’re not permitted to print this document. Contact your administrator for more info.",
+   "original": "وفقًا لسياسات حماية البيانات الخاصة بمنظّمتك، لا يُسمح لك بطباعة هذا المستد. تواصل مع مسؤول النظام لمزيد من المعلومات.",
+   "text": "وفقًا لسياسات حماية البيانات الخاصة بمنظّمتك، لا يُسمح لك بطباعة هذا المستند. تواصل مع مسؤول النظام لمزيد من المعلومات.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: المستد is missing a ن; corrected to المستند.",
+   "pontoon_pk": 12705892,
+   "posted_comment": {
+    "id": 34566,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+   "string_id": "contentanalysis-inprogress-quit-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+    "key": [
+     "contentanalysis-inprogress-quit-message"
+    ]
+   },
+   "fids": [
+    "5f979fb40d8d"
+   ],
+   "findings": [
+    "The conditional \"If you quit\" is dropped, so the sentence reads as a statement that the user already quit."
+   ],
+   "source": "Several actions are in progress. If you quit { -brand-shorter-name }, these actions will not be completed.",
+   "original": "هناك عِدة إجراءات جارية. أنهيت { -brand-shorter-name }، فلن تكتمل هذه الإجراءات.",
+   "text": "هناك عِدة إجراءات جارية. إن أنهيت { -brand-shorter-name }، فلن تكتمل هذه الإجراءات.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The conditional \"If\" was missing, so the sentence said the user already quit; added إن before أنهيت.",
+   "pontoon_pk": 12705893,
+   "posted_comment": {
+    "id": 34567,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/cspErrors.ftl",
+   "string_id": "csp-error-missing-host",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/cspErrors.ftl",
+    "key": [
+     "csp-error-missing-host"
+    ]
+   },
+   "fids": [
+    "60a2a3acbb07"
+   ],
+   "findings": [
+    "\"protocol\" is misspelled."
+   ],
+   "source": "{ $scheme }: protocol requires a host in ‘{ $directive }’ directives",
+   "original": "‏{ $scheme }: يتطلب البروتكول مستضيفا في توجيهات ’{ $directive }‘",
+   "text": "‏{ $scheme }: يتطلب البروتوكول مستضيفا في توجيهات ’{ $directive }‘",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: البروتكول is missing a و; corrected to البروتوكول, the spelling used in csp-error-illegal-protocol.",
+   "pontoon_pk": 12705894,
+   "posted_comment": {
+    "id": 34568,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/extensionPermissions.ftl",
+   "string_id": "webext-perms-description-data-long-technicalAndInteraction",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/extensionPermissions.ftl",
+    "key": [
+     "webext-perms-description-data-long-technicalAndInteraction"
+    ]
+   },
+   "fids": [
+    "0b56df952bde"
+   ],
+   "findings": [
+    "Misspelling of \"extension\" in \"extension developer\"."
+   ],
+   "source": "Share technical and interaction data with extension developer",
+   "original": "شارك البيانات التقنية والتفاعلية مع مطوِّر الامتدادة",
+   "text": "شارك البيانات التقنية والتفاعلية مع مطوِّر الامتداد",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: الامتدادة is not a word; corrected to الامتداد, as in the sibling strings.",
+   "pontoon_pk": 12705895,
+   "posted_comment": {
+    "id": 34569,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/extensions.ftl",
+   "string_id": "webext-site-perms-header-unsigned-with-perms",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/extensions.ftl",
+    "key": [
+     "webext-site-perms-header-unsigned-with-perms"
+    ]
+   },
+   "fids": [
+    "00548cf2d139"
+   ],
+   "findings": [
+    "\"your private information\" is missing its possessive suffix."
+   ],
+   "source": "Add { $extension }? This extension is unverified. Malicious extensions can steal your private information or compromise your computer. Only add it if you trust the source. This extension grants the following capabilities to { $hostname }:",
+   "original": "أتريد إضافة { $extension }؟ لم يُتحقق من هذا الامتداد. تستطيع الامتدادات الخبيثة سرقة بيانات الخاصة أو تعريض حاسوبك للخطر. لا تُضفه إلا إن كنت تثق في مصدره. سيمنح هذا الامتداد الموقع { $hostname } الميزات الآتية:",
+   "text": "أتريد إضافة { $extension }؟ لم يُتحقق من هذا الامتداد. تستطيع الامتدادات الخبيثة سرقة بياناتك الخاصة أو تعريض حاسوبك للخطر. لا تُضفه إلا إن كنت تثق في مصدره. سيمنح هذا الامتداد الموقع { $hostname } الميزات الآتية:",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"your private information\" was missing its possessive suffix; changed بيانات to بياناتك.",
+   "pontoon_pk": 12705896,
+   "posted_comment": {
+    "id": 34570,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/processTypes.ftl",
+   "string_id": "process-type-utility-actor-windows-utils",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/processTypes.ftl",
+    "key": [
+     "process-type-utility-actor-windows-utils"
+    ]
+   },
+   "fids": [
+    "d52d0863e9ce"
+   ],
+   "findings": [
+    "\"Windows\" is misspelled in the transliteration."
+   ],
+   "source": "Utility Windows Utils",
+   "original": "أدوات مساعدة لنظام التشغيل ونيدوز",
+   "text": "أدوات مساعدة لنظام التشغيل ويندوز",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: transposed letters in ونيدوز; corrected to ويندوز, as in the next string.",
+   "pontoon_pk": 12705897,
+   "posted_comment": {
+    "id": 34571,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-list-item",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-list-item"
+    ]
+   },
+   "fids": [
+    "07e257143326"
+   ],
+   "findings": [
+    "Hyphen used as separator instead of the em dash used in the source and locale convention."
+   ],
+   "source": "tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’",
+   "original": "الملفّ الشخصي: ’{ $name }‘ - المسار: ’{ $path }‘",
+   "text": "الملفّ الشخصي: ’{ $name }‘ — المسار: ’{ $path }‘",
+   "full_original": ".tooltiptext = الملفّ الشخصي: ’{ $name }‘ - المسار: ’{ $path }‘",
+   "full_text": ".tooltiptext = الملفّ الشخصي: ’{ $name }‘ — المسار: ’{ $path }‘",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen separator with an em dash, matching the source and the locale's dash usage.",
+   "pontoon_pk": 12705898,
+   "posted_comment": {
+    "id": 34572,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/intl/languageNames.ftl",
+   "string_id": "language-name-uk",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/intl/languageNames.ftl",
+    "key": [
+     "language-name-uk"
+    ]
+   },
+   "fids": [
+    "1fb616d2f4ef"
+   ],
+   "findings": [
+    "Ukrainian is misspelled and left in masculine form."
+   ],
+   "source": "Ukrainian",
+   "original": "الأكراني",
+   "text": "الأوكرانية",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Misspelled and in the masculine form; corrected to الأوكرانية, matching the feminine form of the other language names.",
+   "pontoon_pk": 12705899,
+   "posted_comment": {
+    "id": 34573,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/intl/regionNames.ftl",
+   "string_id": "region-name-ua",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/intl/regionNames.ftl",
+    "key": [
+     "region-name-ua"
+    ]
+   },
+   "fids": [
+    "223242783809"
+   ],
+   "findings": [
+    "Ukraine is misspelled."
+   ],
+   "source": "Ukraine",
+   "original": "أكرانيا",
+   "text": "أوكرانيا",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: the و is missing; corrected to أوكرانيا.",
+   "pontoon_pk": 12705900,
+   "posted_comment": {
+    "id": 34574,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "certerror-mitm-what-can-you-do-about-it-corporate",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "certerror-mitm-what-can-you-do-about-it-corporate"
+    ]
+   },
+   "fids": [
+    "124f37701a8d"
+   ],
+   "findings": [
+    "\"If you are\" is misspelled."
+   ],
+   "source": "If you are on a corporate network, you can contact your IT department.",
+   "original": "إن كت في شبكة في شركة، فيمكنك مراسلة قسم تقنية المعلومات فيها.",
+   "text": "إن كنت في شبكة في شركة، فيمكنك مراسلة قسم تقنية المعلومات فيها.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: كت corrected to كنت.",
+   "pontoon_pk": 12705902,
+   "posted_comment": {
+    "id": 34576,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "certerror-sts-page-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "certerror-sts-page-title"
+    ]
+   },
+   "fids": [
+    "0c4421b23f20"
+   ],
+   "findings": [
+    "Ungrammatical jussive form in \"Did Not Connect\"."
+   ],
+   "source": "Did Not Connect: Potential Security Issue",
+   "original": "لم يجري الاتصال: مشكلة أمنية محتملة",
+   "text": "لم يجرِ الاتصال: مشكلة أمنية محتملة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "After لم the verb takes the jussive form, so يجري becomes يجرِ.",
+   "pontoon_pk": 12705901,
+   "posted_comment": {
+    "id": 34575,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "sec-error-inadequate-key-usage",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "sec-error-inadequate-key-usage"
+    ]
+   },
+   "fids": [
+    "4d96c7d04c71"
+   ],
+   "findings": [
+    "\"certificate\" is misspelled."
+   ],
+   "source": "Certificate key usage inadequate for attempted operation.",
+   "original": "استخدام مفتاح الشهاجة غير كاف لعملية المجرّبة.",
+   "text": "استخدام مفتاح الشهادة غير كاف للعملية المجرّبة.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixes the typo الشهاجة → الشهادة, and adds the definite article (لعملية → للعملية) so it agrees with المجرّبة.",
+   "pontoon_pk": 12705903,
+   "posted_comment": {
+    "id": 34577,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "sec-error-locked-password",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "sec-error-locked-password"
+    ]
+   },
+   "fids": [
+    "40c22255724b"
+   ],
+   "findings": [
+    "\"password\" is misspelled."
+   ],
+   "source": "The password is locked.",
+   "original": "كلمة الصر مقفلة.",
+   "text": "كلمة السر مقفلة.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: الصر should be السر (password).",
+   "pontoon_pk": 12705904,
+   "posted_comment": {
+    "id": 34578,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/passwordmgr/passwordmgr.ftl",
+   "string_id": "password-manager-select-username",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/passwordmgr/passwordmgr.ftl",
+    "key": [
+     "password-manager-select-username"
+    ]
+   },
+   "fids": [
+    "bf889610e8f5"
+   ],
+   "findings": [
+    "\"data\" is misspelled."
+   ],
+   "source": "Select which login to update:",
+   "original": "اختر أي بينات ولوج ستُحدّث",
+   "text": "اختر أي بيانات ولوج ستُحدّث",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: بينات should be بيانات.",
+   "pontoon_pk": 12705905,
+   "posted_comment": {
+    "id": 34579,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-editor-undo-bar-message-highlight",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-editor-undo-bar-message-highlight"
+    ]
+   },
+   "fids": [
+    "323b47868cbd"
+   ],
+   "findings": [
+    "\"highlight\" is misspelled."
+   ],
+   "source": "Highlight removed",
+   "original": "أُزِيل البرز",
+   "text": "أُزِيل الإبراز",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: البرز should be الإبراز, the form used in pdfjs-editor-remove-highlight-button.",
+   "pontoon_pk": 12705907,
+   "posted_comment": {
+    "id": 34581,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-password-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-password-label"
+    ]
+   },
+   "fids": [
+    "025a79d8a2fd"
+   ],
+   "findings": [
+    "Stray preposition makes the sentence ungrammatical."
+   ],
+   "source": "Enter the password to open this PDF file.",
+   "original": "أدخل لكلمة السر لفتح هذا الملف.",
+   "text": "أدخل كلمة السر لفتح هذا الملف.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removes the extra لـ before كلمة السر, since أدخل takes a direct object.",
+   "pontoon_pk": 12705906,
+   "posted_comment": {
+    "id": 34580,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/webauthnDialog.ftl",
+   "string_id": "webauthn-pin-auth-blocked-prompt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/webauthnDialog.ftl",
+    "key": [
+     "webauthn-pin-auth-blocked-prompt"
+    ]
+   },
+   "fids": [
+    "0b2e6755aed9"
+   ],
+   "findings": [
+    "\"authentication\" is misspelled."
+   ],
+   "source": "User verification failed on { $hostname }. There were too many failed attempts in a row and PIN authentication has been temporarily blocked. Your device needs a power cycle (unplug and re-insert).",
+   "original": "فشل التحقق من المستخدم على { $hostname }. كانت هناك محاولات فاشلة كثيرة متتالية، وحُظر استثاق رقم التعريف الشخصي (PIN) مؤقتًا. يحتاج جهازك إلى إعادة تشغيل (فصله وإعادة توصيله).",
+   "text": "فشل التحقق من المستخدم على { $hostname }. كانت هناك محاولات فاشلة كثيرة متتالية، وحُظر استيثاق رقم التعريف الشخصي (PIN) مؤقتًا. يحتاج جهازك إلى إعادة تشغيل (فصله وإعادة توصيله).",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: استثاق should be استيثاق (authentication).",
+   "pontoon_pk": 12705908,
+   "posted_comment": {
+    "id": 34582,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

@@ -1031,6 +1031,1786 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "browser/browser/aiFeatures.ftl",
+   "string_id": "ai-window-delete-all-memories-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiFeatures.ftl",
+    "key": [
+     "ai-window-delete-all-memories-message"
+    ]
+   },
+   "fids": [
+    "588c74094070"
+   ],
+   "findings": [
+    "The quotation marks around the option name don't match: an opening curly quote is used where the closing one should be."
+   ],
+   "source": "Existing memories will be deleted. If you don’t want any new memories created, uncheck the options to “Learn from…” in { -smart-window-brand-name } settings.",
+   "original": "将删除现有记忆。若不希望再形成新记忆，请在{ -smart-window-brand-name }设置中取消勾选“学习“选项。",
+   "text": "将删除现有记忆。若不希望再形成新记忆，请在{ -smart-window-brand-name }设置中取消勾选“学习”选项。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The closing quotation mark after 学习 was an opening quote “; changed it to ”.",
+   "pontoon_pk": 12707358,
+   "posted_comment": {
+    "id": 35866,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "refresh-unused-profile-infobar-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "refresh-unused-profile-infobar-message"
+    ]
+   },
+   "fids": [
+    "65415f52980e"
+   ],
+   "findings": [
+    "Uses informal 你 instead of the locale's formal 您, inconsistent with the parallel string refresh-reinstalled-profile-infobar-message."
+   ],
+   "source": "It looks like you haven’t started { -brand-short-name } in a while. Do you want to clean it up for a fresh, like-new experience? And by the way, welcome back!",
+   "original": "看起来你有一段时间没有打开 { -brand-short-name } 了。是否要清理一下配置文件以获得近乎全新的体验？顺便说一句，欢迎回来！",
+   "text": "看起来您有一段时间没有打开 { -brand-short-name } 了。是否要清理一下配置文件以获得近乎全新的体验？顺便说一句，欢迎回来！",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses informal 你 while the locale and the parallel reinstalled-profile infobar message use formal 您; changed to 您.",
+   "pontoon_pk": 12707359,
+   "posted_comment": {
+    "id": 35867,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "browsing-protection-group2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "browsing-protection-group2"
+    ]
+   },
+   "fids": [
+    "96c6e8743da7"
+   ],
+   "findings": [
+    "deceptive content: security-browsing-protection 欺诈内容 vs browsing-protection-group2 诈骗内容 — pick one."
+   ],
+   "source": "description: Dangerous sites and downloads can put your data and device at risk. { -brand-short-name } automatically blocks them, and warns you about risky or unwanted software.\nlabel: Deceptive content and dangerous software protection",
+   "original": "危险网站和下载内容可能会使您的数据和设备面临风险。{ -brand-short-name } 会自动拦截此类内容，并向您警告风险或流氓软件。",
+   "text": "危险网站和下载内容可能会使您的数据和设备面临风险。{ -brand-short-name } 会自动拦截此类内容，并向您警告风险或流氓软件。",
+   "full_original": ".description = 危险网站和下载内容可能会使您的数据和设备面临风险。{ -brand-short-name } 会自动拦截此类内容，并向您警告风险或流氓软件。\n.label = 诈骗内容和危险软件防护",
+   "full_text": ".description = 危险网站和下载内容可能会使您的数据和设备面临风险。{ -brand-short-name } 会自动拦截此类内容，并向您警告风险或流氓软件。\n.label = 欺诈内容和危险软件防护",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Deceptive content\" is translated 欺诈内容 in security-browsing-protection; changed 诈骗内容 here to match.",
+   "pontoon_pk": 12707363,
+   "posted_comment": {
+    "id": 35871,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "prefs-sync-turn-on-syncing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "prefs-sync-turn-on-syncing"
+    ]
+   },
+   "fids": [
+    "254f43364f22"
+   ],
+   "findings": [
+    "`prefs-sync-turn-on-syncing` uses three dots where this locale uses …"
+   ],
+   "source": "accesskey: s\nlabel: Turn on syncing…",
+   "original": "s",
+   "text": "s",
+   "full_original": ".accesskey = s\n.label = 开启同步...",
+   "full_text": ".accesskey = s\n.label = 开启同步…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced three ASCII dots with the ellipsis character …, which the locale uses almost everywhere.",
+   "pontoon_pk": 12707360,
+   "posted_comment": {
+    "id": 35868,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "prefs-syncing-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "prefs-syncing-button"
+    ]
+   },
+   "fids": [
+    "0469269155ab"
+   ],
+   "findings": [
+    "`prefs-syncing-button` uses three dots where this locale uses …"
+   ],
+   "source": "label: Syncing…",
+   "original": "正在同步...",
+   "text": "正在同步…",
+   "full_original": ".label = 正在同步...",
+   "full_text": ".label = 正在同步…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the three ASCII dots with the ellipsis character, which the zh-CN tree uses almost everywhere (425 vs 11).",
+   "pontoon_pk": 12707361,
+   "posted_comment": {
+    "id": 35869,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "prefs-syncing-button-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "prefs-syncing-button-2"
+    ]
+   },
+   "fids": [
+    "3f8b9158709c"
+   ],
+   "findings": [
+    "`prefs-syncing-button-2` uses three dots where this locale uses …"
+   ],
+   "source": "label: Syncing…\ntitle: Sync now",
+   "original": "正在同步...",
+   "text": "正在同步…",
+   "full_original": ".label = 正在同步...\n.title = 立即同步",
+   "full_text": ".label = 正在同步…\n.title = 立即同步",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the three ASCII dots with the ellipsis character, which the zh-CN tree uses almost everywhere (425 vs 11).",
+   "pontoon_pk": 12707362,
+   "posted_comment": {
+    "id": 35870,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/protectionsPanel.ftl",
+   "string_id": "cfr-protections-panel-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protectionsPanel.ftl",
+    "key": [
+     "cfr-protections-panel-body"
+    ]
+   },
+   "fids": [
+    "51db241dfa6f"
+   ],
+   "findings": [
+    "\"你的数据只由你掌握。…可保护您…\" mixes 你/您 → use 您 throughout."
+   ],
+   "source": "Keep your data to yourself. { -brand-short-name } protects you from many of the most common trackers that follow what you do online.",
+   "original": "你的数据只由你掌握。{ -brand-short-name } 可保护您免受众多常见跟踪器对您在线活动的窥视。",
+   "text": "您的数据只由您掌握。{ -brand-short-name } 可保护您免受众多常见跟踪器对您在线活动的窥视。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The first sentence used informal 你 while the second uses 您; changed it to 您 for a consistent formal register.",
+   "pontoon_pk": 12707365,
+   "posted_comment": {
+    "id": 35872,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "un-survey-checkbox-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "un-survey-checkbox-label"
+    ]
+   },
+   "fids": [
+    "bb627c54a6ca"
+   ],
+   "findings": [
+    "Informal 你 is used where the locale and the rest of the installer use the formal 您."
+   ],
+   "source": "Tell Mozilla why you uninstalled { $BrandShortName }",
+   "original": "告诉 Mozilla 你为什么卸载 { $BrandShortName }",
+   "text": "告诉 Mozilla 您为什么卸载 { $BrandShortName }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed informal 你 to 您 to match the formal register used in the other installer strings."
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-tooltip-duration",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-tooltip-duration"
+    ]
+   },
+   "fids": [
+    "c68844667b0e"
+   ],
+   "findings": [
+    "This label uses a half-width colon where zh-CN uses a fullwidth one."
+   ],
+   "source": "Duration: { $duration }",
+   "original": "持续时间: { $duration }",
+   "text": "持续时间：{ $duration }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the half-width colon and space with a fullwidth colon, as in the sibling tooltips (e.g. 延迟：).",
+   "pontoon_pk": 12707366,
+   "posted_comment": {
+    "id": 35873,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-tooltip-iteration-count",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-tooltip-iteration-count"
+    ]
+   },
+   "fids": [
+    "d3ed148c308b"
+   ],
+   "findings": [
+    "This label uses a half-width colon where zh-CN uses a fullwidth one."
+   ],
+   "source": "Repeats: { $count }",
+   "original": "重复: { $count }",
+   "text": "重复：{ $count }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the half-width colon and space with a fullwidth colon, as in the sibling tooltips.",
+   "pontoon_pk": 12707367,
+   "posted_comment": {
+    "id": 35874,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-tooltip-playback-rate",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-tooltip-playback-rate"
+    ]
+   },
+   "fids": [
+    "dcee153021d1"
+   ],
+   "findings": [
+    "The colon between the label and the value is missing."
+   ],
+   "source": "Playback rate: { $rate }",
+   "original": "播放速率 { $rate }",
+   "text": "播放速率：{ $rate }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing fullwidth colon between the label and the value, as in the source and the sibling tooltips."
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "serviceWorkerInfo.activating",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "serviceWorkerInfo.activating"
+    ]
+   },
+   "fids": [
+    "f7a12abf35b7"
+   ],
+   "findings": [
+    "`serviceWorkerInfo.activating` uses three dots where this locale uses …"
+   ],
+   "source": "activating",
+   "original": "正在激活...",
+   "text": "正在激活…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the three ASCII dots with the ellipsis character, which the zh-CN tree uses almost everywhere.",
+   "pontoon_pk": 12707368,
+   "posted_comment": {
+    "id": 35875,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-not-grid-or-flex-container-or-multicol-container",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-not-grid-or-flex-container-or-multicol-container"
+    ]
+   },
+   "fids": [
+    "f518439296e9"
+   ],
+   "findings": [
+    "multicolumn / flex / grid (devtools): inactive-css-not-grid-or-flex-container-or-multicol-container uses 多栏 + English \"Flex 容器、Grid 容器\" vs siblings' 多列 + 弹性/网格 → align to 多列 / 弹性容器 / 网格容器."
+   ],
+   "source": "<strong>{ $property }</strong> has no effect on this element since it’s not a flex container, a grid container, or a multi-column container.",
+   "original": "由于不是 Flex 容器、Grid 容器或多栏容器， <strong>{ $property }</strong> 对此元素没有影响。",
+   "text": "由于不是 弹性容器、网格容器或多列容器， <strong>{ $property }</strong> 对此元素没有影响。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This string leaves flex and grid in English and says 多栏, while the related tooltips use 弹性容器, 网格容器 and 多列. I changed the terms to match.",
+   "pontoon_pk": 12707369,
+   "posted_comment": {
+    "id": 35876,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/webconsole-commands.ftl",
+   "string_id": "webconsole-commands-start-tracing-to-web-console",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole-commands.ftl",
+    "key": [
+     "webconsole-commands-start-tracing-to-web-console"
+    ]
+   },
+   "fids": [
+    "672696ba8415"
+   ],
+   "findings": [
+    "\"Web Console\" is rendered as 网络控制台 (Network console) instead of the established Web 控制台."
+   ],
+   "source": "Started tracing to Web Console",
+   "original": "已开始将跟踪信息记录至网络控制台",
+   "text": "已开始将跟踪信息记录至Web 控制台",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "网络控制台 means \"network console\" and could be confused with the Network Monitor. Elsewhere (e.g. webconsole-console-api-disabled) the Web Console is called Web 控制台.",
+   "pontoon_pk": 12707370,
+   "posted_comment": {
+    "id": 35877,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-evaluation-notification-no-original-variable-mapping",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-evaluation-notification-no-original-variable-mapping"
+    ]
+   },
+   "fids": [
+    "7992c8141907"
+   ],
+   "findings": [
+    "“Evaluation results” is rendered as “估算结果” (estimation results), which is inconsistent with “评估结果” in webconsole-result-title and wrong for code evaluation."
+   ],
+   "source": "Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.",
+   "original": "调试器中的原始变量名映射已禁用，估算结果可能不准确。点击调试器“作用域”面板中的 `显示原始变量` 复选框以启用。",
+   "text": "调试器中的原始变量名映射已禁用，评估结果可能不准确。点击调试器“作用域”面板中的 `显示原始变量` 复选框以启用。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "估算 means \"estimate\". Code evaluation results are called 评估结果 elsewhere in the console (webconsole-result-title).",
+   "pontoon_pk": 12707371,
+   "posted_comment": {
+    "id": 35878,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "FullscreenDeniedContainerNotAllowed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "FullscreenDeniedContainerNotAllowed"
+    ]
+   },
+   "fids": [
+    "02124e286a24"
+   ],
+   "findings": [
+    "`FullscreenDeniedContainerNotAllowed` uses straight double quotes"
+   ],
+   "source": "Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.",
+   "original": "请求全屏已拒绝，至少一个文档包含的元素不是一个 iframe，或没有\"allowfullscreen\"属性。",
+   "text": "请求全屏已拒绝，至少一个文档包含的元素不是一个 iframe，或没有“allowfullscreen”属性。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight quotes to curly quotes, as in the source and the locale's convention.",
+   "pontoon_pk": 12707372,
+   "posted_comment": {
+    "id": 35879,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "MediaLoadSourceMissingSrc",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "MediaLoadSourceMissingSrc"
+    ]
+   },
+   "fids": [
+    "deb5c4fdf1ac"
+   ],
+   "findings": [
+    "`MediaLoadSourceMissingSrc` uses straight double quotes"
+   ],
+   "source": "<source> element has no “src” attribute. Media resource load failed.",
+   "original": "<source> 元素没有 \"src\" 属性。媒体资源加载失败。",
+   "text": "<source> 元素没有 “src” 属性。媒体资源加载失败。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight quotes to curly quotes, as in the source and the locale's convention.",
+   "pontoon_pk": 12707373,
+   "posted_comment": {
+    "id": 35880,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "MediaLoadUnsupportedMimeType",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "MediaLoadUnsupportedMimeType"
+    ]
+   },
+   "fids": [
+    "85e390873731"
+   ],
+   "findings": [
+    "`MediaLoadUnsupportedMimeType` uses straight double quotes"
+   ],
+   "source": "HTTP “Content-Type” of “%1$S” is not supported. Load of media resource %2$S failed.",
+   "original": "不支持 HTTP \"Content-Type\" 设为 \"%1$S\"。媒体资源 %2$S 加载失败。",
+   "text": "不支持 HTTP “Content-Type” 设为 “%1$S”。媒体资源 %2$S 加载失败。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight quotes to curly quotes, as in the source and the locale's convention.",
+   "pontoon_pk": 12707374,
+   "posted_comment": {
+    "id": 35881,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/chrome/layout/css.properties",
+   "string_id": "MimeNotCss",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/css.properties",
+    "key": [
+     "MimeNotCss"
+    ]
+   },
+   "fids": [
+    "7c002a402da4"
+   ],
+   "findings": [
+    "`MimeNotCss` uses straight double quotes"
+   ],
+   "source": "The stylesheet %1$S was not loaded because its MIME type, “%2$S”, is not “text/css”.",
+   "original": "样式表单 %1$S 未加载，因为它的 MIME 类型 \"%2$S\" 不是 \"text/css\"。",
+   "text": "样式表单 %1$S 未加载，因为它的 MIME 类型 “%2$S” 不是 “text/css”。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight quotes to curly quotes, as in the source and the locale's convention.",
+   "pontoon_pk": 12707375,
+   "posted_comment": {
+    "id": 35882,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/chrome/layout/css.properties",
+   "string_id": "MimeNotCssWarn",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/css.properties",
+    "key": [
+     "MimeNotCssWarn"
+    ]
+   },
+   "fids": [
+    "58592672b6f0"
+   ],
+   "findings": [
+    "`MimeNotCssWarn` uses straight double quotes"
+   ],
+   "source": "The stylesheet %1$S was loaded as CSS even though its MIME type, “%2$S”, is not “text/css”.",
+   "original": "样式表单 %1$S 已作为 CSS 加载，虽然它的 MIME 类型 \"%2$S\" 不是 \"text/css\"。",
+   "text": "样式表单 %1$S 已作为 CSS 加载，虽然它的 MIME 类型 “%2$S” 不是 “text/css”。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight quotes to curly quotes, as in the source and the locale's convention.",
+   "pontoon_pk": 12707376,
+   "posted_comment": {
+    "id": 35883,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/chrome/layout/layout_errors.properties",
+   "string_id": "ImageMapCircleNegativeRadius",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/layout_errors.properties",
+    "key": [
+     "ImageMapCircleNegativeRadius"
+    ]
+   },
+   "fids": [
+    "e6ac5c2cf5d9"
+   ],
+   "findings": [
+    "`ImageMapCircleNegativeRadius` uses straight double quotes"
+   ],
+   "source": "The “coords” attribute of the <area shape=\"circle\"> tag has a negative radius.",
+   "original": "<area shape=\"circle\"> 标签的 \"coords\" 属性不能为负的半径",
+   "text": "<area shape=\"circle\"> 标签的 “coords” 属性不能为负的半径",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight quotes around coords to curly quotes, as in the source. The quotes inside the <area> tag stay straight, as in the source.",
+   "pontoon_pk": 12707379,
+   "posted_comment": {
+    "id": 35886,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/chrome/layout/layout_errors.properties",
+   "string_id": "ImageMapCircleWrongNumberOfCoords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/layout_errors.properties",
+    "key": [
+     "ImageMapCircleWrongNumberOfCoords"
+    ]
+   },
+   "fids": [
+    "ca9ea6f9caf0"
+   ],
+   "findings": [
+    "`ImageMapCircleWrongNumberOfCoords` uses straight double quotes"
+   ],
+   "source": "The “coords” attribute of the <area shape=\"circle\"> tag is not in the “center-x,center-y,radius” format.",
+   "original": "<area shape=\"circle\"> 标签的 \"coords\" 属性未遵循 \"center-x,center-y,radius\" 格式。",
+   "text": "<area shape=\"circle\"> 标签的 “coords” 属性未遵循 “center-x,center-y,radius” 格式。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight quotes around coords and the format to curly quotes, as in the source. The quotes inside the <area> tag stay straight, as in the source.",
+   "pontoon_pk": 12707378,
+   "posted_comment": {
+    "id": 35885,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/chrome/layout/layout_errors.properties",
+   "string_id": "ImageMapPolyOddNumberOfCoords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/layout_errors.properties",
+    "key": [
+     "ImageMapPolyOddNumberOfCoords"
+    ]
+   },
+   "fids": [
+    "851f63253047"
+   ],
+   "findings": [
+    "`ImageMapPolyOddNumberOfCoords` uses straight double quotes"
+   ],
+   "source": "The “coords” attribute of the <area shape=\"poly\"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).",
+   "original": "<area shape=\"poly\"> 标签的 \"coords\" 属性缺少最后的 \"y\" 座标值 （正确格式为 \"x1,y1,x2,y2 …\"）。",
+   "text": "<area shape=\"poly\"> 标签的 “coords” 属性缺少最后的 “y” 座标值 （正确格式为 “x1,y1,x2,y2 …”）。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight double quotes around the quoted terms are replaced with curly “ ” quotes, as in the source and the locale convention; the quotes in the <area> tag are left as is.",
+   "pontoon_pk": 12707381,
+   "posted_comment": {
+    "id": 35888,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/chrome/layout/layout_errors.properties",
+   "string_id": "ImageMapPolyWrongNumberOfCoords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/layout_errors.properties",
+    "key": [
+     "ImageMapPolyWrongNumberOfCoords"
+    ]
+   },
+   "fids": [
+    "14849278281f"
+   ],
+   "findings": [
+    "`ImageMapPolyWrongNumberOfCoords` uses straight double quotes"
+   ],
+   "source": "The “coords” attribute of the <area shape=\"poly\"> tag is not in the “x1,y1,x2,y2 …” format.",
+   "original": "<area shape=\"poly\"> 标签的 \"coords\" 属性未遵循 \"x1,y1,x2,y2 …\" 格式。",
+   "text": "<area shape=\"poly\"> 标签的 “coords” 属性未遵循 “x1,y1,x2,y2 …” 格式。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight double quotes around the quoted terms are replaced with curly “ ” quotes, as in the source; the quotes in the <area> tag are left as is.",
+   "pontoon_pk": 12707380,
+   "posted_comment": {
+    "id": 35887,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/chrome/layout/layout_errors.properties",
+   "string_id": "ImageMapRectBoundsError",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/layout_errors.properties",
+    "key": [
+     "ImageMapRectBoundsError"
+    ]
+   },
+   "fids": [
+    "7b8bf4faa13e"
+   ],
+   "findings": [
+    "`ImageMapRectBoundsError` uses straight double quotes"
+   ],
+   "source": "The “coords” attribute of the <area shape=\"rect\"> tag is not in the “left,top,right,bottom” format.",
+   "original": "<area shape=\"rect\"> 标签的 \"coords\" 属性未遵循 \"left,top,right,bottom\" 格式。",
+   "text": "<area shape=\"rect\"> 标签的 “coords” 属性未遵循 “left,top,right,bottom” 格式。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight double quotes around the quoted terms are replaced with curly “ ” quotes, as in the source; the quotes in the <area> tag are left as is.",
+   "pontoon_pk": 12707377,
+   "posted_comment": {
+    "id": 35884,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-directive-without-values",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-directive-without-values"
+    ]
+   },
+   "fids": [
+    "542871abbb21"
+   ],
+   "findings": [
+    "The closing quote is an opening single quote (‘…‘)."
+   ],
+   "source": "Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.",
+   "original": "Content-Security-Policy：将忽略 ‘{ $directive }‘，因为它未包含任何参数。",
+   "text": "Content-Security-Policy：将忽略 ‘{ $directive }’，因为它未包含任何参数。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The closing quote after the directive was an opening single quote; it is now a closing single quote so the pair matches, as in the source.",
+   "pontoon_pk": 12707382,
+   "posted_comment": {
+    "id": 35889,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-window-full-screen",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-window-full-screen"
+    ]
+   },
+   "fids": [
+    "21b59e6bb0ec"
+   ],
+   "findings": [
+    "The ordinary English word \"attribute\" was left untranslated in an otherwise Chinese sentence."
+   ],
+   "source": "Window.fullScreen attribute is deprecated and will be removed in the future.",
+   "original": "Window.fullScreen attribute 已弃用，未来将被移除。",
+   "text": "Window.fullScreen 属性已弃用，未来将被移除。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The English word \"attribute\" was left untranslated; it is now 属性, as in other strings such as the allowfullscreen one.",
+   "pontoon_pk": 12707383,
+   "posted_comment": {
+    "id": 35890,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-container-not-allowed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-container-not-allowed"
+    ]
+   },
+   "fids": [
+    "deebed98df34"
+   ],
+   "findings": [
+    "Straight ASCII double quotes used around allowfullscreen instead of the locale's curly double quotes."
+   ],
+   "source": "Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.",
+   "original": "请求全屏已拒绝，至少一个文档包含的元素不是一个 iframe，或没有\"allowfullscreen\"属性。",
+   "text": "请求全屏已拒绝，至少一个文档包含的元素不是一个 iframe，或没有“allowfullscreen”属性。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight double quotes around allowfullscreen are replaced with curly “ ” quotes, matching the source and the locale convention.",
+   "pontoon_pk": 12707384,
+   "posted_comment": {
+    "id": 35891,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-foo-seen-when-foo-open",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-foo-seen-when-foo-open"
+    ]
+   },
+   "fids": [
+    "01d968c7b45b"
+   ],
+   "findings": [
+    "Uses the Taiwan term 型别 instead of the zh-CN term 类型."
+   ],
+   "source": "Start tag “{ $name }” seen but an element of the same type was already open.",
+   "original": "发现了“{ $name }”的起始标签，但有个相同型别的元素已经开启了。",
+   "text": "发现了“{ $name }”的起始标签，但有个相同类型的元素已经开启了。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "型别 is Taiwan usage; replaced with the mainland term 类型.",
+   "pontoon_pk": 12707391,
+   "posted_comment": {
+    "id": 35898,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-form-when-form-open",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-form-when-form-open"
+    ]
+   },
+   "fids": [
+    "b1572bfb3ad2"
+   ],
+   "findings": [
+    "Uses the Taiwan term 巢状 instead of 嵌套, which this file already uses for 'nested'."
+   ],
+   "source": "Saw a “form” start tag, but there was already an active “form” element. Nested forms are not allowed. Ignoring the tag.",
+   "original": "发现了“form”的起始标签，但已经有个“form”元素存在。不允许出现巢状表单，将忽略该标签。",
+   "text": "发现了“form”的起始标签，但已经有个“form”元素存在。不允许出现嵌套表单，将忽略该标签。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "巢状 is Taiwan usage; replaced with 嵌套, which html-parser-error-nested-comment in this file already uses for \"nested\".",
+   "pontoon_pk": 12707392,
+   "posted_comment": {
+    "id": 35899,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-non-space-after-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-non-space-after-body"
+    ]
+   },
+   "fids": [
+    "e8dde3ad07b1"
+   ],
+   "findings": [
+    "Uses the Taiwan term 字元 instead of the zh-CN term 字符."
+   ],
+   "source": "Non-space character after body.",
+   "original": "Body 后面有非空白字元。",
+   "text": "Body 后面有非空白字符。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "字元 is Taiwan usage; replaced with the mainland term 字符.",
+   "pontoon_pk": 12707388,
+   "posted_comment": {
+    "id": 35895,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-non-space-after-frameset",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-non-space-after-frameset"
+    ]
+   },
+   "fids": [
+    "bd54c71bf5eb"
+   ],
+   "findings": [
+    "Uses the Taiwan term 字元 instead of the zh-CN term 字符."
+   ],
+   "source": "Non-space after “frameset”.",
+   "original": "“frameset”后面有非空白字元。",
+   "text": "“frameset”后面有非空白字符。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "字元 is Taiwan usage; replaced with the mainland term 字符.",
+   "pontoon_pk": 12707386,
+   "posted_comment": {
+    "id": 35893,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-non-space-in-colgroup-in-fragment",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-non-space-in-colgroup-in-fragment"
+    ]
+   },
+   "fids": [
+    "df76d5c47756"
+   ],
+   "findings": [
+    "Uses the Taiwan terms 剖析 and 字元 instead of the zh-CN terms 解析 and 字符."
+   ],
+   "source": "Non-space in “colgroup” when parsing fragment.",
+   "original": "剖析片段时在“colgroup”当中发现非空白字元。",
+   "text": "解析片段时在“colgroup”当中发现非空白字符。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "剖析 and 字元 are Taiwan usage; replaced with the zh-CN terms 解析 and 字符.",
+   "pontoon_pk": 12707389,
+   "posted_comment": {
+    "id": 35896,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-non-space-in-frameset",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-non-space-in-frameset"
+    ]
+   },
+   "fids": [
+    "91bac9f53f91"
+   ],
+   "findings": [
+    "Uses the Taiwan term 字元 instead of the zh-CN term 字符."
+   ],
+   "source": "Non-space in “frameset”.",
+   "original": "“frameset”当中有非空白字元。",
+   "text": "“frameset”当中有非空白字符。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "字元 is Taiwan usage; replaced with the zh-CN term 字符.",
+   "pontoon_pk": 12707387,
+   "posted_comment": {
+    "id": 35894,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-non-space-in-noscript-in-head",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-non-space-in-noscript-in-head"
+    ]
+   },
+   "fids": [
+    "d8d34ba0ba5a"
+   ],
+   "findings": [
+    "Uses the Taiwan term 字元 instead of the zh-CN term 字符."
+   ],
+   "source": "Non-space character inside “noscript” inside “head”.",
+   "original": "“head”当中的“noscript”里面有非空白字元。",
+   "text": "“head”当中的“noscript”里面有非空白字符。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "字元 is Taiwan usage; replaced with the zh-CN term 字符.",
+   "pontoon_pk": 12707390,
+   "posted_comment": {
+    "id": 35897,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-premature-end-of-comment",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-premature-end-of-comment"
+    ]
+   },
+   "fids": [
+    "4b41222db12e"
+   ],
+   "findings": [
+    "There are extra spaces around the fullwidth-quoted “-->”."
+   ],
+   "source": "Premature end of comment. Use “-->” to end a comment properly.",
+   "original": "过早结束的注释。请使用 “-->” 结束注释。",
+   "text": "过早结束的注释。请使用“-->”结束注释。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the spaces around the fullwidth-quoted “-->”, which Chinese quotes do not take.",
+   "pontoon_pk": 12707385,
+   "posted_comment": {
+    "id": 35892,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-declaration-expected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-declaration-expected"
+    ]
+   },
+   "fids": [
+    "3e802a2675ed"
+   ],
+   "findings": [
+    "Uses straight single quotes around the snippet instead of curly quotes."
+   ],
+   "source": "Expected declaration but found ‘{ $snippet }’.",
+   "original": "预期为声明，但却得到 '{ $snippet }'。",
+   "text": "预期为声明，但却得到“{ $snippet }”。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the snippet with curly double quotes, the zh-CN convention (en-US uses typographic quotes).",
+   "pontoon_pk": 12707399,
+   "posted_comment": {
+    "id": 35905,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-selector-end-or-user-action",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-selector-end-or-user-action"
+    ]
+   },
+   "fids": [
+    "84cc3566356f"
+   ],
+   "findings": [
+    "The sentence ends with an ASCII period instead of a fullwidth one."
+   ],
+   "source": "Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.",
+   "original": "在伪元素后找到多余符号，但该元素预期为选择器的结束部分： '{ $snippet }'.",
+   "text": "在伪元素后找到多余符号，但该元素预期为选择器的结束部分： '{ $snippet }'。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the ASCII period at the end with the fullwidth 。.",
+   "pontoon_pk": 12707403,
+   "posted_comment": {
+    "id": 35909,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-at-rule",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-at-rule"
+    ]
+   },
+   "fids": [
+    "9ccce0fe3918"
+   ],
+   "findings": [
+    "Uses straight single quotes around the snippet instead of curly quotes."
+   ],
+   "source": "Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.",
+   "original": "不可识别的 at-rule 或解析 at-rule 时出错 '{ $snippet }'。",
+   "text": "不可识别的 at-rule 或解析 at-rule 时出错“{ $snippet }”。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the snippet with curly double quotes, the zh-CN convention (en-US uses typographic quotes).",
+   "pontoon_pk": 12707402,
+   "posted_comment": {
+    "id": 35908,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-property",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-property"
+    ]
+   },
+   "fids": [
+    "e78593e9f34c"
+   ],
+   "findings": [
+    "Uses straight single quotes around the snippet instead of curly quotes."
+   ],
+   "source": "Unknown property ‘{ $snippet }’.",
+   "original": "未知属性 '{ $snippet }'。",
+   "text": "未知属性“{ $snippet }”。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the snippet with curly double quotes, the zh-CN convention (en-US uses typographic quotes).",
+   "pontoon_pk": 12707400,
+   "posted_comment": {
+    "id": 35906,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-value-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-value-parsing-error"
+    ]
+   },
+   "fids": [
+    "c9924c9249c7"
+   ],
+   "findings": [
+    "Uses straight single quotes around the snippet instead of curly quotes."
+   ],
+   "source": "Error in parsing value for ‘{ $snippet }’.",
+   "original": "解析 '{ $snippet }' 的值时出错。",
+   "text": "解析“{ $snippet }”的值时出错。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the snippet with curly double quotes, the zh-CN convention (en-US uses typographic quotes).",
+   "pontoon_pk": 12707401,
+   "posted_comment": {
+    "id": 35907,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-circle-negative-radius",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-circle-negative-radius"
+    ]
+   },
+   "fids": [
+    "a4d3dbd2e34b"
+   ],
+   "findings": [
+    "Uses straight double quotes instead of the locale's curly quotes."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"circle\"> tag has a negative radius.",
+   "original": "<area shape=\"circle\"> 标签的 \"coords\" 属性不能为负的半径",
+   "text": "<area shape=\"circle\"> 标签的“coords”属性不能为负的半径",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight quotes around coords with curly double quotes, as in en-US; the quotes inside the HTML tag are left as they are.",
+   "pontoon_pk": 12707396,
+   "posted_comment": {
+    "id": 35902,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-circle-wrong-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-circle-wrong-number-of-coords"
+    ]
+   },
+   "fids": [
+    "2f91ed32c291"
+   ],
+   "findings": [
+    "Uses straight double quotes instead of the locale's curly quotes."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"circle\"> tag is not in the “center-x,center-y,radius” format.",
+   "original": "<area shape=\"circle\"> 标签的 \"coords\" 属性未遵循 \"center-x,center-y,radius\" 格式。",
+   "text": "<area shape=\"circle\"> 标签的“coords”属性未遵循“center-x,center-y,radius”格式。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight double quotes around “coords” and the format string with curly quotes, matching the source and zh-CN convention; the tag's attribute quotes are unchanged.",
+   "pontoon_pk": 12707395,
+   "posted_comment": {
+    "id": 35901,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CE",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-poly-odd-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-poly-odd-number-of-coords"
+    ]
+   },
+   "fids": [
+    "acb1963cc0e2",
+    "ae3250c17b3c"
+   ],
+   "findings": [
+    "Uses the non-standard variant \"座标\" instead of the Simplified Chinese \"坐标\".",
+    "Stray space before a fullwidth parenthesis."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"poly\"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).",
+   "original": "<area shape=\"poly\"> 标签的 \"coords\" 属性缺少最后的 \"y\" 座标值 （正确格式为 \"x1,y1,x2,y2 …\"）。",
+   "text": "<area shape=\"poly\"> 标签的 \"coords\" 属性缺少最后的 \"y\" 坐标值（正确格式为 \"x1,y1,x2,y2 …\"）。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed 座标 (Taiwan usage) to the standard zh-CN 坐标 and removed the stray space before the fullwidth parenthesis.",
+   "pontoon_pk": 12707398,
+   "posted_comment": {
+    "id": 35904,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-poly-wrong-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-poly-wrong-number-of-coords"
+    ]
+   },
+   "fids": [
+    "c33a9a454b07"
+   ],
+   "findings": [
+    "Uses straight double quotes instead of the locale's curly quotes."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"poly\"> tag is not in the “x1,y1,x2,y2 …” format.",
+   "original": "<area shape=\"poly\"> 标签的 \"coords\" 属性未遵循 \"x1,y1,x2,y2 …\" 格式。",
+   "text": "<area shape=\"poly\"> 标签的“coords”属性未遵循“x1,y1,x2,y2 …”格式。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight double quotes around “coords” and the format string with curly quotes, matching the source and zh-CN convention.",
+   "pontoon_pk": 12707397,
+   "posted_comment": {
+    "id": 35903,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-rect-bounds-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-rect-bounds-error"
+    ]
+   },
+   "fids": [
+    "d389f10b96be"
+   ],
+   "findings": [
+    "Uses straight double quotes instead of the locale's curly quotes."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"rect\"> tag is not in the “left,top,right,bottom” format.",
+   "original": "<area shape=\"rect\"> 标签的 \"coords\" 属性未遵循 \"left,top,right,bottom\" 格式。",
+   "text": "<area shape=\"rect\"> 标签的“coords”属性未遵循“left,top,right,bottom”格式。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight double quotes around “coords” and the format string with curly quotes, matching the source and zh-CN convention.",
+   "pontoon_pk": 12707394,
+   "posted_comment": {
+    "id": 35900,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-attribute-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-attribute-parsing-error"
+    ]
+   },
+   "fids": [
+    "ef8f5cd94ab0"
+   ],
+   "findings": [
+    "Uses straight ASCII single quotes where zh-CN uses fullwidth curly quotes."
+   ],
+   "source": "Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.",
+   "original": "解析 <{ $tagName }/> 的 '{ $attribute }' 属性的值 '{ $value }' 时发生错误，属性被忽略。",
+   "text": "解析 <{ $tagName }/> 的“{ $attribute }”属性的值“{ $value }”时发生错误，属性被忽略。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the ASCII single quotes around the attribute name and value with fullwidth curly double quotes, the zh-CN convention.",
+   "pontoon_pk": 12707404,
+   "posted_comment": {
+    "id": 35910,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-attribute-parsing-error-no-tag",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-attribute-parsing-error-no-tag"
+    ]
+   },
+   "fids": [
+    "88b0574eeee5"
+   ],
+   "findings": [
+    "Uses straight ASCII single quotes where zh-CN uses fullwidth curly quotes."
+   ],
+   "source": "Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.",
+   "original": "解析 '{ $attribute }' 属性的值 '{ $value }' 时发生错误，属性被忽略。",
+   "text": "解析“{ $attribute }”属性的值“{ $value }”时发生错误，属性被忽略。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the ASCII single quotes around the attribute name and value with fullwidth curly double quotes, the zh-CN convention.",
+   "pontoon_pk": 12707405,
+   "posted_comment": {
+    "id": 35911,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-length-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-length-parsing-error"
+    ]
+   },
+   "fids": [
+    "29e8fe5230f1"
+   ],
+   "findings": [
+    "Uses straight ASCII single quotes where zh-CN uses fullwidth curly quotes."
+   ],
+   "source": "Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.",
+   "original": "将 MathML 属性值 '{ $value }' 解析为长度时发生错误。属性被忽略。",
+   "text": "将 MathML 属性值“{ $value }”解析为长度时发生错误。属性被忽略。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the ASCII single quotes around the value with fullwidth curly double quotes, the zh-CN convention.",
+   "pontoon_pk": 12707406,
+   "posted_comment": {
+    "id": 35912,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "netwerk/necko.properties",
+   "string_id": "CookieSameSiteValueInvalid2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "netwerk/necko.properties",
+    "key": [
+     "CookieSameSiteValueInvalid2"
+    ]
+   },
+   "fids": [
+    "44e082405c72"
+   ],
+   "findings": [
+    "`CookieSameSiteValueInvalid2` uses straight double quotes"
+   ],
+   "source": "Invalid “SameSite“ value for cookie “%1$S”. The supported values are: “Lax“, “Strict“, “None“.",
+   "original": "Cookie \"%1$S\"的“SameSite“值无效。支持的值为：“Lax“、“Strict“、“None“。",
+   "text": "Cookie “%1$S”的“SameSite“值无效。支持的值为：“Lax“、“Strict“、“None“。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight double quotes around the cookie name with curly quotes, as in the source; the other quote marks mirror the source and are unchanged.",
+   "pontoon_pk": 12707408,
+   "posted_comment": {
+    "id": 35913,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "security/manager/security/pipnss/pipnss.ftl",
+   "string_id": "pipnss-fips140-slot-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/pipnss/pipnss.ftl",
+    "key": [
+     "pipnss-fips140-slot-description"
+    ]
+   },
+   "fids": [
+    "a2c79626dea5"
+   ],
+   "findings": [
+    "A fullwidth comma separates the items in this list, where Chinese uses the enumeration comma (顿号)."
+   ],
+   "source": "FIPS 140 Cryptographic, Key and Certificate Services",
+   "original": "FIPS 140 密码，密钥和证书服务",
+   "text": "FIPS 140 密码、密钥和证书服务",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Parallel list items are separated with the enumeration comma 、 rather than a fullwidth comma in Chinese.",
+   "pontoon_pk": 12707409,
+   "posted_comment": {
+    "id": 35914,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/chrome/mozapps/downloads/unknownContentType.properties",
+   "string_id": "badApp",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/chrome/mozapps/downloads/unknownContentType.properties",
+    "key": [
+     "badApp"
+    ]
+   },
+   "fids": [
+    "ba503520b6f2"
+   ],
+   "findings": [
+    "`badApp` uses straight double quotes"
+   ],
+   "source": "The application you chose (“%S”) could not be found.  Check the file name or choose another application.",
+   "original": "无法找到您选择的应用程序 (\"%S\")。请检查文件名或者选择其他应用程序。",
+   "text": "无法找到您选择的应用程序 (“%S”)。请检查文件名或者选择其他应用程序。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quotes around the application name were straight ASCII quotes. They are now curly “ ”, matching the source and the usual zh-CN style.",
+   "pontoon_pk": 12707410,
+   "posted_comment": {
+    "id": 35915,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "clear-startup-cache-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "clear-startup-cache-label"
+    ]
+   },
+   "fids": [
+    "c118143d88ad"
+   ],
+   "findings": [
+    "`clear-startup-cache-label` uses three dots where this locale uses …"
+   ],
+   "source": "Clear startup cache…",
+   "original": "清除启动缓存...",
+   "text": "清除启动缓存…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Three dots replaced with the ellipsis character …, which zh-CN uses almost everywhere.",
+   "pontoon_pk": 12707411,
+   "posted_comment": {
+    "id": 35916,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-delete-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-delete-message"
+    ]
+   },
+   "fids": [
+    "e5fcd510105e"
+   ],
+   "findings": [
+    "The folder path is wrapped in straight ASCII double quotes instead of the locale's curly double quotes."
+   ],
+   "source": "Deleting a profile will remove the profile from the list of available profiles and cannot be undone.\nYou may also choose to delete the profile data files, including your settings, certificates and other user-related data. This option will delete the folder “{ $path }” and cannot be undone.\nWould you like to delete the profile data files?",
+   "original": "删除配置文件将把该配置文件从现有的配置文件列表中移除，并且该操作不可逆。\n您还可以选择删除配置文件的数据，包括您的设置、证书以及其他用户数据。此操作将删除文件夹 \"{ $path }\" 并且不可逆。\n您要删除配置文件的数据文件吗？",
+   "text": "删除配置文件将把该配置文件从现有的配置文件列表中移除，并且该操作不可逆。\n您还可以选择删除配置文件的数据，包括您的设置、证书以及其他用户数据。此操作将删除文件夹 “{ $path }” 并且不可逆。\n您要删除配置文件的数据文件吗？",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The folder path was in straight ASCII quotes. They are now curly “ ”, matching the source and the usual zh-CN style.",
+   "pontoon_pk": 12707412,
+   "posted_comment": {
+    "id": 35917,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

@@ -2120,6 +2120,2061 @@
    "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/toolkit/toolkit/pdfviewer/viewer.ftl/?string=286330",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutLogins.ftl",
+   "string_id": "about-logins-list-item-breach-icon",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutLogins.ftl",
+    "key": [
+     "about-logins-list-item-breach-icon"
+    ]
+   },
+   "fids": [
+    "8c0bb57cce23"
+   ],
+   "findings": [
+    "\"Site vazado\" (about-logins-list-item-breach-icon.title) reads as though the site leaked → Site com vazamento de dados (matching about-logins-list-section-breach)"
+   ],
+   "source": "title: Breached website",
+   "original": "Site vazado",
+   "text": "Site com vazamento de dados",
+   "full_original": ".title = Site vazado",
+   "full_text": ".title = Site com vazamento de dados",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Aligned with the section header \"Sites com vazamento de dados\"; \"Site vazado\" reads as if the site itself leaked.",
+   "pontoon_pk": 12706637,
+   "posted_comment": {
+    "id": 35292,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutLogins.ftl",
+   "string_id": "login-item-timeline-action-created",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutLogins.ftl",
+    "key": [
+     "login-item-timeline-action-created"
+    ]
+   },
+   "fids": [
+    "858951991872"
+   ],
+   "findings": [
+    "the three timeline labels are parallel participles (Atualizada, Usada) except this one: Criação → Criada"
+   ],
+   "source": "Created",
+   "original": "Criação",
+   "text": "Criada",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the noun to a participle to match the other timeline labels (Atualizada, Usada).",
+   "pontoon_pk": 12706638,
+   "posted_comment": {
+    "id": 35293,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutRestartRequired.ftl",
+   "string_id": "restart-required-single-instance-question",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutRestartRequired.ftl",
+    "key": [
+     "restart-required-single-instance-question"
+    ]
+   },
+   "fids": [
+    "9a0e475659f7"
+   ],
+   "findings": [
+    "English word \"profiles\" left untranslated where the locale uses \"perfis\"."
+   ],
+   "source": "I don’t use multiple profiles or instances. Why is this happening?",
+   "original": "Não uso vários profiles ou instâncias. Por que isso está acontecendo?",
+   "text": "Não uso vários perfis ou instâncias. Por que isso está acontecendo?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"profiles\" was left in English; neighboring strings translate it as \"perfis\".",
+   "pontoon_pk": 12706639,
+   "posted_comment": {
+    "id": 35294,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-panel-create-at-limit",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-panel-create-at-limit"
+    ]
+   },
+   "fids": [
+    "038969667e12"
+   ],
+   "findings": [
+    "\"Pause\" is rendered as \"Interrompa\" (stop), inconsistent with \"pausada\" used for the same action elsewhere in the feature."
+   ],
+   "source": "(value): Create Task\ntitle: You’ve reached the limit of active tasks. Pause or delete one to add another.",
+   "original": "Criar tarefa",
+   "text": "Criar tarefa",
+   "full_original": "Criar tarefa\n.title = Você atingiu o limite de tarefas ativas. Interrompa ou exclua uma para adicionar outra.",
+   "full_text": "Criar tarefa\n.title = Você atingiu o limite de tarefas ativas. Pause ou exclua uma para adicionar outra.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Interrompa\" means stop, but this feature uses pausar/pausada for pausing tasks. Changed it to \"Pause\".",
+   "pontoon_pk": 12706640,
+   "posted_comment": {
+    "id": 35295,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/appmenu.ftl",
+   "string_id": "profiler-button-dropmarker",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appmenu.ftl",
+    "key": [
+     "profiler-button-dropmarker"
+    ]
+   },
+   "fids": [
+    "5f6a2a1382bc"
+   ],
+   "findings": [
+    "profiler-button-dropmarker (.label, .tooltiptext) — painel do profiler → painel do Analisador (as in profiler-popup-button-)"
+   ],
+   "source": "label: Open the profiler panel\ntooltiptext: Open the profiler panel",
+   "original": "Abrir o painel do profiler",
+   "text": "Abrir o painel do Analisador",
+   "full_original": ".label = Abrir o painel do profiler\n.tooltiptext = Abrir o painel do profiler",
+   "full_text": ".label = Abrir o painel do Analisador\n.tooltiptext = Abrir o painel do Analisador",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"profiler\" was left in English. Changed it to \"Analisador\" in the label and the tooltip, as in the profiler-popup-button strings.",
+   "pontoon_pk": 12706641,
+   "posted_comment": {
+    "id": 35296,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "identity-etsi",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "identity-etsi"
+    ]
+   },
+   "fids": [
+    "8d82be7b4766"
+   ],
+   "findings": [
+    "Regulamento (EU) 2024/1183 → Regulamento (UE) 2024/1183 (União Europeia)"
+   ],
+   "source": "Qualified as specified in Regulation (EU) 2024/1183.",
+   "original": "Qualificado conforme especificado no Regulamento (EU) 2024/1183.",
+   "text": "Qualificado conforme especificado no Regulamento (UE) 2024/1183.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "EU regulations are cited in Portuguese as \"Regulamento (UE)\", so \"(EU)\" is now \"(UE)\".",
+   "pontoon_pk": 12706642,
+   "posted_comment": {
+    "id": 35297,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "urlbar-placeholder-search-mode-other-bookmarks",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "urlbar-placeholder-search-mode-other-bookmarks"
+    ]
+   },
+   "fids": [
+    "ec50494c42d0"
+   ],
+   "findings": [
+    "\"search terms\": urlbar-placeholder-search-mode-other-bookmarks (.placeholder) uses busca, its four siblings use pesquisa"
+   ],
+   "source": "aria-label: Search bookmarks\nplaceholder: Enter search terms",
+   "original": "Procurar favoritos",
+   "text": "Procurar favoritos",
+   "full_original": ".aria-label = Procurar favoritos\n.placeholder = Digite termos de busca",
+   "full_text": ".aria-label = Procurar favoritos\n.placeholder = Digite termos de pesquisa",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other search-mode placeholders say \"termos de pesquisa\". This one now matches.",
+   "pontoon_pk": 12706643,
+   "posted_comment": {
+    "id": 35298,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "browser/browser/customWidgets.ftl",
+   "string_id": "widget-composer-tip-describe",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/customWidgets.ftl",
+    "key": [
+     "widget-composer-tip-describe"
+    ]
+   },
+   "fids": [
+    "23ea0e9fc0ce",
+    "34b640f51d4a"
+   ],
+   "findings": [
+    "The example prompt is quoted with straight double quotes instead of the locale's curly quotes.",
+    "`widget-composer-tip-describe` uses straight double quotes"
+   ],
+   "source": "Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”",
+   "original": "Descreva o que ele deve fazer e mostrar, por exemplo \"Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas\".",
+   "text": "Descreva o que ele deve fazer e mostrar, por exemplo “Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight quotes around the example to curly quotes. The source uses curly quotes, and so does pt-BR elsewhere.",
+   "pontoon_pk": 12706644,
+   "posted_comment": {
+    "id": 35299,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/customkeys.ftl",
+   "string_id": "customkeys-conflict-unusable-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/customkeys.ftl",
+    "key": [
+     "customkeys-conflict-unusable-title"
+    ]
+   },
+   "fids": [
+    "6329e1a536d4"
+   ],
+   "findings": [
+    "customkeys-conflict-unusable-title, -body — chave (= key/password) for a keyboard key → tecla (customkeys-conflict-confirm-body is correct)"
+   ],
+   "source": "Key cannot be used",
+   "original": "Não pode usar esta chave",
+   "text": "Não pode usar esta tecla",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"chave\" means a key or password, not a keyboard key. Changed it to \"tecla\", as in customkeys-conflict-confirm-body.",
+   "pontoon_pk": 12706646,
+   "posted_comment": {
+    "id": 35301,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/customkeys.ftl",
+   "string_id": "customkeys-dev-profiler-capture",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/customkeys.ftl",
+    "key": [
+     "customkeys-dev-profiler-capture"
+    ]
+   },
+   "fids": [
+    "a0bd71264b4d"
+   ],
+   "findings": [
+    "um profile de desempenho → um perfil de desempenho; customkeys-dev-debugger — Debugger de JavaScript → Depurador de JavaScript"
+   ],
+   "source": "Capture a Performance Profile",
+   "original": "Capturar um profile de desempenho",
+   "text": "Capturar um perfil de desempenho",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"profile\" was left in English. Changed it to \"perfil\".",
+   "pontoon_pk": 12706645,
+   "posted_comment": {
+    "id": 35300,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "sidebar-customization-callout-1-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "sidebar-customization-callout-1-subtitle"
+    ]
+   },
+   "fids": [
+    "223b67768117"
+   ],
+   "findings": [
+    "\"AI chatbot\": robô de conversa (genai-onboarding-description, sidebar-customization-callout-1-subtitle) vs chatbot de inteligência artificial everywhere else — including the next sentence of genai-onboarding-description itself"
+   ],
+   "source": "The { -brand-product-name } sidebar gives you quick access to your browsing history, tabs from other devices, and an AI chatbot — all without leaving your main view.",
+   "original": "O painel lateral do { -brand-product-name } oferece acesso rápido ao histórico de navegação, abas de outros dispositivos e um robô de conversa de inteligência artificial, tudo sem sair da visão principal.",
+   "text": "O painel lateral do { -brand-product-name } oferece acesso rápido ao histórico de navegação, abas de outros dispositivos e um chatbot de inteligência artificial, tudo sem sair da visão principal.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"AI chatbot\" is translated as \"chatbot de inteligência artificial\" in the other strings, including the next sentence of genai-onboarding-description; this changes \"robô de conversa\" to \"chatbot\" for consistency.",
+   "pontoon_pk": 12706647,
+   "posted_comment": {
+    "id": 35302,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/genai.ftl",
+   "string_id": "genai-chatbot-summarize-footer-generic-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/genai.ftl",
+    "key": [
+     "genai-chatbot-summarize-footer-generic-subtitle"
+    ]
+   },
+   "fids": [
+    "f15c3667aea5"
+   ],
+   "findings": [
+    "\"sidebar\": genai-chatbot-summarize-footer-generic-subtitle uses barra lateral; every other string uses painel lateral"
+   ],
+   "source": "Add an AI chatbot to the { -brand-short-name } sidebar to quickly summarize pages.",
+   "original": "Adicione um chatbot de inteligência artificial à barra lateral do { -brand-short-name } para resumir páginas rapidamente.",
+   "text": "Adicione um chatbot de inteligência artificial ao painel lateral do { -brand-short-name } para resumir páginas rapidamente.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Sidebar\" is translated as \"painel lateral\" in all other strings; changed \"à barra lateral\" to \"ao painel lateral\" (article adjusted for gender).",
+   "pontoon_pk": 12706648,
+   "posted_comment": {
+    "id": 35303,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "july-jam-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "july-jam-body"
+    ]
+   },
+   "fids": [
+    "a2a4548cf3a7"
+   ],
+   "findings": [
+    "july-jam-body (asrouter.ftl) and mr2022-onboarding-get-started-primary-subtitle (onboarding.ftl) address the user as vocês (plural) while the rest of the tree uses singular você"
+   ],
+   "source": "Every month, { -brand-short-name } blocks an average of 3,000+ trackers per user, giving you safe, speedy access to the good internet.",
+   "original": "Todo mês, o { -brand-short-name } bloqueia em média mais de 3.000 rastreadores por usuário, oferecendo a vocês acesso rápido e seguro à boa internet.",
+   "text": "Todo mês, o { -brand-short-name } bloqueia em média mais de 3.000 rastreadores por usuário, oferecendo a você acesso rápido e seguro à boa internet.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The user is addressed as plural \"vocês\" here, while the rest of the product uses singular \"você\"; changed to \"você\".",
+   "pontoon_pk": 12706649,
+   "posted_comment": {
+    "id": 35304,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "windows-10-eos-sync-callout-privacy-screen-1-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "windows-10-eos-sync-callout-privacy-screen-1-title"
+    ]
+   },
+   "fids": [
+    "66005453af37"
+   ],
+   "findings": [
+    "bloqueia mineração de criptomoedas → bloqueia mineradores de criptomoedas (cryptominers are agents; preferences.ftl uses \"mineradores de criptomoedas\")"
+   ],
+   "source": "{ -brand-product-name } blocks cryptominers, social media trackers, and fingerprinters.",
+   "original": "O { -brand-product-name } bloqueia mineração de criptomoedas, rastreadores de redes sociais e rastreadores de identidade digital.",
+   "text": "O { -brand-product-name } bloqueia mineradores de criptomoedas, rastreadores de redes sociais e rastreadores de identidade digital.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Cryptominers\" are agents like the trackers listed alongside; changed \"mineração\" to \"mineradores\", matching \"mineradores de criptomoedas\" in preferences.ftl.",
+   "pontoon_pk": 12706650,
+   "posted_comment": {
+    "id": 35305,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "desktop-to-mobile-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "desktop-to-mobile-subtitle"
+    ]
+   },
+   "fids": [
+    "ac06959e3856"
+   ],
+   "findings": [
+    "`desktop-to-mobile-subtitle` quotes “Sincronizar com dispositivos móveis” but the string it names, `sync-to-mobile-button-label`, reads “Sincronização com dispositivos móveis”"
+   ],
+   "source": "Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.",
+   "original": "Capture o código QR para instalar o { -brand-product-name } para dispositivos móveis. Após instalar, selecione “Sincronizar com dispositivos móveis” para acessar suas senhas, favoritos e muito mais em qualquer lugar.",
+   "text": "Capture o código QR para instalar o { -brand-product-name } para dispositivos móveis. Após instalar, selecione “Sincronização com dispositivos móveis” para acessar suas senhas, favoritos e muito mais em qualquer lugar.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted button name must match the actual button label (sync-to-mobile-button-label), which reads \"Sincronização com dispositivos móveis\".",
+   "pontoon_pk": 12706653,
+   "posted_comment": {
+    "id": 35308,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CD",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "mr2022-onboarding-get-started-primary-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "mr2022-onboarding-get-started-primary-subtitle"
+    ]
+   },
+   "fids": [
+    "14a702f8df23",
+    "3745778bed24"
+   ],
+   "findings": [
+    "refers to \"versão\": Está repleto → Está repleta",
+    "july-jam-body (asrouter.ftl) and mr2022-onboarding-get-started-primary-subtitle (onboarding.ftl) address the user as vocês (plural) while the rest of the tree uses singular você"
+   ],
+   "source": "Our latest version is built around you, making it easier than ever to zip around the web. It’s packed with features we think you’ll adore.",
+   "original": "Nossa versão mais recente foi construída com base em vocês, tornando mais fácil do que nunca passear pela web. Está repleto de recursos que achamos que você vai adorar.",
+   "text": "Nossa versão mais recente foi construída com base em você, tornando mais fácil do que nunca passear pela web. Está repleta de recursos que achamos que você vai adorar.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Repleto\" should agree with the feminine \"versão\" (\"repleta\"), and the plural \"vocês\" is changed to singular \"você\", matching the rest of the string and the product.",
+   "pontoon_pk": 12706652,
+   "posted_comment": {
+    "id": 35307,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "onboarding-live-language-skip-button-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "onboarding-live-language-skip-button-label"
+    ]
+   },
+   "fids": [
+    "9a3b52ee2717"
+   ],
+   "findings": [
+    "Ignorar → Pular (used by the three other \"Skip\" strings)"
+   ],
+   "source": "Skip",
+   "original": "Ignorar",
+   "text": "Pular",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other \"Skip\" buttons in onboarding are translated as \"Pular\"; changed \"Ignorar\" to match.",
+   "pontoon_pk": 12706651,
+   "posted_comment": {
+    "id": 35306,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "onboarding-refresh-gratitude-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "onboarding-refresh-gratitude-subtitle"
+    ]
+   },
+   "fids": [
+    "516011c3db6d"
+   ],
+   "findings": [
+    "o único principal navegador → o único grande navegador (as in welcome-back-spotlight-subtitle)"
+   ],
+   "source": "Thank you for using { -brand-short-name }, the only major browser backed by a non-profit. With your support, we’re working to make the internet safer and more accessible for everyone.",
+   "original": "Obrigado por usar o { -brand-short-name }, o único principal navegador respaldado por uma entidade sem fins lucrativos. Com seu apoio, estamos trabalhando para tornar a internet mais segura e acessível a todos.",
+   "text": "Obrigado por usar o { -brand-short-name }, o único grande navegador respaldado por uma entidade sem fins lucrativos. Com seu apoio, estamos trabalhando para tornar a internet mais segura e acessível a todos.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"o único principal navegador\" is awkward; changed to \"o único grande navegador\", as used in welcome-back-spotlight-subtitle.",
+   "pontoon_pk": 12706655,
+   "posted_comment": {
+    "id": 35310,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "sync-to-mobile-button-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "sync-to-mobile-button-label"
+    ]
+   },
+   "fids": [
+    "e0961425e06f"
+   ],
+   "findings": [
+    "sync-to-mobile-button-label vs desktop-to-mobile-subtitle — the subtitle tells the user to select \"Sincronizar com dispositivos móveis\" but the button reads \"Sincronização com dispositivos móveis\""
+   ],
+   "source": "Sync to mobile",
+   "original": "Sincronização com dispositivos móveis",
+   "text": "Sincronizar com dispositivos móveis",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The desktop-to-mobile subtitle tells users to select \"Sincronizar com dispositivos móveis\"; the button label now matches that text and the verb in the source.",
+   "pontoon_pk": 12706654,
+   "posted_comment": {
+    "id": 35309,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/pageInfo.ftl",
+   "string_id": "security-view-identity-verifier",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/pageInfo.ftl",
+    "key": [
+     "security-view-identity-verifier"
+    ]
+   },
+   "fids": [
+    "06586b07a02c"
+   ],
+   "findings": [
+    "\"Verified by\": Homologado por: (security-view-identity-verifier.value, pageInfo.ftl) vs Verificado por: (identity-verifier-label, browser.ftl)"
+   ],
+   "source": "value: Verified by:",
+   "original": "Homologado por:",
+   "text": "Verificado por:",
+   "full_original": ".value = Homologado por:",
+   "full_text": ".value = Verificado por:",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Verified by\" is translated as \"Verificado por:\" in browser.ftl (identity-verifier-label); \"Homologado\" changed to match.",
+   "pontoon_pk": 12706656,
+   "posted_comment": {
+    "id": 35311,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/languages.ftl",
+   "string_id": "browser-languages-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/languages.ftl",
+    "key": [
+     "browser-languages-error"
+    ]
+   },
+   "fids": [
+    "2a252b6b8e51"
+   ],
+   "findings": [
+    "browser-languages-error and browser-language-install-error (.message) — à Internet capitalized; the rest of the tree uses lowercase internet"
+   ],
+   "source": "{ -brand-short-name } can’t update your languages right now. Check that you are connected to the internet or try again.",
+   "original": "O { -brand-short-name } não pode atualizar seus idiomas agora. Verifique se você está conectado à Internet e tente novamente.",
+   "text": "O { -brand-short-name } não pode atualizar seus idiomas agora. Verifique se você está conectado à internet e tente novamente.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Internet\" is written in lowercase elsewhere in the pt-BR translation; changed to \"internet\" for consistency.",
+   "pontoon_pk": 12706657,
+   "posted_comment": {
+    "id": 35312,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "applications-use-os-default",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "applications-use-os-default"
+    ]
+   },
+   "fids": [
+    "94906865ae13"
+   ],
+   "findings": [
+    "applications-use-os-default (.label, all three PLATFORM variants) — aplicação appears only here; the whole scope uses aplicativo. Same pt-PT term in safeb-blocked-harmful-page-error-desc-override/-no-override and policy-AppAutoUpdate/policy-RequestedLocales"
+   ],
+   "source": "label: {$sel_1 ->} [macos] Use macOS default application [windows] Use Windows default application [other] Use system default application",
+   "original": "Usar aplicação padrão do sistema",
+   "text": "Usar aplicativo padrão do sistema",
+   "full_original": ".label = Usar aplicação padrão do sistema",
+   "full_text": ".label = Usar aplicativo padrão do sistema",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"aplicação\" is the European Portuguese term; the rest of the pt-BR settings use \"aplicativo\". Changed in all three platform variants.",
+   "pontoon_pk": 12706660,
+   "posted_comment": {
+    "id": 35315,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "browser-language-install-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "browser-language-install-error"
+    ]
+   },
+   "fids": [
+    "ac7676c39339"
+   ],
+   "findings": [
+    "browser-languages-error and browser-language-install-error (.message) — à Internet capitalized; the rest of the tree uses lowercase internet"
+   ],
+   "source": "message: { -brand-short-name } can’t update your languages right now. Check that you are connected to the internet or try again.",
+   "original": "O { -brand-short-name } não pode atualizar seus idiomas agora. Verifique se você está conectado à Internet e tente novamente.",
+   "text": "O { -brand-short-name } não pode atualizar seus idiomas agora. Verifique se você está conectado à internet e tente novamente.",
+   "full_original": ".message = O { -brand-short-name } não pode atualizar seus idiomas agora. Verifique se você está conectado à Internet e tente novamente.",
+   "full_text": ".message = O { -brand-short-name } não pode atualizar seus idiomas agora. Verifique se você está conectado à internet e tente novamente.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Lowercased \"internet\" to match how the rest of the pt-BR strings write it.",
+   "pontoon_pk": 12706658,
+   "posted_comment": {
+    "id": 35313,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-ai-controls-block-confirmation-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-ai-controls-block-confirmation-description"
+    ]
+   },
+   "fids": [
+    "28986489761f"
+   ],
+   "findings": [
+    "melhorias → aprimoramentos de inteligência artificial (as in the rest of the section)"
+   ],
+   "source": "You won’t see new or current AI enhancements in { -brand-short-name }, or pop-ups about them. Afterwards, you can unblock anything you want to keep using.",
+   "original": "Não aparecem melhorias de inteligência artificial novas ou atuais no { -brand-short-name }, nem notificações sobre elas. Depois, você pode desbloquear qualquer coisa que quiser continuar usando.",
+   "text": "Não aparecem aprimoramentos de inteligência artificial novos ou atuais no { -brand-short-name }, nem notificações sobre eles. Depois, você pode desbloquear qualquer coisa que quiser continuar usando.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Used \"aprimoramentos\" for \"enhancements\", as in the rest of the AI section, and adjusted the agreement (\"novos\", \"eles\") to the masculine noun.",
+   "pontoon_pk": 12706662,
+   "posted_comment": {
+    "id": 35317,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-etp-level-warning-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-etp-level-warning-message"
+    ]
+   },
+   "fids": [
+    "897a508c8673"
+   ],
+   "findings": [
+    "`preferences-etp-level-warning-message` quotes “Corrigir problemas em sites” but the string it names, `trustpanel-fix-site-issue-button`, reads “Corrigir problema do site”"
+   ],
+   "source": "heading: Heads up! Some sites may not work as expected.\nmessage: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or turning off tracking protection on that site.",
+   "original": "Atenção! Alguns sites podem não funcionar como esperado.",
+   "text": "Atenção! Alguns sites podem não funcionar como esperado.",
+   "full_original": ".heading = Atenção! Alguns sites podem não funcionar como esperado.\n.message = Alguns sites incorporam rastreadores em seus recursos ou conteúdo. Quando o { -brand-short-name } os bloqueia, um site pode não funcionar corretamente. Experimente usar “Corrigir problemas em sites” ou desativar a proteção contra rastreamento no site.",
+   "full_text": ".heading = Atenção! Alguns sites podem não funcionar como esperado.\n.message = Alguns sites incorporam rastreadores em seus recursos ou conteúdo. Quando o { -brand-short-name } os bloqueia, um site pode não funcionar corretamente. Experimente usar “Corrigir problema do site” ou desativar a proteção contra rastreamento no site.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted label names the \"Fix site issue\" button, which is translated \"Corrigir problema do site\"; updated the quote to match it.",
+   "pontoon_pk": 12706663,
+   "posted_comment": {
+    "id": 35318,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "referrals-link2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "referrals-link2"
+    ]
+   },
+   "fids": [
+    "a6ab381b9db1"
+   ],
+   "findings": [
+    "\"Share { -brand-product-name }\" is rendered as \"Recomendar\" here but \"Compartilhar\" in the app menu and menu bar for the same feature."
+   ],
+   "source": "label: Share { -brand-product-name }",
+   "original": "Recomendar o { -brand-product-name }",
+   "text": "Compartilhar o { -brand-product-name }",
+   "full_original": ".label = Recomendar o { -brand-product-name }",
+   "full_text": ".label = Compartilhar o { -brand-product-name }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The same \"Share { -brand-product-name }\" label is translated \"Compartilhar o …\" in the app menu and menu bar; aligned the verb.",
+   "pontoon_pk": 12706665,
+   "posted_comment": {
+    "id": 35320,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "BD",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "referrals-section-header2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "referrals-section-header2"
+    ]
+   },
+   "fids": [
+    "7291a99ab98a",
+    "7954606970bd"
+   ],
+   "findings": [
+    "The description drops the object \"someone\" from \"Invite someone to choose the browser…\".",
+    "\"Share { -brand-product-name }\" is rendered as \"Recomendar\" here but \"Compartilhar\" in the app menu and menu bar for the same feature."
+   ],
+   "source": "description: Invite someone to choose the browser that puts privacy first.\nlabel: Share { -brand-product-name }",
+   "original": "Convidar a usar o navegador que põe a privacidade em primeiro lugar.",
+   "text": "Convide alguém a escolher o navegador que põe a privacidade em primeiro lugar.",
+   "full_original": ".description = Convidar a usar o navegador que põe a privacidade em primeiro lugar.\n.label = Recomendar o { -brand-product-name }",
+   "full_text": ".description = Convide alguém a escolher o navegador que põe a privacidade em primeiro lugar.\n.label = Compartilhar o { -brand-product-name }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The description dropped \"someone\" and changed \"choose\" to \"use\"; restored both. Also aligned the label verb with \"Compartilhar o …\" used in the app menu and menu bar.",
+   "pontoon_pk": 12706664,
+   "posted_comment": {
+    "id": 35319,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "search-suggestions-cant-show-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "search-suggestions-cant-show-2"
+    ]
+   },
+   "fids": [
+    "cba91fb306b5"
+   ],
+   "findings": [
+    "search-suggestions-cant-show, search-suggestions-cant-show-2 (.message) — barra de endereço (singular); ~20 other strings use barra de endereços"
+   ],
+   "source": "message: Search suggestions will not be shown in location bar results because you have configured { -brand-short-name } to never remember history.",
+   "original": "As sugestões de pesquisa não serão mostradas nos resultados da barra de endereço, porque você configurou o { -brand-short-name } para nunca memorizar o histórico.",
+   "text": "As sugestões de pesquisa não serão mostradas nos resultados da barra de endereços, porque você configurou o { -brand-short-name } para nunca memorizar o histórico.",
+   "full_original": ".message = As sugestões de pesquisa não serão mostradas nos resultados da barra de endereço, porque você configurou o { -brand-short-name } para nunca memorizar o histórico.",
+   "full_text": ".message = As sugestões de pesquisa não serão mostradas nos resultados da barra de endereços, porque você configurou o { -brand-short-name } para nunca memorizar o histórico.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Most other strings use \"barra de endereços\" (plural); aligned to that.",
+   "pontoon_pk": 12706661,
+   "posted_comment": {
+    "id": 35316,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "settings-translations-subpage-download-progress",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "settings-translations-subpage-download-progress"
+    ]
+   },
+   "fids": [
+    "948b8c9e3e3d"
+   ],
+   "findings": [
+    "Transferência em andamento… → Download em andamento… (the file uses \"Download\"/\"Baixar\" throughout)"
+   ],
+   "source": "Download in progress…",
+   "original": "Transferência em andamento…",
+   "text": "Download em andamento…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The file uses \"Download\" for this concept elsewhere; \"Transferência\" is inconsistent.",
+   "pontoon_pk": 12706659,
+   "posted_comment": {
+    "id": 35314,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "edit-profile-page-avatar-header-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "edit-profile-page-avatar-header-2"
+    ]
+   },
+   "fids": [
+    "87cc87acf9aa"
+   ],
+   "findings": [
+    "profiles.ftl avatar labels — edit-profile-page-avatar-header-2 uses Símbolo where the file uses avatar; sparkle-single-avatar-tooltip says brilho while sparkle-single-avatar says Faísca; video-game-controller-avatar-tooltip says controle de videogame while video-game-controller-avatar says Controlador de videogame; picture-avatar-tooltip says de imagem while picture-avatar says Foto; folder-avata…"
+   ],
+   "source": "label: Avatar",
+   "original": "Símbolo",
+   "text": "Avatar",
+   "full_original": ".label = Símbolo",
+   "full_text": ".label = Avatar",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "All tooltips in this file use \"avatar\" for this concept; the header now says \"Avatar\" to match, unless \"Símbolo\" was a deliberate choice.",
+   "pontoon_pk": 12706666,
+   "posted_comment": {
+    "id": 35321,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "picture-avatar-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "picture-avatar-tooltip"
+    ]
+   },
+   "fids": [
+    "39c409109c26"
+   ],
+   "findings": [
+    "profiles.ftl avatar labels — edit-profile-page-avatar-header-2 uses Símbolo where the file uses avatar; sparkle-single-avatar-tooltip says brilho while sparkle-single-avatar says Faísca; video-game-controller-avatar-tooltip says controle de videogame while video-game-controller-avatar says Controlador de videogame; picture-avatar-tooltip says de imagem while picture-avatar says Foto; folder-avata…"
+   ],
+   "source": "tooltiptext: Apply picture avatar",
+   "original": "Usar avatar de imagem",
+   "text": "Usar avatar de foto",
+   "full_original": ".tooltiptext = Usar avatar de imagem",
+   "full_text": ".tooltiptext = Usar avatar de foto",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The avatar label for this item is \"Foto\"; the tooltip now says \"avatar de foto\" to match.",
+   "pontoon_pk": 12706669,
+   "posted_comment": {
+    "id": 35324,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "sparkle-single-avatar",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "sparkle-single-avatar"
+    ]
+   },
+   "fids": [
+    "bef8d3755244"
+   ],
+   "findings": [
+    "profiles.ftl avatar labels — edit-profile-page-avatar-header-2 uses Símbolo where the file uses avatar; sparkle-single-avatar-tooltip says brilho while sparkle-single-avatar says Faísca; video-game-controller-avatar-tooltip says controle de videogame while video-game-controller-avatar says Controlador de videogame; picture-avatar-tooltip says de imagem while picture-avatar says Foto; folder-avata…"
+   ],
+   "source": "Sparkle",
+   "original": "Faísca",
+   "text": "Brilho",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The tooltip for this avatar says \"avatar de brilho\"; the label now says \"Brilho\" to match, which also fits the sparkle icon better.",
+   "pontoon_pk": 12706667,
+   "posted_comment": {
+    "id": 35322,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "video-game-controller-avatar",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "video-game-controller-avatar"
+    ]
+   },
+   "fids": [
+    "4a9938ea7899"
+   ],
+   "findings": [
+    "profiles.ftl avatar labels — edit-profile-page-avatar-header-2 uses Símbolo where the file uses avatar; sparkle-single-avatar-tooltip says brilho while sparkle-single-avatar says Faísca; video-game-controller-avatar-tooltip says controle de videogame while video-game-controller-avatar says Controlador de videogame; picture-avatar-tooltip says de imagem while picture-avatar says Foto; folder-avata…"
+   ],
+   "source": "Video game controller",
+   "original": "Controlador de videogame",
+   "text": "Controle de videogame",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Controle de videogame\" is the usual Brazilian term and matches this avatar's tooltip.",
+   "pontoon_pk": 12706668,
+   "posted_comment": {
+    "id": 35323,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/reportBrokenSite.ftl",
+   "string_id": "report-broken-site-panel-send-more-info-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/reportBrokenSite.ftl",
+    "key": [
+     "report-broken-site-panel-send-more-info-button"
+    ]
+   },
+   "fids": [
+    "ffb7f285a028"
+   ],
+   "findings": [
+    "Envie mais informações → Enviar mais informações (all other buttons in the file use the infinitive)"
+   ],
+   "source": "label: Send more info",
+   "original": "Envie mais informações",
+   "text": "Enviar mais informações",
+   "full_original": ".label = Envie mais informações",
+   "full_text": ".label = Enviar mais informações",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other buttons in this file use the infinitive; changed \"Envie\" to \"Enviar\".",
+   "pontoon_pk": 12706670,
+   "posted_comment": {
+    "id": 35325,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/perftools.ftl",
+   "string_id": "perftools-presets-debug-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/perftools.ftl",
+    "key": [
+     "perftools-presets-debug-description"
+    ]
+   },
+   "fids": [
+    "3e0a489a51a1"
+   ],
+   "findings": [
+    "\"Preset\": Configuração prévia (perftools-presets-debug-description) vs Ajuste prévio (the other 8 perftools-presets--description)"
+   ],
+   "source": "Preset for debugging in { -brand-shorter-name }. High overhead, do not use for performance work but use for focusing on understanding browser behavior.",
+   "original": "Configuração prévia de depuração no { -brand-shorter-name }. Alta sobrecarga, não usar para analisar desempenho, útil para se concentrar em entender o comportamento do navegador.",
+   "text": "Ajuste prévio de depuração no { -brand-shorter-name }. Alta sobrecarga, não usar para analisar desempenho, útil para se concentrar em entender o comportamento do navegador.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Preset\" is \"Ajuste prévio\" in the other 8 perftools preset descriptions; aligned this one to match.",
+   "pontoon_pk": 12706671,
+   "posted_comment": {
+    "id": 35326,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/storage.ftl",
+   "string_id": "storage-tree-labels-session-storage",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/storage.ftl",
+    "key": [
+     "storage-tree-labels-session-storage"
+    ]
+   },
+   "fids": [
+    "9b52fed012aa"
+   ],
+   "findings": [
+    "\"Session storage\": Armazenagem de sessão (storage-tree-labels-session-storage) vs Armazenamento everywhere else in the file"
+   ],
+   "source": "Session Storage",
+   "original": "Armazenagem de sessão",
+   "text": "Armazenamento de sessão",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Storage is \"Armazenamento\" everywhere else in this file; changed \"Armazenagem\" to match.",
+   "pontoon_pk": 12706672,
+   "posted_comment": {
+    "id": 35327,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "css-compatibility-deprecated-experimental-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "css-compatibility-deprecated-experimental-message"
+    ]
+   },
+   "fids": [
+    "92edaad0b1eb"
+   ],
+   "findings": [
+    "\"W3C standards\": padrões W3C (css-compatibility-deprecated-experimental-message) vs normas W3C (the four sibling css-compatibility- strings)"
+   ],
+   "source": "<strong>{ $property }</strong> was an experimental property that is now deprecated by W3C standards. It is not supported in the following browsers:",
+   "original": "<strong>{ $property }</strong> era uma propriedade experimental que agora está obsoleta pelos padrões W3C. Não há suporte a ela nos seguintes navegadores:",
+   "text": "<strong>{ $property }</strong> era uma propriedade experimental que agora está obsoleta pelas normas W3C. Não há suporte a ela nos seguintes navegadores:",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sibling css-compatibility strings say \"normas W3C\"; changed \"pelos padrões W3C\" to \"pelas normas W3C\" for consistency (with the agreeing preposition).",
+   "pontoon_pk": 12706674,
+   "posted_comment": {
+    "id": 35328,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/webconsole-commands.ftl",
+   "string_id": "webconsole-commands-start-tracing-to-debugger-sidebar",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole-commands.ftl",
+    "key": [
+     "webconsole-commands-start-tracing-to-debugger-sidebar"
+    ]
+   },
+   "fids": [
+    "b9328e4f96d6"
+   ],
+   "findings": [
+    "\"Debugger\" left in English while the same surface translates it as \"depurador\"."
+   ],
+   "source": "Started tracing to Debugger Sidebar",
+   "original": "Começou a registrar no painel lateral do debugger",
+   "text": "Começou a registrar no painel lateral do depurador",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Debugger\" was left in English; the same file translates it as \"depurador\" (e.g. \"no depurador\").",
+   "pontoon_pk": 12706675,
+   "posted_comment": {
+    "id": 35329,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CD",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "MalformedIntegrityHash",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "MalformedIntegrityHash"
+    ]
+   },
+   "fids": [
+    "f308e06cd5d8",
+    "a8ce015a1d5f"
+   ],
+   "findings": [
+    "\"algoritmo\" is misspelled with an accent.",
+    "The keyword \"integrity\" was translated even though the developer comment says not to."
+   ],
+   "source": "The script element has a malformed hash in its integrity attribute: “%1$S”. The correct format is “<hash algorithm>-<hash value>”.",
+   "original": "O elemento de script tem uma hash mal formada no atributo de integridade: “%1$S”. O formato correto é “<algorítmo do hash>-<valor do hash>”.",
+   "text": "O elemento de script tem uma hash mal formada no atributo integrity: “%1$S”. O formato correto é “<algoritmo do hash>-<valor do hash>”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"algorítmo\" is misspelled (should be \"algoritmo\"), and \"integrity\" is the HTML attribute name, which the localization note says not to translate.",
+   "pontoon_pk": 12706676,
+   "posted_comment": {
+    "id": 35330,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-trusted-types-policy-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-trusted-types-policy-violation"
+    ]
+   },
+   "fids": [
+    "a378744a3f0b"
+   ],
+   "findings": [
+    "There is a double space between \"Trusted Types\" and \"porque\" in the displayed text."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block creating a Trusted Types policy because it violates the following directive: “{ $directive }“",
+   "original": "Content-Security-Policy: (diretiva Report-Only) As configurações da página podem impedir a criação de uma diretiva Trusted Types  porque ela viola a seguinte diretiva: “{ $directive }“",
+   "text": "Content-Security-Policy: (diretiva Report-Only) As configurações da página podem impedir a criação de uma diretiva Trusted Types porque ela viola a seguinte diretiva: “{ $directive }“",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed a doubled space between \"Trusted Types\" and \"porque\".",
+   "pontoon_pk": 12706677,
+   "posted_comment": {
+    "id": 35331,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-css-container-rule-single-condition",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-css-container-rule-single-condition"
+    ]
+   },
+   "fids": [
+    "b9d31a658a70"
+   ],
+   "findings": [
+    "A space was added inside the code identifier CSSContainerRule.conditions."
+   ],
+   "source": "CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.",
+   "original": "CSSContainerRule.containerName e CSSContainerRule.containerQuery não têm suporte para múltiplas condições. Em vez disso, use CSSContainerRule. conditions.",
+   "text": "CSSContainerRule.containerName e CSSContainerRule.containerQuery não têm suporte para múltiplas condições. Em vez disso, use CSSContainerRule.conditions.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "A stray space broke the API identifier CSSContainerRule.conditions.",
+   "pontoon_pk": 12706678,
+   "posted_comment": {
+    "id": 35332,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-selector-unexpected-token",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-selector-unexpected-token"
+    ]
+   },
+   "fids": [
+    "cc4b17abd474"
+   ],
+   "findings": [
+    "There are two spaces between the colon and the quoted snippet, so users see a double space."
+   ],
+   "source": "Unexpected token in attribute selector: ‘{ $snippet }’.",
+   "original": "Token não esperado em seletor de atributo:  ‘{ $snippet }’.",
+   "text": "Token não esperado em seletor de atributo: ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "There were two spaces after the colon. This removes one.",
+   "pontoon_pk": 12706682,
+   "posted_comment": {
+    "id": 35335,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-compositor-animation-warning-has-current-color",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-compositor-animation-warning-has-current-color"
+    ]
+   },
+   "fids": [
+    "e445c8248533"
+   ],
+   "findings": [
+    "Straight single quotes are used around 'current-color', while ‘background-color’ in the same sentence has curly ones."
+   ],
+   "source": "Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.",
+   "original": "Animações de ‘background-color’ não podem ser executadas no compositor com keyframe 'current-color'.",
+   "text": "Animações de ‘background-color’ não podem ser executadas no compositor com keyframe ‘current-color’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'current-color' had straight quotes, while ‘background-color’ in the same sentence and the source use curly quotes. Changed them to curly quotes.",
+   "pontoon_pk": 12706681,
+   "posted_comment": {
+    "id": 35334,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-compositor-animation-warning-opacity-frame-inactive",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-compositor-animation-warning-opacity-frame-inactive"
+    ]
+   },
+   "fids": [
+    "3fa7d11aa49d"
+   ],
+   "findings": [
+    "Straight single quotes are used around 'opacity' where the source and the related strings use curly ones."
+   ],
+   "source": "Animation cannot be run on the compositor because the frame was not marked active for ‘opacity’ animation",
+   "original": "Animação não pode ser executada no compositor porque o frame não foi marcado como ativo para animação 'opacity'",
+   "text": "Animação não pode ser executada no compositor porque o frame não foi marcado como ativo para animação ‘opacity’",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'opacity' had straight quotes where the source uses curly ones. The sibling string for ‘transform’ also uses curly quotes.",
+   "pontoon_pk": 12706680,
+   "posted_comment": {
+    "id": 35333,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/certManager.ftl",
+   "string_id": "delete-user-cert-impact",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/certManager.ftl",
+    "key": [
+     "delete-user-cert-impact"
+    ]
+   },
+   "fids": [
+    "12ffaf387da2"
+   ],
+   "findings": [
+    "delete-user-cert-impact (certManager.ftl) — missing object pronoun: não poderá mais usar para se identificar → não poderá mais usá-lo para se identificar"
+   ],
+   "source": "If you delete one of your own certificates, you can no longer use it to identify yourself.",
+   "original": "Caso exclua um de seus próprios certificados, não poderá mais usar para se identificar.",
+   "text": "Caso exclua um de seus próprios certificados, não poderá mais usá-lo para se identificar.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The object pronoun for the certificate ('use it') was missing. Changed 'usar' to 'usá-lo'.",
+   "pontoon_pk": 5956766,
+   "posted_comment": {
+    "id": 35336,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "details-notification-hard-blocked-other",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "details-notification-hard-blocked-other"
+    ]
+   },
+   "fids": [
+    "9609b4301506"
+   ],
+   "findings": [
+    "details-notification-hard-blocked-other, details-notification-soft-blocked-other-disabled2, -other-enabled2, -other-disabled, -other-enabled — the -other variants exist because the add-on is not an extension (en-US \"This add-on\"), but they all say Esta extensão"
+   ],
+   "source": "message: This add-on is blocked for violating Mozilla’s policies and has been disabled.",
+   "original": "Esta extensão foi bloqueada por violar diretrizes da Mozilla e foi desativada.",
+   "text": "Este complemento foi bloqueado por violar diretrizes da Mozilla e foi desativado.",
+   "full_original": ".message = Esta extensão foi bloqueada por violar diretrizes da Mozilla e foi desativada.",
+   "full_text": ".message = Este complemento foi bloqueado por violar diretrizes da Mozilla e foi desativado.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This variant is for add-ons that are not extensions (source says \"add-on\"), so \"extensão\" is wrong; changed to \"Este complemento\" with masculine agreement.",
+   "pontoon_pk": 12706683,
+   "posted_comment": {
+    "id": 35337,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "details-notification-soft-blocked-other-disabled2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "details-notification-soft-blocked-other-disabled2"
+    ]
+   },
+   "fids": [
+    "77e84f618cde"
+   ],
+   "findings": [
+    "details-notification-hard-blocked-other, details-notification-soft-blocked-other-disabled2, -other-enabled2, -other-disabled, -other-enabled — the -other variants exist because the add-on is not an extension (en-US \"This add-on\"), but they all say Esta extensão"
+   ],
+   "source": "message: This add-on is restricted and has been disabled. You can enable it, but this may be risky.",
+   "original": "Esta extensão está com restrição e foi desativada. Você tem opção de ativar, mas pode ser arriscado.",
+   "text": "Este complemento está com restrição e foi desativado. Você tem opção de ativar, mas pode ser arriscado.",
+   "full_original": ".message = Esta extensão está com restrição e foi desativada. Você tem opção de ativar, mas pode ser arriscado.",
+   "full_text": ".message = Este complemento está com restrição e foi desativado. Você tem opção de ativar, mas pode ser arriscado.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This variant is for add-ons that are not extensions (source says \"add-on\"), so \"extensão\" is wrong; changed to \"Este complemento\" with masculine agreement.",
+   "pontoon_pk": 12706684,
+   "posted_comment": {
+    "id": 35338,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "C",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "mlmodel-link-preview",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "mlmodel-link-preview"
+    ]
+   },
+   "fids": [
+    "e06d93856b8e"
+   ],
+   "findings": [
+    "pontos chave → pontos-chave"
+   ],
+   "source": "{ -brand-short-name } uses this to generate key points when you preview links",
+   "original": "O { -brand-short-name } usa isso para gerar pontos chave ao visualizar links",
+   "text": "O { -brand-short-name } usa isso para gerar pontos-chave ao visualizar links",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"pontos chave\" should be hyphenated as \"pontos-chave\", like \"palavra-chave\".",
+   "pontoon_pk": 12706685,
+   "posted_comment": {
+    "id": 35339,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutServiceWorkers.ftl",
+   "string_id": "active-cache-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutServiceWorkers.ftl",
+    "key": [
+     "active-cache-name"
+    ]
+   },
+   "fids": [
+    "e92c717d3731"
+   ],
+   "findings": [
+    "\"cache\" gender: active-cache-name, waiting-cache-name (aboutServiceWorkers.ftl) treat it as feminine (da cache ativa); aboutSupport.ftl treats it as masculine throughout"
+   ],
+   "source": "<strong>Active Cache Name:</strong> { $name }",
+   "original": "<strong>Nome da cache ativa:</strong> { $name }",
+   "text": "<strong>Nome do cache ativo:</strong> { $name }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"cache\" is treated as masculine throughout about:support; changed to \"do cache ativo\" for consistency.",
+   "pontoon_pk": 12706686,
+   "posted_comment": {
+    "id": 35340,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutServiceWorkers.ftl",
+   "string_id": "waiting-cache-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutServiceWorkers.ftl",
+    "key": [
+     "waiting-cache-name"
+    ]
+   },
+   "fids": [
+    "b35cc455946b"
+   ],
+   "findings": [
+    "\"cache\" gender: active-cache-name, waiting-cache-name (aboutServiceWorkers.ftl) treat it as feminine (da cache ativa); aboutSupport.ftl treats it as masculine throughout"
+   ],
+   "source": "<strong>Waiting Cache Name:</strong> { $name }",
+   "original": "<strong>Nome da cache em espera:</strong> { $name }",
+   "text": "<strong>Nome do cache em espera:</strong> { $name }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"cache\" is treated as masculine throughout about:support; changed to \"do cache\" for consistency.",
+   "pontoon_pk": 12706687,
+   "posted_comment": {
+    "id": 35341,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "off-main-thread-paint-enabled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "off-main-thread-paint-enabled"
+    ]
+   },
+   "fids": [
+    "1bcfb0e39b71"
+   ],
+   "findings": [
+    "\"Off Main Thread\": fora do processo principal (off-main-thread-paint-enabled) vs fora do thread principal (off-main-thread-paint-worker-count) — it is a thread"
+   ],
+   "source": "Off Main Thread Painting Enabled",
+   "original": "Ativado o desenho fora do processo principal",
+   "text": "Ativado o desenho fora do thread principal",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Main Thread\" refers to a thread, not a process; changed to \"thread principal\", matching the off-main-thread-paint-worker-count string.",
+   "pontoon_pk": 12706688,
+   "posted_comment": {
+    "id": 35342,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-rtp-stats-heading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-rtp-stats-heading"
+    ]
+   },
+   "fids": [
+    "8149dd143720"
+   ],
+   "findings": [
+    "Estatística RTP (singular) vs Estatísticas ICE/Estatísticas da sessão"
+   ],
+   "source": "RTP Stats",
+   "original": "Estatística RTP",
+   "text": "Estatísticas RTP",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source is plural and the sibling headings use \"Estatísticas\"; made it plural.",
+   "pontoon_pk": 12706690,
+   "posted_comment": {
+    "id": 35343,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-sdp-set-timestamp",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-sdp-set-timestamp"
+    ]
+   },
+   "fids": [
+    "7546a43f1072"
+   ],
+   "findings": [
+    "\"Timestamp\": about-webrtc-sdp-set-timestamp leaves it in English; the siblings use estampa de tempo"
+   ],
+   "source": "Timestamp { $timestamp } (+ { $relative-timestamp } ms)",
+   "original": "Timestamp { NUMBER($timestamp, useGrouping: \"false\") } (+ { $relative-timestamp } ms)",
+   "text": "Estampa de tempo { NUMBER($timestamp, useGrouping: \"false\") } (+ { $relative-timestamp } ms)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Timestamp\" was left in English; translated as \"Estampa de tempo\", as in the related about:webrtc strings.",
+   "pontoon_pk": 12706691,
+   "posted_comment": {
+    "id": 35344,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/downloads/downloadUI.ftl",
+   "string_id": "download-ui-confirm-leave-private-browsing-windows-cancel-downloads",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/downloads/downloadUI.ftl",
+    "key": [
+     "download-ui-confirm-leave-private-browsing-windows-cancel-downloads"
+    ]
+   },
+   "fids": [
+    "68276e17a978"
+   ],
+   "findings": [
+    "\"Tem certeza que\" (queísmo) in form-post-secure-to-insecure-warning-message, formPostSecureToInsecureWarning.message, download-ui-confirm-quit-cancel-downloads, -cancel-downloads-mac, download-ui-confirm-leave-private-browsing-windows-cancel-downloads, download-ui-file-executable-security-warning → Tem certeza de que"
+   ],
+   "source": "{$downloadsCount ->} [1] If you close all Private Browsing windows now, 1 download will be canceled. Are you sure you want to leave Private Browsing? [other] If you close all Private Browsing windows now, { $downloadsCount } downloads will be canceled. Are you sure you want to leave Private Browsing?",
+   "original": "Se fechar agora todas as janelas de navegação privativa, { $downloadsCount } downloads serão cancelados. Tem certeza que quer sair da navegação privativa?",
+   "text": "Se fechar agora todas as janelas de navegação privativa, { $downloadsCount } downloads serão cancelados. Tem certeza de que quer sair da navegação privativa?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Tem certeza que\" omits the preposition required by standard grammar; changed to \"Tem certeza de que\" in both variants, matching the other confirmation prompts.",
+   "pontoon_pk": 12706693,
+   "posted_comment": {
+    "id": 35346,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/downloads/downloadUI.ftl",
+   "string_id": "download-ui-confirm-quit-cancel-downloads",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/downloads/downloadUI.ftl",
+    "key": [
+     "download-ui-confirm-quit-cancel-downloads"
+    ]
+   },
+   "fids": [
+    "7be2c62a9f81"
+   ],
+   "findings": [
+    "\"Tem certeza que\" (queísmo) in form-post-secure-to-insecure-warning-message, formPostSecureToInsecureWarning.message, download-ui-confirm-quit-cancel-downloads, -cancel-downloads-mac, download-ui-confirm-leave-private-browsing-windows-cancel-downloads, download-ui-file-executable-security-warning → Tem certeza de que"
+   ],
+   "source": "{$downloadsCount ->} [1] If you exit now, 1 download will be canceled. Are you sure you want to exit? [other] If you exit now, { $downloadsCount } downloads will be canceled. Are you sure you want to exit?",
+   "original": "Se sair agora, { $downloadsCount } downloads serão cancelados. Tem certeza que quer sair?",
+   "text": "Se sair agora, { $downloadsCount } downloads serão cancelados. Tem certeza de que quer sair?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Tem certeza que\" omits the preposition required by standard grammar; changed to \"Tem certeza de que\" in both variants.",
+   "pontoon_pk": 12706692,
+   "posted_comment": {
+    "id": 35345,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/downloads/downloadUI.ftl",
+   "string_id": "download-ui-file-executable-security-warning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/downloads/downloadUI.ftl",
+    "key": [
+     "download-ui-file-executable-security-warning"
+    ]
+   },
+   "fids": [
+    "f1e59499639f"
+   ],
+   "findings": [
+    "\"Tem certeza que\" (queísmo) in form-post-secure-to-insecure-warning-message, formPostSecureToInsecureWarning.message, download-ui-confirm-quit-cancel-downloads, -cancel-downloads-mac, download-ui-confirm-leave-private-browsing-windows-cancel-downloads, download-ui-file-executable-security-warning → Tem certeza de que"
+   ],
+   "source": "“{ $executable }” is an executable file. Executable files may contain viruses or other malicious code that could harm your computer. Use caution when opening this file. Are you sure you want to launch “{ $executable }”?",
+   "original": "“{ $executable }” é um arquivo executável. Arquivos executáveis podem conter vírus ou outros códigos maliciosos que podem danificar o computador. Tenha cuidado ao abrir este arquivo. Tem certeza que quer executar “{ $executable }”?",
+   "text": "“{ $executable }” é um arquivo executável. Arquivos executáveis podem conter vírus ou outros códigos maliciosos que podem danificar o computador. Tenha cuidado ao abrir este arquivo. Tem certeza de que quer executar “{ $executable }”?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Tem certeza que\" omits the preposition required by standard grammar; changed to \"Tem certeza de que\".",
+   "pontoon_pk": 12706694,
+   "posted_comment": {
+    "id": 35347,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/htmlForm.ftl",
+   "string_id": "form-post-secure-to-insecure-warning-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/htmlForm.ftl",
+    "key": [
+     "form-post-secure-to-insecure-warning-message"
+    ]
+   },
+   "fids": [
+    "9fb4c366a108"
+   ],
+   "findings": [
+    "\"Tem certeza que\" (queísmo) in form-post-secure-to-insecure-warning-message, formPostSecureToInsecureWarning.message, download-ui-confirm-quit-cancel-downloads, -cancel-downloads-mac, download-ui-confirm-leave-private-browsing-windows-cancel-downloads, download-ui-file-executable-security-warning → Tem certeza de que"
+   ],
+   "source": "The information you have entered on this page will be sent over an insecure connection and could be read by a third party.\n\nAre you sure you want to send this information?",
+   "original": "As informações que você inseriu nessa página serão enviadas por uma conexão não segura e poderão ser lidas por terceiros.\n\nTem certeza que quer enviar essas informações?",
+   "text": "As informações que você inseriu nessa página serão enviadas por uma conexão não segura e poderão ser lidas por terceiros.\n\nTem certeza de que quer enviar essas informações?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Tem certeza que\" omits the preposition required by standard grammar; changed to \"Tem certeza de que\".",
+   "pontoon_pk": 12706695,
+   "posted_comment": {
+    "id": 35348,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/theme-picker.ftl",
+   "string_id": "theme-picker-pine",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/theme-picker.ftl",
+    "key": [
+     "theme-picker-pine"
+    ]
+   },
+   "fids": [
+    "43b451386de2"
+   ],
+   "findings": [
+    "theme-picker-pine (.label) Pinho vs theme-picker-pine-aria-label Pinheiro — the dev comment says pine trees"
+   ],
+   "source": "label: Pine",
+   "original": "Pinho",
+   "text": "Pinheiro",
+   "full_original": ".label = Pinho",
+   "full_text": ".label = Pinheiro",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The visible label \"Pinho\" differs from the accessibility label \"Pinheiro\"; the theme is named after pine trees, so the label now uses \"Pinheiro\" to match.",
+   "pontoon_pk": 12706696,
+   "posted_comment": {
+    "id": 35349,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/main-window/autocomplete.ftl",
+   "string_id": "autocomplete-login-from-this-website",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/main-window/autocomplete.ftl",
+    "key": [
+     "autocomplete-login-from-this-website"
+    ]
+   },
+   "fids": [
+    "c350aca6ac22"
+   ],
+   "findings": [
+    "This standalone label starts with a lowercase letter."
+   ],
+   "source": "From this website",
+   "original": "deste site",
+   "text": "Deste site",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This label is shown on its own and the source is capitalized; capitalized the first letter.",
+   "pontoon_pk": 12706697,
+   "posted_comment": {
+    "id": 35350,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-net-offline",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-net-offline"
+    ]
+   },
+   "fids": [
+    "0cc6b19f9b23"
+   ],
+   "findings": [
+    "Straight single quotes are used around the menu item instead of the locale's curly double quotes."
+   ],
+   "source": "This document cannot be displayed while offline. To go online, uncheck Work Offline from the File menu.",
+   "original": "Este documento não pode ser exibido enquanto você estiver no modo offline. Para acessar, desmarque a opção 'Trabalhar offline' no menu Arquivo.",
+   "text": "Este documento não pode ser exibido enquanto você estiver no modo offline. Para acessar, desmarque a opção “Trabalhar offline” no menu Arquivo.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The menu item was in straight single quotes; pt-BR uses curly double quotes, so they are now “Trabalhar offline”.",
+   "pontoon_pk": 12706699,
+   "posted_comment": {
+    "id": 35351,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-document-properties-page-size-name-legal",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-document-properties-page-size-name-legal"
+    ]
+   },
+   "fids": [
+    "d550c943c694"
+   ],
+   "findings": [
+    "\"Legal\" paper size: Jurídico (pdfjs-document-properties-page-size-name-legal) vs Legal (printui-paper-legal)"
+   ],
+   "source": "Legal",
+   "original": "Jurídico",
+   "text": "Legal",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Legal paper size is called \"Legal\" in the print dialog (printui-paper-legal); this uses that name instead of \"Jurídico\".",
+   "pontoon_pk": 12706700,
+   "posted_comment": {
+    "id": 35352,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

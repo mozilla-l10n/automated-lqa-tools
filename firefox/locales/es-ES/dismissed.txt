@@ -15,3 +15,7 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+ai-smart-form-fill-review-description @ browser/browser/aiWindow.ftl — auto-suggest (2026-12-23, string e4bcd1b3): unreliable finding: Locale instructions state register is not consistent and normalization should be treated as one decision, not per-string defects.
+connection-proxy-socks-remote-dns @ browser/browser/preferences/connection.ftl — auto-suggest (2026-12-23, string fbc3cf7e): unreliable finding: The finding swaps string IDs and SOCKS versions, so the claimed inconsistency cannot be confirmed as stated.
+forms-primary-pw-on-2 @ browser/browser/preferences/preferences.ftl — auto-suggest (2026-12-23, string 0e992493): unreliable finding: es-ES appears to have kept "contraseña maestra" for Primary password; the claimed "contraseña principal" usage cannot be confirmed.
+manifest-empty-intro2 @ devtools/client/application.ftl — auto-suggest (2026-12-23, string e0d0f560): This string already uses "manifiesto", the correct Spanish word and the target term; only the other strings need changing.

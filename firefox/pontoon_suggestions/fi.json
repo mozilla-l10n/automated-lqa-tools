@@ -827,6 +827,1911 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutLogins.ftl",
+   "string_id": "about-logins-intro-import3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutLogins.ftl",
+    "key": [
+     "about-logins-intro-import3"
+    ]
+   },
+   "fids": [
+    "628224aecdf0"
+   ],
+   "findings": [
+    "Stray \" a>\" fragment appears as visible text at the end of the sentence."
+   ],
+   "source": "Select the plus sign button above to add a password now. You can also <a data-l10n-name=\"import-browser-link\">import passwords from another browser</a> or <a data-l10n-name=\"import-file-link\">from a file</a>.",
+   "original": "Lisää salasana valitsemalla yllä oleva plusmerkkipainike. Voit myös <a data-l10n-name=\"import-browser-link\">tuoda salasanoja toisesta selaimesta</a> tai <a data-l10n-name=\"import-file-link\">tiedostosta</a> a>.",
+   "text": "Lisää salasana valitsemalla yllä oleva plusmerkkipainike. Voit myös <a data-l10n-name=\"import-browser-link\">tuoda salasanoja toisesta selaimesta</a> tai <a data-l10n-name=\"import-file-link\">tiedostosta</a>.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "A leftover \" a>\" fragment after the second link would show up as literal text. The edit removes it so the sentence ends with a period right after the link.",
+   "pontoon_pk": 12706247,
+   "posted_comment": {
+    "id": 34922,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutLogins.ftl",
+   "string_id": "about-logins-vulnerable-alert-text2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutLogins.ftl",
+    "key": [
+     "about-logins-vulnerable-alert-text2"
+    ]
+   },
+   "fids": [
+    "0f344cc335d2"
+   ],
+   "findings": [
+    "Misspelled verb form \"vuosivat\" instead of \"vuotivat\"."
+   ],
+   "source": "This password has been used on another account that was likely in a data breach. Reusing credentials puts all your accounts at risk. Change this password.",
+   "original": "Tätä salasanaa on käytetty toisella tilillä, jonka tiedot todennäköisesti vuosivat. Samojen kirjautumistietojen myös muualla käyttäminen vaarantaa kaikki tilisi. Vaihda tämä salasana.",
+   "text": "Tätä salasanaa on käytetty toisella tilillä, jonka tiedot todennäköisesti vuotivat. Samojen kirjautumistietojen myös muualla käyttäminen vaarantaa kaikki tilisi. Vaihda tämä salasana.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling error: the past tense of \"vuotaa\" is \"vuotivat\", not \"vuosivat\".",
+   "pontoon_pk": 12706248,
+   "posted_comment": {
+    "id": 34923,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutUnloads.ftl",
+   "string_id": "about-unloads-no-unloadable-tab",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutUnloads.ftl",
+    "key": [
+     "about-unloads-no-unloadable-tab"
+    ]
+   },
+   "fids": [
+    "b1949c31b4f9"
+   ],
+   "findings": [
+    "Relative clause is ungrammatical: \"joiden lataus purkaa\"."
+   ],
+   "source": "There are no unloadable tabs.",
+   "original": "Ei välilehtiä, joiden lataus purkaa.",
+   "text": "Ei välilehtiä, joiden lataus voidaan purkaa.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "As written, the clause makes \"lataus\" the subject of \"purkaa\", which is ungrammatical. The edit uses the passive \"voidaan purkaa\" to mean tabs that can be unloaded.",
+   "pontoon_pk": 12706249,
+   "posted_comment": {
+    "id": 34924,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/addonNotifications.ftl",
+   "string_id": "xpinstall-disabled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/addonNotifications.ftl",
+    "key": [
+     "xpinstall-disabled"
+    ]
+   },
+   "fids": [
+    "26543caae470"
+   ],
+   "findings": [
+    "Compound written as two words: \"saman nimistä\"."
+   ],
+   "source": "Software installation is currently disabled. Click Enable and try again.",
+   "original": "Ohjelmien asentaminen on tällä hetkellä estetty. Ota se käyttöön napsauttamalla saman nimistä painiketta.",
+   "text": "Ohjelmien asentaminen on tällä hetkellä estetty. Ota se käyttöön napsauttamalla samannimistä painiketta.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"samannimistä\" is a compound and is written as one word in standard Finnish.",
+   "pontoon_pk": 12706250,
+   "posted_comment": {
+    "id": 34925,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiFeatures.ftl",
+   "string_id": "ai-window-manage-memories-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiFeatures.ftl",
+    "key": [
+     "ai-window-manage-memories-header"
+    ]
+   },
+   "fids": [
+    "46ad0184d847"
+   ],
+   "findings": [
+    "Missing space before the brand placeable, so two words run together."
+   ],
+   "source": "description: Memories are stored locally on this device to help protect your privacy. They refresh a few times a day while you use { -smart-window-brand-name }, so recent activity may take time to be reflected.\nheading: Manage memories",
+   "original": "Muistot on talletettu vain tälle laitteelle, jotta yksityisyytesi on suojattu. Ne päivittyvät muutaman kerran päivässä, kun{ -smart-window-brand-name } on käytössä, joten viimeaikainen toiminta saattaa heijastua vasta viiveellä.",
+   "text": "Muistot on talletettu vain tälle laitteelle, jotta yksityisyytesi on suojattu. Ne päivittyvät muutaman kerran päivässä, kun { -smart-window-brand-name } on käytössä, joten viimeaikainen toiminta saattaa heijastua vasta viiveellä.",
+   "full_original": ".description = Muistot on talletettu vain tälle laitteelle, jotta yksityisyytesi on suojattu. Ne päivittyvät muutaman kerran päivässä, kun{ -smart-window-brand-name } on käytössä, joten viimeaikainen toiminta saattaa heijastua vasta viiveellä.\n.heading = Hallitse muistoja",
+   "full_text": ".description = Muistot on talletettu vain tälle laitteelle, jotta yksityisyytesi on suojattu. Ne päivittyvät muutaman kerran päivässä, kun { -smart-window-brand-name } on käytössä, joten viimeaikainen toiminta saattaa heijastua vasta viiveellä.\n.heading = Hallitse muistoja",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "There is no space between \"kun\" and the brand name, so they run together on screen. The edit adds the space.",
+   "pontoon_pk": 12706251,
+   "posted_comment": {
+    "id": 34926,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "aiwindow-firstrun-memories-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "aiwindow-firstrun-memories-title"
+    ]
+   },
+   "fids": [
+    "d98383d67a0f"
+   ],
+   "findings": [
+    "Double comparative \"Enemmän hyödyllisempiä\"."
+   ],
+   "source": "More helpful answers, on your terms",
+   "original": "Enemmän hyödyllisempiä vastauksia, omilla ehdoillasi",
+   "text": "Hyödyllisempiä vastauksia, omilla ehdoillasi",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Enemmän hyödyllisempiä\" is a double comparative, because \"hyödyllisempiä\" already means \"more helpful\". The edit removes \"Enemmän\".",
+   "pontoon_pk": 12706252,
+   "posted_comment": {
+    "id": 34927,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "fxa-signout-dialog-body-aiwindow",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "fxa-signout-dialog-body-aiwindow"
+    ]
+   },
+   "fids": [
+    "d5595af2123c"
+   ],
+   "findings": [
+    "Subject–verb disagreement and wrong verb: plural subject with singular transitive \"vaihtaa\"."
+   ],
+   "source": "Synced data will remain in your account. Open { -smart-window-brand-name } will switch to Classic Windows.",
+   "original": "Synkronoidut tiedot pysyvät tililläsi. Avoimet { -smart-window-brand-name(plural-form: \"true\") } vaihtaa perinteisiin ikkunoihin.",
+   "text": "Synkronoidut tiedot pysyvät tililläsi. Avoimet { -smart-window-brand-name(plural-form: \"true\") } vaihtuvat perinteisiin ikkunoihin.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The plural subject \"Avoimet …\" takes the singular transitive verb \"vaihtaa\". The edit changes it to the plural intransitive \"vaihtuvat\".",
+   "pontoon_pk": 12706253,
+   "posted_comment": {
+    "id": 34928,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/appmenu.ftl",
+   "string_id": "profiler-popup-presets-web-developer-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appmenu.ftl",
+    "key": [
+     "profiler-popup-presets-web-developer-description"
+    ]
+   },
+   "fids": [
+    "858b1391421e"
+   ],
+   "findings": [
+    "Case disagreement between \"suurimpaan osaan\" and \"vianjäljityksessä\"."
+   ],
+   "source": "Recommended preset for most web app debugging, with low overhead.",
+   "original": "Suositeltu esiasetus suurimpaan osaan verkkosovellusten vianjäljityksessä.",
+   "text": "Suositeltu esiasetus suurimpaan osaan verkkosovellusten vianjäljityksestä.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"suurimpaan osaan\" needs the elative, so \"vianjäljityksessä\" becomes \"vianjäljityksestä\".",
+   "pontoon_pk": 12706254,
+   "posted_comment": {
+    "id": 34929,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/backgroundtasks/defaultagent.ftl",
+   "string_id": "default-browser-agent-task-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backgroundtasks/defaultagent.ftl",
+    "key": [
+     "default-browser-agent-task-description"
+    ]
+   },
+   "fids": [
+    "89021e080b1b"
+   ],
+   "findings": [
+    "Misspelling \"automattisesti\" for \"automaattisesti\"."
+   ],
+   "source": "The Default Browser Agent task checks when the default changes from { -brand-short-name } to another browser. If the change happens under suspicious circumstances, it will prompt users to change back to { -brand-short-name } no more than two times. This task is installed automatically by { -brand-short-name }, and is reinstalled when { -brand-short-name } updates. To disable this task, update the “default-browser-agent.enabled” preference on the about:config page or the { -brand-short-name } enterprise policy setting “DisableDefaultBrowserAgent”.",
+   "original": "Oletusselainagentti-tehtävä tarkistaa, milloin oletus vaihtuu { -brand-short-name }-selaimesta toiseen selaimeen. Jos muutos on epäilyttävä, se kehottaa käyttäjää vaihtamaan takaisin { -brand-short-name }-selaimeen korkeintaan kaksi kertaa. { -brand-short-name } asentaa tehtävän automattisesti, ja päivitysten yhteydessä se asennetaan uudestaan. Tehtävän voi poistaa käytöstä muuttamalla ”default-browser-agent.enabled”-asetusta about:config-sivulla tai { -brand-short-name }-selaimen yrityskäytäntöasetusta ”DisableDefaultBrowserAgent”.",
+   "text": "Oletusselainagentti-tehtävä tarkistaa, milloin oletus vaihtuu { -brand-short-name }-selaimesta toiseen selaimeen. Jos muutos on epäilyttävä, se kehottaa käyttäjää vaihtamaan takaisin { -brand-short-name }-selaimeen korkeintaan kaksi kertaa. { -brand-short-name } asentaa tehtävän automaattisesti, ja päivitysten yhteydessä se asennetaan uudestaan. Tehtävän voi poistaa käytöstä muuttamalla ”default-browser-agent.enabled”-asetusta about:config-sivulla tai { -brand-short-name }-selaimen yrityskäytäntöasetusta ”DisableDefaultBrowserAgent”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling error: \"automattisesti\" should be \"automaattisesti\".",
+   "pontoon_pk": 12706255,
+   "posted_comment": {
+    "id": 34930,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/backupSettings.ftl",
+   "string_id": "password-rules-email-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backupSettings.ftl",
+    "key": [
+     "password-rules-email-description"
+    ]
+   },
+   "fids": [
+    "ffc6f0f2f3ac"
+   ],
+   "findings": [
+    "Missing possessive suffix in \"Ei sinun sähköpostiosoite\"."
+   ],
+   "source": "Not your email address",
+   "original": "Ei sinun sähköpostiosoite",
+   "text": "Ei sinun sähköpostiosoitteesi",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "After \"sinun\", standard Finnish needs the possessive suffix: \"sähköpostiosoitteesi\".",
+   "pontoon_pk": 12706256,
+   "posted_comment": {
+    "id": 34931,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "browser-import-button2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "browser-import-button2"
+    ]
+   },
+   "fids": [
+    "b665f2297f18"
+   ],
+   "findings": [
+    "Typo \"selaimsta\" in the tooltip."
+   ],
+   "source": "label: Import bookmarks…\ntooltiptext: Import bookmarks from another browser to { -brand-short-name }.",
+   "original": "Tuo kirjanmerkit…",
+   "text": "Tuo kirjanmerkit…",
+   "full_original": ".label = Tuo kirjanmerkit…\n.tooltiptext = Tuo kirjanmerkit toisesta selaimsta { -brand-short-name }iin.",
+   "full_text": ".label = Tuo kirjanmerkit…\n.tooltiptext = Tuo kirjanmerkit toisesta selaimesta { -brand-short-name }iin.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo in the tooltip: \"selaimsta\" corrected to \"selaimesta\".",
+   "pontoon_pk": 12706258,
+   "posted_comment": {
+    "id": 34933,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "identity-description-active-loaded",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "identity-description-active-loaded"
+    ]
+   },
+   "fids": [
+    "9ae8fe278581"
+   ],
+   "findings": [
+    "Double negation: \"eikä … ei ole\"."
+   ],
+   "source": "This website contains content that is not secure (such as scripts) and your connection to it is not private.",
+   "original": "Tällä sivulla on suojaamatonta sisältöä (kuten komentosarjoja) eikä yhteytesi sivustoon ei ole yksityinen.",
+   "text": "Tällä sivulla on suojaamatonta sisältöä (kuten komentosarjoja) eikä yhteytesi sivustoon ole yksityinen.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Double negation \"eikä … ei ole\" is ungrammatical; removed the extra \"ei\".",
+   "pontoon_pk": 12706257,
+   "posted_comment": {
+    "id": 34932,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "sharing-warning-window",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "sharing-warning-window"
+    ]
+   },
+   "fids": [
+    "458c295f3545"
+   ],
+   "findings": [
+    "Typo \"parhailleen\" instead of \"parhaillaan\"."
+   ],
+   "source": "You are sharing { -brand-short-name }. Other people can see when you switch to a new tab.",
+   "original": "Jaat parhailleen { -brand-short-name }-ikkunaa. Muut näkevät, kun vaihdat uuteen välilehteen.",
+   "text": "Jaat parhaillaan { -brand-short-name }-ikkunaa. Muut näkevät, kun vaihdat uuteen välilehteen.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"parhailleen\" corrected to \"parhaillaan\", as used in the sibling screen-sharing string.",
+   "pontoon_pk": 12706259,
+   "posted_comment": {
+    "id": 34934,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "toolbar-settings-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "toolbar-settings-button"
+    ]
+   },
+   "fids": [
+    "8bbb7167d7c8"
+   ],
+   "findings": [
+    "Typo \"asetuket\" in the non-macOS tooltip."
+   ],
+   "source": "label: Settings\ntooltiptext: {$sel_1 ->} [macos] Open settings ({ $shortcut }) [other] Open settings",
+   "original": "Asetukset",
+   "text": "Asetukset",
+   "full_original": ".label = Asetukset\n.tooltiptext = Avaa asetuket",
+   "full_text": ".label = Asetukset\n.tooltiptext = Avaa asetukset",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo in the non-macOS tooltip: \"asetuket\" corrected to \"asetukset\".",
+   "pontoon_pk": 12706261,
+   "posted_comment": {
+    "id": 34936,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "urlbar-result-menu-trending-dont-show",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "urlbar-result-menu-trending-dont-show"
+    ]
+   },
+   "fids": [
+    "80be19bec27a"
+   ],
+   "findings": [
+    "Typo \"suositujja\" instead of \"suosittuja\"."
+   ],
+   "source": "accesskey: D\nlabel: Don’t show trending searches",
+   "original": "Ä",
+   "text": "Ä",
+   "full_original": ".accesskey = Ä\n.label = Älä näytä suositujja hakuja",
+   "full_text": ".accesskey = Ä\n.label = Älä näytä suosittuja hakuja",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"suositujja\" corrected to \"suosittuja\".",
+   "pontoon_pk": 12706260,
+   "posted_comment": {
+    "id": 34935,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/defaultBrowserNotification.ftl",
+   "string_id": "default-browser-guidance-notification-body-instruction-win10",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/defaultBrowserNotification.ftl",
+    "key": [
+     "default-browser-guidance-notification-body-instruction-win10"
+    ]
+   },
+   "fids": [
+    "331ac86a5941"
+   ],
+   "findings": [
+    "`default-browser-guidance-notification-body-instruction-win10` quotes “Selain” but the string it names, `desktop-entry-generic-name`, reads “Verkkoselain”"
+   ],
+   "source": "Step 1: Go to Settings > Default apps\nStep 2: Scroll down to “Web browser”\nStep 3: Select and choose { -brand-short-name }",
+   "original": "Vaihe 1: Siirry kohtaan Asetukset > Oletussovellukset\nVaihe 2: Vieritä alas kohtaan \"Selain\"\nVaihe 3: Valitse { -brand-short-name }",
+   "text": "Vaihe 1: Siirry kohtaan Asetukset > Oletussovellukset\nVaihe 2: Vieritä alas kohtaan \"Verkkoselain\"\nVaihe 3: Valitse { -brand-short-name }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted label should match the UI entry for \"Web browser\", which is translated \"Verkkoselain\" in desktop-entry-generic-name; changed \"Selain\" to \"Verkkoselain\".",
+   "pontoon_pk": 12706262,
+   "posted_comment": {
+    "id": 34937,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "site-rules-status-heading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "site-rules-status-heading"
+    ]
+   },
+   "fids": [
+    "a831cbf6da70"
+   ],
+   "findings": [
+    "Missing possessive suffix in \"Sinun sääntö\"."
+   ],
+   "source": "Your rule",
+   "original": "Sinun sääntö",
+   "text": "Sääntösi",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Sinun sääntö\" lacks the possessive suffix required in standard Finnish; changed to \"Sääntösi\".",
+   "pontoon_pk": 12706263,
+   "posted_comment": {
+    "id": 34938,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "vpn-error-alert-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "vpn-error-alert-body"
+    ]
+   },
+   "fids": [
+    "9ad2bc7f5a33"
+   ],
+   "findings": [
+    "Infinitive \"Yrittää\" used instead of the imperative \"Yritä\"."
+   ],
+   "source": "Try again later.",
+   "original": "Yrittää myöhemmin uudelleen.",
+   "text": "Yritä myöhemmin uudelleen.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Yrittää\" is the infinitive; the imperative \"Yritä\" is needed, as in comparable strings.",
+   "pontoon_pk": 12706264,
+   "posted_comment": {
+    "id": 34939,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/connection.ftl",
+   "string_id": "connection-dns-over-https-url-custom",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/connection.ftl",
+    "key": [
+     "connection-dns-over-https-url-custom"
+    ]
+   },
+   "fids": [
+    "95a37d12be47"
+   ],
+   "findings": [
+    "Misspelling: “ensijainen” instead of “ensisijainen”."
+   ],
+   "source": "accesskey: C\nlabel: Custom\ntooltiptext: Enter your preferred URL for resolving DNS over HTTPS",
+   "original": "m",
+   "text": "m",
+   "full_original": ".accesskey = m\n.label = Oma\n.tooltiptext = Kirjoita ensijainen osoite DNS-kyselyjen selvittämiseen HTTPS:n välityksellä",
+   "full_text": ".accesskey = m\n.label = Oma\n.tooltiptext = Kirjoita ensisijainen osoite DNS-kyselyjen selvittämiseen HTTPS:n välityksellä",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"ensijainen\" corrected to \"ensisijainen\".",
+   "pontoon_pk": 12706265,
+   "posted_comment": {
+    "id": 34940,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/fonts.ftl",
+   "string_id": "fonts-langgroup-khmer",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/fonts.ftl",
+    "key": [
+     "fonts-langgroup-khmer"
+    ]
+   },
+   "fids": [
+    "1af409cfa7c5"
+   ],
+   "findings": [
+    "Malformed derivation “Khmerlainen” for the Khmer script."
+   ],
+   "source": "label: Khmer",
+   "original": "Khmerlainen",
+   "text": "Khmeriläinen",
+   "full_original": ".label = Khmerlainen",
+   "full_text": ".label = Khmeriläinen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Khmerlainen\" breaks vowel harmony (the stem takes -läinen); changed to \"Khmeriläinen\".",
+   "pontoon_pk": 12706266,
+   "posted_comment": {
+    "id": 34941,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/moreFromMozilla.ftl",
+   "string_id": "more-from-moz-firefox-relay-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/moreFromMozilla.ftl",
+    "key": [
+     "more-from-moz-firefox-relay-description"
+    ]
+   },
+   "fids": [
+    "2b69605c6e13"
+   ],
+   "findings": [
+    "Misspelling: “henkilöytesi” instead of “henkilöllisyytesi”."
+   ],
+   "source": "Protect your inbox and your identity with free email masking.",
+   "original": "Suojaa postilaatikkosi ja henkilöytesi ilmaisella sähköpostimaskilla.",
+   "text": "Suojaa postilaatikkosi ja henkilöllisyytesi ilmaisella sähköpostimaskilla.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“henkilöytesi” is a misspelling; “identity” is “henkilöllisyys”, so it is corrected to “henkilöllisyytesi”.",
+   "pontoon_pk": 12706267,
+   "posted_comment": {
+    "id": 34942,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/moreFromMozilla.ftl",
+   "string_id": "more-from-moz-mdn-card",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/moreFromMozilla.ftl",
+    "key": [
+     "more-from-moz-mdn-card"
+    ]
+   },
+   "fids": [
+    "7041d5ff5691"
+   ],
+   "findings": [
+    "Misspelling: “sovelluskehiystä” instead of “sovelluskehitystä”."
+   ],
+   "source": "description: Learn web development with free guides and references.\nlabel: { -mdn-brand-name }",
+   "original": "Opi web-sovelluskehiystä ilmaisten ohjeiden ja viitteiden avulla.",
+   "text": "Opi web-sovelluskehitystä ilmaisten ohjeiden ja viitteiden avulla.",
+   "full_original": ".description = Opi web-sovelluskehiystä ilmaisten ohjeiden ja viitteiden avulla.\n.label = { -mdn-brand-name }",
+   "full_text": ".description = Opi web-sovelluskehitystä ilmaisten ohjeiden ja viitteiden avulla.\n.label = { -mdn-brand-name }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: “sovelluskehiystä” corrected to “sovelluskehitystä”.",
+   "pontoon_pk": 12706268,
+   "posted_comment": {
+    "id": 34943,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/permissions.ftl",
+   "string_id": "permissions-site-speaker-desc",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/permissions.ftl",
+    "key": [
+     "permissions-site-speaker-desc"
+    ]
+   },
+   "fids": [
+    "356ca669a53c"
+   ],
+   "findings": [
+    "Misspelling: “äänentoistolaiteen” instead of “äänentoistolaitteen”."
+   ],
+   "source": "The following websites have requested to select an audio output device. You can specify which websites are allowed to select an audio output device.",
+   "original": "Seuraavat sivustot ovat pyytäneet oikeutta valita äänentoistolaiteen. Voit määrittää millä sivustoilla on äänentoistolaitteen valintaoikeus.",
+   "text": "Seuraavat sivustot ovat pyytäneet oikeutta valita äänentoistolaitteen. Voit määrittää millä sivustoilla on äänentoistolaitteen valintaoikeus.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: “äänentoistolaiteen” corrected to “äänentoistolaitteen”, matching the spelling in the second sentence.",
+   "pontoon_pk": 12706269,
+   "posted_comment": {
+    "id": 34944,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "browsing-protection-group2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "browsing-protection-group2"
+    ]
+   },
+   "fids": [
+    "d28bcfe1ca7b"
+   ],
+   "findings": [
+    "Misspelling: “riskalttiista” instead of “riskialttiista”."
+   ],
+   "source": "description: Dangerous sites and downloads can put your data and device at risk. { -brand-short-name } automatically blocks them, and warns you about risky or unwanted software.\nlabel: Deceptive content and dangerous software protection",
+   "original": "Vaaralliset sivustot ja lataukset voivat saattaa tietosi ja laitteesi alttiiksi riskeille. { -brand-short-name } estää ne automaattisesti, ja varoittaa sinua riskalttiista tai ei-halutuista ohjelmistoista.",
+   "text": "Vaaralliset sivustot ja lataukset voivat saattaa tietosi ja laitteesi alttiiksi riskeille. { -brand-short-name } estää ne automaattisesti, ja varoittaa sinua riskialttiista tai ei-halutuista ohjelmistoista.",
+   "full_original": ".description = Vaaralliset sivustot ja lataukset voivat saattaa tietosi ja laitteesi alttiiksi riskeille. { -brand-short-name } estää ne automaattisesti, ja varoittaa sinua riskalttiista tai ei-halutuista ohjelmistoista.\n.label = Petolliselta sisällöltä ja vaarallisilta ohjelmilta suojaus",
+   "full_text": ".description = Vaaralliset sivustot ja lataukset voivat saattaa tietosi ja laitteesi alttiiksi riskeille. { -brand-short-name } estää ne automaattisesti, ja varoittaa sinua riskialttiista tai ei-halutuista ohjelmistoista.\n.label = Petolliselta sisällöltä ja vaarallisilta ohjelmilta suojaus",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: “riskalttiista” corrected to “riskialttiista”.",
+   "pontoon_pk": 12706272,
+   "posted_comment": {
+    "id": 34947,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "containers-card-header2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "containers-card-header2"
+    ]
+   },
+   "fids": [
+    "7eef09e53383"
+   ],
+   "findings": [
+    "Misspelling: “käytttää” with a triple t."
+   ],
+   "source": "description: Separate cookies by container so you can use different accounts on the same site and limit cross-site tracking.\nlabel: Containers",
+   "original": "Eriytä evästeet eri eristystilojen avulla, niin voit käytttää eri käyttäjätilejä samalla sivustolla ja rajoittaa sivustorajat ylittävää seurantaa.",
+   "text": "Eriytä evästeet eri eristystilojen avulla, niin voit käyttää eri käyttäjätilejä samalla sivustolla ja rajoittaa sivustorajat ylittävää seurantaa.",
+   "full_original": ".description = Eriytä evästeet eri eristystilojen avulla, niin voit käytttää eri käyttäjätilejä samalla sivustolla ja rajoittaa sivustorajat ylittävää seurantaa.\n.label = Eristystilat",
+   "full_text": ".description = Eriytä evästeet eri eristystilojen avulla, niin voit käyttää eri käyttäjätilejä samalla sivustolla ja rajoittaa sivustorajat ylittävää seurantaa.\n.label = Eristystilat",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: “käytttää” (triple t) corrected to “käyttää”.",
+   "pontoon_pk": 12706270,
+   "posted_comment": {
+    "id": 34945,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "dns-over-https-group2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "dns-over-https-group2"
+    ]
+   },
+   "fids": [
+    "cd9f42ffbfe4"
+   ],
+   "findings": [
+    "Misspelling: “nimipalvelujärjestlemä” instead of “nimipalvelujärjestelmä”."
+   ],
+   "source": "description: Domain Name System over HTTPS (DoH) encrypts site lookups so it’s harder for your internet provider or others to see what websites you’re about to visit.\nlabel: DNS over HTTPS",
+   "original": "Domain Name System (nimipalvelujärjestlemä) HTTPS:n kautta (DoH) salaa sivustojen etsinnän, joten Internet-yhteytesi palveluntarjoajan ja muiden on vaikeampi nähdä, millä verkkosivustoilla vierailet.",
+   "text": "Domain Name System (nimipalvelujärjestelmä) HTTPS:n kautta (DoH) salaa sivustojen etsinnän, joten Internet-yhteytesi palveluntarjoajan ja muiden on vaikeampi nähdä, millä verkkosivustoilla vierailet.",
+   "full_original": ".description = Domain Name System (nimipalvelujärjestlemä) HTTPS:n kautta (DoH) salaa sivustojen etsinnän, joten Internet-yhteytesi palveluntarjoajan ja muiden on vaikeampi nähdä, millä verkkosivustoilla vierailet.\n.label = DNS HTTPS:n kautta",
+   "full_text": ".description = Domain Name System (nimipalvelujärjestelmä) HTTPS:n kautta (DoH) salaa sivustojen etsinnän, joten Internet-yhteytesi palveluntarjoajan ja muiden on vaikeampi nähdä, millä verkkosivustoilla vierailet.\n.label = DNS HTTPS:n kautta",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: “nimipalvelujärjestlemä” corrected to “nimipalvelujärjestelmä”."
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "history-remember-option-never2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "history-remember-option-never2"
+    ]
+   },
+   "fids": [
+    "d55cf2dcbc3a"
+   ],
+   "findings": [
+    "Ungrammatical clause for “When on, extensions need to be allowed.”"
+   ],
+   "source": "description: Every window acts like a private window. When on, extensions need to be allowed.\nlabel: Never remember history",
+   "original": "Jokainen ikkuna käyttäytyy kuin yksityinen ikkuna. Kun käytössä, laajennukset tulee olla sallittu.",
+   "text": "Jokainen ikkuna käyttäytyy kuin yksityinen ikkuna. Kun käytössä, laajennusten tulee olla sallittuja.",
+   "full_original": ".description = Jokainen ikkuna käyttäytyy kuin yksityinen ikkuna. Kun käytössä, laajennukset tulee olla sallittu.\n.label = Älä koskaan muista sivuhistoriaa",
+   "full_text": ".description = Jokainen ikkuna käyttäytyy kuin yksityinen ikkuna. Kun käytössä, laajennusten tulee olla sallittuja.\n.label = Älä koskaan muista sivuhistoriaa",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“laajennukset tulee olla sallittu” is ungrammatical; the necessive construction needs a genitive subject and plural predicative: “laajennusten tulee olla sallittuja”.",
+   "pontoon_pk": 12706271,
+   "posted_comment": {
+    "id": 34946,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-ai-controls-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-ai-controls-description"
+    ]
+   },
+   "fids": [
+    "b2d5e687f1e5"
+   ],
+   "findings": [
+    "Doubled comma in the visible text."
+   ],
+   "source": "You always have a choice in { -brand-short-name }, including whether to use features enhanced with AI. More controls coming soon.",
+   "original": "Sinulla on aina vaihtoehtoja { -brand-short-name }issa,, mukaan lukien tekoälyn parannettujen ominaisuuksien käyttö. Lisää säätimiä on tulossa pian.",
+   "text": "Sinulla on aina vaihtoehtoja { -brand-short-name }issa, mukaan lukien tekoälyn parannettujen ominaisuuksien käyttö. Lisää säätimiä on tulossa pian.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed a doubled comma after the brand name.",
+   "pontoon_pk": 12706273,
+   "posted_comment": {
+    "id": 34948,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-doh-advanced-section",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-doh-advanced-section"
+    ]
+   },
+   "fids": [
+    "2b00feba0653"
+   ],
+   "findings": [
+    "Same misspelling “nimipalvelujärjestlemä” in the advanced DoH section description."
+   ],
+   "source": "description: Domain Name System over HTTPS (DoH) encrypts site lookups so it’s harder for your internet provider or others to see what websites you’re about to visit.\nlabel: Advanced settings",
+   "original": "Domain Name System (nimipalvelujärjestlemä) HTTPS:n kautta (DoH) salaa sivustojen etsinnän, joten Internet-yhteytesi palveluntarjoajan ja muiden on vaikeampi nähdä, millä verkkosivustoilla vierailet.",
+   "text": "Domain Name System (nimipalvelujärjestelmä) HTTPS:n kautta (DoH) salaa sivustojen etsinnän, joten Internet-yhteytesi palveluntarjoajan ja muiden on vaikeampi nähdä, millä verkkosivustoilla vierailet.",
+   "full_original": ".description = Domain Name System (nimipalvelujärjestlemä) HTTPS:n kautta (DoH) salaa sivustojen etsinnän, joten Internet-yhteytesi palveluntarjoajan ja muiden on vaikeampi nähdä, millä verkkosivustoilla vierailet.\n.label = Lisäasetukset",
+   "full_text": ".description = Domain Name System (nimipalvelujärjestelmä) HTTPS:n kautta (DoH) salaa sivustojen etsinnän, joten Internet-yhteytesi palveluntarjoajan ja muiden on vaikeampi nähdä, millä verkkosivustoilla vierailet.\n.label = Lisäasetukset",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: “nimipalvelujärjestlemä” corrected to “nimipalvelujärjestelmä”."
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-etp-level-warning-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-etp-level-warning-message"
+    ]
+   },
+   "fids": [
+    "a925310ae2db"
+   ],
+   "findings": [
+    "Redundant/ungrammatical “poista … pois käytöstä”."
+   ],
+   "source": "heading: Heads up! Some sites may not work as expected.\nmessage: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or turning off tracking protection on that site.",
+   "original": "Huomio! Jotkin sivustot eivät välttämättä toimi odotetulla tavalla.",
+   "text": "Huomio! Jotkin sivustot eivät välttämättä toimi odotetulla tavalla.",
+   "full_original": ".heading = Huomio! Jotkin sivustot eivät välttämättä toimi odotetulla tavalla.\n.message = Jotkin sivustot rakentavat seuraimia itse sivuston ominaisuuksiin tai sisältöön. Kun { -brand-short-name } estää ne, sivusto vaikuttaa rikkinäiseltä. Kokeile “Korjaa sivuston ongelmat” tai poista seurannan suojaus pois käytöstä kyseisellä sivustolla.",
+   "full_text": ".heading = Huomio! Jotkin sivustot eivät välttämättä toimi odotetulla tavalla.\n.message = Jotkin sivustot rakentavat seuraimia itse sivuston ominaisuuksiin tai sisältöön. Kun { -brand-short-name } estää ne, sivusto vaikuttaa rikkinäiseltä. Kokeile “Korjaa sivuston ongelmat” tai poista seurannan suojaus käytöstä kyseisellä sivustolla.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“poista … pois käytöstä” doubles the meaning of removal; changed to the standard “poista … käytöstä”.",
+   "pontoon_pk": 12706274,
+   "posted_comment": {
+    "id": 34949,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/protections.ftl",
+   "string_id": "graph-week-summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protections.ftl",
+    "key": [
+     "graph-week-summary"
+    ]
+   },
+   "fids": [
+    "870cb4ca44be"
+   ],
+   "findings": [
+    "Doubled space between \"esti\" and the count in the singular variant."
+   ],
+   "source": "{$count ->} [one] { -brand-short-name } blocked { $count } tracker over the past week [other] { -brand-short-name } blocked { $count } trackers over the past week",
+   "original": "{ -brand-short-name } esti { $count } seurainta viime viikon aikana",
+   "text": "{ -brand-short-name } esti { $count } seurainta viime viikon aikana",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The singular variant had a double space after “esti”. It is now a single space, as in the plural variant.",
+   "pontoon_pk": 12706275,
+   "posted_comment": {
+    "id": 34950,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/tabbrowser.ftl",
+   "string_id": "tabbrowser-allow-dialogs-to-get-focus",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/tabbrowser.ftl",
+    "key": [
+     "tabbrowser-allow-dialogs-to-get-focus"
+    ]
+   },
+   "fids": [
+    "76e637ea7f84"
+   ],
+   "findings": [
+    "Possessive construction is ungrammatical: \"heidän välilehteen\" lacks the possessive suffix and uses a human pronoun for a site."
+   ],
+   "source": "label: Allow notifications like this from { $domain } to take you to their tab",
+   "original": "Salli, että tällaiset ilmoitukset sivustolta { $domain } vievät sinut heidän välilehteen",
+   "text": "Salli, että tällaiset ilmoitukset sivustolta { $domain } vievät sinut sivuston välilehdelle",
+   "full_original": ".label = Salli, että tällaiset ilmoitukset sivustolta { $domain } vievät sinut heidän välilehteen",
+   "full_text": ".label = Salli, että tällaiset ilmoitukset sivustolta { $domain } vievät sinut sivuston välilehdelle",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“heidän välilehteen” is ungrammatical and uses a pronoun for people to refer to the site. Replaced it with “sivuston välilehdelle”.",
+   "pontoon_pk": 12706276,
+   "posted_comment": {
+    "id": 34951,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/webrtcIndicator.ftl",
+   "string_id": "webrtc-allow-share-screen-and-microphone-with-file",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/webrtcIndicator.ftl",
+    "key": [
+     "webrtc-allow-share-screen-and-microphone-with-file"
+    ]
+   },
+   "fids": [
+    "0e92477a3f51"
+   ],
+   "findings": [
+    "Case agreement error: \"näyttöäsi sisällön\" mixes partitive and genitive."
+   ],
+   "source": "Allow this local file to use your microphone and see your screen?",
+   "original": "Sallitko tämän paikallisen tiedoston käyttää mikrofoniasi ja nähdä näyttöäsi sisällön?",
+   "text": "Sallitko tämän paikallisen tiedoston käyttää mikrofoniasi ja nähdä näyttösi sisällön?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“näyttöäsi sisällön” mixes cases. Changed it to “näyttösi sisällön”, which matches the parallel screen-sharing strings.",
+   "pontoon_pk": 12706277,
+   "posted_comment": {
+    "id": 34952,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/overrides/appstrings.properties",
+   "string_id": "unknownProtocolFound",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/overrides/appstrings.properties",
+    "key": [
+     "unknownProtocolFound"
+    ]
+   },
+   "fids": [
+    "7f6be4547433"
+   ],
+   "findings": [
+    "Ungrammatical clause \"ei ole sallittu käyttää tässä tavalla\"."
+   ],
+   "source": "Firefox doesn’t know how to open this address, because one of the following protocols (%S) isn’t associated with any program or is not allowed in this context.",
+   "original": "Jokin seuraavista (%S) ei ole rekisteröity yhteyskäytäntö tai ei ole sallittu käyttää tässä tavalla.",
+   "text": "Jokin seuraavista (%S) ei ole rekisteröity yhteyskäytäntö tai sitä ei ole sallittua käyttää tässä yhteydessä.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“tässä tavalla” is not grammatical, and the clause had no object. Rewrote the clause as “tai sitä ei ole sallittua käyttää tässä yhteydessä” to match “not allowed in this context”.",
+   "pontoon_pk": 12706278,
+   "posted_comment": {
+    "id": 34953,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "browser/installer/custom.properties",
+   "string_id": "PRIVATE_BROWSING_SHORTCUT_TITLE",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.properties",
+    "key": [
+     "PRIVATE_BROWSING_SHORTCUT_TITLE"
+    ]
+   },
+   "fids": [
+    "8843c2bb1f77"
+   ],
+   "findings": [
+    "Does not match the required browser.ftl string: lowercase \"yksityinen selaus\" vs \"Yksityinen selaus\"."
+   ],
+   "source": "$BrandShortName Private Browsing",
+   "original": "$BrandShortName - yksityinen selaus",
+   "text": "$BrandShortName - Yksityinen selaus",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This text must match private-browsing-shortcut-text-2 in browser.ftl, which reads “- Yksityinen selaus”. Capitalised it to match.",
+   "pontoon_pk": 12706279,
+   "posted_comment": {
+    "id": 34954,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/override.ftl",
+   "string_id": "nsis-file-error-no-ignore",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/override.ftl",
+    "key": [
+     "nsis-file-error-no-ignore"
+    ]
+   },
+   "fids": [
+    "ab84b9c1107b"
+   ],
+   "findings": [
+    "The Cancel button is called \"Hylkää\" in the instructions, though Cancel is \"Peruuta\" elsewhere and \"Hylkää\" is already used for Abort."
+   ],
+   "source": "Error opening file for writing:\n\n{ $FilePath }\n\nClick Retry to try again, or\nCancel to stop the installation.",
+   "original": "Tiedostoon ei voitu kirjoittaa:\n\n{ $FilePath }\n\nYritä uudelleen valitsemalla Uudelleen, tai\nlopeta asennus valitsemalla Hylkää",
+   "text": "Tiedostoon ei voitu kirjoittaa:\n\n{ $FilePath }\n\nYritä uudelleen valitsemalla Uudelleen, tai\nlopeta asennus valitsemalla Peruuta",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The instruction pointed to “Hylkää”, which is the Abort label. Cancel is “Peruuta” elsewhere (e.g. dialog-button-cancel), so the instruction now names that button.",
+   "pontoon_pk": 12706280,
+   "posted_comment": {
+    "id": 34955,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/accessibility/mac/accessible.properties",
+   "string_id": "math",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/accessibility/mac/accessible.properties",
+    "key": [
+     "math"
+    ]
+   },
+   "fids": [
+    "e9fccf23e42a"
+   ],
+   "findings": [
+    "Misspelling of \"matematiikka\"."
+   ],
+   "source": "math",
+   "original": "matemaatiikka",
+   "text": "matematiikka",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed the spelling: “matemaatiikka” is now “matematiikka”.",
+   "pontoon_pk": 12706281,
+   "posted_comment": {
+    "id": 34956,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "FormValidationNumberRangeUnderflow",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "FormValidationNumberRangeUnderflow"
+    ]
+   },
+   "fids": [
+    "359311e2577a"
+   ],
+   "findings": [
+    "Missing verb makes the sentence ungrammatical."
+   ],
+   "source": "Please select a value that is no less than %S.",
+   "original": "Valitse arvo, joka vähintään %S.",
+   "text": "Valitse arvo, joka on vähintään %S.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The relative clause had no verb. Added “on”, as in the matching range-overflow message.",
+   "pontoon_pk": 12706282,
+   "posted_comment": {
+    "id": 34957,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/printing.properties",
+   "string_id": "PERR_ABORT",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/printing.properties",
+    "key": [
+     "PERR_ABORT"
+    ]
+   },
+   "fids": [
+    "3f22a200ec73"
+   ],
+   "findings": [
+    "Misspelling of \"keskeytettiin\"."
+   ],
+   "source": "The print job was aborted, or canceled.",
+   "original": "Tulostustyö keskeytettin tai peruutettiin.",
+   "text": "Tulostustyö keskeytettiin tai peruutettiin.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed the spelling: “keskeytettin” is now “keskeytettiin”.",
+   "pontoon_pk": 12706283,
+   "posted_comment": {
+    "id": 34958,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/printing.properties",
+   "string_id": "PERR_GFX_PRINTER_DOC_IS_BUSY_PP",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/printing.properties",
+    "key": [
+     "PERR_GFX_PRINTER_DOC_IS_BUSY_PP"
+    ]
+   },
+   "fids": [
+    "88d545a7b000"
+   ],
+   "findings": [
+    "Misspelling of \"koska\"."
+   ],
+   "source": "Cannot print-preview this document yet, it is still being loaded.",
+   "original": "Ei voida näyttää tulostuksen esikatselua, ksoka sivua ladataan vielä.",
+   "text": "Ei voida näyttää tulostuksen esikatselua, koska sivua ladataan vielä.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixes the typo \"ksoka\" → \"koska\".",
+   "pontoon_pk": 12706284,
+   "posted_comment": {
+    "id": 34959,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/xmlparser.properties",
+   "string_id": "32",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/xmlparser.properties",
+    "key": [
+     "32"
+    ]
+   },
+   "fids": [
+    "0b965adb9145"
+   ],
+   "findings": [
+    "Misspelling of \"tunnisteessa\" (triple \"e\")."
+   ],
+   "source": "illegal character(s) in public id",
+   "original": "julkisessa tunnisteeessa on kiellettyjä merkkejä",
+   "text": "julkisessa tunnisteessa on kiellettyjä merkkejä",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixes the typo \"tunnisteeessa\" (three e's) → \"tunnisteessa\".",
+   "pontoon_pk": 12706285,
+   "posted_comment": {
+    "id": 34960,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/nsWebBrowserPersist.properties",
+   "string_id": "SDAccessErrorCardReadOnly",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/nsWebBrowserPersist.properties",
+    "key": [
+     "SDAccessErrorCardReadOnly"
+    ]
+   },
+   "fids": [
+    "1c39d96d059e"
+   ],
+   "findings": [
+    "Wrong case on the subject \"SD-kortti\"."
+   ],
+   "source": "Cannot download file because the SD card is in use.",
+   "original": "Ei voitu ladata tiedostoa, koska SD-korttia on käytössä.",
+   "text": "Ei voitu ladata tiedostoa, koska SD-kortti on käytössä.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The subject of \"on käytössä\" should be nominative: \"SD-kortti\" instead of the partitive \"SD-korttia\".",
+   "pontoon_pk": 12706286,
+   "posted_comment": {
+    "id": 34961,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "LoadingMixedActiveContent2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "LoadingMixedActiveContent2"
+    ]
+   },
+   "fids": [
+    "51ff22bf589a"
+   ],
+   "findings": [
+    "Case disagreement between adjective and noun."
+   ],
+   "source": "Loading mixed (insecure) active content “%1$S” on a secure page",
+   "original": "Ladataan osittain suojaamaton interaktiivista sisältöä \"%1$S\" suojatulla sivulla",
+   "text": "Ladataan osittain suojaamatonta interaktiivista sisältöä \"%1$S\" suojatulla sivulla",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The adjective must agree with the partitive \"interaktiivista sisältöä\": \"suojaamatonta\" instead of \"suojaamaton\".",
+   "pontoon_pk": 12706287,
+   "posted_comment": {
+    "id": 34962,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "netwerk/necko.properties",
+   "string_id": "CookieRejectedInvalidCharName",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "netwerk/necko.properties",
+    "key": [
+     "CookieRejectedInvalidCharName"
+    ]
+   },
+   "fids": [
+    "abd23f293248"
+   ],
+   "findings": [
+    "Wrong case on the subject \"Eväste\"."
+   ],
+   "source": "Cookie “%1$S” has been rejected for invalid characters in the name.",
+   "original": "Evästeä “%1$S” on hylätty, koska sen nimessä on virheellisiä merkkejä.",
+   "text": "Eväste “%1$S” on hylätty, koska sen nimessä on virheellisiä merkkejä.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "With \"on hylätty\" the subject should be nominative \"Eväste\", as in the neighbouring cookie strings.",
+   "pontoon_pk": 12706288,
+   "posted_comment": {
+    "id": 34963,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SEC_ERROR_REUSED_ISSUER_AND_SERIAL",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SEC_ERROR_REUSED_ISSUER_AND_SERIAL"
+    ]
+   },
+   "fids": [
+    "8a63a592d9b8"
+   ],
+   "findings": [
+    "Misspelling of \"kuitenkin\"."
+   ],
+   "source": "You are attempting to import a cert with the same issuer/serial as an existing cert, but that is not the same cert.",
+   "original": "Olet tuomassa varmennetta, jonka myöntäjä tai sarjanumero on sama kuin olemassa olevalla varmenteella, mutta tuotava varmenne on kuitenkiin uusi varmenne.",
+   "text": "Olet tuomassa varmennetta, jonka myöntäjä tai sarjanumero on sama kuin olemassa olevalla varmenteella, mutta tuotava varmenne on kuitenkin uusi varmenne.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixes the typo \"kuitenkiin\" → \"kuitenkin\".",
+   "pontoon_pk": 12706290,
+   "posted_comment": {
+    "id": 34965,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SSL_ERROR_WEAK_SERVER_EPHEMERAL_DH_KEY",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SSL_ERROR_WEAK_SERVER_EPHEMERAL_DH_KEY"
+    ]
+   },
+   "fids": [
+    "ac9e03472e32"
+   ],
+   "findings": [
+    "Stray hyphen joins \"SSL\" to the verb."
+   ],
+   "source": "SSL received a weak ephemeral Diffie-Hellman key in Server Key Exchange handshake message.",
+   "original": "SSL-vastaanotti heikon ephemeral Diffie-Hellman -avaimen palvelimen avaimensiirron kättelyviestissä.",
+   "text": "SSL vastaanotti heikon ephemeral Diffie-Hellman -avaimen palvelimen avaimensiirron kättelyviestissä.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removes the stray hyphen joining \"SSL\" to the verb; other strings in this file read \"SSL vastaanotti\".",
+   "pontoon_pk": 12706289,
+   "posted_comment": {
+    "id": 34964,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/pipnss.properties",
+   "string_id": "certErrorMitM2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/pipnss.properties",
+    "key": [
+     "certErrorMitM2"
+    ]
+   },
+   "fids": [
+    "5e5b27f6bc65"
+   ],
+   "findings": [
+    "Case disagreement between modifier and \"Mozilla\"."
+   ],
+   "source": "%S is backed by the non-profit Mozilla, which administers a completely open certificate authority (CA) store. The CA store helps ensure that certificate authorities are following best practices for user security.",
+   "original": "%Sin tukena on voittoa tavoittelemattoman Mozilla, joka hallinnoi täysin avointa varmentajien (CA) säilöä. Varmentajasäilö auttaa varmistamaan, että varmentajat noudattavat käyttäjien tietoturvaan liittyviä hyviä käytäntöjä.",
+   "text": "%Sin tukena on voittoa tavoittelematon Mozilla, joka hallinnoi täysin avointa varmentajien (CA) säilöä. Varmentajasäilö auttaa varmistamaan, että varmentajat noudattavat käyttäjien tietoturvaan liittyviä hyviä käytäntöjä.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The modifier must agree with nominative \"Mozilla\": \"tavoittelematon\" instead of genitive \"tavoittelemattoman\".",
+   "pontoon_pk": 12706291,
+   "posted_comment": {
+    "id": 34966,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/certManager.ftl",
+   "string_id": "add-exception-domain-mismatch-long",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/certManager.ftl",
+    "key": [
+     "add-exception-domain-mismatch-long"
+    ]
+   },
+   "fids": [
+    "f1a2996bb1d7"
+   ],
+   "findings": [
+    "Doubled verb \"voi olla tarkoittaa\"."
+   ],
+   "source": "The certificate belongs to a different site, which could mean that someone is trying to impersonate this site.",
+   "original": "Varmenne kuuluu toiselle sivustolle. Tämä voi olla tarkoittaa, että joku yrittää tekeytyä sivustoksi.",
+   "text": "Varmenne kuuluu toiselle sivustolle. Tämä voi tarkoittaa, että joku yrittää tekeytyä sivustoksi.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removes the extra verb: \"voi olla tarkoittaa\" → \"voi tarkoittaa\".",
+   "pontoon_pk": 12706293,
+   "posted_comment": {
+    "id": 34968,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/certManager.ftl",
+   "string_id": "delete-ssl-override-impact",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/certManager.ftl",
+    "key": [
+     "delete-ssl-override-impact"
+    ]
+   },
+   "fids": [
+    "be0d07eb4d5d"
+   ],
+   "findings": [
+    "Misspelling of \"varmennetta\"."
+   ],
+   "source": "If you delete a server exception, you restore the usual security checks for that server and require it uses a valid certificate.",
+   "original": "Jos poistat palvelinpoikkeuksen, palautat palvelimen tavanomaiset suojaustarkistukset ja vaadit sen käyttävän kelvollista varmentetta.",
+   "text": "Jos poistat palvelinpoikkeuksen, palautat palvelimen tavanomaiset suojaustarkistukset ja vaadit sen käyttävän kelvollista varmennetta.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixes the typo \"varmentetta\" → \"varmennetta\" (partitive of \"varmenne\").",
+   "pontoon_pk": 12706292,
+   "posted_comment": {
+    "id": 34967,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "addon-badge-private-browsing-allowed3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "addon-badge-private-browsing-allowed3"
+    ]
+   },
+   "fids": [
+    "09fadb2292e7"
+   ],
+   "findings": [
+    "Misspelling of “ikkunoissa”."
+   ],
+   "source": "title: Allowed in private windows",
+   "original": "Sallittu yksityisissä ikkunnoissa",
+   "text": "Sallittu yksityisissä ikkunoissa",
+   "full_original": ".title = Sallittu yksityisissä ikkunnoissa",
+   "full_text": ".title = Sallittu yksityisissä ikkunoissa",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: “ikkunnoissa” has an extra n; corrected to “ikkunoissa”.",
+   "pontoon_pk": 12706295,
+   "posted_comment": {
+    "id": 34970,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "addon-badge-verified4",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "addon-badge-verified4"
+    ]
+   },
+   "fids": [
+    "e966c9e16cbb"
+   ],
+   "findings": [
+    "Misspelling of “laajennus”."
+   ],
+   "source": "title: This extension has been reviewed to meet standards for security and performance",
+   "original": "Tämä laajennnus on katselmoitu, ja se täyttää turvallisuuden ja suorituskyvyn standardit",
+   "text": "Tämä laajennus on katselmoitu, ja se täyttää turvallisuuden ja suorituskyvyn standardit",
+   "full_original": ".title = Tämä laajennnus on katselmoitu, ja se täyttää turvallisuuden ja suorituskyvyn standardit",
+   "full_text": ".title = Tämä laajennus on katselmoitu, ja se täyttää turvallisuuden ja suorituskyvyn standardit",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: “laajennnus” has three n's; corrected to “laajennus”.",
+   "pontoon_pk": 12706296,
+   "posted_comment": {
+    "id": 34971,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "colorway-removal-notice-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "colorway-removal-notice-message"
+    ]
+   },
+   "fids": [
+    "d7c182ab3d0c"
+   ],
+   "findings": [
+    "“lisalta” is a typo for “listalta” (from the list)."
+   ],
+   "source": "heading: Your colorway theme(s) were removed.\nmessage: { -brand-product-name } updated its colorways collection. We removed\nthe old version(s) from your “Saved Themes” list. Get new versions on\nthe add-ons site.",
+   "original": "Väriteemat poistettiin.",
+   "text": "Väriteemat poistettiin.",
+   "full_original": ".heading = Väriteemat poistettiin.\n.message = { -brand-product-name } päivitti väriteemakokoelmat. Poistimme\nvanhat versiot “Tallennetut teemat”-lisalta. Hanki teemojen uudet\nversiot lisäosasivustolta.",
+   "full_text": ".heading = Väriteemat poistettiin.\n.message = { -brand-product-name } päivitti väriteemakokoelmat. Poistimme\nvanhat versiot “Tallennetut teemat”-listalta. Hanki teemojen uudet\nversiot lisäosasivustolta.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: “lisalta” should be “listalta” (from the list).",
+   "pontoon_pk": 12706294,
+   "posted_comment": {
+    "id": 34969,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutReader.ftl",
+   "string_id": "about-reader-color-sepia-theme",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutReader.ftl",
+    "key": [
+     "about-reader-color-sepia-theme"
+    ]
+   },
+   "fids": [
+    "a726b1a4c2fe"
+   ],
+   "findings": [
+    "Compound-word error: “Seepia teema” written as two words."
+   ],
+   "source": "(value): Sepia\ntitle: Sepia theme",
+   "original": "Seepia",
+   "text": "Seepia",
+   "full_original": "Seepia\n.title = Seepia teema",
+   "full_text": "Seepia\n.title = Seepiateema",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“Seepia teema” should be written as a compound, “Seepiateema”, matching “Kontrastiteema” in the sibling string.",
+   "pontoon_pk": 12706297,
+   "posted_comment": {
+    "id": 34972,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutTelemetry.ftl",
+   "string_id": "about-telemetry-scalar-section",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutTelemetry.ftl",
+    "key": [
+     "about-telemetry-scalar-section"
+    ]
+   },
+   "fids": [
+    "deeb8f20d2cc"
+   ],
+   "findings": [
+    "“Skaalariarvot” misspells “skalaari” (scalar)."
+   ],
+   "source": "Scalars",
+   "original": "Skaalariarvot",
+   "text": "Skalaariarvot",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Misspelling: “Skaalari” should be “Skalaari”, as in the adjacent string “Avaimelliset skalaariarvot”.",
+   "pontoon_pk": 12706298,
+   "posted_comment": {
+    "id": 34973,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/firefoxlabs/features.ftl",
+   "string_id": "experimental-features-js-warp-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/firefoxlabs/features.ftl",
+    "key": [
+     "experimental-features-js-warp-description"
+    ]
+   },
+   "fids": [
+    "92b61353feac"
+   ],
+   "findings": [
+    "\"JavaScript\" is written with a lowercase j (\"javaScript\")."
+   ],
+   "source": "Enable Warp, a project to improve JavaScript performance and memory usage.",
+   "original": "Ota käyttöön Warp, projekti javaScript-kielen suorituskyvyn ja muistinkäytön parantamiseksi.",
+   "text": "Ota käyttöön Warp, projekti JavaScript-kielen suorituskyvyn ja muistinkäytön parantamiseksi.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Capitalised “JavaScript”, a product name written with a capital J elsewhere.",
+   "pontoon_pk": 12706299,
+   "posted_comment": {
+    "id": 34974,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/createProfileWizard.ftl",
+   "string_id": "profile-creation-explanation-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/createProfileWizard.ftl",
+    "key": [
+     "profile-creation-explanation-1"
+    ]
+   },
+   "fids": [
+    "37499a5963fc"
+   ],
+   "findings": [
+    "Case agreement error: the noun does not take the illative case required by the preceding adjective."
+   ],
+   "source": "{ -brand-short-name } stores information about your settings and preferences in your personal profile.",
+   "original": "{ -brand-short-name } tallentaa asetuksesi ja muut tiedot henkilökohtaiseen profiilisi.",
+   "text": "{ -brand-short-name } tallentaa asetuksesi ja muut tiedot henkilökohtaiseen profiiliisi.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Case agreement: “henkilökohtaiseen profiilisi” needs the illative “profiiliisi”.",
+   "pontoon_pk": 12706300,
+   "posted_comment": {
+    "id": 34975,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-editor-comments-sidebar-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-editor-comments-sidebar-title"
+    ]
+   },
+   "fids": [
+    "544fbfe39980"
+   ],
+   "findings": [
+    "The plural variant of the sidebar title uses the partitive singular \"Kommenttia\" where a nominative plural title is needed."
+   ],
+   "source": "{$count ->} [one] Comment [other] Comments",
+   "original": "Kommenttia",
+   "text": "Kommentit",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This sidebar title shows no number, so the partitive \"Kommenttia\" doesn't work on its own. The plural variant is changed to the nominative plural \"Kommentit\".",
+   "pontoon_pk": 12706301,
+   "posted_comment": {
+    "id": 34976,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

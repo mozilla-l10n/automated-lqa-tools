@@ -1,0 +1,72 @@
+{
+ "project": "firefox",
+ "locale": "en-CA",
+ "suggestions": [
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-strict-dynamic-without-hash-or-nonce",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-strict-dynamic-without-hash-or-nonce"
+    ]
+   },
+   "fids": [
+    "3f21f516fe3a"
+   ],
+   "findings": [
+    "The CSP keyword 'strict-dynamic' has been put in double quotes, unlike the other CSP keywords in this file."
+   ],
+   "source": "Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading",
+   "original": "Content-Security-Policy: Keyword “strict-dynamic” within “{ $directive }” with no valid nonce or hash might block all scripts from loading",
+   "text": "Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "In CSP syntax, keywords like 'strict-dynamic' are written with single quotes. en-US uses them here, and other keywords in this file such as ‘unsafe-eval’ keep them. This restores the single quotes around the keyword.",
+   "pontoon_pk": 12706049,
+   "posted_comment": {
+    "id": 34723,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-rect-bounds-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-rect-bounds-error"
+    ]
+   },
+   "fids": [
+    "3e8338f85b57"
+   ],
+   "findings": [
+    "The quote that opens the format literal is a closing curly quote, not an opening one."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"rect\"> tag is not in the “left,top,right,bottom” format.",
+   "original": "The “coords” attribute of the <area shape=\"rect\"> tag is not in the ”left,top,right,bottom” format.",
+   "text": "The “coords” attribute of the <area shape=\"rect\"> tag is not in the “left,top,right,bottom” format.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quote before left,top,right,bottom was a closing curly quote. It is now an opening one, as in the source.",
+   "pontoon_pk": 12706050,
+   "posted_comment": {
+    "id": 34724,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  }
+ ]
+}

@@ -765,6 +765,3144 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutDialog.ftl",
+   "string_id": "update-policy-disabled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutDialog.ftl",
+    "key": [
+     "update-policy-disabled"
+    ]
+   },
+   "fids": [
+    "92d8df5fc845"
+   ],
+   "findings": [
+    "Polite pronoun \"Anda\" written lowercase"
+   ],
+   "source": "Updates disabled by your organization",
+   "original": "Pembaruan dinonaktifkan oleh organisasi anda.",
+   "text": "Pembaruan dinonaktifkan oleh organisasi Anda.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The polite pronoun \"anda\" should be capitalised as \"Anda\", as in the other strings in this file.",
+   "pontoon_pk": 12706393,
+   "posted_comment": {
+    "id": 35068,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutPrivateBrowsing.ftl",
+   "string_id": "about-private-browsing-focus-promo-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutPrivateBrowsing.ftl",
+    "key": [
+     "about-private-browsing-focus-promo-text"
+    ]
+   },
+   "fids": [
+    "f8d5c855b48a"
+   ],
+   "findings": [
+    "Typo \"Aplkasi\" for \"Aplikasi\""
+   ],
+   "source": "Our dedicated private browsing mobile app clears your history and cookies every time.",
+   "original": "Aplkasi seluler penjelajahan pribadi khusus dari kami untuk menghapus riwayat dan kuki Anda setiap saat.",
+   "text": "Aplikasi seluler penjelajahan pribadi khusus dari kami untuk menghapus riwayat dan kuki Anda setiap saat.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"Aplkasi\" corrected to \"Aplikasi\".",
+   "pontoon_pk": 12706394,
+   "posted_comment": {
+    "id": 35069,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutUnloads.ftl",
+   "string_id": "about-unloads-intro",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutUnloads.ftl",
+    "key": [
+     "about-unloads-intro"
+    ]
+   },
+   "fids": [
+    "1fb66d2518a0"
+   ],
+   "findings": [
+    "Typo \"dibongkat\" for \"dibongkar\""
+   ],
+   "source": "{ -brand-short-name } has a feature that automatically unloads tabs\nto prevent the application from crashing due to insufficient memory\nwhen the system’s available memory is low. The next tab to be unloaded is\nchosen based on multiple attributes. This page shows how\n{ -brand-short-name } prioritizes tabs and which tab will be unloaded\nwhen tab unloading is triggered. You can trigger tab unloading manually\nby clicking the <em>Unload</em> button below.",
+   "original": "{ -brand-short-name } memiliki fitur yang secara otomatis membongkar tab\nuntuk mencegah aplikasi rusak karena kekurangan memori\nsaat memori sistem yang tersedia hampir habis. Tab yang akan dibongkar\ndipilih berdasarkan beberapa jenis data. Laman ini menunjukkan cara \n{ -brand-short-name } memprioritaskan tab dan tab mana yang akan dibongkar\nsaat pembongkaran tab terpicu. Anda dapat memicu tab dibongkat secara manual\ndengan mengeklik tombol <em>Bongkar</em> di bawah ini.",
+   "text": "{ -brand-short-name } memiliki fitur yang secara otomatis membongkar tab\nuntuk mencegah aplikasi rusak karena kekurangan memori\nsaat memori sistem yang tersedia hampir habis. Tab yang akan dibongkar\ndipilih berdasarkan beberapa jenis data. Laman ini menunjukkan cara \n{ -brand-short-name } memprioritaskan tab dan tab mana yang akan dibongkar\nsaat pembongkaran tab terpicu. Anda dapat memicu tab dibongkar secara manual\ndengan mengeklik tombol <em>Bongkar</em> di bawah ini.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"dibongkat\" corrected to \"dibongkar\", matching the rest of the paragraph.",
+   "pontoon_pk": 12706395,
+   "posted_comment": {
+    "id": 35070,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "aiwindow-ai-chat-grid-grid-view",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "aiwindow-ai-chat-grid-grid-view"
+    ]
+   },
+   "fids": [
+    "a76f6ce26312"
+   ],
+   "findings": [
+    "\"Switch mode\" rendered as \"Beralih mode\" here but \"Ganti mode\" in the sibling list-view string."
+   ],
+   "source": "aria-label: Switch mode: Grid View\ntooltiptext: Grid View",
+   "original": "Beralih mode: Tampilan Kisi",
+   "text": "Ganti mode: Tampilan Kisi",
+   "full_original": ".aria-label = Beralih mode: Tampilan Kisi\n.tooltiptext = Tampilan Kisi",
+   "full_text": ".aria-label = Ganti mode: Tampilan Kisi\n.tooltiptext = Tampilan Kisi",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Switch mode:\" is translated \"Ganti mode:\" in the paired list-view string; changed here for consistency.",
+   "pontoon_pk": 12706397,
+   "posted_comment": {
+    "id": 35072,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "aiwindow-input-model-select-button-label-allpurpose",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "aiwindow-input-model-select-button-label-allpurpose"
+    ]
+   },
+   "fids": [
+    "ffaba8c5abcd"
+   ],
+   "findings": [
+    "\"Flexible\" is rendered \"Luwes\" here but \"Fleksibel\" in the first-run strings for the same model category."
+   ],
+   "source": "Flexible",
+   "original": "Luwes",
+   "text": "Fleksibel",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The same model category \"Flexible\" is translated \"Fleksibel\" in the first-run strings; changed for consistency.",
+   "pontoon_pk": 12706396,
+   "posted_comment": {
+    "id": 35071,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/appmenu.ftl",
+   "string_id": "appmenu-edit-pdf",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appmenu.ftl",
+    "key": [
+     "appmenu-edit-pdf"
+    ]
+   },
+   "fids": [
+    "9c3b518d4027"
+   ],
+   "findings": [
+    "Typo \"Suntiing\" for \"Sunting\""
+   ],
+   "source": "label: Edit PDF…",
+   "original": "Suntiing PDF …",
+   "text": "Sunting PDF …",
+   "full_original": ".label = Suntiing PDF …",
+   "full_text": ".label = Sunting PDF …",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"Suntiing\" corrected to \"Sunting\".",
+   "pontoon_pk": 12706398,
+   "posted_comment": {
+    "id": 35073,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "picture-in-picture-panel-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "picture-in-picture-panel-body"
+    ]
+   },
+   "fids": [
+    "8f13cdc9417f"
+   ],
+   "findings": [
+    "Typo \"dinginkan\" for \"diinginkan\""
+   ],
+   "source": "Videos might not display as the developer intended while Picture-in-Picture is enabled.",
+   "original": "Video mungkin tidak ditampilkan seperti yang dinginkan pengembang saat fitur Gambar dalam Gambar diaktifkan.",
+   "text": "Video mungkin tidak ditampilkan seperti yang diinginkan pengembang saat fitur Gambar dalam Gambar diaktifkan.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"dinginkan\" (cool down) corrected to \"diinginkan\" (intended).",
+   "pontoon_pk": 12706403,
+   "posted_comment": {
+    "id": 35078,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "urlbar-placeholder-search-mode-other-actions",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "urlbar-placeholder-search-mode-other-actions"
+    ]
+   },
+   "fids": [
+    "48382ecec96f"
+   ],
+   "findings": [
+    "Typo \"Masukan\" for \"Masukkan\""
+   ],
+   "source": "aria-label: Search actions\nplaceholder: Enter search terms",
+   "original": "Cari aksi",
+   "text": "Cari aksi",
+   "full_original": ".aria-label = Cari aksi\n.placeholder = Masukan istilah pencarian",
+   "full_text": ".aria-label = Cari aksi\n.placeholder = Masukkan istilah pencarian",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Masukan\" is the noun \"input\"; the imperative \"Enter\" is \"Masukkan\", as in the neighbouring placeholders.",
+   "pontoon_pk": 12706401,
+   "posted_comment": {
+    "id": 35076,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "urlbar-placeholder-search-mode-other-bookmarks",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "urlbar-placeholder-search-mode-other-bookmarks"
+    ]
+   },
+   "fids": [
+    "76e0b55c565d"
+   ],
+   "findings": [
+    "Typo \"Masukan\" for \"Masukkan\""
+   ],
+   "source": "aria-label: Search bookmarks\nplaceholder: Enter search terms",
+   "original": "Cari markah",
+   "text": "Cari markah",
+   "full_original": ".aria-label = Cari markah\n.placeholder = Masukan istilah pencarian",
+   "full_text": ".aria-label = Cari markah\n.placeholder = Masukkan istilah pencarian",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Masukan\" is the noun \"input\"; the imperative \"Enter\" is \"Masukkan\", as in the neighbouring placeholders.",
+   "pontoon_pk": 12706399,
+   "posted_comment": {
+    "id": 35074,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "urlbar-placeholder-search-mode-other-history",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "urlbar-placeholder-search-mode-other-history"
+    ]
+   },
+   "fids": [
+    "a32ef72aae2a"
+   ],
+   "findings": [
+    "Typo \"Masukan\" for \"Masukkan\""
+   ],
+   "source": "aria-label: Search history\nplaceholder: Enter search terms",
+   "original": "Cari riwayat",
+   "text": "Cari riwayat",
+   "full_original": ".aria-label = Cari riwayat\n.placeholder = Masukan istilah pencarian",
+   "full_text": ".aria-label = Cari riwayat\n.placeholder = Masukkan istilah pencarian",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Masukan\" is the noun \"input\"; the imperative \"Enter\" is \"Masukkan\", as in the neighbouring placeholders.",
+   "pontoon_pk": 12706400,
+   "posted_comment": {
+    "id": 35075,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "urlbar-result-market-opt-in-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "urlbar-result-market-opt-in-description"
+    ]
+   },
+   "fids": [
+    "65eb5a2d15e7"
+   ],
+   "findings": [
+    "Typo \"kuiri\" for \"kueri\""
+   ],
+   "source": "Show market updates and more from our partners when you share search query data with { -vendor-short-name }. <a data-l10n-name=\"learn-more-link\">Learn more</a>",
+   "original": "Tampilkan pembaruan pasar dan lainnya dari mitra kami saat Anda membagikan data kuiri pencarian dengan { -vendor-short-name }. <a data-l10n-name=\"learn-more-link\">Pelajari lebih lanjut</a>",
+   "text": "Tampilkan pembaruan pasar dan lainnya dari mitra kami saat Anda membagikan data kueri pencarian dengan { -vendor-short-name }. <a data-l10n-name=\"learn-more-link\">Pelajari lebih lanjut</a>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"kuiri\" is a typo; the correct spelling is \"kueri\", as used elsewhere (e.g. aboutLogins.ftl).",
+   "pontoon_pk": 12706402,
+   "posted_comment": {
+    "id": 35077,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CD",
+   "file": "browser/browser/genai.ftl",
+   "string_id": "genai-chatbot-summarize-footer-provider-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/genai.ftl",
+    "key": [
+     "genai-chatbot-summarize-footer-provider-subtitle"
+    ]
+   },
+   "fids": [
+    "940e700ce126",
+    "17db7ae24e84"
+   ],
+   "findings": [
+    "Quoted button name does not match the button translation",
+    "`genai-chatbot-summarize-footer-provider-subtitle` quotes “Ringkas halaman” but the string it names, `genai-chatbot-summarize-button`, reads “Ringkas laman”"
+   ],
+   "source": "Open your AI chatbot in the sidebar and choose “Summarize page” at the bottom.",
+   "original": "Buka chatbot AI Anda di bilah samping dan pilih \"Ringkas halaman\" di bagian bawah.",
+   "text": "Buka chatbot AI Anda di bilah samping dan pilih \"Ringkas laman\" di bagian bawah.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted button label is translated \"Ringkas laman\" elsewhere, so the instruction now uses the same wording.",
+   "pontoon_pk": 12706405,
+   "posted_comment": {
+    "id": 35080,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "C",
+   "file": "browser/browser/genai.ftl",
+   "string_id": "genai-chatbot-summarize-sidebar-generic-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/genai.ftl",
+    "key": [
+     "genai-chatbot-summarize-sidebar-generic-subtitle"
+    ]
+   },
+   "fids": [
+    "932b2057fad6"
+   ],
+   "findings": [
+    "Menu name quoted here does not match the menu item translation"
+   ],
+   "source": "Right-click the sparkles button in the sidebar and choose “Summarize Page”. The first time, you’ll also choose an AI chatbot.",
+   "original": "Klik kanan tombol kelip di bilah sisi dan pilih \"Ringkas Halaman\". Pertama kali dijalankan, Anda juga akan memilih suatu chatbot AI.",
+   "text": "Klik kanan tombol kelip di bilah sisi dan pilih \"Ringkaskan Laman\". Pertama kali dijalankan, Anda juga akan memilih suatu chatbot AI.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The right-click menu entry this refers to is translated \"Ringkaskan Laman\", so the quoted name now matches it.",
+   "pontoon_pk": 12706404,
+   "posted_comment": {
+    "id": 35079,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/menubar.ftl",
+   "string_id": "menu-tools-edit-pdf",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/menubar.ftl",
+    "key": [
+     "menu-tools-edit-pdf"
+    ]
+   },
+   "fids": [
+    "8531b463c3db"
+   ],
+   "findings": [
+    "Spelling error in the menu label."
+   ],
+   "source": "accesskey: P\nlabel: Edit PDF…",
+   "original": "P",
+   "text": "P",
+   "full_original": ".accesskey = P\n.label = Suntiing PDF …",
+   "full_text": ".accesskey = P\n.label = Sunting PDF…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Suntiing\" is a typo for \"Sunting\"; the stray space before the ellipsis is also removed.",
+   "pontoon_pk": 12706406,
+   "posted_comment": {
+    "id": 35081,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/migrationWizard.ftl",
+   "string_id": "migration-choose-to-import-from-file-button-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/migrationWizard.ftl",
+    "key": [
+     "migration-choose-to-import-from-file-button-label"
+    ]
+   },
+   "fids": [
+    "72ab06833ab5"
+   ],
+   "findings": [
+    "A button action label is rendered in the passive/past form (\"Imported from file\") instead of an imperative."
+   ],
+   "source": "Import from file",
+   "original": "Diimpor dari Berkas",
+   "text": "Impor dari Berkas",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Diimpor\" is passive (\"imported\"); the button needs the imperative \"Impor\", as the neighbouring buttons use.",
+   "pontoon_pk": 12706407,
+   "posted_comment": {
+    "id": 35082,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-weather-menu-change-temperature-units-celsius",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-weather-menu-change-temperature-units-celsius"
+    ]
+   },
+   "fids": [
+    "f434645a58ae"
+   ],
+   "findings": [
+    "The temperature unit is misspelled “Celcius”."
+   ],
+   "source": "Switch to Celsius",
+   "original": "Beralih ke Celcius",
+   "text": "Beralih ke Celsius",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Celcius\" is a misspelling; the standard form is \"Celsius\".",
+   "pontoon_pk": 12706409,
+   "posted_comment": {
+    "id": 35084,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-weather-menu-temperature-option-celsius",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-weather-menu-temperature-option-celsius"
+    ]
+   },
+   "fids": [
+    "4d206b2f5a89"
+   ],
+   "findings": [
+    "The temperature unit is misspelled “Celcius”."
+   ],
+   "source": "Celsius",
+   "original": "Celcius",
+   "text": "Celsius",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Celcius\" is a misspelling; the standard form is \"Celsius\".",
+   "pontoon_pk": 12706408,
+   "posted_comment": {
+    "id": 35083,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/places.ftl",
+   "string_id": "places-maintenance-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/places.ftl",
+    "key": [
+     "places-maintenance-button"
+    ]
+   },
+   "fids": [
+    "f9bb44906ff2"
+   ],
+   "findings": [
+    "Stray single low-quotation character at the end of the tooltip."
+   ],
+   "source": "accesskey: I\nlabel: Import and Backup\ntooltiptext: Import and backup your bookmarks",
+   "original": "I",
+   "text": "I",
+   "full_original": ".accesskey = I\n.label = Impor dan Cadangan\n.tooltiptext = Impor dan cadangkan markah Anda‚",
+   "full_text": ".accesskey = I\n.label = Impor dan Cadangan\n.tooltiptext = Impor dan cadangkan markah Anda",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removes a stray low single quotation mark at the end of the tooltip.",
+   "pontoon_pk": 12706410,
+   "posted_comment": {
+    "id": 35085,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-AutofillCreditCardEnabled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-AutofillCreditCardEnabled"
+    ]
+   },
+   "fids": [
+    "bcd0e2f4adec"
+   ],
+   "findings": [
+    "Transposed letters make the phrase nonsense: “osi ptomatis” instead of “isi otomatis”."
+   ],
+   "source": "Enable autofill for payment methods.",
+   "original": "Aktifkan osi ptomatis untuk metode pembayaran.",
+   "text": "Aktifkan isi otomatis untuk metode pembayaran.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: “osi ptomatis” should be “isi otomatis”, the term used for autofill in policy-AutofillAddressEnabled.",
+   "pontoon_pk": 12706411,
+   "posted_comment": {
+    "id": 35086,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-EnableTrackingProtection",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-EnableTrackingProtection"
+    ]
+   },
+   "fids": [
+    "9d5abb3549ae"
+   ],
+   "findings": [
+    "Uses the free pronoun “ia” as a direct object, which is ungrammatical in Indonesian."
+   ],
+   "source": "Enable or disable Content Blocking and optionally lock it.",
+   "original": "Aktifkan atau nonaktifkan Pemblokiran Konten dan kunci ia secara opsional.",
+   "text": "Aktifkan atau nonaktifkan Pemblokiran Konten dan kuncinya secara opsional.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“ia” can't be a direct object in Indonesian. Replaced “kunci ia” with “kuncinya”.",
+   "pontoon_pk": 12706412,
+   "posted_comment": {
+    "id": 35087,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-EncryptedMediaExtensions",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-EncryptedMediaExtensions"
+    ]
+   },
+   "fids": [
+    "e289bbc254e6"
+   ],
+   "findings": [
+    "Uses “dia” (a personal pronoun for people) to refer to a setting."
+   ],
+   "source": "Enable or disable Encrypted Media Extensions and optionally lock it.",
+   "original": "Aktifkan atau nonaktifkan Ekstensi Media Terenkripsi dan kunci dia secara opsional.",
+   "text": "Aktifkan atau nonaktifkan Ekstensi Media Terenkripsi dan kuncinya secara opsional.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“dia” is a personal pronoun and doesn't fit an inanimate setting. Replaced “kunci dia” with “kuncinya”.",
+   "pontoon_pk": 12706413,
+   "posted_comment": {
+    "id": 35088,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/fonts.ftl",
+   "string_id": "fonts-allow-own",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/fonts.ftl",
+    "key": [
+     "fonts-allow-own"
+    ]
+   },
+   "fids": [
+    "3c9b22d53f51"
+   ],
+   "findings": [
+    "\"daripada\" written as two words"
+   ],
+   "source": "accesskey: A\nlabel: Allow pages to choose their own fonts, instead of your selections above",
+   "original": "I",
+   "text": "I",
+   "full_original": ".accesskey = I\n.label = Izinkan laman untuk memilih jenis fonnya sendiri, dari pada menggunakan pilihan Anda di atas",
+   "full_text": ".accesskey = I\n.label = Izinkan laman untuk memilih jenis fonnya sendiri, daripada menggunakan pilihan Anda di atas",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The conjunction “daripada” is written as one word in standard Indonesian.",
+   "pontoon_pk": 12706414,
+   "posted_comment": {
+    "id": 35089,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "home-homepage-custom-url",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "home-homepage-custom-url"
+    ]
+   },
+   "fids": [
+    "cc1d883ed9d2"
+   ],
+   "findings": [
+    "Three periods used instead of the ellipsis character"
+   ],
+   "source": "placeholder: Paste a URL…",
+   "original": "Tempel URL...",
+   "text": "Tempel URL…",
+   "full_original": ".placeholder = Tempel URL...",
+   "full_text": ".placeholder = Tempel URL…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced three periods with the ellipsis character, matching the source and the rest of the locale.",
+   "pontoon_pk": 12706416,
+   "posted_comment": {
+    "id": 35091,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "startup-windows-launch-on-login-profile-disabled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "startup-windows-launch-on-login-profile-disabled"
+    ]
+   },
+   "fids": [
+    "7f78952ee229"
+   ],
+   "findings": [
+    "Closing curly quotes typed as opening quotes"
+   ],
+   "source": "message: Enable this preference by checking “{ profile-manager-use-selected.label }” in the “Choose User Profile” window.",
+   "original": "Aktifkan preferensi ini dengan mencentang “{ profile-manager-use-selected.label }“ di jendela “Pilih Profil Pengguna“.",
+   "text": "Aktifkan preferensi ini dengan mencentang “{ profile-manager-use-selected.label }” di jendela “Pilih Profil Pengguna”.",
+   "full_original": ".message = Aktifkan preferensi ini dengan mencentang “{ profile-manager-use-selected.label }“ di jendela “Pilih Profil Pengguna“.",
+   "full_text": ".message = Aktifkan preferensi ini dengan mencentang “{ profile-manager-use-selected.label }” di jendela “Pilih Profil Pengguna”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Both quoted phrases were closed with an opening quote mark (“). Changed them to closing quotes (”).",
+   "pontoon_pk": 12706415,
+   "posted_comment": {
+    "id": 35090,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/protections.ftl",
+   "string_id": "bar-tooltip-cryptominer",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protections.ftl",
+    "key": [
+     "bar-tooltip-cryptominer"
+    ]
+   },
+   "fids": [
+    "0384b9a85e7d"
+   ],
+   "findings": [
+    "Missing spaces around the label in the screen-reader string."
+   ],
+   "source": "aria-label: {$count ->} [one] { $count } cryptominer ({ $percentage }%) [other] { $count } cryptominers ({ $percentage }%)\ntitle: Cryptominers",
+   "original": "{ $count }Penambang Kripto({ $percentage }%)",
+   "text": "{ $count } Penambang Kripto ({ $percentage }%)",
+   "full_original": ".aria-label = { $count }Penambang Kripto({ $percentage }%)\n.title = Penambang Kripto",
+   "full_text": ".aria-label = { $count } Penambang Kripto ({ $percentage }%)\n.title = Penambang Kripto",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing spaces around “Penambang Kripto” so the count, the label and the percentage are separated, as in the source.",
+   "pontoon_pk": 12706418,
+   "posted_comment": {
+    "id": 35093,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/protections.ftl",
+   "string_id": "cryptominer-tab-content",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protections.ftl",
+    "key": [
+     "cryptominer-tab-content"
+    ]
+   },
+   "fids": [
+    "98dcf1cef1db"
+   ],
+   "findings": [
+    "Capitalization errors: \"Komputer\" capitalized mid-sentence and the polite pronoun \"Anda\" written lowercase."
+   ],
+   "source": "Cryptominers use your system’s computing power to mine digital money. Cryptomining scripts drain your battery, slow down your computer, and can increase your energy bill. <a data-l10n-name=\"learn-more-link\">Learn more</a>",
+   "original": "Penambang kripto menggunakan daya komputasi pada sistem Anda untuk menambang uang digital. Skrip penambangan kripto menguras baterai Anda, membuat Komputer anda lambat dan dapat menambah tagihan listrik Anda. <a data-l10n-name=\"learn-more-link\">Pelajari lebih lanjut</a>",
+   "text": "Penambang kripto menggunakan daya komputasi pada sistem Anda untuk menambang uang digital. Skrip penambangan kripto menguras baterai Anda, membuat komputer Anda lambat dan dapat menambah tagihan listrik Anda. <a data-l10n-name=\"learn-more-link\">Pelajari lebih lanjut</a>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed capitalisation: “komputer” is a common noun, and the polite pronoun “Anda” is capitalised elsewhere in the string.",
+   "pontoon_pk": 12706417,
+   "posted_comment": {
+    "id": 35092,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/sidebar.ftl",
+   "string_id": "sidebar-history-context-menu-bookmark-page",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sidebar.ftl",
+    "key": [
+     "sidebar-history-context-menu-bookmark-page"
+    ]
+   },
+   "fids": [
+    "eddd892c7e0b"
+   ],
+   "findings": [
+    "Spelling error in the context-menu label."
+   ],
+   "source": "label: Bookmark Page…",
+   "original": "Markahl Laman…",
+   "text": "Markahi Laman…",
+   "full_original": ".label = Markahl Laman…",
+   "full_text": ".label = Markahi Laman…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: “Markahl” should be “Markahi”, the form used in places.ftl and tabContextMenu.ftl.",
+   "pontoon_pk": 12706419,
+   "posted_comment": {
+    "id": 35094,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/webrtcIndicator.ftl",
+   "string_id": "webrtc-item-microphone",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/webrtcIndicator.ftl",
+    "key": [
+     "webrtc-item-microphone"
+    ]
+   },
+   "fids": [
+    "9b5a0628ddef"
+   ],
+   "findings": [
+    "Spelling error: \"mikrofone\" instead of \"mikrofon\"."
+   ],
+   "source": "microphone",
+   "original": "mikrofone",
+   "text": "mikrofon",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"mikrofone\" is misspelled; corrected to \"mikrofon\", as used in the other strings of this file.",
+   "pontoon_pk": 12706420,
+   "posted_comment": {
+    "id": 35095,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/sitePermissions.properties",
+   "string_id": "permission.midi-sysex.label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/sitePermissions.properties",
+    "key": [
+     "permission.midi-sysex.label"
+    ]
+   },
+   "fids": [
+    "77fab7390483"
+   ],
+   "findings": [
+    "\"MIDI devices\" rendered \"Peranti MIDI\" here but \"Perangkat MIDI\" in the adjacent permission.midi.label."
+   ],
+   "source": "Access MIDI devices with SysEx support",
+   "original": "Mengakses Peranti MIDI dengan Dukungan SysEx",
+   "text": "Mengakses Perangkat MIDI dengan Dukungan SysEx",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed \"Peranti\" to \"Perangkat\" to match the adjacent MIDI permission label and the rest of this file.",
+   "pontoon_pk": 12706421,
+   "posted_comment": {
+    "id": 35096,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-animation-name"
+    ]
+   },
+   "fids": [
+    "d3661b8b5b08"
+   ],
+   "findings": [
+    "Em dash from the source replaced by a hyphen, contrary to the locale's em-dash convention."
+   ],
+   "source": "{ $name } — CSS Animation",
+   "original": "{ $name } - Animasi CSS",
+   "text": "{ $name } — Animasi CSS",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen separator with an em dash, as in the source and the locale's usage.",
+   "pontoon_pk": 12706422,
+   "posted_comment": {
+    "id": 35097,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-transition-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-transition-name"
+    ]
+   },
+   "fids": [
+    "37d3363e888f"
+   ],
+   "findings": [
+    "Em dash from the source replaced by a hyphen, contrary to the locale's em-dash convention."
+   ],
+   "source": "{ $name } — CSS Transition",
+   "original": "{ $name } - Transisi CSS",
+   "text": "{ $name } — Transisi CSS",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen separator with an em dash, as in the source and the locale's usage.",
+   "pontoon_pk": 12706423,
+   "posted_comment": {
+    "id": 35098,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-script-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-script-animation-name"
+    ]
+   },
+   "fids": [
+    "308f9a0c8a1f"
+   ],
+   "findings": [
+    "Em dash from the source replaced by a hyphen, contrary to the locale's em-dash convention."
+   ],
+   "source": "{ $name } — Script Animation",
+   "original": "{ $name } - Animasi Skrip",
+   "text": "{ $name } — Animasi Skrip",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen separator with an em dash, as in the source and the locale's usage.",
+   "pontoon_pk": 12706424,
+   "posted_comment": {
+    "id": 35099,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/boxmodel.properties",
+   "string_id": "boxmodel.propertiesLabel",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/boxmodel.properties",
+    "key": [
+     "boxmodel.propertiesLabel"
+    ]
+   },
+   "fids": [
+    "93b2b5f25779"
+   ],
+   "findings": [
+    "\"Box Model\" rendered with reversed word order compared with the panel title."
+   ],
+   "source": "Box Model Properties",
+   "original": "Properti Kotak Model",
+   "text": "Properti Model Kotak",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Kotak Model\" reads as \"model box\"; changed to \"Model Kotak\" to match the panel title in this file.",
+   "pontoon_pk": 12706425,
+   "posted_comment": {
+    "id": 35100,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/changes.ftl",
+   "string_id": "changes-copy-rule-button-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/changes.ftl",
+    "key": [
+     "changes-copy-rule-button-title"
+    ]
+   },
+   "fids": [
+    "fa533b0ba1cb"
+   ],
+   "findings": [
+    "\"rule\" is left in English, while the same surface translates it as \"Aturan\"."
+   ],
+   "source": "Copy contents of this CSS rule to clipboard.",
+   "original": "Salin isi rule CSS ini ke papan klip.",
+   "text": "Salin isi aturan CSS ini ke papan klip.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Translated the leftover English word \"rule\" as \"aturan\", as in the related copy-rule button and context menu strings.",
+   "pontoon_pk": 12706426,
+   "posted_comment": {
+    "id": 35101,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/compatibility.ftl",
+   "string_id": "compatibility-issue-deprecated-prefixneeded",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/compatibility.ftl",
+    "key": [
+     "compatibility-issue-deprecated-prefixneeded"
+    ]
+   },
+   "fids": [
+    "ac08e2db263d"
+   ],
+   "findings": [
+    "\"deprecated\" rendered two different ways in the same label group."
+   ],
+   "source": "(deprecated, prefix needed)",
+   "original": "(tidak disarankan, prefiks dibutuhkan)",
+   "text": "(usang, prefiks dibutuhkan)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed \"tidak disarankan\" to \"usang\", the term the other deprecated badges in this file use.",
+   "pontoon_pk": 12706427,
+   "posted_comment": {
+    "id": 35102,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "settings.toggleSourceMaps.label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "settings.toggleSourceMaps.label"
+    ]
+   },
+   "fids": [
+    "d6da515a654b"
+   ],
+   "findings": [
+    "\"Source Maps\" rendered with reversed word order, inconsistent with the rest of the file."
+   ],
+   "source": "Source Maps",
+   "original": "Sumber Peta",
+   "text": "Peta Sumber",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Sumber Peta\" means \"map source\". Reordered to \"Peta Sumber\", which matches the source map button strings in the same file.",
+   "pontoon_pk": 12706428,
+   "posted_comment": {
+    "id": 35103,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/inspector.ftl",
+   "string_id": "markup-context-menu-copy-attribute-value",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.ftl",
+    "key": [
+     "markup-context-menu-copy-attribute-value"
+    ]
+   },
+   "fids": [
+    "c592c11ced77"
+   ],
+   "findings": [
+    "The menu command uses the verb form \"Menyalin\" instead of the imperative \"Salin\" used by every other copy item."
+   ],
+   "source": "accesskey: V\nlabel: Copy Attribute Value “{ $value }”",
+   "original": "N",
+   "text": "N",
+   "full_original": ".accesskey = N\n.label = Menyalin Nilai Atribut “{ $value }”",
+   "full_text": ".accesskey = N\n.label = Salin Nilai Atribut “{ $value }”",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Menu commands use the imperative form, e.g. \"Salin Alamat Tautan\". Changed \"Menyalin\" to \"Salin\".",
+   "pontoon_pk": 12706429,
+   "posted_comment": {
+    "id": 35104,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/layout.properties",
+   "string_id": "layout.toggleGridHighlighter",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/layout.properties",
+    "key": [
+     "layout.toggleGridHighlighter"
+    ]
+   },
+   "fids": [
+    "4e1bd6eac5dc"
+   ],
+   "findings": [
+    "\"Grid\" translated as \"Kisi\" in one string while the rest of the panel keeps \"Grid\"."
+   ],
+   "source": "Toggle Grid Highlighter",
+   "original": "Jungkitkan Penyorot Kisi",
+   "text": "Jungkitkan Penyorot Grid",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The rest of the layout panel (header, overlay grid, grid display settings) keeps \"Grid\". Replaced \"Kisi\" with \"Grid\" so the term matches.",
+   "pontoon_pk": 12706430,
+   "posted_comment": {
+    "id": 35105,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-heap-no-difference",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-heap-no-difference"
+    ]
+   },
+   "fids": [
+    "3d705cd64a12"
+   ],
+   "findings": [
+    "\"baseline\" is rendered as \"berkas dasar\" (base file), which doesn't match the term used elsewhere."
+   ],
+   "source": "No difference between the baseline and comparison.",
+   "original": "Tidak ada perbedaan antara berkas dasar dan pembanding.",
+   "text": "Tidak ada perbedaan antara baseline dan pembanding.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"berkas dasar\" means \"base file\", but the baseline is a snapshot. The related prompts in this file use \"baseline\", so this edit does too.",
+   "pontoon_pk": 12706431,
+   "posted_comment": {
+    "id": 35106,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/toolbox-options.ftl",
+   "string_id": "options-disable-http-cache-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/toolbox-options.ftl",
+    "key": [
+     "options-disable-http-cache-tooltip"
+    ]
+   },
+   "fids": [
+    "ede82f5e46d2"
+   ],
+   "findings": [
+    "\"Service Workers\" literally translated here but kept in English elsewhere in the same panel."
+   ],
+   "source": "title: Turning this option on will disable the HTTP cache for all tabs that have the toolbox open. Service Workers are not affected by this option.",
+   "original": "Mengaktifkan opsi ini akan menonaktifkan cache HTTP untuk semua tab yang kotak peralatannya terbuka. Layanan Pekerja tidak terpengaruh oleh opsi ini.",
+   "text": "Mengaktifkan opsi ini akan menonaktifkan cache HTTP untuk semua tab yang kotak peralatannya terbuka. Service Worker tidak terpengaruh oleh opsi ini.",
+   "full_original": ".title = Mengaktifkan opsi ini akan menonaktifkan cache HTTP untuk semua tab yang kotak peralatannya terbuka. Layanan Pekerja tidak terpengaruh oleh opsi ini.",
+   "full_text": ".title = Mengaktifkan opsi ini akan menonaktifkan cache HTTP untuk semua tab yang kotak peralatannya terbuka. Service Worker tidak terpengaruh oleh opsi ini.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Service Worker\" is an API name and is kept in English in options-enable-service-workers-http-label. \"Layanan Pekerja\" is not recognisable as that name.",
+   "pontoon_pk": 12706432,
+   "posted_comment": {
+    "id": 35107,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-max-timers-exceeded",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-max-timers-exceeded"
+    ]
+   },
+   "fids": [
+    "5266590a930c"
+   ],
+   "findings": [
+    "\"timer\" is left in English, but the surrounding console strings translate it as \"pewaktu\"."
+   ],
+   "source": "The maximum allowed number of timers in this page was exceeded.",
+   "original": "Jumlah maksimum timer yang diizinkan pada laman ini telah terlampaui.",
+   "text": "Jumlah maksimum pewaktu yang diizinkan pada laman ini telah terlampaui.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other timer messages in this file (timer already exists, doesn't exist, JS error) use \"pewaktu\". Replaced the English \"timer\" to match.",
+   "pontoon_pk": 12706433,
+   "posted_comment": {
+    "id": 35108,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/webconsole.properties",
+   "string_id": "preventedConsoleClear",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.properties",
+    "key": [
+     "preventedConsoleClear"
+    ]
+   },
+   "fids": [
+    "eefe1f33a0d2"
+   ],
+   "findings": [
+    "`preventedConsoleClear` quotes “Persist Logs” but the string it names, `webconsole.console.settings.menu.item.enablePersistentLogs.label`, reads “Simpan Log”"
+   ],
+   "source": "console.clear() was prevented due to “Persist Logs”",
+   "original": "console.clear() tidak dijalankan karena “Persist Logs” aktif",
+   "text": "console.clear() tidak dijalankan karena “Simpan Log” aktif",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This message names the Persist Logs menu item, which is translated as \"Simpan Log\". The quoted label now matches what users see.",
+   "pontoon_pk": 12706434,
+   "posted_comment": {
+    "id": 35109,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/accessibility/AccessFu.properties",
+   "string_id": "mathmltable",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/accessibility/AccessFu.properties",
+    "key": [
+     "mathmltable"
+    ]
+   },
+   "fids": [
+    "4f614ae38b6e"
+   ],
+   "findings": [
+    "\"table\" left in English/misspelled where the file uses \"tabel\"."
+   ],
+   "source": "math table",
+   "original": "table matematika",
+   "text": "tabel matematika",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"table\" is the English spelling. The same file uses the Indonesian \"tabel\".",
+   "pontoon_pk": 12706435,
+   "posted_comment": {
+    "id": 35110,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/appstrings.properties",
+   "string_id": "basicHttpAuthDisabled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/appstrings.properties",
+    "key": [
+     "basicHttpAuthDisabled"
+    ]
+   },
+   "fids": [
+    "fddb4d1bc8b9"
+   ],
+   "findings": [
+    "Typo \"tersebit\"."
+   ],
+   "source": "Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.",
+   "original": "Seseorang yang berpura-pura menjadi situs tersebit dapat mencoba mencuri info Anda. Pengaturan sambungan Anda juga mungkin tidak diatur dengan benar.",
+   "text": "Seseorang yang berpura-pura menjadi situs tersebut dapat mencoba mencuri info Anda. Pengaturan sambungan Anda juga mungkin tidak diatur dengan benar.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"tersebit\" corrected to \"tersebut\".",
+   "pontoon_pk": 12706436,
+   "posted_comment": {
+    "id": 35111,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/MediaDocument.properties",
+   "string_id": "ImageTitleWithDimensions2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/MediaDocument.properties",
+    "key": [
+     "ImageTitleWithDimensions2"
+    ]
+   },
+   "fids": [
+    "d2c08ce2da12"
+   ],
+   "findings": [
+    "The word \"Image\" is both translated and left in English."
+   ],
+   "source": "(%S Image, %S × %S pixels)",
+   "original": "(Gambar %S Image, %S × %S piksel)",
+   "text": "(Gambar %S, %S × %S piksel)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The English word \"Image\" was left after \"Gambar %S\", duplicating the noun; removed it.",
+   "pontoon_pk": 12706438,
+   "posted_comment": {
+    "id": 35113,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/MediaDocument.properties",
+   "string_id": "ImageTitleWithDimensions2AndFile",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/MediaDocument.properties",
+    "key": [
+     "ImageTitleWithDimensions2AndFile"
+    ]
+   },
+   "fids": [
+    "8a1c9765ce89"
+   ],
+   "findings": [
+    "The word \"Image\" is both translated and left in English."
+   ],
+   "source": "%S (%S Image, %S × %S pixels)",
+   "original": "%S (Gambar %S Image, %S × %S piksel)",
+   "text": "%S (Gambar %S, %S × %S piksel)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The English word \"Image\" was left after \"Gambar %S\", duplicating the noun; removed it.",
+   "pontoon_pk": 12706437,
+   "posted_comment": {
+    "id": 35112,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/css.properties",
+   "string_id": "PEMQNoMinMaxWithoutValue",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/css.properties",
+    "key": [
+     "PEMQNoMinMaxWithoutValue"
+    ]
+   },
+   "fids": [
+    "f426a332d53a"
+   ],
+   "findings": [
+    "Typo \"wajin\"."
+   ],
+   "source": "Media features with min- or max- must have a value.",
+   "original": "Fitur media yang menggunakan min- atau max- wajin memiliki sebuah nilai.",
+   "text": "Fitur media yang menggunakan min- atau max- wajib memiliki sebuah nilai.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"wajin\" corrected to \"wajib\".",
+   "pontoon_pk": 12706439,
+   "posted_comment": {
+    "id": 35114,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/layout_errors.properties",
+   "string_id": "CompositorAnimationWarningHasCurrentColor",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/layout_errors.properties",
+    "key": [
+     "CompositorAnimationWarningHasCurrentColor"
+    ]
+   },
+   "fids": [
+    "519cbece1cd0"
+   ],
+   "findings": [
+    "Typo \"kompsitor\"."
+   ],
+   "source": "Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.",
+   "original": "Animasi  ‘background-color’ tidak dapat dijalankan pada kompsitor dengan keyframe ‘current-color’.",
+   "text": "Animasi  ‘background-color’ tidak dapat dijalankan pada kompositor dengan keyframe ‘current-color’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"kompsitor\" corrected to \"kompositor\".",
+   "pontoon_pk": 12706441,
+   "posted_comment": {
+    "id": 35116,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/layout_errors.properties",
+   "string_id": "CompositorAnimationWarningOpacityFrameInactive",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/layout_errors.properties",
+    "key": [
+     "CompositorAnimationWarningOpacityFrameInactive"
+    ]
+   },
+   "fids": [
+    "6c18ca73ecce"
+   ],
+   "findings": [
+    "Typo \"baigan\"."
+   ],
+   "source": "Animation cannot be run on the compositor because the frame was not marked active for ‘opacity’ animation",
+   "original": "Animasi tidak dapat dijalankan pada kompositor karena bingkai tidak ditandai aktif pada baigan animasi ‘opacity’",
+   "text": "Animasi tidak dapat dijalankan pada kompositor karena bingkai tidak ditandai aktif pada bagian animasi ‘opacity’",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"baigan\" corrected to \"bagian\".",
+   "pontoon_pk": 12706440,
+   "posted_comment": {
+    "id": 35115,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "FeaturePolicyUnsupportedFeatureName",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "FeaturePolicyUnsupportedFeatureName"
+    ]
+   },
+   "fids": [
+    "75a0e2a22db1"
+   ],
+   "findings": [
+    "Capitalization typo \"FItur\"."
+   ],
+   "source": "Feature Policy: Skipping unsupported feature name “%S”.",
+   "original": "Kebijakan FItur: Melewatkan nama fitur yang tak didukung “%S”.",
+   "text": "Kebijakan Fitur: Melewatkan nama fitur yang tak didukung “%S”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Capitalization typo: \"FItur\" corrected to \"Fitur\", as in the neighbouring Feature Policy strings.",
+   "pontoon_pk": 12706442,
+   "posted_comment": {
+    "id": 35117,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignored-because-of-directive",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignored-because-of-directive"
+    ]
+   },
+   "fids": [
+    "771a86d5ff31"
+   ],
+   "findings": [
+    "'directive' is rendered as 'petunjuk' instead of the file's consistent term 'direktif'."
+   ],
+   "source": "Content-Security-Policy: Ignoring ‘{ $ignored }’ because of ‘{ $directive }’ directive.",
+   "original": "Content-Security-Policy: Mengabaikan ‘{ $ignored }’ karena petunjuk ‘{ $directive }’.",
+   "text": "Content-Security-Policy: Mengabaikan ‘{ $ignored }’ karena direktif ‘{ $directive }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"petunjuk\" replaced with \"direktif\", the term the other CSP strings use for 'directive'.",
+   "pontoon_pk": 12706446,
+   "posted_comment": {
+    "id": 35121,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-directive-from-meta",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-directive-from-meta"
+    ]
+   },
+   "fids": [
+    "f5d5c55069f3"
+   ],
+   "findings": [
+    "Opening quote before the directive is missing."
+   ],
+   "source": "Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).",
+   "original": "Content-Security-Policy: Mengabaikan sumber { $directive }' (Tidak didukung saat dikirimkan lewat elemen meta).",
+   "text": "Content-Security-Policy: Mengabaikan sumber ‘{ $directive }’ (Tidak didukung saat dikirimkan lewat elemen meta).",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The opening quote before the directive was missing; added a curly opening quote and made the closing quote curly to match the source.",
+   "pontoon_pk": 12706444,
+   "posted_comment": {
+    "id": 35119,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-invalid-report-group",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-invalid-report-group"
+    ]
+   },
+   "fids": [
+    "f65a7858ed34"
+   ],
+   "findings": [
+    "'directive' is left in English instead of the locale's term 'direktif'."
+   ],
+   "source": "Content-Security-Policy: Ignoring report-to directive group ‘{ $group }’ with invalid token ‘{ $character }’.",
+   "original": "Content-Security-Policy: Mengabaikan grup directive report-to ‘{ $group }’ karena memiliki token tidak valid ‘{ $character }’.",
+   "text": "Content-Security-Policy: Mengabaikan grup direktif report-to ‘{ $group }’ karena memiliki token tidak valid ‘{ $character }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Untranslated \"directive\" replaced with \"direktif\", as used in the other CSP strings.",
+   "pontoon_pk": 12706443,
+   "posted_comment": {
+    "id": 35118,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-unsafe-eval",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-unsafe-eval"
+    ]
+   },
+   "fids": [
+    "96b963ca636e"
+   ],
+   "findings": [
+    "The closing quotes use the left single quote mark instead of the right one."
+   ],
+   "source": "Content-Security-Policy: Ignoring ‘unsafe-eval’ or ‘wasm-unsafe-eval’ inside “{ $directive }”.",
+   "original": "Content-Security-Policy: Mengabaikan ‘unsafe-eval‘ atau ‘wasm-unsafe-eval‘ di dalam “{ $directive }”.",
+   "text": "Content-Security-Policy: Mengabaikan ‘unsafe-eval’ atau ‘wasm-unsafe-eval’ di dalam “{ $directive }”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The closing quotes after unsafe-eval and wasm-unsafe-eval were left single quotes; changed them to right single quotes as in the source.",
+   "pontoon_pk": 12706445,
+   "posted_comment": {
+    "id": 35120,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-lenient-this",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-lenient-this"
+    ]
+   },
+   "fids": [
+    "668de7e5afcd"
+   ],
+   "findings": [
+    "Straight double quotes are used around \"this\" instead of the curly quotes the locale uses."
+   ],
+   "source": "Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.",
+   "original": "Mengabaikan properti get atau set yang memiliki [LenientThis] karena objek \"this\" salah.",
+   "text": "Mengabaikan properti get atau set yang memiliki [LenientThis] karena objek “this” salah.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced straight double quotes around \"this\" with curly quotes, matching the source and the locale's usual quotes.",
+   "pontoon_pk": 12706447,
+   "posted_comment": {
+    "id": 35122,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-consecutive-hyphens",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-consecutive-hyphens"
+    ]
+   },
+   "fids": [
+    "0810a738f3b1"
+   ],
+   "findings": [
+    "A stray period after \"misalnya\" breaks the sentence in the middle."
+   ],
+   "source": "Consecutive hyphens did not terminate a comment. “--” is not permitted inside a comment, but e.g. “- -” is.",
+   "original": "Tanda strip berurutan tidak mengakhiri komentar. “--” tidak diizinkan di dalam komentar, tetapi misalnya. “- -” dibolehkan.",
+   "text": "Tanda strip berurutan tidak mengakhiri komentar. “--” tidak diizinkan di dalam komentar, tetapi misalnya “- -” dibolehkan.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the stray period after \"misalnya\", carried over from the English abbreviation \"e.g.\", which broke the sentence.",
+   "pontoon_pk": 12706448,
+   "posted_comment": {
+    "id": 35123,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-selector-bad-value",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-selector-bad-value"
+    ]
+   },
+   "fids": [
+    "3a9d729599cb"
+   ],
+   "findings": [
+    "Straight single quotes used instead of curly quotes around the snippet."
+   ],
+   "source": "Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.",
+   "original": "Diharapkan identifier atau nilai string pada selector atribut tetapi ditemukan '{ $snippet }'.",
+   "text": "Diharapkan identifier atau nilai string pada selector atribut tetapi ditemukan ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced straight single quotes around the snippet with curly single quotes, as in the source.",
+   "pontoon_pk": 12706456,
+   "posted_comment": {
+    "id": 35131,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-media-query-expected-feature-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-media-query-expected-feature-name"
+    ]
+   },
+   "fids": [
+    "77fb2d44d631"
+   ],
+   "findings": [
+    "Straight single quotes used instead of curly quotes around the snippet."
+   ],
+   "source": "Expected media feature name but found ‘{ $snippet }’.",
+   "original": "Diharapkan nama fitur media tetapi ditemukan '{ $snippet }'.",
+   "text": "Diharapkan nama fitur media tetapi ditemukan ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced straight single quotes around the snippet with curly single quotes, as in the source.",
+   "pontoon_pk": 12706461,
+   "posted_comment": {
+    "id": 35136,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-class-argument-not-identifier",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-class-argument-not-identifier"
+    ]
+   },
+   "fids": [
+    "f519c29ed93c"
+   ],
+   "findings": [
+    "Straight single quotes used instead of curly quotes around the snippet."
+   ],
+   "source": "Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.",
+   "original": "Diharapkan identifier untuk parameter pseudo-class tetapi ditemukan '{ $snippet }'.",
+   "text": "Diharapkan identifier untuk parameter pseudo-class tetapi ditemukan ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced straight single quotes around the snippet with curly single quotes, as in the source.",
+   "pontoon_pk": 12706460,
+   "posted_comment": {
+    "id": 35135,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-selector-bad-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-selector-bad-name"
+    ]
+   },
+   "fids": [
+    "02fae193e0f5"
+   ],
+   "findings": [
+    "Straight single quotes used instead of curly quotes around the snippet."
+   ],
+   "source": "Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.",
+   "original": "Diharapkan identifier untuk pseudo-class atau pseudo-element tetapi ditemukan '{ $snippet }'.",
+   "text": "Diharapkan identifier untuk pseudo-class atau pseudo-element tetapi ditemukan ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced straight single quotes around the snippet with curly single quotes, as in the source.",
+   "pontoon_pk": 12706457,
+   "posted_comment": {
+    "id": 35132,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-selector-end-or-user-action",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-selector-end-or-user-action"
+    ]
+   },
+   "fids": [
+    "a45e00470f12"
+   ],
+   "findings": [
+    "Straight single quotes used instead of curly quotes around the snippet."
+   ],
+   "source": "Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.",
+   "original": "Diharapkan akhir selektor atau pseudo-class aksi pengguna setelah pseudo-element tetapi ditemukan '{ $snippet }'.",
+   "text": "Diharapkan akhir selektor atau pseudo-class aksi pengguna setelah pseudo-element tetapi ditemukan ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced straight single quotes around the snippet with curly single quotes, as in the source.",
+   "pontoon_pk": 12706458,
+   "posted_comment": {
+    "id": 35133,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-selector-unknown",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-selector-unknown"
+    ]
+   },
+   "fids": [
+    "a945524296aa"
+   ],
+   "findings": [
+    "Straight single quotes used instead of curly quotes around the snippet."
+   ],
+   "source": "Unknown pseudo-class or pseudo-element ‘{ $snippet }’.",
+   "original": "Pseudo-class atau pseudo-element yang tidak diketahui '{ $snippet }'.",
+   "text": "Pseudo-class atau pseudo-element yang tidak diketahui ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced straight single quotes around the snippet with curly single quotes, as in the source.",
+   "pontoon_pk": 12706459,
+   "posted_comment": {
+    "id": 35134,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CE",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-compositor-animation-warning-has-current-color",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-compositor-animation-warning-has-current-color"
+    ]
+   },
+   "fids": [
+    "180b3307e15f",
+    "230cc6e56e19"
+   ],
+   "findings": [
+    "Typo: \"kompsitor\" should be \"kompositor\".",
+    "There is a double space after \"Animasi\"."
+   ],
+   "source": "Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.",
+   "original": "Animasi  ‘background-color’ tidak dapat dijalankan pada kompsitor dengan keyframe ‘current-color’.",
+   "text": "Animasi ‘background-color’ tidak dapat dijalankan pada kompositor dengan keyframe ‘current-color’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Corrected the typo \"kompsitor\" to \"kompositor\" (the spelling used in sibling strings) and removed the double space after \"Animasi\".",
+   "pontoon_pk": 12706455,
+   "posted_comment": {
+    "id": 35130,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-forced-layout-start",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-forced-layout-start"
+    ]
+   },
+   "fids": [
+    "6c49e7de0292"
+   ],
+   "findings": [
+    "There is a double space between “tidak” and “menggunakan”."
+   ],
+   "source": "Layout was forced before the page was fully loaded. If stylesheets are not yet loaded this may cause a flash of unstyled content.",
+   "original": "Tata letak dipaksa sebelum halaman selesai dimuat sepenuhnya. Jika stylesheet belum dimuat, ini dapat menyebabkan masalah pada konten yang tidak  menggunakan style.",
+   "text": "Tata letak dipaksa sebelum halaman selesai dimuat sepenuhnya. Jika stylesheet belum dimuat, ini dapat menyebabkan masalah pada konten yang tidak menggunakan style.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removes a double space between “tidak” and “menggunakan”.",
+   "pontoon_pk": 12706454,
+   "posted_comment": {
+    "id": 35129,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-circle-negative-radius",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-circle-negative-radius"
+    ]
+   },
+   "fids": [
+    "3da083966940"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of the locale's curly double quotes."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"circle\"> tag has a negative radius.",
+   "original": "Atribut \"coords\" pada tag <area shape=\"circle\"> mengandung nilai jari-jari yang negatif.",
+   "text": "Atribut “coords” pada tag <area shape=\"circle\"> mengandung nilai jari-jari yang negatif.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight quotes around “coords” with curly quotes, as in the source; the markup attribute quotes are left unchanged.",
+   "pontoon_pk": 12706451,
+   "posted_comment": {
+    "id": 35126,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-circle-wrong-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-circle-wrong-number-of-coords"
+    ]
+   },
+   "fids": [
+    "d897dfcf6eb8"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of the locale's curly double quotes."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"circle\"> tag is not in the “center-x,center-y,radius” format.",
+   "original": "Atribut \"coords\" pada tag <area shape=\"circle\"> tidak dalam format \"pusat-x,pusat-y,jari-jari\".",
+   "text": "Atribut “coords” pada tag <area shape=\"circle\"> tidak dalam format “pusat-x,pusat-y,jari-jari”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight quotes in the text with curly quotes, as in the source; the markup attribute quotes are left unchanged.",
+   "pontoon_pk": 12706450,
+   "posted_comment": {
+    "id": 35125,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-poly-odd-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-poly-odd-number-of-coords"
+    ]
+   },
+   "fids": [
+    "d09c54121d3e"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of the locale's curly double quotes."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"poly\"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).",
+   "original": "Atribut \"coords\" pada tag <area shape=\"poly\"> kehilangan nilai koordinat \"y\" terakhir (format yang benar adalah \"x1,y1,x2,y2 …\").",
+   "text": "Atribut “coords” pada tag <area shape=\"poly\"> kehilangan nilai koordinat “y” terakhir (format yang benar adalah “x1,y1,x2,y2 …”).",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight quotes in the text with curly quotes, as in the source; the markup attribute quotes are left unchanged.",
+   "pontoon_pk": 12706453,
+   "posted_comment": {
+    "id": 35128,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-poly-wrong-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-poly-wrong-number-of-coords"
+    ]
+   },
+   "fids": [
+    "38bd500a1e6d"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of the locale's curly double quotes."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"poly\"> tag is not in the “x1,y1,x2,y2 …” format.",
+   "original": "Atribut \"coords\" pada tag <area shape=\"poly\"> tidak dalam format \"x1,y1,x2,y2 …\".",
+   "text": "Atribut “coords” pada tag <area shape=\"poly\"> tidak dalam format “x1,y1,x2,y2 …”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight quotes in the text with curly quotes, as in the source; the markup attribute quotes are left unchanged.",
+   "pontoon_pk": 12706452,
+   "posted_comment": {
+    "id": 35127,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-rect-bounds-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-rect-bounds-error"
+    ]
+   },
+   "fids": [
+    "ef6f24dba524"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of the locale's curly double quotes."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"rect\"> tag is not in the “left,top,right,bottom” format.",
+   "original": "Atribut \"coords\" pada tag <area shape=\"rect\"> tidak dalam format \"kiri,atas,kanan,bawah\".",
+   "text": "Atribut “coords” pada tag <area shape=\"rect\"> tidak dalam format “kiri,atas,kanan,bawah”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight quotes in the text with curly quotes, as in the source; the markup attribute quotes are left unchanged.",
+   "pontoon_pk": 12706449,
+   "posted_comment": {
+    "id": 35124,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-attribute-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-attribute-parsing-error"
+    ]
+   },
+   "fids": [
+    "274873fecca3"
+   ],
+   "findings": [
+    "Straight single quotes used where the source and the locale convention use curly quotes."
+   ],
+   "source": "Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.",
+   "original": "Galat saat menguraikan nilai '{ $value }' untuk atribut '{ $attribute }' milik <{ $tagName }/>.  Atribut diabaikan.",
+   "text": "Galat saat menguraikan nilai ‘{ $value }’ untuk atribut ‘{ $attribute }’ milik <{ $tagName }/>.  Atribut diabaikan.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight single quotes around the placeholders with curly ‘ ’ quotes, as in the source.",
+   "pontoon_pk": 12706462,
+   "posted_comment": {
+    "id": 35137,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-attribute-parsing-error-no-tag",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-attribute-parsing-error-no-tag"
+    ]
+   },
+   "fids": [
+    "dc7fe7dd3cd6"
+   ],
+   "findings": [
+    "Straight single quotes used where the source and the locale convention use curly quotes."
+   ],
+   "source": "Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.",
+   "original": "Galat saat menguraikan nilai '{ $value }' untuk atribut '{ $attribute }'.  Atribut diabaikan.",
+   "text": "Galat saat menguraikan nilai ‘{ $value }’ untuk atribut ‘{ $attribute }’.  Atribut diabaikan.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight single quotes around the placeholders with curly ‘ ’ quotes, as in the source.",
+   "pontoon_pk": 12706463,
+   "posted_comment": {
+    "id": 35138,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-length-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-length-parsing-error"
+    ]
+   },
+   "fids": [
+    "074cd9646e3e"
+   ],
+   "findings": [
+    "Straight single quotes used where the source and the locale convention use curly quotes."
+   ],
+   "source": "Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.",
+   "original": "Galat saat mengurai nilai atribut MathML '{ $value }' sebagai panjang.  Atribut diabaikan.",
+   "text": "Galat saat mengurai nilai atribut MathML ‘{ $value }’ sebagai panjang.  Atribut diabaikan.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaces the straight single quotes around the placeholder with curly ‘ ’ quotes, as in the source.",
+   "pontoon_pk": 12706464,
+   "posted_comment": {
+    "id": 35139,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SSL_ERROR_INAPPROPRIATE_FALLBACK_ALERT",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SSL_ERROR_INAPPROPRIATE_FALLBACK_ALERT"
+    ]
+   },
+   "fids": [
+    "482de5af12a2"
+   ],
+   "findings": [
+    "Typo \"menilah\" for \"menolak\"."
+   ],
+   "source": "The server rejected the handshake because the client downgraded to a lower TLS version than the server supports.",
+   "original": "Server menilah handshake karena klien menurunkan ke versi TLS yang lebih rendah dari yang didukung server.",
+   "text": "Server menolak handshake karena klien menurunkan ke versi TLS yang lebih rendah dari yang didukung server.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixes the typo “menilah”, which is not a word, to “menolak” (rejected).",
+   "pontoon_pk": 12706465,
+   "posted_comment": {
+    "id": 35140,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pippki/pippki.properties",
+   "string_id": "pageInfo_WeakCipher",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pippki/pippki.properties",
+    "key": [
+     "pageInfo_WeakCipher"
+    ]
+   },
+   "fids": [
+    "a9dc63b681cb"
+   ],
+   "findings": [
+    "Typo \"leman\"."
+   ],
+   "source": "Your connection to this website uses weak encryption and is not private. Other people can view your information or modify the website’s behavior.",
+   "original": "Sambungan Anda ke situs web ini menggunakan enkripsi leman dan tidak pribadi. Orang lain dapat melihat informasi Anda atau memodifikasi perilaku situs web ini.",
+   "text": "Sambungan Anda ke situs web ini menggunakan enkripsi lemah dan tidak pribadi. Orang lain dapat melihat informasi Anda atau memodifikasi perilaku situs web ini.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"leman\" should be \"lemah\" (weak).",
+   "pontoon_pk": 12706466,
+   "posted_comment": {
+    "id": 35141,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/pipnss/pipnss.ftl",
+   "string_id": "pipnss-not-a-ca-cert",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/pipnss/pipnss.ftl",
+    "key": [
+     "pipnss-not-a-ca-cert"
+    ]
+   },
+   "fids": [
+    "f1d91550dbc3"
+   ],
+   "findings": [
+    "\"certificate authority list\" is rendered as \"daftar sertifikat otoritas\" (authority certificate list), which doesn't match \"otoritas sertifikat\" earlier in the same sentence."
+   ],
+   "source": "This is not a certificate authority certificate, so it can’t be imported into the certificate authority list.",
+   "original": "Berikut ini bukan merupakan sertifikat dari otoritas sertifikat, sehingga tidak bisa diimpor ke daftar sertifikat otoritas.",
+   "text": "Berikut ini bukan merupakan sertifikat dari otoritas sertifikat, sehingga tidak bisa diimpor ke daftar otoritas sertifikat.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"daftar sertifikat otoritas\" means \"authority certificate list\"; changed to \"daftar otoritas sertifikat\" to match \"otoritas sertifikat\" used earlier in the sentence.",
+   "pontoon_pk": 12706467,
+   "posted_comment": {
+    "id": 35142,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/pippki/pippki.ftl",
+   "string_id": "pippki-pw-empty-warning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/pippki/pippki.ftl",
+    "key": [
+     "pippki-pw-empty-warning"
+    ]
+   },
+   "fids": [
+    "fccf9cb6db21"
+   ],
+   "findings": [
+    "Duplicated auxiliary: \"akan tidak akan dilindungi\"."
+   ],
+   "source": "Your stored passwords and private keys will not be protected.",
+   "original": "Sandi dan kunci pribadi yang Anda simpan akan tidak akan dilindungi.",
+   "text": "Sandi dan kunci pribadi yang Anda simpan tidak akan dilindungi.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the duplicated \"akan\" (\"akan tidak akan\" → \"tidak akan\").",
+   "pontoon_pk": 12706468,
+   "posted_comment": {
+    "id": 35143,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/chrome/mozapps/profile/profileSelection.properties",
+   "string_id": "profileMissing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/chrome/mozapps/profile/profileSelection.properties",
+    "key": [
+     "profileMissing"
+    ]
+   },
+   "fids": [
+    "d4ce6f08085a"
+   ],
+   "findings": [
+    "The English word \"Profile\" is left in an otherwise Indonesian sentence."
+   ],
+   "source": "Your %S profile cannot be loaded. It may be missing or inaccessible.",
+   "original": "Profile %S Anda tidak dapat dimuat. Kemungkinan hilang atau tidak dapat diakses.",
+   "text": "Profil %S Anda tidak dapat dimuat. Kemungkinan hilang atau tidak dapat diakses.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "English \"Profile\" replaced with Indonesian \"Profil\", as used elsewhere in this file (e.g. \"Profil Hilang\").",
+   "pontoon_pk": 12706469,
+   "posted_comment": {
+    "id": 35144,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutGlean.ftl",
+   "string_id": "about-glean-about-data-list-item-dictionary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutGlean.ftl",
+    "key": [
+     "about-glean-about-data-list-item-dictionary"
+    ]
+   },
+   "fids": [
+    "f542c100d0d8"
+   ],
+   "findings": [
+    "Link text renders as \"DictionaryGlean\" — no space and reversed order."
+   ],
+   "source": "To browse the list of data collected by { -glean-brand-name } per application, please consult the\n<a data-l10n-name=\"glean-dictionary-link\">{ -glean-brand-name } Dictionary</a>.",
+   "original": "Untuk menelusuri daftar data yang dikumpulkan oleh { -glean-brand-name } per aplikasi, harap lihat\n<a data-l10n-name=\"glean-dictionary-link\">Dictionary{ -glean-brand-name }</a>.",
+   "text": "Untuk menelusuri daftar data yang dikumpulkan oleh { -glean-brand-name } per aplikasi, harap lihat\n<a data-l10n-name=\"glean-dictionary-link\">Kamus { -glean-brand-name }</a>.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Link text rendered as \"DictionaryGlean\" with no space; changed to \"Kamus { -glean-brand-name }\".",
+   "pontoon_pk": 12706470,
+   "posted_comment": {
+    "id": 35145,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutReader.ftl",
+   "string_id": "about-reader-custom-colors-background2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutReader.ftl",
+    "key": [
+     "about-reader-custom-colors-background2"
+    ]
+   },
+   "fids": [
+    "6d3d384f8296"
+   ],
+   "findings": [
+    "Stray colon added to a color-picker label."
+   ],
+   "source": "label: Background\ntitle: Edit color",
+   "original": "Latar Belakang:",
+   "text": "Latar Belakang",
+   "full_original": ".label = Latar Belakang:\n.title = Edit warna",
+   "full_text": ".label = Latar Belakang\n.title = Edit warna",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the trailing colon, which the source and the sibling color labels do not have.",
+   "pontoon_pk": 12706471,
+   "posted_comment": {
+    "id": 35146,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "intl-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "intl-title"
+    ]
+   },
+   "fids": [
+    "c651566fc8f9"
+   ],
+   "findings": [
+    "\"Internationalization\" rendered with the adjective \"Internasional\"."
+   ],
+   "source": "Internationalization & Localization",
+   "original": "Pelokalan dan Internasional",
+   "text": "Pelokalan dan Internasionalisasi",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Internasional\" is an adjective; changed to the noun \"Internasionalisasi\" to pair with \"Pelokalan\".",
+   "pontoon_pk": 12706472,
+   "posted_comment": {
+    "id": 35147,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+   "string_id": "contentanalysis-slow-agent-dialog-body-file-and-more",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+    "key": [
+     "contentanalysis-slow-agent-dialog-body-file-and-more"
+    ]
+   },
+   "fids": [
+    "294fcfede26b"
+   ],
+   "findings": [
+    "\"meemrlukan\" has transposed letters."
+   ],
+   "source": "{$count ->} [one] { $agent } is reviewing “{ $filename }” and { $count } additional item against your organization’s data policies. This may take a moment. [other] { $agent } is reviewing “{ $filename }” and { $count } additional items against your organization’s data policies. This may take a moment.",
+   "original": "{ $agent } sedang meninjau “{ $filename }” dan { $count } item tambahan terhadap kebijakan data organisasi Anda. Proses ini mungkin meemrlukan waktu.",
+   "text": "{ $agent } sedang meninjau “{ $filename }” dan { $count } item tambahan terhadap kebijakan data organisasi Anda. Proses ini mungkin memerlukan waktu.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"meemrlukan\" corrected to \"memerlukan\", as spelled in the sibling strings.",
+   "pontoon_pk": 12706473,
+   "posted_comment": {
+    "id": 35148,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/formautofill/formAutofill.ftl",
+   "string_id": "autofill-use-payment-method-os-prompt-macos",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/formautofill/formAutofill.ftl",
+    "key": [
+     "autofill-use-payment-method-os-prompt-macos"
+    ]
+   },
+   "fids": [
+    "443341ded160"
+   ],
+   "findings": [
+    "\"mengunakan\" is missing a g."
+   ],
+   "source": "use stored payment method information",
+   "original": "mengunakan informasi metode pembayaran yang tersimpan",
+   "text": "menggunakan informasi metode pembayaran yang tersimpan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"mengunakan\" corrected to \"menggunakan\".",
+   "pontoon_pk": 12706474,
+   "posted_comment": {
+    "id": 35149,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/createProfileWizard.ftl",
+   "string_id": "create-profile-name-invalid-character",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/createProfileWizard.ftl",
+    "key": [
+     "create-profile-name-invalid-character"
+    ]
+   },
+   "fids": [
+    "d7b1f695e6b6"
+   ],
+   "findings": [
+    "This string uses straight double quotes, but the locale uses curly double quotes."
+   ],
+   "source": "The character “{ $character }” is not allowed in profile names. Please choose a different name.",
+   "original": "Karakter \"{ $character }\" dalam nama profil tidak dibolehkan. Silakan pilih nama lainnya.",
+   "text": "Karakter “{ $character }” dalam nama profil tidak dibolehkan. Silakan pilih nama lainnya.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced straight double quotes around the character with curly quotes, matching the source and the usual style in this locale.",
+   "pontoon_pk": 12706475,
+   "posted_comment": {
+    "id": 35150,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-delete-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-delete-message"
+    ]
+   },
+   "fids": [
+    "9740ea95abd7"
+   ],
+   "findings": [
+    "Straight double quotes instead of curly quotes."
+   ],
+   "source": "Deleting a profile will remove the profile from the list of available profiles and cannot be undone.\nYou may also choose to delete the profile data files, including your settings, certificates and other user-related data. This option will delete the folder “{ $path }” and cannot be undone.\nWould you like to delete the profile data files?",
+   "original": "Membuang sebuah profil akan menghapus profil dari daftar profil yang tersedia dan tidak akan dapat dikembalikan.\nAnda juga bisa memilih untuk menghapus berkas data profil, termasuk pengaturan, sertifikat, dan data pengguna lainnya. Pilihan ini akan menghapus folder \"{ $path }\" dan tidak dapat dikembalikan.\nApakah ingin menghapus berkas data profil?",
+   "text": "Membuang sebuah profil akan menghapus profil dari daftar profil yang tersedia dan tidak akan dapat dikembalikan.\nAnda juga bisa memilih untuk menghapus berkas data profil, termasuk pengaturan, sertifikat, dan data pengguna lainnya. Pilihan ini akan menghapus folder “{ $path }” dan tidak dapat dikembalikan.\nApakah ingin menghapus berkas data profil?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight double quotes around the path replaced with curly quotes, as in the source and most Indonesian strings.",
+   "pontoon_pk": 12706478,
+   "posted_comment": {
+    "id": 35153,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-invalid-name-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-invalid-name-message"
+    ]
+   },
+   "fids": [
+    "9aa17bb98626"
+   ],
+   "findings": [
+    "Straight double quotes instead of curly quotes."
+   ],
+   "source": "The profile name “{ $name }” is not allowed.",
+   "original": "Nama profil \"{ $name }\" tidak dibolehkan.",
+   "text": "Nama profil “{ $name }” tidak dibolehkan.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight double quotes around the name replaced with curly quotes, as in the source and most Indonesian strings.",
+   "pontoon_pk": 12706477,
+   "posted_comment": {
+    "id": 35152,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-rename-prompt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-rename-prompt"
+    ]
+   },
+   "fids": [
+    "2814794d3185"
+   ],
+   "findings": [
+    "Straight double quotes instead of curly quotes."
+   ],
+   "source": "Rename the profile “{ $name }” to:",
+   "original": "Ganti nama profil \"{ $name }\" menjadi:",
+   "text": "Ganti nama profil “{ $name }” menjadi:",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight double quotes around the name replaced with curly quotes, as in the source and most Indonesian strings.",
+   "pontoon_pk": 12706476,
+   "posted_comment": {
+    "id": 35151,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/videocontrols.ftl",
+   "string_id": "videocontrols-error-src-not-supported",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/videocontrols.ftl",
+    "key": [
+     "videocontrols-error-src-not-supported"
+    ]
+   },
+   "fids": [
+    "df58630d6f07"
+   ],
+   "findings": [
+    "\"dudukung\" is a misspelling of \"didukung\"."
+   ],
+   "source": "Video format or MIME type is not supported.",
+   "original": "Format atau jenis MIME video tidak dudukung.",
+   "text": "Format atau jenis MIME video tidak didukung.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"dudukung\" corrected to \"didukung\", as used in the next string of the same file.",
+   "pontoon_pk": 12706479,
+   "posted_comment": {
+    "id": 35154,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/intl/languageNames.ftl",
+   "string_id": "language-name-af",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/intl/languageNames.ftl",
+    "key": [
+     "language-name-af"
+    ]
+   },
+   "fids": [
+    "b67810ceb6f3"
+   ],
+   "findings": [
+    "Afrikaans is missing its final -s."
+   ],
+   "source": "Afrikaans",
+   "original": "Afrikaan",
+   "text": "Afrikaans",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The language name is \"Afrikaans\"; the final s was missing.",
+   "pontoon_pk": 12706480,
+   "posted_comment": {
+    "id": 35155,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/intl/languageNames.ftl",
+   "string_id": "language-name-ce",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/intl/languageNames.ftl",
+    "key": [
+     "language-name-ce"
+    ]
+   },
+   "fids": [
+    "db34df6deac3"
+   ],
+   "findings": [
+    "Chechen is spelled \"Checnya\" (misspelled, and names the region rather than the language)."
+   ],
+   "source": "Chechen",
+   "original": "Checnya",
+   "text": "Chechen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Checnya\" is a misspelling of the region name Chechnya; the language is \"Chechen\".",
+   "pontoon_pk": 12706481,
+   "posted_comment": {
+    "id": 35156,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/intl/regionNames.ftl",
+   "string_id": "region-name-xs",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/intl/regionNames.ftl",
+    "key": [
+     "region-name-xs"
+    ]
+   },
+   "fids": [
+    "53ce3ae9327c"
+   ],
+   "findings": [
+    "\"Kepualau\" is a misspelling of \"Kepulauan\"."
+   ],
+   "source": "Spratly Islands",
+   "original": "Kepualau Spratly",
+   "text": "Kepulauan Spratly",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"Kepualau\" corrected to \"Kepulauan\", as used for other island groups in this file.",
+   "pontoon_pk": 12706482,
+   "posted_comment": {
+    "id": 35157,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-redirect-loop",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-redirect-loop"
+    ]
+   },
+   "fids": [
+    "fa8e20384359"
+   ],
+   "findings": [
+    "Double spaces between sentences in user-visible text."
+   ],
+   "source": "Redirection limit for this URL exceeded. Unable to load the requested page. This may be caused by cookies that are blocked.",
+   "original": "Batas maksimum jumlah pengalihan untuk URL telah dilewati.  Laman tidak dapat dimuat.  Kemungkinan hal ini disebabkan oleh pemblokiran kuki.",
+   "text": "Batas maksimum jumlah pengalihan untuk URL telah dilewati. Laman tidak dapat dimuat. Kemungkinan hal ini disebabkan oleh pemblokiran kuki.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Sentences were separated by two no-break spaces; replaced each pair with a single normal space.",
+   "pontoon_pk": 12706483,
+   "posted_comment": {
+    "id": 35158,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "sec-error-module-stuck",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "sec-error-module-stuck"
+    ]
+   },
+   "fids": [
+    "4f4a321b248a"
+   ],
+   "findings": [
+    "\"PCKS #11\" is a transposed spelling of PKCS #11."
+   ],
+   "source": "PKCS #11 module could not be removed because it is still in use.",
+   "original": "Modul PCKS #11 tidak dapat dihapus karena masih digunakan.",
+   "text": "Modul PKCS #11 tidak dapat dihapus karena masih digunakan.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Transposed letters: \"PCKS\" corrected to \"PKCS\", as in the source.",
+   "pontoon_pk": 12706485,
+   "posted_comment": {
+    "id": 35160,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "ssl-error-inappropriate-fallback-alert",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "ssl-error-inappropriate-fallback-alert"
+    ]
+   },
+   "fids": [
+    "bf4a4a004c60"
+   ],
+   "findings": [
+    "\"menilah\" is a misspelling of \"menolak\"."
+   ],
+   "source": "The server rejected the handshake because the client downgraded to a lower TLS version than the server supports.",
+   "original": "Server menilah handshake karena klien menurunkan ke versi TLS yang lebih rendah dari yang didukung server.",
+   "text": "Server menolak handshake karena klien menurunkan ke versi TLS yang lebih rendah dari yang didukung server.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"menilah\" is a misspelling. It is corrected to \"menolak\" (rejected).",
+   "pontoon_pk": 12706484,
+   "posted_comment": {
+    "id": 35159,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-spread-odd-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-spread-odd-button"
+    ]
+   },
+   "fids": [
+    "6ad1d4b1f379"
+   ],
+   "findings": [
+    "\"lamanan\" is a typo for \"halaman\"."
+   ],
+   "source": "title: Join page spreads starting with odd-numbered pages",
+   "original": "Gabungkan lembar lamanan mulai dengan halaman ganjil",
+   "text": "Gabungkan lembar halaman mulai dengan halaman ganjil",
+   "full_original": ".title = Gabungkan lembar lamanan mulai dengan halaman ganjil",
+   "full_text": ".title = Gabungkan lembar halaman mulai dengan halaman ganjil",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"lamanan\" is a typo for \"halaman\". The sibling page-spread strings use \"lembar halaman\".",
+   "pontoon_pk": 12706486,
+   "posted_comment": {
+    "id": 35161,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

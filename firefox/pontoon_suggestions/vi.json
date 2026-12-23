@@ -1643,6 +1643,3901 @@
    "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/toolkit/toolkit/webauthnDialog.ftl/?string=334704",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutDialog.ftl",
+   "string_id": "helpus-referrals2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutDialog.ftl",
+    "key": [
+     "helpus-referrals2"
+    ]
+   },
+   "fids": [
+    "cb7febda5fab"
+   ],
+   "findings": [
+    "Typo: 'Quyên gói' instead of 'Quyên góp' (donate)"
+   ],
+   "source": "Want to help? <label data-l10n-name=\"helpus-donateLink\">Make a donation</label>, <label data-l10n-name=\"helpus-shareFirefoxLink\">share { -brand-product-name }</label>, or <label data-l10n-name=\"helpus-getInvolvedLink\">get involved!</label>",
+   "original": "Bạn muốn giúp đỡ? <label data-l10n-name=\"helpus-donateLink\">Quyên gói tài chính</label>, <label data-l10n-name=\"helpus-shareFirefoxLink\">Chia sẻ { -brand-product-name }</label>, hoặc <label data-l10n-name=\"helpus-getInvolvedLink\">trở thành cộng tác viên!</label>",
+   "text": "Bạn muốn giúp đỡ? <label data-l10n-name=\"helpus-donateLink\">Quyên góp tài chính</label>, <label data-l10n-name=\"helpus-shareFirefoxLink\">Chia sẻ { -brand-product-name }</label>, hoặc <label data-l10n-name=\"helpus-getInvolvedLink\">trở thành cộng tác viên!</label>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Quyên gói' is a typo. Changed it to 'Quyên góp' (donate), which is what the sibling string 'helpus' uses.",
+   "pontoon_pk": 12707243,
+   "posted_comment": {
+    "id": 35749,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutPrivateBrowsing.ftl",
+   "string_id": "about-private-browsing-not-private",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutPrivateBrowsing.ftl",
+    "key": [
+     "about-private-browsing-not-private"
+    ]
+   },
+   "fids": [
+    "84372932af82"
+   ],
+   "findings": [
+    "The word 'riêng tư' appears twice in a row"
+   ],
+   "source": "You are currently not in a private window.",
+   "original": "Hiện tại bạn không sử dụng cửa sổ riêng tư riêng tư.",
+   "text": "Hiện tại bạn không sử dụng cửa sổ riêng tư.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the repeated 'riêng tư'.",
+   "pontoon_pk": 12707244,
+   "posted_comment": {
+    "id": 35750,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutSessionRestore.ftl",
+   "string_id": "welcome-back-page-info-link",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutSessionRestore.ftl",
+    "key": [
+     "welcome-back-page-info-link"
+    ]
+   },
+   "fids": [
+    "35f84437bebe"
+   ],
+   "findings": [
+    "Passive marker missing: the sentence says the add-ons 'have deleted' rather than 'have been removed'"
+   ],
+   "source": "Your add-ons and customizations have been removed and your browser settings have been restored to their defaults. If this didn’t fix your issue, <a data-l10n-name=\"link-more\">learn more about what you can do.</a>",
+   "original": "Tiện ích mở rộng và tùy biến của bạn đã xóa và các thiết lập của trình duyệt sẽ được khôi phục về trạng thái mặc định. Nếu điều này không giải quyết được vấn đề của bạn, <a data-l10n-name=\"link-more\">tìm hiểu thêm về những gì bạn có thể làm.</a>",
+   "text": "Tiện ích mở rộng và tùy biến của bạn đã bị xóa và các thiết lập của trình duyệt sẽ được khôi phục về trạng thái mặc định. Nếu điều này không giải quyết được vấn đề của bạn, <a data-l10n-name=\"link-more\">tìm hiểu thêm về những gì bạn có thể làm.</a>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added 'bị' so the sentence is passive ('have been removed'). Without it, the add-ons seem to be the ones deleting.",
+   "pontoon_pk": 12707245,
+   "posted_comment": {
+    "id": 35751,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutTabCrashed.ftl",
+   "string_id": "crashed-report-sent",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutTabCrashed.ftl",
+    "key": [
+     "crashed-report-sent"
+    ]
+   },
+   "fids": [
+    "9bf334955b81"
+   ],
+   "findings": [
+    "Misspelling 'trở lên' for 'trở nên' (become)"
+   ],
+   "source": "Crash report already submitted; thank you for helping make { -brand-short-name } better!",
+   "original": "Thông báo về sự cố của bạn đã được gửi đi; cám ơn bạn đã giúp { -brand-short-name } trở lên tốt hơn!",
+   "text": "Thông báo về sự cố của bạn đã được gửi đi; cám ơn bạn đã giúp { -brand-short-name } trở nên tốt hơn!",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Corrected the misspelling 'trở lên' to 'trở nên' (become).",
+   "pontoon_pk": 12707248,
+   "posted_comment": {
+    "id": 35754,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutTabCrashed.ftl",
+   "string_id": "crashed-request-help-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutTabCrashed.ftl",
+    "key": [
+     "crashed-request-help-message"
+    ]
+   },
+   "fids": [
+    "6897745a1aa8"
+   ],
+   "findings": [
+    "Common misspelling 'chuẩn đoán' for 'chẩn đoán' (diagnose)"
+   ],
+   "source": "Crash reports help us diagnose problems and make { -brand-short-name } better.",
+   "original": "Báo cáo lỗi giúp chúng tôi chuẩn đoán vấn đề và giúp { -brand-short-name } hoàn thiện hơn.",
+   "text": "Báo cáo lỗi giúp chúng tôi chẩn đoán vấn đề và giúp { -brand-short-name } hoàn thiện hơn.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Corrected the common misspelling 'chuẩn đoán' to 'chẩn đoán' (diagnose).",
+   "pontoon_pk": 12707247,
+   "posted_comment": {
+    "id": 35753,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutTabCrashed.ftl",
+   "string_id": "crashed-restore-all-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutTabCrashed.ftl",
+    "key": [
+     "crashed-restore-all-button"
+    ]
+   },
+   "fids": [
+    "c0a7f9f58f8c"
+   ],
+   "findings": [
+    "Spelling: 'toàn bổ' instead of 'toàn bộ'"
+   ],
+   "source": "Restore All Crashed Tabs",
+   "original": "Khôi phục toàn bổ thẻ bị sự cố",
+   "text": "Khôi phục toàn bộ thẻ bị sự cố",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed the tone mark: 'toàn bổ' should be 'toàn bộ' (all).",
+   "pontoon_pk": 12707246,
+   "posted_comment": {
+    "id": 35752,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/accounts.ftl",
+   "string_id": "account-multiple-tabs-arriving-from-multiple-devices",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/accounts.ftl",
+    "key": [
+     "account-multiple-tabs-arriving-from-multiple-devices"
+    ]
+   },
+   "fids": [
+    "47fe42403f13"
+   ],
+   "findings": [
+    "The noun 'thẻ' (tabs) is missing after the count"
+   ],
+   "source": "{$tabCount ->} [one] { $tabCount } tab has arrived from your connected devices [other] { $tabCount } tabs have arrived from your connected devices",
+   "original": "{ $tabCount } đã tới từ thiết bị đã kết nối của bạn",
+   "text": "{ $tabCount } thẻ đã tới từ thiết bị đã kết nối của bạn",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing noun 'thẻ' (tabs) after the count. The sibling strings include it.",
+   "pontoon_pk": 12707249,
+   "posted_comment": {
+    "id": 35755,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "aiwindow-input-model-select-auto-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "aiwindow-input-model-select-auto-description"
+    ]
+   },
+   "fids": [
+    "2123dd31a2d3"
+   ],
+   "findings": [
+    "\"model\" is rendered as \"mẫu\" (template/sample), but everywhere else in this surface, including identical strings, it is \"mô hình\"."
+   ],
+   "source": "{ -smart-window-brand-name } picks the best model for your task",
+   "original": "{ -smart-window-brand-name } chọn mẫu phù hợp nhất cho tác vụ của bạn",
+   "text": "{ -smart-window-brand-name } chọn mô hình phù hợp nhất cho tác vụ của bạn",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'mẫu' means template or sample. Changed it to 'mô hình', which the identical strings smart-window-model-auto and smartwindow-onboarding-model-auto-description use for the AI model.",
+   "pontoon_pk": 12707250,
+   "posted_comment": {
+    "id": 35756,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "identity-description-active-loaded-insecure",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "identity-description-active-loaded-insecure"
+    ]
+   },
+   "fids": [
+    "f955889fabd0"
+   ],
+   "findings": [
+    "'etc.' was written as 'vâng vâng' ('yes yes') instead of 'vân vân' / 'v.v.'"
+   ],
+   "source": "Information you share with this site could be viewed by others (like passwords, messages, credit cards, etc.).",
+   "original": "Thông tin bạn chia sẻ với trang này có thể bị thấy bởi người khác (ví dụ: mật khẩu, tin nhắn, thẻ tín dụng, vâng vâng).",
+   "text": "Thông tin bạn chia sẻ với trang này có thể bị thấy bởi người khác (ví dụ: mật khẩu, tin nhắn, thẻ tín dụng, vân vân).",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'vâng vâng' means 'yes, yes'. Changed it to 'vân vân' (etc.).",
+   "pontoon_pk": 12707253,
+   "posted_comment": {
+    "id": 35759,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "identity-passive-loaded",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "identity-passive-loaded"
+    ]
+   },
+   "fids": [
+    "a124571f41d1"
+   ],
+   "findings": [
+    "Typo: 'thành phân' instead of 'thành phần' (parts)"
+   ],
+   "source": "Parts of this page are not secure (such as images).",
+   "original": "Có nhiều thành phân của trang không an toàn (ví dụ như ảnh).",
+   "text": "Có nhiều thành phần của trang không an toàn (ví dụ như ảnh).",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing tone mark: 'thành phân' should be 'thành phần' (parts).",
+   "pontoon_pk": 12707252,
+   "posted_comment": {
+    "id": 35758,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "quickactions-addons",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "quickactions-addons"
+    ]
+   },
+   "fids": [
+    "b6ecbf428103"
+   ],
+   "findings": [
+    "Typo: 'tiện tích' instead of 'tiện ích'"
+   ],
+   "source": "View add-ons",
+   "original": "Xem tiện tích",
+   "text": "Xem tiện ích",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: 'tiện tích' is not a word. Changed it to 'tiện ích', the term used for add-ons.",
+   "pontoon_pk": 12707251,
+   "posted_comment": {
+    "id": 35757,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-forward-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-forward-2"
+    ]
+   },
+   "fids": [
+    "7aa43d643137"
+   ],
+   "findings": [
+    "The 'Forward' button label is the non-word 'Tiếc tục'"
+   ],
+   "source": "accesskey: F\naria-label: Forward\ntooltiptext: Go forward one page ({ $shortcut })",
+   "original": "F",
+   "text": "F",
+   "full_original": ".accesskey = F\n.aria-label = Tiếc tục\n.tooltiptext = Tiến đến một trang ({ $shortcut })",
+   "full_text": ".accesskey = F\n.aria-label = Tiến\n.tooltiptext = Tiến đến một trang ({ $shortcut })",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Tiếc tục' is a misspelling of 'Tiếp tục' (continue), which is the wrong meaning anyway. Replaced it with 'Tiến', which the macOS menu item and custom keys use for Forward.",
+   "pontoon_pk": 12707254,
+   "posted_comment": {
+    "id": 35760,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-forward-3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-forward-3"
+    ]
+   },
+   "fids": [
+    "b7d1986cd1e3"
+   ],
+   "findings": [
+    "The 'Forward' aria-label is the non-word 'Tiếc tục'"
+   ],
+   "source": "aria-label: Forward\ntooltiptext: Go forward one page ({ $shortcut })",
+   "original": "Tiếc tục",
+   "text": "Tiến",
+   "full_original": ".aria-label = Tiếc tục\n.tooltiptext = Tiến đến một trang ({ $shortcut })",
+   "full_text": ".aria-label = Tiến\n.tooltiptext = Tiến đến một trang ({ $shortcut })",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Tiếc tục' is a misspelled non-word, so screen readers would read it out as written. Replaced it with 'Tiến', the term used for Forward elsewhere.",
+   "pontoon_pk": 12707256,
+   "posted_comment": {
+    "id": 35762,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "toolbar-button-forward-3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "toolbar-button-forward-3"
+    ]
+   },
+   "fids": [
+    "d19ecdfd55cb"
+   ],
+   "findings": [
+    "The 'Forward' toolbar label is the non-word 'Tiếc tục'"
+   ],
+   "source": "label: Forward",
+   "original": "Tiếc tục",
+   "text": "Tiến",
+   "full_original": ".label = Tiếc tục",
+   "full_text": ".label = Tiến",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Tiếc tục' is a misspelled non-word. Replaced it with 'Tiến', the term used for Forward elsewhere.",
+   "pontoon_pk": 12707255,
+   "posted_comment": {
+    "id": 35761,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/contentCrash.ftl",
+   "string_id": "crashed-subframe-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/contentCrash.ftl",
+    "key": [
+     "crashed-subframe-message"
+    ]
+   },
+   "fids": [
+    "18f020a136c5"
+   ],
+   "findings": [
+    "Misspelling 'bị vớ' (should mean 'crashed')"
+   ],
+   "source": "<strong>Part of this page crashed.</strong> To let { -brand-product-name } know about this issue and get it fixed faster, please submit a report.",
+   "original": "<strong>Một phần của trang này đã bị vớ.</strong> Để { -brand-product-name } biết về lỗi này và sửa nó nhanh hơn, vui lòng báo cáo nó.",
+   "text": "<strong>Một phần của trang này đã bị lỗi.</strong> Để { -brand-product-name } biết về lỗi này và sửa nó nhanh hơn, vui lòng báo cáo nó.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'bị vớ' is a misspelling ('vớ' means sock). Changed it to 'bị lỗi' to match the title string for the same crash.",
+   "pontoon_pk": 12707257,
+   "posted_comment": {
+    "id": 35763,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/firefoxRelay.ftl",
+   "string_id": "firefox-relay-get-unlimited-masks",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/firefoxRelay.ftl",
+    "key": [
+     "firefox-relay-get-unlimited-masks"
+    ]
+   },
+   "fids": [
+    "d036efa72701"
+   ],
+   "findings": [
+    "Typo: 'Muản lý' instead of 'Quản lý' (Manage)"
+   ],
+   "source": "accesskey: M\nlabel: Manage masks",
+   "original": "M",
+   "text": "M",
+   "full_original": ".accesskey = M\n.label = Muản lý mặt nạ",
+   "full_text": ".accesskey = M\n.label = Quản lý mặt nạ",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: 'Muản lý' should be 'Quản lý' (manage).",
+   "pontoon_pk": 12707258,
+   "posted_comment": {
+    "id": 35764,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/firefoxView.ftl",
+   "string_id": "firefoxview-tabpickup-password-locked-description-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/firefoxView.ftl",
+    "key": [
+     "firefoxview-tabpickup-password-locked-description-2"
+    ]
+   },
+   "fids": [
+    "1e22cb23a55d"
+   ],
+   "findings": [
+    "Typo: 'ther' instead of 'thẻ'"
+   ],
+   "source": "For your privacy, synced tabs are protected. Enter your { -brand-short-name } primary password to see tabs from your other devices.",
+   "original": "Để bảo vệ quyền riêng tư của bạn, các ther đã đồng bộ hóa được bảo vệ. Nhập mật khẩu chính { -brand-short-name } của bạn để xem các thẻ từ các thiết bị khác.",
+   "text": "Để bảo vệ quyền riêng tư của bạn, các thẻ đã đồng bộ hóa được bảo vệ. Nhập mật khẩu chính { -brand-short-name } của bạn để xem các thẻ từ các thiết bị khác.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: 'ther' should be 'thẻ' (tabs).",
+   "pontoon_pk": 12707259,
+   "posted_comment": {
+    "id": 35765,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "ip-protection-bandwidth-left-this-month-gb",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "ip-protection-bandwidth-left-this-month-gb"
+    ]
+   },
+   "fids": [
+    "34881d0aa24f"
+   ],
+   "findings": [
+    "Typo: 'tổng só' instead of 'tổng số'"
+   ],
+   "source": "{ $usageLeft } GB of { $maxUsage } GB left this month",
+   "original": "{ $usageLeft } GB còn lại trong tổng só { $maxUsage } GB trong tháng này",
+   "text": "{ $usageLeft } GB còn lại trong tổng số { $maxUsage } GB trong tháng này",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Wrong diacritic: 'tổng só' should be 'tổng số', as in the sibling strings.",
+   "pontoon_pk": 12707261,
+   "posted_comment": {
+    "id": 35767,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "ip-protection-site-rule-duplicate-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "ip-protection-site-rule-duplicate-error"
+    ]
+   },
+   "fids": [
+    "bcccb881abc8"
+   ],
+   "findings": [
+    "Typo: 'Trạng' instead of 'Trang' (site/page)"
+   ],
+   "source": "This site already has a rule.",
+   "original": "Trạng này đã có quy tắc.",
+   "text": "Trang này đã có quy tắc.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: 'Trạng' should be 'Trang' (site/page).",
+   "pontoon_pk": 12707260,
+   "posted_comment": {
+    "id": 35766,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "windows-10-eos-challenger-callout-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "windows-10-eos-challenger-callout-title"
+    ]
+   },
+   "fids": [
+    "51a96823905a"
+   ],
+   "findings": [
+    "Typo: 'điểm nhắn' should be 'điểm nhấn'."
+   ],
+   "source": "{ -brand-product-name } isn’t preloaded like other Big Tech browsers. That’s the point.",
+   "original": "{ -brand-product-name } không tải sẵn như các trình duyệt Big Tech khác. Đó chính là điểm nhắn.",
+   "text": "{ -brand-product-name } không tải sẵn như các trình duyệt Big Tech khác. Đó chính là điểm nhấn.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: 'điểm nhắn' should be 'điểm nhấn'; 'nhắn' means to send a message.",
+   "pontoon_pk": 12707262,
+   "posted_comment": {
+    "id": 35768,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-carousel-play",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-carousel-play"
+    ]
+   },
+   "fids": [
+    "3e604cb6fe4a"
+   ],
+   "findings": [
+    "Spelling error: 'Tiêp' should be 'Tiếp'."
+   ],
+   "source": "aria-label: Resume autoplay",
+   "original": "Tiêp tục tự động phát",
+   "text": "Tiếp tục tự động phát",
+   "full_original": ".aria-label = Tiêp tục tự động phát",
+   "full_text": ".aria-label = Tiếp tục tự động phát",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling: 'Tiêp' is missing its tone mark; corrected to 'Tiếp'.",
+   "pontoon_pk": 12707263,
+   "posted_comment": {
+    "id": 35769,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-topic-selection-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-topic-selection-subtitle"
+    ]
+   },
+   "fids": [
+    "bef70b530831"
+   ],
+   "findings": [
+    "Ungrammatical double classifier 'Các người chuyên gia'."
+   ],
+   "source": "Choose two or more topics. Our expert curators prioritize stories tailored to your interests. Update anytime.",
+   "original": "Chọn hai hoặc nhiều chủ đề. Các người chuyên gia giám tuyển của chúng tôi sẽ ưu tiên những câu chuyện phù hợp với sở thích của bạn. Cập nhật bất cứ lúc nào.",
+   "text": "Chọn hai hoặc nhiều chủ đề. Các chuyên gia giám tuyển của chúng tôi sẽ ưu tiên những câu chuyện phù hợp với sở thích của bạn. Cập nhật bất cứ lúc nào.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Các người chuyên gia' is ungrammatical; removed the redundant 'người'.",
+   "pontoon_pk": 12707264,
+   "posted_comment": {
+    "id": 35770,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-widget-section-show-less",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-widget-section-show-less"
+    ]
+   },
+   "fids": [
+    "868a1baab1f6"
+   ],
+   "findings": [
+    "Typo: 'ích' should be 'ít' (fewer)."
+   ],
+   "source": "label: Show fewer widgets",
+   "original": "Hiện ích widget hơn",
+   "text": "Hiện ít widget hơn",
+   "full_original": ".label = Hiện ích widget hơn",
+   "full_text": ".label = Hiện ít widget hơn",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: 'ích' should be 'ít' (fewer).",
+   "pontoon_pk": 12707265,
+   "posted_comment": {
+    "id": 35771,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "smartwindow-existing-user-fx-tou-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "smartwindow-existing-user-fx-tou-body"
+    ]
+   },
+   "fids": [
+    "87f10c14da83"
+   ],
+   "findings": [
+    "Typo: 'diều khoản' should be 'điều khoản'."
+   ],
+   "source": "To use { -smart-window-brand-name }, please accept the <a data-l10n-name=\"terms_of_use\">Terms of Use</a> and updated <a data-l10n-name=\"privacy_notice\">Privacy Notice</a>.",
+   "original": "Để sử dụng { -smart-window-brand-name }, vui lòng chấp nhận <a data-l10n-name=\"terms_of_use\">diều khoản sử dụng</a> và <a data-l10n-name=\"privacy_notice\">thông báo về quyền riêng tư</a> được cập nhật.",
+   "text": "Để sử dụng { -smart-window-brand-name }, vui lòng chấp nhận <a data-l10n-name=\"terms_of_use\">điều khoản sử dụng</a> và <a data-l10n-name=\"privacy_notice\">thông báo về quyền riêng tư</a> được cập nhật.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: 'diều khoản' should be 'điều khoản'.",
+   "pontoon_pk": 12707267,
+   "posted_comment": {
+    "id": 35773,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "smartwindow-switcher-callout",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "smartwindow-switcher-callout"
+    ]
+   },
+   "fids": [
+    "c9a3eba87d9e"
+   ],
+   "findings": [
+    "Typo: 'thông mình' should be 'thông minh'."
+   ],
+   "source": "Switch between Smart and Classic Windows anytime.",
+   "original": "Chuyển đổi giữa cửa sổ thông mình và thông thường bất cứ lúc nào.",
+   "text": "Chuyển đổi giữa cửa sổ thông minh và thông thường bất cứ lúc nào.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: 'thông mình' should be 'thông minh' (smart).",
+   "pontoon_pk": 12707266,
+   "posted_comment": {
+    "id": 35772,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-DisableRemoteSettingsAndAcceptSecurityConsequences",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-DisableRemoteSettingsAndAcceptSecurityConsequences"
+    ]
+   },
+   "fids": [
+    "fcaccfdd8fae"
+   ],
+   "findings": [
+    "Typo: 'tự xa' should be 'từ xa' (remote)."
+   ],
+   "source": "Disable remote settings.",
+   "original": "Vô hiệu hoá cài đặt tự xa.",
+   "text": "Vô hiệu hoá cài đặt từ xa.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: 'tự xa' should be 'từ xa' (remote).",
+   "pontoon_pk": 12707268,
+   "posted_comment": {
+    "id": 35774,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-SkipTermsOfUse2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-SkipTermsOfUse2"
+    ]
+   },
+   "fids": [
+    "ab7f21628a81"
+   ],
+   "findings": [
+    "Typo: 'diều khoản' should be 'điều khoản'."
+   ],
+   "source": "Do not display the Terms of Use and Privacy Notice upon startup. You represent that you accept and have the authority to accept the Terms of Use on behalf of all individuals to whom you provide access to this browser.",
+   "original": "Không hiển thị điều khoản sử dụng và thông báo về quyền riêng tư khi khởi động. Bạn tuyên bố rằng bạn chấp nhận và có thẩm quyền chấp nhận diều khoản sử dụng thay mặt cho tất cả các cá nhân mà bạn cung cấp quyền truy cập vào trình duyệt này.",
+   "text": "Không hiển thị điều khoản sử dụng và thông báo về quyền riêng tư khi khởi động. Bạn tuyên bố rằng bạn chấp nhận và có thẩm quyền chấp nhận điều khoản sử dụng thay mặt cho tất cả các cá nhân mà bạn cung cấp quyền truy cập vào trình duyệt này.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: the second 'diều khoản' should be 'điều khoản', as in the first mention.",
+   "pontoon_pk": 12707269,
+   "posted_comment": {
+    "id": 35775,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "httpsonly-radio-enabled-pbm",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "httpsonly-radio-enabled-pbm"
+    ]
+   },
+   "fids": [
+    "f9339d88a377"
+   ],
+   "findings": [
+    "The feature name 'HTTPS-Only Mode' loses its 'Only' and becomes 'HTTPS mode'."
+   ],
+   "source": "label: Enable HTTPS-Only Mode in private windows only",
+   "original": "Chỉ kích hoạt chế độ HTTPS trong các cửa sổ riêng tư",
+   "text": "Chỉ kích hoạt chế độ chỉ HTTPS trong các cửa sổ riêng tư",
+   "full_original": ".label = Chỉ kích hoạt chế độ HTTPS trong các cửa sổ riêng tư",
+   "full_text": ".label = Chỉ kích hoạt chế độ chỉ HTTPS trong các cửa sổ riêng tư",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The feature name lost its 'only'; sibling strings use 'chế độ chỉ HTTPS', so that name is restored here.",
+   "pontoon_pk": 12707270,
+   "posted_comment": {
+    "id": 35776,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/protectionsPanel.ftl",
+   "string_id": "protections-popup-footer-protection-label-custom",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protectionsPanel.ftl",
+    "key": [
+     "protections-popup-footer-protection-label-custom"
+    ]
+   },
+   "fids": [
+    "d1b169e8644d"
+   ],
+   "findings": [
+    "The 'Custom' ETP level is 'Tùy chọn' here but 'Tùy chỉnh' in Settings."
+   ],
+   "source": "(value): Custom\nlabel: Custom",
+   "original": "Tùy chọn",
+   "text": "Tùy chỉnh",
+   "full_original": "Tùy chọn\n.label = Tùy chọn",
+   "full_text": "Tùy chỉnh\n.label = Tùy chỉnh",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Tùy chọn\" means \"Options\". Settings calls this protection level \"Tùy chỉnh\", so I changed both the value and the label to match.",
+   "pontoon_pk": 12707271,
+   "posted_comment": {
+    "id": 35777,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/safeMode.ftl",
+   "string_id": "refresh-profile",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/safeMode.ftl",
+    "key": [
+     "refresh-profile"
+    ]
+   },
+   "fids": [
+    "6b1f8fa99d7c"
+   ],
+   "findings": [
+    "'Refresh Firefox' is 'Cài đặt lại' ('Reinstall') here but 'Làm mới' everywhere else."
+   ],
+   "source": "label: Refresh { -brand-short-name }",
+   "original": "Cài đặt lại { -brand-short-name }",
+   "text": "Làm mới { -brand-short-name }",
+   "full_original": ".label = Cài đặt lại { -brand-short-name }",
+   "full_text": ".label = Làm mới { -brand-short-name }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Cài đặt lại\" suggests a reinstall. The next string in this dialog, resetProfile.ftl and browser.ftl all use \"làm mới\" for Refresh.",
+   "pontoon_pk": 12707272,
+   "posted_comment": {
+    "id": 35778,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/aboutdebugging.ftl",
+   "string_id": "about-debugging-multiprocess-toolbox-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/aboutdebugging.ftl",
+    "key": [
+     "about-debugging-multiprocess-toolbox-description"
+    ]
+   },
+   "fids": [
+    "6355568431cc"
+   ],
+   "findings": [
+    "'Process' is rendered as 'quy trình' (procedure)"
+   ],
+   "source": "Main Process and Content Processes for the target browser",
+   "original": "Quy trình chính và quy trình nội dung cho trình duyệt đích",
+   "text": "Tiến trình chính và tiến trình nội dung cho trình duyệt đích",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Quy trình\" means a procedure. This file and the rest of DevTools use \"tiến trình\" for a process.",
+   "pontoon_pk": 12707274,
+   "posted_comment": {
+    "id": 35779,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-animation-name"
+    ]
+   },
+   "fids": [
+    "f7d381939f04"
+   ],
+   "findings": [
+    "A hyphen is used where the source and the locale convention use an em dash."
+   ],
+   "source": "{ $name } — CSS Animation",
+   "original": "{ $name } - Hiệu ứng CSS",
+   "text": "{ $name } — Hiệu ứng CSS",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "I replaced the hyphen with an em dash, as in en-US. The em dash is also the dash Vietnamese strings use most.",
+   "pontoon_pk": 12707276,
+   "posted_comment": {
+    "id": 35781,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-transition-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-transition-name"
+    ]
+   },
+   "fids": [
+    "6607c753fcbf"
+   ],
+   "findings": [
+    "A hyphen is used where the source and the locale convention use an em dash."
+   ],
+   "source": "{ $name } — CSS Transition",
+   "original": "{ $name } - Chuyển hình CSS",
+   "text": "{ $name } — Chuyển hình CSS",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "I replaced the hyphen with an em dash, as in en-US. The em dash is also the dash Vietnamese strings use most.",
+   "pontoon_pk": 12707277,
+   "posted_comment": {
+    "id": 35782,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-script-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-script-animation-name"
+    ]
+   },
+   "fids": [
+    "3ff539a48884"
+   ],
+   "findings": [
+    "A hyphen is used where the source and the locale convention use an em dash."
+   ],
+   "source": "{ $name } — Script Animation",
+   "original": "{ $name } - Hiệu ứng Script",
+   "text": "{ $name } — Hiệu ứng Script",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "I replaced the hyphen with an em dash, as in en-US. The em dash is also the dash Vietnamese strings use most.",
+   "pontoon_pk": 12707278,
+   "posted_comment": {
+    "id": 35783,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-tooltip-iteration-start",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-tooltip-iteration-start"
+    ]
+   },
+   "fids": [
+    "6a9fc8103230"
+   ],
+   "findings": [
+    "The space before the opening parenthesis is missing."
+   ],
+   "source": "Iteration start: { $iterationStart } ({ $time })",
+   "original": "Vòng lặp bắt đầu: { $iterationStart }({ $time })",
+   "text": "Vòng lặp bắt đầu: { $iterationStart } ({ $time })",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "I added the missing space before the opening parenthesis, as in en-US.",
+   "pontoon_pk": 12707275,
+   "posted_comment": {
+    "id": 35780,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/components.ftl",
+   "string_id": "frame-view-source-in-style-editor",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/components.ftl",
+    "key": [
+     "frame-view-source-in-style-editor"
+    ]
+   },
+   "fids": [
+    "da29b17fedf1"
+   ],
+   "findings": [
+    "Missing space between the arrow and the URL."
+   ],
+   "source": "View source in Style Editor → { $url }",
+   "original": "Xem nguồn trong trình chỉnh sửa kiểu mẫu →{ $url }",
+   "text": "Xem nguồn trong trình chỉnh sửa kiểu mẫu → { $url }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "I added the missing space after the arrow, as in en-US and the matching Debugger string.",
+   "pontoon_pk": 12707279,
+   "posted_comment": {
+    "id": 35784,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/font-inspector.ftl",
+   "string_id": "font-inspector-no-fonts-used",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/font-inspector.ftl",
+    "key": [
+     "font-inspector-no-fonts-used"
+    ]
+   },
+   "fids": [
+    "6417b7eee32b"
+   ],
+   "findings": [
+    "\"element\" is translated as \"các yếu tố\" (plural \"factors\") instead of the DevTools term \"phần tử\"."
+   ],
+   "source": "No fonts used on the current element.",
+   "original": "Không có phông chữ được sử dụng trên các yếu tố hiện tại.",
+   "text": "Không có phông chữ được sử dụng trên phần tử hiện tại.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"các yếu tố\" means plural \"factors\". DevTools uses \"phần tử\" for an element (for example in changes-element-style-label), and the source refers to a single element.",
+   "pontoon_pk": 12707280,
+   "posted_comment": {
+    "id": 35785,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/inspector.properties",
+   "string_id": "inspector.browserStyles.label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.properties",
+    "key": [
+     "inspector.browserStyles.label"
+    ]
+   },
+   "fids": [
+    "26730d87aeaf"
+   ],
+   "findings": [
+    "'Styles' is rendered as 'Mẫu' (template)"
+   ],
+   "source": "Browser Styles",
+   "original": "Mẫu trình duyệt",
+   "text": "Kiểu trình duyệt",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Mẫu' means template or sample. Nearby filter strings and the toolbox options use 'kiểu' for styles, so this now reads 'Kiểu trình duyệt'.",
+   "pontoon_pk": 12707281,
+   "posted_comment": {
+    "id": 35786,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-individuals-state-fetching-full",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-individuals-state-fetching-full"
+    ]
+   },
+   "fids": [
+    "97df511fe2b2"
+   ],
+   "findings": [
+    "\"Individuals\" (heap objects) is rendered as \"cá nhân\" (persons), inconsistent with \"cá thể\" used in the sibling error string."
+   ],
+   "source": "Fetching individuals in group…",
+   "original": "Đang nạp các cá nhân trong nhóm…",
+   "text": "Đang nạp các cá thể trong nhóm…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'cá nhân' means individual persons. The sibling error string (memory-individuals-state-error-full) uses 'cá thể' for these object instances.",
+   "pontoon_pk": 12707284,
+   "posted_comment": {
+    "id": 35789,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-label-display-call-stack",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-label-display-call-stack"
+    ]
+   },
+   "fids": [
+    "9841f9d6d744"
+   ],
+   "findings": [
+    "\"JavaScript stack\" is left in English, while the sibling strings translate it as \"ngăn xếp JavaScript\"."
+   ],
+   "source": "title: Label objects by the JavaScript stack recorded when it was allocated",
+   "original": "Dán nhãn các đối tượng theo JavaScript stack được ghi lại khi nó được phân bổ",
+   "text": "Dán nhãn các đối tượng theo ngăn xếp JavaScript được ghi lại khi nó được phân bổ",
+   "full_original": ".title = Dán nhãn các đối tượng theo JavaScript stack được ghi lại khi nó được phân bổ",
+   "full_text": ".title = Dán nhãn các đối tượng theo ngăn xếp JavaScript được ghi lại khi nó được phân bổ",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'stack' was left in English. memory-census-display-call-stack translates the same phrase as 'ngăn xếp JavaScript'.",
+   "pontoon_pk": 12707283,
+   "posted_comment": {
+    "id": 35788,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-toolbar-record-call-stacks-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-toolbar-record-call-stacks-tooltip"
+    ]
+   },
+   "fids": [
+    "8d498fe44037"
+   ],
+   "findings": [
+    "\"call stack\" is translated as \"ngăn xếp cuộc gọi\" (a stack of phone calls), while the same string and its siblings use \"ngăn xếp lệnh gọi\"."
+   ],
+   "source": "title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option. Recording call stacks has a performance overhead.",
+   "original": "Chuyển đổi bản ghi của ngăn xếp cuộc gọi khi một đối tượng được phân bổ. Ảnh chụp nhanh sau đó sẽ có thể nhóm và gắn nhãn các đối tượng bằng các ngăn xếp lệnh gọi, nhưng chỉ với các đối tượng được tạo sau khi bật tùy chọn này. Bản ghi ngăn xếp lệnh gọi có ảnh hưởng đến hiệu suất.",
+   "text": "Chuyển đổi bản ghi của ngăn xếp lệnh gọi khi một đối tượng được phân bổ. Ảnh chụp nhanh sau đó sẽ có thể nhóm và gắn nhãn các đối tượng bằng các ngăn xếp lệnh gọi, nhưng chỉ với các đối tượng được tạo sau khi bật tùy chọn này. Bản ghi ngăn xếp lệnh gọi có ảnh hưởng đến hiệu suất.",
+   "full_original": ".title = Chuyển đổi bản ghi của ngăn xếp cuộc gọi khi một đối tượng được phân bổ. Ảnh chụp nhanh sau đó sẽ có thể nhóm và gắn nhãn các đối tượng bằng các ngăn xếp lệnh gọi, nhưng chỉ với các đối tượng được tạo sau khi bật tùy chọn này. Bản ghi ngăn xếp lệnh gọi có ảnh hưởng đến hiệu suất.",
+   "full_text": ".title = Chuyển đổi bản ghi của ngăn xếp lệnh gọi khi một đối tượng được phân bổ. Ảnh chụp nhanh sau đó sẽ có thể nhóm và gắn nhãn các đối tượng bằng các ngăn xếp lệnh gọi, nhưng chỉ với các đối tượng được tạo sau khi bật tùy chọn này. Bản ghi ngăn xếp lệnh gọi có ảnh hưởng đến hiệu suất.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'cuộc gọi' means a phone call. The rest of this string and its siblings use 'ngăn xếp lệnh gọi' for call stack.",
+   "pontoon_pk": 12707282,
+   "posted_comment": {
+    "id": 35787,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/memory.properties",
+   "string_id": "heapview.field.count",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.properties",
+    "key": [
+     "heapview.field.count"
+    ]
+   },
+   "fids": [
+    "a6b179100f1c"
+   ],
+   "findings": [
+    "The 'Count' column is labelled 'Tổng số' (total), so it cannot be told apart from 'Total Count'"
+   ],
+   "source": "Count",
+   "original": "Tổng số",
+   "text": "Số lượng",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Tổng số' means total, so this column can't be told apart from 'Total Count' (which excludes vs. includes subgroups). This now uses 'Số lượng'.",
+   "pontoon_pk": 12707285,
+   "posted_comment": {
+    "id": 35790,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/toolbox.ftl",
+   "string_id": "toolbox-local-mode-notice",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/toolbox.ftl",
+    "key": [
+     "toolbox-local-mode-notice"
+    ]
+   },
+   "fids": [
+    "d71bf8e19fc4"
+   ],
+   "findings": [
+    "`toolbox-local-mode-notice` quotes “Local Mode” but the string it names, `options-local-mode-label`, reads “Chế độ cục bộ (local mode)”"
+   ],
+   "source": "This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.",
+   "original": "Document này cũng có thể được tải từ “{ $url }” bằng “Local Mode” của DevTools, có thể bật trong bảng cài đặt.",
+   "text": "Document này cũng có thể được tải từ “{ $url }” bằng “Chế độ cục bộ (local mode)” của DevTools, có thể bật trong bảng cài đặt.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted setting name should match the actual label in the settings panel (options-local-mode-label), which reads 'Chế độ cục bộ (local mode)'.",
+   "pontoon_pk": 12707286,
+   "posted_comment": {
+    "id": 35791,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/toolbox.properties",
+   "string_id": "toolbox.debugTargetInfo.targetType.process",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/toolbox.properties",
+    "key": [
+     "toolbox.debugTargetInfo.targetType.process"
+    ]
+   },
+   "fids": [
+    "b096a2b86d9a"
+   ],
+   "findings": [
+    "'Process' is rendered as 'Quá trình' instead of the locale's 'Tiến trình'"
+   ],
+   "source": "Process",
+   "original": "Quá trình",
+   "text": "Tiến trình",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Elsewhere, including this file ('đa tiến trình', 'tiến trình chính'), an OS process is 'tiến trình', not 'quá trình'.",
+   "pontoon_pk": 12707287,
+   "posted_comment": {
+    "id": 35792,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/accessibility.properties",
+   "string_id": "accessibility.text.label.issue.glyph",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/accessibility.properties",
+    "key": [
+     "accessibility.text.label.issue.glyph"
+    ]
+   },
+   "fids": [
+    "5126230e75e1"
+   ],
+   "findings": [
+    "\"elements\" is rendered as \"yếu tố\" (factor) instead of the established markup term \"phần tử\"."
+   ],
+   "source": "Use “alt” attribute to label “mglyph” elements.",
+   "original": "Sử dụng thuộc tính “alt” để ghi nhãn các yếu tố “mglyph”.",
+   "text": "Sử dụng thuộc tính “alt” để ghi nhãn các phần tử “mglyph”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'yếu tố' means factor. A markup element is 'phần tử' elsewhere in the locale (e.g. 'phần tử meta' in csp.properties).",
+   "pontoon_pk": 12707288,
+   "posted_comment": {
+    "id": 35793,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/styleinspector.properties",
+   "string_id": "rule.togglePseudo.tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/styleinspector.properties",
+    "key": [
+     "rule.togglePseudo.tooltip"
+    ]
+   },
+   "fids": [
+    "039a6da68cce"
+   ],
+   "findings": [
+    "'Pseudo-classes' is rendered as 'lớp giả định' (hypothetical classes)"
+   ],
+   "source": "Toggle pseudo-classes",
+   "original": "Chuyển đổi các lớp giả định",
+   "text": "Chuyển đổi các lớp giả",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"lớp giả định\" means hypothetical classes; changed to \"lớp giả\", which the identical tooltip in inspector.properties uses.",
+   "pontoon_pk": 6213324,
+   "posted_comment": {
+    "id": 35794,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/webconsole-commands.ftl",
+   "string_id": "webconsole-commands-blocked-url",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole-commands.ftl",
+    "key": [
+     "webconsole-commands-blocked-url"
+    ]
+   },
+   "fids": [
+    "d4dde7e8e90b"
+   ],
+   "findings": [
+    "'Blocked' is rendered as 'bị khóa' (locked), while the matching unblock message uses 'chặn'."
+   ],
+   "source": "Requests to URL containing “{ $url }” are now blocked",
+   "original": "Các yêu cầu gửi đến đường dẫn chứa “{ $url }” hiện đã bị khóa",
+   "text": "Các yêu cầu gửi đến đường dẫn chứa “{ $url }” hiện đã bị chặn",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"bị khóa\" means locked; changed to \"bị chặn\" to match the unblock message and the usual term for blocking requests.",
+   "pontoon_pk": 12707289,
+   "posted_comment": {
+    "id": 35795,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-editor-toolbar-next-expression-button-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-editor-toolbar-next-expression-button-tooltip"
+    ]
+   },
+   "fids": [
+    "e631f3563bf1"
+   ],
+   "findings": [
+    "The code term \"Expression\" is rendered as \"Biểu hiện\" (manifestation/symptom) rather than \"biểu thức\"."
+   ],
+   "source": "Next Expression",
+   "original": "Biểu hiện tiếp theo",
+   "text": "Biểu thức tiếp theo",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Biểu hiện\" means manifestation/symptom; a code expression is \"biểu thức\", as in the toolbar's \"Chạy biểu thức\".",
+   "pontoon_pk": 12707291,
+   "posted_comment": {
+    "id": 35797,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-editor-toolbar-prev-expression-button-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-editor-toolbar-prev-expression-button-tooltip"
+    ]
+   },
+   "fids": [
+    "c9340ff2d32f"
+   ],
+   "findings": [
+    "The code term \"Expression\" is rendered as \"Biểu hiện\" (manifestation/symptom) rather than \"biểu thức\"."
+   ],
+   "source": "Previous Expression",
+   "original": "Biểu hiện trước đó",
+   "text": "Biểu thức trước đó",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Biểu hiện\" means manifestation/symptom; a code expression is \"biểu thức\", as in the toolbar's \"Chạy biểu thức\".",
+   "pontoon_pk": 12707290,
+   "posted_comment": {
+    "id": 35796,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/webconsole.properties",
+   "string_id": "webconsole.message.commands.blockedURL",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.properties",
+    "key": [
+     "webconsole.message.commands.blockedURL"
+    ]
+   },
+   "fids": [
+    "4155c267065e"
+   ],
+   "findings": [
+    "'Blocked' is rendered as 'khóa' (locked)"
+   ],
+   "source": "Requests to URL containing “%S” are now blocked",
+   "original": "Các yêu cầu gửi đến đường dẫn chứa “%S” hiện đã bị khóa",
+   "text": "Các yêu cầu gửi đến đường dẫn chứa “%S” hiện đã bị chặn",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"bị khóa\" means locked; changed to \"bị chặn\", the term used for request blocking in the :block usage text and netmonitor strings.",
+   "pontoon_pk": 12707292,
+   "posted_comment": {
+    "id": 35798,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "FullscreenDeniedNotFocusedTab",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "FullscreenDeniedNotFocusedTab"
+    ]
+   },
+   "fids": [
+    "61552a56e07d"
+   ],
+   "findings": [
+    "\"Element\" is rendered as \"yếu tố\" instead of the usual \"phần tử\"."
+   ],
+   "source": "Request for fullscreen was denied because requesting element is not in the currently focused tab.",
+   "original": "Yêu cầu toàn màn hình đã bị từ chối vì yếu tố yêu cầu không nằm trong thẻ hiện đang chọn.",
+   "text": "Yêu cầu toàn màn hình đã bị từ chối vì phần tử yêu cầu không nằm trong thẻ hiện đang chọn.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"yếu tố\" means factor; a DOM element is \"phần tử\", as in the other fullscreen messages.",
+   "pontoon_pk": 12707294,
+   "posted_comment": {
+    "id": 35800,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "KillAddonScriptGlobalMessage",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "KillAddonScriptGlobalMessage"
+    ]
+   },
+   "fids": [
+    "c3b4bd43deb6"
+   ],
+   "findings": [
+    "\"extension script\" is rendered as \"tập lệnh mở rộng\" (expanded script) instead of using the locale's term for extension."
+   ],
+   "source": "Prevent the extension script from running on this page until it next reloads",
+   "original": "Ngăn tập lệnh mở rộng chạy trên trang này cho đến khi tải lại lần sau",
+   "text": "Ngăn tập lệnh của tiện ích mở rộng chạy trên trang này cho đến khi tải lại lần sau",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"tập lệnh mở rộng\" reads as \"extended script\"; changed to \"tập lệnh của tiện ích mở rộng\", using the locale's term for extension as in KillAddonScriptMessage.",
+   "pontoon_pk": 12707293,
+   "posted_comment": {
+    "id": 35799,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "RemovedFullscreenElement",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "RemovedFullscreenElement"
+    ]
+   },
+   "fids": [
+    "b144dd3ca0f9"
+   ],
+   "findings": [
+    "\"Element\" is rendered as \"yếu tố\" instead of the usual \"phần tử\"."
+   ],
+   "source": "Exited fullscreen because fullscreen element was removed from document.",
+   "original": "Đã thoát toàn màn hình vì yếu tố toàn màn hình đã bị xóa khỏi tài liệu.",
+   "text": "Đã thoát toàn màn hình vì phần tử toàn màn hình đã bị xóa khỏi tài liệu.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"yếu tố\" means factor; a DOM element is \"phần tử\", as in the other fullscreen messages.",
+   "pontoon_pk": 12707295,
+   "posted_comment": {
+    "id": 35801,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "WebExtensionUncheckedLastError",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "WebExtensionUncheckedLastError"
+    ]
+   },
+   "fids": [
+    "bdab49b809ff"
+   ],
+   "findings": [
+    "The English verb \"check\" is left untranslated in the middle of a Vietnamese sentence."
+   ],
+   "source": "browser.runtime.lastError value was not checked: %S",
+   "original": "Giá trị browser.runtime.lastError không được check: %S",
+   "text": "Giá trị browser.runtime.lastError không được kiểm tra: %S",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The English word \"check\" was left untranslated; replaced with \"kiểm tra\".",
+   "pontoon_pk": 12707296,
+   "posted_comment": {
+    "id": 35802,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/htmlparser.properties",
+   "string_id": "errNestedComment",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/htmlparser.properties",
+    "key": [
+     "errNestedComment"
+    ]
+   },
+   "fids": [
+    "3d7ba757b37e"
+   ],
+   "findings": [
+    "HTML 'comment' is rendered inconsistently as 'bình luận' and 'Nhận xét' in the same message."
+   ],
+   "source": "Saw “<!--” within a comment. Probable cause: Nested comment (not allowed).",
+   "original": "Đã thấy “<!--” trong một bình luận. Nguyên nhân có thể xảy ra: Nhận xét lồng nhau (không được phép).",
+   "text": "Đã thấy “<!--” trong một chú thích. Nguyên nhân có thể xảy ra: Chú thích lồng nhau (không được phép).",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Comment\" was translated two ways in this message (\"bình luận\" and \"Nhận xét\"). Both now use \"chú thích\", which errEofInComment also uses for an HTML comment.",
+   "pontoon_pk": 12707297,
+   "posted_comment": {
+    "id": 35803,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-unrecognized-source",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-unrecognized-source"
+    ]
+   },
+   "fids": [
+    "5d78fc3434ce"
+   ],
+   "findings": [
+    "\"Parse\" is rendered as \"phân tách\" (split/separate), while every other string here uses \"phân tích\"."
+   ],
+   "source": "Content-Security-Policy: Failed to parse unrecognized source { $source }",
+   "original": "Content-Security-Policy: Lỗi phân tách nguồn chưa xác định { $source }",
+   "text": "Content-Security-Policy: Lỗi phân tích nguồn chưa xác định { $source }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Phân tách\" means to split apart, not to parse. Changed it to \"phân tích\", which the other parse errors in this file (e.g. csp-invalid-source, csp-invalid-host) use.",
+   "pontoon_pk": 12707298,
+   "posted_comment": {
+    "id": 35804,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-not-focused-tab",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-not-focused-tab"
+    ]
+   },
+   "fids": [
+    "eaf34a07d879"
+   ],
+   "findings": [
+    "HTML element rendered as \"yếu tố\" (factor) instead of \"phần tử\"."
+   ],
+   "source": "Request for fullscreen was denied because requesting element is not in the currently focused tab.",
+   "original": "Yêu cầu toàn màn hình đã bị từ chối vì yếu tố yêu cầu không nằm trong thẻ hiện đang chọn.",
+   "text": "Yêu cầu toàn màn hình đã bị từ chối vì phần tử yêu cầu không nằm trong thẻ hiện đang chọn.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Yếu tố\" means factor. A DOM element is \"phần tử\", the term the other strings in this file use.",
+   "pontoon_pk": 12707299,
+   "posted_comment": {
+    "id": 35805,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-element-removed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-element-removed"
+    ]
+   },
+   "fids": [
+    "68c104a07483"
+   ],
+   "findings": [
+    "HTML element rendered as \"yếu tố\" instead of \"phần tử\"."
+   ],
+   "source": "Exited fullscreen because fullscreen element was removed from document.",
+   "original": "Đã thoát toàn màn hình vì yếu tố toàn màn hình đã bị xóa khỏi tài liệu.",
+   "text": "Đã thoát toàn màn hình vì phần tử toàn màn hình đã bị xóa khỏi tài liệu.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Yếu tố\" means \"factor\"; an HTML element is \"phần tử\", as used in sibling strings.",
+   "pontoon_pk": 12707300,
+   "posted_comment": {
+    "id": 35806,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-consecutive-hyphens",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-consecutive-hyphens"
+    ]
+   },
+   "fids": [
+    "ddbef32e695d"
+   ],
+   "findings": [
+    "The English abbreviation “e.g.” is left in the middle of a Vietnamese sentence."
+   ],
+   "source": "Consecutive hyphens did not terminate a comment. “--” is not permitted inside a comment, but e.g. “- -” is.",
+   "original": "Các dấu gạch ngang liên tiếp không kết thúc một ghi chú. “--” không được phép chứa bên trong một ghi chú, nhưng e.g. “- -” được phép.",
+   "text": "Các dấu gạch ngang liên tiếp không kết thúc một ghi chú. “--” không được phép chứa bên trong một ghi chú, nhưng chẳng hạn “- -” được phép.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The English abbreviation \"e.g.\" was left untranslated; replaced with \"chẳng hạn\".",
+   "pontoon_pk": 12707301,
+   "posted_comment": {
+    "id": 35807,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-deep-tree",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-deep-tree"
+    ]
+   },
+   "fids": [
+    "3716f8fa1e66"
+   ],
+   "findings": [
+    "\"elements\" is rendered as \"yếu tố\" (factor) instead of the term \"phần tử\" used elsewhere in this file."
+   ],
+   "source": "The document tree is too deep. The tree will be flattened to be 513 elements deep.",
+   "original": "Cây tài liệu quá sâu. Cây được làm phẳng đến độ sâu 513 yếu tố.",
+   "text": "Cây tài liệu quá sâu. Cây được làm phẳng đến độ sâu 513 phần tử.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Yếu tố\" means \"factor\"; HTML elements are translated as \"phần tử\" elsewhere in this file.",
+   "pontoon_pk": 12707306,
+   "posted_comment": {
+    "id": 35812,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-eof-without-gt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-eof-without-gt"
+    ]
+   },
+   "fids": [
+    "ec42a7276493"
+   ],
+   "findings": [
+    "Straight double quotes instead of the locale's curly quotes."
+   ],
+   "source": "Saw end of file without the previous tag ending with “>”. Ignoring tag.",
+   "original": "Kết thúc tập tin trong khi thẻ trước đó không được kết thúc bởi \">\". Loại bỏ thẻ.",
+   "text": "Kết thúc tập tin trong khi thẻ trước đó không được kết thúc bởi “>”. Loại bỏ thẻ.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight quotes replaced with curly double quotes, as in the source and the locale convention.",
+   "pontoon_pk": 12707303,
+   "posted_comment": {
+    "id": 35809,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-no-space-between-doctype-public-keyword-and-quote",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-no-space-between-doctype-public-keyword-and-quote"
+    ]
+   },
+   "fids": [
+    "fb0b00d0c230"
+   ],
+   "findings": [
+    "Straight double quotes instead of the locale's curly quotes."
+   ],
+   "source": "No space between the doctype “PUBLIC” keyword and the quote.",
+   "original": "Không có khoảng trắng giữa từ khóa doctype \"PUBLIC\" và dấu nháy.",
+   "text": "Không có khoảng trắng giữa từ khóa doctype “PUBLIC” và dấu nháy.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight quotes replaced with curly double quotes, as in the source and the locale convention.",
+   "pontoon_pk": 12707305,
+   "posted_comment": {
+    "id": 35811,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-no-space-between-doctype-system-keyword-and-quote",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-no-space-between-doctype-system-keyword-and-quote"
+    ]
+   },
+   "fids": [
+    "ac78e6ef2c66"
+   ],
+   "findings": [
+    "Straight double quotes instead of the locale's curly quotes."
+   ],
+   "source": "No space between the doctype “SYSTEM” keyword and the quote.",
+   "original": "Không có khoảng trắng giữa từ khóa doctype \"SYSTEM\" và dấu nháy.",
+   "text": "Không có khoảng trắng giữa từ khóa doctype “SYSTEM” và dấu nháy.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight quotes replaced with curly double quotes, as in the source and the locale convention.",
+   "pontoon_pk": 12707304,
+   "posted_comment": {
+    "id": 35810,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-quirky-doctype",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-quirky-doctype"
+    ]
+   },
+   "fids": [
+    "2c53323a4b26"
+   ],
+   "findings": [
+    "\"Quirky\" is rendered as the insulting \"què quặt\" (crippled), which doesn't match the \"chế độ Quirks\" term in the verbose string."
+   ],
+   "source": "Quirky doctype. Expected “<!DOCTYPE html>”.",
+   "original": "Doctype què quặt. Lẽ ra nên là “<!DOCTYPE html>”.",
+   "text": "Doctype ở chế độ Quirks. Lẽ ra nên là “<!DOCTYPE html>”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Què quặt\" means \"crippled\" and is wrong here; \"Quirky\" refers to Quirks mode, called \"chế độ Quirks\" in the verbose string.",
+   "pontoon_pk": 12707307,
+   "posted_comment": {
+    "id": 35813,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-unquoted-attribute-equals",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-unquoted-attribute-equals"
+    ]
+   },
+   "fids": [
+    "4496c6219cc1"
+   ],
+   "findings": [
+    "The opening quote and the = sign are jumbled into the word “Ký tự”, so the text reads garbled."
+   ],
+   "source": "“=” in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.",
+   "original": "“=Ký tự \" xuất hiện trong thuộc tính unquoted. Nguyên nhân có thể: Hai hay nhiều thuộc tính được truyền cùng nhau hoặc một chuỗi truy vấn URL (URL query string) xuất hiện trong giá trị của một thuộc tính unquote.",
+   "text": "Ký tự “=” xuất hiện trong thuộc tính unquoted. Nguyên nhân có thể: Hai hay nhiều thuộc tính được truyền cùng nhau hoặc một chuỗi truy vấn URL (URL query string) xuất hiện trong giá trị của một thuộc tính unquote.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The opening quote, the \"=\" sign and \"Ký tự\" were jumbled; reordered to \"Ký tự “=” xuất hiện\".",
+   "pontoon_pk": 12707302,
+   "posted_comment": {
+    "id": 35808,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-name-expected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-name-expected"
+    ]
+   },
+   "fids": [
+    "66526ca31b16"
+   ],
+   "findings": [
+    "Uses straight single quotes where the source and the locale use curly ones."
+   ],
+   "source": "Expected identifier for attribute name but found ‘{ $snippet }’.",
+   "original": "Cần định danh cho tên thuộc tính nhưng lại thấy '{ $snippet }'.",
+   "text": "Cần định danh cho tên thuộc tính nhưng lại thấy ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ones, as in the source.",
+   "pontoon_pk": 12707315,
+   "posted_comment": {
+    "id": 35821,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-name-or-namespace-expected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-name-or-namespace-expected"
+    ]
+   },
+   "fids": [
+    "7a7fc07568f3"
+   ],
+   "findings": [
+    "Uses straight single quotes where the source and the locale use curly ones."
+   ],
+   "source": "Expected attribute name or namespace but found ‘{ $snippet }’.",
+   "original": "Cần tên thuộc tính hoặc namespace nhưng lại thấy '{ $snippet }'.",
+   "text": "Cần tên thuộc tính hoặc namespace nhưng lại thấy ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ones, as in the source.",
+   "pontoon_pk": 12707316,
+   "posted_comment": {
+    "id": 35822,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-selector-bad-value",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-selector-bad-value"
+    ]
+   },
+   "fids": [
+    "e90ba05164c3"
+   ],
+   "findings": [
+    "Uses straight single quotes where the source and the locale use curly ones."
+   ],
+   "source": "Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.",
+   "original": "Cần định danh hoặc chuỗi cho giá trị trong attribute selector nhưng lại thấy '{ $snippet }'.",
+   "text": "Cần định danh hoặc chuỗi cho giá trị trong attribute selector nhưng lại thấy ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
+   "pontoon_pk": 12707319,
+   "posted_comment": {
+    "id": 35825,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-selector-no-bar",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-selector-no-bar"
+    ]
+   },
+   "fids": [
+    "f8c9147e0992"
+   ],
+   "findings": [
+    "Uses straight single quotes where the source and the locale use curly ones."
+   ],
+   "source": "Expected ‘|’ but found ‘{ $snippet }’.",
+   "original": "Cần '|' nhưng lại thấy '{ $snippet }'.",
+   "text": "Cần ‘|’ nhưng lại thấy ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
+   "pontoon_pk": 12707317,
+   "posted_comment": {
+    "id": 35823,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CE",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-selector-unexpected-token",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-selector-unexpected-token"
+    ]
+   },
+   "fids": [
+    "d8b34c9e597b",
+    "fdebca6fdd10"
+   ],
+   "findings": [
+    "\"attribute selector\" is written in English word order, so it reads as \"attribute of a selector\".",
+    "Uses straight single quotes where the source and the locale use curly ones."
+   ],
+   "source": "Unexpected token in attribute selector: ‘{ $snippet }’.",
+   "original": "Dấu thừa trong thuộc tính selector: '{ $snippet }'.",
+   "text": "Dấu thừa trong selector thuộc tính: ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"thuộc tính selector\" reads as \"the selector's attribute\"; reordered to \"selector thuộc tính\" (attribute selector). Straight quotes also replaced with curly ‘ ’.",
+   "pontoon_pk": 12707318,
+   "posted_comment": {
+    "id": 35824,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CE",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-class-selector-not-identifier",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-class-selector-not-identifier"
+    ]
+   },
+   "fids": [
+    "b3a5876759b7",
+    "f49f1eb3c823"
+   ],
+   "findings": [
+    "\"class selector\" is written in English word order, so it reads as \"class of a selector\".",
+    "Uses straight single quotes where the source and the locale use curly ones."
+   ],
+   "source": "Expected identifier for class selector but found ‘{ $snippet }’.",
+   "original": "Cần định danh cho lớp selector nhưng lại thấy '{ $snippet }'.",
+   "text": "Cần định danh cho selector lớp nhưng lại thấy ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"lớp selector\" reads as \"class of a selector\"; reordered to \"selector lớp\" (class selector). Straight quotes also replaced with curly ‘ ’.",
+   "pontoon_pk": 12707312,
+   "posted_comment": {
+    "id": 35818,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-namespace-unexpected-token",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-namespace-unexpected-token"
+    ]
+   },
+   "fids": [
+    "9ad2a3beffbf"
+   ],
+   "findings": [
+    "Uses straight single quotes where the source and the locale use curly ones."
+   ],
+   "source": "Unexpected token within @namespace: ‘{ $snippet }’.",
+   "original": "Token lỗi trong @namespace: '{ $snippet }'.",
+   "text": "Token lỗi trong @namespace: ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
+   "pontoon_pk": 12707311,
+   "posted_comment": {
+    "id": 35817,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-selector-bad-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-selector-bad-name"
+    ]
+   },
+   "fids": [
+    "58f9ddfaddb3"
+   ],
+   "findings": [
+    "Uses straight single quotes where the source and the locale use curly ones."
+   ],
+   "source": "Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.",
+   "original": "Cần định danh cho pseudo-class hoặc pseudo-element nhưng lại thấy '{ $snippet }'.",
+   "text": "Cần định danh cho pseudo-class hoặc pseudo-element nhưng lại thấy ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
+   "pontoon_pk": 12707320,
+   "posted_comment": {
+    "id": 35826,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-type-selector-not-type",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-type-selector-not-type"
+    ]
+   },
+   "fids": [
+    "15b6f86fa0da"
+   ],
+   "findings": [
+    "Uses straight single quotes where the source and the locale use curly ones."
+   ],
+   "source": "Expected element name or ‘*’ but found ‘{ $snippet }’.",
+   "original": "Cần tên thành phần hoặc '*' nhưng lại thấy '{ $snippet }'.",
+   "text": "Cần tên thành phần hoặc ‘*’ nhưng lại thấy ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
+   "pontoon_pk": 12707313,
+   "posted_comment": {
+    "id": 35819,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-at-rule",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-at-rule"
+    ]
+   },
+   "fids": [
+    "46676ad2d93b"
+   ],
+   "findings": [
+    "Uses straight single quotes where the source and the locale use curly ones."
+   ],
+   "source": "Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.",
+   "original": "Không nhận dạng at-rule hoặc lỗi phân tích at-rule '{ $snippet }'.",
+   "text": "Không nhận dạng at-rule hoặc lỗi phân tích at-rule ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
+   "pontoon_pk": 12707310,
+   "posted_comment": {
+    "id": 35816,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-namespace-prefix",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-namespace-prefix"
+    ]
+   },
+   "fids": [
+    "46024cf73587"
+   ],
+   "findings": [
+    "Uses straight single quotes where the source and the locale use curly ones."
+   ],
+   "source": "Unknown namespace prefix ‘{ $snippet }’.",
+   "original": "Không rõ tiền tố namespace '{ $snippet }'.",
+   "text": "Không rõ tiền tố namespace ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
+   "pontoon_pk": 12707314,
+   "posted_comment": {
+    "id": 35820,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-property",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-property"
+    ]
+   },
+   "fids": [
+    "6cb99ae593f2"
+   ],
+   "findings": [
+    "Uses straight single quotes where the source and the locale use curly ones."
+   ],
+   "source": "Unknown property ‘{ $snippet }’.",
+   "original": "Không rõ thuộc tính '{ $snippet }'.",
+   "text": "Không rõ thuộc tính ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
+   "pontoon_pk": 12707308,
+   "posted_comment": {
+    "id": 35814,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-value-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-value-parsing-error"
+    ]
+   },
+   "fids": [
+    "b6d47cf9643d"
+   ],
+   "findings": [
+    "Uses straight single quotes where the source and the locale use curly ones."
+   ],
+   "source": "Error in parsing value for ‘{ $snippet }’.",
+   "original": "Lỗi trong khi phân tích giá trị cho '{ $snippet }'.",
+   "text": "Lỗi trong khi phân tích giá trị cho ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘ ’ quotes, matching the source and the locale's typographic quote convention.",
+   "pontoon_pk": 12707309,
+   "posted_comment": {
+    "id": 35815,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-attribute-parsing-error-no-tag",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-attribute-parsing-error-no-tag"
+    ]
+   },
+   "fids": [
+    "82cb0b9ecd44"
+   ],
+   "findings": [
+    "Straight single quotes are used where the source and the sibling string use curly quotes."
+   ],
+   "source": "Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.",
+   "original": "Lỗi phân tích giá trị '{ $value }' cho thuộc tính '{ $attribute }'. Thuộc tính bị bỏ qua.",
+   "text": "Lỗi phân tích giá trị ‘{ $value }’ cho thuộc tính ‘{ $attribute }’. Thuộc tính bị bỏ qua.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘ ’ quotes, matching the source and the sibling mathml-attribute-parsing-error string.",
+   "pontoon_pk": 12707321,
+   "posted_comment": {
+    "id": 35827,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SEC_ERROR_BAD_KEY",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SEC_ERROR_BAD_KEY"
+    ]
+   },
+   "fids": [
+    "0185f409170b"
+   ],
+   "findings": [
+    "\"Public key\" is rendered as \"khoá chung\" (shared key) instead of \"khóa công khai\", the term used elsewhere in this batch."
+   ],
+   "source": "Peer’s public key is invalid.",
+   "original": "Khoá chung của máy ngang hàng không đúng.",
+   "text": "Khoá công khai của máy ngang hàng không đúng.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Khoá chung\" reads as shared/common key; changed to \"khoá công khai\" (public key), as used in SSL_ERROR_WEAK_SERVER_CERT_KEY.",
+   "pontoon_pk": 12707327,
+   "posted_comment": {
+    "id": 35833,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SEC_ERROR_PKCS12_IMPORTING_CERT_CHAIN",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SEC_ERROR_PKCS12_IMPORTING_CERT_CHAIN"
+    ]
+   },
+   "fids": [
+    "8650fd3a7844"
+   ],
+   "findings": [
+    "\"certificate chain\" is left in English."
+   ],
+   "source": "Unable to import. Error attempting to import certificate chain.",
+   "original": "Không thể nhập. Lỗi khi cố nhập certificate chain.",
+   "text": "Không thể nhập. Lỗi khi cố nhập chuỗi chứng chỉ.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"certificate chain\" was left in English; translated as \"chuỗi chứng chỉ\", consistent with \"chứng chỉ\" used in this file.",
+   "pontoon_pk": 12707330,
+   "posted_comment": {
+    "id": 35836,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SEC_ERROR_PKCS12_UNABLE_TO_EXPORT_KEY",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SEC_ERROR_PKCS12_UNABLE_TO_EXPORT_KEY"
+    ]
+   },
+   "fids": [
+    "2221eedde6d6"
+   ],
+   "findings": [
+    "\"Private key\" is left in English."
+   ],
+   "source": "Unable to export. Private Key could not be located and exported.",
+   "original": "Không thể xuất. Private key không thể tìm thấy và xuất.",
+   "text": "Không thể xuất. Khóa riêng không thể tìm thấy và xuất.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Private key\" was left in English; translated as \"Khóa riêng\".",
+   "pontoon_pk": 12707331,
+   "posted_comment": {
+    "id": 35837,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SEC_ERROR_PKCS12_UNABLE_TO_IMPORT_KEY",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SEC_ERROR_PKCS12_UNABLE_TO_IMPORT_KEY"
+    ]
+   },
+   "fids": [
+    "384821d3033e"
+   ],
+   "findings": [
+    "\"private key\" is left in English."
+   ],
+   "source": "Unable to import. Error attempting to import private key.",
+   "original": "Không thể nhập. Lỗi khi cố nhập private key.",
+   "text": "Không thể nhập. Lỗi khi cố nhập khóa riêng.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"private key\" was left in English; translated as \"khóa riêng\".",
+   "pontoon_pk": 12707329,
+   "posted_comment": {
+    "id": 35835,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SSL_ERROR_CERT_KEA_MISMATCH",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SSL_ERROR_CERT_KEA_MISMATCH"
+    ]
+   },
+   "fids": [
+    "0ad555fb047e"
+   ],
+   "findings": [
+    "\"key exchange\" is translated as \"chuyển đổi khoá\" (key conversion) instead of \"trao đổi khóa\"."
+   ],
+   "source": "The certificate provided cannot be used with the selected key exchange algorithm.",
+   "original": "Chứng thực được cung cấp không thể được sử dụng với thuật toán chuyển đổi khoá lựa chọn.",
+   "text": "Chứng thực được cung cấp không thể được sử dụng với thuật toán trao đổi khoá lựa chọn.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"chuyển đổi khoá\" means key conversion; changed to \"trao đổi khoá\" (key exchange), the term used elsewhere in this file.",
+   "pontoon_pk": 12707325,
+   "posted_comment": {
+    "id": 35831,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SSL_ERROR_CIPHER_DISALLOWED_FOR_VERSION",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SSL_ERROR_CIPHER_DISALLOWED_FOR_VERSION"
+    ]
+   },
+   "fids": [
+    "50a028a7981c"
+   ],
+   "findings": [
+    "\"peer\" is left in English, unlike the rest of the file."
+   ],
+   "source": "SSL peer selected a cipher suite disallowed for the selected protocol version.",
+   "original": "SSL peer đã chọn một bộ mật mã không cho phép cho phiên bản giao thức được lựa chọn.",
+   "text": "Máy ngang hàng SSL đã chọn một bộ mật mã không cho phép cho phiên bản giao thức được lựa chọn.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"peer\" was left in English; translated as \"máy ngang hàng\", as elsewhere in this file.",
+   "pontoon_pk": 12707326,
+   "posted_comment": {
+    "id": 35832,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SSL_ERROR_EXPORT_ONLY_SERVER",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SSL_ERROR_EXPORT_ONLY_SERVER"
+    ]
+   },
+   "fids": [
+    "752d39ab1744"
+   ],
+   "findings": [
+    "\"Peer\" is left in English, although the locale translates it as \"máy ngang hàng\" elsewhere."
+   ],
+   "source": "Unable to communicate securely. Peer does not support high-grade encryption.",
+   "original": "Không thể giao tiếp một cách an toàn. Peer không hỗ trợ mã hóa cấp cao.",
+   "text": "Không thể giao tiếp một cách an toàn. Máy ngang hàng không hỗ trợ mã hóa cấp cao.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Peer\" was left in English; translated as \"máy ngang hàng\", as elsewhere in this file.",
+   "pontoon_pk": 12707322,
+   "posted_comment": {
+    "id": 35828,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SSL_ERROR_NO_SERVER_KEY_FOR_ALG",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SSL_ERROR_NO_SERVER_KEY_FOR_ALG"
+    ]
+   },
+   "fids": [
+    "f9288e816a7d"
+   ],
+   "findings": [
+    "\"key exchange\" is translated as \"chuyển đổi khoá\" (key conversion) instead of \"trao đổi khóa\"."
+   ],
+   "source": "Server has no key for the attempted key exchange algorithm.",
+   "original": "Máy chủ không có khóa để thực hiện thuật toán chuyển đổi khoá.",
+   "text": "Máy chủ không có khóa để thực hiện thuật toán trao đổi khóa.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"chuyển đổi khoá\" means key conversion; \"key exchange\" is \"trao đổi khóa\", as used in SSL_ERROR_DECRYPT_ERROR_ALERT in this file.",
+   "pontoon_pk": 12707324,
+   "posted_comment": {
+    "id": 35830,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SSL_ERROR_US_ONLY_SERVER",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SSL_ERROR_US_ONLY_SERVER"
+    ]
+   },
+   "fids": [
+    "57ce59f57180"
+   ],
+   "findings": [
+    "\"Peer\" is left in English, although the locale translates it as \"máy ngang hàng\" elsewhere."
+   ],
+   "source": "Unable to communicate securely. Peer requires high-grade encryption which is not supported.",
+   "original": "Không thể giao tiếp một cách an toàn. Peer yêu cầu mã hóa cao cấp mà không được hỗ trợ.",
+   "text": "Không thể giao tiếp một cách an toàn. Máy ngang hàng yêu cầu mã hóa cao cấp mà không được hỗ trợ.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Peer\" was left in English. This changes it to \"Máy ngang hàng\", the translation other strings in this file use.",
+   "pontoon_pk": 12707323,
+   "posted_comment": {
+    "id": 35829,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "XP_JAVA_CERT_NOT_EXISTS_ERROR",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "XP_JAVA_CERT_NOT_EXISTS_ERROR"
+    ]
+   },
+   "fids": [
+    "fb175dcc3a2c"
+   ],
+   "findings": [
+    "Certificate is rendered as \"chứng nhận\" instead of the file's term \"chứng chỉ\"."
+   ],
+   "source": "This principal doesn’t have a certificate",
+   "original": "Principal này không có chứng nhận",
+   "text": "Principal này không có chứng chỉ",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Every other string in this file uses \"chứng chỉ\" for certificate, not \"chứng nhận\".",
+   "pontoon_pk": 12707328,
+   "posted_comment": {
+    "id": 35834,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/pipnss.properties",
+   "string_id": "certErrorTrust_UnknownIssuer2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/pipnss.properties",
+    "key": [
+     "certErrorTrust_UnknownIssuer2"
+    ]
+   },
+   "fids": [
+    "4ad5e16789c9"
+   ],
+   "findings": [
+    "\"Certificate\" is rendered as \"chứng thực\" (\"authentication\") instead of \"chứng chỉ\", which the surrounding error strings use."
+   ],
+   "source": "The server might not be sending the appropriate intermediate certificates.",
+   "original": "Máy chủ có thể không gửi các chứng thực trung gian thích hợp.",
+   "text": "Máy chủ có thể không gửi các chứng chỉ trung gian thích hợp.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"chứng thực\" means authentication. The other certErrorTrust strings use \"chứng chỉ\" for certificate.",
+   "pontoon_pk": 12707332,
+   "posted_comment": {
+    "id": 35838,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/pipnss.properties",
+   "string_id": "certErrorTrust_UnknownIssuer3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/pipnss.properties",
+    "key": [
+     "certErrorTrust_UnknownIssuer3"
+    ]
+   },
+   "fids": [
+    "30ea9feafc77"
+   ],
+   "findings": [
+    "\"Root certificate\" is rendered as \"chứng thực gốc\" instead of \"chứng chỉ gốc\", which doesn't match the other strings on the page."
+   ],
+   "source": "An additional root certificate may need to be imported.",
+   "original": "Có thể phải bổ sung một chứng thực gốc.",
+   "text": "Có thể phải bổ sung một chứng chỉ gốc.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"chứng thực\" means authentication. The other certErrorTrust strings use \"chứng chỉ\" for certificate.",
+   "pontoon_pk": 12707333,
+   "posted_comment": {
+    "id": 35839,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/certManager.ftl",
+   "string_id": "certmgr-ca",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/certManager.ftl",
+    "key": [
+     "certmgr-ca"
+    ]
+   },
+   "fids": [
+    "fcadf9357605"
+   ],
+   "findings": [
+    "\"chứng thực\" (authentication) is used for \"certificates\" and \"certificate authorities\", which clashes with \"chứng chỉ\"."
+   ],
+   "source": "You have certificates on file that identify these certificate authorities",
+   "original": "Bạn có những tập tin chứng thực để nhận biết các nhà thẩm định chứng thực này",
+   "text": "Bạn có những tập tin chứng chỉ để nhận biết các nhà thẩm định chứng chỉ này",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"chứng thực\" means authentication. The Certificate Manager uses \"chứng chỉ\" for certificate (e.g. \"chứng chỉ CA\"), so both occurrences are changed.",
+   "pontoon_pk": 12707336,
+   "posted_comment": {
+    "id": 35842,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/certManager.ftl",
+   "string_id": "certmgr-mine",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/certManager.ftl",
+    "key": [
+     "certmgr-mine"
+    ]
+   },
+   "fids": [
+    "af202ebab1bc"
+   ],
+   "findings": [
+    "\"chứng thực\" (authentication) is used for \"certificates\", which clashes with \"chứng chỉ\" used elsewhere on the screen."
+   ],
+   "source": "You have certificates from these organizations that identify you",
+   "original": "Bạn có các chứng thực từ các tổ chức để nhận biết bạn",
+   "text": "Bạn có các chứng chỉ từ các tổ chức để nhận biết bạn",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Certificate Manager uses \"chứng chỉ\" for certificate (certmgr-title, certmgr-tab-mine) and \"chứng thực\" for authentication.",
+   "pontoon_pk": 12707334,
+   "posted_comment": {
+    "id": 35840,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/certManager.ftl",
+   "string_id": "certmgr-people",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/certManager.ftl",
+    "key": [
+     "certmgr-people"
+    ]
+   },
+   "fids": [
+    "bbfeb51aa773"
+   ],
+   "findings": [
+    "\"chứng thực\" (authentication) is used for \"certificates\", which clashes with \"chứng chỉ\"."
+   ],
+   "source": "You have certificates on file that identify these people",
+   "original": "Bạn có các tập tin chứng thực để nhận biết những người này",
+   "text": "Bạn có các tập tin chứng chỉ để nhận biết những người này",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"chứng thực\" means authentication. The Certificate Manager uses \"chứng chỉ\" for certificate.",
+   "pontoon_pk": 12707335,
+   "posted_comment": {
+    "id": 35841,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/certManager.ftl",
+   "string_id": "delete-email-cert-impact",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/certManager.ftl",
+    "key": [
+     "delete-email-cert-impact"
+    ]
+   },
+   "fids": [
+    "1feed28d68f2"
+   ],
+   "findings": [
+    "'Encrypted' is rendered with the non-standard 'mật hóa' instead of 'mã hóa', and 'e-mail' is mixed with 'email' in the same string."
+   ],
+   "source": "If you delete a person’s e-mail certificate, you will no longer be able to send encrypted e-mail to that person.",
+   "original": "Nếu bạn xóa chứng chỉ email của một người, bạn sẽ không thể gửi e-mail mật hóa tới người đó được nữa.",
+   "text": "Nếu bạn xóa chứng chỉ email của một người, bạn sẽ không thể gửi email mã hóa tới người đó được nữa.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"mật hóa\" is non-standard; the usual word for encrypted is \"mã hóa\". The edit also writes \"email\" to match the spelling earlier in the sentence.",
+   "pontoon_pk": 12707337,
+   "posted_comment": {
+    "id": 35844,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/certManager.ftl",
+   "string_id": "exception-mgr-cert-location-download",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/certManager.ftl",
+    "key": [
+     "exception-mgr-cert-location-download"
+    ]
+   },
+   "fids": [
+    "19ec3200168b"
+   ],
+   "findings": [
+    "'Certificate' is rendered 'chứng nhận' here but 'chứng chỉ' everywhere else in this surface."
+   ],
+   "source": "accesskey: G\nlabel: Get Certificate",
+   "original": "G",
+   "text": "G",
+   "full_original": ".accesskey = G\n.label = Nhận chứng nhận",
+   "full_text": ".accesskey = G\n.label = Nhận chứng chỉ",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "certManager.ftl uses \"chứng chỉ\" for certificate everywhere else, not \"chứng nhận\".",
+   "pontoon_pk": 6214600,
+   "posted_comment": {
+    "id": 35843,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/deviceManager.ftl",
+   "string_id": "add-module-failure",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/deviceManager.ftl",
+    "key": [
+     "add-module-failure"
+    ]
+   },
+   "fids": [
+    "7fc5328a075b"
+   ],
+   "findings": [
+    "\"module\" was left in English, while the same file uses \"mô-đun\" elsewhere."
+   ],
+   "source": "Unable to add module",
+   "original": "Không thể thêm module",
+   "text": "Không thể thêm mô-đun",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"module\" was left in English; other strings in this file (e.g. devinfo-modname) use \"mô-đun\".",
+   "pontoon_pk": 12707340,
+   "posted_comment": {
+    "id": 35847,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/deviceManager.ftl",
+   "string_id": "del-module-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/deviceManager.ftl",
+    "key": [
+     "del-module-error"
+    ]
+   },
+   "fids": [
+    "b919e3415fa2"
+   ],
+   "findings": [
+    "\"module\" was left in English, while the same file uses \"mô-đun\" elsewhere."
+   ],
+   "source": "Unable to delete module",
+   "original": "Không thể xóa module",
+   "text": "Không thể xóa mô-đun",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"module\" was left in English; other strings in this file use \"mô-đun\".",
+   "pontoon_pk": 12707342,
+   "posted_comment": {
+    "id": 35849,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/deviceManager.ftl",
+   "string_id": "del-module-warning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/deviceManager.ftl",
+    "key": [
+     "del-module-warning"
+    ]
+   },
+   "fids": [
+    "febc75d77fa5"
+   ],
+   "findings": [
+    "\"module\" was left in English, while the same file uses \"mô-đun\" elsewhere."
+   ],
+   "source": "Are you sure you want to delete this security module?",
+   "original": "Bạn có chắc muốn xóa module bảo mật này không?",
+   "text": "Bạn có chắc muốn xóa mô-đun bảo mật này không?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"module\" was left in English; other strings in this file use \"mô-đun\".",
+   "pontoon_pk": 12707341,
+   "posted_comment": {
+    "id": 35848,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/deviceManager.ftl",
+   "string_id": "load-device-info",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/deviceManager.ftl",
+    "key": [
+     "load-device-info"
+    ]
+   },
+   "fids": [
+    "4896d2c1f794"
+   ],
+   "findings": [
+    "\"module\" is left in English, but the same dialog uses \"mô-đun\"."
+   ],
+   "source": "Enter the information for the module you want to add.",
+   "original": "Nhập thông tin cho module bạn muốn thêm.",
+   "text": "Nhập thông tin cho mô-đun bạn muốn thêm.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"module\" was left in English; sibling strings such as load-device-modname use \"mô-đun\".",
+   "pontoon_pk": 12707338,
+   "posted_comment": {
+    "id": 35845,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/deviceManager.ftl",
+   "string_id": "load-device-modname-default",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/deviceManager.ftl",
+    "key": [
+     "load-device-modname-default"
+    ]
+   },
+   "fids": [
+    "fc19d69c6542"
+   ],
+   "findings": [
+    "\"Module\" is left in English, but the same dialog uses \"mô-đun\"."
+   ],
+   "source": "value: New PKCS#11 Module",
+   "original": "Module PKCS#11 Mới",
+   "text": "Mô-đun PKCS#11 Mới",
+   "full_original": ".value = Module PKCS#11 Mới",
+   "full_text": ".value = Mô-đun PKCS#11 Mới",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Module\" was left in English; the same dialog uses \"Tên mô-đun\" and \"Tên tập tin mô-đun\".",
+   "pontoon_pk": 12707339,
+   "posted_comment": {
+    "id": 35846,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/crashreporter/crashreporter.ftl",
+   "string_id": "crashreporter-comment-prompt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/crashreporter/crashreporter.ftl",
+    "key": [
+     "crashreporter-comment-prompt"
+    ]
+   },
+   "fids": [
+    "9e88b9e6becf"
+   ],
+   "findings": [
+    "Spelling error: 'sễ' should be 'sẽ'"
+   ],
+   "source": "Add a comment (comments are publicly visible)",
+   "original": "Thêm bình luận (bình luận sễ được hiển thị công khai)",
+   "text": "Thêm bình luận (bình luận sẽ được hiển thị công khai)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling: \"sễ\" has the wrong tone mark; corrected to \"sẽ\".",
+   "pontoon_pk": 12707343,
+   "posted_comment": {
+    "id": 35850,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebauthn.ftl",
+   "string_id": "about-webauthn-info-subsection-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebauthn.ftl",
+    "key": [
+     "about-webauthn-info-subsection-title"
+    ]
+   },
+   "fids": [
+    "a799ef3c551f"
+   ],
+   "findings": [
+    "'Authenticator info' is rendered with the same term the page uses for 'credentials'."
+   ],
+   "source": "Authenticator info",
+   "original": "Thông tin xác thực",
+   "text": "Thông tin trình xác thực",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Thông tin xác thực\" is the page's term for credentials (about-webauthn-credential-list-subsection-title); this heading is about the authenticator, so \"trình xác thực\" is used.",
+   "pontoon_pk": 12707344,
+   "posted_comment": {
+    "id": 35851,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebauthn.ftl",
+   "string_id": "about-webauthn-logging-scope-note",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebauthn.ftl",
+    "key": [
+     "about-webauthn-logging-scope-note"
+    ]
+   },
+   "fids": [
+    "5e9e7bbddceb"
+   ],
+   "findings": [
+    "The English word \"native\" is left untranslated in the middle of the Vietnamese sentence."
+   ],
+   "source": "This only logs requests to the native CTAP implementation of { -brand-short-name }. It does not log requests to platform WebAuthn APIs or browser extensions.",
+   "original": "Chức năng này chỉ ghi nhật ký các yêu cầu đến triển khai CTAP native của { -brand-short-name }. Nó không ghi nhật ký các yêu cầu đến API WebAuthn của nền tảng hoặc các tiện ích mở rộng trình duyệt.",
+   "text": "Chức năng này chỉ ghi nhật ký các yêu cầu đến triển khai CTAP gốc của { -brand-short-name }. Nó không ghi nhật ký các yêu cầu đến API WebAuthn của nền tảng hoặc các tiện ích mở rộng trình duyệt.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The English word \"native\" was left untranslated; replaced with \"gốc\".",
+   "pontoon_pk": 12707345,
+   "posted_comment": {
+    "id": 35852,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-local-sdp-heading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-local-sdp-heading"
+    ]
+   },
+   "fids": [
+    "de1faae542db"
+   ],
+   "findings": [
+    "'Local' is rendered as 'nội bộ' (internal) in the SDP headings, but as 'Cục bộ' elsewhere on the same page."
+   ],
+   "source": "Local SDP",
+   "original": "SDP nội bộ",
+   "text": "SDP cục bộ",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"nội bộ\" means internal; the same page uses \"Cục bộ\" for local (about-webrtc-type-local).",
+   "pontoon_pk": 12707346,
+   "posted_comment": {
+    "id": 35853,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/config.ftl",
+   "string_id": "about-config-search-input1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/config.ftl",
+    "key": [
+     "about-config-search-input1"
+    ]
+   },
+   "fids": [
+    "a0990f141f77"
+   ],
+   "findings": [
+    "'preference' is rendered as 'tùy chỉnh', which this file uses for 'custom'. The placeholder reads as 'search custom name'."
+   ],
+   "source": "placeholder: Search preference name",
+   "original": "Tìm kiếm tên tùy chỉnh",
+   "text": "Tìm kiếm tên tùy chọn",
+   "full_original": ".placeholder = Tìm kiếm tên tùy chỉnh",
+   "full_text": ".placeholder = Tìm kiếm tên tùy chọn",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"tùy chỉnh\" means custom in this file (about-config-pref-accessible-value-custom); preference is \"tùy chọn\".",
+   "pontoon_pk": 8025661,
+   "posted_comment": {
+    "id": 35854,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/contextual-identity.ftl",
+   "string_id": "user-context-color-violet",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/contextual-identity.ftl",
+    "key": [
+     "user-context-color-violet"
+    ]
+   },
+   "fids": [
+    "e23a0516e4c3"
+   ],
+   "findings": [
+    "Violet and Purple have the same label, so the two swatches look identical"
+   ],
+   "source": "label: Violet",
+   "original": "Tím",
+   "text": "Tím hồng",
+   "full_original": ".label = Tím",
+   "full_text": ".label = Tím hồng",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Violet has the same label 'Tím' as Purple, so the two colours look identical in the picker. Changed it to 'Tím hồng' to tell them apart.",
+   "pontoon_pk": 12707347,
+   "posted_comment": {
+    "id": 35855,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/createProfileWizard.ftl",
+   "string_id": "create-profile-name-invalid-character",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/createProfileWizard.ftl",
+    "key": [
+     "create-profile-name-invalid-character"
+    ]
+   },
+   "fids": [
+    "21970c6b0c3d"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of the locale's curly quotes."
+   ],
+   "source": "The character “{ $character }” is not allowed in profile names. Please choose a different name.",
+   "original": "Kí tự \"{ $character }\" không được phép dùng trong tên hồ sơ. Vui lòng chọn một tên khác.",
+   "text": "Kí tự “{ $character }” không được phép dùng trong tên hồ sơ. Vui lòng chọn một tên khác.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight double quotes around the character to curly quotes, matching the source and the usual vi style.",
+   "pontoon_pk": 12707348,
+   "posted_comment": {
+    "id": 35856,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/extensionPermissions.ftl",
+   "string_id": "webext-perms-description-tabHide",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/extensionPermissions.ftl",
+    "key": [
+     "webext-perms-description-tabHide"
+    ]
+   },
+   "fids": [
+    "9405f87e0820"
+   ],
+   "findings": [
+    "Spelling error: 'hiển thỉ' should be 'hiển thị'"
+   ],
+   "source": "Hide and show browser tabs",
+   "original": "Ẩn và hiển thỉ các thẻ trình duyệt",
+   "text": "Ẩn và hiển thị các thẻ trình duyệt",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling fix: 'hiển thỉ' should be 'hiển thị'.",
+   "pontoon_pk": 12707349,
+   "posted_comment": {
+    "id": 35857,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-delete-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-delete-message"
+    ]
+   },
+   "fids": [
+    "7c2e18ed9e03"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "Deleting a profile will remove the profile from the list of available profiles and cannot be undone.\nYou may also choose to delete the profile data files, including your settings, certificates and other user-related data. This option will delete the folder “{ $path }” and cannot be undone.\nWould you like to delete the profile data files?",
+   "original": "Xóa một hồ sơ cũng sẽ gỡ bỏ nó ra khỏi danh sách các hồ sơ hiện tại, và không thể hoàn tác được.\nBạn có thể chọn xóa dữ liệu của hồ sơ, bao gồm thiết lập, chứng chỉ và các dữ liệu người dùng khác. Tùy chọn này sẽ xóa thư mục \"{ $path }\", và không thể hoàn tác được.\nBạn có muốn xóa các tập tin dữ liệu của hồ sơ không?",
+   "text": "Xóa một hồ sơ cũng sẽ gỡ bỏ nó ra khỏi danh sách các hồ sơ hiện tại, và không thể hoàn tác được.\nBạn có thể chọn xóa dữ liệu của hồ sơ, bao gồm thiết lập, chứng chỉ và các dữ liệu người dùng khác. Tùy chọn này sẽ xóa thư mục “{ $path }”, và không thể hoàn tác được.\nBạn có muốn xóa các tập tin dữ liệu của hồ sơ không?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight double quotes around the folder path to curly quotes, matching the source and the usual vi style.",
+   "pontoon_pk": 12707352,
+   "posted_comment": {
+    "id": 35860,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-invalid-name-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-invalid-name-message"
+    ]
+   },
+   "fids": [
+    "7872442b03c0"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "The profile name “{ $name }” is not allowed.",
+   "original": "Không được phép đặt tên hồ sơ là \"{ $name }\".",
+   "text": "Không được phép đặt tên hồ sơ là “{ $name }”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight double quotes around the name to curly quotes, matching the source and the usual vi style.",
+   "pontoon_pk": 12707351,
+   "posted_comment": {
+    "id": 35859,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-rename-prompt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-rename-prompt"
+    ]
+   },
+   "fids": [
+    "dd9150e9e5c4"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "Rename the profile “{ $name }” to:",
+   "original": "Đổi tên hồ sơ \"{ $name }\" thành:",
+   "text": "Đổi tên hồ sơ “{ $name }” thành:",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight double quotes around the name to curly quotes, matching the source and the usual vi style.",
+   "pontoon_pk": 12707350,
+   "posted_comment": {
+    "id": 35858,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/profileStartup.ftl",
+   "string_id": "profile-locked-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileStartup.ftl",
+    "key": [
+     "profile-locked-message"
+    ]
+   },
+   "fids": [
+    "75efc8c89ccd"
+   ],
+   "findings": [
+    "'Profile' is translated as 'cấu hình' (configuration) instead of the locale's term 'hồ sơ'."
+   ],
+   "source": "{$sel_1 ->} [macos] A copy of { -brand-product-name } is already open. Only one copy of { -brand-product-name } can be open at a time. [other] { -brand-product-name } is already running, but is not responding. To use { -brand-product-name }, you must first close the existing { -brand-product-name } process, restart your device, or use a different profile.",
+   "original": "{ -brand-product-name } đang chạy, nhưng không phản hồi. Để sử dụng { -brand-product-name }, trước tiên bạn phải đóng tiến trình { -brand-product-name } hiện có, khởi động lại thiết bị của bạn hoặc sử dụng cấu hình khác.",
+   "text": "{ -brand-product-name } đang chạy, nhưng không phản hồi. Để sử dụng { -brand-product-name }, trước tiên bạn phải đóng tiến trình { -brand-product-name } hiện có, khởi động lại thiết bị của bạn hoặc sử dụng hồ sơ khác.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Profile' was translated as 'cấu hình' (configuration). Changed it to 'hồ sơ', the term used for profile in the other profile strings.",
+   "pontoon_pk": 12707353,
+   "posted_comment": {
+    "id": 35861,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/videocontrols.ftl",
+   "string_id": "videocontrols-error-no-source",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/videocontrols.ftl",
+    "key": [
+     "videocontrols-error-no-source"
+    ]
+   },
+   "fids": [
+    "d1cc5b29da64"
+   ],
+   "findings": [
+    "Spelling error: 'định đạng' should be 'định dạng'"
+   ],
+   "source": "No video with supported format and MIME type found.",
+   "original": "Không có video với định đạng được hỗ trợ.",
+   "text": "Không có video với định dạng được hỗ trợ.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling fix: 'định đạng' should be 'định dạng'.",
+   "pontoon_pk": 12707354,
+   "posted_comment": {
+    "id": 35862,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "sec-error-expired-issuer-certificate",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "sec-error-expired-issuer-certificate"
+    ]
+   },
+   "fids": [
+    "d6431a7a8ffa"
+   ],
+   "findings": [
+    "Spelling error: 'Chúng nhận' should be 'Chứng nhận'"
+   ],
+   "source": "The certificate issuer’s certificate has expired. Check your system date and time.",
+   "original": "Chúng nhận của nhà cung cấp đã quá thời hạn. Vui lòng kiểm tra lại ngày giờ hệ thống của bạn.",
+   "text": "Chứng nhận của nhà cung cấp đã quá thời hạn. Vui lòng kiểm tra lại ngày giờ hệ thống của bạn.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: 'Chúng nhận' should be 'Chứng nhận' (certificate).",
+   "pontoon_pk": 12707357,
+   "posted_comment": {
+    "id": 35865,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "ssl-error-decompression-failure-alert",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "ssl-error-decompression-failure-alert"
+    ]
+   },
+   "fids": [
+    "1b9284de855d"
+   ],
+   "findings": [
+    "'SSL' is misspelled as 'SLL'"
+   ],
+   "source": "SSL peer was unable to successfully decompress an SSL record it received.",
+   "original": "SSL máy ngang hàng không thể giải nén thành công một hồ sơ SLL nhận được.",
+   "text": "SSL máy ngang hàng không thể giải nén thành công một hồ sơ SSL nhận được.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: 'SLL' should be 'SSL', as in the source.",
+   "pontoon_pk": 12707356,
+   "posted_comment": {
+    "id": 35864,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "ssl-error-rx-malformed-handshake",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "ssl-error-rx-malformed-handshake"
+    ]
+   },
+   "fids": [
+    "4d446a6f33ae"
+   ],
+   "findings": [
+    "Misspelled protocol term 'Handhshake'"
+   ],
+   "source": "SSL received a malformed Handshake record.",
+   "original": "SSL nhận một hồ sơ Handhshake có lỗi.",
+   "text": "SSL nhận một hồ sơ Handshake có lỗi.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: 'Handhshake' should be 'Handshake', as in the source.",
+   "pontoon_pk": 12707355,
+   "posted_comment": {
+    "id": 35863,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

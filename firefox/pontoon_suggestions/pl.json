@@ -31,6 +31,138 @@
    "pontoon_url": "https://pontoon.mozilla.org/pl/firefox/browser/browser/newtab/newtab.ftl/?string=200073",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-media-query-unexpected-token",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-media-query-unexpected-token"
+    ]
+   },
+   "fids": [
+    "a264ec22ec84"
+   ],
+   "findings": [
+    "\"Token\" is rendered as \"wartość\" (value), which differs from the rest of the file and changes the meaning."
+   ],
+   "source": "Unexpected token ‘{ $snippet }’ in media list.",
+   "original": "Nieoczekiwana wartość „{ $snippet }” na liście mediów.",
+   "text": "Nieoczekiwany token „{ $snippet }” na liście mediów.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Wartość' means 'value', but the source refers to a parser token. Changed to 'Nieoczekiwany token', which matches the other unexpected-token messages in this file.",
+   "pontoon_pk": 12706633,
+   "posted_comment": {
+    "id": 35290,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-compositor-animation-warning-content-too-large",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-compositor-animation-warning-content-too-large"
+    ]
+   },
+   "fids": [
+    "9f86d7252ff1"
+   ],
+   "findings": [
+    "Closing quotation mark is “ (U+201C) instead of ” (U+201D)."
+   ],
+   "source": "Animation cannot be run on the compositor because the frame size ({ $frameWidth }, { $frameHeight }) is too large relative to the viewport (larger than ({ $viewportLimitWidth }, { $viewportLimitHeight })) or larger than the maximum allowed value ({ $absoluteLimitWidth }, { $absoluteLimitHeight })",
+   "original": "Animacja nie może zostać uruchomiona w kompozytorze, ponieważ rozmiar ramki ({ NUMBER($frameWidth, useGrouping: \"false\") }, { NUMBER($frameHeight, useGrouping: \"false\") }) jest zbyt duży w odniesieniu do „viewport“ (większy od { NUMBER($viewportLimitWidth, useGrouping: \"false\") }, { NUMBER($viewportLimitHeight, useGrouping: \"false\") }) lub przekracza największą dozwoloną wartość ({ NUMBER($absoluteLimitWidth, useGrouping: \"false\") }, { NUMBER($absoluteLimitHeight, useGrouping: \"false\") })",
+   "text": "Animacja nie może zostać uruchomiona w kompozytorze, ponieważ rozmiar ramki ({ NUMBER($frameWidth, useGrouping: \"false\") }, { NUMBER($frameHeight, useGrouping: \"false\") }) jest zbyt duży w odniesieniu do „viewport” (większy od { NUMBER($viewportLimitWidth, useGrouping: \"false\") }, { NUMBER($viewportLimitHeight, useGrouping: \"false\") }) lub przekracza największą dozwoloną wartość ({ NUMBER($absoluteLimitWidth, useGrouping: \"false\") }, { NUMBER($absoluteLimitHeight, useGrouping: \"false\") })",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The closing quote after 'viewport' was “ (U+201C). Replaced it with ” (U+201D) to match the Polish „…” style.",
+   "pontoon_pk": 12706632,
+   "posted_comment": {
+    "id": 35289,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-compositor-animation-warning-content-too-large-area",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-compositor-animation-warning-content-too-large-area"
+    ]
+   },
+   "fids": [
+    "d3b5210a3e4a"
+   ],
+   "findings": [
+    "Closing quotation mark is “ (U+201C) instead of ” (U+201D)."
+   ],
+   "source": "Animation cannot be run on the compositor because the area of the frame ({ $frameArea }) is too large relative to the viewport (larger than { $limitArea })",
+   "original": "Animacja nie może zostać uruchomiona w kompozytorze, ponieważ obszar ramki ({ NUMBER($frameArea, useGrouping: \"false\") }) jest zbyt duży w odniesieniu do „viewport“ (większy od { NUMBER($limitArea, useGrouping: \"false\") })",
+   "text": "Animacja nie może zostać uruchomiona w kompozytorze, ponieważ obszar ramki ({ NUMBER($frameArea, useGrouping: \"false\") }) jest zbyt duży w odniesieniu do „viewport” (większy od { NUMBER($limitArea, useGrouping: \"false\") })",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The closing quote after 'viewport' was “ (U+201C). Replaced it with ” (U+201D) to match the Polish „…” style.",
+   "pontoon_pk": 12706631,
+   "posted_comment": {
+    "id": 35288,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-is-printing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-is-printing"
+    ]
+   },
+   "fids": [
+    "6ca5b3817950"
+   ],
+   "findings": [
+    "Wrong comma before the single conjunction \"lub\"."
+   ],
+   "source": "The document cannot change while Printing or in Print Preview.",
+   "original": "Strona nie może zostać zmieniona podczas wydruku, lub kiedy włączony jest podgląd wydruku.",
+   "text": "Strona nie może zostać zmieniona podczas wydruku lub kiedy włączony jest podgląd wydruku.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Polish does not use a comma before a single 'lub', so the comma was removed.",
+   "pontoon_pk": 12706635,
+   "posted_comment": {
+    "id": 35291,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

@@ -16,3 +16,4 @@
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
 about-webrtc-consecutive-frames @ toolkit/toolkit/about/aboutWebrtc.ftl — pontoon-rejected (2026-11-30): rejected in Pontoon: DNfnigf7oVvQ9Lxoi8ZOKJWZClM: <p>képkocka is used for image frames, but this is in the context of networking</p>
+CONTEXT_OPTIONS @ browser/installer/custom.properties — auto-suggest (2026-12-23, string a7d2b2ab): unreliable finding: "$BrandShortName beállítása" is a plausible, common label for the settings entry; the suggested change is stylistic.
