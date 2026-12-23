@@ -11,8 +11,8 @@ worse than no checker.
 Needs local clones; it reads them and writes nothing.
 
     python firefox/tools/selftest.py \\
-        --l10n-dir ~/mozilla/git/firefox-l10n \\
-        --source-dir ~/mozilla/git/firefox-quarantine
+        --l10n-dir ~/mozilla-source/git/firefox-l10n \\
+        --source-dir ~/mozilla-source/git/firefox-quarantine
 """
 
 from __future__ import annotations
@@ -889,8 +889,8 @@ def run(l10n_dir, source_dir, project) -> int:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--project", default="firefox")
-    ap.add_argument("--l10n-dir", default="~/mozilla/git/firefox-l10n")
-    ap.add_argument("--source-dir", default="~/mozilla/git/firefox-quarantine")
+    ap.add_argument("--l10n-dir", default="~/mozilla-source/git/firefox-l10n")
+    ap.add_argument("--source-dir", default="~/mozilla-source/git/firefox-quarantine")
     args = ap.parse_args(argv)
     return run(
         os.path.expanduser(args.l10n_dir),

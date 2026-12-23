@@ -26,9 +26,11 @@ import selftest_lib  # noqa: E402
 
 # Real defects in the repository, by (locale, check, string id).
 MUST_FIND = [
-    # The Czech strings drop a placeholder the source passes -- from every
-    # category, so the count never reaches the user.
-    ("cs", "placeholders", "recently_closed_tab"),
+    # Quotes “Älä käännä koskaan tätä sivustoa”; the menu item it names reads
+    # “Älä koskaan käännä sivustoa”.
+    ("fi", "ui_references", "never_translate_site_header_preference"),
+    # Straight quotes where the source, and most of the locale, has curly ones.
+    ("es-ES", "typography", "add_login_hostname_invalid_text_3"),
 ]
 
 # Defects these checks caught that have since been fixed upstream. Kept
@@ -40,6 +42,9 @@ FIXED_UPSTREAM = [
     # a model finding: the pair is re-derived every run, which is what let
     # fixing the *button* close it.
     ("it", "ui_references", "mozac_browser_errorpages_offline_message"),
+    # Read "Jeden panel" for "%d tab" until 2026-12-01. No locale has a
+    # `placeholders` defect since, so `run` pins that check on this text.
+    ("cs", "placeholders", "recently_closed_tab"),
 ]
 
 # Locales and checks that must produce nothing.
@@ -121,6 +126,29 @@ def run(l10n_dir, project) -> int:
     check(_unescaped(r"Don\'t") is None, "an escaped apostrophe is accepted")
     check(_unescaped('"Don\'t"') is None, "a fully quoted value is accepted")
     check(_unescaped("<![CDATA[Don't]]>") is None, "CDATA content is left alone")
+
+    suite.section("Placeholders, on the Czech string fixed upstream")
+    import tempfile
+
+    import parse
+    from common_checks import check_placeholders
+
+    def _strings(text):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "strings.xml")
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write('<?xml version="1.0" encoding="utf-8"?>\n<resources>\n'
+                         f'  <string name="recently_closed_tab">{text}</string>\n'
+                         '</resources>\n')
+            return {m.key: m for m in parse.parse_file(path, "strings.xml")}
+
+    def _placeholders(text):
+        return [f.string_id for f in check_placeholders("cs", _strings(text), _strings("%d tab"))]
+
+    check(_placeholders("Jeden panel") == ["recently_closed_tab"],
+          "a dropped placeholder is caught")
+    check(_placeholders("%s panel") == ["recently_closed_tab"], "so is a retyped one")
+    check(_placeholders("%d panel") == [], "and the fixed text is accepted")
 
     suite.section("Cross-string UI references")
     from common_checks import _is_label, _nearest

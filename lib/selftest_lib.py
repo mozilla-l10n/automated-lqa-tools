@@ -17,6 +17,9 @@ of them to quietly start meaning something else.
 
 from __future__ import annotations
 
+import os
+import sys
+
 import conventions
 import layout
 
@@ -54,6 +57,11 @@ def load_results(project, checks, l10n_dir, source_dir, locales) -> dict:
     is the expensive part, so it happens once per locale rather than once per
     assertion.
     """
+    # An absent clone parses as an empty tree, and every assertion then fails
+    # as if the checks were broken.
+    for flag, path in (("--l10n-dir", l10n_dir), ("--source-dir", source_dir)):
+        if not os.path.isdir(path):
+            sys.exit(f"no clone at {path}; pass {flag}")
     results = {}
     for locale in sorted(set(locales)):
         trees = layout.load(project, locale, l10n_dir, source_dir)

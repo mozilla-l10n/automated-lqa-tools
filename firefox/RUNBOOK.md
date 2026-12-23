@@ -37,8 +37,8 @@ You need two directory trees with **matching relative paths**:
 - **`REF`** — the **en-US reference** with the same layout. In the `firefox-l10n` world this is the *source-strings* repo (the "quarantine"/source export), NOT en-US inside the l10n repo.
 
 ```bash
-export L10N=~/mozilla/git/firefox-l10n/<locale>       # e.g. .../de, .../es-MX
-export REF=~/mozilla/git/firefox-quarantine           # en-US source, same relative paths
+export L10N=~/mozilla-source/git/firefox-l10n/<locale>       # e.g. .../de, .../es-MX
+export REF=~/mozilla-source/git/firefox-quarantine           # en-US source, same relative paths
 ```
 
 **Different repo / project?** The only hard requirement is that `REF` mirrors `L10N`'s relative `.ftl` paths.

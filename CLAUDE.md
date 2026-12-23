@@ -13,7 +13,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 # deterministic checks only, writes nothing — always safe, always start here
 .venv/bin/python lib/run.py --project firefox --locale it --no-llm --dry-run \
-    --l10n-dir ~/mozilla/git/firefox-l10n --source-dir ~/mozilla/git/firefox-quarantine
+    --l10n-dir ~/mozilla-source/git/firefox-l10n --source-dir ~/mozilla-source/git/firefox-quarantine
 
 # a real run
 # keys in secrets.env (copy secrets.env-dist), or export them
