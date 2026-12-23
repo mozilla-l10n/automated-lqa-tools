@@ -1165,6 +1165,3823 @@
    "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox/toolkit/toolkit/pdfviewer/viewer.ftl/?string=286327",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "C",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-form-condition",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-form-condition"
+    ]
+   },
+   "fids": [
+    "2b23f6123948"
+   ],
+   "findings": [
+    "Compound split: the product name plus \"hörlurar\" needs a hyphen."
+   ],
+   "source": "description: Describe in detail the change you want to watch for.\nlabel: Notify me when\nplaceholder: Examples:\nNew JBL Tune 670NC headphones under $50 (not refurbished).\nLasagna recipe appears on blog home.",
+   "original": "Beskriv i detalj förändringen du vill bevaka.",
+   "text": "Beskriv i detalj förändringen du vill bevaka.",
+   "full_original": ".description = Beskriv i detalj förändringen du vill bevaka.\n.label = Meddela mig när\n.placeholder = Exempel: Nya JBL Tune 670NC hörlurar för under $50 (ej renoverade). Recept för lasagne visas på bloggens hemsida.",
+   "full_text": ".description = Beskriv i detalj förändringen du vill bevaka.\n.label = Meddela mig när\n.placeholder = Exempel: Nya JBL Tune 670NC-hörlurar för under $50 (ej renoverade). Recept för lasagne visas på bloggens hemsida.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The product name and \"hörlurar\" were written as two separate words. Swedish joins them into one compound with a hyphen: \"670NC-hörlurar\".",
+   "pontoon_pk": 12706909,
+   "posted_comment": {
+    "id": 35548,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-notification-created-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-notification-created-body"
+    ]
+   },
+   "fids": [
+    "8e27c1fe352f"
+   ],
+   "findings": [
+    "\"match\" used for a found result, while the rest of the feature uses \"matchning\"."
+   ],
+   "source": "{$extraCount ->} [one] Now watching { $site } and { $extraCount } other page. You’ll get a notification like this one when there’s a match. [other] Now watching { $site } and { $extraCount } other pages. You’ll get a notification like this one when there’s a match.",
+   "original": "Bevakar nu { $site } och { $extraCount } andra sidor. Du får ett meddelande som det här när det finns en match.",
+   "text": "Bevakar nu { $site } och { $extraCount } andra sidor. Du får ett meddelande som det här när det finns en matchning.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other match notification strings use \"matchning\", while \"match\" in Swedish usually means a sports match. I changed it in both plural variants.",
+   "pontoon_pk": 12706908,
+   "posted_comment": {
+    "id": 35547,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-notification-created-single-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-notification-created-single-body"
+    ]
+   },
+   "fids": [
+    "6e8b8481fb2b"
+   ],
+   "findings": [
+    "\"match\" used for a found result, while the rest of the feature uses \"matchning\"."
+   ],
+   "source": "Now watching { $site }. You’ll get a notification like this one when there’s a match.",
+   "original": "Bevakar { $site }. Du får ett meddelande som det här när det finns en match.",
+   "text": "Bevakar { $site }. Du får ett meddelande som det här när det finns en matchning.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The neighbouring notifications use \"matchning\" for this sense of \"match\", while \"match\" in Swedish usually means a sports match.",
+   "pontoon_pk": 12706907,
+   "posted_comment": {
+    "id": 35546,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/backgroundtasks/defaultagent.ftl",
+   "string_id": "default-browser-notification-privacy-body-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backgroundtasks/defaultagent.ftl",
+    "key": [
+     "default-browser-notification-privacy-body-text"
+    ]
+   },
+   "fids": [
+    "e626d46e8548"
+   ],
+   "findings": [
+    "Missing verb makes the sentence ungrammatical"
+   ],
+   "source": "Your default changed. Come back to { -brand-short-name } for built-in privacy and protection.",
+   "original": "Din standardwebbläsare ändrad. Kom tillbaka till { -brand-short-name } för inbyggd sekretess och skydd.",
+   "text": "Din standardwebbläsare har ändrats. Kom tillbaka till { -brand-short-name } för inbyggd sekretess och skydd.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The first sentence had no finite verb. \"har ändrats\" makes it a complete sentence.",
+   "pontoon_pk": 12706910,
+   "posted_comment": {
+    "id": 35549,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "trustpanel-delete-site-data-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "trustpanel-delete-site-data-button"
+    ]
+   },
+   "fids": [
+    "a0ed1f9eb773"
+   ],
+   "findings": [
+    "\"Site data\" is rendered as \"platsdata\" (location data) instead of \"webbplatsdata\", which the header in the same panel uses."
+   ],
+   "source": "Delete site data",
+   "original": "Ta bort platsdata",
+   "text": "Ta bort webbplatsdata",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"platsdata\" reads as location data. The dialog this button opens uses \"webbplatsdata\" for site data.",
+   "pontoon_pk": 12706911,
+   "posted_comment": {
+    "id": 35550,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/customkeys.ftl",
+   "string_id": "customkeys-conflict-confirm-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/customkeys.ftl",
+    "key": [
+     "customkeys-conflict-confirm-body"
+    ]
+   },
+   "fids": [
+    "0a13f1c3385d"
+   ],
+   "findings": [
+    "A keyboard key is called \"nyckel\" (key for a lock) instead of \"tangent\"."
+   ],
+   "source": "This key is already used by “{ $conflict }”.",
+   "original": "Den här nyckeln används redan av “{ $conflict }”.",
+   "text": "Den här tangenten används redan av “{ $conflict }”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"nyckel\" means a key for a lock. A keyboard key is \"tangent\", which customkeys-conflict-confirm in the same file uses.",
+   "pontoon_pk": 12706912,
+   "posted_comment": {
+    "id": 35551,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/customkeys.ftl",
+   "string_id": "customkeys-conflict-unusable-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/customkeys.ftl",
+    "key": [
+     "customkeys-conflict-unusable-title"
+    ]
+   },
+   "fids": [
+    "19b761252615"
+   ],
+   "findings": [
+    "A keyboard key is called \"Nyckeln\" (key for a lock) instead of \"Tangenten\"."
+   ],
+   "source": "Key cannot be used",
+   "original": "Nyckeln kan inte användas",
+   "text": "Tangenten kan inte användas",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Nyckeln\" means a key for a lock. A keyboard key is \"tangent\", as other strings in this file use.",
+   "pontoon_pk": 12706913,
+   "posted_comment": {
+    "id": 35552,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/editBookmarkOverlay.ftl",
+   "string_id": "bookmark-overlay-tags-caption-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/editBookmarkOverlay.ftl",
+    "key": [
+     "bookmark-overlay-tags-caption-label"
+    ]
+   },
+   "fids": [
+    "a838c85ce6e4"
+   ],
+   "findings": [
+    "The caption calls the field \"taggar\" while the field label in the same dialog is \"Etiketter\"."
+   ],
+   "source": "Use tags to organize and search for bookmarks from the address bar",
+   "original": "Använd taggar för att ordna och söka efter bokmärken från adressfältet",
+   "text": "Använd etiketter för att ordna och söka efter bokmärken från adressfältet",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The tags field in this dialog is labelled \"Etiketter\" (bookmark-overlay-tags-2 and bookmark-overlay-tags-expander2), so the caption now uses the same word.",
+   "pontoon_pk": 12706914,
+   "posted_comment": {
+    "id": 35553,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-topsites-image-url-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-topsites-image-url-label"
+    ]
+   },
+   "fids": [
+    "f83988e9f111"
+   ],
+   "findings": [
+    "The field label \"Custom Image URL\" is translated with the verb \"Anpassa\" (customize) instead of the adjective."
+   ],
+   "source": "Custom Image URL",
+   "original": "Anpassa bild-URL",
+   "text": "Anpassad bild-URL",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Anpassa\" is a command (\"Customize\"). This field label needs the adjective \"Anpassad\" (custom).",
+   "pontoon_pk": 12706915,
+   "posted_comment": {
+    "id": 35554,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-wallpaper-suspension-bridge",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-wallpaper-suspension-bridge"
+    ]
+   },
+   "fids": [
+    "b8d4dc99dbfc"
+   ],
+   "findings": [
+    "\"Photography\" (the photograph) rendered as \"fotografering\" (the act of photographing)."
+   ],
+   "source": "Grey full-suspension bridge photography during daytime",
+   "original": "Grå fotografering av helhängbro under dagtid",
+   "text": "Grått fotografi av helhängbro under dagtid",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Fotografering\" means the act of photographing, but this text describes a photo. Changed it to \"Grått fotografi\", with the adjective agreeing with the neuter noun.",
+   "pontoon_pk": 12706916,
+   "posted_comment": {
+    "id": 35555,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "desktop-to-mobile-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "desktop-to-mobile-subtitle"
+    ]
+   },
+   "fids": [
+    "a0ffc98122e4"
+   ],
+   "findings": [
+    "`desktop-to-mobile-subtitle` quotes “Synkronisera till mobil” but the string it names, `sync-to-mobile-button-label`, reads “Synka till mobil”"
+   ],
+   "source": "Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.",
+   "original": "Skanna QR-koden för att ladda ner { -brand-product-name } för mobil. När du har installerat den, välj \"Synkronisera till mobil\" för att komma åt dina lösenord, bokmärken och mer när du är på språng.",
+   "text": "Skanna QR-koden för att ladda ner { -brand-product-name } för mobil. När du har installerat den, välj \"Synka till mobil\" för att komma åt dina lösenord, bokmärken och mer när du är på språng.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted text names the button, and the button label is translated \"Synka till mobil\". Changed the quote to match it.",
+   "pontoon_pk": 12706918,
+   "posted_comment": {
+    "id": 35558,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "onboarding-existing-horizontal-tabs-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "onboarding-existing-horizontal-tabs-label"
+    ]
+   },
+   "fids": [
+    "c84cfb978f02"
+   ],
+   "findings": [
+    "Spelling error: \"Beåll\" instead of \"Behåll\"."
+   ],
+   "source": "Keep horizontal tabs",
+   "original": "Beåll horisontella flikar",
+   "text": "Behåll horisontella flikar",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling: \"Beåll\" should be \"Behåll\".",
+   "pontoon_pk": 12706917,
+   "posted_comment": {
+    "id": 35556,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "onboarding-genai-sidebar-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "onboarding-genai-sidebar-title"
+    ]
+   },
+   "fids": [
+    "9c2119c84c47"
+   ],
+   "findings": [
+    "Compound written as two words: \"AI chatbot\" instead of a hyphenated Swedish compound."
+   ],
+   "source": "Try an AI chatbot in the sidebar",
+   "original": "Testa en AI chatbot i sidofältet",
+   "text": "Testa en AI-chatbot i sidofältet",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "In Swedish, an abbreviation joined to a noun takes a hyphen, as in \"AI-funktioner\" elsewhere. Changed \"AI chatbot\" to \"AI-chatbot\".",
+   "pontoon_pk": 10465606,
+   "posted_comment": {
+    "id": 35557,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "smartwindow-onboarding-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "smartwindow-onboarding-subtitle"
+    ]
+   },
+   "fids": [
+    "b39adbc26d54"
+   ],
+   "findings": [
+    "Verb form mismatch: an infinitive \"jämföra\" in a list of imperatives."
+   ],
+   "source": "Summarize, compare, and ask questions without missing a beat.",
+   "original": "Sammanfatta, jämföra och ställ frågor utan problem.",
+   "text": "Sammanfatta, jämför och ställ frågor utan problem.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"jämföra\" is an infinitive in a list of imperatives. Changed it to \"jämför\".",
+   "pontoon_pk": 12706919,
+   "posted_comment": {
+    "id": 35559,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/pageInfo.ftl",
+   "string_id": "media-animated-image-type",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/pageInfo.ftl",
+    "key": [
+     "media-animated-image-type"
+    ]
+   },
+   "fids": [
+    "957fd96e036a"
+   ],
+   "findings": [
+    "Animation \"frames\" translated as \"ramar\" (borders/frames of a picture)."
+   ],
+   "source": "value: {$frames ->} [one] { $type } Image (animated, { $frames } frame) [other] { $type } Image (animated, { $frames } frames)",
+   "original": "{ $type } bild (animerad, { $frames } ramar)",
+   "text": "{ $type } bild (animerad, { $frames } bildrutor)",
+   "full_original": ".value = { $type } bild (animerad, { $frames } ramar)",
+   "full_text": ".value = { $type } bild (animerad, { $frames } bildrutor)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "In an animation, a frame is a \"bildruta\"/\"bildrutor\". \"Ram\" means a border, which is how the same file uses it for the image border.",
+   "pontoon_pk": 12706921,
+   "posted_comment": {
+    "id": 35560,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-IPProtectionAvailable",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-IPProtectionAvailable"
+    ]
+   },
+   "fids": [
+    "93cf7d5fe498"
+   ],
+   "findings": [
+    "Doubled construction \"Förhindra att … från att\" makes the sentence ungrammatical."
+   ],
+   "source": "Prevent the built-in VPN from being available to users.",
+   "original": "Förhindra att inbyggt VPN från att vara tillgängligt för användarna.",
+   "text": "Förhindra att inbyggt VPN är tillgängligt för användarna.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sentence mixed \"förhindra att X är\" with \"förhindra X från att vara\". Changed it to \"att inbyggt VPN är\".",
+   "pontoon_pk": 12706922,
+   "posted_comment": {
+    "id": 35561,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-LocalNetworkAccess",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-LocalNetworkAccess"
+    ]
+   },
+   "fids": [
+    "ad5433c4195d"
+   ],
+   "findings": [
+    "Adjective agreement error: \"lokala nätverksåtkomst\"."
+   ],
+   "source": "Enable or disable local network access checks.",
+   "original": "Aktivera eller inaktivera kontroller av lokala nätverksåtkomst.",
+   "text": "Aktivera eller inaktivera kontroller av lokal nätverksåtkomst.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Agreement: \"nätverksåtkomst\" here is indefinite singular, so the adjective should be \"lokal\".",
+   "pontoon_pk": 12706923,
+   "posted_comment": {
+    "id": 35562,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-PopupBlocking2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-PopupBlocking2"
+    ]
+   },
+   "fids": [
+    "5fbe510ea91f"
+   ],
+   "findings": [
+    "Missing infinitive marker \"att\" after \"Tillåt vissa webbplatser\"."
+   ],
+   "source": "Allow certain websites to display popups and be redirected by third-party frames.",
+   "original": "Tillåt vissa webbplatser visa popup-fönster och omdirigeras av ramar från tredje part.",
+   "text": "Tillåt vissa webbplatser att visa popup-fönster och omdirigeras av ramar från tredje part.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing \"att\", as in \"Tillåt vissa webbplatser att installera tillägg\" in the same file.",
+   "pontoon_pk": 12706924,
+   "posted_comment": {
+    "id": 35563,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/permissions.ftl",
+   "string_id": "permissions-site-notification-disable-desc",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/permissions.ftl",
+    "key": [
+     "permissions-site-notification-disable-desc"
+    ]
+   },
+   "fids": [
+    "5b6ed2af93e4"
+   ],
+   "findings": [
+    "Ungrammatical mix of \"förhindra att …\" and \"… från att\""
+   ],
+   "source": "This will prevent any websites not listed above from requesting permission to send notifications. Blocking notifications may break some website features.",
+   "original": "Detta kommer att förhindra att webbplatser som inte listas ovan från att begära tillstånd att skicka meddelanden. Blockering av meddelanden kan störa vissa webbplatsfunktioner.",
+   "text": "Detta kommer att förhindra att webbplatser som inte listas ovan begär tillstånd att skicka meddelanden. Blockering av meddelanden kan störa vissa webbplatsfunktioner.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sentence mixed \"förhindra att\" with \"från att\", so the clause had no finite verb. Changed it to \"som inte listas ovan begär tillstånd\".",
+   "pontoon_pk": 12706925,
+   "posted_comment": {
+    "id": 35564,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/siteDataSettings.ftl",
+   "string_id": "site-data-clear-all-prompt-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/siteDataSettings.ftl",
+    "key": [
+     "site-data-clear-all-prompt-title"
+    ]
+   },
+   "fids": [
+    "ae3df2ce5bda"
+   ],
+   "findings": [
+    "Missing plural agreement on \"all\""
+   ],
+   "source": "Clear all cookies and site data",
+   "original": "Rensa all kakor och webbplatsdata",
+   "text": "Rensa alla kakor och webbplatsdata",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"kakor\" is plural, so the determiner must be \"alla\", not \"all\".",
+   "pontoon_pk": 12706927,
+   "posted_comment": {
+    "id": 35565,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/browser.properties",
+   "string_id": "decoder.decodeError.message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/browser.properties",
+    "key": [
+     "decoder.decodeError.message"
+    ]
+   },
+   "fids": [
+    "43718c20aa12"
+   ],
+   "findings": [
+    "Missing preposition after \"avkodning\""
+   ],
+   "source": "An error occurred while decoding a media resource.",
+   "original": "Ett fel uppstod vid avkodning en mediaresurs.",
+   "text": "Ett fel uppstod vid avkodning av en mediaresurs.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The preposition \"av\" was missing after \"avkodning\". This edit adds it.",
+   "pontoon_pk": 12706931,
+   "posted_comment": {
+    "id": 35569,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/browser.properties",
+   "string_id": "decoder.decodeWarning.message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/browser.properties",
+    "key": [
+     "decoder.decodeWarning.message"
+    ]
+   },
+   "fids": [
+    "9679b84b264b"
+   ],
+   "findings": [
+    "Missing preposition after \"avkodning\""
+   ],
+   "source": "A recoverable error occurred while decoding a media resource.",
+   "original": "Ett återhämtningsbart fel uppstod vid avkodning en mediaresurs.",
+   "text": "Ett återhämtningsbart fel uppstod vid avkodning av en mediaresurs.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The preposition \"av\" was missing after \"avkodning\". This edit adds it.",
+   "pontoon_pk": 12706932,
+   "posted_comment": {
+    "id": 35570,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/browser.properties",
+   "string_id": "decoder.noPulseAudio.message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/browser.properties",
+    "key": [
+     "decoder.noPulseAudio.message"
+    ]
+   },
+   "fids": [
+    "028c6032bf7d"
+   ],
+   "findings": [
+    "Missing \"För\" in the purpose clause, plus split compound \"PulseAudio programvara\""
+   ],
+   "source": "To play audio, you may need to install the required PulseAudio software.",
+   "original": "Att spela upp ljud, kan du behöva installera PulseAudio programvara som krävs.",
+   "text": "För att spela upp ljud, kan du behöva installera PulseAudio-programvara som krävs.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Without \"För\", the purpose clause is ungrammatical, so this edit adds it, as decoder.noCodecsLinux and decoder.noHWAcceleration do. It also hyphenates the compound to \"PulseAudio-programvara\".",
+   "pontoon_pk": 12706930,
+   "posted_comment": {
+    "id": 35568,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/browser.properties",
+   "string_id": "permissions.fullscreen.fullScreenCanceled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/browser.properties",
+    "key": [
+     "permissions.fullscreen.fullScreenCanceled"
+    ]
+   },
+   "fids": [
+    "673b666ceacf"
+   ],
+   "findings": [
+    "Spelling error \"Avlutade\""
+   ],
+   "source": "Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.",
+   "original": "Avlutade DOM-helskärm: behörighetsbegäranden ska inte utfärdas när du är i DOM-helskärm.",
+   "text": "Avslutade DOM-helskärm: behörighetsbegäranden ska inte utfärdas när du är i DOM-helskärm.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Corrected the misspelling \"Avlutade\" to \"Avslutade\".",
+   "pontoon_pk": 12706933,
+   "posted_comment": {
+    "id": 35571,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/browser.properties",
+   "string_id": "safebrowsing.reportedAttackSite",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/browser.properties",
+    "key": [
+     "safebrowsing.reportedAttackSite"
+    ]
+   },
+   "fids": [
+    "7d08be92cac5"
+   ],
+   "findings": [
+    "Gender agreement error and inconsistent term for \"attack site\""
+   ],
+   "source": "Reported Attack Site!",
+   "original": "Rapporterat skadlig plats!",
+   "text": "Rapporterad angreppswebbplats!",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Rapporterat\" doesn't agree with the common-gender noun. This edit also uses \"angreppswebbplats\", the term for \"attack site\" in the button string next to this one.",
+   "pontoon_pk": 12706929,
+   "posted_comment": {
+    "id": 35567,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/browser.properties",
+   "string_id": "unsignedAddonsDisabled.message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/browser.properties",
+    "key": [
+     "unsignedAddonsDisabled.message"
+    ]
+   },
+   "fids": [
+    "3f98e159267b"
+   ],
+   "findings": [
+    "Word order error: negation placed before the verb in a main clause"
+   ],
+   "source": "One or more installed add-ons cannot be verified and have been disabled.",
+   "original": "Ett eller flera installerade tillägg inte kan verifieras och har inaktiverats.",
+   "text": "Ett eller flera installerade tillägg kan inte verifieras och har inaktiverats.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The word order was subordinate-clause order. In a main clause \"inte\" comes after \"kan\", so this edit moves it there.",
+   "pontoon_pk": 12706928,
+   "posted_comment": {
+    "id": 35566,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/downloads/downloads.properties",
+   "string_id": "unblockHeaderUnblock",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/downloads/downloads.properties",
+    "key": [
+     "unblockHeaderUnblock"
+    ]
+   },
+   "fids": [
+    "0e7ea5802941"
+   ],
+   "findings": [
+    "Missing \"på\" after \"säker\""
+   ],
+   "source": "Are you sure you want to allow this download?",
+   "original": "Är du säker att du vill tillåta denna hämtning?",
+   "text": "Är du säker på att du vill tillåta denna hämtning?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing \"på\": the correct phrase is \"säker på att\", which unblockHeaderOpen already uses.",
+   "pontoon_pk": 12706934,
+   "posted_comment": {
+    "id": 35572,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/siteData.properties",
+   "string_id": "clearSiteDataPromptTitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/siteData.properties",
+    "key": [
+     "clearSiteDataPromptTitle"
+    ]
+   },
+   "fids": [
+    "a016507637c0"
+   ],
+   "findings": [
+    "Agreement error: \"all\" with a plural noun"
+   ],
+   "source": "Clear all cookies and site data",
+   "original": "Rensa all kakor och webbplatsdata",
+   "text": "Rensa alla kakor och webbplatsdata",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"kakor\" is plural, so it needs \"alla\". The body text of the same dialog already says \"alla kakor\".",
+   "pontoon_pk": 12706935,
+   "posted_comment": {
+    "id": 35573,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/accessibility.ftl",
+   "string_id": "accessibility-keyboard-issue-mouse-only",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/accessibility.ftl",
+    "key": [
+     "accessibility-keyboard-issue-mouse-only"
+    ]
+   },
+   "fids": [
+    "e6c9f8f89bc6"
+   ],
+   "findings": [
+    "Spelling: \"Klickabara\" should be \"Klickbara\"."
+   ],
+   "source": "Clickable elements must be focusable and should have interactive semantics. <a>Learn more</a>",
+   "original": "Klickabara element måste vara fokuserbara och ska ha interaktiv semantik. <a>Läs mer</a>",
+   "text": "Klickbara element måste vara fokuserbara och ska ha interaktiv semantik. <a>Läs mer</a>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Corrected the misspelling \"Klickabara\" to \"Klickbara\".",
+   "pontoon_pk": 12706937,
+   "posted_comment": {
+    "id": 35575,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/accessibility.ftl",
+   "string_id": "accessibility-progress-progressbar",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/accessibility.ftl",
+    "key": [
+     "accessibility-progress-progressbar"
+    ]
+   },
+   "fids": [
+    "254c1a9f70dc"
+   ],
+   "findings": [
+    "Singular variant uses the imperative/infinitive \"Kontrollera\" instead of present tense."
+   ],
+   "source": "{$nodeCount ->} [one] Checking { $nodeCount } node [other] Checking { $nodeCount } nodes",
+   "original": "Kontrollerar { $nodeCount } noder",
+   "text": "Kontrollerar { $nodeCount } noder",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The singular variant used the imperative \"Kontrollera\". This edit changes it to \"Kontrollerar\" to match the plural variant.",
+   "pontoon_pk": 12706936,
+   "posted_comment": {
+    "id": 35574,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "DE",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-animation-name"
+    ]
+   },
+   "fids": [
+    "350543b546f0",
+    "4c53e8d8108c"
+   ],
+   "findings": [
+    "\"CSS Animation\" is left in English, unlike the sibling string \"Skriptanimation\".",
+    "Hyphen used instead of the em dash in the source and locale convention."
+   ],
+   "source": "{ $name } — CSS Animation",
+   "original": "{ $name } - CSS Animation",
+   "text": "{ $name } — CSS-animation",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen with the em dash used in the source, and translated the English \"CSS Animation\" as \"CSS-animation\" (the sibling string uses \"Skriptanimation\").",
+   "pontoon_pk": 12706938,
+   "posted_comment": {
+    "id": 35576,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CE",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-transition-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-transition-name"
+    ]
+   },
+   "fids": [
+    "369ab4eb7af3",
+    "2f7eb7e7cf6b"
+   ],
+   "findings": [
+    "Compound is written as two words with a capitalized second part instead of a hyphenated compound.",
+    "Hyphen used instead of the em dash in the source and locale convention."
+   ],
+   "source": "{ $name } — CSS Transition",
+   "original": "{ $name } - CSS Övergång",
+   "text": "{ $name } — CSS-övergång",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen with the em dash used in the source, and wrote the compound as \"CSS-övergång\" instead of two words with a capital Ö.",
+   "pontoon_pk": 12706939,
+   "posted_comment": {
+    "id": 35577,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-script-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-script-animation-name"
+    ]
+   },
+   "fids": [
+    "1113ac8d26e0"
+   ],
+   "findings": [
+    "Hyphen used instead of the em dash in the source and locale convention."
+   ],
+   "source": "{ $name } — Script Animation",
+   "original": "{ $name } - Skriptanimation",
+   "text": "{ $name } — Skriptanimation",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen with the em dash used in the source.",
+   "pontoon_pk": 12706940,
+   "posted_comment": {
+    "id": 35578,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/colorpicker.ftl",
+   "string_id": "colorpicker-tooltip-contrast-aa",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/colorpicker.ftl",
+    "key": [
+     "colorpicker-tooltip-contrast-aa"
+    ]
+   },
+   "fids": [
+    "321ac91d1c39"
+   ],
+   "findings": [
+    "\"accessible text\" is rendered as \"hjälpmedelstext\" (assistive-technology text), unlike \"tillgänglig text\" in the matching failure message."
+   ],
+   "source": "Meets WCAG AA standards for accessible text. Calculated against background: { $backgroundColor }",
+   "original": "Uppfyller WCAG AA-standarder för hjälpmedelstext. Beräknat mot bakgrund: { $backgroundColor }",
+   "text": "Uppfyller WCAG AA-standarder för tillgänglig text. Beräknat mot bakgrund: { $backgroundColor }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"hjälpmedelstext\" means text for assistive aids; changed to \"tillgänglig text\" as in the matching contrast-fail message.",
+   "pontoon_pk": 12706942,
+   "posted_comment": {
+    "id": 35580,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/colorpicker.ftl",
+   "string_id": "colorpicker-tooltip-contrast-aaa",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/colorpicker.ftl",
+    "key": [
+     "colorpicker-tooltip-contrast-aaa"
+    ]
+   },
+   "fids": [
+    "6592b43b150a"
+   ],
+   "findings": [
+    "\"accessible text\" is rendered as \"hjälpmedelstext\" (assistive-technology text), unlike \"tillgänglig text\" in the matching failure message."
+   ],
+   "source": "Meets WCAG AAA standards for accessible text. Calculated against background: { $backgroundColor }",
+   "original": "Uppfyller WCAG AAA-standarder för hjälpmedelstext. Beräknat mot bakgrund: { $backgroundColor }",
+   "text": "Uppfyller WCAG AAA-standarder för tillgänglig text. Beräknat mot bakgrund: { $backgroundColor }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"hjälpmedelstext\" means text for assistive aids; changed to \"tillgänglig text\" as in the matching contrast-fail message.",
+   "pontoon_pk": 12706943,
+   "posted_comment": {
+    "id": 35581,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/colorpicker.ftl",
+   "string_id": "colorpicker-tooltip-contrast-label-large-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/colorpicker.ftl",
+    "key": [
+     "colorpicker-tooltip-contrast-label-large-text"
+    ]
+   },
+   "fids": [
+    "ff418feef016"
+   ],
+   "findings": [
+    "An extra colon after \"Kontrast\" makes the label read \"Kontrast: stor text:\", with two colons."
+   ],
+   "source": "Contrast { $largeText }:",
+   "original": "Kontrast: { $largeText }:",
+   "text": "Kontrast { $largeText }:",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the extra colon after \"Kontrast\"; the source only has the trailing colon, so the label showed two.",
+   "pontoon_pk": 12706941,
+   "posted_comment": {
+    "id": 35579,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.ftl",
+   "string_id": "debugger-editor-unignore-lines",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.ftl",
+    "key": [
+     "debugger-editor-unignore-lines"
+    ]
+   },
+   "fids": [
+    "4863213b1629"
+   ],
+   "findings": [
+    "Lines of code are called \"linjer\" here, while the matching Ignore string uses the correct \"rader\"."
+   ],
+   "source": "accesskey: n\nlabel: Unignore lines",
+   "original": "g",
+   "text": "g",
+   "full_original": ".accesskey = g\n.label = Ignorera inte linjer",
+   "full_text": ".accesskey = g\n.label = Ignorera inte rader",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"linjer\" means geometric lines; changed to \"rader\" to match the paired \"ignore lines\" string. The access key g is still present in the label.",
+   "pontoon_pk": 12706959,
+   "posted_comment": {
+    "id": 35582,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "collapseSources",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "collapseSources"
+    ]
+   },
+   "fids": [
+    "27c03d86e989"
+   ],
+   "findings": [
+    "The Sources pane is called \"resurs\" here but \"Källor\" everywhere else in the debugger."
+   ],
+   "source": "Collapse Sources and Outline panes",
+   "original": "Fäll ihop resurs och konturpanel",
+   "text": "Fäll ihop käll- och konturpanel",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Sources pane is called \"Källor\" elsewhere in the debugger, not \"resurs\"; changed to \"käll- och konturpanel\".",
+   "pontoon_pk": 12706961,
+   "posted_comment": {
+    "id": 35583,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "editor.continueToHere.label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "editor.continueToHere.label"
+    ]
+   },
+   "fids": [
+    "125e4e7eb32e"
+   ],
+   "findings": [
+    "Ungrammatical \"Fortsätt till hit\"."
+   ],
+   "source": "Continue to here",
+   "original": "Fortsätt till hit",
+   "text": "Fortsätt hit",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"hit\" already means \"to here\"; removed the redundant \"till\".",
+   "pontoon_pk": 12706963,
+   "posted_comment": {
+    "id": 35585,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "noDomMutationBreakpoints.notice",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "noDomMutationBreakpoints.notice"
+    ]
+   },
+   "fids": [
+    "439e6456fb34"
+   ],
+   "findings": [
+    "`noDomMutationBreakpoints.notice` quotes “Avbryt vid…” but the string it names, `watchpoints.submenu`, reads “Bryt vid…”"
+   ],
+   "source": "Right click an element in the Inspector and select “Break on…” to add a breakpoint",
+   "original": "Högerklicka på ett element i inspektören och välj \"Avbryt vid…\" för att lägga till en brytpunkt",
+   "text": "Högerklicka på ett element i inspektören och välj \"Bryt vid…\" för att lägga till en brytpunkt",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted menu label must match the actual submenu, which is translated \"Bryt vid…\", not \"Avbryt vid…\".",
+   "pontoon_pk": 12706962,
+   "posted_comment": {
+    "id": 35584,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-snapshot-state-reading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-snapshot-state-reading"
+    ]
+   },
+   "fids": [
+    "269025a67771"
+   ],
+   "findings": [
+    "\"snapshot\" is rendered as \"skärmbild\" (screenshot), while the identical source in the -full variant uses the correct \"ögonblicksbild\"."
+   ],
+   "source": "Reading snapshot…",
+   "original": "Behandlar skärmbild…",
+   "text": "Behandlar ögonblicksbild…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"skärmbild\" means screenshot, but this is a memory snapshot. Changed it to \"ögonblicksbild\", which the matching -full string with the same source already uses.",
+   "pontoon_pk": 12706964,
+   "posted_comment": {
+    "id": 35586,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/netmonitor.properties",
+   "string_id": "certmgr.certificateTransparency.status.ok",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.properties",
+    "key": [
+     "certmgr.certificateTransparency.status.ok"
+    ]
+   },
+   "fids": [
+    "85b74a32a11b"
+   ],
+   "findings": [
+    "The acronym SCT is misspelled \"STC\"."
+   ],
+   "source": "Valid SCT records",
+   "original": "Giltiga STC-poster",
+   "text": "Giltiga SCT-poster",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The acronym was written \"STC\". The source has SCT (signed certificate timestamp), so it now reads \"SCT-poster\".",
+   "pontoon_pk": 12706979,
+   "posted_comment": {
+    "id": 35587,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/netmonitor.properties",
+   "string_id": "netmonitor.search.status.labels.matchingLines",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.properties",
+    "key": [
+     "netmonitor.search.status.labels.matchingLines"
+    ]
+   },
+   "fids": [
+    "48153f98223a"
+   ],
+   "findings": [
+    "Plural form uses the passive \"Hittades\" where the singular uses \"Hittade\"."
+   ],
+   "source": "Found #1 matching line;Found #1 matching lines",
+   "original": "Hittade #1 matchande rad;Hittades #1 matchande rader",
+   "text": "Hittade #1 matchande rad;Hittade #1 matchande rader",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The plural form used the passive \"Hittades\" while the singular uses \"Hittade\". Changed it to \"Hittade\" so the two forms match.",
+   "pontoon_pk": 12706980,
+   "posted_comment": {
+    "id": 35588,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/perftools.ftl",
+   "string_id": "pref-thread-stream-trans",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/perftools.ftl",
+    "key": [
+     "pref-thread-stream-trans"
+    ]
+   },
+   "fids": [
+    "ef0967c97070"
+   ],
+   "findings": [
+    "Spelling: \"Nätvärksströmstransport\"."
+   ],
+   "source": "title: Network stream transport",
+   "original": "Nätvärksströmstransport",
+   "text": "Nätverksströmstransport",
+   "full_original": ".title = Nätvärksströmstransport",
+   "full_text": ".title = Nätverksströmstransport",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling fix: \"Nätvärks-\" should be \"Nätverks-\".",
+   "pontoon_pk": 12706981,
+   "posted_comment": {
+    "id": 35589,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/responsive.properties",
+   "string_id": "responsive.remoteOnly",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/responsive.properties",
+    "key": [
+     "responsive.remoteOnly"
+    ]
+   },
+   "fids": [
+    "276e245c612e"
+   ],
+   "findings": [
+    "Agreement: \"designläge … är endast tillgänglig\" should be \"tillgängligt\"."
+   ],
+   "source": "Responsive Design Mode is only available for remote browser tabs, such as those used for web content in multi-process Firefox.",
+   "original": "Följsamt designläge är endast tillgänglig för fjärrwebbläsarflikar, såsom de som används för webbinnehåll i flera processer Firefox.",
+   "text": "Följsamt designläge är endast tillgängligt för fjärrwebbläsarflikar, såsom de som används för webbinnehåll i flera processer Firefox.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"designläge\" is neuter, so the adjective should be \"tillgängligt\", not \"tillgänglig\".",
+   "pontoon_pk": 12706982,
+   "posted_comment": {
+    "id": 35590,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/startup.properties",
+   "string_id": "application.panelLabel",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/startup.properties",
+    "key": [
+     "application.panelLabel"
+    ]
+   },
+   "fids": [
+    "af1fca4398f0"
+   ],
+   "findings": [
+    "Compound written as two words: \"Applikations panel\"."
+   ],
+   "source": "Application Panel",
+   "original": "Applikations panel",
+   "text": "Applikationspanel",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Swedish compounds are written as one word. Joined it to \"Applikationspanel\", like \"Nätverkspanel\" and \"Minnespanel\" in the same file.",
+   "pontoon_pk": 12706997,
+   "posted_comment": {
+    "id": 35591,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/startup.properties",
+   "string_id": "toolbox.buttons.measure",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/startup.properties",
+    "key": [
+     "toolbox.buttons.measure"
+    ]
+   },
+   "fids": [
+    "4971d3daeae9"
+   ],
+   "findings": [
+    "Double article: \"en del av en sidan\"."
+   ],
+   "source": "Measure a portion of the page",
+   "original": "Mät en del av en sidan",
+   "text": "Mät en del av sidan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"en sidan\" put an indefinite article in front of a definite noun. Removed the stray \"en\".",
+   "pontoon_pk": 12706998,
+   "posted_comment": {
+    "id": 35592,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/styleeditor.properties",
+   "string_id": "constructedStyleSheet",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/styleeditor.properties",
+    "key": [
+     "constructedStyleSheet"
+    ]
+   },
+   "fids": [
+    "41ffcd486177"
+   ],
+   "findings": [
+    "Adjective in definite form: \"konstruerade stilmall\"."
+   ],
+   "source": "<constructed style sheet #%S>",
+   "original": "<konstruerade stilmall #%S>",
+   "text": "<konstruerad stilmall #%S>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "With the indefinite noun \"stilmall\" the adjective should be \"konstruerad\", not the definite \"konstruerade\".",
+   "pontoon_pk": 12707000,
+   "posted_comment": {
+    "id": 35593,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/toolbox-options.ftl",
+   "string_id": "options-inspector-rules-focus-next-on-enter-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/toolbox-options.ftl",
+    "key": [
+     "options-inspector-rules-focus-next-on-enter-label"
+    ]
+   },
+   "fids": [
+    "cda2b26506e4"
+   ],
+   "findings": [
+    "Spelling: \"Focusera\" should be \"Fokusera\"."
+   ],
+   "source": "Focus next input on <kbd>Enter</kbd>",
+   "original": "Focusera nästa inmatning på <kbd>Enter</kbd>",
+   "text": "Fokusera nästa inmatning på <kbd>Enter</kbd>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling fix: the Swedish verb is \"Fokusera\", with a k.",
+   "pontoon_pk": 12707001,
+   "posted_comment": {
+    "id": 35594,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/accessibility.properties",
+   "string_id": "accessibility.keyboard.issue.mouse.only",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/accessibility.properties",
+    "key": [
+     "accessibility.keyboard.issue.mouse.only"
+    ]
+   },
+   "fids": [
+    "d71b61f5fc37"
+   ],
+   "findings": [
+    "Spelling: \"Klickabara\" should be \"Klickbara\"."
+   ],
+   "source": "Clickable elements must be focusable and should have interactive semantics.",
+   "original": "Klickabara element måste vara fokuserbara och ska ha interaktiv semantik.",
+   "text": "Klickbara element måste vara fokuserbara och ska ha interaktiv semantik.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Klickabara\" is misspelled. The correct spelling is \"Klickbara\".",
+   "pontoon_pk": 12707002,
+   "posted_comment": {
+    "id": 35595,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/debugger.properties",
+   "string_id": "remoteIncomingPromptHeader",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/debugger.properties",
+    "key": [
+     "remoteIncomingPromptHeader"
+    ]
+   },
+   "fids": [
+    "81776090019b"
+   ],
+   "findings": [
+    "Two grammar errors in the remote-debugging security prompt."
+   ],
+   "source": "An incoming request to permit remote debugging connection was detected. A remote client can take complete control over your browser!",
+   "original": "Ett inkommande begäran att tillåta anslutning för fjärrfelsökning har upptäcktes. En fjärrklient kan ta fullständig kontroll över din webbläsare!",
+   "text": "En inkommande begäran att tillåta anslutning för fjärrfelsökning har upptäckts. En fjärrklient kan ta fullständig kontroll över din webbläsare!",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Two grammar errors: \"begäran\" is an en-word, so it should be \"En inkommande begäran\", and the perfect tense should be \"har upptäckts\", not \"har upptäcktes\".",
+   "pontoon_pk": 12707017,
+   "posted_comment": {
+    "id": 35596,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/debugger.properties",
+   "string_id": "serverReceiveOOBBody",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/debugger.properties",
+    "key": [
+     "serverReceiveOOBBody"
+    ]
+   },
+   "fids": [
+    "cb5f00511753"
+   ],
+   "findings": [
+    "\"token value\" rendered as \"symboliskt värde\" with broken agreement (\"det symboliskt värde\")."
+   ],
+   "source": "The client should be displaying a token value.  Enter that token value here to complete authentication with this client.",
+   "original": "Klienten bör visa ett symboliskt värde.  Ange det symboliskt värde här för att slutföra autentisering med denna klient.",
+   "text": "Klienten bör visa ett symboliskt värde.  Ange det symboliska värdet här för att slutföra autentisering med denna klient.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"det symboliskt värde\" is ungrammatical, so it is changed to the definite form \"det symboliska värdet\". \"symboliskt värde\" is also a questionable rendering of \"token value\" and may be worth changing to \"tokenvärde\".",
+   "pontoon_pk": 12707018,
+   "posted_comment": {
+    "id": 35597,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/screenshot.properties",
+   "string_id": "screenshotDPRDecreasedWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/screenshot.properties",
+    "key": [
+     "screenshotDPRDecreasedWarning"
+    ]
+   },
+   "fids": [
+    "d43a4504d904"
+   ],
+   "findings": [
+    "Compound split: \"Enhets pixelförhållande\"."
+   ],
+   "source": "The device pixel ratio was reduced to 1 as the resulting image was too large",
+   "original": "Enhets pixelförhållande reducerades till 1 eftersom den resulterande bilden var för stor",
+   "text": "Enhetspixelförhållandet reducerades till 1 eftersom den resulterande bilden var för stor",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Enhets pixelförhållande\" is a compound wrongly split into two words. It is now written as one word, \"Enhetspixelförhållandet\", as in screenshotDPRDesc.",
+   "pontoon_pk": 12707019,
+   "posted_comment": {
+    "id": 35598,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/accessibility/AccessFu.properties",
+   "string_id": "close-fence",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/accessibility/AccessFu.properties",
+    "key": [
+     "close-fence"
+    ]
+   },
+   "fids": [
+    "f3285eb0e23c"
+   ],
+   "findings": [
+    "Misspelling “parantes”."
+   ],
+   "source": "closing fence",
+   "original": "högerparantes",
+   "text": "högerparentes",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"parantes\" is misspelled. The correct spelling is \"högerparentes\", matching \"vänsterparentes\" for open-fence.",
+   "pontoon_pk": 12707021,
+   "posted_comment": {
+    "id": 35600,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/accessibility/AccessFu.properties",
+   "string_id": "outlineitem",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/accessibility/AccessFu.properties",
+    "key": [
+     "outlineitem"
+    ]
+   },
+   "fids": [
+    "64edfbbd179f"
+   ],
+   "findings": [
+    "Compound written as two words."
+   ],
+   "source": "outline item",
+   "original": "kontur objekt",
+   "text": "konturobjekt",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"kontur objekt\" is a compound wrongly split into two words. It is now written as one word, \"konturobjekt\", like \"listobjekt\" in the same file.",
+   "pontoon_pk": 12707020,
+   "posted_comment": {
+    "id": 35599,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "FullscreenDeniedContainerNotAllowed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "FullscreenDeniedContainerNotAllowed"
+    ]
+   },
+   "fids": [
+    "a6ec6f8e98fc"
+   ],
+   "findings": [
+    "Garbled clause: “at least one of the document’s containing elements” became agrammatical."
+   ],
+   "source": "Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.",
+   "original": "Begäran om helskärm nekades eftersom åtminstone en av det dokument som innehåller elementen inte är en iframe eller inte har ett “allowfullscreen”-attribut.",
+   "text": "Begäran om helskärm nekades eftersom åtminstone ett av dokumentets omslutande element inte är en iframe eller inte har ett “allowfullscreen”-attribut.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"en av det dokument som innehåller elementen\" is ungrammatical and changes the meaning. It is replaced with \"ett av dokumentets omslutande element\" (one of the document's containing elements).",
+   "pontoon_pk": 12707037,
+   "posted_comment": {
+    "id": 35602,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "ImageBitmapRenderingContext_TransferImageBitmapWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "ImageBitmapRenderingContext_TransferImageBitmapWarning"
+    ]
+   },
+   "fids": [
+    "708220ae9b2f"
+   ],
+   "findings": [
+    "Typo “Använa” for “Använd”."
+   ],
+   "source": "ImageBitmapRenderingContext.transferImageBitmap is deprecated and will be removed soon. Use ImageBitmapRenderingContext.transferFromImageBitmap instead.",
+   "original": "ImageBitmapRenderingContext.transferImageBitmap är föråldrat och kommer att tas bort inom kort. Använa ImageBitmapRenderingContext.transferFromImageBitmap istället.",
+   "text": "ImageBitmapRenderingContext.transferImageBitmap är föråldrat och kommer att tas bort inom kort. Använd ImageBitmapRenderingContext.transferFromImageBitmap istället.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"Använa\" should be the imperative \"Använd\".",
+   "pontoon_pk": 12707039,
+   "posted_comment": {
+    "id": 35604,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "KillAddonScriptGlobalMessage",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "KillAddonScriptGlobalMessage"
+    ]
+   },
+   "fids": [
+    "9eeaeed9a385"
+   ],
+   "findings": [
+    "Ungrammatical ending “tills det nästa omladdning”."
+   ],
+   "source": "Prevent the extension script from running on this page until it next reloads",
+   "original": "Förhindra att tilläggsskript körs på den här sidan tills det nästa omladdning",
+   "text": "Förhindra att tilläggsskript körs på den här sidan till nästa omladdning",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"tills det nästa omladdning\" is ungrammatical. It is changed to \"till nästa omladdning\".",
+   "pontoon_pk": 12707036,
+   "posted_comment": {
+    "id": 35601,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "RewriteYouTubeEmbedPathParams",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "RewriteYouTubeEmbedPathParams"
+    ]
+   },
+   "fids": [
+    "9a963fbcf3cf"
+   ],
+   "findings": [
+    "Typo “inta” for “inte”."
+   ],
+   "source": "Rewriting old-style YouTube Flash embed (%S) to iframe embed (%S). Params were unsupported by iframe embeds and converted. Please update page to use iframe instead of embed/object, if possible.",
+   "original": "Omskrivning av gammal Youtube Flash-inbäddad (%S) till iframe-inbäddad (%S). Parametrar stöds inta av iframe-inbäddad och konverteras. Uppdatera sidan för att använda iframe istället för inbäddade/objekt, om möjligt.",
+   "text": "Omskrivning av gammal Youtube Flash-inbäddad (%S) till iframe-inbäddad (%S). Parametrar stöds inte av iframe-inbäddad och konverteras. Uppdatera sidan för att använda iframe istället för inbäddade/objekt, om möjligt.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"inta\" should be \"inte\".",
+   "pontoon_pk": 12707038,
+   "posted_comment": {
+    "id": 35603,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/css.properties",
+   "string_id": "PEBadSelectorKeyframeRuleIgnored",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/css.properties",
+    "key": [
+     "PEBadSelectorKeyframeRuleIgnored"
+    ]
+   },
+   "fids": [
+    "f5c924952ccd"
+   ],
+   "findings": [
+    "Redundant “pga. av”."
+   ],
+   "source": "Keyframe rule ignored due to bad selector.",
+   "original": "Keyframe-regel ignorerades pga. av ogiltig selektor.",
+   "text": "Keyframe-regel ignorerades pga. ogiltig selektor.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“pga.” already stands for “på grund av”, so the extra “av” was redundant. Removed it.",
+   "pontoon_pk": 12707054,
+   "posted_comment": {
+    "id": 35605,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/htmlparser.properties",
+   "string_id": "errEndTagSeenWithoutDoctype",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/htmlparser.properties",
+    "key": [
+     "errEndTagSeenWithoutDoctype"
+    ]
+   },
+   "fids": [
+    "defca030fa72"
+   ],
+   "findings": [
+    "Typo “föregåenden”."
+   ],
+   "source": "End tag seen without seeing a doctype first. Expected “<!DOCTYPE html>”.",
+   "original": "Fann sluttagg utan föregåenden doctype. Förväntade sig ”<!DOCTYPE html>”.",
+   "text": "Fann sluttagg utan föregående doctype. Förväntade sig ”<!DOCTYPE html>”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed the typo “föregåenden”. It should be “föregående”, the spelling used in errStartTagWithoutDoctype.",
+   "pontoon_pk": 12707055,
+   "posted_comment": {
+    "id": 35606,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/layout_errors.properties",
+   "string_id": "CompositorAnimationWarningContentTooLargeArea",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/layout_errors.properties",
+    "key": [
+     "CompositorAnimationWarningContentTooLargeArea"
+    ]
+   },
+   "fids": [
+    "a23b2495723d"
+   ],
+   "findings": [
+    "Agreement error: “området … är för stor”."
+   ],
+   "source": "Animation cannot be run on the compositor because the area of the frame (%1$S) is too large relative to the viewport (larger than %2$S)",
+   "original": "Animering kan inte köras på kompositören eftersom området för ramen (%1$S) är för stor i förhållande till visningsområdet (större än %2$S)",
+   "text": "Animering kan inte köras på kompositören eftersom området för ramen (%1$S) är för stort i förhållande till visningsområdet (större än %2$S)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“området” is neuter, so the adjective has to be “stort”, not “stor”.",
+   "pontoon_pk": 12707057,
+   "posted_comment": {
+    "id": 35607,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "BlockModuleWithWrongMimeType",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "BlockModuleWithWrongMimeType"
+    ]
+   },
+   "fids": [
+    "e1a4445282bd"
+   ],
+   "findings": [
+    "Gender agreement error “en otillåtet MIME-typ”."
+   ],
+   "source": "Loading module from “%1$S” was blocked because of a disallowed MIME type (“%2$S”).",
+   "original": "Laddar modul från \"%1$S\" blockerades på grund av en otillåtet MIME-typ (\"%2$S\").",
+   "text": "Laddar modul från \"%1$S\" blockerades på grund av en otillåten MIME-typ (\"%2$S\").",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“MIME-typ” is common gender, so the adjective after “en” has to be “otillåten”.",
+   "pontoon_pk": 12707058,
+   "posted_comment": {
+    "id": 35608,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "ReferrerOriginLengthOverLimitation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "ReferrerOriginLengthOverLimitation"
+    ]
+   },
+   "fids": [
+    "a571e2a01890"
+   ],
+   "findings": [
+    "Misspelling of “referrer” as “refferer”."
+   ],
+   "source": "HTTP Referrer header: Length of origin within referrer is over “%1$S” bytes limit - removing referrer with origin “%2$S”.",
+   "original": "HTTP Referrer header: Längden för ursprung inom refferer är över gränsen “%1$S” byte - avlägsnar referrer header med ursprung “%2$S”.",
+   "text": "HTTP Referrer header: Längden för ursprung inom referrer är över gränsen “%1$S” byte - avlägsnar referrer header med ursprung “%2$S”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed the misspelling “refferer”. It is now “referrer”, as it is spelled elsewhere in this string.",
+   "pontoon_pk": 12707059,
+   "posted_comment": {
+    "id": 35609,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "XFrameOptionsDeny",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "XFrameOptionsDeny"
+    ]
+   },
+   "fids": [
+    "76379c4a6bef"
+   ],
+   "findings": [
+    "Double article: “av ett direktivet”."
+   ],
+   "source": "The loading of “%2$S” in a frame is denied by “X-Frame-Options“ directive set to “%1$S“.",
+   "original": "Laddningen av “%2$S” i en ram nekas av ett direktivet “X-Frame-Options“ satt till “%1$S“.",
+   "text": "Laddningen av “%2$S” i en ram nekas av direktivet “X-Frame-Options“ satt till “%1$S“.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“ett” cannot go with the definite form “direktivet”. Removed the article.",
+   "pontoon_pk": 12707060,
+   "posted_comment": {
+    "id": 35610,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-eval-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-eval-violation"
+    ]
+   },
+   "fids": [
+    "3cf96cb3667f"
+   ],
+   "findings": [
+    "There is a stray space after the opening parenthesis."
+   ],
+   "source": "Content-Security-Policy: The page’s settings blocked a JavaScript eval ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'unsafe-eval')",
+   "original": "Content-Security-Policy: Sidans inställningar blockerade en JavaScript-eval ({ $effectiveDirective }) från att köras eftersom den bryter mot följande direktiv: “{ $directive }” ( Saknar 'unsafe-eval')",
+   "text": "Content-Security-Policy: Sidans inställningar blockerade en JavaScript-eval ({ $effectiveDirective }) från att köras eftersom den bryter mot följande direktiv: “{ $directive }” (Saknar 'unsafe-eval')",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the stray space after the opening parenthesis before “Saknar”.",
+   "pontoon_pk": 12707075,
+   "posted_comment": {
+    "id": 35611,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-eval-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-eval-violation"
+    ]
+   },
+   "fids": [
+    "744436cb5b07"
+   ],
+   "findings": [
+    "There is a stray space after the opening parenthesis."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block a JavaScript eval ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'unsafe-eval')",
+   "original": "Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera en JavaScript-eval ({ $effectiveDirective }) från att exekveras eftersom den bryter mot följande direktiv: “{ $directive }” ( Saknar 'unsafe-eval')",
+   "text": "Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera en JavaScript-eval ({ $effectiveDirective }) från att exekveras eftersom den bryter mot följande direktiv: “{ $directive }” (Saknar 'unsafe-eval')",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the stray space after the opening parenthesis before “Saknar”.",
+   "pontoon_pk": 12707076,
+   "posted_comment": {
+    "id": 35612,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-wasm-eval-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-wasm-eval-violation"
+    ]
+   },
+   "fids": [
+    "75c3673361c7"
+   ],
+   "findings": [
+    "There is a stray space after the opening parenthesis."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block WebAssembly ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'wasm-unsafe-eval' or 'unsafe-eval')",
+   "original": "Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera WebAssembly ({ $effectiveDirective }) från att köras eftersom det bryter mot följande direktiv: “{ $directive }” ( Saknar 'wasm-unsafe-eval' eller 'unsafe-eval')",
+   "text": "Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera WebAssembly ({ $effectiveDirective }) från att köras eftersom det bryter mot följande direktiv: “{ $directive }” (Saknar 'wasm-unsafe-eval' eller 'unsafe-eval')",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the stray space after the opening parenthesis before “Saknar”.",
+   "pontoon_pk": 12707078,
+   "posted_comment": {
+    "id": 35614,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-wasm-eval-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-wasm-eval-violation"
+    ]
+   },
+   "fids": [
+    "9284153e516f"
+   ],
+   "findings": [
+    "There is a stray space after the opening parenthesis."
+   ],
+   "source": "Content-Security-Policy: The page’s settings blocked WebAssembly ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'wasm-unsafe-eval' or 'unsafe-eval')",
+   "original": "Content-Security-Policy: Sidans inställningar blockerade WebAssembly ({ $effectiveDirective }) från att köras eftersom det bryter mot följande direktiv: “{ $directive }” ( Saknar 'wasm-unsafe-eval' eller 'unsafe-eval')",
+   "text": "Content-Security-Policy: Sidans inställningar blockerade WebAssembly ({ $effectiveDirective }) från att köras eftersom det bryter mot följande direktiv: “{ $directive }” (Saknar 'wasm-unsafe-eval' eller 'unsafe-eval')",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the stray space after the opening parenthesis before “Saknar”.",
+   "pontoon_pk": 12707077,
+   "posted_comment": {
+    "id": 35613,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-mathml-href-on-non-anchor-element",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-mathml-href-on-non-anchor-element"
+    ]
+   },
+   "fids": [
+    "3be503120890"
+   ],
+   "findings": [
+    "Stray space before the hyphen in the compound."
+   ],
+   "source": "The href attribute on the MathML <{ $element }> element is deprecated. Consider using an <a> element instead.",
+   "original": "href-attributet på MathML-elementet <{ $element }> är föråldrat. Överväg att använda ett <a> -element istället.",
+   "text": "href-attributet på MathML-elementet <{ $element }> är föråldrat. Överväg att använda ett <a>-element istället.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the stray space between <a> and the hyphen so the compound reads \"<a>-element\".",
+   "pontoon_pk": 12707080,
+   "posted_comment": {
+    "id": 35615,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-mouse-event-only-left-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-mouse-event-only-left-button"
+    ]
+   },
+   "fids": [
+    "7594379c47d5"
+   ],
+   "findings": [
+    "\"handlare\" (merchant) is used instead of \"hanterare\" for event handler."
+   ],
+   "source": "Request for fullscreen was denied because Element.requestFullscreen() was called from inside a mouse event handler not triggered by left mouse button.",
+   "original": "Begäran om fullskärm nekades eftersom Element.requestFullscreen() kallades inifrån en mushändelseshandlare som inte utlöses av vänster musknapp.",
+   "text": "Begäran om fullskärm nekades eftersom Element.requestFullscreen() kallades inifrån en mushändelsehanterare som inte utlöses av vänster musknapp.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"handlare\" means merchant; an event handler is \"händelsehanterare\", as in the sibling string. Changed the word to \"mushändelsehanterare\".",
+   "pontoon_pk": 12707096,
+   "posted_comment": {
+    "id": 35616,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-media-query-unexpected-operator",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-media-query-unexpected-operator"
+    ]
+   },
+   "fids": [
+    "d0962d796130"
+   ],
+   "findings": [
+    "\"operatör\" is used for a syntactic operator. The Swedish technical term is \"operator\"."
+   ],
+   "source": "Unexpected operator in media list.",
+   "original": "Oväntad operatör i medialistan.",
+   "text": "Oväntad operator i medialistan.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"operatör\" means a person or service operator; a syntax operator is \"operator\".",
+   "pontoon_pk": 12707098,
+   "posted_comment": {
+    "id": 35617,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "netwerk/necko.properties",
+   "string_id": "CookieRejectedByPermissionManager",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "netwerk/necko.properties",
+    "key": [
+     "CookieRejectedByPermissionManager"
+    ]
+   },
+   "fids": [
+    "23291e26c63e"
+   ],
+   "findings": [
+    "Redundant “pga av”."
+   ],
+   "source": "Cookie “%1$S” has been rejected by user set permissions.",
+   "original": "Kakan “%1$S” har avvisats pga av användarvalda inställningar.",
+   "text": "Kakan “%1$S” har avvisats pga. användarvalda inställningar.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"pga\" already stands for \"på grund av\", so the extra \"av\" was redundant; replaced with \"pga.\".",
+   "pontoon_pk": 12707100,
+   "posted_comment": {
+    "id": 35619,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "netwerk/necko.properties",
+   "string_id": "ShowHidden",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "netwerk/necko.properties",
+    "key": [
+     "ShowHidden"
+    ]
+   },
+   "fids": [
+    "1bcfee0d1bd4"
+   ],
+   "findings": [
+    "English spelling “object” left in Swedish text."
+   ],
+   "source": "Show hidden objects",
+   "original": "Visa dolda object",
+   "text": "Visa dolda objekt",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"object\" is the English spelling; Swedish is \"objekt\".",
+   "pontoon_pk": 12707099,
+   "posted_comment": {
+    "id": 35618,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "MOZILLA_PKIX_ERROR_ISSUER_NO_LONGER_TRUSTED",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "MOZILLA_PKIX_ERROR_ISSUER_NO_LONGER_TRUSTED"
+    ]
+   },
+   "fids": [
+    "679ac4488204"
+   ],
+   "findings": [
+    "“was distrusted” rendered as “var misstroende” (was distrustful)."
+   ],
+   "source": "The certificate authority that issued the certificate was distrusted before the certificate was issued.",
+   "original": "Den certifikatutfärdare som utfärdade certifikatet var misstroende innan certifikatet utfärdades.",
+   "text": "Den certifikatutfärdare som utfärdade certifikatet misstroddes innan certifikatet utfärdades.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"var misstroende\" means \"was distrustful\"; the source says the authority was distrusted, so changed to \"misstroddes\".",
+   "pontoon_pk": 12707105,
+   "posted_comment": {
+    "id": 35624,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SEC_ERROR_REVOKED_CERTIFICATE_CRL",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SEC_ERROR_REVOKED_CERTIFICATE_CRL"
+    ]
+   },
+   "fids": [
+    "6246a1ea26b3"
+   ],
+   "findings": [
+    "Verb form error: “är återkallar” instead of “är återkallat”."
+   ],
+   "source": "Certificate is revoked in issuer’s certificate revocation list.",
+   "original": "Certifikat är återkallar i utfärdarens lista över återkallade certifikat.",
+   "text": "Certifikat är återkallat i utfärdarens lista över återkallade certifikat.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"är återkallar\" uses the present-tense verb; the participle \"återkallat\" is needed.",
+   "pontoon_pk": 12707104,
+   "posted_comment": {
+    "id": 35623,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SSL_ERROR_NEXT_PROTOCOL_NO_PROTOCOL",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SSL_ERROR_NEXT_PROTOCOL_NO_PROTOCOL"
+    ]
+   },
+   "fids": [
+    "3a2b5dc1b728"
+   ],
+   "findings": [
+    "Wrong relative pronoun makes the sentence ungrammatical."
+   ],
+   "source": "The server supports no protocols that the client advertises in the ALPN extension.",
+   "original": "Servern stödjer inga protokoll där klienten annonserar i ALPN-tillägget.",
+   "text": "Servern stödjer inga protokoll som klienten annonserar i ALPN-tillägget.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The relative pronoun \"där\" (where) made the clause ungrammatical; replaced with \"som\".",
+   "pontoon_pk": 12707103,
+   "posted_comment": {
+    "id": 35622,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SSL_ERROR_RX_MALFORMED_CERTIFICATE",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SSL_ERROR_RX_MALFORMED_CERTIFICATE"
+    ]
+   },
+   "fids": [
+    "8f0904daa7a2"
+   ],
+   "findings": [
+    "Typo “handskakningsmeddelandee”."
+   ],
+   "source": "SSL received a malformed Certificate handshake message.",
+   "original": "SSL mottog ett vanskapt Certificate-handskakningsmeddelandee.",
+   "text": "SSL mottog ett vanskapt Certificate-handskakningsmeddelande.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: doubled final e in \"handskakningsmeddelande\", which sibling strings spell correctly.",
+   "pontoon_pk": 12707101,
+   "posted_comment": {
+    "id": 35620,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/chrome/pipnss/nsserrors.properties",
+   "string_id": "SSL_ERROR_RX_UNEXPECTED_SERVER_KEY_EXCH",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/chrome/pipnss/nsserrors.properties",
+    "key": [
+     "SSL_ERROR_RX_UNEXPECTED_SERVER_KEY_EXCH"
+    ]
+   },
+   "fids": [
+    "0f7281a86a8e"
+   ],
+   "findings": [
+    "Typo “handskakningsmeddelandee”."
+   ],
+   "source": "SSL received an unexpected Server Key Exchange handshake message.",
+   "original": "SSL mottog ett oväntat Server Key Exchange-handskakningsmeddelandee.",
+   "text": "SSL mottog ett oväntat Server Key Exchange-handskakningsmeddelande.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: doubled final e in \"handskakningsmeddelande\", which sibling strings spell correctly.",
+   "pontoon_pk": 12707102,
+   "posted_comment": {
+    "id": 35621,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/pippki/pippki.ftl",
+   "string_id": "download-cert-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/pippki/pippki.ftl",
+    "key": [
+     "download-cert-message"
+    ]
+   },
+   "fids": [
+    "902db8269fa0"
+   ],
+   "findings": [
+    "Missing space before the parenthesis."
+   ],
+   "source": "You have been asked to trust a new Certificate Authority (CA).",
+   "original": "En ny Certifikatutfärdare(CA) vill ha ditt godkännande.",
+   "text": "En ny Certifikatutfärdare (CA) vill ha ditt godkännande.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "A space was missing before the parenthesis in \"Certifikatutfärdare(CA)\". This adds it.",
+   "pontoon_pk": 12707106,
+   "posted_comment": {
+    "id": 35625,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/chrome/mozapps/profile/profileSelection.properties",
+   "string_id": "profileMissing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/chrome/mozapps/profile/profileSelection.properties",
+    "key": [
+     "profileMissing"
+    ]
+   },
+   "fids": [
+    "158ab07b8b18"
+   ],
+   "findings": [
+    "Missing hyphen/space makes the brand name run into the following word."
+   ],
+   "source": "Your %S profile cannot be loaded. It may be missing or inaccessible.",
+   "original": "Din %Sprofil kan inte användas. Den kan saknas eller vara oåtkomlig.",
+   "text": "Din %S-profil kan inte användas. Den kan saknas eller vara oåtkomlig.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The brand name runs straight into \"profil\". This adds a hyphen after the placeholder, matching \"%S-profil\" used elsewhere in the file.",
+   "pontoon_pk": 12707107,
+   "posted_comment": {
+    "id": 35626,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/crashreporter/aboutcrashes.ftl",
+   "string_id": "delete-submitted-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/crashreporter/aboutcrashes.ftl",
+    "key": [
+     "delete-submitted-description"
+    ]
+   },
+   "fids": [
+    "3fad0c4c4a6d"
+   ],
+   "findings": [
+    "Determiner does not agree with the plural noun."
+   ],
+   "source": "This will remove the list of submitted crash reports but will not delete the submitted data. This cannot be undone.",
+   "original": "Det här tar bort listan över skickade rapporter men tar inte bort det skickade uppgifterna. Detta kan inte ångras.",
+   "text": "Det här tar bort listan över skickade rapporter men tar inte bort de skickade uppgifterna. Detta kan inte ångras.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"uppgifterna\" is plural, so the determiner should be \"de\", not \"det\".",
+   "pontoon_pk": 12707108,
+   "posted_comment": {
+    "id": 35627,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "extensions-warning-check-compatibility2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "extensions-warning-check-compatibility2"
+    ]
+   },
+   "fids": [
+    "43f000d65b32"
+   ],
+   "findings": [
+    "Adjective does not agree with the common-gender subject"
+   ],
+   "source": "message: Add-on compatibility checking is disabled. You may have incompatible add-ons.",
+   "original": "Kompatibilitetskontroll av tillägg är inaktiverat. Du kan ha inkompatibla tillägg.",
+   "text": "Kompatibilitetskontroll av tillägg är inaktiverad. Du kan ha inkompatibla tillägg.",
+   "full_original": ".message = Kompatibilitetskontroll av tillägg är inaktiverat. Du kan ha inkompatibla tillägg.",
+   "full_text": ".message = Kompatibilitetskontroll av tillägg är inaktiverad. Du kan ha inkompatibla tillägg.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Kompatibilitetskontroll\" is common gender, so the adjective should be \"inaktiverad\", as in the parallel security-update warning.",
+   "pontoon_pk": 12707109,
+   "posted_comment": {
+    "id": 35628,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "recommended-theme-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "recommended-theme-1"
+    ]
+   },
+   "fids": [
+    "7051c8c20de9"
+   ],
+   "findings": [
+    "Wrong form of “egen” with a neuter noun"
+   ],
+   "source": "Feeling creative? <a data-l10n-name=\"link\">Build your own theme with Firefox Color.</a>",
+   "original": "Känner du dig kreativ? <a data-l10n-name=\"link\">Skapa ditt egna tema med Firefox Color.</a>",
+   "text": "Känner du dig kreativ? <a data-l10n-name=\"link\">Skapa ditt eget tema med Firefox Color.</a>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"tema\" is neuter, so the standard form is \"ditt eget tema\", not \"ditt egna\".",
+   "pontoon_pk": 12707110,
+   "posted_comment": {
+    "id": 35629,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutGlean.ftl",
+   "string_id": "about-glean-adhoc-explanation2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutGlean.ftl",
+    "key": [
+     "about-glean-adhoc-explanation2"
+    ]
+   },
+   "fids": [
+    "1fcce73d04ed"
+   ],
+   "findings": [
+    "Sentence-internal “Du” capitalized"
+   ],
+   "source": "For more <i>ad hoc</i> testing,\nyou can also determine the current value of a particular piece of instrumentation\nby opening a devtools console here on <code>about:glean</code>\nand using the <code>testGetValue()</code> API like\n<code>Glean.metricCategory.metricName.testGetValue()</code>\nfor a metric named <code>metric.category.metric_name</code>.",
+   "original": "För mer <i>ad hoc</i>-tester,\nDu kan också bestämma det aktuella värdet för en viss instrumentering\ngenom att öppna en devtools-konsol här på <code>about:glean</code>\noch använda <code>testGetValue()</code> API som\n<code>Glean.metricCategory.metricName.testGetValue()</code>\nför ett mått som heter <code>metric.category.metric_name</code>.",
+   "text": "För mer <i>ad hoc</i>-tester,\ndu kan också bestämma det aktuella värdet för en viss instrumentering\ngenom att öppna en devtools-konsol här på <code>about:glean</code>\noch använda <code>testGetValue()</code> API som\n<code>Glean.metricCategory.metricName.testGetValue()</code>\nför ett mått som heter <code>metric.category.metric_name</code>.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Du\" continues the sentence after a comma, so it should be lower case.",
+   "pontoon_pk": 12707111,
+   "posted_comment": {
+    "id": 35630,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutLogging.ftl",
+   "string_id": "about-logging-preset-navigation-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutLogging.ftl",
+    "key": [
+     "about-logging-preset-navigation-description"
+    ]
+   },
+   "fids": [
+    "b6d2c6636683"
+   ],
+   "findings": [
+    "Misplaced space splits “Loggmoduler”"
+   ],
+   "source": "Log modules to diagnose navigation and session history issues",
+   "original": "Logg amoduler för att diagnostisera problem med navigering och sessionshistorik",
+   "text": "Logga moduler för att diagnostisera problem med navigering och sessionshistorik",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "A misplaced space gives \"Logg amoduler\". This changes it to \"Logga moduler\", as the other preset descriptions begin.",
+   "pontoon_pk": 12707113,
+   "posted_comment": {
+    "id": 35631,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutProcesses.ftl",
+   "string_id": "about-processes-cpu",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutProcesses.ftl",
+    "key": [
+     "about-processes-cpu"
+    ]
+   },
+   "fids": [
+    "1106daff83f2"
+   ],
+   "findings": [
+    "Compound split and inconsistent with sibling tooltips"
+   ],
+   "source": "(value): { $percent }\ntitle: Total CPU time: { $total }{ $unit }",
+   "original": "{ NUMBER($percent, maximumSignificantDigits: 2, style: \"percent\") }",
+   "text": "{ NUMBER($percent, maximumSignificantDigits: 2, style: \"percent\") }",
+   "full_original": "{ NUMBER($percent, maximumSignificantDigits: 2, style: \"percent\") }\n.title = Total processor tid: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }",
+   "full_text": "{ NUMBER($percent, maximumSignificantDigits: 2, style: \"percent\") }\n.title = Total CPU-tid: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"processor tid\" is a split compound. This changes it to \"CPU-tid\", which the other CPU tooltips in this file use.",
+   "pontoon_pk": 12707115,
+   "posted_comment": {
+    "id": 35633,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutProcesses.ftl",
+   "string_id": "about-processes-rdd-process",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutProcesses.ftl",
+    "key": [
+     "about-processes-rdd-process"
+    ]
+   },
+   "fids": [
+    "67eabb60dde1"
+   ],
+   "findings": [
+    "Misspelling of “Dataavkodare”"
+   ],
+   "source": "Data Decoder ({ $pid })",
+   "original": "Datavkodare ({ $pid })",
+   "text": "Dataavkodare ({ $pid })",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "An \"a\" is missing: the word is \"Dataavkodare\", which aboutSupport also uses.",
+   "pontoon_pk": 12707114,
+   "posted_comment": {
+    "id": 35632,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutProfiles.ftl",
+   "string_id": "profiles-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutProfiles.ftl",
+    "key": [
+     "profiles-subtitle"
+    ]
+   },
+   "fids": [
+    "cb885984b486"
+   ],
+   "findings": [
+    "Plural adjective with a singular subject"
+   ],
+   "source": "This page helps you to manage your profiles. Each profile is a separate world which contains separate history, bookmarks, settings and add-ons.",
+   "original": "Denna sida hjälper dig att hantera dina profiler. Varje profil är separata och innehåller separat historik, bokmärken, inställningar och tillägg.",
+   "text": "Denna sida hjälper dig att hantera dina profiler. Varje profil är separat och innehåller separat historik, bokmärken, inställningar och tillägg.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Varje profil\" is singular, so the adjective should be \"separat\", not plural \"separata\".",
+   "pontoon_pk": 12707116,
+   "posted_comment": {
+    "id": 35634,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "keyboard-enabled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "keyboard-enabled"
+    ]
+   },
+   "fids": [
+    "a87fe4a6cba0"
+   ],
+   "findings": [
+    "Participle does not agree with the neuter noun “tangentbord”"
+   ],
+   "source": "keyboard enabled",
+   "original": "tangentbord aktiverad",
+   "text": "tangentbord aktiverat",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Tangentbord\" is neuter, so the participle should be \"aktiverat\".",
+   "pontoon_pk": 12707118,
+   "posted_comment": {
+    "id": 35636,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "raw-data-copied",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "raw-data-copied"
+    ]
+   },
+   "fids": [
+    "c0e1ef2bac61"
+   ],
+   "findings": [
+    "Participle does not agree with “rådatan”"
+   ],
+   "source": "Raw data copied to clipboard",
+   "original": "Rådatan är kopierat till urklipp",
+   "text": "Rådatan är kopierad till urklipp",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Rådatan\" is common gender, so the participle should be \"kopierad\" (as in the text-copied string).",
+   "pontoon_pk": 12707117,
+   "posted_comment": {
+    "id": 35635,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutThirdParty.ftl",
+   "string_id": "third-party-tag-background",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutThirdParty.ftl",
+    "key": [
+     "third-party-tag-background"
+    ]
+   },
+   "fids": [
+    "c444d490d2e9"
+   ],
+   "findings": [
+    "Tooltip text repeats “i bakgrunden” twice"
+   ],
+   "source": "(value): Background\ntitle: This module did not block the application because it was loaded\nin the background.",
+   "original": "Bakgrund",
+   "text": "Bakgrund",
+   "full_original": "Bakgrund\n.title = Den här modulen blockerade inte applikationen eftersom den\nladdades i bakgrunden. \ni bakgrunden.",
+   "full_text": "Bakgrund\n.title = Den här modulen blockerade inte applikationen eftersom den\nladdades i bakgrunden.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The tooltip repeated \"i bakgrunden.\" at the end; the duplicate is removed.",
+   "pontoon_pk": 12707119,
+   "posted_comment": {
+    "id": 35637,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebauthn.ftl",
+   "string_id": "about-webauthn-auth-option-uvbioenroll",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebauthn.ftl",
+    "key": [
+     "about-webauthn-auth-option-uvbioenroll"
+    ]
+   },
+   "fids": [
+    "4120df5e1c5d"
+   ],
+   "findings": [
+    "Adjective does not agree with the neuter head noun"
+   ],
+   "source": "Biometric enrollment permission",
+   "original": "Biometrisk registreringstillstånd",
+   "text": "Biometriskt registreringstillstånd",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Registreringstillstånd\" is neuter, so the adjective should be \"Biometriskt\".",
+   "pontoon_pk": 12707121,
+   "posted_comment": {
+    "id": 35638,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/downloads/downloadUI.ftl",
+   "string_id": "download-ui-confirm-leave-private-browsing-windows-cancel-downloads",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/downloads/downloadUI.ftl",
+    "key": [
+     "download-ui-confirm-leave-private-browsing-windows-cancel-downloads"
+    ]
+   },
+   "fids": [
+    "4b157fad2129"
+   ],
+   "findings": [
+    "Ungrammatical \"kommer … avbryts\" instead of \"kommer … att avbrytas\"."
+   ],
+   "source": "{$downloadsCount ->} [1] If you close all Private Browsing windows now, 1 download will be canceled. Are you sure you want to leave Private Browsing? [other] If you close all Private Browsing windows now, { $downloadsCount } downloads will be canceled. Are you sure you want to leave Private Browsing?",
+   "original": "Om du stänger alla fönster med privat surfning nu, kommer  { $downloadsCount } filhämtningar avbryts. Är du säker på att du vill lämna privat surfning?",
+   "text": "Om du stänger alla fönster med privat surfning nu, kommer  { $downloadsCount } filhämtningar att avbrytas. Är du säker på att du vill lämna privat surfning?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"kommer … avbryts\" is ungrammatical; both plural variants now use \"kommer … att avbrytas\", as other download strings do.",
+   "pontoon_pk": 12707122,
+   "posted_comment": {
+    "id": 35639,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/cspErrors.ftl",
+   "string_id": "csp-error-illegal-keyword",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/cspErrors.ftl",
+    "key": [
+     "csp-error-illegal-keyword"
+    ]
+   },
+   "fids": [
+    "7222eb337c5f"
+   ],
+   "findings": [
+    "Article/adjective do not agree with the neuter noun \"sökord\"."
+   ],
+   "source": "‘{ $directive }’ directive contains a forbidden { $keyword } keyword",
+   "original": "'{ $directive }' direktivet innehåller en förbjudet sökord { $keyword }",
+   "text": "'{ $directive }' direktivet innehåller ett förbjudet sökord { $keyword }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Sökord\" is neuter, so the article should be \"ett\".",
+   "pontoon_pk": 12707124,
+   "posted_comment": {
+    "id": 35641,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/cspErrors.ftl",
+   "string_id": "csp-error-missing-directive",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/cspErrors.ftl",
+    "key": [
+     "csp-error-missing-directive"
+    ]
+   },
+   "fids": [
+    "c7e0dbcdfae2"
+   ],
+   "findings": [
+    "Adjective does not agree with the neuter noun \"direktiv\"."
+   ],
+   "source": "Policy is missing a required ‘{ $directive }’ directive",
+   "original": "Policy saknar ett obligatorisk '{ $directive }' direktiv",
+   "text": "Policy saknar ett obligatoriskt '{ $directive }' direktiv",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Direktiv\" is neuter, so the adjective should be \"obligatoriskt\".",
+   "pontoon_pk": 12707123,
+   "posted_comment": {
+    "id": 35640,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/processTypes.ftl",
+   "string_id": "process-type-utility-actor-mf-media-engine",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/processTypes.ftl",
+    "key": [
+     "process-type-utility-actor-mf-media-engine"
+    ]
+   },
+   "fids": [
+    "baa605598004"
+   ],
+   "findings": [
+    "Typo \"Vertyg\" for \"Verktyg\"."
+   ],
+   "source": "Utility Media Foundation Engine",
+   "original": "Vertyg Media Foundation Engine",
+   "text": "Verktyg Media Foundation Engine",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"Vertyg\" should be \"Verktyg\", as in the sibling process-type strings.",
+   "pontoon_pk": 12707125,
+   "posted_comment": {
+    "id": 35642,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-list-item",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-list-item"
+    ]
+   },
+   "fids": [
+    "32e36ca75529"
+   ],
+   "findings": [
+    "A plain hyphen is used where the source has an em dash."
+   ],
+   "source": "tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’",
+   "original": "Profil: ‘{ $name }’ - Sökväg: ‘{ $path }’",
+   "text": "Profil: ‘{ $name }’ — Sökväg: ‘{ $path }’",
+   "full_original": ".tooltiptext = Profil: ‘{ $name }’ - Sökväg: ‘{ $path }’",
+   "full_text": ".tooltiptext = Profil: ‘{ $name }’ — Sökväg: ‘{ $path }’",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The separator was a hyphen; replaced with an em dash as in the source and the rest of the Swedish localization.",
+   "pontoon_pk": 12707126,
+   "posted_comment": {
+    "id": 35643,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/viewSource.ftl",
+   "string_id": "view-source-context-go-to-line",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/viewSource.ftl",
+    "key": [
+     "view-source-context-go-to-line"
+    ]
+   },
+   "fids": [
+    "8f65fa19efa5"
+   ],
+   "findings": [
+    "\"Line\" here is rendered as \"linje\", while the rest of View Source uses \"rad\" for a line of text."
+   ],
+   "source": "accesskey: L\nlabel: Go to Line…",
+   "original": "L",
+   "text": "L",
+   "full_original": ".accesskey = L\n.label = Gå till linje…",
+   "full_text": ".accesskey = L\n.label = Gå till rad…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Linje\" means a drawn line. A line of source text is \"rad\", which the rest of View Source also uses (e.g. the \"Gå till rad\" dialog).",
+   "pontoon_pk": 12707127,
+   "posted_comment": {
+    "id": 35644,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/intl/languageNames.ftl",
+   "string_id": "language-name-meh",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/intl/languageNames.ftl",
+    "key": [
+     "language-name-meh"
+    ]
+   },
+   "fids": [
+    "fd0c653feb20"
+   ],
+   "findings": [
+    "The place name Tlaxiaco is mangled in the language name."
+   ],
+   "source": "Southwestern Tlaxiaco Mixtec",
+   "original": "Sydvästt-laxiaco mixtekiska",
+   "text": "Sydvästlig Tlaxiaco-mixtekiska",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The place name Tlaxiaco was split wrongly (\"Sydvästt-laxiaco\"). This restores the name as \"Sydvästlig Tlaxiaco-mixtekiska\".",
+   "pontoon_pk": 12707128,
+   "posted_comment": {
+    "id": 35645,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/intl/regionNames.ftl",
+   "string_id": "region-name-cd",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/intl/regionNames.ftl",
+    "key": [
+     "region-name-cd"
+    ]
+   },
+   "fids": [
+    "ad4d07f572a9"
+   ],
+   "findings": [
+    "Stray genitive -s on the country name."
+   ],
+   "source": "Congo (Kinshasa)",
+   "original": "Kongo-Kinshasas",
+   "text": "Kongo-Kinshasa",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removes a stray genitive -s. The country name is Kongo-Kinshasa, like Kongo-Brazzaville.",
+   "pontoon_pk": 12707130,
+   "posted_comment": {
+    "id": 35646,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/intl/regionNames.ftl",
+   "string_id": "region-name-mx",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/intl/regionNames.ftl",
+    "key": [
+     "region-name-mx"
+    ]
+   },
+   "fids": [
+    "0258376c4bbb"
+   ],
+   "findings": [
+    "English spelling of Mexico kept instead of the Swedish form."
+   ],
+   "source": "Mexico",
+   "original": "Mexico",
+   "text": "Mexiko",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Swedish spelling of the country is Mexiko. The rest of the file also uses Swedish forms (Kanada, Kuba, Brasilien).",
+   "pontoon_pk": 12707131,
+   "posted_comment": {
+    "id": 35647,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/intl/regionNames.ftl",
+   "string_id": "region-name-mz",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/intl/regionNames.ftl",
+    "key": [
+     "region-name-mz"
+    ]
+   },
+   "fids": [
+    "621b13d96027"
+   ],
+   "findings": [
+    "English spelling of Mozambique kept instead of the Swedish form."
+   ],
+   "source": "Mozambique",
+   "original": "Mozambique",
+   "text": "Moçambique",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The established Swedish name of the country is Moçambique.",
+   "pontoon_pk": 12707132,
+   "posted_comment": {
+    "id": 35648,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/intl/regionNames.ftl",
+   "string_id": "region-name-re",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/intl/regionNames.ftl",
+    "key": [
+     "region-name-re"
+    ]
+   },
+   "fids": [
+    "3f983d23b96e"
+   ],
+   "findings": [
+    "Accent missing from Réunion."
+   ],
+   "source": "Réunion",
+   "original": "Reunion",
+   "text": "Réunion",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The accent is missing. The name is Réunion, and the file keeps accents elsewhere too (Curaçao, São Tomé).",
+   "pontoon_pk": 12707133,
+   "posted_comment": {
+    "id": 35649,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/intl/regionNames.ftl",
+   "string_id": "region-name-sb",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/intl/regionNames.ftl",
+    "key": [
+     "region-name-sb"
+    ]
+   },
+   "fids": [
+    "8329b3f55ccb"
+   ],
+   "findings": [
+    "Solomon Islands misspelled with English \"Solomon\"."
+   ],
+   "source": "Solomon Islands",
+   "original": "Solomonöarna",
+   "text": "Salomonöarna",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Swedish name is Salomonöarna, not the English-based \"Solomon\".",
+   "pontoon_pk": 12707134,
+   "posted_comment": {
+    "id": 35650,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "certerror-what-should-i-do-bad-sts-cert-explanation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "certerror-what-should-i-do-bad-sts-cert-explanation"
+    ]
+   },
+   "fids": [
+    "62d262d47ff7"
+   ],
+   "findings": [
+    "Wrong voice and word order: \"kan endast anslutas säkert till den\"."
+   ],
+   "source": "<b>{ $hostname }</b> has a security policy called HTTP Strict Transport Security (HSTS), which means that { -brand-short-name } can only connect to it securely. You can’t add an exception to visit this site.",
+   "original": "<b>{ $hostname }</b> har en säkerhetspolicy som heter HTTP Strict Transport Security (HSTS), vilket innebär att { -brand-short-name } kan endast anslutas säkert till den. Du kan inte lägga till ett undantag för att besöka denna webbplats.",
+   "text": "<b>{ $hostname }</b> har en säkerhetspolicy som heter HTTP Strict Transport Security (HSTS), vilket innebär att { -brand-short-name } endast kan ansluta säkert till den. Du kan inte lägga till ett undantag för att besöka denna webbplats.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The passive \"kan endast anslutas\" says the browser is being connected, but the source means the browser connects. Changed to \"endast kan ansluta\", which also puts \"endast\" in the right place for a subordinate clause.",
+   "pontoon_pk": 12707136,
+   "posted_comment": {
+    "id": 35652,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-corrupted-content",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-corrupted-content"
+    ]
+   },
+   "fids": [
+    "d1ac96549083"
+   ],
+   "findings": [
+    "\"protocol violation\" is rendered as \"kränkning\", which doesn't match the \"överträdelse\" used in the parallel string."
+   ],
+   "source": "The site at { $url } has experienced a network protocol violation that cannot be repaired.",
+   "original": "Webbplatsen { $url } har upplevt en kränkning av nätverksprotokollet som inte kan repareras.",
+   "text": "Webbplatsen { $url } har upplevt en överträdelse av nätverksprotokollet som inte kan repareras.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Kränkning\" suggests an insult or a rights violation. A technical protocol violation is \"överträdelse\", as in the near-identical neterror-short-desc-network-protocol-error.",
+   "pontoon_pk": 12707135,
+   "posted_comment": {
+    "id": 35651,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "mozilla-pkix-error-issuer-no-longer-trusted",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "mozilla-pkix-error-issuer-no-longer-trusted"
+    ]
+   },
+   "fids": [
+    "33b73cff05c7"
+   ],
+   "findings": [
+    "\"was distrusted\" rendered with the active adjective \"misstroende\" (distrustful)."
+   ],
+   "source": "The certificate authority that issued the certificate was distrusted before the certificate was issued.",
+   "original": "Den certifikatutfärdare som utfärdade certifikatet var misstroende innan certifikatet utfärdades.",
+   "text": "Den certifikatutfärdare som utfärdade certifikatet var misstrodd innan certifikatet utfärdades.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Misstroende\" means distrustful, but the certificate authority was the one distrusted. Changed to \"misstrodd\".",
+   "pontoon_pk": 12707142,
+   "posted_comment": {
+    "id": 35658,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "sec-error-revoked-certificate-crl",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "sec-error-revoked-certificate-crl"
+    ]
+   },
+   "fids": [
+    "277aa8e11627"
+   ],
+   "findings": [
+    "Verb form error: \"är återkallar\"."
+   ],
+   "source": "Certificate is revoked in issuer’s certificate revocation list.",
+   "original": "Certifikat är återkallar i utfärdarens lista över återkallade certifikat.",
+   "text": "Certifikat är återkallat i utfärdarens lista över återkallade certifikat.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"är återkallar\" is ungrammatical; changed to the participle \"är återkallat\" (is revoked).",
+   "pontoon_pk": 12707141,
+   "posted_comment": {
+    "id": 35657,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "ssl-error-missing-extended-master-secret",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "ssl-error-missing-extended-master-secret"
+    ]
+   },
+   "fids": [
+    "3356f12215d6"
+   ],
+   "findings": [
+    "The TLS extension name is truncated."
+   ],
+   "source": "The peer tried to resume without a correct extended_master_secret extension.",
+   "original": "Den andra parten försökte återuppta utan en korrekt extended_master_secre utökning.",
+   "text": "Den andra parten försökte återuppta utan en korrekt extended_master_secret utökning.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The TLS extension name was truncated to \"extended_master_secre\"; restored it to \"extended_master_secret\" as in the source.",
+   "pontoon_pk": 12707140,
+   "posted_comment": {
+    "id": 35656,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "ssl-error-rx-malformed-certificate",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "ssl-error-rx-malformed-certificate"
+    ]
+   },
+   "fids": [
+    "f10ef2f2b226"
+   ],
+   "findings": [
+    "Typo: doubled final e in \"handskakningsmeddelandee\"."
+   ],
+   "source": "SSL received a malformed Certificate handshake message.",
+   "original": "SSL mottog ett vanskapt Certificate-handskakningsmeddelandee.",
+   "text": "SSL mottog ett vanskapt Certificate-handskakningsmeddelande.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: removed the extra final e in \"handskakningsmeddelandee\".",
+   "pontoon_pk": 12707138,
+   "posted_comment": {
+    "id": 35654,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "ssl-error-rx-unexpected-server-key-exch",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "ssl-error-rx-unexpected-server-key-exch"
+    ]
+   },
+   "fids": [
+    "f60858fc60a1"
+   ],
+   "findings": [
+    "Typo: doubled final e in \"handskakningsmeddelandee\"."
+   ],
+   "source": "SSL received an unexpected Server Key Exchange handshake message.",
+   "original": "SSL mottog ett oväntat Server Key Exchange-handskakningsmeddelandee.",
+   "text": "SSL mottog ett oväntat Server Key Exchange-handskakningsmeddelande.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: removed the extra final e in \"handskakningsmeddelandee\".",
+   "pontoon_pk": 12707139,
+   "posted_comment": {
+    "id": 35655,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "ssl-error-unsupported-version",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "ssl-error-unsupported-version"
+    ]
+   },
+   "fids": [
+    "019d565de43f"
+   ],
+   "findings": [
+    "Typo \"säkerhetsprokollet\"."
+   ],
+   "source": "Peer using unsupported version of security protocol.",
+   "original": "Den andra parten använder en version av säkerhetsprokollet som inte stöds.",
+   "text": "Den andra parten använder en version av säkerhetsprotokollet som inte stöds.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"säkerhetsprokollet\" corrected to \"säkerhetsprotokollet\".",
+   "pontoon_pk": 12707137,
+   "posted_comment": {
+    "id": 35653,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/passwordmgr/passwordmgr.ftl",
+   "string_id": "password-manager-update-login-add-username",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/passwordmgr/passwordmgr.ftl",
+    "key": [
+     "password-manager-update-login-add-username"
+    ]
+   },
+   "fids": [
+    "4df59d39f34c"
+   ],
+   "findings": [
+    "Missing definite ending after the definite article."
+   ],
+   "source": "Add username to saved password?",
+   "original": "Lägg till användarnamn till det sparade lösenord?",
+   "text": "Lägg till användarnamn till det sparade lösenordet?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "After \"det sparade\" the noun needs its definite form; changed \"lösenord\" to \"lösenordet\".",
+   "pontoon_pk": 12707144,
+   "posted_comment": {
+    "id": 35659,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/updates/elevation.ftl",
+   "string_id": "elevation-more-elevated",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/updates/elevation.ftl",
+    "key": [
+     "elevation-more-elevated"
+    ]
+   },
+   "fids": [
+    "b03da6a1018a"
+   ],
+   "findings": [
+    "Double definiteness error \"Denna uppdateringen\"."
+   ],
+   "source": "This update requires administrator privileges. The update will be\ninstalled the next time { -brand-short-name } starts. You can restart\n{ -brand-short-name } now, continue working and restart later, or decline this\nupdate.",
+   "original": "Denna uppdateringen kräver administratörsbehörighet. Uppdateringen kommer att installeras nästa gång { -brand-short-name } startar. Du kan starta om { -brand-short-name } nu, fortsätta att arbeta och starta om senare eller avvisa den här uppdateringen.",
+   "text": "Denna uppdatering kräver administratörsbehörighet. Uppdateringen kommer att installeras nästa gång { -brand-short-name } startar. Du kan starta om { -brand-short-name } nu, fortsätta att arbeta och starta om senare eller avvisa den här uppdateringen.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Denna\" takes the indefinite noun form in standard written Swedish; changed \"Denna uppdateringen\" to \"Denna uppdatering\".",
+   "pontoon_pk": 12707145,
+   "posted_comment": {
+    "id": 35660,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

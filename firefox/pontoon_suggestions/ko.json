@@ -491,6 +491,2066 @@
    "pontoon_url": "https://pontoon.mozilla.org/ko/firefox/toolkit/toolkit/about/aboutWebrtc.ftl/?string=219878",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "ai-smart-form-fill-error-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "ai-smart-form-fill-error-description"
+    ]
+   },
+   "fids": [
+    "b4af0a38bd2f"
+   ],
+   "findings": [
+    "\"form field\" is rendered as \"서식 필드\" while the rest of the Smart Form Fill surface renders \"form\" as \"양식\"."
+   ],
+   "source": "Something went wrong. To try again, select a form field and choose Fill from sources.",
+   "original": "무언가 잘못되었습니다. 다시 시도하려면, 서식 필드를 선택하고 소스에서 채우기를 선택하세요.",
+   "text": "무언가 잘못되었습니다. 다시 시도하려면, 양식 필드를 선택하고 소스에서 채우기를 선택하세요.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Form field\" was rendered as 서식 필드 (formatting). I changed it to 양식 필드 to match the other Smart Form Fill strings, such as 양식 채우기.",
+   "pontoon_pk": 12706487,
+   "posted_comment": {
+    "id": 35162,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "fxa-adoption-passwords-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "fxa-adoption-passwords-title"
+    ]
+   },
+   "fids": [
+    "0940dfbf17aa"
+   ],
+   "findings": [
+    "'Password' is rendered as 암호, but the locale consistently uses 비밀번호."
+   ],
+   "source": "Password saved. Let’s back it up.",
+   "original": "암호가 저장되었습니다. 백업하세요.",
+   "text": "비밀번호가 저장되었습니다. 백업하세요.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "I changed 암호 to 비밀번호. Saved passwords are 비밀번호 elsewhere, e.g. 비밀번호 저장됨 and the next string in this callout.",
+   "pontoon_pk": 12706492,
+   "posted_comment": {
+    "id": 35167,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "perplexity-callout-theme-1-subtitle-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "perplexity-callout-theme-1-subtitle-2"
+    ]
+   },
+   "fids": [
+    "e321dba808f8"
+   ],
+   "findings": [
+    "The brand name Perplexity is misspelled as 'Perflexity'."
+   ],
+   "source": "Ask questions. Get complete, well-cited answers. To try Perplexity, choose it from the search button.",
+   "original": "질문하세요. 완전하고 잘 인용된 답변을 얻으세요. Perflexity를 사용해 보려면, 검색 버튼에서 선택하세요.",
+   "text": "질문하세요. 완전하고 잘 인용된 답변을 얻으세요. Perplexity를 사용해 보려면, 검색 버튼에서 선택하세요.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed the brand name spelling: Perflexity → Perplexity.",
+   "pontoon_pk": 12706489,
+   "posted_comment": {
+    "id": 35164,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "perplexity-callout-theme-2-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "perplexity-callout-theme-2-title"
+    ]
+   },
+   "fids": [
+    "125efbbcc114"
+   ],
+   "findings": [
+    "The brand name Perplexity is misspelled as 'Perflexity'."
+   ],
+   "source": "Try Perplexity: a new way to search",
+   "original": "Perflexity 사용해보기: 검색의 새로운 방법",
+   "text": "Perplexity 사용해보기: 검색의 새로운 방법",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed the brand name spelling: Perflexity → Perplexity.",
+   "pontoon_pk": 12706488,
+   "posted_comment": {
+    "id": 35163,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "start-page-callout-primary-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "start-page-callout-primary-label"
+    ]
+   },
+   "fids": [
+    "3272d1b99856"
+   ],
+   "findings": [
+    "The brand name Startpage is translated as 시작 페이지 on the button."
+   ],
+   "source": "Try Startpage",
+   "original": "시작 페이지 사용해보기",
+   "text": "Startpage 사용해보기",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Startpage is a brand name and must not be translated. I replaced 시작 페이지 with Startpage.",
+   "pontoon_pk": 12706491,
+   "posted_comment": {
+    "id": 35166,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "start-page-callout-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "start-page-callout-subtitle"
+    ]
+   },
+   "fids": [
+    "92638347a3bc"
+   ],
+   "findings": [
+    "The brand name Startpage is translated as 시작 페이지 ('start page')."
+   ],
+   "source": "Try Startpage. It’s designed to keep your searches more private from the start.",
+   "original": "시작 페이지를 사용해 보세요. 검색에서 처음부터 개인 정보를 더욱 보호하도록 설계되었습니다.",
+   "text": "Startpage를 사용해 보세요. 검색에서 처음부터 개인 정보를 더욱 보호하도록 설계되었습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Startpage is a brand name and must not be translated. 시작 페이지 also reads as the browser's start page. I replaced it with Startpage.",
+   "pontoon_pk": 12706490,
+   "posted_comment": {
+    "id": 35165,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "hnt-card-wallpaper-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "hnt-card-wallpaper-header"
+    ]
+   },
+   "fids": [
+    "9f62c163c9fc"
+   ],
+   "findings": [
+    "\"Wallpaper\" is written \"배경화면\" here but \"배경 화면\" in the card body directly below and in the New Tab menu."
+   ],
+   "source": "Pick a fresh wallpaper",
+   "original": "새로운 배경화면 선택",
+   "text": "새로운 배경 화면 선택",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The card body below and the New Tab menu write 배경 화면 with a space. This string now matches them.",
+   "pontoon_pk": 12706493,
+   "posted_comment": {
+    "id": 35168,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/protections.ftl",
+   "string_id": "info-exposed-passwords-found",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protections.ftl",
+    "key": [
+     "info-exposed-passwords-found"
+    ]
+   },
+   "fids": [
+    "85d3802fbf3e"
+   ],
+   "findings": [
+    "Spelling error: 걸처 should be 걸쳐."
+   ],
+   "source": "{$count ->} [one] Password exposed across all breaches [other] Passwords exposed across all breaches",
+   "original": "모든 유출에 걸처 비밀번호가 노출되었습니다.",
+   "text": "모든 유출에 걸쳐 비밀번호가 노출되었습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Spelling fix: 걸처 → 걸쳐.",
+   "pontoon_pk": 12706495,
+   "posted_comment": {
+    "id": 35170,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/protections.ftl",
+   "string_id": "monitor-header-content-signed-in",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protections.ftl",
+    "key": [
+     "monitor-header-content-signed-in"
+    ]
+   },
+   "fids": [
+    "886a0cbd9882"
+   ],
+   "findings": [
+    "Typo: 사용의 정보 should be 사용자의 정보 (\"your info\")."
+   ],
+   "source": "{ -monitor-brand-name } warns you if your info has appeared in a known data breach.",
+   "original": "알려진 데이터 유출 사건에 사용의 정보가 있으면 { -monitor-brand-name }가 경고합니다.",
+   "text": "알려진 데이터 유출 사건에 사용자의 정보가 있으면 { -monitor-brand-name }가 경고합니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo fix: 사용의 정보 → 사용자의 정보 (\"your info\").",
+   "pontoon_pk": 12706494,
+   "posted_comment": {
+    "id": 35169,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/sidebar.ftl",
+   "string_id": "widget-studio-menu-about",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/sidebar.ftl",
+    "key": [
+     "widget-studio-menu-about"
+    ]
+   },
+   "fids": [
+    "55a4a18599cb"
+   ],
+   "findings": [
+    "The feature name is \"사용자 정의 위젯\" here but \"사용자 지정 위젯\" everywhere else."
+   ],
+   "source": "About Custom Widgets",
+   "original": "사용자 정의 위젯 정보",
+   "text": "사용자 지정 위젯 정보",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other Custom Widgets strings (sidebar title, menu items, sign-in title) use 사용자 지정 위젯. This one now matches them.",
+   "pontoon_pk": 12706496,
+   "posted_comment": {
+    "id": 35171,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-animation-name"
+    ]
+   },
+   "fids": [
+    "d35ae5777ed4"
+   ],
+   "findings": [
+    "Hyphen used where the source and locale convention use an em dash."
+   ],
+   "source": "{ $name } — CSS Animation",
+   "original": "{ $name } - CSS 애니메이션",
+   "text": "{ $name } — CSS 애니메이션",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen with an em dash, matching the source and the em dash used elsewhere in Korean.",
+   "pontoon_pk": 12706497,
+   "posted_comment": {
+    "id": 35172,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-transition-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-transition-name"
+    ]
+   },
+   "fids": [
+    "07a3c9c38fbb"
+   ],
+   "findings": [
+    "Hyphen used where the source and locale convention use an em dash."
+   ],
+   "source": "{ $name } — CSS Transition",
+   "original": "{ $name } - CSS 트랜지션",
+   "text": "{ $name } — CSS 트랜지션",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen with an em dash, matching the source and the em dash used elsewhere in Korean.",
+   "pontoon_pk": 12706498,
+   "posted_comment": {
+    "id": 35173,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-script-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-script-animation-name"
+    ]
+   },
+   "fids": [
+    "62a4e177d58a"
+   ],
+   "findings": [
+    "Hyphen used where the source and locale convention use an em dash."
+   ],
+   "source": "{ $name } — Script Animation",
+   "original": "{ $name } - 스크립트 애니메이션",
+   "text": "{ $name } — 스크립트 애니메이션",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen with an em dash, matching the source and the em dash used elsewhere in Korean.",
+   "pontoon_pk": 12706499,
+   "posted_comment": {
+    "id": 35174,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/components.ftl",
+   "string_id": "frame-view-source-in-style-editor",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/components.ftl",
+    "key": [
+     "frame-view-source-in-style-editor"
+    ]
+   },
+   "fids": [
+    "c3e25a471ac3"
+   ],
+   "findings": [
+    "\"소스보기\" is missing a word space, unlike the sibling string \"소스 보기\"."
+   ],
+   "source": "View source in Style Editor → { $url }",
+   "original": "스타일 편집기에서 소스보기 → { $url }",
+   "text": "스타일 편집기에서 소스 보기 → { $url }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the word space in 소스 보기, matching the parallel string \"디버거에서 소스 보기\".",
+   "pontoon_pk": 12706500,
+   "posted_comment": {
+    "id": 35175,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "generated",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "generated"
+    ]
+   },
+   "fids": [
+    "1eaeaeb9eef5"
+   ],
+   "findings": [
+    "Typo: '성성됨' should be '생성됨' (generated)"
+   ],
+   "source": "generated",
+   "original": "성성됨",
+   "text": "생성됨",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed typo: 성성됨 is not a word; \"generated\" is 생성됨.",
+   "pontoon_pk": 12706501,
+   "posted_comment": {
+    "id": 35176,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/inspector.properties",
+   "string_id": "eyedropper.disabled.title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.properties",
+    "key": [
+     "eyedropper.disabled.title"
+    ]
+   },
+   "fids": [
+    "6b88b3e7f412"
+   ],
+   "findings": [
+    "Typo: 'HTM' instead of 'HTML'"
+   ],
+   "source": "Unavailable in non-HTML documents",
+   "original": "HTM이 아닌 문서에서 사용할 수 없음",
+   "text": "HTML이 아닌 문서에서 사용할 수 없음",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed typo: HTM → HTML.",
+   "pontoon_pk": 12706502,
+   "posted_comment": {
+    "id": 35177,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-heap-no-difference",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-heap-no-difference"
+    ]
+   },
+   "fids": [
+    "a89c5dbce993"
+   ],
+   "findings": [
+    "A space is missing between 비교 and 사이에."
+   ],
+   "source": "No difference between the baseline and comparison.",
+   "original": "기준점과 비교사이에 차이가 없습니다.",
+   "text": "기준점과 비교 사이에 차이가 없습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing space between 비교 and 사이에.",
+   "pontoon_pk": 12706504,
+   "posted_comment": {
+    "id": 35179,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-toolbar-pop-view-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-toolbar-pop-view-label"
+    ]
+   },
+   "fids": [
+    "2bd33ced7746"
+   ],
+   "findings": [
+    "\"Aggregates\" is rendered as 집합체, but the view is called 집계 elsewhere, and \"Go back\" is reduced to 가기 (\"go\")."
+   ],
+   "source": "Go back to aggregates",
+   "original": "집합체로 가기",
+   "text": "집계로 돌아가기",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The button returns to the Aggregate view, which is labelled 집계 in memory-toolbar-view-census; changed to 집계로 돌아가기 to use that term and keep the \"go back\" meaning.",
+   "pontoon_pk": 12706503,
+   "posted_comment": {
+    "id": 35178,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/netmonitor.ftl",
+   "string_id": "network-har-request-bodies-not-included",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.ftl",
+    "key": [
+     "network-har-request-bodies-not-included"
+    ]
+   },
+   "fids": [
+    "724fea9170cd"
+   ],
+   "findings": [
+    "\"Request bodies\" is rendered as \"요청 전문\" (full text), while the matching response string uses \"본문\"."
+   ],
+   "source": "Request bodies are not included.",
+   "original": "요청 전문이 들어있지 않습니다.",
+   "text": "요청 본문이 들어있지 않습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "An HTTP body is 본문, as in the matching response string; 전문 means full text. Changed only that word.",
+   "pontoon_pk": 12706506,
+   "posted_comment": {
+    "id": 35181,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/netmonitor.ftl",
+   "string_id": "network-request-list-save-response-as",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.ftl",
+    "key": [
+     "network-request-list-save-response-as"
+    ]
+   },
+   "fids": [
+    "de5432e058ee"
+   ],
+   "findings": [
+    "\"Response\" is translated as 답변 (answer) here, while the neighbouring strings use 응답."
+   ],
+   "source": "accesskey: v\nlabel: Save Response As",
+   "original": "v",
+   "text": "v",
+   "full_original": ".accesskey = v\n.label = 다른 이름으로 답변 저장",
+   "full_text": ".accesskey = v\n.label = 다른 이름으로 응답 저장",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "An HTTP response is 응답, as in \"응답 복사\" and \"응답 헤더 복사\" in the same menu; 답변 means an answer to a question.",
+   "pontoon_pk": 12706505,
+   "posted_comment": {
+    "id": 35180,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/netmonitor.properties",
+   "string_id": "netmonitor.security.state.weak",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.properties",
+    "key": [
+     "netmonitor.security.state.weak"
+    ]
+   },
+   "fids": [
+    "d0abc1bd9762"
+   ],
+   "findings": [
+    "The adjective is doubled: '약한 취약한 암호화'"
+   ],
+   "source": "This resource was transferred over a connection that used weak encryption.",
+   "original": "이 리소스는 약한 취약한 암호화를 쓰는 연결로 전송되었습니다.",
+   "text": "이 리소스는 취약한 암호화를 쓰는 연결로 전송되었습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The adjective was doubled ('약한 취약한'); kept only '취약한' for 'weak'.",
+   "pontoon_pk": 12706507,
+   "posted_comment": {
+    "id": 35182,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/netmonitor.properties",
+   "string_id": "netmonitor.toolbar.enablePersistentLogs.tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.properties",
+    "key": [
+     "netmonitor.toolbar.enablePersistentLogs.tooltip"
+    ]
+   },
+   "fids": [
+    "5e8e7753ae1c"
+   ],
+   "findings": [
+    "Typo: '요정' (fairy) instead of '요청' (request)"
+   ],
+   "source": "If you enable this option the requests list will not be cleared each time you navigate to a new page",
+   "original": "이 옵션을 켜면 새 페이지로 이동할 때 요정 목록이 지워지지 않음",
+   "text": "이 옵션을 켜면 새 페이지로 이동할 때 요청 목록이 지워지지 않음",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: '요정' means 'fairy'; corrected to '요청' (request).",
+   "pontoon_pk": 12706508,
+   "posted_comment": {
+    "id": 35183,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-at-position-try-not-supported",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-at-position-try-not-supported"
+    ]
+   },
+   "fids": [
+    "d765eaef54f2"
+   ],
+   "findings": [
+    "The at-rule name is misspelled: '@position-tri' instead of '@position-try'"
+   ],
+   "source": "<strong>{ $property }</strong> is not supported in <strong>@position-try</strong> rules.",
+   "original": "<strong>{ $property }</strong>는 <strong>@position-tri</strong> 규칙에서 지원되지 않습니다.",
+   "text": "<strong>{ $property }</strong>는 <strong>@position-try</strong> 규칙에서 지원되지 않습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The CSS at-rule name was misspelled as '@position-tri'; corrected to '@position-try'.",
+   "pontoon_pk": 12706509,
+   "posted_comment": {
+    "id": 35184,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-not-absolutely-positioned-item-fix",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-not-absolutely-positioned-item-fix"
+    ]
+   },
+   "fids": [
+    "cbe6998ca956"
+   ],
+   "findings": [
+    "The CSS value is misspelled: 'position:absolve' instead of 'position:absolute'"
+   ],
+   "source": "Try adding <strong>position:absolute</strong> to the element. { learn-more }",
+   "original": "요소에 <strong>position:absolve</strong>를 추가해보세요. { learn-more }",
+   "text": "요소에 <strong>position:absolute</strong>를 추가해보세요. { learn-more }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The CSS value was misspelled as 'position:absolve'; corrected to 'position:absolute' as in the source.",
+   "pontoon_pk": 12706511,
+   "posted_comment": {
+    "id": 35186,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-not-absolutely-positioned-item-fix-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-not-absolutely-positioned-item-fix-1"
+    ]
+   },
+   "fids": [
+    "a3bba9fd35dc"
+   ],
+   "findings": [
+    "The CSS value is misspelled: 'position:absolve' instead of 'position:absolute'"
+   ],
+   "source": "Try adding <strong>position:absolute</strong> to the element.",
+   "original": "요소에 <strong>position:absolve</strong>를 추가해보세요.",
+   "text": "요소에 <strong>position:absolute</strong>를 추가해보세요.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The CSS value was misspelled as 'position:absolve'; corrected to 'position:absolute' as in the source.",
+   "pontoon_pk": 12706513,
+   "posted_comment": {
+    "id": 35188,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-not-grid-or-absolutely-positioned-item-fix",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-not-grid-or-absolutely-positioned-item-fix"
+    ]
+   },
+   "fids": [
+    "f1ac177c0974"
+   ],
+   "findings": [
+    "The CSS value is misspelled: 'position:absolve' instead of 'position:absolute'"
+   ],
+   "source": "Try adding <strong>position:absolute</strong> to the element, or <strong>display:grid</strong> or <strong>display:inline-grid</strong> to the element’s parent. { learn-more }",
+   "original": "<strong>position:absolve</strong>을 요소에 추가하거나 <strong>display:grid</strong> 또는 <strong>display:inline-grid</strong>를 요소의 부모에 추가해보세요. { learn-more }",
+   "text": "<strong>position:absolute</strong>을 요소에 추가하거나 <strong>display:grid</strong> 또는 <strong>display:inline-grid</strong>를 요소의 부모에 추가해보세요. { learn-more }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The CSS value was misspelled as 'position:absolve'; corrected to 'position:absolute' as in the source.",
+   "pontoon_pk": 12706510,
+   "posted_comment": {
+    "id": 35185,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-not-grid-or-absolutely-positioned-item-fix-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-not-grid-or-absolutely-positioned-item-fix-1"
+    ]
+   },
+   "fids": [
+    "432e769113b5"
+   ],
+   "findings": [
+    "The CSS value is misspelled: 'position:absolve' instead of 'position:absolute'"
+   ],
+   "source": "Try adding <strong>position:absolute</strong> to the element, or <strong>display:grid</strong> or <strong>display:inline-grid</strong> to the element’s parent.",
+   "original": "<strong>position:absolve</strong>을 요소에 추가하거나 <strong>display:grid</strong> 또는 <strong>display:inline-grid</strong>를 요소의 부모에 추가해보세요.",
+   "text": "<strong>position:absolute</strong>을 요소에 추가하거나 <strong>display:grid</strong> 또는 <strong>display:inline-grid</strong>를 요소의 부모에 추가해보세요.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The CSS value was misspelled as 'position:absolve'; corrected to 'position:absolute' as in the source.",
+   "pontoon_pk": 12706512,
+   "posted_comment": {
+    "id": 35187,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/screenshot.properties",
+   "string_id": "screenshotFileManual",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/screenshot.properties",
+    "key": [
+     "screenshotFileManual"
+    ]
+   },
+   "fids": [
+    "0e0883709f52"
+   ],
+   "findings": [
+    "Typo: 'ture' instead of 'true'"
+   ],
+   "source": "True if the screenshot should save the file even when other options are enabled (eg. clipboard).",
+   "original": "다른 옵션 (예: 클립 보드)이 활성화된 경우에도 스크린샷이 파일을 저장해야 하는 경우 ture입니다.",
+   "text": "다른 옵션 (예: 클립 보드)이 활성화된 경우에도 스크린샷이 파일을 저장해야 하는 경우 true입니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The literal value 'true' was misspelled as 'ture'.",
+   "pontoon_pk": 12706514,
+   "posted_comment": {
+    "id": 35189,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-console-clear-prevented",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-console-clear-prevented"
+    ]
+   },
+   "fids": [
+    "e378381b5668"
+   ],
+   "findings": [
+    "The setting name \"Persist Logs\" is still in English, but the comment says it must match the Korean label of the Persist Logs setting."
+   ],
+   "source": "console.clear() was prevented due to “Persist Logs”",
+   "original": "console.clear()는 \"Persist Logs\"로 인해 차단되었습니다.",
+   "text": "console.clear()는 \"로그 유지\"로 인해 차단되었습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted setting name was left in English, but it should match the translated Persist Logs setting label. I replaced it with 로그 유지.",
+   "pontoon_pk": 12706515,
+   "posted_comment": {
+    "id": 35190,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/webconsole.ftl",
+   "string_id": "webconsole-editor-toolbar-pretty-print-button-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.ftl",
+    "key": [
+     "webconsole-editor-toolbar-pretty-print-button-tooltip"
+    ]
+   },
+   "fids": [
+    "5778a5687b76"
+   ],
+   "findings": [
+    "The action is rendered as a noun phrase (\"pretty output expression\"), and \"expression\" is translated 표현 instead of the 식 used by the neighbouring buttons."
+   ],
+   "source": "Pretty print expression",
+   "original": "예쁜 출력 표현",
+   "text": "식을 보기 좋게 출력",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The tooltip read as a noun phrase and used 표현 for \"expression\", while the neighbouring buttons use 식. I rewrote it as an action: 식을 보기 좋게 출력.",
+   "pontoon_pk": 12706516,
+   "posted_comment": {
+    "id": 35191,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CD",
+   "file": "devtools/shared/webconsole.properties",
+   "string_id": "preventedConsoleClear",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole.properties",
+    "key": [
+     "preventedConsoleClear"
+    ]
+   },
+   "fids": [
+    "eaa2d61debc4",
+    "fcfb8afe3faf"
+   ],
+   "findings": [
+    "'Persist Logs' is left in English, but the comment says it must match the localized setting label '로그 유지'",
+    "`preventedConsoleClear` quotes “Persist Logs” but the string it names, `webconsole.console.settings.menu.item.enablePersistentLogs.label`, reads “로그 유지”"
+   ],
+   "source": "console.clear() was prevented due to “Persist Logs”",
+   "original": "console.clear()는 \"Persist Logs\"로 인해 차단되었습니다.",
+   "text": "console.clear()는 \"로그 유지\"로 인해 차단되었습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The message quotes the setting in English, but the setting's label (enablePersistentLogs) is translated as 로그 유지. I replaced the name so it matches.",
+   "pontoon_pk": 12706517,
+   "posted_comment": {
+    "id": 35192,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "CSSContainerRuleSingleConditionWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "CSSContainerRuleSingleConditionWarning"
+    ]
+   },
+   "fids": [
+    "2e4a04d0b7ee"
+   ],
+   "findings": [
+    "API name casing changed"
+   ],
+   "source": "CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.",
+   "original": "CSSContainerRule.containerName 및 CSSContainerRule.containerquery는 다중 조건을 지원하지 않습니다. 대신 CSSContainerRule.conditions을 사용하세요.",
+   "text": "CSSContainerRule.containerName 및 CSSContainerRule.containerQuery는 다중 조건을 지원하지 않습니다. 대신 CSSContainerRule.conditions을 사용하세요.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The API name had the wrong casing. I restored containerQuery.",
+   "pontoon_pk": 12706520,
+   "posted_comment": {
+    "id": 35195,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "EditContextCharacterBoundsWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "EditContextCharacterBoundsWarning"
+    ]
+   },
+   "fids": [
+    "c793893b4b23"
+   ],
+   "findings": [
+    "API name corrupted and DNT event name translated"
+   ],
+   "source": "EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: https://developer.mozilla.org/docs/Web/API/EditContext/updateCharacterBounds",
+   "original": "캐릭터 바운드 업데이트 이벤트 리스너에서 AddContext.updateCharacterBounds()가 동기적으로 호출되지 않았습니다. 일부 사용자에게는 IME 인터페이스가 예기치 않게 돌아갈 수 있습니다. 추가 정보: https://developer.mozilla.org/docs/Web/API/EditContext/updateCharacterBounds",
+   "text": "characterboundsupdate 이벤트 리스너에서 EditContext.updateCharacterBounds()가 동기적으로 호출되지 않았습니다. 일부 사용자에게는 IME 인터페이스가 예기치 않게 돌아갈 수 있습니다. 추가 정보: https://developer.mozilla.org/docs/Web/API/EditContext/updateCharacterBounds",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The API name was wrong (AddContext instead of EditContext), and the event name characterboundsupdate was translated even though it is an identifier. I restored both.",
+   "pontoon_pk": 12706521,
+   "posted_comment": {
+    "id": 35196,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "MozlockorientationDeprecatedWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "MozlockorientationDeprecatedWarning"
+    ]
+   },
+   "fids": [
+    "8481c8e43508"
+   ],
+   "findings": [
+    "API name casing changed"
+   ],
+   "source": "mozLockOrientation() is deprecated. Use orientation.lock() instead.",
+   "original": "mozlockOrientation()은 더 이상 사용되지 않습니다. 대신 orientation.lock()을 사용하세요.",
+   "text": "mozLockOrientation()은 더 이상 사용되지 않습니다. 대신 orientation.lock()을 사용하세요.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The API name had the wrong casing. I restored mozLockOrientation.",
+   "pontoon_pk": 12706519,
+   "posted_comment": {
+    "id": 35194,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "ScreenFingerprintingProtectionWarning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "ScreenFingerprintingProtectionWarning"
+    ]
+   },
+   "fids": [
+    "02f8560219a5"
+   ],
+   "findings": [
+    "Property name casing changed"
+   ],
+   "source": "Fingerprinting Protection is altering screen.availWidth and screen.availHeight. These values may not match your actual screen dimensions. This protection helps prevent websites building a fingerprint that can be used to track users. Learn more: %S",
+   "original": "디지털 지문 보호가 Screen.availwidth 및 Screen.availHeight를 변경하고 있습니다. 이 값은 실제 화면 크기와 다를 수 있습니다. 이 보호 기능은 웹 사이트가 사용자를 추적하는 데 사용할 수 있는 지문을 만드는 것을 방지하는 데 도움이 됩니다. 더 알아보기: %S",
+   "text": "디지털 지문 보호가 screen.availWidth 및 screen.availHeight를 변경하고 있습니다. 이 값은 실제 화면 크기와 다를 수 있습니다. 이 보호 기능은 웹 사이트가 사용자를 추적하는 데 사용할 수 있는 지문을 만드는 것을 방지하는 데 도움이 됩니다. 더 알아보기: %S",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The property names had the wrong casing. I restored screen.availWidth and screen.availHeight to match the source.",
+   "pontoon_pk": 12706518,
+   "posted_comment": {
+    "id": 35193,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/css.properties",
+   "string_id": "PEPRInheritsFieldInvalid",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/css.properties",
+    "key": [
+     "PEPRInheritsFieldInvalid"
+    ]
+   },
+   "fids": [
+    "a6031221495e"
+   ],
+   "findings": [
+    "'inherits' translated despite DNT note"
+   ],
+   "source": "@property inherits descriptor ‘%S’ does not match specified syntax.",
+   "original": "'%S' @property 상속 설명자가 지정된 구문과 일치하지 않습니다.",
+   "text": "'%S' @property inherits 설명자가 지정된 구문과 일치하지 않습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The descriptor name inherits is a CSS keyword that should not be translated, but it was rendered as 상속. I restored the English keyword.",
+   "pontoon_pk": 12706523,
+   "posted_comment": {
+    "id": 35198,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/css.properties",
+   "string_id": "PEPRInheritsFieldMissing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/css.properties",
+    "key": [
+     "PEPRInheritsFieldMissing"
+    ]
+   },
+   "fids": [
+    "ddf1d7c4362a"
+   ],
+   "findings": [
+    "'inherits' translated despite DNT note"
+   ],
+   "source": "@property inherits descriptor is missing.",
+   "original": "@property 상속 설명자가 없습니다.",
+   "text": "@property inherits 설명자가 없습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The descriptor name inherits is a CSS keyword that should not be translated, but it was rendered as 상속. I restored the English keyword.",
+   "pontoon_pk": 12706522,
+   "posted_comment": {
+    "id": 35197,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/csp.properties",
+   "string_id": "CSPTrustedTypesPolicyViolation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/csp.properties",
+    "key": [
+     "CSPTrustedTypesPolicyViolation"
+    ]
+   },
+   "fids": [
+    "92bd9f9f7658"
+   ],
+   "findings": [
+    "'Trusted Types' translated despite DNT note"
+   ],
+   "source": "The page’s settings blocked creating a Trusted Types policy because it violates the following directive: “%1$S“",
+   "original": "다음 지시자를 위반하기 때문에 페이지 설정에서 신뢰할 수 있는 유형 정책 생성이 차단되었습니다: “%1$S“",
+   "text": "다음 지시자를 위반하기 때문에 페이지 설정에서 Trusted Types 정책 생성이 차단되었습니다: “%1$S“",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Trusted Types is a feature name that should stay in English, but it was translated. I restored the English name.",
+   "pontoon_pk": 12706524,
+   "posted_comment": {
+    "id": 35199,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/csp.properties",
+   "string_id": "reportURINorReportToNotInReportOnlyHeader",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/csp.properties",
+    "key": [
+     "reportURINorReportToNotInReportOnlyHeader"
+    ]
+   },
+   "fids": [
+    "20feee92eaf8"
+   ],
+   "findings": [
+    "Directive identifiers report-uri / report-to translated"
+   ],
+   "source": "This site (%1$S) has a Report-Only policy without a report-uri directive nor a report-to directive. CSP will not block and cannot report violations of this policy.",
+   "original": "이 사이트(%1$S)에는 보고-uri 지시문이나 보고 대상 지시문이 없는 보고 전용 정책이 있습니다. CSP는 이 정책 위반을 차단하거나 보고할 수 없습니다.",
+   "text": "이 사이트(%1$S)에는 report-uri 지시문이나 report-to 지시문이 없는 보고 전용 정책이 있습니다. CSP는 이 정책 위반을 차단하거나 보고할 수 없습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The CSP directive names report-uri and report-to were translated; they are literal identifiers. The edit restores them in English.",
+   "pontoon_pk": 12706525,
+   "posted_comment": {
+    "id": 35200,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "BlockFileScriptWithWrongMimeType",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "BlockFileScriptWithWrongMimeType"
+    ]
+   },
+   "fids": [
+    "1eec31a68627"
+   ],
+   "findings": [
+    "'file: URI' translated and split"
+   ],
+   "source": "Loading script from file: URI (“%1$S”) was blocked because its MIME type (“%2$S”) is not a valid JavaScript MIME type.",
+   "original": "파일에서 스크립트 로드: URI (“%1$S”)의 MIME 유형 (“%2$S”)이 유효한 JavaScript MIME 유형이 아니기 때문에 차단되었습니다.",
+   "text": "file: URI (“%1$S”)에서 로드한 스크립트의 MIME 유형 (“%2$S”)이 유효한 JavaScript MIME 유형이 아니기 때문에 차단되었습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"file: URI\" was translated and split apart, which garbles the sentence. The edit keeps \"file: URI\" intact and rephrases the clause as \"script loaded from file: URI\".",
+   "pontoon_pk": 12706528,
+   "posted_comment": {
+    "id": 35203,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "BlockRedirectToDataURI",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "BlockRedirectToDataURI"
+    ]
+   },
+   "fids": [
+    "115f99d73af6"
+   ],
+   "findings": [
+    "'data: URI' translated; says 'not an allowed URI'"
+   ],
+   "source": "Redirecting to data: URI not allowed (Blocked loading of: “%1$S”)",
+   "original": "데이터로 리다이렉션: 허용된 URI가 아님(로드 차단됨: “%1$S”)",
+   "text": "data: URI로 리다이렉션은 허용되지 않음(로드 차단됨: “%1$S”)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"data: URI\" was translated and split, so the message read \"not an allowed URI\". The edit keeps \"data: URI\" and says redirecting to it is not allowed.",
+   "pontoon_pk": 12706527,
+   "posted_comment": {
+    "id": 35202,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "BlockTopLevelDataURINavigation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "BlockTopLevelDataURINavigation"
+    ]
+   },
+   "fids": [
+    "9b8650e9b8b5"
+   ],
+   "findings": [
+    "'data: URI' broken apart and translated; meaning garbled"
+   ],
+   "source": "Navigation to toplevel data: URI not allowed (Blocked loading of: “%1$S”)",
+   "original": "최고 수준 데이터에 접근: URI 허용되지 않음(로드 차단됨: “%1$S”)",
+   "text": "최상위 data: URI로 탐색은 허용되지 않음(로드 차단됨: “%1$S”)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"data: URI\" was split and translated, garbling the message. The edit keeps \"data: URI\" intact: navigation to a top-level data: URI is not allowed.",
+   "pontoon_pk": 12706526,
+   "posted_comment": {
+    "id": 35201,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "WAICTManifestInvalidAnyHash",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "WAICTManifestInvalidAnyHash"
+    ]
+   },
+   "fids": [
+    "50eb7471995d"
+   ],
+   "findings": [
+    "Identifier any_hashes changed to all_hashes"
+   ],
+   "source": "WAICT: Manifest has an invalid hash “%1$S” in “any_hashes”.",
+   "original": "WAICT: 매니페스트의 “all_hashes”에 유효하지 않은 “%1$S” 해시가 있습니다.",
+   "text": "WAICT: 매니페스트의 “any_hashes”에 유효하지 않은 “%1$S” 해시가 있습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The manifest key name was changed to all_hashes; the source refers to any_hashes.",
+   "pontoon_pk": 12706530,
+   "posted_comment": {
+    "id": 35205,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "XFrameOptionsDeny",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "XFrameOptionsDeny"
+    ]
+   },
+   "fids": [
+    "c921664cee24"
+   ],
+   "findings": [
+    "Header name corrupted to X1-Frame-Options"
+   ],
+   "source": "The loading of “%2$S” in a frame is denied by “X-Frame-Options“ directive set to “%1$S“.",
+   "original": "프레임에서 “%2$S”의 로드는 “X1-Frame-Options” 지시자가 “%1$S”로 설정되어 거부되었습니다.",
+   "text": "프레임에서 “%2$S”의 로드는 “X-Frame-Options” 지시자가 “%1$S”로 설정되어 거부되었습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The header name was corrupted to X1-Frame-Options; corrected to X-Frame-Options.",
+   "pontoon_pk": 12706529,
+   "posted_comment": {
+    "id": 35204,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "BE",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-directive-without-values",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-directive-without-values"
+    ]
+   },
+   "fids": [
+    "e74519f1a660",
+    "f067793c5f09"
+   ],
+   "findings": [
+    "The directive is called \"사이트\" (site) instead of a directive.",
+    "The closing quote is a left single quote instead of a right single quote."
+   ],
+   "source": "Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.",
+   "original": "Content-Security-Policy: 매개 변수를 포함하고 있지 않아서 ‘{ $directive }‘ 사이트를 무시합니다.",
+   "text": "Content-Security-Policy: 매개 변수를 포함하고 있지 않아서 ‘{ $directive }’ 지시자를 무시합니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The message called the directive a \"site\" (사이트); changed to 지시자. The closing quote after the placeholder was also a left quote and is now a right single quote.",
+   "pontoon_pk": 12706531,
+   "posted_comment": {
+    "id": 35206,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-svg-attribute-parse-warning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-svg-attribute-parse-warning"
+    ]
+   },
+   "fids": [
+    "96a4a6fd738c"
+   ],
+   "findings": [
+    "Double space between \"속성\" and \"파싱\" in user-visible text."
+   ],
+   "source": "Unexpected value { $value } parsing { $attribute } attribute.",
+   "original": "{ $attribute } 속성  파싱 중 알 수 없는 { $value } 값이 발생했습니다.",
+   "text": "{ $attribute } 속성 파싱 중 알 수 없는 { $value } 값이 발생했습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed a stray double space between 속성 and 파싱.",
+   "pontoon_pk": 12706532,
+   "posted_comment": {
+    "id": 35207,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CE",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-no-declaration-frame",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-no-declaration-frame"
+    ]
+   },
+   "fids": [
+    "3e6e503d3888",
+    "205f83db0717"
+   ],
+   "findings": [
+    "Spacing error: the dependent noun 수 must be written separately.",
+    "Missing space after the period between the two sentences."
+   ],
+   "source": "The character encoding of a framed document was not declared. The document may appear different if viewed without the document framing it.",
+   "original": "프레임내 문서의 문자 인코딩이 선언되어 있지 않습니다.프레임 없이 읽어들이는 경우와 표시가 다를수도 있습니다.",
+   "text": "프레임내 문서의 문자 인코딩이 선언되어 있지 않습니다. 프레임 없이 읽어들이는 경우와 표시가 다를 수도 있습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the standard space before the dependent noun 수 (다를 수도) and a space after the period between the two sentences.",
+   "pontoon_pk": 12706533,
+   "posted_comment": {
+    "id": 35208,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CD",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-bad-char-after-lt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-bad-char-after-lt"
+    ]
+   },
+   "fids": [
+    "9cbc06f57f06",
+    "2b90f761ee1c"
+   ],
+   "findings": [
+    "The particle is wrong: escaping 'as' &lt; needs 로, not 에.",
+    "'부정한 문자' is a Japanese calque. In Korean, 부정한 means 'dishonest' or 'immoral'."
+   ],
+   "source": "Bad character after “<”. Probable cause: Unescaped “<”. Try escaping it as “&lt;”.",
+   "original": "\"<\"의 뒤에 부정한 문자가 발견되었습니다. \"<\"을 \"&lt;\"에 이스케이프 해야함을  잊고 있을 가능성이 있습니다.",
+   "text": "\"<\"의 뒤에 잘못된 문자가 발견되었습니다. \"<\"을 \"&lt;\"로 이스케이프 해야함을  잊고 있을 가능성이 있습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Escape it as &lt;\" needs the particle 로 rather than 에. 부정한 문자 reads as \"dishonest character\" in Korean, so it is changed to 잘못된 문자 (invalid character).",
+   "pontoon_pk": 12706536,
+   "posted_comment": {
+    "id": 35211,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "BE",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-eof-after-lt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-eof-after-lt"
+    ]
+   },
+   "fids": [
+    "c05b50db79e9",
+    "52866a60d054"
+   ],
+   "findings": [
+    "The translation adds 'The tag is ignored', which is not in the source.",
+    "There is no space after the full stop between the two sentences."
+   ],
+   "source": "End of file after “<”.",
+   "original": "태그가 \"<\" 로 열린 다음에 파일 끝에 이르렀습니다.태그는 무시됩니다.",
+   "text": "태그가 \"<\" 로 열린 다음에 파일 끝에 이르렀습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The added sentence \"태그는 무시됩니다.\" (the tag is ignored) is not in the source and was glued to the previous sentence without a space; it has been removed.",
+   "pontoon_pk": 12706537,
+   "posted_comment": {
+    "id": 35212,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-slash-not-followed-by-gt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-slash-not-followed-by-gt"
+    ]
+   },
+   "fids": [
+    "a6549485b71a"
+   ],
+   "findings": [
+    "The English word 'slash' was left in the Korean sentence."
+   ],
+   "source": "A slash was not immediately followed by “>”.",
+   "original": "slash 직후에 \">\"가 계속 있지 않습니다.",
+   "text": "슬래시 직후에 \">\"가 계속 있지 않습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The English word \"slash\" was left untranslated; replaced with 슬래시.",
+   "pontoon_pk": 12706534,
+   "posted_comment": {
+    "id": 35209,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-unquoted-attribute-start-lt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-unquoted-attribute-start-lt"
+    ]
+   },
+   "fids": [
+    "0af56372c7c2"
+   ],
+   "findings": [
+    "There is no space after the period between the two sentences."
+   ],
+   "source": "“<” at the start of an unquoted attribute value. Probable cause: Missing “>” immediately before.",
+   "original": "인용 부호 없음 속성값이 \"<\" 로 시작하고 있습니다.이전의 \">\"이 누락되어 있을 가능성이 있습니다.",
+   "text": "인용 부호 없음 속성값이 \"<\" 로 시작하고 있습니다. 이전의 \">\"이 누락되어 있을 가능성이 있습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing space after the period between the two sentences.",
+   "pontoon_pk": 12706535,
+   "posted_comment": {
+    "id": 35210,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-keyframes-bad-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-keyframes-bad-name"
+    ]
+   },
+   "fids": [
+    "00a73dcc00ab"
+   ],
+   "findings": [
+    "\"identifier\" is rendered as 인식자 instead of the 식별자 used everywhere else."
+   ],
+   "source": "Expected identifier for name of @keyframes rule.",
+   "original": "@keyframes 규칙명에 대한 인식자가 필요합니다.",
+   "text": "@keyframes 규칙명에 대한 식별자가 필요합니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"identifier\" is translated as 식별자 in the other strings of this file; 인식자 replaced accordingly.",
+   "pontoon_pk": 12706539,
+   "posted_comment": {
+    "id": 35214,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-type-selector-not-type",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-type-selector-not-type"
+    ]
+   },
+   "fids": [
+    "ad03de0e1330"
+   ],
+   "findings": [
+    "There is a stray space between the quoted '*' and its particle."
+   ],
+   "source": "Expected element name or ‘*’ but found ‘{ $snippet }’.",
+   "original": "요소명 또는 '*' 가 올 곳에 '{ $snippet }'가 있습니다.",
+   "text": "요소명 또는 '*'가 올 곳에 '{ $snippet }'가 있습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the stray space before the particle 가, matching '{ $snippet }'가 later in the string.",
+   "pontoon_pk": 12706540,
+   "posted_comment": {
+    "id": 35215,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-compositor-animation-warning-non-scaling-stroke",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-compositor-animation-warning-non-scaling-stroke"
+    ]
+   },
+   "fids": [
+    "16948e5bdf9d"
+   ],
+   "findings": [
+    "Stray space inside the keyword non-scaling-stroke."
+   ],
+   "source": "Animations of ‘transform’ on content containing non-scaling-stroke elements cannot be run on the compositor",
+   "original": "non-scaling- stroke 요소를 포함하는 콘텐츠의 ‘transform’ 애니메이션은 컴포지터에서 실행할 수 없음",
+   "text": "non-scaling-stroke 요소를 포함하는 콘텐츠의 ‘transform’ 애니메이션은 컴포지터에서 실행할 수 없음",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the stray space inside the keyword non-scaling-stroke.",
+   "pontoon_pk": 12706538,
+   "posted_comment": {
+    "id": 35213,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/certManager.ftl",
+   "string_id": "certmgr-ca",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/certManager.ftl",
+    "key": [
+     "certmgr-ca"
+    ]
+   },
+   "fids": [
+    "77e75dc3e984"
+   ],
+   "findings": [
+    "'certificate authorities' rendered as '인증 권한' instead of the locale's '인증 기관'"
+   ],
+   "source": "You have certificates on file that identify these certificate authorities",
+   "original": "다음 인증 권한을 확인하는 파일의 인증서를 가지고 있습니다",
+   "text": "다음 인증 기관을 확인하는 파일의 인증서를 가지고 있습니다",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"certificate authorities\" is 인증 기관 in the tab label and other certificate strings; 인증 권한 (permission) replaced.",
+   "pontoon_pk": 12706541,
+   "posted_comment": {
+    "id": 35216,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/chrome/global/fallbackMenubar.properties",
+   "string_id": "quitMenuitem.label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/chrome/global/fallbackMenubar.properties",
+    "key": [
+     "quitMenuitem.label"
+    ]
+   },
+   "fids": [
+    "e50e3d1fc3ec"
+   ],
+   "findings": [
+    "'Quit' is rendered as 나가기, while the locale uses 종료 for Quit everywhere else."
+   ],
+   "source": "Quit",
+   "original": "나가기",
+   "text": "종료",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Quit is translated as 종료 elsewhere, e.g. profiledowngrade-quit and crashreporter-button-quit.",
+   "pontoon_pk": 12706542,
+   "posted_comment": {
+    "id": 35217,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "disabled-unsigned-devinfo",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "disabled-unsigned-devinfo"
+    ]
+   },
+   "fids": [
+    "8a21c624014c"
+   ],
+   "findings": [
+    "Misspelling: 메뉴얼 should be 매뉴얼, the standard loanword spelling of 'manual'."
+   ],
+   "source": "Developers interested in getting their add-ons verified can continue by reading our\n<label data-l10n-name=\"learn-more\">manual</label>.",
+   "original": "부가 기능을 확인하는 데 관심이 있는 개발자는 <label data-l10n-name=\"learn-more\">메뉴얼</label>을 읽어보세요.",
+   "text": "부가 기능을 확인하는 데 관심이 있는 개발자는 <label data-l10n-name=\"learn-more\">매뉴얼</label>을 읽어보세요.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Corrected the spelling to the standard loanword form 매뉴얼.",
+   "pontoon_pk": 12706543,
+   "posted_comment": {
+    "id": 35218,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "extensions-warning-imported-addons2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "extensions-warning-imported-addons2"
+    ]
+   },
+   "fids": [
+    "a1ccaafd27e0"
+   ],
+   "findings": [
+    "There is a double space inside the term 확장 기능."
+   ],
+   "source": "message: Please finalize the installation of extensions that were imported to { -brand-short-name }.",
+   "original": "{ -brand-short-name }로 가져온 확장  기능의 설치를 완료하세요.",
+   "text": "{ -brand-short-name }로 가져온 확장 기능의 설치를 완료하세요.",
+   "full_original": ".message = { -brand-short-name }로 가져온 확장  기능의 설치를 완료하세요.",
+   "full_text": ".message = { -brand-short-name }로 가져온 확장 기능의 설치를 완료하세요.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the double space in 확장 기능.",
+   "pontoon_pk": 12706544,
+   "posted_comment": {
+    "id": 35219,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutLogging.ftl",
+   "string_id": "about-logging-upload-question",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutLogging.ftl",
+    "key": [
+     "about-logging-upload-question"
+    ]
+   },
+   "fids": [
+    "21e3d16cdb9b"
+   ],
+   "findings": [
+    "Misspelling: 캡쳐 should be 캡처. aboutGlean and aboutWebrtc use 캡처."
+   ],
+   "source": "The profile data has been captured. Do you want to save or upload it?",
+   "original": "프로필 데이터를 캡쳐했습니다. 저장하거나 업로드하시겠습니까?",
+   "text": "프로필 데이터를 캡처했습니다. 저장하거나 업로드하시겠습니까?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "캡쳐 is a nonstandard spelling; changed to 캡처, which other about: pages already use.",
+   "pontoon_pk": 12706545,
+   "posted_comment": {
+    "id": 35220,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "try-newer-driver",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "try-newer-driver"
+    ]
+   },
+   "fids": [
+    "fd7ff5d4bcd4"
+   ],
+   "findings": [
+    "There is a double space between the two sentences."
+   ],
+   "source": "Blocked for your graphics driver version. Try updating your graphics driver to version { $driverVersion } or newer.",
+   "original": "그래픽 드라이버는 그리기 지원이 차단되었습니다.  그래픽 드라이버를 버전 { $driverVersion } 이상으로 업데이트해 보세요.",
+   "text": "그래픽 드라이버는 그리기 지원이 차단되었습니다. 그래픽 드라이버를 버전 { $driverVersion } 이상으로 업데이트해 보세요.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the doubled space between the two sentences.",
+   "pontoon_pk": 12706546,
+   "posted_comment": {
+    "id": 35221,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "webgl2-renderer",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "webgl2-renderer"
+    ]
+   },
+   "fids": [
+    "db7ff03ab6d1"
+   ],
+   "findings": [
+    "Misspelling: 랜더러 should be 렌더러, which is the spelling used in the WebGL 1 string just above."
+   ],
+   "source": "WebGL 2 Driver Renderer",
+   "original": "WebGL2 드라이버 랜더러",
+   "text": "WebGL2 드라이버 렌더러",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "랜더러 is misspelled; changed to 렌더러, as in the WebGL 1 renderer string.",
+   "pontoon_pk": 12706547,
+   "posted_comment": {
+    "id": 35222,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWindowsMessages.ftl",
+   "string_id": "windows-messages-intro",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWindowsMessages.ftl",
+    "key": [
+     "windows-messages-intro"
+    ]
+   },
+   "fids": [
+    "d4587b417049"
+   ],
+   "findings": [
+    "Wrong object particle: 것 ends in a consonant, so it takes 을, not 를."
+   ],
+   "source": "This page shows the most recent messages sent by Windows\nto the { -brand-short-name } browser windows. The\nbolded entry represents this window. Note that this page shows\nthe most recent messages at the time the page was loaded;\nto see current ones you will need to refresh the page.",
+   "original": "이 페이지는 Windows에서 { -brand-short-name } 브라우저 창으로 보낸 \n가장 최근 메시지를 보여줍니다. 굵게 표시된 항목은 이 창을 나타냅니다. \n이 페이지는 페이지가 로드되었을 때 가장 최근의 메시지를 보여줍니다. \n현재의 것를 보려면 페이지를 새로 고쳐야 합니다.",
+   "text": "이 페이지는 Windows에서 { -brand-short-name } 브라우저 창으로 보낸 \n가장 최근 메시지를 보여줍니다. 굵게 표시된 항목은 이 창을 나타냅니다. \n이 페이지는 페이지가 로드되었을 때 가장 최근의 메시지를 보여줍니다. \n현재의 것을 보려면 페이지를 새로 고쳐야 합니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Wrong object particle: 것 ends in a consonant and takes 을, not 를.",
+   "pontoon_pk": 12706551,
+   "posted_comment": {
+    "id": 35223,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

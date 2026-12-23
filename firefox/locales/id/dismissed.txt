@@ -15,3 +15,5 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+default-browser-guidance-notification-body-instruction-win10 @ browser/browser/defaultBrowserNotification.ftl — auto-suggest (2026-12-23, string 6143bc0e): unreliable finding: The quoted label names an entry in Windows Settings, not a Firefox string, so it should match Windows' own Indonesian wording rather than desktop-entry-generic-name.
+genai-chatbot-summarize-sidebar-provider-subtitle @ browser/browser/genai.ftl — auto-suggest (2026-12-23, string d3671387): unreliable finding: The difference is only capitalization, and the text refers to a right-click menu entry rather than the button, so the intended target wording is unclear.

@@ -465,6 +465,2255 @@
    "pontoon_url": "https://pontoon.mozilla.org/el/firefox/toolkit/toolkit/global/unknownContentType.ftl/?string=234534",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/accounts.ftl",
+   "string_id": "account-connection-disconnected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/accounts.ftl",
+    "key": [
+     "account-connection-disconnected"
+    ]
+   },
+   "fids": [
+    "810ad68e986d"
+   ],
+   "findings": [
+    "Misspelling of «υπολογιστής»."
+   ],
+   "source": "This computer has been disconnected.",
+   "original": "Αυτός ο υπολογιστείς έχει αποσυνδεθεί.",
+   "text": "Αυτός ο υπολογιστής έχει αποσυνδεθεί.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: «υπολογιστείς» is corrected to «υπολογιστής».",
+   "pontoon_pk": 12705981,
+   "posted_comment": {
+    "id": 34656,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiFeatures.ftl",
+   "string_id": "ai-window-no-memories",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiFeatures.ftl",
+    "key": [
+     "ai-window-no-memories"
+    ]
+   },
+   "fids": [
+    "0dd9e1620aff"
+   ],
+   "findings": [
+    "Wrong article gender before «δραστηριότητά σας»."
+   ],
+   "source": "description: As { -smart-window-brand-name } learns from your activity, you’ll see memories here.\nlabel: No memories yet",
+   "original": "Όσο το { -smart-window-brand-name(form: \"lowerSingularNom\") } μαθαίνει από το δραστηριότητά σας, θα βλέπετε τις αναμνήσεις εδώ.",
+   "text": "Όσο το { -smart-window-brand-name(form: \"lowerSingularNom\") } μαθαίνει από τη δραστηριότητά σας, θα βλέπετε τις αναμνήσεις εδώ.",
+   "full_original": ".description = Όσο το { -smart-window-brand-name(form: \"lowerSingularNom\") } μαθαίνει από το δραστηριότητά σας, θα βλέπετε τις αναμνήσεις εδώ.\n.label = Δεν υπάρχουν ακόμα αναμνήσεις",
+   "full_text": ".description = Όσο το { -smart-window-brand-name(form: \"lowerSingularNom\") } μαθαίνει από τη δραστηριότητά σας, θα βλέπετε τις αναμνήσεις εδώ.\n.label = Δεν υπάρχουν ακόμα αναμνήσεις",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«δραστηριότητα» is feminine, so the article is changed from «το» to «τη».",
+   "pontoon_pk": 12705983,
+   "posted_comment": {
+    "id": 34658,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiFeatures.ftl",
+   "string_id": "smart-window-model-custom-info",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiFeatures.ftl",
+    "key": [
+     "smart-window-model-custom-info"
+    ]
+   },
+   "fids": [
+    "40560e45a5c4"
+   ],
+   "findings": [
+    "Latin capital “T” used instead of Greek «Τ» at the start of the sentence."
+   ],
+   "source": "message: When you use a custom model, { -smart-window-brand-name } may not work as expected.",
+   "original": "Tο { -smart-window-brand-name(form: \"lowerSingularNom\") } ενδέχεται να μην λειτουργεί με τον αναμενόμενο τρόπο όταν χρησιμοποιείτε προσαρμοσμένα μοντέλα.",
+   "text": "Το { -smart-window-brand-name(form: \"lowerSingularNom\") } ενδέχεται να μην λειτουργεί με τον αναμενόμενο τρόπο όταν χρησιμοποιείτε προσαρμοσμένα μοντέλα.",
+   "full_original": ".message = Tο { -smart-window-brand-name(form: \"lowerSingularNom\") } ενδέχεται να μην λειτουργεί με τον αναμενόμενο τρόπο όταν χρησιμοποιείτε προσαρμοσμένα μοντέλα.",
+   "full_text": ".message = Το { -smart-window-brand-name(form: \"lowerSingularNom\") } ενδέχεται να μην λειτουργεί με τον αναμενόμενο τρόπο όταν χρησιμοποιείτε προσαρμοσμένα μοντέλα.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The first letter of «Το» was a Latin T. It is replaced with the Greek capital Tau.",
+   "pontoon_pk": 12705982,
+   "posted_comment": {
+    "id": 34657,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/appmenu.ftl",
+   "string_id": "appmenu-sync-promo-connectdevice",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/appmenu.ftl",
+    "key": [
+     "appmenu-sync-promo-connectdevice"
+    ]
+   },
+   "fids": [
+    "4935f47947f1"
+   ],
+   "findings": [
+    "Stray accent character inside «τηλεφώνου»."
+   ],
+   "source": "heading: Grab your mobile tabs",
+   "original": "Λάβετε τις καρτέλες του τηλεφ΄ώνου σας",
+   "text": "Λάβετε τις καρτέλες του τηλεφώνου σας",
+   "full_original": ".heading = Λάβετε τις καρτέλες του τηλεφ΄ώνου σας",
+   "full_text": ".heading = Λάβετε τις καρτέλες του τηλεφώνου σας",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed a stray accent mark from the middle of «τηλεφώνου».",
+   "pontoon_pk": 12705984,
+   "posted_comment": {
+    "id": 34659,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/backgroundtasks/defaultagent.ftl",
+   "string_id": "default-browser-notification-privacy-body-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backgroundtasks/defaultagent.ftl",
+    "key": [
+     "default-browser-notification-privacy-body-text"
+    ]
+   },
+   "fids": [
+    "80e07a80cf47"
+   ],
+   "findings": [
+    "Redundant duplication of «προστασία» renders \"privacy and protection\" incorrectly"
+   ],
+   "source": "Your default changed. Come back to { -brand-short-name } for built-in privacy and protection.",
+   "original": "Η προεπιλογή σας άλλαξε. Επιστρέψτε στο { -brand-short-name } για ενσωματωμένη προστασία απορρήτου και προστασίας.",
+   "text": "Η προεπιλογή σας άλλαξε. Επιστρέψτε στο { -brand-short-name } για ενσωματωμένο απόρρητο και προστασία.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The phrase repeated «προστασία» and read as \"protection of privacy and of protection\". It is rewritten as «ενσωματωμένο απόρρητο και προστασία» to match \"privacy and protection\".",
+   "pontoon_pk": 12705985,
+   "posted_comment": {
+    "id": 34660,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "dynamic-shortcut-tooltip-new-tab-always-container",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "dynamic-shortcut-tooltip-new-tab-always-container"
+    ]
+   },
+   "fids": [
+    "612383070bf8"
+   ],
+   "findings": [
+    "\"Container\" is rendered as bare «ενότητα» instead of the locale's established term «θεματική ενότητα»."
+   ],
+   "source": "Select container to open a new tab",
+   "original": "Επιλέξτε ενότητα για άνοιγμα νέας καρτέλας",
+   "text": "Επιλέξτε θεματική ενότητα για άνοιγμα νέας καρτέλας",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Container\" is translated elsewhere as «θεματική ενότητα» (e.g. fxviewtabrow-container-indicator). Plain «ενότητα» just means \"section\".",
+   "pontoon_pk": 12705987,
+   "posted_comment": {
+    "id": 34662,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "identity-description-weak-cipher-intro",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "identity-description-weak-cipher-intro"
+    ]
+   },
+   "fids": [
+    "7ce67c70025c"
+   ],
+   "findings": [
+    "Missing enclitic accent on «σύνδεσή σας»."
+   ],
+   "source": "Your connection to this website uses weak encryption and is not private.",
+   "original": "Η σύνδεση σας με αυτόν τον ιστότοπο δεν χρησιμοποιεί ισχυρή κρυπτογράφηση και δεν είναι ιδιωτική.",
+   "text": "Η σύνδεσή σας με αυτόν τον ιστότοπο δεν χρησιμοποιεί ισχυρή κρυπτογράφηση και δεν είναι ιδιωτική.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the enclitic accent: «σύνδεσή σας», as in neighbouring identity strings.",
+   "pontoon_pk": 12705986,
+   "posted_comment": {
+    "id": 34661,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browser.ftl",
+   "string_id": "trustpanel-fingerprinter-list-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browser.ftl",
+    "key": [
+     "trustpanel-fingerprinter-list-header"
+    ]
+   },
+   "fids": [
+    "14e208777099"
+   ],
+   "findings": [
+    "Duplicated «σας» makes the clause ungrammatical."
+   ],
+   "source": "These sites are trying to fingerprint you:",
+   "original": "Αυτοί οι ιστότοποι προσπαθούν να σας αναλύσουν το ψηφιακό σας αποτύπωμα:",
+   "text": "Αυτοί οι ιστότοποι προσπαθούν να αναλύσουν το ψηφιακό σας αποτύπωμα:",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the redundant object «σας». The possessive «το ψηφιακό σας αποτύπωμα» stays.",
+   "pontoon_pk": 12705988,
+   "posted_comment": {
+    "id": 34663,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "navbar-tooltip-instruction",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "navbar-tooltip-instruction"
+    ]
+   },
+   "fids": [
+    "9b691a5dfd8d"
+   ],
+   "findings": [
+    "Typo «προς στα κάτω» in the macOS variant."
+   ],
+   "source": "value: {$sel_1 ->} [macos] Pull down to show history [other] Right-click or pull down to show history",
+   "original": "Κάντε δεξί κλικ ή τραβήξτε προς τα κάτω για εμφάνιση του ιστορικού",
+   "text": "Κάντε δεξί κλικ ή τραβήξτε προς τα κάτω για εμφάνιση του ιστορικού",
+   "full_original": ".value = Κάντε δεξί κλικ ή τραβήξτε προς τα κάτω για εμφάνιση του ιστορικού",
+   "full_text": ".value = Κάντε δεξί κλικ ή τραβήξτε προς τα κάτω για εμφάνιση του ιστορικού",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo in the macOS variant: «προς στα κάτω» becomes «προς τα κάτω», matching the other variant.",
+   "pontoon_pk": 12705989,
+   "posted_comment": {
+    "id": 34664,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/contextual-manager.ftl",
+   "string_id": "contextual-manager-passwords-remove-all-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/contextual-manager.ftl",
+    "key": [
+     "contextual-manager-passwords-remove-all-message"
+    ]
+   },
+   "fids": [
+    "5d1aa2c8c74e"
+   ],
+   "findings": [
+    "Misspelling «ειδοποιήσης» for «ειδοποιήσεις» in both variants."
+   ],
+   "source": "{$total ->} [1] This will remove your password saved to { -brand-short-name } and any breach alerts. You cannot undo this action. [other] This will remove the passwords saved to { -brand-short-name } and any breach alerts. You cannot undo this action.",
+   "original": "Θα αφαιρεθούν οι κωδικοί πρόσβασης που έχετε αποθηκεύσει στο { -brand-short-name }, καθώς και τυχόν ειδοποιήσης παραβίασης. Δεν είναι δυνατή η αναίρεση αυτής της ενέργειας.",
+   "text": "Θα αφαιρεθούν οι κωδικοί πρόσβασης που έχετε αποθηκεύσει στο { -brand-short-name }, καθώς και τυχόν ειδοποιήσεις παραβίασης. Δεν είναι δυνατή η αναίρεση αυτής της ενέργειας.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Misspelling «ειδοποιήσης» is corrected to «ειδοποιήσεις» in both variants.",
+   "pontoon_pk": 12705990,
+   "posted_comment": {
+    "id": 34665,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/contextual-manager.ftl",
+   "string_id": "contextual-manager-passwords-remove-all-message-sync",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/contextual-manager.ftl",
+    "key": [
+     "contextual-manager-passwords-remove-all-message-sync"
+    ]
+   },
+   "fids": [
+    "4d86e503f689"
+   ],
+   "findings": [
+    "Misspelling «ειδοποιήσης» for «ειδοποιήσεις» in both variants."
+   ],
+   "source": "{$total ->} [1] This will remove the password saved to { -brand-short-name } on all your synced devices and remove any breach alerts. You cannot undo this action. [other] This will remove all passwords saved to { -brand-short-name } on all your synced devices and remove any breach alerts. You cannot undo this action.",
+   "original": "Θα αφαιρεθούν από όλες τις συγχρονισμένες συσκευές σας όλοι οι κωδικοί πρόσβασης που έχετε αποθηκεύσει στο { -brand-short-name }, καθώς και τυχόν ειδοποιήσης παραβίασης. Δεν είναι δυνατή η αναίρεση αυτής της ενέργειας.",
+   "text": "Θα αφαιρεθούν από όλες τις συγχρονισμένες συσκευές σας όλοι οι κωδικοί πρόσβασης που έχετε αποθηκεύσει στο { -brand-short-name }, καθώς και τυχόν ειδοποιήσεις παραβίασης. Δεν είναι δυνατή η αναίρεση αυτής της ενέργειας.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«ειδοποιήσης» is misspelled in both plural variants; corrected to «ειδοποιήσεις».",
+   "pontoon_pk": 12705991,
+   "posted_comment": {
+    "id": 34666,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "taskbar-tabs-media-callout-subtitle-v3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "taskbar-tabs-media-callout-subtitle-v3"
+    ]
+   },
+   "fids": [
+    "86afc31eedd3"
+   ],
+   "findings": [
+    "Missing «σαν» before «μια εφαρμογή»."
+   ],
+   "source": "Launch your media sites like an app in a streamlined window protected by { -brand-short-name }.",
+   "original": "Εκκινήστε τους ιστοτόπους πολυμέσων σας μια εφαρμογή, σε ένα απλοποιημένο παράθυρο με προστασία από το { -brand-short-name }.",
+   "text": "Εκκινήστε τους ιστοτόπους πολυμέσων σας σαν εφαρμογή, σε ένα απλοποιημένο παράθυρο με προστασία από το { -brand-short-name }.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The word «σαν» (\"like\") was missing before «εφαρμογή», which made the sentence ungrammatical. This now reads «σαν εφαρμογή», as in the sibling v3 subtitles.",
+   "pontoon_pk": 12705992,
+   "posted_comment": {
+    "id": 34667,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "taskbar-tabs-value-prop-callout-subtitle-v3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "taskbar-tabs-value-prop-callout-subtitle-v3"
+    ]
+   },
+   "fids": [
+    "8aa2d5faac2a"
+   ],
+   "findings": [
+    "Wrong accusative form «οποιοδήποτε ιστότοπο»."
+   ],
+   "source": "Launch any site like an app in a streamlined window protected by { -brand-short-name }.",
+   "original": "Εκκινήστε οποιοδήποτε ιστότοπο σαν εφαρμογή, σε ένα απλοποιημένο παράθυρο με προστασία από το { -brand-short-name }.",
+   "text": "Εκκινήστε οποιονδήποτε ιστότοπο σαν εφαρμογή, σε ένα απλοποιημένο παράθυρο με προστασία από το { -brand-short-name }.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«ιστότοπος» is masculine, so the accusative determiner should be «οποιονδήποτε», not the neuter «οποιοδήποτε».",
+   "pontoon_pk": 12705993,
+   "posted_comment": {
+    "id": 34668,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/firefoxView.ftl",
+   "string_id": "firefoxview-syncedtabs-adddevice-description-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/firefoxView.ftl",
+    "key": [
+     "firefoxview-syncedtabs-adddevice-description-2"
+    ]
+   },
+   "fids": [
+    "02d4d4094b65"
+   ],
+   "findings": [
+    "Wrong accusative form «κάποιο άλλο υπολογιστή»."
+   ],
+   "source": "Sign in to { -brand-product-name } on your phone or another computer to see tabs here. Learn how to <a data-l10n-name=\"url\">connect additional devices</a>.",
+   "original": "Συνδεθείτε στο { -brand-product-name } από το τηλέφωνό σας ή από κάποιο άλλο υπολογιστή για να δείτε τις καρτέλες. Μάθετε πώς να <a data-l10n-name=\"url\">συνδέσετε επιπλέον συσκευές</a>.",
+   "text": "Συνδεθείτε στο { -brand-product-name } από το τηλέφωνό σας ή από κάποιον άλλο υπολογιστή για να δείτε τις καρτέλες. Μάθετε πώς να <a data-l10n-name=\"url\">συνδέσετε επιπλέον συσκευές</a>.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«υπολογιστής» is masculine, so the accusative should be «κάποιον άλλο υπολογιστή».",
+   "pontoon_pk": 12705994,
+   "posted_comment": {
+    "id": 34669,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "ip-protection-bandwidth-warning-infobar-message-90-mb",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "ip-protection-bandwidth-warning-infobar-message-90-mb"
+    ]
+   },
+   "fids": [
+    "6a4e43b46a8a"
+   ],
+   "findings": [
+    "Unit “MB” written with Greek letters Μ and Β."
+   ],
+   "source": "<strong>You’re almost out of VPN data.</strong> You have { $usageLeft } MB left. Once you use it all, your VPN will pause until your data resets on the first of next month.",
+   "original": "<strong>Τα δεδομένα VPN σας σχεδόν έχουν τελειώσει.</strong> Σας απομένουν { $usageLeft } ΜΒ. Μόλις τα χρησιμοποιήσετε όλα, το VPN σας θα σταματήσει να λειτουργεί μέχρι να γίνει επαναφορά των δεδομένων σας την πρώτη ημέρα του επόμενου μήνα.",
+   "text": "<strong>Τα δεδομένα VPN σας σχεδόν έχουν τελειώσει.</strong> Σας απομένουν { $usageLeft } MB. Μόλις τα χρησιμοποιήσετε όλα, το VPN σας θα σταματήσει να λειτουργεί μέχρι να γίνει επαναφορά των δεδομένων σας την πρώτη ημέρα του επόμενου μήνα.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The unit \"MB\" was typed with Greek capital letters Mu and Beta. It now uses Latin M and B, like the other MB/GB units in this file.",
+   "pontoon_pk": 12705995,
+   "posted_comment": {
+    "id": 34670,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "vpn-error-alert-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "vpn-error-alert-body"
+    ]
+   },
+   "fids": [
+    "dbe070266f1e"
+   ],
+   "findings": [
+    "Wrong verb form «Δοκιμάσετε» instead of the imperative «Δοκιμάστε»."
+   ],
+   "source": "Try again later.",
+   "original": "Δοκιμάσετε ξανά αργότερα.",
+   "text": "Δοκιμάστε ξανά αργότερα.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«Δοκιμάσετε» cannot stand alone as a command; the imperative «Δοκιμάστε» is what the rest of the file uses.",
+   "pontoon_pk": 12705996,
+   "posted_comment": {
+    "id": 34671,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/places.ftl",
+   "string_id": "managed-bookmarks-subfolder",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/places.ftl",
+    "key": [
+     "managed-bookmarks-subfolder"
+    ]
+   },
+   "fids": [
+    "a5c55b8dc5f2"
+   ],
+   "findings": [
+    "Greek word written with a Latin capital Y homoglyph."
+   ],
+   "source": "label: Subfolder",
+   "original": "Yποφάκελος",
+   "text": "Υποφάκελος",
+   "full_original": ".label = Yποφάκελος",
+   "full_text": ".label = Υποφάκελος",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The first letter was a Latin Y that looks like Greek. It is now the Greek capital Upsilon, so search and screen readers handle the word correctly.",
+   "pontoon_pk": 12705997,
+   "posted_comment": {
+    "id": 34672,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/connection.ftl",
+   "string_id": "connection-proxy-option-wpad",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/connection.ftl",
+    "key": [
+     "connection-proxy-option-wpad"
+    ]
+   },
+   "fids": [
+    "51c9f55063a4"
+   ],
+   "findings": [
+    "Spelling error: “εεύρεσης”."
+   ],
+   "source": "accesskey: g\nlabel: Use system Web Proxy Auto-Discovery setting",
+   "original": "ς",
+   "text": "ς",
+   "full_original": ".accesskey = ς\n.label = Χρήση ρύθμισης αυτόματης εεύρεσης διακομιστή μεσολάβησης ιστού",
+   "full_text": ".accesskey = ς\n.label = Χρήση ρύθμισης αυτόματης εύρεσης διακομιστή μεσολάβησης ιστού",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: «εεύρεσης» corrected to «εύρεσης».",
+   "pontoon_pk": 12705998,
+   "posted_comment": {
+    "id": 34673,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/permissions.ftl",
+   "string_id": "permissions-site-app-links-desc",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/permissions.ftl",
+    "key": [
+     "permissions-site-app-links-desc"
+    ]
+   },
+   "fids": [
+    "e72642c90747"
+   ],
+   "findings": [
+    "\"App links\" is rendered as \"συνδέσμων από εφαρμογές\" (links from apps), which doesn't match the \"συνδέσμων εφαρμογών\" used in the window title and related strings."
+   ],
+   "source": "These sites are blocked from asking to open app links, like email (mailto:). Remove a site to allow it to ask again.",
+   "original": "Δεν θα επιτρέπεται σε αυτούς τους ιστοτόπους να ζητούν το άνοιγμα συνδέσμων από εφαρμογές, όπως συνδέσμων email (mailto:). Αφαιρέστε έναν ιστότοπο για να μπορεί να ρωτήσει ξανά.",
+   "text": "Δεν θα επιτρέπεται σε αυτούς τους ιστοτόπους να ζητούν το άνοιγμα συνδέσμων εφαρμογών, όπως συνδέσμων email (mailto:). Αφαιρέστε έναν ιστότοπο για να μπορεί να ρωτήσει ξανά.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«συνδέσμων από εφαρμογές» means \"links from apps\", but these are links that open apps (e.g. mailto:). Changed to «συνδέσμων εφαρμογών», as in the window title and related permission strings.",
+   "pontoon_pk": 12705999,
+   "posted_comment": {
+    "id": 34674,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "content-blocking-baseline-exceptions-3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "content-blocking-baseline-exceptions-3"
+    ]
+   },
+   "fids": [
+    "85cceb197015"
+   ],
+   "findings": [
+    "Misspelled gerund “άροντας”."
+   ],
+   "source": "description: Helps load sites and features by unblocking only essential elements that may contain trackers. Covers most common problems.\nlabel: Fix major site issues (recommended)",
+   "original": "Βοηθά στη φόρτωση ιστοτόπων και λειτουργιών άροντας τον αποκλεισμό μόνο των βασικών στοιχείων που ενδέχεται να περιέχουν ιχνηλάτες. Διορθώνει τα πιο κοινά προβλήματα.",
+   "text": "Βοηθά στη φόρτωση ιστοτόπων και λειτουργιών αίροντας τον αποκλεισμό μόνο των βασικών στοιχείων που ενδέχεται να περιέχουν ιχνηλάτες. Διορθώνει τα πιο κοινά προβλήματα.",
+   "full_original": ".description = Βοηθά στη φόρτωση ιστοτόπων και λειτουργιών άροντας τον αποκλεισμό μόνο των βασικών στοιχείων που ενδέχεται να περιέχουν ιχνηλάτες. Διορθώνει τα πιο κοινά προβλήματα.\n.label = Διόρθωση σημαντικών ζητημάτων ιστοτόπου (προτείνεται)",
+   "full_text": ".description = Βοηθά στη φόρτωση ιστοτόπων και λειτουργιών αίροντας τον αποκλεισμό μόνο των βασικών στοιχείων που ενδέχεται να περιέχουν ιχνηλάτες. Διορθώνει τα πιο κοινά προβλήματα.\n.label = Διόρθωση σημαντικών ζητημάτων ιστοτόπου (προτείνεται)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«άροντας» is misspelled; the participle of «αίρω» is «αίροντας».",
+   "pontoon_pk": 12706002,
+   "posted_comment": {
+    "id": 34677,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "content-blocking-convenience-exceptions-3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "content-blocking-convenience-exceptions-3"
+    ]
+   },
+   "fids": [
+    "6e045183ffed"
+   ],
+   "findings": [
+    "Misspelled gerund “άροντας”."
+   ],
+   "source": "description: Restores things like videos in an article or comment sections by unblocking elements that may contain trackers. This can reduce site issues but offers less protection. Must be used with fixes for major issues.\nlabel: Fix minor site issues",
+   "original": "Επαναφέρει στοιχεία, όπως βίντεο σε άρθρα ή ενότητες σχολίων, άροντας τον αποκλεισμό των στοιχείων που ενδέχεται να περιέχουν ιχνηλάτες. Αυτό μπορεί να μειώσει τα ζητήματα σε ιστοτόπους, αλλά προσφέρει λιγότερη προστασία. Πρέπει να χρησιμοποιείται με τις διορθώσεις σημαντικών ζητημάτων.",
+   "text": "Επαναφέρει στοιχεία, όπως βίντεο σε άρθρα ή ενότητες σχολίων, αίροντας τον αποκλεισμό των στοιχείων που ενδέχεται να περιέχουν ιχνηλάτες. Αυτό μπορεί να μειώσει τα ζητήματα σε ιστοτόπους, αλλά προσφέρει λιγότερη προστασία. Πρέπει να χρησιμοποιείται με τις διορθώσεις σημαντικών ζητημάτων.",
+   "full_original": ".description = Επαναφέρει στοιχεία, όπως βίντεο σε άρθρα ή ενότητες σχολίων, άροντας τον αποκλεισμό των στοιχείων που ενδέχεται να περιέχουν ιχνηλάτες. Αυτό μπορεί να μειώσει τα ζητήματα σε ιστοτόπους, αλλά προσφέρει λιγότερη προστασία. Πρέπει να χρησιμοποιείται με τις διορθώσεις σημαντικών ζητημάτων.\n.label = Διόρθωση μικρών ζητημάτων ιστοτόπου",
+   "full_text": ".description = Επαναφέρει στοιχεία, όπως βίντεο σε άρθρα ή ενότητες σχολίων, αίροντας τον αποκλεισμό των στοιχείων που ενδέχεται να περιέχουν ιχνηλάτες. Αυτό μπορεί να μειώσει τα ζητήματα σε ιστοτόπους, αλλά προσφέρει λιγότερη προστασία. Πρέπει να χρησιμοποιείται με τις διορθώσεις σημαντικών ζητημάτων.\n.label = Διόρθωση μικρών ζητημάτων ιστοτόπου",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«άροντας» is misspelled; the participle of «αίρω» is «αίροντας».",
+   "pontoon_pk": 12706003,
+   "posted_comment": {
+    "id": 34678,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "feature-disable-requires-restart",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "feature-disable-requires-restart"
+    ]
+   },
+   "fids": [
+    "363efa42c483"
+   ],
+   "findings": [
+    "Sentence ends with a doubled full stop."
+   ],
+   "source": "{ -brand-short-name } must restart to disable this feature.",
+   "original": "Θα πρέπει να γίνει επανεκκίνηση του { -brand-short-name } για απενεργοποίηση αυτής της λειτουργίας..",
+   "text": "Θα πρέπει να γίνει επανεκκίνηση του { -brand-short-name } για απενεργοποίηση αυτής της λειτουργίας.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removes the doubled full stop at the end of the sentence.",
+   "pontoon_pk": 12706000,
+   "posted_comment": {
+    "id": 34675,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "history-dontremember-description4",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "history-dontremember-description4"
+    ]
+   },
+   "fids": [
+    "e516dae786c0"
+   ],
+   "findings": [
+    "Missing second accent in “περιήγησής σας”."
+   ],
+   "source": "aria-label: { history-group.label }\ndescription: { -brand-short-name } will use the same settings as private browsing, and will not remember any history as you browse the Web.",
+   "original": "{ history-group.label }",
+   "text": "{ history-group.label }",
+   "full_original": ".aria-label = { history-group.label }\n.description = Το { -brand-short-name } θα χρησιμοποιεί τις ίδιες ρυθμίσεις με την ιδιωτική περιήγηση και δεν θα διατηρεί το ιστορικό περιήγησης σας.",
+   "full_text": ".aria-label = { history-group.label }\n.description = Το { -brand-short-name } θα χρησιμοποιεί τις ίδιες ρυθμίσεις με την ιδιωτική περιήγηση και δεν θα διατηρεί το ιστορικό περιήγησής σας.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "A proparoxytone noun before the enclitic «σας» needs a second accent: «περιήγησής σας».",
+   "pontoon_pk": 12706001,
+   "posted_comment": {
+    "id": 34676,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "permissions-block-popups2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "permissions-block-popups2"
+    ]
+   },
+   "fids": [
+    "66a18e746aa8"
+   ],
+   "findings": [
+    "Case mismatch: second noun phrase not in the genitive required by “Φραγή”."
+   ],
+   "source": "accesskey: B\nlabel: Block pop-ups and third-party redirects",
+   "original": "Φ",
+   "text": "Φ",
+   "full_original": ".accesskey = Φ\n.label = Φραγή αναδυόμενων παραθύρων και ανακατευθύνσεις τρίτων",
+   "full_text": ".accesskey = Φ\n.label = Φραγή αναδυόμενων παραθύρων και ανακατευθύνσεων τρίτων",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«Φραγή» takes the genitive for both nouns, so «ανακατευθύνσεις» becomes «ανακατευθύνσεων».",
+   "pontoon_pk": 12706004,
+   "posted_comment": {
+    "id": 34679,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-ai-controls-block-confirmation-key-points",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-ai-controls-block-confirmation-key-points"
+    ]
+   },
+   "fids": [
+    "e44de47321e2"
+   ],
+   "findings": [
+    "Label begins with a Latin capital “K” instead of Greek “Κ”."
+   ],
+   "source": "Key points in link previews",
+   "original": "Kύρια σημεία στις προεπισκοπήσεις συνδέσμων",
+   "text": "Κύρια σημεία στις προεπισκοπήσεις συνδέσμων",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The first letter of «Κύρια» was a Latin K; it is replaced with a Greek capital Kappa.",
+   "pontoon_pk": 12706006,
+   "posted_comment": {
+    "id": 34681,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-ai-controls-key-points-control",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-ai-controls-key-points-control"
+    ]
+   },
+   "fids": [
+    "208fa734f443"
+   ],
+   "findings": [
+    "Label begins with a Latin capital “K” instead of Greek “Κ”."
+   ],
+   "source": "description: See a quick summary before opening a link.\nlabel: Key points in link previews",
+   "original": "Δείτε μια γρήγορη σύνοψη πριν από το άνοιγμα ενός συνδέσμου.",
+   "text": "Δείτε μια γρήγορη σύνοψη πριν από το άνοιγμα ενός συνδέσμου.",
+   "full_original": ".description = Δείτε μια γρήγορη σύνοψη πριν από το άνοιγμα ενός συνδέσμου.\n.label = Kύρια σημεία στις προεπισκοπήσεις συνδέσμων",
+   "full_text": ".description = Δείτε μια γρήγορη σύνοψη πριν από το άνοιγμα ενός συνδέσμου.\n.label = Κύρια σημεία στις προεπισκοπήσεις συνδέσμων",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The first letter of «Κύρια» was a Latin K; it is replaced with a Greek capital Kappa.",
+   "pontoon_pk": 12706005,
+   "posted_comment": {
+    "id": 34680,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "profiles-cyan-theme-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "profiles-cyan-theme-title"
+    ]
+   },
+   "fids": [
+    "1e9eb7d2d9b0"
+   ],
+   "findings": [
+    "Missing genitive ending: «θέμα» should be «θέματος»."
+   ],
+   "source": "title: Apply cyan theme",
+   "original": "Εφαρμογή κυανού θέμα",
+   "text": "Εφαρμογή κυανού θέματος",
+   "full_original": ".title = Εφαρμογή κυανού θέμα",
+   "full_text": ".title = Εφαρμογή κυανού θέματος",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«θέμα» should be genitive «θέματος», agreeing with «κυανού», as in the other theme tooltips (e.g. «Εφαρμογή πράσινου θέματος»).",
+   "pontoon_pk": 12706008,
+   "posted_comment": {
+    "id": 34683,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "profiles-purple-theme-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "profiles-purple-theme-title"
+    ]
+   },
+   "fids": [
+    "e282447a7c07"
+   ],
+   "findings": [
+    "«μoβ» is written with a Latin letter o instead of Greek omicron."
+   ],
+   "source": "title: Apply purple theme",
+   "original": "Εφαρμογή μoβ θέματος",
+   "text": "Εφαρμογή μοβ θέματος",
+   "full_original": ".title = Εφαρμογή μoβ θέματος",
+   "full_text": ".title = Εφαρμογή μοβ θέματος",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The «o» in «μοβ» was a Latin letter; it is replaced with a Greek omicron.",
+   "pontoon_pk": 12706007,
+   "posted_comment": {
+    "id": 34682,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/protections.ftl",
+   "string_id": "protections-vpn-header-content-subscribed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protections.ftl",
+    "key": [
+     "protections-vpn-header-content-subscribed"
+    ]
+   },
+   "fids": [
+    "aa3e2705b6ed"
+   ],
+   "findings": [
+    "Wrong case after «έως και»: genitive «συσκευών» instead of accusative «συσκευές»."
+   ],
+   "source": "{$count ->} [other] Using the { -mozilla-vpn-brand-name } encrypts all your traffic and hides your location — on up to { $count } devices. Get the most from your subscription — add it from the <a data-l10n-name=\"playstore-link\">Google Play Store</a> or <a data-l10n-name=\"appstore-link\">Apple App Store</a>.",
+   "original": "Η χρήση του { -mozilla-vpn-brand-name } κρυπτογραφεί όλη την κίνηση και αποκρύπτει την τοποθεσία σας, σε έως και { $count } συσκευών. Αξιοποιήστε στο έπακρο τη συνδρομή σας, προσθέτοντάς την από το <a data-l10n-name=\"playstore-link\">Google Play Store</a> ή το <a data-l10n-name=\"appstore-link\">Apple App Store </a>.",
+   "text": "Η χρήση του { -mozilla-vpn-brand-name } κρυπτογραφεί όλη την κίνηση και αποκρύπτει την τοποθεσία σας, σε έως και { $count } συσκευές. Αξιοποιήστε στο έπακρο τη συνδρομή σας, προσθέτοντάς την από το <a data-l10n-name=\"playstore-link\">Google Play Store</a> ή το <a data-l10n-name=\"appstore-link\">Apple App Store </a>.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "In the plural variant, «σε έως και … συσκευών» uses the genitive; the preposition requires the accusative «συσκευές», matching the singular «συσκευή».",
+   "pontoon_pk": 12706009,
+   "posted_comment": {
+    "id": 34684,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/safebrowsing/blockedSite.ftl",
+   "string_id": "safeb-blocked-phishing-page-learn-more",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/safebrowsing/blockedSite.ftl",
+    "key": [
+     "safeb-blocked-phishing-page-learn-more"
+    ]
+   },
+   "fids": [
+    "1186e366cdbf"
+   ],
+   "findings": [
+    "Adjective does not agree with its noun (missing final -ς)"
+   ],
+   "source": "Learn more about deceptive sites and phishing at <a data-l10n-name='learn_more_link'>www.antiphishing.org</a>. Learn more about { -brand-short-name }’s Phishing and Malware Protection at <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
+   "original": "Μάθετε περισσότερα σχετικά με τους παραπλανητικού ιστοτόπους και το ηλεκτρονικό ψάρεμα στο <a data-l10n-name='learn_more_link'>www.antiphishing.org</a>. Μάθετε περισσότερα σχετικά με την προστασία από ηλεκτρονικό ψάρεμα και κακόβουλο λογισμικό του { -brand-short-name } στο <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
+   "text": "Μάθετε περισσότερα σχετικά με τους παραπλανητικούς ιστοτόπους και το ηλεκτρονικό ψάρεμα στο <a data-l10n-name='learn_more_link'>www.antiphishing.org</a>. Μάθετε περισσότερα σχετικά με την προστασία από ηλεκτρονικό ψάρεμα και κακόβουλο λογισμικό του { -brand-short-name } στο <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«παραπλανητικού» does not agree with «τους ιστοτόπους»; corrected to the accusative plural «παραπλανητικούς».",
+   "pontoon_pk": 12706010,
+   "posted_comment": {
+    "id": 34685,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/translations.ftl",
+   "string_id": "translations-manage-error-remove",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/translations.ftl",
+    "key": [
+     "translations-manage-error-remove"
+    ]
+   },
+   "fids": [
+    "46e913b74e77"
+   ],
+   "findings": [
+    "Article without the required final nu before a vowel: «τη αφαίρεση»."
+   ],
+   "source": "There was an error removing the language files. Please try again.",
+   "original": "Προέκυψε σφάλμα κατά τη αφαίρεση των αρχείων γλώσσας. Δοκιμάστε ξανά.",
+   "text": "Προέκυψε σφάλμα κατά την αφαίρεση των αρχείων γλώσσας. Δοκιμάστε ξανά.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The article needs its final ν before a vowel: «την αφαίρεση» instead of «τη αφαίρεση».",
+   "pontoon_pk": 12706011,
+   "posted_comment": {
+    "id": 34686,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/browser.properties",
+   "string_id": "geolocation.systemSettingsTitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/browser.properties",
+    "key": [
+     "geolocation.systemSettingsTitle"
+    ]
+   },
+   "fids": [
+    "91e57e293e55"
+   ],
+   "findings": [
+    "Ungrammatical case after the preposition «για»"
+   ],
+   "source": "Awaiting Location Permission",
+   "original": "Σε αναμονή για άδειας τοποθεσίας",
+   "text": "Σε αναμονή για άδεια τοποθεσίας",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«για» takes the accusative, so «άδειας» should be «άδεια».",
+   "pontoon_pk": 12706012,
+   "posted_comment": {
+    "id": 34687,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "copyFunction.label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "copyFunction.label"
+    ]
+   },
+   "fids": [
+    "2c44652dc416"
+   ],
+   "findings": [
+    "JavaScript “function” rendered as «λειτουργία» (feature/operation) instead of «συνάρτηση»."
+   ],
+   "source": "Copy function",
+   "original": "Αντιγραφή λειτουργίας",
+   "text": "Αντιγραφή συνάρτησης",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "In the debugger, a code function is «συνάρτηση» (as in the outline and symbol search strings); «λειτουργία» means feature/operation.",
+   "pontoon_pk": 12706013,
+   "posted_comment": {
+    "id": 34688,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/debugger.properties",
+   "string_id": "outline.noFunctions",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/debugger.properties",
+    "key": [
+     "outline.noFunctions"
+    ]
+   },
+   "fids": [
+    "2c90662e96ca"
+   ],
+   "findings": [
+    "“No functions” rendered with «λειτουργία» instead of «συνάρτηση»."
+   ],
+   "source": "No functions",
+   "original": "Καμία λειτουργία",
+   "text": "Καμία συνάρτηση",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Code functions are «συναρτήσεις» in the Outline pane (e.g. «Φιλτράρισμα συναρτήσεων»); the empty state should say «Καμία συνάρτηση».",
+   "pontoon_pk": 12706014,
+   "posted_comment": {
+    "id": 34689,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/memory.ftl",
+   "string_id": "memory-toolbar-record-call-stacks",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/memory.ftl",
+    "key": [
+     "memory-toolbar-record-call-stacks"
+    ]
+   },
+   "fids": [
+    "7ef0a7a71a0b"
+   ],
+   "findings": [
+    "'Call stacks' is rendered with «στοιβάδων» ('layers') instead of «στοιβών» (genitive plural of «στοίβα»)."
+   ],
+   "source": "Record call stacks",
+   "original": "Καταγραφή στοιβάδων κλήσεων",
+   "text": "Καταγραφή στοιβών κλήσεων",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«στοιβάδων» means layers; a call stack is «στοίβα», genitive plural «στοιβών», as in this option's tooltip.",
+   "pontoon_pk": 12706015,
+   "posted_comment": {
+    "id": 34690,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/debugger.properties",
+   "string_id": "clientSendOOBTitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/debugger.properties",
+    "key": [
+     "clientSendOOBTitle"
+    ]
+   },
+   "fids": [
+    "05183344585b"
+   ],
+   "findings": [
+    "“Client” is «δέκτης» here but «πελάτης» in the paired dialog in the same file."
+   ],
+   "source": "Client Identification",
+   "original": "Αναγνώριση δέκτη",
+   "text": "Αναγνώριση πελάτη",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“Client” is «πελάτης» in the paired server dialog of the same authentication flow; «δέκτη» makes it look like a different party.",
+   "pontoon_pk": 12706016,
+   "posted_comment": {
+    "id": 34691,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/dom/dom.properties",
+   "string_id": "MediaStreamAudioSourceNodeCrossOrigin",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/dom/dom.properties",
+    "key": [
+     "MediaStreamAudioSourceNodeCrossOrigin"
+    ]
+   },
+   "fids": [
+    "8db895e4f476"
+   ],
+   "findings": [
+    "Wrong API name: createMediaElementSource instead of createMediaStreamSource."
+   ],
+   "source": "The MediaStream passed to createMediaStreamSource has a cross-origin resource, the node will output silence.",
+   "original": "Το MediaStream, που πέρασε στο createMediaElementSource, έχει έναν πόρο πολλαπλών προελεύσεων· ο κόμβος θα εκπέμψει σιωπή.",
+   "text": "Το MediaStream, που πέρασε στο createMediaStreamSource, έχει έναν πόρο πολλαπλών προελεύσεων· ο κόμβος θα εκπέμψει σιωπή.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The translation names the wrong API (createMediaElementSource). The source has createMediaStreamSource, which should stay untranslated.",
+   "pontoon_pk": 12706017,
+   "posted_comment": {
+    "id": 34692,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/css.properties",
+   "string_id": "PEBadSelectorRSIgnored",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/css.properties",
+    "key": [
+     "PEBadSelectorRSIgnored"
+    ]
+   },
+   "fids": [
+    "83e92120060e"
+   ],
+   "findings": [
+    "“bad selector” rendered as “bad choice”."
+   ],
+   "source": "Ruleset ignored due to bad selector.",
+   "original": "Η ομάδα κανόνων αγνοήθηκε λόγω κακής επιλογής.",
+   "text": "Η ομάδα κανόνων αγνοήθηκε λόγω εσφαλμένου επιλογέα.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«κακής επιλογής» means \"bad choice\". Here the source means a CSS selector, which this file translates as «επιλογέας».",
+   "pontoon_pk": 12706018,
+   "posted_comment": {
+    "id": 34693,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/caps.properties",
+   "string_id": "CreateWrapperDenied",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/caps.properties",
+    "key": [
+     "CreateWrapperDenied"
+    ]
+   },
+   "fids": [
+    "8756ef0f500e"
+   ],
+   "findings": [
+    "Half of the message is left in English."
+   ],
+   "source": "Permission denied to create wrapper for object of class %S",
+   "original": "Άρνηση πρόσβασης για τη δημιουργία wrapper for object of class %S",
+   "text": "Άρνηση πρόσβασης για τη δημιουργία wrapper για το αντικείμενο της κλάσης %S",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"for object of class\" was left in English. The edit translates it, as the adjacent CreateWrapperDeniedForOrigin string does.",
+   "pontoon_pk": 12706019,
+   "posted_comment": {
+    "id": 34694,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-invalid-require-trusted-types-for-count",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-invalid-require-trusted-types-for-count"
+    ]
+   },
+   "fids": [
+    "a69bd009ee75"
+   ],
+   "findings": [
+    "Malformed single quotes are copied from the source instead of guillemets, and there is a space before the colon."
+   ],
+   "source": "Content-Security-Policy: Received an invalid number of tokens for the ‘require-trusted-types-for‘ directive: { $count }; expected 1",
+   "original": "Content-Security-Policy: Ελήφθη μη έγκυρος αριθμός διακριτικών για την οδηγία ‘require-trusted-types-for‘ : { $count }; αναμενόμενο 1",
+   "text": "Content-Security-Policy: Ελήφθη μη έγκυρος αριθμός διακριτικών για την οδηγία «require-trusted-types-for»: { $count }; αναμενόμενο 1",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The malformed single quotes from the source are replaced with guillemets, which are the Greek convention, and the stray space before the colon is removed.",
+   "pontoon_pk": 12706020,
+   "posted_comment": {
+    "id": 34695,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-invalid-require-trusted-types-for-value",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-invalid-require-trusted-types-for-value"
+    ]
+   },
+   "fids": [
+    "86aa6d3ff50b"
+   ],
+   "findings": [
+    "Malformed single quotes are copied from the source instead of guillemets."
+   ],
+   "source": "Content-Security-Policy: Received an invalid token for the ‘require-trusted-types-for‘ directive: { $token }; expected ‘script‘",
+   "original": "Content-Security-Policy: Ελήφθη μη έγκυρο διακριτικό για την οδηγία ‘require-trusted-types-for‘: { $token }; αναμενόμενο ‘script’",
+   "text": "Content-Security-Policy: Ελήφθη μη έγκυρο διακριτικό για την οδηγία «require-trusted-types-for»: { $token }; αναμενόμενο ‘script’",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The malformed single quotes around the directive name are replaced with guillemets, which are the Greek convention.",
+   "pontoon_pk": 12706021,
+   "posted_comment": {
+    "id": 34696,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-add-search-provider",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-add-search-provider"
+    ]
+   },
+   "fids": [
+    "a5fbec9c78e5"
+   ],
+   "findings": [
+    "\"is deprecated\" rendered as «έχει καταργηθεί» (has been removed)."
+   ],
+   "source": "AddSearchProvider is deprecated.",
+   "original": "Το AddSearchProvider έχει καταργηθεί.",
+   "text": "Το AddSearchProvider είναι παρωχημένο.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«έχει καταργηθεί» means \"has been removed\", but the source says \"deprecated\", which this file renders as «παρωχημένο».",
+   "pontoon_pk": 12706026,
+   "posted_comment": {
+    "id": 34701,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-ambient-light-event",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-ambient-light-event"
+    ]
+   },
+   "fids": [
+    "0bebc1f00cdc"
+   ],
+   "findings": [
+    "\"is deprecated\" rendered as «έχει καταργηθεί» (has been removed)."
+   ],
+   "source": "Use of the ambient light sensor is deprecated.",
+   "original": "Η χρήση του αισθητήρα περιβάλλοντος φωτισμού έχει καταργηθεί.",
+   "text": "Η χρήση του αισθητήρα περιβάλλοντος φωτισμού είναι παρωχημένη.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«έχει καταργηθεί» means \"has been removed\", but the source says \"deprecated\", which this file renders as «παρωχημένο». The feminine form agrees with «Η χρήση».",
+   "pontoon_pk": 12706030,
+   "posted_comment": {
+    "id": 34705,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-create-image-bitmap-canvas-rendering-context-2d",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-create-image-bitmap-canvas-rendering-context-2d"
+    ]
+   },
+   "fids": [
+    "cf2c6860a6fa"
+   ],
+   "findings": [
+    "\"is deprecated\" rendered as «έχει καταργηθεί» (has been removed), inconsistent with «παρωχημένο» used elsewhere in the file."
+   ],
+   "source": "Use of CanvasRenderingContext2D in createImageBitmap is deprecated.",
+   "original": "Η χρήση του CanvasRenderingContext2D στο createImageBitmap έχει καταργηθεί.",
+   "text": "Η χρήση του CanvasRenderingContext2D στο createImageBitmap είναι παρωχημένη.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«έχει καταργηθεί» means \"has been removed\", but the source says \"deprecated\", which this file renders as «παρωχημένο». The feminine form agrees with «Η χρήση».",
+   "pontoon_pk": 12706022,
+   "posted_comment": {
+    "id": 34697,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-motion-event",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-motion-event"
+    ]
+   },
+   "fids": [
+    "d6ec7d2c476e"
+   ],
+   "findings": [
+    "\"is deprecated\" rendered as «έχει καταργηθεί» (has been removed)."
+   ],
+   "source": "Use of the motion sensor is deprecated.",
+   "original": "Η χρήση του αισθητήρα κίνησης έχει καταργηθεί.",
+   "text": "Η χρήση του αισθητήρα κίνησης είναι παρωχημένη.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«έχει καταργηθεί» means \"has been removed\", but the source says \"deprecated\", which this file renders as «παρωχημένο». The feminine form agrees with «Η χρήση».",
+   "pontoon_pk": 12706027,
+   "posted_comment": {
+    "id": 34702,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-moz-fullscreen-change",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-moz-fullscreen-change"
+    ]
+   },
+   "fids": [
+    "230c8722e01a"
+   ],
+   "findings": [
+    "\"is deprecated\" rendered as «έχει καταργηθεί» (has been removed)."
+   ],
+   "source": "onmozfullscreenchange is deprecated.",
+   "original": "Το onmozfullscreenchange έχει καταργηθεί.",
+   "text": "Το onmozfullscreenchange είναι παρωχημένο.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«έχει καταργηθεί» means \"has been removed\", but the source says \"deprecated\", which this file renders as «παρωχημένο».",
+   "pontoon_pk": 12706024,
+   "posted_comment": {
+    "id": 34699,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-moz-fullscreen-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-moz-fullscreen-error"
+    ]
+   },
+   "fids": [
+    "397f2efab996"
+   ],
+   "findings": [
+    "\"is deprecated\" rendered as «έχει καταργηθεί» (has been removed)."
+   ],
+   "source": "onmozfullscreenerror is deprecated.",
+   "original": "Το onmozfullscreenerror έχει καταργηθεί.",
+   "text": "Το onmozfullscreenerror είναι παρωχημένο.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«έχει καταργηθεί» means \"has been removed\", but the source says \"is deprecated\". Changed to «είναι παρωχημένο», the term for 'deprecated' elsewhere in this file.",
+   "pontoon_pk": 12706025,
+   "posted_comment": {
+    "id": 34700,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-moz-request-full-screen",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-moz-request-full-screen"
+    ]
+   },
+   "fids": [
+    "4ade74b2fcce"
+   ],
+   "findings": [
+    "\"is deprecated\" rendered as «έχει καταργηθεί» (has been removed)."
+   ],
+   "source": "mozRequestFullScreen() is deprecated.",
+   "original": "Το mozRequestFullScreen() έχει καταργηθεί.",
+   "text": "Το mozRequestFullScreen() είναι παρωχημένο.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«έχει καταργηθεί» means \"has been removed\", but the source says \"is deprecated\". Changed to «είναι παρωχημένο», the term for 'deprecated' elsewhere in this file.",
+   "pontoon_pk": 12706023,
+   "posted_comment": {
+    "id": 34698,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-orientation-event",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-orientation-event"
+    ]
+   },
+   "fids": [
+    "ae549563461d"
+   ],
+   "findings": [
+    "\"is deprecated\" rendered as «έχει καταργηθεί» (has been removed)."
+   ],
+   "source": "Use of the orientation sensor is deprecated.",
+   "original": "Η χρήση του αισθητήρα προσανατολισμού έχει καταργηθεί.",
+   "text": "Η χρήση του αισθητήρα προσανατολισμού είναι παρωχημένη.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«έχει καταργηθεί» means \"has been removed\", but the source says \"is deprecated\". Changed to «είναι παρωχημένη» (feminine, to agree with «χρήση»), matching 'deprecated' elsewhere in this file.",
+   "pontoon_pk": 12706028,
+   "posted_comment": {
+    "id": 34703,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-proximity-event",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-proximity-event"
+    ]
+   },
+   "fids": [
+    "52b4113fb69b"
+   ],
+   "findings": [
+    "\"is deprecated\" rendered as «έχει καταργηθεί» (has been removed)."
+   ],
+   "source": "Use of the proximity sensor is deprecated.",
+   "original": "Η χρήση του αισθητήρα εγγύτητας έχει καταργηθεί.",
+   "text": "Η χρήση του αισθητήρα εγγύτητας είναι παρωχημένη.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«έχει καταργηθεί» means \"has been removed\", but the source says \"is deprecated\". Changed to «είναι παρωχημένη» (feminine, to agree with «χρήση»), matching 'deprecated' elsewhere in this file.",
+   "pontoon_pk": 12706029,
+   "posted_comment": {
+    "id": 34704,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-meta-utf16",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-meta-utf16"
+    ]
+   },
+   "fids": [
+    "cfff526fffd7"
+   ],
+   "findings": [
+    "Stray space before the period after UTF-16."
+   ],
+   "source": "A meta tag was used to declare the character encoding as UTF-16. This was interpreted as an UTF-8 declaration instead.",
+   "original": "Χρησιμοποιήθηκε μια μετα-ετικέτα για να δηλώσει κωδικοποίηση χαρακτήρων UTF-16 . Αυτό όμως ερμηνεύθηκε ως δήλωση UTF-8.",
+   "text": "Χρησιμοποιήθηκε μια μετα-ετικέτα για να δηλώσει κωδικοποίηση χαρακτήρων UTF-16. Αυτό όμως ερμηνεύθηκε ως δήλωση UTF-8.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the stray space before the full stop after UTF-16.",
+   "pontoon_pk": 12706031,
+   "posted_comment": {
+    "id": 34706,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-encoding-protocol-replacement",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-encoding-protocol-replacement"
+    ]
+   },
+   "fids": [
+    "9ca16d3a1dcb"
+   ],
+   "findings": [
+    "'replacement encoding' is translated as «εναλλακτική κωδικοποίηση» (alternative encoding), not as the specific replacement encoding."
+   ],
+   "source": "An encoding that is a cross-site scripting hazard was declared on the transfer protocol level. The replacement encoding was used instead.",
+   "original": "Μια κωδικοποίηση, που αποτελεί κίνδυνο σεναρίων μεταξύ ιστοτόπων, δηλώθηκε στο επίπεδο πρωτοκόλλου μεταφοράς. Χρησιμοποιήθηκε εναλλακτική κωδικοποίηση.",
+   "text": "Μια κωδικοποίηση, που αποτελεί κίνδυνο σεναρίων μεταξύ ιστοτόπων, δηλώθηκε στο επίπεδο πρωτοκόλλου μεταφοράς. Χρησιμοποιήθηκε η κωδικοποίηση αντικατάστασης.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'replacement encoding' is the name of a specific encoding, not just an alternative one. Changed to «η κωδικοποίηση αντικατάστασης», as in html-parser-encoding-meta-replacement.",
+   "pontoon_pk": 12706032,
+   "posted_comment": {
+    "id": 34707,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "BD",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-unquoted-attribute-equals",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-unquoted-attribute-equals"
+    ]
+   },
+   "fids": [
+    "90142b60ddc0",
+    "ab0d41a6baa7"
+   ],
+   "findings": [
+    "\"Attributes running together\" is translated as attributes being executed together.",
+    "\"query string\" is rendered as «συμβολοσειρά αιτήματος» (request string), unlike the sibling string's «συμβολοσειρά ερωτήματος»."
+   ],
+   "source": "“=” in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.",
+   "original": "«=» σε τιμή ιδιότητας χωρίς εισαγωγικά. Πιθανές αιτίες: Οι ιδιότητες εκτελούνται μαζί ή υπάρχει μια συμβολοσειρά αιτήματος URL σε τιμή ιδιότητας χωρίς εισαγωγικά.",
+   "text": "«=» σε τιμή ιδιότητας χωρίς εισαγωγικά. Πιθανές αιτίες: Οι ιδιότητες είναι κολλημένες μεταξύ τους ή υπάρχει μια συμβολοσειρά ερωτήματος URL σε τιμή ιδιότητας χωρίς εισαγωγικά.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«εκτελούνται μαζί» means \"are executed together\". The source means attributes stuck together with no separation, so it now reads «είναι κολλημένες μεταξύ τους». Also changed «αιτήματος» to «ερωτήματος» for 'query string', as in html-parser-error-unquoted-attribute-quote.",
+   "pontoon_pk": 12706033,
+   "posted_comment": {
+    "id": 34708,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-selector-expected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-selector-expected"
+    ]
+   },
+   "fids": [
+    "cb83ebefa6f6"
+   ],
+   "findings": [
+    "\"Selector\" is rendered as \"διαλογέας\" (sorter), while every other string uses \"επιλογέας\"."
+   ],
+   "source": "Selector expected.",
+   "original": "Αναμένεται διαλογέας.",
+   "text": "Αναμένεται επιλογέας.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«διαλογέας» means sorter. Changed to «επιλογέας», the term used for CSS selector in the rest of this file.",
+   "pontoon_pk": 12706036,
+   "posted_comment": {
+    "id": 34711,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-value-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-value-parsing-error"
+    ]
+   },
+   "fids": [
+    "14e0b41133b2"
+   ],
+   "findings": [
+    "\"value\" is rendered as \"αξία\" (worth) instead of \"τιμή\"."
+   ],
+   "source": "Error in parsing value for ‘{ $snippet }’.",
+   "original": "Σφάλμα στην ανάλυση της αξίας για ‘{ $snippet }’.",
+   "text": "Σφάλμα στην ανάλυση της τιμής για ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«αξία» means value in the sense of worth. A CSS property value is «τιμή», as other strings in this file have it.",
+   "pontoon_pk": 12706035,
+   "posted_comment": {
+    "id": 34710,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-compositor-animation-warning-content-too-large",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-compositor-animation-warning-content-too-large"
+    ]
+   },
+   "fids": [
+    "40d42603b615"
+   ],
+   "findings": [
+    "\"Compositor\" is rendered as «συμμείκτη» (mixer) instead of the «συνθέτη» used in the sibling strings."
+   ],
+   "source": "Animation cannot be run on the compositor because the frame size ({ $frameWidth }, { $frameHeight }) is too large relative to the viewport (larger than ({ $viewportLimitWidth }, { $viewportLimitHeight })) or larger than the maximum allowed value ({ $absoluteLimitWidth }, { $absoluteLimitHeight })",
+   "original": "Δεν είναι δυνατή η εκτέλεση του εφέ κίνησης στον συμμείκτη επειδή το μέγεθος του καρέ ({ NUMBER($frameWidth, useGrouping: \"false\") }, { NUMBER($frameHeight, useGrouping: \"false\") }) είναι πολύ μεγάλο σε σχέση με την περιοχή προβολής (μεγαλύτερο από ({ NUMBER($viewportLimitWidth, useGrouping: \"false\") }, { NUMBER($viewportLimitHeight, useGrouping: \"false\") })) ή μεγαλύτερο από τη μέγιστη επιτρεπόμενη τιμή ({ NUMBER($absoluteLimitWidth, useGrouping: \"false\") }, { NUMBER($absoluteLimitHeight, useGrouping: \"false\") })",
+   "text": "Δεν είναι δυνατή η εκτέλεση του εφέ κίνησης στον συνθέτη επειδή το μέγεθος του καρέ ({ NUMBER($frameWidth, useGrouping: \"false\") }, { NUMBER($frameHeight, useGrouping: \"false\") }) είναι πολύ μεγάλο σε σχέση με την περιοχή προβολής (μεγαλύτερο από ({ NUMBER($viewportLimitWidth, useGrouping: \"false\") }, { NUMBER($viewportLimitHeight, useGrouping: \"false\") })) ή μεγαλύτερο από τη μέγιστη επιτρεπόμενη τιμή ({ NUMBER($absoluteLimitWidth, useGrouping: \"false\") }, { NUMBER($absoluteLimitHeight, useGrouping: \"false\") })",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«συμμείκτης» means mixer. Changed to «συνθέτη», the term the other compositor warning strings use.",
+   "pontoon_pk": 12706034,
+   "posted_comment": {
+    "id": 34709,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/manifest.ftl",
+   "string_id": "dom-manifest-scope-url-invalid",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/manifest.ftl",
+    "key": [
+     "dom-manifest-scope-url-invalid"
+    ]
+   },
+   "fids": [
+    "85c6a5636d35"
+   ],
+   "findings": [
+    "\"Scope\" is translated as «πεδίου» here but as «εύρους» in the other manifest strings."
+   ],
+   "source": "The scope URL is invalid.",
+   "original": "Το URL πεδίου είναι άκυρο.",
+   "text": "Το URL εύρους είναι άκυρο.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Scope\" is translated as «εύρος» in the other manifest strings (scope-not-same-origin, start-url-outside-scope). This string now uses «εύρους» to match.",
+   "pontoon_pk": 12706037,
+   "posted_comment": {
+    "id": 34712,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/deviceManager.ftl",
+   "string_id": "load-module-help-root-certs-module-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/deviceManager.ftl",
+    "key": [
+     "load-module-help-root-certs-module-name"
+    ]
+   },
+   "fids": [
+    "15bc31f89a81"
+   ],
+   "findings": [
+    "A do-not-translate literal was translated."
+   ],
+   "source": "value: ‘Root Certs‘ is reserved and cannot be used as the module name.",
+   "original": "Το ‘Πιστοποιητικά Ρίζας‘ είναι δεσμευμένο και δεν μπορεί να χρησιμοποιηθεί ως όνομα αρθρώματος.",
+   "text": "Το ‘Root Certs‘ είναι δεσμευμένο και δεν μπορεί να χρησιμοποιηθεί ως όνομα αρθρώματος.",
+   "full_original": ".value = Το ‘Πιστοποιητικά Ρίζας‘ είναι δεσμευμένο και δεν μπορεί να χρησιμοποιηθεί ως όνομα αρθρώματος.",
+   "full_text": ".value = Το ‘Root Certs‘ είναι δεσμευμένο και δεν μπορεί να χρησιμοποιηθεί ως όνομα αρθρώματος.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Root Certs' is the literal reserved module name, and the developer comment says not to translate it. The English name is restored.",
+   "pontoon_pk": 12706038,
+   "posted_comment": {
+    "id": 34713,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "addon-updates-installed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "addon-updates-installed"
+    ]
+   },
+   "fids": [
+    "1ba339280f25"
+   ],
+   "findings": [
+    "Missing the required second accent on “πρόσθετα” before the enclitic “σας”."
+   ],
+   "source": "Your add-ons have been updated.",
+   "original": "Τα πρόσθετα σας ενημερώθηκαν.",
+   "text": "Τα πρόσθετά σας ενημερώθηκαν.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the second accent required before the enclitic: «πρόσθετά σας».",
+   "pontoon_pk": 12706040,
+   "posted_comment": {
+    "id": 34715,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "details-notification-incompatible2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "details-notification-incompatible2"
+    ]
+   },
+   "fids": [
+    "2e931189ddfc"
+   ],
+   "findings": [
+    "The brand name takes a masculine article against the locale's neuter convention."
+   ],
+   "source": "message: { $name } is incompatible with { -brand-short-name } { $version }.",
+   "original": "Το { $name } είναι ασύμβατο με τον { -brand-short-name } { $version }.",
+   "text": "Το { $name } είναι ασύμβατο με το { -brand-short-name } { $version }.",
+   "full_original": ".message = Το { $name } είναι ασύμβατο με τον { -brand-short-name } { $version }.",
+   "full_text": ".message = Το { $name } είναι ασύμβατο με το { -brand-short-name } { $version }.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The brand name takes the neuter article «το» elsewhere in the locale (267+ times, against 3 masculine uses), so «τον» is changed to «το».",
+   "pontoon_pk": 12706041,
+   "posted_comment": {
+    "id": 34716,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "list-empty-recent-updates",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "list-empty-recent-updates"
+    ]
+   },
+   "fids": [
+    "8d867a3c7d25"
+   ],
+   "findings": [
+    "Missing the required second accent on “πρόσθετα” before the enclitic “σας”."
+   ],
+   "source": "value: You haven’t recently updated any add-ons",
+   "original": "Δεν έχετε ενημερώσει πρόσφατα κάποιο από τα πρόσθετα σας",
+   "text": "Δεν έχετε ενημερώσει πρόσφατα κάποιο από τα πρόσθετά σας",
+   "full_original": ".value = Δεν έχετε ενημερώσει πρόσφατα κάποιο από τα πρόσθετα σας",
+   "full_text": ".value = Δεν έχετε ενημερώσει πρόσφατα κάποιο από τα πρόσθετά σας",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the second accent required before the enclitic: «πρόσθετά σας».",
+   "pontoon_pk": 12706039,
+   "posted_comment": {
+    "id": 34714,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "AD",
+   "file": "toolkit/toolkit/about/aboutTelemetry.ftl",
+   "string_id": "about-telemetry-page-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutTelemetry.ftl",
+    "key": [
+     "about-telemetry-page-subtitle"
+    ]
+   },
+   "fids": [
+    "8cbb11723e9d",
+    "9735cefa9ca6",
+    "785f3b488949"
+   ],
+   "findings": [
+    "The list of collected data is wrong: “behaviour” data replaces performance, hardware and customizations.",
+    "The Greek adds a claim that the data is submitted anonymously, which the en-US never states.",
+    "The brand name takes a masculine article against the locale's neuter convention."
+   ],
+   "source": "This page shows the information about performance, hardware, usage and customizations collected by Telemetry. This information is submitted to { $telemetryServerOwner } to help improve { -brand-full-name }.",
+   "original": "Αυτή η σελίδα εμφανίζει τα δεδομένα συμπεριφοράς και χρήσης των λειτουργιών που συλλέγονται από την Τηλεμετρία. Αυτές οι πληροφορίες υποβάλλονται ανώνυμα στο { $telemetryServerOwner } και μας βοηθούν να βελτιώσουμε τον { -brand-full-name }.",
+   "text": "Αυτή η σελίδα εμφανίζει τις πληροφορίες για τις επιδόσεις, το υλικό, τη χρήση και τις προσαρμογές που συλλέγονται από την Τηλεμετρία. Αυτές οι πληροφορίες υποβάλλονται στο { $telemetryServerOwner } και μας βοηθούν να βελτιώσουμε το { -brand-full-name }.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The list of collected data now matches the source (performance, hardware, usage, customizations). «ανώνυμα» is removed because the source doesn't say the data is anonymous, and the brand takes the neuter «το» as elsewhere in the locale.",
+   "pontoon_pk": 12706042,
+   "posted_comment": {
+    "id": 34717,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebauthn.ftl",
+   "string_id": "about-webauthn-ctap2-enroll-feedback-merge-failure",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebauthn.ftl",
+    "key": [
+     "about-webauthn-ctap2-enroll-feedback-merge-failure"
+    ]
+   },
+   "fids": [
+    "3c55f868bdac"
+   ],
+   "findings": [
+    "The sentence begins with a genitive “Αποτυχίας” where the nominative is required."
+   ],
+   "source": "Sample merge failure.",
+   "original": "Αποτυχίας συγχώνευσης δείγματος.",
+   "text": "Αποτυχία συγχώνευσης δείγματος.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The head noun was in the genitive. It is now the nominative «Αποτυχία».",
+   "pontoon_pk": 12706043,
+   "posted_comment": {
+    "id": 34718,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-aec-logging-toggled-on-state-msg",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-aec-logging-toggled-on-state-msg"
+    ]
+   },
+   "fids": [
+    "aff2a29fec66"
+   ],
+   "findings": [
+    "“τον καλών” is an ungrammatical form for “the caller”."
+   ],
+   "source": "AEC logging active (speak with the caller for a few minutes and then stop the capture)",
+   "original": "Καταγραφή AEC ενεργή (μιλήστε με τον καλών για λίγα λεπτά και μετά σταματήστε την καταγραφή)",
+   "text": "Καταγραφή AEC ενεργή (μιλήστε με τον καλούντα για λίγα λεπτά και μετά σταματήστε την καταγραφή)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«τον καλών» is ungrammatical. Changed it to the accusative «τον καλούντα».",
+   "pontoon_pk": 12706044,
+   "posted_comment": {
+    "id": 34719,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-sdp-set-at-timestamp-local",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-sdp-set-at-timestamp-local"
+    ]
+   },
+   "fids": [
+    "9a46d0a6d45d"
+   ],
+   "findings": [
+    "“Ορισμός Τοπικό SDP” lacks case agreement after the noun “Ορισμός”."
+   ],
+   "source": "Set Local SDP at timestamp { $timestamp }",
+   "original": "Ορισμός Τοπικό SDP στη χρονική σήμανση { NUMBER($timestamp, useGrouping: \"false\") }",
+   "text": "Ορισμός τοπικού SDP στη χρονική σήμανση { NUMBER($timestamp, useGrouping: \"false\") }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "After the noun “Ορισμός” the complement needs the genitive, so “Τοπικό” is changed to lowercase genitive “τοπικού”.",
+   "pontoon_pk": 12706046,
+   "posted_comment": {
+    "id": 34721,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-sdp-set-at-timestamp-remote",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-sdp-set-at-timestamp-remote"
+    ]
+   },
+   "fids": [
+    "57bfdba73f74"
+   ],
+   "findings": [
+    "“Ορισμός Απομακρυσμένο SDP” lacks case agreement after the noun “Ορισμός”."
+   ],
+   "source": "Set Remote SDP at timestamp { $timestamp }",
+   "original": "Ορισμός Απομακρυσμένο SDP στη χρονική σήμανση { NUMBER($timestamp, useGrouping: \"false\") }",
+   "text": "Ορισμός απομακρυσμένου SDP στη χρονική σήμανση { NUMBER($timestamp, useGrouping: \"false\") }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "After the noun “Ορισμός” the complement needs the genitive, so “Απομακρυσμένο” is changed to lowercase genitive “απομακρυσμένου”.",
+   "pontoon_pk": 12706047,
+   "posted_comment": {
+    "id": 34722,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-user-modified-configuration-heading",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-user-modified-configuration-heading"
+    ]
+   },
+   "fids": [
+    "f70bafa2d31f"
+   ],
+   "findings": [
+    "The heading starts with a Latin capital “T” instead of the Greek “Τ”."
+   ],
+   "source": "User Modified WebRTC Configuration",
+   "original": "Tροποποιημένη διαμόρφωση WebRTC χρήστη",
+   "text": "Τροποποιημένη διαμόρφωση WebRTC χρήστη",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The first letter of “Tροποποιημένη” is a Latin T rather than the Greek Τ, which breaks search and sorting; it is replaced with the Greek letter.",
+   "pontoon_pk": 12706045,
+   "posted_comment": {
+    "id": 34720,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

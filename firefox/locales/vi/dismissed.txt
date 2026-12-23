@@ -15,3 +15,4 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+default-browser-guidance-notification-body-instruction-win10 @ browser/browser/defaultBrowserNotification.ftl — auto-suggest (2026-12-23, string d36c9df0): unreliable finding: The quoted label is the Windows Settings 'Web browser' entry, not Firefox's desktop-entry string, so the right capitalization depends on Vietnamese Windows, which cannot be checked here.

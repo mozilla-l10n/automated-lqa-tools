@@ -611,6 +611,175 @@
    "pontoon_url": "https://pontoon.mozilla.org/sk/firefox/toolkit/toolkit/main-window/findbar.ftl/?string=206128",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-form-condition",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-form-condition"
+    ]
+   },
+   "fids": [
+    "ae1a133884dc"
+   ],
+   "findings": [
+    "The placeholder runs \"Príklady:\" and both examples together on one line, but the developer comment asks for each on its own line."
+   ],
+   "source": "description: Describe in detail the change you want to watch for.\nlabel: Notify me when\nplaceholder: Examples:\nNew JBL Tune 670NC headphones under $50 (not refurbished).\nLasagna recipe appears on blog home.",
+   "original": "Podrobne opíšte zmenu, ktorú chcete sledovať.",
+   "text": "Podrobne opíšte zmenu, ktorú chcete sledovať.",
+   "full_original": ".description = Podrobne opíšte zmenu, ktorú chcete sledovať.\n.label = Upozorniť ma, keď\n.placeholder = Príklady: Nové slúchadlá JBL Tune 670NC do 50 dolárov (nerepasované). Recept na lasagne sa nachádza na domovskej stránke blogu.",
+   "full_text": ".description = Podrobne opíšte zmenu, ktorú chcete sledovať.\n.label = Upozorniť ma, keď\n.placeholder = Príklady:\nNové slúchadlá JBL Tune 670NC do 50 dolárov (nerepasované).\nRecept na lasagne sa nachádza na domovskej stránke blogu.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source puts \"Examples:\" and each example on separate lines, and these line breaks show on screen. The edit adds the two missing line breaks.",
+   "pontoon_pk": 12706902,
+   "posted_comment": {
+    "id": 35541,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-poly-wrong-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-poly-wrong-number-of-coords"
+    ]
+   },
+   "fids": [
+    "c84426b05678"
+   ],
+   "findings": [
+    "Uses straight double quotes where the locale uses curly double quotes."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"poly\"> tag is not in the “x1,y1,x2,y2 …” format.",
+   "original": "Atribút \"coords\" príkazu <area shape=\"poly\"> nie je v požadovanom formáte \"x1,y1,x2,y2 …\".",
+   "text": "Atribút “coords” príkazu <area shape=\"poly\"> nie je v požadovanom formáte “x1,y1,x2,y2 …”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted terms used straight double quotes; changed them to curly “…” quotes as in the source and sibling strings. The attribute value inside the HTML tag is unchanged.",
+   "pontoon_pk": 12706904,
+   "posted_comment": {
+    "id": 35543,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-rect-bounds-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-rect-bounds-error"
+    ]
+   },
+   "fids": [
+    "0939111e94a9"
+   ],
+   "findings": [
+    "Uses straight double quotes where the locale uses curly double quotes."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"rect\"> tag is not in the “left,top,right,bottom” format.",
+   "original": "Atribút \"coords\" príkazu <area shape=\"rect\"> nie je vo formáte \"left,top,right,bottom\".",
+   "text": "Atribút “coords” príkazu <area shape=\"rect\"> nie je vo formáte “left,top,right,bottom”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted terms used straight double quotes; changed them to curly “…” quotes as in the source and sibling strings. The attribute value inside the HTML tag is unchanged.",
+   "pontoon_pk": 12706903,
+   "posted_comment": {
+    "id": 35542,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-principal-writing-mode-propagation-warning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-principal-writing-mode-propagation-warning"
+    ]
+   },
+   "fids": [
+    "6ec80c40c2e2",
+    "aa666607951d"
+   ],
+   "findings": [
+    "Closing quote after “The Principal Writing Mode” is an opening curly quote instead of a closing one.",
+    "Double space between “CSS” and “writing-mode” in the displayed text."
+   ],
+   "source": "When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html> element’s own values. Consider setting these properties on the :root CSS pseudo-class. For more information see “The Principal Writing Mode” in { $url }",
+   "original": "Pri vykresľovaní prvku <html> sa hodnoty vlastností CSS  “writing-mode”, “direction” a “text-orientation” na prvku <html> preberajú z vypočítaných hodnôt prvku <body>, nie z vlastných hodnôt prvku <html>. Zvážte nastavenie týchto vlastností pre CSS pseudotriedu :root. Ďalšie informácie nájdete v časti “The Principal Writing Mode“ na stránke { $url }.",
+   "text": "Pri vykresľovaní prvku <html> sa hodnoty vlastností CSS “writing-mode”, “direction” a “text-orientation” na prvku <html> preberajú z vypočítaných hodnôt prvku <body>, nie z vlastných hodnôt prvku <html>. Zvážte nastavenie týchto vlastností pre CSS pseudotriedu :root. Ďalšie informácie nájdete v časti “The Principal Writing Mode” na stránke { $url }.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the wrong closing quote after “The Principal Writing Mode” with ” and removed a double space before “writing-mode”.",
+   "pontoon_pk": 12706905,
+   "posted_comment": {
+    "id": 35544,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/xslt.ftl",
+   "string_id": "xpath-bad-bang",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/xslt.ftl",
+    "key": [
+     "xpath-bad-bang"
+    ]
+   },
+   "fids": [
+    "cbfb72c50a9f"
+   ],
+   "findings": [
+    "Straight single quotes used around ‘!’ instead of typographic quotes."
+   ],
+   "source": "XPath parse failure: ‘!’ unexpected, negation is not():",
+   "original": "Zlyhanie analýzy XPath: neočakávaný '!', negácia sa zapisuje ako not():",
+   "text": "Zlyhanie analýzy XPath: neočakávaný ‘!’, negácia sa zapisuje ako not():",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around ! with typographic ‘ ’ quotes, as in the source.",
+   "pontoon_pk": 12706906,
+   "posted_comment": {
+    "id": 35545,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

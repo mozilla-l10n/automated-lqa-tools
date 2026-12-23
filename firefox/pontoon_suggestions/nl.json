@@ -249,6 +249,2172 @@
    "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/toolkit/toolkit/neterror/certError.ftl/?string=311485",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aboutLogins.ftl",
+   "string_id": "about-logins-import-report-row-description-no-change2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutLogins.ftl",
+    "key": [
+     "about-logins-import-report-row-description-no-change2"
+    ]
+   },
+   "fids": [
+    "d33390972ff4"
+   ],
+   "findings": [
+    "about-logins-import-report-row-description-no-change2, -modified2, about-logins-import-report-no-change2 — aboutLogins.ftl — \"entry\" rendered three ways in one file: \"invoer\" (= data input, wrong), \"vermelding\", \"item\"."
+   ],
+   "source": "Duplicate: Exact match of existing entry",
+   "original": "Duplicaat: exacte overeenkomst met bestaande invoer",
+   "text": "Duplicaat: exacte overeenkomst met bestaande vermelding",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'invoer' means data input, not an entry/record; changed to 'vermelding', matching the import report string that uses 'dubbele vermeldingen'.",
+   "pontoon_pk": 12706552,
+   "posted_comment": {
+    "id": 35224,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-form-error-max-urls",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-form-error-max-urls"
+    ]
+   },
+   "fids": [
+    "5bb47a7dc29d"
+   ],
+   "findings": [
+    "Here \"watch\" (monitor a page) is translated as \"bekijken\" (view), but the other task strings use \"volgen\"."
+   ],
+   "source": "{$maxUrls ->} [one] You can watch up to { $maxUrls } page. Delete it to add another. [other] You can watch up to { $maxUrls } pages. Delete one to add another.",
+   "original": "U kunt maximaal { $maxUrls } pagina’s bekijken. Verwijder er een om een andere toe te voegen.",
+   "text": "U kunt maximaal { $maxUrls } pagina’s volgen. Verwijder er een om een andere toe te voegen.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Watch' here means monitoring a page for changes; the rest of this feature uses 'volgen' (e.g. 'Voeg ten minste één pagina toe om te volgen'), while 'bekijken' means to view. Changed in both variants.",
+   "pontoon_pk": 12706564,
+   "posted_comment": {
+    "id": 35226,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/aiWindow.ftl",
+   "string_id": "smartwindow-tasks-notification-match-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aiWindow.ftl",
+    "key": [
+     "smartwindow-tasks-notification-match-body"
+    ]
+   },
+   "fids": [
+    "63bb87c5c772"
+   ],
+   "findings": [
+    "'Watching' (monitoring) is translated as 'bekijkt' (looking at) instead of the feature's term 'volgen'."
+   ],
+   "source": "{$pageCount ->} [1] { -smart-window-brand-name } found a match on a page you’re watching. [other] { -smart-window-brand-name } found a match on pages you’re watching.",
+   "original": "{ -smart-window-brand-name } heeft een overeenkomst gevonden op pagina’s die u bekijkt.",
+   "text": "{ -smart-window-brand-name } heeft een overeenkomst gevonden op pagina’s die u volgt.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Pages being monitored are described with 'volgen' elsewhere in this feature ('wordt nu gevolgd', 'Te volgen pagina’s'); 'bekijkt' suggests the user is looking at the page. Changed in all variants.",
+   "pontoon_pk": 12706563,
+   "posted_comment": {
+    "id": 35225,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/autoTabGrouping.ftl",
+   "string_id": "smartwindow-group-tabs-empty",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/autoTabGrouping.ftl",
+    "key": [
+     "smartwindow-group-tabs-empty"
+    ]
+   },
+   "fids": [
+    "99cbb93d423d"
+   ],
+   "findings": [
+    "“Tab groups” is rendered as “tabbladengroepen” here but as “Tabbladgroepen” everywhere else in the same panel."
+   ],
+   "source": "No tab groups to suggest right now. Check again later.",
+   "original": "Er zijn nu geen tabbladengroepen om voor te stellen. Probeer het later opnieuw.",
+   "text": "Er zijn nu geen tabbladgroepen om voor te stellen. Probeer het later opnieuw.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other strings in the same panel (e.g. smartwindow-group-tabs-view-tab-groups, confirmation-hint-tab-group-saved) use 'tabbladgroepen'; aligned the compound form.",
+   "pontoon_pk": 12706565,
+   "posted_comment": {
+    "id": 35227,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/browserContext.ftl",
+   "string_id": "main-context-menu-open-link-new-private-window-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/browserContext.ftl",
+    "key": [
+     "main-context-menu-open-link-new-private-window-2"
+    ]
+   },
+   "fids": [
+    "e8a7d3491ca0"
+   ],
+   "findings": [
+    "‘Privévenster’ is capitalized mid-sentence, inconsistent with ‘privévenster’ used for the same command in places.ftl."
+   ],
+   "source": "accesskey: P\nlabel: Open in New Private Window",
+   "original": "P",
+   "text": "P",
+   "full_original": ".accesskey = P\n.label = Openen in nieuw Privévenster",
+   "full_text": ".accesskey = P\n.label = Openen in nieuw privévenster",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Capitalised 'Privévenster' mid-label breaks sentence case; the identical label in places.ftl reads 'Openen in nieuw privévenster'.",
+   "pontoon_pk": 12706566,
+   "posted_comment": {
+    "id": 35228,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/featureCallout.ftl",
+   "string_id": "closed-browser-notifications-callout-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/featureCallout.ftl",
+    "key": [
+     "closed-browser-notifications-callout-title"
+    ]
+   },
+   "fids": [
+    "b697b21195b0"
+   ],
+   "findings": [
+    "‘Webnotificaties’ differs from ‘meldingen’ used for notifications in the body of the same callout."
+   ],
+   "source": "Get web notifications with { -brand-short-name } closed",
+   "original": "Webnotificaties ontvangen met gesloten { -brand-short-name }",
+   "text": "Webmeldingen ontvangen met gesloten { -brand-short-name }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The body of this callout translates notifications as 'meldingen'; changed the title's 'Webnotificaties' to 'Webmeldingen' for consistency.",
+   "pontoon_pk": 12706567,
+   "posted_comment": {
+    "id": 35229,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/genai.ftl",
+   "string_id": "link-preview-first-time-setup-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/genai.ftl",
+    "key": [
+     "link-preview-first-time-setup-message"
+    ]
+   },
+   "fids": [
+    "2add5aaeb5c1"
+   ],
+   "findings": [
+    "\"belangrijkste punten\" while link-preview-key-points-header, link-preview-setup-faster-next-time, link-preview-settings-key-points use \"hoofdpunten\"."
+   ],
+   "source": "This may take a moment. You’ll see key points more quickly next time.",
+   "original": "Dit kan even duren. U ziet de belangrijkste punten de volgende keer sneller.",
+   "text": "Dit kan even duren. U ziet de hoofdpunten de volgende keer sneller.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The key points feature is called \"hoofdpunten\" in the other link-preview strings (header, settings, setup message); aligned this one.",
+   "pontoon_pk": 12706568,
+   "posted_comment": {
+    "id": 35230,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/ipProtection.ftl",
+   "string_id": "ipprotection-summer-promo-offramp-default-browser-incentive-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/ipProtection.ftl",
+    "key": [
+     "ipprotection-summer-promo-offramp-default-browser-incentive-description"
+    ]
+   },
+   "fids": [
+    "5e5a38ee0455"
+   ],
+   "findings": [
+    "\"plaatsen\" while the file uses \"locaties\"."
+   ],
+   "source": "Make { -brand-product-name } your go-to browser and get more than 20 extra places to browse from after August 31.",
+   "original": "Maak van { -brand-product-name } uw favoriete browser en ontvang meer dan 20 extra plaatsen om van te surfen na 31 augustus.",
+   "text": "Maak van { -brand-product-name } uw favoriete browser en ontvang meer dan 20 extra locaties om van te surfen na 31 augustus.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "These VPN places are called \"locaties\" elsewhere in this file; replaced \"plaatsen\" for consistency.",
+   "pontoon_pk": 12706569,
+   "posted_comment": {
+    "id": 35231,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/menubar.ftl",
+   "string_id": "menu-application-show-all",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/menubar.ftl",
+    "key": [
+     "menu-application-show-all"
+    ]
+   },
+   "fids": [
+    "a910c1489468"
+   ],
+   "findings": [
+    "\"Toon alles\" while pocket-panel-button-show-all and about-config-show-all use \"Alles tonen\"."
+   ],
+   "source": "label: Show All",
+   "original": "Toon alles",
+   "text": "Alles tonen",
+   "full_original": ".label = Toon alles",
+   "full_text": ".label = Alles tonen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Menu commands use the infinitive form; other \"Show all\" strings (pocket panel, about:config) use \"Alles tonen\".",
+   "pontoon_pk": 12706570,
+   "posted_comment": {
+    "id": 35232,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-picture-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-picture-header"
+    ]
+   },
+   "fids": [
+    "e5560fbea7f6"
+   ],
+   "findings": [
+    "newtab-picture-header, newtab-picture-menu-hide-photo, newtab-picture-image-alt — newtab/newtab.ftl — \"Afbeelding van de dag\" vs \"Foto van de dag\" in newtab-picture-header-main, home-prefs-picture-header, newtab-custom-widget-picture-toggle, newtab-picture-menu-show-photo, newtab-picture-widget-menu-button — both shown side by side in the same widget."
+   ],
+   "source": "Picture of the day · Wikimedia Commons",
+   "original": "Afbeelding van de dag · Wikimedia Commons",
+   "text": "Foto van de dag · Wikimedia Commons",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The rest of this widget (main header, preferences, toggle, menu) says \"Foto van de dag\"; aligned this header.",
+   "pontoon_pk": 12706572,
+   "posted_comment": {
+    "id": 35233,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-picture-image-alt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-picture-image-alt"
+    ]
+   },
+   "fids": [
+    "a6b1a8a8e98b"
+   ],
+   "findings": [
+    "newtab-picture-header, newtab-picture-menu-hide-photo, newtab-picture-image-alt — newtab/newtab.ftl — \"Afbeelding van de dag\" vs \"Foto van de dag\" in newtab-picture-header-main, home-prefs-picture-header, newtab-custom-widget-picture-toggle, newtab-picture-menu-show-photo, newtab-picture-widget-menu-button — both shown side by side in the same widget."
+   ],
+   "source": "Wikimedia Commons picture of the day",
+   "original": "Wikimedia Commons-afbeelding van de dag",
+   "text": "Wikimedia Commons-foto van de dag",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The rest of this widget says \"Foto van de dag\"; aligned the alt text.",
+   "pontoon_pk": 12706573,
+   "posted_comment": {
+    "id": 35234,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-sports-widget-match-aria-label-upcoming-suspended",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-sports-widget-match-aria-label-upcoming-suspended"
+    ]
+   },
+   "fids": [
+    "cf055282b891"
+   ],
+   "findings": [
+    "newtab-sports-widget-suspended vs newtab-sports-widget-match-aria-label-upcoming-suspended (.aria-label) — \"Onderbroken\" vs \"opgeschort\"."
+   ],
+   "source": "aria-label: { $homeTeam } vs. { $awayTeam }, suspended",
+   "original": "{ $homeTeam } – { $awayTeam }, opgeschort",
+   "text": "{ $homeTeam } – { $awayTeam }, onderbroken",
+   "full_original": ".aria-label = { $homeTeam } – { $awayTeam }, opgeschort",
+   "full_text": ".aria-label = { $homeTeam } – { $awayTeam }, onderbroken",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The visible label for a suspended match is \"Onderbroken\"; the screen-reader label now uses the same word.",
+   "pontoon_pk": 12706575,
+   "posted_comment": {
+    "id": 35236,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/newtab.ftl",
+   "string_id": "newtab-sports-widget-suspended",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/newtab.ftl",
+    "key": [
+     "newtab-sports-widget-suspended"
+    ]
+   },
+   "fids": [
+    "8bb569bd65e8"
+   ],
+   "findings": [
+    "newtab-sports-widget-suspended vs newtab-sports-widget-match-aria-label-upcoming-suspended (.aria-label) — \"Onderbroken\" vs \"opgeschort\"."
+   ],
+   "source": "Suspended",
+   "original": "Onderbroken",
+   "text": "Opgeschort",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Onderbroken\" means interrupted. The aria-label for the same suspended-match state in this widget uses \"opgeschort\", so this edit uses \"Opgeschort\" here too.",
+   "pontoon_pk": 12706574,
+   "posted_comment": {
+    "id": 35235,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/originControls.ftl",
+   "string_id": "origin-controls-toolbar-button-permission-needed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/originControls.ftl",
+    "key": [
+     "origin-controls-toolbar-button-permission-needed"
+    ]
+   },
+   "fids": [
+    "ec73aee762d1"
+   ],
+   "findings": [
+    "\"Machtiging benodigd\" vs origin-controls-state-when-clicked \"Toestemming nodig\". (See also S-3.)"
+   ],
+   "source": "label: { $extensionTitle }\ntooltiptext: { $extensionTitle }\nPermission needed",
+   "original": "{ $extensionTitle }",
+   "text": "{ $extensionTitle }",
+   "full_original": ".label = { $extensionTitle }\n.tooltiptext = { $extensionTitle }\nMachtiging benodigd",
+   "full_text": ".label = { $extensionTitle }\n.tooltiptext = { $extensionTitle }\nToestemming nodig",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The same message is translated \"Toestemming nodig\" in origin-controls-state-when-clicked. This changes \"Machtiging benodigd\" to match.",
+   "pontoon_pk": 12706576,
+   "posted_comment": {
+    "id": 35237,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/places.ftl",
+   "string_id": "places-untag-bookmark",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/places.ftl",
+    "key": [
+     "places-untag-bookmark"
+    ]
+   },
+   "fids": [
+    "c8170e060fcf"
+   ],
+   "findings": [
+    "\"Tag verwijderen\" while places-view-sort-col-tags, places-view-sortby-tags use \"Labels\"."
+   ],
+   "source": "accesskey: R\nlabel: Remove Tag",
+   "original": "v",
+   "text": "v",
+   "full_original": ".accesskey = v\n.label = Tag verwijderen",
+   "full_text": ".accesskey = v\n.label = Label verwijderen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Bookmark tags are called \"Labels\" elsewhere in places (sort column and sort-by menu). This uses \"Label\" here too. The access key v is unaffected.",
+   "pontoon_pk": 12706577,
+   "posted_comment": {
+    "id": 35238,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-AllowedDomainsForApps",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-AllowedDomainsForApps"
+    ]
+   },
+   "fids": [
+    "ac6d19a40d65"
+   ],
+   "findings": [
+    "policy-AllowedDomainsForApps, policy-AutoLaunchProtocolsFromOrigins — imperative \"Definieer …\" while all other ~130 entries in the file use the infinitive."
+   ],
+   "source": "Define domains allowed to access Google Workspace.",
+   "original": "Definieer domeinen die toegang hebben tot Google Workspace.",
+   "text": "Domeinen definiëren die toegang hebben tot Google Workspace.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other policy descriptions start with an infinitive, not an imperative. This changes \"Definieer domeinen\" to \"Domeinen definiëren\".",
+   "pontoon_pk": 12706578,
+   "posted_comment": {
+    "id": 35239,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-AutoLaunchProtocolsFromOrigins",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-AutoLaunchProtocolsFromOrigins"
+    ]
+   },
+   "fids": [
+    "72e863594c5e"
+   ],
+   "findings": [
+    "policy-AllowedDomainsForApps, policy-AutoLaunchProtocolsFromOrigins — imperative \"Definieer …\" while all other ~130 entries in the file use the infinitive."
+   ],
+   "source": "Define a list of external protocols that can be used from listed origins without prompting the user.",
+   "original": "Definieer een lijst met externe protocollen die vanuit vermelde bronnen kunnen worden gebruikt zonder de gebruiker te vragen.",
+   "text": "Een lijst met externe protocollen definiëren die vanuit vermelde bronnen kunnen worden gebruikt zonder de gebruiker te vragen.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other policy descriptions start with an infinitive, not an imperative. This changes \"Definieer een lijst …\" to \"Een lijst … definiëren\".",
+   "pontoon_pk": 12706579,
+   "posted_comment": {
+    "id": 35240,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-DisableBuiltinPDFViewer",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-DisableBuiltinPDFViewer"
+    ]
+   },
+   "fids": [
+    "aa3077006055"
+   ],
+   "findings": [
+    "policy-DisableBuiltinPDFViewer vs policy-PDFjs — \"PDF-viewer\" vs \"PDF-lezer\" in adjacent policies."
+   ],
+   "source": "Disable PDF.js, the built-in PDF viewer in { -brand-short-name }.",
+   "original": "PDF.js uitschakelen, de ingebouwde PDF-viewer in { -brand-short-name }.",
+   "text": "PDF.js uitschakelen, de ingebouwde PDF-lezer in { -brand-short-name }.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The neighbouring policy-PDFjs description calls the built-in viewer \"PDF-lezer\". This uses the same term here.",
+   "pontoon_pk": 12706580,
+   "posted_comment": {
+    "id": 35241,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/policies/policies-descriptions.ftl",
+   "string_id": "policy-DisableProfileRefresh2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/policies/policies-descriptions.ftl",
+    "key": [
+     "policy-DisableProfileRefresh2"
+    ]
+   },
+   "fids": [
+    "cfa38892117f"
+   ],
+   "findings": [
+    "The Refresh feature is called 'opfrissen' for the button and 'verversen' for the prompt in the same sentence."
+   ],
+   "source": "Disable the Refresh { -brand-short-name } button in Troubleshooting Information (about:support) and on support.mozilla.org, as well as the prompt offering to refresh { -brand-short-name } when it hasn’t been used for a while.",
+   "original": "De knop { -brand-short-name } opfrissen in Probleemoplossingsinformatie (about:support) en op support.mozilla.org uitschakelen, evenals de vraag om { -brand-short-name } te verversen wanneer het enige tijd niet is gebruikt.",
+   "text": "De knop { -brand-short-name } opfrissen in Probleemoplossingsinformatie (about:support) en op support.mozilla.org uitschakelen, evenals de vraag om { -brand-short-name } op te frissen wanneer het enige tijd niet is gebruikt.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The feature is called \"opfrissen\" in the button name earlier in the same sentence. This changes \"te verversen\" to \"op te frissen\" to match.",
+   "pontoon_pk": 12706581,
+   "posted_comment": {
+    "id": 35242,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/permissions.ftl",
+   "string_id": "permissions-exceptions-popup-window3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/permissions.ftl",
+    "key": [
+     "permissions-exceptions-popup-window3"
+    ]
+   },
+   "fids": [
+    "93b291922d4e"
+   ],
+   "findings": [
+    "permissions-exceptions-popup-window3 (.title) vs permissions-exceptions-popup-window2 — preferences/permissions.ftl — \"Allowed Websites\" as \"Toegestane websites\" vs \"Websites met toestemming\"; and -window3 uses \"doorleidingen\" where the whole tree otherwise uses \"omleidingen\" for third-party redirects (site-permissions-unblock-redirect, browser.ftl pop-up strings)."
+   ],
+   "source": "style: { permissions-window2.style }\ntitle: Allowed Websites - Pop-ups and Third-Party Redirects",
+   "original": "{ permissions-window2.style }",
+   "text": "{ permissions-window2.style }",
+   "full_original": ".style = { permissions-window2.style }\n.title = Toegestane websites - pop-ups en doorleidingen van derden",
+   "full_text": ".style = { permissions-window2.style }\n.title = Websites met toestemming - pop-ups en omleidingen van derden",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "permissions-exceptions-popup-window2 uses \"Websites met toestemming\". Third-party redirects are called \"omleidingen\" elsewhere, for example in site-permissions-unblock-redirect. This title now uses both terms.",
+   "pontoon_pk": 12706582,
+   "posted_comment": {
+    "id": 35243,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-doh-enabled-detailed-desc-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-doh-enabled-detailed-desc-1"
+    ]
+   },
+   "fids": [
+    "446855a77807"
+   ],
+   "findings": [
+    "\"aanbieder\" where all sibling DoH strings use \"provider\"."
+   ],
+   "source": "Use the provider you select",
+   "original": "De aanbieder die u selecteert gebruiken",
+   "text": "De provider die u selecteert gebruiken",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses \"provider\" instead of \"aanbieder\" for consistency with the other DNS-over-HTTPS strings, which use \"provider\".",
+   "pontoon_pk": 12706583,
+   "posted_comment": {
+    "id": 35244,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-doh-overview-custom",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-doh-overview-custom"
+    ]
+   },
+   "fids": [
+    "890dfa2bfcda"
+   ],
+   "findings": [
+    "preferences-doh-overview-default, preferences-doh-overview-custom, preferences-doh-radio-default (.description), preferences-doh-radio-custom — preferences/preferences.ftl — \"secure DNS\" as \"Veilige DNS\" while preferences-doh-default-desc, -strict-desc, permissions-exceptions-manage-doh-desc, preferences-doh-fallback-label and preferences-doh-default-detailed-desc-1 use \"Beveiligde DNS\"."
+   ],
+   "source": "description: Always use secure DNS with control over your provider and fallback behavior.\nlabel: Custom",
+   "original": "Altijd veilige DNS gebruiken met controle over uw provider en terugvalgedrag.",
+   "text": "Altijd beveiligde DNS gebruiken met controle over uw provider en terugvalgedrag.",
+   "full_original": ".description = Altijd veilige DNS gebruiken met controle over uw provider en terugvalgedrag.\n.label = Aangepast",
+   "full_text": ".description = Altijd beveiligde DNS gebruiken met controle over uw provider en terugvalgedrag.\n.label = Aangepast",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"secure DNS\" is translated \"beveiligde DNS\" in the other DoH strings (e.g. preferences-doh-default-desc); aligned here.",
+   "pontoon_pk": 12706585,
+   "posted_comment": {
+    "id": 35246,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CD",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-doh-overview-default",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-doh-overview-default"
+    ]
+   },
+   "fids": [
+    "28c6174b5a1c",
+    "ea4eee5c4b98"
+   ],
+   "findings": [
+    "preferences-doh-setting-default (.label), preferences-doh-overview-default (.label) — preferences/preferences.ftl — Current: \"Standaard bescherming\" → Suggest: \"Standaardbescherming\"",
+    "preferences-doh-overview-default, preferences-doh-overview-custom, preferences-doh-radio-default (.description), preferences-doh-radio-custom — preferences/preferences.ftl — \"secure DNS\" as \"Veilige DNS\" while preferences-doh-default-desc, -strict-desc, permissions-exceptions-manage-doh-desc, preferences-doh-fallback-label and preferences-doh-default-detailed-desc-1 use \"Beveiligde DNS\"."
+   ],
+   "source": "description: Use secure DNS in regions where it’s available.\nlabel: Default protection",
+   "original": "Veilige DNS gebruiken in regio’s waar deze beschikbaar is.",
+   "text": "Beveiligde DNS gebruiken in regio’s waar deze beschikbaar is.",
+   "full_original": ".description = Veilige DNS gebruiken in regio’s waar deze beschikbaar is.\n.label = Standaard bescherming",
+   "full_text": ".description = Beveiligde DNS gebruiken in regio’s waar deze beschikbaar is.\n.label = Standaardbescherming",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Standaard bescherming\" is a compound and should be written as one word; \"Veilige DNS\" changed to \"Beveiligde DNS\" as used in the other DoH strings.",
+   "pontoon_pk": 12706584,
+   "posted_comment": {
+    "id": 35245,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-doh-radio-custom",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-doh-radio-custom"
+    ]
+   },
+   "fids": [
+    "6980a90a54f4"
+   ],
+   "findings": [
+    "preferences-doh-overview-default, preferences-doh-overview-custom, preferences-doh-radio-default (.description), preferences-doh-radio-custom — preferences/preferences.ftl — \"secure DNS\" as \"Veilige DNS\" while preferences-doh-default-desc, -strict-desc, permissions-exceptions-manage-doh-desc, preferences-doh-fallback-label and preferences-doh-default-detailed-desc-1 use \"Beveiligde DNS\"."
+   ],
+   "source": "description: Always use secure DNS with control over your provider and fallback behavior\nlabel: Custom",
+   "original": "Altijd veilige DNS gebruiken met controle over uw provider en terugvalgedrag.",
+   "text": "Altijd beveiligde DNS gebruiken met controle over uw provider en terugvalgedrag.",
+   "full_original": ".description = Altijd veilige DNS gebruiken met controle over uw provider en terugvalgedrag.\n.label = Aangepast",
+   "full_text": ".description = Altijd beveiligde DNS gebruiken met controle over uw provider en terugvalgedrag.\n.label = Aangepast",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"secure DNS\" is translated \"beveiligde DNS\" in the other DoH strings (e.g. preferences-doh-default-desc); aligned here.",
+   "pontoon_pk": 12706586,
+   "posted_comment": {
+    "id": 35247,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-etp-custom-control-group",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-etp-custom-control-group"
+    ]
+   },
+   "fids": [
+    "bf746237e107"
+   ],
+   "findings": [
+    "preferences-etp-level-custom (.description) vs preferences-etp-custom-control-group (.description) — \"beschermingsmaatregelen\" vs \"beschermingsinstellingen\" for the same en-US string."
+   ],
+   "source": "description: Choose which protections to turn on or off.\nlabel: Tracking protection",
+   "original": "Kies welke beschermingsinstellingen u in of uit wilt schakelen.",
+   "text": "Kies welke beschermingsmaatregelen u in of uit wilt schakelen.",
+   "full_original": ".description = Kies welke beschermingsinstellingen u in of uit wilt schakelen.\n.label = Bescherming tegen volgen",
+   "full_text": ".description = Kies welke beschermingsmaatregelen u in of uit wilt schakelen.\n.label = Bescherming tegen volgen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The identical English description in preferences-etp-level-custom uses \"beschermingsmaatregelen\"; aligned for consistency.",
+   "pontoon_pk": 12706588,
+   "posted_comment": {
+    "id": 35249,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "related-settings-tabs-browsing-link",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "related-settings-tabs-browsing-link"
+    ]
+   },
+   "fids": [
+    "06a45e96d7f1"
+   ],
+   "findings": [
+    "points at a setting named \"Browserindeling\" (browser-layout-header2) but says \"Browseropmaak aanpassen\"."
+   ],
+   "source": "label: Customize browser layout",
+   "original": "Browseropmaak aanpassen",
+   "text": "Browserindeling aanpassen",
+   "full_original": ".label = Browseropmaak aanpassen",
+   "full_text": ".label = Browserindeling aanpassen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The link points to the section titled \"Browserindeling\" (browser-layout-header2), so the same word is used here.",
+   "pontoon_pk": 12706587,
+   "posted_comment": {
+    "id": 35248,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "security-privacy-issue-warning-safe-browsing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "security-privacy-issue-warning-safe-browsing"
+    ]
+   },
+   "fids": [
+    "3bc4c86540a9"
+   ],
+   "findings": [
+    "English \"scams\" left untranslated; security-safe-browsing-warning uses \"oplichting\"."
+   ],
+   "source": "description: Your exposure to scams and malware from websites is increased.\nlabel: Dangerous and deceptive content is not blocked",
+   "original": "Uw kwetsbaarheid voor scams en malware van websites is verhoogd.",
+   "text": "Uw kwetsbaarheid voor oplichting en malware van websites is verhoogd.",
+   "full_original": ".description = Uw kwetsbaarheid voor scams en malware van websites is verhoogd.\n.label = Gevaarlijke en misleidende inhoud wordt niet geblokkeerd",
+   "full_text": ".description = Uw kwetsbaarheid voor oplichting en malware van websites is verhoogd.\n.label = Gevaarlijke en misleidende inhoud wordt niet geblokkeerd",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The English word \"scams\" was left untranslated; replaced with \"oplichting\", as used in security-safe-browsing-warning.",
+   "pontoon_pk": 12706589,
+   "posted_comment": {
+    "id": 35250,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "barbell-avatar-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "barbell-avatar-tooltip"
+    ]
+   },
+   "fids": [
+    "d3c0b26be96c"
+   ],
+   "findings": [
+    "briefcase-avatar-tooltip, craft-avatar-tooltip, barbell-avatar-tooltip, video-game-controller-avatar-tooltip (.tooltiptext) — profiles.ftl — each tooltip names the avatar differently from its own -avatar / -avatar-alt pair (\"Aktetas\" vs \"Werkmap\", \"Handwerk\" vs \"Knutselen\", \"Barbell\" vs \"Halter\", \"Gamecontroller\" vs \"Videogamecontroller\")."
+   ],
+   "source": "tooltiptext: Apply barbell avatar",
+   "original": "Barbell-avatar toepassen",
+   "text": "Halteravatar toepassen",
+   "full_original": ".tooltiptext = Barbell-avatar toepassen",
+   "full_text": ".tooltiptext = Halteravatar toepassen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The tooltip uses the English word 'Barbell', but the avatar's own label calls it 'Halter'. Changed it to 'Halteravatar' so the two match.",
+   "pontoon_pk": 12706591,
+   "posted_comment": {
+    "id": 35251,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "briefcase-avatar-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "briefcase-avatar-tooltip"
+    ]
+   },
+   "fids": [
+    "1cb563a8d5d9"
+   ],
+   "findings": [
+    "briefcase-avatar-tooltip, craft-avatar-tooltip, barbell-avatar-tooltip, video-game-controller-avatar-tooltip (.tooltiptext) — profiles.ftl — each tooltip names the avatar differently from its own -avatar / -avatar-alt pair (\"Aktetas\" vs \"Werkmap\", \"Handwerk\" vs \"Knutselen\", \"Barbell\" vs \"Halter\", \"Gamecontroller\" vs \"Videogamecontroller\")."
+   ],
+   "source": "tooltiptext: Apply briefcase avatar",
+   "original": "Aktetas-avatar toepassen",
+   "text": "Werkmapavatar toepassen",
+   "full_original": ".tooltiptext = Aktetas-avatar toepassen",
+   "full_text": ".tooltiptext = Werkmapavatar toepassen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The tooltip says 'Aktetas', but the avatar's own label calls it 'Werkmap'. Changed it to 'Werkmapavatar' so the two match.",
+   "pontoon_pk": 12706592,
+   "posted_comment": {
+    "id": 35252,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/profiles.ftl",
+   "string_id": "craft-avatar-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/profiles.ftl",
+    "key": [
+     "craft-avatar-tooltip"
+    ]
+   },
+   "fids": [
+    "c85031d20d9c"
+   ],
+   "findings": [
+    "briefcase-avatar-tooltip, craft-avatar-tooltip, barbell-avatar-tooltip, video-game-controller-avatar-tooltip (.tooltiptext) — profiles.ftl — each tooltip names the avatar differently from its own -avatar / -avatar-alt pair (\"Aktetas\" vs \"Werkmap\", \"Handwerk\" vs \"Knutselen\", \"Barbell\" vs \"Halter\", \"Gamecontroller\" vs \"Videogamecontroller\")."
+   ],
+   "source": "tooltiptext: Apply craft avatar",
+   "original": "Handwerkavatar toepassen",
+   "text": "Knutselavatar toepassen",
+   "full_original": ".tooltiptext = Handwerkavatar toepassen",
+   "full_text": ".tooltiptext = Knutselavatar toepassen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The tooltip says 'Handwerk', but the avatar's own label calls it 'Knutselen'. Changed it to 'Knutselavatar' so the two match.",
+   "pontoon_pk": 12706593,
+   "posted_comment": {
+    "id": 35253,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/protectionsPanel.ftl",
+   "string_id": "protections-panel-cross-site-tracking-cookies",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/protectionsPanel.ftl",
+    "key": [
+     "protections-panel-cross-site-tracking-cookies"
+    ]
+   },
+   "fids": [
+    "0795e7c6fed9"
+   ],
+   "findings": [
+    "\"advertentiebureaus\" (ad agencies) where the identical paragraph cookie-tab-content in protections.ftl says \"adverteerders\"."
+   ],
+   "source": "These cookies follow you from site to site to gather data about what you do online. They are set by third parties such as advertisers and analytics companies.",
+   "original": "Deze cookies volgen u van website naar website om gegevens over wat u online doet te verzamelen. Ze worden geplaatst door derden, zoals advertentiebureaus en analysebedrijven.",
+   "text": "Deze cookies volgen u van website naar website om gegevens over wat u online doet te verzamelen. Ze worden geplaatst door derden, zoals adverteerders en analysebedrijven.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'advertentiebureaus' means ad agencies, but the source says advertisers. Changed it to 'adverteerders', which the identical paragraph in protections.ftl already uses.",
+   "pontoon_pk": 12706594,
+   "posted_comment": {
+    "id": 35254,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/aboutdebugging.ftl",
+   "string_id": "about-debugging-setup-usb-disabled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/aboutdebugging.ftl",
+    "key": [
+     "about-debugging-setup-usb-disabled"
+    ]
+   },
+   "fids": [
+    "682bf4fceafd"
+   ],
+   "findings": [
+    "about-debugging-setup-usb-disabled, about-debugging-setup-usb-step-enable-debug2, about-debugging-sidebar — \"debugging\" vs \"foutopsporing\" for the same concept in one file."
+   ],
+   "source": "Enabling this will download and add the required Android USB debugging components to { -brand-shorter-name }.",
+   "original": "Door dit in te schakelen, worden de vereiste onderdelen voor Android-USB-debugging gedownload en aan { -brand-shorter-name } toegevoegd.",
+   "text": "Door dit in te schakelen, worden de vereiste onderdelen voor Android-USB-foutopsporing gedownload en aan { -brand-shorter-name } toegevoegd.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The rest of this file translates 'debugging' as 'foutopsporing' (e.g. 'USB-foutopsporing' and the 'Foutopsporing' heading). Changed it here to match.",
+   "pontoon_pk": 12706596,
+   "posted_comment": {
+    "id": 35255,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/inspector.ftl",
+   "string_id": "inspector-emulation-panel-reduced-motion-no-preference",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.ftl",
+    "key": [
+     "inspector-emulation-panel-reduced-motion-no-preference"
+    ]
+   },
+   "fids": [
+    "e258f133a5e3"
+   ],
+   "findings": [
+    "inspector-emulation-panel-reduced-motion-no-preference (.aria-label) — \"verminderde bewegingsemulatie\" vs \"Beperkte-bewegingsemulatie\" in -reduced-motion-reduce / -reduced-motion-none."
+   ],
+   "source": "(value): No preference\naria-label: Enable no preference for reduced motion emulation",
+   "original": "Geen voorkeur",
+   "text": "Geen voorkeur",
+   "full_original": "Geen voorkeur\n.aria-label = Geen voorkeur voor verminderde bewegingsemulatie inschakelen",
+   "full_text": "Geen voorkeur\n.aria-label = Geen voorkeur voor beperkte-bewegingsemulatie inschakelen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The related reduced-motion strings call this 'Beperkte-bewegingsemulatie'. Changed the aria-label to 'beperkte-bewegingsemulatie' to match.",
+   "pontoon_pk": 12706597,
+   "posted_comment": {
+    "id": 35256,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/netmonitor.ftl",
+   "string_id": "network-menu-summary-transferred",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.ftl",
+    "key": [
+     "network-menu-summary-transferred"
+    ]
+   },
+   "fids": [
+    "d87bb4c0996e"
+   ],
+   "findings": [
+    "network-menu-summary-transferred vs network-menu-summary-tooltip-transferred — \"overgebracht\" vs \"overgedragen\"."
+   ],
+   "source": "{ $formattedContentSize } / { $formattedTransferredSize } transferred",
+   "original": "{ $formattedContentSize } / { $formattedTransferredSize } overgebracht",
+   "text": "{ $formattedContentSize } / { $formattedTransferredSize } overgedragen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses \"overgebracht\" while the matching tooltip (network-menu-summary-tooltip-transferred) says \"overgedragen\"; changed to \"overgedragen\" for consistency.",
+   "pontoon_pk": 12706598,
+   "posted_comment": {
+    "id": 35257,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/styleeditor.ftl",
+   "string_id": "styleeditor-visibility-toggle-system",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/styleeditor.ftl",
+    "key": [
+     "styleeditor-visibility-toggle-system"
+    ]
+   },
+   "fids": [
+    "10987c77a9f7"
+   ],
+   "findings": [
+    "styleeditor-visibility-toggle-system (.tooltiptext) — \"Systeemstylesheets\" while the file uses \"stijlblad(en)\"."
+   ],
+   "source": "tooltiptext: System style sheets can’t be disabled",
+   "original": "Systeemstylesheets kunnen niet worden uitgeschakeld",
+   "text": "Systeemstijlbladen kunnen niet worden uitgeschakeld",
+   "full_original": ".tooltiptext = Systeemstylesheets kunnen niet worden uitgeschakeld",
+   "full_text": ".tooltiptext = Systeemstijlbladen kunnen niet worden uitgeschakeld",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The style editor file otherwise translates \"style sheet\" as \"stijlblad(en)\"; changed \"Systeemstylesheets\" to \"Systeemstijlbladen\".",
+   "pontoon_pk": 12706599,
+   "posted_comment": {
+    "id": 35258,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/toolbox-options.ftl",
+   "string_id": "options-show-user-agent-shadow-dom-tooltip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/toolbox-options.ftl",
+    "key": [
+     "options-show-user-agent-shadow-dom-tooltip"
+    ]
+   },
+   "fids": [
+    "23d41d1832ae"
+   ],
+   "findings": [
+    "options-show-user-agent-shadow-dom-tooltip (.title) — \"schaduw-DOM-elementen\" while its own label keeps \"Shadow DOM\"."
+   ],
+   "source": "title: Turning this on will show Shadow DOM elements handled by the browser.",
+   "original": "Als u dit inschakelt, worden schaduw-DOM-elementen weergegeven die door de browser worden verwerkt.",
+   "text": "Als u dit inschakelt, worden Shadow-DOM-elementen weergegeven die door de browser worden verwerkt.",
+   "full_original": ".title = Als u dit inschakelt, worden schaduw-DOM-elementen weergegeven die door de browser worden verwerkt.",
+   "full_text": ".title = Als u dit inschakelt, worden Shadow-DOM-elementen weergegeven die door de browser worden verwerkt.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The label of this option keeps \"Shadow DOM\" untranslated; the tooltip now uses \"Shadow-DOM-elementen\" instead of \"schaduw-DOM-elementen\".",
+   "pontoon_pk": 12706600,
+   "posted_comment": {
+    "id": 35259,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "css-compatibility-deprecated-supported-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "css-compatibility-deprecated-supported-message"
+    ]
+   },
+   "fids": [
+    "f79bf0797bb3"
+   ],
+   "findings": [
+    "\"W3C-normen\" vs \"W3C-standaarden\" in all sibling css-compatibility- strings."
+   ],
+   "source": "<strong>{ $property }</strong> is deprecated by W3C standards.",
+   "original": "<strong>{ $property }</strong> is verouderd volgens W3C-normen.",
+   "text": "<strong>{ $property }</strong> is verouderd volgens W3C-standaarden.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other css-compatibility messages say \"W3C-standaarden\"; changed \"W3C-normen\" to match.",
+   "pontoon_pk": 12706607,
+   "posted_comment": {
+    "id": 35264,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-no-size-containment-fix",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-no-size-containment-fix"
+    ]
+   },
+   "fids": [
+    "41b348f3bc72"
+   ],
+   "findings": [
+    "inactive-css-no-size-containment-fix, inactive-css-not-for-internal-table-elements-fix, -except-table-cells-fix (and their -fix-1 variants) — \"de property\" vs \"de eigenschap\" in inactive-css-not-floated-fix, inactive-css-position-property-on-unpositioned-box-fix, inactive-css-border-image-fix."
+   ],
+   "source": "Try setting its <strong>display</strong> property to something else than <strong>none</strong>, <strong>contents</strong>, <strong>table</strong>, or <strong>inline-table</strong> and make sure it’s not within a table or ruby segment. { learn-more }",
+   "original": "Probeer de property <strong>display</strong> op iets anders dan <strong>none</strong>, <strong>contents</strong>, <strong>table</strong> of <strong>inline-table</strong> in te stellen en zorg ervoor dat deze niet binnen een tabel of rubysegment staat. { learn-more }",
+   "text": "Probeer de eigenschap <strong>display</strong> op iets anders dan <strong>none</strong>, <strong>contents</strong>, <strong>table</strong> of <strong>inline-table</strong> in te stellen en zorg ervoor dat deze niet binnen een tabel of rubysegment staat. { learn-more }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other inactive-CSS hints such as inactive-css-not-floated-fix say \"de eigenschap\"; replaced \"de property\" to match.",
+   "pontoon_pk": 12706605,
+   "posted_comment": {
+    "id": 35262,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-not-for-internal-table-elements-fix",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-not-for-internal-table-elements-fix"
+    ]
+   },
+   "fids": [
+    "8688c28c5914"
+   ],
+   "findings": [
+    "inactive-css-no-size-containment-fix, inactive-css-not-for-internal-table-elements-fix, -except-table-cells-fix (and their -fix-1 variants) — \"de property\" vs \"de eigenschap\" in inactive-css-not-floated-fix, inactive-css-position-property-on-unpositioned-box-fix, inactive-css-border-image-fix."
+   ],
+   "source": "Try setting its <strong>display</strong> property to something else than <strong>table-cell</strong>, <strong>table-column</strong>, <strong>table-row</strong>, <strong>table-column-group</strong>, <strong>table-row-group</strong>, or <strong>table-footer-group</strong>. { learn-more }",
+   "original": "Probeer de property <strong>display</strong> op iets anders dan <strong>table-cell</strong>, <strong>table-column</strong>, <strong>table-row</strong>, <strong>table-column-group</strong>, <strong>table-row-group</strong> of <strong>table-footer-group</strong> in te stellen. { learn-more }",
+   "text": "Probeer de eigenschap <strong>display</strong> op iets anders dan <strong>table-cell</strong>, <strong>table-column</strong>, <strong>table-row</strong>, <strong>table-column-group</strong>, <strong>table-row-group</strong> of <strong>table-footer-group</strong> in te stellen. { learn-more }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other inactive-CSS hints such as inactive-css-not-floated-fix say \"de eigenschap\"; replaced \"de property\" to match.",
+   "pontoon_pk": 12706606,
+   "posted_comment": {
+    "id": 35263,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-not-grid-or-flex-container-or-multicol-container",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-not-grid-or-flex-container-or-multicol-container"
+    ]
+   },
+   "fids": [
+    "8fdb9ddc9a05"
+   ],
+   "findings": [
+    "inactive-css-not-grid-or-flex-container-or-multicol-container, inactive-css-only-non-grid-or-flex-item, inactive-css-not-inline-or-tablecell, flextype-dual, gridtype-dual — hyphenated \"flex-container / grid-container / flex-items\" vs the closed \"flexcontainer / gridcontainer / flexitem\" used in the neighbouring strings."
+   ],
+   "source": "<strong>{ $property }</strong> has no effect on this element since it’s not a flex container, a grid container, or a multi-column container.",
+   "original": "<strong>{ $property }</strong> heeft geen effect op dit element, omdat het geen flex-container, grid-container of een container met meerdere kolommen is.",
+   "text": "<strong>{ $property }</strong> heeft geen effect op dit element, omdat het geen flexcontainer, gridcontainer of een container met meerdere kolommen is.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Neighbouring strings write \"flexcontainer\" and \"gridcontainer\" as closed compounds; removed the hyphens here to match.",
+   "pontoon_pk": 12706603,
+   "posted_comment": {
+    "id": 35260,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/tooltips.ftl",
+   "string_id": "inactive-css-only-non-grid-or-flex-item",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/tooltips.ftl",
+    "key": [
+     "inactive-css-only-non-grid-or-flex-item"
+    ]
+   },
+   "fids": [
+    "33db90e5e1ac"
+   ],
+   "findings": [
+    "inactive-css-not-grid-or-flex-container-or-multicol-container, inactive-css-only-non-grid-or-flex-item, inactive-css-not-inline-or-tablecell, flextype-dual, gridtype-dual — hyphenated \"flex-container / grid-container / flex-items\" vs the closed \"flexcontainer / gridcontainer / flexitem\" used in the neighbouring strings."
+   ],
+   "source": "<strong>{ $property }</strong> has no effect because it cannot be used on grid or flex items.",
+   "original": "<strong>{ $property }</strong> heeft geen effect, omdat het niet kan worden gebruikt op grid- of flex-items.",
+   "text": "<strong>{ $property }</strong> heeft geen effect, omdat het niet kan worden gebruikt op grid- of flexitems.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Neighbouring strings write \"flexitem\" closed; changed \"flex-items\" to \"flexitems\" to match.",
+   "pontoon_pk": 12706604,
+   "posted_comment": {
+    "id": 35261,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/highlighters.ftl",
+   "string_id": "flextype-dual",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/highlighters.ftl",
+    "key": [
+     "flextype-dual"
+    ]
+   },
+   "fids": [
+    "f4b774c308c6"
+   ],
+   "findings": [
+    "inactive-css-not-grid-or-flex-container-or-multicol-container, inactive-css-only-non-grid-or-flex-item, inactive-css-not-inline-or-tablecell, flextype-dual, gridtype-dual — hyphenated \"flex-container / grid-container / flex-items\" vs the closed \"flexcontainer / gridcontainer / flexitem\" used in the neighbouring strings."
+   ],
+   "source": "Flex Container/Item",
+   "original": "Flex-container/-item",
+   "text": "Flexcontainer/-item",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Neighbouring strings write the closed compound 'flexcontainer'. This edit drops the hyphen to match.",
+   "pontoon_pk": 12706609,
+   "posted_comment": {
+    "id": 35266,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/highlighters.ftl",
+   "string_id": "gridtype-dual",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/highlighters.ftl",
+    "key": [
+     "gridtype-dual"
+    ]
+   },
+   "fids": [
+    "df84c1a5b072"
+   ],
+   "findings": [
+    "inactive-css-not-grid-or-flex-container-or-multicol-container, inactive-css-only-non-grid-or-flex-item, inactive-css-not-inline-or-tablecell, flextype-dual, gridtype-dual — hyphenated \"flex-container / grid-container / flex-items\" vs the closed \"flexcontainer / gridcontainer / flexitem\" used in the neighbouring strings."
+   ],
+   "source": "Grid Container/Item",
+   "original": "Grid-container/Item",
+   "text": "Gridcontainer/Item",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Neighbouring strings write the closed compound 'gridcontainer'. This edit drops the hyphen to match.",
+   "pontoon_pk": 12706608,
+   "posted_comment": {
+    "id": 35265,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-trusted-types-policy-violation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-trusted-types-policy-violation"
+    ]
+   },
+   "fids": [
+    "e1a761187d80"
+   ],
+   "findings": [
+    "\"Report-Only policy\" is rendered as \"Alleen-rapportagebeleid\", while every sibling string uses \"Report-Only-beleid\"."
+   ],
+   "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block creating a Trusted Types policy because it violates the following directive: “{ $directive }“",
+   "original": "Content-Security-Policy: (Alleen-rapportagebeleid) De instellingen van de pagina zouden het maken van een Trusted Types-beleid blokkeren, omdat dit in strijd is met de volgende instructie: ‘{ $directive }’",
+   "text": "Content-Security-Policy: (Report-Only-beleid) De instellingen van de pagina zouden het maken van een Trusted Types-beleid blokkeren, omdat dit in strijd is met de volgende instructie: ‘{ $directive }’",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Every other string in this file keeps the CSP mode name as 'Report-Only-beleid'. This edit uses the same term here.",
+   "pontoon_pk": 12706610,
+   "posted_comment": {
+    "id": 35267,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutGlean.ftl",
+   "string_id": "about-glean-adhoc-explanation2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutGlean.ftl",
+    "key": [
+     "about-glean-adhoc-explanation2"
+    ]
+   },
+   "fids": [
+    "c08e124a46c2"
+   ],
+   "findings": [
+    "about-glean-adhoc-note, about-glean-adhoc-explanation2 — \"metrische …\"/\"metriek\" vs \"statistiek\" throughout the file."
+   ],
+   "source": "For more <i>ad hoc</i> testing,\nyou can also determine the current value of a particular piece of instrumentation\nby opening a devtools console here on <code>about:glean</code>\nand using the <code>testGetValue()</code> API like\n<code>Glean.metricCategory.metricName.testGetValue()</code>\nfor a metric named <code>metric.category.metric_name</code>.",
+   "original": "Voor meer <i>ad hoc</i>-testen,\nkunt u ook de huidige waarde bepalen van een specifiek stuk instrumentatie\ndoor hier een devtools-console te openen op <code>about:glean</code>\nen de <code>testGetValue()</code>-API te gebruiken zoals\n<code>Glean.metricCategory.metricName.testGetValue()</code>\nvoor een metriek met de naam <code>metric.category.metric_name</code>.",
+   "text": "Voor meer <i>ad hoc</i>-testen,\nkunt u ook de huidige waarde bepalen van een specifiek stuk instrumentatie\ndoor hier een devtools-console te openen op <code>about:glean</code>\nen de <code>testGetValue()</code>-API te gebruiken zoals\n<code>Glean.metricCategory.metricName.testGetValue()</code>\nvoor een statistiek met de naam <code>metric.category.metric_name</code>.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The rest of aboutGlean.ftl translates 'metric' as 'statistiek'. This edit changes 'metriek' to match.",
+   "pontoon_pk": 12706611,
+   "posted_comment": {
+    "id": 35268,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutGlean.ftl",
+   "string_id": "about-glean-adhoc-note",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutGlean.ftl",
+    "key": [
+     "about-glean-adhoc-note"
+    ]
+   },
+   "fids": [
+    "52f9fef9a0a2"
+   ],
+   "findings": [
+    "about-glean-adhoc-note, about-glean-adhoc-explanation2 — \"metrische …\"/\"metriek\" vs \"statistiek\" throughout the file."
+   ],
+   "source": "Please note that you are using the Glean JS API by using the devtools console.\nThis means the metric category and metric name are formatted in\n<code>camelCase</code> unlike in the Rust and C++ APIs.",
+   "original": "Houd er rekening mee dat u de Glean JS-API gebruikt in de devtools-console.\nDit betekent dat de metrische categorie en de metrische naam zijn opgemaakt in\n<code>camelCase</code>, in tegenstelling tot de Rust- en C++-API’s.",
+   "text": "Houd er rekening mee dat u de Glean JS-API gebruikt in de devtools-console.\nDit betekent dat de statistiekcategorie en de statistieknaam zijn opgemaakt in\n<code>camelCase</code>, in tegenstelling tot de Rust- en C++-API’s.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The rest of aboutGlean.ftl translates 'metric' as 'statistiek'. This edit replaces 'metrische categorie/naam' to match.",
+   "pontoon_pk": 12706612,
+   "posted_comment": {
+    "id": 35269,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "C",
+   "file": "toolkit/toolkit/about/aboutLogging.ftl",
+   "string_id": "about-logging-current-log-file",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutLogging.ftl",
+    "key": [
+     "about-logging-current-log-file"
+    ]
+   },
+   "fids": [
+    "734ea707d418"
+   ],
+   "findings": [
+    "about-logging-current-log-file, url-classifier-debug-file — toolkit/toolkit/about/aboutLogging.ftl, about/url-classifier.ftl — het-noun without article takes the uninflected adjective. Current: \"Huidige logbestand\" → Suggest: \"Huidig logbestand\""
+   ],
+   "source": "Current log file:",
+   "original": "Huidige logbestand:",
+   "text": "Huidig logbestand:",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'logbestand' is a het-word, so with no article the adjective has no -e: 'Huidig logbestand'.",
+   "pontoon_pk": 12706613,
+   "posted_comment": {
+    "id": 35270,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutLogging.ftl",
+   "string_id": "about-logging-new-log-file",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutLogging.ftl",
+    "key": [
+     "about-logging-new-log-file"
+    ]
+   },
+   "fids": [
+    "19466c2f5f77"
+   ],
+   "findings": [
+    "\"logboekbestand\" vs \"logbestand\"; about-logging-set-log-modules uses \"Logmodules\" while the rest of the file uses \"logboekmodules\"."
+   ],
+   "source": "New log file:",
+   "original": "Nieuw logboekbestand:",
+   "text": "Nieuw logbestand:",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The neighbouring strings for the current log file and for setting the log file use 'logbestand'. This edit replaces 'logboekbestand' to match.",
+   "pontoon_pk": 12706614,
+   "posted_comment": {
+    "id": 35271,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "BD",
+   "file": "toolkit/toolkit/about/aboutNetworking.ftl",
+   "string_id": "about-networking-flags",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutNetworking.ftl",
+    "key": [
+     "about-networking-flags"
+    ]
+   },
+   "fids": [
+    "c9403a256b48",
+    "c4ab9e924857"
+   ],
+   "findings": [
+    "\"flags\" as \"labels\" collides with the DNS meaning of label. Suggest: \"Extra markeringen\" (as in url-classifier.ftl)",
+    "about-networking-flags vs url-classifier-debug- — see B."
+   ],
+   "source": "Extra flags",
+   "original": "Extra labels",
+   "text": "Extra markeringen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'labels' can be confused with DNS labels on this networking page. 'flags' is translated as 'markeringen' in url-classifier.ftl, so this edit uses that term.",
+   "pontoon_pk": 12706615,
+   "posted_comment": {
+    "id": 35272,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/certError.ftl",
+   "string_id": "cert-error-key-pinning-failure",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/certError.ftl",
+    "key": [
+     "cert-error-key-pinning-failure"
+    ]
+   },
+   "fids": [
+    "c7e56e7f2302"
+   ],
+   "findings": [
+    "\"publieke sleutel\" vs \"openbare sleutel\" everywhere else."
+   ],
+   "source": "{ -brand-short-name } blocked your visit to this site because the certificate provided for { $hostname } uses a different public key than expected.",
+   "original": "{ -brand-short-name } heeft uw bezoek aan deze website geblokkeerd, omdat het voor { $hostname } verstrekte certificaat een andere publieke sleutel gebruikt dan verwacht.",
+   "text": "{ -brand-short-name } heeft uw bezoek aan deze website geblokkeerd, omdat het voor { $hostname } verstrekte certificaat een andere openbare sleutel gebruikt dan verwacht.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Public key' is rendered 'openbare sleutel' elsewhere in the localization; this string used 'publieke sleutel'.",
+   "pontoon_pk": 12706617,
+   "posted_comment": {
+    "id": 35274,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/certError.ftl",
+   "string_id": "fp-certerror-unknown-issuer-why-dangerous-body",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/certError.ftl",
+    "key": [
+     "fp-certerror-unknown-issuer-why-dangerous-body"
+    ]
+   },
+   "fids": [
+    "aef563af98a9"
+   ],
+   "findings": [
+    "\"intermediaire certificaten\" vs \"tussencertificaten\" in cert-error-trust-unknown-issuer, cert-error-path-len-constraint-invalid."
+   ],
+   "source": "There’s an issue with the site’s certificate. It’s possible that a bad actor is trying to impersonate the site. Sites use certificates issued by a certificate authority to prove they’re really who they say they are. { -brand-short-name } doesn’t trust this site because we can’t tell who issued the certificate, it’s self-signed, or the site isn’t sending intermediate certificates we trust.",
+   "original": "Er is een probleem met het certificaat van de website. Het is mogelijk dat een kwaadwillende de website probeert na te bootsen. Websites gebruiken certificaten die door een certificaatautoriteit zijn uitgegeven om te bewijzen dat ze echt zijn wie ze zeggen dat ze zijn. { -brand-short-name } vertrouwt deze website niet, omdat we niet kunnen zien wie het certificaat heeft uitgegeven, het zelfondertekend is of de website geen intermediaire certificaten die we vertrouwen verzendt.",
+   "text": "Er is een probleem met het certificaat van de website. Het is mogelijk dat een kwaadwillende de website probeert na te bootsen. Websites gebruiken certificaten die door een certificaatautoriteit zijn uitgegeven om te bewijzen dat ze echt zijn wie ze zeggen dat ze zijn. { -brand-short-name } vertrouwt deze website niet, omdat we niet kunnen zien wie het certificaat heeft uitgegeven, het zelfondertekend is of de website geen tussencertificaten die we vertrouwen verzendt.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Intermediate certificates are called 'tussencertificaten' in cert-error-trust-unknown-issuer and cert-error-path-len-constraint-invalid; aligned this string.",
+   "pontoon_pk": 12706616,
+   "posted_comment": {
+    "id": 35273,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/neterror/nsserrors.ftl",
+   "string_id": "psmerr-ssl2-disabled",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/nsserrors.ftl",
+    "key": [
+     "psmerr-ssl2-disabled"
+    ]
+   },
+   "fids": [
+    "3439315a7ac9"
+   ],
+   "findings": [
+    "\"pagina\" where every other \"site\" in the file is \"website\"."
+   ],
+   "source": "Can’t connect securely because the site uses an older, insecure version of the SSL protocol.",
+   "original": "Kan geen beveiligde verbinding tot stand brengen, omdat de pagina een oudere, minder veilige versie van het SSL-protocol gebruikt.",
+   "text": "Kan geen beveiligde verbinding tot stand brengen, omdat de website een oudere, minder veilige versie van het SSL-protocol gebruikt.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source says 'site', translated 'website' elsewhere in this file; 'pagina' (page) was replaced.",
+   "pontoon_pk": 12706618,
+   "posted_comment": {
+    "id": 35275,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-current-outline-item-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-current-outline-item-button"
+    ]
+   },
+   "fids": [
+    "567189d279fb"
+   ],
+   "findings": [
+    "pdfjs-current-outline-item-button (.title), pdfjs-current-outline-item-button-label — pdfviewer/viewer.ftl — \"inhoudsopgave\" vs \"Documentoverzicht\" in pdfjs-document-outline-button, pdfjs-views-manager-outlines-title1."
+   ],
+   "source": "title: Find Current Outline Item",
+   "original": "Huidig item in inhoudsopgave zoeken",
+   "text": "Huidig item in documentoverzicht zoeken",
+   "full_original": ".title = Huidig item in inhoudsopgave zoeken",
+   "full_text": ".title = Huidig item in documentoverzicht zoeken",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The document outline is called 'Documentoverzicht' in pdfjs-document-outline-button and pdfjs-views-manager-outlines-title1; replaced 'inhoudsopgave' to match.",
+   "pontoon_pk": 12706620,
+   "posted_comment": {
+    "id": 35277,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-current-outline-item-button-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-current-outline-item-button-label"
+    ]
+   },
+   "fids": [
+    "dc4ca8df831a"
+   ],
+   "findings": [
+    "pdfjs-current-outline-item-button (.title), pdfjs-current-outline-item-button-label — pdfviewer/viewer.ftl — \"inhoudsopgave\" vs \"Documentoverzicht\" in pdfjs-document-outline-button, pdfjs-views-manager-outlines-title1."
+   ],
+   "source": "Current Outline Item",
+   "original": "Huidig item in inhoudsopgave",
+   "text": "Huidig item in documentoverzicht",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The document outline is called 'Documentoverzicht' in pdfjs-document-outline-button and pdfjs-views-manager-outlines-title1; replaced 'inhoudsopgave' to match.",
+   "pontoon_pk": 12706621,
+   "posted_comment": {
+    "id": 35278,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-digital-signature-properties-sub-signatures",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-digital-signature-properties-sub-signatures"
+    ]
+   },
+   "fids": [
+    "1cada16c886f"
+   ],
+   "findings": [
+    "the \"Sub-\" prefix is lost and \"ondertekening\" is used where the file otherwise says \"handtekening\". Suggest: \"Subhandtekening(en)\"."
+   ],
+   "source": "{$count ->} [one] Sub-signature ({ $count }) [other] Sub-signatures ({ $count })",
+   "original": "Ondertekeningen ({ $count })",
+   "text": "Subhandtekeningen ({ $count })",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The translation dropped 'Sub-' and used 'ondertekening' where the file uses 'handtekening' for a signature; now 'Subhandtekening(en)'.",
+   "pontoon_pk": 12706619,
+   "posted_comment": {
+    "id": 35276,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-editor-add-saved-signature-button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-editor-add-saved-signature-button"
+    ]
+   },
+   "fids": [
+    "15b82362b570"
+   ],
+   "findings": [
+    "pdfjs-editor-signature-editor1 (.aria-description), pdfjs-editor-add-signature-container (.aria-label), pdfjs-editor-add-saved-signature-button (.title), pdfjs-editor-delete-signature-button1 (.title), pdfjs-editor-delete-signature-button-label1, pdfjs-editor-add-signature-dialog-label — pdfviewer/viewer.ftl — \"ondertekening\" (the act) where the file's own term is \"handtekening\" (the signature),…"
+   ],
+   "source": "title: Saved signature: { $description }",
+   "original": "Opgeslagen ondertekening: { $description }",
+   "text": "Opgeslagen handtekening: { $description }",
+   "full_original": ".title = Opgeslagen ondertekening: { $description }",
+   "full_text": ".title = Opgeslagen handtekening: { $description }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "A saved signature is the object 'handtekening', as used elsewhere in the file; 'ondertekening' means the act of signing.",
+   "pontoon_pk": 12706625,
+   "posted_comment": {
+    "id": 35282,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-editor-add-signature-container",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-editor-add-signature-container"
+    ]
+   },
+   "fids": [
+    "b8edba49d745"
+   ],
+   "findings": [
+    "pdfjs-editor-signature-editor1 (.aria-description), pdfjs-editor-add-signature-container (.aria-label), pdfjs-editor-add-saved-signature-button (.title), pdfjs-editor-delete-signature-button1 (.title), pdfjs-editor-delete-signature-button-label1, pdfjs-editor-add-signature-dialog-label — pdfviewer/viewer.ftl — \"ondertekening\" (the act) where the file's own term is \"handtekening\" (the signature),…"
+   ],
+   "source": "aria-label: Signature controls and saved signatures",
+   "original": "Ondertekeningsinstellingen en opgeslagen ondertekeningen",
+   "text": "Ondertekeningsinstellingen en opgeslagen handtekeningen",
+   "full_original": ".aria-label = Ondertekeningsinstellingen en opgeslagen ondertekeningen",
+   "full_text": ".aria-label = Ondertekeningsinstellingen en opgeslagen handtekeningen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Saved signatures are 'handtekeningen' elsewhere in the file; 'ondertekeningen' means acts of signing.",
+   "pontoon_pk": 12706624,
+   "posted_comment": {
+    "id": 35281,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-editor-add-signature-dialog-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-editor-add-signature-dialog-label"
+    ]
+   },
+   "fids": [
+    "382a469904a6"
+   ],
+   "findings": [
+    "pdfjs-editor-signature-editor1 (.aria-description), pdfjs-editor-add-signature-container (.aria-label), pdfjs-editor-add-saved-signature-button (.title), pdfjs-editor-delete-signature-button1 (.title), pdfjs-editor-delete-signature-button-label1, pdfjs-editor-add-signature-dialog-label — pdfviewer/viewer.ftl — \"ondertekening\" (the act) where the file's own term is \"handtekening\" (the signature),…"
+   ],
+   "source": "This modal allows the user to create a signature to add to a PDF document. The user can edit the name (which also serves as the alt text), and optionally save the signature for repeated use.",
+   "original": "Met deze modal kan de gebruiker een handtekening maken om aan een PDF-document toe te voegen. De gebruiker kan de naam (die ook als alternatieve tekst dient) bewerken en optioneel de ondertekening opslaan voor herhaald gebruik.",
+   "text": "Met deze modal kan de gebruiker een handtekening maken om aan een PDF-document toe te voegen. De gebruiker kan de naam (die ook als alternatieve tekst dient) bewerken en optioneel de handtekening opslaan voor herhaald gebruik.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"ondertekening\" means the act of signing; the signature itself is \"handtekening\", as used earlier in this string and elsewhere in the PDF viewer.",
+   "pontoon_pk": 12706627,
+   "posted_comment": {
+    "id": 35284,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-editor-delete-signature-button-label1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-editor-delete-signature-button-label1"
+    ]
+   },
+   "fids": [
+    "dd9bbdd0a83c"
+   ],
+   "findings": [
+    "pdfjs-editor-signature-editor1 (.aria-description), pdfjs-editor-add-signature-container (.aria-label), pdfjs-editor-add-saved-signature-button (.title), pdfjs-editor-delete-signature-button1 (.title), pdfjs-editor-delete-signature-button-label1, pdfjs-editor-add-signature-dialog-label — pdfviewer/viewer.ftl — \"ondertekening\" (the act) where the file's own term is \"handtekening\" (the signature),…"
+   ],
+   "source": "Remove saved signature",
+   "original": "Opgeslagen ondertekening verwijderen",
+   "text": "Opgeslagen handtekening verwijderen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"ondertekening\" means the act of signing; a saved signature is a \"handtekening\", the term used elsewhere in the PDF viewer.",
+   "pontoon_pk": 12706629,
+   "posted_comment": {
+    "id": 35286,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-editor-delete-signature-button1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-editor-delete-signature-button1"
+    ]
+   },
+   "fids": [
+    "ef9bf1b282f2"
+   ],
+   "findings": [
+    "pdfjs-editor-signature-editor1 (.aria-description), pdfjs-editor-add-signature-container (.aria-label), pdfjs-editor-add-saved-signature-button (.title), pdfjs-editor-delete-signature-button1 (.title), pdfjs-editor-delete-signature-button-label1, pdfjs-editor-add-signature-dialog-label — pdfviewer/viewer.ftl — \"ondertekening\" (the act) where the file's own term is \"handtekening\" (the signature),…"
+   ],
+   "source": "title: Remove saved signature",
+   "original": "Opgeslagen ondertekening verwijderen",
+   "text": "Opgeslagen handtekening verwijderen",
+   "full_original": ".title = Opgeslagen ondertekening verwijderen",
+   "full_text": ".title = Opgeslagen handtekening verwijderen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"ondertekening\" means the act of signing; a saved signature is a \"handtekening\", the term used elsewhere in the PDF viewer.",
+   "pontoon_pk": 12706628,
+   "posted_comment": {
+    "id": 35285,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-editor-free-highlight-thickness-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-editor-free-highlight-thickness-title"
+    ]
+   },
+   "fids": [
+    "416057909e92"
+   ],
+   "findings": [
+    "\"accentuering\" where the file uses \"markeren/markering\"."
+   ],
+   "source": "title: Change thickness when highlighting items other than text",
+   "original": "Dikte wijzigen bij accentuering van andere items dan tekst",
+   "text": "Dikte wijzigen bij markering van andere items dan tekst",
+   "full_original": ".title = Dikte wijzigen bij accentuering van andere items dan tekst",
+   "full_text": ".title = Dikte wijzigen bij markering van andere items dan tekst",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Highlighting is translated as \"markeren/markering\" elsewhere in the PDF viewer; \"accentuering\" is replaced to match.",
+   "pontoon_pk": 12706623,
+   "posted_comment": {
+    "id": 35280,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-editor-signature-editor1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-editor-signature-editor1"
+    ]
+   },
+   "fids": [
+    "45de5a9359e7"
+   ],
+   "findings": [
+    "pdfjs-editor-signature-editor1 (.aria-description), pdfjs-editor-add-signature-container (.aria-label), pdfjs-editor-add-saved-signature-button (.title), pdfjs-editor-delete-signature-button1 (.title), pdfjs-editor-delete-signature-button-label1, pdfjs-editor-add-signature-dialog-label — pdfviewer/viewer.ftl — \"ondertekening\" (the act) where the file's own term is \"handtekening\" (the signature),…"
+   ],
+   "source": "aria-description: Signature editor: { $description }",
+   "original": "Ondertekening-editor: { $description }",
+   "text": "Handtekening-editor: { $description }",
+   "full_original": ".aria-description = Ondertekening-editor: { $description }",
+   "full_text": ".aria-description = Handtekening-editor: { $description }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"ondertekening\" means the act of signing; the signature is \"handtekening\", the term used elsewhere in the PDF viewer.",
+   "pontoon_pk": 12706622,
+   "posted_comment": {
+    "id": 35279,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/pdfviewer/viewer.ftl",
+   "string_id": "pdfjs-free-text2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/pdfviewer/viewer.ftl",
+    "key": [
+     "pdfjs-free-text2"
+    ]
+   },
+   "fids": [
+    "f6b69e3ee0f6"
+   ],
+   "findings": [
+    "pdfjs-free-text2 (.default-content) vs pdfjs-editor-edit-comment-dialog-text-input (.placeholder) — \"Start met typen…\" vs \"Begin met typen…\" for the same en-US string."
+   ],
+   "source": "aria-label: Text Editor\ndefault-content: Start typing…",
+   "original": "Tekstbewerker",
+   "text": "Tekstbewerker",
+   "full_original": ".aria-label = Tekstbewerker\n.default-content = Start met typen…",
+   "full_text": ".aria-label = Tekstbewerker\n.default-content = Begin met typen…",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The same English text \"Start typing…\" is translated \"Begin met typen…\" in the comment dialog placeholder; aligned for consistency.",
+   "pontoon_pk": 12706626,
+   "posted_comment": {
+    "id": 35283,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/printing/printUI.ftl",
+   "string_id": "printui-paper-size-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/printing/printUI.ftl",
+    "key": [
+     "printui-paper-size-label"
+    ]
+   },
+   "fids": [
+    "108ba1eaf40a"
+   ],
+   "findings": [
+    "\"Papierafmeting\" vs \"Papierformaat\" in printui-error-invalid-margin and printDialogs.ftl."
+   ],
+   "source": "Paper size",
+   "original": "Papierafmeting",
+   "text": "Papierformaat",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Paper size is translated \"Papierformaat\" in printui-error-invalid-margin and printDialogs.ftl; aligned for consistency.",
+   "pontoon_pk": 12706630,
+   "posted_comment": {
+    "id": 35287,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

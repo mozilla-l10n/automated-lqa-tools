@@ -124,6 +124,1392 @@
    "pontoon_url": "https://pontoon.mozilla.org/en-GB/firefox/dom/dom/manifest.ftl/?string=344110",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/downloads.ftl",
+   "string_id": "downloads-unblock-tip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/downloads.ftl",
+    "key": [
+     "downloads-unblock-tip"
+    ]
+   },
+   "fids": [
+    "3bc5a27b23a9"
+   ],
+   "findings": [
+    "The en-US word \"alternate\" is kept where British English uses \"alternative\"."
+   ],
+   "source": "You can search for an alternate download source or try again later.",
+   "original": "You can search for an alternate download source or try again later.",
+   "text": "You can search for an alternative download source or try again later.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Alternate\" in the sense of \"another option\" is American usage; British English uses \"alternative\".",
+   "pontoon_pk": 12706051,
+   "posted_comment": {
+    "id": 34725,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/genai.ftl",
+   "string_id": "genai-chatbot-summarize-sidebar-generic-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/genai.ftl",
+    "key": [
+     "genai-chatbot-summarize-sidebar-generic-subtitle"
+    ]
+   },
+   "fids": [
+    "b597663aab64"
+   ],
+   "findings": [
+    "`genai-chatbot-summarize-sidebar-generic-subtitle` quotes “Summarise Page” but the string it names, `genai-chatbot-summarize-button`, reads “Summarise page”"
+   ],
+   "source": "Right-click the sparkles button in the sidebar and choose “Summarize Page”. The first time, you’ll also choose an AI chatbot.",
+   "original": "Right-click the sparkles button in the sidebar and choose “Summarise Page”. The first time, you’ll also choose an AI chatbot.",
+   "text": "Right-click the sparkles button in the sidebar and choose “Summarise page”. The first time, you’ll also choose an AI chatbot.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted label should match the button it names, which is translated as “Summarise page”.",
+   "pontoon_pk": 12706053,
+   "posted_comment": {
+    "id": 34727,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/genai.ftl",
+   "string_id": "genai-chatbot-summarize-sidebar-provider-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/genai.ftl",
+    "key": [
+     "genai-chatbot-summarize-sidebar-provider-subtitle"
+    ]
+   },
+   "fids": [
+    "bdbf779cb0e4"
+   ],
+   "findings": [
+    "`genai-chatbot-summarize-sidebar-provider-subtitle` quotes “Summarise Page” but the string it names, `genai-chatbot-summarize-button`, reads “Summarise page”"
+   ],
+   "source": "Right-click on your AI chatbot in the sidebar and choose “Summarize Page”.",
+   "original": "Right-click on your AI chatbot in the sidebar and choose “Summarise Page”.",
+   "text": "Right-click on your AI chatbot in the sidebar and choose “Summarise page”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted label should match the button it names, which is translated as “Summarise page”.",
+   "pontoon_pk": 12706052,
+   "posted_comment": {
+    "id": 34726,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-block-all-mixed-content",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-block-all-mixed-content"
+    ]
+   },
+   "fids": [
+    "6eb7cae50687"
+   ],
+   "findings": [
+    "Straight single quotes used instead of curly single quotes."
+   ],
+   "source": "Content-Security-Policy: Blocking insecure request ‘{ $url }’.",
+   "original": "Content-Security-Policy: Blocking insecure request '{ $url }'.",
+   "text": "Content-Security-Policy: Blocking insecure request ‘{ $url }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the URL with curly ones, matching the source.",
+   "pontoon_pk": 12706055,
+   "posted_comment": {
+    "id": 34729,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-hostname-might-be-keyword",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-hostname-might-be-keyword"
+    ]
+   },
+   "fids": [
+    "7f74814bcc7b"
+   ],
+   "findings": [
+    "Straight single quotes replace the curly single quotes around the keyword placeholder."
+   ],
+   "source": "Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).",
+   "original": "Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use '{ $keyword }' (wrapped in single quotes).",
+   "text": "Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the keyword with curly ones, matching the source.",
+   "pontoon_pk": 12706062,
+   "posted_comment": {
+    "id": 34736,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-directive-from-meta",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-directive-from-meta"
+    ]
+   },
+   "fids": [
+    "e69807b7b6a2"
+   ],
+   "findings": [
+    "Straight single quotes used instead of curly single quotes."
+   ],
+   "source": "Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).",
+   "original": "Content-Security-Policy: Ignoring source '{ $directive }' (Not supported when delivered via meta element).",
+   "text": "Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the directive with curly ones, matching the source.",
+   "pontoon_pk": 12706058,
+   "posted_comment": {
+    "id": 34732,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-directive-without-values",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-directive-without-values"
+    ]
+   },
+   "fids": [
+    "4b920ab6bedc"
+   ],
+   "findings": [
+    "Closing quote is a left single quotation mark instead of a right one."
+   ],
+   "source": "Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.",
+   "original": "Content-Security-Policy: Ignoring ‘{ $directive }‘ since it does not contain any parameters.",
+   "text": "Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The closing quote after the directive was an opening quotation mark; it is now a closing one.",
+   "pontoon_pk": 12706057,
+   "posted_comment": {
+    "id": 34731,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-invalid-host",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-invalid-host"
+    ]
+   },
+   "fids": [
+    "bdef1686a89c"
+   ],
+   "findings": [
+    "Straight apostrophe used where the source and the locale use a typographic apostrophe."
+   ],
+   "source": "Content-Security-Policy: Couldn’t parse invalid host { $host }",
+   "original": "Content-Security-Policy: Couldn't parse invalid host { $host }",
+   "text": "Content-Security-Policy: Couldn’t parse invalid host { $host }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight apostrophe with a typographic one, as in the source and the rest of the locale.",
+   "pontoon_pk": 12706061,
+   "posted_comment": {
+    "id": 34735,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-invalid-port",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-invalid-port"
+    ]
+   },
+   "fids": [
+    "a12624baee5b"
+   ],
+   "findings": [
+    "Straight apostrophe used where the source and the locale use a typographic apostrophe."
+   ],
+   "source": "Content-Security-Policy: Couldn’t parse port in { $source }",
+   "original": "Content-Security-Policy: Couldn't parse port in { $source }",
+   "text": "Content-Security-Policy: Couldn’t parse port in { $source }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight apostrophe in “Couldn't” replaced with the typographic one used in the source and across en-GB.",
+   "pontoon_pk": 12706060,
+   "posted_comment": {
+    "id": 34734,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-invalid-source",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-invalid-source"
+    ]
+   },
+   "fids": [
+    "8547338b74ac"
+   ],
+   "findings": [
+    "Straight apostrophe used where the source and the locale use a typographic apostrophe."
+   ],
+   "source": "Content-Security-Policy: Couldn’t parse invalid source { $source }",
+   "original": "Content-Security-Policy: Couldn't parse invalid source { $source }",
+   "text": "Content-Security-Policy: Couldn’t parse invalid source { $source }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight apostrophe in “Couldn't” replaced with the typographic one, as in csp-invalid-sandbox-flag in the same file.",
+   "pontoon_pk": 12706059,
+   "posted_comment": {
+    "id": 34733,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-uri-parse-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-uri-parse-error"
+    ]
+   },
+   "fids": [
+    "2d80ec258fc0"
+   ],
+   "findings": [
+    "Straight apostrophe used where the source and locale convention use a typographic apostrophe."
+   ],
+   "source": "Content-Security-Policy: couldn’t parse report URI: { $uri }",
+   "original": "Content-Security-Policy: couldn't parse report URI: { $uri }",
+   "text": "Content-Security-Policy: couldn’t parse report URI: { $uri }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight apostrophe in “couldn't” replaced with the typographic one used in the source and across en-GB.",
+   "pontoon_pk": 12706054,
+   "posted_comment": {
+    "id": 34728,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-unsupported-directive",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-unsupported-directive"
+    ]
+   },
+   "fids": [
+    "8258e7a3d60d"
+   ],
+   "findings": [
+    "Straight single quotes used instead of curly single quotes."
+   ],
+   "source": "Content-Security-Policy: Not supporting directive ‘{ $directive }’. Directive and values will be ignored.",
+   "original": "Content-Security-Policy: Not supporting directive '{ $directive }'. Directive and values will be ignored.",
+   "text": "Content-Security-Policy: Not supporting directive ‘{ $directive }’. Directive and values will be ignored.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes around the directive replaced with the curly ‘…’ used in the source.",
+   "pontoon_pk": 12706056,
+   "posted_comment": {
+    "id": 34730,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/deprecations.ftl",
+   "string_id": "dom-deprecated-lenient-this",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/deprecations.ftl",
+    "key": [
+     "dom-deprecated-lenient-this"
+    ]
+   },
+   "fids": [
+    "cd89a2d7e514"
+   ],
+   "findings": [
+    "Straight double quotes are used around “this” where the source and the locale convention use curly quotes."
+   ],
+   "source": "Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.",
+   "original": "Ignoring get or set of property that has [LenientThis] because the \"this\" object is incorrect.",
+   "text": "Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight double quotes around “this” replaced with curly quotes, as in the source.",
+   "pontoon_pk": 12706063,
+   "posted_comment": {
+    "id": 34737,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-fullscreen-denied-container-not-allowed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-fullscreen-denied-container-not-allowed"
+    ]
+   },
+   "fids": [
+    "154657e606c4"
+   ],
+   "findings": [
+    "A straight apostrophe and straight double quotes are used where the source and the locale convention use typographic ones."
+   ],
+   "source": "Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.",
+   "original": "Request for fullscreen was denied because at least one of the document's containing elements is not an iframe or does not have an \"allowfullscreen\" attribute.",
+   "text": "Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight apostrophe and straight double quotes replaced with the typographic apostrophe and curly quotes used in the source.",
+   "pontoon_pk": 12706064,
+   "posted_comment": {
+    "id": 34738,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-name-expected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-name-expected"
+    ]
+   },
+   "fids": [
+    "3ee0f6e723b0"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Expected identifier for attribute name but found ‘{ $snippet }’.",
+   "original": "Expected identifier for attribute name but found '{ $snippet }'.",
+   "text": "Expected identifier for attribute name but found ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes around the snippet replaced with the curly ‘…’ used in the source.",
+   "pontoon_pk": 12706079,
+   "posted_comment": {
+    "id": 34753,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-name-or-namespace-expected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-name-or-namespace-expected"
+    ]
+   },
+   "fids": [
+    "abb7c9a72aea"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Expected attribute name or namespace but found ‘{ $snippet }’.",
+   "original": "Expected attribute name or namespace but found '{ $snippet }'.",
+   "text": "Expected attribute name or namespace but found ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the snippet with curly ‘…’, as in the source and the locale's typographic convention.",
+   "pontoon_pk": 12706080,
+   "posted_comment": {
+    "id": 34754,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-selector-bad-value",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-selector-bad-value"
+    ]
+   },
+   "fids": [
+    "2d81448fea87"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.",
+   "original": "Expected identifier or string for value in attribute selector but found '{ $snippet }'.",
+   "text": "Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the snippet with curly ‘…’, as in the source and the locale's typographic convention.",
+   "pontoon_pk": 12706083,
+   "posted_comment": {
+    "id": 34757,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-selector-no-bar",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-selector-no-bar"
+    ]
+   },
+   "fids": [
+    "b325b9f8ae7f"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Expected ‘|’ but found ‘{ $snippet }’.",
+   "original": "Expected '|' but found '{ $snippet }'.",
+   "text": "Expected ‘|’ but found ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around ‘|’ and the snippet with curly quotes, as in the source.",
+   "pontoon_pk": 12706081,
+   "posted_comment": {
+    "id": 34755,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-selector-unexpected-token",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-selector-unexpected-token"
+    ]
+   },
+   "fids": [
+    "b63df5451000"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Unexpected token in attribute selector: ‘{ $snippet }’.",
+   "original": "Unexpected token in attribute selector: '{ $snippet }'.",
+   "text": "Unexpected token in attribute selector: ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the snippet with curly ‘…’, as in the source and the locale's typographic convention.",
+   "pontoon_pk": 12706082,
+   "posted_comment": {
+    "id": 34756,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-class-selector-not-identifier",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-class-selector-not-identifier"
+    ]
+   },
+   "fids": [
+    "2e01a0410600"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Expected identifier for class selector but found ‘{ $snippet }’.",
+   "original": "Expected identifier for class selector but found '{ $snippet }'.",
+   "text": "Expected identifier for class selector but found ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the snippet with curly ‘…’, as in the source and the locale's typographic convention.",
+   "pontoon_pk": 12706076,
+   "posted_comment": {
+    "id": 34750,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-declaration-expected",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-declaration-expected"
+    ]
+   },
+   "fids": [
+    "ac85af0fc708"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Expected declaration but found ‘{ $snippet }’.",
+   "original": "Expected declaration but found '{ $snippet }'.",
+   "text": "Expected declaration but found ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the snippet with curly ‘…’, as in the source and the locale's typographic convention.",
+   "pontoon_pk": 12706070,
+   "posted_comment": {
+    "id": 34744,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-media-query-expected-feature-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-media-query-expected-feature-name"
+    ]
+   },
+   "fids": [
+    "26b01a5c6d25"
+   ],
+   "findings": [
+    "Straight single quotes are used around the placeholder where the source and the sibling strings use curly quotes."
+   ],
+   "source": "Expected media feature name but found ‘{ $snippet }’.",
+   "original": "Expected media feature name but found '{ $snippet }'.",
+   "text": "Expected media feature name but found ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the snippet with curly ‘…’, matching the source and neighbouring strings such as css-media-query-unexpected-token.",
+   "pontoon_pk": 12706088,
+   "posted_comment": {
+    "id": 34762,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-namespace-unexpected-token",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-namespace-unexpected-token"
+    ]
+   },
+   "fids": [
+    "8e71a57e01fc"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Unexpected token within @namespace: ‘{ $snippet }’.",
+   "original": "Unexpected token within @namespace: '{ $snippet }'.",
+   "text": "Unexpected token within @namespace: ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the snippet with curly ‘…’, as in the source and the locale's typographic convention.",
+   "pontoon_pk": 12706074,
+   "posted_comment": {
+    "id": 34748,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-class-argument-not-identifier",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-class-argument-not-identifier"
+    ]
+   },
+   "fids": [
+    "f8973350e96f"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.",
+   "original": "Expected identifier for pseudo-class parameter but found '{ $snippet }'.",
+   "text": "Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the snippet with curly ‘…’, as in the source and the locale's typographic convention.",
+   "pontoon_pk": 12706087,
+   "posted_comment": {
+    "id": 34761,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-selector-bad-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-selector-bad-name"
+    ]
+   },
+   "fids": [
+    "13b6a9543983"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.",
+   "original": "Expected identifier for pseudo-class or pseudo-element but found '{ $snippet }'.",
+   "text": "Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight single quotes around the snippet with curly ‘…’, as in the source and the locale's typographic convention.",
+   "pontoon_pk": 12706084,
+   "posted_comment": {
+    "id": 34758,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-selector-end-or-user-action",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-selector-end-or-user-action"
+    ]
+   },
+   "fids": [
+    "fbe51d82203a"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.",
+   "original": "Expected end of selector or a user action pseudo-class after pseudo-element but found '{ $snippet }'.",
+   "text": "Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘…’ to match the source and the locale’s typographic quotes.",
+   "pontoon_pk": 12706085,
+   "posted_comment": {
+    "id": 34759,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-pseudo-selector-unknown",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-pseudo-selector-unknown"
+    ]
+   },
+   "fids": [
+    "ee6d367a008b"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Unknown pseudo-class or pseudo-element ‘{ $snippet }’.",
+   "original": "Unknown pseudo-class or pseudo-element '{ $snippet }'.",
+   "text": "Unknown pseudo-class or pseudo-element ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘…’ to match the source and the locale’s typographic quotes.",
+   "pontoon_pk": 12706086,
+   "posted_comment": {
+    "id": 34760,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-type-selector-not-type",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-type-selector-not-type"
+    ]
+   },
+   "fids": [
+    "5e96fada1d48"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Expected element name or ‘*’ but found ‘{ $snippet }’.",
+   "original": "Expected element name or '*' but found '{ $snippet }'.",
+   "text": "Expected element name or ‘*’ but found ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘…’ to match the source and the locale’s typographic quotes.",
+   "pontoon_pk": 12706077,
+   "posted_comment": {
+    "id": 34751,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-at-rule",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-at-rule"
+    ]
+   },
+   "fids": [
+    "69dc1e615563"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.",
+   "original": "Unrecognised at-rule or error parsing at-rule '{ $snippet }'.",
+   "text": "Unrecognised at-rule or error parsing at-rule ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘…’ to match the source and the locale’s typographic quotes.",
+   "pontoon_pk": 12706073,
+   "posted_comment": {
+    "id": 34747,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-font-face-descriptor",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-font-face-descriptor"
+    ]
+   },
+   "fids": [
+    "2a3b7d909e88"
+   ],
+   "findings": [
+    "This string uses straight single quotes, while its sibling @view-transition string keeps the curly ones."
+   ],
+   "source": "Unknown descriptor ‘{ $snippet }’ in @font-face rule.",
+   "original": "Unknown descriptor '{ $snippet }' in @font-face rule.",
+   "text": "Unknown descriptor ‘{ $snippet }’ in @font-face rule.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘…’ to match the source and the sibling @view-transition string.",
+   "pontoon_pk": 12706075,
+   "posted_comment": {
+    "id": 34749,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-namespace-prefix",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-namespace-prefix"
+    ]
+   },
+   "fids": [
+    "46923f38c5ec"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Unknown namespace prefix ‘{ $snippet }’.",
+   "original": "Unknown namespace prefix '{ $snippet }'.",
+   "text": "Unknown namespace prefix ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘…’ to match the source and the locale’s typographic quotes.",
+   "pontoon_pk": 12706078,
+   "posted_comment": {
+    "id": 34752,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-property",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-property"
+    ]
+   },
+   "fids": [
+    "5701ba7ba28e"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Unknown property ‘{ $snippet }’.",
+   "original": "Unknown property '{ $snippet }'.",
+   "text": "Unknown property ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘…’ to match the source and the locale’s typographic quotes.",
+   "pontoon_pk": 12706071,
+   "posted_comment": {
+    "id": 34745,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-value-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-value-parsing-error"
+    ]
+   },
+   "fids": [
+    "6d23c99adb6e"
+   ],
+   "findings": [
+    "This string uses straight single quotes where the source has curly ones."
+   ],
+   "source": "Error in parsing value for ‘{ $snippet }’.",
+   "original": "Error in parsing value for '{ $snippet }'.",
+   "text": "Error in parsing value for ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight single quotes replaced with curly ‘…’ to match the source and the locale’s typographic quotes.",
+   "pontoon_pk": 12706072,
+   "posted_comment": {
+    "id": 34746,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-circle-negative-radius",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-circle-negative-radius"
+    ]
+   },
+   "fids": [
+    "919456193f11"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of curly quotes around “coords”."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"circle\"> tag has a negative radius.",
+   "original": "The \"coords\" attribute of the <area shape=\"circle\"> tag has a negative radius.",
+   "text": "The “coords” attribute of the <area shape=\"circle\"> tag has a negative radius.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight double quotes around “coords” replaced with curly ones, as in the source; the markup attribute quotes are unchanged.",
+   "pontoon_pk": 12706067,
+   "posted_comment": {
+    "id": 34741,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-circle-wrong-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-circle-wrong-number-of-coords"
+    ]
+   },
+   "fids": [
+    "5164b0e4a826"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of the curly quotes found in the source and in the locale's convention."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"circle\"> tag is not in the “center-x,center-y,radius” format.",
+   "original": "The \"coords\" attribute of the <area shape=\"circle\"> tag is not in the \"center-x,center-y,radius\" format.",
+   "text": "The “coords” attribute of the <area shape=\"circle\"> tag is not in the “center-x,center-y,radius” format.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Straight double quotes around the two quoted terms replaced with curly ones, as in the source; the markup attribute quotes are unchanged.",
+   "pontoon_pk": 12706066,
+   "posted_comment": {
+    "id": 34740,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-poly-odd-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-poly-odd-number-of-coords"
+    ]
+   },
+   "fids": [
+    "094df34b9262"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of the curly quotes found in the source and in the locale's convention."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"poly\"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).",
+   "original": "The \"coords\" attribute of the <area shape=\"poly\"> tag is missing the last \"y\" coordinate (the correct format is \"x1,y1,x2,y2 …\").",
+   "text": "The “coords” attribute of the <area shape=\"poly\"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight double quotes around the quoted words to curly quotes, as in the source. The quotes in the HTML attribute stay straight.",
+   "pontoon_pk": 12706069,
+   "posted_comment": {
+    "id": 34743,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-poly-wrong-number-of-coords",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-poly-wrong-number-of-coords"
+    ]
+   },
+   "fids": [
+    "f6f10be7d2bd"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of the curly quotes found in the source and in the locale's convention."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"poly\"> tag is not in the “x1,y1,x2,y2 …” format.",
+   "original": "The \"coords\" attribute of the <area shape=\"poly\"> tag is not in the \"x1,y1,x2,y2 …\" format.",
+   "text": "The “coords” attribute of the <area shape=\"poly\"> tag is not in the “x1,y1,x2,y2 …” format.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight double quotes around the quoted words to curly quotes, as in the source. The quotes in the HTML attribute stay straight.",
+   "pontoon_pk": 12706068,
+   "posted_comment": {
+    "id": 34742,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "layout-image-map-rect-bounds-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "layout-image-map-rect-bounds-error"
+    ]
+   },
+   "fids": [
+    "6f969ecd8a4d"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of the curly quotes found in the source and in the locale's convention."
+   ],
+   "source": "The “coords” attribute of the <area shape=\"rect\"> tag is not in the “left,top,right,bottom” format.",
+   "original": "The \"coords\" attribute of the <area shape=\"rect\"> tag is not in the \"left,top,right,bottom\" format.",
+   "text": "The “coords” attribute of the <area shape=\"rect\"> tag is not in the “left,top,right,bottom” format.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight double quotes around the quoted words to curly quotes, as in the source. The quotes in the HTML attribute stay straight.",
+   "pontoon_pk": 12706065,
+   "posted_comment": {
+    "id": 34739,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-attribute-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-attribute-parsing-error"
+    ]
+   },
+   "fids": [
+    "34fb69688282"
+   ],
+   "findings": [
+    "The curly single quotes in the source have been replaced with straight ASCII quotes."
+   ],
+   "source": "Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.",
+   "original": "Error in parsing the value '{ $value }' for '{ $attribute }' attribute of <{ $tagName }/>.  Attribute ignored.",
+   "text": "Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight single quotes around the placeholders to curly quotes, as in the source.",
+   "pontoon_pk": 12706089,
+   "posted_comment": {
+    "id": 34763,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-attribute-parsing-error-no-tag",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-attribute-parsing-error-no-tag"
+    ]
+   },
+   "fids": [
+    "27d82fdd3098"
+   ],
+   "findings": [
+    "The curly single quotes in the source have been replaced with straight ASCII quotes."
+   ],
+   "source": "Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.",
+   "original": "Error in parsing the value '{ $value }' for '{ $attribute }' attribute.  Attribute ignored.",
+   "text": "Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight single quotes around the placeholders to curly quotes, as in the source.",
+   "pontoon_pk": 12706090,
+   "posted_comment": {
+    "id": 34764,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "mathml-length-parsing-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "mathml-length-parsing-error"
+    ]
+   },
+   "fids": [
+    "ba5ae2e8c08f"
+   ],
+   "findings": [
+    "The curly single quotes in the source have been replaced with straight ASCII quotes."
+   ],
+   "source": "Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.",
+   "original": "Error in parsing MathML attribute value '{ $value }' as length.  Attribute ignored.",
+   "text": "Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the straight single quotes around the placeholder to curly quotes, as in the source.",
+   "pontoon_pk": 12706091,
+   "posted_comment": {
+    "id": 34765,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "recommended-theme-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "recommended-theme-1"
+    ]
+   },
+   "fids": [
+    "3ea53bc98dbc"
+   ],
+   "findings": [
+    "Product name \"Firefox Color\" was spelling-adapted to \"Firefox Colour\", against the explicit developer comment."
+   ],
+   "source": "Feeling creative? <a data-l10n-name=\"link\">Build your own theme with Firefox Color.</a>",
+   "original": "Feeling creative? <a data-l10n-name=\"link\">Build your own theme with Firefox Colour.</a>",
+   "text": "Feeling creative? <a data-l10n-name=\"link\">Build your own theme with Firefox Color.</a>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Firefox Color is a Mozilla product name, so it keeps its US spelling. The developer comment says the name must not be translated.",
+   "pontoon_pk": 6426277,
+   "posted_comment": {
+    "id": 34766,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

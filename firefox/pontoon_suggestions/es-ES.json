@@ -173,6 +173,1309 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/backupSettings.ftl",
+   "string_id": "backup-service-error-corrupt-file",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/backupSettings.ftl",
+    "key": [
+     "backup-service-error-corrupt-file"
+    ]
+   },
+   "fids": [
+    "5b89303c2c36"
+   ],
+   "findings": [
+    "backup — \"respaldo\" (backup-service-error-corrupt-file) vs \"copia de seguridad\" (rest of backupSettings.ftl)."
+   ],
+   "source": "heading: This file isn’t working\nmessage: There was a problem with your backup file. Choose a different file and try again.",
+   "original": "Este archivo no funciona",
+   "text": "Este archivo no funciona",
+   "full_original": ".heading = Este archivo no funciona\n.message = Hubo un problema con su archivo de respaldo. Elija un archivo diferente y vuelva a intentarlo.",
+   "full_text": ".heading = Este archivo no funciona\n.message = Hubo un problema con su archivo de copia de seguridad. Elija un archivo diferente y vuelva a intentarlo.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Backup\" is translated as \"copia de seguridad\" in the rest of backupSettings.ftl; replaced \"respaldo\" to match.",
+   "pontoon_pk": 12706125,
+   "posted_comment": {
+    "id": 34800,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "desktop-to-mobile-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "desktop-to-mobile-subtitle"
+    ]
+   },
+   "fids": [
+    "2050065b3983"
+   ],
+   "findings": [
+    "`desktop-to-mobile-subtitle` quotes “Sincronizar con móvil” but the string it names, `sync-to-mobile-button-label`, reads “Sincronización con el móvil”"
+   ],
+   "source": "Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.",
+   "original": "Escanee el código QR para descargar { -brand-product-name } para dispositivos móviles. Una vez instalado, seleccione “Sincronizar con móvil” para acceder a las contraseñas, marcadores y más sobre la marcha.",
+   "text": "Escanee el código QR para descargar { -brand-product-name } para dispositivos móviles. Una vez instalado, seleccione “Sincronización con el móvil” para acceder a las contraseñas, marcadores y más sobre la marcha.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted label should match the actual button text (sync-to-mobile-button-label), which reads “Sincronización con el móvil”.",
+   "pontoon_pk": 12706126,
+   "posted_comment": {
+    "id": 34801,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "backup-multi-profile-warning-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "backup-multi-profile-warning-message"
+    ]
+   },
+   "fids": [
+    "74bae6d9c8c3"
+   ],
+   "findings": [
+    "`backup-multi-profile-warning-message` quotes “Hacer copia de seguridad ahora” but the string it names, `settings-data-backup-trigger-button`, reads “Hacer ahora copia de seguridad”"
+   ],
+   "source": "message: To make sure this change is included in your backups, open each profile and choose “Backup now” in Settings.",
+   "original": "Para garantizar que este cambio sea incluido en sus copias de seguridad, abra cada perfil y seleccione “Hacer copia de seguridad ahora” en Ajustes.",
+   "text": "Para garantizar que este cambio sea incluido en sus copias de seguridad, abra cada perfil y seleccione “Hacer ahora copia de seguridad” en Ajustes.",
+   "full_original": ".message = Para garantizar que este cambio sea incluido en sus copias de seguridad, abra cada perfil y seleccione “Hacer copia de seguridad ahora” en Ajustes.",
+   "full_text": ".message = Para garantizar que este cambio sea incluido en sus copias de seguridad, abra cada perfil y seleccione “Hacer ahora copia de seguridad” en Ajustes.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted label should match the actual button text (settings-data-backup-trigger-button), which reads “Hacer ahora copia de seguridad”.",
+   "pontoon_pk": 12706128,
+   "posted_comment": {
+    "id": 34803,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "containers-new-tab-check2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "containers-new-tab-check2"
+    ]
+   },
+   "fids": [
+    "355e0a58c322"
+   ],
+   "findings": [
+    "Label uses informal \"Selecciona\" while the description in the same string uses formal address."
+   ],
+   "source": "accesskey: S\ndescription: This will open the containers menu every time you press the open new tab button.\nlabel: Select a container for each new tab",
+   "original": "S",
+   "text": "S",
+   "full_original": ".accesskey = S\n.description = Esto abrirá el menú de contenedores cada vez que presione el botón de abrir nueva pestaña.\n.label = Selecciona un contenedor para cada pestaña nueva",
+   "full_text": ".accesskey = S\n.description = Esto abrirá el menú de contenedores cada vez que presione el botón de abrir nueva pestaña.\n.label = Seleccione un contenedor para cada pestaña nueva",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The label used informal \"Selecciona\" while the description of the same string uses formal \"presione\"; changed to \"Seleccione\" for consistency.",
+   "pontoon_pk": 12706127,
+   "posted_comment": {
+    "id": 34802,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/siteProtections.ftl",
+   "string_id": "tracking-protection-icon-active",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/siteProtections.ftl",
+    "key": [
+     "tracking-protection-icon-active"
+    ]
+   },
+   "fids": [
+    "67cd16187b43"
+   ],
+   "findings": [
+    "\"entre sitios\" vs \"sitios cruzados\" (tracking-protection-icon-active and prefs). Unify to entre sitios."
+   ],
+   "source": "Blocking social media trackers, cross-site tracking cookies, and fingerprinters.",
+   "original": "Bloquear rastreadores de redes sociales, cookies de rastreo de sitios cruzados y detectores de huellas digitales.",
+   "text": "Bloquear rastreadores de redes sociales, cookies de rastreo entre sitios y detectores de huellas digitales.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Cross-site\" is rendered \"entre sitios\" elsewhere (e.g. preferences); replaced \"de sitios cruzados\" to match.",
+   "pontoon_pk": 12706129,
+   "posted_comment": {
+    "id": 34804,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "un-refresh-page-explanation",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "un-refresh-page-explanation"
+    ]
+   },
+   "fids": [
+    "dcd6889a6c15"
+   ],
+   "findings": [
+    "\"Refresh\" rendered as \"reparación\" (repair), which doesn't match the \"Restaurar\" button on the same page."
+   ],
+   "source": "If you’re having problems with { $BrandShortName }, a refresh can help.\n\nThis will restore the default settings and remove add-ons. Start fresh for optimal performance.",
+   "original": "Si tiene problemas con { $BrandShortName }, una reparación puede ayudar.\n\nEsto va a restaurar la configuración predeterminada y eliminará los complementos. Comience de nuevo para un rendimiento óptimo.",
+   "text": "Si tiene problemas con { $BrandShortName }, una restauración puede ayudar.\n\nEsto va a restaurar la configuración predeterminada y eliminará los complementos. Comience de nuevo para un rendimiento óptimo.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The refresh feature is called \"Restaurar\" on the button of this page; changed \"reparación\" to \"restauración\" to match.",
+   "pontoon_pk": 12706134,
+   "posted_comment": {
+    "id": 34809,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "un-refresh-page-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "un-refresh-page-title"
+    ]
+   },
+   "fids": [
+    "822bb9839832"
+   ],
+   "findings": [
+    "Title uses the calque \"Refrescar\" while the button on the same page says \"Restaurar\"."
+   ],
+   "source": "Refresh { $BrandShortName } Instead?",
+   "original": "¿Refrescar { $BrandShortName } en su lugar?",
+   "text": "¿Restaurar { $BrandShortName } en su lugar?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The action button on this page says \"Restaurar\"; changed the title's \"Refrescar\" to match.",
+   "pontoon_pk": 12706133,
+   "posted_comment": {
+    "id": 34808,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "warn-min-supported-cpu-msg",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "warn-min-supported-cpu-msg"
+    ]
+   },
+   "fids": [
+    "09be2b8e0726"
+   ],
+   "findings": [
+    "Button referred to as \"OK\" instead of the localized \"Aceptar\"."
+   ],
+   "source": "Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires a processor with { $MinSupportedCPU } support. Please click the OK button for additional information.",
+   "original": "Lo sentimos, { $BrandShortName } no se puede instalar. Esta versión de { $BrandShortName } requiere un procesador compatible con { $MinSupportedCPU }. Pulse el botón OK para más información.",
+   "text": "Lo sentimos, { $BrandShortName } no se puede instalar. Esta versión de { $BrandShortName } requiere un procesador compatible con { $MinSupportedCPU }. Pulse el botón Aceptar para más información.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Windows dialog button is labelled \"Aceptar\" in Spanish, so the text now says \"Pulse el botón Aceptar\" instead of \"OK\".",
+   "pontoon_pk": 12706131,
+   "posted_comment": {
+    "id": 34806,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "warn-min-supported-osver-cpu-msg",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "warn-min-supported-osver-cpu-msg"
+    ]
+   },
+   "fids": [
+    "9eaf1fa8b58a"
+   ],
+   "findings": [
+    "Button referred to as \"OK\" instead of the localized \"Aceptar\"."
+   ],
+   "source": "Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer and a processor with { $MinSupportedCPU } support. Please click the OK button for additional information.",
+   "original": "Lo sentimos, { $BrandShortName } no se puede instalar. Esta versión de { $BrandShortName } requiere { $MinSupportedVer } o superior y un procesador compatible con { $MinSupportedCPU }. Pulse el botón OK para más información.",
+   "text": "Lo sentimos, { $BrandShortName } no se puede instalar. Esta versión de { $BrandShortName } requiere { $MinSupportedVer } o superior y un procesador compatible con { $MinSupportedCPU }. Pulse el botón Aceptar para más información.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Windows dialog button is labelled \"Aceptar\" in Spanish, so the text now says \"Pulse el botón Aceptar\" instead of \"OK\".",
+   "pontoon_pk": 12706132,
+   "posted_comment": {
+    "id": 34807,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/custom.ftl",
+   "string_id": "warn-min-supported-osver-msg",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.ftl",
+    "key": [
+     "warn-min-supported-osver-msg"
+    ]
+   },
+   "fids": [
+    "9641318b1c62"
+   ],
+   "findings": [
+    "Button referred to as \"OK\" instead of the localized \"Aceptar\"."
+   ],
+   "source": "Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer. Please click the OK button for additional information.",
+   "original": "Lo sentimos, { $BrandShortName } no se puede instalar. Esta versión de { $BrandShortName } requiere { $MinSupportedVer } o superior. Pulse el botón OK para más información.",
+   "text": "Lo sentimos, { $BrandShortName } no se puede instalar. Esta versión de { $BrandShortName } requiere { $MinSupportedVer } o superior. Pulse el botón Aceptar para más información.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Windows dialog button is labelled \"Aceptar\" in Spanish, and other installer strings already say \"Pulse Aceptar\". \"OK\" is changed to \"Aceptar\".",
+   "pontoon_pk": 12706130,
+   "posted_comment": {
+    "id": 34805,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-animation-name"
+    ]
+   },
+   "fids": [
+    "2273b89c9193"
+   ],
+   "findings": [
+    "A double space and a hyphen are used where the source and the locale convention use a spaced em dash."
+   ],
+   "source": "{ $name } — CSS Animation",
+   "original": "{ $name }  - Animación CSS",
+   "text": "{ $name } — Animación CSS",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The double space and hyphen are replaced with a single-spaced em dash, matching the source and the dash style used across es-ES.",
+   "pontoon_pk": 12706135,
+   "posted_comment": {
+    "id": 34810,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-css-transition-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-css-transition-name"
+    ]
+   },
+   "fids": [
+    "e49062d764e7"
+   ],
+   "findings": [
+    "A double space and a hyphen are used where the source and the locale convention use a spaced em dash."
+   ],
+   "source": "{ $name } — CSS Transition",
+   "original": "{ $name }  - Transición CSS",
+   "text": "{ $name } — Transición CSS",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The double space and hyphen are replaced with a single-spaced em dash, matching the source and the dash style used across es-ES.",
+   "pontoon_pk": 12706136,
+   "posted_comment": {
+    "id": 34811,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/animation-inspector.ftl",
+   "string_id": "animation-inspector-script-animation-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/animation-inspector.ftl",
+    "key": [
+     "animation-inspector-script-animation-name"
+    ]
+   },
+   "fids": [
+    "251ed09f2822"
+   ],
+   "findings": [
+    "A hyphen is used where the source and the locale convention use an em dash."
+   ],
+   "source": "{ $name } — Script Animation",
+   "original": "{ $name } - Animación de script",
+   "text": "{ $name } — Animación de script",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The hyphen is replaced with an em dash, matching the source and the dash style used across es-ES.",
+   "pontoon_pk": 12706137,
+   "posted_comment": {
+    "id": 34812,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/application.ftl",
+   "string_id": "manifest-view-header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/application.ftl",
+    "key": [
+     "manifest-view-header"
+    ]
+   },
+   "fids": [
+    "85c02a68644c"
+   ],
+   "findings": [
+    "manifest — \"Manifesto\" (manifest-view-header, manifest-loading, etc.) vs \"Manifiesto\" (manifest-empty-intro2) → Manifiesto."
+   ],
+   "source": "App Manifest",
+   "original": "Manifesto de la aplicación",
+   "text": "Manifiesto de la aplicación",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Manifesto\" is not Spanish; the correct word is \"Manifiesto\", which other manifest strings such as manifest-empty-intro2 already use.",
+   "pontoon_pk": 12706138,
+   "posted_comment": {
+    "id": 34813,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/inspector.ftl",
+   "string_id": "markup-context-menu-copy-attribute-value",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.ftl",
+    "key": [
+     "markup-context-menu-copy-attribute-value"
+    ]
+   },
+   "fids": [
+    "39e610d1dd1d"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "accesskey: V\nlabel: Copy Attribute Value “{ $value }”",
+   "original": "v",
+   "text": "v",
+   "full_original": ".accesskey = v\n.label = Copiar valor del atributo \"{ $value }\"",
+   "full_text": ".accesskey = v\n.label = Copiar valor del atributo “{ $value }”",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The straight double quotes around the value are replaced with curly quotes (“ ”), matching the source and the usual es-ES quote style.",
+   "pontoon_pk": 12706139,
+   "posted_comment": {
+    "id": 34814,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "devtools/client/inspector.ftl",
+   "string_id": "markup-context-menu-edit-attribute",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.ftl",
+    "key": [
+     "markup-context-menu-edit-attribute"
+    ]
+   },
+   "fids": [
+    "760f7472bb68"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "accesskey: E\nlabel: Edit Attribute “{ $name }”",
+   "original": "E",
+   "text": "E",
+   "full_original": ".accesskey = E\n.label = Editar atributo \"{ $name }\"",
+   "full_text": ".accesskey = E\n.label = Editar atributo “{ $name }”",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The straight double quotes around the name are replaced with curly quotes (“ ”), matching the source and the usual es-ES quote style.",
+   "pontoon_pk": 12706140,
+   "posted_comment": {
+    "id": 34815,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/netmonitor.ftl",
+   "string_id": "network-request-list-set-override",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/netmonitor.ftl",
+    "key": [
+     "network-request-list-set-override"
+    ]
+   },
+   "fids": [
+    "0435c15cb7fb"
+   ],
+   "findings": [
+    "“Network Override” is translated as “anulación de red” here but as “sustitución de red” in the paired Remove item of the same menu."
+   ],
+   "source": "accesskey: O\nlabel: Set Network Override",
+   "original": "E",
+   "text": "E",
+   "full_original": ".accesskey = E\n.label = Establecer anulación de red",
+   "full_text": ".accesskey = E\n.label = Establecer sustitución de red",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“Network Override” is translated as “sustitución de red” in the paired Remove item of the same menu; “anulación” suggests cancellation. Changed it to match.",
+   "pontoon_pk": 12706141,
+   "posted_comment": {
+    "id": 34816,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/toolbox.ftl",
+   "string_id": "toolbox-meatball-menu-dock-bottom-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/toolbox.ftl",
+    "key": [
+     "toolbox-meatball-menu-dock-bottom-label"
+    ]
+   },
+   "fids": [
+    "0ae94601b746"
+   ],
+   "findings": [
+    "Dock — \"Fijar\" (toolbox-meatball-menu-dock-bottom-label) vs \"Anclar\" (left/right)."
+   ],
+   "source": "Dock to Bottom",
+   "original": "Fijar en la parte inferior",
+   "text": "Anclar en la parte inferior",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Dock to Left/Right items in the same menu use “Anclar”; changed “Fijar” to match.",
+   "pontoon_pk": 12706142,
+   "posted_comment": {
+    "id": 34817,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-directive-without-values",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-directive-without-values"
+    ]
+   },
+   "fids": [
+    "d21dd95475ce"
+   ],
+   "findings": [
+    "The closing quote uses the opening single-quote character."
+   ],
+   "source": "Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.",
+   "original": "Content-Security-Policy: Se ignora ‘{ $directive }‘ porque no contiene parámetros.",
+   "text": "Content-Security-Policy: Se ignora ‘{ $directive }’ porque no contiene parámetros.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The closing quote after the directive was an opening quote (‘); changed it to ’ as in the source.",
+   "pontoon_pk": 12706144,
+   "posted_comment": {
+    "id": 34819,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-source-with-strict-dynamic",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-source-with-strict-dynamic"
+    ]
+   },
+   "fids": [
+    "56833765b920"
+   ],
+   "findings": [
+    "The colon separating the directive from the reason is missing."
+   ],
+   "source": "Content-Security-Policy: Ignoring “{ $source }” within { $directive }: ‘strict-dynamic’ specified",
+   "original": "Content-Security-Policy: Ignorando “{ $source }” dentro de { $directive } se ha especificado ‘strict-dynamic’",
+   "text": "Content-Security-Policy: Ignorando “{ $source }” dentro de { $directive }: se ha especificado ‘strict-dynamic’",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Restored the colon after the directive, as in the source.",
+   "pontoon_pk": 12706146,
+   "posted_comment": {
+    "id": 34821,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-strict-dynamic",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-strict-dynamic"
+    ]
+   },
+   "fids": [
+    "2e38fbd62225"
+   ],
+   "findings": [
+    "Straight double quotes are used where the source and the locale convention use curly quotes."
+   ],
+   "source": "Content-Security-Policy: Ignoring source “{ $source }” (Only supported within script-src).",
+   "original": "Content-Security-Policy: Ignorando fuente \"{ $source }\" (solo se admite dentro de script-src).",
+   "text": "Content-Security-Policy: Ignorando fuente “{ $source }” (solo se admite dentro de script-src).",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight quotes around the source name with curly quotes, as in the en-US string.",
+   "pontoon_pk": 12706147,
+   "posted_comment": {
+    "id": 34822,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-report-only-without-reporting",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-report-only-without-reporting"
+    ]
+   },
+   "fids": [
+    "28246bc3e256"
+   ],
+   "findings": [
+    "A stray space breaks the directive name \"report-to\"."
+   ],
+   "source": "Content-Security-Policy: This site ({ $origin }) has a Report-Only policy without a report-uri directive nor a report-to directive. CSP will not block and cannot report violations of this policy.",
+   "original": "Content-Security-Policy: Este sitio ({ $origin }) tiene una política de solo informar sin una directiva de report-uri ni una directiva de report -to. CSP no bloqueará ni podrá informar las violaciones de esta política.",
+   "text": "Content-Security-Policy: Este sitio ({ $origin }) tiene una política de solo informar sin una directiva de report-uri ni una directiva de report-to. CSP no bloqueará ni podrá informar las violaciones de esta política.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the stray space in the directive name report-to.",
+   "pontoon_pk": 12706143,
+   "posted_comment": {
+    "id": 34818,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-strict-dynamic-without-hash-or-nonce",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-strict-dynamic-without-hash-or-nonce"
+    ]
+   },
+   "fids": [
+    "11e9a967c64f",
+    "22c44b3bd974"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of curly quotes.",
+    "Straight double quotes surround the keyword instead of typographic quotes."
+   ],
+   "source": "Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading",
+   "original": "Content-Security-Policy: La palabra clave \"strict-dynamic\" dentro de \"{ $directive }\" sin nonce o hash válidos puede bloquear la carga de todos los scripts",
+   "text": "Content-Security-Policy: La palabra clave ‘strict-dynamic’ dentro de “{ $directive }” sin nonce o hash válidos puede bloquear la carga de todos los scripts",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight quotes with the source's typographic ones: ‘ ’ around strict-dynamic and “ ” around the directive.",
+   "pontoon_pk": 12706145,
+   "posted_comment": {
+    "id": 34820,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-bad-start-tag-in-noscript-in-head",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-bad-start-tag-in-noscript-in-head"
+    ]
+   },
+   "fids": [
+    "e08a6429346b"
+   ],
+   "findings": [
+    "Straight double quotes are used instead of the locale's curly ones."
+   ],
+   "source": "Bad start tag “{ $name }” in “noscript” in “head”.",
+   "original": "Etiqueta de inicio incorrecta \"{ $name }\" en \"noscript\" en \"head\".",
+   "text": "Etiqueta de inicio incorrecta “{ $name }” en “noscript” en “head”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight double quotes with curly ones, as in the en-US string.",
+   "pontoon_pk": 12706149,
+   "posted_comment": {
+    "id": 34824,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-end-tag-seen-with-select-open",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-end-tag-seen-with-select-open"
+    ]
+   },
+   "fids": [
+    "8c9882a9504a"
+   ],
+   "findings": [
+    "The closing quote mark is an opening quote mark."
+   ],
+   "source": "“{ $name }” end tag with “select” open.",
+   "original": "Etiqueta de cierre “{ $name }” con “select“ abierto.",
+   "text": "Etiqueta de cierre “{ $name }” con “select” abierto.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quote after “select” used an opening mark (“) instead of a closing one (”).",
+   "pontoon_pk": 12706150,
+   "posted_comment": {
+    "id": 34825,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-start-tag-with-select-open",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-start-tag-with-select-open"
+    ]
+   },
+   "fids": [
+    "3385087fae09"
+   ],
+   "findings": [
+    "The closing quote mark is an opening quote mark."
+   ],
+   "source": "“{ $name }” start tag with “select” open.",
+   "original": "Etiqueta de inicio “{ $name }” con “select“ abierto.",
+   "text": "Etiqueta de inicio “{ $name }” con “select” abierto.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quote after “select” used an opening mark (“) instead of a closing one (”).",
+   "pontoon_pk": 12706148,
+   "posted_comment": {
+    "id": 34823,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-property-inherits-invalid",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-property-inherits-invalid"
+    ]
+   },
+   "fids": [
+    "55296665c93a"
+   ],
+   "findings": [
+    "The technical term 'inherits' is translated as 'herencia' despite the do-not-translate comment."
+   ],
+   "source": "@property inherits descriptor ‘{ $snippet }’ does not match specified syntax.",
+   "original": "El descriptor de herencia ‘{ $snippet }’ de @property no coincide con la sintaxis especificada.",
+   "text": "El descriptor inherits ‘{ $snippet }’ de @property no coincide con la sintaxis especificada.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The developer comment says “inherits” is a technical term that must not be translated, so the English term replaces “de herencia”.",
+   "pontoon_pk": 12706153,
+   "posted_comment": {
+    "id": 34828,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-property-inherits-missing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-property-inherits-missing"
+    ]
+   },
+   "fids": [
+    "9d6cbbea7108"
+   ],
+   "findings": [
+    "The technical term 'inherits' is translated as 'herencia' despite the do-not-translate comment."
+   ],
+   "source": "@property inherits descriptor is missing.",
+   "original": "Falta el descriptor de herencia de @property.",
+   "text": "Falta el descriptor inherits de @property.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The developer comment says “inherits” is a technical term that must not be translated, so the English term replaces “de herencia”.",
+   "pontoon_pk": 12706152,
+   "posted_comment": {
+    "id": 34827,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-unknown-font-face-descriptor",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-unknown-font-face-descriptor"
+    ]
+   },
+   "fids": [
+    "57be87bf8a91"
+   ],
+   "findings": [
+    "There is a double space in the visible text after \"desconocido\"."
+   ],
+   "source": "Unknown descriptor ‘{ $snippet }’ in @font-face rule.",
+   "original": "Descriptor desconocido  '{ $snippet }' en la regla @font-face.",
+   "text": "Descriptor desconocido '{ $snippet }' en la regla @font-face.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed a double space after “desconocido”.",
+   "pontoon_pk": 12706151,
+   "posted_comment": {
+    "id": 34826,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/certviewer.ftl",
+   "string_id": "certificate-viewer-subject-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/certviewer.ftl",
+    "key": [
+     "certificate-viewer-subject-name"
+    ]
+   },
+   "fids": [
+    "99a2e4fcaa2a"
+   ],
+   "findings": [
+    "Subject (cert) — \"asunto\" (certificate-viewer-subject-name/-key-id) vs \"sujeto\" (-subject-alt-names)."
+   ],
+   "source": "Subject Name",
+   "original": "Nombre del asunto",
+   "text": "Nombre del sujeto",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The certificate “Subject” is translated as “sujeto” in the subject alternative names string but as “asunto” here. “Asunto” means an email subject, so this edit uses “sujeto”.",
+   "pontoon_pk": 12706154,
+   "posted_comment": {
+    "id": 34829,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/createProfileWizard.ftl",
+   "string_id": "create-profile-name-invalid-character",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/createProfileWizard.ftl",
+    "key": [
+     "create-profile-name-invalid-character"
+    ]
+   },
+   "fids": [
+    "9e42cbb6ef8f"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "The character “{ $character }” is not allowed in profile names. Please choose a different name.",
+   "original": "El carácter \"{ $character }\" no está permitido en los nombres de perfil. Escoja otro nombre.",
+   "text": "El carácter “{ $character }” no está permitido en los nombres de perfil. Escoja otro nombre.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight double quotes with curly ones (“ ”), which is what the source and most of the es-ES tree use.",
+   "pontoon_pk": 12706155,
+   "posted_comment": {
+    "id": 34830,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-delete-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-delete-message"
+    ]
+   },
+   "fids": [
+    "7f3b4123343d"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "Deleting a profile will remove the profile from the list of available profiles and cannot be undone.\nYou may also choose to delete the profile data files, including your settings, certificates and other user-related data. This option will delete the folder “{ $path }” and cannot be undone.\nWould you like to delete the profile data files?",
+   "original": "Eliminar un perfil suprimirá el perfil de la lista de perfiles disponibles y no se puede deshacer.\nPuede elegir además eliminar los archivos de datos del perfil, incluyendo su configuración, certificados y otros datos relativos al usuario. Esta opción eliminará la carpeta \"{ $path }\" y no se puede deshacer.\n¿Desea eliminar los archivos de datos del perfil?",
+   "text": "Eliminar un perfil suprimirá el perfil de la lista de perfiles disponibles y no se puede deshacer.\nPuede elegir además eliminar los archivos de datos del perfil, incluyendo su configuración, certificados y otros datos relativos al usuario. Esta opción eliminará la carpeta “{ $path }” y no se puede deshacer.\n¿Desea eliminar los archivos de datos del perfil?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight double quotes around the path with curly ones (“ ”), which is what the source and most of the es-ES tree use.",
+   "pontoon_pk": 12706159,
+   "posted_comment": {
+    "id": 34834,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-invalid-name-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-invalid-name-message"
+    ]
+   },
+   "fids": [
+    "0076d5c3f3a2"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "The profile name “{ $name }” is not allowed.",
+   "original": "El nombre de perfil \"{ $name }\" no está permitido.",
+   "text": "El nombre de perfil “{ $name }” no está permitido.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight double quotes with curly ones (“ ”), which is what the source and most of the es-ES tree use.",
+   "pontoon_pk": 12706158,
+   "posted_comment": {
+    "id": 34833,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-list-item",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-list-item"
+    ]
+   },
+   "fids": [
+    "d2de2c3f3c20"
+   ],
+   "findings": [
+    "Hyphen used as separator instead of the em dash used in the source and the locale's convention."
+   ],
+   "source": "tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’",
+   "original": "Perfil: '{ $name }' - Ruta: '{ $path }'",
+   "text": "Perfil: '{ $name }' — Ruta: '{ $path }'",
+   "full_original": ".tooltiptext = Perfil: '{ $name }' - Ruta: '{ $path }'",
+   "full_text": ".tooltiptext = Perfil: '{ $name }' — Ruta: '{ $path }'",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the hyphen separator with the em dash used in the source.",
+   "pontoon_pk": 12706156,
+   "posted_comment": {
+    "id": 34831,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/global/profileSelection.ftl",
+   "string_id": "profile-selection-rename-prompt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileSelection.ftl",
+    "key": [
+     "profile-selection-rename-prompt"
+    ]
+   },
+   "fids": [
+    "82351ef6eaf3"
+   ],
+   "findings": [
+    "Straight double quotes used instead of the locale's curly double quotes."
+   ],
+   "source": "Rename the profile “{ $name }” to:",
+   "original": "Renombrar el perfil \"{ $name }\" a:",
+   "text": "Renombrar el perfil “{ $name }” a:",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the straight double quotes around the profile name with curly quotes, matching the source and the curly-quote usage common across es-ES.",
+   "pontoon_pk": 12706157,
+   "posted_comment": {
+    "id": 34832,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-proxy-resolve-failure",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-proxy-resolve-failure"
+    ]
+   },
+   "fids": [
+    "ba951bbac6f5"
+   ],
+   "findings": [
+    "There are two spaces between \"vuelva\" and \"a\" in the text users see."
+   ],
+   "source": "The proxy server you have configured could not be found. Please check your proxy settings and try again.",
+   "original": "No se pudo encontrar el servidor proxy configurado. Compruebe la configuración del proxy y vuelva  a intentarlo.",
+   "text": "No se pudo encontrar el servidor proxy configurado. Compruebe la configuración del proxy y vuelva a intentarlo.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed a doubled space between \"vuelva\" and \"a\".",
+   "pontoon_pk": 12706160,
+   "posted_comment": {
+    "id": 34835,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/passwordmgr/passwordmgr.ftl",
+   "string_id": "primary-password-prompt-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/passwordmgr/passwordmgr.ftl",
+    "key": [
+     "primary-password-prompt-message"
+    ]
+   },
+   "fids": [
+    "f2f027681f72"
+   ],
+   "findings": [
+    "Primary Password — contraseña maestra (in failed-pp-change, incorrect-pp, primary-password-, remove-primary-password, primary-password-prompt-message) vs contraseña principal (settings-pp-erased-ok, settings-pp-not-wanted). Unify to contraseña principal."
+   ],
+   "source": "Please enter your Primary Password.",
+   "original": "Introduzca su contraseña maestra.",
+   "text": "Introduzca su contraseña principal.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Contraseña maestra\" reflects the old \"Master Password\" name; other strings (e.g. settings-pp-erased-ok, settings-pp-not-wanted) use \"contraseña principal\" for Primary Password.",
+   "pontoon_pk": 12706161,
+   "posted_comment": {
+    "id": 34836,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/preferences/preferences.ftl",
+   "string_id": "failed-pp-change",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/preferences/preferences.ftl",
+    "key": [
+     "failed-pp-change"
+    ]
+   },
+   "fids": [
+    "6550b63b5c31"
+   ],
+   "findings": [
+    "Primary Password — contraseña maestra (in failed-pp-change, incorrect-pp, primary-password-, remove-primary-password, primary-password-prompt-message) vs contraseña principal (settings-pp-erased-ok, settings-pp-not-wanted). Unify to contraseña principal."
+   ],
+   "source": "Unable to change Primary Password.",
+   "original": "No se pudo cambiar la contraseña maestra.",
+   "text": "No se pudo cambiar la contraseña principal.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Contraseña maestra\" reflects the old \"Master Password\" name; other strings (e.g. settings-pp-erased-ok, settings-pp-not-wanted) use \"contraseña principal\" for Primary Password.",
+   "pontoon_pk": 12706162,
+   "posted_comment": {
+    "id": 34837,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/preferences/preferences.ftl",
+   "string_id": "incorrect-pp",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/preferences/preferences.ftl",
+    "key": [
+     "incorrect-pp"
+    ]
+   },
+   "fids": [
+    "4bfe55122686"
+   ],
+   "findings": [
+    "Primary Password — contraseña maestra (in failed-pp-change, incorrect-pp, primary-password-, remove-primary-password, primary-password-prompt-message) vs contraseña principal (settings-pp-erased-ok, settings-pp-not-wanted). Unify to contraseña principal."
+   ],
+   "source": "You did not enter the correct current Primary Password. Please try again.",
+   "original": "No ha introducido la contraseña maestra actual correctamente. Vuelva a intentarlo.",
+   "text": "No ha introducido la contraseña principal actual correctamente. Vuelva a intentarlo.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Contraseña maestra\" reflects the old \"Master Password\" name; other strings (e.g. settings-pp-erased-ok, settings-pp-not-wanted) use \"contraseña principal\" for Primary Password.",
+   "pontoon_pk": 12706163,
+   "posted_comment": {
+    "id": 34838,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

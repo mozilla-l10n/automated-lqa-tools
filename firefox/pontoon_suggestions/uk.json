@@ -555,6 +555,1911 @@
    "pontoon_url": "https://pontoon.mozilla.org/uk/firefox/toolkit/toolkit/global/dialog.ftl/?string=344945",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "browser/browser/aboutNetError.ftl",
+   "string_id": "browser-neterror-short-desc-unknown-protocol-found",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/aboutNetError.ftl",
+    "key": [
+     "browser-neterror-short-desc-unknown-protocol-found"
+    ]
+   },
+   "fids": [
+    "cf86407a6f86"
+   ],
+   "findings": [
+    "There is an extra comma before \"або\" where it joins two predicates of the same clause."
+   ],
+   "source": "{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.",
+   "original": "{ -brand-short-name } не знає, як відкрити цю адресу, оскільки один із вказаних протоколів ({ $protocols }) не пов'язаний із жодною програмою, або не дозволений в цьому контексті.",
+   "text": "{ -brand-short-name } не знає, як відкрити цю адресу, оскільки один із вказаних протоколів ({ $protocols }) не пов'язаний із жодною програмою або не дозволений в цьому контексті.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the comma before 'або': it joins two predicates of the same clause, so no comma is needed.",
+   "pontoon_pk": 12707185,
+   "posted_comment": {
+    "id": 35692,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/menubar.ftl",
+   "string_id": "menu-edit-bidi-switch-text-direction",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/menubar.ftl",
+    "key": [
+     "menu-edit-bidi-switch-text-direction"
+    ]
+   },
+   "fids": [
+    "9e76005d477a"
+   ],
+   "findings": [
+    "“Switch Text Direction” is rendered identically to “Switch Page Direction”."
+   ],
+   "source": "accesskey: w\nlabel: Switch Text Direction",
+   "original": "к",
+   "text": "к",
+   "full_original": ".accesskey = к\n.label = Перемкнути напрям тексту на сторінці",
+   "full_text": ".accesskey = к\n.label = Перемкнути напрям тексту",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed 'на сторінці': the source is just 'Switch Text Direction', and the extra words make this look like the separate 'Switch Page Direction' command.",
+   "pontoon_pk": 12707186,
+   "posted_comment": {
+    "id": 35693,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "multi-cta-fox-doodle-msix-privacy-focused-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "multi-cta-fox-doodle-msix-privacy-focused-subtitle"
+    ]
+   },
+   "fids": [
+    "827c019ac8ff"
+   ],
+   "findings": [
+    "Wrong case after \"закріпіть на\": accusative instead of locative."
+   ],
+   "source": "Keep your favorite privacy-focused browser just one click away. Set { -brand-short-name } as your default browser for opening links and pin it to your taskbar and Start menu.",
+   "original": "Тримайте улюблений, орієнтований на приватність браузер на відстані одного натискання. Встановіть { -brand-short-name } типовим браузером для відкриття посилань і закріпіть його на панель завдань і в меню Пуск.",
+   "text": "Тримайте улюблений, орієнтований на приватність браузер на відстані одного натискання. Встановіть { -brand-short-name } типовим браузером для відкриття посилань і закріпіть його на панелі завдань і в меню Пуск.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Закріпіть його на панель завдань' uses the wrong case; changed it to the locative 'на панелі завдань', which is the form used elsewhere in this file.",
+   "pontoon_pk": 12707188,
+   "posted_comment": {
+    "id": 35695,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "multi-cta-fox-doodle-privacy-focused-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "multi-cta-fox-doodle-privacy-focused-subtitle"
+    ]
+   },
+   "fids": [
+    "a1ecda68dead"
+   ],
+   "findings": [
+    "Wrong case after \"закріпіть на\": accusative instead of locative."
+   ],
+   "source": "{$sel_1 ->} [macos] Keep your favorite privacy-focused browser just one click away. Set { -brand-short-name } as your default browser for opening links and keep it in your Dock. [other] Keep your favorite privacy-focused browser just one click away. Set { -brand-short-name } as your default browser for opening links and pin it to your taskbar.",
+   "original": "Тримайте улюблений, орієнтований на приватність браузер на відстані одного натискання. Встановіть { -brand-short-name } типовим браузером для відкриття посилань і закріпіть його на панель завдань.",
+   "text": "Тримайте улюблений, орієнтований на приватність браузер на відстані одного натискання. Встановіть { -brand-short-name } типовим браузером для відкриття посилань і закріпіть його на панелі завдань.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Закріпіть його на панель завдань' uses the wrong case; changed it to the locative 'на панелі завдань', which is the form used elsewhere in this file.",
+   "pontoon_pk": 12707187,
+   "posted_comment": {
+    "id": 35694,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/asrouter.ftl",
+   "string_id": "windows-10-eos-challenger-sync-callout-subtitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/asrouter.ftl",
+    "key": [
+     "windows-10-eos-challenger-sync-callout-subtitle"
+    ]
+   },
+   "fids": [
+    "a18dd4f5879b"
+   ],
+   "findings": [
+    "Dangling adverbial participle: its subject does not match the main clause."
+   ],
+   "source": "When you back up your { -brand-product-name } bookmarks and passwords, it’s easier to bring the browser you chose to your next device.",
+   "original": "Створивши резервну копію закладок і паролів { -brand-product-name }, вам буде легше перенести улюблений браузер на інший пристрій.",
+   "text": "Якщо ви створите резервну копію закладок і паролів { -brand-product-name }, вам буде легше перенести улюблений браузер на інший пристрій.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The adverbial participle 'Створивши' doesn't match the impersonal main clause 'вам буде легше'; replaced it with the clause 'Якщо ви створите'.",
+   "pontoon_pk": 12707189,
+   "posted_comment": {
+    "id": 35696,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/newtab/onboarding.ftl",
+   "string_id": "fx-backup-confirmation-screen-easy-setup-item-text-1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/newtab/onboarding.ftl",
+    "key": [
+     "fx-backup-confirmation-screen-easy-setup-item-text-1"
+    ]
+   },
+   "fids": [
+    "55844d5de7ac"
+   ],
+   "findings": [
+    "Case disagreement in the list after the impersonal \"Включено\"."
+   ],
+   "source": "Bookmarks, history, settings, and other data included",
+   "original": "Включено закладки, історія, налаштування та інші дані",
+   "text": "Включено закладки, історію, налаштування та інші дані",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Включено' takes the accusative, so 'історія' becomes 'історію' to match the other items in the list.",
+   "pontoon_pk": 12707190,
+   "posted_comment": {
+    "id": 35697,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/formAutofill.ftl",
+   "string_id": "autofill-card-billing-address",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/formAutofill.ftl",
+    "key": [
+     "autofill-card-billing-address"
+    ]
+   },
+   "fids": [
+    "de498c2a7106"
+   ],
+   "findings": [
+    "Adjective does not agree with the feminine noun “адреса”."
+   ],
+   "source": "Billing Address",
+   "original": "Платіжний адреса",
+   "text": "Платіжна адреса",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Адреса' is feminine, so the adjective should be 'Платіжна', not 'Платіжний'.",
+   "pontoon_pk": 12707192,
+   "posted_comment": {
+    "id": 35699,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/formAutofill.ftl",
+   "string_id": "autofill-card-billing-address-2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/formAutofill.ftl",
+    "key": [
+     "autofill-card-billing-address-2"
+    ]
+   },
+   "fids": [
+    "62c7161dc809"
+   ],
+   "findings": [
+    "Adjective does not agree with the feminine noun “адреса”."
+   ],
+   "source": "label: Billing address",
+   "original": "Платіжний адреса",
+   "text": "Платіжна адреса",
+   "full_original": ".label = Платіжний адреса",
+   "full_text": ".label = Платіжна адреса",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The adjective did not agree with the feminine noun “адреса”; changed “Платіжний” to “Платіжна”.",
+   "pontoon_pk": 12707191,
+   "posted_comment": {
+    "id": 35698,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/fxaPairDevice.ftl",
+   "string_id": "fxa-qrcode-pair-step3",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/fxaPairDevice.ftl",
+    "key": [
+     "fxa-qrcode-pair-step3"
+    ]
+   },
+   "fids": [
+    "33cea87e0c08"
+   ],
+   "findings": [
+    "The word “Cканувати” starts with a Latin “C” instead of the Cyrillic “С”."
+   ],
+   "source": "3. Tap <strong>Ready to Scan</strong> and hold your phone over this code",
+   "original": "3. Торкніться <strong>Cканувати</strong> й наведіть камеру на цей код",
+   "text": "3. Торкніться <strong>Сканувати</strong> й наведіть камеру на цей код",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The word “Сканувати” started with a Latin letter C; replaced it with the Cyrillic С.",
+   "pontoon_pk": 12707193,
+   "posted_comment": {
+    "id": 35700,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/browser/preferences/preferences.ftl",
+   "string_id": "preferences-etp-level-warning-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/browser/preferences/preferences.ftl",
+    "key": [
+     "preferences-etp-level-warning-message"
+    ]
+   },
+   "fids": [
+    "0729a2dda0c7"
+   ],
+   "findings": [
+    "`preferences-etp-level-warning-message` quotes “Усувати проблеми з сайтами” but the string it names, `trustpanel-fix-site-issue-button`, reads “Усунути проблему з сайтом”"
+   ],
+   "source": "heading: Heads up! Some sites may not work as expected.\nmessage: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or turning off tracking protection on that site.",
+   "original": "Увага! Деякі сайти можуть не працювати належним чином.",
+   "text": "Увага! Деякі сайти можуть не працювати належним чином.",
+   "full_original": ".heading = Увага! Деякі сайти можуть не працювати належним чином.\n.message = Деякі сайти вбудовують елементи стеження у свої функції та вміст. Коли { -brand-short-name } блокує їх, сайт здається пошкодженим. Скористайтеся функцією “Усувати проблеми з сайтами” або вимкніть захист від відстеження на такому сайті.",
+   "full_text": ".heading = Увага! Деякі сайти можуть не працювати належним чином.\n.message = Деякі сайти вбудовують елементи стеження у свої функції та вміст. Коли { -brand-short-name } блокує їх, сайт здається пошкодженим. Скористайтеся функцією “Усунути проблему з сайтом” або вимкніть захист від відстеження на такому сайті.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted feature name should match the “Fix site issue” button label, which is translated “Усунути проблему з сайтом”.",
+   "pontoon_pk": 12707194,
+   "posted_comment": {
+    "id": 35701,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/chrome/browser/siteData.properties",
+   "string_id": "clearSiteDataPromptText",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/chrome/browser/siteData.properties",
+    "key": [
+     "clearSiteDataPromptText"
+    ]
+   },
+   "fids": [
+    "d43fb0646787"
+   ],
+   "findings": [
+    "Dangling adverbial participle: \"Вибравши…, усі файли … будуть стерті\" attaches the gerund to an inanimate passive subject, which is ungrammatical in Ukrainian; the quotation marks are also straight \"…\" instead of the tree's “…”."
+   ],
+   "source": "Selecting ‘Clear Now’ will clear all cookies and site data stored by %S. This may sign you out of websites and remove offline web content.",
+   "original": "Вибравши \"Стерти зараз\", усі файли cookie та дані сайтів, які зберігаються в %S, будуть стерті. Це може призвести до виходу на вебсайтах та вилучення автономного вебвмісту.",
+   "text": "Якщо вибрати “Стерти зараз”, усі файли cookie та дані сайтів, які зберігаються в %S, будуть стерті. Це може призвести до виходу на вебсайтах та вилучення автономного вебвмісту.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“Вибравши…” is a dangling participle, because the subject of the main clause is “файли”. Replaced it with “Якщо вибрати” and switched to curly quotes “…”, which most of the locale uses.",
+   "pontoon_pk": 12707195,
+   "posted_comment": {
+    "id": 35702,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "browser/installer/custom.properties",
+   "string_id": "UN_SURVEY_CHECKBOX_LABEL",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/custom.properties",
+    "key": [
+     "UN_SURVEY_CHECKBOX_LABEL"
+    ]
+   },
+   "fids": [
+    "69dd318b604f"
+   ],
+   "findings": [
+    "Missing comma before the subordinate clause."
+   ],
+   "source": "Tell Mozilla why you uninstalled $BrandShortName",
+   "original": "Розкажіть Mozilla чому ви видалили $BrandShortName",
+   "text": "Розкажіть Mozilla, чому ви видалили $BrandShortName",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing comma before the subordinate clause introduced by “чому”.",
+   "pontoon_pk": 12707196,
+   "posted_comment": {
+    "id": 35703,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "CD",
+   "file": "browser/installer/mui.ftl",
+   "string_id": "mui-untext-welcome-info-text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "browser/installer/mui.ftl",
+    "key": [
+     "mui-untext-welcome-info-text"
+    ]
+   },
+   "fids": [
+    "1a27f7849d26",
+    "51e57f15d57c"
+   ],
+   "findings": [
+    "A comma is missing after the clause \"Перш ніж почати\".",
+    "\"Wizard\" is translated as \"помічник\" here, but as \"майстер\" in every other installer string."
+   ],
+   "source": "This wizard will guide you through the uninstallation of { $BrandFullNameDA }.\n\nBefore starting the uninstallation, make sure { $BrandFullNameDA } is not running.\n\n{ $ClickInstructions }",
+   "original": "Цей помічник допоможе вам видалити { $BrandFullNameDA } з вашого комп'ютера.\n\nПерш ніж почати переконайтеся, що { $BrandFullNameDA } не запущено.\n\n{ $ClickInstructions }",
+   "text": "Цей майстер допоможе вам видалити { $BrandFullNameDA } з вашого комп'ютера.\n\nПерш ніж почати, переконайтеся, що { $BrandFullNameDA } не запущено.\n\n{ $ClickInstructions }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing comma after “Перш ніж почати”. Also replaced “помічник” with “майстер”, the word used for “wizard” on the page title and in the other installer strings.",
+   "pontoon_pk": 12707197,
+   "posted_comment": {
+    "id": 35704,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/boxmodel.ftl",
+   "string_id": "boxmodel-properties-label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/boxmodel.ftl",
+    "key": [
+     "boxmodel-properties-label"
+    ]
+   },
+   "fids": [
+    "7c65100961ed"
+   ],
+   "findings": [
+    "\"Box Model\" is left in English here, but the section heading in the same panel translates it as \"Блокова модель\"."
+   ],
+   "source": "Box Model Properties",
+   "original": "Властивості Box Model",
+   "text": "Властивості блокової моделі",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“Box Model” was left in English, while the panel heading translates it as “Блокова модель”.",
+   "pontoon_pk": 12707198,
+   "posted_comment": {
+    "id": 35705,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/client/inspector.properties",
+   "string_id": "inspector.showThreePaneMode",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/client/inspector.properties",
+    "key": [
+     "inspector.showThreePaneMode"
+    ]
+   },
+   "fids": [
+    "668590b851a2"
+   ],
+   "findings": [
+    "Ungrammatical “Увімкнути на 3-панельний інспектор” (stray preposition carried over from “Toggle on”)."
+   ],
+   "source": "Toggle on the 3-pane inspector",
+   "original": "Увімкнути на 3-панельний інспектор",
+   "text": "Увімкнути 3-панельний інспектор",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the stray preposition “на”, because “Увімкнути” takes a direct object.",
+   "pontoon_pk": 12707199,
+   "posted_comment": {
+    "id": 35706,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/webconsole-commands.ftl",
+   "string_id": "webconsole-commands-copy-error",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole-commands.ftl",
+    "key": [
+     "webconsole-commands-copy-error"
+    ]
+   },
+   "fids": [
+    "235e219879e2"
+   ],
+   "findings": [
+    "Non-standard calque «стрингувати» used for 'stringify'."
+   ],
+   "source": "`copy` command failed, object can’t be stringified: { $error }",
+   "original": "Не вдалося виконати команду \"copy\". Об'єкт не можна стрингувати: { $error }",
+   "text": "Не вдалося виконати команду \"copy\". Об'єкт не можна перетворити на рядок: { $error }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "“стрингувати” is not a Ukrainian word; replaced it with “перетворити на рядок” (convert to a string).",
+   "pontoon_pk": 12707202,
+   "posted_comment": {
+    "id": 35708,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "devtools/shared/webconsole-commands.ftl",
+   "string_id": "webconsole-commands-usage-unblock",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "devtools/shared/webconsole-commands.ftl",
+    "key": [
+     "webconsole-commands-usage-unblock"
+    ]
+   },
+   "fids": [
+    "62b5ee689806"
+   ],
+   "findings": [
+    "“the exact same string previously passed to :block” becomes “the string that previously walked/passed to :block”."
+   ],
+   "source": ":unblock URL_STRING\n\nStop blocking network requests\n\n  It accepts only one argument, the exact same string previously passed to :block.",
+   "original": ":unblock URL_STRING\n\nПрипинення блокування мережевих запитів\n\n  Приймається лише один аргумент – такий самий рядок, який раніше пройшов до :block.",
+   "text": ":unblock URL_STRING\n\nПрипинення блокування мережевих запитів\n\n  Приймається лише один аргумент – такий самий рядок, який раніше було передано команді :block.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"пройшов до\" means the string went somewhere by itself, not that it was passed as an argument. Changed it to \"було передано команді :block\".",
+   "pontoon_pk": 12707201,
+   "posted_comment": {
+    "id": 35707,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/HtmlForm.properties",
+   "string_id": "CannotEncodeAllUnicode",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/HtmlForm.properties",
+    "key": [
+     "CannotEncodeAllUnicode"
+    ]
+   },
+   "fids": [
+    "203cb47972a3"
+   ],
+   "findings": [
+    "Garbled word “наділана” instead of “надіслана”."
+   ],
+   "source": "A form was submitted in the %S encoding which cannot encode all Unicode characters, so user input may get corrupted. To avoid this problem, the page should be changed so that the form is submitted in the UTF-8 encoding either by changing the encoding of the page itself to UTF-8 or by specifying accept-charset=utf-8 on the form element.",
+   "original": "Форма була наділана у кодуванні %S, котре не може передати всі символи Юнікода, тож дані, введені користувачем, можуть бути спотворені. Щоб уникнути цієї проблеми, сторінка має бути змінена таким чином, щоб форма передавалась у кодуванні UTF-8. Тобто або змінивши кодування самої сторінки на UTF-8, або вказавши параметр accept-charset=utf-8 для елемента форми.",
+   "text": "Форма була надіслана у кодуванні %S, котре не може передати всі символи Юнікода, тож дані, введені користувачем, можуть бути спотворені. Щоб уникнути цієї проблеми, сторінка має бути змінена таким чином, щоб форма передавалась у кодуванні UTF-8. Тобто або змінивши кодування самої сторінки на UTF-8, або вказавши параметр accept-charset=utf-8 для елемента форми.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed the typo \"наділана\" to \"надіслана\" (submitted).",
+   "pontoon_pk": 12707203,
+   "posted_comment": {
+    "id": 35709,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/htmlparser.properties",
+   "string_id": "EncMetaTooLate",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/htmlparser.properties",
+    "key": [
+     "EncMetaTooLate"
+    ]
+   },
+   "fids": [
+    "9d46df167bf6"
+   ],
+   "findings": [
+    "Missing conjunction after “намагається заявити,”."
+   ],
+   "source": "A meta tag attempting to declare the character encoding declaration was found too late, and the encoding was guessed from content instead. The meta tag needs to be moved to the start of the head part of the document.",
+   "original": "Метатег намагається заявити, кодування символів оголошено запізно, і натомість кодування було визначено на основі вмісту. Метатег необхідно перемістити на початок заголовка документа.",
+   "text": "Метатег намагається заявити, що кодування символів оголошено запізно, і натомість кодування було визначено на основі вмісту. Метатег необхідно перемістити на початок заголовка документа.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing conjunction \"що\" after \"намагається заявити,\".",
+   "pontoon_pk": 12707204,
+   "posted_comment": {
+    "id": 35710,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/htmlparser.properties",
+   "string_id": "errNonSpaceInColgroupInFragment",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/htmlparser.properties",
+    "key": [
+     "errNonSpaceInColgroupInFragment"
+    ]
+   },
+   "fids": [
+    "69de608352d4"
+   ],
+   "findings": [
+    "Misspelling “анлізі”."
+   ],
+   "source": "Non-space in “colgroup” when parsing fragment.",
+   "original": "Немає пробілу в “colgroup” при анлізі фрагмента.",
+   "text": "Немає пробілу в “colgroup” при аналізі фрагмента.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed the typo \"анлізі\" to \"аналізі\".",
+   "pontoon_pk": 12707205,
+   "posted_comment": {
+    "id": 35711,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/htmlparser.properties",
+   "string_id": "errStartTagSeenWithoutRuby",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/htmlparser.properties",
+    "key": [
+     "errStartTagSeenWithoutRuby"
+    ]
+   },
+   "fids": [
+    "3256c3dac0ae"
+   ],
+   "findings": [
+    "Missing space before the quoted element name."
+   ],
+   "source": "Start tag “%1$S” seen without a “ruby” element being open.",
+   "original": "Виявлено початковий тег “%1$S” без відкритого елемента“ruby”.",
+   "text": "Виявлено початковий тег “%1$S” без відкритого елемента “ruby”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing space before “ruby”.",
+   "pontoon_pk": 12707206,
+   "posted_comment": {
+    "id": 35712,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/layout/layout_errors.properties",
+   "string_id": "CompositorAnimationWarningTransformSVG",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/layout/layout_errors.properties",
+    "key": [
+     "CompositorAnimationWarningTransformSVG"
+    ]
+   },
+   "fids": [
+    "17f324eb9e89"
+   ],
+   "findings": [
+    "Misspelling “елементаї”."
+   ],
+   "source": "Animations of ‘transform’ on elements with SVG transforms cannot be run on the compositor",
+   "original": "Анімації ‘transform’ на елементаї з SVG-трансформаціями не можуть бути виконані в композиторі",
+   "text": "Анімації ‘transform’ на елементах з SVG-трансформаціями не можуть бути виконані в композиторі",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed the typo \"елементаї\" to \"елементах\".",
+   "pontoon_pk": 12707207,
+   "posted_comment": {
+    "id": 35713,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/nsWebBrowserPersist.properties",
+   "string_id": "accessError",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/nsWebBrowserPersist.properties",
+    "key": [
+     "accessError"
+    ]
+   },
+   "fids": [
+    "fb140352f172"
+   ],
+   "findings": [
+    "Sentence contains two conflicting predicates."
+   ],
+   "source": "%S could not be saved, because you cannot change the contents of that folder.\n\nChange the folder properties and try again, or try saving in a different location.",
+   "original": "Неможливо зберегти %S не може бути збережений, тому що ви не можете міняти вміст вказаної теки. Змініть властивості теки і спробуйте знову або введіть іншу адресу для збереження.",
+   "text": "Неможливо зберегти %S, тому що ви не можете міняти вміст вказаної теки. Змініть властивості теки і спробуйте знову або введіть іншу адресу для збереження.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sentence said \"cannot save\" twice (\"Неможливо зберегти\" and \"не може бути збережений\"). Removed the second one.",
+   "pontoon_pk": 12707208,
+   "posted_comment": {
+    "id": 35714,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/chrome/security/security.properties",
+   "string_id": "DeprecatedTLSVersion2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/chrome/security/security.properties",
+    "key": [
+     "DeprecatedTLSVersion2"
+    ]
+   },
+   "fids": [
+    "ef3279c97cb6"
+   ],
+   "findings": [
+    "Duplicated preposition “оновіть до TLS до версії”."
+   ],
+   "source": "This site uses a deprecated version of TLS. Please upgrade to TLS 1.2 or 1.3.",
+   "original": "Цей сайт використовує застарілу версію TLS. Будь ласка, оновіть до TLS до версії 1.2 або 1.3.",
+   "text": "Цей сайт використовує застарілу версію TLS. Будь ласка, оновіть TLS до версії 1.2 або 1.3.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the extra \"до\" before \"TLS\".",
+   "pontoon_pk": 12707209,
+   "posted_comment": {
+    "id": 35715,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-duplicate-directive",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-duplicate-directive"
+    ]
+   },
+   "fids": [
+    "799445ae4436"
+   ],
+   "findings": [
+    "Missing closing comma after the parenthetical \"окрім першого\"."
+   ],
+   "source": "Content-Security-Policy: Duplicate { $directive } directives detected.  All but the first instance will be ignored.",
+   "original": "Content-Security-Policy: Виявлено дублікати директиви { $directive }.  Усі випадки, окрім першого будуть знехтувані.",
+   "text": "Content-Security-Policy: Виявлено дублікати директиви { $directive }.  Усі випадки, окрім першого, будуть знехтувані.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The phrase \"окрім першого\" needs a closing comma, so one was added after it.",
+   "pontoon_pk": 12707210,
+   "posted_comment": {
+    "id": 35716,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-ignoring-directive-without-values",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-ignoring-directive-without-values"
+    ]
+   },
+   "fids": [
+    "42def4dc9759"
+   ],
+   "findings": [
+    "Wrong closing quote mark and a stray space before the comma."
+   ],
+   "source": "Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.",
+   "original": "Content-Security-Policy: Ігнорування ‘{ $directive }‘ , оскільки вона не містить жодних параметрів.",
+   "text": "Content-Security-Policy: Ігнорування ‘{ $directive }’, оскільки вона не містить жодних параметрів.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The closing quote after the directive was an opening quote mark, and there was a space before the comma. Both are fixed.",
+   "pontoon_pk": 12707211,
+   "posted_comment": {
+    "id": 35717,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/csp.ftl",
+   "string_id": "csp-unrecognized-source",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/csp.ftl",
+    "key": [
+     "csp-unrecognized-source"
+    ]
+   },
+   "fids": [
+    "59f14e7ebb75"
+   ],
+   "findings": [
+    "CSP \"source\" is rendered as \"ресурсу\" here instead of the \"джерело\" used in all the other CSP strings."
+   ],
+   "source": "Content-Security-Policy: Failed to parse unrecognized source { $source }",
+   "original": "Content-Security-Policy: Невдалий аналіз незнайомого ресурсу { $source }",
+   "text": "Content-Security-Policy: Невдалий аналіз незнайомого джерела { $source }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "CSP \"source\" is translated as \"джерело\" in the other CSP messages, so \"ресурсу\" was changed to \"джерела\".",
+   "pontoon_pk": 12707212,
+   "posted_comment": {
+    "id": 35718,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/dom.ftl",
+   "string_id": "dom-xul-processing-instruction-not-in-prolog",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/dom.ftl",
+    "key": [
+     "dom-xul-processing-instruction-not-in-prolog"
+    ]
+   },
+   "fids": [
+    "54be9910b4ca"
+   ],
+   "findings": [
+    "The XML term \"prolog\" is left in English inside a Ukrainian sentence, where it can't be declined."
+   ],
+   "source": "<?{ $target }?> processing instruction does not have any effect outside the prolog.",
+   "original": "Інструкція обробки <?{ $target }?> не має жодного впливу за межами prolog.",
+   "text": "Інструкція обробки <?{ $target }?> не має жодного впливу за межами прологу.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Prolog\" is an ordinary XML term, not code. It is now the Ukrainian \"прологу\", in the case \"за межами\" requires.",
+   "pontoon_pk": 12707213,
+   "posted_comment": {
+    "id": 35719,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-nested-comment",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-nested-comment"
+    ]
+   },
+   "fids": [
+    "2364176662de"
+   ],
+   "findings": [
+    "\"Saw\" is rendered as first-person «Побачили» instead of the impersonal «Виявлено» used everywhere else in this file."
+   ],
+   "source": "Saw “<!--” within a comment. Probable cause: Nested comment (not allowed).",
+   "original": "Побачили “<!--” в коментарі. Ймовірна причина: Вкладений коментар (не дозволено).",
+   "text": "Виявлено “<!--” в коментарі. Ймовірна причина: Вкладений коментар (не дозволено).",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other \"Saw …\" parser messages in this file use the impersonal \"Виявлено\", so it replaces the first-person \"Побачили\".",
+   "pontoon_pk": 12707214,
+   "posted_comment": {
+    "id": 35720,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-self-closing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-self-closing"
+    ]
+   },
+   "fids": [
+    "9655ab4d3a19"
+   ],
+   "findings": [
+    "The string ends with a doubled full stop."
+   ],
+   "source": "Self-closing syntax (“/>”) used on a non-void HTML element. Ignoring the slash and treating as a start tag.",
+   "original": "Самозакриваючий синтаксис (“/>”) використаний в непорожньому елементі HTML. Ігнорую слеш і вважаю це початковим тегом..",
+   "text": "Самозакриваючий синтаксис (“/>”) використаний в непорожньому елементі HTML. Ігнорую слеш і вважаю це початковим тегом.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the extra full stop at the end.",
+   "pontoon_pk": 12707216,
+   "posted_comment": {
+    "id": 35722,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/htmlparser.ftl",
+   "string_id": "html-parser-error-start-tag-seen-without-ruby",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/htmlparser.ftl",
+    "key": [
+     "html-parser-error-start-tag-seen-without-ruby"
+    ]
+   },
+   "fids": [
+    "2ac3a7bd6045"
+   ],
+   "findings": [
+    "The space before the opening quote is missing."
+   ],
+   "source": "Start tag “{ $name }” seen without a “ruby” element being open.",
+   "original": "Виявлено початковий тег “{ $name }” без відкритого елемента“ruby”.",
+   "text": "Виявлено початковий тег “{ $name }” без відкритого елемента “ruby”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Added the missing space before “ruby”.",
+   "pontoon_pk": 12707215,
+   "posted_comment": {
+    "id": 35721,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-attribute-selector-unexpected-token",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-attribute-selector-unexpected-token"
+    ]
+   },
+   "fids": [
+    "0dc1dab5a86a"
+   ],
+   "findings": [
+    "There is a stray space before the colon."
+   ],
+   "source": "Unexpected token in attribute selector: ‘{ $snippet }’.",
+   "original": "Несподіваний символ в селекторі атрибута : ‘{ $snippet }’.",
+   "text": "Несподіваний символ в селекторі атрибута: ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the space before the colon.",
+   "pontoon_pk": 12707218,
+   "posted_comment": {
+    "id": 35724,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-class-selector-not-identifier",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-class-selector-not-identifier"
+    ]
+   },
+   "fids": [
+    "c66129ebfc98"
+   ],
+   "findings": [
+    "Straight quotes are used around the snippet instead of ‘…’, unlike the source and the rest of the file."
+   ],
+   "source": "Expected identifier for class selector but found ‘{ $snippet }’.",
+   "original": "Очікувався ідентифікатор для селектора класу, але знайдено '{ $snippet }'.",
+   "text": "Очікувався ідентифікатор для селектора класу, але знайдено ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quotes around the snippet are now ‘…’, as in the source, instead of straight quotes.",
+   "pontoon_pk": 12707217,
+   "posted_comment": {
+    "id": 35723,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "dom/dom/layout.ftl",
+   "string_id": "css-media-query-expected-feature-name",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "dom/dom/layout.ftl",
+    "key": [
+     "css-media-query-expected-feature-name"
+    ]
+   },
+   "fids": [
+    "143abb8096f3"
+   ],
+   "findings": [
+    "Straight quotes are used around the snippet instead of ‘…’."
+   ],
+   "source": "Expected media feature name but found ‘{ $snippet }’.",
+   "original": "Очікувалась назва медіа-здатності, але знайдено '{ $snippet }'.",
+   "text": "Очікувалась назва медіа-здатності, але знайдено ‘{ $snippet }’.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quotes around the snippet are now ‘…’, as in the source, instead of straight quotes.",
+   "pontoon_pk": 12707219,
+   "posted_comment": {
+    "id": 35725,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "security/manager/security/certificates/certManager.ftl",
+   "string_id": "delete-email-cert-impact",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/certificates/certManager.ftl",
+    "key": [
+     "delete-email-cert-impact"
+    ]
+   },
+   "fids": [
+    "335681ceb358"
+   ],
+   "findings": [
+    "Sentence ends on a dangling adjective; the noun is missing."
+   ],
+   "source": "If you delete a person’s e-mail certificate, you will no longer be able to send encrypted e-mail to that person.",
+   "original": "Якщо ви вилучите поштовий сертифікат певної особи, ви більше не зможете надсилати їй шифровані.",
+   "text": "Якщо ви вилучите поштовий сертифікат певної особи, ви більше не зможете надсилати їй шифровані листи.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sentence ended on the adjective 'шифровані' with no noun. Added 'листи' (e-mails).",
+   "pontoon_pk": 12707220,
+   "posted_comment": {
+    "id": 35726,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "security/manager/security/pipnss/pipnss.ftl",
+   "string_id": "pipnss-ca-cert-exists",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "security/manager/security/pipnss/pipnss.ftl",
+    "key": [
+     "pipnss-ca-cert-exists"
+    ]
+   },
+   "fids": [
+    "6e196cfb6e9f"
+   ],
+   "findings": [
+    "Superfluous comma before «як» used in the sense of 'in the capacity of'."
+   ],
+   "source": "This certificate is already installed as a certificate authority.",
+   "original": "Цей сертифікат вже встановлений, як сертифікат центру сертифікації.",
+   "text": "Цей сертифікат вже встановлений як сертифікат центру сертифікації.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the comma before 'як'. Here it means 'in the role of', not a comparison, so no comma is used.",
+   "pontoon_pk": 12707221,
+   "posted_comment": {
+    "id": 35727,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/chrome/global/dialog.properties",
+   "string_id": "button-accept",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/chrome/global/dialog.properties",
+    "key": [
+     "button-accept"
+    ]
+   },
+   "fids": [
+    "ac047a6ce506"
+   ],
+   "findings": [
+    "The \"OK\" button label mixes Latin O with Cyrillic К."
+   ],
+   "source": "OK",
+   "original": "OК",
+   "text": "OK",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The second letter was a Cyrillic К. Replaced it with a Latin K so the label reads 'OK', the same as elsewhere in the tree.",
+   "pontoon_pk": 12707222,
+   "posted_comment": {
+    "id": 35728,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/chrome/mozapps/profile/profileSelection.properties",
+   "string_id": "restartMessageNoUnlockerMac",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/chrome/mozapps/profile/profileSelection.properties",
+    "key": [
+     "restartMessageNoUnlockerMac"
+    ]
+   },
+   "fids": [
+    "d09efd05dadb"
+   ],
+   "findings": [
+    "An untranslated English word \"can\" is left inside the Ukrainian sentence."
+   ],
+   "source": "A copy of %S is already open. Only one copy of %S can be open at a time.",
+   "original": "Копія  %S вже відкрита. Лише одна копія %S can може бути відкрита одночасно.",
+   "text": "Копія  %S вже відкрита. Лише одна копія %S може бути відкрита одночасно.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the leftover English word 'can'.",
+   "pontoon_pk": 12707223,
+   "posted_comment": {
+    "id": 35729,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/crashreporter/crashreporter.ftl",
+   "string_id": "crashreporter-report-info",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/crashreporter/crashreporter.ftl",
+    "key": [
+     "crashreporter-report-info"
+    ]
+   },
+   "fids": [
+    "c300e7ee4cca"
+   ],
+   "findings": [
+    "Misspelling: \"місить\" instead of \"містить\"."
+   ],
+   "source": "This report also contains technical information about the state of the application when it crashed.",
+   "original": "Цей звіт також місить інформацію стосовно стану програми на момент збою.",
+   "text": "Цей звіт також містить інформацію стосовно стану програми на момент збою.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Fixed the misspelling 'місить' (kneads) to 'містить' (contains).",
+   "pontoon_pk": 12707224,
+   "posted_comment": {
+    "id": 35730,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "colorway-removal-notice-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "colorway-removal-notice-message"
+    ]
+   },
+   "fids": [
+    "f897ace8cf2e"
+   ],
+   "findings": [
+    "Doubled preposition \"на на\" in the message text."
+   ],
+   "source": "heading: Your colorway theme(s) were removed.\nmessage: { -brand-product-name } updated its colorways collection. We removed\nthe old version(s) from your “Saved Themes” list. Get new versions on\nthe add-ons site.",
+   "original": "Ваші теми забарвлень вилучено.",
+   "text": "Ваші теми забарвлень вилучено.",
+   "full_original": ".heading = Ваші теми забарвлень вилучено.\n.message = Колекцію забарвлень для { -brand-product-name } оновлено. Ми вилучили\nзастарілі версії зі списку \"Збережені теми\". Отримайте нові версії на\nна сайті додатків.",
+   "full_text": ".heading = Ваші теми забарвлень вилучено.\n.message = Колекцію забарвлень для { -brand-product-name } оновлено. Ми вилучили\nзастарілі версії зі списку \"Збережені теми\". Отримайте нові версії на\nсайті додатків.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The preposition 'на' appeared twice across the line break ('на на сайті'). Removed the second one.",
+   "pontoon_pk": 12707226,
+   "posted_comment": {
+    "id": 35732,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutAddons.ftl",
+   "string_id": "shortcuts-duplicate-warning-message2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutAddons.ftl",
+    "key": [
+     "shortcuts-duplicate-warning-message2"
+    ]
+   },
+   "fids": [
+    "e214a9318a75"
+   ],
+   "findings": [
+    "Ungrammatical \"використовується більше одного випадку\"."
+   ],
+   "source": "message: { $shortcut } is being used as a shortcut in more than one case. Duplicate shortcuts may cause unexpected behavior.",
+   "original": "{ $shortcut } використовується більше одного випадку. Дублікати комбінацій клавіш можуть спричинити неочікувану поведінку.",
+   "text": "{ $shortcut } використовується більш ніж в одному випадку. Дублікати комбінацій клавіш можуть спричинити неочікувану поведінку.",
+   "full_original": ".message = { $shortcut } використовується більше одного випадку. Дублікати комбінацій клавіш можуть спричинити неочікувану поведінку.",
+   "full_text": ".message = { $shortcut } використовується більш ніж в одному випадку. Дублікати комбінацій клавіш можуть спричинити неочікувану поведінку.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'використовується більше одного випадку' is ungrammatical. Changed it to 'використовується більш ніж в одному випадку'.",
+   "pontoon_pk": 12707225,
+   "posted_comment": {
+    "id": 35731,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutProcesses.ftl",
+   "string_id": "about-processes-web-process",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutProcesses.ftl",
+    "key": [
+     "about-processes-web-process"
+    ]
+   },
+   "fids": [
+    "1328b3fa10f0"
+   ],
+   "findings": [
+    "\"веб процес\" written as two words."
+   ],
+   "source": "Shared Web Process ({ $pid })",
+   "original": "Спільний веб процес ({ $pid })",
+   "text": "Спільний вебпроцес ({ $pid })",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The prefix веб- is written solid in Ukrainian, and the tree does the same (вебсайт, вебсокети). Changed 'веб процес' to 'вебпроцес'.",
+   "pontoon_pk": 12707227,
+   "posted_comment": {
+    "id": 35733,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "user-js-description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "user-js-description"
+    ]
+   },
+   "fids": [
+    "cb83d7ef3e2b"
+   ],
+   "findings": [
+    "Leftover English word: \"файл user.js file\"."
+   ],
+   "source": "Your profile folder contains a <a data-l10n-name=\"user-js-link\">user.js file</a>, which includes preferences that were not created by { -brand-short-name }.",
+   "original": "Ваша папка профілю містить <a data-l10n-name=\"user-js-link\">файл user.js file</a> з вподобаннями, котрі не були створені програмою { -brand-short-name }.",
+   "text": "Ваша папка профілю містить <a data-l10n-name=\"user-js-link\">файл user.js</a> з вподобаннями, котрі не були створені програмою { -brand-short-name }.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the leftover English word 'file', which repeated 'файл' in the link text.",
+   "pontoon_pk": 12707228,
+   "posted_comment": {
+    "id": 35734,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutSupport.ftl",
+   "string_id": "uses-tiling",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutSupport.ftl",
+    "key": [
+     "uses-tiling"
+    ]
+   },
+   "fids": [
+    "90cd3f827aa7"
+   ],
+   "findings": [
+    "\"тайлинг\" spelled with Russian-style \"и\" while the adjacent row uses \"тайлінг\"."
+   ],
+   "source": "Uses Tiling",
+   "original": "Використовує тайлинг",
+   "text": "Використовує тайлінг",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"тайлинг\" is misspelled; corrected to \"тайлінг\", as spelled in the neighbouring content-uses-tiling string.",
+   "pontoon_pk": 12707229,
+   "posted_comment": {
+    "id": 35735,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutTelemetry.ftl",
+   "string_id": "about-telemetry-page-title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutTelemetry.ftl",
+    "key": [
+     "about-telemetry-page-title"
+    ]
+   },
+   "fids": [
+    "52df0650eeee"
+   ],
+   "findings": [
+    "Misspelling \"Данні\" instead of \"Дані\" in the page title."
+   ],
+   "source": "Telemetry Data",
+   "original": "Данні телеметрії",
+   "text": "Дані телеметрії",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Misspelling \"Данні\" corrected to \"Дані\", as used elsewhere in this file.",
+   "pontoon_pk": 12707230,
+   "posted_comment": {
+    "id": 35736,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutThirdParty.ftl",
+   "string_id": "third-party-icon-warning",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutThirdParty.ftl",
+    "key": [
+     "third-party-icon-warning"
+    ]
+   },
+   "fids": [
+    "051fef296d1e"
+   ],
+   "findings": [
+    "Wrong genitive form \"модулю\" instead of \"модуля\"."
+   ],
+   "source": "alt: { -brand-short-name } crashed in code from this module\ntitle: { -brand-short-name } crashed in code from this module",
+   "original": "{ -brand-short-name } зазнав збій коду від цього модулю",
+   "text": "{ -brand-short-name } зазнав збою коду від цього модуля",
+   "full_original": ".alt = { -brand-short-name } зазнав збій коду від цього модулю\n.title = { -brand-short-name } зазнав збій коду від цього модулю",
+   "full_text": ".alt = { -brand-short-name } зазнав збою коду від цього модуля\n.title = { -brand-short-name } зазнав збою коду від цього модуля",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Wrong case forms: \"зазнав\" takes the genitive \"збою\", and the genitive of \"модуль\" is \"модуля\". Fixed in both alt and title.",
+   "pontoon_pk": 12707232,
+   "posted_comment": {
+    "id": 35738,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutThirdParty.ftl",
+   "string_id": "third-party-tag-shellex",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutThirdParty.ftl",
+    "key": [
+     "third-party-tag-shellex"
+    ]
+   },
+   "fids": [
+    "15e4f25c5fac"
+   ],
+   "findings": [
+    "Wrong genitive form \"модулю\" instead of \"модуля\"."
+   ],
+   "source": "(value): Shell Extension\ntitle: This type of module is loaded when you open the system file dialog.",
+   "original": "Розширення оболонки",
+   "text": "Розширення оболонки",
+   "full_original": "Розширення оболонки\n.title = Цей тип модулю завантажується, коли ви відкриваєте діалог системного файлу.",
+   "full_text": "Розширення оболонки\n.title = Цей тип модуля завантажується, коли ви відкриваєте діалог системного файлу.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Genitive of \"модуль\" should be \"модуля\", as elsewhere in this file.",
+   "pontoon_pk": 12707231,
+   "posted_comment": {
+    "id": 35737,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebauthn.ftl",
+   "string_id": "about-webauthn-text-select-device",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebauthn.ftl",
+    "key": [
+     "about-webauthn-text-select-device"
+    ]
+   },
+   "fids": [
+    "9aa99e828389"
+   ],
+   "findings": [
+    "Typo: \"токер\" instead of \"токен\" (security token)."
+   ],
+   "source": "Please select your desired security token by touching the device.",
+   "original": "Виберіть потрібний токер безпеки, торкнувшись пристрою.",
+   "text": "Виберіть потрібний токен безпеки, торкнувшись пристрою.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Typo: \"токер\" corrected to \"токен\" (security token), as used in the other strings of this file.",
+   "pontoon_pk": 12707233,
+   "posted_comment": {
+    "id": 35739,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-sdp-set-at-timestamp-local",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-sdp-set-at-timestamp-local"
+    ]
+   },
+   "fids": [
+    "6967f87df7a8"
+   ],
+   "findings": [
+    "Case agreement error: \"для Локальний SDP\"."
+   ],
+   "source": "Set Local SDP at timestamp { $timestamp }",
+   "original": "Встановити для Локальний SDP відмітку часу { NUMBER($timestamp, useGrouping: \"false\") }",
+   "text": "Встановити для локального SDP відмітку часу { NUMBER($timestamp, useGrouping: \"false\") }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The preposition \"для\" requires the genitive: \"для локального SDP\".",
+   "pontoon_pk": 12707234,
+   "posted_comment": {
+    "id": 35740,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/about/aboutWebrtc.ftl",
+   "string_id": "about-webrtc-sdp-set-at-timestamp-remote",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/about/aboutWebrtc.ftl",
+    "key": [
+     "about-webrtc-sdp-set-at-timestamp-remote"
+    ]
+   },
+   "fids": [
+    "1c0fcd6ae460"
+   ],
+   "findings": [
+    "Case agreement error: \"для Віддалений SDP\"."
+   ],
+   "source": "Set Remote SDP at timestamp { $timestamp }",
+   "original": "Встановити для Віддалений SDP відмітку часу { NUMBER($timestamp, useGrouping: \"false\") }",
+   "text": "Встановити для віддаленого SDP відмітку часу { NUMBER($timestamp, useGrouping: \"false\") }",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The preposition \"для\" requires the genitive: \"для віддаленого SDP\".",
+   "pontoon_pk": 12707235,
+   "posted_comment": {
+    "id": 35741,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+   "string_id": "contentanalysis-block-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/contentanalysis/contentanalysis.ftl",
+    "key": [
+     "contentanalysis-block-message"
+    ]
+   },
+   "fids": [
+    "1f188fd31bb4"
+   ],
+   "findings": [
+    "Wrong case after \"запобігання\" — inconsistent with the sibling warning string."
+   ],
+   "source": "Your organization uses data-loss prevention software that has blocked this content: { $content }.",
+   "original": "Ваша організація використовує програмне забезпечення для запобігання втрати даних, яке заблокувало цей вміст: { $content }.",
+   "text": "Ваша організація використовує програмне забезпечення для запобігання втраті даних, яке заблокувало цей вміст: { $content }.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Запобігання\" takes the dative: \"запобігання втраті даних\", as in contentanalysis-warndialogtext in this file.",
+   "pontoon_pk": 12707236,
+   "posted_comment": {
+    "id": 35742,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/contextual-identity.ftl",
+   "string_id": "user-context-color-cyan",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/contextual-identity.ftl",
+    "key": [
+     "user-context-color-cyan"
+    ]
+   },
+   "fids": [
+    "7cfaa03842a9"
+   ],
+   "findings": [
+    "Colour swatch labels mix masculine and feminine adjective forms."
+   ],
+   "source": "label: Cyan",
+   "original": "Бірюзова",
+   "text": "Бірюзовий",
+   "full_original": ".label = Бірюзова",
+   "full_text": ".label = Бірюзовий",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses the masculine form to match the other colour labels in this list (Блакитний, Зелений, Жовтий, Червоний…).",
+   "pontoon_pk": 12707237,
+   "posted_comment": {
+    "id": 35743,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "BCE",
+   "file": "toolkit/toolkit/global/profileStartup.ftl",
+   "string_id": "profile-locked-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/profileStartup.ftl",
+    "key": [
+     "profile-locked-message"
+    ]
+   },
+   "fids": [
+    "c6017fa20531",
+    "14d39fd98a36",
+    "45b4d016da2a"
+   ],
+   "findings": [
+    "The translation turns three alternatives into a combined step: close the process and restart the device.",
+    "The English word \"can\" was left in the Ukrainian sentence, so it reads \"can може\".",
+    "There is a double space after \"Копія\"."
+   ],
+   "source": "{$sel_1 ->} [macos] A copy of { -brand-product-name } is already open. Only one copy of { -brand-product-name } can be open at a time. [other] { -brand-product-name } is already running, but is not responding. To use { -brand-product-name }, you must first close the existing { -brand-product-name } process, restart your device, or use a different profile.",
+   "original": "{ -brand-product-name } вже запущений, але він не відповідає. Щоб користуватися { -brand-product-name }, ви повинні спочатку завершити запущений процес { -brand-product-name } та перезапустити пристрій, або використати інший профіль.",
+   "text": "{ -brand-product-name } вже запущений, але він не відповідає. Щоб користуватися { -brand-product-name }, ви повинні спочатку завершити запущений процес { -brand-product-name }, перезапустити пристрій або використати інший профіль.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removes the leftover English word \"can\" and the double space after \"Копія\". Also replaces \"та\" with a comma so the three options (close the process, restart the device, use another profile) read as alternatives, as in the source.",
+   "pontoon_pk": 12707238,
+   "posted_comment": {
+    "id": 35744,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/global/run-from-dmg.ftl",
+   "string_id": "prompt-to-launch-existing-app-message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/global/run-from-dmg.ftl",
+    "key": [
+     "prompt-to-launch-existing-app-message"
+    ]
+   },
+   "fids": [
+    "5e4d350d7af4"
+   ],
+   "findings": [
+    "Imperative \"Use the installed application\" rendered as a future-tense statement."
+   ],
+   "source": "You already have { -brand-short-name } installed. Use the installed application to stay up to date and prevent data loss.",
+   "original": "Ви вже встановили { -brand-short-name }. Скористаєтеся встановленою програмою, щоб завжди мати найновішу версію та запобігти втраті даних.",
+   "text": "Ви вже встановили { -brand-short-name }. Скористайтеся встановленою програмою, щоб завжди мати найновішу версію та запобігти втраті даних.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Скористаєтеся\" means \"you will use\". The source is an instruction, so this uses the imperative \"Скористайтеся\".",
+   "pontoon_pk": 12707239,
+   "posted_comment": {
+    "id": 35745,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "toolkit/toolkit/neterror/netError.ftl",
+   "string_id": "neterror-short-desc-deceptive-blocked",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/neterror/netError.ftl",
+    "key": [
+     "neterror-short-desc-deceptive-blocked"
+    ]
+   },
+   "fids": [
+    "322b1a901095"
+   ],
+   "findings": [
+    "There should be no comma before \"як\" here."
+   ],
+   "source": "This web page at { $hostname } has been reported as a deceptive site and has been blocked based on your security preferences.",
+   "original": "Вебсторінка { $hostname } відома, як шахрайська, і була заблокована згідно з вашими вподобаннями безпеки.",
+   "text": "Вебсторінка { $hostname } відома як шахрайська, і була заблокована згідно з вашими вподобаннями безпеки.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removes the comma before \"як\". Here it means \"as\", and no comma is used before it in that sense. Neighbouring strings write \"відомий як\".",
+   "pontoon_pk": 12707240,
+   "posted_comment": {
+    "id": 35746,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/printing/printDialogs.ftl",
+   "string_id": "portrait",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/printing/printDialogs.ftl",
+    "key": [
+     "portrait"
+    ]
+   },
+   "fids": [
+    "109a93015dc2"
+   ],
+   "findings": [
+    "Page orientation \"Portrait\" spelled \"Книжна\"."
+   ],
+   "source": "accesskey: P\nlabel: Portrait",
+   "original": "К",
+   "text": "К",
+   "full_original": ".accesskey = К\n.label = Книжна",
+   "full_text": ".accesskey = К\n.label = Книжкова",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses the standard term \"Книжкова\" for portrait orientation, as printUI.ftl does (printui-portrait-2). The access key К still matches.",
+   "pontoon_pk": 12707241,
+   "posted_comment": {
+    "id": 35747,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "toolkit/toolkit/webauthnDialog.ftl",
+   "string_id": "webauthn-pin-invalid-long-prompt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox",
+    "resource": "toolkit/toolkit/webauthnDialog.ftl",
+    "key": [
+     "webauthn-pin-invalid-long-prompt"
+    ]
+   },
+   "fids": [
+    "ce2d657e0379"
+   ],
+   "findings": [
+    "Ungrammatical clause makes the consequence of further wrong PINs unreadable."
+   ],
+   "source": "{$retriesLeft ->} [one] Incorrect PIN. You have { $retriesLeft } attempt left before you permanently lose access to the credentials on this device. [other] Incorrect PIN. You have { $retriesLeft } attempts left before you permanently lose access to the credentials on this device.",
+   "original": "Неправильний PIN-код. У вас залишилося { $retriesLeft } спроб, до остаточної втратити доступу до облікових даних на цьому пристрої.",
+   "text": "Неправильний PIN-код. У вас залишилося { $retriesLeft } спроб, перш ніж ви остаточно втратите доступ до облікових даних на цьому пристрої.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"до остаточної втратити доступу\" is ungrammatical. In all three plural forms it is replaced with \"перш ніж ви остаточно втратите доступ\" (before you permanently lose access).",
+   "pontoon_pk": 12707242,
+   "posted_comment": {
+    "id": 35748,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }
