@@ -19,3 +19,4 @@ Onboarding.Modern.BrandRefresh.TermsOfUse.AgreementButtonTitle.v148 — "Zgadzam
 Oops! Firefox crashed — the ":(" stands in for "Oops!" as the expression of regret; deliberate tone
 The page could not be displayed in Reader View. — no final period, like pl's other short status/error messages ("Nie można było wczytać strony")
 Firefox won’t remember any of your history or cookies, but new bookmarks will be saved. — no final period, like pl's other short one-sentence status texts
+Settings.AIControls.BlockAIEnhancementsTitle.v151 @ Shared/Supporting Files/en-US.lproj/Settings.strings — auto-suggest (2026-12-23, string 747b4f01): unreliable finding: "SI" is the established Polish abbreviation of "sztuczna inteligencja", and using it in a short toggle title while headings spell it out is a plausible style choice; the claimed inconsistency with the other strings on the screen can't be verified from this string.

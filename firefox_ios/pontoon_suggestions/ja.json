@@ -33,6 +33,346 @@
    "pontoon_url": "https://pontoon.mozilla.org/ja/firefox-for-ios/firefox-ios.xliff/?string=338858",
    "outcome": "dismissed",
    "note": "rejected with the translation unchanged; dismissed"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+   "string_id": "Menu.EnhancedTrackingProtection.Details.Trackers.v128",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+     "Menu.EnhancedTrackingProtection.Details.Trackers.v128"
+    ]
+   },
+   "fids": [
+    "0993029ed702"
+   ],
+   "findings": [
+    "\"Trackers blocked\" is rendered as 「ブロックされた追跡」, inconsistent with 「トラッカー」 used for \"trackers\" elsewhere on the same screen."
+   ],
+   "source": "Trackers blocked: %@",
+   "original": "ブロックされた追跡: %@",
+   "text": "ブロックされたトラッカー: %@",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "「追跡」 means the act of tracking, but this counts trackers, which are called 「トラッカー」 elsewhere on this screen (e.g. ソーシャルメディアトラッカー). The edit replaces the word.",
+   "pontoon_pk": 12705639,
+   "posted_comment": {
+    "id": 34353,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/FirefoxHomepage.strings",
+   "string_id": "FirefoxHomepage.TrackerBlocker.TrackersBlocked.v153b",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/FirefoxHomepage.strings",
+     "FirefoxHomepage.TrackerBlocker.TrackersBlocked.v153b"
+    ]
+   },
+   "fids": [
+    "0f7acb9f7f8f"
+   ],
+   "findings": [
+    "\"Trackers\" is translated as 「追跡」 (tracking) instead of the established 「トラッカー」."
+   ],
+   "source": "Trackers Blocked: %@",
+   "original": "ブロックされた追跡: %@",
+   "text": "ブロックされたトラッカー: %@",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "「追跡」 means tracking, but this counts trackers, which Firefox ja calls 「トラッカー」. The edit replaces the word.",
+   "pontoon_pk": 12705640,
+   "posted_comment": {
+    "id": 34354,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/FirefoxHomepage.strings",
+   "string_id": "FirefoxHomepage.TrackerBlocker.TrackersBlocked.v155",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/FirefoxHomepage.strings",
+     "FirefoxHomepage.TrackerBlocker.TrackersBlocked.v155"
+    ]
+   },
+   "fids": [
+    "cafd565119c3"
+   ],
+   "findings": [
+    "\"Trackers\" is rendered as 「追跡」 (tracking) instead of the established Firefox term 「トラッカー」."
+   ],
+   "source": "Trackers Blocked: %@",
+   "original": "ブロックされた追跡: %@",
+   "text": "ブロックされたトラッカー: %@",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "「追跡」 means tracking, but this counts trackers, which Firefox ja calls 「トラッカー」. The edit replaces the word.",
+   "pontoon_pk": 12705641,
+   "posted_comment": {
+    "id": 34355,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.SettingsSection.AccessibilityLabels.Settings.v132",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.SettingsSection.AccessibilityLabels.Settings.v132"
+    ]
+   },
+   "fids": [
+    "7699bff2cb5c"
+   ],
+   "findings": [
+    "The accessibility label for Settings uses 環境設定 while the visible title for the same item uses 設定."
+   ],
+   "source": "Settings",
+   "original": "環境設定",
+   "text": "設定",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The visible title of this menu item is 「設定」, so the accessibility label now uses the same word instead of 「環境設定」.",
+   "pontoon_pk": 10474347,
+   "posted_comment": {
+    "id": 34356,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Modern.Welcome.ActionTreatmentA.v145",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Modern.Welcome.ActionTreatmentA.v145"
+    ]
+   },
+   "fids": [
+    "1dbc2cbe0449"
+   ],
+   "findings": [
+    "\"Set as Default Browser\" rendered as \"デフォルトウェブブラウザーに設定\", inconsistent with the v140 string \"デフォルトブラウザーに設定\" for identical source text."
+   ],
+   "source": "Set as Default Browser",
+   "original": "デフォルトウェブブラウザーに設定",
+   "text": "デフォルトブラウザーに設定",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source has no \"web\", and the identical v140 string reads 「デフォルトブラウザーに設定」. The edit removes 「ウェブ」.",
+   "pontoon_pk": 12705642,
+   "posted_comment": {
+    "id": 34357,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/ZoomPageBar.strings",
+   "string_id": "Menu.ZoomPage.CurrentZoomLevel.AccessibilityLabel.v113",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/ZoomPageBar.strings",
+     "Menu.ZoomPage.CurrentZoomLevel.AccessibilityLabel.v113"
+    ]
+   },
+   "fids": [
+    "e175f8e5cb1c"
+   ],
+   "findings": [
+    "\"ズーム レベル\" with an inserted space is inconsistent with 「ズームレベル」 used in the sibling zoom strings."
+   ],
+   "source": "Current Zoom Level: %@",
+   "original": "現在のズーム レベル: %@",
+   "text": "現在のズームレベル: %@",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other zoom strings on this bar write 「ズームレベル」 without a space. The edit removes the space.",
+   "pontoon_pk": 12705643,
+   "posted_comment": {
+    "id": 34358,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Default Browser.strings",
+   "string_id": "DefaultBrowserOnboarding.Button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Default Browser.strings",
+     "DefaultBrowserOnboarding.Button"
+    ]
+   },
+   "fids": [
+    "dab16e09f97c"
+   ],
+   "findings": [
+    "iOS \"Settings\" app is rendered as 「環境設定」 instead of the standard iOS term 「設定」."
+   ],
+   "source": "Go to Settings",
+   "original": "環境設定を開く",
+   "text": "設定を開く",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This button opens the iOS Settings app, which Japanese iOS labels 「設定」, not 「環境設定」.",
+   "pontoon_pk": 12705635,
+   "posted_comment": {
+    "id": 34349,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Default Browser.strings",
+   "string_id": "DefaultBrowserOnboarding.Description1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Default Browser.strings",
+     "DefaultBrowserOnboarding.Description1"
+    ]
+   },
+   "fids": [
+    "73a27e3ead34"
+   ],
+   "findings": [
+    "iOS \"Settings\" app is rendered as 「環境設定」 instead of the standard iOS term 「設定」."
+   ],
+   "source": "1. Go to Settings",
+   "original": "1. 環境設定を開く",
+   "text": "1. 設定を開く",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This step points the user to the iOS Settings app, which Japanese iOS labels 「設定」, not 「環境設定」.",
+   "pontoon_pk": 12705636,
+   "posted_comment": {
+    "id": 34350,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "CoverSheet.v24.ETP.Settings.Button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "CoverSheet.v24.ETP.Settings.Button"
+    ]
+   },
+   "fids": [
+    "5ed559705e44"
+   ],
+   "findings": [
+    "\"Go to Settings\" is rendered as 環境設定 (Preferences) while every other string in this batch uses 設定 for Settings."
+   ],
+   "source": "Go to Settings",
+   "original": "環境設定を開く",
+   "text": "設定を開く",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Settings\" is translated 「設定」 elsewhere (e.g. ツールバー設定, ディスプレイ設定), so 「環境設定」 is replaced here too.",
+   "pontoon_pk": 12705637,
+   "posted_comment": {
+    "id": 34351,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.TrackingProtectionOption.BlockListStrict",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.TrackingProtectionOption.BlockListStrict"
+    ]
+   },
+   "fids": [
+    "37960a693aff"
+   ],
+   "findings": [
+    "\"Strict\" translated as 広範囲 (broad/extensive) instead of the standard 厳格."
+   ],
+   "source": "Strict",
+   "original": "広範囲",
+   "text": "厳格",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "「広範囲」 means \"wide range\" and doesn't render \"Strict\"; changed to 「厳格」, the term Firefox Japanese uses for the Strict protection level.",
+   "pontoon_pk": 12705638,
+   "posted_comment": {
+    "id": 34352,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

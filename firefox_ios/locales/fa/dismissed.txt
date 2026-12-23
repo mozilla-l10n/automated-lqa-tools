@@ -15,3 +15,9 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+RelayMask.RelayEmailMaskInsertedA11yAnnouncement.v147 @ Shared/Supporting Files/en-US.lproj/RelayMask.strings — auto-suggest (2026-12-23, string 5c62179e): unreliable finding: «رایانامه پوشان» is a valid modifier–head compound and the claimed contrary usage elsewhere in the file cannot be verified here.
+RelayMask.RelayEmailMaskSettingsManageEmailMasks.v146 @ Shared/Supporting Files/en-US.lproj/RelayMask.strings — auto-suggest (2026-12-23, string e740c463): unreliable finding: «رایانامه پوشان» is a valid modifier–head compound and the claimed contrary usage elsewhere in the file cannot be verified here.
+RelayMask.RelayEmailMaskSettingsTitle.v146 @ Shared/Supporting Files/en-US.lproj/RelayMask.strings — auto-suggest (2026-12-23, string 768c598f): unreliable finding: «رایانامه پوشان» is a valid modifier–head compound and the claimed contrary usage elsewhere in the file cannot be verified here.
+Downloads.Alert.DownloadNow @ Shared/en-US.lproj/Localizable.strings — auto-suggest (2026-12-23, string cf02f7c2): unreliable finding: An imperative button label is acceptable Persian; changing it is a stylistic preference.
+Logins.PasscodeRequirement.Warning @ Shared/en-US.lproj/Localizable.strings — auto-suggest (2026-12-23, string 6782d09b): By the finding's own account the file uses «گذرواژه» for password, so «رمز عبور» for the device passcode already keeps the two concepts distinct.
+Menu.EnhancedTrackingProtectionOff.Title @ Shared/en-US.lproj/Localizable.strings — auto-suggest (2026-12-23, string b8194fe4): unreliable finding: «پایگاه» is a common Persian rendering of 'site' and the inconsistency is a terminology preference that cannot be confirmed as an error.

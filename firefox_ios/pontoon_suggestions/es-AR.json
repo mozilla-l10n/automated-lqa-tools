@@ -94,6 +94,652 @@
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=220662",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+   "string_id": "Menu.EnhancedTrackingProtection.Certificates.SubjectName.v131",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+     "Menu.EnhancedTrackingProtection.Certificates.SubjectName.v131"
+    ]
+   },
+   "fids": [
+    "4effbdb2b6f8"
+   ],
+   "findings": [
+    "\"Subject Name\" in a certificate context is translated as \"Nombre del asunto\" (email subject) instead of \"Nombre del sujeto\", inconsistent with \"Nombres alternativos del sujeto\" on the same screen."
+   ],
+   "source": "Subject Name",
+   "original": "Nombre del asunto",
+   "text": "Nombre del sujeto",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Asunto\" means an email subject. Here this is the certificate subject, and the same screen uses \"Nombres alternativos del sujeto\", so this changes it to \"Nombre del sujeto\".",
+   "pontoon_pk": 12705564,
+   "posted_comment": {
+    "id": 34275,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+   "string_id": "NativeErrorPage.GenericError.Description.v158",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+     "NativeErrorPage.GenericError.Description.v158"
+    ]
+   },
+   "fids": [
+    "cdc5e5d2c581"
+   ],
+   "findings": [
+    "Uses \"usted\" forms (Verifique, su, intente) while the rest of the es-AR localization uses voseo/tuteo."
+   ],
+   "source": "The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.\n\nCheck your connection settings and try again.",
+   "original": "Es posible que el sitio no esté disponible temporalmente, que se haya movido a una dirección diferente o que el firewall o el proxy estén bloqueando la conexión.\n\nVerifique la configuración de su conexión e intente nuevamente.",
+   "text": "Es posible que el sitio no esté disponible temporalmente, que se haya movido a una dirección diferente o que el firewall o el proxy estén bloqueando la conexión.\n\nVerificá la configuración de tu conexión e intentá nuevamente.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The last sentence uses formal \"usted\" forms (Verifique, su, intente), but the rest of the localization uses voseo (e.g. \"Mantenete\", \"Obtené\"). This changes them to Verificá, tu, intentá.",
+   "pontoon_pk": 12705565,
+   "posted_comment": {
+    "id": 34276,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+   "string_id": "QuickAnswers.Errors.DailyLimitMessage.v158",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+     "QuickAnswers.Errors.DailyLimitMessage.v158"
+    ]
+   },
+   "fids": [
+    "2dd83ac2e1f5"
+   ],
+   "findings": [
+    "Feature name capitalized inconsistently as \"Respuestas Rápidas\" versus \"Respuestas rápidas\" elsewhere."
+   ],
+   "source": "Try Quick Answers again tomorrow.",
+   "original": "Probá Respuestas Rápidas de nuevo mañana.",
+   "text": "Probá Respuestas rápidas de nuevo mañana.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The feature name is written \"Respuestas rápidas\" in other strings for this feature, such as the settings title. This lowercases \"Rápidas\" to match.",
+   "pontoon_pk": 12705566,
+   "posted_comment": {
+    "id": 34277,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/SearchZero.strings",
+   "string_id": "Settings.SearchZero.TrendingSearches.Toggle.v146",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/SearchZero.strings",
+     "Settings.SearchZero.TrendingSearches.Toggle.v146"
+    ]
+   },
+   "fids": [
+    "357da4ffb8ee"
+   ],
+   "findings": [
+    "\"Trending Searches\" is rendered inconsistently with the section title on the same feature (\"Tendencia\" vs \"más populares\")."
+   ],
+   "source": "Show Trending Searches",
+   "original": "Mostrar búsquedas más populares",
+   "text": "Mostrar búsquedas en tendencia",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Trending\" is translated as \"Tendencia\" in the section title for this feature; changed \"más populares\" to \"en tendencia\" to match.",
+   "pontoon_pk": 12705567,
+   "posted_comment": {
+    "id": 34278,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.Appearance.Zoom.SpecificSiteZoom.Footer.v140",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.Appearance.Zoom.SpecificSiteZoom.Footer.v140"
+    ]
+   },
+   "fids": [
+    "16b66c53447e"
+   ],
+   "findings": [
+    "Uses \"usted\" verb forms (visite, ajuste) instead of the voseo register used consistently elsewhere in this file."
+   ],
+   "source": "To add to this list, visit a site and adjust the page zoom from the menu",
+   "original": "Para agregar a esta lista, visite un sitio y ajuste el zoom de la página desde el menú",
+   "text": "Para agregar a esta lista, visitá un sitio y ajustá el zoom de la página desde el menú",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The string uses formal usted commands (visite, ajuste) while this file uses voseo; changed to visitá/ajustá.",
+   "pontoon_pk": 12705568,
+   "posted_comment": {
+    "id": 34279,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/TabLocation.strings",
+   "string_id": "TabLocation.LockButton.AccessibilityLabel.v122",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/TabLocation.strings",
+     "TabLocation.LockButton.AccessibilityLabel.v122"
+    ]
+   },
+   "fids": [
+    "b22dbc5e497c"
+   ],
+   "findings": [
+    "\"Tracking Protection\" is rendered \"Protección de rastreo\" while the same screen uses \"protección contra rastreo\"."
+   ],
+   "source": "Tracking Protection",
+   "original": "Protección de rastreo",
+   "text": "Protección contra rastreo",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other strings on this screen use \"protección contra rastreo\"; \"de rastreo\" reads as protection of tracking.",
+   "pontoon_pk": 12705569,
+   "posted_comment": {
+    "id": 34280,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+   "string_id": "WebCompatReporter.Preview.Data.TrackingProtectionSetting.v155",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+     "WebCompatReporter.Preview.Data.TrackingProtectionSetting.v155"
+    ]
+   },
+   "fids": [
+    "670e44a25596"
+   ],
+   "findings": [
+    "\"Enhanced Tracking Protection\" is rendered with a non-standard term instead of the established Firefox feature name."
+   ],
+   "source": "Enhanced Tracking Protection setting for this site",
+   "original": "Configuración de protección de rastreo aumentada para este sitio",
+   "text": "Configuración de protección contra rastreo mejorada para este sitio",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Enhanced Tracking Protection is usually rendered as \"protección contra rastreo mejorada\" in es-AR; \"de rastreo aumentada\" also reads as protection of tracking.",
+   "pontoon_pk": 12705570,
+   "posted_comment": {
+    "id": 34281,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+   "string_id": "WebCompatReporter.SubOption.ItemsOverlapped.v154",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+     "WebCompatReporter.SubOption.ItemsOverlapped.v154"
+    ]
+   },
+   "fids": [
+    "b4909e478aa6"
+   ],
+   "findings": [
+    "\"Items\" is translated as \"ítems\" here but as \"elementos\" in the sibling options on the same screen."
+   ],
+   "source": "Items are overlapped",
+   "original": "Los ítems están superpuestos",
+   "text": "Los elementos están superpuestos",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other options on this form (misaligned, not visible, missing items) use \"elementos\"; changed \"ítems\" to match.",
+   "pontoon_pk": 12705571,
+   "posted_comment": {
+    "id": 34282,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/ClearPrivateData.strings",
+   "string_id": "Saved Logins",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/ClearPrivateData.strings",
+     "Saved Logins"
+    ]
+   },
+   "fids": [
+    "7dcd51a7d94a"
+   ],
+   "findings": [
+    "\"Saved Logins\" rendered as \"Ingresos guardados\" instead of the established term \"Inicios de sesión guardados\"."
+   ],
+   "source": "Saved Logins",
+   "original": "Ingresos guardados",
+   "text": "Inicios de sesión guardados",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Ingresos\" means income or entries; \"Logins\" is translated as \"inicios de sesión\" elsewhere, e.g. in AuthenticationManager.",
+   "pontoon_pk": 12705553,
+   "posted_comment": {
+    "id": 34264,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "BreachAlerts.Description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "BreachAlerts.Description"
+    ]
+   },
+   "fids": [
+    "00249bbfe504"
+   ],
+   "findings": [
+    "Uses \"usted\" forms (cambió su contraseña, inicie sesión, cambie) instead of the voseo/tuteo register used elsewhere in this locale."
+   ],
+   "source": "Passwords were leaked or stolen since you last changed your password. To protect this account, log in to the site and change your password.",
+   "original": "Las contraseñas se filtraron o se robaron desde la última vez que cambió su contraseña. Para proteger esta cuenta, inicie sesión en el sitio y cambie su contraseña.",
+   "text": "Las contraseñas se filtraron o se robaron desde la última vez que cambiaste tu contraseña. Para proteger esta cuenta, iniciá sesión en el sitio y cambiá tu contraseña.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The string uses formal usted address; changed it to voseo (cambiaste tu, iniciá, cambiá tu) to match the informal register used elsewhere.",
+   "pontoon_pk": 12705554,
+   "posted_comment": {
+    "id": 34265,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "CoverSheet.v24.ETP.Description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "CoverSheet.v24.ETP.Description"
+    ]
+   },
+   "fids": [
+    "4b925ce5c264"
+   ],
+   "findings": [
+    "Register inconsistency: uses \"lo sigan\" / \"Active\" (usted) while es-AR convention elsewhere uses voseo/neutral forms, but more importantly \"lo sigan\" refers to the user in third person inconsistently with the rest of the batch."
+   ],
+   "source": "Built-in Enhanced Tracking Protection helps stop ads from following you around. Turn on Strict to block even more trackers, ads, and popups. ",
+   "original": "La protección de rastreo aumentada incorporada ayuda a evitar que los anuncios lo sigan. Active Estricta para bloquear aún más rastreadores, anuncios y ventanas emergentes.",
+   "text": "La protección de rastreo aumentada incorporada ayuda a evitar que los anuncios te sigan. Activá Estricta para bloquear aún más rastreadores, anuncios y ventanas emergentes.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The string uses usted forms (lo sigan, Active); changed to te sigan / Activá to match the voseo register.",
+   "pontoon_pk": 12705555,
+   "posted_comment": {
+    "id": 34266,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Enter your password to connect",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Enter your password to connect"
+    ]
+   },
+   "fids": [
+    "4a9fbc8dd335"
+   ],
+   "findings": [
+    "Uses formal \"usted\" address instead of the voseo/tuteo form used elsewhere in this file."
+   ],
+   "source": "Enter your password to connect",
+   "original": "Ingrese su contraseña para conectar",
+   "text": "Ingresá tu contraseña para conectar",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The string uses the formal imperative while other strings in this file address the user with voseo; changed to \"Ingresá tu\".",
+   "pontoon_pk": 12705556,
+   "posted_comment": {
+    "id": 34267,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Save pages to your Reading List by tapping the book plus icon in the Reader View controls.",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Save pages to your Reading List by tapping the book plus icon in the Reader View controls."
+    ]
+   },
+   "fids": [
+    "f45cadae92cb"
+   ],
+   "findings": [
+    "\"Reader View\" is translated as \"Modo lectura\" here while other strings in the same file use \"Vista de lectura\"."
+   ],
+   "source": "Save pages to your Reading List by tapping the book plus icon in the Reader View controls.",
+   "original": "Guarde páginas en su Lista de lectura tocando el ícono del libro en los controles del Modo lectura.",
+   "text": "Guarde páginas en su Lista de lectura tocando el ícono del libro en los controles del Vista de lectura.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Reader View\" is translated as \"Vista de lectura\" elsewhere in this file (e.g. the Reader View string and its VoiceOver announcement).",
+   "pontoon_pk": 12705557,
+   "posted_comment": {
+    "id": 34268,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "SendTo.NoDevicesFound.Message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "SendTo.NoDevicesFound.Message"
+    ]
+   },
+   "fids": [
+    "5481eadbdca2"
+   ],
+   "findings": [
+    "Uses the formal \"usted\" form where the locale's established address form is voseo/tuteo (\"No tenés...\"), inconsistent with neighbouring strings."
+   ],
+   "source": "You don’t have any other devices connected to this Firefox Account available to sync.",
+   "original": "No tiene otros dispositivos conectados a esta cuenta de Firefox disponible para sincronizar.",
+   "text": "No tenés otros dispositivos conectados a esta cuenta de Firefox disponibles para sincronizar.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Switched formal 'tiene' to voseo 'tenés' to match other strings in the file (e.g. 'Llená', 'Tocá'), and made 'disponible' plural to agree with 'dispositivos'.",
+   "pontoon_pk": 12705558,
+   "posted_comment": {
+    "id": 34269,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "SendTo.NotSignedIn.Message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "SendTo.NotSignedIn.Message"
+    ]
+   },
+   "fids": [
+    "0072e6664571"
+   ],
+   "findings": [
+    "Formal \"usted\" imperatives instead of the locale's voseo forms used elsewhere in the same file."
+   ],
+   "source": "Please open Firefox, go to Settings and sign in to continue.",
+   "original": "Por favor abra Firefox, vaya a Configuración e inicie la sesión para continuar.",
+   "text": "Por favor abrí Firefox, andá a Configuración e iniciá la sesión para continuar.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed formal imperatives (abra, vaya, inicie) to voseo (abrí, andá, iniciá), matching the other strings in this file.",
+   "pontoon_pk": 12705559,
+   "posted_comment": {
+    "id": 34270,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "SendTo.NotSignedIn.Title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "SendTo.NotSignedIn.Title"
+    ]
+   },
+   "fids": [
+    "ff355b3bb77e"
+   ],
+   "findings": [
+    "Formal \"usted\" form (\"No inició la sesión en su cuenta\") instead of the voseo register used elsewhere in the file."
+   ],
+   "source": "You are not signed in to your Firefox Account.",
+   "original": "No inició la sesión en su cuenta de Firefox.",
+   "text": "No iniciaste la sesión en tu cuenta de Firefox.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed formal 'inició ... su cuenta' to the informal 'iniciaste ... tu cuenta' used elsewhere in the file.",
+   "pontoon_pk": 12705560,
+   "posted_comment": {
+    "id": 34271,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.Home.Option.Shortcuts",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.Home.Option.Shortcuts"
+    ]
+   },
+   "fids": [
+    "dbc29949695f"
+   ],
+   "findings": [
+    "\"Shortcuts\" is translated as \"Accesos directos\" here but as \"Atajos\" in the other homepage shortcuts settings strings."
+   ],
+   "source": "Shortcuts",
+   "original": "Accesos directos",
+   "text": "Atajos",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other homepage shortcuts settings strings (page title, shortcuts toggle, sponsored shortcuts toggle) use 'Atajos'. This change makes them consistent.",
+   "pontoon_pk": 12705561,
+   "posted_comment": {
+    "id": 34272,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.TrackingProtection.ProtectionCellFooter",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.TrackingProtection.ProtectionCellFooter"
+    ]
+   },
+   "fids": [
+    "e97e0c0335a7"
+   ],
+   "findings": [
+    "Uses the peninsular/formal \"su\" instead of the es-AR voseo/second-person form used consistently elsewhere in this batch."
+   ],
+   "source": "Reduces targeted ads and helps stop advertisers from tracking your browsing.",
+   "original": "Reduce la publicidad dirigida y ayuda a evitar que los anunciantes sigan su navegación.",
+   "text": "Reduce la publicidad dirigida y ayuda a evitar que los anunciantes sigan tu navegación.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed formal 'su navegación' to informal 'tu navegación', matching the informal address used elsewhere.",
+   "pontoon_pk": 12705562,
+   "posted_comment": {
+    "id": 34273,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.WebsiteData.ConfirmPrompt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.WebsiteData.ConfirmPrompt"
+    ]
+   },
+   "fids": [
+    "fc8dc5a1b0bd"
+   ],
+   "findings": [
+    "Formal \"sus\" instead of the es-AR informal address used elsewhere, and \"sitios\" drops \"website data\" wording."
+   ],
+   "source": "This action will clear all of your website data. It cannot be undone.",
+   "original": "Esta acción eliminará los datos de todos sus sitios. No se puede deshacer.",
+   "text": "Esta acción eliminará los datos de todos tus sitios. No se puede deshacer.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed formal 'sus' to informal 'tus', matching the informal address used elsewhere in the file.",
+   "pontoon_pk": 12705563,
+   "posted_comment": {
+    "id": 34274,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

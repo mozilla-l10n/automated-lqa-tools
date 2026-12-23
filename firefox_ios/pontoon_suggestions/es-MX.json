@@ -279,6 +279,414 @@
    "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox-for-ios/firefox-ios.xliff/?string=220679",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.SiteProtection.ProtectionsOff.Title.v141",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.SiteProtection.ProtectionsOff.Title.v141"
+    ]
+   },
+   "fids": [
+    "a70ca3431b3a"
+   ],
+   "findings": [
+    "\"Protections are OFF\" rendered as \"Protección de navegación DESACTIVADA\", narrowing the term used elsewhere as \"Protecciones\"."
+   ],
+   "source": "Protections are OFF",
+   "original": "Protección de navegación DESACTIVADA",
+   "text": "Protecciones DESACTIVADAS",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source says just \"Protections\", translated \"Protecciones\" elsewhere on the same screen; dropped the added \"de navegación\" and made the adjective plural to match.",
+   "pontoon_pk": 12705588,
+   "posted_comment": {
+    "id": 34299,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.SiteProtection.ProtectionsOn.Title.v141",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.SiteProtection.ProtectionsOn.Title.v141"
+    ]
+   },
+   "fids": [
+    "bd3e9115fcb7"
+   ],
+   "findings": [
+    "\"Protections are ON\" rendered as \"Protección de navegación ACTIVADA\", inconsistent with \"Protecciones\" used on the same screen."
+   ],
+   "source": "Protections are ON",
+   "original": "Protección de navegación ACTIVADA",
+   "text": "Protecciones ACTIVADAS",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source says just \"Protections\", translated \"Protecciones\" elsewhere on the same screen; dropped the added \"de navegación\" and made the adjective plural to match.",
+   "pontoon_pk": 12705589,
+   "posted_comment": {
+    "id": 34300,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.Submenus.Tools.ReaderView.Off.Title.v131",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.Submenus.Tools.ReaderView.Off.Title.v131"
+    ]
+   },
+   "fids": [
+    "91bc4ecb330b"
+   ],
+   "findings": [
+    "\"Reader View\" is rendered \"vista de lector\" here but \"vista de lectura\" in all other strings of the same menu."
+   ],
+   "source": "Turn off Reader View",
+   "original": "Desactivar la vista de lector",
+   "text": "Desactivar la vista de lectura",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Reader View is \"vista de lectura\" in the other strings of this menu (On, subtitle, accessibility); aligned this one.",
+   "pontoon_pk": 12705590,
+   "posted_comment": {
+    "id": 34301,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Customization.Toolbar.Description.v123",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Customization.Toolbar.Description.v123"
+    ]
+   },
+   "fids": [
+    "78fa68bda333"
+   ],
+   "findings": [
+    "Formal address (\"Mantenga\") used where the locale convention and surrounding onboarding strings are informal."
+   ],
+   "source": "Keep searches within reach.",
+   "original": "Mantenga las búsquedas al alcance.",
+   "text": "Mantén las búsquedas al alcance.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the formal \"Mantenga\" to informal \"Mantén\", matching the informal register used in the rest of onboarding.",
+   "pontoon_pk": 12705591,
+   "posted_comment": {
+    "id": 34302,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Customization.Toolbar.Title.v123",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Customization.Toolbar.Title.v123"
+    ]
+   },
+   "fids": [
+    "3418b006a404"
+   ],
+   "findings": [
+    "Formal address (\"Elija\") used where the locale convention and sibling strings are informal."
+   ],
+   "source": "Pick a toolbar placement",
+   "original": "Elija una ubicación para la barra de herramientas",
+   "text": "Elige una ubicación para la barra de herramientas",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the formal \"Elija\" to informal \"Elige\", as in the parallel theme customization title.",
+   "pontoon_pk": 12705592,
+   "posted_comment": {
+    "id": 34303,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Modern.Customization.Toolbar.Top.Action.v145",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Modern.Customization.Toolbar.Top.Action.v145"
+    ]
+   },
+   "fids": [
+    "3492604e431c"
+   ],
+   "findings": [
+    "\"Top\" rendered as \"Arriba\" while the paired \"Bottom\" option is \"Inferior\" and the v140 equivalent is \"Superior\", making the pair inconsistent on the same screen."
+   ],
+   "source": "Top",
+   "original": "Arriba",
+   "text": "Superior",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The paired Bottom option is \"Inferior\" and the earlier version of this string uses \"Superior\"; changed \"Arriba\" to \"Superior\" for consistency.",
+   "pontoon_pk": 12705593,
+   "posted_comment": {
+    "id": 34304,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/RelayMask.strings",
+   "string_id": "RelayMask.RelayEmailMaskFreeTierLimitReached.v147",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/RelayMask.strings",
+     "RelayMask.RelayEmailMaskFreeTierLimitReached.v147"
+    ]
+   },
+   "fids": [
+    "ab5160cb2d52"
+   ],
+   "findings": [
+    "\"email masks\" is rendered as \"plantillas para correos electrónicos\" (templates) instead of \"máscaras de correo electrónico\" used everywhere else in this file."
+   ],
+   "source": "You’ve used your 5 free email masks, so we picked one for you to reuse.",
+   "original": "Ya has usado tus 5 plantillas gratuitas para correos electrónicos, así que hemos seleccionado una para que la reutilices.",
+   "text": "Ya has usado tus 5 máscaras de correo electrónico gratuitas, así que hemos seleccionado una para que la reutilices.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"plantillas\" means templates; email masks are \"máscaras de correo electrónico\" in the other strings of this file.",
+   "pontoon_pk": 12705594,
+   "posted_comment": {
+    "id": 34305,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/TermsOfUse.strings",
+   "string_id": "TermsOfUse.TermsOfUseHasOpened.v142",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/TermsOfUse.strings",
+     "TermsOfUse.TermsOfUseHasOpened.v142"
+    ]
+   },
+   "fids": [
+    "5f6d11e8396b"
+   ],
+   "findings": [
+    "\"Terms of Use\" is translated as \"Condiciones de uso\" here while every other string in the same file uses \"Términos de uso\"."
+   ],
+   "source": "Terms of Use sheet opened",
+   "original": "Se han abierto las Condiciones de uso",
+   "text": "Se han abierto los Términos de uso",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other strings in this file translate Terms of Use as \"Términos de uso\"; aligned this one.",
+   "pontoon_pk": 12705595,
+   "posted_comment": {
+    "id": 34306,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Default Browser.strings",
+   "string_id": "DefaultBrowserOnboarding.Description2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Default Browser.strings",
+     "DefaultBrowserOnboarding.Description2"
+    ]
+   },
+   "fids": [
+    "c82f08736014"
+   ],
+   "findings": [
+    "\"Default Browser App\" is rendered as \"navegador por defecto\" here and in the screenshot string while other strings on the same feature use \"navegador predeterminado\"."
+   ],
+   "source": "2. Tap Default Browser App",
+   "original": "2. Pulsar la Aplicación del navegador por defecto",
+   "text": "2. Pulsar la Aplicación del navegador predeterminado",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Default Browser is \"navegador predeterminado\" in other strings of this feature (card title, settings menu item); replaced \"por defecto\".",
+   "pontoon_pk": 12705584,
+   "posted_comment": {
+    "id": 34295,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "ErrorPages.AdvancedWarning1.Text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "ErrorPages.AdvancedWarning1.Text"
+    ]
+   },
+   "fids": [
+    "398a56984887"
+   ],
+   "findings": [
+    "Formal \"su conexión\" breaks the locale's informal register used in the adjacent strings, and the adjective doesn't agree with \"conexión\"."
+   ],
+   "source": "Warning: we can’t confirm your connection to this website is secure.",
+   "original": "Advertencia: no podemos confirmar que su conexión a este sitio sea seguro.",
+   "text": "Advertencia: no podemos confirmar que tu conexión a este sitio sea segura.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Switched formal \"su\" to informal \"tu\" to match the locale's register, and made \"segura\" agree with the feminine \"conexión\".",
+   "pontoon_pk": 12705585,
+   "posted_comment": {
+    "id": 34296,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Menu.AddToShortcuts.v99",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Menu.AddToShortcuts.v99"
+    ]
+   },
+   "fids": [
+    "8f67dc1582f6"
+   ],
+   "findings": [
+    "\"Shortcuts\" is rendered as \"accesos directos\" here but as \"atajos\" in the related toast on the same feature."
+   ],
+   "source": "Add to Shortcuts",
+   "original": "Agregar a accesos directos",
+   "text": "Agregar a atajos",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Shortcuts\" is translated as \"atajos\" in the related confirmation string (Menu.AddPin.Confirm2); changed \"accesos directos\" to \"atajos\" for consistency.",
+   "pontoon_pk": 12705586,
+   "posted_comment": {
+    "id": 34297,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "PhotoLibrary.FirefoxWouldLikeAccessMessage",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "PhotoLibrary.FirefoxWouldLikeAccessMessage"
+    ]
+   },
+   "fids": [
+    "606217942f1e"
+   ],
+   "findings": [
+    "Register switches to formal \"su\" mid-sentence after informal \"te\"."
+   ],
+   "source": "This allows you to save the image to your Camera Roll.",
+   "original": "Esto te permite guardar la imagen en su rollo de cámara.",
+   "text": "Esto te permite guardar la imagen en tu rollo de cámara.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sentence mixed informal \"te\" with formal \"su\"; changed \"su\" to \"tu\" for consistent informal address.",
+   "pontoon_pk": 12705587,
+   "posted_comment": {
+    "id": 34298,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

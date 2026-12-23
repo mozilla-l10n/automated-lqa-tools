@@ -351,6 +351,754 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Bookmarks.strings",
+   "string_id": "Bookmarks.Menu.EditBookmarkMobileBookmarksLabel.v154",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Bookmarks.strings",
+     "Bookmarks.Menu.EditBookmarkMobileBookmarksLabel.v154"
+    ]
+   },
+   "fids": [
+    "de558ab20b18"
+   ],
+   "findings": [
+    "\"BOOKMARKS\" is rendered as \"BOOKMARK\" while the parallel DESKTOP BOOKMARKS header uses \"MARKAH\", creating inconsistent terminology on the same screen."
+   ],
+   "source": "MOBILE BOOKMARKS",
+   "original": "BOOKMARK SELULER",
+   "text": "MARKAH SELULER",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Bookmarks\" is left untranslated here, while the header shown next to it is \"MARKAH DESKTOP\". Changed to \"MARKAH SELULER\" to match.",
+   "pontoon_pk": 12705619,
+   "posted_comment": {
+    "id": 34332,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.SiteProtection.Protections.Title.v153",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.SiteProtection.Protections.Title.v153"
+    ]
+   },
+   "fids": [
+    "a23038899247"
+   ],
+   "findings": [
+    "\"Protections\" is translated as \"Proteksi\" here while the other Protections strings on the same screen use \"Perlindungan\"."
+   ],
+   "source": "Protections",
+   "original": "Proteksi",
+   "text": "Perlindungan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The protection on/off strings on the same screen use \"Perlindungan\", so this label now uses the same term.",
+   "pontoon_pk": 12705620,
+   "posted_comment": {
+    "id": 34333,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.Submenus.Save.AccessibilityLabels.SaveToReadingList.Subtitle.v132",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.Submenus.Save.AccessibilityLabels.SaveToReadingList.Subtitle.v132"
+    ]
+   },
+   "fids": [
+    "512ccf75783d"
+   ],
+   "findings": [
+    "\"Reading List\" is rendered as \"Daftar Baca\" here but \"Daftar Bacaan\" in the parallel v131 strings on the same menu."
+   ],
+   "source": "Reading List",
+   "original": "Daftar Baca",
+   "text": "Daftar Bacaan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other items in this submenu say \"Daftar Bacaan\" for Reading List. Changed to match.",
+   "pontoon_pk": 12705621,
+   "posted_comment": {
+    "id": 34334,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.Submenus.Save.AccessibilityLabels.SaveToReadingList.Title.v132",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.Submenus.Save.AccessibilityLabels.SaveToReadingList.Title.v132"
+    ]
+   },
+   "fids": [
+    "42f700ef620a"
+   ],
+   "findings": [
+    "\"Reading List\" rendered \"Daftar Baca\" inconsistently with \"Daftar Bacaan\" used elsewhere in the same menu."
+   ],
+   "source": "Save to Reading List",
+   "original": "Simpan ke Daftar Baca",
+   "text": "Simpan ke Daftar Bacaan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other version of this menu item says \"Daftar Bacaan\" for Reading List. Changed to match.",
+   "pontoon_pk": 12705622,
+   "posted_comment": {
+    "id": 34335,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.Submenus.Save.RemoveFromReadingList.Title.v131",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.Submenus.Save.RemoveFromReadingList.Title.v131"
+    ]
+   },
+   "fids": [
+    "287ff5bfb874"
+   ],
+   "findings": [
+    "\"Reading List\" rendered \"Daftar Baca\" while the accessibility label for the same item uses \"Daftar Bacaan\"."
+   ],
+   "source": "Remove from Reading List",
+   "original": "Hapus dari Daftar Baca",
+   "text": "Hapus dari Daftar Bacaan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The accessibility label for this same item says \"Daftar Bacaan\" for Reading List. Changed to match.",
+   "pontoon_pk": 12705623,
+   "posted_comment": {
+    "id": 34336,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.Submenus.Tools.AccessibilityLabels.Zoom.Title.v132",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.Submenus.Tools.AccessibilityLabels.Zoom.Title.v132"
+    ]
+   },
+   "fids": [
+    "fdab53d8f391"
+   ],
+   "findings": [
+    "The zoom-level label uses the verb \"Perbesar\" instead of the noun \"Perbesaran\" used for the same Zoom term in the sibling subtitle."
+   ],
+   "source": "Zoom (%@)",
+   "original": "Perbesar (%@)",
+   "text": "Perbesaran (%@)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This label shows the current zoom level, so it needs the noun \"Perbesaran\" rather than the verb \"Perbesar\". The sibling subtitle already uses \"Perbesaran\".",
+   "pontoon_pk": 12705624,
+   "posted_comment": {
+    "id": 34337,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.ToolsSection.AccessibilityLabels.PageZoom.Title.v142",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.ToolsSection.AccessibilityLabels.PageZoom.Title.v142"
+    ]
+   },
+   "fids": [
+    "bcb72cf5e53a"
+   ],
+   "findings": [
+    "\"Page Zoom\" is translated as \"Pembesaran Laman\" here but \"Zum Laman\" in the menu title for the same feature."
+   ],
+   "source": "Page Zoom",
+   "original": "Pembesaran Laman",
+   "text": "Zum Laman",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The visible menu item for Page Zoom is \"Zum Laman\", so the accessibility label now matches it.",
+   "pontoon_pk": 12705625,
+   "posted_comment": {
+    "id": 34338,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Modern.Customization.Toolbar.Bottom.Action.v140",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Modern.Customization.Toolbar.Bottom.Action.v140"
+    ]
+   },
+   "fids": [
+    "d3e26c1e3c55"
+   ],
+   "findings": [
+    "\"Bottom\" as a screen position is translated as \"Dasar\" (basic/base), the wrong sense in Indonesian UI."
+   ],
+   "source": "Bottom",
+   "original": "Dasar",
+   "text": "Bawah",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Dasar\" means base/basic, not the bottom screen position for the toolbar; changed to \"Bawah\".",
+   "pontoon_pk": 12705626,
+   "posted_comment": {
+    "id": 34339,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Modern.Customization.Toolbar.Bottom.Action.v145",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Modern.Customization.Toolbar.Bottom.Action.v145"
+    ]
+   },
+   "fids": [
+    "2f9329f8466a"
+   ],
+   "findings": [
+    "\"Bottom\" as a screen position is translated as \"Dasar\" (base/basic), the wrong sense."
+   ],
+   "source": "Bottom",
+   "original": "Dasar",
+   "text": "Bawah",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Dasar\" means base/basic, not the bottom screen position for the toolbar; changed to \"Bawah\".",
+   "pontoon_pk": 11466945,
+   "posted_comment": {
+    "id": 34340,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Modern.Customization.Toolbar.Top.Action.v140",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Modern.Customization.Toolbar.Top.Action.v140"
+    ]
+   },
+   "fids": [
+    "c16e245a8cf3"
+   ],
+   "findings": [
+    "\"Top\" as a screen position is translated as \"Puncak\" (summit/peak), the wrong sense."
+   ],
+   "source": "Top",
+   "original": "Puncak",
+   "text": "Atas",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Puncak\" means summit/peak, not the top screen position for the toolbar; changed to \"Atas\".",
+   "pontoon_pk": 12705627,
+   "posted_comment": {
+    "id": 34341,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Modern.Customization.Toolbar.Top.Action.v145",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Modern.Customization.Toolbar.Top.Action.v145"
+    ]
+   },
+   "fids": [
+    "e68494550e77"
+   ],
+   "findings": [
+    "\"Top\" as a screen position is translated as \"Puncak\" (summit/peak), the wrong sense."
+   ],
+   "source": "Top",
+   "original": "Puncak",
+   "text": "Atas",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Puncak\" means summit/peak, not the top screen position for the toolbar; changed to \"Atas\".",
+   "pontoon_pk": 12705628,
+   "posted_comment": {
+    "id": 34342,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/RelayMask.strings",
+   "string_id": "RelayMask.RelayEmailMaskFreeTierLimitReached.v147",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/RelayMask.strings",
+     "RelayMask.RelayEmailMaskFreeTierLimitReached.v147"
+    ]
+   },
+   "fids": [
+    "9f58d48f1dc0"
+   ],
+   "findings": [
+    "\"email masks\" is rendered \"topeng surel\" here while other strings in the same feature use \"masker surel\"."
+   ],
+   "source": "You’ve used your 5 free email masks, so we picked one for you to reuse.",
+   "original": "Anda telah menggunakan 5 topeng surel gratis, jadi kami memilih satu untuk Anda gunakan kembali.",
+   "text": "Anda telah menggunakan 5 masker surel gratis, jadi kami memilih satu untuk Anda gunakan kembali.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other Relay mask strings (settings title, CFR, error message) use \"masker surel\"; changed \"topeng surel\" to match.",
+   "pontoon_pk": 12705629,
+   "posted_comment": {
+    "id": 34343,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/RelayMask.strings",
+   "string_id": "RelayMask.RelayEmailMaskInsertedA11yAnnouncement.v147",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/RelayMask.strings",
+     "RelayMask.RelayEmailMaskInsertedA11yAnnouncement.v147"
+    ]
+   },
+   "fids": [
+    "50f5697b56cc"
+   ],
+   "findings": [
+    "\"Email mask\" rendered \"Topeng surel\" instead of the feature's established \"Masker surel\"."
+   ],
+   "source": "Email mask inserted",
+   "original": "Topeng surel dimasukkan",
+   "text": "Masker surel dimasukkan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other Relay mask strings use \"masker surel\"; changed \"Topeng surel\" to match.",
+   "pontoon_pk": 12705630,
+   "posted_comment": {
+    "id": 34344,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/RelayMask.strings",
+   "string_id": "RelayMask.RelayEmailMaskSettingsDetailInfo.v147",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/RelayMask.strings",
+     "RelayMask.RelayEmailMaskSettingsDetailInfo.v147"
+    ]
+   },
+   "fids": [
+    "38e800fd7190"
+   ],
+   "findings": [
+    "\"email masks\" rendered \"topeng surel\" instead of the feature's established \"masker surel\"."
+   ],
+   "source": "Hide your real email to protect your inbox from spam. Some sites don’t support email masks.",
+   "original": "Sembunyikan surel asli Anda untuk melindungi kotak masuk Anda dari spam. Beberapa situs tidak mendukung topeng surel.",
+   "text": "Sembunyikan surel asli Anda untuk melindungi kotak masuk Anda dari spam. Beberapa situs tidak mendukung masker surel.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The settings title and toggle on the same screen use \"masker surel\"; changed \"topeng surel\" to match.",
+   "pontoon_pk": 12705631,
+   "posted_comment": {
+    "id": 34345,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Summarizer.strings",
+   "string_id": "Summarizer.HostedBrand.Label.v142",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Summarizer.strings",
+     "Summarizer.HostedBrand.Label.v142"
+    ]
+   },
+   "fids": [
+    "8d040a0e22c4"
+   ],
+   "findings": [
+    "\"Summarized by\" is rendered \"Diringkas oleh\" here but \"Dirangkum oleh\" in the parallel Apple Intelligence label on the same screen."
+   ],
+   "source": "Summarized by %@",
+   "original": "Diringkas oleh %@",
+   "text": "Dirangkum oleh %@",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The parallel Apple Intelligence label (Summarizer.AppleBrand.Label.v142) uses \"Dirangkum oleh\" for the same phrase; aligned this label with it.",
+   "pontoon_pk": 12705632,
+   "posted_comment": {
+    "id": 34346,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/TermsOfUse.strings",
+   "string_id": "TermsOfUse.TitleValue1.v147",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/TermsOfUse.strings",
+     "TermsOfUse.TitleValue1.v147"
+    ]
+   },
+   "fids": [
+    "368bbc366575"
+   ],
+   "findings": [
+    "\"Terms of Use\" is rendered as \"Syarat Penggunaan\" here but \"Ketentuan Penggunaan\" everywhere else in the same file."
+   ],
+   "source": "Terms of Use",
+   "original": "Syarat Penggunaan",
+   "text": "Ketentuan Penggunaan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Terms of Use\" is translated \"Ketentuan Penggunaan\" in the other strings of this file; this changes the title to match.",
+   "pontoon_pk": 12705633,
+   "posted_comment": {
+    "id": 34347,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+   "string_id": "WebCompatReporter.SubOption.ItemsNotVisible.v154",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+     "WebCompatReporter.SubOption.ItemsNotVisible.v154"
+    ]
+   },
+   "fids": [
+    "48cf565a7c86"
+   ],
+   "findings": [
+    "\"Items\" is translated as \"Butir\" here but as \"Item\" in the sibling sub-options on the same screen, and the relative clause form does not match the source's label style."
+   ],
+   "source": "Items not fully visible",
+   "original": "Butir yang tidak sepenuhnya terlihat",
+   "text": "Item yang tidak sepenuhnya terlihat",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other sub-options in this group translate \"Items\" as \"Item\"; this replaces \"Butir\" to match.",
+   "pontoon_pk": 12705634,
+   "posted_comment": {
+    "id": 34348,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Added page to Reading List",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Added page to Reading List"
+    ]
+   },
+   "fids": [
+    "1c0f7cf29a6c"
+   ],
+   "findings": [
+    "\"Reading List\" is rendered \"Daftar Baca\" here but \"Daftar Bacaan\" in the neighbouring reading-list strings."
+   ],
+   "source": "Added page to Reading List",
+   "original": "Ditambahkan ke Daftar Baca",
+   "text": "Ditambahkan ke Daftar Bacaan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Reading List\" is translated \"Daftar Bacaan\" elsewhere (e.g. \"Add to Reading List\"); this aligns the feature name.",
+   "pontoon_pk": 12705614,
+   "posted_comment": {
+    "id": 34327,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "FirefoxHome.Pocket.Minutes.v99",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "FirefoxHome.Pocket.Minutes.v99"
+    ]
+   },
+   "fids": [
+    "96ba094e0df7"
+   ],
+   "findings": [
+    "Minutes not abbreviated despite the developer comment requiring abbreviation due to space constraints."
+   ],
+   "source": "%d min",
+   "original": "%d menit",
+   "text": "%d mnt",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source comment asks for minutes to be abbreviated due to space; this uses \"mnt\" as in the related Stories string.",
+   "pontoon_pk": 12705615,
+   "posted_comment": {
+    "id": 34328,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Logins.WelcomeView.TurnOnAutoFill",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Logins.WelcomeView.TurnOnAutoFill"
+    ]
+   },
+   "fids": [
+    "9ca0e03650bb"
+   ],
+   "findings": [
+    "\"AutoFill\" rendered as \"Isi-Auto\" here but \"Isi Otomatis\" in the title on the same screen."
+   ],
+   "source": "Turn on AutoFill",
+   "original": "Aktifkan Isi-Auto",
+   "text": "Aktifkan Isi Otomatis",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The title on the same screen translates AutoFill as \"Isi Otomatis\"; this replaces \"Isi-Auto\" to match.",
+   "pontoon_pk": 12705616,
+   "posted_comment": {
+    "id": 34329,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Menu.TrackingProtectionDescription.Fingerprinters",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Menu.TrackingProtectionDescription.Fingerprinters"
+    ]
+   },
+   "fids": [
+    "4bacfd16bae1"
+   ],
+   "findings": [
+    "\"Fingerprinters\" rendered as \"Sidik jari\" (fingerprints) here but as \"Pelacak Sidik\" in the corresponding title string."
+   ],
+   "source": "The settings on your browser and computer are unique. Fingerprinters collect a variety of these unique settings to create a profile of you, which can be used to track you as you browse.",
+   "original": "Pengaturan di peramban dan komputer Anda unik. Sidik jari mengumpulkan berbagai pengaturan unik ini untuk membuat profil Anda, yang dapat digunakan untuk melacak Anda saat Anda menjelajah.",
+   "text": "Pengaturan di peramban dan komputer Anda unik. Pelacak sidik jari mengumpulkan berbagai pengaturan unik ini untuk membuat profil Anda, yang dapat digunakan untuk melacak Anda saat Anda menjelajah.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Sidik jari\" means fingerprints, but the sentence is about the trackers that collect them; changed to \"Pelacak sidik jari\".",
+   "pontoon_pk": 12705617,
+   "posted_comment": {
+    "id": 34330,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Save pages to your Reading List by tapping the book plus icon in the Reader View controls.",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Save pages to your Reading List by tapping the book plus icon in the Reader View controls."
+    ]
+   },
+   "fids": [
+    "ff8f19725e31"
+   ],
+   "findings": [
+    "\"Reading List\" rendered as \"Daftar Baca\" instead of the established \"Daftar Bacaan\"."
+   ],
+   "source": "Save pages to your Reading List by tapping the book plus icon in the Reader View controls.",
+   "original": "Simpan laman ke Daftar Baca dengan mengetuk ikon buku di kontrol Tampilan Baca.",
+   "text": "Simpan laman ke Daftar Bacaan dengan mengetuk ikon buku di kontrol Tampilan Baca.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Reading List\" is translated \"Daftar Bacaan\" in other strings of this file (e.g. \"Remove from Reading List\"); this aligns the term.",
+   "pontoon_pk": 12705618,
+   "posted_comment": {
+    "id": 34331,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

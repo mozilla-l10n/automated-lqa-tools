@@ -32,6 +32,210 @@
    "pontoon_url": "https://pontoon.mozilla.org/nl/firefox-for-ios/firefox-ios.xliff/?string=324407",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Modern.BrandRefresh.Notification.TurnOn.Action.v148",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Modern.BrandRefresh.Notification.TurnOn.Action.v148"
+    ]
+   },
+   "fids": [
+    "6657614eae12"
+   ],
+   "findings": [
+    "\"notifications\" is translated as \"Notificaties\" here but as \"Meldingen\" in the title on the same card."
+   ],
+   "source": "Turn on notifications",
+   "original": "Notificaties inschakelen",
+   "text": "Meldingen inschakelen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The title on this onboarding card translates \"notifications\" as \"Meldingen\", so this button now uses \"Meldingen\" too instead of \"Notificaties\".",
+   "pontoon_pk": 12705662,
+   "posted_comment": {
+    "id": 34377,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Notification.TurnOnNotifications.Action.v114",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Notification.TurnOnNotifications.Action.v114"
+    ]
+   },
+   "fids": [
+    "805540811482"
+   ],
+   "findings": [
+    "\"Notifications\" is translated as \"Notificaties\" here while the related notification onboarding strings use \"Meldingen\"."
+   ],
+   "source": "Turn On Notifications",
+   "original": "Notificaties inschakelen",
+   "text": "Meldingen inschakelen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The title on this screen (Onboarding.Notification.Title) uses \"Meldingen\", so this button now says \"Meldingen\" too instead of \"Notificaties\".",
+   "pontoon_pk": 12705663,
+   "posted_comment": {
+    "id": 34378,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+   "string_id": "QuickAnswers.OptInRedesign.Title.v158",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+     "QuickAnswers.OptInRedesign.Title.v158"
+    ]
+   },
+   "fids": [
+    "d05282da2acf"
+   ],
+   "findings": [
+    "Feature name capitalized inconsistently: 'Snelle Antwoorden' here vs 'Snelle antwoorden' in Settings and 'Snel antwoord' elsewhere."
+   ],
+   "source": "Try Quick Answers",
+   "original": "Snelle Antwoorden proberen",
+   "text": "Snelle antwoorden proberen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Dutch doesn't use title case, and the Settings string writes this feature as \"Snelle antwoorden\". The capital A is now lowercase.",
+   "pontoon_pk": 12705664,
+   "posted_comment": {
+    "id": 34379,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "QuickAnswers.Settings.Title.v158",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "QuickAnswers.Settings.Title.v158"
+    ]
+   },
+   "fids": [
+    "5ef0a0a3c4d2"
+   ],
+   "findings": [
+    "Feature name capitalized inconsistently: \"Snelle Antwoorden\" here vs. \"Snelle antwoorden\" elsewhere in the same feature."
+   ],
+   "source": "Quick Answers",
+   "original": "Snelle Antwoorden",
+   "text": "Snelle antwoorden",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other Quick Answers strings write the name as \"Snelle antwoorden\", and Dutch doesn't use title case. The capital A is now lowercase.",
+   "pontoon_pk": 12705665,
+   "posted_comment": {
+    "id": 34380,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Summarizer.strings",
+   "string_id": "Summarizer.Error.MissingPageContent.Message.v142",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Summarizer.strings",
+     "Summarizer.Error.MissingPageContent.Message.v142"
+    ]
+   },
+   "fids": [
+    "e2e5f9eb6be5"
+   ],
+   "findings": [
+    "\"hit summarize\" is rendered as \"klik op samenvatten\" (click) on a touch-only iOS device."
+   ],
+   "source": "Page is still loading. Wait for it to finish, then hit summarize.",
+   "original": "Pagina wordt nog steeds geladen. Wacht tot deze is voltooid en klik daarna op samenvatten.",
+   "text": "Pagina wordt nog steeds geladen. Wacht tot deze is voltooid en tik daarna op samenvatten.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is a touch-screen UI, and other strings in this file say \"tik\" (tap), so \"klik\" is now \"tik\".",
+   "pontoon_pk": 12705666,
+   "posted_comment": {
+    "id": 34381,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Menu.TrackingProtectionBlockedContent.Title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Menu.TrackingProtectionBlockedContent.Title"
+    ]
+   },
+   "fids": [
+    "35ad4f8d95e0"
+   ],
+   "findings": [
+    "\"Tracking content\" is rendered as \"Volginhoud\", inconsistent with the \"trackers\" terminology used in the surrounding tracking-protection strings."
+   ],
+   "source": "Tracking content",
+   "original": "Volginhoud",
+   "text": "Volgende inhoud",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Volginhoud\" is a made-up compound. The usual Dutch Firefox term for \"tracking content\" is \"Volgende inhoud\".",
+   "pontoon_pk": 12705661,
+   "posted_comment": {
+    "id": 34376,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

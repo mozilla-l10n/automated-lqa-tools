@@ -160,6 +160,244 @@
    "pontoon_url": "https://pontoon.mozilla.org/th/firefox-for-ios/firefox-ios.xliff/?string=220674",
    "outcome": "dismissed",
    "note": "rejected with the translation unchanged; dismissed"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.Submenus.Save.AccessibilityLabels.RemoveFromShortcuts.Title.v132",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.Submenus.Save.AccessibilityLabels.RemoveFromShortcuts.Title.v132"
+    ]
+   },
+   "fids": [
+    "4279105002ae"
+   ],
+   "findings": [
+    "'Shortcuts' is rendered as คำสั่งลัด here but as ทางลัด in the matching Add to Shortcuts accessibility labels."
+   ],
+   "source": "Remove from Shortcuts",
+   "original": "ลบออกจากคำสั่งลัด",
+   "text": "ลบออกจากทางลัด",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Shortcuts here are the homepage shortcuts, called ทางลัด in the matching Add to Shortcuts labels on the same menu. Changed คำสั่งลัด to ทางลัด for consistency.",
+   "pontoon_pk": 12705706,
+   "posted_comment": {
+    "id": 34421,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.Submenus.Save.RemoveFromShortcuts.Title.v131",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.Submenus.Save.RemoveFromShortcuts.Title.v131"
+    ]
+   },
+   "fids": [
+    "e28cf198f01c"
+   ],
+   "findings": [
+    "'Shortcuts' is rendered as คำสั่งลัד here but as ทางลัด in the matching Add to Shortcuts strings on the same menu."
+   ],
+   "source": "Remove from Shortcuts",
+   "original": "ลบออกจากคำสั่งลัด",
+   "text": "ลบออกจากทางลัด",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Add to Shortcuts strings in the same Save submenu call these homepage shortcuts ทางลัด. คำสั่งลัด suggests command shortcuts, so it is changed to ทางลัด.",
+   "pontoon_pk": 12705707,
+   "posted_comment": {
+    "id": 34422,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Customization.Toolbar.Continue.Action.v123",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Customization.Toolbar.Continue.Action.v123"
+    ]
+   },
+   "fids": [
+    "296c9643c7cd"
+   ],
+   "findings": [
+    "\"Browsing\" is rendered as เรียกดู here but as ท่องเว็บ in the sibling \"Start Browsing\" button in the same flow."
+   ],
+   "source": "Save and Start Browsing",
+   "original": "บันทึกและเริ่มการเรียกดู",
+   "text": "บันทึกและเริ่มการท่องเว็บ",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sibling Start Browsing button in the same onboarding flow uses เริ่มการท่องเว็บ. Changed เรียกดู to ท่องเว็บ to match.",
+   "pontoon_pk": 12705708,
+   "posted_comment": {
+    "id": 34423,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Modern.TermsOfService.PrivacyPreferences.SendCrashReportsTitle.v140",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Modern.TermsOfService.PrivacyPreferences.SendCrashReportsTitle.v140"
+    ]
+   },
+   "fids": [
+    "b6b692282502"
+   ],
+   "findings": [
+    "\"Crash reports\" is translated differently in this toggle title and in its description on the same screen."
+   ],
+   "source": "Automatically send crash reports",
+   "original": "ส่งรายงานความผิดพลาดโดยอัตโนมัติ",
+   "text": "ส่งรายงานข้อขัดข้องโดยอัตโนมัติ",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The description on the same privacy screen calls crash reports รายงานข้อขัดข้อง. Changed ความผิดพลาด (error) to ข้อขัดข้อง to match.",
+   "pontoon_pk": 12705709,
+   "posted_comment": {
+    "id": 34424,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.TermsOfService.PrivacyPreferences.SendCrashReportsTitle.v135",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.TermsOfService.PrivacyPreferences.SendCrashReportsTitle.v135"
+    ]
+   },
+   "fids": [
+    "ef461f5b6e0c"
+   ],
+   "findings": [
+    "On the same screen, \"crash reports\" is translated as \"รายงานความผิดพลาด\" in the switch title but as \"รายงานข้อขัดข้อง\" in its description."
+   ],
+   "source": "Automatically send crash reports",
+   "original": "ส่งรายงานความผิดพลาดโดยอัตโนมัติ",
+   "text": "ส่งรายงานข้อขัดข้องโดยอัตโนมัติ",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The description of this switch calls crash reports รายงานข้อขัดข้อง, while ความผิดพลาด means error. Changed it to ข้อขัดข้อง to match.",
+   "pontoon_pk": 12705710,
+   "posted_comment": {
+    "id": 34425,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/TermsOfUse.strings",
+   "string_id": "TermsOfUse.TermsOfUseHasOpened.v142",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/TermsOfUse.strings",
+     "TermsOfUse.TermsOfUseHasOpened.v142"
+    ]
+   },
+   "fids": [
+    "1a5ccc142576"
+   ],
+   "findings": [
+    "\"Terms of Use\" is rendered as ข้อกำหนดการใช้งาน here but as เงื่อนไขการใช้งาน in the other Terms of Use strings in this file."
+   ],
+   "source": "Terms of Use sheet opened",
+   "original": "เปิดหน้าข้อกำหนดการใช้งานแล้ว",
+   "text": "เปิดหน้าเงื่อนไขการใช้งานแล้ว",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Terms of Use title and link label on this sheet use เงื่อนไขการใช้งาน. Changed this announcement to use the same term.",
+   "pontoon_pk": 12705711,
+   "posted_comment": {
+    "id": 34426,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.Home.Option.Wallpaper.SwitchTitle.v99",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.Home.Option.Wallpaper.SwitchTitle.v99"
+    ]
+   },
+   "fids": [
+    "2f05d9675e8f"
+   ],
+   "findings": [
+    "\"Wallpaper\" is spelled วอลเปเปอร์ here but วอลล์เปเปอร์ in the other strings on the same wallpaper screen."
+   ],
+   "source": "Change wallpaper by tapping Firefox homepage logo",
+   "original": "เปลี่ยนวอลเปเปอร์โดยแตะโลโก้หน้าแรกของ Firefox",
+   "text": "เปลี่ยนวอลล์เปเปอร์โดยแตะโลโก้หน้าแรกของ Firefox",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other strings on the same wallpaper screen spell it วอลล์เปเปอร์. Changed this string to use the same spelling.",
+   "pontoon_pk": 12705705,
+   "posted_comment": {
+    "id": 34420,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

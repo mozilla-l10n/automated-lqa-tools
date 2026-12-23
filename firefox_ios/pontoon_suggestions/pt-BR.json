@@ -63,6 +63,108 @@
    "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox-for-ios/firefox-ios.xliff/?string=214763",
    "outcome": "moved",
    "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+   "string_id": "Menu.EnhancedTrackingProtection.Details.Verifier.v128",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+     "Menu.EnhancedTrackingProtection.Details.Verifier.v128"
+    ]
+   },
+   "fids": [
+    "c8c3250829ad"
+   ],
+   "findings": [
+    "\"Verified by\" translated as \"Homologado por\" (certified/approved) instead of the certificate-verification term."
+   ],
+   "source": "Verified by %@",
+   "original": "Homologado por %@",
+   "text": "Verificado por %@",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Homologado\" means officially approved/certified, which is not the usual term for a certificate authority verifying a site. Changed to \"Verificado por\".",
+   "pontoon_pk": 12705668,
+   "posted_comment": {
+    "id": 34383,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/ErrorState.strings",
+   "string_id": "CreditCard.ErrorState.NameOnCardSublabel.v112",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/ErrorState.strings",
+     "CreditCard.ErrorState.NameOnCardSublabel.v112"
+    ]
+   },
+   "fids": [
+    "eb854505dc12"
+   ],
+   "findings": [
+    "Error message rendered as an infinitive command label instead of an imperative instruction, inconsistent with the sibling error strings."
+   ],
+   "source": "Add a name",
+   "original": "Adicionar um nome",
+   "text": "Adicione um nome",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is an error instruction, and the other errors in this file use the imperative (\"Insira uma data de expiração válida\", \"Digite um número de cartão válido\"). Changed the infinitive to \"Adicione\" to match.",
+   "pontoon_pk": 12705669,
+   "posted_comment": {
+    "id": 34384,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.DisplayTheme.BrightnessThreshold.SectionHeader",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.DisplayTheme.BrightnessThreshold.SectionHeader"
+    ]
+   },
+   "fids": [
+    "dcb8b1f8d741"
+   ],
+   "findings": [
+    "\"Threshold\" translated as \"Tolerância\", inconsistent with \"limiar\" used for the same term in the section footer."
+   ],
+   "source": "Threshold",
+   "original": "Tolerância",
+   "text": "Limiar",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The section footer on this screen (Settings.DisplayTheme.SectionFooter) translates \"threshold\" as \"limiar\". Changed the header to \"Limiar\" for consistency.",
+   "pontoon_pk": 12705667,
+   "posted_comment": {
+    "id": 34382,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

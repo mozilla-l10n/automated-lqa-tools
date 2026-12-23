@@ -176,6 +176,142 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+   "string_id": "NativeErrorPage.BadCertDomain.AdvancedWarning2.v149",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+     "NativeErrorPage.BadCertDomain.AdvancedWarning2.v149"
+    ]
+   },
+   "fids": [
+    "60789a5f2f4b"
+   ],
+   "findings": [
+    "Register inconsistency: the informal 你们 is used in the same sentence that begins with the formal 您."
+   ],
+   "source": "If you’re on a corporate network, your support team might have more info.",
+   "original": "若您使用的是企业网络，那么你们的支持团队可能了解更多信息。",
+   "text": "若您使用的是企业网络，那么贵单位的支持团队可能了解更多信息。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sentence mixes the formal 您 with the informal 你们. I replaced 你们的 with 贵单位的 to keep the formal register.",
+   "pontoon_pk": 12705732,
+   "posted_comment": {
+    "id": 34448,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+   "string_id": "WebCompatReporter.Toast.ReportSent.v155",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+     "WebCompatReporter.Toast.ReportSent.v155"
+    ]
+   },
+   "fids": [
+    "f001b61e00fb"
+   ],
+   "findings": [
+    "\"Report\" is translated as 反馈 here but as 报告 in the other Report strings on the same feature."
+   ],
+   "source": "Report sent",
+   "original": "反馈已发送",
+   "text": "报告已发送",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other strings in this reporter feature (preview title, send button) translate \"Report\" as 报告. The toast now uses the same word.",
+   "pontoon_pk": 12150644,
+   "posted_comment": {
+    "id": 34449,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Menu.TrackingProtectionDescription.Fingerprinters",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Menu.TrackingProtectionDescription.Fingerprinters"
+    ]
+   },
+   "fids": [
+    "7d8759803732"
+   ],
+   "findings": [
+    "Fingerprinters is rendered \"数字指纹追踪程序\" here but \"数字指纹跟踪程序\" in the related title string."
+   ],
+   "source": "The settings on your browser and computer are unique. Fingerprinters collect a variety of these unique settings to create a profile of you, which can be used to track you as you browse.",
+   "original": "浏览器和计算机上的设置有其唯一性。数字指纹追踪程序收集各种独特的设置参数，勾勒出您的精准画像，并在不同网站间跟踪您。",
+   "text": "浏览器和计算机上的设置有其唯一性。数字指纹跟踪程序收集各种独特的设置参数，勾勒出您的精准画像，并在不同网站间跟踪您。",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Menu.TrackingProtectionFingerprintersBlocked.Title uses 数字指纹跟踪程序, so I changed 追踪 to 跟踪 for consistency. The same sentence already uses 跟踪 later on.",
+   "pontoon_pk": 12705731,
+   "posted_comment": {
+    "id": 34446,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Menu.strings",
+   "string_id": "Menu.ViewDekstopSiteAction.Title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Menu.strings",
+     "Menu.ViewDekstopSiteAction.Title"
+    ]
+   },
+   "fids": [
+    "5602559574ae"
+   ],
+   "findings": [
+    "\"Request Desktop Site\" is rendered as 要求桌面版网站 while the parallel \"Request Mobile Site\" uses 请求移动版网站, an inconsistent rendering of the same verb on the same menu."
+   ],
+   "source": "Request Desktop Site",
+   "original": "要求桌面版网站",
+   "text": "请求桌面版网站",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The menu item next to this one, \"Request Mobile Site\", uses 请求移动版网站. I changed 要求 to 请求 so both items match.",
+   "pontoon_pk": 4874302,
+   "posted_comment": {
+    "id": 34447,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

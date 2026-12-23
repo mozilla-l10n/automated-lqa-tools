@@ -36,6 +36,142 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.Submenus.Tools.ReaderView.Off.Title.v131",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.Submenus.Tools.ReaderView.Off.Title.v131"
+    ]
+   },
+   "fids": [
+    "6a33fedd06e4"
+   ],
+   "findings": [
+    "Reader View is rendered \"leservisning\" here but \"Lesevisning\" in the subtitles of the same Tools submenu."
+   ],
+   "source": "Turn off Reader View",
+   "original": "Slå av leservisning",
+   "text": "Slå av lesevisning",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Reader View is written \"Lesevisning\" in the subtitles of the same Tools submenu; changed \"leservisning\" to \"lesevisning\" for consistency.",
+   "pontoon_pk": 12705657,
+   "posted_comment": {
+    "id": 34372,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.Submenus.Tools.ReaderView.On.Title.v131",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.Submenus.Tools.ReaderView.On.Title.v131"
+    ]
+   },
+   "fids": [
+    "b46d0fd483c5"
+   ],
+   "findings": [
+    "Reader View is rendered \"leservisning\" here but \"Lesevisning\" in the subtitles of the same Tools submenu."
+   ],
+   "source": "Turn on Reader View",
+   "original": "Slå på leservisning",
+   "text": "Slå på lesevisning",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Reader View is written \"Lesevisning\" in the subtitles of the same Tools submenu; changed \"leservisning\" to \"lesevisning\" for consistency.",
+   "pontoon_pk": 12705658,
+   "posted_comment": {
+    "id": 34373,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.Search.Suggest.PrivateSession.Description.v125",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.Search.Suggest.PrivateSession.Description.v125"
+    ]
+   },
+   "fids": [
+    "a032a309985a"
+   ],
+   "findings": [
+    "Firefox Suggest is left in English here, but the rest of the Search settings screen calls it \"Firefox-forslag\"."
+   ],
+   "source": "Show suggestions from Firefox Suggest in private sessions",
+   "original": "Vis forslag fra Firefox Suggest i private økter",
+   "text": "Vis forslag fra Firefox-forslag i private økter",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other strings on the Search settings screen (section title, link and its label) call this feature \"Firefox-forslag\"; replaced the English name to match.",
+   "pontoon_pk": 12705659,
+   "posted_comment": {
+    "id": 34374,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "PzSrmZ-eHmH1H",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "PzSrmZ-eHmH1H"
+    ]
+   },
+   "fids": [
+    "dbfafbd0f736"
+   ],
+   "findings": [
+    "The confirmation quotes the menu item as «Fjerne private faner», but the menu item itself is \"Tøm private faner\"."
+   ],
+   "source": "Just to confirm, you wanted ‘Clear Private Tabs’?",
+   "original": "For å bekrefte, du vil «Fjerne private faner»?",
+   "text": "For å bekrefte, du vil «Tøm private faner»?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted action should match the menu item name \"Tøm private faner\", which the matching-options label also uses.",
+   "pontoon_pk": 12705660,
+   "posted_comment": {
+    "id": 34375,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

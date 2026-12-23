@@ -156,6 +156,482 @@
    "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=220670",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+   "string_id": "Menu.EnhancedTrackingProtection.Certificates.SubjectAltNames.v131",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+     "Menu.EnhancedTrackingProtection.Certificates.SubjectAltNames.v131"
+    ]
+   },
+   "fids": [
+    "4ceb00002b11"
+   ],
+   "findings": [
+    "'Subject Alt Names' uses 'chủ đề' (topic) instead of 'chủ thể' for the certificate subject."
+   ],
+   "source": "Subject Alt Names",
+   "original": "Tên chủ đề thay thế",
+   "text": "Tên chủ thể thay thế",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"chủ đề\" means topic/theme; the certificate subject is the entity the certificate identifies, so it is changed to \"chủ thể\".",
+   "pontoon_pk": 12705727,
+   "posted_comment": {
+    "id": 34442,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+   "string_id": "Menu.EnhancedTrackingProtection.Certificates.SubjectName.v131",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+     "Menu.EnhancedTrackingProtection.Certificates.SubjectName.v131"
+    ]
+   },
+   "fids": [
+    "33feca734538"
+   ],
+   "findings": [
+    "Certificate 'Subject' is rendered as 'chủ đề' (topic/theme) instead of 'chủ thể' (the entity the certificate identifies)."
+   ],
+   "source": "Subject Name",
+   "original": "Tên chủ đề",
+   "text": "Tên chủ thể",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"chủ đề\" means topic/theme; the certificate subject is the entity the certificate identifies, so it is changed to \"chủ thể\".",
+   "pontoon_pk": 12705728,
+   "posted_comment": {
+    "id": 34443,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Welcome.Link.Action.v114",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Welcome.Link.Action.v114"
+    ]
+   },
+   "fids": [
+    "207052d34ed8"
+   ],
+   "findings": [
+    "\"Privacy notice\" is rendered as \"thông báo bảo mật\" (security notice), inconsistent with \"Thông báo về quyền riêng tư\" used for the same document elsewhere in the file."
+   ],
+   "source": "Learn more in our privacy notice",
+   "original": "Tìm hiểu thêm trong thông báo bảo mật của chúng tôi",
+   "text": "Tìm hiểu thêm trong thông báo về quyền riêng tư của chúng tôi",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"bảo mật\" means security; the Privacy Notice link in the same file is translated \"Thông báo về quyền riêng tư\", so this now uses the same term.",
+   "pontoon_pk": 12705729,
+   "posted_comment": {
+    "id": 34444,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.AIControls.BlockedInformation.v151",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.AIControls.BlockedInformation.v151"
+    ]
+   },
+   "fids": [
+    "4e0e331108e4"
+   ],
+   "findings": [
+    "'AI enhancements' is rendered as 'tính năng nâng cao AI' here but as 'cải tiến AI' in the toggle title and description on the same screen."
+   ],
+   "source": "New and current AI enhancements are blocked by default. Unblock specific features below.",
+   "original": "Các tính năng nâng cao AI mới và hiện tại đều bị chặn theo mặc định. Mở khoá các tính năng cụ thể bên dưới.",
+   "text": "Các cải tiến AI mới và hiện tại đều bị chặn theo mặc định. Mở khoá các tính năng cụ thể bên dưới.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The toggle on this screen (\"Chặn cải tiến AI\") and its description use \"cải tiến AI\" for AI enhancements, so this now uses the same term.",
+   "pontoon_pk": 12705730,
+   "posted_comment": {
+    "id": 34445,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Bookmarks.NewBookmark.Label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Bookmarks.NewBookmark.Label"
+    ]
+   },
+   "fids": [
+    "c3302c43fc92"
+   ],
+   "findings": [
+    "\"Bookmark\" is rendered as \"Đánh dấu\" here, but as \"dấu trang\" in the rest of the bookmarks UI."
+   ],
+   "source": "New Bookmark",
+   "original": "Đánh dấu mới",
+   "text": "Dấu trang mới",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Đánh dấu\" is the verb \"to mark\"; the bookmarks UI uses \"Dấu trang\" (e.g. \"Chỉnh sửa dấu trang\") for the noun.",
+   "pontoon_pk": 12705717,
+   "posted_comment": {
+    "id": 34432,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Menu.AddBookmark.Confirm",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Menu.AddBookmark.Confirm"
+    ]
+   },
+   "fids": [
+    "31be0624c9a4"
+   ],
+   "findings": [
+    "\"Bookmark\" is rendered as \"đánh dấu\" here, while the same file uses \"dấu trang\" for bookmarks."
+   ],
+   "source": "Bookmark Added",
+   "original": "Đã thêm đánh dấu",
+   "text": "Đã thêm dấu trang",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The menu uses \"Dấu trang\" for Bookmarks (Menu.Bookmarks.Label), while \"đánh dấu\" means \"to mark\"; this now uses the same term.",
+   "pontoon_pk": 12705718,
+   "posted_comment": {
+    "id": 34433,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Menu.RemoveBookmark.Confirm",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Menu.RemoveBookmark.Confirm"
+    ]
+   },
+   "fids": [
+    "b91f23c11d33"
+   ],
+   "findings": [
+    "\"Bookmark\" is rendered as \"đánh dấu\" here, while the same file uses \"dấu trang\" for bookmarks."
+   ],
+   "source": "Bookmark Removed",
+   "original": "Đã xóa đánh dấu",
+   "text": "Đã xóa dấu trang",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The menu uses \"Dấu trang\" for Bookmarks (Menu.Bookmarks.Label), while \"đánh dấu\" means \"to mark\"; this now uses the same term.",
+   "pontoon_pk": 12705719,
+   "posted_comment": {
+    "id": 34434,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "ReaderMode.Available.VoiceOverAnnouncement",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "ReaderMode.Available.VoiceOverAnnouncement"
+    ]
+   },
+   "fids": [
+    "959521b599ba"
+   ],
+   "findings": [
+    "Reader mode is called \"Chế độ đọc sách\" here but \"Chế độ đọc\" in the same file."
+   ],
+   "source": "Reader Mode available",
+   "original": "Chế độ đọc sách có sẵn",
+   "text": "Chế độ đọc có sẵn",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Reader View button label and tip in this file call the feature \"Chế độ đọc\"; this announcement now uses the same name.",
+   "pontoon_pk": 12705720,
+   "posted_comment": {
+    "id": 34435,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.Home.Option.Wallpaper.Accessibility.BeachHillsWallpaper.v100",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.Home.Option.Wallpaper.Accessibility.BeachHillsWallpaper.v100"
+    ]
+   },
+   "fids": [
+    "3b4d9c71bbf6"
+   ],
+   "findings": [
+    "\"Pattern\" is rendered as \"mô hình\" (model) instead of \"mẫu\", which sibling strings use."
+   ],
+   "source": "Firefox wallpaper, beach hills pattern.",
+   "original": "Hình nền Firefox, mô hình đồi bãi biển.",
+   "text": "Hình nền Firefox, mẫu đồi bãi biển.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"mô hình\" means \"model\", not \"pattern\". Changed it to \"mẫu\", which the amethyst and cerulean wallpaper labels on the same screen use.",
+   "pontoon_pk": 12705721,
+   "posted_comment": {
+    "id": 34436,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.Home.Option.Wallpaper.Accessibility.SunriseWallpaper.v99",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.Home.Option.Wallpaper.Accessibility.SunriseWallpaper.v99"
+    ]
+   },
+   "fids": [
+    "1ca6bfb99839"
+   ],
+   "findings": [
+    "\"Pattern\" is rendered as \"mô hình\" (model) instead of \"mẫu\", which sibling strings use."
+   ],
+   "source": "Firefox wallpaper, sunrise pattern.",
+   "original": "Hình nền Firefox, mô hình mặt trời mọc.",
+   "text": "Hình nền Firefox, mẫu mặt trời mọc.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"mô hình\" means \"model\", not \"pattern\". Changed it to \"mẫu\", which the amethyst and cerulean wallpaper labels on the same screen use.",
+   "pontoon_pk": 12705722,
+   "posted_comment": {
+    "id": 34437,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.Home.Option.Wallpaper.Accessibility.TwilightHillsWallpaper.v100",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.Home.Option.Wallpaper.Accessibility.TwilightHillsWallpaper.v100"
+    ]
+   },
+   "fids": [
+    "669fe78c6363"
+   ],
+   "findings": [
+    "\"Pattern\" is rendered as \"mô hình\" (model) instead of \"mẫu\", which sibling strings use."
+   ],
+   "source": "Firefox wallpaper, twilight hills pattern.",
+   "original": "Hình nền Firefox, mô hình đồi hoàng hôn.",
+   "text": "Hình nền Firefox, mẫu đồi hoàng hôn.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"mô hình\" means \"model\", not \"pattern\". Changed it to \"mẫu\", which the amethyst and cerulean wallpaper labels on the same screen use.",
+   "pontoon_pk": 12705723,
+   "posted_comment": {
+    "id": 34438,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/PrivateBrowsing.strings",
+   "string_id": "When Leaving Private Browsing",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/PrivateBrowsing.strings",
+     "When Leaving Private Browsing"
+    ]
+   },
+   "fids": [
+    "8fc965862927"
+   ],
+   "findings": [
+    "\"Private Browsing\" is rendered as \"trình duyệt riêng tư\" (private browser) instead of the file's established \"duyệt web riêng tư\"."
+   ],
+   "source": "When Leaving Private Browsing",
+   "original": "Khi rời khỏi trình duyệt riêng tư",
+   "text": "Khi rời khỏi duyệt web riêng tư",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"trình duyệt riêng tư\" means \"private browser\", not \"private browsing\". Changed it to \"duyệt web riêng tư\", the rendering this file uses for Private Browsing.",
+   "pontoon_pk": 12705724,
+   "posted_comment": {
+    "id": 34439,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Today.strings",
+   "string_id": "TodayWidget.QuickViewGalleryDescriptionV2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Today.strings",
+     "TodayWidget.QuickViewGalleryDescriptionV2"
+    ]
+   },
+   "fids": [
+    "0d1afc6b6c34"
+   ],
+   "findings": [
+    "\"shortcuts\" is translated as \"phím tắt\" (keyboard shortcut), while the rest of the file uses \"lối tắt\"."
+   ],
+   "source": "Add shortcuts to your open tabs.",
+   "original": "Thêm phím tắt vào các thẻ đang mở của bạn.",
+   "text": "Thêm lối tắt vào các thẻ đang mở của bạn.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"phím tắt\" means a keyboard shortcut. Changed it to \"lối tắt\", which the other widget strings in this file use.",
+   "pontoon_pk": 12705725,
+   "posted_comment": {
+    "id": 34440,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Today.strings",
+   "string_id": "TodayWidget.TopSitesGalleryDescription",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Today.strings",
+     "TodayWidget.TopSitesGalleryDescription"
+    ]
+   },
+   "fids": [
+    "9071d3b02e25"
+   ],
+   "findings": [
+    "\"shortcuts\" is translated as \"phím tắt\" (keyboard shortcut), while the rest of the file uses \"lối tắt\"."
+   ],
+   "source": "Add shortcuts to frequently and recently visited sites.",
+   "original": "Thêm phím tắt cho các trang web thường xuyên và đã xem gần đây.",
+   "text": "Thêm lối tắt cho các trang web thường xuyên và đã xem gần đây.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"phím tắt\" means a keyboard shortcut. Changed it to \"lối tắt\" to match \"Lối tắt Firefox\" and the other widget strings.",
+   "pontoon_pk": 12705726,
+   "posted_comment": {
+    "id": 34441,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

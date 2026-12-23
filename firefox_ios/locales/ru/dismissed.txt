@@ -15,3 +15,9 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+MainMenu.PanelLinkSection.History.Title.v131 @ Shared/Supporting Files/en-US.lproj/MainMenu.strings — auto-suggest (2026-12-23, string b144c8cc): unreliable finding: The two labels don't match, but «История» is also commonly used for History in Firefox for iOS in Russian, so it isn't clear which label should change.
+Onboarding.Modern.BrandRefresh.Customization.Toolbar.Description.v148 @ Shared/Supporting Files/en-US.lproj/Onboarding.strings — auto-suggest (2026-12-23, string 6bbb66ea): unreliable finding: «ваш топ сайтов» is colloquial but understandable, and the suggested wording is not clearly better.
+Settings.SearchZero.TrendingSearches.Toggle.v146 @ Shared/Supporting Files/en-US.lproj/SearchZero.strings — auto-suggest (2026-12-23, string e864f702): unreliable finding: «популярные поисковые запросы» is accurate; shortening it is a stylistic preference.
+Settings.AIControls.AIPoweredFeaturesSection.PageSummariesSection.Title.v151 @ Shared/Supporting Files/en-US.lproj/Settings.strings — auto-suggest (2026-12-23, string ad4b8697): unreliable finding: The summarizer strings use the «резюме/резюмирование» terminology, so it is unclear which of the two terms is the intended one.
+Summarizer.Error.RateLimited.Message.v142 @ Shared/Supporting Files/en-US.lproj/Summarizer.strings — auto-suggest (2026-12-23, string 7236d15f): unreliable finding: The casual English already implies the summarizer speaking for itself, so a first-person rendering is a plausible stylistic choice.
+Summarizer.Loading.Label.v142 @ Shared/Supporting Files/en-US.lproj/Summarizer.strings — auto-suggest (2026-12-23, string 516820dd): unreliable finding: The first-person progress label fits the summarizer's conversational style and is not clearly an error.

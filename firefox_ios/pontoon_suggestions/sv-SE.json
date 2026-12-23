@@ -1,0 +1,244 @@
+{
+ "project": "firefox_ios",
+ "locale": "sv-SE",
+ "suggestions": [
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/AppIconSelection.strings",
+   "string_id": "Settings.AppIconSelection.ScreenTitle.v136",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/AppIconSelection.strings",
+     "Settings.AppIconSelection.ScreenTitle.v136"
+    ]
+   },
+   "fids": [
+    "cb399c55c6e4"
+   ],
+   "findings": [
+    "The title spells the compound \"App-ikon\" with a hyphen, while the same screen uses \"appikonen\"."
+   ],
+   "source": "App Icon",
+   "original": "App-ikon",
+   "text": "Appikon",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Swedish writes this compound without a hyphen. The edit changes \"App-ikon\" to \"Appikon\" to match \"appikonen\" on the same screen.",
+   "pontoon_pk": 12705701,
+   "posted_comment": {
+    "id": 34416,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "DefaultBrowserPopup.SecondLabel.v114",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "DefaultBrowserPopup.SecondLabel.v114"
+    ]
+   },
+   "fids": [
+    "2df316fa84b9"
+   ],
+   "findings": [
+    "The step names an iOS Settings item with wording that doesn't match the Swedish iOS label \"Förvald webbläsarapp\"."
+   ],
+   "source": "2. Tap *Default Browser App*",
+   "original": "2. Tryck på *Förvald app för webbläsare*",
+   "text": "2. Tryck på *Förvald webbläsarapp*",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This step tells users which iOS Settings item to tap, so it should match the Swedish iOS label, \"Förvald webbläsarapp\".",
+   "pontoon_pk": 12705702,
+   "posted_comment": {
+    "id": 34417,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+   "string_id": "WebCompatReporter.SubOption.ItemsMisaligned.v154",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+     "WebCompatReporter.SubOption.ItemsMisaligned.v154"
+    ]
+   },
+   "fids": [
+    "f388732a0963"
+   ],
+   "findings": [
+    "'Items' is rendered as 'Föremål' here but as 'Objekten' in a sibling option on the same form."
+   ],
+   "source": "Items are misaligned",
+   "original": "Föremålen är feljusterade",
+   "text": "Objekten är feljusterade",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Föremål\" means physical objects. The edit uses \"Objekten\", which the sibling option about overlapping items already uses in this form.",
+   "pontoon_pk": 12705703,
+   "posted_comment": {
+    "id": 34418,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+   "string_id": "WebCompatReporter.SubOption.MissingItems.v154",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+     "WebCompatReporter.SubOption.MissingItems.v154"
+    ]
+   },
+   "fids": [
+    "9c640b145a00"
+   ],
+   "findings": [
+    "'Items' is rendered as 'Föremål', inconsistent with 'Objekten' elsewhere in the same form."
+   ],
+   "source": "Missing items",
+   "original": "Föremål saknas",
+   "text": "Objekt saknas",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Föremål\" means physical objects. The edit uses \"Objekt\" to match the other options in this form, which use \"Objekten\".",
+   "pontoon_pk": 12705704,
+   "posted_comment": {
+    "id": 34419,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Address.Bar.ReadingList.v106",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Address.Bar.ReadingList.v106"
+    ]
+   },
+   "fids": [
+    "102328dc161e"
+   ],
+   "findings": [
+    "\"Reading List\" lacks the definite form here, which is inconsistent with \"Lägg till i läslistan\" for the same source in the same file."
+   ],
+   "source": "Add to Reading List",
+   "original": "Lägg till i läslista",
+   "text": "Lägg till i läslistan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Elsewhere in this file, the same source is translated in the definite form, \"Lägg till i läslistan\".",
+   "pontoon_pk": 12705698,
+   "posted_comment": {
+    "id": 34413,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Menu.AddToReadingList.Confirm",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Menu.AddToReadingList.Confirm"
+    ]
+   },
+   "fids": [
+    "26e24e8807e7"
+   ],
+   "findings": [
+    "\"Reading List\" is rendered as \"läsningslistan\" here but as \"Läslista\"/\"läslistan\" in the other menu strings and toasts."
+   ],
+   "source": "Added To Reading List",
+   "original": "Tillagd till läsningslistan",
+   "text": "Tillagd till läslistan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other menu strings call this feature \"Läslista\"/\"läslistan\", so \"läsningslistan\" is changed to \"läslistan\".",
+   "pontoon_pk": 12705699,
+   "posted_comment": {
+    "id": 34414,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Today.strings",
+   "string_id": "TodayWidget.QuickActionGalleryDescription",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Today.strings",
+     "TodayWidget.QuickActionGalleryDescription"
+    ]
+   },
+   "fids": [
+    "d84521a6fe5e"
+   ],
+   "findings": [
+    "The Home screen is called \"startskärm\" here but \"hemskärm\" in the neighbouring widget description."
+   ],
+   "source": "Add a Firefox shortcut to your Home screen. After adding the widget, touch and hold to edit it and select a different shortcut.",
+   "original": "Lägg till en Firefox-genväg till din startskärm. När du har lagt till widgeten håller du ned den för att redigera och välja en annan genväg.",
+   "text": "Lägg till en Firefox-genväg till din hemskärm. När du har lagt till widgeten håller du ned den för att redigera och välja en annan genväg.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The neighbouring widget description on the same screen says \"hemskärm\", which is also the Swedish iOS term for the Home screen.",
+   "pontoon_pk": 12705700,
+   "posted_comment": {
+    "id": 34415,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  }
+ ]
+}

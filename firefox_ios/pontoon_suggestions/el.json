@@ -156,6 +156,142 @@
    "pontoon_url": "https://pontoon.mozilla.org/el/firefox-for-ios/firefox-ios.xliff/?string=220674",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Credentials.strings",
+   "string_id": "Logins.PaymentMethods.DevicePasscodeRequired.Message.v124.v2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Credentials.strings",
+     "Logins.PaymentMethods.DevicePasscodeRequired.Message.v124.v2"
+    ]
+   },
+   "fids": [
+    "818b2b89abf6"
+   ],
+   "findings": [
+    "\"device passcode\" is rendered as «συνθηματικό συσκευής», while the sibling string in the same file uses «κωδικό συσκευής», and «συνθηματικό» is the term used here for saved passwords."
+   ],
+   "source": "To save and autofill credit cards, enable Face ID, Touch ID, or a device passcode.",
+   "original": "Για την αποθήκευση και την αυτόματη συμπλήρωση πιστωτικών καρτών, ενεργοποιήστε το Face ID, το Touch ID ή ένα συνθηματικό συσκευής.",
+   "text": "Για την αποθήκευση και την αυτόματη συμπλήρωση πιστωτικών καρτών, ενεργοποιήστε το Face ID, το Touch ID ή έναν κωδικό συσκευής.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Device passcode\" was translated as «συνθηματικό», the word used for saved passwords. Changed it to «έναν κωδικό συσκευής» to match Logins.DevicePasscodeRequired.Message.v122.",
+   "pontoon_pk": 12705548,
+   "posted_comment": {
+    "id": 34259,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "DefaultBrowserPopup.Title.v114",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "DefaultBrowserPopup.Title.v114"
+    ]
+   },
+   "fids": [
+    "008e8adb1159"
+   ],
+   "findings": [
+    "\"Default browser\" is rendered as «κύριας εφαρμογής περιήγησης» in the title, while the same popup uses «Προεπιλεγμένη εφαρμογή περιήγησης» / «προεπιλογή»."
+   ],
+   "source": "Switch Your Default Browser",
+   "original": "Αλλαγή κύριας εφαρμογής περιήγησης",
+   "text": "Αλλαγή προεπιλεγμένης εφαρμογής περιήγησης",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The title used «κύριας» (\"main\") for \"default\", but the rest of this popup uses «προεπιλεγμένη». Changed it to «προεπιλεγμένης».",
+   "pontoon_pk": 12705549,
+   "posted_comment": {
+    "id": 34260,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Modern.BrandRefresh.Customization.Theme.Light.v148",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Modern.BrandRefresh.Customization.Theme.Light.v148"
+    ]
+   },
+   "fids": [
+    "aa6c3d5b022f"
+   ],
+   "findings": [
+    "The light theme option is \"Φωτεινό\" here but \"Ανοιχτόχρωμο\" elsewhere, and it pairs with \"Σκουρόχρωμο\" for Dark."
+   ],
+   "source": "Light",
+   "original": "Φωτεινό",
+   "text": "Ανοιχτόχρωμο",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Elsewhere, including v145, the light theme is «Ανοιχτόχρωμο», paired with «Σκουρόχρωμο» for Dark. Changed it to match.",
+   "pontoon_pk": 12705550,
+   "posted_comment": {
+    "id": 34261,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Default Browser.strings",
+   "string_id": "DefaultBrowserCard.Title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Default Browser.strings",
+     "DefaultBrowserCard.Title"
+    ]
+   },
+   "fids": [
+    "17fdc1e58e97"
+   ],
+   "findings": [
+    "\"Default browser\" is rendered as «κύριας εφαρμογής περιήγησης» while the rest of the file uses «προεπιλεγμένη εφαρμογή περιήγησης»."
+   ],
+   "source": "Switch Your Default Browser",
+   "original": "Αλλαγή κύριας εφαρμογής περιήγησης",
+   "text": "Αλλαγή προεπιλεγμένης εφαρμογής περιήγησης",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The title used «κύριας» (\"main\") for \"default\", but the other default-browser strings in this file use «προεπιλεγμένη». Changed it to «προεπιλεγμένης».",
+   "pontoon_pk": 12705547,
+   "posted_comment": {
+    "id": 34258,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

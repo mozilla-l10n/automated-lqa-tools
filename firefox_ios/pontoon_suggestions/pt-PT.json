@@ -410,6 +410,518 @@
    "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-ios/firefox-ios.xliff/?string=152655",
    "outcome": "moved",
    "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/CredentialProvider.strings",
+   "string_id": "CredentialProvider.RetryAllert.Title.v137",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/CredentialProvider.strings",
+     "CredentialProvider.RetryAllert.Title.v137"
+    ]
+   },
+   "fids": [
+    "8b8dce5980b1"
+   ],
+   "findings": [
+    "The title says \"auto-preenchimento\" but the message of the same alert says \"preenchimento automático\", and the hyphenated form is outdated spelling."
+   ],
+   "source": "Autofill Error",
+   "original": "Erro de auto-preenchimento",
+   "text": "Erro de preenchimento automático",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The title used \"auto-preenchimento\" while the message of the same alert uses \"preenchimento automático\"; aligned the title to the message.",
+   "pontoon_pk": 12705679,
+   "posted_comment": {
+    "id": 34394,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+   "string_id": "NativeErrorPage.Wayback.Error.Title.v154",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings",
+     "NativeErrorPage.Wayback.Error.Title.v154"
+    ]
+   },
+   "fids": [
+    "8b641e743a5d"
+   ],
+   "findings": [
+    "Title uses the Brazilian verb \"conectar\" and a calqued \"Incapaz de\" instead of the pt-PT \"ligar\" used throughout this screen."
+   ],
+   "source": "Unable to connect",
+   "original": "Incapaz de conectar",
+   "text": "Não foi possível ligar",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"conectar\" is Brazilian usage; other strings in this file use \"ligar\". Replaced the calque \"Incapaz de conectar\" with \"Não foi possível ligar\".",
+   "pontoon_pk": 12705680,
+   "posted_comment": {
+    "id": 34395,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.Notifications.SystemNotificationsDisabledMessage.v112",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.Notifications.SystemNotificationsDisabledMessage.v112"
+    ]
+   },
+   "fids": [
+    "ad3340a4a8b5",
+    "d7d8ec0ed31f"
+   ],
+   "findings": [
+    "The string uses the Brazilian-style \"Você\" form of address, which doesn't match the rest of the pt-PT strings.",
+    "The iOS Settings app is called \"Configurações\" (the Brazilian term) instead of \"Definições\"."
+   ],
+   "source": "You turned off all %1$@ notifications. Turn them on by going to device Settings > Notifications > %2$@",
+   "original": "Você desativou todas as notificações de %1$@. Ative-as acedendo às Configurações do dispositivo > Notificações > %2$@",
+   "text": "Desativou todas as notificações de %1$@. Ative-as acedendo às Definições do dispositivo > Notificações > %2$@",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the Brazilian-style \"Você\" and renamed the iOS Settings app to \"Definições\", its pt-PT name, as used in the sibling notifications string.",
+   "pontoon_pk": 12705681,
+   "posted_comment": {
+    "id": 34396,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/TabGroups.strings",
+   "string_id": "TabGroups.SelectTabs.v163",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/TabGroups.strings",
+     "TabGroups.SelectTabs.v163"
+    ]
+   },
+   "fids": [
+    "c71c1b419796"
+   ],
+   "findings": [
+    "The menu item uses the imperative 'Selecione' instead of the infinitive used by other menu items."
+   ],
+   "source": "Select Tabs",
+   "original": "Selecione os separadores",
+   "text": "Selecionar separadores",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is a menu action; other actions in the file use the infinitive (\"Selecionar tudo\", \"Mover separador\"), so changed the imperative to \"Selecionar separadores\".",
+   "pontoon_pk": 12705682,
+   "posted_comment": {
+    "id": 34397,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/TabLocation.strings",
+   "string_id": "TabLocation.ETP.Off.NotSecure.A11y.Label.v119",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/TabLocation.strings",
+     "TabLocation.ETP.Off.NotSecure.A11y.Label.v119"
+    ]
+   },
+   "fids": [
+    "8b795f8e6c93"
+   ],
+   "findings": [
+    "\"Tracking\" rendered as Brazilian \"rastreamento\", inconsistent with \"monitorização\" used for Tracking Protection in the same file."
+   ],
+   "source": "Connection not secure. Enhanced Tracking Protection is off.",
+   "original": "Ligação insegura. A Proteção Melhorada contra rastreamento está desativada.",
+   "text": "Ligação insegura. A Proteção Melhorada contra monitorização está desativada.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"rastreamento\" is the Brazilian term; the lock button strings in this file use \"Proteção contra monitorização\".",
+   "pontoon_pk": 12705683,
+   "posted_comment": {
+    "id": 34398,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/TabLocation.strings",
+   "string_id": "TabLocation.ETP.Off.Secure.A11y.Label.v119",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/TabLocation.strings",
+     "TabLocation.ETP.Off.Secure.A11y.Label.v119"
+    ]
+   },
+   "fids": [
+    "6724ffd4efe6"
+   ],
+   "findings": [
+    "\"Tracking\" rendered as Brazilian \"rastreamento\", inconsistent with \"monitorização\" used for Tracking Protection in the same file."
+   ],
+   "source": "Secure connection. Enhanced Tracking Protection is off.",
+   "original": "Ligação segura. A Proteção Melhorada contra rastreamento está desativada.",
+   "text": "Ligação segura. A Proteção Melhorada contra monitorização está desativada.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"rastreamento\" is the Brazilian term; the lock button strings in this file use \"Proteção contra monitorização\".",
+   "pontoon_pk": 12705684,
+   "posted_comment": {
+    "id": 34399,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/AuthenticationManager.strings",
+   "string_id": "Enter passcode",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/AuthenticationManager.strings",
+     "Enter passcode"
+    ]
+   },
+   "fids": [
+    "f81f26655471"
+   ],
+   "findings": [
+    "Uses the Brazilian verb \"Digite\" instead of the pt-PT \"Introduza\"."
+   ],
+   "source": "Enter passcode",
+   "original": "Digite o código",
+   "text": "Introduza o código",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Digite\" is Brazilian usage; pt-PT uses \"Introduza\".",
+   "pontoon_pk": 12705670,
+   "posted_comment": {
+    "id": 34385,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Default Browser.strings",
+   "string_id": "DefaultBrowserCard.BetterInternet.Description.v108",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Default Browser.strings",
+     "DefaultBrowserCard.BetterInternet.Description.v108"
+    ]
+   },
+   "fids": [
+    "26c367185d87"
+   ],
+   "findings": [
+    "\"navegador padrão\" is the Brazilian term and clashes with \"navegador predefinido\" on the same screen."
+   ],
+   "source": "Making Firefox your default browser is a vote for an open, accessible internet.",
+   "original": "Tornar o Firefox no seu navegador padrão é um voto por uma Internet aberta e acessível.",
+   "text": "Tornar o Firefox no seu navegador predefinido é um voto por uma Internet aberta e acessível.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"padrão\" is the Brazilian term; other strings in this file use \"navegador predefinido\".",
+   "pontoon_pk": 12705671,
+   "posted_comment": {
+    "id": 34386,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Default Browser.strings",
+   "string_id": "DefaultBrowserCard.NextLevel.Description.v108",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Default Browser.strings",
+     "DefaultBrowserCard.NextLevel.Description.v108"
+    ]
+   },
+   "fids": [
+    "732b9ced1daf"
+   ],
+   "findings": [
+    "\"navegador padrão\" is the Brazilian term and clashes with \"navegador predefinido\" on the same screen."
+   ],
+   "source": "Choose Firefox as your default browser to make speed, safety, and privacy automatic.",
+   "original": "Escolha o Firefox como o seu navegador padrão para tornar a velocidade, a segurança e a privacidade automáticas.",
+   "text": "Escolha o Firefox como o seu navegador predefinido para tornar a velocidade, a segurança e a privacidade automáticas.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"padrão\" is the Brazilian term; other strings in this file use \"navegador predefinido\".",
+   "pontoon_pk": 12705672,
+   "posted_comment": {
+    "id": 34387,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Default Browser.strings",
+   "string_id": "DefaultBrowserCard.PeaceOfMind.Description.v108",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Default Browser.strings",
+     "DefaultBrowserCard.PeaceOfMind.Description.v108"
+    ]
+   },
+   "fids": [
+    "93a3740d6836"
+   ],
+   "findings": [
+    "\"navegador padrão\" is the Brazilian term and clashes with \"navegador predefinido\" on the same screen."
+   ],
+   "source": "Firefox blocks 3,000+ trackers per user each month on average. Make us your default browser for privacy peace of mind.",
+   "original": "O Firefox bloqueia, em média, mais de 3000 rastreadores por utilizador por mês. Torne-nos no seu navegador padrão para estar tranquilo relativamente à privacidade.",
+   "text": "O Firefox bloqueia, em média, mais de 3000 rastreadores por utilizador por mês. Torne-nos no seu navegador predefinido para estar tranquilo relativamente à privacidade.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"padrão\" is the Brazilian term; other strings in this file use \"navegador predefinido\".",
+   "pontoon_pk": 12705673,
+   "posted_comment": {
+    "id": 34388,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Downloads.CancelDialog.Message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Downloads.CancelDialog.Message"
+    ]
+   },
+   "fids": [
+    "15aaf52c52dc"
+   ],
+   "findings": [
+    "The dialog body says \"transferência\", but its title and the other download strings say \"descarga\"."
+   ],
+   "source": "Are you sure you want to cancel this download?",
+   "original": "Tem a certeza que pretende cancelar esta transferência?",
+   "text": "Tem a certeza que pretende cancelar esta descarga?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The dialog title (\"Cancelar descarga\") and the other download strings use \"descarga\". This changes \"transferência\" to match.",
+   "pontoon_pk": 12705674,
+   "posted_comment": {
+    "id": 34389,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Logins.WelcomeView.TurnOnAutoFill",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Logins.WelcomeView.TurnOnAutoFill"
+    ]
+   },
+   "fids": [
+    "a5c00e22963e"
+   ],
+   "findings": [
+    "AutoFill is rendered as 'Preenchimento automático' (with a capital P mid-sentence) here, but as 'Autopreenchimento' in the title on the same welcome screen."
+   ],
+   "source": "Turn on AutoFill",
+   "original": "Ativar o Preenchimento automático",
+   "text": "Ativar o autopreenchimento",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The title on the same welcome screen translates AutoFill as \"autopreenchimento\". This uses the same term, in lowercase mid-sentence.",
+   "pontoon_pk": 12705675,
+   "posted_comment": {
+    "id": 34390,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.Home.Option.Title.v101",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.Home.Option.Title.v101"
+    ]
+   },
+   "fids": [
+    "46694b00aa9b"
+   ],
+   "findings": [
+    "\"Homepage\" is translated as \"página principal\" here but as \"página inicial\" everywhere else on the same settings screen."
+   ],
+   "source": "Include on Homepage",
+   "original": "Incluir na página principal",
+   "text": "Incluir na página inicial",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Homepage is \"página inicial\" in the other strings on this settings screen. This changes \"página principal\" to match.",
+   "pontoon_pk": 12705676,
+   "posted_comment": {
+    "id": 34391,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.TrackingProtectionOption.BasicBlockList.Status",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.TrackingProtectionOption.BasicBlockList.Status"
+    ]
+   },
+   "fids": [
+    "7d6366ab0597"
+   ],
+   "findings": [
+    "The status label renders \"Standard\" as \"Normal\", but the option on the same screen calls it \"Padrão\"."
+   ],
+   "source": "Standard",
+   "original": "Normal",
+   "text": "Padrão",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This status shows the selected option, which is called \"Padrão (predefinição)\" on the same screen. Changed \"Normal\" to \"Padrão\" to match.",
+   "pontoon_pk": 12705677,
+   "posted_comment": {
+    "id": 34392,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/LoginManager.strings",
+   "string_id": "DeleteLoginAlert.Message.Local.v122",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/LoginManager.strings",
+     "DeleteLoginAlert.Message.Local.v122"
+    ]
+   },
+   "fids": [
+    "6bb81c71caaa"
+   ],
+   "findings": [
+    "Uses 'Você', which breaks the locale's polite form without a pronoun."
+   ],
+   "source": "You cannot undo this action.",
+   "original": "Você não pode desfazer esta ação.",
+   "text": "Não pode desfazer esta ação.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Você\" is Brazilian usage. pt-PT strings elsewhere drop the pronoun (e.g. \"Tem a certeza?\"), so it is removed here.",
+   "pontoon_pk": 12705678,
+   "posted_comment": {
+    "id": 34393,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }
