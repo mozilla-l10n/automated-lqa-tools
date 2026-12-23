@@ -63,6 +63,244 @@
    "pontoon_url": "https://pontoon.mozilla.org/ru/firefox-for-ios/firefox-ios.xliff/?string=152655",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+   "string_id": "QuickAnswers.Errors.OpenSettings.v158",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+     "QuickAnswers.Errors.OpenSettings.v158"
+    ]
+   },
+   "fids": [
+    "b4cbaa485cf3"
+   ],
+   "findings": [
+    "iOS Settings app is rendered \"Параметры\" instead of the established Apple/Firefox iOS term \"Настройки\"."
+   ],
+   "source": "Open Settings",
+   "original": "Открыть Параметры",
+   "text": "Открыть Настройки",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The button opens the iOS Settings app, which is called «Настройки» in Russian iOS; «Параметры» is the Windows term.",
+   "pontoon_pk": 12705694,
+   "posted_comment": {
+    "id": 34409,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+   "string_id": "QuickAnswers.Errors.PermissionAlertTitle.v158",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+     "QuickAnswers.Errors.PermissionAlertTitle.v158"
+    ]
+   },
+   "fids": [
+    "a4730605d073"
+   ],
+   "findings": [
+    "\"Settings\" rendered as \"Параметры\" instead of the iOS term \"Настройки\"."
+   ],
+   "source": "Change Settings to Use Quick Answers",
+   "original": "Изменить Параметры для Быстрых ответов",
+   "text": "Изменить Настройки для Быстрых ответов",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This refers to the iOS Settings app, which is called «Настройки» in Russian iOS, not «Параметры».",
+   "pontoon_pk": 12705695,
+   "posted_comment": {
+    "id": 34410,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.Search.PrivateSession.Setting.v124",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.Search.PrivateSession.Setting.v124"
+    ]
+   },
+   "fids": [
+    "bf47e863ef6a"
+   ],
+   "findings": [
+    "\"Private Sessions\" rendered as «приватных окнах» (private windows), inconsistent with «приватных сеансах» used in the related description strings."
+   ],
+   "source": "Show in Private Sessions",
+   "original": "Показывать в приватных окнах",
+   "text": "Показывать в приватных сеансах",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source says \"Private Sessions\", and the related descriptions on the same screen use «приватных сеансах»; this changes «окнах» to match.",
+   "pontoon_pk": 12705696,
+   "posted_comment": {
+    "id": 34411,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "VPN.Settings.LocationTitle.v160",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "VPN.Settings.LocationTitle.v160"
+    ]
+   },
+   "fids": [
+    "da635917371a"
+   ],
+   "findings": [
+    "\"Location\" is translated as \"Расположение\", while the same screen and the other VPN strings use \"местоположение\"."
+   ],
+   "source": "Location",
+   "original": "Расположение",
+   "text": "Местоположение",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other strings on this VPN location screen use «местоположение» (e.g. «Поиск местоположений…»), so the title now uses the same term.",
+   "pontoon_pk": 12705697,
+   "posted_comment": {
+    "id": 34412,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Keyboard.Shortcuts.ClearRecentHistory",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Keyboard.Shortcuts.ClearRecentHistory"
+    ]
+   },
+   "fids": [
+    "f9afb9ea01f0"
+   ],
+   "findings": [
+    "Shortcut action rendered as a noun phrase instead of an imperative verb, inconsistent with the other shortcut labels in the same overlay."
+   ],
+   "source": "Clear Recent History",
+   "original": "Удаление недавней истории",
+   "text": "Удалить недавнюю историю",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This shortcut label is a noun phrase (\"Removal of recent history\"), but the other shortcut labels are imperatives such as «Добавить закладку» and «Показать историю». Changed it to the imperative «Удалить недавнюю историю».",
+   "pontoon_pk": 12705691,
+   "posted_comment": {
+    "id": 34406,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Send Report",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Send Report"
+    ]
+   },
+   "fids": [
+    "50c45bf594bb"
+   ],
+   "findings": [
+    "\"Report\" (crash report) rendered as \"сообщение\" without qualification."
+   ],
+   "source": "Send Report",
+   "original": "Отправить сообщение",
+   "text": "Отправить отчёт",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This button sends a crash report, and «сообщение» means \"message\". Replaced it with «отчёт».",
+   "pontoon_pk": 12705692,
+   "posted_comment": {
+    "id": 34407,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "TabTrayButtons.Accessibility.ShowTabs.v106",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "TabTrayButtons.Accessibility.ShowTabs.v106"
+    ]
+   },
+   "fids": [
+    "99a9fb5f640b"
+   ],
+   "findings": [
+    "\"Show Tabs\" translated with imperfective \"Отображать\" instead of the action label \"Показать вкладки\"."
+   ],
+   "source": "Show Tabs",
+   "original": "Отображать вкладки",
+   "text": "Показать вкладки",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is the label for a button action. The imperfective «Отображать» reads like a setting. Changed it to «Показать», which matches other labels in the file such as «Показать все вкладки».",
+   "pontoon_pk": 12705693,
+   "posted_comment": {
+    "id": 34408,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

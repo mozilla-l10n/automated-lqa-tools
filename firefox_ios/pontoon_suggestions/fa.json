@@ -158,6 +158,312 @@
    "pontoon_url": "https://pontoon.mozilla.org/fa/firefox-for-ios/firefox-ios.xliff/?string=214782",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+   "string_id": "Menu.EnhancedTrackingProtection.Switch.Title.v128",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+     "Menu.EnhancedTrackingProtection.Switch.Title.v128"
+    ]
+   },
+   "fids": [
+    "e3c43eec1d3d"
+   ],
+   "findings": [
+    "\"Enhanced Tracking Protection\" mistranslated as \"optimizing protection from followers\" and inconsistent with «ردیاب» used elsewhere in this file."
+   ],
+   "source": "Enhanced Tracking Protection",
+   "original": "بهینه سازی محافظت از دنبال کنندگان",
+   "text": "محافظت پیشرفته در برابر ردیابی",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The current text means roughly 'optimizing protection from followers'. Replaced it with a direct rendering of the feature name, Enhanced Tracking Protection.",
+   "pontoon_pk": 12705602,
+   "posted_comment": {
+    "id": 34314,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/SearchZero.strings",
+   "string_id": "SearchZero.TrendingSearches.SectionTitle.v146",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/SearchZero.strings",
+     "SearchZero.TrendingSearches.SectionTitle.v146"
+    ]
+   },
+   "fids": [
+    "9e422a87cf16"
+   ],
+   "findings": [
+    "\"Trending\" rendered as the non-word \"رونددار\"."
+   ],
+   "source": "Trending on %@",
+   "original": "رونددار در %@",
+   "text": "پرطرفدار در %@",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«رونددار» is not an established Persian word for 'trending'; replaced with «پرطرفدار».",
+   "pontoon_pk": 12705603,
+   "posted_comment": {
+    "id": 34315,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Default Browser.strings",
+   "string_id": "DefaultBrowserOnboarding.Description1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Default Browser.strings",
+     "DefaultBrowserOnboarding.Description1"
+    ]
+   },
+   "fids": [
+    "825d421e51f6"
+   ],
+   "findings": [
+    "Informal imperative \"برو\" conflicts with the formal imperative used in the sibling steps (\"لمس کنید\", \"انتخاب کنید\")."
+   ],
+   "source": "1. Go to Settings",
+   "original": "۱. برو به تنظیمات",
+   "text": "۱. به تنظیمات بروید",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Informal imperative «برو» changed to the formal «بروید» to match the other onboarding steps.",
+   "pontoon_pk": 12705596,
+   "posted_comment": {
+    "id": 34307,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "ClipboardToast.GoToCopiedLink.Title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "ClipboardToast.GoToCopiedLink.Title"
+    ]
+   },
+   "fids": [
+    "be2627c60a50"
+   ],
+   "findings": [
+    "Colloquial/spoken register (\"بریم\") instead of the standard formal written form used throughout the UI."
+   ],
+   "source": "Go to copied link?",
+   "original": "به پیوند رونوشت‌شده بریم؟",
+   "text": "به پیوند رونوشت‌شده برویم؟",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«بریم» is colloquial spoken form; changed to the written form «برویم».",
+   "pontoon_pk": 12705597,
+   "posted_comment": {
+    "id": 34308,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Menu.EnhancedTrackingProtectionOn.Title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Menu.EnhancedTrackingProtectionOn.Title"
+    ]
+   },
+   "fids": [
+    "f63b95007700"
+   ],
+   "findings": [
+    "\"site\" translated as پایگاه instead of the standard سایت used elsewhere in the same file."
+   ],
+   "source": "Protections are ON for this site",
+   "original": "محافظت‌ها برای این پایگاه‌ روشن است",
+   "text": "محافظت‌ها برای این سایت روشن است",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"site\" is translated as سایت elsewhere in this file; replaced پایگاه with سایت, which also removes the stray zero-width non-joiner before the space.",
+   "pontoon_pk": 11452364,
+   "posted_comment": {
+    "id": 34309,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Menu.WhatsNew.Title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Menu.WhatsNew.Title"
+    ]
+   },
+   "fids": [
+    "1d834117c099"
+   ],
+   "findings": [
+    "Colloquial/spoken register (\"اومده\") used for a UI menu title."
+   ],
+   "source": "What’s New",
+   "original": "چه چیز جدیدی اومده",
+   "text": "چه چیز جدیدی آمده",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "اومده is colloquial spoken form; replaced with the written form آمده.",
+   "pontoon_pk": 12705598,
+   "posted_comment": {
+    "id": 34310,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Search.ThirdPartyEngines.FormErrorMessage",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Search.ThirdPartyEngines.FormErrorMessage"
+    ]
+   },
+   "fids": [
+    "5be603a06b1a"
+   ],
+   "findings": [
+    "Colloquial spoken form \"رو\" instead of the written object marker \"را\"."
+   ],
+   "source": "Please fill all fields correctly.",
+   "original": "لطفا تمام فیلدها رو به طور صحیح وارد کنید.",
+   "text": "لطفا تمام فیلدها را به طور صحیح وارد کنید.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Replaced the colloquial object marker رو with the written form را.",
+   "pontoon_pk": 12705599,
+   "posted_comment": {
+    "id": 34311,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.DisplayTheme.SectionFooter",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.DisplayTheme.SectionFooter"
+    ]
+   },
+   "fids": [
+    "233ac4d36600"
+   ],
+   "findings": [
+    "\"Theme\" is rendered \"تم\" here while the rest of the theme settings screen uses \"زمینه\"."
+   ],
+   "source": "The theme will automatically change based on your display brightness. You can set the threshold where the theme changes. The circle indicates your display’s current brightness.",
+   "original": "تم بطور خودکار بر اساس میزان روشنی صفحه‌نمایش شما تغییر خواهد کرد. شما می‌توانید آستانهٔ تغییر تم را مشخص کنید. دایره سطح فعلیِ روشنایی صفحه شما را مشخص کرده است.",
+   "text": "زمینه بطور خودکار بر اساس میزان روشنی صفحه‌نمایش شما تغییر خواهد کرد. شما می‌توانید آستانهٔ تغییر زمینه را مشخص کنید. دایره سطح فعلیِ روشنایی صفحه شما را مشخص کرده است.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The theme settings screen uses زمینه for \"theme\" (e.g. its title); replaced both occurrences of تم with زمینه.",
+   "pontoon_pk": 12705600,
+   "posted_comment": {
+    "id": 34312,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Today.strings",
+   "string_id": "TodayWidget.QuickViewGalleryDescriptionV2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Today.strings",
+     "TodayWidget.QuickViewGalleryDescriptionV2"
+    ]
+   },
+   "fids": [
+    "eed012ab6e53"
+   ],
+   "findings": [
+    "\"tabs\" rendered as \"برگه\" here while all other strings in this file use \"زبانه\"; also missing ZWNJ in \"سایتهای\"-style plural \"برگه های\"."
+   ],
+   "source": "Add shortcuts to your open tabs.",
+   "original": "میانبرها را به برگه های باز خود اضافه کنید.",
+   "text": "میانبرها را به زبانه‌های باز خود اضافه کنید.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other strings in this file use زبانه for \"tabs\"; replaced برگه های with زبانه‌های, also joining the plural suffix with a zero-width non-joiner.",
+   "pontoon_pk": 12705601,
+   "posted_comment": {
+    "id": 34313,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

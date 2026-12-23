@@ -32,6 +32,176 @@
    "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-ios/firefox-ios.xliff/?string=281499",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/CredentialProvider.strings",
+   "string_id": "LoginsList.NoLoginsFound.Description.v122",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/CredentialProvider.strings",
+     "LoginsList.NoLoginsFound.Description.v122"
+    ]
+   },
+   "fids": [
+    "6b9bdf9df0d4"
+   ],
+   "findings": [
+    "\"sync\" is rendered as \"senkronize\" while the rest of the tr localization uses \"eşitle\" (cf. Bookmarks.EmptyState.Root.ButtonTitle \"Eşitlemek için giriş yap\")."
+   ],
+   "source": "The passwords you save or sync to %@ will be listed here. All passwords you save are encrypted.",
+   "original": "%@ uygulamasına kaydettiğiniz veya senkronize ettiğiniz parolalar burada listelenecektir. Kaydettiğiniz tüm parolalar şifrelenir.",
+   "text": "%@ uygulamasına kaydettiğiniz veya eşitlediğiniz parolalar burada listelenecektir. Kaydettiğiniz tüm parolalar şifrelenir.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Sync\" is translated with \"eşitle\" elsewhere in the localization (e.g. \"Eşitlemek için giriş yap\"); replaced \"senkronize ettiğiniz\" with \"eşitlediğiniz\".",
+   "pontoon_pk": 12705713,
+   "posted_comment": {
+    "id": 34428,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/EditCard.strings",
+   "string_id": "CreditCard.EditCard.ExpiredDateTitle.v112",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/EditCard.strings",
+     "CreditCard.EditCard.ExpiredDateTitle.v112"
+    ]
+   },
+   "fids": [
+    "c6bca3d225e6"
+   ],
+   "findings": [
+    "\"Son kullanım tarihi\" is inconsistent with \"Son kullanma tarihi\" used for the expiration field in the same screen."
+   ],
+   "source": "Expires %@",
+   "original": "Son kullanım tarihi: %@",
+   "text": "Son kullanma tarihi: %@",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The expiration date field on the same screen uses \"Son kullanma tarihi\"; aligned this label to the same term.",
+   "pontoon_pk": 12705714,
+   "posted_comment": {
+    "id": 34429,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "DefaultBrowserPopup.DescriptionFooter.v124",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "DefaultBrowserPopup.DescriptionFooter.v124"
+    ]
+   },
+   "fids": [
+    "bb30ebb496c8"
+   ],
+   "findings": [
+    "Informal imperative \"dokun\" breaks the formal register used in the surrounding Default Browser Popup strings."
+   ],
+   "source": "*Is %@ already your default?* Close this message and tap Skip.",
+   "original": "*%@ zaten saptanmış tarayıcınız mı?* Bu iletiyi kapatıp Atla’ya dokun.",
+   "text": "*%@ zaten saptanmış tarayıcınız mı?* Bu iletiyi kapatıp Atla’ya dokunun.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The informal imperative \"dokun\" clashes with the formal register (the same sentence uses \"tarayıcınız\" and sibling strings use \"dokunun\"); changed to \"dokunun\".",
+   "pontoon_pk": 12705715,
+   "posted_comment": {
+    "id": 34430,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Today.strings",
+   "string_id": "TodayWidget.QuickActionsGalleryTitleV2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Today.strings",
+     "TodayWidget.QuickActionsGalleryTitleV2"
+    ]
+   },
+   "fids": [
+    "36b955c6ae1e"
+   ],
+   "findings": [
+    "\"Shortcuts\" is translated as \"Kestirmeleri\" here while every other string in the same file uses \"kısayol\"."
+   ],
+   "source": "Firefox Shortcuts",
+   "original": "Firefox Kestirmeleri",
+   "text": "Firefox Kısayolları",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Shortcuts\" is rendered \"kısayol\" in the other strings of this widget file. This changes \"Kestirmeleri\" to \"Kısayolları\" to match.",
+   "pontoon_pk": 12705712,
+   "posted_comment": {
+    "id": 34427,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "PzSrmZ-eHmH1H",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "PzSrmZ-eHmH1H"
+    ]
+   },
+   "fids": [
+    "7a896d8de348"
+   ],
+   "findings": [
+    "\"Private Tabs\" translated as \"Özel Sekmeleri\" instead of the term \"Gizli sekmeler\" used elsewhere for the same menu item."
+   ],
+   "source": "Just to confirm, you wanted ‘Clear Private Tabs’?",
+   "original": "‘Özel Sekmeleri Temizle’yi seçtiğinizi onaylar mısınız?",
+   "text": "‘Gizli Sekmeleri Temizle’yi seçtiğinizi onaylar mısınız?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The menu item this confirmation quotes is translated \"Gizli sekmeleri temizle\" elsewhere. This changes \"Özel Sekmeleri\" to \"Gizli Sekmeleri\" so the quoted name matches.",
+   "pontoon_pk": 12705716,
+   "posted_comment": {
+    "id": 34431,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

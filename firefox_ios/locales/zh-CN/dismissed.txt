@@ -15,3 +15,6 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+Biometry.Screen.UniversalAuthenticationReason.v122 @ Shared/Supporting Files/en-US.lproj/BiometricAuthentication.strings — auto-suggest (2026-12-23, string b05ac03c): unreliable finding: 进行身份验证后才能访问… is a natural, common rendering of an authentication prompt and conveys the source correctly; the suggested change is stylistic.
+Settings.DisplayTheme.OptionDark @ Shared/en-US.lproj/Localizable.strings — auto-suggest (2026-12-23, string 97670826): unreliable finding: 深邃/明亮 look like Mozilla's deliberate zh-CN names for the Dark/Light themes (Firefox desktop seems to name its built-in themes the same way), so this may not be an error.
+Settings.DisplayTheme.OptionLight @ Shared/en-US.lproj/Localizable.strings — auto-suggest (2026-12-23, string 1e41beb7): unreliable finding: 明亮/深邃 look like Mozilla's deliberate zh-CN names for the Light/Dark themes (Firefox desktop seems to name its built-in themes the same way), so this may not be an error.

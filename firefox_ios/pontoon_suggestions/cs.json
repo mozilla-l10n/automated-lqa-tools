@@ -125,6 +125,205 @@
    "pontoon_url": "https://pontoon.mozilla.org/cs/firefox-for-ios/firefox-ios.xliff/?string=152655",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Modern.Customization.Toolbar.Top.Action.v140",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Modern.Customization.Toolbar.Top.Action.v140"
+    ]
+   },
+   "fids": [
+    "e62e78c27209"
+   ],
+   "findings": [
+    "\"Top\" as a toolbar position is translated with the directional \"Nahoru\" instead of the locative \"Nahoře\", inconsistent with the paired \"Dole\" and with the v145 string."
+   ],
+   "source": "Top",
+   "original": "Nahoru",
+   "text": "Nahoře",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Nahoru\" means moving upwards; this option is a toolbar position, so it should be \"Nahoře\" to pair with \"Dole\" (the v145 equivalent also uses \"Nahoře\").",
+   "pontoon_pk": 12705539,
+   "posted_comment": {
+    "id": 34250,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Modern.TermsOfService.PrivacyPreferences.SendCrashReportsDescription.v140",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Modern.TermsOfService.PrivacyPreferences.SendCrashReportsDescription.v140"
+    ]
+   },
+   "fids": [
+    "78ebaf098b9e"
+   ],
+   "findings": [
+    "\"crash reports\" is translated as \"hlášení o selhání\" here but \"hlášení o pádech\" in the title on the same screen."
+   ],
+   "source": "Crash reports allow us to diagnose and fix issues with the browser. %@",
+   "original": "Hlášení o selhání nám umožňují diagnostikovat a opravit problémy s prohlížečem. %@",
+   "text": "Hlášení o pádech nám umožňují diagnostikovat a opravit problémy s prohlížečem. %@",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses \"Hlášení o pádech\" to match the switch title on the same screen (\"Automaticky odesílat hlášení o pádech\").",
+   "pontoon_pk": 12705540,
+   "posted_comment": {
+    "id": 34251,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/ResearchSurface.strings",
+   "string_id": "PrimaryButton.Label.v112",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/ResearchSurface.strings",
+     "PrimaryButton.Label.v112"
+    ]
+   },
+   "fids": [
+    "58e2aa5bf2d2"
+   ],
+   "findings": [
+    "\"survey\" rendered as \"průzkum\" on the button but as \"dotazník\" in the body text on the same popup."
+   ],
+   "source": "Take Survey",
+   "original": "Vyplnit průzkum",
+   "text": "Vyplnit dotazník",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The body text of the same popup calls the survey \"dotazník\"; the button now uses the same word.",
+   "pontoon_pk": 12705541
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.Appearance.NavigationToolbar.SectionHeader.v145",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.Appearance.NavigationToolbar.SectionHeader.v145"
+    ]
+   },
+   "fids": [
+    "665ca8ed4f20"
+   ],
+   "findings": [
+    "\"Toolbar\" is rendered as \"nástrojová lišta\" here but as \"panel nástrojů\" in the accompanying description on the same screen."
+   ],
+   "source": "Toolbar Button",
+   "original": "Tlačítko na nástrojové liště",
+   "text": "Tlačítko na panelu nástrojů",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The description on the same screen uses \"panel nástrojů\" for toolbar; the header now matches.",
+   "pontoon_pk": 12705542,
+   "posted_comment": {
+    "id": 34252,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/ZoomPageBar.strings",
+   "string_id": "Menu.ZoomPage.CurrentZoomLevel.AccessibilityLabel.v113",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/ZoomPageBar.strings",
+     "Menu.ZoomPage.CurrentZoomLevel.AccessibilityLabel.v113"
+    ]
+   },
+   "fids": [
+    "105af4584c26"
+   ],
+   "findings": [
+    "\"Zoom Level\" is rendered as \"velikost stránky\" here but as \"úroveň přiblížení\" in the sibling strings of the same panel."
+   ],
+   "source": "Current Zoom Level: %@",
+   "original": "Aktuální velikost stránky: %@",
+   "text": "Aktuální úroveň přiblížení: %@",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other zoom strings in this panel use \"úroveň přiblížení\" for Zoom Level; this label now matches.",
+   "pontoon_pk": 12705543,
+   "posted_comment": {
+    "id": 34253,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Today.strings",
+   "string_id": "TodayWidget.PrivateTabButtonLabelV1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Today.strings",
+     "TodayWidget.PrivateTabButtonLabelV1"
+    ]
+   },
+   "fids": [
+    "39203229ed19"
+   ],
+   "findings": [
+    "\"Private\" rendered as \"Soukromé\" instead of the established \"anonymní\"."
+   ],
+   "source": "Private Search",
+   "original": "Soukromé vyhledávání",
+   "text": "Anonymní vyhledávání",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Private\" is translated as \"anonymní\" in the related strings (e.g. \"Zavřít anonymní panely\", \"Vyhledat v anonymním panelu\"). Changed \"Soukromé\" to \"Anonymní\" for consistency.",
+   "pontoon_pk": 12705538,
+   "posted_comment": {
+    "id": 34249,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

@@ -33,6 +33,414 @@
    "pontoon_url": "https://pontoon.mozilla.org/es-ES/firefox-for-ios/firefox-ios.xliff/?string=152655",
    "outcome": "dismissed",
    "note": "rejected with the translation unchanged; dismissed"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "ContextualHints.MainMenu.MenuRedesign.Body.v142",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "ContextualHints.MainMenu.MenuRedesign.Body.v142"
+    ]
+   },
+   "fids": [
+    "3d6aee4dfd76"
+   ],
+   "findings": [
+    "\"settings\" rendered as plural \"configuraciones\"; the app's Settings menu is \"Ajustes\"/\"Configuración\" in es-ES."
+   ],
+   "source": "Bookmarks, history, and settings — all at your fingertips.",
+   "original": "Marcadores, historial y configuraciones — todo al alcance de tu mano.",
+   "text": "Marcadores, historial y ajustes — todo al alcance de tu mano.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"settings\" here is the app's Settings section, which es-ES Firefox calls \"Ajustes\"; replaced the plural \"configuraciones\" with \"ajustes\".",
+   "pontoon_pk": 12705577,
+   "posted_comment": {
+    "id": 34288,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.Submenus.Save.AccessibilityLabels.RemoveFromShortcuts.Title.v132",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.Submenus.Save.AccessibilityLabels.RemoveFromShortcuts.Title.v132"
+    ]
+   },
+   "fids": [
+    "4f9c83064ac6"
+   ],
+   "findings": [
+    "\"Shortcuts\" is rendered as \"accesos directos\" here but as \"atajos\" in the Add to Shortcuts strings on the same submenu."
+   ],
+   "source": "Remove from Shortcuts",
+   "original": "Eliminar de los accesos directos",
+   "text": "Eliminar de los atajos",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Add to Shortcuts strings on the same submenu use \"atajos\"; changed \"accesos directos\" to \"atajos\" for consistency.",
+   "pontoon_pk": 12705578,
+   "posted_comment": {
+    "id": 34289,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.Submenus.Save.RemoveFromShortcuts.Title.v131",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.Submenus.Save.RemoveFromShortcuts.Title.v131"
+    ]
+   },
+   "fids": [
+    "f78a0042c790"
+   ],
+   "findings": [
+    "\"Shortcuts\" is rendered as \"accesos directos\" here but as \"atajos\" in the Add to Shortcuts strings on the same submenu."
+   ],
+   "source": "Remove from Shortcuts",
+   "original": "Eliminar de los accesos directos",
+   "text": "Eliminar de los atajos",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Add to Shortcuts string on the same submenu uses \"Añadir a atajos\"; changed \"accesos directos\" to \"atajos\" for consistency.",
+   "pontoon_pk": 12705579,
+   "posted_comment": {
+    "id": 34290,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.MultiDay.NotificationCard.BodyText.v159",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.MultiDay.NotificationCard.BodyText.v159"
+    ]
+   },
+   "fids": [
+    "b54d32cc6eb0"
+   ],
+   "findings": [
+    "\"reportes de privacidad\" uses the Latin American term; es-ES uses \"informe\"."
+   ],
+   "source": "Get %@ protection updates, tips, and your privacy report.",
+   "original": "Recibe consejos, reportes de privacidad y actualizaciones de protecciones en %@.",
+   "text": "Recibe consejos, informes de privacidad y actualizaciones de protecciones en %@.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"reportes\" is Latin American usage; es-ES uses \"informe\" (\"informe de privacidad\").",
+   "pontoon_pk": 12705580,
+   "posted_comment": {
+    "id": 34291,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/QRCode.strings",
+   "string_id": "QRCode.Toolbar.Button.A11y.Title.v128",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/QRCode.strings",
+     "QRCode.Toolbar.Button.A11y.Title.v128"
+    ]
+   },
+   "fids": [
+    "9a144a0c1cd5"
+   ],
+   "findings": [
+    "Accessibility label for a toolbar button rendered as an imperative command instead of the noun/infinitive form used for button labels."
+   ],
+   "source": "Scan QR code",
+   "original": "Escanea el código QR",
+   "text": "Escanear código QR",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is a toolbar button label; changed the imperative to the infinitive form used for button labels.",
+   "pontoon_pk": 12705581,
+   "posted_comment": {
+    "id": 34292,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+   "string_id": "WebCompatReporter.SubOption.NoVideo.v154",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings",
+     "WebCompatReporter.SubOption.NoVideo.v154"
+    ]
+   },
+   "fids": [
+    "218270a7b9f3"
+   ],
+   "findings": [
+    "\"video\" is written without the accent used elsewhere in the same screen (\"vídeo\" in PlaybackFails), an es-ES inconsistency."
+   ],
+   "source": "There is no video",
+   "original": "No hay video",
+   "text": "No hay vídeo",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "es-ES spells it \"vídeo\", as the sibling string on the same screen does.",
+   "pontoon_pk": 12705582,
+   "posted_comment": {
+    "id": 34293,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "ActivityStream.ContextMenu.UnpinTopsite",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "ActivityStream.ContextMenu.UnpinTopsite"
+    ]
+   },
+   "fids": [
+    "3459d01f25bc"
+   ],
+   "findings": [
+    "\"Unpin\" is translated as \"Desanclar\" while the paired \"Pin\" is \"Fijar\", breaking terminology consistency."
+   ],
+   "source": "Unpin",
+   "original": "Desanclar",
+   "text": "Dejar de fijar",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The paired \"Pin\" action in this menu is \"Fijar\"; changed to \"Dejar de fijar\" to use the same verb.",
+   "pontoon_pk": 12705572,
+   "posted_comment": {
+    "id": 34283,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Logins.Onboarding.LearnMoreButtonTitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Logins.Onboarding.LearnMoreButtonTitle"
+    ]
+   },
+   "fids": [
+    "1f5638211418"
+   ],
+   "findings": [
+    "\"Learn More\" is rendered as \"Aprender más\" while the identical source string elsewhere in the same file uses \"Saber más\"."
+   ],
+   "source": "Learn More",
+   "original": "Aprender más",
+   "text": "Saber más",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The identical Learn More button in Logins.DevicePasscodeRequired is \"Saber más\"; aligned with it.",
+   "pontoon_pk": 12705573,
+   "posted_comment": {
+    "id": 34284,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.Studies.Toggle.Link",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.Studies.Toggle.Link"
+    ]
+   },
+   "fids": [
+    "4936e9eb9900"
+   ],
+   "findings": [
+    "\"Learn More.\" rendered as \"Aprender más.\" while the identical source elsewhere in the same screen uses \"Descubrir más.\""
+   ],
+   "source": "Learn More.",
+   "original": "Aprender más.",
+   "text": "Descubrir más.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The same link on this settings screen (Settings.SendUsage.Link) is \"Descubrir más.\"; aligned with it.",
+   "pontoon_pk": 12705574,
+   "posted_comment": {
+    "id": 34285,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.WebsiteData.ConfirmPrompt",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.WebsiteData.ConfirmPrompt"
+    ]
+   },
+   "fids": [
+    "4c572a345c9c"
+   ],
+   "findings": [
+    "Formal address \"sus\" used where the locale convention is informal (tú)."
+   ],
+   "source": "This action will clear all of your website data. It cannot be undone.",
+   "original": "Esta acción eliminará los datos de todos sus sitios. No se puede deshacer.",
+   "text": "Esta acción eliminará los datos de todos tus sitios. No se puede deshacer.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "es-ES Firefox uses informal address; changed \"sus\" to \"tus\".",
+   "pontoon_pk": 12705575,
+   "posted_comment": {
+    "id": 34286,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "fxa.signin.qr-link-instruction",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "fxa.signin.qr-link-instruction"
+    ]
+   },
+   "fids": [
+    "0b9b5b8ede48"
+   ],
+   "findings": [
+    "\"computador\" is Latin American usage; es-ES uses \"ordenador\"."
+   ],
+   "source": "On your computer open Firefox and go to firefox.com/pair",
+   "original": "Abre Firefox en tu computador y ve a firefox.com/pair",
+   "text": "Abre Firefox en tu ordenador y ve a firefox.com/pair",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"computador\" is Latin American usage. In Spain the word is \"ordenador\", so this edit swaps it in.",
+   "pontoon_pk": 12705576,
+   "posted_comment": {
+    "id": 34287,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "fi3W24-eHmH1H",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "fi3W24-eHmH1H"
+    ]
+   },
+   "fids": [
+    "49f969117d03"
+   ],
+   "findings": [
+    "The menu item 'Clear Private Tabs' is translated as \"Eliminar pestañas privadas\" elsewhere but as \"Borrar pestañas privadas\" here, an inconsistency within the same feature."
+   ],
+   "source": "There are ${count} options matching ‘Clear Private Tabs’.",
+   "original": "Hay ${count} opciones que coinciden con \"Borrar pestañas privadas\".",
+   "text": "Hay ${count} opciones que coinciden con \"Eliminar pestañas privadas\".",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This message quotes the 'Clear Private Tabs' option by name. The related intent strings (eHmH1H, PzSrmZ-eHmH1H) translate that option as \"Eliminar pestañas privadas\", so the quoted name now matches them.",
+   "pontoon_pk": 12705583,
+   "posted_comment": {
+    "id": 34294,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

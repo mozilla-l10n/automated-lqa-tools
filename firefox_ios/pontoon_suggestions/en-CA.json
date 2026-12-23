@@ -63,6 +63,40 @@
    "pontoon_url": "https://pontoon.mozilla.org/en-CA/firefox-for-ios/firefox-ios.xliff/?string=310733",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "VPN.Onboarding.LimitBody.v160",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "VPN.Onboarding.LimitBody.v160"
+    ]
+   },
+   "fids": [
+    "2dee32d8d8b2"
+   ],
+   "findings": [
+    "The full stop at the end of this body-text sentence is missing."
+   ],
+   "source": "Start using it without signing in.",
+   "original": "Start using it without signing in",
+   "text": "Start using it without signing in.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The period at the end of the sentence was missing. The source has one, so this edit adds it back.",
+   "pontoon_pk": 12705551,
+   "posted_comment": {
+    "id": 34262,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

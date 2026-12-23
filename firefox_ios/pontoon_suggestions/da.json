@@ -94,6 +94,142 @@
    "pontoon_url": "https://pontoon.mozilla.org/da/firefox-for-ios/firefox-ios.xliff/?string=152655",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Credentials.strings",
+   "string_id": "Logins.DevicePasscodeRequired.Message.v122",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Credentials.strings",
+     "Logins.DevicePasscodeRequired.Message.v122"
+    ]
+   },
+   "fids": [
+    "4b1ee5b8d890"
+   ],
+   "findings": [
+    "\"autofylde\" is inconsistent with \"autoudfylde\"/\"autoudfyldning\" used for autofill elsewhere in the same feature."
+   ],
+   "source": "To save and automatically fill passwords, enable Face ID, Touch ID, or a device passcode.",
+   "original": "For at gemme og autofylde adgangskoder skal du aktivere Face ID, Touch ID eller en adgangskode til din enhed.",
+   "text": "For at gemme og autoudfylde adgangskoder skal du aktivere Face ID, Touch ID eller en adgangskode til din enhed.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"autofylde\" doesn't match how autofill is translated elsewhere for this feature. The payment-methods version of this message uses \"autoudfylde\", and the credential provider strings use \"autoudfyldning\".",
+   "pontoon_pk": 12705544,
+   "posted_comment": {
+    "id": 34255,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.ToolsSection.AccessibilityLabels.Tools.v133",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.ToolsSection.AccessibilityLabels.Tools.v133"
+    ]
+   },
+   "fids": [
+    "3b6abded874f"
+   ],
+   "findings": [
+    "The accessibility label calls the Tools submenu \"værktøj\", but the visible menu item and its other label say \"Funktioner\"."
+   ],
+   "source": "Tools submenu",
+   "original": "Undermenu for værktøj",
+   "text": "Undermenu for funktioner",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Tools submenu is shown as \"Funktioner\" in its title and its other accessibility label, so this label now says \"funktioner\" too. That way VoiceOver reads the same name that is shown on screen.",
+   "pontoon_pk": 12705545,
+   "posted_comment": {
+    "id": 34256,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "DefaultBrowserPopup.DescriptionFooter.v124",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "DefaultBrowserPopup.DescriptionFooter.v124"
+    ]
+   },
+   "fids": [
+    "4032597e643f"
+   ],
+   "findings": [
+    "The footer spells the compound \"standard-browser\" with a hyphen, but the popup title on the same screen writes it as one word, \"standardbrowser\"."
+   ],
+   "source": "*Is %@ already your default?* Close this message and tap Skip.",
+   "original": "*Er %@ allerede din standard-browser?* Luk denne besked og tryk på Spring over.",
+   "text": "*Er %@ allerede din standardbrowser?* Luk denne besked og tryk på Spring over.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Danish compounds are written as one word. The title of this popup already uses \"standardbrowser\", so the footer now spells it the same way.",
+   "pontoon_pk": 12705546,
+   "posted_comment": {
+    "id": 34257,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Today.strings",
+   "string_id": "TodayWidget.TopSitesGalleryTitle",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Today.strings",
+     "TodayWidget.TopSitesGalleryTitle"
+    ]
+   },
+   "fids": [
+    "716902c02051"
+   ],
+   "findings": [
+    "'Sites' rendered as 'websider' (web pages) while the same widget's description and V2 title use 'websteder'."
+   ],
+   "source": "Top Sites",
+   "original": "Mest besøgte websider",
+   "text": "Mest besøgte websteder",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Websider\" means web pages, not sites. This widget's description and V2 title use \"websteder\" for sites, so this title now does too.",
+   "pontoon_pk": 7761164,
+   "posted_comment": {
+    "id": 34254,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

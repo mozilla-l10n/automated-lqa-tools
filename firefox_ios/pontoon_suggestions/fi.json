@@ -71,6 +71,278 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/BookmarkPanelDeleteConfirm.strings",
+   "string_id": "Bookmarks.DeleteFolderWarning.CancelButton.Label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/BookmarkPanelDeleteConfirm.strings",
+     "Bookmarks.DeleteFolderWarning.CancelButton.Label"
+    ]
+   },
+   "fids": [
+    "6d2d9aa6c150"
+   ],
+   "findings": [
+    "The Cancel button is translated as \"Kumoa\" (Undo) instead of \"Peruuta\" (Cancel)."
+   ],
+   "source": "Cancel",
+   "original": "Kumoa",
+   "text": "Peruuta",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Kumoa\" means Undo, but this button cancels a deletion that has not happened yet; changed to the standard Cancel label \"Peruuta\".",
+   "pontoon_pk": 6454372,
+   "posted_comment": {
+    "id": 34318,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/CredentialProvider.strings",
+   "string_id": "CredentialProvider.RetryAllert.CancelAction.Title.v137",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/CredentialProvider.strings",
+     "CredentialProvider.RetryAllert.CancelAction.Title.v137"
+    ]
+   },
+   "fids": [
+    "8d2598b0965a"
+   ],
+   "findings": [
+    "Cancel button rendered as \"Kumoa\" (Undo) instead of the standard \"Peruuta\"."
+   ],
+   "source": "Cancel",
+   "original": "Kumoa",
+   "text": "Peruuta",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Kumoa\" means Undo; a dialog's Cancel action is conventionally \"Peruuta\".",
+   "pontoon_pk": 12705606,
+   "posted_comment": {
+    "id": 34319,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/EditAddress.strings",
+   "string_id": "Addresses.EditAddress.Alert.CancelButton.v129",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/EditAddress.strings",
+     "Addresses.EditAddress.Alert.CancelButton.v129"
+    ]
+   },
+   "fids": [
+    "0aa9e0af24e8"
+   ],
+   "findings": [
+    "Cancel button in the remove-address alert rendered as \"Kumoa\" (Undo) instead of \"Peruuta\"."
+   ],
+   "source": "Cancel",
+   "original": "Kumoa",
+   "text": "Peruuta",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Kumoa\" means Undo and, next to \"Poista\", suggests undoing a removal; changed to the standard Cancel label \"Peruuta\".",
+   "pontoon_pk": 12705607,
+   "posted_comment": {
+    "id": 34320,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+   "string_id": "Menu.EnhancedTrackingProtection.ClearData.AlertCancelButton.v128",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+     "Menu.EnhancedTrackingProtection.ClearData.AlertCancelButton.v128"
+    ]
+   },
+   "fids": [
+    "3daaafb2973c"
+   ],
+   "findings": [
+    "The Cancel button of the clear-data alert is translated as \"Kumoa\" (Undo) instead of the standard \"Peruuta\"."
+   ],
+   "source": "Cancel",
+   "original": "Kumoa",
+   "text": "Peruuta",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Kumoa\" means Undo; the Cancel button of a confirmation dialog is conventionally \"Peruuta\".",
+   "pontoon_pk": 12705608,
+   "posted_comment": {
+    "id": 34321,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/FirefoxHomepage.strings",
+   "string_id": "FirefoxHomepage.Shortcuts.AddShortcut.TileTitle.v153",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/FirefoxHomepage.strings",
+     "FirefoxHomepage.Shortcuts.AddShortcut.TileTitle.v153"
+    ]
+   },
+   "fids": [
+    "23b2fe7ade0a"
+   ],
+   "findings": [
+    "\"Shortcut\" is rendered as \"pikavalinta\" on the add tile, but the same section is titled \"Oikotiet\"."
+   ],
+   "source": "Add Shortcut",
+   "original": "Lisää pikavalinta",
+   "text": "Lisää oikotie",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Shortcuts section and Shortcuts Library titles use \"Oikotiet\"; changed \"pikavalinta\" to \"oikotie\" for consistency.",
+   "pontoon_pk": 12705609,
+   "posted_comment": {
+    "id": 34322,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.Appearance.NavigationToolbar.SectionHeader.v145",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.Appearance.NavigationToolbar.SectionHeader.v145"
+    ]
+   },
+   "fids": [
+    "7805557bcbdf"
+   ],
+   "findings": [
+    "The section header calls the toolbar \"työkalurivi\", but the description directly under it calls it \"työkalupalkki\"."
+   ],
+   "source": "Toolbar Button",
+   "original": "Työkalurivin painike",
+   "text": "Työkalupalkin painike",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The description under this header uses \"työkalupalkki\", the usual Firefox term for toolbar; changed \"Työkalurivin\" to \"Työkalupalkin\" to match.",
+   "pontoon_pk": 12705610,
+   "posted_comment": {
+    "id": 34323,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "OpenURL.Error.Message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "OpenURL.Error.Message"
+    ]
+   },
+   "fids": [
+    "4e8a874f78cf"
+   ],
+   "findings": [
+    "The message uses \"sivustoa\" (website) for \"page\", while the alert title uses \"Sivua\"."
+   ],
+   "source": "Firefox cannot open the page because it has an invalid address.",
+   "original": "Firefox ei voi avata sivustoa, sillä sen osoite on virheellinen.",
+   "text": "Firefox ei voi avata sivua, sillä sen osoite on virheellinen.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source says \"page\" and the alert title uses \"Sivua\"; \"sivustoa\" means website, so changed to \"sivua\".",
+   "pontoon_pk": 12705604,
+   "posted_comment": {
+    "id": 34316,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.TrackingProtectionOption.BasicBlockList.Status",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.TrackingProtectionOption.BasicBlockList.Status"
+    ]
+   },
+   "fids": [
+    "6b0c9f64628c"
+   ],
+   "findings": [
+    "The Standard protection level is called \"Vakio\" here but \"Tavallinen\" in the option label for the same level."
+   ],
+   "source": "Standard",
+   "original": "Vakio",
+   "text": "Tavallinen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The option label for this tracking-protection level is \"Tavallinen (oletus)\"; changed the status from \"Vakio\" to \"Tavallinen\" so the level has one name.",
+   "pontoon_pk": 12705605,
+   "posted_comment": {
+    "id": 34317,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

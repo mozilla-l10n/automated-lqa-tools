@@ -1,0 +1,448 @@
+{
+ "project": "firefox_ios",
+ "locale": "ko",
+ "suggestions": [
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Credentials.strings",
+   "string_id": "Logins.PaymentMethods.DevicePasscodeRequired.Message.v124.v2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Credentials.strings",
+     "Logins.PaymentMethods.DevicePasscodeRequired.Message.v124.v2"
+    ]
+   },
+   "fids": [
+    "5419fe9181e8"
+   ],
+   "findings": [
+    "'device passcode' rendered as 장치 암호 with -하십시오, inconsistent with the sibling string's 기기 비밀번호 / -하세요."
+   ],
+   "source": "To save and autofill credit cards, enable Face ID, Touch ID, or a device passcode.",
+   "original": "신용 카드를 저장하고 자동 완성하려면 Face ID, Touch ID 또는 장치 암호를 활성화하십시오.",
+   "text": "신용 카드를 저장하고 자동 완성하려면 Face ID, Touch ID 또는 기기 비밀번호를 활성화하세요.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sibling logins message in this file uses 기기 비밀번호 and the -하세요 ending. This changes 장치 암호 and -하십시오 to match.",
+   "pontoon_pk": 12705648,
+   "posted_comment": {
+    "id": 34363,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+   "string_id": "Menu.EnhancedTrackingProtection.Details.Trackers.SocialMedia.v129",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/EnhancedTrackingProtection.strings",
+     "Menu.EnhancedTrackingProtection.Details.Trackers.SocialMedia.v129"
+    ]
+   },
+   "fids": [
+    "80bb00e31691"
+   ],
+   "findings": [
+    "Here \"trackers\" is translated as 추적자 (a person who tracks), but the same screen uses 추적기 everywhere else."
+   ],
+   "source": "Social media trackers: %@",
+   "original": "소셜 미디어 추적자: %@",
+   "text": "소셜 미디어 추적기: %@",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "추적자 suggests a human pursuer. The other tracker strings on this screen use 추적기.",
+   "pontoon_pk": 12705649,
+   "posted_comment": {
+    "id": 34364,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Microsurvey.strings",
+   "string_id": "Microsurvey.Survey.Sheet.AccessibilityLabel.v130",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Microsurvey.strings",
+     "Microsurvey.Survey.Sheet.AccessibilityLabel.v130"
+    ]
+   },
+   "fids": [
+    "f6c4fe72a847"
+   ],
+   "findings": [
+    "'Survey' is rendered as '조사', while the rest of the survey screen uses '설문조사'."
+   ],
+   "source": "Survey",
+   "original": "조사",
+   "text": "설문조사",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other strings in this file use 설문조사 for 'survey'. 조사 on its own can mean investigation.",
+   "pontoon_pk": 12705650,
+   "posted_comment": {
+    "id": 34365,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+   "string_id": "Onboarding.Wallpaper.Accessibility.LimitedEdition.v114",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Onboarding.strings",
+     "Onboarding.Wallpaper.Accessibility.LimitedEdition.v114"
+    ]
+   },
+   "fids": [
+    "7df241fe568f"
+   ],
+   "findings": [
+    "\"Wallpaper\" is rendered as \"바탕화면\" here but as \"배경화면\" in every other wallpaper string in the same file."
+   ],
+   "source": "Limited Edition Wallpaper",
+   "original": "한정판 바탕화면",
+   "text": "한정판 배경화면",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other wallpaper strings in this file (Classic Wallpaper, Set Wallpaper and so on) use 배경화면.",
+   "pontoon_pk": 12705651,
+   "posted_comment": {
+    "id": 34366,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+   "string_id": "QuickAnswers.ContentView.Sources.v158",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/QuickAnswers.strings",
+     "QuickAnswers.ContentView.Sources.v158"
+    ]
+   },
+   "fids": [
+    "edf25aef5f27"
+   ],
+   "findings": [
+    "\"Sources\" is rendered as \"원본\" (original), which doesn't match the \"출처\" used elsewhere in the feature for an answer's sources."
+   ],
+   "source": "Sources",
+   "original": "원본",
+   "text": "출처",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "원본 means 'original copy'. This header lists an answer's sources, which the same feature calls 출처.",
+   "pontoon_pk": 12705652,
+   "posted_comment": {
+    "id": 34367,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.Search.PrivateSession.Setting.v124",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.Search.PrivateSession.Setting.v124"
+    ]
+   },
+   "fids": [
+    "83e659daedb0"
+   ],
+   "findings": [
+    "'Private Sessions' is translated as '사생활 보호 세션' here but as '비공개 세션' in the descriptions on the same screen."
+   ],
+   "source": "Show in Private Sessions",
+   "original": "사생활 보호 세션에서 보기",
+   "text": "비공개 세션에서 보기",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The two descriptions next to this toggle call Private Sessions 비공개 세션.",
+   "pontoon_pk": 12705653,
+   "posted_comment": {
+    "id": 34368,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "VPN.Settings.DataUsage.AccessibilityLabel.v160",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "VPN.Settings.DataUsage.AccessibilityLabel.v160"
+    ]
+   },
+   "fids": [
+    "4223a735f24d"
+   ],
+   "findings": [
+    "The VoiceOver label keeps the abbreviation 'GB', but the comment requires the unit to be written out."
+   ],
+   "source": "%1$@ of %2$@ gigabytes used",
+   "original": "%1$@ / %2$@ GB 사용함",
+   "text": "%1$@ / %2$@ 기가바이트 사용함",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is the VoiceOver label, which should spell out 'gigabytes' instead of the GB shown in the visible text.",
+   "pontoon_pk": 12705654,
+   "posted_comment": {
+    "id": 34369,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Menu.Bookmarks.Label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Menu.Bookmarks.Label"
+    ]
+   },
+   "fids": [
+    "c05a28d42fbf"
+   ],
+   "findings": [
+    "\"Bookmarks\" is rendered as 즐겨찾기 while the same menu uses 북마크 for bookmark (e.g. 북마크 추가됨)."
+   ],
+   "source": "Bookmarks",
+   "original": "즐겨찾기",
+   "text": "북마크",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The same menu uses 북마크 for bookmarks (e.g. 북마크 추가됨).",
+   "pontoon_pk": 12705644,
+   "posted_comment": {
+    "id": 34359,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Menu.RemovedFromShortcuts.v99",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Menu.RemovedFromShortcuts.v99"
+    ]
+   },
+   "fids": [
+    "979db5c747b7"
+   ],
+   "findings": [
+    "\"Shortcuts\" is written \"바로가기\" here but \"바로 가기\" in the related toast in the same file."
+   ],
+   "source": "Remove from Shortcuts",
+   "original": "바로가기에서 제거",
+   "text": "바로 가기에서 제거",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Shortcuts\" is spelled 바로가기 here but 바로 가기 in the related toast (Menu.RemovePin.Confirm2.v99); changed to 바로 가기 for consistency.",
+   "pontoon_pk": 12705645,
+   "posted_comment": {
+    "id": 34360,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.Homepage.Shortcuts.SponsoredShortcutsToggle.v100",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.Homepage.Shortcuts.SponsoredShortcutsToggle.v100"
+    ]
+   },
+   "fids": [
+    "20121383c0dc"
+   ],
+   "findings": [
+    "'Shortcuts' is spelled '바로가기' here but '바로 가기' in the other strings on the same shortcuts settings page."
+   ],
+   "source": "Sponsored Shortcuts",
+   "original": "후원된 바로가기",
+   "text": "후원된 바로 가기",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other strings on the shortcuts settings page (page title, toggle) use 바로 가기; changed the spacing to match.",
+   "pontoon_pk": 12705646,
+   "posted_comment": {
+    "id": 34361,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Today.strings",
+   "string_id": "TodayWidget.QuickActionsGalleryTitleV2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Today.strings",
+     "TodayWidget.QuickActionsGalleryTitleV2"
+    ]
+   },
+   "fids": [
+    "bd82ba4ba8ac"
+   ],
+   "findings": [
+    "'Shortcuts' is rendered as 단축키 (keyboard shortcut) instead of 바로 가기, the term used everywhere else in the widget strings."
+   ],
+   "source": "Firefox Shortcuts",
+   "original": "Firefox 단축키",
+   "text": "Firefox 바로 가기",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "단축키 means a keyboard shortcut; these are home-screen shortcuts, which the other widget strings (e.g. QuickActionGalleryDescription) translate as 바로 가기.",
+   "pontoon_pk": 12705647,
+   "posted_comment": {
+    "id": 34362,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "PzSrmZ-eHmH1H",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "PzSrmZ-eHmH1H"
+    ]
+   },
+   "fids": [
+    "3b82d88ecd7e"
+   ],
+   "findings": [
+    "The quoted action name ‘사생활 보호 탭을 삭제’ does not match the menu item ‘사생활 보호 탭 지우기’, unlike the sibling confirmations, which quote their item exactly."
+   ],
+   "source": "Just to confirm, you wanted ‘Clear Private Tabs’?",
+   "original": "한 번 더 확인하자면 ‘사생활 보호 탭을 삭제’ 하시겠습니까?",
+   "text": "한 번 더 확인하자면 ‘사생활 보호 탭 지우기’를 하시겠습니까?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted action should match the option label ‘사생활 보호 탭 지우기’, as the sibling confirmations quote their menu items verbatim; adjusted the particle accordingly.",
+   "pontoon_pk": 12705655,
+   "posted_comment": {
+    "id": 34370,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "fi3W24-eHmH1H",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "fi3W24-eHmH1H"
+    ]
+   },
+   "fids": [
+    "4d81ea1b4f3e"
+   ],
+   "findings": [
+    "The quoted action name ‘개인 탭 지우기’ does not match the menu item it refers to, ‘사생활 보호 탭 지우기’."
+   ],
+   "source": "There are ${count} options matching ‘Clear Private Tabs’.",
+   "original": "‘개인 탭 지우기’와 일치하는 ${count} 개의 옵션이 있습니다.",
+   "text": "‘사생활 보호 탭 지우기’와 일치하는 ${count} 개의 옵션이 있습니다.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted option name should match its label ‘사생활 보호 탭 지우기’; other strings use 사생활 보호 for \"private\".",
+   "pontoon_pk": 12705656,
+   "posted_comment": {
+    "id": 34371,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  }
+ ]
+}

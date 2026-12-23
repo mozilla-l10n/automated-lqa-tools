@@ -15,3 +15,5 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+MainMenu.Submenus.Tools.ReaderView.Off.Title.v131 @ Shared/Supporting Files/en-US.lproj/MainMenu.strings — auto-suggest (2026-12-23, string 6ed3ed4f): The quoted text "Submenu Extra" does not appear in the translation "Lezerweergave uitschakelen", which correctly renders the source.
+WebCompatReporter.Category.DesignBroken.v154 @ Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings — auto-suggest (2026-12-23, string 2376b498): unreliable finding: "defect" for something that is broken is acceptable Dutch, so changing it to "kapot" is a matter of preference.

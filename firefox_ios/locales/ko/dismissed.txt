@@ -15,3 +15,7 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+TermsOfUse.Link.PrivacyNotice.v142 @ Shared/Supporting Files/en-US.lproj/TermsOfUse.strings — auto-suggest (2026-12-23, string c295fffe): unreliable finding: 개인 정보 보호 정책 is a common rendering, and it is unclear which of the two strings should change to resolve the inconsistency.
+Wallpapers.EngagementSheet.Title.v161 @ Shared/Supporting Files/en-US.lproj/Wallpapers.strings — auto-suggest (2026-12-23, string 748b9ff0): unreliable finding: The other wallpaper strings in the onboarding file write 배경화면 without a space, so the spacing is not clearly wrong here.
+Settings.TrackingProtection.ProtectionLevel.Footer @ Shared/en-US.lproj/Localizable.strings — auto-suggest (2026-12-23, string d34163ba): unreliable finding: The finding itself notes that .Footer.Lock and Alert.Description use the same 향상된 추적 보호 wording, so usage is split and this string is not clearly wrong.
+Wallpaper.Download.Error.Title.v106 @ Shared/en-US.lproj/Localizable.strings — auto-suggest (2026-12-23, string 27140977): unreliable finding: 배경 화면 (spaced) is a standard, widely used spelling; the spacing difference is a stylistic choice and the other strings cannot be verified here.

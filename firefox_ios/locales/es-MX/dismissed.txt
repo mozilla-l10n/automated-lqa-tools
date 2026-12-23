@@ -16,3 +16,4 @@
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
 TopSites.RemovePage.Button @ Shared/en-US.lproj/Localizable.strings — pontoon-rejected (2026-11-25): rejected in Pontoon without comment; reason unclear
+Onboarding.Modern.Welcome.Description.v145 @ Shared/Supporting Files/en-US.lproj/Onboarding.strings — auto-suggest (2026-12-23, string 7f8e0162): unreliable finding: The impersonal wording is accurate and not formal, so it doesn't break the informal convention; restoring "you" would be a stylistic full rewrite.

@@ -246,6 +246,278 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Default Browser.strings",
+   "string_id": "DefaultBrowserCard.BetterInternet.Title.v108",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Default Browser.strings",
+     "DefaultBrowserCard.BetterInternet.Title.v108"
+    ]
+   },
+   "fids": [
+    "d470cb8a825f"
+   ],
+   "findings": [
+    "'Default' is rendered as الدائم ('permanent') instead of the established الافتراضي, and the pronoun in جعله has no antecedent."
+   ],
+   "source": "Default to a Better Internet",
+   "original": "جعله متصفحك الدائم هو طريق إلى إنترنت أفضل",
+   "text": "جعله متصفحك الافتراضي هو طريق إلى إنترنت أفضل",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "الدائم means 'permanent', not 'default'; replaced with الافتراضي, the term used for 'default browser' in the sibling strings on this screen.",
+   "pontoon_pk": 12705532,
+   "posted_comment": {
+    "id": 34241,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "FirefoxHomepage.Shortcuts.Sponsored.v100",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "FirefoxHomepage.Shortcuts.Sponsored.v100"
+    ]
+   },
+   "fids": [
+    "fdffd49f3f46"
+   ],
+   "findings": [
+    "'Sponsored' on a shortcut tile is rendered as 'sponsored result', which adds a wrong noun and goes against the comment's request to keep it as short as possible."
+   ],
+   "source": "Sponsored",
+   "original": "نتيجة مموّلة",
+   "text": "مموّل",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The label marks a sponsored shortcut tile, not a search result; shortened to the single adjective as space is limited.",
+   "pontoon_pk": 9224292,
+   "posted_comment": {
+    "id": 34242,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "LibraryPanel.History.ClearHistoryMenuTitle.v100",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "LibraryPanel.History.ClearHistoryMenuTitle.v100"
+    ]
+   },
+   "fids": [
+    "f0c5e760b0ec"
+   ],
+   "findings": [
+    "\"History\" is spelled \"التاريخ\" here, but \"التأريخ\" in every other history string on the same panel."
+   ],
+   "source": "Removes history (including history synced from other devices), cookies and other browsing data.",
+   "original": "يزيل التاريخ (بما في ذلك التاريخ الذي جرت مزامنته من الأجهزة الأخرى) والكعكات وبيانات التصفح الأخرى.",
+   "text": "يزيل التأريخ (بما في ذلك التأريخ الذي جرت مزامنته من الأجهزة الأخرى) والكعكات وبيانات التصفح الأخرى.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Browsing history is spelled التأريخ in the other History panel strings (section title, \"No history found\", \"Synced History\"); aligned both occurrences here.",
+   "pontoon_pk": 9445414,
+   "posted_comment": {
+    "id": 34243,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Save pages to your Reading List by tapping the book plus icon in the Reader View controls.",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Save pages to your Reading List by tapping the book plus icon in the Reader View controls."
+    ]
+   },
+   "fids": [
+    "d4e91b7f92f4"
+   ],
+   "findings": [
+    "Reader View is rendered «منظور القراءة» here but «منظور القارئ» in the Reader View string in the same file."
+   ],
+   "source": "Save pages to your Reading List by tapping the book plus icon in the Reader View controls.",
+   "original": "احفظ الصفحات في قائمة القراءة بالنقر على أيقونة إضافة الكتاب في أدوات منظور القراءة.",
+   "text": "احفظ الصفحات في قائمة القراءة بالنقر على أيقونة إضافة الكتاب في أدوات منظور القارئ.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Reader View is translated منظور القارئ in its own string; aligned the feature name here.",
+   "pontoon_pk": 12705533,
+   "posted_comment": {
+    "id": 34244,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.AddressBar.SectionTitle.v138",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.AddressBar.SectionTitle.v138"
+    ]
+   },
+   "fids": [
+    "680acd46411d"
+   ],
+   "findings": [
+    "\"Address Bar\" appears as the singular \"شريط العنوان\" here but as the plural \"شريط العناوين\" in the settings entry for the same feature."
+   ],
+   "source": "Address Bar Placement",
+   "original": "موضع شريط العنوان",
+   "text": "موضع شريط العناوين",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The Address Bar settings entry uses شريط العناوين; aligned this section title with it.",
+   "pontoon_pk": 12705534,
+   "posted_comment": {
+    "id": 34245,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.TrackingProtectionOption.BasicBlockList.Status",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.TrackingProtectionOption.BasicBlockList.Status"
+    ]
+   },
+   "fids": [
+    "5cc88b8e45e7"
+   ],
+   "findings": [
+    "\"Standard\" is translated as معياري here but as قياسية in the option label it reflects."
+   ],
+   "source": "Standard",
+   "original": "معياري",
+   "text": "قياسية",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This status shows the selected option, which is labelled قياسية; matched the term and gender.",
+   "pontoon_pk": 12705535,
+   "posted_comment": {
+    "id": 34246,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "Settings.TrackingProtectionOption.NormalBrowsingLabelOn",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "Settings.TrackingProtectionOption.NormalBrowsingLabelOn"
+    ]
+   },
+   "fids": [
+    "93ed75a49664"
+   ],
+   "findings": [
+    "\"Enhanced Tracking Protection\" is rendered differently here than in the footers and alert on the same screen."
+   ],
+   "source": "Enhanced Tracking Protection",
+   "original": "الحماية الموسّعة من التعقب",
+   "text": "الحماية المحسّنة من التتبّع",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The footer and alert strings on this screen name the feature الحماية المحسّنة من التتبّع; aligned the label with them.",
+   "pontoon_pk": 12705536,
+   "posted_comment": {
+    "id": 34247,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Localizable.strings",
+   "string_id": "TabsTray.InactiveTabs.SectionTitle.Opened.Accessibility.v103",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Localizable.strings",
+     "TabsTray.InactiveTabs.SectionTitle.Opened.Accessibility.v103"
+    ]
+   },
+   "fids": [
+    "faaaa9c2a47a"
+   ],
+   "findings": [
+    "Uses «التبويبات» for tabs where the rest of the tab tray, including the paired «View Inactive Tabs» string, uses «الألسنة»."
+   ],
+   "source": "Hide Inactive Tabs",
+   "original": "إخفاء التبويبات غير النشطة",
+   "text": "إخفاء الألسنة غير النشطة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The tab tray uses الألسنة for tabs (e.g. the section title الألسنة غير النشطة and the paired show string); replaced التبويبات accordingly.",
+   "pontoon_pk": 12705537,
+   "posted_comment": {
+    "id": 34248,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

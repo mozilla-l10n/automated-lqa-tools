@@ -63,6 +63,210 @@
    "pontoon_url": "https://pontoon.mozilla.org/ro/firefox-for-ios/firefox-ios.xliff/?string=152655",
    "outcome": "moved",
    "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+   "string_id": "MainMenu.Submenus.Tools.AccessibilityLabels.Share.Title.v144",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/MainMenu.strings",
+     "MainMenu.Submenus.Tools.AccessibilityLabels.Share.Title.v144"
+    ]
+   },
+   "fids": [
+    "f2489879e6a4"
+   ],
+   "findings": [
+    "Accessibility label uses \"Distribuie\" while the visible Share title (v144) and all other Share strings in this menu use \"Partajează\"."
+   ],
+   "source": "Share",
+   "original": "Distribuie",
+   "text": "Partajează",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The visible Share title and the other Share strings in this menu use \"Partajează\". This edit uses the same word in the accessibility label so it matches what is on screen.",
+   "pontoon_pk": 12705687,
+   "posted_comment": {
+    "id": 34402,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/Supporting Files/en-US.lproj/Settings.strings",
+   "string_id": "Settings.AIControls.AIPoweredFeaturesSection.BlockedStatusDescriptionV2.v151",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/Supporting Files/en-US.lproj/Settings.strings",
+     "Settings.AIControls.AIPoweredFeaturesSection.BlockedStatusDescriptionV2.v151"
+    ]
+   },
+   "fids": [
+    "6d60bcd3f5c3"
+   ],
+   "findings": [
+    "Bolded status term \"Blocat\" does not match the status label \"Blocată\" it explains."
+   ],
+   "source": "**Blocked**: You won’t see and can’t use the feature. For on-device AI, any downloaded models are removed.",
+   "original": "**Blocat**: Nu vei vedea și nu poți utiliza funcționalitatea. Pentru AI pe dispozitiv, sunt eliminate orice modele descărcate.",
+   "text": "**Blocată**: Nu vei vedea și nu poți utiliza funcționalitatea. Pentru AI pe dispozitiv, sunt eliminate orice modele descărcate.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The status label this text explains is shown as \"Blocată\" (feminine, like \"Disponibilă\" in the parallel description). This edit changes the bold term to match it.",
+   "pontoon_pk": 12705688,
+   "posted_comment": {
+    "id": 34403,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Default Browser.strings",
+   "string_id": "DefaultBrowserCard.PeaceOfMind.Description.v108",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Default Browser.strings",
+     "DefaultBrowserCard.PeaceOfMind.Description.v108"
+    ]
+   },
+   "fids": [
+    "5864067d21bb"
+   ],
+   "findings": [
+    "English word \"user\" left untranslated in Romanian sentence."
+   ],
+   "source": "Firefox blocks 3,000+ trackers per user each month on average. Make us your default browser for privacy peace of mind.",
+   "original": "Firefox blochează, în medie, peste 3.000 de elemente de urmărire per user în fiecare lună. Fă-l browserul implicit pentru confidențialitate și liniște interioară.",
+   "text": "Firefox blochează, în medie, peste 3.000 de elemente de urmărire per utilizator în fiecare lună. Fă-l browserul implicit pentru confidențialitate și liniște interioară.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The English word \"user\" was left untranslated. This edit replaces it with \"utilizator\".",
+   "pontoon_pk": 12705685,
+   "posted_comment": {
+    "id": 34400,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "Shared/en-US.lproj/Today.strings",
+   "string_id": "TodayWidget.TopSitesGalleryDescription",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "Shared/en-US.lproj/Today.strings",
+     "TodayWidget.TopSitesGalleryDescription"
+    ]
+   },
+   "fids": [
+    "f41d91338dd8"
+   ],
+   "findings": [
+    "'Shortcuts' rendered as 'scurtături' while every other widget string, including this widget's title, uses 'comenzi rapide'."
+   ],
+   "source": "Add shortcuts to frequently and recently visited sites.",
+   "original": "Adaugă scurtături către site-uri vizitate frecvent și recent.",
+   "text": "Adaugă comenzi rapide către site-uri vizitate frecvent și recent.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other widget strings, including this widget's title (\"Comenzi rapide pentru site-uri web\"), translate \"shortcuts\" as \"comenzi rapide\". This edit uses the same term here.",
+   "pontoon_pk": 12705686,
+   "posted_comment": {
+    "id": 34401,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "PzSrmZ-eHmH1H",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "PzSrmZ-eHmH1H"
+    ]
+   },
+   "fids": [
+    "1e0aa6910181"
+   ],
+   "findings": [
+    "Confirmation quotes the option as „Șterge filele private” but the menu item it refers to is labelled „Elimină filele private”."
+   ],
+   "source": "Just to confirm, you wanted ‘Clear Private Tabs’?",
+   "original": "Doar pentru confirmare, vrei „Șterge filele private”?",
+   "text": "Doar pentru confirmare, vrei „Elimină filele private”?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted option name should match the \"Clear Private Tabs\" menu item, which is translated \"Elimină filele private\".",
+   "pontoon_pk": 12705689,
+   "posted_comment": {
+    "id": 34404,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+   "string_id": "fi3W24-eHmH1H",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-ios",
+    "resource": "firefox-ios.xliff",
+    "key": [
+     "WidgetKit/Base.lproj/WidgetIntents.intentdefinition",
+     "fi3W24-eHmH1H"
+    ]
+   },
+   "fids": [
+    "9b98f8148808"
+   ],
+   "findings": [
+    "Match-count label quotes „Șterge filele private” while the menu item is „Elimină filele private”."
+   ],
+   "source": "There are ${count} options matching ‘Clear Private Tabs’.",
+   "original": "Există ${count} (de) opțiuni care se potrivesc cu „Șterge filele private”.",
+   "text": "Există ${count} (de) opțiuni care se potrivesc cu „Elimină filele private”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted option name should match the \"Clear Private Tabs\" menu item, which is translated \"Elimină filele private\".",
+   "pontoon_pk": 12705690,
+   "posted_comment": {
+    "id": 34405,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }
