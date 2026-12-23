@@ -12,9 +12,9 @@ name: Pontoon suggestions
 #
 # `fix` asks the model, one job per locale and several at once, and leaves a
 # plan as an artifact; it has no Pontoon token. `send` is one job, and takes the
-# plans one after the other: Pontoon recounts a whole project on every upload,
-# and two uploads to the same project at the same time deadlock there (16 of
-# them answered HTTP 500 in one run, when each locale's job did its own).
+# plans one after the other: every upload counts against the same quota, and one
+# job is simpler to re-run. Before Pontoon v2026.12.22, two uploads to the same
+# project at the same time could also deadlock there.
 #
 # "Re-run failed jobs" is safe. `send` repeats the texts already in the plans,
 # which Pontoon reports as unchanged, and first leaves out every string that

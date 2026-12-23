@@ -789,7 +789,8 @@ def run(suite) -> None:
     check(result["error"] == 500 and len(sent) == 1 and waits == [],
           "a 500 is not sent again by default: a comment would be posted twice")
     # Uploads to one project from parallel jobs deadlocked in Pontoon: 16 of
-    # them ended as NOT STORED in one run.
+    # them ended as NOT STORED in one run. A deadlock was a 500 then, and is a
+    # 409 since Pontoon v2026.12.22.
     ups = list(_sg_post.UPLOAD_ERROR_WAITS)
     result, sent, waits = _posting([_http(500), _http(429, "7"), _http(503), {"ok": 1}],
                                    error_waits=_sg_post.UPLOAD_ERROR_WAITS)
@@ -798,6 +799,13 @@ def run(suite) -> None:
     result, sent, waits = _posting([_http(500) for _ in range(len(ups) + 1)],
                                    error_waits=_sg_post.UPLOAD_ERROR_WAITS)
     check(result["error"] == 500 and waits == ups, "and is reported once the waits run out")
+    result, sent, waits = _posting([_http(409), _http(500), {"ok": 1}],
+                                   error_waits=_sg_post.UPLOAD_ERROR_WAITS)
+    check(result == {"created": 1} and sent == [b"body"] * 3 and waits == ups[:2],
+          "so does one answered with a 409, sharing the same waits")
+    result, sent, waits = _posting([_http(409), {"ok": 1}])
+    check(result["error"] == 409 and len(sent) == 1 and waits == [],
+          "but a 409 is not sent again by default")
     result, sent, waits = _posting([_http(403), {"ok": 1}],
                                    error_waits=_sg_post.UPLOAD_ERROR_WAITS)
     check(result["error"] == 403 and len(sent) == 1, "a refusal is an answer, not sent again")
@@ -834,6 +842,21 @@ def run(suite) -> None:
     got, waits, left = _reading([_http(404), _Resp(b'{"a": 1}')])
     check(got == 404 and waits == [] and len(left) == 1,
           "a 404 is an answer, not tried again")
+
+    def _current(answer):
+        def urlopen(req, timeout=None):
+            raise answer
+        real, _ur.urlopen = _ur.urlopen, urlopen
+        try:
+            return _sg_post.pontoon_current("https://pontoon.invalid", "p", "a.xliff",
+                                            ["f", "Done"], "it", "tok")
+        finally:
+            _ur.urlopen = real
+
+    check(_current(_http(400)) == (None, "HTTP 400 reading the entity: detail"),
+          "an ambiguous ID is skipped with the reason Pontoon gives")
+    check(_current(_http(404)) == (None, "HTTP 404 reading the entity"),
+          "and any other refusal with its code alone")
 
     # firefox de logged "35 of 35 fix(es) sent" with 24 of them refused.
     check(_sg_post.stored_count([

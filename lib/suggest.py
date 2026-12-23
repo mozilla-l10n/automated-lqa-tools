@@ -99,10 +99,11 @@ UPLOAD_THROTTLE_RETRIES = 4
 UPLOAD_THROTTLE_MAX_WAIT = 900
 # Seconds before each new try of a read Pontoon answered with a 5xx.
 READ_ERROR_WAITS = (5, 15, 30)
-# The same for an upload of suggestions. Two uploads to one project can deadlock
-# in Pontoon, which answers the loser with a 500. Sending the same file again is
-# safe: the import is one transaction, and a text it did store comes back as
-# `unchanged`. Never for a comment, which would be posted twice.
+# The same for an upload of suggestions, and for a 409: Pontoon's answer when a
+# concurrent upload, review or sync got in the way, deadlocks included. Sending
+# the same file again is safe: the import is one transaction, and a text it did
+# store comes back as `unchanged`. Never for a comment, which would be posted
+# twice.
 UPLOAD_ERROR_WAITS = (10, 30, 60)
 # Strings compared with Pontoon at once before an upload; reads only.
 VERIFY_WORKERS = 4
@@ -637,7 +638,12 @@ def pontoon_current(server: str, slug: str, resource: str, key: list, locale: st
     try:
         data = _get_json(url, token)
     except urllib.error.HTTPError as exc:
-        return None, f"HTTP {exc.code} reading the entity"
+        why = f"HTTP {exc.code} reading the entity"
+        if exc.code == 400:
+            # Pontoon says why: an iOS ID such as `Done` is in several files.
+            detail = " ".join(exc.read().decode("utf-8", "replace").split())
+            why += f": {detail[:200]}" if detail else ""
+        return None, why
     except OSError as exc:  # URLError, or a timeout reading the answer
         return None, f"cannot reach Pontoon: {getattr(exc, 'reason', exc)}"
     if data.get("key") != key:
@@ -690,8 +696,8 @@ def _post(url: str, body: bytes, ctype: str, token: str | None, *, log=print,
           sleep=time.sleep, error_waits: tuple = ()) -> dict:
     """Pontoon's answer to one request, or ``{"error": ..., "detail": ...}``.
 
-    A 429 is sent again. A 5xx is only sent again after each of
-    ``error_waits``: it may have come after Pontoon stored the content, so a
+    A 429 is sent again. A 409 or a 5xx is only sent again after each of
+    ``error_waits``: a 5xx may have come after Pontoon stored the content, so a
     caller passes them only where a second send cannot duplicate anything.
     """
     throttled = 0
@@ -712,7 +718,8 @@ def _post(url: str, body: bytes, ctype: str, token: str | None, *, log=print,
                 wait = _retry_after(exc.headers.get("Retry-After") if exc.headers else None)
                 log(f"  throttled by Pontoon; sending again in {wait}s "
                     f"({throttled} of {UPLOAD_THROTTLE_RETRIES})")
-            elif exc.code >= 500 and (wait := next(error_waits, None)) is not None:
+            elif ((exc.code == 409 or exc.code >= 500)
+                  and (wait := next(error_waits, None)) is not None):
                 log(f"  HTTP {exc.code} from Pontoon; sending again in {wait}s")
             else:
                 return {"error": exc.code, "detail": detail}

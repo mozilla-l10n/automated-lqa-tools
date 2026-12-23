@@ -48,9 +48,8 @@ There are two halves, `prepare` (the model, the edits, their verification)
 and `send_plan` (Pontoon). ``run`` does both for a locale, which is what one
 wants by hand. The workflow separates them: ``run --save DIR`` leaves a plan
 per locale, from as many jobs at once as we like, and a single ``send`` takes
-the plans one after the other. Pontoon recounts a whole project on every
-upload, so two uploads to one project at the same time deadlock there. A plan
-also holds the exact text to send: sending it again after a failure repeats
+the plans one after the other: every upload counts against the same quota, and
+one job is simpler to re-run. A plan also holds the exact text to send: sending it again after a failure repeats
 the same suggestion instead of asking the model for another.
 
 Without ``--submit`` nothing is sent and nothing in the repository is
