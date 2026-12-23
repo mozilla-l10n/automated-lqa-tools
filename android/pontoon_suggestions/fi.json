@@ -171,6 +171,171 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_settings_allow_in_private_browsing_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_settings_allow_in_private_browsing_2"
+    ]
+   },
+   "fids": [
+    "cb7bc41cb8fb"
+   ],
+   "findings": [
+    "\"Private browsing\" is translated as \"yksityisessä selailussa\" here, but as \"yksityisessä selauksessa\" in the neighbouring setting on the same add-on settings screen."
+   ],
+   "source": "Allow extension to run in private browsing",
+   "original": "Salli laajennuksen suorittaminen yksityisessä selailussa",
+   "text": "Salli laajennuksen suorittaminen yksityisessä selauksessa",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Private browsing is \"yksityinen selaus\" in Finnish Firefox, and the neighbouring add-on setting uses \"yksityisessä selauksessa\". This changes \"selailussa\" to \"selauksessa\" to match.",
+   "pontoon_pk": 12705385,
+   "posted_comment": {
+    "id": 34124,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "never_translate_site_header_preference",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "never_translate_site_header_preference"
+    ]
+   },
+   "fids": [
+    "1facece376f8"
+   ],
+   "findings": [
+    "`never_translate_site_header_preference` quotes “Älä käännä koskaan tätä sivustoa” but the string it names, `translation_option_bottom_sheet_never_translate_site`, reads “Älä koskaan käännä sivustoa”"
+   ],
+   "source": "To add a new site: Visit it and select “Never translate this site” from the translation menu.",
+   "original": "Uuden sivuston lisääminen: Käy sivustolla ja valitse käännösvalikosta “Älä käännä koskaan tätä sivustoa”.",
+   "text": "Uuden sivuston lisääminen: Käy sivustolla ja valitse käännösvalikosta “Älä koskaan käännä sivustoa”.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted label should match the actual menu item, which is translated as \"Älä koskaan käännä sivustoa\". This replaces the quoted text with that label.",
+   "pontoon_pk": 12705389,
+   "posted_comment": {
+    "id": 34128,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_gestures_dynamic_toolbar",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_gestures_dynamic_toolbar"
+    ]
+   },
+   "fids": [
+    "2b8df6634fd8"
+   ],
+   "findings": [
+    "\"Toolbar\" is translated as \"työkalurivi\" here but as \"työkalupalkki\" in the next gesture setting on the same screen."
+   ],
+   "source": "Scroll to hide toolbar",
+   "original": "Vieritä piilottaaksesi työkalurivin",
+   "text": "Vieritä piilottaaksesi työkalupalkin",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Toolbar\" is \"työkalupalkki\" in the neighbouring gesture setting (preference_gestures_swipe_toolbar_show_tabs_2). This changes \"työkalurivin\" to \"työkalupalkin\" to match.",
+   "pontoon_pk": 12705386,
+   "posted_comment": {
+    "id": 34125,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "saved_login_duplicate",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "saved_login_duplicate"
+    ]
+   },
+   "fids": [
+    "49e7d57ebd65"
+   ],
+   "findings": [
+    "\"username\" is rendered as \"käyttäjänimi\" here but as \"käyttäjätunnus\" in every other login string."
+   ],
+   "source": "A login with that username already exists",
+   "original": "Kirjautumistieto tällä käyttäjänimellä on jo olemassa",
+   "text": "Kirjautumistieto tällä käyttäjätunnuksella on jo olemassa",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other saved-login strings (e.g. saved_login_copy_username) use \"käyttäjätunnus\" for username. This changes \"käyttäjänimellä\" to \"käyttäjätunnuksella\".",
+   "pontoon_pk": 12705387,
+   "posted_comment": {
+    "id": 34126,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "shortcut_url_hint",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "shortcut_url_hint"
+    ]
+   },
+   "fids": [
+    "8853c2ec76b1"
+   ],
+   "findings": [
+    "\"Shortcut\" is rendered as \"Oikotie\" here but as \"pikavalinta\" in the sibling shortcut strings on the same edit screen."
+   ],
+   "source": "Shortcut URL",
+   "original": "Oikotien URL-osoite",
+   "text": "Pikavalinnan URL-osoite",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other shortcut strings use \"pikavalinta\", e.g. \"Pikavalinnan nimi\" for the name field. This changes \"Oikotien\" to \"Pikavalinnan\".",
+   "pontoon_pk": 12705388,
+   "posted_comment": {
+    "id": 34127,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

@@ -69,6 +69,600 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_unknown_proxy_host_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_unknown_proxy_host_message"
+    ]
+   },
+   "fids": [
+    "53e7ad6e7fc1"
+   ],
+   "findings": [
+    "\"proxy\" is left untranslated here while the sibling strings use \"proksi\"."
+   ],
+   "source": "{ <p> }The browser is configured to use a proxy server, but the proxy could not be found.{ </p> }\n{ <ul> }\n{ <li> }Is the browser’s proxy configuration correct? Check the settings and try again.{ </li> }\n{ <li> }Is the device connected to an active network?{ </li> }\n{ <li> }Still having trouble? Consult your network administrator or Internet provider for assistance.{ </li> }\n{ </ul> }",
+   "original": "<p>Program peramban diatur untuk menggunakan server proxy, tetapi server proxy tidak bisa ditemukan.</p>\n<ul>\n<li>Apakah pengaturan proxy program peramban sudah benar? Periksa lagi pengaturan tersebut dan coba lagi.</li>\n<li>Apakah komputer tersambung pada jaringan yang berfungsi?</li>\n<li>Masih bermasalah? Tanyakan pada administrator jaringan Anda atau Penyedia Jasa Layanan Internet (Internet Service Provider).</li>\n</ul>",
+   "text": "<p>Program peramban diatur untuk menggunakan server proksi, tetapi server proksi tidak bisa ditemukan.</p>\n<ul>\n<li>Apakah pengaturan proksi program peramban sudah benar? Periksa lagi pengaturan tersebut dan coba lagi.</li>\n<li>Apakah komputer tersambung pada jaringan yang berfungsi?</li>\n<li>Masih bermasalah? Tanyakan pada administrator jaringan Anda atau Penyedia Jasa Layanan Internet (Internet Service Provider).</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"proxy\" is left in English here, while this error page's title (\"Server Proksi Tidak Ditemukan\") and the related proxy error message use \"proksi\"; all three occurrences are changed to \"proksi\".",
+   "pontoon_pk": 12705395,
+   "posted_comment": {
+    "id": 34133,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_permissions_data_collection_authenticationInfo_short_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_permissions_data_collection_authenticationInfo_short_description"
+    ]
+   },
+   "fids": [
+    "bf42dfdb333e"
+   ],
+   "findings": [
+    "\"otentikasi\" is inconsistent with \"autentikasi\" used in the corresponding long description and is the non-standard spelling."
+   ],
+   "source": "authentication information",
+   "original": "informasi otentikasi",
+   "text": "informasi autentikasi",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"otentikasi\" is the non-standard spelling; KBBI uses \"autentikasi\", which the long description of this same permission already uses.",
+   "pontoon_pk": 12705396,
+   "posted_comment": {
+    "id": 34134,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_successfully_installed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_successfully_installed"
+    ]
+   },
+   "fids": [
+    "b315ab9b9043"
+   ],
+   "findings": [
+    "\"installed\" translated as \"menginstal\" instead of the standard \"memasang\" used elsewhere (e.g. \"dipasang\")."
+   ],
+   "source": "Successfully installed %1$s",
+   "original": "Berhasil menginstal %1$s",
+   "text": "Berhasil memasang %1$s",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed \"menginstal\" to \"memasang\" for consistency with the same file, which uses \"dipasang\" for install.",
+   "pontoon_pk": 12705397,
+   "posted_comment": {
+    "id": 34135,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/downloads/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_downloads_paused_notification_text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/downloads/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_downloads_paused_notification_text"
+    ]
+   },
+   "fids": [
+    "037605b91f9c"
+   ],
+   "findings": [
+    "\"Download paused\" rendered as \"Unduhan ditunda\" (postponed) instead of \"dijeda\" (paused)."
+   ],
+   "source": "Download paused",
+   "original": "Unduhan ditunda",
+   "text": "Unduhan dijeda",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"ditunda\" means postponed; changed to \"dijeda\" (paused), matching \"Jeda\" used for the pause action elsewhere.",
+   "pontoon_pk": 6856789,
+   "posted_comment": {
+    "id": 34136,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml",
+   "string_id": "mozac_lib_crash_no_crashes",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_lib_crash_no_crashes"
+    ]
+   },
+   "fids": [
+    "321ccd547bbf"
+   ],
+   "findings": [
+    "\"crash reports\" rendered as \"laporan kerusakan\" while all other strings in the same file use \"laporan mogok\"."
+   ],
+   "source": "No crash reports have been submitted.",
+   "original": "Tidak ada laporan kerusakan yang pernah dikirim.",
+   "text": "Tidak ada laporan mogok yang pernah dikirim.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"crash reports\" is translated \"laporan mogok\" in the other crash-report strings of this file; changed \"laporan kerusakan\" to match.",
+   "pontoon_pk": 12705398,
+   "posted_comment": {
+    "id": 34137,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "browser_menu_read",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "browser_menu_read"
+    ]
+   },
+   "fids": [
+    "6ab5f9d9a102"
+   ],
+   "findings": [
+    "\"Reader view\" is rendered as \"Tampilan baca\" while the related strings use \"Tampilan Pembaca\"/\"tampilan pembaca\"."
+   ],
+   "source": "Reader view",
+   "original": "Tampilan baca",
+   "text": "Tampilan pembaca",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Related Reader view menu strings use \"Tampilan Pembaca\"/\"tampilan pembaca\"; changed \"Tampilan baca\" to match.",
+   "pontoon_pk": 12705399,
+   "posted_comment": {
+    "id": 34138,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ip_protection_get_started",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ip_protection_get_started"
+    ]
+   },
+   "fids": [
+    "4df1e399a144"
+   ],
+   "findings": [
+    "Button label \"Get started\" translated as the gerund/progressive \"Memulai\" instead of an imperative button label."
+   ],
+   "source": "Get started",
+   "original": "Memulai",
+   "text": "Mulai",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is a button label, so the imperative \"Mulai\" fits better than \"Memulai\".",
+   "pontoon_pk": 12705406,
+   "posted_comment": {
+    "id": 34147,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "never_translate_site_header_preference",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "never_translate_site_header_preference"
+    ]
+   },
+   "fids": [
+    "9b899f4e670b"
+   ],
+   "findings": [
+    "`never_translate_site_header_preference` quotes “Jangan terjemahkan situs ini” but the string it names, `translation_option_bottom_sheet_never_translate_site`, reads “Jangan pernah terjemahkan situs ini”"
+   ],
+   "source": "To add a new site: Visit it and select “Never translate this site” from the translation menu.",
+   "original": "Untuk menambahkan situs baru: Kunjungi dan pilih “Jangan terjemahkan situs ini” dari menu terjemahan.",
+   "text": "Untuk menambahkan situs baru: Kunjungi dan pilih “Jangan pernah terjemahkan situs ini” dari menu terjemahan.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted menu label didn't match the actual menu item, which reads \"Jangan pernah terjemahkan situs ini\". The quote now matches it.",
+   "pontoon_pk": 12705407,
+   "posted_comment": {
+    "id": 34148,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "notification_pbm_delete_text_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "notification_pbm_delete_text_2"
+    ]
+   },
+   "fids": [
+    "871c06fcdbb6"
+   ],
+   "findings": [
+    "\"private tabs\" rendered \"tab privat\" while the sibling notification strings use \"tab pribadi\"."
+   ],
+   "source": "Close private tabs",
+   "original": "Tutup tab privat",
+   "text": "Tutup tab pribadi",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses \"tab pribadi\" to match the other private-tab notification strings (notification_erase_text_android_14 and notification_erase_title_android_14).",
+   "pontoon_pk": 12705403,
+   "posted_comment": {
+    "id": 34143,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_accessibility_auto_size_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_accessibility_auto_size_summary"
+    ]
+   },
+   "fids": [
+    "d91a8ccabc6c"
+   ],
+   "findings": [
+    "\"font\" left untranslated here while the related titles use \"fon\", creating inconsistent terminology on the same settings screen."
+   ],
+   "source": "Font size will match your Android settings. Disable to manage font size here.",
+   "original": "Ukuran font akan sesuai dengan pengaturan Android Anda. Nonaktifkan untuk mengelola ukuran font di sini.",
+   "text": "Ukuran fon akan sesuai dengan pengaturan Android Anda. Nonaktifkan untuk mengelola ukuran fon di sini.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed \"font\" to \"fon\" to match the related settings titles (preference_accessibility_auto_size_2 and preference_accessibility_font_size_title), which use \"fon\".",
+   "pontoon_pk": 12173958,
+   "posted_comment": {
+    "id": 34144,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_bottom_tab_strip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_bottom_tab_strip"
+    ]
+   },
+   "fids": [
+    "d16cb625af57"
+   ],
+   "findings": [
+    "\"Bottom\" as a position option is rendered \"Dasar\" (base/basic) instead of \"Bawah\"."
+   ],
+   "source": "Bottom",
+   "original": "Dasar",
+   "text": "Bawah",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Dasar\" means base or basic. This option puts the tab bar at the bottom of the screen, so \"Bawah\" is the right word.",
+   "pontoon_pk": 12705402,
+   "posted_comment": {
+    "id": 34141,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_top_tab_strip",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_top_tab_strip"
+    ]
+   },
+   "fids": [
+    "0bda0d60133d"
+   ],
+   "findings": [
+    "\"Top\" as a position option is rendered \"Puncak\" (summit/peak) instead of \"Atas\"."
+   ],
+   "source": "Top",
+   "original": "Puncak",
+   "text": "Atas",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Puncak\" means summit/peak; for the tab bar position at the top of the screen, \"Atas\" is the correct word.",
+   "pontoon_pk": 12705401,
+   "posted_comment": {
+    "id": 34140,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_category_engines_in_search_menu",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_category_engines_in_search_menu"
+    ]
+   },
+   "fids": [
+    "0856e2c78e22"
+   ],
+   "findings": [
+    "\"Engines\" (search engines) is rendered as \"Mesin peramban\" (browser engines) instead of \"Mesin pencari\"."
+   ],
+   "source": "Engines visible on the search menu",
+   "original": "Mesin peramban terlihat di menu pencarian",
+   "text": "Mesin pencari terlihat di menu pencarian",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Mesin peramban\" means browser engine; this category lists search engines, translated \"mesin pencari\" elsewhere in the file.",
+   "pontoon_pk": 12705400,
+   "posted_comment": {
+    "id": 34139,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_passwords_exceptions",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_passwords_exceptions"
+    ]
+   },
+   "fids": [
+    "063225411844"
+   ],
+   "findings": [
+    "\"Exceptions\" is rendered \"Kekecualian\" here but \"pengecualian\" in the related remove-all string on the same screen."
+   ],
+   "source": "Exceptions",
+   "original": "Kekecualian",
+   "text": "Pengecualian",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The remove-all exceptions string on the same screen uses \"pengecualian\"; this aligns the heading with it.",
+   "pontoon_pk": 12705404,
+   "posted_comment": {
+    "id": 34145,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "saved_logins_add_new_login_button_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "saved_logins_add_new_login_button_content_description"
+    ]
+   },
+   "fids": [
+    "9cba71aae69b"
+   ],
+   "findings": [
+    "\"login\" rendered as \"log masuk\", inconsistent with \"info masuk\" used elsewhere for the same term."
+   ],
+   "source": "Add new login",
+   "original": "Tambahkan log masuk baru",
+   "text": "Tambahkan info masuk baru",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Login\" is translated \"info masuk\" elsewhere on the saved logins screen (e.g. the duplicate-login string); this makes it consistent.",
+   "pontoon_pk": 12705405,
+   "posted_comment": {
+    "id": 34146,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "settings_search_button_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "settings_search_button_content_description"
+    ]
+   },
+   "fids": [
+    "8b97d3578b4e"
+   ],
+   "findings": [
+    "\"Settings\" is rendered \"pengaturan\" here while the rest of the batch consistently uses \"Setelan\"."
+   ],
+   "source": "Settings search button",
+   "original": "Tombol pencarian pengaturan",
+   "text": "Tombol pencarian setelan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Settings\" is translated \"Setelan\" in the other settings strings (settings title, search settings menu item); this aligns it.",
+   "pontoon_pk": 12705408,
+   "posted_comment": {
+    "id": 34149,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "terms_of_use_prompt_title_option_a",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "terms_of_use_prompt_title_option_a"
+    ]
+   },
+   "fids": [
+    "7634e2824ee3"
+   ],
+   "findings": [
+    "\"Terms of Use\" is rendered as \"Syarat Penggunaan\" here but as \"Ketentuan Penggunaan\" in the related link string on the same prompt."
+   ],
+   "source": "Terms of Use",
+   "original": "Syarat Penggunaan",
+   "text": "Ketentuan Penggunaan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The link to the Terms of Use on this same prompt says \"Ketentuan Penggunaan\". I changed \"Syarat\" to \"Ketentuan\" here to match it.",
+   "pontoon_pk": 12705409,
+   "posted_comment": {
+    "id": 34150,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "webcompat_reporter_preview_bottom_sheet_header",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "webcompat_reporter_preview_bottom_sheet_header"
+    ]
+   },
+   "fids": [
+    "3b365db0b613"
+   ],
+   "findings": [
+    "\"Preview\" is translated as \"Pratinjauan\" here but as \"Pratinjau\" in the sibling string webcompat_reporter_preview_report."
+   ],
+   "source": "Report Preview",
+   "original": "Pratinjauan Laporan",
+   "text": "Pratinjau Laporan",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Pratinjauan\" is a nonstandard form. The standard term \"Pratinjau\" is the one the related \"Preview Report\" string uses.",
+   "pontoon_pk": 11533189,
+   "posted_comment": {
+    "id": 34142,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

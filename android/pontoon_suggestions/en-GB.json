@@ -1,0 +1,138 @@
+{
+ "project": "android",
+ "locale": "en-GB",
+ "suggestions": [
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompts_edit_credit_card_expiry_month",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompts_edit_credit_card_expiry_month"
+    ]
+   },
+   "fids": [
+    "f4f68850f63a"
+   ],
+   "findings": [
+    "The en-US term \"Expiration Date\" is kept where British English uses \"Expiry Date\" for payment cards."
+   ],
+   "source": "Expiration Date Month",
+   "original": "Expiration Date Month",
+   "text": "Expiry Date Month",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Expiration Date\" is the American term; British English says \"Expiry Date\" for payment cards.",
+   "pontoon_pk": 12705289,
+   "posted_comment": {
+    "id": 34035,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompts_edit_credit_card_expiry_year",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompts_edit_credit_card_expiry_year"
+    ]
+   },
+   "fids": [
+    "511a9dd864f9"
+   ],
+   "findings": [
+    "The en-US term \"Expiration Date\" is kept where British English uses \"Expiry Date\" for payment cards."
+   ],
+   "source": "Expiration Date Year",
+   "original": "Expiration Date Year",
+   "text": "Expiry Date Year",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Expiration Date\" is the American term; British English says \"Expiry Date\" for payment cards.",
+   "pontoon_pk": 12705290,
+   "posted_comment": {
+    "id": 34036,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "wrex_widget_live_game_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "wrex_widget_live_game_content_description"
+    ]
+   },
+   "fids": [
+    "223059a65a50"
+   ],
+   "findings": [
+    "The football widget uses the US term \"game\" where British English says \"match\"."
+   ],
+   "source": "%s, live game",
+   "original": "%s, live game",
+   "text": "%s, live match",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This is a football widget (its example competition is the FA Cup), and British English calls a football fixture a \"match\". The other widget strings also say \"match\".",
+   "pontoon_pk": 12705292,
+   "posted_comment": {
+    "id": 34038,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "wrex_widget_remove_widget",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "wrex_widget_remove_widget"
+    ]
+   },
+   "fids": [
+    "da5628f322e5"
+   ],
+   "findings": [
+    "Capitalisation changed to title case (\"Remove Widget\") where the source and sibling menu labels use sentence case."
+   ],
+   "source": "Remove widget",
+   "original": "Remove Widget",
+   "text": "Remove widget",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Back to sentence case to match the source and the other menu labels, such as \"Hide item\" and \"Move up\".",
+   "pontoon_pk": 12705291,
+   "posted_comment": {
+    "id": 34037,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  }
+ ]
+}

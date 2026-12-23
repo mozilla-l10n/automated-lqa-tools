@@ -182,6 +182,371 @@
    "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=318909",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_contextmenu_open_link_in_external_app",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_contextmenu_open_link_in_external_app"
+    ]
+   },
+   "fids": [
+    "edea9bf4b8b0"
+   ],
+   "findings": [
+    "\"app\" is used instead of \"aplicativo\", inconsistent with the other strings on the same surface."
+   ],
+   "source": "Open link in external app",
+   "original": "Abrir link em app externo",
+   "text": "Abrir link em aplicativo externo",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses \"aplicativo\" instead of \"app\", matching related strings such as \"Abrir em aplicativo\" and \"Sempre abrir links em aplicativos\".",
+   "pontoon_pk": 12705429,
+   "posted_comment": {
+    "id": 34167,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "webauthn_related_origin_create_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "webauthn_related_origin_create_message"
+    ]
+   },
+   "fids": [
+    "bd5f00330155"
+   ],
+   "findings": [
+    "\"passkey\" is translated as \"senha\" (password) instead of the established term \"chave de acesso\"."
+   ],
+   "source": "%1$s wants to create a passkey for %2$s.",
+   "original": "%1$s quer criar uma senha para %2$s.",
+   "text": "%1$s quer criar uma chave de acesso para %2$s.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"senha\" means password, but a passkey is a different credential. Replaced it with \"chave de acesso\".",
+   "pontoon_pk": 12705431,
+   "posted_comment": {
+    "id": 34168,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "webauthn_related_origin_use_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "webauthn_related_origin_use_message"
+    ]
+   },
+   "fids": [
+    "38d0b189860e"
+   ],
+   "findings": [
+    "\"passkey\" is translated as \"senha\" (password) instead of \"chave de acesso\"."
+   ],
+   "source": "%1$s wants to use a passkey for %2$s.",
+   "original": "%1$s quer usar uma senha de %2$s.",
+   "text": "%1$s quer usar uma chave de acesso de %2$s.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"senha\" means password, but a passkey is a different credential. Replaced it with \"chave de acesso\".",
+   "pontoon_pk": 12705432,
+   "posted_comment": {
+    "id": 34169,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml",
+   "string_id": "mozac_summarize_shake_consent_off_device_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_summarize_shake_consent_off_device_message"
+    ]
+   },
+   "fids": [
+    "a62ec191de34"
+   ],
+   "findings": [
+    "\"Shake your device\" is translated as \"Agite o dispositivo\", inconsistent with \"balançar\" used for the same gesture in the other summarize strings."
+   ],
+   "source": "Shake your device, get a page summary from %1$s in seconds.",
+   "original": "Agite o dispositivo para obter um resumo da página de %1$s em segundos.",
+   "text": "Balance o dispositivo para obter um resumo da página de %1$s em segundos.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses \"balançar\" for the shake gesture, matching the feature label \"Balançar para resumir\" and the on-device consent message.",
+   "pontoon_pk": 12705434,
+   "posted_comment": {
+    "id": 34171,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml",
+   "string_id": "mozac_summarize_shake_consent_off_device_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_summarize_shake_consent_off_device_title"
+    ]
+   },
+   "fids": [
+    "bdeb92da32ad"
+   ],
+   "findings": [
+    "\"shake\" is rendered as \"sacudindo\" here but as \"balançar\"/\"agite\" in the other shake-to-summarize strings, breaking terminology consistency on the same surface."
+   ],
+   "source": "Summarize with a shake?",
+   "original": "Resumir sacudindo o dispositivo?",
+   "text": "Resumir balançando o dispositivo?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses \"balançar\" for the shake gesture, matching the feature label \"Balançar para resumir\".",
+   "pontoon_pk": 12705433,
+   "posted_comment": {
+    "id": 34170,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml",
+   "string_id": "mozac_lib_crash_dialog_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_lib_crash_dialog_title"
+    ]
+   },
+   "fids": [
+    "31db0447faf6"
+   ],
+   "findings": [
+    "\"crashed\" rendered as \"falhou\" while the rest of the crash strings use \"travamento/travar\"."
+   ],
+   "source": "Sorry. %1$s had a problem and crashed.",
+   "original": "Desculpe, o %1$s teve um problema e falhou.",
+   "text": "Desculpe, o %1$s teve um problema e travou.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses \"travou\" for \"crashed\", matching the \"travamento\" wording in the other crash reporter strings.",
+   "pontoon_pk": 7002981,
+   "posted_comment": {
+    "id": 34172,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml",
+   "string_id": "mozac_lib_gathering_crash_data_in_progress",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_lib_gathering_crash_data_in_progress"
+    ]
+   },
+   "fids": [
+    "697a853d6883"
+   ],
+   "findings": [
+    "\"crash data\" translated as \"dados de falha\" while the sibling telemetry string and the rest of the file use \"travamento\"."
+   ],
+   "source": "Gathering crash data",
+   "original": "Coletando dados de falha",
+   "text": "Coletando dados de travamento",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses \"travamento\" for \"crash\", matching \"dados de telemetria de travamentos\" and the other crash strings.",
+   "pontoon_pk": 12705435,
+   "posted_comment": {
+    "id": 34173,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml",
+   "string_id": "mozac_lib_gathering_crash_telemetry_in_progress",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_lib_gathering_crash_telemetry_in_progress"
+    ]
+   },
+   "fids": [
+    "e29c830f9de0"
+   ],
+   "findings": [
+    "\"Gathering\" rendered as \"Recolhendo\" whereas the parallel string uses \"Coletando\"."
+   ],
+   "source": "Gathering crash telemetry data",
+   "original": "Recolhendo dados de telemetria de travamentos",
+   "text": "Coletando dados de telemetria de travamentos",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses \"Coletando\" for \"Gathering\", matching the parallel string \"Coletando dados de falha\".",
+   "pontoon_pk": 12705436,
+   "posted_comment": {
+    "id": 34174,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "add_login_save_new_login_button_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "add_login_save_new_login_button_content_description"
+    ]
+   },
+   "fids": [
+    "a56aba5faba3"
+   ],
+   "findings": [
+    "\"login\" rendered as \"conta\" while the surrounding add-login screen strings use \"senha\"."
+   ],
+   "source": "Save new login",
+   "original": "Salvar nova conta",
+   "text": "Salvar nova senha",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses \"senha\" for \"login\", matching \"Adicionar senha\" on the same screen.",
+   "pontoon_pk": 12705438,
+   "posted_comment": {
+    "id": 34176,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "debug_drawer_override_home_region_permanently",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "debug_drawer_override_home_region_permanently"
+    ]
+   },
+   "fids": [
+    "c6bee6e1a6a4"
+   ],
+   "findings": [
+    "\"home region\" rendered as \"região local\" instead of the \"região inicial\" used in all other region strings."
+   ],
+   "source": "Override home region permanently",
+   "original": "Substituir região local permanentemente",
+   "text": "Substituir região inicial permanentemente",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Uses \"região inicial\" for \"home region\", matching the other home-region debug strings.",
+   "pontoon_pk": 12705439,
+   "posted_comment": {
+    "id": 34177,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "edit_menu_items_extensions_cannot_be_moved_into_more",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "edit_menu_items_extensions_cannot_be_moved_into_more"
+    ]
+   },
+   "fids": [
+    "68114040d939",
+    "db760ad3c8cf"
+   ],
+   "findings": [
+    "`edit_menu_items_extensions_cannot_be_moved_into_more` uses straight double quotes",
+    "Straight double quotes are used around \"Mais\" instead of the locale's curly double quotes."
+   ],
+   "source": "Extensions can’t be moved into “More”",
+   "original": "Extensões não podem ser movidas para \"Mais\"",
+   "text": "Extensões não podem ser movidas para “Mais”",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The straight double quotes around Mais are replaced with curly quotes, matching the source and the pt-BR quote convention.",
+   "pontoon_pk": 12705437,
+   "posted_comment": {
+    "id": 34175,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

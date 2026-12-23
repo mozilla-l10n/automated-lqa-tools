@@ -65,6 +65,303 @@
    "pontoon_url": "https://pontoon.mozilla.org/th/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=203369",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_offline_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_offline_message"
+    ]
+   },
+   "fids": [
+    "196460fcd865"
+   ],
+   "findings": [
+    "\"device\" is translated as \"computer\" (คอมพิวเตอร์) in a mobile app."
+   ],
+   "source": "{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> }\n{ <ul> }\n{ <li> }Is the device connected to an active network?{ </li> }\n{ <li> }Press “Try Again” to switch to online mode and reload the page.{ </li> }\n{ </ul> }",
+   "original": "<p>เบราว์เซอร์กำลังทำงานในโหมดออฟไลน์และไม่สามารถเชื่อมต่อไปยังรายการที่ร้องขอ</p>\n<ul>\n<li>คอมพิวเตอร์เชื่อมต่อกับเครือข่ายที่ใช้งานได้หรือไม่?</li>\n<li>กด “ลองอีกครั้ง” เพื่อสลับไปยังโหมดออนไลน์และโหลดหน้าใหม่</li>\n</ul>",
+   "text": "<p>เบราว์เซอร์กำลังทำงานในโหมดออฟไลน์และไม่สามารถเชื่อมต่อไปยังรายการที่ร้องขอ</p>\n<ul>\n<li>อุปกรณ์เชื่อมต่อกับเครือข่ายที่ใช้งานได้หรือไม่?</li>\n<li>กด “ลองอีกครั้ง” เพื่อสลับไปยังโหมดออนไลน์และโหลดหน้าใหม่</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source says \"device\", but the translation says คอมพิวเตอร์ (computer), which is wrong for a mobile browser. Changed it to อุปกรณ์, as other error pages do.",
+   "pontoon_pk": 12705478,
+   "posted_comment": {
+    "id": 34215,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_redirect_loop_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_redirect_loop_message"
+    ]
+   },
+   "fids": [
+    "90b63a076d23"
+   ],
+   "findings": [
+    "\"your device\" is translated as \"your computer\" (คอมพิวเตอร์ของคุณ)."
+   ],
+   "source": "{ <p> }The browser has stopped trying to retrieve the requested item. The site is redirecting the request in a way that will never complete.{ </p> }\n{ <ul> }\n{ <li> }Have you disabled or blocked cookies required by this site?{ </li> }\n{ <li> }If accepting the site’s cookies does not resolve the problem, it is likely a server configuration issue and not your device.{ </li> }\n{ </ul> }",
+   "original": "<p>เบราว์เซอร์ได้หยุดความพยายามในการเรียกรายการที่ร้องขอ ไซต์กำลังเปลี่ยนเส้นทางคำร้องขอในทางที่ไม่มีวันเสร็จสมบูรณ์</p>\n<ul>\n<li>คุณได้ปิดใช้งานหรือปิดกั้นคุกกี้ที่ต้องการโดยไซต์นี้หรือไม่?</li>\n<li>หากการยอมรับคุกกี้ของไซต์ไม่แก้ปัญหา มันอาจเป็นปัญหาจากการกำหนดค่าเซิร์ฟเวอร์ ไม่ใช่คอมพิวเตอร์ของคุณ</li>\n</ul>",
+   "text": "<p>เบราว์เซอร์ได้หยุดความพยายามในการเรียกรายการที่ร้องขอ ไซต์กำลังเปลี่ยนเส้นทางคำร้องขอในทางที่ไม่มีวันเสร็จสมบูรณ์</p>\n<ul>\n<li>คุณได้ปิดใช้งานหรือปิดกั้นคุกกี้ที่ต้องการโดยไซต์นี้หรือไม่?</li>\n<li>หากการยอมรับคุกกี้ของไซต์ไม่แก้ปัญหา มันอาจเป็นปัญหาจากการกำหนดค่าเซิร์ฟเวอร์ ไม่ใช่อุปกรณ์ของคุณ</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source says \"your device\", but the translation says คอมพิวเตอร์ (computer). Changed it to อุปกรณ์, as other error pages do.",
+   "pontoon_pk": 12705477,
+   "posted_comment": {
+    "id": 34214,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_unknown_proxy_host_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_unknown_proxy_host_message"
+    ]
+   },
+   "fids": [
+    "c7059e47cb0e"
+   ],
+   "findings": [
+    "\"device\" is translated as \"computer\" (คอมพิวเตอร์) in a mobile app."
+   ],
+   "source": "{ <p> }The browser is configured to use a proxy server, but the proxy could not be found.{ </p> }\n{ <ul> }\n{ <li> }Is the browser’s proxy configuration correct? Check the settings and try again.{ </li> }\n{ <li> }Is the device connected to an active network?{ </li> }\n{ <li> }Still having trouble? Consult your network administrator or Internet provider for assistance.{ </li> }\n{ </ul> }",
+   "original": "<p>เบราว์เซอร์ถูกกำหนดค่าให้ใช้เซิร์ฟเวอร์พร็อกซี แต่พร็อกซีไม่สามารถหาพบ</p>\n<ul>\n<li>การกำหนดค่าพร็อกซีของเบราว์เซอร์ถูกต้องหรือไม่? ตรวจสอบการตั้งค่าและลองอีกครั้ง</li>\n<li>คอมพิวเตอร์เชื่อมต่อกับเครือข่ายที่ใช้งานได้หรือไม่?</li>\n<li>ยังคงมีปัญหา? ติดต่อผู้ดูแลเครือข่ายหรือผู้ให้บริการอินเทอร์เน็ตของคุณเพื่อขอรับความช่วยเหลือ</li>\n</ul>",
+   "text": "<p>เบราว์เซอร์ถูกกำหนดค่าให้ใช้เซิร์ฟเวอร์พร็อกซี แต่พร็อกซีไม่สามารถหาพบ</p>\n<ul>\n<li>การกำหนดค่าพร็อกซีของเบราว์เซอร์ถูกต้องหรือไม่? ตรวจสอบการตั้งค่าและลองอีกครั้ง</li>\n<li>อุปกรณ์เชื่อมต่อกับเครือข่ายที่ใช้งานได้หรือไม่?</li>\n<li>ยังคงมีปัญหา? ติดต่อผู้ดูแลเครือข่ายหรือผู้ให้บริการอินเทอร์เน็ตของคุณเพื่อขอรับความช่วยเหลือ</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source says \"device\", but the translation says คอมพิวเตอร์ (computer). Changed it to อุปกรณ์, as other error pages do.",
+   "pontoon_pk": 12705479,
+   "posted_comment": {
+    "id": 34216,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/compose/base/src/main/res/values/strings.xml",
+   "string_id": "mozac_compose_base_link_text_links_available",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/compose/base/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_compose_base_link_text_links_available"
+    ]
+   },
+   "fids": [
+    "e5f320b40912"
+   ],
+   "findings": [
+    "\"Link\" is spelled ลิงค์ here but ลิงก์ in the title string next to it in the same LinkText component."
+   ],
+   "source": "Links available",
+   "original": "ลิงค์ที่มีอยู่",
+   "text": "ลิงก์ที่มีอยู่",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the spelling to ลิงก์ (the Royal Institute spelling) to match the links dialog title in the same component.",
+   "pontoon_pk": 12705481,
+   "posted_comment": {
+    "id": 34217,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ai_controls_blocked_info_banner",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ai_controls_blocked_info_banner"
+    ]
+   },
+   "fids": [
+    "888040b6f5d8"
+   ],
+   "findings": [
+    "\"Unblock\" is rendered as \"ปลดล็อก\" (unlock), which clashes with \"เลิกปิดกั้น\" used for the same action in the block dialog."
+   ],
+   "source": "New and current AI enhancements are blocked by default. Unblock specific features below.",
+   "original": "การเพิ่มประสิทธิภาพโดย AI ใหม่และที่มีอยู่ขณะนี้ถูกปิดกั้นตามค่าเริ่มต้น ปลดล็อกคุณลักษณะอันใดอันหนึ่งได้ด้านล่าง",
+   "text": "การเพิ่มประสิทธิภาพโดย AI ใหม่และที่มีอยู่ขณะนี้ถูกปิดกั้นตามค่าเริ่มต้น เลิกปิดกั้นคุณลักษณะอันใดอันหนึ่งได้ด้านล่าง",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "ปลดล็อก means 'unlock'. Changed it to เลิกปิดกั้น, which pairs with ปิดกั้น earlier in the sentence and matches the AI block dialog.",
+   "pontoon_pk": 12705482,
+   "posted_comment": {
+    "id": 34218,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "debug_drawer_add_new_address",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "debug_drawer_add_new_address"
+    ]
+   },
+   "fids": [
+    "e9eb8b26afa5"
+   ],
+   "findings": [
+    "\"locale\" is rendered as ตำแหน่ง (position/location) instead of the locale term รูปแบบภาษา used on the same debug addresses surface."
+   ],
+   "source": "Add new address for selected locale",
+   "original": "เพิ่มที่อยู่ใหม่สำหรับตำแหน่งที่เลือก",
+   "text": "เพิ่มที่อยู่ใหม่สำหรับรูปแบบภาษาที่เลือก",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "ตำแหน่ง means position/location, but \"locale\" here is a language/region setting. Changed it to รูปแบบภาษา, as in the debug locales header.",
+   "pontoon_pk": 12705486,
+   "posted_comment": {
+    "id": 34222,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_doh_default_protection_info_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_doh_default_protection_info_2"
+    ]
+   },
+   "fids": [
+    "6b5eef95b058"
+   ],
+   "findings": [
+    "\"secure DNS\" is left in English here, but every other DNS over HTTPS string translates it as \"DNS ที่เชื่อถือได้\"."
+   ],
+   "source": "Use your default DNS resolver if there is a problem with the secure DNS provider",
+   "original": "ใช้ DNS resolver เริ่มต้นของคุณถ้ามีปัญหากับผู้ให้บริการ secure DNS",
+   "text": "ใช้ DNS resolver เริ่มต้นของคุณถ้ามีปัญหากับผู้ให้บริการ DNS ที่เชื่อถือได้",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"secure DNS\" was left in English. Changed it to \"DNS ที่เชื่อถือได้\", the term used in the other DNS over HTTPS strings.",
+   "pontoon_pk": 12705485,
+   "posted_comment": {
+    "id": 34221,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "unsubmitted_crash_dialog_checkbox_label",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "unsubmitted_crash_dialog_checkbox_label"
+    ]
+   },
+   "fids": [
+    "5cca2fe8b143"
+   ],
+   "findings": [
+    "\"Crash reports\" is rendered as \"รายงานความผิดพลาด\" (error reports), unlike \"รายงานข้อขัดข้อง\" in the same dialog."
+   ],
+   "source": "Automatically send crash reports",
+   "original": "ส่งรายงานความผิดพลาดโดยอัตโนมัติ",
+   "text": "ส่งรายงานข้อขัดข้องโดยอัตโนมัติ",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed รายงานความผิดพลาด ('error report') to รายงานข้อขัดข้อง, the term used in the body of the same dialog.",
+   "pontoon_pk": 12705483,
+   "posted_comment": {
+    "id": 34219,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "unsubmitted_crash_dialog_positive_button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "unsubmitted_crash_dialog_positive_button"
+    ]
+   },
+   "fids": [
+    "5e14dcba7f0e"
+   ],
+   "findings": [
+    "\"Crash report\" is rendered as \"รายงานข้อผิดพลาด\" (error report), unlike \"รายงานข้อขัดข้อง\" in the same dialog's body."
+   ],
+   "source": "Send crash report",
+   "original": "ส่งรายงานข้อผิดพลาด",
+   "text": "ส่งรายงานข้อขัดข้อง",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed ข้อผิดพลาด ('error') to ข้อขัดข้อง, the term for 'crash' in the dialog body and the other crash strings.",
+   "pontoon_pk": 12705484,
+   "posted_comment": {
+    "id": 34220,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

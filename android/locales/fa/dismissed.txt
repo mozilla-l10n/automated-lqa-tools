@@ -15,3 +15,7 @@
 # recurring across strings -- a house convention, a term that is correct
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
+mozac_feature_contextmenu_copy_link_text @ mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values/strings.xml — auto-suggest (2026-12-23, string 4d9afc77): unreliable finding: A formal imperative menu label is acceptable in Persian; switching to a nominal label is a stylistic preference.
+mozac_feature_contextmenu_open_link_in_external_app @ mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values/strings.xml — auto-suggest (2026-12-23, string a681ad34): unreliable finding: «کاره» is an established Persian equivalent for "app" and its use here cannot be confirmed as an error.
+mozac_selection_context_menu_search_privately_2 @ mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values/strings.xml — auto-suggest (2026-12-23, string b0e86728): unreliable finding: «ناشناس» is commonly used for private browsing in Persian Firefox, so the inconsistency claim cannot be confirmed.
+mozac_feature_prompts_sep @ mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml — auto-suggest (2026-12-23, string 9c092b46): unreliable finding: Persian has no standard abbreviated month names; the suggested «سپتا» is not an established short form.

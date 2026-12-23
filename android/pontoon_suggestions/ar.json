@@ -171,6 +171,501 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml",
+   "string_id": "mozac_lib_crash_dialog_checkbox",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_lib_crash_dialog_checkbox"
+    ]
+   },
+   "fids": [
+    "25e4fdd2a4b6"
+   ],
+   "findings": [
+    "'Crash report' is rendered as تقرير العطل here, but as بلاغ/بلاغات الأعطال in the other crash reporter strings."
+   ],
+   "source": "Send crash report to %1$s",
+   "original": "إرسال تقرير العطل إلى %1$s",
+   "text": "إرسال بلاغ العطل إلى %1$s",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Crash report' is translated with بلاغ in the other crash reporter strings (activity title, no crashes, sending in progress); changed تقرير to بلاغ for consistency.",
+   "pontoon_pk": 12705262,
+   "posted_comment": {
+    "id": 34010,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "collection_delete",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "collection_delete"
+    ]
+   },
+   "fids": [
+    "3a5ef5acd1cb"
+   ],
+   "findings": [
+    "\"Collection\" is rendered as \"المجموعة\" (the term used for tab groups) instead of \"التجميعة\" used for collections elsewhere."
+   ],
+   "source": "Delete collection",
+   "original": "حذف المجموعة",
+   "text": "حذف التجميعة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other collection strings use التجميعة/التجميعات, while مجموعة is used for tab groups; changed to التجميعة.",
+   "pontoon_pk": 12705264,
+   "posted_comment": {
+    "id": 34012,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "collection_rename",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "collection_rename"
+    ]
+   },
+   "fids": [
+    "f6d5cae48857"
+   ],
+   "findings": [
+    "\"Collection\" is rendered as \"المجموعة\" instead of the established \"التجميعة\"."
+   ],
+   "source": "Rename collection",
+   "original": "إعادة تسمية المجموعة",
+   "text": "إعادة تسمية التجميعة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other collection strings use التجميعة/التجميعات, while مجموعة is used for tab groups; changed to التجميعة.",
+   "pontoon_pk": 12705265,
+   "posted_comment": {
+    "id": 34013,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "create_collection_tabs_saved_new_collection_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "create_collection_tabs_saved_new_collection_2"
+    ]
+   },
+   "fids": [
+    "de52b21482ef"
+   ],
+   "findings": [
+    "\"Collection\" is translated as \"المجموعة\", not \"التجميعة\" as in the rest of the collection flow."
+   ],
+   "source": "Collection saved",
+   "original": "تم حفظ المجموعة",
+   "text": "تم حفظ التجميعة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other collection strings use التجميعة/التجميعات, while مجموعة is used for tab groups; changed to التجميعة.",
+   "pontoon_pk": 12705267,
+   "posted_comment": {
+    "id": 34015,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "create_tab_group_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "create_tab_group_content_description"
+    ]
+   },
+   "fids": [
+    "60ac9d35a779"
+   ],
+   "findings": [
+    "\"Tab\" is translated as \"لسان\" here, but the sheet title for the same action uses \"تبويب\"."
+   ],
+   "source": "Create tab group",
+   "original": "أنشئ مجموعة لسان",
+   "text": "أنشئ مجموعة تبويب",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The sheet title for this action is \"أنشئ مجموعة تبويب\" and surrounding strings use تبويب for tab; changed لسان to تبويب.",
+   "pontoon_pk": 12705263,
+   "posted_comment": {
+    "id": 34011,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "delete_history_prompt_body_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "delete_history_prompt_body_2"
+    ]
+   },
+   "fids": [
+    "5389607f34cb"
+   ],
+   "findings": [
+    "\"history\" is rendered as \"السجل\" while the surrounding history-deletion strings use \"التأريخ\"."
+   ],
+   "source": "Removes history (including history synced from other devices)",
+   "original": "أزل السجل (بما في ذلك المزامَن من أي أجهزة أخرى)",
+   "text": "أزل التأريخ (بما في ذلك المزامَن من أي أجهزة أخرى)",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'History' is التأريخ in the other history-deletion strings; changed السجل to التأريخ.",
+   "pontoon_pk": 12705269,
+   "posted_comment": {
+    "id": 34017,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ip_protection_location_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ip_protection_location_title"
+    ]
+   },
+   "fids": [
+    "2ad1614e34ed"
+   ],
+   "findings": [
+    "\"Location\" is \"المكان\" here but \"الموقع\" in ip_protection_location_section on the same VPN settings screen."
+   ],
+   "source": "Location",
+   "original": "المكان",
+   "text": "الموقع",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "'Location' is الموقع in the location section on the same VPN settings screen; aligned this title.",
+   "pontoon_pk": 12705273,
+   "posted_comment": {
+    "id": 34021,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "onboarding_firefox_account_sync_is_on",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "onboarding_firefox_account_sync_is_on"
+    ]
+   },
+   "fids": [
+    "288c0c7d541e"
+   ],
+   "findings": [
+    "Sync is rendered \"التزامن\" here but \"المزامنة\" in the sync onboarding button."
+   ],
+   "source": "Sync is on",
+   "original": "التزامن يعمل",
+   "text": "المزامنة تعمل",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Sync is المزامنة in the sync onboarding button; التزامن means simultaneity. Changed to المزامنة تعمل.",
+   "pontoon_pk": 12705270,
+   "posted_comment": {
+    "id": 34018,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_etp_exceptions_icon_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_etp_exceptions_icon_description"
+    ]
+   },
+   "fids": [
+    "bb8cf7c31894"
+   ],
+   "findings": [
+    "Enhanced Tracking Protection is rendered as \"المحسّنة\", which does not match the preference title's \"الموسّعة\"."
+   ],
+   "source": "Enhanced tracking protection exception preference icon",
+   "original": "أيقونة تفضيلات استثناءات الحماية المحسّنة من التعقب",
+   "text": "أيقونة تفضيلات استثناءات الحماية الموسّعة من التعقب",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The preference title names the feature الحماية الموسّعة من التعقب; changed المحسّنة to الموسّعة to match.",
+   "pontoon_pk": 12705271,
+   "posted_comment": {
+    "id": 34019,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_passwords_saved_logins_description_empty_learn_more_link_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_passwords_saved_logins_description_empty_learn_more_link_2"
+    ]
+   },
+   "fids": [
+    "e93652ba8ee0"
+   ],
+   "findings": [
+    "Sync is rendered as «التزامن» (simultaneity/concurrency) instead of «المزامنة», the term used for Sync in the surrounding strings."
+   ],
+   "source": "Learn more about sync",
+   "original": "اطّلع على المزيد حول التزامن",
+   "text": "اطّلع على المزيد حول المزامنة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"التزامن\" means synchronicity; the neighbouring strings call the Sync feature \"المزامنة\", so this now uses the same term.",
+   "pontoon_pk": 12705272,
+   "posted_comment": {
+    "id": 34020,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "saved_login_password_required_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "saved_login_password_required_2"
+    ]
+   },
+   "fids": [
+    "50b82a45b0f6"
+   ],
+   "findings": [
+    "This error message uses a noun (\"entering a password\") where the matching field errors tell the user to do something."
+   ],
+   "source": "Enter a password",
+   "original": "إدخال كلمة مرور",
+   "text": "أدخل كلمة مرور",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Changed the noun \"إدخال\" to the imperative \"أدخل\", matching the username and web address errors (\"أدخل اسم مستخدم\", \"أدخل عنوان ويب\").",
+   "pontoon_pk": 12705274,
+   "posted_comment": {
+    "id": 34022,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "setup_checklist_subtitle_5_steps_initial_state",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "setup_checklist_subtitle_5_steps_initial_state"
+    ]
+   },
+   "fids": [
+    "95f084a22b19"
+   ],
+   "findings": [
+    "\"set up\" is rendered as \"install\" (تثبيت), which doesn't match the 3- and 6-step versions that use إعداد."
+   ],
+   "source": "Complete all 5 steps to set up %1$s for the best browsing experience.",
+   "original": "أكمل جميع الخطوات الـ 5 لتثبيت %1$s للحصول على أفضل تجربة تصفح.",
+   "text": "أكمل جميع الخطوات الـ 5 لإعداد %1$s للحصول على أفضل تجربة تصفح.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Set up\" here means configuring the app, not installing it; changed \"لتثبيت\" to \"لإعداد\" as used in the 3- and 6-step versions.",
+   "pontoon_pk": 12705275,
+   "posted_comment": {
+    "id": 34023,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "sync_reconnect",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "sync_reconnect"
+    ]
+   },
+   "fids": [
+    "8b6b801223d0"
+   ],
+   "findings": [
+    "Sync rendered as \"التزامن\" while other Sync strings use \"«المزامنة»\"."
+   ],
+   "source": "Reconnect to Sync",
+   "original": "أعِد الاتصال بالتزامن",
+   "text": "أعِد الاتصال بالمزامنة",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"التزامن\" means synchronicity; other Sync strings (e.g. sync_sign_in) use \"المزامنة\", so this now uses that term.",
+   "pontoon_pk": 12705268,
+   "posted_comment": {
+    "id": 34016,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "terms_of_use_prompt_message_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "terms_of_use_prompt_message_2"
+    ]
+   },
+   "fids": [
+    "5143a7b1ae21"
+   ],
+   "findings": [
+    "Addresses the user in the plural (\"تأخذوا\"), while the locale otherwise uses the singular."
+   ],
+   "source": "Please take a moment to review and accept. %1$s.",
+   "original": "نرجو أن تأخذوا لحظة للمراجعة والموافقة. %1$s.",
+   "text": "نرجو أن تأخذ لحظة للمراجعة والموافقة. %1$s.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Switched the plural address \"تأخذوا\" to the singular \"تأخذ\", matching how other strings address the user.",
+   "pontoon_pk": 12705276,
+   "posted_comment": {
+    "id": 34024,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "unsubmitted_crash_dialog_positive_button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "unsubmitted_crash_dialog_positive_button"
+    ]
+   },
+   "fids": [
+    "4bd26faf8ae2"
+   ],
+   "findings": [
+    "The button calls a crash report بلاغ انهيار, while the same dialog uses تقارير الأعطال."
+   ],
+   "source": "Send crash report",
+   "original": "أرسِل بلاغ انهيار",
+   "text": "أرسِل تقرير العطل",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The dialog body and checkbox call crash reports \"تقارير الأعطال\"; the button now uses the same term (\"تقرير العطل\").",
+   "pontoon_pk": 12705266,
+   "posted_comment": {
+    "id": 34014,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

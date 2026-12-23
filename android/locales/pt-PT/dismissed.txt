@@ -16,3 +16,5 @@
 # everywhere -- write a rule in suppressions.yaml instead, or better, a
 # sentence in conventions.md so the reviewer never raises it.
 mozac_feature_prompts_jan @ mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml — auto-suggest (2026-11-30, string 2751cbd9): unreliable finding: pt-PT orthography writes month abbreviations in lowercase, and I can't see the sibling strings to confirm they are capitalised.
+etp_cookies_description_2 @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — auto-suggest (2026-12-23, string c25f2bc5): unreliable finding: "rastreadores" is a valid pt-PT term and its inconsistency with the rest of the surface cannot be confirmed from the given data.
+etp_redirect_trackers_description @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — auto-suggest (2026-12-23, string 20175b29): unreliable finding: "rastreamento" is a valid pt-PT term and the claimed inconsistency cannot be confirmed from the given data.

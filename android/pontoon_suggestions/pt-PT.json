@@ -131,6 +131,270 @@
    "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=203369",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "certificate_warning_homepage_card_hcr1_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "certificate_warning_homepage_card_hcr1_title"
+    ]
+   },
+   "fids": [
+    "167f094c17e0"
+   ],
+   "findings": [
+    "Imperative uses informal 'tu' form (Atualiza) instead of the formal 'você' form used throughout the locale."
+   ],
+   "source": "Update before March 14",
+   "original": "Atualiza antes de 14 de março",
+   "text": "Atualize antes de 14 de março",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Atualiza\" uses the informal tu form; changed to the formal \"Atualize\" used elsewhere in the locale.",
+   "pontoon_pk": 12705447,
+   "posted_comment": {
+    "id": 34185,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "errorpage_httpsonly_message_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "errorpage_httpsonly_message_summary"
+    ]
+   },
+   "fids": [
+    "248c498e1729"
+   ],
+   "findings": [
+    "\"Somente HTTPS\" is Brazilian Portuguese; the pt-PT name for the mode is \"Apenas HTTPS\"."
+   ],
+   "source": "However, it’s also possible that an attacker is involved. If you continue to the website, you should not enter any sensitive info. If you continue, HTTPS-Only mode will be turned off temporarily for the site.",
+   "original": "Contudo, também é possível que um invasor esteja envolvido. Se continuar e entrar no site, não deverá inserir nenhuma informação sensível. Se continuar, o modo Somente HTTPS será desativado temporariamente para o site.",
+   "text": "Contudo, também é possível que um invasor esteja envolvido. Se continuar e entrar no site, não deverá inserir nenhuma informação sensível. Se continuar, o modo Apenas HTTPS será desativado temporariamente para o site.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Somente HTTPS\" is the Brazilian form; the pt-PT name of the mode is \"Apenas HTTPS\".",
+   "pontoon_pk": 12705440,
+   "posted_comment": {
+    "id": 34178,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ip_protection_mozilla_vpn_upsell_button",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ip_protection_mozilla_vpn_upsell_button"
+    ]
+   },
+   "fids": [
+    "429abf3dcd8d"
+   ],
+   "findings": [
+    "Product name \"Mozilla VPN\" is rendered as \"a VPN da Mozilla\", which doesn't match the headline on the same card."
+   ],
+   "source": "Get Mozilla VPN",
+   "original": "Obtenha a VPN da Mozilla",
+   "text": "Obtenha a Mozilla VPN",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Mozilla VPN is a product name and should not be translated; the headline on the same card uses \"a Mozilla VPN\".",
+   "pontoon_pk": 12705445,
+   "posted_comment": {
+    "id": 34183,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "ip_protection_toolbar_pill_label_off",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "ip_protection_toolbar_pill_label_off"
+    ]
+   },
+   "fids": [
+    "1a1b54d44ef6"
+   ],
+   "findings": [
+    "The off-state pill label uses \"desligada\" while its on-state counterpart uses \"ativada\" and the matching accessibility text uses \"desativada\"."
+   ],
+   "source": "VPN off",
+   "original": "VPN desligada",
+   "text": "VPN desativada",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The on-state pill says \"ativada\" and the accessibility text says \"desativada\"; changed \"desligada\" to \"desativada\" to match.",
+   "pontoon_pk": 12705444,
+   "posted_comment": {
+    "id": 34182,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "microsurvey_close_handle_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "microsurvey_close_handle_content_description"
+    ]
+   },
+   "fids": [
+    "0be60e27ecb5"
+   ],
+   "findings": [
+    "\"Survey\" is rendered as \"inquérito\" here, while every other microsurvey string uses \"questionário\"."
+   ],
+   "source": "Close survey",
+   "original": "Fechar inquérito",
+   "text": "Fechar questionário",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other microsurvey strings translate \"survey\" as \"questionário\"; aligned this label.",
+   "pontoon_pk": 12705446,
+   "posted_comment": {
+    "id": 34184,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "opening_screen_homepage_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "opening_screen_homepage_summary"
+    ]
+   },
+   "fids": [
+    "3b3e932f40c5"
+   ],
+   "findings": [
+    "\"Homepage\" is rendered as \"página principal\", while the sibling strings in this group use \"página inicial\"."
+   ],
+   "source": "Open on homepage",
+   "original": "Abrir na página principal",
+   "text": "Abrir na página inicial",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The related opening-screen settings translate Homepage as \"página inicial\"; aligned this summary.",
+   "pontoon_pk": 12705442,
+   "posted_comment": {
+    "id": 34180,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_auto_battery_theme",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_auto_battery_theme"
+    ]
+   },
+   "fids": [
+    "bd7a09cfdb63"
+   ],
+   "findings": [
+    "\"Battery Saver\" is rendered as the generic \"gestão da bateria\" (battery management) instead of the name of the Android feature."
+   ],
+   "source": "Set by Battery Saver",
+   "original": "Definido pela gestão da bateria",
+   "text": "Definido pela poupança de bateria",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Battery Saver\" is the Android feature called \"Poupança de bateria\" in pt-PT; \"gestão da bateria\" means battery management.",
+   "pontoon_pk": 12705441,
+   "posted_comment": {
+    "id": 34179,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_doh_default_protection_info_1",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_doh_default_protection_info_1"
+    ]
+   },
+   "fids": [
+    "a51c6342bf0b"
+   ],
+   "findings": [
+    "\"você\" breaks the formal pt-PT register, which addresses the user without a pronoun."
+   ],
+   "source": "Use the provider you select",
+   "original": "Utiliza o fornecedor que você selecionar",
+   "text": "Utiliza o fornecedor que selecionar",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The pronoun \"você\" doesn't fit pt-PT UI register, which uses the third person and leaves the pronoun out. This edit removes it, so the text reads \"que selecionar\".",
+   "pontoon_pk": 12705443,
+   "posted_comment": {
+    "id": 34181,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

@@ -151,6 +151,435 @@
    "pontoon_url": "https://pontoon.mozilla.org/ro/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=330730",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_addons_manager",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_addons_manager"
+    ]
+   },
+   "fids": [
+    "24f2f392b460"
+   ],
+   "findings": [
+    "\"Add-ons\" is rendered as \"extensii\" here but as \"Suplimente\" on the add-ons page title on the same surface."
+   ],
+   "source": "Add-ons Manager",
+   "original": "Manager de extensii",
+   "text": "Manager de suplimente",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Add-ons\" is translated as \"Suplimente\" in the add-ons page title on the same surface; changed \"extensii\" to \"suplimente\" for consistency.",
+   "pontoon_pk": 7848218,
+   "posted_comment": {
+    "id": 34186,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/sitepermissions/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_sitepermissions_media_key_system_access_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/sitepermissions/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_sitepermissions_media_key_system_access_title"
+    ]
+   },
+   "fids": [
+    "664fc0679add"
+   ],
+   "findings": [
+    "Uses the formal/plural 'Permiteți', but the other permission dialog titles use the informal 'Permiți'."
+   ],
+   "source": "Allow %1$s to play DRM-controlled content?",
+   "original": "Permiteți %1$s să redea conținut controlat prin DRM?",
+   "text": "Permiți %1$s să redea conținut controlat prin DRM?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other site-permission dialog titles (location, microphone, notifications) use the informal \"Permiți\"; aligned this one.",
+   "pontoon_pk": 12705450,
+   "posted_comment": {
+    "id": 34188,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/sitepermissions/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_sitepermissions_persistent_storage_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/sitepermissions/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_sitepermissions_persistent_storage_title"
+    ]
+   },
+   "fids": [
+    "98b48f358002"
+   ],
+   "findings": [
+    "Uses the formal/plural 'Permiteți', but the other permission dialog titles use the informal 'Permiți'."
+   ],
+   "source": "Allow %1$s to store data in persistent storage?",
+   "original": "Permiteți %1$s să stocheze date în spațiul de stocare persistent?",
+   "text": "Permiți %1$s să stocheze date în spațiul de stocare persistent?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other site-permission dialog titles use the informal \"Permiți\"; aligned this one.",
+   "pontoon_pk": 12705449,
+   "posted_comment": {
+    "id": 34187,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/sitepermissions/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_sitepermissions_storage_access_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/sitepermissions/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_sitepermissions_storage_access_message"
+    ]
+   },
+   "fids": [
+    "604720ad00ee"
+   ],
+   "findings": [
+    "Uses the formal 'doriți să blocați', which doesn't match the informal address used in the rest of the permission dialogs."
+   ],
+   "source": "You may want to block access if it’s not clear why %s needs this data.",
+   "original": "Poate doriți să blocați accesul dacă nu este clar de ce %s are nevoie de aceste date.",
+   "text": "Poate vrei să blochezi accesul dacă nu este clar de ce %s are nevoie de aceste date.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other site-permission strings address the user informally; changed \"doriți să blocați\" to \"vrei să blochezi\".",
+   "pontoon_pk": 12705452,
+   "posted_comment": {
+    "id": 34190,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/sitepermissions/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_sitepermissions_storage_access_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/sitepermissions/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_sitepermissions_storage_access_title"
+    ]
+   },
+   "fids": [
+    "78f42a4f5e68"
+   ],
+   "findings": [
+    "Uses the formal/plural 'Permiteți', but the other permission dialog titles use the informal 'Permiți'."
+   ],
+   "source": "Allow %1$s to use its cookies on %2$s?",
+   "original": "Permiteți %1$s să folosească cookie-urile pe %2$s?",
+   "text": "Permiți %1$s să folosească cookie-urile pe %2$s?",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other site-permission dialog titles use the informal \"Permiți\"; aligned this one.",
+   "pontoon_pk": 12705451,
+   "posted_comment": {
+    "id": 34189,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "bookmark_add_new_folder_button_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "bookmark_add_new_folder_button_content_description"
+    ]
+   },
+   "fids": [
+    "95c615885d8c"
+   ],
+   "findings": [
+    "'folder' is used here, while the other bookmark strings use 'dosar'."
+   ],
+   "source": "Add a new folder",
+   "original": "Adaugă un folder nou",
+   "text": "Adaugă un dosar nou",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other bookmark strings use \"dosar\" for folder (e.g. \"Șterge dosarul\", \"Adaugă dosarul\"); replaced \"folder\".",
+   "pontoon_pk": 12705455,
+   "posted_comment": {
+    "id": 34193,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "debug_drawer_fab_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "debug_drawer_fab_content_description"
+    ]
+   },
+   "fids": [
+    "334f717437db"
+   ],
+   "findings": [
+    "Uses the formal/plural imperative \"Deschideți\", while the other action labels nearby use the singular imperative."
+   ],
+   "source": "Open debug drawer",
+   "original": "Deschideți panoul de depanare",
+   "text": "Deschide panoul de depanare",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Other debug drawer actions use the singular imperative (\"Adaugă\", \"Șterge\"); changed \"Deschideți\" to \"Deschide\".",
+   "pontoon_pk": 12705460,
+   "posted_comment": {
+    "id": 34198,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "fxa_tabs_closed_notification_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "fxa_tabs_closed_notification_title"
+    ]
+   },
+   "fids": [
+    "bc122a0a95e2"
+   ],
+   "findings": [
+    "\"Tabs\" is rendered as \"tab-uri\" here, while the same surface consistently uses \"file\"."
+   ],
+   "source": "%1$s tabs closed: %2$d",
+   "original": "%1$s tab-uri închise: %2$d",
+   "text": "%1$s file închise: %2$d",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Tabs are translated as \"file\" elsewhere, including the sibling notification strings; replaced the anglicism \"tab-uri\".",
+   "pontoon_pk": 12705453,
+   "posted_comment": {
+    "id": 34191,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "opening_screen_after_four_hours_of_inactivity_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "opening_screen_after_four_hours_of_inactivity_summary"
+    ]
+   },
+   "fids": [
+    "3273e2341a63"
+   ],
+   "findings": [
+    "'Homepage' is translated as 'pagina principală' here but as 'pagina de start' in the other options on the same settings screen."
+   ],
+   "source": "Open on homepage after four hours",
+   "original": "Deschide pe pagina principală după patru ore",
+   "text": "Deschide pe pagina de start după patru ore",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The neighbouring opening-screen options translate Homepage as \"pagina de start\"; aligned this one.",
+   "pontoon_pk": 12705454,
+   "posted_comment": {
+    "id": 34192,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_doh_off_summary",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_doh_off_summary"
+    ]
+   },
+   "fids": [
+    "cff097a8f297"
+   ],
+   "findings": [
+    "\"default DNS resolver\" is rendered as \"rezolvitorul\" here but as \"rezolverul\" in preference_doh_increased_protection_info_2 on the same screen."
+   ],
+   "source": "Use your default DNS resolver",
+   "original": "Folosește rezolvitorul DNS implicit",
+   "text": "Folosește rezolverul DNS implicit",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The DNS over HTTPS settings use \"rezolverul\" elsewhere (preference_doh_increased_protection_info_2); aligned the term.",
+   "pontoon_pk": 12705459,
+   "posted_comment": {
+    "id": 34197,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preference_enhanced_tracking_protection_allow_list_dialog_confirm",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preference_enhanced_tracking_protection_allow_list_dialog_confirm"
+    ]
+   },
+   "fids": [
+    "57a8291da260"
+   ],
+   "findings": [
+    "\"fixes\" is rendered as \"remediile\" (remedies), unlike \"remedierile\" used for the Cancel button of the same dialog and in the related strings."
+   ],
+   "source": "Turn fixes off",
+   "original": "Dezactivează remediile",
+   "text": "Dezactivează remedierile",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"remediile\" means remedies or cures. Changed it to \"remedierile\" so it matches the Cancel button in the same dialog (\"Menține activate remedierile\").",
+   "pontoon_pk": 12705458,
+   "posted_comment": {
+    "id": 34196,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "snackbar_added_to_shortcuts",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "snackbar_added_to_shortcuts"
+    ]
+   },
+   "fids": [
+    "b4b885d004f4"
+   ],
+   "findings": [
+    "\"Shortcuts\" is rendered as \"scurtături\", while every other shortcut string uses \"comenzi rapide\"."
+   ],
+   "source": "Added to shortcuts!",
+   "original": "Adăugat la scurtături!",
+   "text": "Adăugat la comenzile rapide!",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other strings for the shortcuts feature use \"comandă rapidă / comenzi rapide\". Replaced \"scurtături\" with \"comenzile rapide\" to match.",
+   "pontoon_pk": 12705457,
+   "posted_comment": {
+    "id": 34195,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "snackbar_num_tabs_closed",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "snackbar_num_tabs_closed"
+    ]
+   },
+   "fids": [
+    "5fde57623369"
+   ],
+   "findings": [
+    "\"Tabs\" is rendered as \"Taburi\", while the sibling snackbars use \"filă/file\"."
+   ],
+   "source": "Tabs closed: %1$s",
+   "original": "Taburi închise: %1$s",
+   "text": "File închise: %1$s",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other tab-closed messages use \"Filă\" for tab. Changed \"Taburi\" to \"File\" to match.",
+   "pontoon_pk": 12705456,
+   "posted_comment": {
+    "id": 34194,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

@@ -363,6 +363,666 @@
    "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox-for-android/mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values/strings.xml/?string=341351",
    "outcome": "dismissed",
    "note": "rejected with the translation unchanged; dismissed"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_harmful_addon_uri_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_harmful_addon_uri_title"
+    ]
+   },
+   "fids": [
+    "3298d4618430"
+   ],
+   "findings": [
+    "Formal \"su seguridad\" breaks the locale's informal register used in the body of the same error page (\"tus complementos\")."
+   ],
+   "source": "Site blocked for your safety",
+   "original": "Sitio bloqueado por su seguridad",
+   "text": "Sitio bloqueado por tu seguridad",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Formal \"su\" breaks the informal register used across es-MX (including the body of this error page); changed to \"tu\".",
+   "pontoon_pk": 12705361,
+   "posted_comment": {
+    "id": 34101,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_net_timeout_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_net_timeout_message"
+    ]
+   },
+   "fids": [
+    "d0b914d73206"
+   ],
+   "findings": [
+    "Formal \"su administrador de red\" mixes with the informal address used throughout the same string."
+   ],
+   "source": "{ <p> }The requested site did not respond to a connection request and the browser has stopped waiting for a reply.{ </p> }\n{ <ul> }\n{ <li> }Could the server be experiencing high demand or a temporary outage? Try again later.{ </li> }\n{ <li> }Are you unable to browse other sites? Check the device’s network connection.{ </li> }\n{ <li> }Is your device or network protected by a firewall or proxy? Incorrect settings can interfere with Web browsing.{ </li> }\n{ <li> }Still having trouble? Consult your network administrator or Internet provider for assistance.{ </li> }\n{ </ul> }",
+   "original": "<p>El sitio solicitado no respondió a una petición de conexión y el navegador ha dejado de esperar una respuesta.</p>\n<ul>\n<li>¿Podría estar experimentando el servidor una alta demanda o un corte temporal? Vuelve a intentarlo más tarde.</li>\n<li>¿No puedes navegar por otros sitios? Comprueba la conexión de red del equipo.</li>\n<li>¿Tu red o equipo está protegido por un firewall o un proxy? Una configuración incorrecta puede interferir con la navegación web.</li>\n<li>¿Todavía con problemas? Consulta con su administrador de red o proveedor de Internet para obtener asistencia técnica.</li>\n</ul>",
+   "text": "<p>El sitio solicitado no respondió a una petición de conexión y el navegador ha dejado de esperar una respuesta.</p>\n<ul>\n<li>¿Podría estar experimentando el servidor una alta demanda o un corte temporal? Vuelve a intentarlo más tarde.</li>\n<li>¿No puedes navegar por otros sitios? Comprueba la conexión de red del equipo.</li>\n<li>¿Tu red o equipo está protegido por un firewall o un proxy? Una configuración incorrecta puede interferir con la navegación web.</li>\n<li>¿Todavía con problemas? Consulta con tu administrador de red o proveedor de Internet para obtener asistencia técnica.</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Formal \"su\" mixes with the informal address used in the rest of this string (Comprueba, Tu red); changed to \"tu\".",
+   "pontoon_pk": 12705358,
+   "posted_comment": {
+    "id": 34098,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_offline_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_offline_message"
+    ]
+   },
+   "fids": [
+    "daf99c8bd18c"
+   ],
+   "findings": [
+    "`mozac_browser_errorpages_offline_message` quotes “Volver a intentarlo” but the string it names, `mozac_browser_errorpages_page_refresh`, reads “Intenta de nuevo”"
+   ],
+   "source": "{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> }\n{ <ul> }\n{ <li> }Is the device connected to an active network?{ </li> }\n{ <li> }Press “Try Again” to switch to online mode and reload the page.{ </li> }\n{ </ul> }",
+   "original": "<p>El navegador está operando en modo sin conexión y no puede conectarse con el elemento solicitado.</p>\n<ul>\n<li>¿Está conectado el equipo a una red activa?</li>\n<li>Presiona “Volver a intentarlo” para pasar al modo con conexión y recargar la página.</li>\n</ul>",
+   "text": "<p>El navegador está operando en modo sin conexión y no puede conectarse con el elemento solicitado.</p>\n<ul>\n<li>¿Está conectado el equipo a una red activa?</li>\n<li>Presiona “Intenta de nuevo” para pasar al modo con conexión y recargar la página.</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted button name should match the actual Try Again button label, which is translated as “Intenta de nuevo”.",
+   "pontoon_pk": 12705359,
+   "posted_comment": {
+    "id": 34099,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_unknown_proxy_host_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_unknown_proxy_host_message"
+    ]
+   },
+   "fids": [
+    "24547e031bce"
+   ],
+   "findings": [
+    "Formal \"su\" used in a string that otherwise addresses the user informally (tú)."
+   ],
+   "source": "{ <p> }The browser is configured to use a proxy server, but the proxy could not be found.{ </p> }\n{ <ul> }\n{ <li> }Is the browser’s proxy configuration correct? Check the settings and try again.{ </li> }\n{ <li> }Is the device connected to an active network?{ </li> }\n{ <li> }Still having trouble? Consult your network administrator or Internet provider for assistance.{ </li> }\n{ </ul> }",
+   "original": "<p>El navegador está configurado para usar un servidor proxy, pero no se pudo encontrar el servidor proxy.</p>\n<ul>\n<li>¿Es correcta la configuración de proxy del navegador? Comprueba la configuración y vuelve a intentarlo.</li>\n<li>¿Está conectado el equipo a una red activa?</li>\n<li>¿Todavía con problemas? Consulta con su administrador de red o proveedor de Internet para obtener asistencia técnica.</li>\n</ul>",
+   "text": "<p>El navegador está configurado para usar un servidor proxy, pero no se pudo encontrar el servidor proxy.</p>\n<ul>\n<li>¿Es correcta la configuración de proxy del navegador? Comprueba la configuración y vuelve a intentarlo.</li>\n<li>¿Está conectado el equipo a una red activa?</li>\n<li>¿Todavía con problemas? Consulta con tu administrador de red o proveedor de Internet para obtener asistencia técnica.</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Formal \"su\" mixes with the informal address used in the rest of this string (Comprueba, vuelve a intentarlo); changed to \"tu\".",
+   "pontoon_pk": 12705360,
+   "posted_comment": {
+    "id": 34100,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_extensions_manager_notification_content_text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_extensions_manager_notification_content_text"
+    ]
+   },
+   "fids": [
+    "4bfda81a5559"
+   ],
+   "findings": [
+    "Uses formal \"su sistema\" instead of the locale's informal register (\"tu sistema\")."
+   ],
+   "source": "One or more extensions stopped working, making your system unstable.",
+   "original": "Una o más extensiones dejaron de funcionar, lo que hizo que su sistema fuera inestable.",
+   "text": "Una o más extensiones dejaron de funcionar, lo que hizo que tu sistema fuera inestable.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Formal \"su\" breaks the informal register used across es-MX; changed to \"tu\".",
+   "pontoon_pk": 12705363,
+   "posted_comment": {
+    "id": 34102,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/media/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_media_sharing_camera_and_microphone_reminder_text_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/media/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_media_sharing_camera_and_microphone_reminder_text_2"
+    ]
+   },
+   "fids": [
+    "c0cce4c03020"
+   ],
+   "findings": [
+    "Formal \"Toque\" breaks the locale's informal register used in the parallel strings (\"Toca\")."
+   ],
+   "source": "Reminder: %1$s is still using your microphone and camera. Tap to open the tab.",
+   "original": "Recordatorio: %1$s todavía está usando tu micrófono y cámara. Toque para abrir la pestaña.",
+   "text": "Recordatorio: %1$s todavía está usando tu micrófono y cámara. Toca para abrir la pestaña.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Formal \"Toque\" breaks the informal register; the sibling reminder strings use \"Toca para abrir la pestaña\".",
+   "pontoon_pk": 12705365,
+   "posted_comment": {
+    "id": 34104,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/media/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_media_sharing_microphone_reminder_text_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/media/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_media_sharing_microphone_reminder_text_2"
+    ]
+   },
+   "fids": [
+    "efc7841363d4"
+   ],
+   "findings": [
+    "Formal \"Toque\" breaks the locale's informal register used in the parallel strings (\"Toca\")."
+   ],
+   "source": "Reminder: %1$s is still using your microphone. Tap to open the tab.",
+   "original": "Recordatorio: %1$s todavía está usando tu micrófono. Toque para abrir la pestaña.",
+   "text": "Recordatorio: %1$s todavía está usando tu micrófono. Toca para abrir la pestaña.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Formal \"Toque\" breaks the informal register; the sibling reminder strings use \"Toca para abrir la pestaña\".",
+   "pontoon_pk": 12705364,
+   "posted_comment": {
+    "id": 34103,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_prompts_suggest_strong_password_content_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_prompts_suggest_strong_password_content_description"
+    ]
+   },
+   "fids": [
+    "33947822f5ef"
+   ],
+   "findings": [
+    "\"strong password\" is rendered as \"contraseña fuerte\" here but \"contraseña segura\" in the related visible label."
+   ],
+   "source": "Suggest strong password",
+   "original": "Sugerir una contraseña fuerte",
+   "text": "Sugerir una contraseña segura",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The related visible label (suggest_strong_password_2) uses \"contraseña segura\"; the content description now matches it.",
+   "pontoon_pk": 12705367,
+   "posted_comment": {
+    "id": 34106,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+   "string_id": "webauthn_related_origin_use_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml",
+    "key": [
+     "webauthn_related_origin_use_message"
+    ]
+   },
+   "fids": [
+    "cc273bcf97f7"
+   ],
+   "findings": [
+    "\"passkey\" is rendered as \"llave de acceso\" here but as \"clave de acceso\" in the parallel create message."
+   ],
+   "source": "%1$s wants to use a passkey for %2$s.",
+   "original": "%1$s quiere usar una llave de acceso para %2$s.",
+   "text": "%1$s quiere usar una clave de acceso para %2$s.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"passkey\" is translated as \"clave de acceso\" in the parallel create message; changed \"llave de acceso\" to match.",
+   "pontoon_pk": 12705366,
+   "posted_comment": {
+    "id": 34105,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "etp_cookies_description_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "etp_cookies_description_2"
+    ]
+   },
+   "fids": [
+    "477b49c4c292"
+   ],
+   "findings": [
+    "Register shifts to formal \"se encuentra\" in a sentence that otherwise uses informal \"seguirte\"."
+   ],
+   "source": "Total Cookie Protection isolates cookies to the site you’re on so trackers like ad networks can’t use them to follow you across sites.",
+   "original": "Total Cookie Protection aísla las cookies del sitio en el que se encuentra para que los rastreadores, como las redes publicitarias, no puedan usarlas para seguirte a través de los sitios.",
+   "text": "Total Cookie Protection aísla las cookies del sitio en el que estás para que los rastreadores, como las redes publicitarias, no puedan usarlas para seguirte a través de los sitios.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Formal \"se encuentra\" mixed with informal \"seguirte\"; changed to \"estás\" for consistent tú address.",
+   "pontoon_pk": 12705374,
+   "posted_comment": {
+    "id": 34112,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "never_translate_site_header_preference",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "never_translate_site_header_preference"
+    ]
+   },
+   "fids": [
+    "449ef20820ff"
+   ],
+   "findings": [
+    "`never_translate_site_header_preference` quotes “No traducir nunca este sitio” but the string it names, `translation_option_bottom_sheet_never_translate_site`, reads “Nunca traducir este sitio”"
+   ],
+   "source": "To add a new site: Visit it and select “Never translate this site” from the translation menu.",
+   "original": "Para añadir un sitio nuevo: visítalo y selecciona “No traducir nunca este sitio” en el menú de traducción.",
+   "text": "Para añadir un sitio nuevo: visítalo y selecciona “Nunca traducir este sitio” en el menú de traducción.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted menu option is translated elsewhere as “Nunca traducir este sitio”; updated the quote so it matches the label users see.",
+   "pontoon_pk": 12705378,
+   "posted_comment": {
+    "id": 34116,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "notification_erase_text_android_14",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "notification_erase_text_android_14"
+    ]
+   },
+   "fids": [
+    "8189f417bb81"
+   ],
+   "findings": [
+    "Uses formal address (\"Toque o deslice\") instead of the locale's informal register."
+   ],
+   "source": "Tap or swipe this notification to close private tabs.",
+   "original": "Toque o deslice esta notificación para cerrar las pestañas privadas.",
+   "text": "Toca o desliza esta notificación para cerrar las pestañas privadas.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Used formal address; changed to informal \"Toca o desliza\" per the locale's tú register.",
+   "pontoon_pk": 12705371,
+   "posted_comment": {
+    "id": 34109,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "onboarding_redesign_tou_body_two_link_text",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "onboarding_redesign_tou_body_two_link_text"
+    ]
+   },
+   "fids": [
+    "bf9dd0711ca5"
+   ],
+   "findings": [
+    "\"Privacy Notice\" is rendered as \"Política de privacidad\" here but as \"Aviso de privacidad\" in the parallel string onboarding_term_of_service_line_two_link_text."
+   ],
+   "source": "Privacy Notice",
+   "original": "Política de privacidad",
+   "text": "Aviso de privacidad",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Privacy Notice\" is translated as \"Aviso de privacidad\" in the parallel onboarding string; \"Política de privacidad\" means Privacy Policy.",
+   "pontoon_pk": 12705369,
+   "posted_comment": {
+    "id": 34107,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_delete_browsing_data",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_delete_browsing_data"
+    ]
+   },
+   "fids": [
+    "f9754d580e7a"
+   ],
+   "findings": [
+    "\"Browsing data\" is translated inconsistently as \"datos del navegador\" here but \"datos de navegación\" in the sibling strings."
+   ],
+   "source": "Delete browsing data",
+   "original": "Eliminar datos del navegador",
+   "text": "Eliminar datos de navegación",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Browsing data\" is \"datos de navegación\" in the sibling delete-browsing-data strings; changed for consistency.",
+   "pontoon_pk": 12705372,
+   "posted_comment": {
+    "id": 34110,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_delete_browsing_data_snackbar",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_delete_browsing_data_snackbar"
+    ]
+   },
+   "fids": [
+    "a5829712dbab"
+   ],
+   "findings": [
+    "\"Browsing data\" rendered as \"datos del navegador\" instead of the consistent \"datos de navegación\"."
+   ],
+   "source": "Browsing data deleted",
+   "original": "Se han eliminado los datos del navegador",
+   "text": "Se han eliminado los datos de navegación",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Browsing data\" is \"datos de navegación\" in the other delete-browsing-data strings; changed for consistency.",
+   "pontoon_pk": 12705373,
+   "posted_comment": {
+    "id": 34111,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "saved_login_password_required_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "saved_login_password_required_2"
+    ]
+   },
+   "fids": [
+    "a63cf08c5d33"
+   ],
+   "findings": [
+    "Imperative form inconsistent with sibling error strings using tú form (\"Ingresa\")."
+   ],
+   "source": "Enter a password",
+   "original": "Ingresar una contraseña",
+   "text": "Ingresa una contraseña",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Sibling required-field messages use the imperative \"Ingresa\"; changed the infinitive to match.",
+   "pontoon_pk": 12705375,
+   "posted_comment": {
+    "id": 34113,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "E",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "search_bar_with_lens_widget_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "search_bar_with_lens_widget_description"
+    ]
+   },
+   "fids": [
+    "075a9b35867b"
+   ],
+   "findings": [
+    "Comma before \"y\" at the end of a list, which Spanish punctuation doesn't use."
+   ],
+   "source": "Search bar with image, private and voice search",
+   "original": "Barra de búsqueda con búsqueda privada, por imagen, y por voz",
+   "text": "Barra de búsqueda con búsqueda privada, por imagen y por voz",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "Removed the serial comma before \"y\", which Spanish punctuation does not use.",
+   "pontoon_pk": 12705370,
+   "posted_comment": {
+    "id": 34108,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "shortcut_url_hint",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "shortcut_url_hint"
+    ]
+   },
+   "fids": [
+    "7e7d12fbd844"
+   ],
+   "findings": [
+    "\"Shortcut\" is rendered as \"acceso directo\" here while the sibling shortcut strings use \"atajo\"."
+   ],
+   "source": "Shortcut URL",
+   "original": "URL del acceso directo",
+   "text": "URL del atajo",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The other shortcut strings (name hint, max limit) use \"atajo\"; changed for consistency.",
+   "pontoon_pk": 12705376,
+   "posted_comment": {
+    "id": 34114,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "trackers_blocked_panel_num_social_media_trackers",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "trackers_blocked_panel_num_social_media_trackers"
+    ]
+   },
+   "fids": [
+    "51cd12eaa67f"
+   ],
+   "findings": [
+    "\"social media\" left in English instead of the Spanish term."
+   ],
+   "source": "{$quantity ->} [one] %1$d social media tracker [other] %1$d social media trackers",
+   "original": "%1$d rastreadores de social media",
+   "text": "%1$d rastreadores de redes sociales",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"social media\" was left in English; both plural forms now use the Spanish term \"redes sociales\".",
+   "pontoon_pk": 12705379,
+   "posted_comment": {
+    "id": 34117,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "translations_bottom_sheet_translate_from_unsupported_language",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "translations_bottom_sheet_translate_from_unsupported_language"
+    ]
+   },
+   "fids": [
+    "8043b871a6e4"
+   ],
+   "findings": [
+    "Formal address \"Pruebe\" breaks the locale's informal register used in the surrounding translation dialog strings."
+   ],
+   "source": "Try another source language",
+   "original": "Pruebe con otro idioma de origen",
+   "text": "Prueba con otro idioma de origen",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"Pruebe\" uses the formal register; changed to informal \"Prueba\" to match the rest of the locale, which uses tú.",
+   "pontoon_pk": 12705377,
+   "posted_comment": {
+    "id": 34115,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

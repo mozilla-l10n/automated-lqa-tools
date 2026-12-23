@@ -241,6 +241,105 @@
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_permissions_devtools_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_permissions_devtools_description"
+    ]
+   },
+   "fids": [
+    "6bf86c0ca7c7"
+   ],
+   "findings": [
+    "\"access\" rendered as 存取 (Traditional Chinese/Taiwan usage) instead of the zh-CN term used in the twin string."
+   ],
+   "source": "Extend developer tools to access your data in open tabs",
+   "original": "让开发者工具可以存取您打开的标签页中的数据",
+   "text": "让开发者工具可以获取您打开的标签页中的数据",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"access\" was rendered as 存取, a term more typical of zh-TW; changed to 获取 to match the paired update-permission string with the same source.",
+   "pontoon_pk": 12705504,
+   "posted_comment": {
+    "id": 34238,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_credit_cards_manage_saved_cards_2",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_credit_cards_manage_saved_cards_2"
+    ]
+   },
+   "fids": [
+    "e59705fc95db"
+   ],
+   "findings": [
+    "\"Manage cards\" is rendered as \"管理信用卡\" (manage credit cards), inconsistent with the surrounding \"卡片\" terminology used for the same source term."
+   ],
+   "source": "Manage cards",
+   "original": "管理信用卡",
+   "text": "管理卡片",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source says \"cards\", not credit cards. Related strings such as \"Add card\" use 卡片, so 信用卡 is changed to 卡片 to match.",
+   "pontoon_pk": 12705505,
+   "posted_comment": {
+    "id": 34240,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "preferences_credit_cards_sync_cards_across_devices",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "preferences_credit_cards_sync_cards_across_devices"
+    ]
+   },
+   "fids": [
+    "65f45513faa7"
+   ],
+   "findings": [
+    "\"Sync cards across devices\" is translated as \"跨设备同步信用卡信息\", narrowing \"cards\" to credit cards and diverging from the sibling string's 卡片 wording."
+   ],
+   "source": "Sync cards across devices",
+   "original": "跨设备同步信用卡信息",
+   "text": "跨设备同步卡片信息",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The source says \"cards\" in general. 信用卡信息 is changed to 卡片信息 to match the related \"Sync cards\" string.",
+   "pontoon_pk": 8312958,
+   "posted_comment": {
+    "id": 34239,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

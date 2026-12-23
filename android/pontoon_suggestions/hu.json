@@ -121,6 +121,140 @@
    "pontoon_url": "https://pontoon.mozilla.org/hu/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=323175",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "BD",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_offline_message",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_offline_message"
+    ]
+   },
+   "fids": [
+    "2ff4a9d4dd9d",
+    "5e3e98a088ee"
+   ],
+   "findings": [
+    "\"device\" is translated as \"számítógép\" (computer) in a mobile browser string.",
+    "`mozac_browser_errorpages_offline_message` quotes “Próbálja újra” but the string it names, `mozac_browser_errorpages_page_refresh`, reads “Újrapróbálkozás”"
+   ],
+   "source": "{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> }\n{ <ul> }\n{ <li> }Is the device connected to an active network?{ </li> }\n{ <li> }Press “Try Again” to switch to online mode and reload the page.{ </li> }\n{ </ul> }",
+   "original": "<p>A böngésző kapcsolat nélküli módban van, ezért nem tud csatlakozni a kért elemhez.</p>\n<ul>\n<li>Csatlakoztatva van a számítógép a hálózathoz?</li>\n<li>Nyomja meg a „Próbálja újra” gombot az online módba váltáshoz és az oldal újratöltéséhez.</li>\n</ul>",
+   "text": "<p>A böngésző kapcsolat nélküli módban van, ezért nem tud csatlakozni a kért elemhez.</p>\n<ul>\n<li>Csatlakoztatva van az eszköz a hálózathoz?</li>\n<li>Nyomja meg az „Újrapróbálkozás” gombot az online módba váltáshoz és az oldal újratöltéséhez.</li>\n</ul>",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "\"számítógép\" (computer) is wrong for \"device\" on mobile, so it is now \"eszköz\". The quoted button name now matches the actual button label \"Újrapróbálkozás\", with the article changed to \"az\".",
+   "pontoon_pk": 12705391,
+   "posted_comment": {
+    "id": 34130,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+   "string_id": "mozac_browser_errorpages_security_bad_hsts_cert_back",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_browser_errorpages_security_bad_hsts_cert_back"
+    ]
+   },
+   "fids": [
+    "bae34394c771"
+   ],
+   "findings": [
+    "\"Go Back\" is rendered inconsistently with the parallel bad_cert string."
+   ],
+   "source": "Go Back",
+   "original": "Ugrás vissza",
+   "text": "Visszalépés",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This now matches the other \"Go Back\" button on the same error page (mozac_browser_errorpages_security_bad_cert_back), which uses \"Visszalépés\".",
+   "pontoon_pk": 12705390,
+   "posted_comment": {
+    "id": 34129,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "download_item_paused_description_unknown_total_size",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "download_item_paused_description_unknown_total_size"
+    ]
+   },
+   "fids": [
+    "370ab3a6ae60"
+   ],
+   "findings": [
+    "\"paused\" is rendered as the noun \"szünet\" instead of \"szüneteltetve\", inconsistent with the parallel string."
+   ],
+   "source": "%1$s • paused",
+   "original": "%1$s • szünet",
+   "text": "%1$s • szüneteltetve",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "This now matches the sibling downloads string (download_item_paused_description), which uses \"szüneteltetve\" for \"paused\".",
+   "pontoon_pk": 12705393,
+   "posted_comment": {
+    "id": 34132,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "download_navigate_settings_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "download_navigate_settings_description"
+    ]
+   },
+   "fids": [
+    "94bf17206351"
+   ],
+   "findings": [
+    "Content description rendered as an imperative command instead of a noun-style description of the control."
+   ],
+   "source": "Navigate to Downloads Settings",
+   "original": "Navigáljon a Letöltési beállításokhoz",
+   "text": "Navigálás a Letöltési beállításokhoz",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The imperative \"Navigáljon\" is replaced with the noun form \"Navigálás\", which matches the parallel description \"Navigálás visszafelé\".",
+   "pontoon_pk": 12705392,
+   "posted_comment": {
+    "id": 34131,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }

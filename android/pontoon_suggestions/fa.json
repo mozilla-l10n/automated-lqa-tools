@@ -329,6 +329,204 @@
    "pontoon_url": "https://pontoon.mozilla.org/fa/firefox-for-android/mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml/?string=207312",
    "outcome": "approved",
    "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_addons_permissions_declarative_net_request_description",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_addons_permissions_declarative_net_request_description"
+    ]
+   },
+   "fids": [
+    "fa978e67d96b"
+   ],
+   "findings": [
+    "Permission description rendered as an imperative command to the browser instead of a noun/gerund phrase like the parallel strings."
+   ],
+   "source": "Block content on any page",
+   "original": "محتوا را در هر صفحه‌ای مسدود کن",
+   "text": "مسدود کردن محتوا در هر صفحه",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The permission description used an informal imperative («مسدود کن»); changed to the gerund form used by the other permission descriptions.",
+   "pontoon_pk": 12705380,
+   "posted_comment": {
+    "id": 34118,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/autofill/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_autofill_search_hint",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/autofill/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_autofill_search_hint"
+    ]
+   },
+   "fids": [
+    "c1e93fb241a3"
+   ],
+   "findings": [
+    "\"Search logins\" is rendered with a nonsensical term and a spacing error instead of the established Persian term for logins (ورودها/اطلاعات ورود)."
+   ],
+   "source": "Search logins",
+   "original": "جست‌وجو در واردشده ها",
+   "text": "جست‌وجو در ورودها",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«واردشده ها» does not mean saved logins (and the plural suffix was detached); replaced with «ورودها».",
+   "pontoon_pk": 12705381,
+   "posted_comment": {
+    "id": 34119,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/android-components/components/feature/media/src/main/res/values/strings.xml",
+   "string_id": "mozac_feature_media_sharing_microphone",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/android-components/components/feature/media/src/main/res/values/strings.xml",
+    "key": [
+     "mozac_feature_media_sharing_microphone"
+    ]
+   },
+   "fids": [
+    "bcbf1efb5bc9"
+   ],
+   "findings": [
+    "\"Microphone is on\" rendered as \"صدابَر وصل است\" (the sound device is connected), inconsistent with \"میکروفون\" and \"روشن است\" used in the neighbouring strings."
+   ],
+   "source": "Microphone is on",
+   "original": "صدابَر وصل است",
+   "text": "میکروفون روشن است",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«وصل است» means \"is connected\", not \"is on\"; changed to «میکروفون روشن است» to match the related microphone notifications and the camera string.",
+   "pontoon_pk": 12705382,
+   "posted_comment": {
+    "id": 34120,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "etp_cookies_title",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "etp_cookies_title"
+    ]
+   },
+   "fids": [
+    "e137e349225a"
+   ],
+   "findings": [
+    "Here \"cross-site\" is translated as «میان‌مبدأ» (cross-origin), while the other tracking protection strings use «بین‌وبگاهی» or «میان‌وبگاهی», and \"Cookies\" is left singular."
+   ],
+   "source": "Cross-Site Tracking Cookies",
+   "original": "کلوچک ردیاب میان‌مبدأ",
+   "text": "کلوچک‌های ردیاب بین‌وبگاهی",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«میان‌مبدأ» means cross-origin rather than cross-site, and \"Cookies\" was singular; changed to «کلوچک‌های ردیاب بین‌وبگاهی» as used in the sibling tracking-protection strings.",
+   "pontoon_pk": 12705383,
+   "posted_comment": {
+    "id": 34122,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "never_translate_site_header_preference",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "never_translate_site_header_preference"
+    ]
+   },
+   "fids": [
+    "a41e713df0bd"
+   ],
+   "findings": [
+    "`never_translate_site_header_preference` quotes “این وبگاه‌ هرگز ترجمه نشود” but the string it names, `translation_option_bottom_sheet_never_translate_site`, reads “این وبگاه هرگز ترجمه نشود”"
+   ],
+   "source": "To add a new site: Visit it and select “Never translate this site” from the translation menu.",
+   "original": "برای افزودن وبگاه‌ جدید: به آن وبگاه‌ بروید و از منوی ترجمه «این وبگاه‌ هرگز ترجمه نشود» را انتخاب کنید.",
+   "text": "برای افزودن وبگاه‌ جدید: به آن وبگاه‌ بروید و از منوی ترجمه «این وبگاه هرگز ترجمه نشود» را انتخاب کنید.",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "The quoted menu label had a stray zero-width non-joiner after «وبگاه», so it did not match the actual menu item «این وبگاه هرگز ترجمه نشود»; removed it.",
+   "pontoon_pk": 12705384,
+   "posted_comment": {
+    "id": 34123,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "group": "D",
+   "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+   "string_id": "phone_feature_go_to_settings",
+   "pontoon": {
+    "server": "https://pontoon.mozilla.org",
+    "project": "firefox-for-android",
+    "resource": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+    "key": [
+     "phone_feature_go_to_settings"
+    ]
+   },
+   "fids": [
+    "ee7b3a8c942e"
+   ],
+   "findings": [
+    "Button label uses the informal singular imperative «برو», which clashes with the formal address and infinitive button labels used elsewhere."
+   ],
+   "source": "Go to Settings",
+   "original": "برو به تنظیمات",
+   "text": "رفتن به تنظیمات",
+   "status": "pending",
+   "status_date": "2026-12-23",
+   "comment": "",
+   "reviewer_note": "«برو» is an informal singular command; changed to the infinitive «رفتن به تنظیمات», consistent with other button labels.",
+   "pontoon_pk": 12187061,
+   "posted_comment": {
+    "id": 34121,
+    "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
+    "date": "2026-12-23"
+   }
   }
  ]
 }
