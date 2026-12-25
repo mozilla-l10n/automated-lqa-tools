@@ -56,14 +56,14 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 # deterministic checks only, writes nothing
 .venv/bin/python lib/run.py --project firefox --locale it --no-llm --dry-run \
-    --l10n-dir ~/mozilla/git/firefox-l10n \
-    --source-dir ~/mozilla/git/firefox-quarantine
+    --l10n-dir ~/mozilla-source/git/firefox-l10n \
+    --source-dir ~/mozilla-source/git/firefox-quarantine
 
 # the real thing, against clones you already have
 # keys in secrets.env (copy secrets.env-dist), or export them
 .venv/bin/python lib/run.py --project firefox --locale it \
-    --l10n-dir ~/mozilla/git/firefox-l10n \
-    --source-dir ~/mozilla/git/firefox-quarantine
+    --l10n-dir ~/mozilla-source/git/firefox-l10n \
+    --source-dir ~/mozilla-source/git/firefox-quarantine
 ```
 
 `--l10n-dir` and `--source-dir` point at checkouts you already have, which
@@ -71,8 +71,8 @@ is the usual way to run this locally. They are used **exactly as they are on
 disk** — nothing is fetched or checked out for you, so pull them first:
 
 ```bash
-git -C ~/mozilla/git/firefox-l10n       pull --ff-only
-git -C ~/mozilla/git/firefox-quarantine pull --ff-only
+git -C ~/mozilla-source/git/firefox-l10n       pull --ff-only
+git -C ~/mozilla-source/git/firefox-quarantine pull --ff-only
 ```
 
 The run prints the sha, branch and commit date of both trees before it
@@ -175,6 +175,6 @@ must stay silent. Run it after touching `tools/checks.py`:
 
 ```bash
 .venv/bin/python firefox/tools/selftest.py \
-    --l10n-dir ~/mozilla/git/firefox-l10n \
-    --source-dir ~/mozilla/git/firefox-quarantine
+    --l10n-dir ~/mozilla-source/git/firefox-l10n \
+    --source-dir ~/mozilla-source/git/firefox-quarantine
 ```

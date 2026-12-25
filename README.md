@@ -116,8 +116,7 @@ way a person's edit is (`suggest.py`: it must parse and keep every
 placeholder), compared with Pontoon's current translation, and **submitted
 as a suggestion under the `PONTOON_TOKEN` owner's account** when the run
 happens. Locales are fixed in parallel jobs, which leave a plan each, and one
-job sends the plans one at a time: simultaneous uploads to one Pontoon project
-deadlock there. A string Pontoon could not take a suggestion for, usually
+job sends the plans one at a time, since all uploads share one quota. A string Pontoon could not take a suggestion for, usually
 because it has no approved translation yet, is left out before the model is
 asked. A `false_positive` becomes a line in the locale's `dismissed.txt`,
 and only when every open finding on that string got the same verdict.

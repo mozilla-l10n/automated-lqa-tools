@@ -13,7 +13,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 # deterministic checks only, writes nothing — always safe, always start here
 .venv/bin/python lib/run.py --project firefox --locale it --no-llm --dry-run \
-    --l10n-dir ~/mozilla/git/firefox-l10n --source-dir ~/mozilla/git/firefox-quarantine
+    --l10n-dir ~/mozilla-source/git/firefox-l10n --source-dir ~/mozilla-source/git/firefox-quarantine
 
 # a real run
 # keys in secrets.env (copy secrets.env-dist), or export them
@@ -216,9 +216,10 @@ every edit goes through `suggest.changes` before anything is sent.
 Asking the model and sending are separate jobs, and must stay so. `fix` runs
 once per locale, in parallel, without a Pontoon token, and saves a plan
 (`run --save`); `send` is a single job that takes the plans one by one.
-Pontoon's `update_stats` rewrites the counts of every locale in a project on
-each upload, so two uploads to a project at once deadlock and one gets a 500.
-Uploads are sent again after a 5xx, because the import is a single transaction
+All uploads share one account's quota, and a single job is simpler to re-run.
+(Until Pontoon v2026.12.22, two uploads to a project at once could also
+deadlock.) Uploads are sent again after a 5xx or a 409, Pontoon's answer to a
+conflict or a deadlock, because the import is a single transaction
 and a repeated text comes back `unchanged`; comments never are, since a second
 one would be posted.
 
