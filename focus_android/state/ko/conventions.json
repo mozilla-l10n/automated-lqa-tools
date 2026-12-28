@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "ko",
-  "prose_chunks": 2968,
-  "strings": 2968
+  "prose_chunks": 2984,
+  "strings": 2984
  },
  "apostrophe": {
   "straight": 1,
@@ -30,8 +30,8 @@
   "total": 0
  },
  "quotes": {
-  "curly-double": 20,
+  "curly-double": 21,
   "curly-single": 1,
-  "straight-double": 2
+  "straight-double": 1
  }
 }

@@ -1,5 +1,47 @@
 {
- "input": "c22b94e80c225a85378303cb4888dbc8b657a05327a12a24bf1562e57bb8e0e7",
- "date": "2026-12-22",
- "proposals": []
+ "input": "72ec70142d119d0842ccbcc422dc98da87024f9fb557bd344b65f770d34ad094",
+ "date": "2026-12-28",
+ "proposals": [
+  {
+   "rule": "In developer-tools strings, English DOM/debugger technical terms such as 'node' and 'breakpoint' may deliberately be left untranslated. Do not flag them as untranslated or suggest a Frisian rendering (e.g. do not change 'Node' or 'breakpoint' to a Frisian word like 'Brekpunt'). Examples: 'Node' in markup-context-menu-break-on-node-removal; 'breakpoint' in debugger-editor-disable/enable/remove-breakpoints-on-line. Real errors in the rest of the string (grammar, spelling of the Frisian words) are still defects.",
+   "support": [
+    {
+     "project": "firefox",
+     "string_id": "debugger-editor-disable-breakpoints-on-line",
+     "file": "devtools/client/debugger.ftl",
+     "tag": "auto-suggest",
+     "kind": "model",
+     "date": "2026-12-14",
+     "reason": "unreliable finding: The sibling strings that supposedly use 'Brekpunt' can't be checked, and keeping the English 'breakpoint' is a plausible deliberate choice in the debugger."
+    },
+    {
+     "project": "firefox",
+     "string_id": "debugger-editor-enable-breakpoints-on-line",
+     "file": "devtools/client/debugger.ftl",
+     "tag": "auto-suggest",
+     "kind": "model",
+     "date": "2026-12-14",
+     "reason": "unreliable finding: The sibling strings that supposedly use 'Brekpunt' can't be checked, and keeping the English 'breakpoint' is a plausible deliberate choice in the debugger."
+    },
+    {
+     "project": "firefox",
+     "string_id": "debugger-editor-remove-breakpoints-on-line",
+     "file": "devtools/client/debugger.ftl",
+     "tag": "auto-suggest",
+     "kind": "model",
+     "date": "2026-12-14",
+     "reason": "unreliable finding: The sibling strings that supposedly use 'Brekpunt' can't be checked, and keeping the English 'breakpoint' is a plausible deliberate choice in the debugger."
+    },
+    {
+     "project": "firefox",
+     "string_id": "markup-context-menu-break-on-node-removal",
+     "file": "devtools/client/inspector.ftl",
+     "tag": "pontoon-rejected",
+     "kind": "rejected, reviewer's comment",
+     "date": "2026-12-15",
+     "reason": "FuCRYUMI0a4YWn6RR8XbLCpsI2M: <p>‘Node’ should not be translated being an English term.</p>"
+    }
+   ]
+  }
+ ]
 }

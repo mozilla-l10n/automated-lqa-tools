@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 244 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 1 |
 | Strings | 244 |
-| Missing strings | 8 |
+| Missing strings | 9 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -61,9 +61,9 @@ _Nothing retired._
 
 ### Completeness
 
-**8 strings** are not translated yet, concentrated in:
+**9 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/focus-android/app/src/main/res/values-pt-rBR/strings.xml` — 8
+- `mozilla-mobile/focus-android/app/src/main/res/values-pt-rBR/strings.xml` — 9
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -75,9 +75,9 @@ The count includes Firefox for Android's strings for this locale, which the same
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 23, `straight-double` 1 | **curly-double** |
+| quotes | `curly-double` 24 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
-| register | `informal` 230 | **informal** |
+| register | `informal` 232 | **informal** |
 
 ---
 

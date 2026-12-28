@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 252 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 1 |
 | Strings | 252 |
-| Missing strings | 0 |
+| Missing strings | 1 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -61,7 +61,11 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**1 strings** are not translated yet, concentrated in:
+
+- `mozilla-mobile/focus-android/app/src/main/res/values-fr/strings.xml` — 1
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -72,11 +76,11 @@ The count includes Firefox for Android's strings for this locale, which the same
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `guillemet` 33 | **guillemet** |
-| apostrophe | `typographic` 708 | **typographic** |
+| apostrophe | `typographic` 713 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
-| nbsp | `total` 256, `before-punctuation` 169, `space-before-punctuation` 62 | _mixed_ |
-| register | `formal` 463 | **formal** |
+| nbsp | `total` 258, `before-punctuation` 169, `space-before-punctuation` 62 | _mixed_ |
+| register | `formal` 465 | **formal** |
 
 ---
 
@@ -88,7 +92,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `focus_android/locales/fr/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- Some strings hold only an access key: a single letter like "M", "i", "e" or "C" for a menu label that sits in another string. Do not raise findings about the label's wording on these strings, and do not suggest the same letter that is already there as a fix. If the wording is wrong, raise it on the string that holds the label. Examples: main-context-menu-bookmark-link-3 (access key "M"; the finding was about "this page" in the label), markup-context-menu-paste-inner-html ("i"), text-action-copy-clean-link-to-highlight-2 ("C"). This rule only covers wording findings raised on the wrong string; it does not say that every access key value is correct.
+- Strings that hold only an access key (a single letter, e.g. the accesskey attribute of a menu or context-menu item) contain none of the label's wording. Do not raise findings about the label's wording on these strings, and do not suggest a fix that just repeats the current access key. Wording problems belong on the label string itself. Examples: main-context-menu-bookmark-link-3 (access key "M", finding was about "this page" in the label), markup-context-menu-paste-inner-html ("i"), markup-context-menu-paste-outer-html ("e"), text-action-copy-clean-link-to-highlight-2 ("C").
     _Behind it: 4 dismissals, 4 of them rejected in Pontoon._
 
     - `main-context-menu-bookmark-link-3` (firefox) — _rejected, reason inferred_: The suggestion is identical to the original accesskey “M”, so it fixes nothing, and the finding is about the label’s wording (“this page”), which this accesskey-only string doesn’t contain.
