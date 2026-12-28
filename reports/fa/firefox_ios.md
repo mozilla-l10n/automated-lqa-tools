@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,105 |
 
@@ -86,14 +86,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (398)
+## 3. Open findings (392)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 204 |
-| 3 | Degraded language (grammar, spelling, terminology) | 194 |
+| 3 | Degraded language (grammar, spelling, terminology) | 188 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -715,21 +715,6 @@ _Nothing in this category._
     - Source: `Enhanced Tracking Protection`
     - Suggest: `محافظت پیشرفته در برابر ردیابی`
     - The source names the feature "Enhanced Tracking Protection"; the target says "optimization of protection of/from followers", uses a different term for trackers than the rest of the screen, and reads as protecting trackers rather than from them.
-- `RelayMask.RelayEmailMaskInsertedA11yAnnouncement.v147` — `fa/firefox-ios.xliff` — 'رایانامه پوشان درج‌شده' uses reversed compound order inconsistent with the rest of the file.
-    - Current: `رایانامه پوشان درج‌شده`
-    - Source: `Email mask inserted`
-    - Suggest: `پوشان رایانامه درج شد`
-    - Other strings in the same file use 'پوشان رایانامه'; the current order is an English calque.
-- `RelayMask.RelayEmailMaskSettingsManageEmailMasks.v146` — `fa/firefox-ios.xliff` — 'رایانامه پوشان‌ها' reverses the compound order used elsewhere in the same file.
-    - Current: `مدیریت رایانامه پوشان‌ها`
-    - Source: `Manage Email Masks`
-    - Suggest: `مدیریت پوشان‌های رایانامه`
-    - Other strings in RelayMask.strings use 'پوشان‌های رایانامه'; this one is inconsistent and ungrammatical.
-- `RelayMask.RelayEmailMaskSettingsTitle.v146` — `fa/firefox-ios.xliff` — 'رایانامه پوشان‌ها' reverses the compound order used elsewhere in the same file.
-    - Current: `رایانامه پوشان‌ها`
-    - Source: `Email Masks`
-    - Suggest: `پوشان‌های رایانامه`
-    - Inconsistent with 'پوشان‌های رایانامه' used in other strings of the same settings screen, and not grammatical Persian.
 - `SearchZero.TrendingSearches.SectionTitle.v146` — `fa/firefox-ios.xliff` — "Trending" rendered as the non-word "رونددار".
     - Current: `رونددار در %@`
     - Source: `Trending on %@`
@@ -745,21 +730,6 @@ _Nothing in this category._
     - Source: `Go to copied link?`
     - Suggest: `به پیوند رونوشت‌شده بروید؟`
     - All other strings in this file use formal written Persian; "بریم" is informal colloquial and breaks the established register.
-- `Downloads.Alert.DownloadNow` — `fa/firefox-ios.xliff` — Button label rendered as a full imperative sentence instead of a short action label.
-    - Current: `هم‌اکنون دریافت کنید`
-    - Source: `Download Now`
-    - Suggest: `هم‌اکنون دریافت`
-    - The comment identifies it as a button label; other download buttons here use noun forms ("لغو دریافت").
-- `Logins.PasscodeRequirement.Warning` — `fa/firefox-ios.xliff` — "device passcode" translated as رمز عبور (password) rather than the passcode term.
-    - Current: `باید رمز عبور دستگاه را فعال کرده باشید`
-    - Source: `To use the AutoFill feature for Firefox, you must have a device passcode enabled.`
-    - Suggest: `باید رمز عبور (گذرواژه) دستگاه را فعال کرده باشید`
-    - The file consistently uses گذرواژه for password; passcode should be distinguished, e.g. رمز دستگاه, to avoid confusion with Firefox passwords discussed in the same screen.
-- `Menu.EnhancedTrackingProtectionOff.Title` — `fa/firefox-ios.xliff` — "site" translated as پایگاه instead of the standard سایت used elsewhere in the same file.
-    - Current: `محافظت‌ها برای این پایگاه‌ خاموش است`
-    - Source: `Protections are OFF for this site`
-    - Suggest: `محافظت‌ها برای این سایت خاموش است`
-    - LibraryPanel.History.ClearGroupedTabsTitle renders "sites" as سایت‌ها; using پایگاه here (plus a stray ZWNJ before the space) is inconsistent terminology on related screens.
 - `Menu.EnhancedTrackingProtectionOn.Title` — `fa/firefox-ios.xliff` — "site" translated as پایگاه instead of the standard سایت used elsewhere in the same file.
     - Current: `محافظت‌ها برای این پایگاه‌ روشن است`
     - Source: `Protections are ON for this site`
@@ -800,9 +770,14 @@ _Nothing dismissed._
 
 _One line each in `locales/fa/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (6)
 
-_Nothing closed by the fixer._
+- `Downloads.Alert.DownloadNow` — `fa/firefox-ios.xliff` — auto-suggest (2026-12-23, string cf02f7c2): unreliable finding: An imperative button label is acceptable Persian; changing it is a stylistic preference.
+- `Logins.PasscodeRequirement.Warning` — `fa/firefox-ios.xliff` — auto-suggest (2026-12-23, string 6782d09b): By the finding's own account the file uses «گذرواژه» for password, so «رمز عبور» for the device passcode already keeps the two concepts distinct.
+- `Menu.EnhancedTrackingProtectionOff.Title` — `fa/firefox-ios.xliff` — auto-suggest (2026-12-23, string b8194fe4): unreliable finding: «پایگاه» is a common Persian rendering of 'site' and the inconsistency is a terminology preference that cannot be confirmed as an error.
+- `RelayMask.RelayEmailMaskInsertedA11yAnnouncement.v147` — `fa/firefox-ios.xliff` — auto-suggest (2026-12-23, string 5c62179e): unreliable finding: «رایانامه پوشان» is a valid modifier–head compound and the claimed contrary usage elsewhere in the file cannot be verified here.
+- `RelayMask.RelayEmailMaskSettingsManageEmailMasks.v146` — `fa/firefox-ios.xliff` — auto-suggest (2026-12-23, string e740c463): unreliable finding: «رایانامه پوشان» is a valid modifier–head compound and the claimed contrary usage elsewhere in the file cannot be verified here.
+- `RelayMask.RelayEmailMaskSettingsTitle.v146` — `fa/firefox-ios.xliff` — auto-suggest (2026-12-23, string 768c598f): unreliable finding: «رایانامه پوشان» is a valid modifier–head compound and the claimed contrary usage elsewhere in the file cannot be verified here.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/fa/dismissed.txt` brings the finding back now._
 

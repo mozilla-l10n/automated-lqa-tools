@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 2 of 2,145 |
+| **Strings reviewed this run** | 3 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for nl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `Summarizer.Error.MissingPageContent.Message.v142` — `nl/firefox-ios.xliff` — "hit summarize" is rendered as "klik op samenvatten" (click) on a touch-only iOS device.
+    - Current: `klik daarna op samenvatten`
+    - Source: `Page is still loading. Wait for it to finish, then hit summarize.`
+    - Suggest: `tik daarna op samenvatten`
+    - This is a phone UI; the source says "hit summarize" and other strings in this file use "Tik" for tapping. "Klik" (click) is wrong terminology for iOS.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -81,14 +85,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (52)
+## 3. Open findings (46)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 23 |
-| 3 | Degraded language (grammar, spelling, terminology) | 29 |
+| 3 | Degraded language (grammar, spelling, terminology) | 23 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -323,21 +327,6 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `MainMenu.Submenus.Tools.ReaderView.Off.Title.v131` — `nl/firefox-ios.xliff` — Inconsistent rendering of "Tools" submenu: elsewhere "Hulpmiddelen", here "Extra".
-    - Current: `Submenu Extra`
-    - Source: `Turn off Reader View`
-    - Suggest: `Submenu Hulpmiddelen`
-    - MainMenu.ToolsSection.AccessibilityLabels.Tools.v132 translates "Tools" as "Hulpmiddelen"; the same term on the same screen must be consistent.
-- `Onboarding.Modern.BrandRefresh.Notification.TurnOn.Action.v148` — `nl/firefox-ios.xliff` — "notifications" is translated as "Notificaties" here but as "Meldingen" in the title on the same card.
-    - Current: `Notificaties inschakelen`
-    - Source: `Turn on notifications`
-    - Suggest: `Meldingen inschakelen`
-    - Onboarding.Modern.BrandRefresh.Notification.Title.v148 uses "Meldingen" for the same source term on the same screen; inconsistent terminology.
-- `Onboarding.Notification.TurnOnNotifications.Action.v114` — `nl/firefox-ios.xliff` — "Notifications" is translated as "Notificaties" here while the related notification onboarding strings use "Meldingen".
-    - Current: `Notificaties inschakelen`
-    - Source: `Turn On Notifications`
-    - Suggest: `Meldingen inschakelen`
-    - Onboarding.Notification.Title.v120 on the same screen uses "Meldingen" for Notifications; the two renderings are inconsistent within one screen.
 - `QuickAnswers.OptInRedesign.Title.v158` — `nl/firefox-ios.xliff` — Feature name capitalized inconsistently: 'Snelle Antwoorden' here vs 'Snelle antwoorden' in Settings and 'Snel antwoord' elsewhere.
     - Current: `Snelle Antwoorden proberen`
     - Source: `Try Quick Answers`
@@ -348,21 +337,6 @@ _Nothing in this category._
     - Source: `Quick Answers`
     - Suggest: `Snelle antwoorden`
     - Other strings in this batch (QuickAnswers.Errors.DailyLimitMessage, PermissionAlertTitle, AccessibilityLabels.OpenQuickAnswers) render the feature name as "Snelle antwoorden"; Dutch does not use title case.
-- `Summarizer.Error.MissingPageContent.Message.v142` — `nl/firefox-ios.xliff` — "hit summarize" is rendered as "klik op samenvatten" (click) on a touch-only iOS device.
-    - Current: `klik daarna op samenvatten`
-    - Source: `Page is still loading. Wait for it to finish, then hit summarize.`
-    - Suggest: `tik daarna op samenvatten`
-    - This is a phone UI; the source says "hit summarize" and other strings in this file use "Tik" for tapping. "Klik" (click) is wrong terminology for iOS.
-- `WebCompatReporter.Category.DesignBroken.v154` — `nl/firefox-ios.xliff` — "defect" is the wrong term for a broken page layout.
-    - Current: `Ontwerp is defect`
-    - Source: `Design is broken`
-    - Suggest: `Ontwerp is kapot`
-    - "defect" in Dutch describes faulty hardware/devices; for a broken site layout the established rendering is "kapot"/"werkt niet goed".
-- `Menu.TrackingProtectionBlockedContent.Title` — `nl/firefox-ios.xliff` — "Tracking content" is rendered as "Volginhoud", inconsistent with the "trackers" terminology used in the surrounding tracking-protection strings.
-    - Current: `Volginhoud`
-    - Source: `Tracking content`
-    - Suggest: `Volgende inhoud`
-    - The other strings on this screen keep the English term ("Sociale trackers", "Cross-site-trackers", "Fingerprinters"); the Dutch Firefox term for "tracking content" is "volgende inhoud", not the coined "Volginhoud".
 
 ### E. Typography, punctuation & spacing
 
@@ -372,15 +346,18 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (3)
 
-_Nothing dismissed._
+- `Menu.TrackingProtectionBlockedContent.Title` — `nl/firefox-ios.xliff` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; likely reason (inferred): The suggestion added a new error: in Dutch, 'Volgende inhoud' reads as 'next content' rather than 'tracking content', and it still doesn't use the 'trackers' terminology the finding asked for.
+- `Onboarding.Modern.BrandRefresh.Notification.TurnOn.Action.v148` — `nl/firefox-ios.xliff` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+- `Onboarding.Notification.TurnOnNotifications.Action.v114` — `nl/firefox-ios.xliff` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/nl/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (2)
 
-_Nothing closed by the fixer._
+- `MainMenu.Submenus.Tools.ReaderView.Off.Title.v131` — `nl/firefox-ios.xliff` — auto-suggest (2026-12-23, string 6ed3ed4f): The quoted text "Submenu Extra" does not appear in the translation "Lezerweergave uitschakelen", which correctly renders the source.
+- `WebCompatReporter.Category.DesignBroken.v154` — `nl/firefox-ios.xliff` — auto-suggest (2026-12-23, string 2376b498): unreliable finding: "defect" for something that is broken is acceptable Dutch, so changing it to "kapot" is a matter of preference.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/nl/dismissed.txt` brings the finding back now._
 
@@ -394,6 +371,7 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (1)
+### Fixed to date (2)
 
+- `Summarizer.Error.MissingPageContent.Message.v142` — `nl/firefox-ios.xliff` — fixed 2026-12-28
 - `Onboarding.Modern.Sync.Description.v145` — `nl/firefox-ios.xliff` — fixed 2026-12-02

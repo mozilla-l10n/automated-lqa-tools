@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,145 |
+| **Strings reviewed this run** | 7 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,43 @@ Also for ru: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (7)
 
-_Nothing was fixed._
+- `QuickAnswers.Errors.OpenSettings.v158` — `ru/firefox-ios.xliff` — iOS Settings app is rendered "Параметры" instead of the established Apple/Firefox iOS term "Настройки".
+    - Current: `Открыть Параметры`
+    - Source: `Open Settings`
+    - Suggest: `Открыть Настройки`
+    - The comment says the button opens the iOS Settings app, which is called «Настройки» in Russian iOS; «Параметры» is the Windows term.
+- `QuickAnswers.Errors.PermissionAlertTitle.v158` — `ru/firefox-ios.xliff` — "Settings" rendered as "Параметры" instead of the iOS term "Настройки".
+    - Current: `Изменить Параметры для Быстрых ответов`
+    - Source: `Change Settings to Use Quick Answers`
+    - Suggest: `Изменить Настройки для Быстрых ответов`
+    - Refers to the iOS Settings app, localized as «Настройки» on iOS.
+- `Settings.Search.PrivateSession.Setting.v124` — `ru/firefox-ios.xliff` — "Private Sessions" rendered as «приватных окнах» (private windows), inconsistent with «приватных сеансах» used in the related description strings.
+    - Current: `Показывать в приватных окнах`
+    - Source: `Show in Private Sessions`
+    - Suggest: `Показывать в приватных сеансах`
+    - The source says "Private Sessions"; the adjacent descriptions (Settings.Search.PrivateSession.Description.v125, Settings.Search.Suggest.PrivateSession.Description.v125) use «приватных сеансах» on the same screen.
+- `VPN.Settings.LocationTitle.v160` — `ru/firefox-ios.xliff` — "Location" is translated as "Расположение", while the same screen and the other VPN strings use "местоположение".
+    - Current: `Расположение`
+    - Source: `Location`
+    - Suggest: `Местоположение`
+    - This string is the title of the location picker. On that same screen the strings say "Поиск местоположений…" and "находит самое быстрое местоположение", and onboarding also uses "местоположение VPN". The term should be the same throughout.
+- `Keyboard.Shortcuts.ClearRecentHistory` — `ru/firefox-ios.xliff` — Shortcut action rendered as a noun phrase instead of an imperative verb, inconsistent with the other shortcut labels in the same overlay.
+    - Current: `Удаление недавней истории`
+    - Source: `Clear Recent History`
+    - Suggest: `Очистить недавнюю историю`
+    - "Clear Recent History" is an action label; all sibling shortcuts (Добавить закладку, Показать историю, Перезагрузить…) use the imperative form.
+- `Send Report` — `ru/firefox-ios.xliff` — "Report" (crash report) rendered as "сообщение" without qualification.
+    - Current: `Отправить сообщение`
+    - Source: `Send Report`
+    - Suggest: `Отправить отчёт`
+    - The button accompanies the crash-report dialog; "сообщение" means "message" and loses the report sense.
+- `TabTrayButtons.Accessibility.ShowTabs.v106` — `ru/firefox-ios.xliff` — "Show Tabs" translated with imperfective "Отображать" instead of the action label "Показать вкладки".
+    - Current: `Отображать вкладки`
+    - Source: `Show Tabs`
+    - Suggest: `Показать вкладки`
+    - This is the accessibility label for a button action; other Show* labels in the same file use "Показать" (e.g. "Показать все вкладки"), making this inconsistent.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -80,14 +114,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (92)
+## 3. Open findings (79)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 40 |
-| 3 | Degraded language (grammar, spelling, terminology) | 51 |
+| 3 | Degraded language (grammar, spelling, terminology) | 38 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -497,71 +531,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `MainMenu.PanelLinkSection.History.Title.v131` — `ru/firefox-ios.xliff` — "History" is rendered as «История» in the menu title but as «Журнал» in the accessibility label for the same item.
-    - Current: `История`
-    - Source: `History`
-    - Suggest: `Журнал`
-    - MainMenu.PanelLinkSection.AccessibilityLabels.History.v132 translates the same source term "History" as «Журнал»; Firefox's established Russian term for the History panel is «Журнал», so the two labels for one menu item are inconsistent.
-- `Onboarding.Modern.BrandRefresh.Customization.Toolbar.Description.v148` — `ru/firefox-ios.xliff` — "your top sites" rendered as the awkward calque "ваш топ сайтов".
-    - Current: `ваш топ сайтов`
-    - Source: `Start typing to get search suggestions, your top sites, bookmarks, history and search engines – all in one place.`
-    - Suggest: `ваши топ сайты`
-    - "Top Sites" is an established Firefox UI feature name rendered as «Топ сайтов»/«Популярные сайты»; "ваш топ сайтов" is a possessive misconstruction of the feature name.
-- `QuickAnswers.Errors.OpenSettings.v158` — `ru/firefox-ios.xliff` — iOS Settings app is rendered "Параметры" instead of the established Apple/Firefox iOS term "Настройки".
-    - Current: `Открыть Параметры`
-    - Source: `Open Settings`
-    - Suggest: `Открыть Настройки`
-    - The comment says the button opens the iOS Settings app, which is called «Настройки» in Russian iOS; «Параметры» is the Windows term.
-- `QuickAnswers.Errors.PermissionAlertTitle.v158` — `ru/firefox-ios.xliff` — "Settings" rendered as "Параметры" instead of the iOS term "Настройки".
-    - Current: `Изменить Параметры для Быстрых ответов`
-    - Source: `Change Settings to Use Quick Answers`
-    - Suggest: `Изменить Настройки для Быстрых ответов`
-    - Refers to the iOS Settings app, localized as «Настройки» on iOS.
-- `Settings.SearchZero.TrendingSearches.Toggle.v146` — `ru/firefox-ios.xliff` — "Trending Searches" is translated as «популярные поисковые запросы» here while the corresponding section title uses «Популярные», creating inconsistency with the parallel Recent Searches toggle.
-    - Current: `Показать популярные поисковые запросы`
-    - Source: `Show Trending Searches`
-    - Suggest: `Показать популярные запросы`
-    - The parallel toggle Settings.SearchZero.RecentSearches.Toggle.v146 uses «Показать недавние запросы»; the same term "searches" should be rendered identically in the two adjacent settings toggles.
-- `Settings.AIControls.AIPoweredFeaturesSection.PageSummariesSection.Title.v151` — `ru/firefox-ios.xliff` — "Summaries" is rendered as «Резюме» here but as «сводки» in the sibling message on the same screen.
-    - Current: `Резюме страниц`
-    - Source: `Page Summaries`
-    - Suggest: `Сводки страниц`
-    - The adjacent string Settings.AIControls.AIPoweredFeaturesSection.PageSummariesSection.Message.v151 translates the same source term "summaries" as «сводки»; the section title and its description on the same screen must use one term.
-- `Settings.Search.PrivateSession.Setting.v124` — `ru/firefox-ios.xliff` — "Private Sessions" rendered as «приватных окнах» (private windows), inconsistent with «приватных сеансах» used in the related description strings.
-    - Current: `Показывать в приватных окнах`
-    - Source: `Show in Private Sessions`
-    - Suggest: `Показывать в приватных сеансах`
-    - The source says "Private Sessions"; the adjacent descriptions (Settings.Search.PrivateSession.Description.v125, Settings.Search.Suggest.PrivateSession.Description.v125) use «приватных сеансах» on the same screen.
-- `VPN.Settings.LocationTitle.v160` — `ru/firefox-ios.xliff` — "Location" is translated as "Расположение", while the same screen and the other VPN strings use "местоположение".
-    - Current: `Расположение`
-    - Source: `Location`
-    - Suggest: `Местоположение`
-    - This string is the title of the location picker. On that same screen the strings say "Поиск местоположений…" and "находит самое быстрое местоположение", and onboarding also uses "местоположение VPN". The term should be the same throughout.
-- `Summarizer.Error.RateLimited.Message.v142` — `ru/firefox-ios.xliff` — "Can't handle this one at the moment" rendered in the first person "Не могу справиться с этим сейчас", making the app speak as "I".
-    - Current: `Не могу справиться с этим сейчас.`
-    - Source: `Can’t handle this one at the moment. Try again later!`
-    - Suggest: `Сейчас не удаётся обработать эту страницу.`
-    - The English is impersonal; the Russian first-person form deviates from the locale's impersonal/formal register used in the other error messages in this file.
-- `Summarizer.Loading.Label.v142` — `ru/firefox-ios.xliff` — "Summarizing…" translated in the first person singular "Резюмирую…", making the app speak as "I".
-    - Current: `Резюмирую…`
-    - Source: `Summarizing…`
-    - Suggest: `Резюмирование…`
-    - The source is a neutral progress label; the Russian first-person form is inconsistent with the formal, impersonal register used elsewhere.
-- `Keyboard.Shortcuts.ClearRecentHistory` — `ru/firefox-ios.xliff` — Shortcut action rendered as a noun phrase instead of an imperative verb, inconsistent with the other shortcut labels in the same overlay.
-    - Current: `Удаление недавней истории`
-    - Source: `Clear Recent History`
-    - Suggest: `Очистить недавнюю историю`
-    - "Clear Recent History" is an action label; all sibling shortcuts (Добавить закладку, Показать историю, Перезагрузить…) use the imperative form.
-- `Send Report` — `ru/firefox-ios.xliff` — "Report" (crash report) rendered as "сообщение" without qualification.
-    - Current: `Отправить сообщение`
-    - Source: `Send Report`
-    - Suggest: `Отправить отчёт`
-    - The button accompanies the crash-report dialog; "сообщение" means "message" and loses the report sense.
-- `TabTrayButtons.Accessibility.ShowTabs.v106` — `ru/firefox-ios.xliff` — "Show Tabs" translated with imperfective "Отображать" instead of the action label "Показать вкладки".
-    - Current: `Отображать вкладки`
-    - Source: `Show Tabs`
-    - Suggest: `Показать вкладки`
-    - This is the accessibility label for a button action; other Show* labels in the same file use "Показать" (e.g. "Показать все вкладки"), making this inconsistent.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -577,9 +547,14 @@ _Nothing dismissed._
 
 _One line each in `locales/ru/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (6)
 
-_Nothing closed by the fixer._
+- `MainMenu.PanelLinkSection.History.Title.v131` — `ru/firefox-ios.xliff` — auto-suggest (2026-12-23, string b144c8cc): unreliable finding: The two labels don't match, but «История» is also commonly used for History in Firefox for iOS in Russian, so it isn't clear which label should change.
+- `Onboarding.Modern.BrandRefresh.Customization.Toolbar.Description.v148` — `ru/firefox-ios.xliff` — auto-suggest (2026-12-23, string 6bbb66ea): unreliable finding: «ваш топ сайтов» is colloquial but understandable, and the suggested wording is not clearly better.
+- `Settings.AIControls.AIPoweredFeaturesSection.PageSummariesSection.Title.v151` — `ru/firefox-ios.xliff` — auto-suggest (2026-12-23, string ad4b8697): unreliable finding: The summarizer strings use the «резюме/резюмирование» terminology, so it is unclear which of the two terms is the intended one.
+- `Settings.SearchZero.TrendingSearches.Toggle.v146` — `ru/firefox-ios.xliff` — auto-suggest (2026-12-23, string e864f702): unreliable finding: «популярные поисковые запросы» is accurate; shortening it is a stylistic preference.
+- `Summarizer.Error.RateLimited.Message.v142` — `ru/firefox-ios.xliff` — auto-suggest (2026-12-23, string 7236d15f): unreliable finding: The casual English already implies the summarizer speaking for itself, so a first-person rendering is a plausible stylistic choice.
+- `Summarizer.Loading.Label.v142` — `ru/firefox-ios.xliff` — auto-suggest (2026-12-23, string 516820dd): unreliable finding: The first-person progress label fits the summarizer's conversational style and is not clearly an error.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/ru/dismissed.txt` brings the finding back now._
 
@@ -593,8 +568,15 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (3)
+### Fixed to date (10)
 
+- `QuickAnswers.Errors.OpenSettings.v158` — `ru/firefox-ios.xliff` — fixed 2026-12-28
+- `QuickAnswers.Errors.PermissionAlertTitle.v158` — `ru/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.Search.PrivateSession.Setting.v124` — `ru/firefox-ios.xliff` — fixed 2026-12-28
+- `VPN.Settings.LocationTitle.v160` — `ru/firefox-ios.xliff` — fixed 2026-12-28
+- `Keyboard.Shortcuts.ClearRecentHistory` — `ru/firefox-ios.xliff` — fixed 2026-12-28
+- `Send Report` — `ru/firefox-ios.xliff` — fixed 2026-12-28
+- `TabTrayButtons.Accessibility.ShowTabs.v106` — `ru/firefox-ios.xliff` — fixed 2026-12-28
 - `Could not add page to Reading List. Maybe it’s already there?` — `ru/firefox-ios.xliff` — fixed 2026-12-02
 - `TopSites.RemovePage.Button` — `ru/firefox-ios.xliff` — fixed 2026-12-02
 - `Open & Fill` — `ru/firefox-ios.xliff` — fixed 2026-09-21

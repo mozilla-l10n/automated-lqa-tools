@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,013 |
 
@@ -93,14 +93,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (42)
+## 3. Open findings (41)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 27 |
-| 3 | Degraded language (grammar, spelling, terminology) | 15 |
+| 3 | Degraded language (grammar, spelling, terminology) | 14 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -320,11 +320,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `Settings.AIControls.BlockAIEnhancementsTitle.v151` — `pl/firefox-ios.xliff` — "AI" is abbreviated as "SI", which is inconsistent with the other strings on the same screen that use "sztuczna inteligencja".
-    - Current: `Blokuj ulepszenia SI`
-    - Source: `Block AI Enhancements`
-    - Suggest: `Blokuj ulepszenia sztucznej inteligencji`
-    - Within the same AI Controls screen, AI is rendered both as "sztuczna inteligencja" (section title, header card) and "SI"; the Polish standard abbreviation is "AI"/"sztuczna inteligencja", not "SI".
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -343,9 +339,9 @@ _Nothing in this category._
 
 _One line each in `locales/pl/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `Settings.AIControls.BlockAIEnhancementsTitle.v151` — `pl/firefox-ios.xliff` — auto-suggest (2026-12-23, string 747b4f01): unreliable finding: "SI" is the established Polish abbreviation of "sztuczna inteligencja", and using it in a short toggle title while headings spell it out is a plausible style choice; the claimed inconsistency with the other strings on the screen can't be verified from this string.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/pl/dismissed.txt` brings the finding back now._
 

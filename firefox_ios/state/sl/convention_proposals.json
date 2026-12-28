@@ -1,9 +1,9 @@
 {
- "input": "730e59362780e9ec5f83cb2cda266b25a522ac7b04288faf1eb79622f03f3c1b",
- "date": "2026-12-22",
+ "input": "97c048e5daed6dc0ae1757f7795515a433eeea735fac7ec113094a1248047141",
+ "date": "2026-12-28",
  "proposals": [
   {
-   "rule": "Bulleted list items (alineje) follow Slovenian rules, not English ones. An item may start with a lowercase letter even when the en-US item is capitalized, so don't ask for a capital letter on that basis. Per the reviewer's stated rule, a list is correct if its items start lowercase, or if every item ends with final punctuation. Also keep capitalization consistent across the items of one list: don't suggest capitalizing just one item when its siblings are lowercase. These remain defects: a list where items start with a capital letter but don't end with final punctuation, and a list that mixes lowercase and capitalized items. Examples: the recovery-key storage ideas \"zaupanja vredna shramba v oblaku\" and \"upravitelj gesel\" are both correctly lowercase; a lowercase item in preference_doh_increased_protection_info_2 was accepted by the reviewer.",
+   "rule": "Items in a bulleted list (and list fragments that stand in for bullets) may start with a lowercase letter. Slovenian orthography handles bullet lists differently from English: either every item starts lowercase, or every item ends with a final punctuation mark. Do not flag a lowercase first letter in a list item, and do not ask for one item to be capitalised when its sibling items are lowercase. Examples: the list items \"upravitelj gesel\" and \"zaupanja vredna shramba v oblaku\" are correct as written. The lowercase start of the item in preference_doh_increased_protection_info_2 is also correct. Still flag it as a defect when items in the same list are inconsistent, with some capitalised and some lowercase.",
    "support": [
     {
      "project": "android",

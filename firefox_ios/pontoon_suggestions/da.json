@@ -118,8 +118,8 @@
    "source": "To save and automatically fill passwords, enable Face ID, Touch ID, or a device passcode.",
    "original": "For at gemme og autofylde adgangskoder skal du aktivere Face ID, Touch ID eller en adgangskode til din enhed.",
    "text": "For at gemme og autoudfylde adgangskoder skal du aktivere Face ID, Touch ID eller en adgangskode til din enhed.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "\"autofylde\" doesn't match how autofill is translated elsewhere for this feature. The payment-methods version of this message uses \"autoudfylde\", and the credential provider strings use \"autoudfyldning\".",
    "pontoon_pk": 12705544,
@@ -127,7 +127,10 @@
     "id": 34255,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/da/firefox-for-ios/firefox-ios.xliff/?string=292067",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -152,8 +155,8 @@
    "source": "Tools submenu",
    "original": "Undermenu for værktøj",
    "text": "Undermenu for funktioner",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "The Tools submenu is shown as \"Funktioner\" in its title and its other accessibility label, so this label now says \"funktioner\" too. That way VoiceOver reads the same name that is shown on screen.",
    "pontoon_pk": 12705545,
@@ -161,7 +164,10 @@
     "id": 34256,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/da/firefox-for-ios/firefox-ios.xliff/?string=311678",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",

@@ -17,3 +17,4 @@
 # sentence in conventions.md so the reviewer never raises it.
 TopSites.RemovePage.Button @ Shared/en-US.lproj/Localizable.strings — pontoon-rejected (2026-11-25): rejected in Pontoon without comment; reason unclear
 Onboarding.Modern.Welcome.Description.v145 @ Shared/Supporting Files/en-US.lproj/Onboarding.strings — auto-suggest (2026-12-23, string 7f8e0162): unreliable finding: The impersonal wording is accurate and not formal, so it doesn't break the informal convention; restoring "you" would be a stylistic full rewrite.
+Menu.AddToShortcuts.v99 @ Shared/en-US.lproj/Localizable.strings — pontoon-rejected (2026-12-24): rejected in Pontoon without comment; likely reason (inferred): Likely inference: the finding shows only that the two strings disagree, not which term is right, so the reviewer probably wanted to keep "accesos directos" here and fix the toast's "atajos" instead.

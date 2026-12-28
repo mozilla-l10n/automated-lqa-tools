@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 7 of 2,023 |
+| **Strings reviewed this run** | 0 of 2,023 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,18 +22,9 @@ Also for sl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (2)
+### ✅ Fixed since the last run (0)
 
-- `ExternalLink.ExternalSmsLinkConfirmation.v136` — `sl/firefox-ios.xliff` — Translation drops "open sms", saying only "open an external messaging application".
-    - Current: `Želite odpreti zunanjo aplikacijo za sporočila?`
-    - Source: `Open sms in an external application?`
-    - Suggest: `Želite odpreti sporočilo SMS v zunanji aplikaciji?`
-    - Source is "Open sms in an external application?"; the object of opening (the SMS) is lost.
-- `MainMenu.HeaderBanner.Subtitle.v142` — `sl/firefox-ios.xliff` — "Kadarkoli" should be written as two words ("kadar koli") and the plural "seconds" is rendered as singular.
-    - Current: `Vzame vam sekundo. Kadarkoli lahko spremenite.`
-    - Source: `Takes seconds. Change anytime.`
-    - Suggest: `Vzame le nekaj sekund. Kadar koli lahko spremenite.`
-    - en-US says "Takes seconds" (plural, a few seconds); the Slovenian says "takes you a second". Also, Slovenian orthography requires "kadar koli" as two words.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -106,7 +97,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `firefox_ios/locales/sl/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- Bulleted list items (alineje) follow Slovenian rules, not English ones. An item may start with a lowercase letter even when the en-US item is capitalized, so don't ask for a capital letter on that basis. Per the reviewer's stated rule, a list is correct if its items start lowercase, or if every item ends with final punctuation. Also keep capitalization consistent across the items of one list: don't suggest capitalizing just one item when its siblings are lowercase. These remain defects: a list where items start with a capital letter but don't end with final punctuation, and a list that mixes lowercase and capitalized items. Examples: the recovery-key storage ideas "zaupanja vredna shramba v oblaku" and "upravitelj gesel" are both correctly lowercase; a lowercase item in preference_doh_increased_protection_info_2 was accepted by the reviewer.
+- Items in a bulleted list (and list fragments that stand in for bullets) may start with a lowercase letter. Slovenian orthography handles bullet lists differently from English: either every item starts lowercase, or every item ends with a final punctuation mark. Do not flag a lowercase first letter in a list item, and do not ask for one item to be capitalised when its sibling items are lowercase. Examples: the list items "upravitelj gesel" and "zaupanja vredna shramba v oblaku" are correct as written. The lowercase start of the item in preference_doh_increased_protection_info_2 is also correct. Still flag it as a defect when items in the same list are inconsistent, with some capitalised and some lowercase.
     _Behind it: 3 dismissals, 3 of them rejected in Pontoon._
 
     - `preference_doh_increased_protection_info_2` (android) — _rejected, reviewer's comment_: vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Glede na kontekst je v redu, da je mala začetnica. Slovenski pravopis ima malo drugačna pravila za alinejno naštevanje kot angleški. Bodisi morajo biti male začetnice, bodisi mora biti na koncu vsake alineje končno ločilo.</p>
@@ -115,13 +106,13 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ---
 
-## 3. Open findings (3)
+## 3. Open findings (2)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 2 |
+| 2 | Wrong content (says something other than the English) | 1 |
 | 3 | Degraded language (grammar, spelling, terminology) | 1 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -131,11 +122,6 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `NativeErrorPage.Security.BadCert.Description.v162` — `sl/firefox-ios.xliff` — "emails" is rendered as "druge vnesene podatke" (other entered data), so e-mails are dropped from the list of things at risk.
-    - Current: `podatke o bančni kartici, gesla ali druge vnesene podatke`
-    - Source: `Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.`
-    - Suggest: `podatke o bančni kartici, gesla ali e-poštna sporočila`
-    - The en-US lists credit card info, passwords or emails. The Slovenian swaps emails for a vague 'other entered data', which changes the content of the warning.
 - `Offline Website Data` — `sl/firefox-ios.xliff` — "Offline Website Data" translated as "Podatke pri delu brez povezave", dropping "Website".
     - Current: `Podatke pri delu brez povezave`
     - Source: `Offline Website Data`
@@ -162,10 +148,11 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (7)
+### Dismissed by hand (8)
 
 - `ExternalLink.ExternalMailLinkConfirmation.v136` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-12-22): rejected in Pontoon without comment; likely reason (inferred): The suggestion repeats "e-pošto" twice in one short question, so the reviewer likely found it clumsy and judged the original's looser wording acceptable.
 - `FxA.FirefoxAccount` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-11-03): rejected in Pontoon without comment; likely reason (inferred): The original capitalizes "Račun", so it likely treats "Firefox Račun" as a fixed product name, and the reviewer probably kept that brand form instead of reordering it into an ordinary noun phrase.
+- `NativeErrorPage.Security.BadCert.Description.v162` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-12-27): rejected in Pontoon: vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Zagotovo ne "e-poštna sporočila", ampak v tem kontekstu "e-poštne naslove". Ker se po mojem mnenju e-poštni naslovi splošno ne dojemajo kot posebej občutljiv podatek, predlagam, da se pusti "druge vnesene podatke".</p>
 - `Onboarding.IntroDescriptionPart1.v114` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; likely reason (inferred): Inference: the original was probably already acceptable. "For good" in the English source is a deliberate double meaning, and its usual idiomatic sense is "permanently", so "Za vedno" is a valid reading and the finding was wrong to treat it as a mistranslation.
 - `Scan QR Code` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-12-22): rejected in Pontoon without comment; reason unclear
 - `SendTo.NoDevicesFound.Message` — `sl/firefox-ios.xliff` — pontoon-rejected (2026-11-15): rejected in Pontoon without comment; reason unclear

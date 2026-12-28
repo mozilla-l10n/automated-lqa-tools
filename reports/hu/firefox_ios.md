@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,145 |
+| **Strings reviewed this run** | 3 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,18 @@ Also for hu: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `Open articles in Reader View by tapping the book icon when it appears in the title bar.` — `hu/firefox-ios.xliff` — "tapping" translated as "kattintva" (clicking) on a touch device.
+    - Current: `a könyv ikonra kattintva`
+    - Source: `Open articles in Reader View by tapping the book icon when it appears in the title bar.`
+    - Suggest: `a könyv ikonra koppintva`
+    - On iOS "tap" is "koppintás" in Hungarian; "kattintás" means mouse click.
+- `Save pages to your Reading List by tapping the book plus icon in the Reader View controls.` — `hu/firefox-ios.xliff` — "tapping" rendered as "kattintva" (clicking) instead of the touch term, and a spurious comma splits the sentence.
+    - Current: `Mentse az oldalakat az olvasási listájára, a könyv plusz ikonra kattintva az olvasó nézet vezérlőelemei közt.`
+    - Source: `Save pages to your Reading List by tapping the book plus icon in the Reader View controls.`
+    - Suggest: `Mentse az oldalakat az olvasási listájára a könyv plusz ikonra koppintva az olvasó nézet vezérlőelemei közt.`
+    - On iOS "tap" is "koppintás", not "kattintás"; the inserted comma is also incorrect.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -79,7 +88,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (84)
+## 3. Open findings (81)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -95,7 +104,7 @@ _Also listed under their own category below._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 38 |
-| 3 | Degraded language (grammar, spelling, terminology) | 46 |
+| 3 | Degraded language (grammar, spelling, terminology) | 43 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -515,21 +524,6 @@ _Nothing in this category._
     - Source: `min: %d`
     - Suggest: `%d p`
     - Comment: "Minutes should be abbreviated due to space constraints."
-- `Open articles in Reader View by tapping the book icon when it appears in the title bar.` — `hu/firefox-ios.xliff` — "tapping" translated as "kattintva" (clicking) on a touch device.
-    - Current: `a könyv ikonra kattintva`
-    - Source: `Open articles in Reader View by tapping the book icon when it appears in the title bar.`
-    - Suggest: `a könyv ikonra koppintva`
-    - On iOS "tap" is "koppintás" in Hungarian; "kattintás" means mouse click.
-- `Save pages to your Reading List by tapping the book plus icon in the Reader View controls.` — `hu/firefox-ios.xliff` — "tapping" rendered as "kattintva" (clicking) instead of the touch term, and a spurious comma splits the sentence.
-    - Current: `Mentse az oldalakat az olvasási listájára, a könyv plusz ikonra kattintva az olvasó nézet vezérlőelemei közt.`
-    - Source: `Save pages to your Reading List by tapping the book plus icon in the Reader View controls.`
-    - Suggest: `Mentse az oldalakat az olvasási listájára a könyv plusz ikonra koppintva az olvasó nézet vezérlőelemei közt.`
-    - On iOS "tap" is "koppintás", not "kattintás"; the inserted comma is also incorrect.
-- `Settings.TrackingProtectionOption.BasicBlockList.Status` — `hu/firefox-ios.xliff` — "Standard" is rendered as "Szokásos" here but as "Normál" in the sibling option string on the same screen.
-    - Current: `Szokásos`
-    - Source: `Standard`
-    - Suggest: `Normál`
-    - Settings.TrackingProtectionOption.BasicBlockList translates "Standard (default)" as "Normál (alapértelmezett)"; the status label for the same option must use the same term.
 
 ### E. Typography, punctuation & spacing
 
@@ -539,9 +533,10 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (1)
+### Dismissed by hand (2)
 
 - `DefaultBrowserCard.Button.v2` — `hu/firefox-ios.xliff` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
+- `Settings.TrackingProtectionOption.BasicBlockList.Status` — `hu/firefox-ios.xliff` — pontoon-rejected (2026-12-23): rejected in Pontoon: DNfnigf7oVvQ9Lxoi8ZOKJWZClM: <p>Changed that one instead (to match the string in desktop Firefox)</p>
 
 _One line each in `locales/hu/dismissed.txt`. Delete the line and the finding returns._
 
@@ -562,7 +557,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (2)
+### Fixed to date (4)
 
+- `Open articles in Reader View by tapping the book icon when it appears in the title bar.` — `hu/firefox-ios.xliff` — fixed 2026-12-28
+- `Save pages to your Reading List by tapping the book plus icon in the Reader View controls.` — `hu/firefox-ios.xliff` — fixed 2026-12-28
 - `TermsOfUse.Link.HereText.v147` — `hu/firefox-ios.xliff` — fixed 2026-12-02
 - `Settings.SendUsage.Link` — `hu/firefox-ios.xliff` — fixed 2026-12-02

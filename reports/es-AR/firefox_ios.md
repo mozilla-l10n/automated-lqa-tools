@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,145 |
+| **Strings reviewed this run** | 17 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,93 @@ Also for es-AR: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (17)
 
-_Nothing was fixed._
+- `Menu.EnhancedTrackingProtection.Certificates.SubjectName.v131` — `es-AR/firefox-ios.xliff` — "Subject Name" in a certificate context is translated as "Nombre del asunto" (email subject) instead of "Nombre del sujeto", inconsistent with "Nombres alternativos del sujeto" on the same screen.
+    - Current: `Nombre del asunto`
+    - Source: `Subject Name`
+    - Suggest: `Nombre del sujeto`
+    - The developer comment says this is the certificate subject name; the same screen already uses "sujeto" for Subject Alt Names, so "asunto" is wrong and inconsistent.
+- `NativeErrorPage.GenericError.Description.v158` — `es-AR/firefox-ios.xliff` — Uses "usted" forms (Verifique, su, intente) while the rest of the es-AR localization uses voseo/tuteo.
+    - Current: `Verifique la configuración de su conexión e intente nuevamente.`
+    - Source: `The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.  Check your connection settings and try again.`
+    - Suggest: `Verificá la configuración de tu conexión e intentá nuevamente.`
+    - es-AR established form of address is voseo (e.g., "Mantenete", "Conseguí", "Obtené", "tu informe"); this string switches to the formal "usted" register.
+- `QuickAnswers.Errors.DailyLimitMessage.v158` — `es-AR/firefox-ios.xliff` — Feature name capitalized inconsistently as "Respuestas Rápidas" versus "Respuestas rápidas" elsewhere.
+    - Current: `Respuestas Rápidas`
+    - Source: `Try Quick Answers again tomorrow.`
+    - Suggest: `Respuestas rápidas`
+    - Other strings in the same feature (QuickAnswers.Settings.Title, AccessibilityLabels.OpenQuickAnswers) use "Respuestas rápidas"; Spanish does not use title case.
+- `Settings.SearchZero.TrendingSearches.Toggle.v146` — `es-AR/firefox-ios.xliff` — "Trending Searches" is rendered inconsistently with the section title on the same feature ("Tendencia" vs "más populares").
+    - Current: `Mostrar búsquedas más populares`
+    - Source: `Show Trending Searches`
+    - Suggest: `Mostrar búsquedas en tendencia`
+    - SearchZero.TrendingSearches.SectionTitle.v146 translates "Trending" as "Tendencia"; this toggle for the same feature uses "más populares" ("most popular"), an inconsistent term for the same source concept within the same file/feature.
+- `Settings.Appearance.Zoom.SpecificSiteZoom.Footer.v140` — `es-AR/firefox-ios.xliff` — Uses "usted" verb forms (visite, ajuste) instead of the voseo register used consistently elsewhere in this file.
+    - Current: `visite un sitio y ajuste el zoom de la página desde el menú`
+    - Source: `To add to this list, visit a site and adjust the page zoom from the menu`
+    - Suggest: `visitá un sitio y ajustá el zoom de la página desde el menú`
+    - The es-AR locale addresses the user with voseo (e.g. "Mirá", "Desbloqueá", "probá", "tenés" in the same batch); this string switches to the formal usted imperative.
+- `TabLocation.LockButton.AccessibilityLabel.v122` — `es-AR/firefox-ios.xliff` — "Tracking Protection" is rendered "Protección de rastreo" while the same screen uses "protección contra rastreo".
+    - Current: `Protección de rastreo`
+    - Source: `Tracking Protection`
+    - Suggest: `Protección contra rastreo`
+    - The other TabLocation strings translate "Tracking Protection" as "protección contra rastreo"; "Protección de rastreo" is inconsistent and reads as protection of tracking rather than against it.
+- `WebCompatReporter.SubOption.ItemsOverlapped.v154` — `es-AR/firefox-ios.xliff` — "Items" is translated as "ítems" here but as "elementos" in the sibling options on the same screen.
+    - Current: `Los ítems están superpuestos`
+    - Source: `Items are overlapped`
+    - Suggest: `Los elementos están superpuestos`
+    - ItemsMisaligned, ItemsNotVisible and MissingItems on the same form all use "elementos"; this one is inconsistent.
+- `Saved Logins` — `es-AR/firefox-ios.xliff` — "Saved Logins" rendered as "Ingresos guardados" instead of the established term "Inicios de sesión guardados".
+    - Current: `Ingresos guardados`
+    - Source: `Saved Logins`
+    - Suggest: `Inicios de sesión guardados`
+    - The same source term "Logins" is translated as "inicios de sesión" elsewhere in this batch (AuthenticationManager); "Ingresos" means income/entries and is wrong terminology for logins.
+- `BreachAlerts.Description` — `es-AR/firefox-ios.xliff` — Uses "usted" forms (cambió su contraseña, inicie sesión, cambie) instead of the voseo/tuteo register used elsewhere in this locale.
+    - Current: `Las contraseñas se filtraron o se robaron desde la última vez que cambió su contraseña. Para proteger esta cuenta, inicie sesión en el sitio y cambie su contraseña.`
+    - Source: `Passwords were leaked or stolen since you last changed your password. To protect this account, log in to the site and change your password.`
+    - Suggest: `Las contraseñas se filtraron o se robaron desde la última vez que cambiaste tu contraseña. Para proteger esta cuenta, iniciá sesión en el sitio y cambiá tu contraseña.`
+    - es-AR strings in this batch address the user informally (e.g. "Por favor intentá de nuevo más tarde"); this string switches to formal address.
+- `Enter your password to connect` — `es-AR/firefox-ios.xliff` — Uses formal "usted" address instead of the voseo/tuteo form used elsewhere in this file.
+    - Current: `Ingrese su contraseña para conectar`
+    - Source: `Enter your password to connect`
+    - Suggest: `Ingresá tu contraseña para conectar`
+    - Other strings in the same file address the user informally ("Seguí adelante si aceptás", "tu privacidad", "tu información"), so the formal imperative is a register inconsistency for es-AR.
+- `Open Tabs` — `es-AR/firefox-ios.xliff` — "Open Tabs" (a noun phrase naming a sync data type) is translated as the imperative "Abrir pestañas".
+    - Current: `Abrir pestañas`
+    - Source: `Open Tabs`
+    - Suggest: `Pestañas abiertas`
+    - Developer comment says it is a toggle for the tabs syncing setting, so "Open Tabs" is a noun phrase, not a command.
+- `SendTo.NoDevicesFound.Message` — `es-AR/firefox-ios.xliff` — Uses the formal "usted" form where the locale's established address form is voseo/tuteo ("No tenés..."), inconsistent with neighbouring strings.
+    - Current: `No tiene otros dispositivos conectados a esta cuenta de Firefox disponible para sincronizar.`
+    - Source: `You don’t have any other devices connected to this Firefox Account available to sync.`
+    - Suggest: `No tenés otros dispositivos conectados a esta cuenta de Firefox disponibles para sincronizar.`
+    - Other strings in the same file use voseo ("Llená todos los campos", "Tocá para comenzar", "estás tratando de compartir"); this one switches to formal usted. Also "disponible" should agree with "dispositivos" (disponibles).
+- `SendTo.NotSignedIn.Message` — `es-AR/firefox-ios.xliff` — Formal "usted" imperatives instead of the locale's voseo forms used elsewhere in the same file.
+    - Current: `Por favor abra Firefox, vaya a Configuración e inicie la sesión para continuar.`
+    - Source: `Please open Firefox, go to Settings and sign in to continue.`
+    - Suggest: `Abrí Firefox, andá a Configuración e iniciá sesión para continuar.`
+    - Register inconsistency: nearby strings use voseo ("Llená", "Tocá", "Reemplazá", "estás").
+- `SendTo.NotSignedIn.Title` — `es-AR/firefox-ios.xliff` — Formal "usted" form ("No inició la sesión en su cuenta") instead of the voseo register used elsewhere in the file.
+    - Current: `No inició la sesión en su cuenta de Firefox.`
+    - Source: `You are not signed in to your Firefox Account.`
+    - Suggest: `No iniciaste sesión en tu cuenta de Firefox.`
+    - Register inconsistency with neighbouring strings that use voseo/tuteo.
+- `Settings.Home.Option.Shortcuts` — `es-AR/firefox-ios.xliff` — "Shortcuts" is translated as "Accesos directos" here but as "Atajos" in the other homepage shortcuts settings strings.
+    - Current: `Accesos directos`
+    - Source: `Shortcuts`
+    - Suggest: `Atajos`
+    - Settings.Homepage.Shortcuts.ShortcutsPageTitle.v100, ShortcutsToggle.v100 and SponsoredShortcutsToggle.v100 all use "Atajos" for the same section on the same settings screen.
+- `Settings.TrackingProtection.ProtectionCellFooter` — `es-AR/firefox-ios.xliff` — Uses the peninsular/formal "su" instead of the es-AR voseo/second-person form used consistently elsewhere in this batch.
+    - Current: `ayuda a evitar que los anunciantes sigan su navegación`
+    - Source: `Reduces targeted ads and helps stop advertisers from tracking your browsing.`
+    - Suggest: `ayuda a evitar que los anunciantes sigan tu navegación`
+    - Sibling strings in the same screen use voseo address forms ("tocá", "desactivá", "no viste"); "su navegación" is the formal/European register and is inconsistent.
+- `Settings.WebsiteData.ConfirmPrompt` — `es-AR/firefox-ios.xliff` — Formal "sus" instead of the es-AR informal address used elsewhere, and "sitios" drops "website data" wording.
+    - Current: `eliminará los datos de todos sus sitios`
+    - Source: `This action will clear all of your website data. It cannot be undone.`
+    - Suggest: `eliminará los datos de todos tus sitios web`
+    - The locale addresses the user informally (voseo/tuteo) elsewhere in the same file; "sus" is the formal register.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -81,14 +165,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (100)
+## 3. Open findings (74)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 42 |
-| 3 | Degraded language (grammar, spelling, terminology) | 58 |
+| 2 | Wrong content (says something other than the English) | 41 |
+| 3 | Degraded language (grammar, spelling, terminology) | 33 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -237,11 +321,6 @@ _Nothing in this category._
     - Source: `Social networks place trackers on other websites to build a more complete and targeted profile of you. Blocking these trackers reduces how much social media companies can see what do you online.`
     - Suggest: `reduce lo que las empresas de redes sociales pueden ver de lo que hace en línea`
     - en-US: "reduces how much social media companies can see what do you online" — it is about how much they can see, not how many companies there are.
-- `Open Tabs` — `es-AR/firefox-ios.xliff` — "Open Tabs" (a noun phrase naming a sync data type) is translated as the imperative "Abrir pestañas".
-    - Current: `Abrir pestañas`
-    - Source: `Open Tabs`
-    - Suggest: `Pestañas abiertas`
-    - Developer comment says it is a toggle for the tabs syncing setting, so "Open Tabs" is a noun phrase, not a command.
 - `Search.SuggestSectionTitle.v102` — `es-AR/firefox-ios.xliff` — "Firefox Suggest" (a feature/brand name) is rendered as "Sugerencia de Firefox" ("Firefox suggestion").
     - Current: `Sugerencia de Firefox`
     - Source: `Firefox Suggest`
@@ -458,46 +537,6 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `ContextualHints.Toolbar.GoogleLens.Description.v154` — `es-AR/firefox-ios.xliff` — Voseo register broken: "lo que ves" uses tuteo while the rest of the sentence uses voseo.
-    - Current: `buscar lo que ves`
-    - Source: `Use your camera or choose a photo to search what you see.`
-    - Suggest: `buscar lo que ves (→ "lo que ves" should be "lo que ves" in voseo: "lo que ves" → "lo que ves")`
-    - es-AR uses voseo ('Usá', 'elegí' in the same string); the second person present of 'ver' in voseo is 'vos ves', so this is consistent — see rationale note.
-- `Menu.EnhancedTrackingProtection.Certificates.SubjectName.v131` — `es-AR/firefox-ios.xliff` — "Subject Name" in a certificate context is translated as "Nombre del asunto" (email subject) instead of "Nombre del sujeto", inconsistent with "Nombres alternativos del sujeto" on the same screen.
-    - Current: `Nombre del asunto`
-    - Source: `Subject Name`
-    - Suggest: `Nombre del sujeto`
-    - The developer comment says this is the certificate subject name; the same screen already uses "sujeto" for Subject Alt Names, so "asunto" is wrong and inconsistent.
-- `Menu.EnhancedTrackingProtection.Switch.Title.v128` — `es-AR/firefox-ios.xliff` — "Enhanced Tracking Protection" is rendered with a non-standard term instead of the established "Protección contra el rastreo mejorada".
-    - Current: `Protección de rastreo aumentada`
-    - Source: `Enhanced Tracking Protection`
-    - Suggest: `Protección contra el rastreo mejorada`
-    - "de rastreo" reads as protection made of tracking rather than against tracking, and "aumentada" is not the established rendering of "Enhanced" for this Firefox feature name.
-- `FirefoxHome.PrivacyNotice.PrivacyNoticeLink.v148` — `es-AR/firefox-ios.xliff` — "Privacy Notice" is rendered as "Nota de privacidad" instead of the established "Aviso de privacidad".
-    - Current: `Nota de privacidad`
-    - Source: `Privacy Notice`
-    - Suggest: `Aviso de privacidad`
-    - Mozilla's legal document is the "Aviso de privacidad" in Spanish; "Nota" is not the official name of the document being linked.
-- `FirefoxHomepage.Shortcuts.Pinned.AccessibilityLabel.v139` — `es-AR/firefox-ios.xliff` — "Pinned" is translated as "Pegado" (glued) instead of the standard "Fijado".
-    - Current: `Pegado: %@`
-    - Source: `Pinned: %@`
-    - Suggest: `Fijado: %@`
-    - In Firefox UI "pinned" tiles/tabs are "fijados"; "Pegado" means glued/pasted and is the term used for "paste".
-- `NativeErrorPage.BadCertDomain.AdvancedButton.v149` — `es-AR/firefox-ios.xliff` — "Advanced" on the certificate error button is rendered with a feminine plural adjective with no noun.
-    - Current: `Avanzadas`
-    - Source: `Advanced`
-    - Suggest: `Avanzado`
-    - The button reveals advanced information ("información avanzada"/"detalles avanzados"); "Avanzadas" agrees with nothing and is the wording used for settings panes.
-- `NativeErrorPage.BadCertDomain.HideAdvancedButton.v149` — `es-AR/firefox-ios.xliff` — "Hide advanced" rendered with a feminine plural adjective with no noun.
-    - Current: `Ocultar avanzadas`
-    - Source: `Hide advanced`
-    - Suggest: `Ocultar detalles avanzados`
-    - The button hides the advanced information section; "avanzadas" has no referent in Spanish here.
-- `NativeErrorPage.GenericError.Description.v158` — `es-AR/firefox-ios.xliff` — Uses "usted" forms (Verifique, su, intente) while the rest of the es-AR localization uses voseo/tuteo.
-    - Current: `Verifique la configuración de su conexión e intente nuevamente.`
-    - Source: `The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.  Check your connection settings and try again.`
-    - Suggest: `Verificá la configuración de tu conexión e intentá nuevamente.`
-    - es-AR established form of address is voseo (e.g., "Mantenete", "Conseguí", "Obtené", "tu informe"); this string switches to the formal "usted" register.
 - `NativeErrorPage.Security.BadCert.DeviceClock.v162` — `es-AR/firefox-ios.xliff` — The command "cámbialo" uses the tú form instead of the voseo form "cambialo".
     - Current: `cámbialo`
     - Source: `Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.`
@@ -508,101 +547,16 @@ _Nothing in this category._
     - Source: `Your device’s clock is set to %1$@ %2$@. If this is right, the issue is likely with the site. If it’s wrong, change it in your device’s settings.`
     - Suggest: `El reloj de tu dispositivo`
     - es-AR speaks to the user informally (vos/tu), and the same sentence later says "tu dispositivo".
-- `PrivacyDashboard.Fingerprinters.v155` — `es-AR/firefox-ios.xliff` — "Fingerprinters" translated as "Detectores de huellas digitales" instead of the Firefox term "Detectores de huellas (digitales)" used for the tracker category.
-    - Current: `Detectores de huellas digitales`
-    - Source: `Fingerprinters`
-    - Suggest: `Detectores de huellas digitales (fingerprinters)`
-    - The category name refers to scripts that create a device fingerprint; the standard Firefox es term is "Huellas digitales"/"Detectores de huellas digitales" — flagged only for consistency.
-- `QuickAnswers.Errors.DailyLimitMessage.v158` — `es-AR/firefox-ios.xliff` — Feature name capitalized inconsistently as "Respuestas Rápidas" versus "Respuestas rápidas" elsewhere.
-    - Current: `Respuestas Rápidas`
-    - Source: `Try Quick Answers again tomorrow.`
-    - Suggest: `Respuestas rápidas`
-    - Other strings in the same feature (QuickAnswers.Settings.Title, AccessibilityLabels.OpenQuickAnswers) use "Respuestas rápidas"; Spanish does not use title case.
-- `Settings.SearchZero.TrendingSearches.Toggle.v146` — `es-AR/firefox-ios.xliff` — "Trending Searches" is rendered inconsistently with the section title on the same feature ("Tendencia" vs "más populares").
-    - Current: `Mostrar búsquedas más populares`
-    - Source: `Show Trending Searches`
-    - Suggest: `Mostrar búsquedas en tendencia`
-    - SearchZero.TrendingSearches.SectionTitle.v146 translates "Trending" as "Tendencia"; this toggle for the same feature uses "más populares" ("most popular"), an inconsistent term for the same source concept within the same file/feature.
-- `Settings.Appearance.Zoom.SpecificSiteZoom.Footer.v140` — `es-AR/firefox-ios.xliff` — Uses "usted" verb forms (visite, ajuste) instead of the voseo register used consistently elsewhere in this file.
-    - Current: `visite un sitio y ajuste el zoom de la página desde el menú`
-    - Source: `To add to this list, visit a site and adjust the page zoom from the menu`
-    - Suggest: `visitá un sitio y ajustá el zoom de la página desde el menú`
-    - The es-AR locale addresses the user with voseo (e.g. "Mirá", "Desbloqueá", "probá", "tenés" in the same batch); this string switches to the formal usted imperative.
-- `TabLocation.LockButton.AccessibilityLabel.v122` — `es-AR/firefox-ios.xliff` — "Tracking Protection" is rendered "Protección de rastreo" while the same screen uses "protección contra rastreo".
-    - Current: `Protección de rastreo`
-    - Source: `Tracking Protection`
-    - Suggest: `Protección contra rastreo`
-    - The other TabLocation strings translate "Tracking Protection" as "protección contra rastreo"; "Protección de rastreo" is inconsistent and reads as protection of tracking rather than against it.
-- `WebCompatReporter.Preview.Data.TrackingProtectionSetting.v155` — `es-AR/firefox-ios.xliff` — "Enhanced Tracking Protection" is rendered with a non-standard term instead of the established Firefox feature name.
-    - Current: `protección de rastreo aumentada`
-    - Source: `Enhanced Tracking Protection setting for this site`
-    - Suggest: `Protección contra rastreo mejorada`
-    - Enhanced Tracking Protection is a feature name, consistently rendered in es-AR Firefox as "Protección contra rastreo mejorada"; "de rastreo aumentada" is both wrong terminology and misleading (protecting rastreo rather than against it).
-- `WebCompatReporter.SubOption.ItemsOverlapped.v154` — `es-AR/firefox-ios.xliff` — "Items" is translated as "ítems" here but as "elementos" in the sibling options on the same screen.
-    - Current: `Los ítems están superpuestos`
-    - Source: `Items are overlapped`
-    - Suggest: `Los elementos están superpuestos`
-    - ItemsMisaligned, ItemsNotVisible and MissingItems on the same form all use "elementos"; this one is inconsistent.
-- `Saved Logins` — `es-AR/firefox-ios.xliff` — "Saved Logins" rendered as "Ingresos guardados" instead of the established term "Inicios de sesión guardados".
-    - Current: `Ingresos guardados`
-    - Source: `Saved Logins`
-    - Suggest: `Inicios de sesión guardados`
-    - The same source term "Logins" is translated as "inicios de sesión" elsewhere in this batch (AuthenticationManager); "Ingresos" means income/entries and is wrong terminology for logins.
-- `BreachAlerts.Description` — `es-AR/firefox-ios.xliff` — Uses "usted" forms (cambió su contraseña, inicie sesión, cambie) instead of the voseo/tuteo register used elsewhere in this locale.
-    - Current: `Las contraseñas se filtraron o se robaron desde la última vez que cambió su contraseña. Para proteger esta cuenta, inicie sesión en el sitio y cambie su contraseña.`
-    - Source: `Passwords were leaked or stolen since you last changed your password. To protect this account, log in to the site and change your password.`
-    - Suggest: `Las contraseñas se filtraron o se robaron desde la última vez que cambiaste tu contraseña. Para proteger esta cuenta, iniciá sesión en el sitio y cambiá tu contraseña.`
-    - es-AR strings in this batch address the user informally (e.g. "Por favor intentá de nuevo más tarde"); this string switches to formal address.
 - `CoverSheet.v24.ETP.Description` — `es-AR/firefox-ios.xliff` — Register inconsistency: uses "lo sigan" / "Active" (usted) while es-AR convention elsewhere uses voseo/neutral forms, but more importantly "lo sigan" refers to the user in third person inconsistently with the rest of the batch.
     - Current: `ayuda a evitar que los anuncios lo sigan. Active Estricta`
     - Source: `Built-in Enhanced Tracking Protection helps stop ads from following you around. Turn on Strict to block even more trackers, ads, and popups.`
     - Suggest: `ayuda a evitar que los anuncios te sigan. Activá Estricta`
     - The rest of the es-AR strings address the user with the Argentine voseo/neutral register; this string switches to peninsular/usted imperative "Active".
-- `Enter your password to connect` — `es-AR/firefox-ios.xliff` — Uses formal "usted" address instead of the voseo/tuteo form used elsewhere in this file.
-    - Current: `Ingrese su contraseña para conectar`
-    - Source: `Enter your password to connect`
-    - Suggest: `Ingresá tu contraseña para conectar`
-    - Other strings in the same file address the user informally ("Seguí adelante si aceptás", "tu privacidad", "tu información"), so the formal imperative is a register inconsistency for es-AR.
 - `Save pages to your Reading List by tapping the book plus icon in the Reader View controls.` — `es-AR/firefox-ios.xliff` — "Reader View" is translated as "Modo lectura" here while other strings in the same file use "Vista de lectura".
     - Current: `Modo lectura`
     - Source: `Save pages to your Reading List by tapping the book plus icon in the Reader View controls.`
     - Suggest: `Vista de lectura`
     - The en-US term is "Reader View", translated as "Vista de lectura" in Reader View and ReaderMode.Available.VoiceOverAnnouncement; using "Modo lectura" here is inconsistent.
-- `SendTo.NoDevicesFound.Message` — `es-AR/firefox-ios.xliff` — Uses the formal "usted" form where the locale's established address form is voseo/tuteo ("No tenés..."), inconsistent with neighbouring strings.
-    - Current: `No tiene otros dispositivos conectados a esta cuenta de Firefox disponible para sincronizar.`
-    - Source: `You don’t have any other devices connected to this Firefox Account available to sync.`
-    - Suggest: `No tenés otros dispositivos conectados a esta cuenta de Firefox disponibles para sincronizar.`
-    - Other strings in the same file use voseo ("Llená todos los campos", "Tocá para comenzar", "estás tratando de compartir"); this one switches to formal usted. Also "disponible" should agree with "dispositivos" (disponibles).
-- `SendTo.NotSignedIn.Message` — `es-AR/firefox-ios.xliff` — Formal "usted" imperatives instead of the locale's voseo forms used elsewhere in the same file.
-    - Current: `Por favor abra Firefox, vaya a Configuración e inicie la sesión para continuar.`
-    - Source: `Please open Firefox, go to Settings and sign in to continue.`
-    - Suggest: `Abrí Firefox, andá a Configuración e iniciá sesión para continuar.`
-    - Register inconsistency: nearby strings use voseo ("Llená", "Tocá", "Reemplazá", "estás").
-- `SendTo.NotSignedIn.Title` — `es-AR/firefox-ios.xliff` — Formal "usted" form ("No inició la sesión en su cuenta") instead of the voseo register used elsewhere in the file.
-    - Current: `No inició la sesión en su cuenta de Firefox.`
-    - Source: `You are not signed in to your Firefox Account.`
-    - Suggest: `No iniciaste sesión en tu cuenta de Firefox.`
-    - Register inconsistency with neighbouring strings that use voseo/tuteo.
-- `Settings.Home.Option.Shortcuts` — `es-AR/firefox-ios.xliff` — "Shortcuts" is translated as "Accesos directos" here but as "Atajos" in the other homepage shortcuts settings strings.
-    - Current: `Accesos directos`
-    - Source: `Shortcuts`
-    - Suggest: `Atajos`
-    - Settings.Homepage.Shortcuts.ShortcutsPageTitle.v100, ShortcutsToggle.v100 and SponsoredShortcutsToggle.v100 all use "Atajos" for the same section on the same settings screen.
-- `Settings.TrackingProtection.ProtectionCellFooter` — `es-AR/firefox-ios.xliff` — Uses the peninsular/formal "su" instead of the es-AR voseo/second-person form used consistently elsewhere in this batch.
-    - Current: `ayuda a evitar que los anunciantes sigan su navegación`
-    - Source: `Reduces targeted ads and helps stop advertisers from tracking your browsing.`
-    - Suggest: `ayuda a evitar que los anunciantes sigan tu navegación`
-    - Sibling strings in the same screen use voseo address forms ("tocá", "desactivá", "no viste"); "su navegación" is the formal/European register and is inconsistent.
-- `Settings.WebsiteData.ConfirmPrompt` — `es-AR/firefox-ios.xliff` — Formal "sus" instead of the es-AR informal address used elsewhere, and "sitios" drops "website data" wording.
-    - Current: `eliminará los datos de todos sus sitios`
-    - Source: `This action will clear all of your website data. It cannot be undone.`
-    - Suggest: `eliminará los datos de todos tus sitios web`
-    - The locale addresses the user informally (voseo/tuteo) elsewhere in the same file; "sus" is the formal register.
-- `DeleteLoginAlert.Message.Synced.v122` — `es-AR/firefox-ios.xliff` — Informal second person "tus" instead of the formal/neutral address used elsewhere.
-    - Current: `de todos tus dispositivos sincronizados`
-    - Source: `This will remove the password from all of your synced devices.`
-    - Suggest: `de todos sus dispositivos sincronizados`
-    - Firefox es-AR uses the formal/neutral address; other strings in the file avoid informal "tu/tus".
 
 ### E. Typography, punctuation & spacing
 
@@ -612,15 +566,22 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (1)
 
-_Nothing dismissed._
+- `WebCompatReporter.Preview.Data.TrackingProtectionSetting.v155` — `es-AR/firefox-ios.xliff` — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/es-AR/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (8)
 
-_Nothing closed by the fixer._
+- `ContextualHints.Toolbar.GoogleLens.Description.v154` — `es-AR/firefox-ios.xliff` — auto-suggest (2026-12-23, string 3b38eaf6): The voseo present of 'ver' is 'vos ves', identical to tuteo, so 'lo que ves' is consistent with 'Usá' and 'elegí'.
+- `DeleteLoginAlert.Message.Synced.v122` — `es-AR/firefox-ios.xliff` — auto-suggest (2026-12-23, string 6d5ac47c): es-AR addresses the user informally (voseo/tu, e.g. 'Llená', 'Tocá', 'estás' in the same product), so 'tus' is the correct, consistent form.
+- `FirefoxHome.PrivacyNotice.PrivacyNoticeLink.v148` — `es-AR/firefox-ios.xliff` — auto-suggest (2026-12-23, string 854fadce): unreliable finding: es-AR Mozilla products plausibly use 'Nota de privacidad', and nothing shows that 'Aviso' is the locale's established term.
+- `FirefoxHomepage.Shortcuts.Pinned.AccessibilityLabel.v139` — `es-AR/firefox-ios.xliff` — auto-suggest (2026-12-23, string 30be3138): unreliable finding: There's no evidence of which term this locale uses for pinned shortcuts, so 'Pegado' can't be confirmed as inconsistent.
+- `Menu.EnhancedTrackingProtection.Switch.Title.v128` — `es-AR/firefox-ios.xliff` — auto-suggest (2026-12-23, string 0f2f33e9): unreliable finding: There's no evidence of which feature name es-AR has established, so the change can't be confirmed.
+- `NativeErrorPage.BadCertDomain.AdvancedButton.v149` — `es-AR/firefox-ios.xliff` — auto-suggest (2026-12-23, string e04c591e): unreliable finding: 'Avanzadas' (implying 'opciones') is a common, acceptable label for an Advanced button, so changing it is a matter of style.
+- `NativeErrorPage.BadCertDomain.HideAdvancedButton.v149` — `es-AR/firefox-ios.xliff` — auto-suggest (2026-12-23, string a602930f): unreliable finding: 'Ocultar avanzadas' matches the 'Avanzadas' button label and is plausibly acceptable, so changing it is a matter of style.
+- `PrivacyDashboard.Fingerprinters.v155` — `es-AR/firefox-ios.xliff` — auto-suggest (2026-12-23, string 1933f53f): The translation already is 'Detectores de huellas digitales', the very term the finding calls standard.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/es-AR/dismissed.txt` brings the finding back now._
 
@@ -634,8 +595,25 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (4)
+### Fixed to date (21)
 
+- `Menu.EnhancedTrackingProtection.Certificates.SubjectName.v131` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `NativeErrorPage.GenericError.Description.v158` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `QuickAnswers.Errors.DailyLimitMessage.v158` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.SearchZero.TrendingSearches.Toggle.v146` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.Appearance.Zoom.SpecificSiteZoom.Footer.v140` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `TabLocation.LockButton.AccessibilityLabel.v122` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `WebCompatReporter.SubOption.ItemsOverlapped.v154` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `Saved Logins` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `BreachAlerts.Description` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `Enter your password to connect` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `Open Tabs` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `SendTo.NoDevicesFound.Message` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `SendTo.NotSignedIn.Message` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `SendTo.NotSignedIn.Title` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.Home.Option.Shortcuts` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.TrackingProtection.ProtectionCellFooter` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.WebsiteData.ConfirmPrompt` — `es-AR/firefox-ios.xliff` — fixed 2026-12-28
 - `LiveActivity.Downloads.FileNameText.v138` — `es-AR/firefox-ios.xliff` — fixed 2026-10-17
 - `TopSites.RemovePage.Button` — `es-AR/firefox-ios.xliff` — fixed 2026-10-17
 - `PzSrmZ-eHmH1H` — `es-AR/firefox-ios.xliff` — fixed 2026-10-17

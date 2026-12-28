@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,145 |
+| **Strings reviewed this run** | 6 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,41 @@ Findings are keyed by string id, never by line number. The locale is assessed ag
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `NativeErrorPage.Security.BadCert.Expired.Summary.v162` — `nb-NO/firefox-ios.xliff` — "kl." (o'clock) is placed before %3$@, which is the date, so the date is presented as a time of day.
+    - Current: `utløp %2$@ kl. %3$@`
+    - Source: `%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.`
+    - Suggest: `utløp kl. %2$@ %3$@`
+    - Per the developer comment, %2$@ is the time and %3$@ is the date; "kl." must precede the time, not the date.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (5)
 
-_Nothing was fixed._
+- `MainMenu.Submenus.Tools.ReaderView.Off.Title.v131` — `nb-NO/firefox-ios.xliff` — Reader View is rendered "leservisning" here but "Lesevisning" in the subtitles of the same Tools submenu.
+    - Current: `Slå av leservisning`
+    - Source: `Turn off Reader View`
+    - Suggest: `Slå av lesevisning`
+    - The same feature name, Reader View, is spelled two different ways on the same menu screen. The subtitle strings use "Lesevisning", which I believe is the form used in other Firefox products, so the action titles should match it.
+- `MainMenu.Submenus.Tools.ReaderView.On.Title.v131` — `nb-NO/firefox-ios.xliff` — Reader View is rendered "leservisning" here but "Lesevisning" in the subtitles of the same Tools submenu.
+    - Current: `Slå på leservisning`
+    - Source: `Turn on Reader View`
+    - Suggest: `Slå på lesevisning`
+    - The same feature name, Reader View, is spelled two different ways on the same menu screen. The subtitle strings use "Lesevisning", so the action titles should match it.
+- `Settings.Search.Suggest.PrivateSession.Description.v125` — `nb-NO/firefox-ios.xliff` — Firefox Suggest is left in English here, but the rest of the Search settings screen calls it "Firefox-forslag".
+    - Current: `Firefox Suggest`
+    - Source: `Show suggestions from Firefox Suggest in private sessions`
+    - Suggest: `Firefox-forslag`
+    - Three other strings on the same screen use "Firefox-forslag": the section title, the link and its accessibility label. This string is the only one that keeps the English product name, so one feature shows up under two different names on the same page.
+- `TopSites.RemovePage.Button` — `nb-NO/firefox-ios.xliff` — The separator dash is a plain hyphen instead of a dash.
+    - Current: `Fjern side - %@`
+    - Source: `Remove page — %@`
+    - Suggest: `Fjern side – %@`
+    - The en-US uses an em dash as a spaced separator. A hyphen is not a dash in nb-NO typography, where a spaced en dash is standard. The locale uses both en and em dashes elsewhere, never a hyphen in this role.
+- `PzSrmZ-eHmH1H` — `nb-NO/firefox-ios.xliff` — The confirmation quotes the menu item as «Fjerne private faner», but the menu item itself is "Tøm private faner".
+    - Current: `du vil «Fjerne private faner»?`
+    - Source: `Just to confirm, you wanted ‘Clear Private Tabs’?`
+    - Suggest: `du vil «Tøm private faner»?`
+    - The quoted text should match the menu item name (eHmH1H "Tøm private faner"). The matching-options label fi3W24-eHmH1H already uses «Tøm private faner», so this string is inconsistent with both.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -69,7 +97,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `guillemet` 19 | **guillemet** |
 | ellipsis | `char` 42 | **char** |
-| dash | `em` 2, `en` 2 | _mixed_ |
+| dash | `em` 2, `en` 3 | _mixed_ |
 | nbsp | `total` 1 | **total** |
 
 ---
@@ -80,15 +108,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (33)
+## 3. Open findings (29)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 5 |
-| 3 | Degraded language (grammar, spelling, terminology) | 27 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 2 | Wrong content (says something other than the English) | 6 |
+| 3 | Degraded language (grammar, spelling, terminology) | 23 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -116,6 +144,11 @@ _Nothing in this category._
     - Source: `Department`
     - Suggest: `Departement`
     - The developer comment says this is the administrative division used in France and Colombia. In Norwegian that is "departement". "Avdeling" means a department of a company or organisation.
+- `NativeErrorPage.Security.BadCert.Expired.Summary.v162` — `nb-NO/firefox-ios.xliff` — "kl." (o'clock) is placed before %3$@, which is the date, so the date is presented as a time of day.
+    - Current: `utløp %2$@ kl. %3$@`
+    - Source: `%1$@ doesn’t trust this site because it looks like the issuer of the certificate expired at %2$@ %3$@.`
+    - Suggest: `utløp kl. %2$@ %3$@`
+    - Per the developer comment, %2$@ is the time and %3$@ is the date; "kl." must precede the time, not the date.
 - `Display Settings` — `nb-NO/firefox-ios.xliff` — "Skjerminnstillinger" means screen/monitor settings, but the comment says "display" here means presentation, not monitor.
     - Current: `Skjerminnstillinger`
     - Source: `Display Settings`
@@ -242,34 +275,11 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `MainMenu.Submenus.Tools.ReaderView.Off.Title.v131` — `nb-NO/firefox-ios.xliff` — Reader View is rendered "leservisning" here but "Lesevisning" in the subtitles of the same Tools submenu.
-    - Current: `Slå av leservisning`
-    - Source: `Turn off Reader View`
-    - Suggest: `Slå av lesevisning`
-    - The same feature name, Reader View, is spelled two different ways on the same menu screen. The subtitle strings use "Lesevisning", which I believe is the form used in other Firefox products, so the action titles should match it.
-- `MainMenu.Submenus.Tools.ReaderView.On.Title.v131` — `nb-NO/firefox-ios.xliff` — Reader View is rendered "leservisning" here but "Lesevisning" in the subtitles of the same Tools submenu.
-    - Current: `Slå på leservisning`
-    - Source: `Turn on Reader View`
-    - Suggest: `Slå på lesevisning`
-    - The same feature name, Reader View, is spelled two different ways on the same menu screen. The subtitle strings use "Lesevisning", so the action titles should match it.
-- `Settings.Search.Suggest.PrivateSession.Description.v125` — `nb-NO/firefox-ios.xliff` — Firefox Suggest is left in English here, but the rest of the Search settings screen calls it "Firefox-forslag".
-    - Current: `Firefox Suggest`
-    - Source: `Show suggestions from Firefox Suggest in private sessions`
-    - Suggest: `Firefox-forslag`
-    - Three other strings on the same screen use "Firefox-forslag": the section title, the link and its accessibility label. This string is the only one that keeps the English product name, so one feature shows up under two different names on the same page.
-- `PzSrmZ-eHmH1H` — `nb-NO/firefox-ios.xliff` — The confirmation quotes the menu item as «Fjerne private faner», but the menu item itself is "Tøm private faner".
-    - Current: `du vil «Fjerne private faner»?`
-    - Source: `Just to confirm, you wanted ‘Clear Private Tabs’?`
-    - Suggest: `du vil «Tøm private faner»?`
-    - The quoted text should match the menu item name (eHmH1H "Tøm private faner"). The matching-options label fi3W24-eHmH1H already uses «Tøm private faner», so this string is inconsistent with both.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `TopSites.RemovePage.Button` — `nb-NO/firefox-ios.xliff` — The separator dash is a plain hyphen instead of a dash.
-    - Current: `Fjern side - %@`
-    - Source: `Remove page — %@`
-    - Suggest: `Fjern side – %@`
-    - The en-US uses an em dash as a spaced separator. A hyphen is not a dash in nb-NO typography, where a spaced en dash is standard. The locale uses both en and em dashes elsewhere, never a hyphen in this role.
+_Nothing in this category._
 
 ---
 
@@ -297,6 +307,10 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (5)
 
-_Nothing fixed yet._
+- `MainMenu.Submenus.Tools.ReaderView.Off.Title.v131` — `nb-NO/firefox-ios.xliff` — fixed 2026-12-28
+- `MainMenu.Submenus.Tools.ReaderView.On.Title.v131` — `nb-NO/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.Search.Suggest.PrivateSession.Description.v125` — `nb-NO/firefox-ios.xliff` — fixed 2026-12-28
+- `TopSites.RemovePage.Button` — `nb-NO/firefox-ios.xliff` — fixed 2026-12-28
+- `PzSrmZ-eHmH1H` — `nb-NO/firefox-ios.xliff` — fixed 2026-12-28

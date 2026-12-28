@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,145 |
 
@@ -84,7 +84,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `firefox_ios/locales/fr/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- Access-key strings (where the value is just one letter, e.g. IDs ending in an access-key attribute or a separate accesskey entry) contain no label text. Do not raise findings about the wording of the related label (for example "this page" or "inner/outer HTML") on these strings, and never suggest a fix that is the same as the current letter. Examples: main-context-menu-bookmark-link-3 ("M"), markup-context-menu-paste-inner-html ("i"), markup-context-menu-paste-outer-html ("e"), text-action-copy-clean-link-to-highlight-2 ("C"). Raise any label-wording problem on the label string itself.
+- Access-key strings (an ID that holds only the access-key letter, e.g. a `.accesskey` attribute) don't contain the label text. Don't raise findings about the label's wording on them, and never suggest a fix that is identical to the current value. Raise wording issues on the label string itself. Examples: main-context-menu-bookmark-link-3 ("M"), where a finding about "this page" was raised on the access key; markup-context-menu-paste-inner-html ("i"); text-action-copy-clean-link-to-highlight-2 ("C"). This does not excuse problems with the access-key value itself.
     _Behind it: 4 dismissals, 4 of them rejected in Pontoon._
 
     - `main-context-menu-bookmark-link-3` (firefox) — _rejected, reason inferred_: The suggestion is identical to the original accesskey “M”, so it fixes nothing, and the finding is about the label’s wording (“this page”), which this accesskey-only string doesn’t contain.

@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 1,905 |
 
@@ -102,14 +102,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (62)
+## 3. Open findings (59)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 35 |
-| 3 | Degraded language (grammar, spelling, terminology) | 22 |
+| 3 | Degraded language (grammar, spelling, terminology) | 19 |
 | 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
@@ -374,11 +374,6 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `Biometry.Screen.UniversalAuthenticationReason.v122` — `zh-CN/firefox-ios.xliff` — Imperative prompt rendered as a restrictive statement ("only after authenticating can you access") instead of a request to authenticate.
-    - Current: `进行身份验证后才能访问保存的密码和付款方式。`
-    - Source: `Authenticate to access your saved passwords and payment methods.`
-    - Suggest: `请验证身份后访问保存的密码和付款方式。`
-    - The source "Authenticate to access your saved passwords and payment methods." is an instruction to the user, matching the sibling v115 string translated as 请验证身份后访问密码。; the current wording changes register and phrasing inconsistently within the same file.
 - `NativeErrorPage.BadCertDomain.AdvancedWarning2.v149` — `zh-CN/firefox-ios.xliff` — Register inconsistency: the informal 你们 is used in the same sentence that begins with the formal 您.
     - Current: `若您使用的是企业网络，那么你们的支持团队可能了解更多信息。`
     - Source: `If you’re on a corporate network, your support team might have more info.`
@@ -394,16 +389,6 @@ _Nothing in this category._
     - Source: `The settings on your browser and computer are unique. Fingerprinters collect a variety of these unique settings to create a profile of you, which can be used to track you as you browse.`
     - Suggest: `数字指纹跟踪程序`
     - Menu.TrackingProtectionFingerprintersBlocked.Title on the same screen uses "数字指纹跟踪程序"; the term should be consistent.
-- `Settings.DisplayTheme.OptionDark` — `zh-CN/firefox-ios.xliff` — "Dark" theme option translated as 深邃 ("deep/profound") instead of the standard 深色.
-    - Current: `深邃`
-    - Source: `Dark`
-    - Suggest: `深色`
-    - The source is the dark theme option; zh-CN uses 深色 consistently elsewhere in this file (e.g. 网站深色模式, 使用系统浅/深色模式). 深邃 means "profound/deep" and is not a theme term.
-- `Settings.DisplayTheme.OptionLight` — `zh-CN/firefox-ios.xliff` — "Light" theme option translated as 明亮 instead of the standard 浅色.
-    - Current: `明亮`
-    - Source: `Light`
-    - Suggest: `浅色`
-    - Paired with the dark option; the file elsewhere uses 浅/深色模式. 明亮 ("bright") is inconsistent with the established theme terminology.
 - `Menu.ViewDekstopSiteAction.Title` — `zh-CN/firefox-ios.xliff` — "Request Desktop Site" is rendered as 要求桌面版网站 while the parallel "Request Mobile Site" uses 请求移动版网站, an inconsistent rendering of the same verb on the same menu.
     - Current: `要求桌面版网站`
     - Source: `Request Desktop Site`
@@ -448,9 +433,11 @@ _Nothing dismissed._
 
 _One line each in `locales/zh-CN/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (3)
 
-_Nothing closed by the fixer._
+- `Biometry.Screen.UniversalAuthenticationReason.v122` — `zh-CN/firefox-ios.xliff` — auto-suggest (2026-12-23, string b05ac03c): unreliable finding: 进行身份验证后才能访问… is a natural, common rendering of an authentication prompt and conveys the source correctly; the suggested change is stylistic.
+- `Settings.DisplayTheme.OptionDark` — `zh-CN/firefox-ios.xliff` — auto-suggest (2026-12-23, string 97670826): unreliable finding: 深邃/明亮 look like Mozilla's deliberate zh-CN names for the Dark/Light themes (Firefox desktop seems to name its built-in themes the same way), so this may not be an error.
+- `Settings.DisplayTheme.OptionLight` — `zh-CN/firefox-ios.xliff` — auto-suggest (2026-12-23, string 1e41beb7): unreliable finding: 明亮/深邃 look like Mozilla's deliberate zh-CN names for the Light/Dark themes (Firefox desktop seems to name its built-in themes the same way), so this may not be an error.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/zh-CN/dismissed.txt` brings the finding back now._
 

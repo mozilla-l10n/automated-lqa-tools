@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,103 |
+| **Strings reviewed this run** | 48 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,38 @@ Also for cs: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (6)
 
-_Nothing was fixed._
+- `Onboarding.Modern.Customization.Toolbar.Top.Action.v140` — `cs/firefox-ios.xliff` — "Top" as a toolbar position is translated with the directional "Nahoru" instead of the locative "Nahoře", inconsistent with the paired "Dole" and with the v145 string.
+    - Current: `Nahoru`
+    - Source: `Top`
+    - Suggest: `Nahoře`
+    - The option describes where the toolbar is placed (position), paired with "Dole"; the v145 equivalent correctly uses "Nahoře".
+- `Onboarding.Modern.TermsOfService.PrivacyPreferences.SendCrashReportsDescription.v140` — `cs/firefox-ios.xliff` — "crash reports" is translated as "hlášení o selhání" here but "hlášení o pádech" in the title on the same screen.
+    - Current: `Hlášení o selhání nám umožňují`
+    - Source: `Crash reports allow us to diagnose and fix issues with the browser. %@`
+    - Suggest: `Hlášení o pádech nám umožňují`
+    - The same term must be consistent within the Manage Privacy Preferences screen; the switch title uses "hlášení o pádech".
+- `PrimaryButton.Label.v112` — `cs/firefox-ios.xliff` — "survey" rendered as "průzkum" on the button but as "dotazník" in the body text on the same popup.
+    - Current: `Vyplnit průzkum`
+    - Source: `Take Survey`
+    - Suggest: `Vyplnit dotazník`
+    - Same source term "survey" is translated inconsistently within one screen (Body.Text.v112 uses "dotazníku").
+- `Settings.Appearance.NavigationToolbar.SectionHeader.v145` — `cs/firefox-ios.xliff` — "Toolbar" is rendered as "nástrojová lišta" here but as "panel nástrojů" in the accompanying description on the same screen.
+    - Current: `Tlačítko na nástrojové liště`
+    - Source: `Toolbar Button`
+    - Suggest: `Tlačítko na panelu nástrojů`
+    - Settings.Appearance.NavigationToolbar.Description.v145 uses "panelu nástrojů" for the same source term "toolbar"; the section header and its description must be consistent.
+- `Menu.ZoomPage.CurrentZoomLevel.AccessibilityLabel.v113` — `cs/firefox-ios.xliff` — "Zoom Level" is rendered as "velikost stránky" here but as "úroveň přiblížení" in the sibling strings of the same panel.
+    - Current: `Aktuální velikost stránky: %@`
+    - Source: `Current Zoom Level: %@`
+    - Suggest: `Aktuální úroveň přiblížení: %@`
+    - Inconsistent terminology for the same source term within one screen (compare Increase/Decrease Zoom Level strings).
+- `TodayWidget.PrivateTabButtonLabelV1` — `cs/firefox-ios.xliff` — "Private" rendered as "Soukromé" instead of the established "anonymní".
+    - Current: `Soukromé vyhledávání`
+    - Source: `Private Search`
+    - Suggest: `Anonymní vyhledávání`
+    - All other strings in this group translate "private" as "anonymní" (Zavřít anonymní panely, Vyhledat v anonymním panelu); this one is inconsistent.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,8 +74,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,103 |
-| Missing strings | 42 |
+| Strings | 2,145 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -59,14 +88,7 @@ _Nothing retired._
 
 ### Completeness
 
-**42 strings** are not translated yet, concentrated in:
-
-- `cs/firefox-ios.xliff` — 26
-- `cs/firefox-ios.xliff` — 13
-- `cs/firefox-ios.xliff` — 2
-- `cs/firefox-ios.xliff` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -74,8 +96,8 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `german-double` 17 | **german-double** |
-| ellipsis | `char` 36 | **char** |
+| quotes | `german-double` 18 | **german-double** |
+| ellipsis | `char` 42 | **char** |
 | dash | `em` 1, `en` 4 | **en** |
 
 ---
@@ -86,7 +108,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (92)
+## 3. Open findings (79)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -107,7 +129,7 @@ _Also listed under their own category below._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 56 |
-| 3 | Degraded language (grammar, spelling, terminology) | 35 |
+| 3 | Degraded language (grammar, spelling, terminology) | 22 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -478,71 +500,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `CloseTab.ViewAction.title.v133` — `cs/firefox-ios.xliff` — Action label translated as a noun phrase ("Zobrazení") instead of an imperative/verb as required for an action button.
-    - Current: `Zobrazení nedávno zavřených panelů`
-    - Source: `View recently closed tabs`
-    - Suggest: `Zobrazit nedávno zavřené panely`
-    - The comment says this is a label for an action used to view recently closed tabs; "Zobrazení" is the noun "viewing", not the action "View".
-- `Onboarding.Modern.BrandRefresh.Customization.Toolbar.Description.v148` — `cs/firefox-ios.xliff` — "your top sites" translated with the anglicism "top stránky".
-    - Current: `své top stránky`
-    - Source: `Start typing to get search suggestions, your top sites, bookmarks, history and search engines – all in one place.`
-    - Suggest: `své nejnavštěvovanější stránky`
-    - "Top Sites" is rendered elsewhere in Czech Firefox as "Nejnavštěvovanější stránky"; "top stránky" is an inconsistent, colloquial rendering.
-- `Onboarding.Modern.Customization.Toolbar.Top.Action.v140` — `cs/firefox-ios.xliff` — "Top" as a toolbar position is translated with the directional "Nahoru" instead of the locative "Nahoře", inconsistent with the paired "Dole" and with the v145 string.
-    - Current: `Nahoru`
-    - Source: `Top`
-    - Suggest: `Nahoře`
-    - The option describes where the toolbar is placed (position), paired with "Dole"; the v145 equivalent correctly uses "Nahoře".
-- `Onboarding.Modern.TermsOfService.PrivacyPreferences.SendCrashReportsDescription.v140` — `cs/firefox-ios.xliff` — "crash reports" is translated as "hlášení o selhání" here but "hlášení o pádech" in the title on the same screen.
-    - Current: `Hlášení o selhání nám umožňují`
-    - Source: `Crash reports allow us to diagnose and fix issues with the browser. %@`
-    - Suggest: `Hlášení o pádech nám umožňují`
-    - The same term must be consistent within the Manage Privacy Preferences screen; the switch title uses "hlášení o pádech".
-- `Onboarding.TermsOfService.PrivacyPreferences.SendCrashReportsTitle.v135` — `cs/firefox-ios.xliff` — "crash reports" translated inconsistently within the same screen ("hlášení o pádech" vs "hlášení o selhání").
-    - Current: `Automaticky odesílat hlášení o pádech`
-    - Source: `Automatically send crash reports`
-    - Suggest: `Automaticky odesílat hlášení o selhání`
-    - The description string for the same switch uses "Hlášení o selhání"; the title uses "hlášení o pádech" for the same source term on the same screen.
-- `PrimaryButton.Label.v112` — `cs/firefox-ios.xliff` — "survey" rendered as "průzkum" on the button but as "dotazník" in the body text on the same popup.
-    - Current: `Vyplnit průzkum`
-    - Source: `Take Survey`
-    - Suggest: `Vyplnit dotazník`
-    - Same source term "survey" is translated inconsistently within one screen (Body.Text.v112 uses "dotazníku").
-- `Settings.Appearance.NavigationToolbar.SectionHeader.v145` — `cs/firefox-ios.xliff` — "Toolbar" is rendered as "nástrojová lišta" here but as "panel nástrojů" in the accompanying description on the same screen.
-    - Current: `Tlačítko na nástrojové liště`
-    - Source: `Toolbar Button`
-    - Suggest: `Tlačítko na panelu nástrojů`
-    - Settings.Appearance.NavigationToolbar.Description.v145 uses "panelu nástrojů" for the same source term "toolbar"; the section header and its description must be consistent.
-- `TermsOfUse.TermsOfUseHasOpened.v142` — `cs/firefox-ios.xliff` — "Terms of Use" rendered as "Podmínkami používání", inconsistent with "Podmínky použití" used elsewhere in the same file, and "sheet" rendered as "Přehled".
-    - Current: `Přehled s Podmínkami používání byl otevřen`
-    - Source: `Terms of Use sheet opened`
-    - Suggest: `Panel s Podmínkami použití byl otevřen`
-    - Other strings in this file use "Podmínky použití"; "sheet" is not an overview ("Přehled").
-- `Menu.ZoomPage.CurrentZoomLevel.AccessibilityLabel.v113` — `cs/firefox-ios.xliff` — "Zoom Level" is rendered as "velikost stránky" here but as "úroveň přiblížení" in the sibling strings of the same panel.
-    - Current: `Aktuální velikost stránky: %@`
-    - Source: `Current Zoom Level: %@`
-    - Suggest: `Aktuální úroveň přiblížení: %@`
-    - Inconsistent terminology for the same source term within one screen (compare Increase/Decrease Zoom Level strings).
-- `Enter passcode` — `cs/firefox-ios.xliff` — "passcode" translated as "heslo" (password) instead of the device passcode term.
-    - Current: `Zadejte heslo`
-    - Source: `Enter passcode`
-    - Suggest: `Zadejte kód`
-    - The string refers to the app/device passcode, not a password; using "heslo" conflicts with password terminology used elsewhere (e.g. saved passwords).
-- `Menu.Passwords.Label` — `cs/firefox-ios.xliff` — "Passwords" is rendered as "Přihlašovací údaje" (logins/credentials) while other strings in the same batch translate "password" as "heslo".
-    - Current: `Přihlašovací údaje`
-    - Source: `Passwords`
-    - Suggest: `Hesla`
-    - The source term is "Passwords"; nearby strings (Logins.WelcomeView.Title2, LoginsList.SelectPassword.Title) use "hesla", so this menu entry is inconsistent with the password terminology.
-- `Settings.Home.Option.StartAtHome.Title` — `cs/firefox-ios.xliff` — "Opening screen" section title rendered as a verb phrase inconsistent with the related section header translated as "ÚVODNÍ OBRAZOVKA".
-    - Current: `Po otevření aplikace zobrazit`
-    - Source: `Opening screen`
-    - Suggest: `Úvodní obrazovka`
-    - The same source term "Opening screen" is translated as "ÚVODNÍ OBRAZOVKA" in Settings.Home.Option.Wallpaper.CollectionTitle, creating an inconsistency for the same setting title.
-- `TodayWidget.PrivateTabButtonLabelV1` — `cs/firefox-ios.xliff` — "Private" rendered as "Soukromé" instead of the established "anonymní".
-    - Current: `Soukromé vyhledávání`
-    - Source: `Private Search`
-    - Suggest: `Anonymní vyhledávání`
-    - All other strings in this group translate "private" as "anonymní" (Zavřít anonymní panely, Vyhledat v anonymním panelu); this one is inconsistent.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -558,9 +516,15 @@ _Nothing in this category._
 
 _One line each in `locales/cs/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (7)
 
-_Nothing closed by the fixer._
+- `CloseTab.ViewAction.title.v133` — `cs/firefox-ios.xliff` — auto-suggest (2026-12-23, string 3420106f): unreliable finding: A verbal noun is a plausible label style for a notification action in Czech; changing it is a stylistic choice rather than a clear error.
+- `Enter passcode` — `cs/firefox-ios.xliff` — auto-suggest (2026-12-23, string 9959f688): unreliable finding: "heslo" may be the consistent term across the authentication strings; nothing shown proves it is wrong.
+- `Menu.Passwords.Label` — `cs/firefox-ios.xliff` — auto-suggest (2026-12-23, string 65d5dba3): unreliable finding: "Přihlašovací údaje" appears to be a deliberate label for the saved-logins menu entry; nothing shows it is wrong rather than a chosen term.
+- `Onboarding.Modern.BrandRefresh.Customization.Toolbar.Description.v148` — `cs/firefox-ios.xliff` — auto-suggest (2026-12-23, string f7311694): unreliable finding: "Top stránky" is a common Czech rendering of Top Sites; inconsistency with the tree cannot be confirmed.
+- `Onboarding.TermsOfService.PrivacyPreferences.SendCrashReportsTitle.v135` — `cs/firefox-ios.xliff` — auto-suggest (2026-12-23, string 68163e17): unreliable finding: The inconsistency is resolved by aligning the description string to "hlášení o pádech"; this title can stay as is.
+- `Settings.Home.Option.StartAtHome.Title` — `cs/firefox-ios.xliff` — auto-suggest (2026-12-23, string 40e1fcb5): unreliable finding: The phrase works as a lead-in to the option values below it, which looks like a deliberate UI choice; the section header is a different string with a different role.
+- `TermsOfUse.TermsOfUseHasOpened.v142` — `cs/firefox-ios.xliff` — auto-suggest (2026-12-23, string 8593678f): unreliable finding: "Podmínky používání" is a standard Czech rendering of Terms of Use, and "Přehled" for sheet is a matter of preference; the inconsistency cannot be verified.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/cs/dismissed.txt` brings the finding back now._
 
@@ -574,8 +538,14 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (4)
+### Fixed to date (10)
 
+- `Onboarding.Modern.Customization.Toolbar.Top.Action.v140` — `cs/firefox-ios.xliff` — fixed 2026-12-28
+- `Onboarding.Modern.TermsOfService.PrivacyPreferences.SendCrashReportsDescription.v140` — `cs/firefox-ios.xliff` — fixed 2026-12-28
+- `PrimaryButton.Label.v112` — `cs/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.Appearance.NavigationToolbar.SectionHeader.v145` — `cs/firefox-ios.xliff` — fixed 2026-12-28
+- `Menu.ZoomPage.CurrentZoomLevel.AccessibilityLabel.v113` — `cs/firefox-ios.xliff` — fixed 2026-12-28
+- `TodayWidget.PrivateTabButtonLabelV1` — `cs/firefox-ios.xliff` — fixed 2026-12-28
 - `ContextualHints.FeltDeletion.Body.v122` — `cs/firefox-ios.xliff` — fixed 2026-12-02
 - `TopSites.RemovePage.Button` — `cs/firefox-ios.xliff` — fixed 2026-12-02
 - `Bookmarks.Menu.DeletedBookmark.v131` — `cs/firefox-ios.xliff` — fixed 2026-10-17

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,145 |
+| **Strings reviewed this run** | 7 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,43 @@ Also for sv-SE: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (7)
 
-_Nothing was fixed._
+- `Settings.AppIconSelection.ScreenTitle.v136` — `sv-SE/firefox-ios.xliff` — The title spells the compound "App-ikon" with a hyphen, while the same screen uses "appikonen".
+    - Current: `App-ikon`
+    - Source: `App Icon`
+    - Suggest: `Appikon`
+    - The accessibility hint on the same screen uses the closed compound "appikonen". "Appikon" is the standard Swedish spelling, so the title should match.
+- `DefaultBrowserPopup.SecondLabel.v114` — `sv-SE/firefox-ios.xliff` — The step names an iOS Settings item with wording that doesn't match the Swedish iOS label "Förvald webbläsarapp".
+    - Current: `Förvald app för webbläsare`
+    - Source: `2. Tap *Default Browser App*`
+    - Suggest: `Förvald webbläsarapp`
+    - The instruction tells users which item to tap in iOS Settings, so it should match the system's Swedish label. As I recall it, that label is "Förvald webbläsarapp". A different wording makes the item harder to find.
+- `WebCompatReporter.SubOption.ItemsMisaligned.v154` — `sv-SE/firefox-ios.xliff` — 'Items' is rendered as 'Föremål' here but as 'Objekten' in a sibling option on the same form.
+    - Current: `Föremålen är feljusterade`
+    - Source: `Items are misaligned`
+    - Suggest: `Objekten är feljusterade`
+    - These are sibling sub-options under 'Design is broken'; ItemsOverlapped uses 'Objekten'. 'Föremål' means physical objects and fits page elements poorly. The same applies to ItemsNotVisible ('Föremål som inte är helt synliga').
+- `WebCompatReporter.SubOption.MissingItems.v154` — `sv-SE/firefox-ios.xliff` — 'Items' is rendered as 'Föremål', inconsistent with 'Objekten' elsewhere in the same form.
+    - Current: `Föremål saknas`
+    - Source: `Missing items`
+    - Suggest: `Objekt saknas`
+    - The same source term should be consistent within the Report a Website Issue form, and 'föremål' denotes physical objects rather than page elements.
+- `Menu.AddToReadingList.Confirm` — `sv-SE/firefox-ios.xliff` — "Reading List" is rendered as "läsningslistan" here but as "Läslista"/"läslistan" in the other menu strings and toasts.
+    - Current: `Tillagd till läsningslistan`
+    - Source: `Added To Reading List`
+    - Suggest: `Tillagd i läslistan`
+    - Menu.ReadingList.Label uses "Läslista" and Menu.RemoveReadingList.Confirm.v99 uses "läslistan"; the same feature should have one name within this group.
+- `TodayWidget.QuickActionGalleryDescription` — `sv-SE/firefox-ios.xliff` — The Home screen is called "startskärm" here but "hemskärm" in the neighbouring widget description.
+    - Current: `startskärm`
+    - Source: `Add a Firefox shortcut to your Home screen. After adding the widget, touch and hold to edit it and select a different shortcut.`
+    - Suggest: `hemskärm`
+    - TodayWidget.FirefoxShortcutGalleryDescription on the same widget gallery screen says "din hemskärm", and Apple's Swedish term for the iOS Home screen is "hemskärm". Using two terms on one screen is inconsistent.
+- `Address.Bar.ReadingList.v106` — `sv-SE/firefox-ios.xliff` — "Reading List" lacks the definite form here, which is inconsistent with "Lägg till i läslistan" for the same source in the same file.
+    - Current: `Lägg till i läslista`
+    - Source: `Add to Reading List`
+    - Suggest: `Lägg till i läslistan`
+    - The same feature name is rendered "läslistan" in "Add to Reading List" and "Added page to Reading List"; the bare indefinite form reads incomplete in Swedish.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -80,15 +114,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (52)
+## 3. Open findings (44)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 18 |
-| 3 | Degraded language (grammar, spelling, terminology) | 33 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 3 | Degraded language (grammar, spelling, terminology) | 26 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -322,49 +356,11 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `Settings.AppIconSelection.ScreenTitle.v136` — `sv-SE/firefox-ios.xliff` — The title spells the compound "App-ikon" with a hyphen, while the same screen uses "appikonen".
-    - Current: `App-ikon`
-    - Source: `App Icon`
-    - Suggest: `Appikon`
-    - The accessibility hint on the same screen uses the closed compound "appikonen". "Appikon" is the standard Swedish spelling, so the title should match.
-- `DefaultBrowserPopup.SecondLabel.v114` — `sv-SE/firefox-ios.xliff` — The step names an iOS Settings item with wording that doesn't match the Swedish iOS label "Förvald webbläsarapp".
-    - Current: `Förvald app för webbläsare`
-    - Source: `2. Tap *Default Browser App*`
-    - Suggest: `Förvald webbläsarapp`
-    - The instruction tells users which item to tap in iOS Settings, so it should match the system's Swedish label. As I recall it, that label is "Förvald webbläsarapp". A different wording makes the item harder to find.
-- `WebCompatReporter.SubOption.ItemsMisaligned.v154` — `sv-SE/firefox-ios.xliff` — 'Items' is rendered as 'Föremål' here but as 'Objekten' in a sibling option on the same form.
-    - Current: `Föremålen är feljusterade`
-    - Source: `Items are misaligned`
-    - Suggest: `Objekten är feljusterade`
-    - These are sibling sub-options under 'Design is broken'; ItemsOverlapped uses 'Objekten'. 'Föremål' means physical objects and fits page elements poorly. The same applies to ItemsNotVisible ('Föremål som inte är helt synliga').
-- `WebCompatReporter.SubOption.MissingItems.v154` — `sv-SE/firefox-ios.xliff` — 'Items' is rendered as 'Föremål', inconsistent with 'Objekten' elsewhere in the same form.
-    - Current: `Föremål saknas`
-    - Source: `Missing items`
-    - Suggest: `Objekt saknas`
-    - The same source term should be consistent within the Report a Website Issue form, and 'föremål' denotes physical objects rather than page elements.
-- `Address.Bar.ReadingList.v106` — `sv-SE/firefox-ios.xliff` — "Reading List" lacks the definite form here, which is inconsistent with "Lägg till i läslistan" for the same source in the same file.
-    - Current: `Lägg till i läslista`
-    - Source: `Add to Reading List`
-    - Suggest: `Lägg till i läslistan`
-    - The same feature name is rendered "läslistan" in "Add to Reading List" and "Added page to Reading List"; the bare indefinite form reads incomplete in Swedish.
-- `Menu.AddToReadingList.Confirm` — `sv-SE/firefox-ios.xliff` — "Reading List" is rendered as "läsningslistan" here but as "Läslista"/"läslistan" in the other menu strings and toasts.
-    - Current: `Tillagd till läsningslistan`
-    - Source: `Added To Reading List`
-    - Suggest: `Tillagd i läslistan`
-    - Menu.ReadingList.Label uses "Läslista" and Menu.RemoveReadingList.Confirm.v99 uses "läslistan"; the same feature should have one name within this group.
-- `TodayWidget.QuickActionGalleryDescription` — `sv-SE/firefox-ios.xliff` — The Home screen is called "startskärm" here but "hemskärm" in the neighbouring widget description.
-    - Current: `startskärm`
-    - Source: `Add a Firefox shortcut to your Home screen. After adding the widget, touch and hold to edit it and select a different shortcut.`
-    - Suggest: `hemskärm`
-    - TodayWidget.FirefoxShortcutGalleryDescription on the same widget gallery screen says "din hemskärm", and Apple's Swedish term for the iOS Home screen is "hemskärm". Using two terms on one screen is inconsistent.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `TabGroups.ManageTitle.v163` — `sv-SE/firefox-ios.xliff` — Uses an English-style opening curly quote instead of the locale's straight double quotes.
-    - Current: `Hantera “%@”`
-    - Source: `Manage “%@”`
-    - Suggest: `Hantera "%@"`
-    - The sv-SE convention is straight double quotes. The opening “ is English typography and is not used in Swedish.
+_Nothing in this category._
 
 ---
 
@@ -376,9 +372,10 @@ _Nothing dismissed._
 
 _One line each in `locales/sv-SE/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (1)
+### Closed by the fixer (2)
 
 - `Bookmarks.Menu.DeletedBookmark.v131` — `sv-SE/firefox-ios.xliff` — auto-suggest (2026-11-30, string 96d92e02): The en-US source itself uses the same curly quotes “%@”, so the translation faithfully mirrors its source; straight quotes are only a loose majority (10 vs 4) in the sv-SE tree.
+- `TabGroups.ManageTitle.v163` — `sv-SE/firefox-ios.xliff` — auto-suggest (2026-12-23, string 3d73b088): The en-US source uses the same curly quotes around %@, and Swedish usage is split (10 straight against 7 curly), so the translation follows the source correctly.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/sv-SE/dismissed.txt` brings the finding back now._
 
@@ -392,6 +389,12 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (7)
 
-_Nothing fixed yet._
+- `Settings.AppIconSelection.ScreenTitle.v136` — `sv-SE/firefox-ios.xliff` — fixed 2026-12-28
+- `DefaultBrowserPopup.SecondLabel.v114` — `sv-SE/firefox-ios.xliff` — fixed 2026-12-28
+- `WebCompatReporter.SubOption.ItemsMisaligned.v154` — `sv-SE/firefox-ios.xliff` — fixed 2026-12-28
+- `WebCompatReporter.SubOption.MissingItems.v154` — `sv-SE/firefox-ios.xliff` — fixed 2026-12-28
+- `Address.Bar.ReadingList.v106` — `sv-SE/firefox-ios.xliff` — fixed 2026-12-28
+- `Menu.AddToReadingList.Confirm` — `sv-SE/firefox-ios.xliff` — fixed 2026-12-28
+- `TodayWidget.QuickActionGalleryDescription` — `sv-SE/firefox-ios.xliff` — fixed 2026-12-28

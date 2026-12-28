@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 1,981 |
 
@@ -99,7 +99,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (93)
+## 3. Open findings (87)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -120,7 +120,7 @@ _Also listed under their own category below._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 34 |
-| 3 | Degraded language (grammar, spelling, terminology) | 47 |
+| 3 | Degraded language (grammar, spelling, terminology) | 41 |
 | 4 | Cosmetic (typography, spacing) | 12 |
 
 ### A. Functional, markup, variables & plurals
@@ -404,11 +404,6 @@ _Also listed under their own category below._
     - Source: `MOBILE BOOKMARKS`
     - Suggest: `MARKAH SELULER`
     - The developer comment says this header is shown alongside the 'DESKTOP BOOKMARKS' header, which is translated "MARKAH DESKTOP"; the same term must be rendered consistently as "markah" throughout the Bookmarks file.
-- `MainMenu.Account.AccessibilityLabels.BackButton.v132` — `id/firefox-ios.xliff` — "Back" navigation button rendered as "Mundur" (move backwards/retreat) instead of the standard "Kembali".
-    - Current: `Mundur`
-    - Source: `Back`
-    - Suggest: `Kembali`
-    - In iOS navigation UI, the Back button is consistently "Kembali" in Indonesian; "Mundur" means to reverse/retreat and is not the navigation term.
 - `MainMenu.SiteProtection.Protections.Title.v153` — `id/firefox-ios.xliff` — "Protections" is translated as "Proteksi" here while the other Protections strings on the same screen use "Perlindungan".
     - Current: `Proteksi`
     - Source: `Protections`
@@ -429,21 +424,11 @@ _Also listed under their own category below._
     - Source: `Remove from Reading List`
     - Suggest: `Hapus dari Daftar Bacaan`
     - Inconsistent rendering of "Reading List" within the same submenu; the v132 accessibility label for this item uses "Daftar Bacaan".
-- `MainMenu.Submenus.Tools.AccessibilityLabels.ReaderView.Off.Title.v132` — `id/firefox-ios.xliff` — "Turn off" is translated "Matikan" here while the parallel Night Mode off string uses "Nonaktifkan".
-    - Current: `Matikan Tampilan Pembaca`
-    - Source: `Turn off Reader View`
-    - Suggest: `Nonaktifkan Tampilan Pembaca`
-    - Inconsistent rendering of "Turn off" within the same Tools submenu (Night Mode Off uses "Nonaktifkan", and the corresponding "Turn on" strings both use "Aktifkan").
 - `MainMenu.Submenus.Tools.AccessibilityLabels.Zoom.Title.v132` — `id/firefox-ios.xliff` — The zoom-level label uses the verb "Perbesar" instead of the noun "Perbesaran" used for the same Zoom term in the sibling subtitle.
     - Current: `Perbesar (%@)`
     - Source: `Zoom (%@)`
     - Suggest: `Perbesaran (%@)`
     - The comment says this label indicates the current zoom level (a noun); the sibling Zoom.Subtitle uses "Perbesaran", so "Perbesar" is both inconsistent and grammatically a verb.
-- `MainMenu.Submenus.Tools.ReaderView.Off.Title.v131` — `id/firefox-ios.xliff` — "Reader View" is rendered inconsistently as "Tampilan Pembaca" here but "Tampilan Baca" in the accessibility label on the same screen.
-    - Current: `Matikan Tampilan Pembaca`
-    - Source: `Turn off Reader View`
-    - Suggest: `Matikan Tampilan Baca`
-    - The same source term "Reader View" must be consistent within the MainMenu group; MainMenu.ToolsSection.AccessibilityLabels.ReaderView.v150 uses "Tampilan Baca".
 - `MainMenu.ToolsSection.AccessibilityLabels.PageZoom.Title.v142` — `id/firefox-ios.xliff` — "Page Zoom" is translated as "Pembesaran Laman" here but "Zum Laman" in the menu title for the same feature.
     - Current: `Pembesaran Laman`
     - Source: `Page Zoom`
@@ -469,11 +454,6 @@ _Also listed under their own category below._
     - Source: `Top`
     - Suggest: `Atas`
     - The action places the toolbar at the top of the screen; the correct positional term is "Atas".
-- `PasswordGenerator.A11yLabel.v132` — `id/firefox-ios.xliff` — "Password" is rendered as "Kata Sandi" here while the PasswordAutofill strings consistently use "sandi".
-    - Current: `Pembuat Kata Sandi`
-    - Source: `Password Generator`
-    - Suggest: `Pembuat Sandi`
-    - Terminology inconsistency: other password strings in this batch use "sandi" (Kelola sandi, Gunakan sandi tersimpan).
 - `RelayMask.RelayEmailMaskFreeTierLimitReached.v147` — `id/firefox-ios.xliff` — "email masks" is rendered "topeng surel" here while other strings in the same feature use "masker surel".
     - Current: `topeng surel`
     - Source: `You’ve used your 5 free email masks, so we picked one for you to reuse.`
@@ -499,21 +479,11 @@ _Also listed under their own category below._
     - Source: `Terms of Use`
     - Suggest: `Ketentuan Penggunaan`
     - The same source term "Terms of Use" is translated "Ketentuan Penggunaan" in TermsOfUse.Description.v142, TermsOfUse.Link.TermsOfUse.v142 and TermsOfUse.TermsOfUseHasOpened.v142; this variant title is inconsistent on the same sheet.
-- `WebCompatReporter.Preview.Data.TrackingProtectionSetting.v155` — `id/firefox-ios.xliff` — "Enhanced Tracking Protection" is not rendered with the established Indonesian product term "Perlindungan Pelacakan yang Ditingkatkan" word order used elsewhere—wrong feature name form.
-    - Current: `Pengaturan Perlindungan Pelacakan yang Ditingkatkan untuk situs ini`
-    - Source: `Enhanced Tracking Protection setting for this site`
-    - Suggest: `Pengaturan Perlindungan Pelacakan Ditingkatkan untuk situs ini`
-    - The feature name in Firefox id is "Perlindungan Pelacakan Ditingkatkan"; adding "yang" makes it a descriptive phrase rather than the product feature name.
 - `WebCompatReporter.SubOption.ItemsNotVisible.v154` — `id/firefox-ios.xliff` — "Items" is translated as "Butir" here but as "Item" in the sibling sub-options on the same screen, and the relative clause form does not match the source's label style.
     - Current: `Butir yang tidak sepenuhnya terlihat`
     - Source: `Items not fully visible`
     - Suggest: `Item tidak sepenuhnya terlihat`
     - The other sub-options in the same 'Design is broken' group render "Items" as "Item" (ItemsMisaligned, ItemsOverlapped); the inconsistency plus the "yang" clause turns a label into a noun phrase.
-- `DefaultBrowserOnboarding.Description2` — `id/firefox-ios.xliff` — "Browser" and "Default" left untranslated here while translated as "Peramban Baku" elsewhere in the same file.
-    - Current: `2. Ketuk App Browser Default`
-    - Source: `2. Tap Default Browser App`
-    - Suggest: `2. Ketuk Aplikasi Peramban Baku`
-    - Settings.DefaultBrowserMenuItem and DefaultBrowserCard.Title use "Peramban Baku"; this onboarding step uses untranslated "App Browser Default", an inconsistent terminology within the same screen/file.
 - `Added page to Reading List` — `id/firefox-ios.xliff` — "Reading List" is rendered "Daftar Baca" here but "Daftar Bacaan" in the neighbouring reading-list strings.
     - Current: `Ditambahkan ke Daftar Baca`
     - Source: `Added page to Reading List`
@@ -613,9 +583,14 @@ _Nothing dismissed._
 
 _One line each in `locales/id/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (6)
 
-_Nothing closed by the fixer._
+- `DefaultBrowserOnboarding.Description2` — `id/firefox-ios.xliff` — auto-suggest (2026-12-23, string d9c2e21b): This step names the iOS Settings label, which Apple's Indonesian iOS displays as "App Browser Default"; translating it differently would not match what the user sees.
+- `MainMenu.Account.AccessibilityLabels.BackButton.v132` — `id/firefox-ios.xliff` — auto-suggest (2026-12-23, string 2d00ffd5): unreliable finding: "Mundur" is a common Indonesian rendering of a browser Back control, so changing it is a matter of preference.
+- `MainMenu.Submenus.Tools.AccessibilityLabels.ReaderView.Off.Title.v132` — `id/firefox-ios.xliff` — auto-suggest (2026-12-23, string 2a8a8eae): unreliable finding: "Matikan" and "Nonaktifkan" are both correct renderings of "Turn off"; the change is stylistic.
+- `MainMenu.Submenus.Tools.ReaderView.Off.Title.v131` — `id/firefox-ios.xliff` — auto-suggest (2026-12-23, string 2a8a8eae): unreliable finding: "Tampilan Pembaca" is a valid rendering and is used in other Reader View strings too, such as the v132 Turn off label, so changing only this one would not make things consistent.
+- `PasswordGenerator.A11yLabel.v132` — `id/firefox-ios.xliff` — auto-suggest (2026-12-23, string 82b0b126): unreliable finding: "Kata Sandi" is a standard, correct Indonesian rendering of "password"; shortening it to "Sandi" is a stylistic choice.
+- `WebCompatReporter.Preview.Data.TrackingProtectionSetting.v155` — `id/firefox-ios.xliff` — auto-suggest (2026-12-23, string 88f0547e): unreliable finding: "Perlindungan Pelacakan yang Ditingkatkan" is the form used in Firefox Indonesian, so the claimed established form without "yang" cannot be confirmed.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/id/dismissed.txt` brings the finding back now._
 

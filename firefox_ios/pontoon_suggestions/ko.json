@@ -25,8 +25,8 @@
    "source": "To save and autofill credit cards, enable Face ID, Touch ID, or a device passcode.",
    "original": "신용 카드를 저장하고 자동 완성하려면 Face ID, Touch ID 또는 장치 암호를 활성화하십시오.",
    "text": "신용 카드를 저장하고 자동 완성하려면 Face ID, Touch ID 또는 기기 비밀번호를 활성화하세요.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The sibling logins message in this file uses 기기 비밀번호 and the -하세요 ending. This changes 장치 암호 and -하십시오 to match.",
    "pontoon_pk": 12705648,
@@ -34,7 +34,10 @@
     "id": 34363,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox-for-ios/firefox-ios.xliff/?string=301277",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -59,8 +62,8 @@
    "source": "Social media trackers: %@",
    "original": "소셜 미디어 추적자: %@",
    "text": "소셜 미디어 추적기: %@",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "추적자 suggests a human pursuer. The other tracker strings on this screen use 추적기.",
    "pontoon_pk": 12705649,
@@ -68,7 +71,10 @@
     "id": 34364,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox-for-ios/firefox-ios.xliff/?string=307346",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -93,8 +99,8 @@
    "source": "Survey",
    "original": "조사",
    "text": "설문조사",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The other strings in this file use 설문조사 for 'survey'. 조사 on its own can mean investigation.",
    "pontoon_pk": 12705650,
@@ -102,7 +108,10 @@
     "id": 34365,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox-for-ios/firefox-ios.xliff/?string=309206",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -127,8 +136,8 @@
    "source": "Limited Edition Wallpaper",
    "original": "한정판 바탕화면",
    "text": "한정판 배경화면",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The other wallpaper strings in this file (Classic Wallpaper, Set Wallpaper and so on) use 배경화면.",
    "pontoon_pk": 12705651,
@@ -136,7 +145,11 @@
     "id": 34366,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "Onboarding.Wallpaper.Accessibility.LimitedEdition.v114 @ Shared/Supporting Files/en-US.lproj/Onboarding.strings — pontoon-rejected (2026-12-26): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox-for-ios/firefox-ios.xliff/?string=279556",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -161,8 +174,8 @@
    "source": "Sources",
    "original": "원본",
    "text": "출처",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "원본 means 'original copy'. This header lists an answer's sources, which the same feature calls 출처.",
    "pontoon_pk": 12705652,
@@ -170,7 +183,10 @@
     "id": 34367,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox-for-ios/firefox-ios.xliff/?string=340129",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -195,8 +211,8 @@
    "source": "Show in Private Sessions",
    "original": "사생활 보호 세션에서 보기",
    "text": "비공개 세션에서 보기",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The two descriptions next to this toggle call Private Sessions 비공개 세션.",
    "pontoon_pk": 12705653,
@@ -204,7 +220,11 @@
     "id": 34368,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "Settings.Search.PrivateSession.Setting.v124 @ Shared/Supporting Files/en-US.lproj/Settings.strings — pontoon-rejected (2026-12-26): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox-for-ios/firefox-ios.xliff/?string=301149",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -229,8 +249,8 @@
    "source": "%1$@ of %2$@ gigabytes used",
    "original": "%1$@ / %2$@ GB 사용함",
    "text": "%1$@ / %2$@ 기가바이트 사용함",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "This is the VoiceOver label, which should spell out 'gigabytes' instead of the GB shown in the visible text.",
    "pontoon_pk": 12705654,
@@ -238,7 +258,10 @@
     "id": 34369,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox-for-ios/firefox-ios.xliff/?string=342594",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -263,8 +286,8 @@
    "source": "Bookmarks",
    "original": "즐겨찾기",
    "text": "북마크",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The same menu uses 북마크 for bookmarks (e.g. 북마크 추가됨).",
    "pontoon_pk": 12705644,
@@ -272,7 +295,10 @@
     "id": 34359,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox-for-ios/firefox-ios.xliff/?string=223174",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -297,8 +323,8 @@
    "source": "Remove from Shortcuts",
    "original": "바로가기에서 제거",
    "text": "바로 가기에서 제거",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Shortcuts\" is spelled 바로가기 here but 바로 가기 in the related toast (Menu.RemovePin.Confirm2.v99); changed to 바로 가기 for consistency.",
    "pontoon_pk": 12705645,
@@ -306,7 +332,11 @@
     "id": 34360,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "Menu.RemovedFromShortcuts.v99 @ Shared/en-US.lproj/Localizable.strings — pontoon-rejected (2026-12-26): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox-for-ios/firefox-ios.xliff/?string=242807",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -331,8 +361,8 @@
    "source": "Sponsored Shortcuts",
    "original": "후원된 바로가기",
    "text": "후원된 바로 가기",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Other strings on the shortcuts settings page (page title, toggle) use 바로 가기; changed the spacing to match.",
    "pontoon_pk": 12705646,
@@ -340,7 +370,11 @@
     "id": 34361,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "Settings.Homepage.Shortcuts.SponsoredShortcutsToggle.v100 @ Shared/en-US.lproj/Localizable.strings — pontoon-rejected (2026-12-26): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox-for-ios/firefox-ios.xliff/?string=243276",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -365,8 +399,8 @@
    "source": "Firefox Shortcuts",
    "original": "Firefox 단축키",
    "text": "Firefox 바로 가기",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "단축키 means a keyboard shortcut; these are home-screen shortcuts, which the other widget strings (e.g. QuickActionGalleryDescription) translate as 바로 가기.",
    "pontoon_pk": 12705647,
@@ -374,7 +408,10 @@
     "id": 34362,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox-for-ios/firefox-ios.xliff/?string=220024",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -399,8 +436,8 @@
    "source": "Just to confirm, you wanted ‘Clear Private Tabs’?",
    "original": "한 번 더 확인하자면 ‘사생활 보호 탭을 삭제’ 하시겠습니까?",
    "text": "한 번 더 확인하자면 ‘사생활 보호 탭 지우기’를 하시겠습니까?",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The quoted action should match the option label ‘사생활 보호 탭 지우기’, as the sibling confirmations quote their menu items verbatim; adjusted the particle accordingly.",
    "pontoon_pk": 12705655,
@@ -408,7 +445,10 @@
     "id": 34370,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox-for-ios/firefox-ios.xliff/?string=220662",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -433,8 +473,8 @@
    "source": "There are ${count} options matching ‘Clear Private Tabs’.",
    "original": "‘개인 탭 지우기’와 일치하는 ${count} 개의 옵션이 있습니다.",
    "text": "‘사생활 보호 탭 지우기’와 일치하는 ${count} 개의 옵션이 있습니다.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The quoted option name should match its label ‘사생활 보호 탭 지우기’; other strings use 사생활 보호 for \"private\".",
    "pontoon_pk": 12705656,
@@ -442,7 +482,10 @@
     "id": 34371,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ko/firefox-for-ios/firefox-ios.xliff/?string=220678",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

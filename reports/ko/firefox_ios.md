@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,018 |
+| **Strings reviewed this run** | 136 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,66 @@ Also for ko: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `NativeErrorPage.NoInternet.Description.v162` — `ko/firefox-ios.xliff` — "Try connecting on a different device" is rendered as "try connecting to a different device".
+    - Current: `다른 기기에 연결해 보세요.`
+    - Source: `Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.`
+    - Suggest: `다른 기기에서 연결해 보세요.`
+    - The en-US suggests trying to connect to the internet using another device. "다른 기기에 연결" means connecting to another device, which is a different troubleshooting step.
+- `NativeErrorPage.Security.BadCert.NetworkTip.v162` — `ko/firefox-ios.xliff` — "문의하세요" is incorrectly written with a space as "문의 하세요".
+    - Current: `문의 하세요`
+    - Source: `You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.`
+    - Suggest: `문의하세요`
+    - "문의하다" is a single verb in Korean orthography, so it must be written without a space.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (9)
 
-_Nothing was fixed._
+- `Logins.PaymentMethods.DevicePasscodeRequired.Message.v124.v2` — `ko/firefox-ios.xliff` — 'device passcode' rendered as 장치 암호 with -하십시오, inconsistent with the sibling string's 기기 비밀번호 / -하세요.
+    - Current: `장치 암호를 활성화하십시오`
+    - Source: `To save and autofill credit cards, enable Face ID, Touch ID, or a device passcode.`
+    - Suggest: `기기 비밀번호를 활성화하세요`
+    - The logins message in the same file uses 기기 비밀번호 and the -하세요 ending for the same concept and the same message type.
+- `Menu.EnhancedTrackingProtection.Details.Trackers.SocialMedia.v129` — `ko/firefox-ios.xliff` — Here "trackers" is translated as 추적자 (a person who tracks), but the same screen uses 추적기 everywhere else.
+    - Current: `소셜 미디어 추적자`
+    - Source: `Social media trackers: %@`
+    - Suggest: `소셜 미디어 추적기`
+    - The other tracker strings on this screen (Trackers blocked, the Standard and Strict footers) use 추적기. 추적자 usually means a human pursuer and doesn't match the rest of the screen.
+- `Microsurvey.Survey.Sheet.AccessibilityLabel.v130` — `ko/firefox-ios.xliff` — 'Survey' is rendered as '조사', while the rest of the survey screen uses '설문조사'.
+    - Current: `조사`
+    - Source: `Survey`
+    - Suggest: `설문조사`
+    - The other strings in this file render 'survey' as 설문조사. On its own, 조사 can also mean investigation.
+- `QuickAnswers.ContentView.Sources.v158` — `ko/firefox-ios.xliff` — "Sources" is rendered as "원본" (original), which doesn't match the "출처" used elsewhere in the feature for an answer's sources.
+    - Current: `원본`
+    - Source: `Sources`
+    - Suggest: `출처`
+    - This header names the sources an answer is built from. "원본" means "original copy". The opt-in description in the same feature uses "출처" for the same idea.
+- `VPN.Settings.DataUsage.AccessibilityLabel.v160` — `ko/firefox-ios.xliff` — The VoiceOver label keeps the abbreviation 'GB', but the comment requires the unit to be written out.
+    - Current: `GB 사용함`
+    - Source: `%1$@ of %2$@ gigabytes used`
+    - Suggest: `기가바이트 사용함`
+    - The developer comment says this label is the same as the visible text but with 'gigabytes' written out instead of 'GB'. The translation is identical to the visible string.
+- `Menu.Bookmarks.Label` — `ko/firefox-ios.xliff` — "Bookmarks" is rendered as 즐겨찾기 while the same menu uses 북마크 for bookmark (e.g. 북마크 추가됨).
+    - Current: `즐겨찾기`
+    - Source: `Bookmarks`
+    - Suggest: `북마크`
+    - The term is inconsistent within the same menu screen: Menu.AddBookmark.Confirm uses 북마크, and Firefox Korean terminology uses 북마크 for bookmarks.
+- `TodayWidget.QuickActionsGalleryTitleV2` — `ko/firefox-ios.xliff` — 'Shortcuts' is rendered as 단축키 (keyboard shortcut) instead of 바로 가기, the term used everywhere else in the widget strings.
+    - Current: `Firefox 단축키`
+    - Source: `Firefox Shortcuts`
+    - Suggest: `Firefox 바로 가기`
+    - Here 'shortcuts' means home-screen shortcuts. The widget strings translate that as 바로 가기 everywhere else (e.g. QuickActionGalleryDescription, TopSitesGalleryTitleV2). 단축키 means a keyboard shortcut.
+- `PzSrmZ-eHmH1H` — `ko/firefox-ios.xliff` — The quoted action name ‘사생활 보호 탭을 삭제’ does not match the menu item ‘사생활 보호 탭 지우기’, unlike the sibling confirmations, which quote their item exactly.
+    - Current: `‘사생활 보호 탭을 삭제’ 하시겠습니까?`
+    - Source: `Just to confirm, you wanted ‘Clear Private Tabs’?`
+    - Suggest: `‘사생활 보호 탭 지우기’를 하시겠습니까?`
+    - The source quotes the exact option label 'Clear Private Tabs'. The other confirmation strings quote their Korean menu item verbatim (‘새 검색’, ‘복사한 링크로 이동’).
+- `fi3W24-eHmH1H` — `ko/firefox-ios.xliff` — The quoted action name ‘개인 탭 지우기’ does not match the menu item it refers to, ‘사생활 보호 탭 지우기’.
+    - Current: `‘개인 탭 지우기’`
+    - Source: `There are ${count} options matching ‘Clear Private Tabs’.`
+    - Suggest: `‘사생활 보호 탭 지우기’`
+    - This message quotes the 'Clear Private Tabs' option, which is translated '사생활 보호 탭 지우기' (eHmH1H). Every other string uses 사생활 보호 for 'private'.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -44,11 +97,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,018 |
-| Missing strings | 127 |
+| Files | 100 |
+| Strings | 2,145 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,18 +112,7 @@ _Nothing retired._
 
 ### Completeness
 
-**127 strings** are not translated yet, concentrated in:
-
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
-- `ko/firefox-ios.xliff` — 33
-- `ko/firefox-ios.xliff` — 5
-- `ko/firefox-ios.xliff` — 1
-
-**Files absent from the locale:**
-
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -78,9 +120,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 10, `curly-double` 4 | _mixed_ |
+| quotes | `curly-single` 10, `curly-double` 7 | _mixed_ |
 | apostrophe | `typographic` 10 | **typographic** |
-| ellipsis | `char` 34 | **char** |
+| ellipsis | `char` 42 | **char** |
 
 ---
 
@@ -90,7 +132,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (97)
+## 3. Open findings (82)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -105,8 +147,8 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 43 |
-| 3 | Degraded language (grammar, spelling, terminology) | 54 |
+| 2 | Wrong content (says something other than the English) | 44 |
+| 3 | Degraded language (grammar, spelling, terminology) | 38 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -180,6 +222,11 @@ _Nothing in this category._
     - Source: `You might need to sign in to your Wi-Fi network, or check your VPN settings.`
     - Suggest: `Wi-Fi 네트워크에 로그인하거나 VPN 설정을 확인해야 할 수도 있습니다.`
     - The source says the user 'might need to' do these things, offering them as possible solutions. The Korean says they must.
+- `NativeErrorPage.NoInternet.Description.v162` — `ko/firefox-ios.xliff` — "Try connecting on a different device" is rendered as "try connecting to a different device".
+    - Current: `다른 기기에 연결해 보세요.`
+    - Source: `Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.`
+    - Suggest: `다른 기기에서 연결해 보세요.`
+    - The en-US suggests trying to connect to the internet using another device. "다른 기기에 연결" means connecting to another device, which is a different troubleshooting step.
 - `NativeErrorPage.NoInternetConnection.Description.v131` — `ko/firefox-ios.xliff` — "Try connecting on a different device" is rendered as "try connecting to a different device".
     - Current: `다른 기기에 연결해 보세요.`
     - Source: `Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.`
@@ -373,6 +420,11 @@ _Nothing in this category._
     - Source: `Someone pretending to be the site could try to steal your personal info. Your connection settings could also be set up incorrectly.`
     - Suggest: `훔칠 수 있습니다`
     - 'Steal' is 훔치다, so the correct form is 훔칠 수 있습니다. '훔질' is not a valid word.
+- `NativeErrorPage.Security.BadCert.NetworkTip.v162` — `ko/firefox-ios.xliff` — "문의하세요" is incorrectly written with a space as "문의 하세요".
+    - Current: `문의 하세요`
+    - Source: `You might need to sign in to your Wi-Fi network, or check your VPN settings. If you’re on a corporate network, your support team might have more info.`
+    - Suggest: `문의하세요`
+    - "문의하다" is a single verb in Korean orthography, so it must be written without a space.
 - `QuickAnswers.ContentView.Answering.v158` — `ko/firefox-ios.xliff` — The dependent noun 중 needs a space before it.
     - Current: `답변중…`
     - Source: `Answering…`
@@ -521,91 +573,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `Logins.PaymentMethods.DevicePasscodeRequired.Message.v124.v2` — `ko/firefox-ios.xliff` — 'device passcode' rendered as 장치 암호 with -하십시오, inconsistent with the sibling string's 기기 비밀번호 / -하세요.
-    - Current: `장치 암호를 활성화하십시오`
-    - Source: `To save and autofill credit cards, enable Face ID, Touch ID, or a device passcode.`
-    - Suggest: `기기 비밀번호를 활성화하세요`
-    - The logins message in the same file uses 기기 비밀번호 and the -하세요 ending for the same concept and the same message type.
-- `Menu.EnhancedTrackingProtection.Details.Trackers.SocialMedia.v129` — `ko/firefox-ios.xliff` — Here "trackers" is translated as 추적자 (a person who tracks), but the same screen uses 추적기 everywhere else.
-    - Current: `소셜 미디어 추적자`
-    - Source: `Social media trackers: %@`
-    - Suggest: `소셜 미디어 추적기`
-    - The other tracker strings on this screen (Trackers blocked, the Standard and Strict footers) use 추적기. 추적자 usually means a human pursuer and doesn't match the rest of the screen.
-- `Microsurvey.Survey.Sheet.AccessibilityLabel.v130` — `ko/firefox-ios.xliff` — 'Survey' is rendered as '조사', while the rest of the survey screen uses '설문조사'.
-    - Current: `조사`
-    - Source: `Survey`
-    - Suggest: `설문조사`
-    - The other strings in this file render 'survey' as 설문조사. On its own, 조사 can also mean investigation.
-- `Onboarding.Wallpaper.Accessibility.LimitedEdition.v114` — `ko/firefox-ios.xliff` — "Wallpaper" is rendered as "바탕화면" here but as "배경화면" in every other wallpaper string in the same file.
-    - Current: `한정판 바탕화면`
-    - Source: `Limited Edition Wallpaper`
-    - Suggest: `한정판 배경화면`
-    - The same term should be translated the same way on one screen. Classic Wallpaper, Set Wallpaper and the other wallpaper strings all use 배경화면.
-- `QuickAnswers.ContentView.Sources.v158` — `ko/firefox-ios.xliff` — "Sources" is rendered as "원본" (original), which doesn't match the "출처" used elsewhere in the feature for an answer's sources.
-    - Current: `원본`
-    - Source: `Sources`
-    - Suggest: `출처`
-    - This header names the sources an answer is built from. "원본" means "original copy". The opt-in description in the same feature uses "출처" for the same idea.
-- `Settings.Search.PrivateSession.Setting.v124` — `ko/firefox-ios.xliff` — 'Private Sessions' is translated as '사생활 보호 세션' here but as '비공개 세션' in the descriptions on the same screen.
-    - Current: `사생활 보호 세션에서 보기`
-    - Source: `Show in Private Sessions`
-    - Suggest: `비공개 세션에서 보기`
-    - Settings.Search.PrivateSession.Description and Settings.Search.Suggest.PrivateSession.Description, which sit next to this toggle, both use '비공개 세션'.
-- `VPN.Settings.DataUsage.AccessibilityLabel.v160` — `ko/firefox-ios.xliff` — The VoiceOver label keeps the abbreviation 'GB', but the comment requires the unit to be written out.
-    - Current: `GB 사용함`
-    - Source: `%1$@ of %2$@ gigabytes used`
-    - Suggest: `기가바이트 사용함`
-    - The developer comment says this label is the same as the visible text but with 'gigabytes' written out instead of 'GB'. The translation is identical to the visible string.
-- `TermsOfUse.Link.PrivacyNotice.v142` — `ko/firefox-ios.xliff` — 'Privacy Notice' is translated '개인 정보 보호 정책' in the link but '개인정보 고지' in the description on the same sheet.
-    - Current: `개인 정보 보호 정책`
-    - Source: `Privacy Notice`
-    - Suggest: `개인정보 고지`
-    - The description sentence (TermsOfUse.Description.v142) says '개인정보 고지' for the same document the link points to. The two terms should match on one screen.
-- `Wallpapers.EngagementSheet.Title.v161` — `ko/firefox-ios.xliff` — The banner title writes '배경화면' without a space, but the button on the same banner writes '배경 화면'.
-    - Current: `새 배경화면을`
-    - Source: `Try New Wallpapers to Make %@ Yours`
-    - Suggest: `새 배경 화면을`
-    - The title and the primary button appear together on the same new-wallpapers banner. 'Wallpapers' is spaced differently in each, so the term is inconsistent on one screen. The button's '배경 화면' is the standard spacing.
-- `Menu.Bookmarks.Label` — `ko/firefox-ios.xliff` — "Bookmarks" is rendered as 즐겨찾기 while the same menu uses 북마크 for bookmark (e.g. 북마크 추가됨).
-    - Current: `즐겨찾기`
-    - Source: `Bookmarks`
-    - Suggest: `북마크`
-    - The term is inconsistent within the same menu screen: Menu.AddBookmark.Confirm uses 북마크, and Firefox Korean terminology uses 북마크 for bookmarks.
-- `Menu.RemovedFromShortcuts.v99` — `ko/firefox-ios.xliff` — "Shortcuts" is written "바로가기" here but "바로 가기" in the related toast in the same file.
-    - Current: `바로가기에서 제거`
-    - Source: `Remove from Shortcuts`
-    - Suggest: `바로 가기에서 제거`
-    - The same term on the same feature is spelled two ways. Menu.RemovePin.Confirm2.v99 uses 바로 가기.
-- `Settings.Homepage.Shortcuts.SponsoredShortcutsToggle.v100` — `ko/firefox-ios.xliff` — 'Shortcuts' is spelled '바로가기' here but '바로 가기' in the other strings on the same shortcuts settings page.
-    - Current: `후원된 바로가기`
-    - Source: `Sponsored Shortcuts`
-    - Suggest: `후원된 바로 가기`
-    - Within the same screen, ShortcutsPageTitle and ShortcutsToggle use '바로 가기'. This toggle should use the same spacing.
-- `Settings.TrackingProtection.ProtectionLevel.Footer` — `ko/firefox-ios.xliff` — "Enhanced Tracking Protection" is written "향상된 추적 보호" here but "향상된 추적 방지 기능" on the setting label in the same screen.
-    - Current: `향상된 추적 보호를`
-    - Source: `If a site doesn’t work as expected, tap the lock in the address bar and turn off Enhanced Tracking Protection for that page.`
-    - Suggest: `향상된 추적 방지 기능을`
-    - The footer tells users to turn off a feature, so its name should match the label on the toggle (Settings.TrackingProtectionOption.NormalBrowsingLabelOn) and the section name "추적 방지". The same wording also appears in .Footer.Lock and Alert.Description.
-- `Wallpaper.Download.Error.Title.v106` — `ko/firefox-ios.xliff` — '배경 화면' is spaced here, but the other wallpaper error strings write '배경화면' as one word.
-    - Current: `배경 화면을`
-    - Source: `Couldn’t Download Wallpaper`
-    - Suggest: `배경화면을`
-    - The same term appears two ways on the same error screens; the other wallpaper strings use '배경화면'.
-- `TodayWidget.QuickActionsGalleryTitleV2` — `ko/firefox-ios.xliff` — 'Shortcuts' is rendered as 단축키 (keyboard shortcut) instead of 바로 가기, the term used everywhere else in the widget strings.
-    - Current: `Firefox 단축키`
-    - Source: `Firefox Shortcuts`
-    - Suggest: `Firefox 바로 가기`
-    - Here 'shortcuts' means home-screen shortcuts. The widget strings translate that as 바로 가기 everywhere else (e.g. QuickActionGalleryDescription, TopSitesGalleryTitleV2). 단축키 means a keyboard shortcut.
-- `PzSrmZ-eHmH1H` — `ko/firefox-ios.xliff` — The quoted action name ‘사생활 보호 탭을 삭제’ does not match the menu item ‘사생활 보호 탭 지우기’, unlike the sibling confirmations, which quote their item exactly.
-    - Current: `‘사생활 보호 탭을 삭제’ 하시겠습니까?`
-    - Source: `Just to confirm, you wanted ‘Clear Private Tabs’?`
-    - Suggest: `‘사생활 보호 탭 지우기’를 하시겠습니까?`
-    - The source quotes the exact option label 'Clear Private Tabs'. The other confirmation strings quote their Korean menu item verbatim (‘새 검색’, ‘복사한 링크로 이동’).
-- `fi3W24-eHmH1H` — `ko/firefox-ios.xliff` — The quoted action name ‘개인 탭 지우기’ does not match the menu item it refers to, ‘사생활 보호 탭 지우기’.
-    - Current: `‘개인 탭 지우기’`
-    - Source: `There are ${count} options matching ‘Clear Private Tabs’.`
-    - Suggest: `‘사생활 보호 탭 지우기’`
-    - This message quotes the 'Clear Private Tabs' option, which is translated '사생활 보호 탭 지우기' (eHmH1H). Every other string uses 사생활 보호 for 'private'.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -615,15 +583,21 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (4)
 
-_Nothing dismissed._
+- `Menu.RemovedFromShortcuts.v99` — `ko/firefox-ios.xliff` — pontoon-rejected (2026-12-26): rejected in Pontoon without comment; reason unclear
+- `Onboarding.Wallpaper.Accessibility.LimitedEdition.v114` — `ko/firefox-ios.xliff` — pontoon-rejected (2026-12-26): rejected in Pontoon without comment; reason unclear
+- `Settings.Homepage.Shortcuts.SponsoredShortcutsToggle.v100` — `ko/firefox-ios.xliff` — pontoon-rejected (2026-12-26): rejected in Pontoon without comment; reason unclear
+- `Settings.Search.PrivateSession.Setting.v124` — `ko/firefox-ios.xliff` — pontoon-rejected (2026-12-26): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/ko/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (4)
 
-_Nothing closed by the fixer._
+- `Settings.TrackingProtection.ProtectionLevel.Footer` — `ko/firefox-ios.xliff` — auto-suggest (2026-12-23, string d34163ba): unreliable finding: The finding itself notes that .Footer.Lock and Alert.Description use the same 향상된 추적 보호 wording, so usage is split and this string is not clearly wrong.
+- `TermsOfUse.Link.PrivacyNotice.v142` — `ko/firefox-ios.xliff` — auto-suggest (2026-12-23, string c295fffe): unreliable finding: 개인 정보 보호 정책 is a common rendering, and it is unclear which of the two strings should change to resolve the inconsistency.
+- `Wallpaper.Download.Error.Title.v106` — `ko/firefox-ios.xliff` — auto-suggest (2026-12-23, string 27140977): unreliable finding: 배경 화면 (spaced) is a standard, widely used spelling; the spacing difference is a stylistic choice and the other strings cannot be verified here.
+- `Wallpapers.EngagementSheet.Title.v161` — `ko/firefox-ios.xliff` — auto-suggest (2026-12-23, string 748b9ff0): unreliable finding: The other wallpaper strings in the onboarding file write 배경화면 without a space, so the spacing is not clearly wrong here.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/ko/dismissed.txt` brings the finding back now._
 
@@ -637,6 +611,14 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (9)
 
-_Nothing fixed yet._
+- `Logins.PaymentMethods.DevicePasscodeRequired.Message.v124.v2` — `ko/firefox-ios.xliff` — fixed 2026-12-28
+- `Menu.EnhancedTrackingProtection.Details.Trackers.SocialMedia.v129` — `ko/firefox-ios.xliff` — fixed 2026-12-28
+- `Microsurvey.Survey.Sheet.AccessibilityLabel.v130` — `ko/firefox-ios.xliff` — fixed 2026-12-28
+- `QuickAnswers.ContentView.Sources.v158` — `ko/firefox-ios.xliff` — fixed 2026-12-28
+- `VPN.Settings.DataUsage.AccessibilityLabel.v160` — `ko/firefox-ios.xliff` — fixed 2026-12-28
+- `Menu.Bookmarks.Label` — `ko/firefox-ios.xliff` — fixed 2026-12-28
+- `TodayWidget.QuickActionsGalleryTitleV2` — `ko/firefox-ios.xliff` — fixed 2026-12-28
+- `PzSrmZ-eHmH1H` — `ko/firefox-ios.xliff` — fixed 2026-12-28
+- `fi3W24-eHmH1H` — `ko/firefox-ios.xliff` — fixed 2026-12-28

@@ -56,7 +56,7 @@
    "source": "The passwords you save or sync to %@ will be listed here. All passwords you save are encrypted.",
    "original": "%@ uygulamasına kaydettiğiniz veya senkronize ettiğiniz parolalar burada listelenecektir. Kaydettiğiniz tüm parolalar şifrelenir.",
    "text": "%@ uygulamasına kaydettiğiniz veya eşitlediğiniz parolalar burada listelenecektir. Kaydettiğiniz tüm parolalar şifrelenir.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Sync\" is translated with \"eşitle\" elsewhere in the localization (e.g. \"Eşitlemek için giriş yap\"); replaced \"senkronize ettiğiniz\" with \"eşitlediğiniz\".",
@@ -65,7 +65,10 @@
     "id": 34428,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-ios/firefox-ios.xliff/?string=292044",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -90,7 +93,7 @@
    "source": "Expires %@",
    "original": "Son kullanım tarihi: %@",
    "text": "Son kullanma tarihi: %@",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The expiration date field on the same screen uses \"Son kullanma tarihi\"; aligned this label to the same term.",
@@ -99,7 +102,10 @@
     "id": 34429,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-ios/firefox-ios.xliff/?string=276680",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -124,7 +130,7 @@
    "source": "*Is %@ already your default?* Close this message and tap Skip.",
    "original": "*%@ zaten saptanmış tarayıcınız mı?* Bu iletiyi kapatıp Atla’ya dokun.",
    "text": "*%@ zaten saptanmış tarayıcınız mı?* Bu iletiyi kapatıp Atla’ya dokunun.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The informal imperative \"dokun\" clashes with the formal register (the same sentence uses \"tarayıcınız\" and sibling strings use \"dokunun\"); changed to \"dokunun\".",
@@ -133,7 +139,10 @@
     "id": 34430,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-ios/firefox-ios.xliff/?string=301148",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -158,16 +167,20 @@
    "source": "Firefox Shortcuts",
    "original": "Firefox Kestirmeleri",
    "text": "Firefox Kısayolları",
-   "status": "pending",
-   "status_date": "2026-12-23",
-   "comment": "",
+   "status": "rejected",
+   "status_date": "2026-12-24",
+   "comment": "U34abrLq06f2c9x-pVR_mw7UoiM: <p>This is an iOS string, and \"shortcut\" is always translated as \"kestirme\" in iOS.</p>",
    "reviewer_note": "\"Shortcuts\" is rendered \"kısayol\" in the other strings of this widget file. This changes \"Kestirmeleri\" to \"Kısayolları\" to match.",
    "pontoon_pk": 12705712,
    "posted_comment": {
     "id": 34427,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "TodayWidget.QuickActionsGalleryTitleV2 @ Shared/en-US.lproj/Today.strings — pontoon-rejected (2026-12-24): rejected in Pontoon: U34abrLq06f2c9x-pVR_mw7UoiM: <p>This is an iOS string, and \"shortcut\" is always translated as \"kestirme\" in iOS.</p>",
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-ios/firefox-ios.xliff/?string=220024",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -192,7 +205,7 @@
    "source": "Just to confirm, you wanted ‘Clear Private Tabs’?",
    "original": "‘Özel Sekmeleri Temizle’yi seçtiğinizi onaylar mısınız?",
    "text": "‘Gizli Sekmeleri Temizle’yi seçtiğinizi onaylar mısınız?",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The menu item this confirmation quotes is translated \"Gizli sekmeleri temizle\" elsewhere. This changes \"Özel Sekmeleri\" to \"Gizli Sekmeleri\" so the quoted name matches.",
@@ -201,7 +214,10 @@
     "id": 34431,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-ios/firefox-ios.xliff/?string=220662",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }
