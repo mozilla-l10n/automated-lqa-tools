@@ -223,6 +223,15 @@ conflict or a deadlock, because the import is a single transaction
 and a repeated text comes back `unchanged`; comments never are, since a second
 one would be posted.
 
+A pretranslated string has no approved translation to suggest against, so its
+fix replaces the pretranslation (`upload/pretranslations`), which needs the
+account to be in Pontoon's `pretranslators` group. Pontoon's API returns
+approved translations only: a string counts as pretranslated when it has none
+and the locale has pretranslations in that project (`suggest.pretranslated_in`).
+Pontoon itself never replaces an approved translation this way. The new text
+reaches the repository unreviewed, as the old one did, and rejecting it
+dismisses nothing: nobody chose the old text either.
+
 Each suggestion carries a comment telling the reviewer why it was made
 (`lib/pontoon_comment.py`), written for that by the fixer along with its edit
 and stored as `reviewer_note`. The finding's summary is never posted in its

@@ -122,6 +122,12 @@ fix. It then writes one partial file per Pontoon resource, containing only the
 changed strings, under `upload/`. Report the SKIP lines and the resources.
 "No approved translation in Pontoon" usually means en-US changed the
 message's shape and the locale's translation is obsolete there. Leave it.
+In a locale Pontoon pretranslates, such a string is listed under `N
+pretranslations` instead of being skipped: submitting **replaces the
+pretranslation**, and the fix reaches the repository without a review. Say
+which strings those are before asking to submit. Pontoon's current text cannot
+be read for them, so a clone that is behind is not caught. The account must be
+in Pontoon's `pretranslators` group, or the upload is a 403.
 Which Pontoon project a path goes to is the `pontoon:` block of the project's
 `config.yaml`. Firefox's `enterprise/` files go to `firefox-enterprise`.
 

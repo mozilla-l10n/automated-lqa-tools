@@ -170,7 +170,7 @@ def catch_up(records: list[dict], results: list[dict], user: str) -> tuple[list[
             r["pontoon_pk"] = found["translation_pk"]
             r["pontoon_url"] = found.get("url", "")
             count("ID filled in")
-        if found["status"] != "unreviewed":
+        if found["status"] not in ("unreviewed", "pretranslated"):
             count("already reviewed")
             continue
         ours = [c for c in pontoon_review.since_sent(r, found)

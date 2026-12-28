@@ -12,7 +12,8 @@ gives each finding one verdict:
     change the string, leave every placeholder and markup element in place
     and parse -- and sent to Pontoon as a suggestion through ``suggest.py``'s
     upload, which first drops any string Pontoon has moved past since the
-    clone was pulled. The model also writes a comment telling the reviewer
+    clone was pulled. A pretranslated string has its pretranslation replaced
+    instead. The model also writes a comment telling the reviewer
     why, posted on the suggestion (`pontoon_comment`). Each suggestion
     Pontoon stores is recorded in
     ``<project>/pontoon_suggestions/<locale>.json`` with its review status,
@@ -41,8 +42,8 @@ gives each finding one verdict:
     open for a person, and is offered again when its group next runs.
 
 Before the model is asked, each string is looked up in Pontoon, and one whose
-fix could not be sent -- no approved translation there, or a newer one than
-the clone's -- is left for another time.
+fix could not be sent -- a newer translation there than the clone's, or no
+approved one in a locale without pretranslations -- is left for another time.
 
 There are two halves, `prepare` (the model, the edits, their verification)
 and `send_plan` (Pontoon). ``run`` does both for a locale, which is what one
@@ -349,8 +350,10 @@ def unsendable(project, locale: str, items: list[dict], server: str,
 
     Asked before the model is: 93 fixes written in one run, for fr and sl,
     could not be sent because their strings had no approved translation in
-    Pontoon, and the same ones were written again on the next. ``upload``
-    still compares each string right before sending it.
+    Pontoon, and the same ones were written again on the next. Where the
+    locale is pretranslated such a string can be sent after all, in place of
+    its pretranslation. ``upload`` still compares each string right before
+    sending it.
     """
     def why(item) -> str:
         current, problem = suggest.pontoon_current(
@@ -365,7 +368,14 @@ def unsendable(project, locale: str, items: list[dict], server: str,
     # can still be judged false.
     asked = [i for i in items if i["key"]]
     with concurrent.futures.ThreadPoolExecutor(max_workers=suggest.VERIFY_WORKERS) as pool:
-        return [(i, w) for i, w in zip(asked, pool.map(why, asked)) if w]
+        found = [(i, w) for i, w in zip(asked, pool.map(why, asked)) if w]
+
+    def slug(item) -> str:
+        return suggest._pontoon_target(project, item["file"])[0]
+    pretranslated = {s: suggest.pretranslated_in(server, s, locale, token)
+                     for s in {slug(i) for i, w in found if w == suggest.NO_APPROVED}}
+    return [(i, w) for i, w in found
+            if w != suggest.NO_APPROVED or not pretranslated[slug(i)]]
 
 
 def prepare(project, locale: str, groups: list[str], l10n_dir: str,
@@ -606,6 +616,7 @@ def send_plan(project, plan: dict, wdir: str, *, server: str, token: str | None,
                 source=item["source"], original=c["old"], text=c["new"],
                 full_original=c.get("full_old", ""), full_text=c.get("full_new", ""),
                 reviewer_note=item["note"], pontoon_pk=suggest.stored_id(result, c["key"]),
+                pretranslation=sent["pretranslation"],
             ))
         stored = [s for s in stored if tracker.add(record_data, s)]
         # What was sent is on disk before anything else can go wrong.
@@ -792,7 +803,9 @@ def cmd_summary(args) -> int:
     head.append(
         "The model was asked to fix open findings. Fixes it made were verified "
         "and **have already been submitted to Pontoon** as suggestions, where "
-        "the locale's reviewers accept or reject them; merging this records "
+        "the locale's reviewers accept or reject them. One marked as replacing "
+        "a pretranslation is already in use, and reaches the repository "
+        "without waiting for a review. Merging this records "
         f"them in `{project.name}/{tracker.TRACKER_DIR}/`. Findings it judged false "
         "positives are added to `dismissed.txt`, and are hidden once this is "
         "merged. The workflow merges it **as soon as its checks pass**; to "
@@ -825,7 +838,8 @@ def cmd_summary(args) -> int:
     sections.append(("Dismissals to review", groups))
     groups = []
     for locale, entries in suggestions.items():
-        items = [[f"- {_code(s['string_id'])} ({s['group']}): " + "; ".join(s["findings"]),
+        items = [[f"- {_code(s['string_id'])} ({s['group']}): " + "; ".join(s["findings"])
+                  + (" (replaces a pretranslation)" if s.get("pretranslation") else ""),
                   f"  - before: {_code(s['original'])}",
                   f"  - after: {_code(s['text'])}",
                   *([f"  - comment: {_code(s['reviewer_note'])}"]

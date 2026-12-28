@@ -30,6 +30,12 @@ the submitting account's translations back from Pontoon
       only happens when every open finding on it is one the suggestion was
       for.
 
+A record marked ``pretranslation`` replaced a pretranslation, and its
+rejection says nothing for the text it replaced: that was machine output which
+our upload rejected, not a translation the reviewer chose to keep. So it never
+dismisses, and the repository still having our text is only the sync not having
+caught up, not the text adopted.
+
 A dismissal written here carries the ``pontoon-rejected`` tag and is this
 tool's to withdraw: if the outcome later changes, or the string moves after
 all, the line is removed and the finding comes back. A line a person wrote
@@ -44,7 +50,7 @@ too when asked with ``include=restored`` (mozilla/pontoon#4649), flagged
 carry review history and comments from before it was restored; only what
 happened from the day the suggestion was sent counts as its answer.
 
-A suggestion Pontoon has not answered -- unreviewed, or simply absent from
+A suggestion Pontoon has not answered -- unreviewed, pretranslated, or simply absent from
 the window that was read -- stays ``pending``. Not hearing back is not an
 answer, the same rule as for the reviewer model.
 
@@ -248,6 +254,11 @@ def decide(record: dict, result: dict | None, current: str | None,
     if current is None:
         return dict(out, outcome="obsolete",
                     note="rejected; the string is no longer in the repository")
+    if record.get("pretranslation") and current in (
+            tracker.text_of(record, "text"), tracker.text_of(record, "original")):
+        return dict(out, outcome="kept", note=(
+            "rejected; it had replaced a pretranslation, which nobody chose to "
+            "keep either, so nothing is dismissed"))
     if current == tracker.text_of(record, "text"):
         return dict(out, outcome="adopted", note=(
             "rejected, but the repository now has this text, through another "

@@ -61,6 +61,7 @@ def _split(check) -> None:
     """`autosuggest`: prepare -> plan on disk -> send, on a throwaway project."""
     import contextlib
     import io
+    import shutil
     import tempfile
     from types import SimpleNamespace
 
@@ -85,13 +86,14 @@ def _split(check) -> None:
                                       summary=f"typo in {i}") for i in ids])
 
         in_pontoon = {"fixed": "Txet fixed", "wrong": "Txet wrong", "moved": "Text moved"}
-        asked, uploads, answers = [], [], []
+        asked, uploads, answers, urls = [], [], [], []
+        pretranslated = [False]
 
         def ask(client, proj, system, items):
             asked.extend(i["string_id"] for i in items)
             out = {}
             for ref, i in enumerate(items, 1):
-                fix = i["string_id"] == "fixed"
+                fix = i["string_id"] in ("fixed", "unapproved")
                 out[ref] = {
                     "comment": "typo", "edits": [{"find": "Txet", "replace": "Text",
                                                   "occurrences": 1}] if fix else [],
@@ -103,6 +105,7 @@ def _split(check) -> None:
             if "comment" in url:
                 return {"id": 1, "author": {"username": "bot"}, "date": "2026-01-01"}
             uploads.append(body)
+            urls.append(url)
             a = answers.pop(0) if answers else {"translations": [{"key": ["fixed"], "id": 7}]}
             if isinstance(a, Exception):
                 raise a
@@ -114,7 +117,8 @@ def _split(check) -> None:
             (au.config, "load", lambda name, root=None: project),
             (suggest, "pontoon_current", lambda server, slug, res, key, *a: (
                 (in_pontoon[key[-1]], "") if key[-1] in in_pontoon
-                else (None, "no approved translation in Pontoon"))),
+                else (None, suggest.NO_APPROVED))),
+            (suggest, "pretranslated_in", lambda *a: pretranslated[0]),
         ]
         # `send` binds `suggest._post` as its default when it is defined.
         send_comments = au.pontoon_comment.send
@@ -187,6 +191,36 @@ def _split(check) -> None:
             finally:
                 tracker.at = at
             check(len(uploads) == before, "what another ref records as sent is not sent again")
+
+            # sl in Mozilla accounts: 60 of 81 fixes were dropped in one run,
+            # each on a string Pontoon had pretranslated.
+            for loc in ("xx", "yy"):
+                if os.path.exists(tracker.path(project, loc)):
+                    os.remove(tracker.path(project, loc))
+            shutil.rmtree(plans)
+            pretranslated[0] = True
+            asked.clear(), uploads.clear(), urls.clear()
+            answers[:] = [
+                {"created": 1, "translations": [{"key": ["fixed"], "id": 8}]},
+                {"created": 0, "replaced": 1, "skipped": 0,
+                 "translations": [{"key": ["unapproved"], "id": 9}]}]
+            with contextlib.redirect_stdout(log):
+                make("xx")
+                code = au.cmd_send(send_args)
+            by_id = {s["string_id"]: s for s in
+                     tracker.load(tracker.path(project, "xx"))["suggestions"]}
+            sent = {u.rstrip("/").rsplit("/", 1)[-1]: b for u, b in zip(urls, uploads)}
+            check("unapproved" in asked and "moved" not in asked,
+                  "where the locale is pretranslated, a string with nothing approved is asked about")
+            check(code == 0 and set(sent) == {"suggestions", "pretranslations"}
+                  and b"unapproved = Text unapproved" in sent["pretranslations"]
+                  and b"\nfixed =" not in sent["pretranslations"]
+                  and b"unapproved" not in sent["suggestions"],
+                  "its fix replaces the pretranslation; the approved one still gets a suggestion")
+            check(by_id["unapproved"].get("pretranslation") is True
+                  and by_id["unapproved"]["pontoon_pk"] == 9
+                  and "pretranslation" not in by_id["fixed"],
+                  "and the record says which it was")
 
             # The records one level too high, as a lone artifact was unpacked.
             def absorb(source):
@@ -865,6 +899,33 @@ def run(suite) -> None:
          "result": {"failed_checks": [{"key": ["d"], "errors": ["x"]}]}},
     ]) == 1, "only what Pontoon stored is counted as stored")
 
+    # An upload of pretranslations only counts what it skipped.
+    pre = {"created": 0, "replaced": 1, "converted": 0, "unchanged": 0, "skipped": 1,
+           "translations": [{"key": ["a"], "id": 5}]}
+    check(_sg_post.refused(pre, ["a"]) == "" and "approved" in _sg_post.refused(pre, ["b"]),
+          "a string skipped for an approved translation is not taken for stored")
+    check(_sg_post.refused(dict(pre, skipped=0, unchanged=1), ["b"]) == "",
+          "one already there is: the first send of a retried upload stored it")
+    check("cannot tell" in _sg_post.refused(dict(pre, unchanged=1), ["b"]),
+          "and with both in one answer, neither is claimed")
+    check(_sg_post.refused({"failed_checks": [{"key": ["a"], "errors": [], "warnings": ["w"]}]},
+                           ["a"]).endswith(": w"),
+          "a pretranslation refused for a warning says which")
+
+    def _pretranslated(answer):
+        real, _sg_post._get_json = _sg_post._get_json, answer
+        try:
+            return _sg_post.pretranslated_in("https://pontoon.invalid", "p", "sl", None)
+        finally:
+            _sg_post._get_json = real
+
+    def _down(*a):
+        raise _http(404)
+    check(_pretranslated(lambda *a: {"pretranslated_strings": 404})
+          and not _pretranslated(lambda *a: {"pretranslated_strings": 0})
+          and not _pretranslated(_down),
+          "a locale with no pretranslations, or none that can be read, gets none")
+
     suite.section("Fixing leaves a plan; sending it is a separate, repeatable step")
     _split(check)
 
@@ -1182,6 +1243,15 @@ def run(suite) -> None:
           and "reason unclear" in pr.reason_for(plain, "Unclear.")
           and "reason unclear" in pr.reason_for(plain, None),
           "an inferred reason says so, and 'unclear' is never dressed up")
+    pre = dict(rec, pretranslation=True)
+    for now in ("vecchio", "nuovo"):
+        got = pr.decide(pre, res("rejected"), now, {"f1"})
+        check(got["outcome"] == "kept" and not got["dismiss"],
+              "rejecting what replaced a pretranslation dismisses nothing, "
+              f"with the repository at `{now}`")
+    check(pr.decide(pre, res("rejected"), "diverso", {"f1"})["outcome"] == "moved"
+          and pr.decide(pre, res("pretranslated"), "nuovo", {"f1"}) is None,
+          "one that moved on is `moved`, and one nobody reviewed stays pending")
     check(pr.decide(dict(rec, status="rejected", outcome="dismissed"),
                     res("rejected"), "vecchio", {"f1"}) is None,
           "an outcome already recorded is not decided again")

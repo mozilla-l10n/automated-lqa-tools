@@ -36,8 +36,16 @@ Three steps, each a subcommand, run in order:
     is no longer there. Without ``--submit`` this is a dry run that writes
     the partial files and calls nothing but the read-only API.
 
+    A string with no approved translation, in a locale Pontoon pretranslates,
+    holds a pretranslation: it goes to ``upload/pretranslations`` instead,
+    and replaces it (see `pretranslated_in`).
+
 Suggestions are authored by the owner of the token, need translator rights
 for the locale, and land unreviewed: nothing is approved or rejected.
+Replacing a pretranslation rejects the old one, and the new one reaches the
+repository without waiting for a review, as the old one did. The account has
+to be in Pontoon's ``pretranslators`` group for that; without it the upload is
+a 403.
 """
 
 from __future__ import annotations
@@ -111,6 +119,9 @@ VERIFY_WORKERS = 4
 # larger upload could reject strings it never names. Kept at that size, every
 # refusal is listed and `refused` can answer for each string.
 UPLOAD_MAX_STRINGS = 100
+# What `pontoon_current` says of a string that is untranslated, only has
+# suggestions, or is pretranslated: Pontoon's API does not tell them apart.
+NO_APPROVED = "no approved translation in Pontoon"
 
 
 # Shown to the model as JSON escapes: raw, they are invisible in the prompt
@@ -651,7 +662,25 @@ def pontoon_current(server: str, slug: str, resource: str, key: list, locale: st
     for t in data.get("translations", []):
         if t["locale"]["code"] == locale:
             return t["string"], ""
-    return None, "no approved translation in Pontoon"
+    return None, NO_APPROVED
+
+
+def pretranslated_in(server: str, slug: str, locale: str, token: str | None) -> bool:
+    """Whether ``locale`` has pretranslations in Pontoon project ``slug``.
+
+    With `NO_APPROVED` on a string the repository does have, this is as close
+    as the API gets to saying the string is pretranslated: it returns approved
+    translations only. The other way to get there is a translation that en-US
+    outgrew, which is why a locale without pretranslations is left alone. A
+    failed read is a no: the string waits, as it would have.
+    """
+    url = (f"{server}/api/v2/{urllib.parse.quote(locale)}/{urllib.parse.quote(slug)}/"
+           "?fields=pretranslated_strings")
+    try:
+        return bool(_get_json(url, token).get("pretranslated_strings"))
+    except (OSError, ValueError) as exc:  # HTTPError is an OSError
+        print(f"  cannot tell whether {slug} {locale} is pretranslated: {exc}")
+        return False
 
 
 def _multipart(fields: dict, filename: str, content: bytes) -> tuple[bytes, str]:
@@ -736,7 +765,10 @@ def upload(project, locale: str, wdir: str, found: list[dict], *, server: str,
     Returns one record per resource: its Pontoon ``project`` and
     ``resource``, the changes it carried as ``items`` and, when submitted,
     Pontoon's ``result``. Strings Pontoon has moved past are logged as
-    ``SKIP`` and left out. Without ``submit`` only the partial files are
+    ``SKIP`` and left out. One that is pretranslated goes in a separate call
+    that replaces the pretranslation, its record marked ``pretranslation``;
+    what it replaces cannot be read, so it is not compared with the clone.
+    Without ``submit`` only the partial files are
     written. ``on_sent`` is called with each record as soon as Pontoon has
     answered for it, so a caller can persist what was published even if a
     later call dies.
@@ -747,7 +779,7 @@ def upload(project, locale: str, wdir: str, found: list[dict], *, server: str,
     reviewer has since rejected would un-reject it in Pontoon.
     """
     # Group by Pontoon resource, dropping strings Pontoon has moved past.
-    batches: dict[tuple[str, str, str], list[dict]] = {}
+    batches: dict[tuple[str, str, str, bool], list[dict]] = {}
     skipped = []
     records = [s for t in (tracker.open_for(project, locale)[1], *known)
                for s in t["suggestions"]]
@@ -765,17 +797,24 @@ def upload(project, locale: str, wdir: str, found: list[dict], *, server: str,
     with concurrent.futures.ThreadPoolExecutor(max_workers=VERIFY_WORKERS) as pool:
         reads = [pool.submit(pontoon_current, server, slug, resource, c["key"], locale, token)
                  if verify else None for c, slug, resource in wanted]
+    pretranslated: dict[str, bool] = {}
     for (c, slug, resource), read in zip(wanted, reads):
+        replaces = False
         if read:
             current, why = read.result()
-            if current is None:
+            if why == NO_APPROVED:
+                if slug not in pretranslated:
+                    pretranslated[slug] = pretranslated_in(server, slug, locale, token)
+                replaces = pretranslated[slug]
+            if replaces:
+                pass
+            elif current is None:
                 skipped.append((c, why))
                 continue
-            why = check_against_pontoon(c, current)
-            if why:
+            elif why := check_against_pontoon(c, current):
                 skipped.append((c, why))
                 continue
-        batches.setdefault((slug, resource, c["localized"]), []).append(c)
+        batches.setdefault((slug, resource, c["localized"], replaces), []).append(c)
 
     for c, why in skipped:
         log(f"SKIP {c['string_id']}: {why}")
@@ -784,22 +823,26 @@ def upload(project, locale: str, wdir: str, found: list[dict], *, server: str,
     os.makedirs(out_dir, exist_ok=True)
     sent = []
     chunks = [
-        (slug, resource, localized, items[i:i + UPLOAD_MAX_STRINGS], i // UPLOAD_MAX_STRINGS)
-        for (slug, resource, localized), items in sorted(batches.items())
+        (slug, resource, localized, replaces, items[i:i + UPLOAD_MAX_STRINGS],
+         i // UPLOAD_MAX_STRINGS)
+        for (slug, resource, localized, replaces), items in sorted(batches.items())
         for i in range(0, len(items), UPLOAD_MAX_STRINGS)
     ]
-    for slug, resource, localized, items, part in chunks:
+    for slug, resource, localized, replaces, items, part in chunks:
+        kind = "pretranslations" if replaces else "suggestions"
         content = _partial_file(
             os.path.join(wdir, "files", localized), {tuple(c["key"]) for c in items}
         )
         filename = os.path.basename(resource)
-        partial = os.path.join(out_dir, *([f"part-{part + 1}"] if part else []),
+        partial = os.path.join(out_dir, *([kind] if replaces else []),
+                               *([f"part-{part + 1}"] if part else []),
                                slug, resource)
         os.makedirs(os.path.dirname(partial), exist_ok=True)
         with open(partial, "w", encoding="utf-8") as fh:
             fh.write(content)
-        log(f"{slug} {resource}: {len(items)} suggestions")
-        record = {"project": slug, "resource": resource, "items": items}
+        log(f"{slug} {resource}: {len(items)} {kind}")
+        record = {"project": slug, "resource": resource, "items": items,
+                  "pretranslation": replaces}
         sent.append(record)
         if not submit:
             continue
@@ -807,7 +850,7 @@ def upload(project, locale: str, wdir: str, found: list[dict], *, server: str,
             {"project": slug, "locale": locale, "resource": resource},
             filename, content.encode("utf-8"),
         )
-        result = _post(f"{server}/api/v2/upload/suggestions/", body, ctype, token,
+        result = _post(f"{server}/api/v2/upload/{kind}/", body, ctype, token,
                        log=log, error_waits=UPLOAD_ERROR_WAITS)
         log(f"  {json.dumps(result, ensure_ascii=False)}")
         record["result"] = result
@@ -817,12 +860,14 @@ def upload(project, locale: str, wdir: str, found: list[dict], *, server: str,
 
 
 def refused(result: dict, key: list) -> str:
-    """Why Pontoon did not store the suggestion for ``key``, or "" if it did."""
+    """Why Pontoon did not store the text sent for ``key``, or "" if it did."""
     if "error" in result:
         return f"upload failed: {result['error']}"
     for entry in result.get("failed_checks", []):
         if list(entry.get("key", [])) == list(key):
-            return "failed Pontoon's checks: " + "; ".join(entry.get("errors", []))
+            # A pretranslation is refused for a warning too.
+            return "failed Pontoon's checks: " + "; ".join(
+                entry.get("errors") or entry.get("warnings") or [])
     undefined = result.get("undefined_keys", [])
     if list(key) in [list(k) for k in undefined]:
         return "no such string in Pontoon"
@@ -831,6 +876,13 @@ def refused(result: dict, key: list) -> str:
     if (result.get("failed_checks_count", 0) > len(result.get("failed_checks", []))
             or result.get("undefined_keys_count", 0) > len(undefined)):
         return "Pontoon's answer was truncated; cannot tell whether it was stored"
+    # Only the answer about pretranslations has ``skipped``, and only as a
+    # count. An unchanged string has no ID either, but it is there: a second
+    # send after a 5xx finds what the first one stored.
+    if result.get("skipped") and stored_id(result, key) is None:
+        if result.get("unchanged"):
+            return "Pontoon skipped some strings without naming them; cannot tell whether it was stored"
+        return "it has an approved translation in Pontoon now"
     return ""
 
 
@@ -869,6 +921,7 @@ def _tracker_entry(worklist: dict, c: dict, record: dict, *, server: str,
         full_original=c.get("full_old", ""), full_text=c.get("full_new", ""),
         reviewer_note=worklist.get("notes", {}).get(_note_key(*fkey), ""),
         pontoon_pk=stored_id(record.get("result", {}), c["key"]),
+        pretranslation=record.get("pretranslation", False),
     )
 
 
@@ -922,6 +975,7 @@ def cmd_upload(args) -> int:
               "pass --submit to send them")
         return 0
     log = [{"project": r["project"], "resource": r["resource"],
+            "pretranslation": r["pretranslation"],
             "strings": [c["string_id"] for c in r["items"]],
             "fids": [f for c in r["items"] for f in c["fids"]],
             "result": r["result"]} for r in sent]

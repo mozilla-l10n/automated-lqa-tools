@@ -28,6 +28,10 @@ suggestion, and ``posted_comment`` (``id``, ``author``, ``date``) says it was
 posted there; see ``pontoon_comment.py``. ``comment`` is the other direction,
 what the reviewer told us.
 
+``pretranslation`` is true when the text replaced a pretranslation instead of
+being added as a suggestion: it can reach the repository before anybody
+reviews it. ``status`` is ``pending`` until somebody does.
+
 ``pontoon_review.py`` moves ``status`` on, from Pontoon's own record of the
 review, and adds what it did about it: ``outcome`` (``approved``,
 ``adopted``, ``moved``, ``kept``, ``dismissed`` or ``obsolete``), a ``note``
@@ -108,7 +112,8 @@ def entry(*, date: str, group: str, file: str, string_id: str, server: str,
           slug: str, resource: str, key: list, fids: list[str],
           findings: list[str], source: str, original: str, text: str,
           full_original: str = "", full_text: str = "",
-          reviewer_note: str = "", pontoon_pk: int | None = None) -> dict:
+          reviewer_note: str = "", pontoon_pk: int | None = None,
+          pretranslation: bool = False) -> dict:
     full = ({"full_original": full_original, "full_text": full_text}
             if (full_original or original, full_text or text) != (original, text)
             else {})
@@ -130,6 +135,7 @@ def entry(*, date: str, group: str, file: str, string_id: str, server: str,
         "comment": "",
         **({"reviewer_note": reviewer_note} if reviewer_note else {}),
         **({"pontoon_pk": pontoon_pk} if pontoon_pk else {}),
+        **({"pretranslation": True} if pretranslation else {}),
     }
 
 
