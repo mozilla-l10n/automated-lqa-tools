@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,145 |
 
@@ -80,7 +80,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (9)
+## 3. Open findings (7)
 
 
 | Impact | Meaning | Count |
@@ -88,7 +88,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 4 |
 | 3 | Degraded language (grammar, spelling, terminology) | 2 |
-| 4 | Cosmetic (typography, spacing) | 3 |
+| 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -131,16 +131,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `CreditCard.SnackBar.RemovedCardLabel.v112` — `en-GB/firefox-ios.xliff` — Capitalisation changed from the source title case, inconsistently with the sibling string in the same file.
-    - Current: `Card removed`
-    - Source: `Card Removed`
-    - Suggest: `Card Removed`
-    - The en-US source uses title case ("Card Removed") and the neighbouring CreditCard.SnackBar.UpdatedCardLabel keeps title case ("Card Information Updated"), so lowercasing here is an unwarranted and inconsistent change; British English does not require a capitalisation change.
-- `CreditCard.SnackBar.SavedCardLabel.v112` — `en-GB/firefox-ios.xliff` — Capitalisation changed from the source title case, inconsistently with the sibling string in the same file.
-    - Current: `New card saved`
-    - Source: `New Card Saved`
-    - Suggest: `New Card Saved`
-    - The en-US source uses title case ("New Card Saved") and CreditCard.SnackBar.UpdatedCardLabel in the same file retains title case, so this lowercasing is inconsistent within the file and not required by en-GB convention.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -160,8 +151,10 @@ _Nothing dismissed._
 
 _One line each in `locales/en-GB/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (2)
+### Closed by the fixer (4)
 
+- `CreditCard.SnackBar.RemovedCardLabel.v112` — `en-GB/firefox-ios.xliff` — auto-suggest (2026-12-23, string c4a465c0): unreliable finding: Sentence case for a snackbar status message is an acceptable en-GB stylistic choice, and nothing shows that capitalisation is a defect.
+- `CreditCard.SnackBar.SavedCardLabel.v112` — `en-GB/firefox-ios.xliff` — auto-suggest (2026-12-23, string c16b7fe0): unreliable finding: Sentence case for a snackbar status message is an acceptable en-GB stylistic choice, and nothing shows that capitalisation is a defect.
 - `Onboarding.Modern.Sync.Description.v145` — `en-GB/firefox-ios.xliff` — auto-suggest (2026-11-30, string ab158e1b): unreliable finding: The serial comma is copied from the en-US source, and dropping it in en-GB is optional style. The recorded conventions don't set a rule for it.
 - `Onboarding.Sync.Description.v123` — `en-GB/firefox-ios.xliff` — auto-suggest (2026-11-30, string b2586aff): unreliable finding: The serial comma is copied from the en-US source, and dropping it in en-GB is optional style. The recorded conventions don't set a rule for it.
 

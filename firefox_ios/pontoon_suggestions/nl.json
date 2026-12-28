@@ -56,7 +56,7 @@
    "source": "Turn on notifications",
    "original": "Notificaties inschakelen",
    "text": "Meldingen inschakelen",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The title on this onboarding card translates \"notifications\" as \"Meldingen\", so this button now uses \"Meldingen\" too instead of \"Notificaties\".",
@@ -65,7 +65,11 @@
     "id": 34377,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "Onboarding.Modern.BrandRefresh.Notification.TurnOn.Action.v148 @ Shared/Supporting Files/en-US.lproj/Onboarding.strings — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox-for-ios/firefox-ios.xliff/?string=327787",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -90,7 +94,7 @@
    "source": "Turn On Notifications",
    "original": "Notificaties inschakelen",
    "text": "Meldingen inschakelen",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The title on this screen (Onboarding.Notification.Title) uses \"Meldingen\", so this button now says \"Meldingen\" too instead of \"Notificaties\".",
@@ -99,7 +103,11 @@
     "id": 34378,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "Onboarding.Notification.TurnOnNotifications.Action.v114 @ Shared/Supporting Files/en-US.lproj/Onboarding.strings — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox-for-ios/firefox-ios.xliff/?string=279532",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -192,7 +200,7 @@
    "source": "Page is still loading. Wait for it to finish, then hit summarize.",
    "original": "Pagina wordt nog steeds geladen. Wacht tot deze is voltooid en klik daarna op samenvatten.",
    "text": "Pagina wordt nog steeds geladen. Wacht tot deze is voltooid en tik daarna op samenvatten.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "This is a touch-screen UI, and other strings in this file say \"tik\" (tap), so \"klik\" is now \"tik\".",
@@ -201,7 +209,10 @@
     "id": 34381,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox-for-ios/firefox-ios.xliff/?string=322330",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -226,7 +237,7 @@
    "source": "Tracking content",
    "original": "Volginhoud",
    "text": "Volgende inhoud",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Volginhoud\" is a made-up compound. The usual Dutch Firefox term for \"tracking content\" is \"Volgende inhoud\".",
@@ -235,7 +246,11 @@
     "id": 34376,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "Menu.TrackingProtectionBlockedContent.Title @ Shared/en-US.lproj/Localizable.strings — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; likely reason (inferred): The suggestion added a new error: in Dutch, 'Volgende inhoud' reads as 'next content' rather than 'tracking content', and it still doesn't use the 'trackers' terminology the finding asked for.",
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox-for-ios/firefox-ios.xliff/?string=201269",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   }
  ]
 }

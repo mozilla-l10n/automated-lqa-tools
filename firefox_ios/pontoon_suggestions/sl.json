@@ -1117,16 +1117,20 @@
    "source": "Someone pretending to be the site could try to steal things like credit card info, passwords, or emails.",
    "original": "Nekdo, ki bi se izdajal za to spletno mesto, bi lahko poskušal ukrasti vaše podatke o bančni kartici, gesla ali druge vnesene podatke.",
    "text": "Nekdo, ki bi se izdajal za to spletno mesto, bi lahko poskušal ukrasti vaše podatke o bančni kartici, gesla ali e-poštna sporočila.",
-   "status": "pending",
-   "status_date": "2026-12-22",
-   "comment": "",
+   "status": "rejected",
+   "status_date": "2026-12-27",
+   "comment": "vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Zagotovo ne \"e-poštna sporočila\", ampak v tem kontekstu \"e-poštne naslove\". Ker se po mojem mnenju e-poštni naslovi splošno ne dojemajo kot posebej občutljiv podatek, predlagam, da se pusti \"druge vnesene podatke\".</p>",
    "reviewer_note": "The source lists emails as something at risk, but the translation said \"druge vnesene podatke\" (other entered data). I replaced it with \"e-poštna sporočila\".",
    "pontoon_pk": 12698707,
    "posted_comment": {
     "id": 33945,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "dismissal": "NativeErrorPage.Security.BadCert.Description.v162 @ Shared/Supporting Files/en-US.lproj/NativeErrorPage.strings — pontoon-rejected (2026-12-27): rejected in Pontoon: vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Zagotovo ne \"e-poštna sporočila\", ampak v tem kontekstu \"e-poštne naslove\". Ker se po mojem mnenju e-poštni naslovi splošno ne dojemajo kot posebej občutljiv podatek, predlagam, da se pusti \"druge vnesene podatke\".</p>",
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox-for-ios/firefox-ios.xliff/?string=346484",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   }
  ]
 }

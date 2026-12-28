@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,137 |
+| **Strings reviewed this run** | 12 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,31 @@ Also for pt-BR: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `Settings.DisplayTheme.BrightnessThreshold.SectionHeader` — `pt-BR/firefox-ios.xliff` — "Threshold" is translated as "Limitação" (limitation/restriction) instead of a word for a threshold value.
+    - Current: `Limitação`
+    - Source: `Threshold`
+    - Suggest: `Limite`
+    - This is the header above the brightness slider, where the source means a threshold value. "Limitação" means a limitation or restriction, which is a different idea; "Limite" (or "Limiar") is the right word here.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (3)
 
-_Nothing was fixed._
+- `Menu.EnhancedTrackingProtection.Details.Verifier.v128` — `pt-BR/firefox-ios.xliff` — "Verified by" translated as "Homologado por" (certified/approved) instead of the certificate-verification term.
+    - Current: `Homologado por %@`
+    - Source: `Verified by %@`
+    - Suggest: `Verificado por %@`
+    - The string states which certificate authority verified the site; "homologado" means approved/certified by an authority and is not the standard term for certificate verification.
+- `CreditCard.ErrorState.NameOnCardSublabel.v112` — `pt-BR/firefox-ios.xliff` — Error message rendered as an infinitive command label instead of an imperative instruction, inconsistent with the sibling error strings.
+    - Current: `Adicionar um nome`
+    - Source: `Add a name`
+    - Suggest: `Adicione um nome`
+    - "Add a name" here is an inline error instruction to the user, like "Insira uma data de expiração válida" and "Digite um número de cartão válido" in the same file; the infinitive "Adicionar" reads as a button label and breaks consistency on the same screen.
+- `Settings.DisplayTheme.BrightnessThreshold.SectionHeader` — `pt-BR/firefox-ios.xliff` — "Threshold" translated as "Tolerância", inconsistent with "limiar" used for the same term in the section footer.
+    - Current: `Tolerância`
+    - Source: `Threshold`
+    - Suggest: `Limiar`
+    - Settings.DisplayTheme.SectionFooter on the same screen translates "threshold" as "limiar"; the header should use the same term.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,8 +63,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,137 |
-| Missing strings | 8 |
+| Strings | 2,145 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -59,11 +77,7 @@ _Nothing retired._
 
 ### Completeness
 
-**8 strings** are not translated yet, concentrated in:
-
-- `pt-BR/firefox-ios.xliff` — 8
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -73,9 +87,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `curly-double` 7, `curly-single` 6 | _mixed_ |
 | apostrophe | `typographic` 6 | **typographic** |
-| ellipsis | `char` 41 | **char** |
+| ellipsis | `char` 42 | **char** |
 | dash | `em` 1 | **em** |
-| register | `informal` 170 | **informal** |
+| register | `informal` 173 | **informal** |
 
 ---
 
@@ -85,14 +99,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (51)
+## 3. Open findings (49)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 32 |
-| 3 | Degraded language (grammar, spelling, terminology) | 19 |
+| 2 | Wrong content (says something other than the English) | 33 |
+| 3 | Degraded language (grammar, spelling, terminology) | 16 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -241,6 +255,11 @@ _Nothing in this category._
     - Source: `Clear All Website Data`
     - Suggest: `Limpar todos os dados de sites`
     - The source "Clear All Website Data" refers to data from all websites, not a single site; the singular "do site" changes the scope of the action.
+- `Settings.DisplayTheme.BrightnessThreshold.SectionHeader` — `pt-BR/firefox-ios.xliff` — "Threshold" is translated as "Limitação" (limitation/restriction) instead of a word for a threshold value.
+    - Current: `Limitação`
+    - Source: `Threshold`
+    - Suggest: `Limite`
+    - This is the header above the brightness slider, where the source means a threshold value. "Limitação" means a limitation or restriction, which is a different idea; "Limite" (or "Limiar") is the right word here.
 - `Settings.NewTab.Option.HomePage` — `pt-BR/firefox-ios.xliff` — "Homepage" translated as "Tela inicial" (start screen) instead of "Página inicial", inconsistent with the related Firefox Home string.
     - Current: `Tela inicial`
     - Source: `Homepage`
@@ -347,21 +366,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `Menu.EnhancedTrackingProtection.Details.Verifier.v128` — `pt-BR/firefox-ios.xliff` — "Verified by" translated as "Homologado por" (certified/approved) instead of the certificate-verification term.
-    - Current: `Homologado por %@`
-    - Source: `Verified by %@`
-    - Suggest: `Verificado por %@`
-    - The string states which certificate authority verified the site; "homologado" means approved/certified by an authority and is not the standard term for certificate verification.
-- `CreditCard.ErrorState.NameOnCardSublabel.v112` — `pt-BR/firefox-ios.xliff` — Error message rendered as an infinitive command label instead of an imperative instruction, inconsistent with the sibling error strings.
-    - Current: `Adicionar um nome`
-    - Source: `Add a name`
-    - Suggest: `Adicione um nome`
-    - "Add a name" here is an inline error instruction to the user, like "Insira uma data de expiração válida" and "Digite um número de cartão válido" in the same file; the infinitive "Adicionar" reads as a button label and breaks consistency on the same screen.
-- `Settings.DisplayTheme.BrightnessThreshold.SectionHeader` — `pt-BR/firefox-ios.xliff` — "Threshold" translated as "Tolerância", inconsistent with "limiar" used for the same term in the section footer.
-    - Current: `Tolerância`
-    - Source: `Threshold`
-    - Suggest: `Limiar`
-    - Settings.DisplayTheme.SectionFooter on the same screen translates "threshold" as "limiar"; the header should use the same term.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -394,8 +399,11 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (3)
+### Fixed to date (6)
 
+- `Menu.EnhancedTrackingProtection.Details.Verifier.v128` — `pt-BR/firefox-ios.xliff` — fixed 2026-12-28
+- `CreditCard.ErrorState.NameOnCardSublabel.v112` — `pt-BR/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.DisplayTheme.BrightnessThreshold.SectionHeader` — `pt-BR/firefox-ios.xliff` — fixed 2026-12-28
 - `QuickAnswers.OptInRedesign.PrivateByDesignTitle.v158` — `pt-BR/firefox-ios.xliff` — fixed 2026-10-17
 - `Keyboard.Shortcuts.RefreshWithoutCache.v108` — `pt-BR/firefox-ios.xliff` — fixed 2026-10-17
 - `TodayWidget.MoreTabsLabel` — `pt-BR/firefox-ios.xliff` — fixed 2026-10-17

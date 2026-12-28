@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,014 |
+| **Strings reviewed this run** | 145 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,86 @@ Also for vi: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `NativeErrorPage.Security.BadCert.NotValidForSite.v162` — `vi/firefox-ios.xliff` — "Không" has a capital letter in the middle of the sentence, right after the app name placeholder.
+    - Current: `%1$@ Không tin tưởng`
+    - Source: `%1$@ doesn’t trust this site because the certificate found isn’t valid for %2$@.`
+    - Suggest: `%1$@ không tin tưởng`
+    - The verb follows the app name mid-sentence, so it should be lowercase. The other strings in this file correctly use "không tin tưởng".
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (14)
 
-_Nothing was fixed._
+- `Menu.EnhancedTrackingProtection.Certificates.SubjectAltNames.v131` — `vi/firefox-ios.xliff` — 'Subject Alt Names' uses 'chủ đề' (topic) instead of 'chủ thể' for the certificate subject.
+    - Current: `Tên chủ đề thay thế`
+    - Source: `Subject Alt Names`
+    - Suggest: `Tên thay thế của chủ thể`
+    - Same issue as Subject Name: the certificate subject is an entity, not a topic. Both strings on this screen should use the same correct term.
+- `Menu.EnhancedTrackingProtection.Certificates.SubjectName.v131` — `vi/firefox-ios.xliff` — Certificate 'Subject' is rendered as 'chủ đề' (topic/theme) instead of 'chủ thể' (the entity the certificate identifies).
+    - Current: `Tên chủ đề`
+    - Source: `Subject Name`
+    - Suggest: `Tên chủ thể`
+    - Here 'Subject Name' is the certificate subject, meaning the entity the certificate is issued to. 'Chủ đề' means a topic or theme, which is the wrong sense in this context.
+- `Onboarding.Welcome.Link.Action.v114` — `vi/firefox-ios.xliff` — "Privacy notice" is rendered as "thông báo bảo mật" (security notice), inconsistent with "Thông báo về quyền riêng tư" used for the same document elsewhere in the file.
+    - Current: `thông báo bảo mật`
+    - Source: `Learn more in our privacy notice`
+    - Suggest: `thông báo về quyền riêng tư`
+    - "Bảo mật" means security/confidentiality; the en-US refers to the Privacy Notice, which Onboarding.TermsOfService.PrivacyNoticeLink.v135 translates as "Thông báo về quyền riêng tư". Same document, same file, different terms.
+- `Settings.AIControls.BlockedInformation.v151` — `vi/firefox-ios.xliff` — 'AI enhancements' is rendered as 'tính năng nâng cao AI' here but as 'cải tiến AI' in the toggle title and description on the same screen.
+    - Current: `Các tính năng nâng cao AI mới và hiện tại`
+    - Source: `New and current AI enhancements are blocked by default. Unblock specific features below.`
+    - Suggest: `Các cải tiến AI mới và hiện tại`
+    - On the same AI Controls screen, 'Block AI Enhancements' is 'Chặn cải tiến AI' and the description uses 'cải tiến AI'. This message, shown once that toggle is on, switches to 'tính năng nâng cao AI' ('advanced AI features'), which doesn't match the term the toggle uses.
+- `Bookmarks.NewBookmark.Label` — `vi/firefox-ios.xliff` — "Bookmark" is rendered as "Đánh dấu" here, but as "dấu trang" in the rest of the bookmarks UI.
+    - Current: `Đánh dấu mới`
+    - Source: `New Bookmark`
+    - Suggest: `Dấu trang mới`
+    - The same screen uses "Dấu trang" for the noun bookmark ("Dấu trang", "Chỉnh sửa dấu trang"). "Đánh dấu" is the verb "to mark", so "Đánh dấu mới" can read as "mark anew".
+- `Menu.AddBookmark.Confirm` — `vi/firefox-ios.xliff` — "Bookmark" is rendered as "đánh dấu" here, while the same file uses "dấu trang" for bookmarks.
+    - Current: `Đã thêm đánh dấu`
+    - Source: `Bookmark Added`
+    - Suggest: `Đã thêm dấu trang`
+    - Menu.Bookmarks.Label and Menu.Toolbar.Bookmarks.AccessibilityLabel.v99 use "Dấu trang" for Bookmarks. "Đánh dấu" usually means "to mark", so the message is inconsistent with the rest of the menu and can be ambiguous.
+- `Menu.RemoveBookmark.Confirm` — `vi/firefox-ios.xliff` — "Bookmark" is rendered as "đánh dấu" here, while the same file uses "dấu trang" for bookmarks.
+    - Current: `Đã xóa đánh dấu`
+    - Source: `Bookmark Removed`
+    - Suggest: `Đã xóa dấu trang`
+    - Menu.Bookmarks.Label and Menu.Toolbar.Bookmarks.AccessibilityLabel.v99 use "Dấu trang" for Bookmarks. "Đánh dấu" usually means "to mark", so the message is inconsistent with the rest of the menu and can be ambiguous.
+- `ReaderMode.Available.VoiceOverAnnouncement` — `vi/firefox-ios.xliff` — Reader mode is called "Chế độ đọc sách" here but "Chế độ đọc" in the same file.
+    - Current: `Chế độ đọc sách`
+    - Source: `Reader Mode available`
+    - Suggest: `Chế độ đọc`
+    - The Reader View button label and the tip both use "Chế độ đọc". The VoiceOver announcement should use the same term.
+- `Settings.Home.Option.Wallpaper.Accessibility.BeachHillsWallpaper.v100` — `vi/firefox-ios.xliff` — "Pattern" is rendered as "mô hình" (model) instead of "mẫu", which sibling strings use.
+    - Current: `mô hình đồi bãi biển`
+    - Source: `Firefox wallpaper, beach hills pattern.`
+    - Suggest: `mẫu đồi bãi biển`
+    - "mô hình" means model, not pattern. The amethyst and cerulean labels on the same screen use "mẫu".
+- `Settings.Home.Option.Wallpaper.Accessibility.SunriseWallpaper.v99` — `vi/firefox-ios.xliff` — "Pattern" is rendered as "mô hình" (model) instead of "mẫu", which sibling strings use.
+    - Current: `mô hình mặt trời mọc`
+    - Source: `Firefox wallpaper, sunrise pattern.`
+    - Suggest: `mẫu mặt trời mọc`
+    - "mô hình" means model, not pattern. The amethyst and cerulean labels on the same screen use "mẫu".
+- `Settings.Home.Option.Wallpaper.Accessibility.TwilightHillsWallpaper.v100` — `vi/firefox-ios.xliff` — "Pattern" is rendered as "mô hình" (model) instead of "mẫu", which sibling strings use.
+    - Current: `mô hình đồi hoàng hôn`
+    - Source: `Firefox wallpaper, twilight hills pattern.`
+    - Suggest: `mẫu đồi hoàng hôn`
+    - "mô hình" means model, not pattern. The amethyst and cerulean labels on the same screen use "mẫu".
+- `When Leaving Private Browsing` — `vi/firefox-ios.xliff` — "Private Browsing" is rendered as "trình duyệt riêng tư" (private browser) instead of the file's established "duyệt web riêng tư".
+    - Current: `trình duyệt riêng tư`
+    - Source: `When Leaving Private Browsing`
+    - Suggest: `duyệt web riêng tư`
+    - "trình duyệt" means "browser", not "browsing". The same file renders "Private Browsing" as "Duyệt web riêng tư", so this is inconsistent and slightly wrong.
+- `TodayWidget.QuickViewGalleryDescriptionV2` — `vi/firefox-ios.xliff` — "shortcuts" is translated as "phím tắt" (keyboard shortcut), while the rest of the file uses "lối tắt".
+    - Current: `Thêm phím tắt vào`
+    - Source: `Add shortcuts to your open tabs.`
+    - Suggest: `Thêm lối tắt vào`
+    - "phím tắt" means a keyboard shortcut. The widget strings elsewhere use "lối tắt" for the same concept.
+- `TodayWidget.TopSitesGalleryDescription` — `vi/firefox-ios.xliff` — "shortcuts" is translated as "phím tắt" (keyboard shortcut), while the rest of the file uses "lối tắt".
+    - Current: `Thêm phím tắt cho`
+    - Source: `Add shortcuts to frequently and recently visited sites.`
+    - Suggest: `Thêm lối tắt cho`
+    - This is inconsistent with "Lối tắt Firefox" and the other widget shortcut strings. "phím tắt" refers to keyboard keys.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -44,11 +117,11 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 99 |
-| Strings | 2,014 |
-| Missing strings | 131 |
+| Files | 100 |
+| Strings | 2,145 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
@@ -59,18 +132,7 @@ _Nothing retired._
 
 ### Completeness
 
-**131 strings** are not translated yet, concentrated in:
-
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
-- `vi/firefox-ios.xliff` — 37
-- `vi/firefox-ios.xliff` — 5
-- `vi/firefox-ios.xliff` — 1
-
-**Files absent from the locale:**
-
-- `Shared/Supporting Files/en-US.lproj/TabGroups.strings`
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -78,9 +140,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-single` 10, `curly-double` 4 | _mixed_ |
+| quotes | `curly-single` 10, `curly-double` 7 | _mixed_ |
 | apostrophe | `typographic` 10 | **typographic** |
-| ellipsis | `char` 33 | **char** |
+| ellipsis | `char` 42 | **char** |
 | dash | `em` 3, `en` 2 | _mixed_ |
 
 ---
@@ -91,7 +153,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (64)
+## 3. Open findings (51)
 
 > **Reads as a deliberate edit (3).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -117,7 +179,7 @@ _Also listed under their own category below._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 33 |
-| 3 | Degraded language (grammar, spelling, terminology) | 29 |
+| 3 | Degraded language (grammar, spelling, terminology) | 16 |
 | 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
@@ -324,6 +386,11 @@ _Nothing in this category._
     - Source: `%1$@ doesn’t trust this site because the certificate found isn’t valid for %2$@.`
     - Suggest: `%1$@ không tin tưởng`
     - The app name is the sentence subject, so the word that follows it continues the sentence and should be lowercase, as in the en-US "doesn’t trust".
+- `NativeErrorPage.Security.BadCert.NotValidForSite.v162` — `vi/firefox-ios.xliff` — "Không" has a capital letter in the middle of the sentence, right after the app name placeholder.
+    - Current: `%1$@ Không tin tưởng`
+    - Source: `%1$@ doesn’t trust this site because the certificate found isn’t valid for %2$@.`
+    - Suggest: `%1$@ không tin tưởng`
+    - The verb follows the app name mid-sentence, so it should be lowercase. The other strings in this file correctly use "không tin tưởng".
 - `Onboarding.Modern.BrandRefresh.Marketing.Description.v148` — `vi/firefox-ios.xliff` — The second shared item ("that you use it") is missing a word to turn it into a noun phrase, so the sentence can read as "you use it with the marketing partners".
     - Current: `và bạn sử dụng nó với`
     - Source: `Share how you discovered %1$@, and that you use it, with %2$@’s marketing partners. This data is never sold.`
@@ -372,76 +439,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `Menu.EnhancedTrackingProtection.Certificates.SubjectAltNames.v131` — `vi/firefox-ios.xliff` — 'Subject Alt Names' uses 'chủ đề' (topic) instead of 'chủ thể' for the certificate subject.
-    - Current: `Tên chủ đề thay thế`
-    - Source: `Subject Alt Names`
-    - Suggest: `Tên thay thế của chủ thể`
-    - Same issue as Subject Name: the certificate subject is an entity, not a topic. Both strings on this screen should use the same correct term.
-- `Menu.EnhancedTrackingProtection.Certificates.SubjectName.v131` — `vi/firefox-ios.xliff` — Certificate 'Subject' is rendered as 'chủ đề' (topic/theme) instead of 'chủ thể' (the entity the certificate identifies).
-    - Current: `Tên chủ đề`
-    - Source: `Subject Name`
-    - Suggest: `Tên chủ thể`
-    - Here 'Subject Name' is the certificate subject, meaning the entity the certificate is issued to. 'Chủ đề' means a topic or theme, which is the wrong sense in this context.
-- `Onboarding.Welcome.Link.Action.v114` — `vi/firefox-ios.xliff` — "Privacy notice" is rendered as "thông báo bảo mật" (security notice), inconsistent with "Thông báo về quyền riêng tư" used for the same document elsewhere in the file.
-    - Current: `thông báo bảo mật`
-    - Source: `Learn more in our privacy notice`
-    - Suggest: `thông báo về quyền riêng tư`
-    - "Bảo mật" means security/confidentiality; the en-US refers to the Privacy Notice, which Onboarding.TermsOfService.PrivacyNoticeLink.v135 translates as "Thông báo về quyền riêng tư". Same document, same file, different terms.
-- `Settings.AIControls.BlockedInformation.v151` — `vi/firefox-ios.xliff` — 'AI enhancements' is rendered as 'tính năng nâng cao AI' here but as 'cải tiến AI' in the toggle title and description on the same screen.
-    - Current: `Các tính năng nâng cao AI mới và hiện tại`
-    - Source: `New and current AI enhancements are blocked by default. Unblock specific features below.`
-    - Suggest: `Các cải tiến AI mới và hiện tại`
-    - On the same AI Controls screen, 'Block AI Enhancements' is 'Chặn cải tiến AI' and the description uses 'cải tiến AI'. This message, shown once that toggle is on, switches to 'tính năng nâng cao AI' ('advanced AI features'), which doesn't match the term the toggle uses.
-- `Bookmarks.NewBookmark.Label` — `vi/firefox-ios.xliff` — "Bookmark" is rendered as "Đánh dấu" here, but as "dấu trang" in the rest of the bookmarks UI.
-    - Current: `Đánh dấu mới`
-    - Source: `New Bookmark`
-    - Suggest: `Dấu trang mới`
-    - The same screen uses "Dấu trang" for the noun bookmark ("Dấu trang", "Chỉnh sửa dấu trang"). "Đánh dấu" is the verb "to mark", so "Đánh dấu mới" can read as "mark anew".
-- `Menu.AddBookmark.Confirm` — `vi/firefox-ios.xliff` — "Bookmark" is rendered as "đánh dấu" here, while the same file uses "dấu trang" for bookmarks.
-    - Current: `Đã thêm đánh dấu`
-    - Source: `Bookmark Added`
-    - Suggest: `Đã thêm dấu trang`
-    - Menu.Bookmarks.Label and Menu.Toolbar.Bookmarks.AccessibilityLabel.v99 use "Dấu trang" for Bookmarks. "Đánh dấu" usually means "to mark", so the message is inconsistent with the rest of the menu and can be ambiguous.
-- `Menu.RemoveBookmark.Confirm` — `vi/firefox-ios.xliff` — "Bookmark" is rendered as "đánh dấu" here, while the same file uses "dấu trang" for bookmarks.
-    - Current: `Đã xóa đánh dấu`
-    - Source: `Bookmark Removed`
-    - Suggest: `Đã xóa dấu trang`
-    - Menu.Bookmarks.Label and Menu.Toolbar.Bookmarks.AccessibilityLabel.v99 use "Dấu trang" for Bookmarks. "Đánh dấu" usually means "to mark", so the message is inconsistent with the rest of the menu and can be ambiguous.
-- `ReaderMode.Available.VoiceOverAnnouncement` — `vi/firefox-ios.xliff` — Reader mode is called "Chế độ đọc sách" here but "Chế độ đọc" in the same file.
-    - Current: `Chế độ đọc sách`
-    - Source: `Reader Mode available`
-    - Suggest: `Chế độ đọc`
-    - The Reader View button label and the tip both use "Chế độ đọc". The VoiceOver announcement should use the same term.
-- `Settings.Home.Option.Wallpaper.Accessibility.BeachHillsWallpaper.v100` — `vi/firefox-ios.xliff` — "Pattern" is rendered as "mô hình" (model) instead of "mẫu", which sibling strings use.
-    - Current: `mô hình đồi bãi biển`
-    - Source: `Firefox wallpaper, beach hills pattern.`
-    - Suggest: `mẫu đồi bãi biển`
-    - "mô hình" means model, not pattern. The amethyst and cerulean labels on the same screen use "mẫu".
-- `Settings.Home.Option.Wallpaper.Accessibility.SunriseWallpaper.v99` — `vi/firefox-ios.xliff` — "Pattern" is rendered as "mô hình" (model) instead of "mẫu", which sibling strings use.
-    - Current: `mô hình mặt trời mọc`
-    - Source: `Firefox wallpaper, sunrise pattern.`
-    - Suggest: `mẫu mặt trời mọc`
-    - "mô hình" means model, not pattern. The amethyst and cerulean labels on the same screen use "mẫu".
-- `Settings.Home.Option.Wallpaper.Accessibility.TwilightHillsWallpaper.v100` — `vi/firefox-ios.xliff` — "Pattern" is rendered as "mô hình" (model) instead of "mẫu", which sibling strings use.
-    - Current: `mô hình đồi hoàng hôn`
-    - Source: `Firefox wallpaper, twilight hills pattern.`
-    - Suggest: `mẫu đồi hoàng hôn`
-    - "mô hình" means model, not pattern. The amethyst and cerulean labels on the same screen use "mẫu".
-- `When Leaving Private Browsing` — `vi/firefox-ios.xliff` — "Private Browsing" is rendered as "trình duyệt riêng tư" (private browser) instead of the file's established "duyệt web riêng tư".
-    - Current: `trình duyệt riêng tư`
-    - Source: `When Leaving Private Browsing`
-    - Suggest: `duyệt web riêng tư`
-    - "trình duyệt" means "browser", not "browsing". The same file renders "Private Browsing" as "Duyệt web riêng tư", so this is inconsistent and slightly wrong.
-- `TodayWidget.QuickViewGalleryDescriptionV2` — `vi/firefox-ios.xliff` — "shortcuts" is translated as "phím tắt" (keyboard shortcut), while the rest of the file uses "lối tắt".
-    - Current: `Thêm phím tắt vào`
-    - Source: `Add shortcuts to your open tabs.`
-    - Suggest: `Thêm lối tắt vào`
-    - "phím tắt" means a keyboard shortcut. The widget strings elsewhere use "lối tắt" for the same concept.
-- `TodayWidget.TopSitesGalleryDescription` — `vi/firefox-ios.xliff` — "shortcuts" is translated as "phím tắt" (keyboard shortcut), while the rest of the file uses "lối tắt".
-    - Current: `Thêm phím tắt cho`
-    - Source: `Add shortcuts to frequently and recently visited sites.`
-    - Suggest: `Thêm lối tắt cho`
-    - This is inconsistent with "Lối tắt Firefox" and the other widget shortcut strings. "phím tắt" refers to keyboard keys.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -482,8 +480,22 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (5)
+### Fixed to date (19)
 
+- `Menu.EnhancedTrackingProtection.Certificates.SubjectAltNames.v131` — `vi/firefox-ios.xliff` — fixed 2026-12-28
+- `Menu.EnhancedTrackingProtection.Certificates.SubjectName.v131` — `vi/firefox-ios.xliff` — fixed 2026-12-28
+- `Onboarding.Welcome.Link.Action.v114` — `vi/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.AIControls.BlockedInformation.v151` — `vi/firefox-ios.xliff` — fixed 2026-12-28
+- `Bookmarks.NewBookmark.Label` — `vi/firefox-ios.xliff` — fixed 2026-12-28
+- `Menu.AddBookmark.Confirm` — `vi/firefox-ios.xliff` — fixed 2026-12-28
+- `Menu.RemoveBookmark.Confirm` — `vi/firefox-ios.xliff` — fixed 2026-12-28
+- `ReaderMode.Available.VoiceOverAnnouncement` — `vi/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.Home.Option.Wallpaper.Accessibility.BeachHillsWallpaper.v100` — `vi/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.Home.Option.Wallpaper.Accessibility.SunriseWallpaper.v99` — `vi/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.Home.Option.Wallpaper.Accessibility.TwilightHillsWallpaper.v100` — `vi/firefox-ios.xliff` — fixed 2026-12-28
+- `When Leaving Private Browsing` — `vi/firefox-ios.xliff` — fixed 2026-12-28
+- `TodayWidget.QuickViewGalleryDescriptionV2` — `vi/firefox-ios.xliff` — fixed 2026-12-28
+- `TodayWidget.TopSitesGalleryDescription` — `vi/firefox-ios.xliff` — fixed 2026-12-28
 - `PzSrmZ-2GqvPe` — `vi/firefox-ios.xliff` — fixed 2026-12-07
 - `PzSrmZ-eHmH1H` — `vi/firefox-ios.xliff` — fixed 2026-12-07
 - `PzSrmZ-scEmjs` — `vi/firefox-ios.xliff` — fixed 2026-12-07

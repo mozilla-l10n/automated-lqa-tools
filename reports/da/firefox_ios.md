@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 1,944 |
+| **Strings reviewed this run** | 2 of 1,944 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,18 @@ Findings are keyed by string id, never by line number. The locale is assessed ag
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (2)
 
-_Nothing was fixed._
+- `Logins.DevicePasscodeRequired.Message.v122` — `da/firefox-ios.xliff` — "autofylde" is inconsistent with "autoudfylde"/"autoudfyldning" used for autofill elsewhere in the same feature.
+    - Current: `autofylde`
+    - Source: `To save and automatically fill passwords, enable Face ID, Touch ID, or a device passcode.`
+    - Suggest: `autoudfylde`
+    - The sibling string Logins.PaymentMethods.DevicePasscodeRequired.Message uses "autoudfylde", and the CredentialProvider strings use "autoudfyldning". "autofylde" is the odd one out for the same term.
+- `MainMenu.ToolsSection.AccessibilityLabels.Tools.v133` — `da/firefox-ios.xliff` — The accessibility label calls the Tools submenu "værktøj", but the visible menu item and its other label say "Funktioner".
+    - Current: `Undermenu for værktøj`
+    - Source: `Tools submenu`
+    - Suggest: `Undermenu for funktioner`
+    - MainMenu.ToolsSection.ToolsSubmenu.Title.v131 and AccessibilityLabels.Tools.v132 translate "Tools" as "Funktioner". This label for the same submenu uses "værktøj", so VoiceOver reads a name that doesn't match what is shown on screen.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -99,14 +108,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (34)
+## 3. Open findings (32)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 7 |
-| 3 | Degraded language (grammar, spelling, terminology) | 27 |
+| 3 | Degraded language (grammar, spelling, terminology) | 25 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -271,16 +280,6 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `Logins.DevicePasscodeRequired.Message.v122` — `da/firefox-ios.xliff` — "autofylde" is inconsistent with "autoudfylde"/"autoudfyldning" used for autofill elsewhere in the same feature.
-    - Current: `autofylde`
-    - Source: `To save and automatically fill passwords, enable Face ID, Touch ID, or a device passcode.`
-    - Suggest: `autoudfylde`
-    - The sibling string Logins.PaymentMethods.DevicePasscodeRequired.Message uses "autoudfylde", and the CredentialProvider strings use "autoudfyldning". "autofylde" is the odd one out for the same term.
-- `MainMenu.ToolsSection.AccessibilityLabels.Tools.v133` — `da/firefox-ios.xliff` — The accessibility label calls the Tools submenu "værktøj", but the visible menu item and its other label say "Funktioner".
-    - Current: `Undermenu for værktøj`
-    - Source: `Tools submenu`
-    - Suggest: `Undermenu for funktioner`
-    - MainMenu.ToolsSection.ToolsSubmenu.Title.v131 and AccessibilityLabels.Tools.v132 translate "Tools" as "Funktioner". This label for the same submenu uses "værktøj", so VoiceOver reads a name that doesn't match what is shown on screen.
 - `DefaultBrowserPopup.DescriptionFooter.v124` — `da/firefox-ios.xliff` — The footer spells the compound "standard-browser" with a hyphen, but the popup title on the same screen writes it as one word, "standardbrowser".
     - Current: `standard-browser`
     - Source: `*Is %@ already your default?* Close this message and tap Skip.`
@@ -322,8 +321,10 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (3)
+### Fixed to date (5)
 
+- `Logins.DevicePasscodeRequired.Message.v122` — `da/firefox-ios.xliff` — fixed 2026-12-28
+- `MainMenu.ToolsSection.AccessibilityLabels.Tools.v133` — `da/firefox-ios.xliff` — fixed 2026-12-28
 - `VPN.ReachedDataLimitPopup.AltPopupBody.v160` — `da/firefox-ios.xliff` — fixed 2026-12-02
 - `Search.ThirdPartyEngines.AddMessage` — `da/firefox-ios.xliff` — fixed 2026-12-02
 - `TopSites.RemovePage.Button` — `da/firefox-ios.xliff` — fixed 2026-12-02

@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,015 |
 
@@ -90,7 +90,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (100)
+## 3. Open findings (98)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -111,7 +111,7 @@ _Also listed under their own category below._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 58 |
-| 3 | Degraded language (grammar, spelling, terminology) | 42 |
+| 3 | Degraded language (grammar, spelling, terminology) | 40 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -457,11 +457,6 @@ _Nothing in this category._
     - Source: `Trackers blocked: %@`
     - Suggest: `ブロックされたトラッカー: %@`
     - The same source term "trackers" is translated as トラッカー in the other strings on this screen (ソーシャルメディアトラッカー, トラッキングコンテンツ, トラッカーが見つかりませんでした); 「追跡」 (the act of tracking) is inconsistent and wrong for a count of trackers.
-- `FirefoxHome.PrivacyNotice.PrivacyNoticeLink.v148` — `ja/firefox-ios.xliff` — "Privacy Notice" is rendered as 「プライバシー通知」 instead of the established Mozilla term 「プライバシー通知書」/「プライバシーポリシー」.
-    - Current: `プライバシー通知`
-    - Source: `Privacy Notice`
-    - Suggest: `プライバシー通知書`
-    - Mozilla ja uses 「プライバシー通知書」 for the Privacy Notice document; 「プライバシー通知」 reads as a notification rather than the legal document linked here.
 - `FirefoxHomepage.TrackerBlocker.TrackersBlocked.v153b` — `ja/firefox-ios.xliff` — "Trackers" is translated as 「追跡」 (tracking) instead of the established 「トラッカー」.
     - Current: `ブロックされた追跡: %@`
     - Source: `Trackers Blocked: %@`
@@ -502,11 +497,6 @@ _Nothing in this category._
     - Source: `Go to Settings`
     - Suggest: `設定を開く`
     - en-US "Settings" is consistently 設定 elsewhere (ツールバー設定, 設定でオフにする, ディスプレイ設定); iOS Firefox's settings screen is 設定, not 環境設定.
-- `Decrease text size` — `ja/firefox-ios.xliff` — Accessibility label is phrased as a sentence ("...します") instead of a noun label matching the source.
-    - Current: `文字サイズを縮小します`
-    - Source: `Decrease text size`
-    - Suggest: `文字サイズを縮小`
-    - The source is a button accessibility label "Decrease text size"; other accessibility labels in this batch use plain noun/verb forms.
 - `Settings.TrackingProtectionOption.BlockListStrict` — `ja/firefox-ios.xliff` — "Strict" translated as 広範囲 (broad/extensive) instead of the standard 厳格.
     - Current: `広範囲`
     - Source: `Strict`
@@ -527,8 +517,10 @@ _Nothing in this category._
 
 _One line each in `locales/ja/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (5)
+### Closed by the fixer (7)
 
+- `Decrease text size` — `ja/firefox-ios.xliff` — auto-suggest (2026-12-23, string e3c9b403): unreliable finding: 「文字サイズを縮小します」 is a natural, acceptable phrasing for an iOS accessibility label in Japanese; dropping します is a stylistic preference, not a demonstrable error.
+- `FirefoxHome.PrivacyNotice.PrivacyNoticeLink.v148` — `ja/firefox-ios.xliff` — auto-suggest (2026-12-23, string b53a9b19): Mozilla's Japanese legal pages title the document 「Firefox プライバシー通知」, so 「プライバシー通知」 is the established term.
 - `GoogleLens.Interstitial.LoadingLabel.v156` — `ja/firefox-ios.xliff` — auto-suggest (2026-11-30, string faa2849e): unreliable finding: Ellipsis usage in the ja tree is split (ASCII 20 vs char 12), so three ASCII dots are not a measurable defect.
 - `MainMenu.Submenus.Tools.ReportBrokenSite.Title.v133` — `ja/firefox-ios.xliff` — auto-suggest (2026-11-30, string a35924d9): unreliable finding: Ellipsis usage in the ja tree is split (ASCII 20 vs char 12), so three ASCII dots are not a measurable defect.
 - `MainMenu.ToolsSection.FindInPage.Title.v131` — `ja/firefox-ios.xliff` — auto-suggest (2026-11-30, string 577c0bfc): unreliable finding: Ellipsis usage in the ja tree is split (ASCII 20 vs char 12); no established convention to enforce.

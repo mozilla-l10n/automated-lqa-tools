@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,145 |
+| **Strings reviewed this run** | 1 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -82,7 +82,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `firefox_ios/locales/zh-TW/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- 知道了！ is an accepted zh-TW label for a visible "Dismiss" button on prompts, messages and dialogs (e.g. save-payment-method prompt, IP protection settings message, webcompat reporter URL dialog). Do not flag it as wrong, as sounding like accepting the action, or as a wording to replace with 取消 or similar. Flag a Dismiss label only when the wording names a different action. For example, 取消 means "Cancel", which is a different action from "Dismiss".
+- 知道了！ is an accepted zh-TW rendering for a visible "Dismiss" button that closes a prompt, message or dialog (e.g. `mozac_feature_prompts_save_payment_method_dismiss`, `ip_protection_settings_message_dismiss`, `webcompat_reporter_edit_url_dialog_dismiss`). Do not flag it for sounding like accepting or confirming the action, and do not suggest replacing it with 取消, which means "Cancel", a different action. This covers only button labels for Dismiss. Still flag the string if 知道了！ appears where the source is a different action, such as Cancel, Save or Accept.
     _Behind it: 3 dismissals, 2 of them rejected in Pontoon._
 
     - `ip_protection_settings_message_dismiss` (android) — _rejected, reason inferred_: The string ID points to a visible dismiss button on a settings message, not an accessibility description, and 知道了！ is a normal, valid acknowledgement label for that button, so the finding was likely wrong.

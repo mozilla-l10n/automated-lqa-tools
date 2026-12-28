@@ -1,9 +1,9 @@
 {
- "input": "720e2aefbdaca1bd5b820acf2137ad509d318462e82ac08042c4be51c42a23e0",
- "date": "2026-12-22",
+ "input": "fdfb3c8029189b138c78a4a3b2d6753ebda4985245c31998d239abdcaad13a30",
+ "date": "2026-12-28",
  "proposals": [
   {
-   "rule": "Access-key strings (where the value is just one letter, e.g. IDs ending in an access-key attribute or a separate accesskey entry) contain no label text. Do not raise findings about the wording of the related label (for example \"this page\" or \"inner/outer HTML\") on these strings, and never suggest a fix that is the same as the current letter. Examples: main-context-menu-bookmark-link-3 (\"M\"), markup-context-menu-paste-inner-html (\"i\"), markup-context-menu-paste-outer-html (\"e\"), text-action-copy-clean-link-to-highlight-2 (\"C\"). Raise any label-wording problem on the label string itself.",
+   "rule": "Access-key strings (an ID that holds only the access-key letter, e.g. a `.accesskey` attribute) don't contain the label text. Don't raise findings about the label's wording on them, and never suggest a fix that is identical to the current value. Raise wording issues on the label string itself. Examples: main-context-menu-bookmark-link-3 (\"M\"), where a finding about \"this page\" was raised on the access key; markup-context-menu-paste-inner-html (\"i\"); text-action-copy-clean-link-to-highlight-2 (\"C\"). This does not excuse problems with the access-key value itself.",
    "support": [
     {
      "project": "firefox",

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,016 |
+| **Strings reviewed this run** | 8 of 2,019 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,33 @@ Also for es-MX: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (5)
 
-_Nothing was fixed._
+- `Settings.Search.Suggest.PrivateSession.Description.v125` — `es-MX/firefox-ios.xliff` — "Show suggestions from Firefox Suggest" is rendered as "Mostrar Sugerencias de Firefox", translating the brand and dropping "suggestions from".
+    - Current: `Mostrar Sugerencias de Firefox en sesiones privadas`
+    - Source: `Show suggestions from Firefox Suggest in private sessions`
+    - Suggest: `Mostrar sugerencias de Firefox Suggest en sesiones privadas`
+    - The source names the Firefox Suggest feature as the source of suggestions; the brand is kept untranslated elsewhere in this file.
+- `DefaultBrowserOnboarding.Description2` — `es-MX/firefox-ios.xliff` — "Default Browser App" is rendered as "navegador por defecto" here and in the screenshot string while other strings on the same feature use "navegador predeterminado".
+    - Current: `2. Pulsar la Aplicación del navegador por defecto`
+    - Source: `2. Tap Default Browser App`
+    - Suggest: `2. Pulsar Aplicación de navegador predeterminado`
+    - The same source term "Default Browser" is translated "predeterminado" in DefaultBrowserCard.Title and Settings.DefaultBrowserMenuItem but "por defecto" here, an inconsistency within the same feature file.
+- `ErrorPages.AdvancedWarning1.Text` — `es-MX/firefox-ios.xliff` — Formal "su conexión" breaks the locale's informal register used in the adjacent strings, and the adjective doesn't agree with "conexión".
+    - Current: `no podemos confirmar que su conexión a este sitio sea seguro`
+    - Source: `Warning: we can’t confirm your connection to this website is secure.`
+    - Suggest: `no podemos confirmar que tu conexión a este sitio sea segura`
+    - es-MX convention is informal address ("tu"), as in the neighboring ErrorPages.AdvancedWarning2.Text ("Sigue adelante si aceptas"); also "seguro" must agree with the feminine noun "conexión".
+- `PhotoLibrary.FirefoxWouldLikeAccessMessage` — `es-MX/firefox-ios.xliff` — Register switches to formal "su" mid-sentence after informal "te".
+    - Current: `Esto te permite guardar la imagen en su rollo de cámara.`
+    - Source: `This allows you to save the image to your Camera Roll.`
+    - Suggest: `Esto te permite guardar la imagen en tu carrete de fotos.`
+    - es-MX convention is informal address; "te permite ... en su" mixes informal and formal in the same sentence.
+- `Search.SuggestSectionTitle.v102` — `es-MX/firefox-ios.xliff` — "Firefox Suggest" is a feature/brand name and was translated as "Sugerencia de Firefox" (a Firefox suggestion).
+    - Current: `Sugerencia de Firefox`
+    - Source: `Firefox Suggest`
+    - Suggest: `Firefox Suggest`
+    - The source is the product feature name "Firefox Suggest", used as a section header; it should not be turned into a generic singular noun phrase.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,8 +69,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 99 |
-| Strings | 2,016 |
-| Missing strings | 129 |
+| Strings | 2,019 |
+| Missing strings | 126 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -59,10 +83,10 @@ _Nothing retired._
 
 ### Completeness
 
-**129 strings** are not translated yet, concentrated in:
+**126 strings** are not translated yet, concentrated in:
 
 - `Shared/Supporting Files/en-US.lproj/TabGroups.strings` — 88
-- `es-MX/firefox-ios.xliff` — 36
+- `es-MX/firefox-ios.xliff` — 33
 - `es-MX/firefox-ios.xliff` — 4
 - `es-MX/firefox-ios.xliff` — 1
 
@@ -80,10 +104,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 |---|---|---|
 | quotes | `curly-single` 10, `curly-double` 4, `straight-double` 1 | _mixed_ |
 | apostrophe | `typographic` 10 | **typographic** |
-| ellipsis | `char` 33 | **char** |
+| ellipsis | `char` 34 | **char** |
 | dash | `em` 2 | **em** |
 | inverted marks | `open-question` 48, `open-exclamation` 8 | **open-question** |
-| register | `informal` 197, `formal` 4 | **informal** |
+| register | `informal` 199, `formal` 2 | **informal** |
 
 ---
 
@@ -93,14 +117,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (118)
+## 3. Open findings (111)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 65 |
-| 3 | Degraded language (grammar, spelling, terminology) | 51 |
+| 2 | Wrong content (says something other than the English) | 63 |
+| 3 | Degraded language (grammar, spelling, terminology) | 46 |
 | 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
@@ -278,11 +302,6 @@ _Nothing reported._
     - Source: `Address bar - Firefox Suggest`
     - Suggest: `Barra de direcciones - Firefox Suggest`
     - "Firefox Suggest" is a product name kept untranslated in Settings.Search.Accessibility.LearnAboutSuggestions.v124 and Settings.Search.Suggest.LearnAboutSuggestions.v124 on the same screen.
-- `Settings.Search.Suggest.PrivateSession.Description.v125` — `es-MX/firefox-ios.xliff` — "Show suggestions from Firefox Suggest" is rendered as "Mostrar Sugerencias de Firefox", translating the brand and dropping "suggestions from".
-    - Current: `Mostrar Sugerencias de Firefox en sesiones privadas`
-    - Source: `Show suggestions from Firefox Suggest in private sessions`
-    - Suggest: `Mostrar sugerencias de Firefox Suggest en sesiones privadas`
-    - The source names the Firefox Suggest feature as the source of suggestions; the brand is kept untranslated elsewhere in this file.
 - `Settings.Studies.Message.v148` — `es-MX/firefox-ios.xliff` — The translation drops "users", making the app select "selections" randomly rather than randomly selecting users.
     - Current: `%@ realiza selecciones aleatorias para probar funciones`
     - Source: `%@ randomly selects users to test features, which improves quality for everyone.`
@@ -393,11 +412,6 @@ _Nothing reported._
     - Source: `Go to device ‘Settings’ > ‘Firefox’. Allow Firefox to access camera.`
     - Suggest: `Ir a ‘Configuración’ del dispositivo > ‘Firefox’.`
     - The source specifies the device's Settings app, which the translation omits, losing the distinction from Firefox's own settings.
-- `Search.SuggestSectionTitle.v102` — `es-MX/firefox-ios.xliff` — "Firefox Suggest" is a feature/brand name and was translated as "Sugerencia de Firefox" (a Firefox suggestion).
-    - Current: `Sugerencia de Firefox`
-    - Source: `Firefox Suggest`
-    - Suggest: `Firefox Suggest`
-    - The source is the product feature name "Firefox Suggest", used as a section header; it should not be turned into a generic singular noun phrase.
 - `Search.ThirdPartyEngines.AddTitle` — `es-MX/firefox-ios.xliff` — Translation adds "nuevo", which is not in the source "Add Search Provider?".
     - Current: `¿Agregar nuevo proveedor de búsqueda?`
     - Source: `Add Search Provider?`
@@ -413,7 +427,17 @@ _Nothing reported._
     - Source: `New tab arrived from another device.`
     - Suggest: `Llegó una nueva pestaña desde otro dispositivo.`
     - The source says a tab arrived (was received) from another device; "agregada" says it was added, which differs from the en-US and from the sibling string's "Se recibió una pestaña".
-- _…and 17 more; see `state/` for the full list._
+- `Settings.AddCustomEngine.Title` — `es-MX/firefox-ios.xliff` — "Add Search Engine" translated as "Agregar motor", dropping "search" and diverging from the identical source string elsewhere.
+    - Current: `Agregar motor`
+    - Source: `Add Search Engine`
+    - Suggest: `Agregar motor de búsqueda`
+    - Source is "Add Search Engine"; Settings.AddCustomEngine with the same source is translated "Agregar motor de búsqueda".
+- `Settings.Disconnect.Body` — `es-MX/firefox-ios.xliff` — "any of your browsing data" mistranslated as "nada en tu historial de navegación" (browsing history).
+    - Current: `no eliminará nada en tu historial de navegación en este dispositivo`
+    - Source: `Firefox will stop syncing with your account, but won’t delete any of your browsing data on this device.`
+    - Suggest: `no eliminará ninguno de tus datos de navegación en este dispositivo`
+    - The source says browsing data, not browsing history; the Spanish narrows the scope of what is preserved.
+- _…and 15 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -585,11 +609,6 @@ _Nothing reported._
     - Source: `Top`
     - Suggest: `Superior`
     - On the same toolbar customization card, Bottom is "Inferior"; Top must be "Superior" to match, as in Onboarding.Modern.Customization.Toolbar.Top.Action.v140.
-- `Onboarding.Modern.Welcome.Description.v145` — `es-MX/firefox-ios.xliff` — Impersonal phrasing drops the second-person address used by the source and by the v140 variant of the same string.
-    - Current: `Una sola elección brinda protección en toda la web. Es posible cambiarla en cualquier momento.`
-    - Source: `One choice protects you everywhere you go on the web. You can always change it later.`
-    - Suggest: `Una sola elección te protege donde sea que navegues en la web. Siempre puedes cambiarla más tarde.`
-    - Source is "One choice protects you everywhere you go on the web. You can always change it later."; the locale convention is informal second person (as used in the v140 duplicate), but this version removes "you" entirely.
 - `RelayMask.RelayEmailMaskFreeTierLimitReached.v147` — `es-MX/firefox-ios.xliff` — "email masks" is rendered as "plantillas para correos electrónicos" (templates) instead of "máscaras de correo electrónico" used everywhere else in this file.
     - Current: `plantillas gratuitas para correos electrónicos`
     - Source: `You’ve used your 5 free email masks, so we picked one for you to reuse.`
@@ -600,26 +619,6 @@ _Nothing reported._
     - Source: `Terms of Use sheet opened`
     - Suggest: `Se han abierto los Términos de uso`
     - Terminology inconsistency within the same screen/file; TitleValue1, Link.TermsOfUse and Description all use "Términos de uso".
-- `DefaultBrowserOnboarding.Description2` — `es-MX/firefox-ios.xliff` — "Default Browser App" is rendered as "navegador por defecto" here and in the screenshot string while other strings on the same feature use "navegador predeterminado".
-    - Current: `2. Pulsar la Aplicación del navegador por defecto`
-    - Source: `2. Tap Default Browser App`
-    - Suggest: `2. Pulsar Aplicación de navegador predeterminado`
-    - The same source term "Default Browser" is translated "predeterminado" in DefaultBrowserCard.Title and Settings.DefaultBrowserMenuItem but "por defecto" here, an inconsistency within the same feature file.
-- `ErrorPages.AdvancedWarning1.Text` — `es-MX/firefox-ios.xliff` — Formal "su conexión" breaks the locale's informal register used in the adjacent strings, and the adjective doesn't agree with "conexión".
-    - Current: `no podemos confirmar que su conexión a este sitio sea seguro`
-    - Source: `Warning: we can’t confirm your connection to this website is secure.`
-    - Suggest: `no podemos confirmar que tu conexión a este sitio sea segura`
-    - es-MX convention is informal address ("tu"), as in the neighboring ErrorPages.AdvancedWarning2.Text ("Sigue adelante si aceptas"); also "seguro" must agree with the feminine noun "conexión".
-- `Menu.AddToShortcuts.v99` — `es-MX/firefox-ios.xliff` — "Shortcuts" is rendered as "accesos directos" here but as "atajos" in the related toast on the same feature.
-    - Current: `Agregar a accesos directos`
-    - Source: `Add to Shortcuts`
-    - Suggest: `Agregar a atajos`
-    - Menu.AddPin.Confirm2 translates the same "Shortcuts" feature name as "atajos"; using two different terms for the same home-screen feature is inconsistent.
-- `PhotoLibrary.FirefoxWouldLikeAccessMessage` — `es-MX/firefox-ios.xliff` — Register switches to formal "su" mid-sentence after informal "te".
-    - Current: `Esto te permite guardar la imagen en su rollo de cámara.`
-    - Source: `This allows you to save the image to your Camera Roll.`
-    - Suggest: `Esto te permite guardar la imagen en tu carrete de fotos.`
-    - es-MX convention is informal address; "te permite ... en su" mixes informal and formal in the same sentence.
 
 ### E. Typography, punctuation & spacing
 
@@ -629,15 +628,16 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (1)
+### Dismissed by hand (2)
 
+- `Menu.AddToShortcuts.v99` — `es-MX/firefox-ios.xliff` — pontoon-rejected (2026-12-24): rejected in Pontoon without comment; likely reason (inferred): Likely inference: the finding shows only that the two strings disagree, not which term is right, so the reviewer probably wanted to keep "accesos directos" here and fix the toast's "atajos" instead.
 - `TopSites.RemovePage.Button` — `es-MX/firefox-ios.xliff` — pontoon-rejected (2026-11-25): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/es-MX/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `Onboarding.Modern.Welcome.Description.v145` — `es-MX/firefox-ios.xliff` — auto-suggest (2026-12-23, string 7f8e0162): unreliable finding: The impersonal wording is accurate and not formal, so it doesn't break the informal convention; restoring "you" would be a stylistic full rewrite.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/es-MX/dismissed.txt` brings the finding back now._
 
@@ -651,8 +651,13 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (10)
+### Fixed to date (15)
 
+- `Settings.Search.Suggest.PrivateSession.Description.v125` — `es-MX/firefox-ios.xliff` — fixed 2026-12-28
+- `DefaultBrowserOnboarding.Description2` — `es-MX/firefox-ios.xliff` — fixed 2026-12-28
+- `ErrorPages.AdvancedWarning1.Text` — `es-MX/firefox-ios.xliff` — fixed 2026-12-28
+- `PhotoLibrary.FirefoxWouldLikeAccessMessage` — `es-MX/firefox-ios.xliff` — fixed 2026-12-28
+- `Search.SuggestSectionTitle.v102` — `es-MX/firefox-ios.xliff` — fixed 2026-12-28
 - `NSFaceIDUsageDescription` — `es-MX/firefox-ios.xliff` — fixed 2026-11-30
 - `AddressToolbar.PrivacyAndSecuriySettings.A11y.Label.v128` — `es-MX/firefox-ios.xliff` — fixed 2026-11-30
 - `Bookmarks.Menu.DeleteBookmark.v132` — `es-MX/firefox-ios.xliff` — fixed 2026-11-30

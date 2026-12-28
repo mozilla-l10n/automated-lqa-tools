@@ -25,7 +25,7 @@
    "source": "App Icon",
    "original": "App-ikon",
    "text": "Appikon",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Swedish writes this compound without a hyphen. The edit changes \"App-ikon\" to \"Appikon\" to match \"appikonen\" on the same screen.",
@@ -34,7 +34,10 @@
     "id": 34416,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox-for-ios/firefox-ios.xliff/?string=315933",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -59,7 +62,7 @@
    "source": "2. Tap *Default Browser App*",
    "original": "2. Tryck på *Förvald app för webbläsare*",
    "text": "2. Tryck på *Förvald webbläsarapp*",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "This step tells users which iOS Settings item to tap, so it should match the Swedish iOS label, \"Förvald webbläsarapp\".",
@@ -68,7 +71,10 @@
     "id": 34417,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox-for-ios/firefox-ios.xliff/?string=279517",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -93,7 +99,7 @@
    "source": "Items are misaligned",
    "original": "Föremålen är feljusterade",
    "text": "Objekten är feljusterade",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Föremål\" means physical objects. The edit uses \"Objekten\", which the sibling option about overlapping items already uses in this form.",
@@ -102,7 +108,10 @@
     "id": 34418,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox-for-ios/firefox-ios.xliff/?string=337627",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -127,7 +136,7 @@
    "source": "Missing items",
    "original": "Föremål saknas",
    "text": "Objekt saknas",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Föremål\" means physical objects. The edit uses \"Objekt\" to match the other options in this form, which use \"Objekten\".",
@@ -136,7 +145,10 @@
     "id": 34419,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox-for-ios/firefox-ios.xliff/?string=337631",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -161,7 +173,7 @@
    "source": "Add to Reading List",
    "original": "Lägg till i läslista",
    "text": "Lägg till i läslistan",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Elsewhere in this file, the same source is translated in the definite form, \"Lägg till i läslistan\".",
@@ -170,7 +182,10 @@
     "id": 34413,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox-for-ios/firefox-ios.xliff/?string=247812",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -195,7 +210,7 @@
    "source": "Added To Reading List",
    "original": "Tillagd till läsningslistan",
    "text": "Tillagd till läslistan",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The other menu strings call this feature \"Läslista\"/\"läslistan\", so \"läsningslistan\" is changed to \"läslistan\".",
@@ -204,7 +219,10 @@
     "id": 34414,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox-for-ios/firefox-ios.xliff/?string=172683",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -229,7 +247,7 @@
    "source": "Add a Firefox shortcut to your Home screen. After adding the widget, touch and hold to edit it and select a different shortcut.",
    "original": "Lägg till en Firefox-genväg till din startskärm. När du har lagt till widgeten håller du ned den för att redigera och välja en annan genväg.",
    "text": "Lägg till en Firefox-genväg till din hemskärm. När du har lagt till widgeten håller du ned den för att redigera och välja en annan genväg.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The neighbouring widget description on the same screen says \"hemskärm\", which is also the Swedish iOS term for the Home screen.",
@@ -238,7 +256,10 @@
     "id": 34415,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox-for-ios/firefox-ios.xliff/?string=214782",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

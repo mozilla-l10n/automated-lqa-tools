@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,105 |
+| **Strings reviewed this run** | 1 of 2,105 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for en-CA: [Firefox for Android](android.md) · [Firefox](firefox.md) · [F
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `VPN.Onboarding.LimitBody.v160` — `en-CA/firefox-ios.xliff` — The full stop at the end of this body-text sentence is missing.
+    - Current: `Start using it without signing in`
+    - Source: `Start using it without signing in.`
+    - Suggest: `Start using it without signing in.`
+    - en-US ends this full sentence with a period, and en-CA has dropped it.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -86,7 +90,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (2)
+## 3. Open findings (1)
 
 
 | Impact | Meaning | Count |
@@ -94,7 +98,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 0 |
 | 3 | Degraded language (grammar, spelling, terminology) | 1 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -118,11 +122,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `VPN.Onboarding.LimitBody.v160` — `en-CA/firefox-ios.xliff` — The full stop at the end of this body-text sentence is missing.
-    - Current: `Start using it without signing in`
-    - Source: `Start using it without signing in.`
-    - Suggest: `Start using it without signing in.`
-    - en-US ends this full sentence with a period, and en-CA has dropped it.
+_Nothing in this category._
 
 ---
 
@@ -150,8 +150,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (18)
+### Fixed to date (19)
 
+- `VPN.Onboarding.LimitBody.v160` — `en-CA/firefox-ios.xliff` — fixed 2026-12-28
 - `MainMenu.TabsSection.AccessibilityLabels.NewPrivateTab.v132` — `en-CA/firefox-ios.xliff` — fixed 2026-12-14
 - `MainMenu.TabsSection.AccessibilityLabels.NewTab.v132` — `en-CA/firefox-ios.xliff` — fixed 2026-12-14
 - `Biometry.Screen.UniversalAuthenticationReason.v115` — `Shared/Supporting Files/en.lproj/BiometricAuthentication.strings` — fixed 2026-08-25

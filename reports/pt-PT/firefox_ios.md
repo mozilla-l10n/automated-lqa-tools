@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,145 |
+| **Strings reviewed this run** | 15 of 2,145 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,88 @@ Also for pt-PT: [Firefox for Android](android.md) · [Firefox](firefox.md)
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (16)
 
-_Nothing was fixed._
+- `CredentialProvider.RetryAllert.Title.v137` — `pt-PT/firefox-ios.xliff` — The title says "auto-preenchimento" but the message of the same alert says "preenchimento automático", and the hyphenated form is outdated spelling.
+    - Current: `Erro de auto-preenchimento`
+    - Source: `Autofill Error`
+    - Suggest: `Erro de preenchimento automático`
+    - The same term appears twice on one alert and should match. The message's "preenchimento automático" is the standard form.
+- `NativeErrorPage.Wayback.Error.Title.v154` — `pt-PT/firefox-ios.xliff` — Title uses the Brazilian verb "conectar" and a calqued "Incapaz de" instead of the pt-PT "ligar" used throughout this screen.
+    - Current: `Incapaz de conectar`
+    - Source: `Unable to connect`
+    - Suggest: `Não foi possível ligar`
+    - pt-PT strings in this same file use "ligar"/"ligação" (e.g. "não conseguiu ligar a", "ligação segura"); "conectar" is pt-BR usage and "Incapaz de" is an unnatural literal rendering of "Unable to".
+- `Settings.Notifications.SystemNotificationsDisabledMessage.v112` — `pt-PT/firefox-ios.xliff` — The string uses the Brazilian-style "Você" form of address, which doesn't match the rest of the pt-PT strings.
+    - Current: `Você desativou`
+    - Source: `You turned off all %1$@ notifications. Turn them on by going to device Settings > Notifications > %2$@`
+    - Suggest: `Desativou`
+    - pt-PT strings address the user with verbs alone ("Aceda", "Saiba"). An explicit "Você" is Brazilian usage and breaks the locale's register.
+- `Settings.Notifications.SystemNotificationsDisabledMessage.v112` — `pt-PT/firefox-ios.xliff` — The iOS Settings app is called "Configurações" (the Brazilian term) instead of "Definições".
+    - Current: `Configurações do dispositivo`
+    - Source: `You turned off all %1$@ notifications. Turn them on by going to device Settings > Notifications > %2$@`
+    - Suggest: `Definições do dispositivo`
+    - In pt-PT the iOS Settings app is "Definições", and the sibling string TurnOnNotificationsMessage on the same screen uses "Definições do seu dispositivo". The path the user is told to follow should match the real menu name.
+- `TabGroups.SelectTabs.v163` — `pt-PT/firefox-ios.xliff` — The menu item uses the imperative 'Selecione' instead of the infinitive used by other menu items.
+    - Current: `Selecione os separadores`
+    - Source: `Select Tabs`
+    - Suggest: `Selecionar separadores`
+    - This is a menu item that switches to selection mode. Other actions in the file use the infinitive (e.g. 'Selecionar tudo', 'Mover separador'), but this one reads as an instruction to the user.
+- `TabLocation.ETP.Off.NotSecure.A11y.Label.v119` — `pt-PT/firefox-ios.xliff` — "Tracking" rendered as Brazilian "rastreamento", inconsistent with "monitorização" used for Tracking Protection in the same file.
+    - Current: `Proteção Melhorada contra rastreamento`
+    - Source: `Connection not secure. Enhanced Tracking Protection is off.`
+    - Suggest: `Proteção melhorada contra monitorização`
+    - The lock button strings in this file use "Proteção contra monitorização". "rastreamento" is the pt-BR term, and the same feature gets two names on one screen.
+- `TabLocation.ETP.Off.Secure.A11y.Label.v119` — `pt-PT/firefox-ios.xliff` — "Tracking" rendered as Brazilian "rastreamento", inconsistent with "monitorização" used for Tracking Protection in the same file.
+    - Current: `Proteção Melhorada contra rastreamento`
+    - Source: `Secure connection. Enhanced Tracking Protection is off.`
+    - Suggest: `Proteção melhorada contra monitorização`
+    - The lock button strings in this file use "Proteção contra monitorização". "rastreamento" is the pt-BR term, and the same feature gets two names on one screen.
+- `Enter passcode` — `pt-PT/firefox-ios.xliff` — Uses the Brazilian verb "Digite" instead of the pt-PT "Introduza".
+    - Current: `Digite o código`
+    - Source: `Enter passcode`
+    - Suggest: `Introduza o código`
+    - In pt-PT, "digitar" for entering input is a Brazilian usage; pt-PT localizations use "introduzir".
+- `DefaultBrowserCard.BetterInternet.Description.v108` — `pt-PT/firefox-ios.xliff` — "navegador padrão" is the Brazilian term and clashes with "navegador predefinido" on the same screen.
+    - Current: `navegador padrão`
+    - Source: `Making Firefox your default browser is a vote for an open, accessible internet.`
+    - Suggest: `navegador predefinido`
+    - Other strings in this file use "predefinido" for "default", which is the pt-PT term; "padrão" is pt-BR.
+- `DefaultBrowserCard.NextLevel.Description.v108` — `pt-PT/firefox-ios.xliff` — "navegador padrão" is the Brazilian term and clashes with "navegador predefinido" on the same screen.
+    - Current: `navegador padrão`
+    - Source: `Choose Firefox as your default browser to make speed, safety, and privacy automatic.`
+    - Suggest: `navegador predefinido`
+    - Other strings in this file use "predefinido" for "default", which is the pt-PT term; "padrão" is pt-BR.
+- `DefaultBrowserCard.PeaceOfMind.Description.v108` — `pt-PT/firefox-ios.xliff` — "navegador padrão" is the Brazilian term and clashes with "navegador predefinido" on the same screen.
+    - Current: `navegador padrão`
+    - Source: `Firefox blocks 3,000+ trackers per user each month on average. Make us your default browser for privacy peace of mind.`
+    - Suggest: `navegador predefinido`
+    - Other strings in this file use "predefinido" for "default", which is the pt-PT term; "padrão" is pt-BR.
+- `Logins.WelcomeView.TurnOnAutoFill` — `pt-PT/firefox-ios.xliff` — AutoFill is rendered as 'Preenchimento automático' (with a capital P mid-sentence) here, but as 'Autopreenchimento' in the title on the same welcome screen.
+    - Current: `Ativar o Preenchimento automático`
+    - Source: `Turn on AutoFill`
+    - Suggest: `Ativar o autopreenchimento`
+    - The welcome screen's title (Logins.WelcomeView.Title2) and the passcode warning both translate AutoFill as 'autopreenchimento'. This button on the same screen uses a different term, and capitalises it in the middle of the sentence.
+- `Settings.Home.Option.Title.v101` — `pt-PT/firefox-ios.xliff` — "Homepage" is translated as "página principal" here but as "página inicial" everywhere else on the same settings screen.
+    - Current: `Incluir na página principal`
+    - Source: `Include on Homepage`
+    - Suggest: `Incluir na página inicial`
+    - The sibling strings (Settings.Home.Option.Description.v101, StartAtHome.Always, etc.) all use "página inicial" for Homepage, so this one is inconsistent.
+- `Settings.TrackingProtectionOption.BasicBlockList.Status` — `pt-PT/firefox-ios.xliff` — The status label renders "Standard" as "Normal", but the option on the same screen calls it "Padrão".
+    - Current: `Normal`
+    - Source: `Standard`
+    - Suggest: `Padrão`
+    - The status shows which option is selected. The option itself is "Padrão (predefinição)", so the status should use the same term.
+- `DeleteLoginAlert.Message.Local.v122` — `pt-PT/firefox-ios.xliff` — Uses 'Você', which breaks the locale's polite form without a pronoun.
+    - Current: `Você não pode desfazer esta ação.`
+    - Source: `You cannot undo this action.`
+    - Suggest: `Não pode anular esta ação.`
+    - Elsewhere the pt-PT strings address the user with the verb alone and no pronoun ('Tem a certeza?', 'Não tem quaisquer separadores'). 'Você' is the Brazilian-style register and doesn't fit pt-PT UI text.
+- `Downloads.CancelDialog.Message` — `pt-PT/firefox-ios.xliff` — The dialog body says "transferência", but its title and the other download strings say "descarga".
+    - Current: `cancelar esta transferência?`
+    - Source: `Are you sure you want to cancel this download?`
+    - Suggest: `cancelar esta descarga?`
+    - The same dialog's title (Downloads.CancelDialog.Title) is "Cancelar descarga", and the toasts and panel also use "descarga". The body should use the same term on the same screen.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -80,7 +159,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (55)
+## 3. Open findings (39)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -96,7 +175,7 @@ _Also listed under their own category below._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 17 |
-| 3 | Degraded language (grammar, spelling, terminology) | 38 |
+| 3 | Degraded language (grammar, spelling, terminology) | 22 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -306,86 +385,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `CredentialProvider.RetryAllert.Title.v137` — `pt-PT/firefox-ios.xliff` — The title says "auto-preenchimento" but the message of the same alert says "preenchimento automático", and the hyphenated form is outdated spelling.
-    - Current: `Erro de auto-preenchimento`
-    - Source: `Autofill Error`
-    - Suggest: `Erro de preenchimento automático`
-    - The same term appears twice on one alert and should match. The message's "preenchimento automático" is the standard form.
-- `NativeErrorPage.Wayback.Error.Title.v154` — `pt-PT/firefox-ios.xliff` — Title uses the Brazilian verb "conectar" and a calqued "Incapaz de" instead of the pt-PT "ligar" used throughout this screen.
-    - Current: `Incapaz de conectar`
-    - Source: `Unable to connect`
-    - Suggest: `Não foi possível ligar`
-    - pt-PT strings in this same file use "ligar"/"ligação" (e.g. "não conseguiu ligar a", "ligação segura"); "conectar" is pt-BR usage and "Incapaz de" is an unnatural literal rendering of "Unable to".
-- `Settings.Notifications.SystemNotificationsDisabledMessage.v112` — `pt-PT/firefox-ios.xliff` — The string uses the Brazilian-style "Você" form of address, which doesn't match the rest of the pt-PT strings.
-    - Current: `Você desativou`
-    - Source: `You turned off all %1$@ notifications. Turn them on by going to device Settings > Notifications > %2$@`
-    - Suggest: `Desativou`
-    - pt-PT strings address the user with verbs alone ("Aceda", "Saiba"). An explicit "Você" is Brazilian usage and breaks the locale's register.
-- `Settings.Notifications.SystemNotificationsDisabledMessage.v112` — `pt-PT/firefox-ios.xliff` — The iOS Settings app is called "Configurações" (the Brazilian term) instead of "Definições".
-    - Current: `Configurações do dispositivo`
-    - Source: `You turned off all %1$@ notifications. Turn them on by going to device Settings > Notifications > %2$@`
-    - Suggest: `Definições do dispositivo`
-    - In pt-PT the iOS Settings app is "Definições", and the sibling string TurnOnNotificationsMessage on the same screen uses "Definições do seu dispositivo". The path the user is told to follow should match the real menu name.
-- `TabGroups.SelectTabs.v163` — `pt-PT/firefox-ios.xliff` — The menu item uses the imperative 'Selecione' instead of the infinitive used by other menu items.
-    - Current: `Selecione os separadores`
-    - Source: `Select Tabs`
-    - Suggest: `Selecionar separadores`
-    - This is a menu item that switches to selection mode. Other actions in the file use the infinitive (e.g. 'Selecionar tudo', 'Mover separador'), but this one reads as an instruction to the user.
-- `TabLocation.ETP.Off.NotSecure.A11y.Label.v119` — `pt-PT/firefox-ios.xliff` — "Tracking" rendered as Brazilian "rastreamento", inconsistent with "monitorização" used for Tracking Protection in the same file.
-    - Current: `Proteção Melhorada contra rastreamento`
-    - Source: `Connection not secure. Enhanced Tracking Protection is off.`
-    - Suggest: `Proteção melhorada contra monitorização`
-    - The lock button strings in this file use "Proteção contra monitorização". "rastreamento" is the pt-BR term, and the same feature gets two names on one screen.
-- `TabLocation.ETP.Off.Secure.A11y.Label.v119` — `pt-PT/firefox-ios.xliff` — "Tracking" rendered as Brazilian "rastreamento", inconsistent with "monitorização" used for Tracking Protection in the same file.
-    - Current: `Proteção Melhorada contra rastreamento`
-    - Source: `Secure connection. Enhanced Tracking Protection is off.`
-    - Suggest: `Proteção melhorada contra monitorização`
-    - The lock button strings in this file use "Proteção contra monitorização". "rastreamento" is the pt-BR term, and the same feature gets two names on one screen.
-- `Enter passcode` — `pt-PT/firefox-ios.xliff` — Uses the Brazilian verb "Digite" instead of the pt-PT "Introduza".
-    - Current: `Digite o código`
-    - Source: `Enter passcode`
-    - Suggest: `Introduza o código`
-    - In pt-PT, "digitar" for entering input is a Brazilian usage; pt-PT localizations use "introduzir".
-- `DefaultBrowserCard.BetterInternet.Description.v108` — `pt-PT/firefox-ios.xliff` — "navegador padrão" is the Brazilian term and clashes with "navegador predefinido" on the same screen.
-    - Current: `navegador padrão`
-    - Source: `Making Firefox your default browser is a vote for an open, accessible internet.`
-    - Suggest: `navegador predefinido`
-    - Other strings in this file use "predefinido" for "default", which is the pt-PT term; "padrão" is pt-BR.
-- `DefaultBrowserCard.NextLevel.Description.v108` — `pt-PT/firefox-ios.xliff` — "navegador padrão" is the Brazilian term and clashes with "navegador predefinido" on the same screen.
-    - Current: `navegador padrão`
-    - Source: `Choose Firefox as your default browser to make speed, safety, and privacy automatic.`
-    - Suggest: `navegador predefinido`
-    - Other strings in this file use "predefinido" for "default", which is the pt-PT term; "padrão" is pt-BR.
-- `DefaultBrowserCard.PeaceOfMind.Description.v108` — `pt-PT/firefox-ios.xliff` — "navegador padrão" is the Brazilian term and clashes with "navegador predefinido" on the same screen.
-    - Current: `navegador padrão`
-    - Source: `Firefox blocks 3,000+ trackers per user each month on average. Make us your default browser for privacy peace of mind.`
-    - Suggest: `navegador predefinido`
-    - Other strings in this file use "predefinido" for "default", which is the pt-PT term; "padrão" is pt-BR.
-- `Downloads.CancelDialog.Message` — `pt-PT/firefox-ios.xliff` — The dialog body says "transferência", but its title and the other download strings say "descarga".
-    - Current: `cancelar esta transferência?`
-    - Source: `Are you sure you want to cancel this download?`
-    - Suggest: `cancelar esta descarga?`
-    - The same dialog's title (Downloads.CancelDialog.Title) is "Cancelar descarga", and the toasts and panel also use "descarga". The body should use the same term on the same screen.
-- `Logins.WelcomeView.TurnOnAutoFill` — `pt-PT/firefox-ios.xliff` — AutoFill is rendered as 'Preenchimento automático' (with a capital P mid-sentence) here, but as 'Autopreenchimento' in the title on the same welcome screen.
-    - Current: `Ativar o Preenchimento automático`
-    - Source: `Turn on AutoFill`
-    - Suggest: `Ativar o autopreenchimento`
-    - The welcome screen's title (Logins.WelcomeView.Title2) and the passcode warning both translate AutoFill as 'autopreenchimento'. This button on the same screen uses a different term, and capitalises it in the middle of the sentence.
-- `Settings.Home.Option.Title.v101` — `pt-PT/firefox-ios.xliff` — "Homepage" is translated as "página principal" here but as "página inicial" everywhere else on the same settings screen.
-    - Current: `Incluir na página principal`
-    - Source: `Include on Homepage`
-    - Suggest: `Incluir na página inicial`
-    - The sibling strings (Settings.Home.Option.Description.v101, StartAtHome.Always, etc.) all use "página inicial" for Homepage, so this one is inconsistent.
-- `Settings.TrackingProtectionOption.BasicBlockList.Status` — `pt-PT/firefox-ios.xliff` — The status label renders "Standard" as "Normal", but the option on the same screen calls it "Padrão".
-    - Current: `Normal`
-    - Source: `Standard`
-    - Suggest: `Padrão`
-    - The status shows which option is selected. The option itself is "Padrão (predefinição)", so the status should use the same term.
-- `DeleteLoginAlert.Message.Local.v122` — `pt-PT/firefox-ios.xliff` — Uses 'Você', which breaks the locale's polite form without a pronoun.
-    - Current: `Você não pode desfazer esta ação.`
-    - Source: `You cannot undo this action.`
-    - Suggest: `Não pode anular esta ação.`
-    - Elsewhere the pt-PT strings address the user with the verb alone and no pronoun ('Tem a certeza?', 'Não tem quaisquer separadores'). 'Você' is the Brazilian-style register and doesn't fit pt-PT UI text.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -422,8 +422,24 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (16)
+### Fixed to date (32)
 
+- `CredentialProvider.RetryAllert.Title.v137` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `NativeErrorPage.Wayback.Error.Title.v154` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.Notifications.SystemNotificationsDisabledMessage.v112` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.Notifications.SystemNotificationsDisabledMessage.v112` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `TabGroups.SelectTabs.v163` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `TabLocation.ETP.Off.NotSecure.A11y.Label.v119` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `TabLocation.ETP.Off.Secure.A11y.Label.v119` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `Enter passcode` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `DefaultBrowserCard.BetterInternet.Description.v108` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `DefaultBrowserCard.NextLevel.Description.v108` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `DefaultBrowserCard.PeaceOfMind.Description.v108` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `Downloads.CancelDialog.Message` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `Logins.WelcomeView.TurnOnAutoFill` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.Home.Option.Title.v101` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `Settings.TrackingProtectionOption.BasicBlockList.Status` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
+- `DeleteLoginAlert.Message.Local.v122` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-28
 - `TabGroups.IconNames.Car.v163` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-14
 - `TabGroups.IconNames.Default.v163` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-14
 - `TabGroups.IconNames.Map.v163` — `pt-PT/firefox-ios.xliff` — fixed 2026-12-14

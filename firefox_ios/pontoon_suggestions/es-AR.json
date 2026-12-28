@@ -118,8 +118,8 @@
    "source": "Subject Name",
    "original": "Nombre del asunto",
    "text": "Nombre del sujeto",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Asunto\" means an email subject. Here this is the certificate subject, and the same screen uses \"Nombres alternativos del sujeto\", so this changes it to \"Nombre del sujeto\".",
    "pontoon_pk": 12705564,
@@ -127,7 +127,10 @@
     "id": 34275,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=309574",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -152,8 +155,8 @@
    "source": "The site may be temporarily unavailable, it may have moved to a different address, or your firewall or proxy may be blocking the connection.\n\nCheck your connection settings and try again.",
    "original": "Es posible que el sitio no esté disponible temporalmente, que se haya movido a una dirección diferente o que el firewall o el proxy estén bloqueando la conexión.\n\nVerifique la configuración de su conexión e intente nuevamente.",
    "text": "Es posible que el sitio no esté disponible temporalmente, que se haya movido a una dirección diferente o que el firewall o el proxy estén bloqueando la conexión.\n\nVerificá la configuración de tu conexión e intentá nuevamente.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "The last sentence uses formal \"usted\" forms (Verifique, su, intente), but the rest of the localization uses voseo (e.g. \"Mantenete\", \"Obtené\"). This changes them to Verificá, tu, intentá.",
    "pontoon_pk": 12705565,
@@ -161,7 +164,10 @@
     "id": 34276,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=341189",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -186,8 +192,8 @@
    "source": "Try Quick Answers again tomorrow.",
    "original": "Probá Respuestas Rápidas de nuevo mañana.",
    "text": "Probá Respuestas rápidas de nuevo mañana.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "The feature name is written \"Respuestas rápidas\" in other strings for this feature, such as the settings title. This lowercases \"Rápidas\" to match.",
    "pontoon_pk": 12705566,
@@ -195,7 +201,10 @@
     "id": 34277,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=340131",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -220,8 +229,8 @@
    "source": "Show Trending Searches",
    "original": "Mostrar búsquedas más populares",
    "text": "Mostrar búsquedas en tendencia",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Trending\" is translated as \"Tendencia\" in the section title for this feature; changed \"más populares\" to \"en tendencia\" to match.",
    "pontoon_pk": 12705567,
@@ -229,7 +238,10 @@
     "id": 34278,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=325876",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -254,8 +266,8 @@
    "source": "To add to this list, visit a site and adjust the page zoom from the menu",
    "original": "Para agregar a esta lista, visite un sitio y ajuste el zoom de la página desde el menú",
    "text": "Para agregar a esta lista, visitá un sitio y ajustá el zoom de la página desde el menú",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "The string uses formal usted commands (visite, ajuste) while this file uses voseo; changed to visitá/ajustá.",
    "pontoon_pk": 12705568,
@@ -263,7 +275,10 @@
     "id": 34279,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=318861",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -288,8 +303,8 @@
    "source": "Tracking Protection",
    "original": "Protección de rastreo",
    "text": "Protección contra rastreo",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Other strings on this screen use \"protección contra rastreo\"; \"de rastreo\" reads as protection of tracking.",
    "pontoon_pk": 12705569,
@@ -297,7 +312,10 @@
     "id": 34280,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=292015",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -322,8 +340,8 @@
    "source": "Enhanced Tracking Protection setting for this site",
    "original": "Configuración de protección de rastreo aumentada para este sitio",
    "text": "Configuración de protección contra rastreo mejorada para este sitio",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Enhanced Tracking Protection is usually rendered as \"protección contra rastreo mejorada\" in es-AR; \"de rastreo aumentada\" also reads as protection of tracking.",
    "pontoon_pk": 12705570,
@@ -331,7 +349,11 @@
     "id": 34281,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "WebCompatReporter.Preview.Data.TrackingProtectionSetting.v155 @ Shared/Supporting Files/en-US.lproj/WebCompatReporter.strings — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=338859",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -356,8 +378,8 @@
    "source": "Items are overlapped",
    "original": "Los ítems están superpuestos",
    "text": "Los elementos están superpuestos",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The other options on this form (misaligned, not visible, missing items) use \"elementos\"; changed \"ítems\" to match.",
    "pontoon_pk": 12705571,
@@ -365,7 +387,10 @@
     "id": 34282,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=337629",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -390,8 +415,8 @@
    "source": "Saved Logins",
    "original": "Ingresos guardados",
    "text": "Inicios de sesión guardados",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Ingresos\" means income or entries; \"Logins\" is translated as \"inicios de sesión\" elsewhere, e.g. in AuthenticationManager.",
    "pontoon_pk": 12705553,
@@ -399,7 +424,10 @@
     "id": 34264,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=99114",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -424,8 +452,8 @@
    "source": "Passwords were leaked or stolen since you last changed your password. To protect this account, log in to the site and change your password.",
    "original": "Las contraseñas se filtraron o se robaron desde la última vez que cambió su contraseña. Para proteger esta cuenta, inicie sesión en el sitio y cambie su contraseña.",
    "text": "Las contraseñas se filtraron o se robaron desde la última vez que cambiaste tu contraseña. Para proteger esta cuenta, iniciá sesión en el sitio y cambiá tu contraseña.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The string uses formal usted address; changed it to voseo (cambiaste tu, iniciá, cambiá tu) to match the informal register used elsewhere.",
    "pontoon_pk": 12705554,
@@ -433,7 +461,10 @@
     "id": 34265,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=214794",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -492,8 +523,8 @@
    "source": "Enter your password to connect",
    "original": "Ingrese su contraseña para conectar",
    "text": "Ingresá tu contraseña para conectar",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The string uses the formal imperative while other strings in this file address the user with voseo; changed to \"Ingresá tu\".",
    "pontoon_pk": 12705556,
@@ -501,7 +532,10 @@
     "id": 34267,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=178718",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -560,8 +594,8 @@
    "source": "You don’t have any other devices connected to this Firefox Account available to sync.",
    "original": "No tiene otros dispositivos conectados a esta cuenta de Firefox disponible para sincronizar.",
    "text": "No tenés otros dispositivos conectados a esta cuenta de Firefox disponibles para sincronizar.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Switched formal 'tiene' to voseo 'tenés' to match other strings in the file (e.g. 'Llená', 'Tocá'), and made 'disponible' plural to agree with 'dispositivos'.",
    "pontoon_pk": 12705558,
@@ -569,7 +603,10 @@
     "id": 34269,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=193242",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -594,8 +631,8 @@
    "source": "Please open Firefox, go to Settings and sign in to continue.",
    "original": "Por favor abra Firefox, vaya a Configuración e inicie la sesión para continuar.",
    "text": "Por favor abrí Firefox, andá a Configuración e iniciá la sesión para continuar.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Changed formal imperatives (abra, vaya, inicie) to voseo (abrí, andá, iniciá), matching the other strings in this file.",
    "pontoon_pk": 12705559,
@@ -603,7 +640,10 @@
     "id": 34270,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=193229",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -628,8 +668,8 @@
    "source": "You are not signed in to your Firefox Account.",
    "original": "No inició la sesión en su cuenta de Firefox.",
    "text": "No iniciaste la sesión en tu cuenta de Firefox.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Changed formal 'inició ... su cuenta' to the informal 'iniciaste ... tu cuenta' used elsewhere in the file.",
    "pontoon_pk": 12705560,
@@ -637,7 +677,10 @@
     "id": 34271,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=193235",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -662,8 +705,8 @@
    "source": "Shortcuts",
    "original": "Accesos directos",
    "text": "Atajos",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The other homepage shortcuts settings strings (page title, shortcuts toggle, sponsored shortcuts toggle) use 'Atajos'. This change makes them consistent.",
    "pontoon_pk": 12705561,
@@ -671,7 +714,10 @@
     "id": 34272,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=233040",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -696,8 +742,8 @@
    "source": "Reduces targeted ads and helps stop advertisers from tracking your browsing.",
    "original": "Reduce la publicidad dirigida y ayuda a evitar que los anunciantes sigan su navegación.",
    "text": "Reduce la publicidad dirigida y ayuda a evitar que los anunciantes sigan tu navegación.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Changed formal 'su navegación' to informal 'tu navegación', matching the informal address used elsewhere.",
    "pontoon_pk": 12705562,
@@ -705,7 +751,10 @@
     "id": 34273,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=208996",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -730,8 +779,8 @@
    "source": "This action will clear all of your website data. It cannot be undone.",
    "original": "Esta acción eliminará los datos de todos sus sitios. No se puede deshacer.",
    "text": "Esta acción eliminará los datos de todos tus sitios. No se puede deshacer.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Changed formal 'sus' to informal 'tus', matching the informal address used elsewhere in the file.",
    "pontoon_pk": 12705563,
@@ -739,7 +788,10 @@
     "id": 34274,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-ios/firefox-ios.xliff/?string=190708",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

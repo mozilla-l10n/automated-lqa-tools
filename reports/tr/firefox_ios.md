@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `d17bb0c9158c` |
-| **Previous run** | 2026-12-21 @ `6705272e6a6e` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefoxios-l10n` @ `6ec3f6738ad0` |
+| **Previous run** | 2026-12-22 @ `d17bb0c9158c` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 5 of 2,138 |
+| **Strings reviewed this run** | 5 of 2,139 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,41 @@ Also for tr: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Focu
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `DefaultBrowserPopup.DescriptionFooter.v124` — `tr/firefox-ios.xliff` — "Default browser" is rendered as "saptanmış tarayıcı" instead of the established term "varsayılan tarayıcı".
+    - Current: `saptanmış tarayıcınız`
+    - Source: `*Is %@ already your default?* Close this message and tap Skip.`
+    - Suggest: `varsayılan tarayıcınız`
+    - "Saptanmış" means "determined/detected" and is not the standard Turkish term for a default setting. Turkish Mozilla products use "varsayılan" for "default", so the onboarding screen should use it here too.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (5)
 
-_Nothing was fixed._
+- `LoginsList.NoLoginsFound.Description.v122` — `tr/firefox-ios.xliff` — "sync" is rendered as "senkronize" while the rest of the tr localization uses "eşitle" (cf. Bookmarks.EmptyState.Root.ButtonTitle "Eşitlemek için giriş yap").
+    - Current: `senkronize ettiğiniz`
+    - Source: `The passwords you save or sync to %@ will be listed here. All passwords you save are encrypted.`
+    - Suggest: `eşitlediğiniz`
+    - Terminology inconsistency: Firefox tr consistently translates "sync" as "eşitleme", not "senkronizasyon".
+- `CreditCard.EditCard.ExpiredDateTitle.v112` — `tr/firefox-ios.xliff` — "Son kullanım tarihi" is inconsistent with "Son kullanma tarihi" used for the expiration field in the same screen.
+    - Current: `Son kullanım tarihi: %@`
+    - Source: `Expires %@`
+    - Suggest: `Son kullanma tarihi: %@`
+    - CreditCard.EditCard.CardExpirationDateTitle.v112 uses "Son kullanma tarihi"; the same source term should be rendered consistently within the screen.
+- `DefaultBrowserPopup.DescriptionFooter.v124` — `tr/firefox-ios.xliff` — "Default browser" is rendered as "saptanmış tarayıcı" instead of the established term "varsayılan tarayıcı".
+    - Current: `saptanmış tarayıcınız`
+    - Source: `*Is %@ already your default?* Close this message and tap Skip.`
+    - Suggest: `varsayılan tarayıcınız`
+    - "Saptanmış" means "determined/detected" and is not the standard Turkish term for a default setting. Turkish Mozilla products use "varsayılan" for "default", so the onboarding screen should use it here too.
+- `PzSrmZ-eHmH1H` — `tr/firefox-ios.xliff` — "Private Tabs" translated as "Özel Sekmeleri" instead of the term "Gizli sekmeler" used elsewhere for the same menu item.
+    - Current: `‘Özel Sekmeleri Temizle’`
+    - Source: `Just to confirm, you wanted ‘Clear Private Tabs’?`
+    - Suggest: `‘Gizli Sekmeleri Temizle’`
+    - The menu item eHmH1H and the matching label fi3W24-eHmH1H both use "Gizli sekmeleri temizle"; this confirmation label must reference the same wording.
+- `DefaultBrowserPopup.DescriptionFooter.v124` — `tr/firefox-ios.xliff` — "Default browser" is rendered as "saptanmış tarayıcı" instead of the established term "varsayılan tarayıcı".
+    - Current: `saptanmış tarayıcınız`
+    - Source: `*Is %@ already your default?* Close this message and tap Skip.`
+    - Suggest: `varsayılan tarayıcınız`
+    - "Saptanmış" means "determined/detected" and is not the standard Turkish term for a default setting. Turkish Mozilla products use "varsayılan" for "default", so the onboarding screen should use it here too.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,8 +73,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 100 |
-| Strings | 2,138 |
-| Missing strings | 7 |
+| Strings | 2,139 |
+| Missing strings | 6 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -59,10 +87,10 @@ _Nothing retired._
 
 ### Completeness
 
-**7 strings** are not translated yet, concentrated in:
+**6 strings** are not translated yet, concentrated in:
 
 - `tr/firefox-ios.xliff` — 4
-- `tr/firefox-ios.xliff` — 3
+- `tr/firefox-ios.xliff` — 2
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -85,7 +113,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (79)
+## 3. Open findings (66)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -101,7 +129,7 @@ _Also listed under their own category below._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 44 |
-| 3 | Degraded language (grammar, spelling, terminology) | 34 |
+| 3 | Degraded language (grammar, spelling, terminology) | 21 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -445,71 +473,7 @@ _Also listed under their own category below._
 
 ### D. Terminology, register & consistency
 
-- `LoginsList.NoLoginsFound.Description.v122` — `tr/firefox-ios.xliff` — "sync" is rendered as "senkronize" while the rest of the tr localization uses "eşitle" (cf. Bookmarks.EmptyState.Root.ButtonTitle "Eşitlemek için giriş yap").
-    - Current: `senkronize ettiğiniz`
-    - Source: `The passwords you save or sync to %@ will be listed here. All passwords you save are encrypted.`
-    - Suggest: `eşitlediğiniz`
-    - Terminology inconsistency: Firefox tr consistently translates "sync" as "eşitleme", not "senkronizasyon".
-- `CreditCard.EditCard.ExpiredDateTitle.v112` — `tr/firefox-ios.xliff` — "Son kullanım tarihi" is inconsistent with "Son kullanma tarihi" used for the expiration field in the same screen.
-    - Current: `Son kullanım tarihi: %@`
-    - Source: `Expires %@`
-    - Suggest: `Son kullanma tarihi: %@`
-    - CreditCard.EditCard.CardExpirationDateTitle.v112 uses "Son kullanma tarihi"; the same source term should be rendered consistently within the screen.
-- `Engagement.Notification.Treatment.B.Body.v114` — `tr/firefox-ios.xliff` — Informal imperative "gezin" breaks the locale's formal register used in the sibling notification strings.
-    - Current: `%@ ile çerezleriniz ve geçmişiniz kaydedilmeden gezin.`
-    - Source: `Browse with no saved cookies or history in %@.`
-    - Suggest: `%@ ile çerezleriniz ve geçmişiniz kaydedilmeden gezinin.`
-    - The tr locale uses the formal address form (e.g. "Gizli gezintiyi deneyin", "İz bırakmadan gezinin" in the same file); "gezin" is the informal second-person singular.
-- `NativeErrorPage.ButtonLabel.v131` — `tr/firefox-ios.xliff` — "Reload" translated as "Tazele" instead of the standard Firefox term "Yeniden yükle".
-    - Current: `Tazele`
-    - Source: `Reload`
-    - Suggest: `Yeniden yükle`
-    - Firefox tr consistently uses "Yeniden yükle" for Reload; "Tazele" is not the established term.
-- `DefaultBrowserPopup.DescriptionFooter.v124` — `tr/firefox-ios.xliff` — Informal imperative "dokun" breaks the formal register used in the surrounding Default Browser Popup strings.
-    - Current: `Bu iletiyi kapatıp Atla’ya dokun.`
-    - Source: `*Is %@ already your default?* Close this message and tap Skip.`
-    - Suggest: `Bu iletiyi kapatıp Atla’ya dokunun.`
-    - The locale convention is formal address, and the sibling strings use "dokunun"/"gidin"; this string uses the informal singular "dokun".
-- `Onboarding.Modern.Welcome.Title.v145` — `tr/firefox-ios.xliff` — "trackers" rendered as "takip kodları" whereas the established Firefox tr term for trackers in this context is "takipçiler".
-    - Current: `Ürpertici takip kodlarına veda edin`
-    - Source: `Say goodbye to creepy trackers`
-    - Suggest: `Ürpertici takipçilere veda edin`
-    - Firefox tr uses "takipçi" for tracker (e.g. "izlenme koruması"); "takip kodu" is a different, script-specific term.
-- `Onboarding.MultiDay.SyncCard.AcceptButtonText.v159` — `tr/firefox-ios.xliff` — Informal imperative "giriş yap" breaks the locale's formal register used in all neighbouring strings.
-    - Current: `Eşitlemek için giriş yap`
-    - Source: `Sign in to Sync`
-    - Suggest: `Eşitlemek için giriş yapın`
-    - The tr locale uses the formal address form (e.g. "Bildirimleri etkinleştir"-style buttons aside, body strings use "-in" forms like "haberdar olun", "erişin", "seçin"); "giriş yap" is the informal singular imperative.
-- `Settings.SearchZero.TrendingSearches.Toggle.v146` — `tr/firefox-ios.xliff` — "Trending Searches" is translated as "Arama trendleri" here but as "gündem" in the related section title, and it is inconsistent with "Son aramaları göster".
-    - Current: `Arama trendlerini göster`
-    - Source: `Show Trending Searches`
-    - Suggest: `Gündemdeki aramaları göster`
-    - The same feature term is rendered differently within the same SearchZero screen group ("%@ gündeminde" vs "Arama trendleri"), creating terminology inconsistency.
-- `Logins` — `tr/firefox-ios.xliff` — "Logins" (sync setting for saved logins/passwords) is translated as "Hesaplar" (Accounts).
-    - Current: `Hesaplar`
-    - Source: `Logins`
-    - Suggest: `Hesap bilgileri`
-    - The source refers to saved logins (usernames/passwords) synced, not user accounts; Firefox tr uses "Hesap bilgileri"/"Parolalar" for logins, while "Hesaplar" means Accounts and conflicts with the Firefox Account terminology.
-- `Menu.RemovedFromShortcuts.v99` — `tr/firefox-ios.xliff` — "Shortcuts" is rendered "Kısayollar" here but "Kestirmeler" in the related toast on the same feature.
-    - Current: `Kısayollardan kaldır`
-    - Source: `Remove from Shortcuts`
-    - Suggest: `Kestirmelerden kaldır`
-    - Menu.RemovePin.Confirm2.v99 translates "Removed from Shortcuts" as "Kestirmelerden kaldırıldı"; the button and its confirmation toast must use the same term for Shortcuts.
-- `Settings.SaveLogins.Title` — `tr/firefox-ios.xliff` — "Save Logins" translated as "Hesapları kaydet" (Save accounts) instead of the login/credential term.
-    - Current: `Hesapları kaydet`
-    - Source: `Save Logins`
-    - Suggest: `Hesap bilgilerini kaydet`
-    - "Logins" refers to saved credentials, not accounts; the established Firefox tr term is "hesap bilgileri" / "giriş bilgileri".
-- `TodayWidget.QuickActionsGalleryTitleV2` — `tr/firefox-ios.xliff` — "Shortcuts" is translated as "Kestirmeleri" here while every other string in the same file uses "kısayol".
-    - Current: `Firefox Kestirmeleri`
-    - Source: `Firefox Shortcuts`
-    - Suggest: `Firefox Kısayolları`
-    - Terminology inconsistency within the same Today widget file, where Shortcut/shortcuts is consistently rendered "kısayol".
-- `PzSrmZ-eHmH1H` — `tr/firefox-ios.xliff` — "Private Tabs" translated as "Özel Sekmeleri" instead of the term "Gizli sekmeler" used elsewhere for the same menu item.
-    - Current: `‘Özel Sekmeleri Temizle’`
-    - Source: `Just to confirm, you wanted ‘Clear Private Tabs’?`
-    - Suggest: `‘Gizli Sekmeleri Temizle’`
-    - The menu item eHmH1H and the matching label fi3W24-eHmH1H both use "Gizli sekmeleri temizle"; this confirmation label must reference the same wording.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -519,15 +483,23 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (1)
 
-_Nothing dismissed._
+- `TodayWidget.QuickActionsGalleryTitleV2` — `tr/firefox-ios.xliff` — pontoon-rejected (2026-12-24): rejected in Pontoon: U34abrLq06f2c9x-pVR_mw7UoiM: <p>This is an iOS string, and "shortcut" is always translated as "kestirme" in iOS.</p>
 
 _One line each in `locales/tr/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (2)
+### Closed by the fixer (10)
 
+- `Engagement.Notification.Treatment.B.Body.v114` — `tr/firefox-ios.xliff` — auto-suggest (2026-12-23, string b3ac2d02): "Gezin" is the formal/plural imperative of "gezmek" (gez + -in), so the register is already formal; "gezinin" belongs to a different verb.
 - `FirefoxHome.Stories.Minutes.v140` — `tr/firefox-ios.xliff` — auto-suggest (2026-11-30, string 0ce426c7): unreliable finding: "dk." with a period is the standard abbreviation for "dakika", so this is a consistency preference rather than an error.
+- `Logins` — `tr/firefox-ios.xliff` — auto-suggest (2026-12-23, string 9faf35c2): unreliable finding: Firefox tr has used "Hesaplar" for saved logins (e.g. "Hesaplar ve parolalar"), so this cannot be confirmed as a defect.
+- `Menu.RemovedFromShortcuts.v99` — `tr/firefox-ios.xliff` — auto-suggest (2026-12-23, string c2196a4a): unreliable finding: "Kısayollar" is the standard Firefox tr term for Shortcuts; the inconsistency more likely lies in the toast string, so changing this one is not clearly correct.
+- `NativeErrorPage.ButtonLabel.v131` — `tr/firefox-ios.xliff` — auto-suggest (2026-12-23, string ba2f8c75): unreliable finding: "Tazele" is a valid Turkish rendering of Reload and no evidence shows it conflicts with an established term in this product.
+- `Onboarding.Modern.Welcome.Title.v145` — `tr/firefox-ios.xliff` — auto-suggest (2026-12-23, string 2b476baf): Firefox tr widely uses "takip kodları" for trackers (e.g. "takip kodlarını engelle"), so the term is the established one.
+- `Onboarding.MultiDay.SyncCard.AcceptButtonText.v159` — `tr/firefox-ios.xliff` — auto-suggest (2026-12-23, string b20e789d): unreliable finding: This is a button label, and Firefox tr button labels commonly use the bare verb form like "Giriş yap"; inconsistency is not demonstrated.
+- `Settings.SaveLogins.Title` — `tr/firefox-ios.xliff` — auto-suggest (2026-12-23, string e3786466): unreliable finding: Turkish Firefox commonly renders saved logins as "hesaplar" (e.g. saved accounts), so "Hesapları kaydet" is a plausible established rendering and nothing shown proves a different term is required.
+- `Settings.SearchZero.TrendingSearches.Toggle.v146` — `tr/firefox-ios.xliff` — auto-suggest (2026-12-23, string 40e74df3): unreliable finding: "Arama trendleri" is an acceptable rendering and the suggested change is a stylistic preference rather than a demonstrated error.
 - `Settings.Summarize.LanguageSection.Title.v149` — `tr/firefox-ios.xliff` — auto-suggest (2026-11-30, string 78ad36de): unreliable finding: All-caps may be a deliberate match to other Turkish section headers; I can't show it's a defect without seeing the sibling headers.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/tr/dismissed.txt` brings the finding back now._
@@ -542,6 +514,10 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (1)
+### Fixed to date (5)
 
+- `LoginsList.NoLoginsFound.Description.v122` — `tr/firefox-ios.xliff` — fixed 2026-12-28
+- `CreditCard.EditCard.ExpiredDateTitle.v112` — `tr/firefox-ios.xliff` — fixed 2026-12-28
+- `DefaultBrowserPopup.DescriptionFooter.v124` — `tr/firefox-ios.xliff` — fixed 2026-12-28
+- `PzSrmZ-eHmH1H` — `tr/firefox-ios.xliff` — fixed 2026-12-28
 - `CreditCard.EditCard.ViewCreditCardTitle.v116` — `tr/firefox-ios.xliff` — fixed 2026-12-14

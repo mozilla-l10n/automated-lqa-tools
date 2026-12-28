@@ -87,7 +87,7 @@
    "source": "Start using it without signing in.",
    "original": "Start using it without signing in",
    "text": "Start using it without signing in.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The period at the end of the sentence was missing. The source has one, so this edit adds it back.",
@@ -96,7 +96,10 @@
     "id": 34262,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/en-CA/firefox-for-ios/firefox-ios.xliff/?string=342581",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

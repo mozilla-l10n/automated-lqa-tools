@@ -178,7 +178,7 @@
   "CredentialProvider.RetryAllert.Message.v137": "00d5ccbb a831a7ed 5702d574",
   "CredentialProvider.RetryAllert.RetryAction.Title.v137": "bc4a5ec7 67f53444 86122058",
   "CredentialProvider.RetryAllert.Title.v137": "5e432e0c 588da98b 8543f972",
-  "LoginsList.NoLoginsFound.Description.v122": "93cd2b05 baab5e4e 425939c3",
+  "LoginsList.NoLoginsFound.Description.v122": "73322d4d baab5e4e 425939c3",
   "LoginsList.NoLoginsFound.Title.v122": "0e7e61ff ecca8305 e72629ed",
   "LoginsList.NoMatchingResult.Title.v122": "084a867f 0ed590ad fb4c00b8",
   "LoginsList.Search.Placeholder.v122": "fd0a1a80 c0c18a1b 9e63f35c"
@@ -263,7 +263,7 @@
   "CreditCard.EditCard.ConcealLabel.v114": "2054dca8 ee0c64ca 3155df19",
   "CreditCard.EditCard.CopyLabel.v113": "6b3a90f2 ce9a36d0 ceab4921",
   "CreditCard.EditCard.EditNavBarButtonLabel.v113": "3daf7e81 79ccf84c 6a42344c",
-  "CreditCard.EditCard.ExpiredDateTitle.v112": "ea85fc5e d7ba6f16 37b19148",
+  "CreditCard.EditCard.ExpiredDateTitle.v112": "1acca012 d7ba6f16 37b19148",
   "CreditCard.EditCard.NameOnCardTitle.v112": "c2180262 6bda8fcf 10a0e517",
   "CreditCard.EditCard.NavButtonSaveTitle.v112": "fe1dad5a effd3b79 5fbddb0b",
   "CreditCard.EditCard.RemoveCardButtonTitle.v112": "6687d242 2a27d387 4207c01a",
@@ -642,6 +642,7 @@
   "NativeErrorPage.Security.BadCert.CertificateTransparency.Summary.v162": "fd35aa57 0a539227 3656b174",
   "NativeErrorPage.Security.BadCert.Description.v162": "f5f42bba 1703bd43 e05a8338",
   "NativeErrorPage.Security.BadCert.DeviceClock.v162": "a20c7c74 c5e27b3b a2e58847",
+  "NativeErrorPage.Security.BadCert.Expired.Summary.v162": "99662e92 447ac117 92a69c49",
   "NativeErrorPage.Security.BadCert.ExpiredIssuer.Description.v162": "949825d1 1e4aa971 7b836a6d",
   "NativeErrorPage.Security.BadCert.InvalidCertificate.Summary.v162": "808b9023 fc3c9fa8 a3dde75d",
   "NativeErrorPage.Security.BadCert.NetworkTip.v162": "788d542a 2af7ba24 28ea636d",
@@ -674,7 +675,7 @@
  },
  "Shared/Supporting Files/en-US.lproj/Onboarding.strings": {
   "DefaultBrowserPopup.ButtonTitle.v114": "09a38d9b 52b50190 81c80663",
-  "DefaultBrowserPopup.DescriptionFooter.v124": "a1aa2529 4760c1f2 50d6f574",
+  "DefaultBrowserPopup.DescriptionFooter.v124": "24fd0459 4760c1f2 50d6f574",
   "DefaultBrowserPopup.FirstLabel.v114": "9420b90c 3391015b 493eef5c",
   "DefaultBrowserPopup.SecondLabel.v114": "90cbd1ac 5c8558f6 ede12d74",
   "DefaultBrowserPopup.ThirdLabel.v114": "a73ea1a6 b6d2ce9f 8185c945",
@@ -2319,7 +2320,7 @@
  "WidgetKit/Base.lproj/WidgetIntents.intentdefinition": {
   "2GqvPe": "cb40ba2c 29c5266d",
   "PzSrmZ-2GqvPe": "e3e2b5e3 b8ece31b",
-  "PzSrmZ-eHmH1H": "7f311b6f da2d7814",
+  "PzSrmZ-eHmH1H": "08af1115 da2d7814 af32cc2b",
   "PzSrmZ-scEmjs": "6552d3d4 13cebd99",
   "PzSrmZ-xRJbBP": "b4277df9 055fec3b",
   "ctDNmu": "31cdc8fd eda7d8b7",

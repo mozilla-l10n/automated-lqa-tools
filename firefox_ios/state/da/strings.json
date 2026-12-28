@@ -181,7 +181,7 @@
   "LoginsList.Search.Placeholder.v122": "31f63819 c0c18a1b 9e63f35c"
  },
  "Shared/Supporting Files/en-US.lproj/Credentials.strings": {
-  "Logins.DevicePasscodeRequired.Message.v122": "3bc5adf4 25cdcca3 b445d439",
+  "Logins.DevicePasscodeRequired.Message.v122": "5516313e 25cdcca3 b445d439",
   "Logins.PaymentMethods.DevicePasscodeRequired.Message.v124.v2": "f985c730 d2700c3b e744fcc4"
  },
  "Shared/Supporting Files/en-US.lproj/CustomizeFirefoxHome.strings": {
@@ -538,7 +538,7 @@
   "MainMenu.ToolsSection.AccessibilityLabels.SwitchToDesktopSite.v132": "e27e2836 a8a3af97 61a1aa7b",
   "MainMenu.ToolsSection.AccessibilityLabels.SwitchToMobileSite.v132": "00d2157d 72967348 8edea5fb",
   "MainMenu.ToolsSection.AccessibilityLabels.Tools.v132": "57880549 493e5646 c129f005",
-  "MainMenu.ToolsSection.AccessibilityLabels.Tools.v133": "3c8d5d40 561d22ff c129f005",
+  "MainMenu.ToolsSection.AccessibilityLabels.Tools.v133": "ecad8389 561d22ff c129f005",
   "MainMenu.ToolsSection.AccessibilityLabels.WebsiteDarkMode.Title.v142": "554d3330 79485724 f5f9640b",
   "MainMenu.ToolsSection.DesktopSite.Title.v141": "edb15b56 06ca95d8 6fc84054",
   "MainMenu.ToolsSection.FindInPage.Title.v131": "87b742a6 996951a9 72ccb54b",

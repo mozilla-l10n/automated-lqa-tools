@@ -180,8 +180,8 @@
    "source": "Subject Alt Names",
    "original": "Tên chủ đề thay thế",
    "text": "Tên chủ thể thay thế",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"chủ đề\" means topic/theme; the certificate subject is the entity the certificate identifies, so it is changed to \"chủ thể\".",
    "pontoon_pk": 12705727,
@@ -189,7 +189,10 @@
     "id": 34442,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=309611",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -214,8 +217,8 @@
    "source": "Subject Name",
    "original": "Tên chủ đề",
    "text": "Tên chủ thể",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"chủ đề\" means topic/theme; the certificate subject is the entity the certificate identifies, so it is changed to \"chủ thể\".",
    "pontoon_pk": 12705728,
@@ -223,7 +226,10 @@
     "id": 34443,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=309574",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -248,8 +254,8 @@
    "source": "Learn more in our privacy notice",
    "original": "Tìm hiểu thêm trong thông báo bảo mật của chúng tôi",
    "text": "Tìm hiểu thêm trong thông báo về quyền riêng tư của chúng tôi",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"bảo mật\" means security; the Privacy Notice link in the same file is translated \"Thông báo về quyền riêng tư\", so this now uses the same term.",
    "pontoon_pk": 12705729,
@@ -257,7 +263,10 @@
     "id": 34444,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=279535",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -282,8 +291,8 @@
    "source": "New and current AI enhancements are blocked by default. Unblock specific features below.",
    "original": "Các tính năng nâng cao AI mới và hiện tại đều bị chặn theo mặc định. Mở khoá các tính năng cụ thể bên dưới.",
    "text": "Các cải tiến AI mới và hiện tại đều bị chặn theo mặc định. Mở khoá các tính năng cụ thể bên dưới.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The toggle on this screen (\"Chặn cải tiến AI\") and its description use \"cải tiến AI\" for AI enhancements, so this now uses the same term.",
    "pontoon_pk": 12705730,
@@ -291,7 +300,10 @@
     "id": 34445,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=331837",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -316,7 +328,7 @@
    "source": "New Bookmark",
    "original": "Đánh dấu mới",
    "text": "Dấu trang mới",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Đánh dấu\" is the verb \"to mark\"; the bookmarks UI uses \"Dấu trang\" (e.g. \"Chỉnh sửa dấu trang\") for the noun.",
@@ -325,7 +337,10 @@
     "id": 34432,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=199791",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -350,7 +365,7 @@
    "source": "Bookmark Added",
    "original": "Đã thêm đánh dấu",
    "text": "Đã thêm dấu trang",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The menu uses \"Dấu trang\" for Bookmarks (Menu.Bookmarks.Label), while \"đánh dấu\" means \"to mark\"; this now uses the same term.",
@@ -359,7 +374,10 @@
     "id": 34433,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=172686",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -384,7 +402,7 @@
    "source": "Bookmark Removed",
    "original": "Đã xóa đánh dấu",
    "text": "Đã xóa dấu trang",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The menu uses \"Dấu trang\" for Bookmarks (Menu.Bookmarks.Label), while \"đánh dấu\" means \"to mark\"; this now uses the same term.",
@@ -393,7 +411,10 @@
     "id": 34434,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=172682",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -418,7 +439,7 @@
    "source": "Reader Mode available",
    "original": "Chế độ đọc sách có sẵn",
    "text": "Chế độ đọc có sẵn",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The Reader View button label and tip in this file call the feature \"Chế độ đọc\"; this announcement now uses the same name.",
@@ -427,7 +448,10 @@
     "id": 34435,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=165539",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -452,7 +476,7 @@
    "source": "Firefox wallpaper, beach hills pattern.",
    "original": "Hình nền Firefox, mô hình đồi bãi biển.",
    "text": "Hình nền Firefox, mẫu đồi bãi biển.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"mô hình\" means \"model\", not \"pattern\". Changed it to \"mẫu\", which the amethyst and cerulean wallpaper labels on the same screen use.",
@@ -461,7 +485,10 @@
     "id": 34436,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=243644",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -486,8 +513,8 @@
    "source": "Firefox wallpaper, sunrise pattern.",
    "original": "Hình nền Firefox, mô hình mặt trời mọc.",
    "text": "Hình nền Firefox, mẫu mặt trời mọc.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"mô hình\" means \"model\", not \"pattern\". Changed it to \"mẫu\", which the amethyst and cerulean wallpaper labels on the same screen use.",
    "pontoon_pk": 12705722,
@@ -495,7 +522,10 @@
     "id": 34437,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=242815",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -520,8 +550,8 @@
    "source": "Firefox wallpaper, twilight hills pattern.",
    "original": "Hình nền Firefox, mô hình đồi hoàng hôn.",
    "text": "Hình nền Firefox, mẫu đồi hoàng hôn.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"mô hình\" means \"model\", not \"pattern\". Changed it to \"mẫu\", which the amethyst and cerulean wallpaper labels on the same screen use.",
    "pontoon_pk": 12705723,
@@ -529,7 +559,10 @@
     "id": 34438,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=243645",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -554,8 +587,8 @@
    "source": "When Leaving Private Browsing",
    "original": "Khi rời khỏi trình duyệt riêng tư",
    "text": "Khi rời khỏi duyệt web riêng tư",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"trình duyệt riêng tư\" means \"private browser\", not \"private browsing\". Changed it to \"duyệt web riêng tư\", the rendering this file uses for Private Browsing.",
    "pontoon_pk": 12705724,
@@ -563,7 +596,10 @@
     "id": 34439,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=99424",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -588,8 +624,8 @@
    "source": "Add shortcuts to your open tabs.",
    "original": "Thêm phím tắt vào các thẻ đang mở của bạn.",
    "text": "Thêm lối tắt vào các thẻ đang mở của bạn.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"phím tắt\" means a keyboard shortcut. Changed it to \"lối tắt\", which the other widget strings in this file use.",
    "pontoon_pk": 12705725,
@@ -597,7 +633,10 @@
     "id": 34440,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=214899",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -622,8 +661,8 @@
    "source": "Add shortcuts to frequently and recently visited sites.",
    "original": "Thêm phím tắt cho các trang web thường xuyên và đã xem gần đây.",
    "text": "Thêm lối tắt cho các trang web thường xuyên và đã xem gần đây.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"phím tắt\" means a keyboard shortcut. Changed it to \"lối tắt\" to match \"Lối tắt Firefox\" and the other widget strings.",
    "pontoon_pk": 12705726,
@@ -631,7 +670,10 @@
     "id": 34441,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox-for-ios/firefox-ios.xliff/?string=214793",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }
