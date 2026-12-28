@@ -2445,16 +2445,19 @@
    "source": "{$count ->} [other] You’ve used all { $count } passkeys. Delete a passkey to create a new one.",
    "original": "Sie haben alle { $count } Passkeys verwendet. Löschen Sie einen Passkeys, um einen neuen zu erstellen.",
    "text": "Sie haben alle { $count } Passkeys verwendet. Löschen Sie einen Passkey, um einen neuen zu erstellen.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-22",
-   "comment": "",
+   "comment": "k0V4UFt5TWwQnn4xMvAosRkgFS0: <p>Very good point. Fixed.</p>",
    "reviewer_note": "In the [other] variant, \"einen Passkeys\" mixes a singular article with a plural noun; changed to \"einen Passkey\" as in the [one] variant.",
    "pontoon_pk": 12698708,
    "posted_comment": {
     "id": 33946,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/de/mozilla-accounts/settings.ftl/?string=332697",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

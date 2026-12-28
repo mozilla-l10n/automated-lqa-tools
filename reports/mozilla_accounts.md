@@ -1,10 +1,10 @@
 # Mozilla accounts (sign-in, settings, emails, subscriptions) — l10n QA
 
-- **Generated:** 2026-12-22
+- **Generated:** 2026-12-28
 - **Locales tracked:** 4 (4 with recorded state)
-- **Findings:** 232 raised, 138 fixed (59%), 70 open
+- **Findings:** 232 raised, 142 fixed (61%), 64 open
 - **Closed by a person:** 9 dismissed, 0 suppressed by rule
-- **Closed by the fixer:** 4 — the suggestions workflow's model judged them wrong or could not confirm them; no person has decided, and each lapses when its string changes
+- **Closed by the fixer:** 6 — the suggestions workflow's model judged them wrong or could not confirm them; no person has decided, and each lapses when its string changes
 
 Counts come from `state/`, not from the rendered reports, so they always reflect what the pipeline recorded.
 
@@ -30,10 +30,10 @@ Too many to list here; the per-locale counts are in the table below and every on
 
 | Locale | Last run | Mode | Commit | Strings | Missing | Open | Impact 1–2 | Fixed | Dismissed | Suppressed | Closed by fixer |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [de](de/mozilla_accounts.md) | 2026-12-22 | incremental | `5fec1622` | 2,351 | 0 | **3** | 2 | 89 | 1 | 0 | 0 |
-| [fr](fr/mozilla_accounts.md) | 2026-12-22 | incremental | `5fec1622` | 2,351 | 0 | **4** | 1 | 24 | 0 | 0 | 0 |
-| [it](it/mozilla_accounts.md) | 2026-12-22 | incremental | `5fec1622` | 2,351 | 0 | **2** | 0 | 8 | 1 | 0 | 1 |
-| [sl](sl/mozilla_accounts.md) | 2026-12-22 | incremental | `5fec1622` | 2,351 | 0 | **61** | 33 | 17 | 7 | 0 | 3 |
+| [de](de/mozilla_accounts.md) | 2026-12-28 | incremental | `5623319e` | 2,351 | 0 | **2** | 2 | 90 | 1 | 0 | 0 |
+| [fr](fr/mozilla_accounts.md) | 2026-12-28 | incremental | `5623319e` | 2,351 | 0 | **3** | 1 | 25 | 0 | 0 | 0 |
+| [it](it/mozilla_accounts.md) | 2026-12-28 | incremental | `5623319e` | 2,351 | 0 | **0** | 0 | 10 | 1 | 0 | 1 |
+| [sl](sl/mozilla_accounts.md) | 2026-12-28 | incremental | `5623319e` | 2,351 | 0 | **59** | 33 | 17 | 7 | 0 | 5 |
 
 **Impact 1–2** is the queue that matters: broken output and wrong content. Impact 3–4 is language polish and typography.
 

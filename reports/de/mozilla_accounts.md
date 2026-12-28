@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
-| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
-| **Previous run** | 2026-12-21 @ `27d4dfb55b9f` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5623319ed391` |
+| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5623319ed391` |
+| **Previous run** | 2026-12-22 @ `5fec1622fdf1` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,351 |
+| **Strings reviewed this run** | 1 of 2,351 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for de: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `passkey-row-max-limit-banner` — `settings.ftl` — The [other] variant says "einen Passkeys", where the singular accusative "einen Passkey" is required.
+    - Current: `Löschen Sie einen Passkeys, um einen neuen zu erstellen.`
+    - Source: `{$count ->} [other] You’ve used all { $count } passkeys. Delete a passkey to create a new one.`
+    - Suggest: `Löschen Sie einen Passkey, um einen neuen zu erstellen.`
+    - The en-US says "Delete a passkey", which is singular. In German, the article "einen" has to go with the singular noun "Passkey", and the [one] variant already has it right. The [other] variant is the one users actually see, since the default limit is 10, and it is ungrammatical.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -83,14 +87,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (3)
+## 3. Open findings (2)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 2 |
-| 3 | Degraded language (grammar, spelling, terminology) | 1 |
+| 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -112,11 +116,7 @@ _Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
-- `passkey-row-max-limit-banner` — `settings.ftl` — The [other] variant says "einen Passkeys", where the singular accusative "einen Passkey" is required.
-    - Current: `Löschen Sie einen Passkeys, um einen neuen zu erstellen.`
-    - Source: `{$count ->} [other] You’ve used all { $count } passkeys. Delete a passkey to create a new one.`
-    - Suggest: `Löschen Sie einen Passkey, um einen neuen zu erstellen.`
-    - The en-US says "Delete a passkey", which is singular. In German, the article "einen" has to go with the singular noun "Passkey", and the [one] variant already has it right. The [other] variant is the one users actually see, since the default limit is 10, and it is ungrammatical.
+_Nothing in this category._
 
 ### D. Terminology, register & consistency
 
@@ -152,8 +152,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (89)
+### Fixed to date (90)
 
+- `passkey-row-max-limit-banner` — `settings.ftl` — fixed 2026-12-28
 - `free-trial-start-message-halfyearly` — `payments-next.ftl` — fixed 2026-12-21
 - `free-trial-start-message-halfyearly` — `payments-next.ftl` — fixed 2026-12-21
 - `free-trial-start-message-yearly` — `payments-next.ftl` — fixed 2026-12-21
@@ -193,4 +194,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `free-trial-start-message-monthly` — `payments-next.ftl` — fixed 2026-12-14
 - `free-trial-start-message-yearly` — `payments-next.ftl` — fixed 2026-12-14
 - `free-trial-success-title` — `payments-next.ftl` — fixed 2026-12-14
-- `interstitial-offer-button-keep-current-interval-weekly` — `payments-next.ftl` — fixed 2026-12-14

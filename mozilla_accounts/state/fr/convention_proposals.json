@@ -1,9 +1,9 @@
 {
- "input": "bba0e2b7641feb7c2bb5f6d6e9303e4f367330532fb489640c43a40eca449af6",
- "date": "2026-12-22",
+ "input": "22d6fe32f15a1a3ef4e04181736f58e2481449aab7294504cb72287e6e19d34d",
+ "date": "2026-12-28",
  "proposals": [
   {
-   "rule": "Access-key strings (IDs whose value is a single letter, e.g. ending in `.accesskey`) hold only the key character, not the label text. Do not raise findings on them about the label's wording (for example \"this page\" or \"HTML\"). Raise those findings on the label string instead. Never suggest a \"fix\" that is the same as the current access key. Examples: main-context-menu-bookmark-link-3 (« M »), markup-context-menu-paste-inner-html (« i »), text-action-copy-clean-link-to-highlight-2 (« C »).",
+   "rule": "Accesskey strings (IDs or attributes holding only the access-key letter, e.g. main-context-menu-bookmark-link-3 = \"M\", markup-context-menu-paste-inner-html = \"i\", text-action-copy-clean-link-to-highlight-2 = \"C\") contain no label text. Do not raise findings about the wording of the related label (e.g. \"this page\", \"inner HTML\") on such a string. A suggestion that only repeats the same letter fixes nothing. Raise wording issues on the label string itself. On the accesskey string, flag only a problem with the letter itself.",
    "support": [
     {
      "project": "firefox",
